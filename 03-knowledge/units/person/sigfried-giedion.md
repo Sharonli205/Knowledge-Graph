@@ -1,0 +1,49 @@
+---
+title: "西格弗里德·吉迪翁（sigfried-giedion）"
+name_en: "sigfried-giedion"
+type: "person"
+sub_type: "theorist"
+sources:
+  - citation: "《世界设计史》ch24"
+    location: "瑞士"
+    doc_id: "ch24"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["sigfried-giedion", "西格弗里德·吉迪翁"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: ""
+---
+
+# 西格弗里德·吉迪翁
+
+## 描述
+
+机械工程师出身的艺术史家，CIAM 秘书长，与莫泽、格雷伯合办 wohnbedarf，推动现代家具生产。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| born | 1888 |
+| died | 1968 |
+
+### 分章摘要
+
+**ch24**：机械工程师出身的艺术史家，CIAM 秘书长，与莫泽、格雷伯合办 wohnbedarf，推动现代家具生产。
+
+## 来源语境
+
+- 《世界设计史》ch24，瑞士（`ch24`）
+
+## 关系
+
+**与institution**
+- `founder_of`（出）：[住宅需求公司](../institution/wohnbedarf.md)。吉迪翁与莫泽、格雷伯合办 wohnbedarf

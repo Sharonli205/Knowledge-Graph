@@ -1,0 +1,8 @@
+# 证据：basic-course-vkhutemas
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-basic-course-vkhutemas-001 | units/procedure/basic-course-vkhutemas | 地位 | lodder-russian-constructivism-1983-ch03 | L195 | The Basic Course was perhaps the major achievement of vKhUTEMAs and that aspect of its activity which reflected the influence of ıNKhUK most clearly. | interpretive_claim | book_lodder-russian-constructivism-1983 | — |
+| evd-basic-course-vkhutemas-002 | units/procedure/basic-course-vkhutemas | 教学目标 | lodder-russian-constructivism-1983-ch03 | L195 | the Basic Course provided vKhUTEMAs students with ‘the bases of a general artistic education' | basic_fact | book_lodder-russian-constructivism-1983 | — |
+| evd-basic-course-vkhutemas-003 | units/procedure/basic-course-vkhutemas | 结构重组 | lodder-russian-constructivism-1983-ch03 | L257 | By 1923 these disciplines had been reorganised into three foci of study or kontsentry: plane and colour (ploskostno-tsvetovoi), volume and space (ob'emnoprostranstvennyi), and space and volume (prostranstvenno-ob'emnyi). | basic_fact | book_lodder-russian-constructivism-1983 | — |
+| evd-basic-course-vkhutemas-004 | units/procedure/basic-course-vkhutemas | 培养目标 | lodder-russian-constructivism-1983-ch03 | L259 | the aim ofthe Basic Division was consistently to give 'the new student the knowledge and skills of artistic masterstvo, being general to all the fine arts, and the basis for the new synthetic art'. | source_claim | book_lodder-russian-constructivism-1983 | — |

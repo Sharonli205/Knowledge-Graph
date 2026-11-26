@@ -1,0 +1,611 @@
+[
+ {
+  "source": "layout.json",
+  "data": {
+   "pdf_info": [
+    {
+     "preproc_blocks": [],
+     "page_idx": 0,
+     "page_size": [
+      628,
+      771
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.4828,
+       "bbox": [
+        59,
+        495,
+        70,
+        507
+       ],
+       "index": 1,
+       "type": "page_number",
+       "lines": []
+      }
+     ],
+     "para_blocks": []
+    },
+    {
+     "preproc_blocks": [],
+     "page_idx": 1,
+     "page_size": [
+      628,
+      778
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.5619,
+       "bbox": [
+        258,
+        722,
+        360,
+        740
+       ],
+       "index": 1,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          256,
+          720,
+          360,
+          740
+         ],
+         "spans": [
+          {
+           "bbox": [
+            256,
+            720,
+            360,
+            740
+           ],
+           "type": "text",
+           "content": "一",
+           "score": 0.57
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": []
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        305,
+        426,
+        342,
+        464
+       ],
+       "blocks": [
+        {
+         "score": 0.9415,
+         "bbox": [
+          305,
+          426,
+          342,
+          464
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            305,
+            426,
+            342,
+            464
+           ],
+           "spans": [
+            {
+             "bbox": [
+              305,
+              426,
+              342,
+              464
+             ],
+             "type": "image",
+             "image_path": "e7a59b6894444285b2bffc9997793a7bfb48feba3e03f55b0241ec377d0e3f53.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.9415
+      },
+      {
+       "score": 0.9463,
+       "bbox": [
+        249,
+        479,
+        401,
+        522
+       ],
+       "index": 3,
+       "type": "text",
+       "lines": [
+        {
+         "bbox": [
+          248,
+          479,
+          399,
+          491
+         ],
+         "spans": [
+          {
+           "bbox": [
+            248,
+            479,
+            399,
+            491
+           ],
+           "type": "text",
+           "content": "William Morris Hunt Memorial Library",
+           "score": 0.998
+          }
+         ]
+        },
+        {
+         "bbox": [
+          282,
+          489,
+          362,
+          501
+         ],
+         "spans": [
+          {
+           "bbox": [
+            282,
+            489,
+            362,
+            501
+           ],
+           "type": "text",
+           "content": "Museum of Fine Arts",
+           "score": 0.99
+          }
+         ]
+        },
+        {
+         "bbox": [
+          276,
+          500,
+          369,
+          511
+         ],
+         "spans": [
+          {
+           "bbox": [
+            276,
+            500,
+            369,
+            511
+           ],
+           "type": "text",
+           "content": "465 Huntington Avenue",
+           "score": 1.0
+          }
+         ]
+        },
+        {
+         "bbox": [
+          264,
+          510,
+          378,
+          521
+         ],
+         "spans": [
+          {
+           "bbox": [
+            264,
+            510,
+            378,
+            521
+           ],
+           "type": "text",
+           "content": "Boston, Massachusetts 02115",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "page_idx": 2,
+     "page_size": [
+      628,
+      771
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.7041,
+       "bbox": [
+        60,
+        496,
+        70,
+        507
+       ],
+       "index": 1,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          58,
+          495,
+          71,
+          508
+         ],
+         "spans": [
+          {
+           "bbox": [
+            58,
+            495,
+            71,
+            508
+           ],
+           "type": "text",
+           "content": "M",
+           "score": 0.583
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.7026,
+       "bbox": [
+        410,
+        530,
+        427,
+        537
+       ],
+       "index": 4,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          409,
+          529,
+          428,
+          537
+         ],
+         "spans": [
+          {
+           "bbox": [
+            409,
+            529,
+            428,
+            537
+           ],
+           "type": "text",
+           "content": "DEMCO",
+           "score": 0.982
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.9249,
+       "bbox": [
+        265,
+        694,
+        382,
+        746
+       ],
+       "index": 5,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          294,
+          727,
+          380,
+          738
+         ],
+         "spans": [
+          {
+           "bbox": [
+            294,
+            727,
+            380,
+            738
+           ],
+           "type": "text",
+           "content": "152 0125746 7",
+           "score": 0.955
+          }
+         ]
+        },
+        {
+         "bbox": [
+          290,
+          738,
+          360,
+          745
+         ],
+         "spans": [
+          {
+           "bbox": [
+            290,
+            738,
+            360,
+            745
+           ],
+           "type": "text",
+           "content": "Museum of Fine Arts, Bos",
+           "score": 0.977
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        305,
+        426,
+        342,
+        464
+       ],
+       "blocks": [
+        {
+         "score": 0.9415,
+         "bbox": [
+          305,
+          426,
+          342,
+          464
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            305,
+            426,
+            342,
+            464
+           ],
+           "spans": [
+            {
+             "bbox": [
+              305,
+              426,
+              342,
+              464
+             ],
+             "type": "image",
+             "image_path": "e7a59b6894444285b2bffc9997793a7bfb48feba3e03f55b0241ec377d0e3f53.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.9415
+      },
+      {
+       "score": 0.9463,
+       "bbox": [
+        249,
+        479,
+        401,
+        522
+       ],
+       "index": 3,
+       "type": "text",
+       "lines": [
+        {
+         "bbox": [
+          248,
+          479,
+          399,
+          491
+         ],
+         "spans": [
+          {
+           "bbox": [
+            248,
+            479,
+            399,
+            491
+           ],
+           "type": "text",
+           "content": "William Morris Hunt Memorial Library",
+           "score": 0.998
+          }
+         ]
+        },
+        {
+         "bbox": [
+          282,
+          489,
+          362,
+          501
+         ],
+         "spans": [
+          {
+           "bbox": [
+            282,
+            489,
+            362,
+            501
+           ],
+           "type": "text",
+           "content": "Museum of Fine Arts",
+           "score": 0.99
+          }
+         ]
+        },
+        {
+         "bbox": [
+          276,
+          500,
+          369,
+          511
+         ],
+         "spans": [
+          {
+           "bbox": [
+            276,
+            500,
+            369,
+            511
+           ],
+           "type": "text",
+           "content": "465 Huntington Avenue",
+           "score": 1.0
+          }
+         ]
+        },
+        {
+         "bbox": [
+          264,
+          510,
+          378,
+          521
+         ],
+         "spans": [
+          {
+           "bbox": [
+            264,
+            510,
+            378,
+            521
+           ],
+           "type": "text",
+           "content": "Boston, Massachusetts 02115",
+           "score": 1.0
+          }
+         ]
+        }
+       ],
+       "bbox_fs": [
+        248,
+        479,
+        399,
+        521
+       ]
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        0,
+        2,
+        603,
+        777
+       ],
+       "blocks": [
+        {
+         "score": 0.683,
+         "bbox": [
+          0,
+          2,
+          603,
+          777
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            0,
+            2,
+            603,
+            777
+           ],
+           "spans": [
+            {
+             "bbox": [
+              0,
+              2,
+              603,
+              777
+             ],
+             "type": "image",
+             "image_path": "bcc9e764104aefadc29b66bb9bb943358fe687d529894b1abdc6a87ad31a0c81.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.683
+      }
+     ],
+     "page_idx": 3,
+     "page_size": [
+      603,
+      778
+     ],
+     "discarded_blocks": [],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        0,
+        2,
+        603,
+        777
+       ],
+       "blocks": [
+        {
+         "score": 0.683,
+         "bbox": [
+          0,
+          2,
+          603,
+          777
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            0,
+            2,
+            603,
+            777
+           ],
+           "spans": [
+            {
+             "bbox": [
+              0,
+              2,
+              603,
+              777
+             ],
+             "type": "image",
+             "image_path": "bcc9e764104aefadc29b66bb9bb943358fe687d529894b1abdc6a87ad31a0c81.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.683
+      }
+     ]
+    }
+   ],
+   "_backend": "pipeline",
+   "_version_name": "3.4.4"
+  }
+ }
+]

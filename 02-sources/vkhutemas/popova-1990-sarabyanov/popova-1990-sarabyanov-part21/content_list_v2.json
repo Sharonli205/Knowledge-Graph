@@ -1,0 +1,139 @@
+[
+ [
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": []
+   },
+   "bbox": [
+    93,
+    642,
+    111,
+    657
+   ]
+  }
+ ],
+ [
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "一"
+     }
+    ]
+   },
+   "bbox": [
+    410,
+    928,
+    573,
+    951
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/e7a59b6894444285b2bffc9997793a7bfb48feba3e03f55b0241ec377d0e3f53.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    485,
+    552,
+    544,
+    601
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "William Morris Hunt Memorial Library Museum of Fine Arts 465 Huntington Avenue Boston, Massachusetts 02115"
+     }
+    ]
+   },
+   "bbox": [
+    396,
+    621,
+    638,
+    677
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "M"
+     }
+    ]
+   },
+   "bbox": [
+    95,
+    643,
+    111,
+    657
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "DEMCO"
+     }
+    ]
+   },
+   "bbox": [
+    652,
+    687,
+    679,
+    696
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "152 0125746 7 Museum of Fine Arts, Bos"
+     }
+    ]
+   },
+   "bbox": [
+    421,
+    900,
+    608,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/bcc9e764104aefadc29b66bb9bb943358fe687d529894b1abdc6a87ad31a0c81.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    0,
+    2,
+    1000,
+    998
+   ]
+  }
+ ]
+]

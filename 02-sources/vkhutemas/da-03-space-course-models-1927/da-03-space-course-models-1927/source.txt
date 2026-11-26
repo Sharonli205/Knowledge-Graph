@@ -1,0 +1,7 @@
+原始文件: /Users/sharon/Desktop/Vkhutemas 2/DA-03空间课程教学模型展览照片_1927-1928_馆藏КПоф501-16_官方刊载页.pdf
+原文页码范围：p.1–p.1
+题名: Учебные модели курса «Пространство», 1927–1928
+语言/参数: ru / cyrillic / is_ocr=True
+拆分方式: 整篇
+work_id: da-03-space-course-models-1927
+source-id: da-03-space-course-models-1927

@@ -1,0 +1,2826 @@
+[
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "DA-04 · 馆藏原件检索"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    71,
+    247,
+    85
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "特列季亚科夫手稿部与普希金博物馆：呼捷马斯原件核查"
+     }
+    ],
+    "level": 1
+   },
+   "bbox": [
+    67,
+    93,
+    654,
+    159
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "波波娃 塔特林 法沃尔斯基 罗德琴科／斯捷潘诺娃，以及学生平面与纺织原稿"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    168,
+    712,
+    186
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "检索日期：2026-11-02 | 依据：呼捷马斯待找文献清单（核实版）DA-04 条 | 性质：藏品目录信息与保管部门，非原件扫描"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    204,
+    895,
+    221
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "检索 日 期：2026-11-02"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    253,
+    249,
+    268
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "依据清单： /Users/sharon/WorkBuddy/Vkhutemas/呼捷马斯待找文献清单_核实版.md （DA-04 条）与 第3-4部分_英文专著与档案馆藏_获取方案.md"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    271,
+    919,
+    305
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "方法：实际访问两馆官网页、馆方基金目录、RGALI 在线基金检索、Третьяковка 在线藏品页；只把能给出出处的写成\"已核实\"。"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    307,
+    919,
+    342
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "重要限定：本文件记录的是藏品目录信息与保管部门，不是原件扫描件。文中插图均为馆方在线藏品页的预览图，不是档案原件扫描；出版使用须另办授权。"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    344,
+    920,
+    380
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "0. 结论速览"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    426,
+    190,
+    447
+   ]
+  },
+  {
+   "type": "table",
+   "content": {
+    "image_source": {
+     "path": "images/a7d33487fedf731dcfeb50503a5c154b1a3bb5d81d4b666dfcc1a3aca0417a84.jpg"
+    },
+    "table_caption": [],
+    "table_footnote": [],
+    "html": "<table><tr><td rowspan=1 colspan=1>清单所指</td><td rowspan=1 colspan=1>原件实际所在</td><td rowspan=1 colspan=1>公开可查馆藏号</td><td rowspan=1 colspan=1>状态</td></tr><tr><td rowspan=1 colspan=1>波波娃教学手稿/笔记</td><td rowspan=1 colspan=1>OPITΓ（特列季亚科夫手稿部）Φ.148</td><td rowspan=1 colspan=1>φ.148（馆方基金目录已核实）</td><td rowspan=1 colspan=1>✅ 基金已定位</td></tr><tr><td rowspan=1 colspan=1>塔特林手稿/书信</td><td rowspan=1 colspan=1>  Φ. 159; O  Φ.59; Φ. 2089</td><td rowspan=1 colspan=1>三个基金号均可核实</td><td rowspan=1 colspan=1>✅ 基金已定位</td></tr><tr><td rowspan=1 colspan=1>法沃尔斯基版画/书籍设计</td><td rowspan=1 colspan=1>版画部、Γ版画部、ΓPM</td><td rowspan=1 colspan=1>ΓTT:ΓPC-6905、ΓPC-6891</td><td rowspan=1 colspan=1>✅ 作品已定位；两馆均无其个人手稿基金</td></tr><tr><td rowspan=1 colspan=1>罗德琴科/斯捷潘诺娃</td><td rowspan=1 colspan=1>个人收藏部（ ) + 件;家族档案</td><td rowspan=1 colspan=1>无公开单件编号；2014年图录有总清单</td><td rowspan=1 colspan=1>✅ 收藏已定位；不在手稿部</td></tr><tr><td rowspan=1 colspan=1>学生平面设计/纺织图案原稿</td><td rowspan=1 colspan=1>ΓTΓ 20世纪版画部（部分在、)</td><td rowspan=1 colspan=1>例：波波娃 PC-12073</td><td rowspan=1 colspan=1>仅见零散单件</td></tr><tr><td rowspan=1 colspan=1>两馆手稿部现状</td><td rowspan=1 colspan=1>ΓTT 手稿部自2026-09-01起闭馆搬迁；手稿部正常</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>AΓTΓ暂不可阅览</td></tr></table>",
+    "table_type": "complex_table",
+    "table_nest_level": 1
+   },
+   "bbox": [
+    69,
+    457,
+    929,
+    733
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "一句话：DA-04 把\"手稿\"和\"作品\"混在一条里。两馆手稿部实际只有塔特林和波波娃的个人基金；法沃尔斯基没有个人手稿基金，罗德琴科的 600 多件作品在普希金博物馆\"个人收藏部\"而不是手稿部。塔特林的主档案还在РГАЛИ Ф. 2089。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    746,
+    934,
+    802
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "1. 清单原文与本文件的校正"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    840,
+    348,
+    860
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "清单原文（核实版第105 行）："
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    876,
+    304,
+    892
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "DA-04 | ОР ГТГ / ГМИИ | 个人手稿部 | ★★ | <sup>�</sup>"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    912,
+    425,
+    928
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "待核"
+     }
+    ]
+   },
+   "bbox": [
+    427,
+    913,
+    464,
+    928
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "方案文件写得更细："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    58,
+    217,
+    74
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "法沃尔斯基版画与书籍设计、塔特林、波波娃、罗德琴科的教学手稿与学生平面/纺织图案原稿"
+     }
+    ]
+   },
+   "bbox": [
+    84,
+    92,
+    760,
+    110
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "需要校正三点："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    131,
+    183,
+    148
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "1. \"手稿部\"只管纸质文档，不管版画、书籍设计、纺织图案原稿。 后者在博物馆的版画部/绘画部/个人收藏部。去信时若只写\"Отдел рукописей\"，会被转到别的部门。"
+     }
+    ]
+   },
+   "bbox": [
+    75,
+    158,
+    912,
+    193
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "2. 法沃尔斯基和罗德琴科在两馆手稿部都没有个人基金。 两馆公布的基金目录里没有他们的名字；把他们写进\"手稿部\"是清单的实质性错误。"
+     }
+    ]
+   },
+   "bbox": [
+    74,
+    199,
+    893,
+    235
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "3. ГТГ 手稿部自 2026年 9 月 1 日起闭馆搬迁，长期不接待阅览。今天（2026-11-02）已经闭馆。这条必须写进计划，否则会白跑。"
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    241,
+    929,
+    296
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "2. 波波娃：ОР ГТГ Ф. 148"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    316,
+    348,
+    335
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "2.1 基金"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    356,
+    141,
+    373
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "特列季亚科夫手稿部官方基金目录第148号："
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    382,
+    405,
+    398
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "148. Л.С. Попова"
+     }
+    ]
+   },
+   "bbox": [
+    87,
+    418,
+    215,
+    434
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "馆方目录只给基金号与基金名；具体опись 需到馆或去信查。"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    456,
+    526,
+    473
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "2.2 已见引用的件"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    488,
+    215,
+    506
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "二手研究文献引用过以下单元（待馆方 目录确认）："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    513,
+    459,
+    530
+   ]
+  },
+  {
+   "type": "table",
+   "content": {
+    "image_source": {
+     "path": "images/b1cc531883aeba081a848b9041e73306f0866b6b08b7204e912195ebd0308fa6.jpg"
+    },
+    "table_caption": [],
+    "table_footnote": [],
+    "html": "<table><tr><td rowspan=1 colspan=1>单元</td><td rowspan=1 colspan=1>内容</td><td rowspan=1 colspan=1>出处</td></tr><tr><td rowspan=1 colspan=1>Φ. 148, . . 26</td><td rowspan=1 colspan=1>     κyITypI》（为绘画文化博物馆作品所作的说明）</td><td rowspan=1 colspan=1>纺织图案研究论文引用</td></tr><tr><td rowspan=1 colspan=1>Φ. 148, . . 71</td><td rowspan=1 colspan=1>记事本/工作笔记()</td><td rowspan=1 colspan=1>同上</td></tr><tr><td rowspan=1 colspan=1>Φ. 148, . . 7–11、146</td><td rowspan=1 colspan=1>自传、作品说明等</td><td rowspan=1 colspan=1>《  》引</td></tr></table>",
+    "table_type": "complex_table",
+    "table_nest_level": 1
+   },
+   "bbox": [
+    69,
+    537,
+    929,
+    664
+   ]
+  },
+  {
+   "type": "list",
+   "content": {
+    "list_type": "text_list",
+    "attribute": "unordered",
+    "list_items": [
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "这些是个人文档，不等于\"色彩课程教学大纲\"。波波娃 1921 年的《Цвет》课程大纲（清单 YS-03）原件是否在 Ф."
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "148，尚未见公开引用；需要向手稿部报\"программа по дисциплине «Цвет», 1921\"查。"
+       }
+      ]
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    677,
+    932,
+    714
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "2.3 她的纺织/服装原稿在版画部"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    730,
+    335,
+    746
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "波波娃的纺织图案、服装设计原稿不在手稿部，而在ГТГ 20世纪版画部。已核实的一件："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    755,
+    740,
+    771
+   ]
+  },
+  {
+   "type": "table",
+   "content": {
+    "image_source": {
+     "path": "images/9ff99a61f501c35b939398f61f1d0058937aac929a25ef90ac3f53ffdbe0270a.jpg"
+    },
+    "table_caption": [],
+    "table_footnote": [],
+    "html": "<table><tr><td rowspan=1 colspan=1>作品</td><td rowspan=1 colspan=1>年代</td><td rowspan=1 colspan=1>材质</td><td rowspan=1 colspan=1>馆藏号</td><td rowspan=1 colspan=1>来源</td></tr><tr><td rowspan=1 colspan=1> .》（儿童夏装·草图)</td><td rowspan=1 colspan=1>1924</td><td rowspan=1 colspan=1>纸、石墨、墨、水粉等</td><td rowspan=1 colspan=1>PC-12073</td><td rowspan=1 colspan=1>1977 年 ..  捐赠</td></tr></table>",
+    "table_type": "complex_table",
+    "table_nest_level": 1
+   },
+   "bbox": [
+    70,
+    778,
+    929,
+    857
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Третьяковка 在 线 藏 品 页 明 确 写 ： \"В Третьяковской галерее хранится единственный известный эскиз детского платья, разработанный Поповой.\"（馆内藏有波波娃唯一已知的儿童服装草图。）"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    871,
+    934,
+    907
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "这条很关键：清单里\"纺织图案原稿\"要找的不是手稿部，而是版画部，编号前缀是 РС-（рисунок советский）。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    916,
+    907,
+    933
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/9fd0c6735caa666e0e13a0ee018f844fb9205ce7395373f47b9f18e2d7705a46.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    363,
+    57,
+    638,
+    355
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "图 1 波波娃《儿童夏装·草图》，1924，纸、石墨、墨、水粉，ГТГ 藏，Инв. РС-12073（1977 年 Костаки 捐赠）。来源：Третьяковка 在线藏品预览图。"
+     }
+    ]
+   },
+   "bbox": [
+    138,
+    368,
+    858,
+    397
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "3. 塔特林：三个基金，别只查两馆"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    432,
+    417,
+    453
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "3.1 ОР ГТГ Ф. 159"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    475,
+    234,
+    492
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "馆方基金 目录第 159 号："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    500,
+    252,
+    516
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "159. В.Е. Татлин"
+     }
+    ]
+   },
+   "bbox": [
+    87,
+    536,
+    212,
+    551
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "已见引用的件（待馆方 目录确认）："
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    573,
+    338,
+    589
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Ф. 159, ед. хр. 72, л. 1 —— 马列维奇致塔特林的信（1918 年，关于释放被捕青年艺术家），塔特林手批\"Добыто разрешение. Художники освобождены.\"（已获许可，艺术家已释放）。这是研究塔特林 1918 年莫斯科美术委员会活动的直接材料。"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    599,
+    932,
+    656
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "图像说明：该信及 Ф. 159 的其他文件目前没有公开在线扫描；需向 ОР ГТГ 申请阅览或复制。本节不放替代性图片，以免把\"作品图\"误当\"档案原件\"。"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    674,
+    909,
+    709
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "3.2 ОР ГМИИ Ф. 59"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    736,
+    245,
+    751
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "普希金博物馆手稿部官方基金目录："
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    760,
+    338,
+    777
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Ф. 59. Татлин В.Е., Корсакова (Рудович) А.Н."
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    796,
+    422,
+    813
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "即塔特林与 А.Н. Корсакова（科尔萨科娃，塔特林 1944 年后的伴侣）的联合基金。馆方只公布基金号，未公布опись 细目；需要去信查。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    833,
+    932,
+    870
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "注意：不要把它和 Ф. 5 混淆。Ф. 5 是 ГМИИ 自 己的博物馆档案（博物馆业务文件），不是塔特林基金。"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    878,
+    850,
+    896
+   ]
+  }
+ ],
+ [
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "3.3 РГАЛИ Ф. 2089（清单外，但最重要）"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    58,
+    414,
+    76
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "РГАЛИ 在线基金检索已核实："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    83,
+    292,
+    99
+   ]
+  },
+  {
+   "type": "algorithm",
+   "content": {
+    "algorithm_caption": [],
+    "algorithm_content": [
+     {
+      "type": "text",
+      "content": "ф. 2089. Татлин Владимир Евграфович (1885–1953) — художник 1909–1947 年，78 件（ед. хр.）"
+     }
+    ],
+    "algorithm_footnote": []
+   },
+   "bbox": [
+    85,
+    118,
+    560,
+    155
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "这是塔特林的个人档案基金，比两馆手稿部的零散材料集中得多。清单只写 ГТГ/ГМИИ，漏掉了这一处。研究\"塔特林教学手稿\"应先查 Ф. 2089 的опись，再补两馆。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    174,
+    934,
+    211
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "3.4 小结"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    228,
+    141,
+    243
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "塔特林的原件分三处："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    253,
+    235,
+    268
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "РГАЛИ Ф. 2089 —— 个人档案主库（78 件，1909–1947）；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    279,
+    540,
+    294
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГТГ Ф. 159 —— 书信、文件（含马列维奇信）；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    300,
+    488,
+    317
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГМИИ Ф. 59 —— 与科尔萨科娃的联合基金。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    323,
+    464,
+    340
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "三处都要查，不能只写\"ГТГ/ГМИИ\"。"
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    350,
+    351,
+    366
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "4. 法沃尔斯基：没有个人手稿基金，作品在版画部"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    404,
+    577,
+    425
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "4.1 先纠正名字"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    445,
+    198,
+    463
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "清单和检索里常见的错误写法是\"Фаворский Владимир Евгеньевич\"。正确的艺术家是："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    472,
+    727,
+    488
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Фаворский Владимир Андреевич（弗拉基米尔·安德烈耶维奇·法沃尔斯基，1886–1964）"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    507,
+    718,
+    524
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "写错父称，馆方检索会直接查不到。"
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    545,
+    338,
+    562
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "4.2 两馆手稿部都没有他的基金"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    579,
+    326,
+    595
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "核对："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    604,
+    114,
+    619
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГТГ 官方基金 目 录：无 Фаворский；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    630,
+    390,
+    645
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГМИИ 官方基金 目 录：无 Фаворский；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    652,
+    409,
+    667
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "РГАЛИ 在线基金检索：也没有以他命名的个人基金。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    674,
+    491,
+    690
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "他的手稿、信件、讲稿主要在家族档案；部分打字稿、会议记录散见于 РГАЛИ 的其他基金（如 Ф. 2943 МОСХ、Ф.990ГТГ 馆档），不是独立的\"法沃尔斯基基金\"。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    701,
+    922,
+    737
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "4.3 版画与书籍设计在版画部"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    752,
+    308,
+    770
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "已核实的ГТГ 在线藏品记录："
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    777,
+    291,
+    794
+   ]
+  },
+  {
+   "type": "table",
+   "content": {
+    "image_source": {
+     "path": "images/3b508411ab366638f32ed403ed1699049ae5a79401c5b04ba215a8b0620e6ebd.jpg"
+    },
+    "table_caption": [],
+    "table_footnote": [],
+    "html": "<table><tr><td rowspan=1 colspan=1>作品</td><td rowspan=1 colspan=1>年代</td><td rowspan=1 colspan=1>技法</td><td rowspan=1 colspan=1>馆藏号</td></tr><tr><td rowspan=1 colspan=1>《,  》（狼、天鹅与猎鹰)</td><td rowspan=1 colspan=1>1950</td><td rowspan=1 colspan=1>彩色木刻，10.2×6.9 cm</td><td rowspan=1 colspan=1>ΓPC-6905</td></tr><tr><td rowspan=1 colspan=1>《  》(天鹅与猎鹰)</td><td rowspan=1 colspan=1>1950</td><td rowspan=1 colspan=1>彩色木刻（宣纸），9.7×6.9 cm</td><td rowspan=1 colspan=1>ΓPC-6891</td></tr></table>",
+    "table_type": "complex_table",
+    "table_nest_level": 1
+   },
+   "bbox": [
+    70,
+    801,
+    929,
+    917
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "作者页明确写\"Фаворский Владимир (1886–1964)\"。这两件是他为《伊戈尔远征记》所作插图系统的一部分。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    57,
+    880,
+    74
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/b9c2a79c812d61af268916350d8eabf35b02a8c1a15e736d5a24bf56fe727f8a.jpg"
+    },
+    "image_caption": [
+     {
+      "type": "text",
+      "content": "图2 法沃尔斯基《狼、天鹅与猎鹰》，1950，彩色木刻，10.2×6.9 cm，ГТГ 藏，Инв. ГРС-6905。来源：Третьяковка 在线藏品预览图。"
+     }
+    ],
+    "image_footnote": []
+   },
+   "bbox": [
+    191,
+    86,
+    469,
+    372
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/f23691f7e83ad70f54338b7b9b4c9a4780a8b6b05ea8204ef896438b369980c3.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": [
+     {
+      "type": "text",
+      "content": "图 3 法沃尔斯基《天鹅与猎鹰》，1950，彩色木刻（宣纸），9.7×6.9 cm，ГТГ 藏，Инв. ГРС-6891。来源：Третьяковка 在线藏品预览图。"
+     }
+    ]
+   },
+   "bbox": [
+    523,
+    86,
+    816,
+    372
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГМИИ 也藏有他的版画（馆方及研究文献均确认），但公开检索未给出 В.А. 法沃尔斯基的单件编号；检索中出现的 ГР-1019xx 属于其子 Никита Владимирович Фаворский，不是本人，别混。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    435,
+    934,
+    472
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "4.4 结论"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    487,
+    143,
+    504
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "法沃尔斯基这一条应改写为："
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    512,
+    287,
+    529
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "版画与书籍设计原件 → ГТГ 版画部、ГМИИ 版画部、ГРМ；"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    548,
+    515,
+    564
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "手稿/讲稿 → 家族档案（部分散见 РГАЛИ 其他基金），不在两馆手稿部。"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    567,
+    607,
+    583
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "5. 罗德琴科/斯捷潘诺娃：在\"个人收藏部\"，不在手稿部"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    629,
+    629,
+    651
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "5.1 主收藏"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    671,
+    161,
+    688
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "普希金博物馆 Отдел личныхколлекций（个人收藏部） 藏有罗德琴科与斯捷潘诺娃的世界最大收藏："
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    696,
+    841,
+    714
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "1992 年起由女儿 В.А. Родченко 与 А.Н. Лаврентьев 捐赠，后续 1992–2014 年陆续转入；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    722,
+    764,
+    739
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "600余件：绘画、原创与印刷版画、舞台设计、广告海报、工业设计、拼贴、摄影、空间构成；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    745,
+    806,
+    762
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "2014–2015 年展览《В гостях у Родченко и Степановой》与同名图录，首次公布这批藏品的总清单（сводный список）。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    768,
+    909,
+    803
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "要找单件编号，查这本图录最快；馆方在线藏品页未按艺术家给出完整清单。"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    814,
+    648,
+    831
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "图像说明：个人收藏部的公开页面只提供低分辨率肖像/展览图，没有单件作品的在线预览；本节不放替代图。单件图版见2014年图录，或向个人收藏部申请。"
+     }
+    ]
+   },
+   "bbox": [
+    85,
+    848,
+    919,
+    885
+   ]
+  }
+ ],
+ [
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "5.2 手稿在哪"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    58,
+    178,
+    74
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "家族档案 \"Архив Родченко и Степановой\"（莫斯科，私人档案）——日记、信件、手稿主要在这里；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    83,
+    865,
+    99
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "РГАЛИ 只有散见文件，分布在别人的基金里，例如Ф. 2577（莉莉·布里克）、Ф.3017（电影摄影师Лемберг）；没有罗德琴科个人基金；"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    105,
+    851,
+    141
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГТГ / ОР ГМИИ 均无罗德琴科基金。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    148,
+    405,
+    164
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "所以清单写\"罗德琴科的教学手稿\"在\"个人手稿部\"是错的。正确路径是：作品 → ГМИИ 个人收藏部；手稿 → 家族档案。"
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    174,
+    934,
+    210
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "6. 学生平面设计/纺织图案原稿"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    248,
+    380,
+    268
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "6.1 在哪"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    290,
+    141,
+    306
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГТГ 20 世纪版画部：藏有呼捷马斯师生图形作品与纺织/服装原稿；波波娃 РС-12073 即一例。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    316,
+    797,
+    331
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГМИИ：版画部与个人收藏部有零散学生作品。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    338,
+    452,
+    354
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Музей МАРХИ（DA-03）：教学实物与学生作业的主库，纺织与\"色彩\"课程作业更多在那里。"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    360,
+    799,
+    376
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГНИМА（DA-02）：建筑系与基础部图纸、底片。"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    382,
+    478,
+    398
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "6.2 已核实的线索"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    414,
+    215,
+    431
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "2020–2021 年莫斯科市博物馆大展《ВХУТЕМАС 100. Школа авангарда》的展品来 自 ГТГ、ГМИИ、ГИМ、 Музей архитектуры 等；展览设\"Графика\"（策展人 Р. Габбасов）与\"Текстильфак\"（策展人 К. Гусева）专区。这 说明："
+     }
+    ]
+   },
+   "bbox": [
+    65,
+    439,
+    934,
+    495
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "学生平面/纺织原稿确实分散在上述几家；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    506,
+    402,
+    521
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "但没有一个公开的\"ГТГ 呼捷马斯学生作品\"在线总目，只能按作者/件名逐条查，或查该展图录。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    527,
+    813,
+    544
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "6.3 建议"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    560,
+    141,
+    577
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "先查两本图录："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    585,
+    183,
+    600
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "1. 《ВХУТЕМАС 100. Школа авангарда》（Музей Москвы，2020–2021 展览图录）；"
+     }
+    ]
+   },
+   "bbox": [
+    75,
+    611,
+    712,
+    626
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "2. 《Век графики. От Казимира Малевича до Олега Кудряшова》（ГТГ，新入藏图录，含呼捷马斯师生）。"
+     }
+    ]
+   },
+   "bbox": [
+    74,
+    633,
+    873,
+    649
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "锁定件名后再去信版画部查编号。"
+     }
+    ]
+   },
+   "bbox": [
+    69,
+    661,
+    321,
+    676
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "7. 访问现状与手续"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    714,
+    257,
+    734
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "7.1 ОР ГТГ：目前闭馆"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    756,
+    260,
+    774
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "馆方公告（页面原文）："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    781,
+    252,
+    797
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "С 1 сентября 2026 года читальный зал отдела рукописей Государственной Третьяковской галереи будет закрыт для посетителей на длительный период в связи с переездом в новое здание."
+     }
+    ]
+   },
+   "bbox": [
+    84,
+    816,
+    919,
+    852
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "即：自 2026-09-01起长期闭馆，搬迁新楼。今天已闭馆。可做的只有："
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    873,
+    599,
+    890
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "写邮件到 archive@tretyakov.ru 问 reopening 时间、能否远程复制或出具 目 录信息；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    900,
+    713,
+    916
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "关注官网公告。"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    922,
+    208,
+    938
+   ]
+  }
+ ],
+ [
+  {
+   "type": "table",
+   "content": {
+    "image_source": {
+     "path": "images/ada43450edc203cfd43ee74006866038f3a1fe823177dfc4f0889a20e0fb844b.jpg"
+    },
+    "table_caption": [
+     {
+      "type": "text",
+      "content": "正常时期的规则（供重开后使用）："
+     }
+    ],
+    "table_footnote": [],
+    "html": "<table><tr><td rowspan=1 colspan=1>项</td><td rowspan=1 colspan=1>内容</td></tr><tr><td rowspan=1 colspan=1>地址</td><td rowspan=1 colspan=1>119017, ,  ., . 4, . 1</td></tr><tr><td rowspan=1 colspan=1>阅览时间</td><td rowspan=1 colspan=1>周二、周四10:00-17:00，技术休息13:00-14:00</td></tr><tr><td rowspan=1 colspan=1>主任</td><td rowspan=1 colspan=1>  </td></tr><tr><td rowspan=1 colspan=1>电话</td><td rowspan=1 colspan=1>8 (495) 957-07-94; 8 (495) 957-07-48</td></tr><tr><td rowspan=1 colspan=1>邮箱</td><td rowspan=1 colspan=1>archive@tretyakov.ru</td></tr><tr><td rowspan=1 colspan=1>手续</td><td rowspan=1 colspan=1>写&quot;&quot;(介绍信/个人申请)给馆长;写清研究题目、年代范围、护照信息；可提前几天送到.,10（小托尔马切夫巷入口），或提前两周扫描发tretyakov@tretyakov.ru；经馆长签字后方可阅览</td></tr><tr><td rowspan=1 colspan=1>复制</td><td rowspan=1 colspan=1>付费；需按馆方规定申请</td></tr></table>",
+    "table_type": "complex_table",
+    "table_nest_level": 1
+   },
+   "bbox": [
+    69,
+    82,
+    929,
+    304
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "7.2 ОР ГМИИ：正常开放"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    319,
+    284,
+    336
+   ]
+  },
+  {
+   "type": "table",
+   "content": {
+    "image_source": {
+     "path": "images/0f707213c5de46c11edbebf3acfd51ba8210fb197667634eb1030dc82c5a3e23.jpg"
+    },
+    "table_caption": [],
+    "table_footnote": [],
+    "html": "<table><tr><td rowspan=1 colspan=1>项</td><td rowspan=1 colspan=1>内容</td></tr><tr><td rowspan=1 colspan=1>地址</td><td rowspan=1 colspan=1>, . 8；入口在 ., 10/2（原个人收藏部楼）</td></tr><tr><td rowspan=1 colspan=1>主任</td><td rowspan=1 colspan=1>  , 8 (495) 697-46-42</td></tr><tr><td rowspan=1 colspan=1>阅览室</td><td rowspan=1 colspan=1>8 (495) 697-66-39</td></tr><tr><td rowspan=1 colspan=1>时间</td><td rowspan=1 colspan=1>周二、周四，两班:10:30-13:00；14:00-17:00（16:00前入场）</td></tr><tr><td rowspan=1 colspan=1>预约</td><td rowspan=1 colspan=1>电话8 (495) 697-66-39</td></tr><tr><td rowspan=1 colspan=1>手续</td><td rowspan=1 colspan=1>单位介绍信或个人签名申请，写明研究题目与工作日期，抬头给馆长E.B.Ⅱpa；发科学秘书A.A.ParyJa:anna.ragulina@arts-museum.ru；长期通行证另附护照首页与注册页扫描；2-3个工作日后到3号门岗亭领取；每次带护照</td></tr><tr><td rowspan=1 colspan=1>闭馆</td><td rowspan=1 colspan=1>2026年8月3-31日闭馆（已过）</td></tr></table>",
+    "table_type": "complex_table",
+    "table_nest_level": 1
+   },
+   "bbox": [
+    69,
+    344,
+    929,
+    567
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "7.3 ГТГ 版画部（作品，不是手稿）"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    582,
+    353,
+    600
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "地址：Крымский вал, 10；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    607,
+    289,
+    623
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "负责人（1997 年《Архивы России》手册）：Адаскина Наталья Львовна，电话 230-77-66 —— 信息较旧，去 信前须核实；"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    630,
+    932,
+    665
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "20 世纪版画部主要研究员 Игорь Смекалов：igor.smekalov@mail.ru（研究呼捷马斯/纺织方向，可先咨询）；"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    673,
+    909,
+    688
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "总邮箱：tretyakov@tretyakov.ru。"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    695,
+    338,
+    711
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "8. 可直接发出的俄文查询信"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    749,
+    350,
+    769
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "8.1 致 ГТГ 手稿部（波波娃 塔特林）"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    789,
+    377,
+    808
+   ]
+  },
+  {
+   "type": "algorithm",
+   "content": {
+    "algorithm_caption": [],
+    "algorithm_content": [
+     {
+      "type": "text",
+      "content": "Тема: Запрос о фондах Л.С. Поповой (ф. 148) и В.Е. Татлина (ф. 159) Уважаемая Елена Александровна! Я исследую учебную систему ВХУТЕМАСа (1920–1930) и готовлю научную работу, в которой предполагается ссылаться на материалы Отдела рукописей ГТГ. Прошу уточнить: 1. Л.С. Попова, ф. 148: какие описи и единицы хранения относятся к её преподавательской работе во ВХУТЕМАСе, в частности к программе по дисциплине «Цвет» (1921)? Есть ли в фонде тексты учебных программ, конспектов и"
+     }
+    ],
+    "algorithm_footnote": []
+   },
+   "bbox": [
+    80,
+    821,
+    927,
+    946
+   ]
+  }
+ ],
+ [
+  {
+   "type": "algorithm",
+   "content": {
+    "algorithm_caption": [],
+    "algorithm_content": [
+     {
+      "type": "text",
+      "content": "записных тетрадей? Прошу указать номера единиц хранения. 2. В.Е. Татлин, ф. 159: какие материалы связаны с его преподаванием в Петроградских/Московских мастерских и ВХУТЕИНе (1927–1930)? Прошу указать описи и номера единиц хранения. 3. Прошу сообщить, возможно ли в период закрытия читального зала получить копии или справку по описям, и когда планируется возобновление работы. С уважением, [ФИО / 单位 / 研究题 目 / 联系方式]"
+     }
+    ],
+    "algorithm_footnote": []
+   },
+   "bbox": [
+    85,
+    57,
+    924,
+    205
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "8.2 致 ГМИИ 手稿部（塔特林/科尔萨科娃）"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    221,
+    424,
+    240
+   ]
+  },
+  {
+   "type": "algorithm",
+   "content": {
+    "algorithm_caption": [],
+    "algorithm_content": [
+     {
+      "type": "text",
+      "content": "Тема: Запрос о фонде Ф. 59 (Татлин В.Е., Корсакова А.Н.) Уважаемая Наталья Владимировна! Я исследую учебную систему ВХУТЕМАСа и готовлю научную работу по материалам Отдела рукописей ГМИИ. Прошу сообщить: 1. Какие описи и единицы хранения входят в фонд Ф. 59 (Татлин В.Е., Корсакова А.Н.)? 2. Есть ли в фонде документы, связанные с преподаванием В.Е. Татлина во ВХУТЕМАСе/ВХУТЕИНе: программы, конспекты, записи занятий, переписка со студентами? 3. Каков порядок записи в читальный зал и получения цифровых копий? С уважением, [ФИО / 单位 / 研究题目 / 联系方式]"
+     }
+    ],
+    "algorithm_footnote": []
+   },
+   "bbox": [
+    85,
+    254,
+    925,
+    469
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "8.3 致 ГМИИ 个人收藏部（罗德琴科）"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    488,
+    380,
+    506
+   ]
+  },
+  {
+   "type": "algorithm",
+   "content": {
+    "algorithm_caption": [],
+    "algorithm_content": [
+     {
+      "type": "text",
+      "content": "Тема: Запрос о собрании А.М. Родченко и В.Ф. Степановой Уважаемые коллеги! Прошу сообщить, как получить доступ к сводному списку произведений А.М. Родченко и В.Ф. Степановой из собрания Отдела личных коллекций (поступление 1992–2014 гг.) и к отдельным инвентарным номерам. Меня интересуют прежде всего учебные и методические материалы, связанные с ВХУТЕМАСом (дисциплина «Графика», 1920-е гг.). С уважением, [ФИО / 单位 / 研究题目 / 联系方式]"
+     }
+    ],
+    "algorithm_footnote": []
+   },
+   "bbox": [
+    84,
+    523,
+    925,
+    687
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "9. 来源"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    65,
+    727,
+    144,
+    747
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "清单与方案"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    763,
+    159,
+    780
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "~/WorkBuddy/Vkhutemas/呼捷马斯待找文献清单_核实版.md （DA-04 行）"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    789,
+    616,
+    804
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "~/WorkBuddy/Vkhutemas/第3-4部分_英文专著与档案馆藏_获取方案.md （DA-04 节）"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    810,
+    693,
+    827
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "馆方 目录与页面"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    838,
+    193,
+    854
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГТГ 基金 目 录（官方 PDF，含 Ф. 148 Попова、Ф. 159 Татлин）: https://www.tretyakovgallery.ru/upload/medialibrary/7a1/7a1dac57148ef2f1f146b6045cd01806.pdf"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    863,
+    787,
+    901
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГТГ 页面（地址、时间、主任、邮箱、闭馆公告）: https://www.tretyakovgallery.ru/about/science/otdelrukopisey/"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    906,
+    873,
+    941
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГТГ\"如何预约\"PDF: https://www.tretyakovgallery.ru/upload/medialibrary/386/s82rh49nghk39znwd3052bq7d7f9k0e9.pdf"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    58,
+    796,
+    95
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГТГ 闭馆公告: https://www.tretyakovgallery.ru/news/zakrytie-chitalnogo-zala-or/"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    99,
+    668,
+    116
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ОР ГМИИ 页面（地址、电话、时间、申请办法）: https://pushkinmuseum.art/museum/structure/departments/manuscripts/index.php?lang=ru"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    122,
+    722,
+    158
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГМИИ 手稿部历史与基金（含 Ф. 59）: https://www.artsmuseum.ru/museum/structure/departments/manuscripts/history/index.php"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    164,
+    607,
+    199
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГМИИ 个人收藏部（罗德琴科/斯捷潘诺娃 600+ 件）:"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    205,
+    500,
+    222
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГТГ 在线藏品：波波娃《Детское летнее платье. Эскиз》РС-12073: https://my.tretyakov.ru/app/masterpiece/11156"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    247,
+    917,
+    263
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГТГ 在线藏品：法沃尔斯基《Волк, лебеди и сокол》ГРС-6905: https://my.tretyakov.ru/app/masterpiece/115945"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    269,
+    902,
+    286
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "ГТГ 在线藏品：法沃尔斯基《Лебеди и соколы》ГРС-6891: https://my.tretyakov.ru/app/masterpiece/129925"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    292,
+    872,
+    309
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "档案检索"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    67,
+    318,
+    143,
+    335
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "РГАЛИ 在线基金检索（Ф. 2089 Татлин，78 件）: https://rgali.ru/fund/search?fundNumber=2089"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    344,
+    794,
+    361
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "РГАЛИ 基金检索入 口 : https://rgali.ru/search"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    367,
+    417,
+    384
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "研究文献（用于件号与背景，均已标明\"待馆方确认\"）"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    393,
+    478,
+    410
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "《Третьи Воскресенские чтения》PDF（Ф. 148, ед. хр. 7–11, 146）: http://istrabibl.ru/wordpress/wpcontent/uploads/2020/12/Третьи-Воскресенские-чтения.pdf"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    419,
+    826,
+    455
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "马列维奇致塔特林信，ОР ГТГ Ф. 159, ед. хр. 72, л. 1: https://cyberleninka.ru/article/n/vydano-tovarischu-v-vmayakovskomu-neizvestnoe-pismo-a-v-lunacharskogo-f-e-dzerzhinskomu"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    461,
+    882,
+    498
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "2002 年列奥尼多夫百年展（仅背景）: https://ru-sovarch.livejournal.com/319090.html"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    502,
+    715,
+    520
+   ]
+  },
+  {
+   "type": "title",
+   "content": {
+    "title_content": [
+     {
+      "type": "text",
+      "content": "10. 下一步"
+     }
+    ],
+    "level": 2
+   },
+   "bbox": [
+    69,
+    557,
+    180,
+    577
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "[ ] 先发 8.1 到 archive@tretyakov.ru，问闭馆期间能否查 опись / 复制；同时索取 Ф. 148、Ф. 159 的 опись 目 录。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    593,
+    920,
+    611
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "[ ] 发 8.2 到 anna.ragulina@arts-museum.ru，索取 ГМИИ Ф. 59 的 опись 细 目 。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    617,
+    668,
+    633
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "[ ] 罗德琴科单件号先查 2014 年图录《В гостях у Родченко и Степановой》，再发 8.3。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    638,
+    740,
+    655
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "[ ] 塔特林主档案补查 РГАЛИ Ф. 2089 的 опись（清单原来漏了）。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    661,
+    590,
+    677
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "[ ] 回函后，把DA-04状态改为\"部分定位/已定位\"，并把基金号写进清单脚注。"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    683,
+    683,
+    700
+   ]
+  }
+ ]
+]

@@ -1,0 +1,7 @@
+# 证据：derfak-four-concentrations
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-derfak-four-concentrations-001 | units/procedure/derfak-four-concentrations | 提出 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10 | L740 | На специальном заседании во Вхутемасе 3 октября 1922 года Киселев выступил с докладом «Деревообделочный факультет в настоящем его виде и программный проект его реорганиза- ции». | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-derfak-four-concentrations-002 | units/procedure/derfak-four-concentrations | 四组结构 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10 | L742 | Была разработана новая программа обучения на дерфаке. Учебные дисцилины делились на четыре концентра: | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-derfak-four-concentrations-003 | units/procedure/derfak-four-concentrations | 生产组 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10 | L746 | Производственный: принципы современного массового про- изводства, дерево в новейших конструкциях, научные основы нормального типа мебели и оборудование ею помещений, проекты мебели и оборудования, шаблоны, модели конструк- ций, организация выполнения проекта. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |

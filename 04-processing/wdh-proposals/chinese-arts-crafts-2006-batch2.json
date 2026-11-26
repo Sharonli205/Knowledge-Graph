@@ -1,0 +1,893 @@
+{
+  "batch": "chinese-arts-crafts-2006-batch2",
+  "source_ids": [
+    "chinese-arts-crafts-2006"
+  ],
+  "items": [
+    {
+      "slug": "glassmaking-chinese",
+      "title_zh": "中国古代玻璃制作",
+      "name_en": "Chinese glassmaking",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["玻璃器", "玻璃工艺", "Chinese glassmaking", "glassmaking"],
+      "location": "中国",
+      "description_zh": "中国玻璃自西周已出现铅钡玻璃；春秋战国时期玻璃工艺成熟并开始对外技术交流，工序含铸造、缠绕、镶嵌等，以熔融玻璃浇入范中铸成璧、环、剑饰。清代达到古代玻璃制造顶峰，形成广州与颜神镇南北双中心，宫廷玻璃厂融合南北工艺与欧洲技术。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "玻璃器制作工艺"},
+        {"field": "起始", "value": "西周（铅钡玻璃）"},
+        {"field": "主要工序", "value": "铸造、缠绕、镶嵌"},
+        {"field": "代表器类", "value": "璧、环、剑饰"},
+        {"field": "清代中心", "value": "广州、颜神镇（今山东益都）"},
+        {"field": "宫廷机构", "value": "清宫玻璃厂"}
+      ],
+      "context": "「金银器、玻璃器、珐琅器」一章的玻璃器一节，按西周、战国、汉、六朝、隋唐、明清的顺序叙述中国玻璃的材质、工序与产地。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对玻璃的起始年代、制作工序、代表器类与清代生产格局有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "起始", "span": "L998", "quote": "Glass containing lead and barium emerged as early as the Western Zhou Dynasty.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "工序", "span": "L1000", "quote": "The technical process in making glass includes casting, twining, inlaying, etc.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "范铸器类", "span": "L1000", "quote": "Glass objects such as bi (a round piece of jade with a hole in its center used for ceremonial purposes in ancient China), ring and sword are prepared by pouring melted glass into moulds.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "清代顶峰", "span": "L1019", "quote": "The Qing Dynasty was at the zenith of ancient glass manufacturing.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "宫廷玻璃厂", "span": "L1019", "quote": "The imperial glass factory was known for merging together the glass process in the north and south with European techniques.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "term/lead-barium-glass", "note": "铅钡玻璃须经该玻璃制作工艺成形"},
+        {"predicate": "operationalizes", "target": "term/dragonfly-eye-glass", "note": "蜻蜓眼玻璃珠的制作属该玻璃工艺范畴"}
+      ]
+    },
+    {
+      "slug": "gold-smithing",
+      "title_zh": "金银器加工",
+      "name_en": "gold and silver smithing",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["金银细工", "金银器制作", "gold smithing", "silver smithing"],
+      "location": "中国",
+      "description_zh": "金银器加工方法源自青铜铸造，含熔炼、范铸、锤揲、焊接、炸珠、錾刻、拔丝、编丝、错金银等并有创新；银器晚于金器出现而沿其工序。唐代金银器种类繁多、工序繁复，清代复合工艺更发达，与珐琅、珍珠、玉、宝石结合。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "金银器制作工艺"},
+        {"field": "渊源", "value": "青铜铸造"},
+        {"field": "主要方法", "value": "熔炼、范铸、锤揲、焊接、炸珠、錾刻、拔丝、编丝、错金银"},
+        {"field": "唐代工序", "value": "锤揲、铸造、焊接、切割、抛光、铆接、镀金、錾刻、穿孔"},
+        {"field": "清代发展", "value": "与珐琅、珍珠、玉、宝石结合的复合工艺"}
+      ],
+      "context": "「金银器」一节先述加工方法源自青铜并有所创新，再按商周、汉、六朝、唐、宋元、明清叙述器类与工艺演变。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对金银器加工的渊源、主要方法、唐代工序与清代复合工艺有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "主要方法", "span": "L962", "quote": "The major methods for processing gold articles originated from bronze making, which include smelting, mould founding, hammering, welding, bead-forming, engraving, wire-drawing, wire-twining, wire inlay, etc., but developed or innovated.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "银器工序", "span": "L962", "quote": "Silverware turned up later than gold, and followed gold articles in working procedures.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "唐代工序", "span": "L983", "quote": "Moreover, the process in making them was meticulous and complex. Hammering, casting, welding, cutting, polishing, riveting, plating, carving and piercing were extensively used.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "清代复合工艺", "span": "L985", "quote": "In the Qing Dynasty, the compound process became more developed by which gold, silver combined with enamel, pearl, jade, gem, etc., set one another off to form a bright scene.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "term/gold-and-silver-ware", "note": "金银器器类由该加工工艺制成"}
+      ]
+    },
+    {
+      "slug": "gold-bead-forming",
+      "title_zh": "炸珠（金珠成形）",
+      "name_en": "gold bead-forming",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["炸珠", "珠化", "金珠成形", "gold bead-forming", "bead-forming"],
+      "location": "中国",
+      "description_zh": "黄金加工中独有的技法：先让熔化的金液逐滴滴入温水，形成大小不一的珠粒；再将每颗小金珠逐一焊接，组成鱼子纹或联珠纹。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "黄金装饰技法"},
+        {"field": "步骤", "value": "熔金滴入温水成珠；逐粒焊接"},
+        {"field": "纹样", "value": "鱼子纹、联珠纹"},
+        {"field": "归属", "value": "金银器加工方法之一"}
+      ],
+      "context": "金银器一节以炸珠为例，说明金器加工方法虽源自青铜铸造但有所创新。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对炸珠的步骤、成珠方式与所得纹样有明确陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "步骤与纹样", "span": "L962", "quote": "It is an art unique to gold processing in which the first step is to let melted gold drip into warm water drop by drop to form beads of various sizes, and then by welding each tiny drop of gold, fish-egg patterns or bead-string patterns are made.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "成珠方式", "span": "L962", "quote": "let melted gold drip into warm water drop by drop to form beads of various sizes", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "clip-knot",
+      "title_zh": "夹缬",
+      "name_en": "clip-knot (jiaxie)",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["夹缬", "夹结", "夹染", "clip-knot", "jiaxie"],
+      "location": "中国",
+      "description_zh": "唐代盛行的防染印花法：把织物夹在两片木板之间再施染，所得纹样对称均衡。唐代常用于女服与饰件，也用作夹缬屏风等家具饰件；与蜡缬、绞缬并称中国古代三大印花工艺。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "防染印花"},
+        {"field": "盛行", "value": "唐代"},
+        {"field": "工序", "value": "织物夹于两片木板之间施染"},
+        {"field": "纹样特征", "value": "对称、均衡"},
+        {"field": "用途", "value": "女服、饰件、夹缬屏风"}
+      ],
+      "context": "印染章在述蜡缬、绞缬后专述夹缬，并在前文把三者并列为中国古代三大印花工艺。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对夹缬的盛行时代、夹板施染工序、纹样特征与用途有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "盛行", "span": "L826", "quote": "Clip-knot was in vogue in the prosperous period of Tang Dynasty.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "工序", "span": "L826", "quote": "The process is to put the fabrics between twin pieces of wooden board and then dye.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "纹样", "span": "L826", "quote": "Using this method the designs appear symmetric and balanced.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "三大印花工艺", "span": "L812", "quote": "Wax-valerian, tie-dye and clip knot are regarded as three major printing processes in ancient China.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "用途", "span": "L826", "quote": "At that time, clip-knot often applies to women's dress and adornments, sometimes as ornaments for furniture such as clip-knot screens, etc.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "new-year-picture-woodblock-printing",
+      "title_zh": "年画木版印制",
+      "name_en": "New Year picture woodblock printing",
+      "type": "procedure",
+      "sub_type": "printing_process",
+      "aliases": ["年画木版印刷", "木版年画", "New Year picture woodblock printing", "New Year picture printing"],
+      "location": "中国",
+      "description_zh": "年画三类工艺中「版画」一路的印制工序，主要指古代木刻版画；流程含起稿、勾线、刻版、制版、印刷、手绘、装裱。清代杨柳青年画前段工序与其他木版年画相似，后段重手绘，将刻工与笔绘结合。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "年画印制工艺"},
+        {"field": "主要工序", "value": "起稿、勾线、刻版、制版、印刷、手绘、装裱"},
+        {"field": "杨柳青前段", "value": "起稿、分版、刻版、套印、手绘、装裱"},
+        {"field": "历史", "value": "宋代雕版印刷术出现后木刻年画大进"}
+      ],
+      "context": "年画章先把年画按工艺分为版画、刻纸、纸绘三类，再述版画一路的木刻印制流程与杨柳青的工序。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对年画木版印制的两套工序表述与宋代雕版背景有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "工艺类别", "span": "L1238", "quote": "Prints mainly refer to ancient woodcut print.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "主要工序", "span": "L1238", "quote": "The working process includes primarily drawing draft, sketching outline, woodcutting, making plates, printing, painting and framing.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "杨柳青工序", "span": "L1261", "quote": "The front-end process of Yangliuqing pictures is similar to other woodcut pictures, including writing draft, dividing plates, carving plates, process printing, painting, framing, etc.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "宋代背景", "span": "L1257", "quote": "When printing block carving craft was created in the Song Dynasty, woodcut print made much improvement.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "term/new-year-picture", "note": "年画中的版画一路由该木版印制工序完成"}
+      ]
+    },
+    {
+      "slug": "gray-put",
+      "title_zh": "灰扑（纸绘年画）",
+      "name_en": "gray put (paper-drawn New Year picture)",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["灰扑", "纸绘年画", "gray put", "paper drawn New Year picture"],
+      "location": "中国",
+      "description_zh": "年画三类工艺之一：艺人以炭条起稿，覆上画纸，再用柳枝烧成的灰扑拓复制，一幅稿可复制数张；复制后须经着色、勾黑、开脸、洗手等工序。明成化年间出现，日本浮世绘吸收其技法。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "年画纸绘复制工艺"},
+        {"field": "工具", "value": "炭条、柳枝烧灰"},
+        {"field": "后续工序", "value": "着色、勾黑、开脸、洗手"},
+        {"field": "出现", "value": "明成化年间（1465—1487）"},
+        {"field": "影响", "value": "日本浮世绘吸收其技法"}
+      ],
+      "context": "年画章在三分法中把「纸绘／灰扑」列为独立工艺，并说明其复制原理、成化起源与对浮世绘的影响。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对灰扑的起稿、扑拓、复制与后续工序有完整陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "工艺定义", "span": "L1238", "quote": "Paper drawn, or gray put, refers to a special craft in which the artists use charcoal sticks to draw draft of lines, and then put drawing paper on the draft, by applying willow branch burning ash on it and copy, a few copies can be produced from each draft.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "起源", "span": "L1238", "quote": "\"Gray put\" pictures began to surface during the Chenghua Period (1465-1487) and became influential later on.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "影响", "span": "L1238", "quote": "The Japanese ukiyoe had assimilated the essence of the techniques of gray put.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ivory-carving",
+      "title_zh": "牙雕",
+      "name_en": "ivory carving",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["牙雕", "象牙雕刻", "ivory carving"],
+      "location": "中国",
+      "description_zh": "以象牙为材的雕刻工艺。明清时期随与南亚、非洲的经济文化交流而全盛，象牙原料输入中国；明代牙雕主要产于北京、扬州、广州。除单线阴刻、圆雕、浮雕、微雕等常见技法外，另有镂空、劈丝编织、镶嵌染色三项绝技。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "象牙雕刻工艺"},
+        {"field": "全盛", "value": "明清"},
+        {"field": "明代产地", "value": "北京、扬州、广州"},
+        {"field": "常见技法", "value": "单线阴刻、圆雕、浮雕、微雕"},
+        {"field": "三项绝技", "value": "镂空、劈丝编织、镶嵌染色"}
+      ],
+      "context": "「竹刻、木雕、牙雕」章的牙雕一节，述其新石器时代渊源、宋代象牙球、明清原料输入与技法体系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对牙雕的全盛期、原料来源、明代产地与技法分类有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "明清全盛", "span": "L1113", "quote": "In the Ming and Qing dynasties, economic and cultural exchanges with South Asia and Africa promoted. Ivory material was introduced to China. Then the ivory carving art entered a period of full bloom.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "明代产地", "span": "L1115", "quote": "In the Ming Dynasty, ivory carving was mainly done in Beijing, Yangzhou and Guangzhou, and widely involved by the government, folk artisans, men of letters and refined scholars.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "技法体系", "span": "L1117", "quote": "In addition to the common techniques such as single-line intaglio carving, round carving, relief carving, micro-carving, etc., there are three more unique skills in Chinese ivory carving: fretwork, cleaving-plaiting and inlaying-dyeing.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "劈丝编织", "span": "L1119", "quote": "The working procedures of cleaving-plaiting is, by making use of ivory's properties of marvelous tenacity and fine grain, cleave ivory into even thin pieces and then plait into artworks such as mattresses, round fans, flower baskets, lampshades, etc.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "镶嵌染色", "span": "L1119", "quote": "Inlay-dyeing enhanced the decorative effect of ivory carving items, making them more brilliant and graceful, more splendorous and colorful.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "huishan-clay-figurine-making",
+      "title_zh": "惠山泥人制作",
+      "name_en": "Huishan clay figurine making",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["惠山泥人", "无锡泥人", "Huishan clay figurine", "Huishan clay figurine making"],
+      "location": "无锡",
+      "description_zh": "无锡惠山泥人的制作工序兼用模印与彩绘，含滤泥、捶泥、起稿、制模、成型、打磨、彩绘、开脸、上油等。泥胎多按原型制模后压印，中空以减重省料；底色常为白色，并用「晕染」法使色彩由深到浅。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "泥塑玩具制作工艺"},
+        {"field": "产地", "value": "无锡惠山"},
+        {"field": "起始", "value": "明代"},
+        {"field": "工序", "value": "滤泥、捶泥、起稿、制模、成型、打磨、彩绘、开脸、上油"},
+        {"field": "成型", "value": "模印中空"},
+        {"field": "设色", "value": "白底，「晕染」由深到浅"}
+      ],
+      "context": "玩具章在述泥玩具源流后，以无锡惠山泥人为中国泥玩具代表，详述其泥料、制作工序与「大阿福」形象。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对惠山泥人的工序、模印中空成型与设色技法有完整陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "工序", "span": "L1304", "quote": "The figurine production procedure combines molding with painting including soil filtering, soil hammering, drafting, molding, shaping, smoothing, painting, facial making up, oiling, etc.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "模印", "span": "L1304", "quote": "In most cases clay toys are made by mold. First molds are made according the original shape, and then clay bodies are impressed with mold.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "中空", "span": "L1304", "quote": "The bodies are hollow so as to reduce weight and save material.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "设色", "span": "L1304", "quote": "The basic color is often white, with \"halo retreat\" technique used to make color vary from deep to shallow.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "清代代表", "span": "L530", "quote": "The painted clay figurine of the Qing Dynasty was represented by the artisan \"Clay Figurine Zhang\" of Tianjin and the clay figurine of Huishan, Wuxi.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "term/clay-toy", "note": "惠山泥人是泥玩具的代表性制作工艺"}
+      ]
+    },
+    {
+      "slug": "packaging",
+      "title_zh": "包装",
+      "name_en": "packaging",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": ["包装", "商品包装", "packaging", "packing"],
+      "location": "中国",
+      "description_zh": "中国传统包装以「便用」与「悦目」为准则。早期用树叶、竹、荷叶、葫芦、椰壳、贝、兽皮等天然材料，后用人造材料；陶器是第一种重要的人造包装材料，纸是第二种。明清商品意识增强，包装趋于艺术化，清代宫廷用品包装最典型。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "商品包装工艺"},
+        {"field": "准则", "value": "便用、悦目"},
+        {"field": "早期材料", "value": "树叶、竹、荷叶、葫芦、椰壳、贝、兽皮"},
+        {"field": "第一大人造材料", "value": "陶器"},
+        {"field": "第二大人造材料", "value": "纸"},
+        {"field": "明清特点", "value": "包装艺术化，宫廷包装最典型"}
+      ],
+      "context": "包装章按天然材料、陶器、纸、漆器、陶瓷、明清宫廷包装的顺序，叙述中国包装的材料与工艺演变。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对包装准则、材料演变、关键发明与明清宫廷包装有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "准则", "span": "L1522", "quote": "Traditionally the guidelines on packaging in China are always \"for the convenience of the users\" and \"pleasing to the eyes.\"", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "早期材料", "span": "L1524", "quote": "In earlier days, natural materials were used in packing such as tree leaves, bamboo, lotus leaves, palm leaves, gourds, cocoanut shells, shells of shellfish, animal skin, etc.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "陶器", "span": "L1526", "quote": "The pottery wares emerged in the Neolithic Age was the first great invention of man-made packaging materials.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "纸", "span": "L1541", "quote": "Paper is the second significant invention with respect to man-made packaging materials.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "明清宫廷包装", "span": "L1559", "quote": "Packaging itself seemed to become a form of art in which the most typical was the packaging of articles for the use of the royal court in the Qing Dynasty.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "weft-brocade-weaving",
+      "title_zh": "纬锦织造",
+      "name_en": "weft brocade weaving",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["纬锦", "纬线显花", "weft brocade", "weft brocade weaving"],
+      "location": "中国",
+      "description_zh": "以纬线显花的织锦工艺，区别于传统以经线织出纹样的做法。受西域纺织文化影响，唐代唐锦即以多层多色纬线夹于经线之间织出纹样，故称「纬锦」；所用织机结构复杂但操作便利，可织更复杂纹样与更宽幅面。中唐以后成为丝织提花的主流。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织提花工艺"},
+        {"field": "显花方式", "value": "纬线显花"},
+        {"field": "渊源", "value": "受西域纺织文化影响"},
+        {"field": "织机", "value": "结构复杂但操作便利，可织复杂纹样与宽幅"},
+        {"field": "主流化", "value": "中唐以后"}
+      ],
+      "context": "丝织章在述唐代丝织分工后，以唐锦为例说明由经线显花转向纬线显花的工艺变革。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对纬锦的显花方式、外来影响、织机特点与主流化时间有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "显花方式", "span": "L845", "quote": "As is different from traditional craft in which warp was used to weave decorative patterns, Tang brocade-weaving, affected by the Western Region textile culture, used weft to form decorative patterns sandwiched between warp weave.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "织机", "span": "L845", "quote": "The loom used for weft brocade by which decorative patterns are formed with multi-layer and multi-colored weft, is complicated in structure but easy to handle, capable of weaving more complex designs and broad fabrics.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "主流化", "span": "L845", "quote": "Since the middle period of Tang Dynasty, using weft to form decorative patterns had become the mainstream in silk jacquard weave.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "term/tang-brocade", "note": "唐锦即以此纬线显花工艺织造"}
+      ]
+    },
+    {
+      "slug": "lead-barium-glass",
+      "title_zh": "铅钡玻璃",
+      "name_en": "lead-barium glass",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["铅钡玻璃", "lead-barium glass", "lead barium glass"],
+      "location": "中国",
+      "description_zh": "中国西周已出现的含铅与钡的玻璃。其熔点较低，外观晶莹，但质薄易碎、不耐骤冷骤热，因而不宜制作器皿，多加工为装饰品、礼器或明器。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "玻璃材质"},
+        {"field": "出现", "value": "西周"},
+        {"field": "成分", "value": "含铅、钡"},
+        {"field": "特性", "value": "熔点低、晶莹、薄脆、不耐温差"},
+        {"field": "用途", "value": "装饰品、礼器、明器"}
+      ],
+      "context": "玻璃器一节开篇即述铅钡玻璃的出现年代、物理特性与用途，作为中国早期玻璃的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对铅钡玻璃的成分、物理特性与用途有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "出现", "span": "L998", "quote": "Glass containing lead and barium emerged as early as the Western Zhou Dynasty.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "熔点", "span": "L998", "quote": "The lead-barium glass requires a relatively low melting temperature.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "特性", "span": "L998", "quote": "It looks sparkling and crystal clear, but thin and brittle, and can not resist sharp drop or rise in temperature. It is therefore unfit for making utensils or apparatuses.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "用途", "span": "L998", "quote": "Often lead-barium glass was processed to make ornaments, ritual objects or funerary objects.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dragonfly-eye-glass",
+      "title_zh": "蜻蜓眼玻璃",
+      "name_en": "dragonfly-eye glass",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["蜻蜓眼玻璃", "蜻蜓眼珠", "dragonfly-eye glass", "dragonfly eye bead"],
+      "location": "中国",
+      "description_zh": "战国初期发明的玻璃品种，在玻璃珠上贴附多色环纹，形似蜻蜓眼，故名。春秋战国时期玻璃工艺成熟，并已开始与外国的技术交流。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "玻璃器品种"},
+        {"field": "发明", "value": "战国初期"},
+        {"field": "做法", "value": "在玻璃珠上贴附多色环纹"},
+        {"field": "得名", "value": "形似蜻蜓眼"}
+      ],
+      "context": "玻璃器一节以蜻蜓眼玻璃说明战国初期玻璃装饰的新品种与工艺成熟。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对蜻蜓眼玻璃的发明时间、做法与得名有明确陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "发明", "span": "L1000", "quote": "By the beginning of the Warring States Period, dragonfly-eye and jade-imitation glass was invented.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "做法与得名", "span": "L1000", "quote": "Dragonfly-eye glass is prepared by adhering multicolor rings on top of glass beads, looking like dragonfly-eyes, thus the name.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "工艺成熟", "span": "L1000", "quote": "In the Spring and Autumn and Warring States Period, glass techniques became mature and technical exchange with foreign country started.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "gold-and-silver-ware",
+      "title_zh": "金银器",
+      "name_en": "gold and silver ware",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["金银器", "金器", "银器", "gold and silver ware"],
+      "location": "中国",
+      "description_zh": "以金、银为材制作的器物。中国现存最早金器为商代制品，多作饰件、金箔与金片，三星堆金面具与金杖最引人注目。唐代金银器种类繁多，含餐具、饮器、药具、家居杂器、饰件与宗教用器；元代新出瓶、盒、尊、奁、架等器类。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "金属器物类别"},
+        {"field": "最早", "value": "商代金器"},
+        {"field": "早期代表", "value": "三星堆金面具、金杖"},
+        {"field": "唐代器类", "value": "餐具、饮器、药具、家居杂器、饰件、宗教用器"},
+        {"field": "元代新器类", "value": "瓶、盒、尊、奁、架"}
+      ],
+      "context": "金银器一节按商周、汉、六朝、唐、宋元、明清叙述金银器的器类演变。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对金银器的最早实例、早期代表与唐宋元器类有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "最早", "span": "L964", "quote": "The existing earliest gold objects were made in the Shang Dynasty more than 3,000 years ago.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "代表器物", "span": "L964", "quote": "the gold masks and the gold staffs unearthed from the early Shu-culture ruins in Sanxingdui of Guanghan, Sichuan Province, are the most eye-catching.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "唐代器类", "span": "L983", "quote": "The gold and silver articles in the Tang Dynasty were various in kind, including tableware, drinking bowls, vessels, containers for medicine, miscellaneous articles for household use, ornaments and articles for religious use.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "元代新器类", "span": "L985", "quote": "In the Yuan Dynasty, new varieties of artworks were developed including vases, cases, zun (a kind of wine vessel in ancient times), lian (toilet case used by women), and shelves.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tang-brocade",
+      "title_zh": "唐锦",
+      "name_en": "Tang brocade",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["唐锦", "纬锦", "Tang brocade", "weft brocade"],
+      "location": "中国",
+      "description_zh": "唐代最著名的织锦品种。受西域纺织文化影响，以纬线显花，称「纬锦」；所用织机可织多层多色纬线，能织更复杂纹样与更宽幅面。唐锦吸收外来装饰纹样，风格清新、华丽、雄浑；窦师纶所设计的羊、马、龙、凤等纹样被称为「陵阳公样」。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织品种"},
+        {"field": "年代", "value": "唐代"},
+        {"field": "显花", "value": "纬线显花（纬锦）"},
+        {"field": "风格", "value": "吸收外来纹样，清新华丽雄浑"},
+        {"field": "代表设计师", "value": "窦师纶（陵阳公样）"}
+      ],
+      "context": "丝织章把唐锦列为唐代最著名的织锦，并说明其纬线显花工艺、织机与纹样来源。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对唐锦的显花方式、风格、织机与代表纹样设计者有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "名称", "span": "L845", "quote": "Among the multiple varieties, brocade was the best-known, called “Tang brocade.”", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "纬锦", "span": "L845", "quote": "It was called “weft brocade.”", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "风格", "span": "L845", "quote": "The Tang brocade, which assimilated exotic ornamental patterns, manifested a fresh, resplendent and imposing style.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "纹样设计", "span": "L845", "quote": "Dou Shilun, best reputed silk pattern designer, usually took subject matters like sheep, horse, dragon, phoenix, etc. for decorative patterns.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "song-brocade",
+      "title_zh": "宋锦",
+      "name_en": "Song brocade",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["宋锦", "Song brocade", "Song-style brocade"],
+      "location": "中国",
+      "description_zh": "宋代织锦。以三种斜纹组织、两种经线（面经用生丝、底经用熟色丝）与三种色纬织成，织纹规整、色调雅致和谐、花纹细小；用于服饰、赏赐与贸易，也用作书画装裱材料。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织品种"},
+        {"field": "年代", "value": "宋代"},
+        {"field": "组织", "value": "三种斜纹组织、两种经线、三种色纬"},
+        {"field": "特征", "value": "规整、雅致、花纹细小"},
+        {"field": "用途", "value": "服饰、赏赐贸易、书画装裱"}
+      ],
+      "context": "丝织章在唐锦之后述宋锦的组织、色彩与用途，并连带说明缂丝由实用转向欣赏。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对宋锦的组织结构、视觉特征与用途有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "名称", "span": "L847", "quote": "The Song Dynasty silk weaving made further progress, in particular in the field of brocade, called \"Song brocade.\"", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "组织与特征", "span": "L847", "quote": "Using three kinds of twill weave, two kinds of warp (raw silk for the surface and colored boiled-off silk for the base) and three kinds of colored weft, the weave looks regular and neat, shades of color elegant and harmonious with small ornamental patterns.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "用途", "span": "L847", "quote": "The Song brocade was used for dress and adornment, for reward and trade, and as a material for mounting pictures.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "gold-weaving",
+      "title_zh": "织金锦（元代）",
+      "name_en": "gold-weaving (Yuan Dynasty)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["织金锦", "金锦", "gold-weaving", "golden brocade"],
+      "location": "中国",
+      "description_zh": "元代丝织中独具特色的织金工艺与织物。因元代统治者偏好黄金，织金成为风尚；金锦纹样有龙、凤、花、龟背、卍字等。为适应蒙古游牧生活需要，毛织业亦得发展，毛织品以地毯、床垫、鞍具、鞋帽为主，产地主要在宁夏与和林。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织品种"},
+        {"field": "年代", "value": "元代"},
+        {"field": "成因", "value": "元代统治者偏好黄金"},
+        {"field": "纹样", "value": "龙、凤、花、龟背、卍字"},
+        {"field": "相关毛织", "value": "地毯、床垫、鞍具、鞋帽；产地宁夏、和林"}
+      ],
+      "context": "丝织章在宋锦之后述元代织金工艺的独特性、统治者偏好与纹样，并连带说明毛织业。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对元代织金锦的成因、纹样与相关毛织业有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "独特性", "span": "L868", "quote": "Gold-weaving was unique in silk weaving art in the Yuan Dynasty.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "成因", "span": "L868", "quote": "The Yuan Dynasty rulers had partiality for gold, making gold weaving a fashion.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "纹样", "span": "L868", "quote": "The designs on golden brocade included dragon, phoenix, flower, tortoise shell,", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "毛织", "span": "L874", "quote": "In order to suit the needs of the nomadic Mongolian nationality, wool weaving got an opportunity to develop.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "毛织品与产地", "span": "L874", "quote": "The woven woolen articles were mostly carpets, bed mattress, saddles, shoes and headgear, produced mainly in Ningxia and Helin (now under Mongolian jurisdiction).", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ming-brocade",
+      "title_zh": "明锦",
+      "name_en": "Ming brocade",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["明锦", "Ming brocade", "Ming brocad"],
+      "location": "中国",
+      "description_zh": "明代最具时代特征的织锦，分库锦、金银锦、花锦三类。库锦色灰、柔和雅致；金银锦以金银线织成，精致闪耀；花锦为提花织物，以特殊穿梭工序逐花异色，色彩多、花纹大，富丽堂皇。按底布又可分为轻纱、丝绸、缎等。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织品种"},
+        {"field": "年代", "value": "明代"},
+        {"field": "三大类", "value": "库锦、金银锦、花锦"},
+        {"field": "库锦", "value": "色灰，柔和雅致"},
+        {"field": "金银锦", "value": "金银线织成，精致闪耀"},
+        {"field": "花锦", "value": "提花、逐花异色、大花富丽"},
+        {"field": "按底布", "value": "轻纱、丝绸、缎等"}
+      ],
+      "context": "丝织章在明代段落把明锦列为最能体现时代特征的织物，并细分三类与底布类型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对明锦的三大类别、各自特征与底布分类有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "三大类", "span": "L880", "quote": "It is divided into three main categories: the warehouse brocade, golden-silvery brocade and flowery brocade.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "库锦", "span": "L880", "quote": "The warehouse brocade features grey coloring which appears soft and elegant.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "金银锦", "span": "L880", "quote": "The golden-silvery brocade looks refined and glittering, with golden or silvery thread used for weaving.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "花锦", "span": "L880", "quote": "The flowery brocade is a jacquard fabric, using a special shuttle-moving process to insert colored silk threads in which every single flower is woven with different colors.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "按底布分类", "span": "L890", "quote": "The Ming brocade can be divided into light gauze, silk gauze, satin, and etc, according to their different base-fabrics.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "cloud-brocade",
+      "title_zh": "云锦（南京）",
+      "name_en": "cloud brocade (Nanjing)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["云锦", "南京云锦", "cloud brocade", "Nanjing cloud brocade"],
+      "location": "南京",
+      "description_zh": "清代南京所产名锦。清代江南三大丝织中心为苏州、南京、杭州，云锦即南京的代表性丝织品；清代丝织以品种丰富、工艺精良著称。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织品种"},
+        {"field": "产地", "value": "南京"},
+        {"field": "年代", "value": "清代"},
+        {"field": "地位", "value": "南京丝织代表，与苏、杭并称三大中心"}
+      ],
+      "context": "明清概述段把「南京云锦」列为清代著名染织品；丝织章又称苏州、南京、杭州为清代三大丝织中心。",
+      "controversy": "来源仅以「the cloud brocade of Nanjing」列入清代名产，未详述其组织与纹样；本条只录来源可支持的名称、产地与时代。",
+      "admission": {"role": "subject", "reason": "来源给出云锦的产地南京、所属清代与在三大丝织中心中的位置"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "产地与名称", "span": "L522", "quote": "the silk and satin of Suzhou and Hangzhou, the cloud brocade of Nanjing, the brocade of Sichuan", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "三大中心", "span": "L892", "quote": "Three major silk-weaving centers were formed in Suzhou, Nanjing and Hangzhou in the Qing Dynasty, well-known for their rich varieties and exquisite workmanship.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "satin",
+      "title_zh": "缎",
+      "name_en": "satin",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["缎", "绸缎", "satin"],
+      "location": "中国",
+      "description_zh": "光泽平滑的丝织品，元代出现，明清成为主流丝织品。明代织锦按底布可分为轻纱、丝绸、缎等；清代苏州、杭州的绸缎著名。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织材质"},
+        {"field": "出现", "value": "元代"},
+        {"field": "主流", "value": "明清"},
+        {"field": "特征", "value": "光亮平滑"},
+        {"field": "著名产地", "value": "苏州、杭州"}
+      ],
+      "context": "丝织章在述明锦底布分类与清代三大中心时两次提及缎，并给出其出现与主流化时间。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对缎的出现年代、主流时期、特征与产地有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "出现与主流", "span": "L892", "quote": "Satin is a shiny and smooth fabric appeared first in the Yuan Dynasty and became a mainstream silk fabric during the Ming and Qing dynasties.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "明锦底布", "span": "L890", "quote": "The Ming brocade can be divided into light gauze, silk gauze, satin, and etc, according to their different base-fabrics.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "清代产地", "span": "L522", "quote": "the silk and satin of Suzhou and Hangzhou", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "song-six-kiln-schools",
+      "title_zh": "宋代六大窑系",
+      "name_en": "six major kiln schools of the Song Dynasty",
+      "type": "term",
+      "sub_type": "classification",
+      "aliases": ["六大窑系", "宋代六大窑系", "six major kiln schools", "six major schools"],
+      "location": "中国",
+      "description_zh": "宋代名窑遍布各地，逐渐形成的六大窑系：定窑（今河北曲阳）、耀州窑（陕西铜川）、钧窑（河南禹县）、磁州窑（河北磁县）、龙泉青瓷窑（浙江龙泉）、景德镇窑（江西景德镇）。各窑白瓷与青瓷风格互异，共同开拓中国陶瓷新境。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "陶瓷窑系分类"},
+        {"field": "时代", "value": "宋代"},
+        {"field": "成员", "value": "定窑、耀州窑、钧窑、磁州窑、龙泉青瓷窑、景德镇窑"},
+        {"field": "定窑", "value": "今河北曲阳，构图精细"},
+        {"field": "耀州窑", "value": "陕西铜川，青瓷犀利奔放"},
+        {"field": "钧窑", "value": "河南禹县，明丽绚烂"},
+        {"field": "磁州窑", "value": "河北磁县，乡土气息浓厚"},
+        {"field": "龙泉窑", "value": "浙江龙泉，青翠丰润"},
+        {"field": "景德镇窑", "value": "江西景德镇，晶莹"}
+      ],
+      "context": "陶瓷章宋代段落把名窑归纳为六大窑系，并逐一说明各窑所在地与风格。",
+      "controversy": "来源用「six major schools（六大窑系）」而非通行的「五大名窑（汝、官、哥、钧、定）」；本条依来源照录六大窑系，不补入来源未列窑口。",
+      "admission": {"role": "subject", "reason": "来源对六大窑系的成员、所在地与各自风格有完整陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "形成", "span": "L575", "quote": "The Song Dynasty was an age when well-known kilns came forth in large numbers, spreading all over the country to form gradually into six major schools", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "成员与所在地", "span": "L575", "quote": "including the Ding Kiln (in present-day Quyang, Hebei Province), Yaozhou Kiln (in Tongchuan, Shaanxi Province), Jun Kiln (in Yu County, Henan Province), Cizhou Kiln (in Ci County, Hebei Province), Longquan Celadon Kiln (in Longquan, Zhejiang Province) and Jingdezhen Kiln (in Jingdezhen, Jiangxi Province).", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "各窑风格", "span": "L575", "quote": "the Ding Porcelain meticulous in composition, Yao Celadon incisive and unconstrained, Jun Porcelain bright and gorgeous, Ci Porcelain rich in local flavor, Longquan Celadon luxuriantly verdant, Jingdezhen Porcelain crystal-clear.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "clay-toy",
+      "title_zh": "泥玩具",
+      "name_en": "clay toy",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["泥玩具", "泥塑玩具", "clay toy", "clay figurine"],
+      "location": "中国",
+      "description_zh": "中国最古老、分布最广、产量最大、与民俗关系最密切的玩具类型，可上溯至五六千年前的新石器时代。东汉时泥玩具已流行，现存最早实物为唐代泥俑；宋代转为商品并出现专业制陶匠人，此后与各地风俗紧密结合。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "玩具类别"},
+        {"field": "起源", "value": "新石器时代"},
+        {"field": "流行", "value": "东汉"},
+        {"field": "最早实物", "value": "唐代泥俑"},
+        {"field": "商品化", "value": "宋代"},
+        {"field": "清代代表", "value": "天津泥人张、无锡惠山泥人"}
+      ],
+      "context": "玩具章按功能与材质分类后，以泥玩具为第一类详述其源流、商品化与地域代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对泥玩具的起源、流行、最早实物与商品化时间有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "地位", "span": "L1298", "quote": "Clay toys are the kind the oldest, most wide spread, most highly yielded, and most closely related to folkways.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "最早实物", "span": "L1298", "quote": "The earliest toys still in existence are the Tang Dynasty clay figurines.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "商品化", "span": "L1298", "quote": "From the Song Dynasty, clay toys turned into commodity with professional artisans specialized in toy making appeared and itinerant peddlers and street stalls could be commonly seen.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "清代代表", "span": "L530", "quote": "The painted clay figurine of the Qing Dynasty was represented by the artisan \"Clay Figurine Zhang\" of Tianjin and the clay figurine of Huishan, Wuxi.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "rattle-drum",
+      "title_zh": "拨浪鼓",
+      "name_en": "rattle-drum",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["拨浪鼓", "波浪鼓", "rattle-drum", "rattle drum"],
+      "location": "中国",
+      "description_zh": "声呐玩具的代表，鼓形有柄，两侧各以绳系小珠，转动手柄时小珠击鼓发声。鼓框以木或竹制，蒙羊皮、牛皮或蛇皮，其中木框羊皮者最典型。为中国最早的古玩具，战国已出现；初用于礼仪，后传入民间成为声呐器具与玩具，也常为货郎招客之用。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "声呐玩具"},
+        {"field": "结构", "value": "鼓形有柄，两侧绳系小珠"},
+        {"field": "材料", "value": "木或竹框，蒙羊皮、牛皮或蛇皮"},
+        {"field": "出现", "value": "战国"},
+        {"field": "早期用途", "value": "礼仪"},
+        {"field": "后世用途", "value": "声呐器具、玩具、货郎招客"}
+      ],
+      "context": "玩具章在述声呐玩具时以拨浪鼓为代表，说明其结构、材料、起源与用途变迁。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对拨浪鼓的结构、材料、出现年代与用途变迁有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "结构", "span": "L1315", "quote": "Rattle-drum is a representative of acoustic toys in the shape of a drum having a handle, with two small balls attach at either side by a string, which strike the drum when the handle is turned to and fro.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "材料", "span": "L1315", "quote": "The drum is made from wood or bamboo, covered with sheep hide, ox hide or snake skin, etc.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "最早玩具", "span": "L1317", "quote": "Rattle-drum is the earliest ancient Chinese toy, appeared in the Warring States Period.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "用途变迁", "span": "L1317", "quote": "It was first used for ceremonial purpose, and later on became an acoustic apparatus when it went to the ordinary people.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tangram",
+      "title_zh": "七巧板",
+      "name_en": "Tangram",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["七巧板", "Tangram", "seven-piece puzzle"],
+      "location": "中国",
+      "description_zh": "中国重要的拼板玩具，由七块薄板组成，可拼成方形或长方形，拆开后重新拼合又能形成不同图案。源于宋代黄伯思以六张长方桌和一张小几组成的「燕几」图；该图式渐传南北，并传入西方，被称为 Tangram。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "益智拼板玩具"},
+        {"field": "构成", "value": "七块薄板"},
+        {"field": "玩法", "value": "拼成方形、长方形及各种图案"},
+        {"field": "渊源", "value": "宋代黄伯思「燕几」图"},
+        {"field": "西传", "value": "被西方称为 Tangram"}
+      ],
+      "context": "玩具章在益智玩具类别下以七巧板为重点，述其构成、玩法、宋代渊源与西传名称。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对七巧板的构成、玩法、宋代渊源与西传有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "构成与玩法", "span": "L1325", "quote": "Tangram is a most important jigsaw puzzle consisting of seven thin plates placed in a square or rectangle, which when separated and fixed together again, different patterns can be formed.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "渊源", "span": "L1337", "quote": "Huang Bosi who used six rectangular tables and a small side-table to form a swallow-shaped pattern", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "西传", "span": "L1337", "quote": "The pattern gradually spread across the north and south of China, even to the West where it was praised as Tangram, meaning Chinese pattern.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ivory-ball",
+      "title_zh": "象牙球（镂空套球）",
+      "name_en": "ivory ball (multi-cased ball)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["象牙球", "镂空套球", "套球", "ivory ball", "multi-cased ivory ball"],
+      "location": "中国",
+      "description_zh": "宋代牙雕进步的代表作，由皇家手工作坊以镂空法制成，名「Superlative Workmanship」。球面雕刻浮雕纹样，球内套有数个大小不同的空心球，层层相套，每层皆刻精细繁复纹样，且各自可以转动。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "牙雕器类"},
+        {"field": "时代", "value": "宋代"},
+        {"field": "制作", "value": "皇家手工作坊，镂空工艺"},
+        {"field": "结构", "value": "多层空心套球，层层可转"},
+        {"field": "名称", "value": "Superlative Workmanship"}
+      ],
+      "context": "牙雕一节以宋代多层套球为牙雕技艺突进的标志，并在述镂空绝技时再次以象牙球为例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对象牙球的时代、制作机构、名称与多层套球结构有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "时代与名称", "span": "L1111", "quote": "The ivory carving craft made rapid progress in the Song Dynasty, marked by the multi-cased ivory ball named \"Superlative Workmanship\" using fretwork process completed by the royal handicraft workshop.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "结构", "span": "L1111", "quote": "On the surface of the ball relief patterns are engraved; inside the ball are several hollow balls with different size one on top of the other.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "层数与转动", "span": "L1119", "quote": "The most typical of fretwork item is the intricate hollowed out ivory balls. Some have dozens layers, cased one on top of another, each able to revolve.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "suzhou",
+      "title_zh": "苏州",
+      "name_en": "Suzhou",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["苏州", "Suzhou"],
+      "location": "中国江苏",
+      "description_zh": "江苏苏州，苏绣中心；清代三大丝织中心之一，绸缎著名；清代年画中心桃花坞位于城北；明代丝绸织造亦盛。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "丝织、刺绣与年画产区"},
+        {"field": "所在", "value": "江苏"},
+        {"field": "刺绣", "value": "苏绣中心"},
+        {"field": "丝织", "value": "清代三大丝织中心之一"},
+        {"field": "年画", "value": "桃花坞年画产地"}
+      ],
+      "context": "刺绣章、丝织章、年画章与明清概述段多处述及苏州，分别涉苏绣、三大丝织中心与桃花坞年画。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对苏州的苏绣中心、丝织中心与桃花坞年画产地身份有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "苏绣", "span": "L772", "quote": "Centering on the city of Suzhou, Su-embroidery was developed on the basis of Gu-embroidery.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "丝织中心", "span": "L892", "quote": "Three major silk-weaving centers were formed in Suzhou, Nanjing and Hangzhou in the Qing Dynasty, well-known for their rich varieties and exquisite workmanship.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "年画产地", "span": "L1281", "quote": "the pictures are produced in a place called Taohuawu in the northern outskirts of Suzhou.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "绸缎", "span": "L522", "quote": "the silk and satin of Suzhou and Hangzhou", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "yangzhou",
+      "title_zh": "扬州",
+      "name_en": "Yangzhou",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["扬州", "Yangzhou"],
+      "location": "中国江苏",
+      "description_zh": "江苏扬州，明代牙雕主要产地之一；清代以镶嵌螺钿漆器著称；亦是风筝制作中心之一。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "牙雕、漆器与风筝产区"},
+        {"field": "所在", "value": "江苏"},
+        {"field": "牙雕", "value": "明代主要产地之一"},
+        {"field": "漆器", "value": "清代螺钿镶嵌漆器"},
+        {"field": "风筝", "value": "制作中心之一"}
+      ],
+      "context": "牙雕章、漆器章与风筝章分别述及扬州，涉明代牙雕产地、清代螺钿漆器与风筝制作中心。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对扬州的牙雕产地、螺钿漆器与风筝中心身份有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "牙雕产地", "span": "L1115", "quote": "In the Ming Dynasty, ivory carving was mainly done in Beijing, Yangzhou and Guangzhou", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "螺钿漆器", "span": "L727", "quote": "mother-of-pearl inlay lacquer in Yangzhou", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "风筝中心", "span": "L1362", "quote": "In the northern and southern regions of the Yangtze River there are kite making centers of which the most distinguished are Beijing, Tianjin, Shandong Weifang, Jiangsu Yangzhou, and Sichuan Chengdu.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "fuzhou",
+      "title_zh": "福州",
+      "name_en": "Fuzhou",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["福州", "Fuzhou"],
+      "location": "中国福建",
+      "description_zh": "福建福州，脱胎漆器产地；清代沈绍安在此最早制作脱胎漆器，福州脱胎漆器与北京景泰蓝、景德镇瓷器并称中国传统工艺「三宝」。福州亦是宋代以来定期集市所在的大城市之一。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "漆器产区与商业城市"},
+        {"field": "所在", "value": "福建"},
+        {"field": "漆器", "value": "脱胎漆器产地"},
+        {"field": "代表人物", "value": "沈绍安（清乾隆）"},
+        {"field": "集市", "value": "宋代以来定期集市的大城市之一"}
+      ],
+      "context": "明清概述段、漆器章与传说章分别述及福州，涉脱胎漆器与定期集市。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对福州的脱胎漆器产地身份、沈绍安与集市地位有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "脱胎漆器", "span": "L530", "quote": "the bodiless lacquer ware of Fuzhou", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "福建漆器", "span": "L727", "quote": "bodiless lacquer in Fujian", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "沈绍安", "span": "L1684", "quote": "Shen Shaoan became the earliest artisan to make bodiless lacquer ware in Fuzhou.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "集市", "span": "L438", "quote": "There was regular country fair on the outskirts of big cities like Chang'an, Luoyang, Fuzhou, Quanzhou, Yangzhou and Chengdu.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dehua",
+      "title_zh": "德化",
+      "name_en": "Dehua",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["德化", "Dehua"],
+      "location": "中国福建",
+      "description_zh": "福建德化，明代白瓷产地，与浙江龙泉青瓷、江苏宜兴紫砂并称海内外闻名；德化白瓷所制佛像最具特色。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "白瓷产区"},
+        {"field": "所在", "value": "福建"},
+        {"field": "代表", "value": "德化白瓷"},
+        {"field": "特色器类", "value": "白瓷佛像"}
+      ],
+      "context": "陶瓷章明清段落把德化白瓷与龙泉青瓷、宜兴紫砂并举，并称德化白瓷佛像最具特色。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对德化的白瓷产地身份与白瓷佛像特色有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "白瓷产地", "span": "L597", "quote": "white porcelain in Dehua of Fujian Province and purple-clay pottery in Yixing of Jiangsu Province were also known home and abroad.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "白瓷佛像", "span": "L597", "quote": "Among them the porcelain Buddha sculpture made of Dehua white porcelain was the most characteristic", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tang-silver-censer-warmer",
+      "title_zh": "唐代银薰球",
+      "name_en": "Tang silver censer-warmer",
+      "type": "work",
+      "sub_type": "metalwork",
+      "aliases": ["唐代银薰球", "银薰球", "Tang silver censer-warmer", "silver hollow ball-shaped censer-warmer"],
+      "location": "中国",
+      "description_zh": "唐代银质球形薰香器。器内设盛香小盂，以轴支承，无论外壳如何转动，香盂始终保持同一方向，是精巧的平衡装置。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "唐代"},
+        {"field": "材质", "value": "银"},
+        {"field": "形制", "value": "空心球体"},
+        {"field": "结构", "value": "内置香盂，以轴支承，保持同一方向"}
+      ],
+      "context": "金银器一节以唐代银薰球为唐代金银器工艺精巧的实例，说明其保持方向的平衡结构。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该器的年代、材质、形制与平衡结构有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "年代与形制", "span": "L987", "quote": "Tang-dynasty silver hollow ball-shaped censer-warmer.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "结构", "span": "L987", "quote": "It is an ingenious device containing a perfume receptacle on an axle which always maintains the same orientation regardless of any movement of the supporting structure.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/gold-smithing", "note": "该银器由金银器加工工艺制成"},
+        {"predicate": "instantiates", "target": "term/gold-and-silver-ware", "note": "该器属唐代金银器类别"}
+      ]
+    },
+    {
+      "slug": "guoyuanchang",
+      "title_zh": "果园厂",
+      "name_en": "Guoyuanchang",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["果园厂", "Guoyuanchang", "Guoyuanchang lacquer workshop"],
+      "location": "北京",
+      "description_zh": "明永乐年间（1403—1424）设立的宫廷漆器作坊，专为皇家制作雕漆与填漆，作品被称为「royal production」。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "宫廷漆器作坊"},
+        {"field": "设立", "value": "明永乐年间（1403—1424）"},
+        {"field": "职能", "value": "专为宫廷制作漆器"},
+        {"field": "产品", "value": "雕漆、填漆"}
+      ],
+      "context": "漆器章在述明代漆艺时，把果园厂作为宫廷专造雕漆与填漆的机构。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源对果园厂的设立年代、宫廷属性与产品种类有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "设立与职能", "span": "L725", "quote": "During the Yongle Period (1403-1424) of Ming Dynasty, a lacquer-making institution serving the royal court exclusively called Guoyuanchang was established", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "产品", "span": "L725", "quote": "two kinds of lacquer, the carving paint lacquer and the inlaying lacquer were exquisitely produced, known as royal production.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/carved-lacquer", "note": "果园厂以雕漆与填漆为宫廷制作"}
+      ]
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "procedure/tie-dyeing",
+      "fact": "本书补充：现存所见最早的古代绞缬实物，是新疆阿斯塔那墓出土的晋代绢，其上针眼与褶皱仍隐约可见。",
+      "source_id": "chinese-arts-crafts-2006",
+      "span": "L824",
+      "quote": "Currently the earliest ancient tie-dyeing fabric we can see is the Jin Dynasty juan-silk unearthed from the Astana tomb in Xinjiang on which pinprick and crumple are still dimly visible."
+    },
+    {
+      "target": "procedure/batik",
+      "fact": "本书所述的「蜡缬」即蜡染，可上溯至秦汉，苗族、瑶族、布依族先民已掌握蜡染工艺；与既有卡所记爪哇蜡染可互补。",
+      "source_id": "chinese-arts-crafts-2006",
+      "span": "L820",
+      "quote": "Wax dyeing as an age-old dye-insulating technique, can be traced back to as early as the Qin and Han dynasties when the ancestors of minority nationalities such as Miao, Yao, and Bouyi had already had a good command of the wax-dyeing process."
+    },
+    {
+      "target": "term/new-year-picture",
+      "fact": "本书补充：宋代雕版印刷术出现后木刻年画大为改进；现存最早年画为南宋《四美图》。",
+      "source_id": "chinese-arts-crafts-2006",
+      "span": "L1257",
+      "quote": "When printing block carving craft was created in the Song Dynasty, woodcut print made much improvement."
+    },
+    {
+      "target": "term/kesi",
+      "fact": "本书补充：宋代缂丝多用于摹织书画，标志丝织工艺的功能由实用转向欣赏。",
+      "source_id": "chinese-arts-crafts-2006",
+      "span": "L847",
+      "quote": "It shows that the function of silk-weaving crafts had been shifted from practical use to appreciation."
+    },
+    {
+      "target": "term/white-porcelain",
+      "fact": "本书补充：明代德化白瓷与龙泉青瓷、宜兴紫砂并称海内外闻名，其中德化白瓷佛像最具特色。",
+      "source_id": "chinese-arts-crafts-2006",
+      "span": "L597",
+      "quote": "Among them the porcelain Buddha sculpture made of Dehua white porcelain was the most characteristic"
+    }
+  ]
+}

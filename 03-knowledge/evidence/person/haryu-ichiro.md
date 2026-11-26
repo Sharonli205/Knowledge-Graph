@@ -1,0 +1,7 @@
+# 证据：haryu-ichiro
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-haryu-ichiro-001 | units/person/haryu-ichiro | 身份与设计污染 | designing-modern-japan-2022 | L1727 | Critic Haryū Ichirō (1925–2010), a frequent contributor to the journal Dezain hihyō (Design Review) noted that ‘design in the age of social improvement has single-mindedly created design pollution, connected with industrial pollution. How to overcome this will be the post-Expo departure point.’ | source_claim | book_designing-modern-japan-2022 | — |
+| evd-haryu-ichiro-002 | units/person/haryu-ichiro | 价值体系重估 | designing-modern-japan-2022 | L1727 | If the significant contribution that design and designers had made to national economic growth also resulted in environmental pollution and measurable human sufering, then not only the post-war Japanese social, economic and political compact but designers, operating within it and for it, needed to reconsider and redefine their value system. | interpretive_claim | book_designing-modern-japan-2022 | — |
+| evd-haryu-ichiro-003 | units/person/haryu-ichiro | 与 Design Review 的关系 | designing-modern-japan-2022 | L1729 | The journal Design Review, created and powered by a group of politically, socially active designers and critics like Awazu and Haryū, was part of this movement too. | basic_fact | book_designing-modern-japan-2022 | — |

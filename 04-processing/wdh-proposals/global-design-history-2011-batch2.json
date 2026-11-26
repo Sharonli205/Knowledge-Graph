@@ -1,0 +1,1660 @@
+{
+  "batch": "global-design-history-2011-batch2",
+  "source_ids": [
+    "global-design-history-2011"
+  ],
+  "items": [
+    {
+      "slug": "prussian-ministry-of-commerce-and-trade",
+      "title_zh": "普鲁士商业与贸易部",
+      "name_en": "Prussian Ministry of Commerce and Trade",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Prussian Commerce Ministry",
+        "Preußisches Handelsministerium"
+      ],
+      "location": "普鲁士",
+      "description_zh": "威廉帝国时期普鲁士主管商业与贸易的政府部门。本来源称其在 1903–1907 年间通过改革三十余所工艺与手工学校，把一整套现代主义设计学说制度化，并由商业部长默勒授命、由穆特修斯主持实施。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "机构性质",
+          "value": "普鲁士政府商业与贸易主管部门"
+        },
+        {
+          "field": "活动年代",
+          "value": "1903–1907 年推动工艺与手工学校改革"
+        },
+        {
+          "field": "关键人物",
+          "value": "商业部长 Theodor Möller；建筑师 Hermann Muthesius"
+        }
+      ],
+      "context": "本章开篇反驳「德国政府未参与现代设计形成」的史学传统，以该部为个案说明国家经济政策、设计美学与教育改革在三者交汇处运作。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该部的政策目标、改革对象与主持者有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "历史角色",
+          "span": "L1359",
+          "quote": "the Prussian Ministry of Commerce and Trade emerged as an unexpected sponsor of path-breaking modernist design principles through its economic development policies.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "改革范围",
+          "span": "L1359",
+          "quote": "the Prussian Commerce Ministry institutionalized a veritable catalogue of modernist design doctrines between 1903 and 1907 through the reform of its top three dozen schools for arts, crafts, and trades",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "政策授命",
+          "span": "L1361",
+          "quote": "The reforms fulfilled a mandate issued by Muthesius’s superior in the Prussian government, Commerce Minister Theodor Möller.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "政策目标",
+          "span": "L1361",
+          "quote": "By conferring upon artisans what it called “the advantages enjoyed by large enterprise,” the Commerce Ministry hoped to revolutionize the design and production of Germany’s applied arts goods and boost the country’s competitive position in international markets.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ernst-jaeckh",
+      "title_zh": "恩斯特·耶克（Ernst Jäckh）",
+      "name_en": "Ernst Jäckh",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "Ernst Jäckh",
+        "Ernst Jaeckh"
+      ],
+      "location": "德国",
+      "description_zh": "德国外交与宣传官员、瑙曼的门生。1912 年 4 月接替沃尔夫·多恩出任德意志制造联盟常务董事，凭借与外交部及德语报刊的密切联系推动制造联盟的国际化；同时担任德土联合会会长，并写作《德国与中欧》等宣传出版物。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "制造联盟常务董事、德土联合会会长"
+        },
+        {
+          "field": "上任",
+          "value": "1912 年 4 月接替 Wolf Dohrn"
+        },
+        {
+          "field": "政治立场",
+          "value": "泛德意志扩张与「柏林—巴格达」轴线的鼓吹者"
+        }
+      ],
+      "context": "本章把耶克视为制造联盟被政府动员的关键中介：他既是联盟管理者，又是外交部与奥斯曼事务的连接点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其职务、上任时间、外交关系与出版活动有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "职务",
+          "span": "L1373",
+          "quote": "Jäckh, a Naumann disciple from southern Germany, replaced Wolf Dohrn as the managing director of the Werkbund in April 1912.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "外交关系",
+          "span": "L1373",
+          "quote": "Jäckh prided himself on his close contacts with the German Foreign Office and with newspaper editors throughout German-speaking Europe.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "德土联合会",
+          "span": "L1389",
+          "quote": "Jäckh was active as the head ofthe German–Turkish Union at the same time as he managed the Werkbund",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "出版物",
+          "span": "L1395",
+          "quote": "To promote this cause Jäckh produced such publications as Germany in the Near East Following the Balkan War (1913), Greater Germany (1914), The Rising Crescent: On the Path to German and Turkish Union (1915), and Werkbund and Mitteleuropa (1916).",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "扩张主张",
+          "span": "L1393",
+          "quote": "He was certainly not alone among factions of German industry in advocating a “Berlin to Baghdad line”—a rail line and axis of trade projected to stretch well beyond Germany, Austria-Hungary, through the Balkans and Turkey, and ultimately to the Persian Gulf.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/deutscher-werkbund",
+          "note": "来源称其 1912 年 4 月起任制造联盟常务董事"
+        },
+        {
+          "predicate": "leader_of",
+          "target": "institution/german-turkish-union",
+          "note": "来源称其同时担任德土联合会会长"
+        },
+        {
+          "predicate": "author_of",
+          "target": "publication/werkbund-and-mitteleuropa",
+          "note": "来源将其列为《德国与中欧》（1916）的作者"
+        }
+      ]
+    },
+    {
+      "slug": "peter-bruckmann",
+      "title_zh": "彼得·布鲁克曼（Peter Bruckmann）",
+      "name_en": "Peter Bruckmann",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": [
+        "Peter Bruckmann"
+      ],
+      "location": "德国",
+      "description_zh": "南德银器制造商，1909 年起任德意志制造联盟主席。1912 年 6 月维也纳年会上发表《德意志制造联盟的下一个任务》，宣布联盟将充当德国对外贸易与制成品工业在国外的官方代表。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "南德银器制造商、制造联盟主席"
+        },
+        {
+          "field": "任期",
+          "value": "1909 年起任主席"
+        },
+        {
+          "field": "代表言论",
+          "value": "1912 年维也纳演讲《德意志制造联盟的下一个任务》"
+        }
+      ],
+      "context": "本章以布鲁克曼的维也纳演讲标记制造联盟从内部设计改革转向对外商业代表权的节点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其行业、主席任期与演讲内容有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "身份与任期",
+          "span": "L1375",
+          "quote": "Peter Bruckmann, a south-German silver manufacturer who had served as the organization’s president since 1909.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "演讲主张",
+          "span": "L1375",
+          "quote": "Bruckmann, in an address entitled “The Next Tasks of the Deutscher Werkbund,” announced that the Werkbund was now poised to become the official representative of German foreign trade and finished goods’ industries abroad.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "产品",
+          "span": "L1385",
+          "quote": "silverware and flatware from the firm of Werkbund president Peter Bruckmann",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/deutscher-werkbund",
+          "note": "来源称其自 1909 年起任制造联盟主席"
+        }
+      ]
+    },
+    {
+      "slug": "werkbund-vienna-conference-1912",
+      "title_zh": "1912 年制造联盟维也纳年会",
+      "name_en": "Werkbund Vienna Conference, 1912",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": [
+        "Wiener 5. Jahresversammlung des Deutschen Werkbundes",
+        "1912 Vienna Werkbund conference"
+      ],
+      "location": "维也纳",
+      "description_zh": "1912 年 6 月在哈布斯堡帝国首都维也纳举行的德意志制造联盟年会。本来源称这是联盟首次真正「扩张主义」的会议，德奥两国政府官员出席人数空前，布鲁克曼在会上宣布联盟将代表德国对外贸易。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1912 年 6 月"
+        },
+        {
+          "field": "地点",
+          "value": "维也纳"
+        },
+        {
+          "field": "意义",
+          "value": "制造联盟首次「扩张主义」会议"
+        }
+      ],
+      "context": "本章把这次境外年会与同年 4 月联盟总部迁往柏林并置，说明联盟进入国际化新阶段。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对会议时间、地点、参加者与核心发言有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "会议性质",
+          "span": "L1375",
+          "quote": "Jäckh’s debut at the Werkbund annual conference in June of 1912 coincided with the first truly “expansionist” meeting of the Werkbund membership.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "地点",
+          "span": "L1375",
+          "quote": "Held on foreign soil in the Imperial Hapsburg capital of Vienna, the Werkbund conference featured speeches by leaders like Peter Bruckmann",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "参加者",
+          "span": "L1375",
+          "quote": "Before an audience that included unprecedented representation of government officials from both German and Austro-Hungarian government ministries",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/vienna",
+          "note": "来源称会议在维也纳举行"
+        }
+      ]
+    },
+    {
+      "slug": "house-of-german-turkish-friendship-competition",
+      "title_zh": "德土友谊之家设计竞赛（1916）",
+      "name_en": "House of German–Turkish Friendship Competition, 1916",
+      "type": "event",
+      "sub_type": "competition",
+      "aliases": [
+        "Das Haus der Freundschaft in Konstantinopel",
+        "House of Friendship competition"
+      ],
+      "location": "伊斯坦布尔",
+      "description_zh": "1916 年为伊斯坦布尔「德土友谊之家」举办的受邀建筑设计竞赛。斯图加特汽车巨头罗伯特·博世资助，受邀参赛的制造联盟建筑师包括布鲁诺·陶特、彼得·贝伦斯、汉斯·珀尔齐希与 German Bestelmeyer。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1916"
+        },
+        {
+          "field": "地点",
+          "value": "伊斯坦布尔"
+        },
+        {
+          "field": "资助者",
+          "value": "Robert Bosch"
+        },
+        {
+          "field": "受邀建筑师",
+          "value": "Bruno Taut、Peter Behrens、Hans Poelzig、German Bestelmeyer"
+        }
+      ],
+      "context": "本章以此竞赛说明制造联盟的设计竞赛如何服务于德国对奥斯曼领土的殖民扩张与东方主义想象。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对竞赛时间、地点、资助者与参赛者有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "项目",
+          "span": "L1389",
+          "quote": "the project for a House of German–Turkish Friendship for Istanbul in 1916.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "资助与参赛者",
+          "span": "L1389",
+          "quote": "The Stuttgart-based automotive giant Robert Bosch, a major Werkbund patron, underwrote the competition, which drew designs from such invited Werkbund architects as Bruno Taut, Peter Behrens, Hans Poelzig, and German Bestelmeyer.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "政治语境",
+          "span": "L1389",
+          "quote": "Colonial expansion and a certain orientalist outlook informed German efforts to gain influence over Ottoman territory",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/istanbul",
+          "note": "来源称项目位于伊斯坦布尔"
+        }
+      ]
+    },
+    {
+      "slug": "mitteleuropa",
+      "title_zh": "中欧（Mitteleuropa）",
+      "name_en": "Mitteleuropa",
+      "type": "concept",
+      "sub_type": "ideology",
+      "aliases": [
+        "Mitteleuropa",
+        "Central Europe"
+      ],
+      "location": "德国",
+      "description_zh": "一战前泛德意志阵营主张以德国政治与经济霸权统一东中欧的构想。本来源称瑙曼以此为题著书（1915），成为其最畅销、被译介最多的著作；耶克的方案比瑙曼更为扩张。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "代表人物",
+          "value": "Friedrich Naumann；Ernst Jäckh"
+        },
+        {
+          "field": "核心",
+          "value": "德国主导的东中欧关税同盟与统一"
+        },
+        {
+          "field": "代表著作",
+          "value": "Naumann《Mitteleuropa》（1915）"
+        }
+      ],
+      "context": "本章把中欧构想放在制造联盟的出口战略与德国外交部政策之间，说明设计改革与地缘经济计划同构。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该构想的内容、代表著作与影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "内容",
+          "span": "L1393",
+          "quote": "Such programs for customs’ unions and various degrees of unification of East Central Europe under German hegemony",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "耶克的方案",
+          "span": "L1395",
+          "quote": "Jäckh’s program was notably more expansive than Naumann’s calls for a pan-German and East Central European Mitteleuropa",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "著作影响",
+          "span": "L1395",
+          "quote": "Naumann’s Mitteleuropa was, in fact, to become the politician’s best-selling, most-translated, and most-discussed publication.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/friedrich-naumann",
+          "note": "来源以瑙曼 1915 年同名著作代表这一构想"
+        }
+      ]
+    },
+    {
+      "slug": "krupp-de-carvalho-tour-1914",
+      "title_zh": "德卡瓦略 1914 年德国工业参观",
+      "name_en": "de Carvalho tour of German industry, 1914",
+      "type": "event",
+      "sub_type": "economic_event",
+      "aliases": [
+        "Major Simplicio de Carvalho tour",
+        "de Carvalho visit 1914"
+      ],
+      "location": "德国",
+      "description_zh": "1914 年巴西交通部长德卡瓦略少校受德国总理府安排访问德国：免费乘豪华汽轮赴德，参观制造联盟展览与克虏伯钢厂，考察机车、客车、汽车、飞机及装甲、舰炮等产品，以争取巴西订单。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1914"
+        },
+        {
+          "field": "主角",
+          "value": "巴西交通部长 Major Joâo Simplicio de Carvalho"
+        },
+        {
+          "field": "安排者",
+          "value": "德国总理府与克虏伯公司"
+        },
+        {
+          "field": "目的",
+          "value": "争取巴西商业合同"
+        }
+      ],
+      "context": "本章以这一接待案例说明军事扩张经济与制造联盟的全球商业成功如何相互配合。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对访问时间、人物、行程与外交目的有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "接待安排",
+          "span": "L1387",
+          "quote": "Bethmann-Hollweg’s office arranged free passage on a luxury steamer from South America to Germany for Major Joâo Simplicio de Carvalho, Brazil’s incoming Minister of Transport and one-time War Ministry attaché",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "参观内容",
+          "span": "L1387",
+          "quote": "Major Simplicio de Carvalho was to be shown German industry’s finest examples of locomotives, passenger train cars, automobiles, and planes",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "克虏伯参访",
+          "span": "L1387",
+          "quote": "the Krupp Company, one of Germany’s only heavy industries to join the Werkbund, would also take de Carvalho on a tour through the legendary Krupp steelworks",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "外交预期",
+          "span": "L1387",
+          "quote": "Foreign Office officials expressed confidence that Major de Carvalho’s “far-reaching influence would soon be of benefit to German commerce, German industry, and shipping”",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "rat-fuer-formgebung",
+      "title_zh": "德国设计理事会（Rat für Formgebung）",
+      "name_en": "Rat für Formgebung",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Rat für Formgebung",
+        "German Design Council"
+      ],
+      "location": "法兰克福",
+      "description_zh": "1951 年西德政府在法兰克福设立的设计理事会，职责包括在冷战阵营内对外推广德国设计。本来源将其视为制造联盟「国家级文化机构」模式在战后的延续，与东德稍后设立的 Amt der industriellen Formgestaltung 并列。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1951 年，西德政府设立"
+        },
+        {
+          "field": "所在地",
+          "value": "法兰克福"
+        },
+        {
+          "field": "职能",
+          "value": "对外推广德国设计"
+        },
+        {
+          "field": "对应机构",
+          "value": "东德 Amt der industriellen Formgestaltung"
+        }
+      ],
+      "context": "该机构出现在 Paul Betts 的回应文章中，用以论证制造联盟所开启的「国家—设计」融合在 1945 年后仍然延续。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成立时间、地点、设立者与职能有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "成立",
+          "span": "L1463",
+          "quote": "In 1951 the West German government founded a new design council in Frankfurt, the Rat für Formgebung",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "职能",
+          "span": "L1463",
+          "quote": "both of which were charged with promoting German design abroad in their respective Cold War orbits.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "东德对应机构",
+          "span": "L1463",
+          "quote": "the East German government followed a few years later with the Amt der industriellen Formgestaltung",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/frankfurt",
+          "note": "来源称该理事会设于法兰克福"
+        }
+      ]
+    },
+    {
+      "slug": "german-austro-hungarian-economic-association",
+      "title_zh": "德奥经济协会",
+      "name_en": "German-Austro-Hungarian Economic Association",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "Deutsch-Österreichisch-Ungarischer Wirtschaftsverband"
+      ],
+      "location": "德国",
+      "description_zh": "1913 年 9 月成立的德奥经济团体，成立于制造联盟维也纳大会一年之后。本来源称它助长了耶克关于德国在政治与经济上主导一个巨型贸易集团的构想。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1913 年 9 月"
+        },
+        {
+          "field": "性质",
+          "value": "德奥经济联合团体"
+        },
+        {
+          "field": "政治意涵",
+          "value": "服务于德国主导的贸易集团构想"
+        }
+      ],
+      "context": "本章将其列为耶克战前出版与组织活动的制度依托之一，与「柏林—巴格达」轴线并置。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成立时间、性质与政治作用有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "成立与作用",
+          "span": "L1393",
+          "quote": "The foundation of the German-Austro-Hungarian Economic Association in September 1913, only a year after the Werkbund’s Congress in Vienna, lent fuel to Jäckh’s vision of a gigantic trading bloc dominated politically and economically by Germany.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "组织背景",
+          "span": "L1393",
+          "quote": "Such programs for customs’ unions and various degrees of unification of East Central Europe under German hegemony",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "german-turkish-union",
+      "title_zh": "德土联合会",
+      "name_en": "German–Turkish Union",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "Deutsch–Türkische Vereinigung",
+        "German-Turkish Union"
+      ],
+      "location": "柏林",
+      "description_zh": "推动德土联合的协会，由制造联盟常务董事耶克兼任会长，办公室与德意志制造联盟同处柏林一栋大楼的不同楼层。本来源以此说明制造联盟与奥斯曼事务宣传组织的组织重叠。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "德土联合宣传协会"
+        },
+        {
+          "field": "会长",
+          "value": "Ernst Jäckh"
+        },
+        {
+          "field": "办公地",
+          "value": "柏林，与制造联盟同楼"
+        }
+      ],
+      "context": "本章在讨论德土友谊之家竞赛时引出该会，强调耶克同时在制造联盟与德土事务之间活动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其负责人、办公地点与组织关系有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "负责人",
+          "span": "L1389",
+          "quote": "Jäckh was active as the head ofthe German–Turkish Union at the same time as he managed the Werkbund",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "办公地",
+          "span": "L1389",
+          "quote": "conveniently had its offices located on a different floor of the same Berlin building as the Deutscher Werkbund.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/berlin",
+          "note": "来源称其办公室位于柏林、与制造联盟同楼"
+        }
+      ]
+    },
+    {
+      "slug": "bund-deutscher-industriellen",
+      "title_zh": "德国工业家联盟（BDI）",
+      "name_en": "Association for Light Industry (Bund Deutscher Industriellen)",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "Bund Deutscher Industriellen",
+        "BDI",
+        "Association for Light Industry"
+      ],
+      "location": "德国",
+      "description_zh": "古斯塔夫·施特雷泽曼领导的德国制成品制造商组织。本来源称它与德意志制造联盟同为 1912 年后德国政府推动内外商业扩张的主要代理机构。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "领导人",
+          "value": "Gustav Stresemann"
+        },
+        {
+          "field": "代表对象",
+          "value": "德国制成品制造商"
+        },
+        {
+          "field": "政策角色",
+          "value": "政府商业扩张的主要代理之一"
+        }
+      ],
+      "context": "本章在 1912 年社民党胜选后的政治僵局中引出该组织，说明政府以对外商业扩张化解内政困局。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其领导人、代表对象与政策角色有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "性质",
+          "span": "L1381",
+          "quote": "Gustav Stresemann’s Association for Light Industry (Bund Deutscher Industriellen, or BDI), a group that represented the makers of German finished goods.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "政策角色",
+          "span": "L1381",
+          "quote": "The major agents of this commercial expansion were to be the Deutscher Werkbund and Gustav Stresemann’s Association for Light Industry",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "werkbund-and-mitteleuropa",
+      "title_zh": "《制造联盟与中欧》（Werkbund and Mitteleuropa，1916）",
+      "name_en": "Werkbund and Mitteleuropa",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Werkbund und Mitteleuropa",
+        "Werkbund and Mitteleuropa (1916)"
+      ],
+      "location": "魏玛",
+      "description_zh": "恩斯特·耶克 1916 年出版的宣传著作，把德意志制造联盟与德国主导的中欧经济政治计划联系起来。本来源将其列为耶克战前一系列扩张主义出版物之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "Ernst Jäckh"
+        },
+        {
+          "field": "出版年",
+          "value": "1916"
+        },
+        {
+          "field": "主题",
+          "value": "制造联盟与中欧经济政治计划"
+        }
+      ],
+      "context": "本章用耶克的出版清单证明制造联盟领导层的设计纲领与德国全球竞争政策高度重合。",
+      "controversy": "",
+      "admission": {
+        "role": "source_document",
+        "reason": "来源给出书名、作者、年份与主题的书目信息"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "书名与年份",
+          "span": "L1395",
+          "quote": "Werkbund and Mitteleuropa (1916)",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "作者与书名",
+          "span": "L1451",
+          "quote": "Ernst Jäckh, Werkbund und Mitteleuropa.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/ernst-jaeckh",
+          "note": "来源与注释均署耶克为作者"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/mitteleuropa",
+          "note": "书名与论述以中欧计划为主题"
+        }
+      ]
+    },
+    {
+      "slug": "calcutta-pottery-works",
+      "title_zh": "加尔各答陶瓷厂",
+      "name_en": "Calcutta Pottery Works",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Calcutta Pottery Works"
+      ],
+      "location": "加尔各答",
+      "description_zh": "孟加拉中型陶瓷企业，本来源称其为斯瓦黛西运动中少数成功的孟加拉企业之一；以进口机械与曾在日本学习的陶艺师生产，广告推销斯瓦黛西茶杯、茶碟与茶壶。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "中型陶瓷工厂"
+        },
+        {
+          "field": "地点",
+          "value": "加尔各答"
+        },
+        {
+          "field": "技术",
+          "value": "进口机械；日本受训陶艺师"
+        },
+        {
+          "field": "产品",
+          "value": "斯瓦黛西茶杯、茶碟、茶壶"
+        }
+      ],
+      "context": "本章以该厂为例说明斯瓦黛西运动如何在抵制英货的同时催生本土工业，但多数同业因资本与技术不足失败。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其规模、技术、产品与运动中的位置有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "运动地位",
+          "span": "L1483",
+          "quote": "The medium-sized Calcutta Pottery Works was one of the few successful Bengali enterprises.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "技术与产品",
+          "span": "L1483",
+          "quote": "With imported machinery and a skilled ceramist who had studied in Japan, the factory advertised swadeshi teacups, saucers, and teapots as well as additional items.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "同业处境",
+          "span": "L1483",
+          "quote": "Other competitors did less well due to undercapitalization and a lack of skilled workmen.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/calcutta",
+          "note": "厂名与论述均指加尔各答"
+        }
+      ]
+    },
+    {
+      "slug": "indian-aluminum-company",
+      "title_zh": "印度铝业公司",
+      "name_en": "Indian Aluminum Company",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Indian Aluminum Company",
+        "Indian Aluminium Company"
+      ],
+      "location": "印度",
+      "description_zh": "由阿尔弗雷德·查特顿 1898 年在马德拉斯艺术学校开展的铝制家用器皿设计与制造项目所催生的公司。本来源称该项目成功，并带动了以既有工艺技能为基础的制革、织造等企业。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "由来",
+          "value": "1898 年马德拉斯艺术学校铝器项目"
+        },
+        {
+          "field": "推动者",
+          "value": "Alfred Chatterton"
+        },
+        {
+          "field": "关联企业",
+          "value": "铬鞣制革厂、Salem 织造厂"
+        }
+      ],
+      "context": "本章以查特顿的铝器项目说明殖民官员中少见的工业化推动者如何在中小规模上结合既有工艺与新技术。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其由来、推动者与衍生企业有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "项目起点",
+          "span": "L1493",
+          "quote": "he began a program in 1898 at the Madras School of Art to design and manufacture household vessels of aluminum",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "公司成立",
+          "span": "L1493",
+          "quote": "It led to the establishment of the Indian Aluminum Company",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "衍生企业",
+          "span": "L1493",
+          "quote": "stimulated the creation of other enterprises that were based on existing craft skills, including a tannery where water buckets, shoes and sandals were manufactured, using the industrial technique of chrome tanning.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "织造厂",
+          "span": "L1493",
+          "quote": "Chatterton also helped to establish the Salem Weaving Factory, which produced shawls, cotton goods, and silk cloths.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/alfred-chatterton",
+          "note": "来源称其 1898 年铝器项目促成该公司成立"
+        }
+      ]
+    },
+    {
+      "slug": "hindustan-motors",
+      "title_zh": "印度斯坦汽车公司",
+      "name_en": "Hindustan Motors Ltd.",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Hindustan Motors Ltd.",
+        "Hindustan Motors"
+      ],
+      "location": "加尔各答",
+      "description_zh": "1942 年由比拉集团在加尔各答设立的汽车制造公司。本来源称因战争，该公司直到和平宣布后才开始生产，并因缺乏专业技术而不得不寻求外国合作伙伴。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1942 年，比拉集团设立"
+        },
+        {
+          "field": "地点",
+          "value": "加尔各答"
+        },
+        {
+          "field": "处境",
+          "value": "战争延误投产；需外国合作方"
+        }
+      ],
+      "context": "本章把该公司与 Premier Automobiles 并列为印度本土汽车工业雄心的代表，说明其受战争与殖民政府态度制约。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成立时间、地点、母集团与投产困境有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "成立",
+          "span": "L1505",
+          "quote": "In 1942, the Birla group established Hindustan Motors Ltd. in Calcutta",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "投产困境",
+          "span": "L1505",
+          "quote": "Because of the war, neither could begin production until peace was declared when, due to lack of expertise, each had to find a foreign partner with whom to collaborate",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "工业雄心",
+          "span": "L1505",
+          "quote": "despite their mutual ambition to inaugurate a home-grown automobile industry as a sign of India’s industrial progress.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/calcutta",
+          "note": "来源称公司设于加尔各答"
+        }
+      ]
+    },
+    {
+      "slug": "premier-automobiles",
+      "title_zh": "Premier 汽车公司",
+      "name_en": "Premier Automobiles Ltd.",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Premier Automobiles Ltd.",
+        "Premier Automobiles"
+      ],
+      "location": "孟买",
+      "description_zh": "沃尔昌德·希拉昌德在孟买创立的汽车公司，设于印度斯坦汽车公司之后两年（1944）。本来源称战争使其无法立即投产，战后因缺乏专业技术而须与外国伙伴合作。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创立者",
+          "value": "Walchand Hirachand"
+        },
+        {
+          "field": "成立",
+          "value": "1944 年（Hindustan Motors 之后两年）"
+        },
+        {
+          "field": "地点",
+          "value": "孟买"
+        },
+        {
+          "field": "处境",
+          "value": "战争延误；需外国合作方"
+        }
+      ],
+      "context": "本章把 1935 年孟买工业家讨论设厂、1936 年委员会报告存疑，与沃尔昌德独立推进的项目连成一条印度汽车工业尝试线索。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创立者、时间、地点与投产困境有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "成立",
+          "span": "L1505",
+          "quote": "Walchand formed Premier Automobiles Ltd. in Bombay two years later.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "早期讨论",
+          "span": "L1499",
+          "quote": "In 1935, a group of industrialists met in Bombay to discuss the establishment of an automobile factory.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "双头并进",
+          "span": "L1505",
+          "quote": "Walchand Hirachand and another by Ghanshyamdas Birla.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/bombay",
+          "note": "来源称公司设于孟买"
+        },
+        {
+          "predicate": "founded_by",
+          "target": "person/walchand-hirachand",
+          "note": "来源称沃尔昌德创立该公司"
+        }
+      ]
+    },
+    {
+      "slug": "ghanshyamdas-birla",
+      "title_zh": "甘希亚姆达斯·比拉（G. D. Birla）",
+      "name_en": "Ghanshyamdas Birla",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": [
+        "G. D. Birla",
+        "Ghanshyamdas Birla"
+      ],
+      "location": "印度",
+      "description_zh": "印度工业巨头，比拉集团首脑。本来源称其集团 1942 年在加尔各答设立印度斯坦汽车公司；他同时也是甘地活动的主要资助者，与甘地通信频繁并安排其旅行与居所，甘地即在德里比拉宅邸遇刺。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "工业巨头、比拉集团首脑"
+        },
+        {
+          "field": "工业项目",
+          "value": "1942 年设 Hindustan Motors"
+        },
+        {
+          "field": "政治关系",
+          "value": "甘地活动的主要资助者"
+        }
+      ],
+      "context": "本章在汽车工业段落与 Christopher Pinney 的回应中两次出现：前者记其设厂，后者强调其与甘地的资金与私人关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其身份、工业项目与政治资助有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "设厂",
+          "span": "L1505",
+          "quote": "In 1942, the Birla group established Hindustan Motors Ltd. in Calcutta",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "身份与资助",
+          "span": "L1587",
+          "quote": "Some, like the extremely wealthy industrialist G. D. Birla were industrial tycoons of a highly extractive variety, but he was also a main funder of Gandhi’s activities",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "与甘地关系",
+          "span": "L1587",
+          "quote": "he maintained a very extensive correspondence with Gandhi, and facilitated his travel and residence",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "遇刺地点",
+          "span": "L1587",
+          "quote": "Gandhi would be assassinated, recall, in the Birla House in Delhi",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/hindustan-motors",
+          "note": "来源称比拉集团 1942 年设立该公司"
+        }
+      ]
+    },
+    {
+      "slug": "s-s-brijbasi",
+      "title_zh": "S. S. 布里杰巴西（印刷出版商）",
+      "name_en": "S. S. Brijbasi",
+      "type": "institution",
+      "sub_type": "publisher",
+      "aliases": [
+        "S. S. Brijbasi",
+        "Brijbasi"
+      ],
+      "location": "卡拉奇",
+      "description_zh": "卡拉奇的石印画出版商，1920–30 年代与其它出版商一同扩展了印度印刷文化。本来源称布里杰巴西兄弟原营相框店，1927 年因客户送来扮作黑天的儿子照片而转做图像出版，其图像先在德累斯顿以明信片尺寸溴化银照片复制，后主导全印市场。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "石印画与图像出版商"
+        },
+        {
+          "field": "地点",
+          "value": "卡拉奇"
+        },
+        {
+          "field": "技术",
+          "value": "德累斯顿摄影复制、明信片尺寸溴化银照片"
+        },
+        {
+          "field": "市场",
+          "value": "全印市场"
+        }
+      ],
+      "context": "本章在印刷文化与视觉信仰段落中引出该社；Christopher Pinney 的回应补充其兄弟创业史与德国印刷技术环节。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其地点、业务、技术来源与市场影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "出版业位置",
+          "span": "L1511",
+          "quote": "With the establishment of S. S. Brijbasi, a publisher of lithographic prints in Karachi, and other publishers in the 1920s and 1930s",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "印刷文化扩展",
+          "span": "L1511",
+          "quote": "the print culture inaugurated by the Calcutta Art Studio, the Ravi Varma Studio, and other studios in the 19th century was greatly expanded",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "创业经过",
+          "span": "L1603",
+          "quote": "The Brijbasi brothers ran a picture framing shop in Karachi for several years",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "技术与市场",
+          "span": "L1607",
+          "quote": "Brijbasi’s images (which would soon come to dominate the pan-Indian market) were initially reproduced photographically in Dresden in the form of postcard-size bromide prints.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kali-cigarettes-calendar-poster-1908",
+      "title_zh": "1908 年 Kali 香烟日历海报",
+      "name_en": "Kali Cigarettes calendar poster, 1908",
+      "type": "work",
+      "sub_type": "poster",
+      "aliases": [
+        "Kali Cigarettes calendar",
+        "Kali cigarette poster 1908"
+      ],
+      "location": "加尔各答",
+      "description_zh": "加尔各答艺术工作室 1908 年为 Kali 香烟制作的石印日历海报。画面绘毁灭相迦梨女神挥血刀，左上角小蹲狮象征英国，右下角一名被斩首的士兵；英国官员因此视其为政治叛乱信号。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1908"
+        },
+        {
+          "field": "制作者",
+          "value": "Calcutta Art Studio"
+        },
+        {
+          "field": "委托方",
+          "value": "Kali Cigarettes"
+        },
+        {
+          "field": "图像",
+          "value": "迦梨女神、狮子（象征英国）、被斩首士兵"
+        }
+      ],
+      "context": "本章以该海报说明宗教图像如何被商业利用，并在民族主义语境中被读作政治反抗。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、制作者、图像细节与政治解读有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "作品与图像",
+          "span": "L1517",
+          "quote": "a well-known lithographic calendar poster of 1908 for Kali Cigarettes, which depicted the goddess Kali in her most destructive aspect, waving a bloody scimitar.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "制作者与符号",
+          "span": "L1517",
+          "quote": "Produced by the Calcutta Art Studio, the calendar featured a small crouched lion in the upper left corner—a symbol for Britain—and a decapitated soldier in the lower right corner",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "政治解读",
+          "span": "L1517",
+          "quote": "both of which provoked British officials to read the poster as a sign of political rebellion.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/calcutta-art-studio",
+          "note": "来源称该海报由加尔各答艺术工作室制作"
+        }
+      ]
+    },
+    {
+      "slug": "indian-state-railways",
+      "title_zh": "印度国家铁路",
+      "name_en": "Indian State Railways",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Indian State Railways"
+      ],
+      "location": "印度",
+      "description_zh": "由英属印度政府拥有并管理的铁路公司。本来源称其 1930 年代以异域图像开展大规模旅游广告，海报描绘寺庙等风景，并把印度人纳入景观；画家全为英国人，包括 Austin Cooper 与 Fred Taylor。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "英属印度政府所有并管理"
+        },
+        {
+          "field": "广告年代",
+          "value": "1930 年代"
+        },
+        {
+          "field": "市场",
+          "value": "英国游客"
+        },
+        {
+          "field": "主要画家",
+          "value": "Austin Cooper、Fred Taylor"
+        }
+      ],
+      "context": "本章以该铁路广告说明殖民旅游宣传如何把印度构建为可供凝视的风景。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其所有权、广告活动、市场与画家有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "性质与广告",
+          "span": "L1529",
+          "quote": "the Indian State Railways, a company owned and managed by the Raj, used exotic imagery in an extensive advertising campaign during the 1930s.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "海报内容",
+          "span": "L1529",
+          "quote": "Their posters featured scenic destinations, including a number of temple sites.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "画家",
+          "span": "L1529",
+          "quote": "The artists were all British and included Austin Cooper (1890–1964) and Fred Taylor (1875–1963), who had done posters for the London Underground and the London and Northeastern Railway (LNER).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "目标市场",
+          "span": "L1527",
+          "quote": "for some services, like the Indian State Railways, the market was in Britain.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "austin-cooper",
+      "title_zh": "奥斯汀·库珀（Austin Cooper）",
+      "name_en": "Austin Cooper",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Austin Cooper"
+      ],
+      "location": "英国",
+      "description_zh": "英国海报画家（1890–1964），曾为伦敦地下铁与伦敦及东北铁路绘制海报；1930 年代参与印度国家铁路的旅游广告，作品把印度人纳入异域风景。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1890–1964"
+        },
+        {
+          "field": "国籍",
+          "value": "英国"
+        },
+        {
+          "field": "客户",
+          "value": "London Underground、LNER、Indian State Railways"
+        }
+      ],
+      "context": "本章在分析印度国家铁路广告时列出其英国画家名单，强调广告视角的殖民性。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、国籍、客户与作品语境有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "生卒与国籍",
+          "span": "L1529",
+          "quote": "Austin Cooper (1890–1964) and Fred Taylor (1875–1963), who had done posters for the London Underground and the London and Northeastern Railway (LNER).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "广告手法",
+          "span": "L1529",
+          "quote": "As fodder for the tourist gaze, Indians were always included as part of the scenery.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "广告目的",
+          "span": "L1529",
+          "quote": "To encourage tourists from Britain to see India by rail",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "raja-harishchandra-film",
+      "title_zh": "《罗摩王哈里什昌德拉》（Raja Harishchandra，1913）",
+      "name_en": "Raja Harishchandra",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": [
+        "Raja Harishchandra",
+        "Raja Harishchandra (1913 film)"
+      ],
+      "location": "印度",
+      "description_zh": "1913 年由 D. G. 帕克制片、导演并剪辑的印度首部故事长片，属神话剧，其视觉风格取自拉维·瓦尔马。本来源以此片标志印度电影工业与电影海报文化的起点。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1913"
+        },
+        {
+          "field": "创作者",
+          "value": "D. G. Phalke"
+        },
+        {
+          "field": "类型",
+          "value": "神话故事长片"
+        },
+        {
+          "field": "风格来源",
+          "value": "Ravi Varma"
+        }
+      ],
+      "context": "本章在电影广告与海报段落中把该片作为印度电影业的开端，并说明其视觉风格与瓦尔马传统的关联。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、创作者、片种与风格来源有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "首片与创作者",
+          "span": "L1531",
+          "quote": "In 1913, D. G. Phalke produced, directed, and edited the first Indian feature film Raja Harishchandra",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "片种与风格",
+          "span": "L1531",
+          "quote": "a mythological drama whose visual style Phalke adopted from Ravi Varma.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "发行年份",
+          "span": "L1599",
+          "quote": "In 1913, the year in which Phalke released his first feature, Raja Harishchandra",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/d-g-phalke",
+          "note": "来源称帕克制片、导演并剪辑该片"
+        }
+      ]
+    },
+    {
+      "slug": "hindustan-film-company",
+      "title_zh": "印度斯坦电影公司",
+      "name_en": "Hindustan Film Company",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Hindustan Film Company"
+      ],
+      "location": "印度",
+      "description_zh": "D. G. 帕克于 1917 年创立的电影公司，本来源称其成立后其它公司迅速跟进。帕克拍片的动机之一是让印度人能在银幕上看到自己的神祇，而非只有殖民者的基督教图像。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创立者",
+          "value": "D. G. Phalke"
+        },
+        {
+          "field": "成立",
+          "value": "1917"
+        },
+        {
+          "field": "意义",
+          "value": "印度电影工业的先驱公司"
+        }
+      ],
+      "context": "本章在讨论印度电影广告时顺带交代该公司，作为帕克开创印度电影业后的制度化一步。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创立者、成立年份与行业影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "成立与影响",
+          "span": "L1531",
+          "quote": "Phalke founded the Hindustan Film Company in 1917 and others soon followed it.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "创立者动机",
+          "span": "L1599",
+          "quote": "D. G. Phalke, the father of Indian cinema, was prompted to make films because he thought Indians had the right to see their own gods on the screen",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/d-g-phalke",
+          "note": "来源称帕克于 1917 年创立该公司"
+        }
+      ]
+    },
+    {
+      "slug": "pramathanath-bose",
+      "title_zh": "普拉马塔纳特·博斯（Pramathanath Bose）",
+      "name_en": "Pramathanath Bose",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": [
+        "Pramathanath Bose",
+        "P. N. Bose"
+      ],
+      "location": "印度",
+      "description_zh": "印度地质学家。本来源称其在阿萨姆发现石油，并在贾姆谢德布尔塔塔钢铁厂（TISCO）的建立中起重要作用；Christopher Pinney 以此说明斯瓦黛西潮流中也包含矿产开发与重工业路线。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "地质学家"
+        },
+        {
+          "field": "贡献",
+          "value": "在阿萨姆发现石油；参与 TISCO 建立"
+        },
+        {
+          "field": "立场",
+          "value": "主张矿产开发与重工业发展"
+        }
+      ],
+      "context": "该人物出现在 Pinney 对 Margolin 的回应中，用以反驳把斯瓦黛西简化为手工艺自足的叙述。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其身份、发现与工业贡献有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "身份与贡献",
+          "span": "L1587",
+          "quote": "the geologist Pramathanath Bose (briefly alluded to) who discovered petroleum in Assam and was instrumental in the establishment of the Jamshedpur TISCO steel works.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "路线主张",
+          "span": "L1587",
+          "quote": "others advocated mineral exploitation and heavy industrial development",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kalyan",
+      "title_zh": "《吉祥》（Kalyan）",
+      "name_en": "Kalyan",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Kalyan",
+        "Kalyan magazine"
+      ],
+      "location": "印度",
+      "description_zh": "印度宗教图像杂志，先以印地语出版，后增出面向海外印度人的英文版，传播宗教图像以回应日常生活的困境。本来源称其与 1920–30 年代涌现的多种图画杂志一同扩展了印度的印刷视觉文化。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "语言",
+          "value": "印地语；后出英文版"
+        },
+        {
+          "field": "读者",
+          "value": "印度本土及海外印度人"
+        },
+        {
+          "field": "内容",
+          "value": "宗教图像"
+        },
+        {
+          "field": "时期",
+          "value": "1920–1930 年代"
+        }
+      ],
+      "context": "本章在「视觉文化」一节把《吉祥》列为受《现代评论》插图影响的通俗图画杂志之一。",
+      "controversy": "",
+      "admission": {
+        "role": "source_document",
+        "reason": "来源对其语言版本、内容与读者有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "语言与内容",
+          "span": "L1515",
+          "quote": "Kalyan, which was published first in Hindi and then in an English edition for overseas Indians, disseminated religious imagery, which helped to address some of the dilemmas of daily life.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "杂志潮",
+          "span": "L1515",
+          "quote": "by the 1920s and 1930s a number of other illustrated magazines had appeared.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "影响",
+          "span": "L1515",
+          "quote": "The magazine’s illustrations influenced publishers throughout India",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "work/maharaja-cigarettes-calendar",
+      "fact": "本来源称该日历采用拉维·瓦尔马所绘迈索尔大君肖像，由班加罗尔城市烟草公司用于宣传 Maharaja 香烟；瓦尔马可能是首位从商业美术获利的印度画家。",
+      "source_id": "global-design-history-2011",
+      "span": "L1519",
+      "quote": "His painting of the Maharaja of Mysore, for example, was adopted for a calendar to advertise Maharaja Cigarettes, manufactured by the City Tobacco Company of Bangalore "
+    },
+    {
+      "target": "institution/hindustan-aircraft",
+      "fact": "本来源称沃尔昌德 1940 年在 Mirza Ismail（代表迈索尔王的高官）协助下创办 Hindustan Aircraft；因资本不足他出售股份，迈索尔王国拒绝跟进并把管理权交给英国政府，独立后公司被国有化。",
+      "source_id": "global-design-history-2011",
+      "span": "L1507",
+      "quote": "Not one to think small, Walchand also founded Hindustan Aircraft in 1940 with assistance from Mirza Ismail, a high-ranking official who represented the King of Mysore."
+    },
+    {
+      "target": "term/khadi",
+      "fact": "本来源称甘地把手纺土布（khadi）的生产作为抵抗英国经济与政治霸权的核心形式。",
+      "source_id": "global-design-history-2011",
+      "span": "L1479",
+      "quote": "Mahatma Gandhi made the production of homespun cloth, or khadi, the central form of resistance to Britain’s economic and political hegemony."
+    },
+    {
+      "target": "concept/swadeshi",
+      "fact": "本来源称斯瓦黛西运动约 1903 年始于孟加拉，1905 年分割孟加拉的决定使其扩大，并号召抵制英货、创办本土产品。",
+      "source_id": "global-design-history-2011",
+      "span": "L1483",
+      "quote": "By 1903, the swadeshi or self-reliance movement had begun to spread, particularly in Bengal, where it was fueled by the British decision to partition the region in 1905."
+    },
+    {
+      "target": "publication/modern-review",
+      "fact": "本来源称《现代评论》1907 年由 Ramananda Chatterjee 在加尔各答创办，以英文出版、鼓吹民族主义并迅速获得全国读者。",
+      "source_id": "global-design-history-2011",
+      "span": "L1513",
+      "quote": "Among these was the illustrated journal, Modern Review, published in Calcutta by Ramananda Chatterjee (1865–1943) beginning in 1907."
+    }
+  ]
+}

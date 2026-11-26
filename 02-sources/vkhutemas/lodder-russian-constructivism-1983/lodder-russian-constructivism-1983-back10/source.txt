@@ -1,0 +1,9 @@
+原始文件: /Users/sharon/Desktop/Vkhutemas 2/christina-lodder-russian-constructivism-1_pdf -- Adobe Acrobat 20_6 -- 904764bd92f1872acdf1edb50568c3c3 -- Anna’s Archive (1).pdf
+原文页码范围：p.232–p.244
+页码说明: 按字符位置估算，精确块区间见 full.md 内 <!-- 原文 p.… --> 锚点
+内容性质: 书末资料（非正文，勿作逐字引文来源）
+题名: Russian Constructivism
+语言/参数: en / en / is_ocr=False
+拆分方式: 书末资料
+work_id: lodder-russian-constructivism-1983
+source-id: lodder-russian-constructivism-1983-back10

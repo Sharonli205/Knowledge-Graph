@@ -1,0 +1,75 @@
+---
+title: "现代艺术博物馆（MoMA）（museum-of-modern-art）"
+name_en: "museum-of-modern-art"
+type: "institution"
+sub_type: "museum"
+sources:
+  - citation: "《世界设计史》ch28"
+    location: "现代艺术博物馆的“现代主义”设计批评"
+    doc_id: "ch28"
+  - citation: "《世界设计史》ch37"
+    location: "宣传·美国"
+    doc_id: "ch37"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+  - date: 2026-11-19
+    note: "ch37 深蒸馏：补逐字证据与关系"
+aliases: ["museum-of-modern-art", "现代艺术博物馆（MoMA）"]
+status: active
+conflicts: []
+evidence_status: "partially_verified"
+confidence: "high"
+links: []
+location: "纽约"
+---
+
+# 现代艺术博物馆（MoMA）
+
+## 描述
+
+1929年创建，经理巴瑞把展示范围扩展到建筑与设计：1932年办“国际主义风格展”、1934年“机器艺术展”、1938年包豪斯展、1941年“家居有机设计展”并成立工业设计部，以国际主义风格的纯粹性贬称装饰性设计为“现代主义”。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| founded | 1929 |
+| location | 纽约 |
+| director | 小阿尔弗雷德·H. 巴瑞 |
+
+### 分章摘要
+
+**ch28**：1929年创建，经理巴瑞把展示范围扩展到建筑与设计：1932年办“国际主义风格展”、1934年“机器艺术展”、1938年包豪斯展、1941年“家居有机设计展”并成立工业设计部，以国际主义风格的纯粹性贬称装饰性设计为“现代主义”。
+
+**ch37**：纽约博物馆，战时举办“国防宣传海报”“全国战争海报比赛”等竞赛并展出获胜作品，策划“胜利之路”“飞向和平”两个宣传展览，均以拜耶为设计者。
+
+## 来源语境
+
+- 《世界设计史》ch28，现代艺术博物馆的“现代主义”设计批评（`ch28`）
+- 《世界设计史》ch37，宣传·美国（`ch37`）
+- ch37 补出MoMA 1941年4月首次举办“国防宣传海报”比赛，以及1942年全国战争海报比赛逾2200件参赛、约200件展出的规模。
+
+## 关系
+
+**与concept**
+- `instantiates`（出）：[机器美学](../concept/machine-aesthetic.md)。现代艺术博物馆1934年举办“机器艺术展”
+- `instantiates`（出）：[有机设计](../concept/organic-design.md)。现代艺术博物馆1941年举办“家居有机设计展”
+- `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。机器美学由现代艺术博物馆1934年展览及其目录提倡
+- `proposed_by`（入）：[有机设计](../concept/organic-design.md)。有机设计的定义出自现代艺术博物馆1941年展览
+
+**与culture**
+- `instantiates`（出）：[国际主义风格](../culture/international-style.md)。现代艺术博物馆1932年举办“国际主义风格展”
+- `proposed_by`（入）：[国际主义风格](../culture/international-style.md)。国际主义风格由现代艺术博物馆1932年展览提出
+
+**与person**
+- `member_of`（入）：[赫伯特·拜耳](../person/herbert-bayer.md)。拜耶为现代艺术博物馆设计“胜利之路”“飞向和平”
+
+**与place**
+- `located_at`（出）：[纽约](../place/new-york.md)。现代艺术博物馆位于纽约
+
+**与political_entity**
+- `located_at`（出）：[美国](../political_entity/united-states.md)。现代艺术博物馆位于纽约

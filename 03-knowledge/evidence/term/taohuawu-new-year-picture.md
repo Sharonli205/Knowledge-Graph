@@ -1,0 +1,9 @@
+# 证据：taohuawu-new-year-picture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-taohuawu-new-year-picture-001 | units/term/taohuawu-new-year-picture | 定义与产地 | chinese-arts-crafts-2006 | L1281 | Taòhuawu woodcut New Year pictures are chief folk woodcut pictures in the region south of the Yangtze, so named because the pictures are produced in a place called Taohuawu in the northern outskirts of Suzhou. | basic_fact | book_chinese-arts-crafts-2006 | — |
+| evd-taohuawu-new-year-picture-002 | units/term/taohuawu-new-year-picture | 得名 | chinese-arts-crafts-2006 | L1281 | In the Hongzhi Period (1488-1505) of Ming Dynasty, the artist Tang Yin (1470-1523) built a cottage named Taohua Hut, hence the name Taohuawu. | basic_fact | book_chinese-arts-crafts-2006 | — |
+| evd-taohuawu-new-year-picture-003 | units/term/taohuawu-new-year-picture | 渊源 | chinese-arts-crafts-2006 | L1281 | Taohuawu New Year pictures originated from the carving printing craft in the Song Dynasty, derived from embroidered portraits. | basic_fact | book_chinese-arts-crafts-2006 | — |
+| evd-taohuawu-new-year-picture-004 | units/term/taohuawu-new-year-picture | 兴衰 | chinese-arts-crafts-2006 | L1281 | It developed into a genre of folk arts in the Ming Dynasty and flourished in the reign of Yongzheng and Qianlong. | basic_fact | book_chinese-arts-crafts-2006 | — |
+| evd-taohuawu-new-year-picture-005 | units/term/taohuawu-new-year-picture | 艺术特征 | chinese-arts-crafts-2006 | L1281 | The pictures feature symmetric composition, resplendent coloring, diversified themes including tales, dramas, social etiquettes, current affairs, news, beauties, babies, even kitchen god, holy horses, etc.. | basic_fact | book_chinese-arts-crafts-2006 | — |

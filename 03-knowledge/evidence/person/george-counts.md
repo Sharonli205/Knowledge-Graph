@@ -1,0 +1,7 @@
+# 证据：george-counts
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-george-counts-001 | units/person/george-counts | 机构归属 | thinking-through-craft-2007 | L518 | Faculty at the Teachers College at Columbia University, a center of Progressivism that included in its numbers such prominent figures as George Counts and Harold Rugg, launched attacks on the industrial orientation that vocational instruction had taken. | basic_fact | book_thinking-through-craft-2007 | — |
+| evd-george-counts-002 | units/person/george-counts | 文章主张 | thinking-through-craft-2007 | L518 | George Counts’s essay “Dare the School Build a New Social Order?” warned darkly of the anti-democratic implications of an “industrial feudalism” in which the means of technical production are concentrated “in the hands of a small class.” | source_claim | book_thinking-through-craft-2007 | — |
+| evd-george-counts-003 | units/person/george-counts | 课程主张 | thinking-through-craft-2007 | L518 | He argued for an alternative model of teaching which would eschew the traditional “three Rs” for a politically oriented curriculum, and which would place emphasis on the experience of skill in a general sense, rather than the acquisition of particular economically useful skills: “the important consideration is not the content of the course pursued but rather the method by which the pupil works.” | source_claim | book_thinking-through-craft-2007 | — |

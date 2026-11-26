@@ -1,0 +1,81 @@
+---
+title: "包豪斯（bauhaus）"
+name_en: "bauhaus"
+type: "institution"
+sub_type: "school"
+sources:
+  - citation: "《世界设计史》ch21"
+    location: "魏玛时期的包豪斯；§米斯时代"
+    doc_id: "ch21"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["bauhaus", "包豪斯"]
+status: active
+conflicts: []
+evidence_status: "partially_verified"
+confidence: "high"
+links: []
+location: ""
+---
+
+# 包豪斯
+
+## 描述
+
+1919年在魏玛成立的设计学校，沿用凡·德·维尔德设计的校舍与部分教员，每个工作室配一位“形式导师”。1925年迁德绍，1932年被迫迁柏林，1933年8月关闭。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| founded | 1919 |
+| closed | 1933 |
+| locations | 魏玛、德绍、柏林 |
+
+### 分章摘要
+
+**ch21**：1919年在魏玛成立的设计学校，沿用凡·德·维尔德设计的校舍与部分教员，每个工作室配一位“形式导师”。1925年迁德绍，1932年被迫迁柏林，1933年8月关闭。
+
+## 来源语境
+
+- 《世界设计史》ch21，魏玛时期的包豪斯；§米斯时代（`ch21`）
+
+## 关系
+
+**与building**
+- `part_of`（入）：[霍恩街住宅](../building/haus-am-horn.md)。住宅为1923年包豪斯展览而建，家具来自各工作室
+
+**与person**
+- `member_of`（入）：[沃尔特·格罗皮乌斯](../person/walter-gropius.md)。格罗皮乌斯1919年起任包豪斯校长
+- `member_of`（入）：[汉斯·迈耶](../person/hannes-meyer.md)。迈耶1927年领导建筑学院，1928年任校长
+- `member_of`（入）：[密斯·凡·德·罗](../person/mies-van-der-rohe.md)。密斯1930年接任包豪斯校长
+- `member_of`（入）：[马塞尔·布劳耶](../person/marcel-breuer.md)。布劳耶由学生成为家具工作室负责人
+- `member_of`（入）：[玛丽安·布兰德](../person/marianne-brandt.md)。布兰德为包豪斯金属工作室学生
+- `member_of`（入）：[拉兹洛·莫霍利·纳吉](../person/laszlo-moholy-nagy.md)。莫霍利1923年加入包豪斯教员团队
+- `member_of`（入）：[赫伯特·拜耳](../person/herbert-bayer.md)。拜耳由学生成为教员并负责图像设计
+- `member_of`（入）：[约翰内斯·伊顿](../person/johannes-itten.md)。伊顿被聘为包豪斯基础课教师
+- `member_of`（入）：[玛格丽特·弗里德兰德·维尔登海恩](../person/marguerite-friedlander-wildenhain.md)。弗里德兰德·维尔登海恩为包豪斯陶器工作室学生
+- `member_of`（入）：[约斯特·施密特](../person/joost-schmidt.md)。包豪斯学生，后任雕塑工作室负责人
+- `member_of`（入）：[乔格·穆赫](../person/georg-muche.md)。包豪斯编织工作室形式导师
+
+**与place**
+- `located_at`（出）：[魏玛](../place/weimar.md)。包豪斯1919年在魏玛建校
+- `located_at`（出）：[德绍](../place/dessau.md)。1925年包豪斯在德绍复校
+- `located_at`（出）：[柏林](../place/berlin.md)。1932年末包豪斯迁至柏林一间空置电话工厂
+
+**与procedure**
+- `uses_procedure`（出）：[基础课](../procedure/vorkurs.md)。基础课是包豪斯教程中至关重要的环节
+- `uses_procedure`（出）：[照片蒙太奇](../procedure/photomontage.md)。包豪斯丛书封面使用摄影与无相机摄影技术
+
+**与publication**
+- `part_of`（入）：[包豪斯丛书](../publication/bauhausbuecher.md)。丛书由格罗皮乌斯与莫霍利合作编辑，用于介绍包豪斯
+
+**与work**
+- `part_of`（入）：[康登台灯](../work/kandem-lamp.md)。台灯出自包豪斯金属工作室并成为其最成功的产品
+
+**与institution**
+- `successor_of`（入）：[乌尔姆造型学院](../institution/hfg-ulm.md)。来源称乌尔姆造型学院是包豪斯的直接后继者

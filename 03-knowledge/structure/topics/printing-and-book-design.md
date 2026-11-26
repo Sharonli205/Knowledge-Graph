@@ -1,0 +1,75 @@
+# 印刷、字体与书籍设计
+
+## 研究问题
+印刷、字体与书籍如何把设计变成可复制的公共媒介？
+
+## 成员 KU
+- [凯尔姆斯哥特印刷厂（kelmscott-press）](../../units/institution/kelmscott-press.md) — 核心印刷机构
+- [《杰弗雷·乔叟作品集》（kelmscott-chaucer）](../../units/work/kelmscott-chaucer.md) — 书籍实例
+- [包豪斯丛书（bauhausbuecher）](../../units/publication/bauhausbuecher.md) — 丛书实例
+- [《风格》（de-stijl）](../../units/publication/de-stijl.md) — 期刊实例
+- [髹饰录（Xiu Shi Lu (Lacquering)）](../../units/publication/xiu-shi-lu.md) — 漆工艺专书
+- [天工开物（Tiangong Kaiwu (Exploitation of the Works of Nature)）](../../units/publication/tiangong-kaiwu.md) — 技术百科
+- [《工作室陶艺家》（Studio Potter）](../../units/publication/studio-potter.md) — 陶艺期刊
+- [《an an》杂志](../../units/publication/an-an.md) — 大众杂志
+- [溴化银照片印制（bromide print）](../../units/procedure/bromide-print.md) — 照片印制工序
+- [石版海报印刷（lithographic-poster-printing）](../../units/procedure/lithographic-poster-printing.md) — 石版印刷
+- [木版彩色印刷（woodblock-colour-printing）](../../units/procedure/woodblock-colour-printing.md) — 木版彩印
+
+- [亚伦·道格拉斯（aaron-douglas）](../../units/person/aaron-douglas.md) — 补充成员
+
+- [阿卜杜拉·扎克哈（Abdallah Zakher）](../../units/person/abdallah-zakher.md) — 补充成员
+
+- [阿尔都斯·马努蒂乌斯（aldus-manutius）](../../units/person/aldus-manutius.md) — 补充成员
+
+- [美国平面设计协会（AIGA）](../../units/institution/aiga.md) — 补充成员
+
+- [美国文字创建公司（american-type-founders）](../../units/institution/american-type-founders.md) — 补充成员
+
+- [亚洲石印局（asiatic-litho-printing-press）](../../units/institution/asiatic-litho-printing-press.md) — 补充成员
+
+- [《初级读本》（Alfabe）（alfabe-primer）](../../units/work/alfabe-primer.md) — 补充成员
+
+- [全联盟印刷展览（all-union-polygraphic-exhibition）](../../units/event/all-union-polygraphic-exhibition.md) — 补充成员
+
+- [爱德华·潘菲尔德（Edward Penfield）](../../units/person/edward-penfield.md) — 证据（印刷/书籍/字体）
+- [《诗歌号》（Poesia）](../../units/publication/poesia.md) — 证据（印刷/书籍/字体）
+- [《291》](../../units/publication/journal-291.md) — 证据（印刷/书籍/字体）
+- [《机械》（Mécano）](../../units/publication/mecano.md) — 证据（印刷/书籍/字体）
+- [未来体（Futura）](../../units/term/futura.md) — 证据（印刷/书籍/字体）
+- [威廉·荷加斯（William Hogarth）](../../units/person/william-hogarth.md) — 证据（印刷/书籍/字体）
+- [弗雷德里希·康尼格（Friedrich Koenig）](../../units/person/friedrich-koenig.md) — 证据（印刷/书籍/字体）
+- [达利斯·威尔斯（Darius Wells）](../../units/person/darius-wells.md) — 证据（印刷/书籍/字体）
+- [《木匠与家具商指南》（The Cabinet-Maker and Upholsterer's Guide）](../../units/publication/cabinet-maker-and-upholsterers-guide.md) — 证据（印刷/书籍/字体）
+- [佩德罗·欧恰特（Pedro Ocharte）](../../units/person/pedro-ocharte.md) — 证据（印刷/书籍/字体）
+- [安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa）](../../units/person/antonio-de-espinosa.md) — 证据（印刷/书籍/字体）
+- [本杰明·哈里斯（Benjamin Harris）](../../units/person/benjamin-harris.md) — 证据（印刷/书籍/字体）
+- [《国内外公共事件报》（Publick Occurrences Both Foreign and Domestik）](../../units/publication/publick-occurrences.md) — 证据（印刷/书籍/字体）
+- [《伊势物语》（Ise Monogatari）](../../units/publication/ise-monogatari.md) — 证据（印刷/书籍/字体）
+- [朝鲜印刷处（Korean Printing Office）](../../units/institution/korean-printing-office.md) — 证据（印刷/书籍/字体）
+- [《史密斯周报》（Smith's Weekly）](../../units/publication/smiths-weekly.md) — 证据（印刷/书籍/字体）
+- [乔治·福德·福斯（George Foote Foss）](../../units/person/george-foote-foss.md) — 证据（印刷/书籍/字体）
+- [克利夫·霍华德（Cliff Howard）](../../units/person/cliff-howard.md) — 证据（印刷/书籍/字体）
+- [欧内斯特·戈德沃德（Ernest Godward）](../../units/person/ernest-godward.md) — 证据（印刷/书籍/字体）
+- [《东京小精灵》（Tokyo Puck）](../../units/publication/tokyo-puck.md) — 证据（印刷/书籍/字体）
+- [《女性指南》（Fujin Shinan）](../../units/publication/fujin-shinan.md) — 证据（印刷/书籍/字体）
+- [《古贺》（Koga）](../../units/publication/koga.md) — 证据（印刷/书籍/字体）
+
+- [《学穿衣》杂志（Iskusstvo odevat'sya (The Art of Dressing)）](../../units/publication/iskusstvo-odevatsya.md) — 证据（Vkhutemas 第二波）
+- [《现实主义宣言》（The Realistic Manifesto）](../../units/publication/realistic-manifesto.md) — 证据（Vkhutemas 第二波）
+- [《俄国新艺术，1914–1919》（New Art in Russia, 1914–1919）](../../units/publication/new-art-in-russia-1914-1919.md) — 证据（Vkhutemas 第二波）
+- [《新列夫》1927 年第 6 期（Novyi Lef 1927, No. 6）](../../units/publication/novyi-lef-1927-no6.md) — 证据（Vkhutemas 第二波）
+- [《列夫笔记》（Zapisnaya Knizhka Lefa (LEF Notebook)）](../../units/publication/zapisnaya-knizhka-lefa.md) — 证据（Vkhutemas 第二波）
+- [《爵士乐队》（Jazz-Band (article)）](../../units/publication/jazz-band-article.md) — 证据（Vkhutemas 第二波）
+- [《节奏与句法》（Rhythm and Syntax）](../../units/publication/ritm-i-sintaksis.md) — 证据（Vkhutemas 第二波）
+
+## 边界
+不含纯文学史；不含当代数字出版。
+
+## 支撑关系与来源
+核心关系为 `published_by`（书籍→印刷厂/出版社）、`authored_by`（书籍→作者）、`uses_procedure`（书籍→印刷工序）。
+
+## 所属
+- Theme: [工艺知识与技艺传承 ](../themes/craft-knowledge.md), [物质文化与消费 ](../themes/material-culture-and-consumption.md)
+- Dimension: [图像与传播 ](../dimensions/visual-and-communication.md), [制作与物质 ](../dimensions/making-and-material.md)
+- Domain: [世界设计史](../domains/world-design-history.md)

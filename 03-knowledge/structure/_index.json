@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "layers": {
+    "topics": {
+      "count": 24,
+      "nodes": [
+        {
+          "path": "topics/africa-colonial-design.md",
+          "title": "非洲的殖民设计与去殖民"
+        },
+        {
+          "path": "topics/art-deco-france.md",
+          "title": "法国装饰艺术与现代主义"
+        },
+        {
+          "path": "topics/arts-and-crafts.md",
+          "title": "英国工艺美术运动"
+        },
+        {
+          "path": "topics/bauhaus-werkbund.md",
+          "title": "包豪斯与德意志制造联盟"
+        },
+        {
+          "path": "topics/china-craft-techniques.md",
+          "title": "中国工艺门类与技术"
+        },
+        {
+          "path": "topics/consumer-life.md",
+          "title": "消费、广告与电气化生活"
+        },
+        {
+          "path": "topics/craft-theory.md",
+          "title": "工艺理论与物质文化"
+        },
+        {
+          "path": "topics/de-stijl.md",
+          "title": "荷兰风格派与 De Stijl"
+        },
+        {
+          "path": "topics/design-reform.md",
+          "title": "设计改革与装饰理论"
+        },
+        {
+          "path": "topics/exhibitions-empire.md",
+          "title": "博览会与帝国展示"
+        },
+        {
+          "path": "topics/global-porcelain.md",
+          "title": "全球瓷器贸易与跨文化器物"
+        },
+        {
+          "path": "topics/islamic-and-middle-east-design.md",
+          "title": "伊斯兰与中东设计"
+        },
+        {
+          "path": "topics/japan-design-policy.md",
+          "title": "日本设计政策与百货公司"
+        },
+        {
+          "path": "topics/latin-america-design.md",
+          "title": "拉丁美洲的设计与国族建构"
+        },
+        {
+          "path": "topics/museum-and-collection.md",
+          "title": "博物馆、收藏与设计经典化"
+        },
+        {
+          "path": "topics/ottoman-print.md",
+          "title": "奥斯曼印刷与现代化"
+        },
+        {
+          "path": "topics/prehistoric-and-early-technology.md",
+          "title": "史前与早期技术"
+        },
+        {
+          "path": "topics/printing-and-book-design.md",
+          "title": "印刷、字体与书籍设计"
+        },
+        {
+          "path": "topics/regional-craft-revivals.md",
+          "title": "区域工艺美术分支"
+        },
+        {
+          "path": "topics/russian-constructivism.md",
+          "title": "俄国构成主义与生产艺术"
+        },
+        {
+          "path": "topics/south-asia-design.md",
+          "title": "南亚的斯瓦黛西、工艺与工业"
+        },
+        {
+          "path": "topics/southeast-asia-design.md",
+          "title": "东南亚的宫廷现代化与蜡染"
+        },
+        {
+          "path": "topics/us-industrial-design.md",
+          "title": "美国工业设计与流线型"
+        },
+        {
+          "path": "topics/vkhutemas-foundation.md",
+          "title": "Vkhutemas 基础课程与教学法"
+        }
+      ]
+    },
+    "themes": {
+      "count": 9,
+      "nodes": [
+        {
+          "path": "themes/avant-garde-and-propaganda.md",
+          "title": "先锋派与政治宣传"
+        },
+        {
+          "path": "themes/colonial-and-postcolonial.md",
+          "title": "殖民与后殖民设计"
+        },
+        {
+          "path": "themes/craft-knowledge.md",
+          "title": "工艺知识与技艺传承"
+        },
+        {
+          "path": "themes/design-education.md",
+          "title": "设计教育与教学法"
+        },
+        {
+          "path": "themes/exhibition-and-museum.md",
+          "title": "博览会、博物馆与展示"
+        },
+        {
+          "path": "themes/global-exchange.md",
+          "title": "全球贸易与跨文化器物"
+        },
+        {
+          "path": "themes/material-culture-and-consumption.md",
+          "title": "物质文化与消费"
+        },
+        {
+          "path": "themes/modernism-and-nation.md",
+          "title": "现代主义与国族建构"
+        },
+        {
+          "path": "themes/state-and-empire.md",
+          "title": "国家、帝国与设计政策"
+        }
+      ]
+    },
+    "dimensions": {
+      "count": 5,
+      "nodes": [
+        {
+          "path": "dimensions/circulation-and-display.md",
+          "title": "流通与展示"
+        },
+        {
+          "path": "dimensions/institution-and-policy.md",
+          "title": "制度与政策"
+        },
+        {
+          "path": "dimensions/making-and-material.md",
+          "title": "制作与物质"
+        },
+        {
+          "path": "dimensions/theory-and-history.md",
+          "title": "理论与史学"
+        },
+        {
+          "path": "dimensions/visual-and-communication.md",
+          "title": "图像与传播"
+        }
+      ]
+    },
+    "domains": {
+      "count": 1,
+      "nodes": [
+        {
+          "path": "domains/world-design-history.md",
+          "title": "世界设计史"
+        }
+      ]
+    }
+  }
+}

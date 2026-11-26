@@ -1,0 +1,8 @@
+# 证据：gottfried-wagener
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-gottfried-wagener-001 | units/person/gottfried-wagener | 到日与职业 | designing-modern-japan-2022 | L358 | Wagener, the observer who commented on industrial design, arrived in Japan in 1869 to serve as chief chemist for a foreign-owned soap factory in Nagasaki but was soon consulted by the nearby former Nabeshima kilns. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-gottfried-wagener-002 | units/person/gottfried-wagener | 任命 | designing-modern-japan-2022 | L358 | In 1872, however, his familiarity with glaze chemistry and more general interest in the applied arts led the Austrian government to recommend him as the right person to lead the new government’s international exposition team for the Vienna World’s Fair the following year. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-gottfried-wagener-003 | units/person/gottfried-wagener | 选件方法 | designing-modern-japan-2022 | L389 | Wagener stressed objects that were particularly large or small, required noticeable technical skill or employed techniques not available in Europe | source_claim | book_designing-modern-japan-2022 | — |
+| evd-gottfried-wagener-004 | units/person/gottfried-wagener | 对日本设计的评论 | designing-modern-japan-2022 | L346 | leading one foreign observer, Gottfried Wagener (1831–1892), to comment that Japanese artists had a dislike of industrial design and would not master it. | source_claim | book_designing-modern-japan-2022 | — |

@@ -1,0 +1,1486 @@
+{
+  "batch": "new-cards-vkhutemas-w2-v3",
+  "source_ids": [
+    "popova-1990-sarabyanov-part01",
+    "popova-1990-sarabyanov-part02",
+    "popova-1990-sarabyanov-part03",
+    "popova-1990-sarabyanov-part04",
+    "popova-1990-sarabyanov-part05",
+    "popova-1990-sarabyanov-part06",
+    "popova-1990-sarabyanov-part07",
+    "popova-1990-sarabyanov-part09",
+    "popova-1990-sarabyanov-part12",
+    "popova-1990-sarabyanov-part14",
+    "popova-1990-sarabyanov-part15",
+    "popova-1990-sarabyanov-part17",
+    "popova-1990-sarabyanov-part18",
+    "novyi-lef-1927-no6-part01",
+    "novyi-lef-1927-no6-part02",
+    "novyi-lef-1927-no6-part03"
+  ],
+  "items": [
+    {
+      "slug": "la-palette-academy",
+      "title_zh": "拉帕莱特画室",
+      "name_en": "La Palette",
+      "type": "institution",
+      "sub_type": "academy",
+      "aliases": [
+        "La Palette",
+        "studio La Palette",
+        "Академия Ла Палетт"
+      ],
+      "location": "巴黎",
+      "description_zh": "巴黎私立画室，让·梅青格尔、亨利·勒福科尼耶与安德烈·杜努瓦耶·德塞贡扎克在此任教，三人代表法国立体主义的“第二波”。1912 年秋，波波娃与乌达尔佐娃听从埃克斯特的建议入读该画室，并同住让娜夫人的寄宿公寓，由此结下创作上的亲密关系。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "地点",
+          "value": "巴黎"
+        },
+        {
+          "field": "教师",
+          "value": "让·梅青格尔、亨利·勒福科尼耶、安德烈·杜努瓦耶·德塞贡扎克"
+        },
+        {
+          "field": "波波娃入学",
+          "value": "1912 年秋，经埃克斯特建议"
+        }
+      ],
+      "context": "本段属于波波娃早期传记中的巴黎时期，说明她与乌达尔佐娃在何处接受“第二波”法国立体主义训练，为其 1913 年后的立体主义绘画作准备。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其地点、教师、入学时间与波波娃/乌达尔佐娃的就读有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "教师",
+          "span": "L28",
+          "quote": "they decided on the then well-known studio La Palette, where Jean Metzinger, Henri Le Fauconnier, and André Dunoyer de Segonzac-representatives of the “second wave\" of French Cubism—taught.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "学生",
+          "span": "L28",
+          "quote": "Joint study and prolonged residence in the same pension drew Popova and Udaltsova very close.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "学生",
+          "span": "L38",
+          "quote": "In one of Nadezhda Udaltsova's journal entries from the time she and Popova were studying at La Palette, we read: “Liubov Sergeevna understood little of what Le Fauconnier was saying.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "person/liubov-popova",
+          "note": "波波娃 1912 年秋入读拉帕莱特画室"
+        },
+        {
+          "predicate": "has_member",
+          "target": "person/nadezhda-udaltsova",
+          "note": "乌达尔佐娃与波波娃同时就读于拉帕莱特画室"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/paris",
+          "note": "画室位于巴黎"
+        }
+      ]
+    },
+    {
+      "slug": "jean-metzinger",
+      "title_zh": "让·梅青格尔",
+      "name_en": "Jean Metzinger",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Jean Metzinger",
+        "Жан Метценже"
+      ],
+      "location": "",
+      "description_zh": "法国立体主义画家，拉帕莱特画室教师，属法国立体主义的“第二波”。其作品于 1909–10 季在伊兹杰布斯基国际沙龙和“方块 J”首批展览上展出，在俄国亦有知名度。乌达尔佐娃回忆，她与波波娃的早期作品受其《蓝鸟》的强烈影响。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "法国立体主义画家、画室教师"
+        },
+        {
+          "field": "与波波娃关系",
+          "value": "拉帕莱特画室教师；其《蓝鸟》影响波波娃与乌达尔佐娃早期作品"
+        }
+      ],
+      "context": "本段讨论波波娃在巴黎所受的法国立体主义训练及其在俄国艺术圈的先行传播。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其中介身份、在俄展览与对波波娃的影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "身份",
+          "span": "L36",
+          "quote": "Popova's teachers Metzinger and Le Fauconnier were artists famous not only in Paris but also in Russia.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "展览",
+          "span": "L36",
+          "quote": "Their works had been exhibited during the 1909–10 season at the international salon arranged by Vladimir Izdebsky and at the first exhibitions of the Jack of Diamonds group, in the years 1910–12.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "影响",
+          "span": "L82",
+          "quote": "Our first things were drawn under the powerful influence of Metzinger's L’Oiseau bleu—later we went on to our Cubist things.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "teacher_of",
+          "target": "person/liubov-popova",
+          "note": "梅青格尔在拉帕莱特画室教波波娃"
+        }
+      ]
+    },
+    {
+      "slug": "henri-le-fauconnier",
+      "title_zh": "亨利·勒福科尼耶",
+      "name_en": "Henri Le Fauconnier",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Henri Le Fauconnier",
+        "Анри Ле Фоконье"
+      ],
+      "location": "",
+      "description_zh": "法国立体主义画家，拉帕莱特画室教师，与梅青格尔同属“第二波”立体主义。其作品在 1909–10 季的伊兹杰布斯基沙龙与“方块 J”展览上展出，在俄国已有声名。乌达尔佐娃的日记记下波波娃初到巴黎时听不懂勒福科尼耶的讲授，说明其俄国式“原立体主义”基础尚不足。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "法国立体主义画家、画室教师"
+        },
+        {
+          "field": "与波波娃关系",
+          "value": "拉帕莱特画室教师；波波娃初期难以理解其讲授"
+        }
+      ],
+      "context": "本段讨论波波娃在拉帕莱特画室所受法国立体主义训练的具体困难，以及她后来迅速克服这些困难。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其教师身份、在俄展览及波波娃听其授课的记述有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "身份",
+          "span": "L28",
+          "quote": "they decided on the then well-known studio La Palette, where Jean Metzinger, Henri Le Fauconnier, and André Dunoyer de Segonzac-representatives of the “second wave\" of French Cubism—taught.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "教学",
+          "span": "L38",
+          "quote": "Liubov Sergeevna understood little of what Le Fauconnier was saying. Everything is broken down into a thousand lines; she has no feel for the plane.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part03",
+          "field": "在俄声名",
+          "span": "L36",
+          "quote": "Popova's teachers Metzinger and Le Fauconnier were artists famous not only in Paris but also in Russia.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "teacher_of",
+          "target": "person/liubov-popova",
+          "note": "勒福科尼耶在拉帕莱特画室教波波娃"
+        }
+      ]
+    },
+    {
+      "slug": "moscow-chamber-theater",
+      "title_zh": "莫斯科室内剧院",
+      "name_en": "Moscow Chamber Theater (Kamernyi Theater)",
+      "type": "institution",
+      "sub_type": "performance_venue",
+      "aliases": [
+        "Chamber Theater",
+        "Kamernyi Theater",
+        "Камерный театр"
+      ],
+      "location": "莫斯科",
+      "description_zh": "莫斯科剧院。波波娃自 1916 年起与该剧院结识，当时埃克斯特为《温莎的风流娘儿们》设计前厅、楼梯、门厅与舞台台口，并需要穆希娜制作檐壁和阿波罗头像。1920 年波波娃与韦斯宁被邀参与，韦斯宁排演克洛岱尔的《报喜》，波波娃则开始为《罗密欧与朱丽叶》做设计。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "地点",
+          "value": "莫斯科"
+        },
+        {
+          "field": "波波娃接触",
+          "value": "1916 年起，因埃克斯特的《温莎的风流娘儿们》设计"
+        },
+        {
+          "field": "1920 年合作",
+          "value": "波波娃与韦斯宁被邀参与；波波娃做《罗密欧与朱丽叶》设计"
+        }
+      ],
+      "context": "本段是波波娃戏剧工作的开端，说明她进入室内剧院的渠道与 1920 年的合作项目。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对剧院、波波娃接触时间与 1920 年合作有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "波波娃接触",
+          "span": "L31",
+          "quote": "Popova had been acquainted with this theater since 1916, when Exter had designed the lobby, staircase, foyer, stage portals, and theatrical interior for a production of The Merry Wives of Windsor with sets by Aristarkh Lentulov and she had needed a sculptor to do a frieze, a head of Apollo, and other jobs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "1920 年合作",
+          "span": "L33",
+          "quote": "in 1920 Popova and Vesnin were brought in as well. Vesnin staged Paul Claudel's Annunciation, and Popova began work on Romeo and Juliet.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "剧目更替",
+          "span": "L49",
+          "quote": "Three artists worked on it in succession: Popova, Vesnin, and Exter. Popova was rejected.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/moscow",
+          "note": "剧院位于莫斯科"
+        }
+      ]
+    },
+    {
+      "slug": "romeo-and-juliet-popova-stage-designs",
+      "title_zh": "波波娃《罗密欧与朱丽叶》舞台设计",
+      "name_en": "Popova's Stage Designs for Romeo and Juliet",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Romeo and Juliet stage designs",
+        "Ромео и Джульетта"
+      ],
+      "location": "莫斯科",
+      "description_zh": "波波娃 1920 年为莫斯科室内剧院《罗密欧与朱丽叶》所作舞台与服装设计，该制作最终未采用她的方案。她把青年时见过的意大利文艺复兴建筑转化为由平台、楼梯与体块组成的统一舞台结构，并以拼贴组织多个舞台区域；剧院先后改用韦斯宁与埃克斯特的方案。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1920 年"
+        },
+        {
+          "field": "委托方",
+          "value": "莫斯科室内剧院"
+        },
+        {
+          "field": "结果",
+          "value": "未被采用；先后由韦斯宁、埃克斯特接手"
+        }
+      ],
+      "context": "本段讨论波波娃首次戏剧设计，说明她如何把架上绘画的抽象与拼贴方法转用于舞台空间。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其委托方、年代、设计方法、大量草图和未被采用有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "设计构思",
+          "span": "L35",
+          "quote": "It becomes clear that Popova wanted, perhaps unconsciously, to reproduce on stage the classic Italy of the Renaissance that she had seen and loved so well in her youth.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "草图",
+          "span": "L33",
+          "quote": "great numbers of studies for Romeo and Juliet were stored in the artist's studio",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "结果",
+          "span": "L49",
+          "quote": "Three artists worked on it in succession: Popova, Vesnin, and Exter. Popova was rejected.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "评价",
+          "span": "L51",
+          "quote": "Close comparison of Popova's work and Vesnin's studies supports John Bowlt's assertion that Vesnin simply elaborated what Popova had already discovered.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃为《罗密欧与朱丽叶》作舞台设计"
+        },
+        {
+          "predicate": "commissioned_by",
+          "target": "institution/moscow-chamber-theater",
+          "note": "设计受莫斯科室内剧院委托，最终未被采用"
+        }
+      ]
+    },
+    {
+      "slug": "tale-of-priest-and-balda-puppet-designs",
+      "title_zh": "《神父与他的长工巴尔达》木偶戏设计",
+      "name_en": "Puppet Designs for The Tale of the Priest and His Helper, Balda",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "The Tale of the Priest and His Helper, Balda",
+        "Сказка о попе и работнике его Балде"
+      ],
+      "location": "莫斯科",
+      "description_zh": "波波娃 1920 年为莫斯科儿童剧院普希金《神父与他的长工巴尔达》木偶戏所作设计，去世后工作室存有十七件角色与马匹草图。她借博戈罗德斯克木雕玩具的粗犷块状形式与格热利陶瓷式的蓝白装饰色，并为巡回木偶戏台设计绿与赭金色帐篷。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1920 年"
+        },
+        {
+          "field": "委托方",
+          "value": "莫斯科儿童剧院"
+        },
+        {
+          "field": "遗存草图",
+          "value": "十七件角色与马匹草图"
+        }
+      ],
+      "context": "本段讨论波波娃 1920 年的木偶戏实验，说明她如何把民间木雕与陶瓷传统转化为先锋派的块状形式。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对剧目、年代、草图数量、民间形式来源与戏台设计有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "委托",
+          "span": "L57",
+          "quote": "On the Vesnin-Aksionov list, the year 1920 is marked by Popova's work on a puppet show for the Children's Theater.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "草图数量",
+          "span": "L63",
+          "quote": "In Popova's studio after her death there were seventeen studies for this show depicting puppet characters and horses.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "形式来源",
+          "span": "L63",
+          "quote": "Along with the volumetric Cubist form of the puppets, which look as if they were chopped with a carpenter's tool in the spirit of Bogorodsk toys, we see figures of horses stylized in the shallow relief of the traditional peasant carving",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "戏台",
+          "span": "L65",
+          "quote": "The artist achieved particularly lively color and festivity in her study for the booth for the traveling puppet show (page 238).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃为儿童剧院木偶戏作角色与戏台设计"
+        }
+      ]
+    },
+    {
+      "slug": "locksmith-and-chancellor-set-designs",
+      "title_zh": "《锁匠与大臣》布景设计",
+      "name_en": "Set Designs for The Locksmith and the Chancellor",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "The Locksmith and the Chancellor set designs",
+        "Слесарь и канцлер"
+      ],
+      "location": "莫斯科",
+      "description_zh": "波波娃 1920 年为喜剧剧院（前科尔什剧院）卢那察尔斯基《锁匠与大臣》所作布景设计。现存不足十件草图，其中两件是完整的立体主义架上式构图；实际舞台上却换成带真实家具的舒适室内，研究稿与布景之间明显脱节。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1920 年"
+        },
+        {
+          "field": "委托方",
+          "value": "喜剧剧院（前科尔什剧院）"
+        },
+        {
+          "field": "特征",
+          "value": "两件完整立体主义布景草图；实际布景被改为写实室内"
+        }
+      ],
+      "context": "本段讨论波波娃在喜剧剧院的挫折，说明其先锋布景构想与剧院保守制作之间的冲突。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对剧目、剧院、草图数量、草图风格与实际布景差异有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "草图",
+          "span": "L71",
+          "quote": "Two of the set studies are complete, confidently and beautifully executed easel compositions in the Cubist manner (page 244).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "脱节",
+          "span": "L71",
+          "quote": "the lack of correspondence between the studies and the sets is striking.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part12",
+          "field": "评论",
+          "span": "L73",
+          "quote": "The reviews for the production were lukewarm.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃为喜剧剧院《锁匠与大臣》作布景设计"
+        }
+      ]
+    },
+    {
+      "slug": "verbovka-embroidery-designs",
+      "title_zh": "Verbovka 刺绣设计",
+      "name_en": "Verbovka Embroidery Designs",
+      "type": "work",
+      "sub_type": "textile",
+      "aliases": [
+        "Verbovka embroidery designs",
+        "вышивки Вербовки"
+      ],
+      "location": "Verbovka",
+      "description_zh": "波波娃 1917 年参与达维多娃的 Verbovka 手工业工坊，为民间绣工创作的一批至上主义拼贴刺绣设计。作品以彩色与白色纸片拼贴，尺寸微小，兼具架上作品与实用艺术性质；其方法与视觉语言六年后延伸至她的织物设计。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1917 年"
+        },
+        {
+          "field": "委托方",
+          "value": "Verbovka 工坊（娜塔莉亚·达维多娃）"
+        },
+        {
+          "field": "材料",
+          "value": "彩色与白色纸片拼贴，白色或灰色卡纸底"
+        }
+      ],
+      "context": "本段讨论波波娃从架上艺术走向物性艺术的关键一步，Verbovka 刺绣设计是她后来织物设计的先声。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对年代、委托方、材料、形式与对后续织物设计的影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "参与",
+          "span": "L123",
+          "quote": "Popova joined this work in 1917, at the time of her enthusiasm for Suprematist ideas, while working on the Supremus journal.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "材料",
+          "span": "L125",
+          "quote": "The surviving sketches for Verbovka (pages 272, 294, top, 295–96, and 297, right)118 are miniature collages out of colored and white paper, glossy and matte, pasted either on a white (paper) or a gray (various shades of thin cardboard) background.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "性质",
+          "span": "L133",
+          "quote": "The Verbovka collages straddle the fence between easel and applied art.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "后续影响",
+          "span": "L135",
+          "quote": "The lessons of the Suprematist collages for Verbovka can be read clearly both in the method and in the visual descriptions of Popova's textile design, which she took up six years later.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃 1917 年为 Verbovka 作刺绣设计"
+        },
+        {
+          "predicate": "commissioned_by",
+          "target": "institution/verbovka-enterprise",
+          "note": "设计为达维多娃的 Verbovka 工坊而作"
+        }
+      ]
+    },
+    {
+      "slug": "delta-cover-design",
+      "title_zh": "《Delta》封面设计",
+      "name_en": "Cover Design for Delta",
+      "type": "work",
+      "sub_type": "book_design",
+      "aliases": [
+        "Delta cover",
+        "Обложка «Дельта»"
+      ],
+      "location": "莫斯科",
+      "description_zh": "波波娃 1921 年为谢尔盖·博布罗夫诗集《Delta》所作封面设计。她在纯粹至上主义版本与“绘画性”版本之间摇摆，后者重现字母与动态色块之间的立体—未来主义关系，并带有“空间力构造”式的架上作品外观；该书最终似未采用她的封面出版。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1921 年"
+        },
+        {
+          "field": "对象",
+          "value": "谢尔盖·博布罗夫诗集《Delta》"
+        },
+        {
+          "field": "版本",
+          "value": "至上主义版本与绘画性版本并存"
+        }
+      ],
+      "context": "本段讨论波波娃 1920–21 年书籍设计的两种倾向，说明她如何在至上主义与绘画性之间摆动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对书名、作者、年代、两个版本与未出版有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "书目",
+          "span": "L155",
+          "quote": "Popova's work on the book cover for Sergei Bobrov's Delta is characteristic (page 292).126",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "版本",
+          "span": "L155",
+          "quote": "We can clearly see the artist's vacillation between a purely Suprematist version (The George Costakis Collection, fig. 824) and a “painterly\" version (Tretiakov Gallery) reproducing the Cubo-Futurist relationship between letters and the dynamic color forms comprising their field",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "出版",
+          "span": "L155",
+          "quote": "In all likelihood the book was never published with her cover.127",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃为博布罗夫《Delta》作封面设计"
+        }
+      ]
+    },
+    {
+      "slug": "eiffeleia-cover-design",
+      "title_zh": "《Eiffeleia》封面与版式设计",
+      "name_en": "Cover and Layout Design for Eiffeleia",
+      "type": "work",
+      "sub_type": "book_design",
+      "aliases": [
+        "Eiffeleia cover",
+        "Эйфелея"
+      ],
+      "location": "莫斯科",
+      "description_zh": "波波娃 1922 年为阿克肖诺夫诗集《Eiffeleia》所作封面与版式设计。双色（朱红与黑）拼贴版式中文字排成复杂阶梯，封面把未来主义式的文字错位与九十度转折同摄影拼贴结合；诗集最终亦未采用她的设计出版。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1922 年"
+        },
+        {
+          "field": "对象",
+          "value": "阿克肖诺夫诗集《Eiffeleia》"
+        },
+        {
+          "field": "手法",
+          "value": "朱红与黑双色拼贴、阶梯状文字、摄影拼贴"
+        }
+      ],
+      "context": "本段讨论波波娃书籍设计中手工未来主义传统的延续，以及她把摄影引入拼贴的新做法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对书名、作者、年代、版式手法与未出版有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "书目",
+          "span": "L159",
+          "quote": "Popova's work in the cover and layout for Aksionov's 1922 book Eiffeleia (page 284, bottom).",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "版式",
+          "span": "L159",
+          "quote": "This is especially noticeable in the two-color (vermilion and black) collage layouts with the columns of text laid out in complicated ladders.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "出版",
+          "span": "L159",
+          "quote": "Aksionov's book of poems was also never published with Popova's design.128",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃为阿克肖诺夫《Eiffeleia》作封面与版式"
+        }
+      ]
+    },
+    {
+      "slug": "russian-postal-telegraph-statistics-1921-cover",
+      "title_zh": "《1921 年俄罗斯邮政电报统计》封面",
+      "name_en": "Cover for Russian Postal-Telegraph Statistics 1921",
+      "type": "work",
+      "sub_type": "book_design",
+      "aliases": [
+        "Rossiiskaia pochtovo-telegrafnaia statistika 1921",
+        "Российская почтово-телеграфная статистика 1921"
+      ],
+      "location": "莫斯科",
+      "description_zh": "波波娃 1922 年为《1921 年俄罗斯邮政电报统计》所作封面。她以白底、黑色“statistika”线条、橙红“pochtovo-telegrafnaia”字样与黑框“Rossiiskaia”构成空间层次，并用精细的无线电塔象征新技术时代；三个颜色与多种字体使页面关系丰富。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1922 年（书籍标注 1921）"
+        },
+        {
+          "field": "核心形象",
+          "value": "无线电塔"
+        },
+        {
+          "field": "色彩",
+          "value": "白、黑、橙红三色"
+        }
+      ],
+      "context": "本段讨论波波娃书籍设计的“空间有机体”问题，此封面是成熟构成主义字体与图像结合的代表。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对书名、年代、构图元素、色彩与构成主义特征有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "书目",
+          "span": "L173",
+          "quote": "In this respect the cover for Rossiiskaia pochtovo-telegrafnaia statistika 1921 (Russian Postal-Telegraph Statistics 1921) (page 293, left) is characteristic.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "构图",
+          "span": "L173",
+          "quote": "The basic ground of the page is a white space to which a depiction of a delicate radio tower lends a minor and (as in the paintings of 1920-21) not fully defined depth.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "色彩",
+          "span": "L175",
+          "quote": "Despite the simplicity of its elements —three colors, including the white of the background, one depiction, a few words—the composition is rich in relationships and rhythmic shadings.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃为该统计书作封面"
+        }
+      ]
+    },
+    {
+      "slug": "painterly-architectonics-tretiakov-1916-17",
+      "title_zh": "《绘画建筑术》（特列季亚科夫画廊，1916–17）",
+      "name_en": "Painterly Architectonics (Tretiakov Gallery, 1916-17)",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Painterly Architectonics in the Tretiakov Gallery",
+        "Живописная архитектоника"
+      ],
+      "location": "莫斯科",
+      "description_zh": "波波娃 1916–17 年《绘画建筑术》，现藏特列季亚科夫画廊，背面另有后期构图。它以红色矩形为构图基底，白、黑两条边如门柱夹住中心“图形”；尺幅空前，1979 年“巴黎—莫斯科”展上获得声誉。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1916–17 年"
+        },
+        {
+          "field": "收藏",
+          "value": "特列季亚科夫画廊"
+        },
+        {
+          "field": "构图核心",
+          "value": "红色矩形；白色与黑色条带夹持中心图形"
+        }
+      ],
+      "context": "本段总结波波娃 1916–17 年《绘画建筑术》系列的高点，说明其纪念性尺度、构图稳定性与色彩结构。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对年代、收藏、尺幅、构图与展览史有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part07",
+          "field": "身份",
+          "span": "L84",
+          "quote": "Among the high points Popova attained in her first years of work in nonobjective painting is the Painterly Architectonics in the Tretiakov Gallery (1916–17; page 127)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part07",
+          "field": "展览",
+          "span": "L84",
+          "quote": "which gained renown and \"success\" at the “Paris-Moscow\" and \"Moscow-Paris“ exhibitions in France and the Soviet Union in 1979.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part07",
+          "field": "尺幅",
+          "span": "L84",
+          "quote": "Of unprecedentedly large dimensions (625% × 491/4”), it creates an impression of being even more grandiose.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part07",
+          "field": "构图",
+          "span": "L84",
+          "quote": "at the base of which lies the red rectangle.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃 1916–17 年作此画"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "term/painterly-architectonics",
+          "note": "该画属于波波娃的绘画建筑术系列"
+        }
+      ]
+    },
+    {
+      "slug": "traveling-woman",
+      "title_zh": "《旅行女人》",
+      "name_en": "Traveling Woman",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Travelling Woman",
+        "Путешественница"
+      ],
+      "location": "",
+      "description_zh": "波波娃 1915 年《旅行女人》，两个版本分别藏于诺顿·西蒙博物馆与科斯塔基斯收藏。画面大幅、庄严，第二版以两个明确三角形与深红—灰黑色和弦概括形象，细节退为联想；萨拉比扬诺夫称其中带有文艺复兴精神，是她立体—未来主义时期的顶点。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1915 年"
+        },
+        {
+          "field": "版本",
+          "value": "第一版藏诺顿·西蒙博物馆；第二版藏科斯塔基斯收藏"
+        },
+        {
+          "field": "色彩",
+          "value": "第二版以深红与灰黑为主"
+        }
+      ],
+      "context": "本段讨论波波娃从立体—未来主义走向非对象绘画的顶点，说明两个版本的构图、色彩与整体形象。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对年代、两个版本收藏、构图、色彩与艺术史评价有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "地位",
+          "span": "L177",
+          "quote": "Popova reaches the culmination of this process in the two versions of Traveling Woman (pages 96 and 97).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "收藏",
+          "span": "L177",
+          "quote": "We can assume that the first version of the painting is the one that belongs to the Norton Simon collection, and the second is the one in the Costakis collection.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "色彩",
+          "span": "L181",
+          "quote": "Here two colors dominate—deep red (sometimes taking on a crimson tinge) and gray-black.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "评价",
+          "span": "L183",
+          "quote": "There is a Renaissance spirit in the Traveling Woman.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃 1915 年作《旅行女人》两版"
+        }
+      ]
+    },
+    {
+      "slug": "portrait-of-a-philosopher",
+      "title_zh": "《哲学家肖像》",
+      "name_en": "Portrait of a Philosopher",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Portrait of a Philosopher",
+        "Портрет философа"
+      ],
+      "location": "",
+      "description_zh": "波波娃 1915 年《哲学家肖像》，画的是其兄、哲学家帕维尔·谢尔盖耶维奇。画面出现《Revue Philos...》黄色封面点题；格里斯《咖啡馆中的人》可能是原型，但波波娃取消人物、器物与背景的分界，被视为其立体—未来主义时期高峰之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1915 年"
+        },
+        {
+          "field": "对象",
+          "value": "其兄、哲学家帕维尔·谢尔盖耶维奇"
+        },
+        {
+          "field": "点题物",
+          "value": "《Revue Philos...》黄色封面"
+        }
+      ],
+      "context": "本段讨论波波娃 1915 年肖像画的代表作品，说明其对象、传统肖像类型与法国立体主义来源。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对年代、对象身份、点题物、原型与艺术史评价有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "对象",
+          "span": "L153",
+          "quote": "It is a portrait of the artist's brother Pavel Sergeevich, who was a philosopher both by education and by profession.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "点题",
+          "span": "L153",
+          "quote": "The yellow cover of the journal with the inscription Revue Philos.. . . placed not far from the center of the composition confirms the painting's title.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "原型",
+          "span": "L159",
+          "quote": "The Man in the Café (also 1912) may have been a prototype for Portrait of a Philosopher.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "评价",
+          "span": "L165",
+          "quote": "Portrait of a Philosopher must be considered one of the high points of Popova's Cubo-Futurist period.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃 1915 年作《哲学家肖像》"
+        }
+      ]
+    },
+    {
+      "slug": "italian-still-life",
+      "title_zh": "《意大利静物》",
+      "name_en": "Italian Still Life",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Italian Still Life",
+        "Итальянский натюрморт"
+      ],
+      "location": "",
+      "description_zh": "波波娃 1914 年《意大利静物》，以被拆解的小提琴轮廓反复出现为核心，夹杂法语、意大利语、英语铭文（“des canons”“Roma”“les ateliers”“wallpaper”）。她以日后称为“交错”的平面叠压法组织浅空间，被视为这一构图类型最著名的例子。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "柳博芙·波波娃"
+        },
+        {
+          "field": "年代",
+          "value": "1914 年"
+        },
+        {
+          "field": "核心母题",
+          "value": "拆解的小提琴轮廓"
+        },
+        {
+          "field": "铭文",
+          "value": "“des canons”“Roma”“les ateliers”“wallpaper”等"
+        }
+      ],
+      "context": "本段讨论波波娃立体—未来主义时期的乐器静物，说明铭文、拼贴与“交错”平面法的来源与特征。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对年代、母题、铭文、构图法与艺术史定位有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "地位",
+          "span": "L59",
+          "quote": "The most famous example of this kind of composition is the so-called Italian Still Life (page 79).28",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "母题",
+          "span": "L61",
+          "quote": "At the base of all these compositions is the silhouette of a violin standing vertically or leaning slightly, which is echoed several times.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "铭文",
+          "span": "L63",
+          "quote": "With rare exception, almost all the versions include text written in French, Italian, or English in Roman letters",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part04",
+          "field": "构图法",
+          "span": "L67",
+          "quote": "In the future Popova would call this compositional device \"interleaving.\"",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/liubov-popova",
+          "note": "波波娃 1914 年作《意大利静物》"
+        }
+      ]
+    },
+    {
+      "slug": "postnonobjective-representation",
+      "title_zh": "后非对象再现",
+      "name_en": "Postnonobjective Representation",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "postnonobjective",
+        "постнепредметность",
+        "postnonobjective representation"
+      ],
+      "location": "",
+      "description_zh": "萨拉比扬诺夫用以概括波波娃晚期（尤其《Earth on End》与书籍设计）再现方式的术语：“后非对象”的再现，强调纪实真实性、近乎图式的清晰与草稿式本质，并与照片蒙太奇相连；他称之为“新物性”“新纪实性”“新现实主义”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "德米特里·萨拉比扬诺夫"
+        },
+        {
+          "field": "对象",
+          "value": "波波娃晚期戏剧与书籍设计中的再现方式"
+        },
+        {
+          "field": "特征",
+          "value": "纪实真实性、图式清晰、草稿式本质、照片蒙太奇"
+        }
+      ],
+      "context": "本段总结波波娃晚期从非对象绘画转向带再现性的“生产”图形，萨拉比扬诺夫用“后非对象”概括这一转折。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该术语的提出、所指对象与特征有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "定义",
+          "span": "L29",
+          "quote": "In this, as well as in her book design of those years, there is a special—l would call it \"postnonobjective\"—attitude toward representation and the figurative form that emphasizes its documentary authenticity, its nearly schematic clarity, its draftlike essentialness.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part15",
+          "field": "性质",
+          "span": "L11",
+          "quote": "This was not outmoded symbolism but the altogether new symbolism of “neo-thingism,“ the new documentariness, the new realism.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "popova-1990-sarabyanov-part14",
+          "field": "手法",
+          "span": "L195",
+          "quote": "Most essential—and central—is the line of intra-Constructivist representation, which in book design and the poster is closely linked with photorepresentation,with the montage of photo-images.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "work/earth-on-end-design",
+          "note": "萨拉比扬诺夫以《Earth on End》的蒙太奇设计说明后非对象再现"
+        }
+      ]
+    },
+    {
+      "slug": "novyi-lef-1927-no6",
+      "title_zh": "《新列夫》1927 年第 6 期",
+      "name_en": "Novyi Lef 1927, No. 6",
+      "type": "publication",
+      "sub_type": "journal",
+      "aliases": [
+        "Новый ЛЕФ №6, 1927",
+        "Novy Lef 1927 no. 6"
+      ],
+      "location": "莫斯科",
+      "description_zh": "《新列夫》1927 年第 6 期，责任编辑马雅可夫斯基，封面与封面照片由罗德琴科设计，印数 3000。本期收马雅可夫斯基《十月》长诗片段、罗德琴科《列夫笔记》、什克洛夫斯基《六十天无职务》与《文学随笔》、布里克《节奏与句法》等。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "刊名",
+          "value": "Новый ЛЕФ（新左翼艺术阵线）"
+        },
+        {
+          "field": "期号",
+          "value": "1927 年第 6 期"
+        },
+        {
+          "field": "责任编辑",
+          "value": "弗拉基米尔·马雅可夫斯基"
+        },
+        {
+          "field": "封面",
+          "value": "亚历山大·罗德琴科"
+        },
+        {
+          "field": "印数",
+          "value": "3000"
+        }
+      ],
+      "context": "本段为刊物末页的目录与版权信息，说明该期的编者、封面作者、印数与主要篇目。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该期的编者、封面、印数与篇目有书目性实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "novyi-lef-1927-no6-part03",
+          "field": "责任编辑",
+          "span": "L273",
+          "quote": "Ответственный редактор В. В. Маяковский.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part03",
+          "field": "封面",
+          "span": "L267",
+          "quote": "Обложка—А. М. Родченко.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part03",
+          "field": "篇目",
+          "span": "L265",
+          "quote": "Из поэмы „Октябрь“.—В. Маяковский. Записная книжка Лефа. Бое- вая тревога.—Н. Асеев. 60 дней без службы.—В. Шкловский. Дерби.— П. Незнамов. Ритм и синтаксис.—О. Брик. Литературный опыт (эссе) в его формальном окружении.—Владимир Б.Шкловский.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part03",
+          "field": "印数",
+          "span": "L275",
+          "quote": "Главлит № 92398.Гиз № 20769. Тираж 3000.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "published_by",
+          "target": "institution/gosizdat",
+          "note": "由俄罗斯联邦国家出版社（Госиздат）出版"
+        },
+        {
+          "predicate": "part_of",
+          "target": "publication/lef",
+          "note": "为《新列夫》（Новый ЛЕФ）杂志的一期"
+        },
+        {
+          "predicate": "has_part",
+          "target": "publication/zapisnaya-knizhka-lefa",
+          "note": "本期收录罗德琴科《列夫笔记》"
+        },
+        {
+          "predicate": "has_part",
+          "target": "publication/jazz-band-article",
+          "note": "本期收录布里克《爵士乐队》"
+        },
+        {
+          "predicate": "has_part",
+          "target": "publication/ritm-i-sintaksis",
+          "note": "本期收录布里克《节奏与句法》"
+        }
+      ]
+    },
+    {
+      "slug": "zapisnaya-knizhka-lefa",
+      "title_zh": "《列夫笔记》",
+      "name_en": "Zapisnaya Knizhka Lefa (LEF Notebook)",
+      "type": "publication",
+      "sub_type": "series",
+      "aliases": [
+        "Записная книжка Лефа",
+        "LEF Notebook"
+      ],
+      "location": "莫斯科",
+      "description_zh": "罗德琴科在《新列夫》上连载的《列夫笔记》专栏。1927 年第 6 期一篇谈摄影视角、实验摄影与无线电的纪律，也谈他为《联共（布）党史》所作照片海报、在无产阶级文化协会工作室把学员从绘画转向俱乐部家具与设备设计，以及艺术界对新事物的抵触。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "亚历山大·罗德琴科"
+        },
+        {
+          "field": "载体",
+          "value": "《新列夫》杂志专栏"
+        },
+        {
+          "field": "主题",
+          "value": "摄影视角、实验摄影、生产工作、俱乐部设备设计"
+        },
+        {
+          "field": "本期",
+          "value": "1927 年第 6 期"
+        }
+      ],
+      "context": "本段为罗德琴科的随笔式专栏，记录他在摄影、教学与生产设计之间的实践与对艺术体制的批评，是理解列夫“生产艺术”主张的现场文本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对专栏作者、载体、主题与具体实践有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "novyi-lef-1927-no6-part01",
+          "field": "摄影观",
+          "span": "L96",
+          "quote": "Говорят: „надоели снимки Родченко— все сверху вниз да сни- зy вверх“.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part01",
+          "field": "摄影观",
+          "span": "L116",
+          "quote": "Интересно заниматься экспериментальной фотографией.. Но сколько в фото эстетики,—прямо сказать 90%.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part01",
+          "field": "生产实践",
+          "span": "L166",
+          "quote": "В своих плакатах „История ВКП(б)“ я пользовался почти исклю- чительно фотографиями. Плакаты я делал для Комакадемии.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part01",
+          "field": "教学",
+          "span": "L184",
+          "quote": "Второй год я преподаю в мастерской ИЗО Пролеткульта... Пе- ревел ребят с изо-работы на проектировку и моделировку мебели и оборудования клубов.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/alexander-rodchenko",
+          "note": "专栏由罗德琴科撰写"
+        },
+        {
+          "predicate": "part_of",
+          "target": "publication/novyi-lef-1927-no6",
+          "note": "载于《新列夫》1927 年第 6 期"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/production-art",
+          "note": "专栏以摄影与俱乐部设备设计等生产工作为主题"
+        }
+      ]
+    },
+    {
+      "slug": "jazz-band-article",
+      "title_zh": "《爵士乐队》",
+      "name_en": "Jazz-Band (article)",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": [
+        "Джаз-банд",
+        "Jazz-Band"
+      ],
+      "location": "莫斯科",
+      "description_zh": "布里克（署名 О. Б.）发表于《新列夫》1927 年第 6 期的《爵士乐队》一文。文章把“室内＝减、群众＝加”作为评判标准，认为爵士乐队因其群众性而成为新音乐文化的必要形式，并以音色—广场音乐取代室内调性音乐。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "奥西普·布里克（署名 О. Б.）"
+        },
+        {
+          "field": "载体",
+          "value": "《新列夫》1927 年第 6 期"
+        },
+        {
+          "field": "核心主张",
+          "value": "群众性即正面价值；爵士乐队是新音乐文化的开端"
+        }
+      ],
+      "context": "本段讨论列夫对群众文化与“室内/广场”二分的态度，把爵士乐队纳入生产艺术与日常生活改造的论争。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对作者署名、载体、核心主张与音乐形式分析有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "novyi-lef-1927-no6-part01",
+          "field": "核心主张",
+          "span": "L373",
+          "quote": "Для нас плюсы и минусы распределяются иначе, чем у буржуаз- ных эстетиков. Камерное для нас минус, массовое для нас плюс. Джаз-банд, именно потому что он массовый, является для нас новой нужной формой музыкальной культуры.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part01",
+          "field": "音乐形式",
+          "span": "L383",
+          "quote": "Джаз-банд резко и решительно порвал с принципами камерно- тональной музыки и дал образцы музыки тембрально-площадной.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part01",
+          "field": "立场",
+          "span": "L391",
+          "quote": "Джаз-банд является для нас не только признаком буржуазного разложения, но началом новой музыкальной культуры.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/osip-brik",
+          "note": "文章署名 О. Б.，即奥西普·布里克"
+        },
+        {
+          "predicate": "part_of",
+          "target": "publication/novyi-lef-1927-no6",
+          "note": "载于《新列夫》1927 年第 6 期"
+        }
+      ]
+    },
+    {
+      "slug": "ritm-i-sintaksis",
+      "title_zh": "《节奏与句法》",
+      "name_en": "Rhythm and Syntax",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": [
+        "Ритм и синтаксис",
+        "Ritm i sintaksis"
+      ],
+      "location": "莫斯科",
+      "description_zh": "布里克在《新列夫》连载的诗学论文《节奏与句法》。文章以“切断”（пресечение）为节奏与句法共同的基本标志，主张节奏—句法平行不是装饰，而是更深层的诗语结构；并以俄语重音特性解释四音步抑扬格的演化。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "奥西普·布里克"
+        },
+        {
+          "field": "载体",
+          "value": "《新列夫》1927 年第 6 期"
+        },
+        {
+          "field": "核心术语",
+          "value": "пресечение（切断）"
+        },
+        {
+          "field": "核心命题",
+          "value": "节奏切分与句法切分共同构成诗语结构"
+        }
+      ],
+      "context": "本段是列夫形式主义诗学的代表文本，讨论节奏与句法的关系，属于该刊理论版面。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对作者、载体、核心术语与论证命题有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "novyi-lef-1927-no6-part02",
+          "field": "核心术语",
+          "span": "L404",
+          "quote": "Пресеченье является одним из основных признаков ритмического построения.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part02",
+          "field": "核心命题",
+          "span": "L408",
+          "quote": "Система пресечений составляет признак не только ритмического движения, но и движения синтаксического.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "novyi-lef-1927-no6-part02",
+          "field": "论证",
+          "span": "L440",
+          "quote": "Однако эти факты являются только внешним проявлением более глубокой ритмико-синтаксической структуры.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/osip-brik",
+          "note": "文章署名 О. Брик"
+        },
+        {
+          "predicate": "part_of",
+          "target": "publication/novyi-lef-1927-no6",
+          "note": "载于《新列夫》1927 年第 6 期"
+        }
+      ]
+    }
+  ]
+}

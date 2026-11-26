@@ -1,0 +1,7 @@
+# 证据：wodeco-1960
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-wodeco-1960-001 | units/event/wodeco-1960 | 时间地点与规模 | designing-modern-japan-2022 | L1599 | In 1960, some four hundred Japanese and foreign designers, architects and critics explored design’s purpose at the World Design Conference (WoDeCo), a three-day conference in Tokyo. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-wodeco-1960-002 | units/event/wodeco-1960 | 参与者与议题 | designing-modern-japan-2022 | L1599 | Prominent American and European designers like Saul Bass, Walter Landau and Max Huber, invited through Japanese designers’ and architects’ active networking in the United States and Europe, joined Japanese design figures like Akashi, Kenmochi and Kamekura and architectural luminaries like Tange and Sakakura Junzō (1901–1969) for discussions around designers’ responsibilities towards humanity, rather than the practicalities of working as a designer | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-wodeco-1960-003 | units/event/wodeco-1960 | 与奥运会的关联 | designing-modern-japan-2022 | L1613 | incorporate the new theories of practice around visual communication (shikaku dentatsu) that they had discussed with overseas colleagues at the WoDeCo | source_claim | book_designing-modern-japan-2022 | — |

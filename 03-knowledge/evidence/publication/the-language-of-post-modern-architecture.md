@@ -1,0 +1,7 @@
+# 证据：the-language-of-post-modern-architecture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-the-language-of-post-modern-architecture-001 | units/publication/the-language-of-post-modern-architecture | 书目 | thinking-through-craft-2007 | L589 | In his most influential book, The Language of Post-Modern Architecture (1977), Jencks described the efect that could be realized through what he called “double coding.” | bibliographic_fact | book_thinking-through-craft-2007 | — |
+| evd-the-language-of-post-modern-architecture-002 | units/publication/the-language-of-post-modern-architecture | 双重编码 | thinking-through-craft-2007 | L589 | Jencks explained that “Post-modern architecture is doubly-coded, half-Modern and halfconventional, in its attempt to communicate with both the public and a concerned minority, usually architects,” | source_claim | book_thinking-through-craft-2007 | — |
+| evd-the-language-of-post-modern-architecture-003 | units/publication/the-language-of-post-modern-architecture | 精英与公众的断裂 | thinking-through-craft-2007 | L589 | noting that unlike a traditional society, in which “the architect, craftsman, and public implicitly understand the same meanings in buildings,” there is in contemporary culture an “inevitable disjunction between the elites who create the environment and the various publics that inhabit and use it.” | source_claim | book_thinking-through-craft-2007 | — |

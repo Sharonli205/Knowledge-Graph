@@ -1,0 +1,8 @@
+# 证据：dependent-houses
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-dependent-houses-001 | units/event/dependent-houses | 1946 年指示与数量 | designing-modern-japan-2022 | L1157 | In January 1946, at the height of the domestic housing crisis, scap authorities directed the Japanese government to design, build and furnish 20,000 houses for married Occupation oficers. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-dependent-houses-002 | units/event/dependent-houses | iari 家具 | designing-modern-japan-2022 | L1157 | A team from the iari designed the houses’ furnishings: 38 pieces of simple, American-style wooden furniture. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-dependent-houses-003 | units/event/dependent-houses | 标准化意义 | designing-modern-japan-2022 | L1179 | Ultimately, however, the dh contracts would be credited with familiarizing even small manufacturers with the standardization, rationalization of production methods and simple products idealized by pre-war modernists and legislated by the wartime government. | interpretive_claim | book_designing-modern-japan-2022 | — |
+| evd-dependent-houses-004 | units/event/dependent-houses | 从业者回忆 | designing-modern-japan-2022 | L1175 | While the furniture was meant for temporary use by the occupying forces, its style was contemporary, its build durable and it made a great impact on the manufacturing industry, so it should be commemorated by our nation’s furniture and manufacturing industries. | source_claim | book_designing-modern-japan-2022 | — |

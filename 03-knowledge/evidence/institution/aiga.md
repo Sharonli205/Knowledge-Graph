@@ -1,0 +1,11 @@
+# 证据：aiga
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-aiga-001 | units/institution/aiga | 成立 | ch17 | L630 | 一小部分在字体艺术、海报艺术、书本设计领域的领军人物和一些印刷厂的老板联合起来，1914年在纽约一起建立了美国平面设计协会(AIGA)。 | basic_fact | book_world-design-history | — |
+| evd-aiga-002 | units/institution/aiga | 宗旨 | ch17 | L630 | 美国平面设计协会计划要通过一个大项目提升字体艺术的水平，这个项目包括出版、排版、参与国内外印刷艺术展。 | basic_fact | book_world-design-history | — |
+| evd-aiga-003 | units/institution/aiga | 筹备发起人 | web-wikipedia-aiga | Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19 | In 1911, Frederic Goudy, Alfred Stieglitz, and W. A. Dwiggins came together to discuss the creation of an organization that was committed to individuals passionate about communication design. | basic_fact | wikimedia | 2026-11-19 |
+| evd-aiga-004 | units/institution/aiga | 成立宣布 | web-wikipedia-aiga | Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19 | During the eighth annual exhibition of “The Books of the Year” on November 12, 1913, John G. Agar, president of the National Arts Club, announced the formation of The American Institute of Graphic Arts. | basic_fact | wikimedia | 2026-11-19 |
+| evd-aiga-005 | units/institution/aiga | 筹委会与正式成立 | web-wikipedia-aiga | Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19 | The committee formed included Charles DeKay and William B. Howland and officially formed the American Institute of Graphic Arts in 1914. | basic_fact | wikimedia | 2026-11-19 |
+| evd-aiga-006 | units/institution/aiga | 首任主席 | web-wikipedia-aiga | Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19 | Howland, publisher and editor of The Outlook, was elected president. | basic_fact | wikimedia | 2026-11-19 |
+| evd-aiga-007 | units/institution/aiga | 2005年改名 | web-wikipedia-aiga | Wikipedia: American Institute of Graphic Arts, 首段；accessed 2026-11-19 | In 2005, AIGA changed its name to "AIGA, the professional association for design", dropping the "American Institute of Graphic Arts" to welcome all design disciplines. | basic_fact | wikimedia | 2026-11-19 |

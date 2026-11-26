@@ -1,0 +1,7 @@
+原始文件: /Users/sharon/Desktop/ Vkhutemas  1/Конструктивизм -- Алексей Ган -- 1922 -- Тверское изд-во -- cf1ff221a6aaa656c44258b5ba8b9ab2 -- Anna’s Archive.pdf
+原文页码范围：p.21–p.40
+题名: Конструктивизм
+语言/参数: ru / cyrillic / is_ocr=True
+拆分方式: 解析分段
+work_id: konstruktivizm-1922-gan
+source-id: konstruktivizm-1922-gan-part02

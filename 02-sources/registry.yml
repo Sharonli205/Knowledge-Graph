@@ -1,0 +1,2679 @@
+# KDS 来源登记
+# 同书不同章节共用 work_id 与 independence_group。
+sources:
+  ch01:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch01/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 24913
+    sha256_16: "866d247a6f1ee26f"
+    title_zh: "5第1章史前时代"
+    volume: "I"
+    chapter: 1
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch02:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch02/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 54791
+    sha256_16: "e35891270898f697"
+    title_zh: "6第2章早期文明"
+    volume: "I"
+    chapter: 2
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch03:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch03/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 34359
+    sha256_16: "20f5d678a2a678ae"
+    title_zh: "第3章 古典时期和早期拜占庭"
+    volume: "I"
+    chapter: 3
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch04:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch04/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 53617
+    sha256_16: "2c3dbe3a540f9302"
+    title_zh: "第4章 中世纪欧洲和伊斯兰世界"
+    volume: "I"
+    chapter: 4
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch05:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch05/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 47311
+    sha256_16: "11dbabb9075c4299"
+    title_zh: "第5章亚洲、非洲和美洲"
+    volume: "I"
+    chapter: 5
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch06:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch06/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 131870
+    sha256_16: "9754a4d6b25a5473"
+    title_zh: "第6章 欧洲文艺复兴与奥斯曼帝国"
+    volume: "I"
+    chapter: 6
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch07:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch07/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 82957
+    sha256_16: "bdcebddf7e24e124"
+    title_zh: "第7章文化的交汇"
+    volume: "I"
+    chapter: 7
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch08:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch08/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 119873
+    sha256_16: "d07a208ba57edfeb"
+    title_zh: "第8章 欧洲与美国的工业革命"
+    volume: "I"
+    chapter: 8
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch09:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch09/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 71386
+    sha256_16: "3a4fc1f141188a46"
+    title_zh: "第9章博览会时代：英国"
+    volume: "I"
+    chapter: 9
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch10:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch10/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 98794
+    sha256_16: "fa3af319583fef56"
+    title_zh: "第10章手工艺理想与艺术运动：英国及其他地区"
+    volume: "I"
+    chapter: 10
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch11:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch11/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 97407
+    sha256_16: "536746829dd0cbf2"
+    title_zh: "第11章 博览会时代：英国之外的欧洲"
+    volume: "I"
+    chapter: 11
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch12:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch12/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 156479
+    sha256_16: "604056e6d272c6c2"
+    title_zh: "第12章 新艺术和装饰的冲动"
+    volume: "I"
+    chapter: 12
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch13:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch13/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 202386
+    sha256_16: "69bb164d7ce64f26"
+    title_zh: "第13章美国"
+    volume: "I"
+    chapter: 13
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch14:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch14/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 105057
+    sha256_16: "b5dfdc86ad7fd145"
+    title_zh: "第14章 加拿大、澳大利亚和新西兰"
+    volume: "I"
+    chapter: 14
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch15:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch15/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 92656
+    sha256_16: "ed8d6bbeeed520b0"
+    title_zh: "第15章其他各个地区的初步工业化"
+    volume: "I"
+    chapter: 15
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch16:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch16/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 67387
+    sha256_16: "0258ab40ad7034f0"
+    title_zh: "第16章亚非地区及前工业化国家"
+    volume: "I"
+    chapter: 16
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch17:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch17/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 179512
+    sha256_16: "de72d4e133569498"
+    title_zh: "第17章 欧美现代设计"
+    volume: "I"
+    chapter: 17
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch18:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch18/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 96432
+    sha256_16: "0cad8f65a8a510c6"
+    title_zh: "第18章 先锋派的艺术与文学"
+    volume: "I"
+    chapter: 18
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch19:
+    kind: "text"
+    path: "02-sources/world-design-history/vol1/ch19/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 25973
+    sha256_16: "65e2f2389800c5e1"
+    title_zh: "第19章第一次世界大战"
+    volume: "I"
+    chapter: 19
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch20:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch20/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 92751
+    sha256_16: "21bb1af08f31f165"
+    title_zh: "第20章苏联"
+    volume: "II"
+    chapter: 20
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch21:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch21/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 128415
+    sha256_16: "fc2665d164f9ee20"
+    title_zh: "第21章魏玛德国"
+    volume: "II"
+    chapter: 21
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch22:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch22/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 100060
+    sha256_16: "f26bbb8c167d45d5"
+    title_zh: "第22章法国"
+    volume: "II"
+    chapter: 22
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch23:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch23/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 115467
+    sha256_16: "8be8ed9348fc60eb"
+    title_zh: "第23章英国"
+    volume: "II"
+    chapter: 23
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch24:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch24/full.md"
+    original_path: "02-sources/world-design-history/vol2/ch24/99afb504-4afa-412f-8532-9e7beb76a41b_origin.pdf"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 210159
+    sha256_16: "1a12a9d583a1a327"
+    title_zh: "第24章西欧与南欧"
+    volume: "II"
+    chapter: 24
+    source_note: "含 PDF + Markdown + JSON"
+  ch25:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch25/full.md"
+    original_path: "02-sources/world-design-history/vol2/ch25/b95117d6-dfb9-4746-b14e-c77cfb91c7e1_origin.pdf"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 214922
+    sha256_16: "22f0b3658ee2d047"
+    title_zh: "第25章中欧和东欧"
+    volume: "II"
+    chapter: 25
+    source_note: "含 PDF + Markdown + JSON"
+  ch26:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch26/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 92664
+    sha256_16: "3d56a1124977428c"
+    title_zh: "第26章 斯堪的纳维亚"
+    volume: "II"
+    chapter: 26
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch27:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch27/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 199264
+    sha256_16: "489c2c0a244cc9a4"
+    title_zh: "第27章意大利、德国、苏联和葡萄牙"
+    volume: "II"
+    chapter: 27
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch28:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch28/full.md"
+    original_path: "02-sources/world-design-history/vol2/ch28/24d6a1c6-315d-4744-be76-1ab07d75c051_origin.pdf"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 324753
+    sha256_16: "ad2e411877f39f02"
+    title_zh: "第28章美国"
+    volume: "II"
+    chapter: 28
+    source_note: "含 PDF + Markdown + JSON"
+  ch29:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch29/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 203239
+    sha256_16: "9679a32e9c2093cc"
+    title_zh: "第29章 拉丁美洲：古巴、墨西哥和巴西"
+    volume: "II"
+    chapter: 29
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch30:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch30/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 138298
+    sha256_16: "ca9facefe979466a"
+    title_zh: "第30章 拉丁美洲：智利、阿根廷"
+    volume: "II"
+    chapter: 30
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch31:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch31/full.md"
+    original_path: "02-sources/world-design-history/vol2/ch31/178e29a4-580f-4078-a195-78d96b83231d_origin.pdf"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 230067
+    sha256_16: "c57657678cbe4e06"
+    title_zh: "第31章英联邦国家：加拿大、澳大利亚和新西兰"
+    volume: "II"
+    chapter: 31
+    source_note: "含 PDF + Markdown + JSON"
+  ch32:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch32/full.md"
+    original_path: "02-sources/world-design-history/vol2/ch32/332ccb01-be87-47b3-bceb-9f3c3ace32b9_origin.pdf"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 248182
+    sha256_16: "8c6ad4887283d20c"
+    title_zh: "第32章 近东及中东地区"
+    volume: "II"
+    chapter: 32
+    source_note: "含 PDF + Markdown + JSON"
+  ch33:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch33/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 144098
+    sha256_16: "7b912dfda14fe222"
+    title_zh: "第33章非洲"
+    volume: "II"
+    chapter: 33
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch34:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch34/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 82474
+    sha256_16: "687e53acc87eb0dc"
+    title_zh: "第34章 亚洲：印度、缅甸及其他地区"
+    volume: "II"
+    chapter: 34
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch35:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch35/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 88309
+    sha256_16: "b9e181e280091ab9"
+    title_zh: "第35章亚洲：中国和暹罗"
+    volume: "II"
+    chapter: 35
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch36:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch36/full.md"
+    original_path: "—"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 153384
+    sha256_16: "4085d12d3b59e444"
+    title_zh: "第36章亚洲：日本"
+    volume: "II"
+    chapter: 36
+    source_note: "仅 Markdown + JSON；无 PDF/images"
+  ch37:
+    kind: "text"
+    path: "02-sources/world-design-history/vol2/ch37/full.md"
+    original_path: "02-sources/world-design-history/vol2/ch37/96f3ccf4-620f-40fd-bad5-07c69cd94cdc_origin.pdf"
+    work_id: "world-design-history"
+    independence_group: "book_world-design-history"
+    bytes: 244568
+    sha256_16: "afc3e5fe26a46064"
+    title_zh: "第37章二战时期"
+    volume: "II"
+    chapter: 37
+    source_note: "含 PDF + Markdown + JSON"
+
+# Vkhutemas 解析成果（2026-11-14 导入）
+  bookreview-bokov-avant-garde-as-method:
+    kind: "text"
+    path: "02-sources/vkhutemas/bookreview-bokov-avant-garde-as-method/bookreview-bokov-avant-garde-as-method/full.md"
+    original_path: "—"
+    work_id: "bookreview-bokov-avant-garde-as-method"
+    independence_group: "independent_article"
+    bytes: 7518
+    sha256_16: "4c7fbd05fce62638"
+    title_zh: "Bokov《先锋派作为方法》书评"
+    chapter: 1
+    source_note: "ru / OCR=True；整篇；无 PDF/images；图片留在原解析目录"
+  da-01-rgali-f681-catalog-clues:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-01-rgali-f681-catalog-clues/da-01-rgali-f681-catalog-clues/full.md"
+    original_path: "—"
+    work_id: "da-01-rgali-f681-catalog-clues"
+    independence_group: "independent_archive"
+    bytes: 10312
+    sha256_16: "6d1933015988b506"
+    title_zh: "呼捷马斯 RGALI 第 681 全宗检索线索"
+    chapter: 1
+    source_note: "ch / OCR=True；整篇；无 PDF/images；图片留在原解析目录"
+  da-02-05-krutikov-flying-city:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-02-05-krutikov-flying-city/da-02-05-krutikov-flying-city/full.md"
+    original_path: "—"
+    work_id: "da-02-05-krutikov-flying-city"
+    independence_group: "independent_archive"
+    bytes: 1485
+    sha256_16: "b59bb79d44dece52"
+    title_zh: "克鲁季科夫飞行城市交通舱线索"
+    chapter: 1
+    source_note: "ch / OCR=True；整篇；无 PDF/images；图片留在原解析目录"
+  da-02-06-leonidov-lenin-institute-1927:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-02-06-leonidov-lenin-institute-1927/da-02-06-leonidov-lenin-institute-1927/full.md"
+    original_path: "—"
+    work_id: "da-02-06-leonidov-lenin-institute-1927"
+    independence_group: "independent_archive"
+    bytes: 4971
+    sha256_16: "252e7e62ad55c31d"
+    title_zh: "列奥尼多夫列宁学院图纸（1927）"
+    chapter: 1
+    source_note: "ru / OCR=True；整篇；无 PDF/images；图片留在原解析目录"
+  da-02-07-student-works-catalog:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-02-07-student-works-catalog/da-02-07-student-works-catalog/full.md"
+    original_path: "—"
+    work_id: "da-02-07-student-works-catalog"
+    independence_group: "independent_archive"
+    bytes: 5061
+    sha256_16: "a5040a06934c9624"
+    title_zh: "呼捷马斯学生作品馆藏图录检索结果"
+    chapter: 1
+    source_note: "ch / OCR=False；整篇；无 PDF/images；图片留在原解析目录"
+  da-03-space-course-models-1927:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-03-space-course-models-1927/da-03-space-course-models-1927/full.md"
+    original_path: "—"
+    work_id: "da-03-space-course-models-1927"
+    independence_group: "independent_archive"
+    bytes: 5065
+    sha256_16: "d2e7b95790cef610"
+    title_zh: "空间课程教学模型展览照片"
+    chapter: 1
+    source_note: "ru / OCR=True；整篇；无 PDF/images；图片留在原解析目录"
+  da-04-tretyakov-pushkin-museum-search:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-04-tretyakov-pushkin-museum-search/da-04-tretyakov-pushkin-museum-search/full.md"
+    original_path: "—"
+    work_id: "da-04-tretyakov-pushkin-museum-search"
+    independence_group: "independent_archive"
+    bytes: 24480
+    sha256_16: "14d9ca861e653324"
+    title_zh: "特列季亚科夫与普希金博物馆原件检索"
+    chapter: 1
+    source_note: "ch / OCR=False；整篇；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part01/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 43358
+    sha256_16: "0d245d4c29746440"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part02/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 22260
+    sha256_16: "2c3c9ecb3964fb1f"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part03/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10053
+    sha256_16: "f9cdca23324fc3e5"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part04:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part04/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9855
+    sha256_16: "3e297a34ac2bd673"
+    title_zh: "解析分段 p.61–80"
+    chapter: 4
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part05:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part05/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9987
+    sha256_16: "9ac07a5f29dabc9b"
+    title_zh: "解析分段 p.81–100"
+    chapter: 5
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part06:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part06/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10453
+    sha256_16: "8fa32ac3c8c59ec7"
+    title_zh: "解析分段 p.101–120"
+    chapter: 6
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part07:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part07/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10317
+    sha256_16: "56f01a13e4039e7a"
+    title_zh: "解析分段 p.121–140"
+    chapter: 7
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part08:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part08/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10393
+    sha256_16: "54ec36eeb988d664"
+    title_zh: "解析分段 p.141–160"
+    chapter: 8
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part09:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part09/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10024
+    sha256_16: "bb4e5d83487d2f62"
+    title_zh: "解析分段 p.161–180"
+    chapter: 9
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part10:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part10/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10099
+    sha256_16: "a4ade31fddb5f926"
+    title_zh: "解析分段 p.181–200"
+    chapter: 10
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part11:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part11/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9670
+    sha256_16: "442e03ef97fb4b94"
+    title_zh: "解析分段 p.201–220"
+    chapter: 11
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part12:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part12/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9889
+    sha256_16: "71fdf0b114516783"
+    title_zh: "解析分段 p.221–240"
+    chapter: 12
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part13:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part13/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10568
+    sha256_16: "9ddf9c21970e7fc6"
+    title_zh: "解析分段 p.241–260"
+    chapter: 13
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part14:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part14/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10384
+    sha256_16: "366a44ca455a9d18"
+    title_zh: "解析分段 p.261–280"
+    chapter: 14
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part15:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part15/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10368
+    sha256_16: "9db2939b7dd32081"
+    title_zh: "解析分段 p.281–300"
+    chapter: 15
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part16:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part16/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9727
+    sha256_16: "fa920e2bf8ae81be"
+    title_zh: "解析分段 p.301–320"
+    chapter: 16
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part17:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part17/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9878
+    sha256_16: "15eac60f3efba651"
+    title_zh: "解析分段 p.321–340"
+    chapter: 17
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part18:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part18/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9827
+    sha256_16: "0e13aa1eb91d6314"
+    title_zh: "解析分段 p.341–360"
+    chapter: 18
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part19:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part19/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10293
+    sha256_16: "a7b4d3f9c5991f26"
+    title_zh: "解析分段 p.361–380"
+    chapter: 19
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part20:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part20/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10456
+    sha256_16: "a42517fcffe60a1c"
+    title_zh: "解析分段 p.381–400"
+    chapter: 20
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part21:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part21/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10298
+    sha256_16: "225ab55350364d48"
+    title_zh: "解析分段 p.401–420"
+    chapter: 21
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part22:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part22/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 10298
+    sha256_16: "feb91ddf731af93b"
+    title_zh: "解析分段 p.421–440"
+    chapter: 22
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part23:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part23/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9217
+    sha256_16: "2ab40607861d2fb2"
+    title_zh: "解析分段 p.441–460"
+    chapter: 23
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part24:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part24/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9835
+    sha256_16: "b93fefbc830f046f"
+    title_zh: "解析分段 p.461–480"
+    chapter: 24
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-05-cca-vkhutemas-photos-470-part25:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-05-cca-vkhutemas-photos-470/da-05-cca-vkhutemas-photos-470-part25/full.md"
+    original_path: "—"
+    work_id: "da-05-cca-vkhutemas-photos-470"
+    independence_group: "book_da-05-cca-vkhutemas-photos-470"
+    bytes: 9897
+    sha256_16: "86b0f09f852304dd"
+    title_zh: "解析分段 p.481–499"
+    chapter: 25
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-06-getty-archive-guide-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-06-getty-archive-guide/da-06-getty-archive-guide-part01/full.md"
+    original_path: "—"
+    work_id: "da-06-getty-archive-guide"
+    independence_group: "book_da-06-getty-archive-guide"
+    bytes: 18407
+    sha256_16: "5c76a928ac0f64d3"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-06-getty-archive-guide-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-06-getty-archive-guide/da-06-getty-archive-guide-part02/full.md"
+    original_path: "—"
+    work_id: "da-06-getty-archive-guide"
+    independence_group: "book_da-06-getty-archive-guide"
+    bytes: 45843
+    sha256_16: "3b238496948f7c6b"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-06-getty-archive-guide-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-06-getty-archive-guide/da-06-getty-archive-guide-part03/full.md"
+    original_path: "—"
+    work_id: "da-06-getty-archive-guide"
+    independence_group: "book_da-06-getty-archive-guide"
+    bytes: 43571
+    sha256_16: "968b886f3ef3e2dc"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-06-getty-archive-guide-part04:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-06-getty-archive-guide/da-06-getty-archive-guide-part04/full.md"
+    original_path: "—"
+    work_id: "da-06-getty-archive-guide"
+    independence_group: "book_da-06-getty-archive-guide"
+    bytes: 41646
+    sha256_16: "5488e3b646d2b0f5"
+    title_zh: "解析分段 p.61–80"
+    chapter: 4
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  da-06-getty-archive-guide-part05:
+    kind: "text"
+    path: "02-sources/vkhutemas/da-06-getty-archive-guide/da-06-getty-archive-guide-part05/full.md"
+    original_path: "—"
+    work_id: "da-06-getty-archive-guide"
+    independence_group: "book_da-06-getty-archive-guide"
+    bytes: 11525
+    sha256_16: "d38d7f8b40247997"
+    title_zh: "解析分段 p.81–84"
+    chapter: 5
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  iskusstvo-i-proizvodstvo-1922-arvatov-ch01:
+    kind: "text"
+    path: "02-sources/vkhutemas/iskusstvo-i-proizvodstvo-1922-arvatov/iskusstvo-i-proizvodstvo-1922-arvatov-ch01/full.md"
+    original_path: "—"
+    work_id: "iskusstvo-i-proizvodstvo-1922-arvatov"
+    independence_group: "book_iskusstvo-i-proizvodstvo-1922-arvatov"
+    bytes: 37209
+    sha256_16: "e0f158019ca0ba86"
+    title_zh: "2. Искусство и Октябрьская революция."
+    chapter: 1
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  iskusstvo-i-proizvodstvo-1922-arvatov-ch02:
+    kind: "text"
+    path: "02-sources/vkhutemas/iskusstvo-i-proizvodstvo-1922-arvatov/iskusstvo-i-proizvodstvo-1922-arvatov-ch02/full.md"
+    original_path: "—"
+    work_id: "iskusstvo-i-proizvodstvo-1922-arvatov"
+    independence_group: "book_iskusstvo-i-proizvodstvo-1922-arvatov"
+    bytes: 13392
+    sha256_16: "9d197cd926b27c03"
+    title_zh: "3. Производственное искусство и ЛЕФ."
+    chapter: 2
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  iskusstvo-i-proizvodstvo-1922-arvatov-ch03:
+    kind: "text"
+    path: "02-sources/vkhutemas/iskusstvo-i-proizvodstvo-1922-arvatov/iskusstvo-i-proizvodstvo-1922-arvatov-ch03/full.md"
+    original_path: "—"
+    work_id: "iskusstvo-i-proizvodstvo-1922-arvatov"
+    independence_group: "book_iskusstvo-i-proizvodstvo-1922-arvatov"
+    bytes: 18794
+    sha256_16: "ab117dc657ad3e4a"
+    title_zh: "1. Методология."
+    chapter: 3
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  iskusstvo-i-proizvodstvo-1922-arvatov-ch04:
+    kind: "text"
+    path: "02-sources/vkhutemas/iskusstvo-i-proizvodstvo-1922-arvatov/iskusstvo-i-proizvodstvo-1922-arvatov-ch04/full.md"
+    original_path: "—"
+    work_id: "iskusstvo-i-proizvodstvo-1922-arvatov"
+    independence_group: "book_iskusstvo-i-proizvodstvo-1922-arvatov"
+    bytes: 11392
+    sha256_16: "32872db7a37bd513"
+    title_zh: "3. Сотрудничество в искусстве."
+    chapter: 4
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  iskusstvo-i-proizvodstvo-1922-arvatov-ch05:
+    kind: "text"
+    path: "02-sources/vkhutemas/iskusstvo-i-proizvodstvo-1922-arvatov/iskusstvo-i-proizvodstvo-1922-arvatov-ch05/full.md"
+    original_path: "—"
+    work_id: "iskusstvo-i-proizvodstvo-1922-arvatov"
+    independence_group: "book_iskusstvo-i-proizvodstvo-1922-arvatov"
+    bytes: 24165
+    sha256_16: "171a2ed6a55aa985"
+    title_zh: "4. Идеология художников."
+    chapter: 5
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  iskusstvo-i-proizvodstvo-1922-arvatov-ch06:
+    kind: "text"
+    path: "02-sources/vkhutemas/iskusstvo-i-proizvodstvo-1922-arvatov/iskusstvo-i-proizvodstvo-1922-arvatov-ch06/full.md"
+    original_path: "—"
+    work_id: "iskusstvo-i-proizvodstvo-1922-arvatov"
+    independence_group: "book_iskusstvo-i-proizvodstvo-1922-arvatov"
+    bytes: 18593
+    sha256_16: "b3d8afe78a924034"
+    title_zh: "5. Искусство и быт."
+    chapter: 6
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  iskusstvo-i-proizvodstvo-1922-arvatov-ch07:
+    kind: "text"
+    path: "02-sources/vkhutemas/iskusstvo-i-proizvodstvo-1922-arvatov/iskusstvo-i-proizvodstvo-1922-arvatov-ch07/full.md"
+    original_path: "—"
+    work_id: "iskusstvo-i-proizvodstvo-1922-arvatov"
+    independence_group: "book_iskusstvo-i-proizvodstvo-1922-arvatov"
+    bytes: 29623
+    sha256_16: "14c71fc42155611b"
+    title_zh: "6. Изобразительность вискусстве."
+    chapter: 7
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  konstruktivizm-1922-gan-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/konstruktivizm-1922-gan/konstruktivizm-1922-gan-part01/full.md"
+    original_path: "—"
+    work_id: "konstruktivizm-1922-gan"
+    independence_group: "book_konstruktivizm-1922-gan"
+    bytes: 20206
+    sha256_16: "93049b2a29b9dcdf"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "ru / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  konstruktivizm-1922-gan-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/konstruktivizm-1922-gan/konstruktivizm-1922-gan-part02/full.md"
+    original_path: "—"
+    work_id: "konstruktivizm-1922-gan"
+    independence_group: "book_konstruktivizm-1922-gan"
+    bytes: 52144
+    sha256_16: "1f11107e14936a65"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "ru / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  konstruktivizm-1922-gan-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/konstruktivizm-1922-gan/konstruktivizm-1922-gan-part03/full.md"
+    original_path: "—"
+    work_id: "konstruktivizm-1922-gan"
+    independence_group: "book_konstruktivizm-1922-gan"
+    bytes: 47350
+    sha256_16: "4620656c82e3c435"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "ru / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  konstruktivizm-1922-gan-part04:
+    kind: "text"
+    path: "02-sources/vkhutemas/konstruktivizm-1922-gan/konstruktivizm-1922-gan-part04/full.md"
+    original_path: "—"
+    work_id: "konstruktivizm-1922-gan"
+    independence_group: "book_konstruktivizm-1922-gan"
+    bytes: 37089
+    sha256_16: "1acfe45ed188d9ef"
+    title_zh: "解析分段 p.61–76"
+    chapter: 4
+    source_note: "ru / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-ch01:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-ch01/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 128520
+    sha256_16: "d357e3fc02493ae3"
+    title_zh: "1 NON-UTILITARIAN CONSTRUCTIONS: THE EVOLUTION OF A FORMAL LANGUAGE"
+    chapter: 1
+    source_note: "en / OCR=False；标题识别；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-ch02:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-ch02/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 201496
+    sha256_16: "6cf84ce1189fa584"
+    title_zh: "2 THE REVOLUTIONARY EXPERIENCE: FROM THE STUDIO INTO THE STREET"
+    chapter: 2
+    source_note: "en / OCR=False；标题识别；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-ch03:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-ch03/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 116079
+    sha256_16: "e065414193a77025"
+    title_zh: "4 VKhUTEMAS: THE HIGHER STATEARTISTIC AND TECHNICAL WORKSHOPS"
+    chapter: 3
+    source_note: "en / OCR=False；标题识别；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-ch04:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-ch04/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 86264
+    sha256_16: "da07ed836fc11502"
+    title_zh: "5 THE OBJECT AND THE CONSTRUCTIVIST MICRO-ENVIRONMENT"
+    chapter: 4
+    source_note: "en / OCR=False；标题识别；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-ch05:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-ch05/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 50001
+    sha256_16: "e93e4141f457191e"
+    title_zh: "6 CONFINEMENT:PHOTOMONTAGEAND THE LIMITED DESIGN TASK"
+    chapter: 5
+    source_note: "en / OCR=False；标题识别；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-ch06:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-ch06/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 60884
+    sha256_16: "bfbafcdc5cee6ebc"
+    title_zh: "7 ORGANIC CONSTRUCTION:HARNESSING AN ALTERNATIVE TECHNOLOGY"
+    chapter: 6
+    source_note: "en / OCR=False；标题识别；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-ch07:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-ch07/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 47757
+    sha256_16: "cc2a25081f834389"
+    title_zh: "8 POSTSCRIPT TO RUSSIAN CONSTRUCTIVISM: THE WESTERN DIMENSION"
+    chapter: 7
+    source_note: "en / OCR=False；标题识别；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back08:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back08/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 124427
+    sha256_16: "789fb1f3f5b34ac8"
+    title_zh: "BIOGRAPHICAL SKETCHES"
+    chapter: 8
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back09:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back09/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 1653
+    sha256_16: "d79afca9b10dad43"
+    title_zh: "NOTES TO THE TEXT"
+    chapter: 9
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back10:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back10/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 45769
+    sha256_16: "231f726de4bf5424"
+    title_zh: "NOTES TO CHAPTER ONE"
+    chapter: 10
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back11:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back11/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 31264
+    sha256_16: "2c9e5dec11b67e84"
+    title_zh: "NOTES TO CHAPTER TWO"
+    chapter: 11
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back12:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back12/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 41795
+    sha256_16: "80f61e05a4524fba"
+    title_zh: "NOTES TO CHAPTER THREE"
+    chapter: 12
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back13:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back13/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 46047
+    sha256_16: "f41537907eb6126a"
+    title_zh: "NOTES TO CHAPTER FOUR"
+    chapter: 13
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back14:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back14/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 23227
+    sha256_16: "17ed88c0071ab440"
+    title_zh: "NOTES TO CHAPTER FIVE"
+    chapter: 14
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back15:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back15/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 20159
+    sha256_16: "86cd4c08a433bacb"
+    title_zh: "NOTES TO CHAPTER SIX"
+    chapter: 15
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back16:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back16/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 29179
+    sha256_16: "76e46dc6d4da1e86"
+    title_zh: "NOTES TO CHAPTER SEVEN"
+    chapter: 16
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back17:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back17/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 21652
+    sha256_16: "d50e90dd18c9a443"
+    title_zh: "NOTES TO CHAPTER EIGHT"
+    chapter: 17
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back18:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back18/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 6390
+    sha256_16: "a5cd2a3fdb838339"
+    title_zh: "SELECT BIBLIOGRAPHY"
+    chapter: 18
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back19:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back19/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 51356
+    sha256_16: "f84504d62b1e1581"
+    title_zh: "SECONDARY SOURCES"
+    chapter: 19
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back20:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back20/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 2114
+    sha256_16: "75f7dbd40422d7fa"
+    title_zh: "RUSSIAN AND SOVIET ARTISTIC GROUPS AND EXHIBITIONS"
+    chapter: 20
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  lodder-russian-constructivism-1983-back21:
+    kind: "text"
+    path: "02-sources/vkhutemas/lodder-russian-constructivism-1983/lodder-russian-constructivism-1983-back21/full.md"
+    original_path: "—"
+    work_id: "lodder-russian-constructivism-1983"
+    independence_group: "book_lodder-russian-constructivism-1983"
+    bytes: 59369
+    sha256_16: "d6fc19005622757a"
+    title_zh: "ABBREVIATIONS"
+    chapter: 21
+    source_note: "en / OCR=False；标题识别；书末资料（非正文）；无 PDF/images；图片留在原解析目录"
+  novyi-lef-1927-no6-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/novyi-lef-1927-no6/novyi-lef-1927-no6-part01/full.md"
+    original_path: "—"
+    work_id: "novyi-lef-1927-no6"
+    independence_group: "book_novyi-lef-1927-no6"
+    bytes: 49667
+    sha256_16: "1a8f5468b9f84d91"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "ru / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  novyi-lef-1927-no6-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/novyi-lef-1927-no6/novyi-lef-1927-no6-part02/full.md"
+    original_path: "—"
+    work_id: "novyi-lef-1927-no6"
+    independence_group: "book_novyi-lef-1927-no6"
+    bytes: 79648
+    sha256_16: "4507869957ac280e"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "ru / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  novyi-lef-1927-no6-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/novyi-lef-1927-no6/novyi-lef-1927-no6-part03/full.md"
+    original_path: "—"
+    work_id: "novyi-lef-1927-no6"
+    independence_group: "book_novyi-lef-1927-no6"
+    bytes: 73334
+    sha256_16: "484a00c6b27d366b"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "ru / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part01/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 34528
+    sha256_16: "168cf9767f3cd693"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part02/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 42005
+    sha256_16: "f4233be59f3fddbf"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part03/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 43358
+    sha256_16: "75196dd252c9e74d"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part04:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part04/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 36487
+    sha256_16: "fa127fff5f9009e8"
+    title_zh: "解析分段 p.61–80"
+    chapter: 4
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part05:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part05/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 46281
+    sha256_16: "6a8f858ff12f6888"
+    title_zh: "解析分段 p.81–100"
+    chapter: 5
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part06:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part06/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 44926
+    sha256_16: "5eceff49b2d6c632"
+    title_zh: "解析分段 p.101–120"
+    chapter: 6
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part07:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part07/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 48201
+    sha256_16: "d14083680159a02b"
+    title_zh: "解析分段 p.121–140"
+    chapter: 7
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part08:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part08/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 51731
+    sha256_16: "06c31fd7de82bf6d"
+    title_zh: "解析分段 p.141–160"
+    chapter: 8
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part09:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part09/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 49212
+    sha256_16: "0cabc8423e252669"
+    title_zh: "解析分段 p.161–180"
+    chapter: 9
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part10:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part10/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 51073
+    sha256_16: "8a712bc89d11ac10"
+    title_zh: "解析分段 p.181–200"
+    chapter: 10
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part11:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part11/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 64346
+    sha256_16: "ad19e0ed18952910"
+    title_zh: "解析分段 p.201–220"
+    chapter: 11
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  photographys-orientalism-2007-behdad-part12:
+    kind: "text"
+    path: "02-sources/vkhutemas/photographys-orientalism-2007-behdad/photographys-orientalism-2007-behdad-part12/full.md"
+    original_path: "—"
+    work_id: "photographys-orientalism-2007-behdad"
+    independence_group: "book_photographys-orientalism-2007-behdad"
+    bytes: 27427
+    sha256_16: "d6f0a5d09504c34c"
+    title_zh: "解析分段 p.221–228"
+    chapter: 12
+    source_note: "en / OCR=False；解析分段；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch01:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch01/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 576009
+    sha256_16: "1a902690ce342695"
+    title_zh: "6. Печать и революция, 1922, книга седьмая, с. 343—344."
+    chapter: 1
+    source_note: "ru / OCR=True；标题识别；超大文件，建议二次拆分；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch02:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch02/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 163358
+    sha256_16: "fdab6684adf3adcf"
+    title_zh: "Раздел 2"
+    chapter: 2
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 369484
+    sha256_16: "c5407bd425e4b2be"
+    title_zh: "Глава 3"
+    chapter: 3
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch04:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch04/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 55592
+    sha256_16: "b2f3fe8de5711c08"
+    title_zh: "Глава 5"
+    chapter: 4
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 197167
+    sha256_16: "f9e72aea37f3dd5d"
+    title_zh: "Глава 6"
+    chapter: 5
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 152981
+    sha256_16: "18731f7ee3fe744a"
+    title_zh: "Глава 7"
+    chapter: 6
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 76493
+    sha256_16: "d26582569cd1dfa7"
+    title_zh: "Глава 8"
+    chapter: 7
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 51189
+    sha256_16: "bf08ed4dd04b2f89"
+    title_zh: "Глава 9"
+    chapter: 8
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch09:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch09/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 47278
+    sha256_16: "d63958d7c3716952"
+    title_zh: "Раздел 3"
+    chapter: 9
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10:
+    kind: "text"
+    path: "02-sources/vkhutemas/pionery-sovetskogo-dizaina-1995-khan-magomedov/pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10/full.md"
+    original_path: "—"
+    work_id: "pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    independence_group: "book_pionery-sovetskogo-dizaina-1995-khan-magomedov"
+    bytes: 416832
+    sha256_16: "d5b71dc6418e3520"
+    title_zh: "Глава 2"
+    chapter: 10
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part01/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 29869
+    sha256_16: "2826fad9b6c60e4d"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part02/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 4292
+    sha256_16: "31e846a9689c0988"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part03/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 28216
+    sha256_16: "956e6c349385db33"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part04:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part04/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 79264
+    sha256_16: "4da789766a88b126"
+    title_zh: "解析分段 p.61–80"
+    chapter: 4
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part05:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part05/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 5633
+    sha256_16: "f3d18912379a9efa"
+    title_zh: "解析分段 p.81–100"
+    chapter: 5
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part06:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part06/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 26456
+    sha256_16: "a1ad20f41d32e5e7"
+    title_zh: "解析分段 p.101–120"
+    chapter: 6
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part07:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part07/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 28056
+    sha256_16: "b8d4994be23f060c"
+    title_zh: "解析分段 p.121–140"
+    chapter: 7
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part08:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part08/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 76542
+    sha256_16: "74d6053acbd606dc"
+    title_zh: "解析分段 p.141–160"
+    chapter: 8
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part09:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part09/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 7627
+    sha256_16: "5a493113c9ddf5e0"
+    title_zh: "解析分段 p.161–180"
+    chapter: 9
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part10:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part10/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 43843
+    sha256_16: "712c42efa093adbf"
+    title_zh: "解析分段 p.181–200"
+    chapter: 10
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part11:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part11/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 53890
+    sha256_16: "17a724e45b551d39"
+    title_zh: "解析分段 p.201–220"
+    chapter: 11
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part12:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part12/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 26858
+    sha256_16: "5c772c0b69953d8f"
+    title_zh: "解析分段 p.221–240"
+    chapter: 12
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part13:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part13/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 51208
+    sha256_16: "90428f7ab7c02640"
+    title_zh: "解析分段 p.241–260"
+    chapter: 13
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part14:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part14/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 35125
+    sha256_16: "e50a8c96cfc98b85"
+    title_zh: "解析分段 p.261–280"
+    chapter: 14
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part15:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part15/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 11424
+    sha256_16: "e6b56330256ed92c"
+    title_zh: "解析分段 p.281–300"
+    chapter: 15
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part16:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part16/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 63826
+    sha256_16: "207b0623c29e15d1"
+    title_zh: "解析分段 p.301–320"
+    chapter: 16
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part17:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part17/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 10219
+    sha256_16: "a5f9a2b5ca758508"
+    title_zh: "解析分段 p.321–340"
+    chapter: 17
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part18:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part18/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 17247
+    sha256_16: "ca03b57255160327"
+    title_zh: "解析分段 p.341–360"
+    chapter: 18
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part19:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part19/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 30934
+    sha256_16: "ed3a6954e2703414"
+    title_zh: "解析分段 p.361–380"
+    chapter: 19
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part20:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part20/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 71881
+    sha256_16: "79d875a4adfba795"
+    title_zh: "解析分段 p.381–400"
+    chapter: 20
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  popova-1990-sarabyanov-part21:
+    kind: "text"
+    path: "02-sources/vkhutemas/popova-1990-sarabyanov/popova-1990-sarabyanov-part21/full.md"
+    original_path: "—"
+    work_id: "popova-1990-sarabyanov"
+    independence_group: "book_popova-1990-sarabyanov"
+    bytes: 898
+    sha256_16: "ede94b0f730f0ad9"
+    title_zh: "解析分段 p.401–404"
+    chapter: 21
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  teaching-space-vkhutemas-2025:
+    kind: "text"
+    path: "02-sources/vkhutemas/teaching-space-vkhutemas-2025/teaching-space-vkhutemas-2025/full.md"
+    original_path: "—"
+    work_id: "teaching-space-vkhutemas-2025"
+    independence_group: "independent_article"
+    bytes: 67027
+    sha256_16: "153ee292a64c1186"
+    title_zh: "教学空间：呼捷马斯的实验"
+    chapter: 1
+    source_note: "en / OCR=False；整篇；无 PDF/images；图片留在原解析目录"
+  vkhutemas-1995-khan-magomedov-ch01:
+    kind: "text"
+    path: "02-sources/vkhutemas/vkhutemas-1995-khan-magomedov/vkhutemas-1995-khan-magomedov-ch01/full.md"
+    original_path: "—"
+    work_id: "vkhutemas-1995-khan-magomedov"
+    independence_group: "book_vkhutemas-1995-khan-magomedov"
+    bytes: 901811
+    sha256_16: "c4dd1a8364638e3d"
+    title_zh: "6. В ПОИСКАХ ОТВЕТА НА ЗАПРОСЫ ЖИЗНИ"
+    chapter: 1
+    source_note: "ru / OCR=True；标题识别；超大文件，建议二次拆分；无 PDF/images；图片留在原解析目录"
+  vkhutemas-1995-khan-magomedov-ch02:
+    kind: "text"
+    path: "02-sources/vkhutemas/vkhutemas-1995-khan-magomedov/vkhutemas-1995-khan-magomedov-ch02/full.md"
+    original_path: "—"
+    work_id: "vkhutemas-1995-khan-magomedov"
+    independence_group: "book_vkhutemas-1995-khan-magomedov"
+    bytes: 155373
+    sha256_16: "56969c3319832d55"
+    title_zh: "1. ПРЕДЫСТОРИЯ"
+    chapter: 2
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  vkhutemas-1995-khan-magomedov-ch03:
+    kind: "text"
+    path: "02-sources/vkhutemas/vkhutemas-1995-khan-magomedov/vkhutemas-1995-khan-magomedov-ch03/full.md"
+    original_path: "—"
+    work_id: "vkhutemas-1995-khan-magomedov"
+    independence_group: "book_vkhutemas-1995-khan-magomedov"
+    bytes: 504716
+    sha256_16: "f90619c3ae4a0138"
+    title_zh: "3. ПЕРВЫЙ ЭТАП РАЗРАБОТКИ ПРОПЕДЕВТИЧЕСКИХ ДИСЦИПЛИН (1920 - 1923 гг.)"
+    chapter: 3
+    source_note: "ru / OCR=True；标题识别；超大文件，建议二次拆分；无 PDF/images；图片留在原解析目录"
+  vkhutemas-russian-laboratory-exhibition-catalog:
+    kind: "text"
+    path: "02-sources/vkhutemas/vkhutemas-russian-laboratory-exhibition-catalog/vkhutemas-russian-laboratory-exhibition-catalog/full.md"
+    original_path: "—"
+    work_id: "vkhutemas-russian-laboratory-exhibition-catalog"
+    independence_group: "independent_article"
+    bytes: 17089
+    sha256_16: "6fc40f6391135593"
+    title_zh: "呼捷马斯：俄罗斯现代性实验室（展览图录）"
+    chapter: 1
+    source_note: "en / OCR=False；整篇；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch01:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch01/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 656524
+    sha256_16: "106e4fc8b06ee3df"
+    title_zh: "16 ИНХУК (1920—1924)"
+    chapter: 1
+    source_note: "ru / OCR=True；标题识别；超大文件，建议二次拆分；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch02:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch02/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 205234
+    sha256_16: "d8298dd2e2f5ae6c"
+    title_zh: "17 ВХУТЕМАС —ВХУТЕИН (1920— 1930)"
+    chapter: 2
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch03:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch03/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 145688
+    sha256_16: "6ab8120d77098c01"
+    title_zh: "5. Проблемы динамической формы"
+    chapter: 3
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch04:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch04/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 402771
+    sha256_16: "52abfa3be8229f86"
+    title_zh: "Глава 5 РАЦИОНАЛИЗМ (КАК АРХИТЕКТУРНОЕ ТЕЧЕНИЕ)"
+    chapter: 4
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch05:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch05/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 230455
+    sha256_16: "f010612bc8e99836"
+    title_zh: "5 глава"
+    chapter: 5
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch06:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch06/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 354687
+    sha256_16: "ab0f6f1896aa2f7f"
+    title_zh: "6 глава"
+    chapter: 6
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch07:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch07/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 221462
+    sha256_16: "513d129392fce460"
+    title_zh: "16 Первая выставка современной архитектуры (1927)"
+    chapter: 7
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch08:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch08/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 197653
+    sha256_16: "fdf8fb6c8d18390c"
+    title_zh: "23 Профессионалы «Конструктивного стиля»"
+    chapter: 8
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch09:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch09/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 66307
+    sha256_16: "845c5c3da4c91c48"
+    title_zh: "7 глава"
+    chapter: 9
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch10:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch10/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 97483
+    sha256_16: "7cb6caa7420bbb32"
+    title_zh: "глава"
+    chapter: 10
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch11:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch11/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 114898
+    sha256_16: "b17c2840c79ce20d"
+    title_zh: "1 глава"
+    chapter: 11
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch12:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch12/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 12450
+    sha256_16: "7f4fe6e437251a7f"
+    title_zh: "11. Феномен Я. Чернихова (символический экспрессионизм графических КОМПОЗИцИЙ"
+    chapter: 12
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch13:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch13/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 13482
+    sha256_16: "4a3640859c27ae4a"
+    title_zh: "11. Феномен Я. Чернихова (символический экспрессионизм графических кОМпОЗИЦИЙ"
+    chapter: 13
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch14:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch14/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 70110
+    sha256_16: "4b206cb41fb0b847"
+    title_zh: "1 глава"
+    chapter: 14
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch15:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch15/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 34280
+    sha256_16: "c5cd742f88b2ec63"
+    title_zh: "7 глава"
+    chapter: 15
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch16:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch16/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 393274
+    sha256_16: "ae73865dec258b88"
+    title_zh: "16. В поисках новой архитектурной графики"
+    chapter: 16
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch17:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch17/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 53628
+    sha256_16: "15cd45b6958273a6"
+    title_zh: "8 Постконструктивизм"
+    chapter: 17
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-01-pioneers-soviet-architecture-1996-ch18:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-01-pioneers-soviet-architecture-1996/zw-01-pioneers-soviet-architecture-1996-ch18/full.md"
+    original_path: "—"
+    work_id: "zw-01-pioneers-soviet-architecture-1996"
+    independence_group: "book_zw-01-pioneers-soviet-architecture-1996"
+    bytes: 328131
+    sha256_16: "74bcc3292b12362a"
+    title_zh: "10 Творческие дискуссии 1933—1934 rr."
+    chapter: 18
+    source_note: "ru / OCR=True；标题识别；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part01/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 87110
+    sha256_16: "b02a28046a85e160"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part02/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 108884
+    sha256_16: "32bea9917b1d54fa"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part03/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 137398
+    sha256_16: "58b2387a898a17bd"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part04:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part04/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 126937
+    sha256_16: "6c4bf272fae114d0"
+    title_zh: "解析分段 p.61–80"
+    chapter: 4
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part05:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part05/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 97136
+    sha256_16: "44e7a2c24a98f1b4"
+    title_zh: "解析分段 p.81–100"
+    chapter: 5
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part06:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part06/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 103667
+    sha256_16: "70c8ed391d066e5f"
+    title_zh: "解析分段 p.101–120"
+    chapter: 6
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part07:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part07/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 170267
+    sha256_16: "2497f9694a8c9d47"
+    title_zh: "解析分段 p.121–140"
+    chapter: 7
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part08:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part08/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 249879
+    sha256_16: "4a60294f37d90a09"
+    title_zh: "解析分段 p.141–160"
+    chapter: 8
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-02-lodder-russian-constructivism-1983-scan-part09:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-02-lodder-russian-constructivism-1983-scan/zw-02-lodder-russian-constructivism-1983-scan-part09/full.md"
+    original_path: "—"
+    work_id: "zw-02-lodder-russian-constructivism-1983-scan"
+    independence_group: "book_zw-02-lodder-russian-constructivism-1983-scan"
+    bytes: 97175
+    sha256_16: "893f2de1fb9fc184"
+    title_zh: "解析分段 p.161–171"
+    chapter: 9
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part01:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part01/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 35311
+    sha256_16: "ad05b14317440b18"
+    title_zh: "解析分段 p.1–20"
+    chapter: 1
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part02:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part02/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 44768
+    sha256_16: "88970be03d0a5236"
+    title_zh: "解析分段 p.21–40"
+    chapter: 2
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part03:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part03/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 44084
+    sha256_16: "e5fe4f6661beb3c0"
+    title_zh: "解析分段 p.41–60"
+    chapter: 3
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part04:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part04/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 43196
+    sha256_16: "3c12fc1567fb430d"
+    title_zh: "解析分段 p.61–80"
+    chapter: 4
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part05:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part05/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 41595
+    sha256_16: "b438635bceea0db4"
+    title_zh: "解析分段 p.81–100"
+    chapter: 5
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part06:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part06/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 45304
+    sha256_16: "95a2e09caab87dfa"
+    title_zh: "解析分段 p.101–120"
+    chapter: 6
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part07:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part07/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 44397
+    sha256_16: "c10680a0fefee7c5"
+    title_zh: "解析分段 p.121–140"
+    chapter: 7
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part08:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part08/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 41632
+    sha256_16: "e7f3dd81f3fe29e2"
+    title_zh: "解析分段 p.141–160"
+    chapter: 8
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part09:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part09/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 42548
+    sha256_16: "24a36fe31234fae0"
+    title_zh: "解析分段 p.161–180"
+    chapter: 9
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part10:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part10/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 47130
+    sha256_16: "f887c9e1e6bf7e78"
+    title_zh: "解析分段 p.181–200"
+    chapter: 10
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part11:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part11/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 42583
+    sha256_16: "2abafdceb8611120"
+    title_zh: "解析分段 p.201–220"
+    chapter: 11
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part12:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part12/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 45122
+    sha256_16: "22b1f10ba9020750"
+    title_zh: "解析分段 p.221–240"
+    chapter: 12
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-03-aynsley-century-graphic-design-2001-part13:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-03-aynsley-century-graphic-design-2001/zw-03-aynsley-century-graphic-design-2001-part13/full.md"
+    original_path: "—"
+    work_id: "zw-03-aynsley-century-graphic-design-2001"
+    independence_group: "book_zw-03-aynsley-century-graphic-design-2001"
+    bytes: 86595
+    sha256_16: "54b330005f9bcb95"
+    title_zh: "解析分段 p.241–260"
+    chapter: 13
+    source_note: "en / OCR=True；解析分段；无 PDF/images；图片留在原解析目录"
+  zw-06-01-ladovsky-space-course-2025:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-06-01-ladovsky-space-course-2025/zw-06-01-ladovsky-space-course-2025/full.md"
+    original_path: "—"
+    work_id: "zw-06-01-ladovsky-space-course-2025"
+    independence_group: "independent_article"
+    bytes: 72893
+    sha256_16: "78bcfba9ddb98f73"
+    title_zh: "拉多夫斯基空间课程与心理感知教育"
+    chapter: 1
+    source_note: "ch / OCR=False；整篇；无 PDF/images；图片留在原解析目录"
+  zw-06-02-krinsky-geometry-space-2025:
+    kind: "text"
+    path: "02-sources/vkhutemas/zw-06-02-krinsky-geometry-space-2025/zw-06-02-krinsky-geometry-space-2025/full.md"
+    original_path: "—"
+    work_id: "zw-06-02-krinsky-geometry-space-2025"
+    independence_group: "independent_article"
+    bytes: 62227
+    sha256_16: "b649b74fd1b1478e"
+    title_zh: "柯林斯基几何形态空间感知与先锋实践"
+    chapter: 1
+    source_note: "ch / OCR=False；整篇；无 PDF/images；图片留在原解析目录"
+  arkhitektura-vkhutemas-1920-1927-ocr:
+    kind: "text"
+    path: "02-sources/vkhutemas/arkhitektura-vkhutemas-1920-1927-ocr/arkhitektura-vkhutemas-1920-1927-ocr/full.md"
+    original_path: "—"
+    work_id: "arkhitektura-vkhutemas-1920-1927-ocr"
+    independence_group: "book_arkhitektura-vkhutemas-1920-1927-ocr"
+    bytes: 86545
+    sha256_16: "3fc7971c358539eb"
+    title_zh: "呼捷马斯建筑系作品（逐页乱码 OCR）"
+    chapter: 1
+    source_note: "ru；既有逐页 OCR 合并，质量差（reopened_source_drift），不得作逐字引文；无 PDF/images"
+
+# 外部网页来源（Web 快照）
+  web-wikipedia-aeg:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-aeg/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-aeg"
+    independence_group: "wikimedia"
+    bytes: 36532
+    sha256_16: "73cdc20f53894c2e"
+    title_zh: "Wikipedia: AEG (German company) - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Allgemeine_Elektricit%C3%A4ts-Gesellschaft；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-alexander-rodchenko:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-alexander-rodchenko/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-alexander-rodchenko"
+    independence_group: "wikimedia"
+    bytes: 14719
+    sha256_16: "9db1695adcfe686b"
+    title_zh: "Wikipedia: Alexander Rodchenko - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Alexander_Rodchenko；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-deutscher-werkbund:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-deutscher-werkbund/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-deutscher-werkbund"
+    independence_group: "wikimedia"
+    bytes: 8705
+    sha256_16: "b9c9fa5761e0343c"
+    title_zh: "Wikipedia: Deutscher Werkbund - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Deutscher_Werkbund；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-henry-ford:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-henry-ford/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-henry-ford"
+    independence_group: "wikimedia"
+    bytes: 89863
+    sha256_16: "df03c4d3b79c1172"
+    title_zh: "Wikipedia: Henry Ford - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Henry_Ford；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-hermann-muthesius:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-hermann-muthesius/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-hermann-muthesius"
+    independence_group: "wikimedia"
+    bytes: 9732
+    sha256_16: "ddcefe430ec0ae97"
+    title_zh: "Wikipedia: Hermann Muthesius - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Hermann_Muthesius；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-lyubov-popova:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-lyubov-popova/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-lyubov-popova"
+    independence_group: "wikimedia"
+    bytes: 10922
+    sha256_16: "95eeed5de44365f7"
+    title_zh: "Wikipedia: Lyubov Popova - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Lyubov_Popova；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-nikolai-ladovsky:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-nikolai-ladovsky/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-nikolai-ladovsky"
+    independence_group: "wikimedia"
+    bytes: 17274
+    sha256_16: "2a205481fb7ba5dd"
+    title_zh: "Wikipedia: Nikolai Ladovsky - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Nikolai_Ladovsky；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-peter-behrens:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-peter-behrens/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-peter-behrens"
+    independence_group: "wikimedia"
+    bytes: 18889
+    sha256_16: "878f357f8f4f0c4c"
+    title_zh: "Wikipedia: Peter Behrens - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Peter_Behrens；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-vkhutemas:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-vkhutemas/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-vkhutemas"
+    independence_group: "wikimedia"
+    bytes: 26055
+    sha256_16: "286c307a1692e84c"
+    title_zh: "Wikipedia: Vkhutemas - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Vkhutemas；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+
+  web-official-deutscher-werkbund:
+    kind: "text"
+    path: "02-sources/web-official/web-official-deutscher-werkbund/full.md"
+    original_path: "—"
+    work_id: "web-official-deutscher-werkbund"
+    independence_group: "independent_web"
+    bytes: 1888
+    sha256_16: "daeea3704bb46e3b"
+    title_zh: "Deutscher Werkbund: Geschichte"
+    source_note: "机构官网历史页；https://www.deutscher-werkbund.de/wir-im-dwb/werkbund-geschichte/；accessed 2026-11-19；independent_web"
+    accessed_date: "2026-11-19"
+
+# 外部网页来源 · 第二批
+  web-wikipedia-aiga:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-aiga/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-aiga"
+    independence_group: "wikimedia"
+    bytes: 13109
+    sha256_16: "60b8729bfaa7b805"
+    title_zh: "Wikipedia: American Institute of Graphic Arts - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/AIGA；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-cadillac:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-cadillac/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-cadillac"
+    independence_group: "wikimedia"
+    bytes: 44421
+    sha256_16: "cbd6f19324424973"
+    title_zh: "Wikipedia: Cadillac - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Cadillac；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-camillo-olivetti:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-camillo-olivetti/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-camillo-olivetti"
+    independence_group: "wikimedia"
+    bytes: 7160
+    sha256_16: "9ee1976d981af9a0"
+    title_zh: "Wikipedia: Camillo Olivetti - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Camillo_Olivetti；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-charles-kettering:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-charles-kettering/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-charles-kettering"
+    independence_group: "wikimedia"
+    bytes: 20811
+    sha256_16: "41f737045e854dc1"
+    title_zh: "Wikipedia: Charles F. Kettering - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Charles_F._Kettering；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-el-lissitzky:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-el-lissitzky/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-el-lissitzky"
+    independence_group: "wikimedia"
+    bytes: 117959
+    sha256_16: "a9d42eb952923567"
+    title_zh: "Wikipedia: El Lissitzky - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/El_Lissitzky；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-ettore-bugatti:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-ettore-bugatti/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-ettore-bugatti"
+    independence_group: "wikimedia"
+    bytes: 8591
+    sha256_16: "307f7663000fd5fe"
+    title_zh: "Wikipedia: Ettore Bugatti - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Ettore_Bugatti；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-general-motors:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-general-motors/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-general-motors"
+    independence_group: "wikimedia"
+    bytes: 105824
+    sha256_16: "d8f25fc32359118d"
+    title_zh: "Wikipedia: General Motors - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/General_Motors；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-herman-hollerith:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-herman-hollerith/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-herman-hollerith"
+    independence_group: "wikimedia"
+    bytes: 15212
+    sha256_16: "c07d00a022057fa0"
+    title_zh: "Wikipedia: Herman Hollerith - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Herman_Hollerith；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-ncr:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-ncr/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-ncr"
+    independence_group: "wikimedia"
+    bytes: 47921
+    sha256_16: "be7777457dd639e7"
+    title_zh: "Wikipedia: NCR Voyix - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/NCR_Corporation；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-nikolai-chuzhak:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-nikolai-chuzhak/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-nikolai-chuzhak"
+    independence_group: "wikimedia"
+    bytes: 9474
+    sha256_16: "37143d802029b8eb"
+    title_zh: "Wikipedia: Чужак, Николай Фёдорович — Википедия"
+    source_note: "Wikipedia 全文快照；https://ru.wikipedia.org/wiki/%D0%A7%D1%83%D0%B6%D0%B0%D0%BA,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-nikolai-tarabukin:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-nikolai-tarabukin/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-nikolai-tarabukin"
+    independence_group: "wikimedia"
+    bytes: 13782
+    sha256_16: "5f1c86699459e7e7"
+    title_zh: "Wikipedia: Тарабукин, Николай Михайлович — Википедия"
+    source_note: "Wikipedia 全文快照；https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%80%D0%B0%D0%B1%D1%83%D0%BA%D0%B8%D0%BD,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-vsevolod-meyerhold:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-vsevolod-meyerhold/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-vsevolod-meyerhold"
+    independence_group: "wikimedia"
+    bytes: 21890
+    sha256_16: "6ff346d34133a2d4"
+    title_zh: "Wikipedia: Vsevolod Meyerhold - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Vsevolod_Meyerhold；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+
+  web-official-general-motors:
+    kind: "text"
+    path: "02-sources/web-official/web-official-general-motors/full.md"
+    original_path: "—"
+    work_id: "web-official-general-motors"
+    independence_group: "independent_web"
+    bytes: 5379
+    sha256_16: "cb2b066abe8ddc75"
+    title_zh: "GM Heritage: An Iconic Legacy"
+    source_note: "企业官网史料页；https://www.gm.com/heritage；accessed 2026-11-19；independent_web"
+    accessed_date: "2026-11-19"
+
+# 外部网页来源 · 第三批
+  web-wikipedia-b-17-flying-fortress:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-b-17-flying-fortress/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-b-17-flying-fortress"
+    independence_group: "wikimedia"
+    bytes: 111768
+    sha256_16: "47a5567a745d32d6"
+    title_zh: "Wikipedia: Boeing B-17 Flying Fortress - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Boeing_B-17_Flying_Fortress；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-bart-van-der-leck:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-bart-van-der-leck/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-bart-van-der-leck"
+    independence_group: "wikimedia"
+    bytes: 3863
+    sha256_16: "3522305560bef985"
+    title_zh: "Wikipedia: Bart van der Leck - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Bart_van_der_Leck；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-bell-labs:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-bell-labs/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-bell-labs"
+    independence_group: "wikimedia"
+    bytes: 91796
+    sha256_16: "103aa33993900abf"
+    title_zh: "Wikipedia: Bell Labs - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Bell_Labs；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-frederick-kiesler:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-frederick-kiesler/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-frederick-kiesler"
+    independence_group: "wikimedia"
+    bytes: 17718
+    sha256_16: "7539de1a56d2aa86"
+    title_zh: "Wikipedia: Frederick John Kiesler - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Frederick_Kiesler；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-hawker-hurricane:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-hawker-hurricane/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-hawker-hurricane"
+    independence_group: "wikimedia"
+    bytes: 121182
+    sha256_16: "6913a8218b190969"
+    title_zh: "Wikipedia: Hawker Hurricane - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Hawker_Hurricane；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-jan-wils:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-jan-wils/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-jan-wils"
+    independence_group: "wikimedia"
+    bytes: 1782
+    sha256_16: "3deedf32e8c0dd1f"
+    title_zh: "Wikipedia: Jan Wils - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Jan_Wils；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-junkers:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-junkers/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-junkers"
+    independence_group: "wikimedia"
+    bytes: 22963
+    sha256_16: "b3fb3420939c5e5b"
+    title_zh: "Wikipedia: Junkers - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Junkers；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-opel:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-opel/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-opel"
+    independence_group: "wikimedia"
+    bytes: 73794
+    sha256_16: "49497432eb34eae3"
+    title_zh: "Wikipedia: Opel - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Opel；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-piet-kramer:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-piet-kramer/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-piet-kramer"
+    independence_group: "wikimedia"
+    bytes: 4806
+    sha256_16: "6a6010cec691a08f"
+    title_zh: "Wikipedia: Piet Kramer - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Piet_Kramer；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-sophie-taeuber-arp:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-sophie-taeuber-arp/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-sophie-taeuber-arp"
+    independence_group: "wikimedia"
+    bytes: 21698
+    sha256_16: "a4f8511f894b056f"
+    title_zh: "Wikipedia: Sophie Taeuber-Arp - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Sophie_Taeuber-Arp；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-telefunken:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-telefunken/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-telefunken"
+    independence_group: "wikimedia"
+    bytes: 19037
+    sha256_16: "5c42e173ff973b78"
+    title_zh: "Wikipedia: Telefunken - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Telefunken；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  web-wikipedia-van-nelle-factory:
+    kind: "text"
+    path: "02-sources/web-wikipedia/web-wikipedia-van-nelle-factory/full.md"
+    original_path: "—"
+    work_id: "web-wikipedia-van-nelle-factory"
+    independence_group: "wikimedia"
+    bytes: 6524
+    sha256_16: "0f319fc4956ff14f"
+    title_zh: "Wikipedia: Van Nelle Factory - Wikipedia"
+    source_note: "Wikipedia 全文快照；https://en.wikipedia.org/wiki/Van_Nelle_factory；accessed 2026-11-19；wikimedia 组，不是独立学术来源"
+    accessed_date: "2026-11-19"
+  global-design-history-2011:
+    kind: "text"
+    path: "02-sources/global-design-history-2011/full.md"
+    original_path: "02-sources/global-design-history-2011/origin.pdf"
+    work_id: "global-design-history-2011"
+    independence_group: "book_global-design-history-2011"
+    bytes: 627558
+    sha256_16: "54d279ab7b9dd0e9"
+    title_zh: "Global Design History（Adamson, Riello & Teasley 编，2011）"
+    source_note: "Routledge 2011；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-25"
+  chinese-arts-crafts-2006:
+    kind: "text"
+    path: "02-sources/chinese-arts-crafts-2006/full.md"
+    original_path: "02-sources/chinese-arts-crafts-2006/origin.pdf"
+    work_id: "chinese-arts-crafts-2006"
+    independence_group: "book_chinese-arts-crafts-2006"
+    bytes: 269743
+    sha256_16: "9452c12713c45390"
+    title_zh: "Chinese Arts & Crafts: History, Techniques and Forms（杭间、郭秋惠，2006）"
+    source_note: "China Intercontinental Press 2006；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-25"
+  designing-modern-japan-2022:
+    kind: "text"
+    path: "02-sources/designing-modern-japan-2022/full.md"
+    original_path: "02-sources/designing-modern-japan-2022/origin.pdf"
+    work_id: "designing-modern-japan-2022"
+    independence_group: "book_designing-modern-japan-2022"
+    bytes: 953454
+    sha256_16: "bd1444c04521f286"
+    title_zh: "Designing Modern Japan（Sarah Teasley，2022）"
+    source_note: "Reaktion Books 2022；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-25"
+  thinking-through-craft-2007:
+    kind: "text"
+    path: "02-sources/thinking-through-craft-2007/full.md"
+    original_path: "02-sources/thinking-through-craft-2007/origin.pdf"
+    work_id: "thinking-through-craft-2007"
+    independence_group: "book_thinking-through-craft-2007"
+    bytes: 599998
+    sha256_16: "b1537556c8ca172c"
+    title_zh: "Thinking Through Craft（Glenn Adamson，2007）"
+    source_note: "Berg 2007；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-25"

@@ -1,0 +1,7 @@
+# 证据：daily-life-improvement-exhibition-1919
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-daily-life-improvement-exhibition-1919-001 | units/event/daily-life-improvement-exhibition-1919 | 两展与主办 | designing-modern-japan-2022 | L754 | Following privately organized exhibitions earlier in the decade, civil servants in the Ministry of Education, working closely with girls’ school educators and public health and domestic economy researchers, organized two exhibitions at the Tokyo Education Museum: in 1918 the Domestic Science Exhibition and in 1919 the Daily Life Improvement Exhibition. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-daily-life-improvement-exhibition-1919-002 | units/event/daily-life-improvement-exhibition-1919 | 规模与展陈 | designing-modern-japan-2022 | L754 | The latter, held over two months in winter 1919, saw roughly 110,000 visitors view panels, posters, mannequins in reform dress, housing models, table settings and rooms designed by domestic economy research groups, girls’ schoo groups, educators and architects. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-daily-life-improvement-exhibition-1919-003 | units/event/daily-life-improvement-exhibition-1919 | 配套活动 | designing-modern-japan-2022 | L754 | Some visitors also attended lectures, demonstrations, products sales, children’s music concerts and film screenings. | source_claim | book_designing-modern-japan-2022 | — |

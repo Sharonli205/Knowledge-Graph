@@ -1,0 +1,9 @@
+# 证据：ernst-jaeckh
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ernst-jaeckh-001 | units/person/ernst-jaeckh | 职务 | global-design-history-2011 | L1373 | Jäckh, a Naumann disciple from southern Germany, replaced Wolf Dohrn as the managing director of the Werkbund in April 1912. | basic_fact | book_global-design-history-2011 | — |
+| evd-ernst-jaeckh-002 | units/person/ernst-jaeckh | 外交关系 | global-design-history-2011 | L1373 | Jäckh prided himself on his close contacts with the German Foreign Office and with newspaper editors throughout German-speaking Europe. | source_claim | book_global-design-history-2011 | — |
+| evd-ernst-jaeckh-003 | units/person/ernst-jaeckh | 德土联合会 | global-design-history-2011 | L1389 | Jäckh was active as the head ofthe German–Turkish Union at the same time as he managed the Werkbund | basic_fact | book_global-design-history-2011 | — |
+| evd-ernst-jaeckh-004 | units/person/ernst-jaeckh | 出版物 | global-design-history-2011 | L1395 | To promote this cause Jäckh produced such publications as Germany in the Near East Following the Balkan War (1913), Greater Germany (1914), The Rising Crescent: On the Path to German and Turkish Union (1915), and Werkbund and Mitteleuropa (1916). | bibliographic_fact | book_global-design-history-2011 | — |
+| evd-ernst-jaeckh-005 | units/person/ernst-jaeckh | 扩张主张 | global-design-history-2011 | L1393 | He was certainly not alone among factions of German industry in advocating a “Berlin to Baghdad line”—a rail line and axis of trade projected to stretch well beyond Germany, Austria-Hungary, through the Balkans and Turkey, and ultimately to the Persian Gulf. | source_claim | book_global-design-history-2011 | — |

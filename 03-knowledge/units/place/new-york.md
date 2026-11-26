@@ -1,0 +1,61 @@
+---
+title: "纽约（new-york）"
+name_en: "new-york"
+type: "place"
+sub_type: "city"
+sources:
+  - citation: "《世界设计史》ch28"
+    location: "工业设计实践；§现代设计：第一波"
+    doc_id: "ch28"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["new-york", "纽约"]
+status: active
+conflicts: []
+evidence_status: "partially_verified"
+confidence: "high"
+links: []
+location: ""
+---
+
+# 纽约
+
+## 描述
+
+美国工业设计与广告业的中心：多数广告代理公司与全部重要工业设计师的事务所设于此，现代艺术博物馆、美国设计师画廊、AUDAC、“排字房”与A-D画廊亦在此；欧洲移民现代主义设计师大多定居于此。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| role | 设计、广告与出版中心 |
+
+### 分章摘要
+
+**ch28**：美国工业设计与广告业的中心：多数广告代理公司与全部重要工业设计师的事务所设于此，现代艺术博物馆、美国设计师画廊、AUDAC、“排字房”与A-D画廊亦在此；欧洲移民现代主义设计师大多定居于此。
+
+## 来源语境
+
+- 《世界设计史》ch28，工业设计实践；§现代设计：第一波（`ch28`）
+
+## 关系
+
+**与event**
+- `occurred_at`（入）：[纽约世界博览会](../event/new-york-worlds-fair.md)。纽约世博会在纽约城外的昆斯举办
+- `occurred_at`（入）：[“家居有机设计展”](../event/organic-design-exhibition.md)。在纽约现代艺术博物馆举办
+- `occurred_at`（入）：[“国际主义风格展”](../event/international-style-exhibition.md)。在纽约现代艺术博物馆举办
+
+**与institution**
+- `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司
+- `located_at`（入）：[现代艺术博物馆（MoMA）](../institution/museum-of-modern-art.md)。现代艺术博物馆位于纽约
+- `located_at`（入）：[美国装饰艺术和手工艺联合会（AUDAC）](../institution/audac.md)。AUDAC会员集中在纽约
+- `located_at`（入）：[美国设计师画廊](../institution/american-designers-gallery.md)。1928年在纽约举办第一次展览
+- `located_at`（入）：[美术总监俱乐部](../institution/art-directors-club.md)。1920年在纽约发起
+- `located_at`（入）：[联邦艺术项目](../institution/federal-art-project.md)。主工作室在纽约
+
+**与work**
+- `located_at`（入）：[“无线城”音乐厅室内](../work/radio-city-music-hall-interior.md)。“无线城”音乐厅位于纽约

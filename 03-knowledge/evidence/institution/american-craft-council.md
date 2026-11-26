@@ -1,0 +1,6 @@
+# 证据：american-craft-council
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-american-craft-council-001 | units/institution/american-craft-council | 再定义 | thinking-through-craft-2007 | L1022 | The American Craft Council and its sister organization, the British Crafts Council, are consciously undertaking parallel processes of re-definition, the former revamping its journal American Craft and considering re-entry into the fray of contemporary art exhibitions, and the latter closing its London exhibition space (to much dismay amongst loyalists) and restructuring itself as a development and support organization. | basic_fact | book_thinking-through-craft-2007 | — |
+| evd-american-craft-council-002 | units/institution/american-craft-council | 再定义的动因 | thinking-through-craft-2007 | L1022 | Each of these individual institutions has its own story, related more to questions of commercial viability than theoretical integrity, and it is too early to predict the outcome of any of these attempts at rebranding and redirection. | source_claim | book_thinking-through-craft-2007 | — |

@@ -1,0 +1,7 @@
+# 证据：communist-expression-of-material-structures
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-communist-expression-of-material-structures-001 | units/concept/communist-expression-of-material-structures | 口号 | konstruktivizm-1922-gan-part04 | L129 | Проработав эти дисциплины конструктивисты выбрасывают второй лозунг: Да здравствует коммунистическое выражение материальных сооружений! | source_claim | book_konstruktivizm-1922-gan | — |
+| evd-communist-expression-of-material-structures-002 | units/concept/communist-expression-of-material-structures | 目标 | konstruktivizm-1922-gan-part04 | L267 | Найти коммунистическое выражение материальных сооружений, | source_claim | book_konstruktivizm-1922-gan | — |
+| evd-communist-expression-of-material-structures-a01 | units/concept/communist-expression-of-material-structures | part_of | konstruktivizm-1922-gan-part03 | L205 | Найти коммунистическое выражение материальных сооружений, т. е. научно обосновать подход в деле строительства новых зданий и служб, которые,бы отвечали требованиям коммунистической культуры, в ее преходящем состоянии, в ее текучести, словом во всех формациях ее исторического движения начиная с периода разрушений—есть первая задача интеллектуально материального производства в области сооружений, т. е. конструктивизма. | source_claim | book_konstruktivizm-1922-gan-part03 | — |

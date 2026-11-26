@@ -1,0 +1,2854 @@
+{
+  "chapter": "ch28",
+  "source_id": "ch28",
+  "new_items": [
+    {
+      "slug": "joseph-sinel",
+      "title_zh": "约瑟夫·西奈尔",
+      "name_en": "Joseph Sinel",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Joseph Sinel",
+        "西奈尔"
+      ],
+      "location": "美国",
+      "description_zh": "新西兰出生的插画家，1918年移居美国；可能是第一位把自己的服务定义为“工业设计”的设计师，为多家制造商设计产品，并把产品设计与包装设计合并；1924年编《美国商标和设备手册》。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1889—1975"
+        },
+        {
+          "field": "身份",
+          "value": "插画家、工业设计师"
+        },
+        {
+          "field": "移居",
+          "value": "1918年从新西兰移居美国"
+        }
+      ],
+      "context": "《世界设计史》第28章在追溯美国工业设计职业起源时，把西奈尔列为最早以“工业设计”命名自身服务的人。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确给出其生卒、移民时间、职业定义与设计实践，构成实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒",
+          "span": "L255",
+          "quote": "1918年从新西兰移民到美国的插画家约瑟夫·西奈尔（Joseph Sinel, 1889—1975），可能是第一位将自己的服务定义为“工业设计”的设计师",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "著作",
+          "span": "L790",
+          "quote": "并且将它们收录在1924年编写的著作《美国商标和设备手册》中",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposer_of",
+          "target": "units/concept/industrial-design-profession",
+          "note": "来源称他可能是第一位以“工业设计”定义自身服务者"
+        }
+      ]
+    },
+    {
+      "slug": "donald-dohner",
+      "title_zh": "唐纳德·多纳",
+      "name_en": "Donald Dohner",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Donald Dohner",
+        "多纳"
+      ],
+      "location": "美国",
+      "description_zh": "美国早期工业设计教育家与驻厂设计师；曾在匹兹堡卡耐基理工学院任教，1930年前后任西屋电器工程部设计总监，1935年转往纽约普拉特艺术学院开设相似专业。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1897—1943"
+        },
+        {
+          "field": "身份",
+          "value": "工业设计师、设计教育者"
+        },
+        {
+          "field": "职务",
+          "value": "西屋电器工程部设计总监"
+        }
+      ],
+      "context": "本章把多纳作为美国第一个工业设计专业与西屋驻厂设计的关键人物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、任职机构、教学经历与专业创办时间。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒与职务",
+          "span": "L343",
+          "quote": "唐纳德·多纳（Donald Dohner, 1897—1943），开始曾担任匹兹堡的西屋电器公司的顾问，同时在卡耐基理工学院任教，1930年前后成为西屋工程部的设计总监。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "设计教育",
+          "span": "L615",
+          "quote": "以前各类艺术学院提供了装饰艺术方面的教育，但美国第一个培养工业设计师的项目于1934年开办于匹兹堡的卡耐基理工学院。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "units/institution/westinghouse-electric-company",
+          "note": "1930年前后任西屋工程部设计总监"
+        },
+        {
+          "predicate": "member_of",
+          "target": "units/institution/carnegie-institute-of-technology-industrial-design",
+          "note": "在卡耐基理工学院任教，参与美国第一个工业设计专业"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-urban",
+      "title_zh": "约瑟夫·厄本",
+      "name_en": "Joseph Urban",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Joseph Urban",
+        "厄本"
+      ],
+      "location": "美国",
+      "description_zh": "维也纳出身的建筑师与产品设计师，1912年赴纽约，为大都会剧院和齐格菲歌舞团工作，并管理过销售维也纳工作室装饰品的画廊；1933年任芝加哥世纪进程展色彩协调总监。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1872—1933"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、产品设计师"
+        },
+        {
+          "field": "移居",
+          "value": "1912年赴纽约"
+        }
+      ],
+      "context": "本章在“第一波”欧洲移民现代主义者中介绍厄本，并强调其展览色彩设计。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、移民年份、职业与展览职务。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒",
+          "span": "L93",
+          "quote": "建筑师约瑟夫·厄本（Joseph Urban, 1872—1933）也来自维也纳。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "身份",
+          "span": "L93",
+          "quote": "作为一名产品设计师，为大都会剧院和齐格菲歌舞团（Ziegfeld Follies）工作过几年",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "职务",
+          "span": "L93",
+          "quote": "为1933年芝加哥举办的“世纪进程展”规划了色彩方案",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "wolfgang-hoffmann",
+      "title_zh": "沃尔夫冈·霍夫曼",
+      "name_en": "Wolfgang Hoffmann",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Wolfgang Hoffmann",
+        "霍夫曼"
+      ],
+      "location": "美国",
+      "description_zh": "维也纳工作室创始人约瑟夫·霍夫曼之子，1925年与妻子宝拉移居纽约，先与约瑟夫·厄本合作，后开设工作室为私人客户做定制家具；世纪进程展后任芝加哥豪威尔公司驻厂设计师。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1900—1969"
+        },
+        {
+          "field": "身份",
+          "value": "设计师"
+        },
+        {
+          "field": "职务",
+          "value": "豪威尔公司驻厂设计师"
+        }
+      ],
+      "context": "本章把他作为维也纳工作室美学在美国钢管家具产业中的代表人物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、父系、移民时间、合作与任职关系。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒",
+          "span": "L93",
+          "quote": "沃尔夫冈·霍夫曼（Wolfgang Hoffmann, 1900—1969）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "家世",
+          "span": "L93",
+          "quote": "沃尔夫冈是“维也纳工作室”的创始人约瑟夫·霍夫曼的儿子",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "职务",
+          "span": "L93",
+          "quote": "芝加哥展会后，霍夫曼成为了芝加哥大批量生产的钢管家具制造商豪威尔有限公司（Howell Co.）的驻厂设计师。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "child_of",
+          "target": "units/person/josef-hoffmann",
+          "note": "约瑟夫·霍夫曼之子"
+        },
+        {
+          "predicate": "member_of",
+          "target": "units/institution/howell-company",
+          "note": "世纪进程展后任驻厂设计师"
+        }
+      ]
+    },
+    {
+      "slug": "walter-von-nessen",
+      "title_zh": "瓦尔特·冯·内森",
+      "name_en": "Walter Von Nessen",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Walter Von Nessen",
+        "冯·内森"
+      ],
+      "location": "美国",
+      "description_zh": "布鲁诺·保罗的学生，1925年赴纽约，两年后开设内森工作室，设计建筑照明与金属家具；1920年代末至30年代初使用镀铬、纺铝、电木与玻璃纤维，成为现代灯具设计的重要人物。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1889—1943"
+        },
+        {
+          "field": "身份",
+          "value": "灯具与金属家具设计师"
+        },
+        {
+          "field": "工作室",
+          "value": "内森工作室（1927年）"
+        }
+      ],
+      "context": "本章在德国移民设计师群中介绍冯·内森，突出其灯具与新材料实践。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、师承、移民与工作室时间。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒与师承",
+          "span": "L103",
+          "quote": "瓦尔特·冯·内森（Walter Von Nessen, 1889—1943）也是保罗的学生，1925年他来到纽约，两年后成立了设计并制作建筑照明和金属家具的内森工作室。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "材料",
+          "span": "L103",
+          "quote": "在20世纪20年代末和30年代初，冯·内森采用了一些新材料，如镀铬、纺铝、电木和玻璃纤维",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "student_of",
+          "target": "units/person/bruno-paul",
+          "note": "来源明确称其为保罗的学生"
+        }
+      ]
+    },
+    {
+      "slug": "peter-muller-munk",
+      "title_zh": "彼特·穆勒-芒克",
+      "name_en": "Peter Müller-Munk",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Peter Müller-Munk",
+        "穆勒-芒克"
+      ],
+      "location": "美国",
+      "description_zh": "德国出生的银匠与工业设计师，布鲁诺·保罗的学生，1926年赴美；以造型取自“诺曼底”号轮廓的斜角镀铬黄铜水瓶闻名，后转向家电、照相机与商用机器设计，并在卡耐基理工学院任教。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1904—1967"
+        },
+        {
+          "field": "身份",
+          "value": "银匠、工业设计师"
+        },
+        {
+          "field": "移居",
+          "value": "1926年赴美"
+        }
+      ],
+      "context": "本章以“诺曼底”水壶说明移民银匠向工业设计的转型。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、师承、移民、代表作品与任教经历。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒与师承",
+          "span": "L105",
+          "quote": "1926年来到美国的银匠彼特·穆勒-芒克（Peter Müller-Munk, 1904—1967）也是保罗的学生。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "代表作品",
+          "span": "L105",
+          "quote": "他以一款造型酷似法国远洋轮船“诺曼底”号的轮廓的斜角镀铬黄铜水瓶广为人知",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "任教",
+          "span": "L111",
+          "quote": "他也曾在美国最早的工业设计专业之一的匹兹堡的卡耐基理工学院任教。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "student_of",
+          "target": "units/person/bruno-paul",
+          "note": "布鲁诺·保罗的学生"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "units/work/normandie-pitcher",
+          "note": "设计1935年“诺曼底”水壶"
+        }
+      ]
+    },
+    {
+      "slug": "ruth-reeves",
+      "title_zh": "露丝·李维斯",
+      "name_en": "Ruth Reeves",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Ruth Reeves",
+        "李维斯"
+      ],
+      "location": "美国",
+      "description_zh": "美国纺织品与地毯设计师，1920年代主要居巴黎并随莱热学习；1930年任W & J.斯隆家具商店顾问，设计“曼哈顿”“美国气息”等印花织物，并为无线城音乐厅设计前厅壁纸与地毯。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1892—1966"
+        },
+        {
+          "field": "身份",
+          "value": "纺织品与地毯设计师"
+        },
+        {
+          "field": "师承",
+          "value": "费尔南德·莱热"
+        }
+      ],
+      "context": "本章把李维斯列入开始推出自身设计的美国女性纺织品设计师。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、师承、商业合作与代表委托。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "师承",
+          "span": "L237",
+          "quote": "露丝·李维斯（Ruth Reeves）20世纪20年代主要居住在巴黎，追随现代主义艺术家费尔南德·莱热（Fernand Léger）学习。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "职务",
+          "span": "L237",
+          "quote": "1930年，她成为W & J.斯隆家具商店的顾问",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "代表委托",
+          "span": "L239",
+          "quote": "她为许多纺织品和地毯制造商工作，但她最重要的委托是为宏大的“无线城”音乐厅设计挂毯和地毯。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "student_of",
+          "target": "units/person/fernand-leger",
+          "note": "1920年代在巴黎随莱热学习"
+        }
+      ]
+    },
+    {
+      "slug": "lester-beall",
+      "title_zh": "莱斯特·比尔",
+      "name_en": "Lester Beall",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Lester Beall",
+        "比尔"
+      ],
+      "location": "美国",
+      "description_zh": "美国平面设计师，1930年代在芝加哥做自由插画与平面设计，1935年迁纽约；为《芝加哥论坛报》设计实验性广告，1937年为农村电气化管理局设计宣传招贴。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1903—1969"
+        },
+        {
+          "field": "身份",
+          "value": "平面设计师"
+        },
+        {
+          "field": "活动地",
+          "value": "芝加哥、纽约"
+        }
+      ],
+      "context": "本章把他列为首先通过书刊了解欧洲新趋向的美国青年平面设计师。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、执业城市、代表客户与设计实践。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒",
+          "span": "L968",
+          "quote": "莱斯特·比尔（Lester Beall, 1903—1969）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "执业",
+          "span": "L968",
+          "quote": "比尔在芝加哥做自由插画师和平面设计师，直至1935年搬去纽约。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "政府委托",
+          "span": "L982",
+          "quote": "1937年，那时候还没有电，“农村电气化管理局”（REA）委托莱斯特·比尔设计一套招贴在农村地区宣传REA。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "george-fred-keck",
+      "title_zh": "乔治·弗瑞德·凯克",
+      "name_en": "George Fred Keck",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "George Fred Keck",
+        "凯克"
+      ],
+      "location": "美国",
+      "description_zh": "芝加哥建筑师，1933年为世纪进程展设计“明日住宅”与“水晶住宅”，其中“明日住宅”成为展览最受欢迎展区；其钢框架、大玻璃与实用中心体现工业化住宅构想。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "活动地",
+          "value": "芝加哥"
+        },
+        {
+          "field": "代表作品",
+          "value": "明日住宅（1933）"
+        }
+      ],
+      "context": "本章以凯克的“明日住宅”说明世博会对工业化住宅的展示。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其职业、城市、展览作品与设计特征。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "代表作品",
+          "span": "L672",
+          "quote": "在“家庭与工业艺术”展区，芝加哥建筑师乔治·弗瑞德·凯克建造了他的“明日住宅”，成为了展览上最受欢迎的展区",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "作品",
+          "span": "L635",
+          "quote": "1933年他为“世纪进程展”设计了几所创新的住宅，包括“明日住宅”和“水晶住宅”。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "units/building/house-of-tomorrow",
+          "note": "设计1933年世纪进程展“明日住宅”"
+        }
+      ]
+    },
+    {
+      "slug": "frederick-kiesler",
+      "title_zh": "弗雷德里克·基斯勒",
+      "name_en": "Frederick Kiesler",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Frederick Kiesler",
+        "Frederick Keisler",
+        "基斯勒"
+      ],
+      "location": "美国",
+      "description_zh": "奥地利出生的建筑师与设计师，前风格派成员；1930年领导AUDAC举办展览，反对建筑师在应用艺术中居领导地位的观点；1927—1943年领导哥伦比亚大学建筑系下的设计实验室。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1890—1965"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、设计师"
+        },
+        {
+          "field": "职务",
+          "value": "AUDAC展览领导者；哥伦比亚大学设计实验室负责人"
+        }
+      ],
+      "context": "本章在AUDAC与设计教育两处提到基斯勒，强调其组织与教学角色。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、组织职务、教学机构与年限。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒",
+          "span": "L129",
+          "quote": "弗雷德里克·基斯勒（Frederick Kiesler, 1890—1965）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "组织职务",
+          "span": "L129",
+          "quote": "1930年，AUDAC在奥地利人弗雷德里克·基斯勒（Frederick Kiesler, 1890—1965）的领导下，举办了自己的展览",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "教学",
+          "span": "L617",
+          "quote": "从1927年到1943年，与阿道夫·卢斯曾短暂合作过的前风格派成员的弗雷德里克·凯斯勒（Frederick Keisler, 1890—1965）领导了哥伦比亚大学建筑系下的设计相关的实验室。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "units/institution/audac",
+          "note": "1930年领导AUDAC举办展览"
+        }
+      ]
+    },
+    {
+      "slug": "helen-dryden",
+      "title_zh": "海伦·屈莱登",
+      "name_en": "Helen Dryden",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Helen Dryden",
+        "屈莱登"
+      ],
+      "location": "美国",
+      "description_zh": "美国服装插画师出身的工业设计师，1935年创办自己的工业设计公司；为斯图特贝克设计内饰，受罗维雇用，并为纳什汽车设计内饰，是1930年代少数进入汽车内饰领域的女设计师。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1887—1981"
+        },
+        {
+          "field": "身份",
+          "value": "工业设计师、插画师"
+        },
+        {
+          "field": "客户",
+          "value": "斯图特贝克、纳什"
+        }
+      ],
+      "context": "本章在讨论女性进入工业设计职业时，以屈莱登说明汽车内饰领域的例外。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、职业转型、客户与作品范围。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒与客户",
+          "span": "L493",
+          "quote": "纳什公司也是20世纪30年代少数几家雇佣女设计师的汽车公司之一，聘请了海伦·屈莱登（Helen Dryden, 1887—1981）设计内饰。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "事务所",
+          "span": "L493",
+          "quote": "1935年创办了自己的工业设计公司",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "charles-dawson",
+      "title_zh": "查尔斯·道森",
+      "name_en": "Charles Dawson",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Charles Dawson",
+        "道森"
+      ],
+      "location": "美国",
+      "description_zh": "非洲裔美国平面设计师，约1924年在芝加哥南部建立设计工作室，服务黑人商人，包括安妮·马隆的波若美容学校、马达盖斯寇护发产品与奥弗顿卫生用品公司。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1889—1940"
+        },
+        {
+          "field": "身份",
+          "value": "平面设计师"
+        },
+        {
+          "field": "活动地",
+          "value": "芝加哥"
+        }
+      ],
+      "context": "本章在黑人平面设计师处境中介绍道森，说明其客户网络与主流设计组织的区隔。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、执业时间地点、客户与作品类型。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒与执业",
+          "span": "L960",
+          "quote": "尽管黑人艺术家查尔斯·道森（Charles Dawson, 1889—1940）专注于芝加哥的平面设计，1924年左右他在芝加哥南部建立了设计工作室",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "客户",
+          "span": "L960",
+          "quote": "道森的客户是开始并不懂得聘用设计师的黑人商人",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "clare-hodgman",
+      "title_zh": "克莱尔·霍奇曼",
+      "name_en": "Clare Hodgman",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Clare Hodgman",
+        "霍奇曼"
+      ],
+      "location": "美国",
+      "description_zh": "曾在通用汽车公司亨利·厄尔手下工作的设计师，是1935年西尔斯冷点冰箱项目的实际主设计师，把通用汽车造型部的经验用于消费产品设计。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1911—1992"
+        },
+        {
+          "field": "身份",
+          "value": "工业设计师"
+        },
+        {
+          "field": "代表项目",
+          "value": "冷点冰箱（1935）"
+        }
+      ],
+      "context": "本章点明罗维名下冷点冰箱的实际主设计师是霍奇曼，用以说明汽车造型经验向家电的转移。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确给出其生卒、通用汽车经历与冷点冰箱主设计身份。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒与身份",
+          "span": "L303",
+          "quote": "这个项目的主设计师其实是曾在通用汽车公司为亨利·厄尔工作过的克莱尔·霍奇曼（Clare Hodgman, 1911—1992）",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "units/work/coldspot-refrigerator",
+          "note": "1935年冷点冰箱项目实际主设计师"
+        },
+        {
+          "predicate": "member_of",
+          "target": "units/institution/gm-art-and-colour-section",
+          "note": "曾在通用汽车为亨利·厄尔工作"
+        }
+      ]
+    },
+    {
+      "slug": "gordon-buehrig",
+      "title_zh": "戈登·布厄瑞格",
+      "name_en": "Gordon Buehrig",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Gordon Buehrig",
+        "布厄瑞格"
+      ],
+      "location": "美国",
+      "description_zh": "美国汽车设计师，1920年代后期曾在通用汽车为厄尔短暂工作，后为施图茨、达森伯格与奥本等豪华车厂设计；其“科德810”以独立前挡泥板与内收百叶窗式引擎罩著称。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1904—1990"
+        },
+        {
+          "field": "身份",
+          "value": "汽车设计师"
+        },
+        {
+          "field": "代表作品",
+          "value": "科德810"
+        }
+      ],
+      "context": "本章以布厄瑞格说明豪华车厂依赖车身制造公司与独立设计师的路径。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、通用汽车经历、服务车厂与代表车型。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "生卒",
+          "span": "L491",
+          "quote": "戈登·布厄瑞格（Gordon Buehrig, 1904—1990）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "代表作品",
+          "span": "L491",
+          "quote": "布厄瑞格设计了“科德810”，这是一款引人注目的汽车",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "经历",
+          "span": "L491",
+          "quote": "20世纪20年代后期曾经短暂地在通用汽车公司为厄尔工作过",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "units/work/cord-810",
+          "note": "设计科德810"
+        },
+        {
+          "predicate": "member_of",
+          "target": "units/institution/gm-art-and-colour-section",
+          "note": "1920年代后期曾在通用汽车为厄尔工作"
+        }
+      ]
+    },
+    {
+      "slug": "juan-trippe",
+      "title_zh": "胡安·特里普",
+      "name_en": "Juan Trippe",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": [
+        "Juan Trippe",
+        "特里普"
+      ],
+      "location": "美国",
+      "description_zh": "泛美航空总裁，收购中南美多家经营不佳的航空公司，使泛美成为美国国际航空领域的垄断者，并开发跨大西洋与太平洋航线。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "企业家、泛美航空总裁"
+        },
+        {
+          "field": "机构",
+          "value": "泛美航空公司"
+        }
+      ],
+      "context": "本章在航空运输部分以特里普说明泛美的扩张与航线布局。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出其总裁身份、收购行为与航线开发等实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "身份与扩张",
+          "span": "L570",
+          "quote": "泛美航空野心勃勃的总裁胡安·特里普（Juan Trippe）在美国中部和南部购买了大量景况不佳的航空公司",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "航线",
+          "span": "L570",
+          "quote": "泛美还开发了到欧洲的跨大西洋航线，后来还有太平洋线路。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "units/institution/pan-american-airways",
+          "note": "任泛美航空总裁并主导其扩张"
+        }
+      ]
+    },
+    {
+      "slug": "american-designers-gallery",
+      "title_zh": "美国设计师画廊",
+      "name_en": "American Designers' Gallery",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "American Designers' Gallery",
+        "美国设计师画廊"
+      ],
+      "location": "美国",
+      "description_zh": "1928年在纽约举办第一次展览的设计师协会，为每位设计师设独立空间，参加者包括弗兰克尔、霍夫曼夫妇、戴斯凯、卡拉兹、穆勒-芒克等，旨在宣传美国设计的新面貌。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立/首展",
+          "value": "1928年"
+        },
+        {
+          "field": "地点",
+          "value": "纽约"
+        },
+        {
+          "field": "性质",
+          "value": "设计师协会"
+        }
+      ],
+      "context": "本章把它视为百货公司展览之外、由设计师自主组织的现代设计推广形式。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其成立/首展时间、地点、组织方式与参展者名单。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "首展",
+          "span": "L123",
+          "quote": "这个叫作“美国设计师画廊”的协会1928年举办了第一次展览",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "宗旨",
+          "span": "L125",
+          "quote": "它的目的是宣传美国设计可能呈现的新面貌。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "units/place/new-york",
+          "note": "1928年在纽约举办第一次展览"
+        }
+      ]
+    },
+    {
+      "slug": "art-directors-club",
+      "title_zh": "美术总监俱乐部",
+      "name_en": "Art Directors Club",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "Art Directors Club",
+        "美术总监俱乐部"
+      ],
+      "location": "美国",
+      "description_zh": "1920年由一小群美术总监发起、得到卡尔金斯支持的协会，策划系列年展以解释美术总监的工作，把美术总监呈现为客户与创意人员之间的中间人。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1920年"
+        },
+        {
+          "field": "地点",
+          "value": "纽约"
+        },
+        {
+          "field": "性质",
+          "value": "美术总监协会"
+        }
+      ],
+      "context": "本章把它作为广告职业化与美术总监制度化的组织标志。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其成立年份、发起群体、赞助者与年展活动。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "成立",
+          "span": "L741",
+          "quote": "同一年，一小群美术总监成为了“美术总监俱乐部”的发起人",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "活动",
+          "span": "L741",
+          "quote": "俱乐部策划了一系列年展，试图解释美术总监所做的工作。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "units/place/new-york",
+          "note": "1920年在纽约发起"
+        }
+      ]
+    },
+    {
+      "slug": "federal-art-project",
+      "title_zh": "联邦艺术项目",
+      "name_en": "Federal Art Project",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Federal Art Project",
+        "FAP",
+        "联邦艺术项目"
+      ],
+      "location": "美国",
+      "description_zh": "罗斯福新政时期由工作项目总署（WPA）建立的艺术资助项目，资助设计实验室与社区艺术中心，其海报部在1935—1943年间制作35000张海报，并在18个州设工作室。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1935年"
+        },
+        {
+          "field": "上级",
+          "value": "工作项目总署（WPA）"
+        },
+        {
+          "field": "海报产量",
+          "value": "1935—1943年约35000张"
+        }
+      ],
+      "context": "本章以FAP说明新政对设计教育、社区艺术与海报生产的公共资助。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其建立背景、上级机构、资助对象与海报产量。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "建立",
+          "span": "L649",
+          "quote": "最初，作为富兰克林·德拉诺·罗斯福新政的一部分，工作项目总署（WPA）建立了“联邦艺术项目”，它资助了这所学校，并对学生免学费。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "海报部",
+          "span": "L976",
+          "quote": "这个部门在1935年到1943年之间制作了35000张海报。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "units/place/new-york",
+          "note": "主工作室在纽约"
+        }
+      ]
+    },
+    {
+      "slug": "heywood-wakefield-company",
+      "title_zh": "海伍德-韦克菲尔德家具公司",
+      "name_en": "Heywood-Wakefield Company",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Heywood-Wakefield",
+        "海伍德-韦克菲尔德"
+      ],
+      "location": "美国",
+      "description_zh": "有着百年历史的美国家具制造商，1930年代推出“海伍德-韦克菲尔德现代家具系列”，聘请罗德、拉塞尔·赖特等设计师，以浅色桦木与柔和圆角形成一致外观。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "家具制造商"
+        },
+        {
+          "field": "现代产品线",
+          "value": "1930年代"
+        }
+      ],
+      "context": "本章把它作为传统家具厂逐步接纳现代风格的代表。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其历史、产品线与受聘设计师。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "产品线",
+          "span": "L182",
+          "quote": "这家公司聘请了吉尔伯特·罗德、拉塞尔·赖特和其他一些设计师，开发了一系列外观一致的家具",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "设计师与销量",
+          "span": "L119",
+          "quote": "罗德在美国早期的大批量制造的现代家具之一是为这家公司设计的一张弯木座椅。这张座椅在不到10年内销售了25万张。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "steuben-glass-works",
+      "title_zh": "史都本玻璃工厂",
+      "name_en": "Steuben Glass Works",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Steuben Glass Works",
+        "史都本"
+      ],
+      "location": "美国",
+      "description_zh": "1903年由霍克斯与卡德创办的玻璃工厂，卡德的工艺与色彩使其能与蒂芙尼竞争；1918年被康宁玻璃公司收购，1930年代聘请提格设计现代玻璃器皿。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1903年"
+        },
+        {
+          "field": "创办人",
+          "value": "托马斯·霍克斯、弗雷德里克·卡德"
+        },
+        {
+          "field": "归属",
+          "value": "1918年并入康宁玻璃公司"
+        }
+      ],
+      "context": "本章以史都本说明美国玻璃器皿在精英市场与工业设计之间的定位。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其创办年份、创办人、并购与设计委托。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "成立",
+          "span": "L221",
+          "quote": "托马斯·霍克斯（Thomas Hawkes，生卒不详）和弗雷德里克·卡德（Frederick Carder, 1863—1963）1903年创办的史都本玻璃工厂（Steuben Glass Works）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "并购",
+          "span": "L221",
+          "quote": "1918年，史都本公司被更大型的康宁玻璃公司收购",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "chrysler-six",
+      "title_zh": "克莱斯勒6",
+      "name_en": "Chrysler Six",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": [
+        "Chrysler Six",
+        "克莱斯勒6"
+      ],
+      "location": "美国",
+      "description_zh": "克莱斯勒公司1924年投放市场的第一款汽车，由ZSB工程公司开发，具高压缩比发动机与四轮液压刹车；1925年成为沃尔特·克莱斯勒新公司销售的第一款车。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1924年投放市场"
+        },
+        {
+          "field": "类型",
+          "value": "汽车"
+        },
+        {
+          "field": "技术特征",
+          "value": "高压缩比发动机、四轮液压刹车"
+        }
+      ],
+      "context": "本章以“克莱斯勒6”说明克莱斯勒以技术装备切入中档车市场。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其投放年份、技术特征与销售归属。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "年代与技术",
+          "span": "L473",
+          "quote": "他们的第一款原型车，以“克莱斯勒”的名字命名，叫作“克莱斯勒6”。它有许多技术上的创新，例如高压缩比发动机和四轮液压刹车",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "销量",
+          "span": "L473",
+          "quote": "1924年马克斯韦尔把这款汽车投放市场时销售了32000辆。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "归属",
+          "span": "L475",
+          "quote": "“克莱斯勒6”成为了他的新克莱斯勒公司销售的第一款汽车。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ford-model-a",
+      "title_zh": "福特A型车",
+      "name_en": "Ford Model A",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": [
+        "Model A",
+        "A型车"
+      ],
+      "location": "美国",
+      "description_zh": "1927年T型车停产后福特规划的接替车型，名字象征新的开始；机械设计由亨利·福特亲自领导，车身由埃德塞尔设计为林肯车的缩小版，作为大众汽车取得商业成功。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1927年"
+        },
+        {
+          "field": "类型",
+          "value": "汽车"
+        },
+        {
+          "field": "车身设计",
+          "value": "埃德塞尔·福特"
+        }
+      ],
+      "context": "本章以A型车说明福特在T型车之后的产品代际更替。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其规划年份、设计分工与市场表现。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "年代",
+          "span": "L422",
+          "quote": "1927 年公司开始拟定计划生产 A 型车，这款车的名字象征了一个新的开始。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "车身设计",
+          "span": "L422",
+          "quote": "他将车身设计留给了继任的福特汽车公司总裁，他的儿子埃德塞尔（Edsel, 1893—1943），埃德塞尔将这款车设计为林肯车的缩小版",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "市场",
+          "span": "L426",
+          "quote": "A型车作为一款大众汽车非常成功",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/edsel-ford",
+          "note": "车身设计为林肯车缩小版"
+        },
+        {
+          "predicate": "created_by",
+          "target": "units/person/henry-ford",
+          "note": "亨利·福特亲自领导机械设计"
+        }
+      ]
+    },
+    {
+      "slug": "cord-810",
+      "title_zh": "科德810",
+      "name_en": "Cord 810",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": [
+        "Cord 810",
+        "科德810"
+      ],
+      "location": "美国",
+      "description_zh": "布厄瑞格为奥本汽车公司设计的豪华车，具凸出的独立前挡泥板、向内收敛的百叶窗式引擎罩与水平金属条格栅；外形出众，但技术小问题使其未持续成功。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计师",
+          "value": "戈登·布厄瑞格"
+        },
+        {
+          "field": "类型",
+          "value": "豪华汽车"
+        },
+        {
+          "field": "特征",
+          "value": "独立前挡泥板、百叶窗式引擎罩"
+        }
+      ],
+      "context": "本章以科德810说明独立汽车设计师在豪华车市场的实验。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其设计师、造型特征与市场结果。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "设计与造型",
+          "span": "L491",
+          "quote": "布厄瑞格设计了“科德810”，这是一款引人注目的汽车，具有凸出的独立前挡泥板，向内收敛（“棺材头一般”）的百叶窗式的引擎盖，它的格栅包括从前面延伸出来，包裹两侧的水平金属条。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "市场结果",
+          "span": "L491",
+          "quote": "虽然布厄瑞格的设计外形出众，但技术上的小问题导致这款汽车在短暂地引起大众关注后并没有持续获得成功。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/gordon-buehrig",
+          "note": "布厄瑞格设计"
+        }
+      ]
+    },
+    {
+      "slug": "air-king-radio",
+      "title_zh": "“空中国王”袖珍收音机",
+      "name_en": "Air King radio",
+      "type": "work",
+      "sub_type": "product",
+      "aliases": [
+        "Air King",
+        "空中国王"
+      ],
+      "location": "美国",
+      "description_zh": "凡·杜伦与里德奥特1933年设计的袖珍收音机，采用合成材料、金属与玻璃，具装饰艺术摩天大楼造型；一件式外壳降低成本，豌豆绿色使销售提高逾300%。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1933年"
+        },
+        {
+          "field": "设计者",
+          "value": "哈罗德·凡·杜伦、约翰·戈登·里德奥特"
+        },
+        {
+          "field": "类型",
+          "value": "收音机"
+        }
+      ],
+      "context": "本章以“空中国王”说明彩色塑料与摩天大楼母题在大批量消费电子产品中的应用。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其年代、设计者、材料、造型与销售效果。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "设计来源",
+          "span": "L349",
+          "quote": "凡·杜伦和里德奥特开始将摩天大楼的标志用在1931年他们为托莱多量器公司设计的各种量器上。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "材料与销售",
+          "span": "L349",
+          "quote": "“空中国王”袖珍收音机的一件式外壳降低了制造成本，它的豌豆绿色也使销售提高超过300%。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/harold-van-doren",
+          "note": "凡·杜伦与里德奥特共同设计"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "units/culture/art-deco",
+          "note": "采用装饰艺术摩天大楼造型"
+        }
+      ]
+    },
+    {
+      "slug": "normandie-pitcher",
+      "title_zh": "“诺曼底”水壶",
+      "name_en": "Normandie pitcher",
+      "type": "work",
+      "sub_type": "product",
+      "aliases": [
+        "Normandie pitcher",
+        "诺曼底水壶"
+      ],
+      "location": "美国",
+      "description_zh": "穆勒-芒克1935年设计的斜角镀铬黄铜水瓶，造型取自法国远洋轮船“诺曼底”号的轮廓，由里维尔铜和黄铜有限公司生产。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1935年"
+        },
+        {
+          "field": "设计者",
+          "value": "彼特·穆勒-芒克"
+        },
+        {
+          "field": "制造者",
+          "value": "里维尔铜和黄铜有限公司"
+        },
+        {
+          "field": "材料",
+          "value": "镀铬黄铜"
+        }
+      ],
+      "context": "本章以“诺曼底”水壶说明移民银匠将远洋轮船的流线轮廓转译为家用器物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其年代、设计者、制造者、材料与造型来源。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "造型",
+          "span": "L105",
+          "quote": "他以一款造型酷似法国远洋轮船“诺曼底”号的轮廓的斜角镀铬黄铜水瓶广为人知",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "制造",
+          "span": "L111",
+          "quote": "这款水瓶1935年由里维尔铜和黄铜有限公司（Revere Copper and Brass Co.）生产制造。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/peter-muller-munk",
+          "note": "穆勒-芒克设计"
+        }
+      ]
+    },
+    {
+      "slug": "ford-trimotor",
+      "title_zh": "福特三引擎飞机（“锡鹅”）",
+      "name_en": "Ford Trimotor",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": [
+        "Tin Goose",
+        "锡鹅",
+        "Ford Trimotor"
+      ],
+      "location": "美国",
+      "description_zh": "福特汽车公司1927年推出的金属机身三引擎飞机，绰号“锡鹅”，能载12名乘客，是第一架载人而非运送邮件的美国飞机；其技术源头与斯托特的全金属“空中普尔曼”有关。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1927年"
+        },
+        {
+          "field": "类型",
+          "value": "三引擎客机"
+        },
+        {
+          "field": "载客",
+          "value": "12人"
+        }
+      ],
+      "context": "本章以福特“锡鹅”说明美国全金属飞机的早期发展。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其推出时间、制造者、载客量与航空史地位。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "年代与载客",
+          "span": "L568",
+          "quote": "三年后，福特汽车公司推出了自己的金属机身的三引擎飞机。这架飞机绰号“锡鹅”，能承载12名乘客",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "航空史地位",
+          "span": "L568",
+          "quote": "能承载12名乘客，是第一架载人而不是运送邮件的美国飞机",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "units/person/william-b-stout",
+          "note": "斯托特的全金属“空中普尔曼”及其公司被福特收购"
+        }
+      ]
+    },
+    {
+      "slug": "house-of-tomorrow",
+      "title_zh": "“明日住宅”",
+      "name_en": "House of Tomorrow",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": [
+        "House of Tomorrow",
+        "明日住宅"
+      ],
+      "location": "美国",
+      "description_zh": "凯克为1933—1934年芝加哥世纪进程展建造的示范住宅，钢框架、覆盖12个面的大玻璃与中央实用中心使其具工业化外观，是展览最受欢迎展区，并含飞机库与钢管家具。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1933年"
+        },
+        {
+          "field": "设计者",
+          "value": "乔治·弗瑞德·凯克"
+        },
+        {
+          "field": "地点",
+          "value": "芝加哥"
+        }
+      ],
+      "context": "本章以“明日住宅”对照富勒更激进的工业化住宅构想。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其建造年份、设计者、地点、结构与展览反响。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "建造与反响",
+          "span": "L672",
+          "quote": "在“家庭与工业艺术”展区，芝加哥建筑师乔治·弗瑞德·凯克建造了他的“明日住宅”，成为了展览上最受欢迎的展区",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "结构",
+          "span": "L672",
+          "quote": "虽然“明日住宅”的中央的实用中心、钢框架和覆盖12个面的大玻璃面板使得其具有工业化的外观",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/george-fred-keck",
+          "note": "凯克设计建造"
+        },
+        {
+          "predicate": "located_at",
+          "target": "units/place/chicago",
+          "note": "建于芝加哥世纪进程展"
+        }
+      ]
+    },
+    {
+      "slug": "fortune-magazine",
+      "title_zh": "《财富》杂志",
+      "name_en": "Fortune",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Fortune",
+        "《财富》"
+      ],
+      "location": "美国",
+      "description_zh": "亨利·卢斯1930年创办的商业杂志，誓言办成“美国现有最美丽的杂志”；首任美术总监为T.M.克莱兰，以书籍式版面与传统Baskerville正文字体设计，后由崔西接任。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创办",
+          "value": "1930年"
+        },
+        {
+          "field": "创办人",
+          "value": "亨利·卢斯"
+        },
+        {
+          "field": "类型",
+          "value": "商业杂志"
+        }
+      ],
+      "context": "本章以《财富》说明卢斯对杂志视觉品质的投入与照片在编辑策略中的中心地位。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其创办年份、创办人、美术总监与设计取向。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "创办",
+          "span": "L798",
+          "quote": "卢斯分别在1930年和1936年独自创办的《财富》和《生活》杂志",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "宗旨",
+          "span": "L800",
+          "quote": "他发誓要把《财富》办成“美国现有最美丽的杂志”。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "美术总监",
+          "span": "L800",
+          "quote": "为了杂志的外观，他聘请了纽约最成功的平面艺术家之一T.M.克莱兰",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "life-magazine",
+      "title_zh": "《生活》杂志",
+      "name_en": "Life",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Life",
+        "《生活》"
+      ],
+      "location": "美国",
+      "description_zh": "亨利·卢斯1936年创办的美国照片杂志，围绕照片构建专题并用于突发新闻，重新定义照片功能；创刊号封面为伯克-怀特拍摄的佩克堡大坝建设照片。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创办",
+          "value": "1936年"
+        },
+        {
+          "field": "创办人",
+          "value": "亨利·卢斯"
+        },
+        {
+          "field": "类型",
+          "value": "照片杂志"
+        }
+      ],
+      "context": "本章把《生活》放在《慕尼黑画报》与Vu等欧洲图片杂志的先例之后。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其创办年份、创办人、照片编辑方式与创刊封面。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "创办",
+          "span": "L806",
+          "quote": "当卢斯1936年出版《生活》杂志时",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "类型",
+          "span": "L806",
+          "quote": "这是第一本美国照片杂志",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "esquire-magazine",
+      "title_zh": "《绅士》杂志",
+      "name_en": "Esquire",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Esquire",
+        "《绅士》"
+      ],
+      "location": "美国",
+      "description_zh": "1937年由大卫·斯马特与阿诺德·金里奇创办的男性杂志，依靠佩蒂、瓦加斯的美人图与菲茨杰拉德、海明威等作家的小说提升内容；人物标志“易思凯”由黑人插画家E.西姆斯·坎贝尔设计。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创办",
+          "value": "1937年"
+        },
+        {
+          "field": "创办人",
+          "value": "大卫·斯马特、阿诺德·金里奇"
+        },
+        {
+          "field": "类型",
+          "value": "男性杂志"
+        }
+      ],
+      "context": "本章以《绅士》说明男性 magazine 市场与黑人插画家进入主流出版的限制。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其创办年份、创办人、内容策略与标志设计者。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "创办",
+          "span": "L833",
+          "quote": "当1937年大卫·斯马特（David Smart）和阿诺德·金里奇（Arnold Gingrich）创办《绅士》（Esquire）杂志时",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "人物标志",
+          "span": "L833",
+          "quote": "这本杂志采用的人物标志“易思凯”（Esky），是一个活泼的花花公子",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "flexible-manufacturing",
+      "title_zh": "灵活制造",
+      "name_en": "flexible manufacturing",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "灵活制造",
+        "flexible manufacturing"
+      ],
+      "location": "美国",
+      "description_zh": "菲尔·巴顿对通用汽车“艺术与色彩部”车身外壳系统的称呼：所有车型共用A、B、C、D四种基本车身外壳，再以不同格栅、挡泥板、引擎盖、车灯等元素形成差异，从而提高年度车型的制造效率并统一品牌外观。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者/命名者",
+          "value": "菲尔·巴顿（命名）"
+        },
+        {
+          "field": "实践机构",
+          "value": "通用汽车“艺术与色彩部”"
+        },
+        {
+          "field": "核心",
+          "value": "四种基本车身外壳＋可变元素"
+        }
+      ],
+      "context": "本章用“灵活制造”解释通用汽车在年度换型与多价位产品线之间的制造策略。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出该术语的命名者、实践机构与具体机制。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "定义",
+          "span": "L455",
+          "quote": "这套车身外壳系统，是“艺术与色彩部”对通用公司的财务上的成功所做的主要贡献之一，它成为了通用汽车产品策略的一项基础部分。菲尔·巴顿称之为“灵活制造”。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "效果",
+          "span": "L455",
+          "quote": "这套系统的结果之一是厄尔能为整个通用汽车创造统一的外观",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "units/institution/gm-art-and-colour-section",
+          "note": "通用汽车“艺术与色彩部”实践的车身外壳系统"
+        }
+      ]
+    },
+    {
+      "slug": "colonial-revival",
+      "title_zh": "殖民地复兴风格",
+      "name_en": "Colonial Revival",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": [
+        "Colonial Revival",
+        "殖民地复兴风格"
+      ],
+      "location": "美国",
+      "description_zh": "第一次世界大战后许多美国人喜爱的家具风格，以歌颂美国历史神话的方式面对大萧条的严酷现实；本章用它说明现代主义推广之外的传统趣味市场。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "家具与室内风格"
+        },
+        {
+          "field": "流行期",
+          "value": "一战后至1930年代"
+        }
+      ],
+      "context": "本章以殖民地复兴风格作为现代设计推广的社会趣味背景。",
+      "controversy": "",
+      "admission": {
+        "role": "context",
+        "reason": "来源给出其流行时间、家具领域与意识形态功能。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "定义",
+          "span": "L176",
+          "quote": "第一次世界大战后，许多美国人喜爱的家具风格是殖民地复兴风格（Colonial Revival）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "社会功能",
+          "span": "L176",
+          "quote": "这是一种面对大萧条的严酷现实，歌颂美国历史神话的方式",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "graphic-design-term",
+      "title_zh": "平面设计（术语）",
+      "name_en": "graphic design",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "graphic design",
+        "平面设计"
+      ],
+      "location": "美国",
+      "description_zh": "W.A.德威金斯1922年在《新印刷呼唤新设计》中最先使用的词；他用它区分大批量普通印刷、艺术印刷与广告印刷三个领域，并主张广告印刷需要优良设计。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "W.A.德威金斯"
+        },
+        {
+          "field": "提出时间",
+          "value": "1922年"
+        },
+        {
+          "field": "出处",
+          "value": "《新印刷呼唤新设计》"
+        }
+      ],
+      "context": "本章在“平面设计”一节开头追溯该词在美国的来源。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确给出该词的提出者、时间、出处与定义方式。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "提出",
+          "span": "L950",
+          "quote": "“平面设计”这个词最初来自W.A.德威金斯，他在1922年的一篇报纸短文《新印刷呼唤新设计》中最先使用这个词语。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "定义",
+          "span": "L950",
+          "quote": "德威金斯定义了三个设计领域",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "units/person/w-a-dwiggins",
+          "note": "德威金斯1922年最先使用该词"
+        }
+      ]
+    },
+    {
+      "slug": "organic-design-exhibition",
+      "title_zh": "“家居有机设计展”",
+      "name_en": "Organic Design in Home Furnishings",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Organic Design in Home Furnishings",
+        "家居有机设计展"
+      ],
+      "location": "美国",
+      "description_zh": "1941年现代艺术博物馆工业设计部首场重要展览，由诺伊斯负责；以“整体中部件的和谐组织”、不得有“徒劳的装饰或丰富性”定义有机设计，伊姆斯与埃罗·沙里宁的夹板家具获奖。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1941年"
+        },
+        {
+          "field": "地点",
+          "value": "纽约现代艺术博物馆"
+        },
+        {
+          "field": "负责人",
+          "value": "艾略特·诺伊斯"
+        }
+      ],
+      "context": "本章把该展视为现代艺术博物馆工业设计部成立后的首场重要展览。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其年份、机构、负责人、定义与获奖者。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "年代与负责人",
+          "span": "L160",
+          "quote": "诺伊斯负责的第一场重要展览是1941年的“家居有机设计展”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "定义",
+          "span": "L160",
+          "quote": "“有机设计”被定义为整体中部件的和谐组织，并且限定不能有“徒劳的装饰或丰富性”。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "获奖者",
+          "span": "L160",
+          "quote": "获胜者为查尔斯·伊姆斯（Charles Eames, 1907—1978）和埃罗·沙里宁（Eero Saarinen, 1910—1961）",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "units/place/new-york",
+          "note": "在纽约现代艺术博物馆举办"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "units/concept/organic-design",
+          "note": "展览提出并展示“有机设计”"
+        }
+      ]
+    },
+    {
+      "slug": "international-style-exhibition",
+      "title_zh": "“国际主义风格展”",
+      "name_en": "International Style exhibition",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "International Style",
+        "国际主义风格展"
+      ],
+      "location": "美国",
+      "description_zh": "1932年现代艺术博物馆举办的建筑展，由希区柯克与菲利普·约翰逊策展，展出大量近期欧洲与美国建筑，代表一套基于清晰体量与减少装饰的统一原则。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1932年"
+        },
+        {
+          "field": "地点",
+          "value": "纽约现代艺术博物馆"
+        },
+        {
+          "field": "策展人",
+          "value": "亨利·卢赛尔·希区柯克、菲利普·约翰逊"
+        }
+      ],
+      "context": "本章以该展说明现代艺术博物馆用“国际主义风格”的纯粹性尺度贬称装饰性设计为“现代主义”。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其年份、机构、策展人与展览原则。"
+      },
+      "claims": [
+        {
+          "source_id": "ch28",
+          "field": "年代与策展",
+          "span": "L147",
+          "quote": "1932年博物馆举办的“国际主义风格展”由历史学家亨利·卢赛尔·希区柯克（Henry Russell Hitchcock）和建筑师菲利普·约翰逊（Philip Johnson）策展",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "原则",
+          "span": "L147",
+          "quote": "代表了一套基于清晰的体量和减少装饰的统一原则。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "units/place/new-york",
+          "note": "在纽约现代艺术博物馆举办"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "units/culture/international-style",
+          "note": "展览提出“国际主义风格”"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "target": "units/person/henry-ford",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "销量与市场份额",
+          "span": "L412",
+          "quote": "1921 年，亨利·福特在大批量汽车制造占据领先地位，保持了美国销售的主要份额，达到 55%，比最接近的竞争对手通用汽车领先了 12 个百分点。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "设计控制",
+          "span": "L414",
+          "quote": "他拒绝聘请外观设计师，喜欢保持自己对设计变化的控制权。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "A型车",
+          "span": "L422",
+          "quote": "1927 年公司开始拟定计划生产 A 型车，这款车的名字象征了一个新的开始。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：T型车之后福特的A型车计划与其对设计控制权的坚持，说明其在大批量制造上的优势与对年度换型的抵制同时存在。"
+    },
+    {
+      "target": "units/person/edsel-ford",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "A型车车身",
+          "span": "L422",
+          "quote": "他将车身设计留给了继任的福特汽车公司总裁，他的儿子埃德塞尔（Edsel, 1893—1943），埃德塞尔将这款车设计为林肯车的缩小版",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "水星",
+          "span": "L428",
+          "quote": "1939年，埃德塞尔推出了“水星”轿车，这是一款低档豪华车，是为与通用别克，而非凯迪拉克竞争而推出的。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "造型部门",
+          "span": "L428",
+          "quote": "埃德塞尔像通用汽车的阿尔弗雷德·斯隆那样，建立了造型部门",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：埃德塞尔不仅主导林肯与A型车造型，还仿照斯隆建立福特造型部门，并推出对位别克的水星品牌。"
+    },
+    {
+      "target": "units/person/alfred-sloan",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "任职",
+          "span": "L441",
+          "quote": "1923年，通用汽车过去的副总裁阿尔弗雷德·斯隆（Alfred Sloan, 1875—1966）成为了总裁。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "年度换型",
+          "span": "L441",
+          "quote": "斯隆为通用汽车制定了一种年度换型策略，并且将通用汽车的各种车型根据价格结构组织生产，从低端的雪佛兰到高端的凯迪拉克不等。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "NCL",
+          "span": "L467",
+          "quote": "1936年，通用又合并了费尔斯通轮胎厂（Firestone Tire）、加利福尼亚标准石油公司和菲利普石油公司，组建了一家持股公司——“国家城市道路”公司（简称“NCL”）",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "leader_of",
+          "target": "units/institution/general-motors",
+          "note": "1923年出任通用汽车总裁"
+        }
+      ],
+      "add_note": "ch28 补充：斯隆把价格分层与年度换型制度化，并通过NCL等持股公司把通用汽车的经营范围扩展到城市交通。"
+    },
+    {
+      "target": "units/person/walter-chrysler",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "别克产量",
+          "span": "L471",
+          "quote": "在那里他解决了许多生产问题，最终使别克汽车的产量从一天40辆上升到500辆。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "克莱斯勒6",
+          "span": "L473",
+          "quote": "他们的第一款原型车，以“克莱斯勒”的名字命名，叫作“克莱斯勒6”。它有许多技术上的创新，例如高压缩比发动机和四轮液压刹车",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "克莱斯勒大厦",
+          "span": "L479",
+          "quote": "在较短的一段时期内，它是世界最高建筑，直到帝国大厦超过了它。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "founder_of",
+          "target": "units/institution/chrysler-corporation",
+          "note": "1925年买下马克斯韦尔后创办克莱斯勒公司"
+        }
+      ],
+      "add_note": "ch28 补充：克莱斯勒的铁路机械工程师背景、别克生产经验与克莱斯勒6的技术配置，构成其进入汽车业的路径。"
+    },
+    {
+      "target": "units/person/raymond-loewy",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "霍普莫比尔",
+          "span": "L296",
+          "quote": "并且通过1934年的霍普莫比尔（Hupmobile）汽车设计进入了最难的汽车制造领域",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "万国收割机",
+          "span": "L305",
+          "quote": "1937年，知名农业机械制造商万国收割机公司成为他的新客户。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "零售部门",
+          "span": "L307",
+          "quote": "罗维最初将零售空间设计作为另一块业务是在1936年，当时他在事务所中成立了一个新部门负责商店规划和设计。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：罗维的业务从复印机、冰箱扩展到汽车、农业机械与零售空间，说明其事务所的多领域组织能力。"
+    },
+    {
+      "target": "units/person/henry-dreyfuss",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "墨丘利号",
+          "span": "L540",
+          "quote": "亨利·德雷夫斯的第一个火车设计项目来自纽约中心铁路，他们1936年雇佣德雷夫斯事务所设计“墨丘利”号火车",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "麦考尔杂志",
+          "span": "L796",
+          "quote": "威斯聘用了亨利·德雷夫斯完成视觉上的重新设计，并且直到1944年《麦考尔》杂志一直是德雷夫斯的客户。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "演示厅",
+          "span": "L686",
+          "quote": "一个巨大的球体成为它的补充，它是亨利·德雷夫斯设计的“演示厅”，容纳了世博会的主要主题展览。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：德雷福斯的设计范围包括火车、杂志版式与世博会主题展演，显示其从产品到系统与展览的扩展。"
+    },
+    {
+      "target": "units/person/norman-bel-geddes",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "客户来源",
+          "span": "L263",
+          "quote": "贝尔·盖迪斯正是通过智威汤逊广告公司总裁斯坦利·里索介绍，才在20世纪20年代末开始为制造商工作。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "设计方法",
+          "span": "L263",
+          "quote": "贝尔·盖迪斯通过问卷调查，揭示了电炉清洁是女性消费者最关心的问题。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "评价",
+          "span": "L255",
+          "quote": "同时也导致他得到“不实际”和不能为制造商的问题带来可靠解决方案的名声。",
+          "scope": "source_claim"
+        }
+      ],
+      "add_note": "ch28 补充：盖迪斯的客户网络与问卷方法说明其舞台式想象力之外的经验调查一面，也解释其“不实际”名声的来源。"
+    },
+    {
+      "target": "units/person/walter-dorwin-teague",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "柯达",
+          "span": "L311",
+          "quote": "1927年开始为他的第一位制造商客户伊士曼·柯达",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "德古士",
+          "span": "L497",
+          "quote": "沃尔特·道文·提革事务所1934年到1937年为德古士公司（Texaco）工作",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "世博会",
+          "span": "L317",
+          "quote": "作为1939年纽约世博会设计委员会的成员，无疑他帮助将世博会的主题从庆祝“美国的过去”变为歌颂“明日的世界”。",
+          "scope": "source_claim"
+        }
+      ],
+      "add_note": "ch28 补充：提革从柯达相机与标志设计扩展到加油站与世博会整体主题，体现其“视觉戏剧”式的展示方法。"
+    },
+    {
+      "target": "units/person/russel-wright",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "海伍德-韦克菲尔德",
+          "span": "L200",
+          "quote": "1934年，海伍德-韦克菲尔德家具公司推出了由拉塞尔·赖特（Russel Wright, 1904—1976）设计的一套包含60件家具的产品线",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "美国现代家具",
+          "span": "L200",
+          "quote": "“美国现代家具”系列1935年由科南特·贝尔公司（Conant Bell）推出",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "美国方式",
+          "span": "L212",
+          "quote": "1940 年前后，拉塞尔和玛丽·赖特推出了一个被称为“美国方式”的大项目，将 70 多名设计师、工艺师和制造商的家居用品推向市场。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：赖特的“美国现代”从家具、餐具扩展到1940年的“美国方式”平台，显示其大众市场与生活方式整体设计的方向。"
+    },
+    {
+      "target": "units/person/gilbert-rohde",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "设计实验室",
+          "span": "L649",
+          "quote": "这所学校的校长吉尔伯特·罗德已经是一位知名的工业设计师。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "EOG",
+          "span": "L196",
+          "quote": "这套系统包括15件模块元素，能组合出400种不同组合。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：罗德同时主持新政资助的设计实验室，其模块化办公系统与设计教育实践互为表里。"
+    },
+    {
+      "target": "units/person/donald-deskey",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "钢管家具",
+          "span": "L178",
+          "quote": "唐纳德·戴斯凯可能是美国第一位设计大批量生产的钢管家具的设计师。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "埃斯家具",
+          "span": "L180",
+          "quote": "戴斯凯为埃斯（Estey）制造公司设计的木质家具更加新颖，采用了几何的现代主义美学风格。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "阿根廷号",
+          "span": "L141",
+          "quote": "直到第二次世界大战后，戴斯凯才赢得一个机会，将他从无线城室内设计中学到的东西用到一艘豪华远洋轮船“S.S.阿根廷”号的室内设计中",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：戴斯凯的实践从百货橱窗、钢管家具到无线城与远洋轮船室内，显示装饰艺术向大众商业空间的转化。"
+    },
+    {
+      "target": "units/person/kem-weber",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "航线座椅",
+          "span": "L101",
+          "quote": "虽然迪斯尼工作室为他们的放映剧院订购了300张，但韦伯却没能找到一家公司愿意为大众市场生产这些座椅。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "巴克兄弟",
+          "span": "L97",
+          "quote": "1921年迁居旧金山，加入了家具公司“巴克兄弟”（Barker Bros.），同年成为了美术总监",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：韦伯的“航线”座椅虽获迪士尼订单，却因缺乏量产合作而停留在小批量，反映南加州现代家具的产业限制。"
+    },
+    {
+      "target": "units/person/paul-frankl",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "著作",
+          "span": "L89",
+          "quote": "同一年，他出版了一本著作《新维度：当代装饰艺术的语言和图像》",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "巡回讲演",
+          "span": "L89",
+          "quote": "1928年，他准备了一项当代装饰艺术的家居研究课程，并且进行了几次国内巡讲之旅",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：弗兰克尔通过著作与巡回讲演把现代主义装饰艺术推向百货公司员工与更广公众，而非仅服务东海岸精英。"
+    },
+    {
+      "target": "units/person/ilonka-karasz",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "书桌",
+          "span": "L77",
+          "quote": "她在1928年前后设计的书桌就有体现，它完全由垂直和水平的平面构成",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "纽约人封面",
+          "span": "L77",
+          "quote": "特别著名的是在两次世界大战之间创作的轻幽默的《纽约人》封面。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：卡拉兹的家具与《纽约人》封面并置，说明移民女性设计师在“纯艺术”与商业插图之间的多重职业。"
+    },
+    {
+      "target": "units/person/charles-eames",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "获奖",
+          "span": "L160",
+          "quote": "获胜者为查尔斯·伊姆斯（Charles Eames, 1907—1978）和埃罗·沙里宁（Eero Saarinen, 1910—1961）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "材料与结构",
+          "span": "L160",
+          "quote": "他们设计的座椅有几个版本，采用了轻巧的夹板外壳，没有精巧的装饰，并都在橡胶基座上覆上纺织面料。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "存储单元",
+          "span": "L160",
+          "quote": "他们两人也都设计了许多标准化的、不同尺寸的木质存储单元。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：伊姆斯与沙里宁的获奖作品不仅是座椅，还包括标准化木质存储单元，体现“有机设计”对系统化家具的包容。"
+    },
+    {
+      "target": "units/person/eliel-saarinen",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "任职",
+          "span": "L625",
+          "quote": "克兰布鲁克学院的第一任院长是芬兰建筑师埃利尔·沙里宁（Eliel Saarinen, 1873—1950），他1923年来到美国",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "家庭与合作",
+          "span": "L627",
+          "quote": "他的妻子洛哈（Loja, 1879—1968）是一位编织工艺师，有自己的工作室。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：沙里宁夫妇在克兰布鲁克同时主持建筑与编织车间，学院因此兼具斯堪的纳维亚手工艺与社区式教学。"
+    },
+    {
+      "target": "units/person/charles-r-richards",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "调查范围",
+          "span": "L55",
+          "quote": "这个被称为“工业中的艺术”的调查，覆盖了许多制造领域，从家具和灯具设计到印刷、时装、纺织品、壁纸和陶瓷。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "巡展",
+          "span": "L57",
+          "quote": "从这次博览会选取了400件产品，在从美国东海岸到中西部的多个博物馆举办了展览",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：理查兹的1920年调查与1925年巴黎博览会巡展，构成美国博物馆系统推广欧洲现代设计的关键渠道。"
+    },
+    {
+      "target": "units/person/richard-f-bach",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "任职",
+          "span": "L59",
+          "quote": "1918年，他被委任为大都会博物馆新设的“产业关系部”的领导",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "1940年展览",
+          "span": "L158",
+          "quote": "1940年，巴赫举办了他最大的一场展览，参观者超过13.9万人，展出了来自238名设计师的1000多件设计作品",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：巴赫的产业关系部与年度展览把大都会博物馆的馆藏转化为产业设计资源，其1940年展览规模达到本章所述峰值。"
+    },
+    {
+      "target": "units/person/herbert-hoover",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "巴黎博览会",
+          "span": "L51",
+          "quote": "由于这些意见，他没能提议建立一个展厅，但他后来派了一支代表团去巴黎参展",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "设计观念",
+          "span": "L53",
+          "quote": "工业美术是妇女的工作，而它的首要目的是建立“艺术和趣味的原则”",
+          "scope": "source_claim"
+        }
+      ],
+      "add_note": "ch28 补充：胡佛把工业美术视为妇女的装饰工作，这一性别化观念解释了他对巴黎博览会战略价值的迟疑。"
+    },
+    {
+      "target": "units/person/ernest-elmo-calkins",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "著作",
+          "span": "L251",
+          "quote": "在 1905 年出版的教科书《现代广告》中，卡尔金斯提出，广告应该不仅仅预告和描述产品，它应该有助于唤起消费者对它的需求。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "工业造型部门",
+          "span": "L251",
+          "quote": "1929 年，卡尔金斯 & 霍尔登广告公司事实上成为了第一家设立工业造型部门的广告公司",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：卡尔金斯从1905年的广告需求论到1929年设立工业造型部门，形成“美从广告传到包装再传到产品”的职业路径。"
+    },
+    {
+      "target": "units/person/egmont-arens",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "文章",
+          "span": "L512",
+          "quote": "1931年，埃格蒙特·阿伦斯（Egmont Arens）发表了一篇名为《明天的火车》的文章，并且将它发送给所有主要铁路的管理层",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "任职",
+          "span": "L251",
+          "quote": "这个部门由前记者和编辑埃格蒙特·阿伦斯（Egmont Arens, 1888—1966）领导。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：阿伦斯在广告公司内领导工业造型部门，同时以《明天的火车》向铁路管理层传播流线型观念。"
+    },
+    {
+      "target": "units/person/harold-van-doren",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "事务所",
+          "span": "L345",
+          "quote": "他们1933年在俄亥俄州的托莱多开设事务所。这也许是中西部地区的第一家顾问设计事务所",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "空中国王",
+          "span": "L349",
+          "quote": "“空中国王”袖珍收音机的一件式外壳降低了制造成本，它的豌豆绿色也使销售提高超过300%。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：凡·杜伦与里德奥特的中西部事务所把纽约式顾问设计带到托莱多，其“空中国王”以色彩与一体外壳取得市场效果。"
+    },
+    {
+      "target": "units/person/brooks-stevens",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "产品",
+          "span": "L353",
+          "quote": "比如世界第一款家用蒸汽电熨斗“蒸汽-O-马提克”（Steam-O-Matic）；新发明“汉密尔顿干衣机”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "消费者观",
+          "span": "L351",
+          "quote": "他相信产品造型能够取悦“顾客夫人”（“Mrs. Consumer”）",
+          "scope": "source_claim"
+        }
+      ],
+      "add_note": "ch28 补充：史蒂文斯的“顾客夫人”说法与蒸汽熨斗、干衣机设计，显示其把有计划废止与家庭主妇消费想象结合的商业策略。"
+    },
+    {
+      "target": "units/person/wally-byam",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "与鲍鲁斯合作",
+          "span": "L504",
+          "quote": "20世纪30年代，拜厄姆与威廉姆·霍利·鲍鲁斯（William Hawley Bowlus, 1896—1967）联合起来",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "蒸汽帆船",
+          "span": "L504",
+          "quote": "1936年年初，推出了“蒸汽帆船”（Airstream Clipper）拖车",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：拜厄姆在鲍鲁斯破产后买下设备与工人，把飞机构造法转用于铝制拖车，形成Airstream的产品谱系。"
+    },
+    {
+      "target": "units/person/william-b-stout",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "福特三引擎飞机",
+          "span": "L568",
+          "quote": "三年后，福特汽车公司推出了自己的金属机身的三引擎飞机。这架飞机绰号“锡鹅”，能承载12名乘客",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "公司出售",
+          "span": "L568",
+          "quote": "1924年，斯托特将他的公司卖给亨利·福特",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：斯托特的全金属“空中普尔曼”与1924年把公司卖给福特，直接关联福特“锡鹅”三引擎飞机的技术来源。"
+    },
+    {
+      "target": "units/person/otto-kuhler",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "ALCO顾问",
+          "span": "L532",
+          "quote": "1932 年开始，奥托·库勒通过担任美国机车公司（ALCO）的顾问，巩固了作为流线型机车设计师的声望。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "海华沙",
+          "span": "L532",
+          "quote": "库勒为 ALCO 最早完成的成功设计是 1934 年左右的密尔沃基铁路的“海华沙”机车（Hiawatha）。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：库勒的ALCO顾问身份与“海华沙”机车，说明其在盖迪斯、德雷福斯、罗维之外对铁路流线型的持续影响。"
+    },
+    {
+      "target": "units/institution/general-motors",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "市场份额",
+          "span": "L410",
+          "quote": "到了1929年，美国制造商控制了世界85%的汽车制造，而三家大型公司——福特、通用汽车和克莱斯勒控制了国内市场。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "家电",
+          "span": "L465",
+          "quote": "1919年，通用收购了生产冰箱的弗瑞吉戴尔（Frigidaire）公司。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "轨道车",
+          "span": "L469",
+          "quote": "1930年，通用汽车购买了轨道车制造商电动势公司（Electro-Motive）和它的发动机提供商温顿发动机公司（Winton Engine）。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：通用汽车在1929年已居美国汽车三强，并通过Frigidaire与Electro-Motive把业务扩展到家电和轨道车。"
+    },
+    {
+      "target": "units/institution/general-electric-company",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "产品造型委员会",
+          "span": "L341",
+          "quote": "20世纪20年代初，通用电气公司建立了“产品造型”委员会，1928年雷·帕滕（Ray Patten, 1897—1948）加入这家公司指导家电产品的设计。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "组合厨房",
+          "span": "L341",
+          "quote": "20世纪30年代，来自通用电气公司的创新产品有1937年投放市场的“组合厨房”。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：GE在1920年代即设产品造型委员会，1937年“组合厨房”把冰箱、垃圾处理与洗碗机整合为模块化家电系统。"
+    },
+    {
+      "target": "units/institution/westinghouse-electric-company",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "设计总监",
+          "span": "L343",
+          "quote": "1930年前后成为西屋工程部的设计总监",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：西屋让多纳直接进入工程团队，而非把设计师当作“造型和色彩男孩”，与多数公司形成对比。"
+    },
+    {
+      "target": "units/institution/eastman-kodak-company",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "设计顾问",
+          "span": "L311",
+          "quote": "1927年开始为他的第一位制造商客户伊士曼·柯达",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：柯达经巴赫推荐聘请提革，把相机从黑盒子转为时尚商品，并延伸到标志、包装、展厅与展览。"
+    },
+    {
+      "target": "units/institution/n-w-ayer-and-son",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "美术总监",
+          "span": "L743",
+          "quote": "它是美国历史最悠久的广告公司，也是第一家聘请美术总监的广告公司。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "科恩",
+          "span": "L743",
+          "quote": "1924年科恩作为一名版式设计师加入艾耶父子广告公司",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：艾耶父子以首家聘请美术总监与科恩的长期任职，成为美国广告业现代艺术实验的中心之一。"
+    },
+    {
+      "target": "units/institution/american-type-founders",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "样品书",
+          "span": "L872",
+          "quote": "1923年ATF制作了一本特别的样品书，目录超过1100页",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "本顿",
+          "span": "L876",
+          "quote": "20世纪二三十年代，ATF的主要设计师之一莫里斯·富勒·本顿",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：ATF在1920年代近乎垄断美国铸字业，其1923年样品书与本顿的“百老汇”体代表美国字体现代主义。"
+    },
+    {
+      "target": "units/institution/sears-roebuck-and-co",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "设计部门",
+          "span": "L331",
+          "quote": "1932年，西尔斯组建了自己的商店规划和展示部",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "首席产品设计师",
+          "span": "L331",
+          "quote": "1934年西尔斯聘请杰克·摩根（Jack Morgan, 1903—1986）担任首席产品设计师。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：西尔斯从质量控制与商店规划入手，1934年设首席产品设计师，形成邮购商的自有设计能力。"
+    },
+    {
+      "target": "units/work/coldspot-refrigerator",
+      "add_claims": [
+        {
+          "source_id": "ch28",
+          "field": "主设计师",
+          "span": "L303",
+          "quote": "这个项目的主设计师其实是曾在通用汽车公司为亨利·厄尔工作过的克莱尔·霍奇曼（Clare Hodgman, 1911—1992）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch28",
+          "field": "年度改型",
+          "span": "L303",
+          "quote": "在接下来的3年中，罗维每年都修改冷点冰箱",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch28 补充：冷点冰箱的实际主设计师是霍奇曼，且其后三年每年改型，直接借用汽车业的年度换款逻辑。"
+    }
+  ],
+  "pending": [
+    {
+      "name": "消费者协会",
+      "type_guess": "institution",
+      "span": "L31",
+      "reason": "1936年成立的独立产品测试与信息发布组织；本章译名可能对应 Consumers Union，英文原名与身份未定，暂不建卡。"
+    },
+    {
+      "name": "艺术与工业联合会",
+      "type_guess": "institution",
+      "span": "L633",
+      "reason": "1937年邀请莫霍利-纳吉赴芝加哥办学的民间组织；章内未给出英文原名，组织边界与正式名称待核。"
+    },
+    {
+      "name": "芝加哥工作坊",
+      "type_guess": "institution",
+      "span": "L635",
+      "reason": "玛丽安·维利施等艺术家与建筑师组成的团体，合作制作家具与工艺品并在自设商店销售；与设计学校的制度关系不清。"
+    },
+    {
+      "name": "排字房",
+      "type_guess": "institution",
+      "span": "L964",
+      "reason": "索尔康·托尔与罗伯特·莱斯利创办的排版车间，赞助A-D画廊与PM杂志；名称、组织性质及与A-D画廊的关系需核实。"
+    },
+    {
+      "name": "27名芝加哥设计师",
+      "type_guess": "institution",
+      "span": "L956",
+      "reason": "1934年前后成立的芝加哥平面设计组织，以年鉴宣传成员作品；成员名单与制度形态未详。"
+    },
+    {
+      "name": "华生先生",
+      "type_guess": "work",
+      "span": "L786",
+      "reason": "Planters坚果与巧克力公司1918年推出的商标形象；本章译名“华生先生”疑即 Mr. Peanut，形象归属与原名待核。"
+    }
+  ]
+}

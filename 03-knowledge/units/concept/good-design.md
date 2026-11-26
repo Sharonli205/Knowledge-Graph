@@ -1,0 +1,44 @@
+---
+title: "优秀设计（good-design）"
+name_en: "good-design"
+type: "concept"
+sub_type: "concept"
+sources:
+  - citation: "《世界设计史》ch23"
+    location: "戈雷尔报告及其影响；§现代主义辩证法"
+    doc_id: "ch23"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["good-design", "优秀设计"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: ""
+---
+
+# 优秀设计
+
+## 描述
+
+两次大战之间英国公共话语的核心概念，由工业设计协会倡导、BBC广播接受，并被政府报告、委员会与展览推广。其标准是“功能适用性”而非某种特别形式，但原书指出它未重视英国消费者最在意的传统与价格。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+### 分章摘要
+
+**ch23**：两次大战之间英国公共话语的核心概念，由工业设计协会倡导、BBC广播接受，并被政府报告、委员会与展览推广。其标准是“功能适用性”而非某种特别形式，但原书指出它未重视英国消费者最在意的传统与价格。
+
+## 来源语境
+
+- 《世界设计史》ch23，戈雷尔报告及其影响；§现代主义辩证法（`ch23`）
+
+## 关系
+
+**与event**
+- `has_subject`（入）：[戈雷尔报告](../event/gorrell-report.md)。报告力推并鼓励优秀设计

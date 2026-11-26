@@ -1,0 +1,6138 @@
+[
+ {
+  "source": "layout.json",
+  "data": {
+   "pdf_info": [
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        148,
+        125,
+        423,
+        486
+       ],
+       "blocks": [
+        {
+         "score": 0.9859,
+         "bbox": [
+          148,
+          125,
+          423,
+          486
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            148,
+            125,
+            423,
+            486
+           ],
+           "spans": [
+            {
+             "bbox": [
+              148,
+              125,
+              423,
+              486
+             ],
+             "type": "image",
+             "image_path": "fceeb188fe6e010d560fa4e3bcc0c3d68fe8a4da696edfb64013b8e8a9a8b8b9.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8882,
+         "bbox": [
+          183,
+          496,
+          387,
+          514
+         ],
+         "index": 3,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            183,
+            497,
+            386,
+            506
+           ],
+           "spans": [
+            {
+             "bbox": [
+              183,
+              497,
+              386,
+              506
+             ],
+             "type": "text",
+             "content": "Guitar. 1914. Oil and plaster on canvas, 28× 327/” (71 × 83.5 cm.).",
+             "score": 0.964
+            }
+           ]
+          },
+          {
+           "bbox": [
+            246,
+            506,
+            325,
+            513
+           ],
+           "spans": [
+            {
+             "bbox": [
+              246,
+              506,
+              325,
+              513
+             ],
+             "type": "text",
+             "content": "Private collection, Moscow",
+             "score": 0.998
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.9859
+      }
+     ],
+     "page_idx": 0,
+     "page_size": [
+      623,
+      763
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.4655,
+       "bbox": [
+        62,
+        494,
+        70,
+        504
+       ],
+       "index": 1,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          61,
+          492,
+          72,
+          505
+         ],
+         "spans": [
+          {
+           "bbox": [
+            61,
+            492,
+            72,
+            505
+           ],
+           "type": "text",
+           "content": "11",
+           "score": 0.584
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.8552,
+       "bbox": [
+        551,
+        730,
+        562,
+        740
+       ],
+       "index": 4,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          550,
+          729,
+          563,
+          740
+         ],
+         "spans": [
+          {
+           "bbox": [
+            550,
+            729,
+            563,
+            740
+           ],
+           "type": "text",
+           "content": "77",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        148,
+        125,
+        423,
+        486
+       ],
+       "blocks": [
+        {
+         "score": 0.9859,
+         "bbox": [
+          148,
+          125,
+          423,
+          486
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            148,
+            125,
+            423,
+            486
+           ],
+           "spans": [
+            {
+             "bbox": [
+              148,
+              125,
+              423,
+              486
+             ],
+             "type": "image",
+             "image_path": "fceeb188fe6e010d560fa4e3bcc0c3d68fe8a4da696edfb64013b8e8a9a8b8b9.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8882,
+         "bbox": [
+          183,
+          496,
+          387,
+          514
+         ],
+         "index": 3,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            183,
+            497,
+            386,
+            506
+           ],
+           "spans": [
+            {
+             "bbox": [
+              183,
+              497,
+              386,
+              506
+             ],
+             "type": "text",
+             "content": "Guitar. 1914. Oil and plaster on canvas, 28× 327/” (71 × 83.5 cm.).",
+             "score": 0.964
+            }
+           ]
+          },
+          {
+           "bbox": [
+            246,
+            506,
+            325,
+            513
+           ],
+           "spans": [
+            {
+             "bbox": [
+              246,
+              506,
+              325,
+              513
+             ],
+             "type": "text",
+             "content": "Private collection, Moscow",
+             "score": 0.998
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.9859
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        63,
+        47,
+        573,
+        725
+       ],
+       "blocks": [
+        {
+         "score": 0.987,
+         "bbox": [
+          63,
+          47,
+          573,
+          725
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            63,
+            47,
+            573,
+            725
+           ],
+           "spans": [
+            {
+             "bbox": [
+              63,
+              47,
+              573,
+              725
+             ],
+             "type": "image",
+             "image_path": "93cd0503caafb0d23c4fc5341412dbf45b47b1b3339f025afbafded438551f9b.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.987
+      }
+     ],
+     "page_idx": 1,
+     "page_size": [
+      622,
+      762
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8809,
+       "bbox": [
+        43,
+        739,
+        55,
+        749
+       ],
+       "index": 2,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          41,
+          738,
+          56,
+          750
+         ],
+         "spans": [
+          {
+           "bbox": [
+            41,
+            738,
+            56,
+            750
+           ],
+           "type": "text",
+           "content": "78",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        63,
+        47,
+        573,
+        725
+       ],
+       "blocks": [
+        {
+         "score": 0.987,
+         "bbox": [
+          63,
+          47,
+          573,
+          725
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            63,
+            47,
+            573,
+            725
+           ],
+           "spans": [
+            {
+             "bbox": [
+              63,
+              47,
+              573,
+              725
+             ],
+             "type": "image",
+             "image_path": "93cd0503caafb0d23c4fc5341412dbf45b47b1b3339f025afbafded438551f9b.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.987
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        11,
+        95,
+        277,
+        430
+       ],
+       "blocks": [
+        {
+         "score": 0.9865,
+         "bbox": [
+          11,
+          95,
+          277,
+          430
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            11,
+            95,
+            277,
+            430
+           ],
+           "spans": [
+            {
+             "bbox": [
+              11,
+              95,
+              277,
+              430
+             ],
+             "type": "image",
+             "image_path": "67908c143b88e6ba0b6ca317834c72b8c38c046330d20dbd75f94f74c7e92ef6.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9199,
+         "bbox": [
+          27,
+          442,
+          261,
+          452
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            27,
+            441,
+            262,
+            453
+           ],
+           "spans": [
+            {
+             "bbox": [
+              27,
+              441,
+              262,
+              453
+             ],
+             "type": "text",
+             "content": "Violin. 1915. Oil on canvas, 347/8 × 273/4″ (88.5× 70.5 cm.). Tretiakov Gallery",
+             "score": 0.959
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9865
+      },
+      {
+       "type": "image",
+       "bbox": [
+        299,
+        97,
+        563,
+        430
+       ],
+       "blocks": [
+        {
+         "score": 0.986,
+         "bbox": [
+          299,
+          97,
+          563,
+          430
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            299,
+            97,
+            563,
+            430
+           ],
+           "spans": [
+            {
+             "bbox": [
+              299,
+              97,
+              563,
+              430
+             ],
+             "type": "image",
+             "image_path": "cd5744c77d61db9a36142bd280c1a6bf0a957733a70d2d8fb2dfd733e99a9aec.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.95,
+         "bbox": [
+          315,
+          442,
+          547,
+          459
+         ],
+         "index": 4,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            316,
+            443,
+            546,
+            452
+           ],
+           "spans": [
+            {
+             "bbox": [
+              316,
+              443,
+              546,
+              452
+             ],
+             "type": "text",
+             "content": "Italian Still Life. 1914. Oil on canvas, plaster, and pasted paper, 24½× 191/8”",
+             "score": 0.969
+            }
+           ]
+          },
+          {
+           "bbox": [
+            378,
+            451,
+            484,
+            459
+           ],
+           "spans": [
+            {
+             "bbox": [
+              378,
+              451,
+              484,
+              459
+             ],
+             "type": "text",
+             "content": "(62.2 × 48.6 cm.). Tretiakov Gallery",
+             "score": 0.984
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.986
+      }
+     ],
+     "page_idx": 2,
+     "page_size": [
+      623,
+      763
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8102,
+       "bbox": [
+        63,
+        494,
+        71,
+        504
+       ],
+       "index": 5,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          61,
+          493,
+          72,
+          505
+         ],
+         "spans": [
+          {
+           "bbox": [
+            61,
+            493,
+            72,
+            505
+           ],
+           "type": "text",
+           "content": "1",
+           "score": 0.855
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.9328,
+       "bbox": [
+        9,
+        716,
+        259,
+        725
+       ],
+       "index": 6,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          9,
+          715,
+          259,
+          725
+         ],
+         "spans": [
+          {
+           "bbox": [
+            9,
+            715,
+            259,
+            725
+           ],
+           "type": "text",
+           "content": "Guitar. 1914. Oil on canvas, 34% × 27%″ (88 × 70 cm.). Private collection, Moscow",
+           "score": 0.964
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.8911,
+       "bbox": [
+        551,
+        733,
+        564,
+        743
+       ],
+       "index": 7,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          550,
+          732,
+          564,
+          743
+         ],
+         "spans": [
+          {
+           "bbox": [
+            550,
+            732,
+            564,
+            743
+           ],
+           "type": "text",
+           "content": "79",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        11,
+        95,
+        277,
+        430
+       ],
+       "blocks": [
+        {
+         "score": 0.9865,
+         "bbox": [
+          11,
+          95,
+          277,
+          430
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            11,
+            95,
+            277,
+            430
+           ],
+           "spans": [
+            {
+             "bbox": [
+              11,
+              95,
+              277,
+              430
+             ],
+             "type": "image",
+             "image_path": "67908c143b88e6ba0b6ca317834c72b8c38c046330d20dbd75f94f74c7e92ef6.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9199,
+         "bbox": [
+          27,
+          442,
+          261,
+          452
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            27,
+            441,
+            262,
+            453
+           ],
+           "spans": [
+            {
+             "bbox": [
+              27,
+              441,
+              262,
+              453
+             ],
+             "type": "text",
+             "content": "Violin. 1915. Oil on canvas, 347/8 × 273/4″ (88.5× 70.5 cm.). Tretiakov Gallery",
+             "score": 0.959
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9865
+      },
+      {
+       "type": "image",
+       "bbox": [
+        299,
+        97,
+        563,
+        430
+       ],
+       "blocks": [
+        {
+         "score": 0.986,
+         "bbox": [
+          299,
+          97,
+          563,
+          430
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            299,
+            97,
+            563,
+            430
+           ],
+           "spans": [
+            {
+             "bbox": [
+              299,
+              97,
+              563,
+              430
+             ],
+             "type": "image",
+             "image_path": "cd5744c77d61db9a36142bd280c1a6bf0a957733a70d2d8fb2dfd733e99a9aec.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.95,
+         "bbox": [
+          315,
+          442,
+          547,
+          459
+         ],
+         "index": 4,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            316,
+            443,
+            546,
+            452
+           ],
+           "spans": [
+            {
+             "bbox": [
+              316,
+              443,
+              546,
+              452
+             ],
+             "type": "text",
+             "content": "Italian Still Life. 1914. Oil on canvas, plaster, and pasted paper, 24½× 191/8”",
+             "score": 0.969
+            }
+           ]
+          },
+          {
+           "bbox": [
+            378,
+            451,
+            484,
+            459
+           ],
+           "spans": [
+            {
+             "bbox": [
+              378,
+              451,
+              484,
+              459
+             ],
+             "type": "text",
+             "content": "(62.2 × 48.6 cm.). Tretiakov Gallery",
+             "score": 0.984
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.986
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        37,
+        100,
+        602,
+        555
+       ],
+       "blocks": [
+        {
+         "score": 0.984,
+         "bbox": [
+          37,
+          100,
+          602,
+          555
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            37,
+            100,
+            602,
+            555
+           ],
+           "spans": [
+            {
+             "bbox": [
+              37,
+              100,
+              602,
+              555
+             ],
+             "type": "image",
+             "image_path": "2f24862b4f2049ce61aaa91950fd30ad758b5f36bd4a51d4315dc9ced8e53380.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.922,
+         "bbox": [
+          169,
+          568,
+          469,
+          586
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            168,
+            568,
+            469,
+            578
+           ],
+           "spans": [
+            {
+             "bbox": [
+              168,
+              568,
+              469,
+              578
+             ],
+             "type": "text",
+             "content": "Objects from a Dyeworks (Early Morning). 1914. Oil on canvas, 27%× 35″ (71 × 89 cm.). Collection,",
+             "score": 0.98
+            }
+           ]
+          },
+          {
+           "bbox": [
+            169,
+            577,
+            468,
+            586
+           ],
+           "spans": [
+            {
+             "bbox": [
+              169,
+              577,
+              468,
+              586
+             ],
+             "type": "text",
+             "content": "The Museum of Modern Art, New York. The Riklis Collection of McCrory Corporation (fractional gift)",
+             "score": 0.995
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.984
+      }
+     ],
+     "page_idx": 3,
+     "page_size": [
+      620,
+      764
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8895,
+       "bbox": [
+        40,
+        740,
+        51,
+        749
+       ],
+       "index": 3,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          38,
+          739,
+          52,
+          749
+         ],
+         "spans": [
+          {
+           "bbox": [
+            38,
+            739,
+            52,
+            749
+           ],
+           "type": "text",
+           "content": "80",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        37,
+        100,
+        602,
+        555
+       ],
+       "blocks": [
+        {
+         "score": 0.984,
+         "bbox": [
+          37,
+          100,
+          602,
+          555
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            37,
+            100,
+            602,
+            555
+           ],
+           "spans": [
+            {
+             "bbox": [
+              37,
+              100,
+              602,
+              555
+             ],
+             "type": "image",
+             "image_path": "2f24862b4f2049ce61aaa91950fd30ad758b5f36bd4a51d4315dc9ced8e53380.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.922,
+         "bbox": [
+          169,
+          568,
+          469,
+          586
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            168,
+            568,
+            469,
+            578
+           ],
+           "spans": [
+            {
+             "bbox": [
+              168,
+              568,
+              469,
+              578
+             ],
+             "type": "text",
+             "content": "Objects from a Dyeworks (Early Morning). 1914. Oil on canvas, 27%× 35″ (71 × 89 cm.). Collection,",
+             "score": 0.98
+            }
+           ]
+          },
+          {
+           "bbox": [
+            169,
+            577,
+            468,
+            586
+           ],
+           "spans": [
+            {
+             "bbox": [
+              169,
+              577,
+              468,
+              586
+             ],
+             "type": "text",
+             "content": "The Museum of Modern Art, New York. The Riklis Collection of McCrory Corporation (fractional gift)",
+             "score": 0.995
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.984
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        10,
+        183,
+        562,
+        547
+       ],
+       "blocks": [
+        {
+         "score": 0.9873,
+         "bbox": [
+          10,
+          183,
+          562,
+          547
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            10,
+            183,
+            562,
+            547
+           ],
+           "spans": [
+            {
+             "bbox": [
+              10,
+              183,
+              562,
+              547
+             ],
+             "type": "image",
+             "image_path": "e9d17c156decd512eb6281bab52a1429737b0c4c6f3c383e472a59ce1627c831.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.7414,
+         "bbox": [
+          127,
+          562,
+          442,
+          572
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            127,
+            563,
+            442,
+            571
+           ],
+           "spans": [
+            {
+             "bbox": [
+              127,
+              563,
+              442,
+              571
+             ],
+             "type": "text",
+             "content": "Still Life with Mask. 1915. Oil and plaster on canvas, 13 × 19%” (33 × 50 cm.). Private collection, Moscow",
+             "score": 0.97
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9873
+      }
+     ],
+     "page_idx": 4,
+     "page_size": [
+      619,
+      768
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8798,
+       "bbox": [
+        553,
+        734,
+        563,
+        743
+       ],
+       "index": 3,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          552,
+          732,
+          564,
+          743
+         ],
+         "spans": [
+          {
+           "bbox": [
+            552,
+            732,
+            564,
+            743
+           ],
+           "type": "text",
+           "content": "81",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        10,
+        183,
+        562,
+        547
+       ],
+       "blocks": [
+        {
+         "score": 0.9873,
+         "bbox": [
+          10,
+          183,
+          562,
+          547
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            10,
+            183,
+            562,
+            547
+           ],
+           "spans": [
+            {
+             "bbox": [
+              10,
+              183,
+              562,
+              547
+             ],
+             "type": "image",
+             "image_path": "e9d17c156decd512eb6281bab52a1429737b0c4c6f3c383e472a59ce1627c831.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.7414,
+         "bbox": [
+          127,
+          562,
+          442,
+          572
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            127,
+            563,
+            442,
+            571
+           ],
+           "spans": [
+            {
+             "bbox": [
+              127,
+              563,
+              442,
+              571
+             ],
+             "type": "text",
+             "content": "Still Life with Mask. 1915. Oil and plaster on canvas, 13 × 19%” (33 × 50 cm.). Private collection, Moscow",
+             "score": 0.97
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9873
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        36,
+        23,
+        592,
+        751
+       ],
+       "blocks": [
+        {
+         "score": 0.98,
+         "bbox": [
+          36,
+          23,
+          592,
+          751
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            36,
+            23,
+            592,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              36,
+              23,
+              592,
+              751
+             ],
+             "type": "image",
+             "image_path": "1b7d59453783b75ff28e25306869bdcd275a6e138a3c26348728831bf78ece98.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.98
+      }
+     ],
+     "page_idx": 5,
+     "page_size": [
+      621,
+      761
+     ],
+     "discarded_blocks": [],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        36,
+        23,
+        592,
+        751
+       ],
+       "blocks": [
+        {
+         "score": 0.98,
+         "bbox": [
+          36,
+          23,
+          592,
+          751
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            36,
+            23,
+            592,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              36,
+              23,
+              592,
+              751
+             ],
+             "type": "image",
+             "image_path": "1b7d59453783b75ff28e25306869bdcd275a6e138a3c26348728831bf78ece98.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.98
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        147,
+        97,
+        429,
+        477
+       ],
+       "blocks": [
+        {
+         "score": 0.9861,
+         "bbox": [
+          147,
+          97,
+          429,
+          477
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            147,
+            97,
+            429,
+            477
+           ],
+           "spans": [
+            {
+             "bbox": [
+              147,
+              97,
+              429,
+              477
+             ],
+             "type": "image",
+             "image_path": "09a29bb662af26d9e5a1aa3e4a10cb3847c76d5a749256dfc22be87d6d7bac0b.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8862,
+         "bbox": [
+          168,
+          488,
+          411,
+          505
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            168,
+            488,
+            410,
+            497
+           ],
+           "spans": [
+            {
+             "bbox": [
+              168,
+              488,
+              410,
+              497
+             ],
+             "type": "text",
+             "content": "Portrait of a Lady (Plastic Drawing). 1915. Oil and cardboard relief, 26/ × 191/s”",
+             "score": 0.97
+            }
+           ]
+          },
+          {
+           "bbox": [
+            223,
+            497,
+            355,
+            505
+           ],
+           "spans": [
+            {
+             "bbox": [
+              223,
+              497,
+              355,
+              505
+             ],
+             "type": "text",
+             "content": "(66.3 × 48.5 cm.). Ludwig Museum, Cologne",
+             "score": 0.99
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9861
+      }
+     ],
+     "page_idx": 6,
+     "page_size": [
+      622,
+      764
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8923,
+       "bbox": [
+        552,
+        732,
+        564,
+        742
+       ],
+       "index": 3,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          551,
+          731,
+          565,
+          743
+         ],
+         "spans": [
+          {
+           "bbox": [
+            551,
+            731,
+            565,
+            743
+           ],
+           "type": "text",
+           "content": "83",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.9482,
+       "bbox": [
+        10,
+        708,
+        276,
+        725
+       ],
+       "index": 4,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          9,
+          708,
+          275,
+          717
+         ],
+         "spans": [
+          {
+           "bbox": [
+            9,
+            708,
+            275,
+            717
+           ],
+           "type": "text",
+           "content": "The Jug on the Table. 1915. Wood, cardboard, and óil relief, 23 × 19” (58.5 × 48.5 cm.).",
+           "score": 0.981
+          }
+         ]
+        },
+        {
+         "bbox": [
+          10,
+          717,
+          136,
+          724
+         ],
+         "spans": [
+          {
+           "bbox": [
+            10,
+            717,
+            136,
+            724
+           ],
+           "type": "text",
+           "content": "Tretiakov Gallery. Gift of George Costakis",
+           "score": 0.998
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        147,
+        97,
+        429,
+        477
+       ],
+       "blocks": [
+        {
+         "score": 0.9861,
+         "bbox": [
+          147,
+          97,
+          429,
+          477
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            147,
+            97,
+            429,
+            477
+           ],
+           "spans": [
+            {
+             "bbox": [
+              147,
+              97,
+              429,
+              477
+             ],
+             "type": "image",
+             "image_path": "09a29bb662af26d9e5a1aa3e4a10cb3847c76d5a749256dfc22be87d6d7bac0b.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8862,
+         "bbox": [
+          168,
+          488,
+          411,
+          505
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            168,
+            488,
+            410,
+            497
+           ],
+           "spans": [
+            {
+             "bbox": [
+              168,
+              488,
+              410,
+              497
+             ],
+             "type": "text",
+             "content": "Portrait of a Lady (Plastic Drawing). 1915. Oil and cardboard relief, 26/ × 191/s”",
+             "score": 0.97
+            }
+           ]
+          },
+          {
+           "bbox": [
+            223,
+            497,
+            355,
+            505
+           ],
+           "spans": [
+            {
+             "bbox": [
+              223,
+              497,
+              355,
+              505
+             ],
+             "type": "text",
+             "content": "(66.3 × 48.5 cm.). Ludwig Museum, Cologne",
+             "score": 0.99
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9861
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        181,
+        99,
+        460,
+        444
+       ],
+       "blocks": [
+        {
+         "score": 0.9862,
+         "bbox": [
+          181,
+          99,
+          460,
+          444
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            181,
+            99,
+            460,
+            444
+           ],
+           "spans": [
+            {
+             "bbox": [
+              181,
+              99,
+              460,
+              444
+             ],
+             "type": "image",
+             "image_path": "13a0662e78d901540d4d0aa7e2b62c412f898acddd4f4d65ddb0f472e042df9a.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.939,
+         "bbox": [
+          207,
+          454,
+          437,
+          471
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            207,
+            455,
+            436,
+            464
+           ],
+           "spans": [
+            {
+             "bbox": [
+              207,
+              455,
+              436,
+              464
+             ],
+             "type": "text",
+             "content": "Still Life with Compote. 1920. Gouache on paper, 13 × 103%″ (33 × 26.5 cm.).",
+             "score": 0.951
+            }
+           ]
+          },
+          {
+           "bbox": [
+            283,
+            463,
+            362,
+            470
+           ],
+           "spans": [
+            {
+             "bbox": [
+              283,
+              463,
+              362,
+              470
+             ],
+             "type": "text",
+             "content": "Private collection, Moscow",
+             "score": 0.985
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9862
+      }
+     ],
+     "page_idx": 7,
+     "page_size": [
+      616,
+      764
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.9374,
+       "bbox": [
+        335,
+        720,
+        599,
+        730
+       ],
+       "index": 3,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          335,
+          720,
+          599,
+          730
+         ],
+         "spans": [
+          {
+           "bbox": [
+            335,
+            720,
+            599,
+            730
+           ],
+           "type": "text",
+           "content": "Compote with Fruit (Plastic Painting). 1915. Location unknown. Contemporary photograph",
+           "score": 0.991
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.888,
+       "bbox": [
+        43,
+        739,
+        55,
+        748
+       ],
+       "index": 4,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          42,
+          738,
+          56,
+          749
+         ],
+         "spans": [
+          {
+           "bbox": [
+            42,
+            738,
+            56,
+            749
+           ],
+           "type": "text",
+           "content": "84",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        181,
+        99,
+        460,
+        444
+       ],
+       "blocks": [
+        {
+         "score": 0.9862,
+         "bbox": [
+          181,
+          99,
+          460,
+          444
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            181,
+            99,
+            460,
+            444
+           ],
+           "spans": [
+            {
+             "bbox": [
+              181,
+              99,
+              460,
+              444
+             ],
+             "type": "image",
+             "image_path": "13a0662e78d901540d4d0aa7e2b62c412f898acddd4f4d65ddb0f472e042df9a.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.939,
+         "bbox": [
+          207,
+          454,
+          437,
+          471
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            207,
+            455,
+            436,
+            464
+           ],
+           "spans": [
+            {
+             "bbox": [
+              207,
+              455,
+              436,
+              464
+             ],
+             "type": "text",
+             "content": "Still Life with Compote. 1920. Gouache on paper, 13 × 103%″ (33 × 26.5 cm.).",
+             "score": 0.951
+            }
+           ]
+          },
+          {
+           "bbox": [
+            283,
+            463,
+            362,
+            470
+           ],
+           "spans": [
+            {
+             "bbox": [
+              283,
+              463,
+              362,
+              470
+             ],
+             "type": "text",
+             "content": "Private collection, Moscow",
+             "score": 0.985
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9862
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        21,
+        41,
+        554,
+        723
+       ],
+       "blocks": [
+        {
+         "score": 0.9861,
+         "bbox": [
+          21,
+          41,
+          554,
+          723
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            21,
+            41,
+            554,
+            723
+           ],
+           "spans": [
+            {
+             "bbox": [
+              21,
+              41,
+              554,
+              723
+             ],
+             "type": "image",
+             "image_path": "f31690473a60f6af843babd303dfe2b956a63ef29f52af1cae9a13ff157135e8.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9861
+      }
+     ],
+     "page_idx": 8,
+     "page_size": [
+      620,
+      768
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8698,
+       "bbox": [
+        551,
+        734,
+        563,
+        743
+       ],
+       "index": 2,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          550,
+          733,
+          564,
+          744
+         ],
+         "spans": [
+          {
+           "bbox": [
+            550,
+            733,
+            564,
+            744
+           ],
+           "type": "text",
+           "content": "85",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        21,
+        41,
+        554,
+        723
+       ],
+       "blocks": [
+        {
+         "score": 0.9861,
+         "bbox": [
+          21,
+          41,
+          554,
+          723
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            21,
+            41,
+            554,
+            723
+           ],
+           "spans": [
+            {
+             "bbox": [
+              21,
+              41,
+              554,
+              723
+             ],
+             "type": "image",
+             "image_path": "f31690473a60f6af843babd303dfe2b956a63ef29f52af1cae9a13ff157135e8.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9861
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        44,
+        104,
+        311,
+        439
+       ],
+       "blocks": [
+        {
+         "score": 0.9793,
+         "bbox": [
+          44,
+          104,
+          311,
+          439
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            44,
+            104,
+            311,
+            439
+           ],
+           "spans": [
+            {
+             "bbox": [
+              44,
+              104,
+              311,
+              439
+             ],
+             "type": "image",
+             "image_path": "8a3ef61a111af8fe5a3e532e591be36cc65b5607ff455e68038a13491dd4474c.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9461,
+         "bbox": [
+          51,
+          457,
+          300,
+          475
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            51,
+            458,
+            299,
+            468
+           ],
+           "spans": [
+            {
+             "bbox": [
+              51,
+              458,
+              299,
+              468
+             ],
+             "type": "text",
+             "content": "Still Life with Compote. Study. 1914–15. Pencil on paper, 113×81/4” (30 ×21 cm.).",
+             "score": 0.943
+            }
+           ]
+          },
+          {
+           "bbox": [
+            136,
+            466,
+            216,
+            474
+           ],
+           "spans": [
+            {
+             "bbox": [
+              136,
+              466,
+              216,
+              474
+             ],
+             "type": "text",
+             "content": "Private collection, Moscow",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9793
+      },
+      {
+       "type": "image",
+       "bbox": [
+        44,
+        510,
+        311,
+        731
+       ],
+       "blocks": [
+        {
+         "score": 0.9861,
+         "bbox": [
+          44,
+          510,
+          311,
+          731
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            44,
+            510,
+            311,
+            731
+           ],
+           "spans": [
+            {
+             "bbox": [
+              44,
+              510,
+              311,
+              731
+             ],
+             "type": "image",
+             "image_path": "cb9f7c757d27cf02b0d7d1114fffb6c5267689d02555743349f1cb778fc67134.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.9861
+      },
+      {
+       "type": "image",
+       "bbox": [
+        332,
+        103,
+        597,
+        490
+       ],
+       "blocks": [
+        {
+         "score": 0.9866,
+         "bbox": [
+          332,
+          103,
+          597,
+          490
+         ],
+         "index": 4,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            332,
+            103,
+            597,
+            490
+           ],
+           "spans": [
+            {
+             "bbox": [
+              332,
+              103,
+              597,
+              490
+             ],
+             "type": "image",
+             "image_path": "f874d6d53572147b587e4cf22be19bec50c0a0aa3e132c8927865ff1b56ec9f3.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9484,
+         "bbox": [
+          345,
+          508,
+          587,
+          526
+         ],
+         "index": 5,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            345,
+            509,
+            587,
+            518
+           ],
+           "spans": [
+            {
+             "bbox": [
+              345,
+              509,
+              587,
+              518
+             ],
+             "type": "text",
+             "content": "Still Life. 1915. Oil on canvas, 21/4× 141/” (54 × 36 cm.). Gorky Museum of Art.",
+             "score": 0.952
+            }
+           ]
+          },
+          {
+           "bbox": [
+            411,
+            518,
+            521,
+            526
+           ],
+           "spans": [
+            {
+             "bbox": [
+              411,
+              518,
+              521,
+              526
+             ],
+             "type": "text",
+             "content": "Picture taken from an old photograph",
+             "score": 1.0
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 4,
+       "score": 0.9866
+      }
+     ],
+     "page_idx": 9,
+     "page_size": [
+      623,
+      778
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8985,
+       "bbox": [
+        44,
+        743,
+        56,
+        752
+       ],
+       "index": 6,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          43,
+          741,
+          56,
+          752
+         ],
+         "spans": [
+          {
+           "bbox": [
+            43,
+            741,
+            56,
+            752
+           ],
+           "type": "text",
+           "content": "86",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.9375,
+       "bbox": [
+        331,
+        725,
+        561,
+        735
+       ],
+       "index": 7,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          331,
+          725,
+          561,
+          734
+         ],
+         "spans": [
+          {
+           "bbox": [
+            331,
+            725,
+            561,
+            734
+           ],
+           "type": "text",
+           "content": "Volumetric-Spatial Relief. 1915. Location unknown. Contemporary photograph",
+           "score": 0.985
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        44,
+        104,
+        311,
+        439
+       ],
+       "blocks": [
+        {
+         "score": 0.9793,
+         "bbox": [
+          44,
+          104,
+          311,
+          439
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            44,
+            104,
+            311,
+            439
+           ],
+           "spans": [
+            {
+             "bbox": [
+              44,
+              104,
+              311,
+              439
+             ],
+             "type": "image",
+             "image_path": "8a3ef61a111af8fe5a3e532e591be36cc65b5607ff455e68038a13491dd4474c.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9461,
+         "bbox": [
+          51,
+          457,
+          300,
+          475
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            51,
+            458,
+            299,
+            468
+           ],
+           "spans": [
+            {
+             "bbox": [
+              51,
+              458,
+              299,
+              468
+             ],
+             "type": "text",
+             "content": "Still Life with Compote. Study. 1914–15. Pencil on paper, 113×81/4” (30 ×21 cm.).",
+             "score": 0.943
+            }
+           ]
+          },
+          {
+           "bbox": [
+            136,
+            466,
+            216,
+            474
+           ],
+           "spans": [
+            {
+             "bbox": [
+              136,
+              466,
+              216,
+              474
+             ],
+             "type": "text",
+             "content": "Private collection, Moscow",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9793
+      },
+      {
+       "type": "image",
+       "bbox": [
+        44,
+        510,
+        311,
+        731
+       ],
+       "blocks": [
+        {
+         "score": 0.9861,
+         "bbox": [
+          44,
+          510,
+          311,
+          731
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            44,
+            510,
+            311,
+            731
+           ],
+           "spans": [
+            {
+             "bbox": [
+              44,
+              510,
+              311,
+              731
+             ],
+             "type": "image",
+             "image_path": "cb9f7c757d27cf02b0d7d1114fffb6c5267689d02555743349f1cb778fc67134.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.9861
+      },
+      {
+       "type": "image",
+       "bbox": [
+        332,
+        103,
+        597,
+        490
+       ],
+       "blocks": [
+        {
+         "score": 0.9866,
+         "bbox": [
+          332,
+          103,
+          597,
+          490
+         ],
+         "index": 4,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            332,
+            103,
+            597,
+            490
+           ],
+           "spans": [
+            {
+             "bbox": [
+              332,
+              103,
+              597,
+              490
+             ],
+             "type": "image",
+             "image_path": "f874d6d53572147b587e4cf22be19bec50c0a0aa3e132c8927865ff1b56ec9f3.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9484,
+         "bbox": [
+          345,
+          508,
+          587,
+          526
+         ],
+         "index": 5,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            345,
+            509,
+            587,
+            518
+           ],
+           "spans": [
+            {
+             "bbox": [
+              345,
+              509,
+              587,
+              518
+             ],
+             "type": "text",
+             "content": "Still Life. 1915. Oil on canvas, 21/4× 141/” (54 × 36 cm.). Gorky Museum of Art.",
+             "score": 0.952
+            }
+           ]
+          },
+          {
+           "bbox": [
+            411,
+            518,
+            521,
+            526
+           ],
+           "spans": [
+            {
+             "bbox": [
+              411,
+              518,
+              521,
+              526
+             ],
+             "type": "text",
+             "content": "Picture taken from an old photograph",
+             "score": 1.0
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 4,
+       "score": 0.9866
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        156,
+        121,
+        421,
+        482
+       ],
+       "blocks": [
+        {
+         "score": 0.986,
+         "bbox": [
+          156,
+          121,
+          421,
+          482
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            156,
+            121,
+            421,
+            482
+           ],
+           "spans": [
+            {
+             "bbox": [
+              156,
+              121,
+              421,
+              482
+             ],
+             "type": "image",
+             "image_path": "c1426d57f0ca7b623edc75d28e12838cce44bc7a634d11de7564555af4edc5ef.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.4585,
+         "bbox": [
+          174,
+          502,
+          403,
+          511
+         ],
+         "index": 3,
+         "type": "image_caption",
+         "lines": [
+          {
+           "bbox": [
+            174,
+            503,
+            403,
+            511
+           ],
+           "spans": [
+            {
+             "bbox": [
+              174,
+              503,
+              403,
+              511
+             ],
+             "type": "text",
+             "content": "Grocery. 1916. Oil on canvas, 28/ × 21” (71.5× 53.5 cm.). Russian Museum",
+             "score": 0.957
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.986
+      }
+     ],
+     "page_idx": 10,
+     "page_size": [
+      620,
+      769
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.5674,
+       "bbox": [
+        63,
+        498,
+        70,
+        508
+       ],
+       "index": 1,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          61,
+          497,
+          71,
+          509
+         ],
+         "spans": [
+          {
+           "bbox": [
+            61,
+            497,
+            71,
+            509
+           ],
+           "type": "text",
+           "content": "11",
+           "score": 0.966
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.8625,
+       "bbox": [
+        552,
+        735,
+        563,
+        744
+       ],
+       "index": 4,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          550,
+          734,
+          564,
+          745
+         ],
+         "spans": [
+          {
+           "bbox": [
+            550,
+            734,
+            564,
+            745
+           ],
+           "type": "text",
+           "content": "87",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        156,
+        121,
+        421,
+        482
+       ],
+       "blocks": [
+        {
+         "score": 0.986,
+         "bbox": [
+          156,
+          121,
+          421,
+          482
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            156,
+            121,
+            421,
+            482
+           ],
+           "spans": [
+            {
+             "bbox": [
+              156,
+              121,
+              421,
+              482
+             ],
+             "type": "image",
+             "image_path": "c1426d57f0ca7b623edc75d28e12838cce44bc7a634d11de7564555af4edc5ef.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.4585,
+         "bbox": [
+          174,
+          502,
+          403,
+          511
+         ],
+         "index": 3,
+         "type": "image_caption",
+         "lines": [
+          {
+           "bbox": [
+            174,
+            503,
+            403,
+            511
+           ],
+           "spans": [
+            {
+             "bbox": [
+              174,
+              503,
+              403,
+              511
+             ],
+             "type": "text",
+             "content": "Grocery. 1916. Oil on canvas, 28/ × 21” (71.5× 53.5 cm.). Russian Museum",
+             "score": 0.957
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.986
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        187,
+        101,
+        454,
+        493
+       ],
+       "blocks": [
+        {
+         "score": 0.9845,
+         "bbox": [
+          187,
+          101,
+          454,
+          493
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            187,
+            101,
+            454,
+            493
+           ],
+           "spans": [
+            {
+             "bbox": [
+              187,
+              101,
+              454,
+              493
+             ],
+             "type": "image",
+             "image_path": "470dfdf6949095bb1122cac8685edc68a4f7a10827b7793b2a78d86cd71f1553.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.7941,
+         "bbox": [
+          226,
+          513,
+          408,
+          523
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            225,
+            513,
+            408,
+            523
+           ],
+           "spans": [
+            {
+             "bbox": [
+              225,
+              513,
+              408,
+              523
+             ],
+             "type": "text",
+             "content": "Smoker. 1914. Location unknown. Contemporary photograph",
+             "score": 0.99
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9845
+      }
+     ],
+     "page_idx": 11,
+     "page_size": [
+      623,
+      778
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.891,
+       "bbox": [
+        42,
+        741,
+        53,
+        750
+       ],
+       "index": 3,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          40,
+          740,
+          54,
+          751
+         ],
+         "spans": [
+          {
+           "bbox": [
+            40,
+            740,
+            54,
+            751
+           ],
+           "type": "text",
+           "content": "88",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.9536,
+       "bbox": [
+        397,
+        717,
+        596,
+        734
+       ],
+       "index": 4,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          397,
+          718,
+          595,
+          726
+         ],
+         "spans": [
+          {
+           "bbox": [
+            397,
+            718,
+            595,
+            726
+           ],
+           "type": "text",
+           "content": "Study for a Two-Figure Composition. ca. 1915. Charcoal on paper,",
+           "score": 0.995
+          }
+         ]
+        },
+        {
+         "bbox": [
+          428,
+          726,
+          595,
+          734
+         ],
+         "spans": [
+          {
+           "bbox": [
+            428,
+            726,
+            595,
+            734
+           ],
+           "type": "text",
+           "content": "17½ × 14″ (44.5 × 35.5 cm.). Private collection, Moscow",
+           "score": 0.944
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        187,
+        101,
+        454,
+        493
+       ],
+       "blocks": [
+        {
+         "score": 0.9845,
+         "bbox": [
+          187,
+          101,
+          454,
+          493
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            187,
+            101,
+            454,
+            493
+           ],
+           "spans": [
+            {
+             "bbox": [
+              187,
+              101,
+              454,
+              493
+             ],
+             "type": "image",
+             "image_path": "470dfdf6949095bb1122cac8685edc68a4f7a10827b7793b2a78d86cd71f1553.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.7941,
+         "bbox": [
+          226,
+          513,
+          408,
+          523
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            225,
+            513,
+            408,
+            523
+           ],
+           "spans": [
+            {
+             "bbox": [
+              225,
+              513,
+              408,
+              523
+             ],
+             "type": "text",
+             "content": "Smoker. 1914. Location unknown. Contemporary photograph",
+             "score": 0.99
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9845
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        13,
+        104,
+        568,
+        722
+       ],
+       "blocks": [
+        {
+         "score": 0.9587,
+         "bbox": [
+          13,
+          104,
+          568,
+          722
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            13,
+            104,
+            568,
+            722
+           ],
+           "spans": [
+            {
+             "bbox": [
+              13,
+              104,
+              568,
+              722
+             ],
+             "type": "image",
+             "image_path": "9767d378748ff5e6340ee700632178c0258d8cc1eecabd34f9b206a11fe53313.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9587
+      }
+     ],
+     "page_idx": 12,
+     "page_size": [
+      620,
+      768
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8742,
+       "bbox": [
+        555,
+        734,
+        566,
+        744
+       ],
+       "index": 2,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          553,
+          733,
+          568,
+          745
+         ],
+         "spans": [
+          {
+           "bbox": [
+            553,
+            733,
+            568,
+            745
+           ],
+           "type": "text",
+           "content": "89",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        13,
+        104,
+        568,
+        722
+       ],
+       "blocks": [
+        {
+         "score": 0.9587,
+         "bbox": [
+          13,
+          104,
+          568,
+          722
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            13,
+            104,
+            568,
+            722
+           ],
+           "spans": [
+            {
+             "bbox": [
+              13,
+              104,
+              568,
+              722
+             ],
+             "type": "image",
+             "image_path": "9767d378748ff5e6340ee700632178c0258d8cc1eecabd34f9b206a11fe53313.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9587
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        195,
+        102,
+        449,
+        540
+       ],
+       "blocks": [
+        {
+         "score": 0.9864,
+         "bbox": [
+          195,
+          102,
+          449,
+          540
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            195,
+            102,
+            449,
+            540
+           ],
+           "spans": [
+            {
+             "bbox": [
+              195,
+              102,
+              449,
+              540
+             ],
+             "type": "image",
+             "image_path": "f3791d5e7cbfcc1b1c58dbfa209317fabff51a4886e017213359a4a963ea7cd4.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8866,
+         "bbox": [
+          203,
+          560,
+          441,
+          578
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            203,
+            561,
+            439,
+            570
+           ],
+           "spans": [
+            {
+             "bbox": [
+              203,
+              561,
+              439,
+              570
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Study for a Portrait. 1915. Pencil on paper, 14/ × 8/4\"",
+             "score": 0.973
+            }
+           ]
+          },
+          {
+           "bbox": [
+            259,
+            569,
+            382,
+            577
+           ],
+           "spans": [
+            {
+             "bbox": [
+              259,
+              569,
+              382,
+              577
+             ],
+             "type": "text",
+             "content": "(36 × 21 cm.). Private collection, Moscow",
+             "score": 0.975
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9864
+      }
+     ],
+     "page_idx": 13,
+     "page_size": [
+      623,
+      778
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8872,
+       "bbox": [
+        45,
+        743,
+        56,
+        752
+       ],
+       "index": 3,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          43,
+          742,
+          57,
+          753
+         ],
+         "spans": [
+          {
+           "bbox": [
+            43,
+            742,
+            57,
+            753
+           ],
+           "type": "text",
+           "content": "90",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        195,
+        102,
+        449,
+        540
+       ],
+       "blocks": [
+        {
+         "score": 0.9864,
+         "bbox": [
+          195,
+          102,
+          449,
+          540
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            195,
+            102,
+            449,
+            540
+           ],
+           "spans": [
+            {
+             "bbox": [
+              195,
+              102,
+              449,
+              540
+             ],
+             "type": "image",
+             "image_path": "f3791d5e7cbfcc1b1c58dbfa209317fabff51a4886e017213359a4a963ea7cd4.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8866,
+         "bbox": [
+          203,
+          560,
+          441,
+          578
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            203,
+            561,
+            439,
+            570
+           ],
+           "spans": [
+            {
+             "bbox": [
+              203,
+              561,
+              439,
+              570
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Study for a Portrait. 1915. Pencil on paper, 14/ × 8/4\"",
+             "score": 0.973
+            }
+           ]
+          },
+          {
+           "bbox": [
+            259,
+            569,
+            382,
+            577
+           ],
+           "spans": [
+            {
+             "bbox": [
+              259,
+              569,
+              382,
+              577
+             ],
+             "type": "text",
+             "content": "(36 × 21 cm.). Private collection, Moscow",
+             "score": 0.975
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9864
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        10,
+        149,
+        276,
+        531
+       ],
+       "blocks": [
+        {
+         "score": 0.9869,
+         "bbox": [
+          10,
+          149,
+          276,
+          531
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            10,
+            149,
+            276,
+            531
+           ],
+           "spans": [
+            {
+             "bbox": [
+              10,
+              149,
+              276,
+              531
+             ],
+             "type": "image",
+             "image_path": "8fc9c05272cc03a0742fcae7d4048ecf021f32c0bdcb3c7bb761623215c928d9.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8918,
+         "bbox": [
+          24,
+          552,
+          254,
+          569
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            24,
+            552,
+            254,
+            563
+           ],
+           "spans": [
+            {
+             "bbox": [
+              24,
+              552,
+              254,
+              563
+             ],
+             "type": "text",
+             "content": "Study for a Portrait. 1915. Oil on cardboard, 23% × 163” (59.5 × 41.6 cm.).",
+             "score": 0.958
+            }
+           ]
+          },
+          {
+           "bbox": [
+            99,
+            561,
+            180,
+            569
+           ],
+           "spans": [
+            {
+             "bbox": [
+              99,
+              561,
+              180,
+              569
+             ],
+             "type": "text",
+             "content": "Costakis Collection, Athens",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9869
+      },
+      {
+       "type": "image",
+       "bbox": [
+        297,
+        149,
+        561,
+        531
+       ],
+       "blocks": [
+        {
+         "score": 0.9866,
+         "bbox": [
+          297,
+          149,
+          561,
+          531
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            297,
+            149,
+            561,
+            531
+           ],
+           "spans": [
+            {
+             "bbox": [
+              297,
+              149,
+              561,
+              531
+             ],
+             "type": "image",
+             "image_path": "f49a02310091c7cd930cf3198bc2618dc0b9d37948eb78bc87b8c86b616891a4.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8874,
+         "bbox": [
+          313,
+          552,
+          544,
+          570
+         ],
+         "index": 4,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            313,
+            553,
+            544,
+            562
+           ],
+           "spans": [
+            {
+             "bbox": [
+              313,
+              553,
+              544,
+              562
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Study for a Portrait. 1915. Pencil on paper, 14× 8/”",
+             "score": 0.986
+            }
+           ]
+          },
+          {
+           "bbox": [
+            365,
+            562,
+            493,
+            569
+           ],
+           "spans": [
+            {
+             "bbox": [
+              365,
+              562,
+              493,
+              569
+             ],
+             "type": "text",
+             "content": "(35.5 × 21 cm.). Private collection, Moscow",
+             "score": 0.977
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.9866
+      }
+     ],
+     "page_idx": 14,
+     "page_size": [
+      618,
+      770
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.889,
+       "bbox": [
+        550,
+        735,
+        561,
+        745
+       ],
+       "index": 5,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          549,
+          734,
+          562,
+          745
+         ],
+         "spans": [
+          {
+           "bbox": [
+            549,
+            734,
+            562,
+            745
+           ],
+           "type": "text",
+           "content": "91",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        10,
+        149,
+        276,
+        531
+       ],
+       "blocks": [
+        {
+         "score": 0.9869,
+         "bbox": [
+          10,
+          149,
+          276,
+          531
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            10,
+            149,
+            276,
+            531
+           ],
+           "spans": [
+            {
+             "bbox": [
+              10,
+              149,
+              276,
+              531
+             ],
+             "type": "image",
+             "image_path": "8fc9c05272cc03a0742fcae7d4048ecf021f32c0bdcb3c7bb761623215c928d9.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8918,
+         "bbox": [
+          24,
+          552,
+          254,
+          569
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            24,
+            552,
+            254,
+            563
+           ],
+           "spans": [
+            {
+             "bbox": [
+              24,
+              552,
+              254,
+              563
+             ],
+             "type": "text",
+             "content": "Study for a Portrait. 1915. Oil on cardboard, 23% × 163” (59.5 × 41.6 cm.).",
+             "score": 0.958
+            }
+           ]
+          },
+          {
+           "bbox": [
+            99,
+            561,
+            180,
+            569
+           ],
+           "spans": [
+            {
+             "bbox": [
+              99,
+              561,
+              180,
+              569
+             ],
+             "type": "text",
+             "content": "Costakis Collection, Athens",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9869
+      },
+      {
+       "type": "image",
+       "bbox": [
+        297,
+        149,
+        561,
+        531
+       ],
+       "blocks": [
+        {
+         "score": 0.9866,
+         "bbox": [
+          297,
+          149,
+          561,
+          531
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            297,
+            149,
+            561,
+            531
+           ],
+           "spans": [
+            {
+             "bbox": [
+              297,
+              149,
+              561,
+              531
+             ],
+             "type": "image",
+             "image_path": "f49a02310091c7cd930cf3198bc2618dc0b9d37948eb78bc87b8c86b616891a4.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8874,
+         "bbox": [
+          313,
+          552,
+          544,
+          570
+         ],
+         "index": 4,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            313,
+            553,
+            544,
+            562
+           ],
+           "spans": [
+            {
+             "bbox": [
+              313,
+              553,
+              544,
+              562
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Study for a Portrait. 1915. Pencil on paper, 14× 8/”",
+             "score": 0.986
+            }
+           ]
+          },
+          {
+           "bbox": [
+            365,
+            562,
+            493,
+            569
+           ],
+           "spans": [
+            {
+             "bbox": [
+              365,
+              562,
+              493,
+              569
+             ],
+             "type": "text",
+             "content": "(35.5 × 21 cm.). Private collection, Moscow",
+             "score": 0.977
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.9866
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        83,
+        46,
+        567,
+        727
+       ],
+       "blocks": [
+        {
+         "score": 0.9864,
+         "bbox": [
+          83,
+          46,
+          567,
+          727
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            83,
+            46,
+            567,
+            727
+           ],
+           "spans": [
+            {
+             "bbox": [
+              83,
+              46,
+              567,
+              727
+             ],
+             "type": "image",
+             "image_path": "c682092002455967a67cc84013c93b76d9b248561148636199d3c4139c3bbb11.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9864
+      }
+     ],
+     "page_idx": 15,
+     "page_size": [
+      623,
+      778
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8785,
+       "bbox": [
+        50,
+        741,
+        60,
+        749
+       ],
+       "index": 2,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          48,
+          739,
+          61,
+          750
+         ],
+         "spans": [
+          {
+           "bbox": [
+            48,
+            739,
+            61,
+            750
+           ],
+           "type": "text",
+           "content": "92",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        83,
+        46,
+        567,
+        727
+       ],
+       "blocks": [
+        {
+         "score": 0.9864,
+         "bbox": [
+          83,
+          46,
+          567,
+          727
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            83,
+            46,
+            567,
+            727
+           ],
+           "spans": [
+            {
+             "bbox": [
+              83,
+              46,
+              567,
+              727
+             ],
+             "type": "image",
+             "image_path": "c682092002455967a67cc84013c93b76d9b248561148636199d3c4139c3bbb11.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9864
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        32,
+        149,
+        296,
+        473
+       ],
+       "blocks": [
+        {
+         "score": 0.9856,
+         "bbox": [
+          32,
+          149,
+          296,
+          473
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            32,
+            149,
+            296,
+            473
+           ],
+           "spans": [
+            {
+             "bbox": [
+              32,
+              149,
+              296,
+              473
+             ],
+             "type": "image",
+             "image_path": "6f36b5f262392c331c61aa803fc17090331171b09f1c1cbe95322647a55f3bb2.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9345,
+         "bbox": [
+          56,
+          493,
+          267,
+          511
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            56,
+            493,
+            265,
+            503
+           ],
+           "spans": [
+            {
+             "bbox": [
+              56,
+              493,
+              265,
+              503
+             ],
+             "type": "text",
+             "content": "Drgwing for Portrait of a Philosopher. 1915. Gouache on cardboard,",
+             "score": 0.998
+            }
+           ]
+          },
+          {
+           "bbox": [
+            56,
+            502,
+            266,
+            511
+           ],
+           "spans": [
+            {
+             "bbox": [
+              56,
+              502,
+              266,
+              511
+             ],
+             "type": "text",
+             "content": "20× 15″ (52 × 38 cm.). Tretiakov Gallery. Contemporary photograph",
+             "score": 0.961
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9856
+      },
+      {
+       "type": "image",
+       "bbox": [
+        318,
+        100,
+        576,
+        474
+       ],
+       "blocks": [
+        {
+         "score": 0.9814,
+         "bbox": [
+          318,
+          100,
+          576,
+          474
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            318,
+            100,
+            576,
+            474
+           ],
+           "spans": [
+            {
+             "bbox": [
+              318,
+              100,
+              576,
+              474
+             ],
+             "type": "image",
+             "image_path": "695237e7f69793368dbd345283095411334181581c05e52895a7576b4650184e.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9464,
+         "bbox": [
+          342,
+          494,
+          554,
+          511
+         ],
+         "index": 4,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            342,
+            494,
+            553,
+            504
+           ],
+           "spans": [
+            {
+             "bbox": [
+              342,
+              494,
+              553,
+              504
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Portrait of a Philosopher.1915. Pencil on paper,",
+             "score": 0.995
+            }
+           ]
+          },
+          {
+           "bbox": [
+            371,
+            502,
+            527,
+            511
+           ],
+           "spans": [
+            {
+             "bbox": [
+              371,
+              502,
+              527,
+              511
+             ],
+             "type": "text",
+             "content": "14× 81/4″ (35.5×21 cm.). Private collection, Moscow",
+             "score": 0.948
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.9814
+      }
+     ],
+     "page_idx": 16,
+     "page_size": [
+      622,
+      766
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.941,
+       "bbox": [
+        28,
+        713,
+        292,
+        723
+       ],
+       "index": 5,
+       "type": "footer",
+       "lines": [
+        {
+         "bbox": [
+          28,
+          713,
+          293,
+          723
+         ],
+         "spans": [
+          {
+           "bbox": [
+            28,
+            713,
+            293,
+            723
+           ],
+           "type": "text",
+           "content": "Portrait of a Philosopher. 1915. Oil on canvas, 35 × 243/4\" (89× 63 cm.). Russian Museum",
+           "score": 0.964
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "score": 0.8959,
+       "bbox": [
+        567,
+        731,
+        579,
+        741
+       ],
+       "index": 6,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          566,
+          730,
+          580,
+          741
+         ],
+         "spans": [
+          {
+           "bbox": [
+            566,
+            730,
+            580,
+            741
+           ],
+           "type": "text",
+           "content": "93",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        32,
+        149,
+        296,
+        473
+       ],
+       "blocks": [
+        {
+         "score": 0.9856,
+         "bbox": [
+          32,
+          149,
+          296,
+          473
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            32,
+            149,
+            296,
+            473
+           ],
+           "spans": [
+            {
+             "bbox": [
+              32,
+              149,
+              296,
+              473
+             ],
+             "type": "image",
+             "image_path": "6f36b5f262392c331c61aa803fc17090331171b09f1c1cbe95322647a55f3bb2.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9345,
+         "bbox": [
+          56,
+          493,
+          267,
+          511
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            56,
+            493,
+            265,
+            503
+           ],
+           "spans": [
+            {
+             "bbox": [
+              56,
+              493,
+              265,
+              503
+             ],
+             "type": "text",
+             "content": "Drgwing for Portrait of a Philosopher. 1915. Gouache on cardboard,",
+             "score": 0.998
+            }
+           ]
+          },
+          {
+           "bbox": [
+            56,
+            502,
+            266,
+            511
+           ],
+           "spans": [
+            {
+             "bbox": [
+              56,
+              502,
+              266,
+              511
+             ],
+             "type": "text",
+             "content": "20× 15″ (52 × 38 cm.). Tretiakov Gallery. Contemporary photograph",
+             "score": 0.961
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9856
+      },
+      {
+       "type": "image",
+       "bbox": [
+        318,
+        100,
+        576,
+        474
+       ],
+       "blocks": [
+        {
+         "score": 0.9814,
+         "bbox": [
+          318,
+          100,
+          576,
+          474
+         ],
+         "index": 3,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            318,
+            100,
+            576,
+            474
+           ],
+           "spans": [
+            {
+             "bbox": [
+              318,
+              100,
+              576,
+              474
+             ],
+             "type": "image",
+             "image_path": "695237e7f69793368dbd345283095411334181581c05e52895a7576b4650184e.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9464,
+         "bbox": [
+          342,
+          494,
+          554,
+          511
+         ],
+         "index": 4,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            342,
+            494,
+            553,
+            504
+           ],
+           "spans": [
+            {
+             "bbox": [
+              342,
+              494,
+              553,
+              504
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Portrait of a Philosopher.1915. Pencil on paper,",
+             "score": 0.995
+            }
+           ]
+          },
+          {
+           "bbox": [
+            371,
+            502,
+            527,
+            511
+           ],
+           "spans": [
+            {
+             "bbox": [
+              371,
+              502,
+              527,
+              511
+             ],
+             "type": "text",
+             "content": "14× 81/4″ (35.5×21 cm.). Private collection, Moscow",
+             "score": 0.948
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 3,
+       "score": 0.9814
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        49,
+        26,
+        315,
+        368
+       ],
+       "blocks": [
+        {
+         "score": 0.8959,
+         "bbox": [
+          49,
+          26,
+          315,
+          368
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            49,
+            26,
+            315,
+            368
+           ],
+           "spans": [
+            {
+             "bbox": [
+              49,
+              26,
+              315,
+              368
+             ],
+             "type": "image",
+             "image_path": "b10881f2ef3d071d2fafa0c814ad1caffc300d00aac81c852819611b6529fd7d.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.8959
+      },
+      {
+       "type": "image",
+       "bbox": [
+        51,
+        377,
+        317,
+        729
+       ],
+       "blocks": [
+        {
+         "score": 0.9429,
+         "bbox": [
+          51,
+          377,
+          317,
+          729
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            51,
+            377,
+            317,
+            729
+           ],
+           "spans": [
+            {
+             "bbox": [
+              51,
+              377,
+              317,
+              729
+             ],
+             "type": "image",
+             "image_path": "8366170bfb52bea5d4cae724184999fb342c233383177b2c2acdcf9b28a78cc8.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8125,
+         "bbox": [
+          79,
+          741,
+          284,
+          758
+         ],
+         "index": 3,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            79,
+            741,
+            284,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              79,
+              741,
+              284,
+              751
+             ],
+             "type": "text",
+             "content": "Study for a Portrait. ca. 1916. Colored pencil on paper, 10% × 81/\"",
+             "score": 0.966
+            }
+           ]
+          },
+          {
+           "bbox": [
+            114,
+            749,
+            248,
+            758
+           ],
+           "spans": [
+            {
+             "bbox": [
+              114,
+              749,
+              248,
+              758
+             ],
+             "type": "text",
+             "content": "(27.5 × 20.5 cm.). Private collection, Moscow",
+             "score": 0.981
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.9429
+      },
+      {
+       "score": 0.7866,
+       "bbox": [
+        334,
+        98,
+        582,
+        117
+       ],
+       "index": 4,
+       "type": "text",
+       "lines": [
+        {
+         "bbox": [
+          333,
+          99,
+          581,
+          109
+         ],
+         "spans": [
+          {
+           "bbox": [
+            333,
+            99,
+            581,
+            109
+           ],
+           "type": "text",
+           "content": "Preliminary drawing for Portrait of a Philosopher. 1915. Pencil on paper, 14× 8/”",
+           "score": 0.983
+          }
+         ]
+        },
+        {
+         "bbox": [
+          334,
+          107,
+          465,
+          116
+         ],
+         "spans": [
+          {
+           "bbox": [
+            334,
+            107,
+            465,
+            116
+           ],
+           "type": "text",
+           "content": "(35.5 × 21 cm.). Private collection, Moscow",
+           "score": 0.964
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "image",
+       "bbox": [
+        359,
+        333,
+        602,
+        727
+       ],
+       "blocks": [
+        {
+         "score": 0.9689,
+         "bbox": [
+          359,
+          333,
+          602,
+          727
+         ],
+         "index": 5,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            359,
+            333,
+            602,
+            727
+           ],
+           "spans": [
+            {
+             "bbox": [
+              359,
+              333,
+              602,
+              727
+             ],
+             "type": "image",
+             "image_path": "c325a14a73c6077e05d96c630045bb84fc3fb2de29fdef87a18c9d300e50ec46.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.7819,
+         "bbox": [
+          361,
+          740,
+          577,
+          758
+         ],
+         "index": 6,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            361,
+            740,
+            577,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              361,
+              740,
+              577,
+              751
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Portrait of a Philosopher. 1915. Pencil on paper,",
+             "score": 0.992
+            }
+           ]
+          },
+          {
+           "bbox": [
+            392,
+            750,
+            549,
+            758
+           ],
+           "spans": [
+            {
+             "bbox": [
+              392,
+              750,
+              549,
+              758
+             ],
+             "type": "text",
+             "content": "14× 8/\" (35.5× 21 cm.). Private collection, Moscow",
+             "score": 0.956
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 5,
+       "score": 0.9689
+      }
+     ],
+     "page_idx": 17,
+     "page_size": [
+      623,
+      778
+     ],
+     "discarded_blocks": [],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        49,
+        26,
+        315,
+        368
+       ],
+       "blocks": [
+        {
+         "score": 0.8959,
+         "bbox": [
+          49,
+          26,
+          315,
+          368
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            49,
+            26,
+            315,
+            368
+           ],
+           "spans": [
+            {
+             "bbox": [
+              49,
+              26,
+              315,
+              368
+             ],
+             "type": "image",
+             "image_path": "b10881f2ef3d071d2fafa0c814ad1caffc300d00aac81c852819611b6529fd7d.jpg"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.8959
+      },
+      {
+       "type": "image",
+       "bbox": [
+        51,
+        377,
+        317,
+        729
+       ],
+       "blocks": [
+        {
+         "score": 0.9429,
+         "bbox": [
+          51,
+          377,
+          317,
+          729
+         ],
+         "index": 2,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            51,
+            377,
+            317,
+            729
+           ],
+           "spans": [
+            {
+             "bbox": [
+              51,
+              377,
+              317,
+              729
+             ],
+             "type": "image",
+             "image_path": "8366170bfb52bea5d4cae724184999fb342c233383177b2c2acdcf9b28a78cc8.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8125,
+         "bbox": [
+          79,
+          741,
+          284,
+          758
+         ],
+         "index": 3,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            79,
+            741,
+            284,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              79,
+              741,
+              284,
+              751
+             ],
+             "type": "text",
+             "content": "Study for a Portrait. ca. 1916. Colored pencil on paper, 10% × 81/\"",
+             "score": 0.966
+            }
+           ]
+          },
+          {
+           "bbox": [
+            114,
+            749,
+            248,
+            758
+           ],
+           "spans": [
+            {
+             "bbox": [
+              114,
+              749,
+              248,
+              758
+             ],
+             "type": "text",
+             "content": "(27.5 × 20.5 cm.). Private collection, Moscow",
+             "score": 0.981
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 2,
+       "score": 0.9429
+      },
+      {
+       "score": 0.7866,
+       "bbox": [
+        334,
+        98,
+        582,
+        117
+       ],
+       "index": 4,
+       "type": "text",
+       "lines": [
+        {
+         "bbox": [
+          333,
+          99,
+          581,
+          109
+         ],
+         "spans": [
+          {
+           "bbox": [
+            333,
+            99,
+            581,
+            109
+           ],
+           "type": "text",
+           "content": "Preliminary drawing for Portrait of a Philosopher. 1915. Pencil on paper, 14× 8/”",
+           "score": 0.983
+          }
+         ]
+        },
+        {
+         "bbox": [
+          334,
+          107,
+          465,
+          116
+         ],
+         "spans": [
+          {
+           "bbox": [
+            334,
+            107,
+            465,
+            116
+           ],
+           "type": "text",
+           "content": "(35.5 × 21 cm.). Private collection, Moscow",
+           "score": 0.964
+          }
+         ]
+        }
+       ],
+       "bbox_fs": [
+        333,
+        99,
+        581,
+        116
+       ]
+      },
+      {
+       "type": "image",
+       "bbox": [
+        359,
+        333,
+        602,
+        727
+       ],
+       "blocks": [
+        {
+         "score": 0.9689,
+         "bbox": [
+          359,
+          333,
+          602,
+          727
+         ],
+         "index": 5,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            359,
+            333,
+            602,
+            727
+           ],
+           "spans": [
+            {
+             "bbox": [
+              359,
+              333,
+              602,
+              727
+             ],
+             "type": "image",
+             "image_path": "c325a14a73c6077e05d96c630045bb84fc3fb2de29fdef87a18c9d300e50ec46.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.7819,
+         "bbox": [
+          361,
+          740,
+          577,
+          758
+         ],
+         "index": 6,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            361,
+            740,
+            577,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              361,
+              740,
+              577,
+              751
+             ],
+             "type": "text",
+             "content": "Preliminary drawing for Portrait of a Philosopher. 1915. Pencil on paper,",
+             "score": 0.992
+            }
+           ]
+          },
+          {
+           "bbox": [
+            392,
+            750,
+            549,
+            758
+           ],
+           "spans": [
+            {
+             "bbox": [
+              392,
+              750,
+              549,
+              758
+             ],
+             "type": "text",
+             "content": "14× 8/\" (35.5× 21 cm.). Private collection, Moscow",
+             "score": 0.956
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 5,
+       "score": 0.9689
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        31,
+        68,
+        297,
+        722
+       ],
+       "blocks": [
+        {
+         "score": 0.4744,
+         "bbox": [
+          31,
+          68,
+          297,
+          722
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            31,
+            68,
+            297,
+            722
+           ],
+           "spans": [
+            {
+             "bbox": [
+              31,
+              68,
+              297,
+              722
+             ],
+             "type": "image",
+             "image_path": "9d78f2395c0c209cb4304c052ae47007b1be415b71323a710f988cd13a5aa978.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.916,
+         "bbox": [
+          65,
+          736,
+          255,
+          753
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            65,
+            737,
+            254,
+            745
+           ],
+           "spans": [
+            {
+             "bbox": [
+              65,
+              737,
+              254,
+              745
+             ],
+             "type": "text",
+             "content": "Study for Lady with a Guitar. 1915. Pencil on paper, 8/ × 67%\"",
+             "score": 0.975
+            }
+           ]
+          },
+          {
+           "bbox": [
+            92,
+            745,
+            228,
+            753
+           ],
+           "spans": [
+            {
+             "bbox": [
+              92,
+              745,
+              228,
+              753
+             ],
+             "type": "text",
+             "content": "(20.8 × 17.4 cm.). Costakis Collection, Áthens",
+             "score": 0.977
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8777,
+         "bbox": [
+          317,
+          97,
+          510,
+          115
+         ],
+         "index": 3,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            316,
+            97,
+            510,
+            108
+           ],
+           "spans": [
+            {
+             "bbox": [
+              316,
+              97,
+              510,
+              108
+             ],
+             "type": "text",
+             "content": "Study for Lady with a Guitar. 1915. Pencil on paper, 10½× 8/4”",
+             "score": 0.969
+            }
+           ]
+          },
+          {
+           "bbox": [
+            317,
+            106,
+            453,
+            115
+           ],
+           "spans": [
+            {
+             "bbox": [
+              317,
+              106,
+              453,
+              115
+             ],
+             "type": "text",
+             "content": "(26.7× 20.9 cm.). Costakis Collection, Athens",
+             "score": 0.977
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.4744
+      },
+      {
+       "type": "image",
+       "bbox": [
+        319,
+        336,
+        580,
+        721
+       ],
+       "blocks": [
+        {
+         "score": 0.9849,
+         "bbox": [
+          319,
+          336,
+          580,
+          721
+         ],
+         "index": 4,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            319,
+            336,
+            580,
+            721
+           ],
+           "spans": [
+            {
+             "bbox": [
+              319,
+              336,
+              580,
+              721
+             ],
+             "type": "image",
+             "image_path": "51a7131f02ce4f446c8c9deff8c4664460f428a7a762e6d0c3e638b379417d82.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9109,
+         "bbox": [
+          342,
+          734,
+          555,
+          752
+         ],
+         "index": 5,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            341,
+            735,
+            555,
+            745
+           ],
+           "spans": [
+            {
+             "bbox": [
+              341,
+              735,
+              555,
+              745
+             ],
+             "type": "text",
+             "content": "Lady with a Guitar. 1915. Oil on canvas, 421/ × 281/” (107 ×71.5 cm.)",
+             "score": 0.953
+            }
+           ]
+          },
+          {
+           "bbox": [
+            400,
+            744,
+            500,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              400,
+              744,
+              500,
+              751
+             ],
+             "type": "text",
+             "content": "Smolensk Regional Museum of Art",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 4,
+       "score": 0.9849
+      }
+     ],
+     "page_idx": 18,
+     "page_size": [
+      619,
+      772
+     ],
+     "discarded_blocks": [],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        31,
+        68,
+        297,
+        722
+       ],
+       "blocks": [
+        {
+         "score": 0.4744,
+         "bbox": [
+          31,
+          68,
+          297,
+          722
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            31,
+            68,
+            297,
+            722
+           ],
+           "spans": [
+            {
+             "bbox": [
+              31,
+              68,
+              297,
+              722
+             ],
+             "type": "image",
+             "image_path": "9d78f2395c0c209cb4304c052ae47007b1be415b71323a710f988cd13a5aa978.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.916,
+         "bbox": [
+          65,
+          736,
+          255,
+          753
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            65,
+            737,
+            254,
+            745
+           ],
+           "spans": [
+            {
+             "bbox": [
+              65,
+              737,
+              254,
+              745
+             ],
+             "type": "text",
+             "content": "Study for Lady with a Guitar. 1915. Pencil on paper, 8/ × 67%\"",
+             "score": 0.975
+            }
+           ]
+          },
+          {
+           "bbox": [
+            92,
+            745,
+            228,
+            753
+           ],
+           "spans": [
+            {
+             "bbox": [
+              92,
+              745,
+              228,
+              753
+             ],
+             "type": "text",
+             "content": "(20.8 × 17.4 cm.). Costakis Collection, Áthens",
+             "score": 0.977
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.8777,
+         "bbox": [
+          317,
+          97,
+          510,
+          115
+         ],
+         "index": 3,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            316,
+            97,
+            510,
+            108
+           ],
+           "spans": [
+            {
+             "bbox": [
+              316,
+              97,
+              510,
+              108
+             ],
+             "type": "text",
+             "content": "Study for Lady with a Guitar. 1915. Pencil on paper, 10½× 8/4”",
+             "score": 0.969
+            }
+           ]
+          },
+          {
+           "bbox": [
+            317,
+            106,
+            453,
+            115
+           ],
+           "spans": [
+            {
+             "bbox": [
+              317,
+              106,
+              453,
+              115
+             ],
+             "type": "text",
+             "content": "(26.7× 20.9 cm.). Costakis Collection, Athens",
+             "score": 0.977
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.4744
+      },
+      {
+       "type": "image",
+       "bbox": [
+        319,
+        336,
+        580,
+        721
+       ],
+       "blocks": [
+        {
+         "score": 0.9849,
+         "bbox": [
+          319,
+          336,
+          580,
+          721
+         ],
+         "index": 4,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            319,
+            336,
+            580,
+            721
+           ],
+           "spans": [
+            {
+             "bbox": [
+              319,
+              336,
+              580,
+              721
+             ],
+             "type": "image",
+             "image_path": "51a7131f02ce4f446c8c9deff8c4664460f428a7a762e6d0c3e638b379417d82.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9109,
+         "bbox": [
+          342,
+          734,
+          555,
+          752
+         ],
+         "index": 5,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            341,
+            735,
+            555,
+            745
+           ],
+           "spans": [
+            {
+             "bbox": [
+              341,
+              735,
+              555,
+              745
+             ],
+             "type": "text",
+             "content": "Lady with a Guitar. 1915. Oil on canvas, 421/ × 281/” (107 ×71.5 cm.)",
+             "score": 0.953
+            }
+           ]
+          },
+          {
+           "bbox": [
+            400,
+            744,
+            500,
+            751
+           ],
+           "spans": [
+            {
+             "bbox": [
+              400,
+              744,
+              500,
+              751
+             ],
+             "type": "text",
+             "content": "Smolensk Regional Museum of Art",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 4,
+       "score": 0.9849
+      }
+     ]
+    },
+    {
+     "preproc_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        191,
+        103,
+        457,
+        468
+       ],
+       "blocks": [
+        {
+         "score": 0.9875,
+         "bbox": [
+          191,
+          103,
+          457,
+          468
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            191,
+            103,
+            457,
+            468
+           ],
+           "spans": [
+            {
+             "bbox": [
+              191,
+              103,
+              457,
+              468
+             ],
+             "type": "image",
+             "image_path": "2a54de1408555e2bb39c13c57790676d7dddb8ad434fc3ac8f0f6e2f1c8ef4da.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9339,
+         "bbox": [
+          216,
+          488,
+          429,
+          505
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            215,
+            488,
+            429,
+            497
+           ],
+           "spans": [
+            {
+             "bbox": [
+              215,
+              488,
+              429,
+              497
+             ],
+             "type": "text",
+             "content": "Traveling·Woman. 1915. Oil on canvas, 52× 411/½” (132.2× 105.5 cm.).",
+             "score": 0.953
+            }
+           ]
+          },
+          {
+           "bbox": [
+            256,
+            496,
+            389,
+            504
+           ],
+           "spans": [
+            {
+             "bbox": [
+              256,
+              496,
+              389,
+              504
+             ],
+             "type": "text",
+             "content": "Norton Simon Museum, Pasadena, California",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9875
+      }
+     ],
+     "page_idx": 19,
+     "page_size": [
+      623,
+      778
+     ],
+     "discarded_blocks": [
+      {
+       "score": 0.8867,
+       "bbox": [
+        47,
+        743,
+        59,
+        752
+       ],
+       "index": 3,
+       "type": "page_number",
+       "lines": [
+        {
+         "bbox": [
+          46,
+          741,
+          60,
+          753
+         ],
+         "spans": [
+          {
+           "bbox": [
+            46,
+            741,
+            60,
+            753
+           ],
+           "type": "text",
+           "content": "96",
+           "score": 1.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "para_blocks": [
+      {
+       "type": "image",
+       "bbox": [
+        191,
+        103,
+        457,
+        468
+       ],
+       "blocks": [
+        {
+         "score": 0.9875,
+         "bbox": [
+          191,
+          103,
+          457,
+          468
+         ],
+         "index": 1,
+         "type": "image_body",
+         "lines": [
+          {
+           "bbox": [
+            191,
+            103,
+            457,
+            468
+           ],
+           "spans": [
+            {
+             "bbox": [
+              191,
+              103,
+              457,
+              468
+             ],
+             "type": "image",
+             "image_path": "2a54de1408555e2bb39c13c57790676d7dddb8ad434fc3ac8f0f6e2f1c8ef4da.jpg"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "score": 0.9339,
+         "bbox": [
+          216,
+          488,
+          429,
+          505
+         ],
+         "index": 2,
+         "type": "image_footnote",
+         "lines": [
+          {
+           "bbox": [
+            215,
+            488,
+            429,
+            497
+           ],
+           "spans": [
+            {
+             "bbox": [
+              215,
+              488,
+              429,
+              497
+             ],
+             "type": "text",
+             "content": "Traveling·Woman. 1915. Oil on canvas, 52× 411/½” (132.2× 105.5 cm.).",
+             "score": 0.953
+            }
+           ]
+          },
+          {
+           "bbox": [
+            256,
+            496,
+            389,
+            504
+           ],
+           "spans": [
+            {
+             "bbox": [
+              256,
+              496,
+              389,
+              504
+             ],
+             "type": "text",
+             "content": "Norton Simon Museum, Pasadena, California",
+             "score": 0.999
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "index": 1,
+       "score": 0.9875
+      }
+     ]
+    }
+   ],
+   "_backend": "pipeline",
+   "_version_name": "3.4.4"
+  }
+ }
+]

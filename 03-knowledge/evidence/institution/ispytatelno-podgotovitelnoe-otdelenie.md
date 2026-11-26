@@ -1,0 +1,9 @@
+# 证据：ispytatelno-podgotovitelnoe-otdelenie
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ispytatelno-podgotovitelnoe-otdelenie-001 | units/institution/ispytatelno-podgotovitelnoe-otdelenie | 机构设置 | vkhutemas-1995-khan-magomedov-ch02 | L933 (p.121–140) | Кроме того там структурно выделено Испытательно-подготовительное отделение (Ипо) | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
+| evd-ispytatelno-podgotovitelnoe-otdelenie-002 | units/institution/ispytatelno-podgotovitelnoe-otdelenie | 入学条件 | vkhutemas-1995-khan-magomedov-ch02 | L933 (p.121–140) | На ИпО принимались все желающие не моложе 16 лет, причем не требовалось никаких документов об образовании. | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
+| evd-ispytatelno-podgotovitelnoe-otdelenie-003 | units/institution/ispytatelno-podgotovitelnoe-otdelenie | 学制 | vkhutemas-1995-khan-magomedov-ch02 | L933 (p.121–140) | Для обучения на Ипо по общей программе отводился год из четырехлетнего срока обучения во ВХУТЕМАСе. | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
+| evd-ispytatelno-podgotovitelnoe-otdelenie-004 | units/institution/ispytatelno-podgotovitelnoe-otdelenie | 改组 | vkhutemas-1995-khan-magomedov-ch02 | L943 (p.121–140) | Это потребовало уже в 1921 году создать на базе Ипо Рабфакискусств | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
+| evd-ispytatelno-podgotovitelnoe-otdelenie-r01 | units/institution/ispytatelno-podgotovitelnoe-otdelenie | predecessor_of | vkhutemas-1995-khan-magomedov-ch02 | L1385 | в 1921 году на базе испытательно-подготовительного отделения ВХУТЕМАСа был преобразован Рабфак искусств | source_claim | book_vkhutemas-1995-khan-magomedov-ch02 | — |

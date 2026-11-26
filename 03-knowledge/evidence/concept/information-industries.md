@@ -1,0 +1,8 @@
+# 证据：information-industries
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-information-industries-001 | units/concept/information-industries | 政策转向 | designing-modern-japan-2022 | L1641 | In the late 1960s, leaders at Japan’s large industrial manufacturing firms and policymakers in the Ministry of International Trade and Industry (miti) alike shifted their focus from supporting heavy industry and lower-end electrical goods towards the creation of a high-skilled, information economy. | source_claim | book_designing-modern-japan-2022 | — |
+| evd-information-industries-002 | units/concept/information-industries | 消费转向 | designing-modern-japan-2022 | L1641 | A second planned shift entailed moving from a vision of economic growth based in production to one of a more mature economy in which consumption played a larger part | source_claim | book_designing-modern-japan-2022 | — |
+| evd-information-industries-003 | units/concept/information-industries | IT 投资 | designing-modern-japan-2022 | L1673 | Investment in IT production capacity was part of a larger attempt by bureaucrats and the leaders of large mechanical electrical manufacturing firms to reshape Japan’s industrial landscape to ‘knowledge-intensive areas such as computers and robotics. | source_claim | book_designing-modern-japan-2022 | — |
+| evd-information-industries-004 | units/concept/information-industries | 产业置换 | designing-modern-japan-2022 | L1673 | The new direction displaced both zakka and heavy industry for new forms of value-added manufacturing, including information technology. | interpretive_claim | book_designing-modern-japan-2022 | — |

@@ -1,0 +1,8 @@
+# 证据：rodchenko-spatial-constructions
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-rodchenko-spatial-constructions-001 | units/work/rodchenko-spatial-constructions | 第一组 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch01 | L1882 | В 1918 году А.Родченко создает свою первую серию простран- ственных построений, которые представляли собой вертикаль- ные конструктивно-пространственные композиции из врезан- ных друг в друга плоскостей различной конфигурации. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-rodchenko-spatial-constructions-002 | units/work/rodchenko-spatial-constructions | 第三组 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch01 | L1938 | Почти одновременно со второй серией Родченко создает третью серию пространственных построений (около 25 работ) | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-rodchenko-spatial-constructions-003 | units/work/rodchenko-spatial-constructions | 设计意义 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch01 | L1932 | пространственной трансформации мебели, оборудования, вы- ставочных стендов | interpretive_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-rodchenko-spatial-constructions-r01 | units/work/rodchenko-spatial-constructions | instantiates | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch01 | L890 | велись интенсивные эксперименты с пространственными конструкциями (А.Родченко, К.Иогансон, В.Стенберг…) | source_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov-ch01 | — |

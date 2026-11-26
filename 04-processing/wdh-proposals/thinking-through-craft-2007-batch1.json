@@ -1,0 +1,663 @@
+{
+  "batch": "thinking-through-craft-2007-batch1",
+  "source_ids": ["thinking-through-craft-2007"],
+  "items": [
+    {
+      "slug": "craft-as-process",
+      "title_zh": "工艺作为过程",
+      "name_en": "craft as process",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["thinking through craft", "craft as an approach", "工艺作为方法"],
+      "location": "",
+      "description_zh": "亚当森对「craft」的核心界定：工艺不是一组固定物件，而是一种方法、态度或行动习惯；它只存在于运动之中，是一套相互关联的核心原则，由「craft」这一总名统摄。全书以五章分别处理补充、物质、技艺、田园牧歌与业余性五项原则。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Glenn Adamson"},
+        {"field": "核心主张", "value": "工艺是过程、态度与行动习惯，不是物件分类"},
+        {"field": "五项原则", "value": "补充；物质；技艺；田园牧歌；业余性"}
+      ],
+      "context": "见导论「Craft as a Process」一节：作者明确拒绝把工艺等同于陶器一类物类，改以过程与原则来组织全书。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对工艺的过程性定义与五项原则有系统而具体的陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L104", "quote": "Rather than presenting craft as a fixed set of things—pots, rather than paintings—this book will analyze it as an approach, an attitude, or a habit of action. Craft only exists in motion. It is a way of doing things, not a classification of objects, institutions, or people.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "多重性", "span": "L104", "quote": "It is also multiple: an amalgamation of interrelated core principles, which are put into relation with one another through the overarching idea of “craft”.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "后两章主题", "span": "L104", "quote": "The final two chapters turn to craft’s situation in the modern social fabric: the pastoral and the amateur, two ideological frameworks within which craft is structured.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_part", "target": "concept/supplement", "note": "作者把「补充」列为工艺五项核心原则之一"},
+        {"predicate": "has_part", "target": "concept/materiality-of-craft", "note": "作者把「物质」列为工艺五项核心原则之一"},
+        {"predicate": "has_part", "target": "concept/skill", "note": "作者把「技艺」列为工艺五项核心原则之一，并称其为全书枢纽"},
+        {"predicate": "has_part", "target": "concept/pastoral", "note": "作者把「田园牧歌」列为工艺五项核心原则之一"},
+        {"predicate": "has_part", "target": "concept/amateurism", "note": "作者把「业余性」列为工艺五项核心原则之一"}
+      ]
+    },
+    {
+      "slug": "craft-as-horizon",
+      "title_zh": "工艺作为视野界限",
+      "name_en": "craft as a horizon",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["craft as a conceptual limit", "craft as horizon", "工艺作为现代艺术的界线"],
+      "location": "",
+      "description_zh": "亚当森的中心论点：工艺应被理解为现代艺术实践中的一条「视野界限」——一个永远无法抵达、却始终内在于位置感的概念极限。艺术通过自身不包含之物来界定自身，而工艺的自设界限与从属地位，恰恰是其对现代艺术最有生产性之处。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Glenn Adamson"},
+        {"field": "核心命题", "value": "工艺是贯穿现代艺术实践的概念极限"},
+        {"field": "中心论点", "value": "工艺的卑下可能是它最有生产性之处"}
+      ],
+      "context": "见导论「Craft at the Limits」一节：作者借「地平线」隐喻说明工艺与现代艺术互为界标，并由此提出全书中心论点。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该命题、隐喻与中心论点有明确陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "命题", "span": "L97", "quote": "This book argues that craft should be thought of as one of these horizons: as a conceptual limit active throughout modern artistic practice.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "艺术与工艺的界限", "span": "L106", "quote": "While art is a matter of nomination within an infinite field—that is, art is anything that is called art—craft involves self-imposed limits.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "中心论点", "span": "L106", "quote": "My central argument, when all is said and done, is that craft’s inferiority might be the most productive thing about it.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "supplement",
+      "title_zh": "补充（supplement）",
+      "name_en": "the supplement",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["supplementarity", "supplemental", "补充性"],
+      "location": "",
+      "description_zh": "借自德里达《论文字学》的概念：补充物为某个「原初」实体提供其所必需之物，却被视为外在于该实体。亚当森据此界定工艺：它对作品不可或缺，但在达成目的的过程中必须消失、自我抹除，故工艺虽为艺术所需，艺术却无法承认这份亏欠。",
+      "description_en": "",
+      "body": [
+        {"field": "概念来源", "value": "Jacques Derrida, Of Grammatology"},
+        {"field": "定义", "value": "为原初实体提供必需之物，却被视为多余"},
+        {"field": "工艺的位置", "value": "对艺术不可或缺，又在完成时自我抹除"}
+      ],
+      "context": "见第一章「Supplemental」：作者先述阿多诺的自律艺术论，再以德里达的补充概念把工艺定位为艺术作品「必要的多余物」。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对补充概念的定义及其向工艺的移用有系统陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L140", "quote": "A supplement is that which provides something necessary to another, “original” entity, but which is nonetheless considered to be extraneous to that original.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺的补充性", "span": "L149", "quote": "To say that craft is supplemental, then, is to say that it is always essential to the end in view, but in the process of achieving that end, it disappears.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺与艺术", "span": "L183", "quote": "under the conditions of modernity craft is a supplement to art. Modern art cannot get along in its absence but also cannot admit its indebtedness.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "parergon",
+      "title_zh": "附饰（parergon）",
+      "name_en": "parergon",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["para-ergon", "frame", "画框"],
+      "location": "",
+      "description_zh": "康德《判断力批判》中的术语，德里达借以解构艺术自律：指「在作品之旁」者，只是附属品，而非对象完整表象的内在构成部分。亚当森以镀金画框为例，说明附饰有其自身的「厚度」与形式领域，并由此把工艺归入补充性范畴。",
+      "description_en": "",
+      "body": [
+        {"field": "术语来源", "value": "Immanuel Kant《判断力批判》，经 Derrida 解构"},
+        {"field": "定义", "value": "在作品之旁、附属而非内在构成的部分"},
+        {"field": "例证", "value": "围绕绘画的镀金画框"}
+      ],
+      "context": "见第一章：作者以德里达《绘画中的真理》对画框的讨论，说明附饰如何既框定作品又自成形式领域。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出术语出处、定义与画框例证"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L142", "quote": "It is what Immanuel Kant, in his Critique of Judgment (the text that Derrida aims to deconstruct) called a parergon, meaning that which is next to the work—“what is only an adjunct, and not an intrinsic constituent in the complete representation of the object.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "厚度", "span": "L147", "quote": "As he memorably puts it, the parergon has a “thickness,” which is to say that it constitutes its own realm of form.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "与装饰的区别", "span": "L142", "quote": "whereas craft is a supplemental kind of making, decoration is a supplemental kind of form.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "opticality",
+      "title_zh": "视觉性（opticality）",
+      "name_en": "opticality",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["optical", "视觉性", "格林伯格视觉性"],
+      "location": "",
+      "description_zh": "用以概括克莱门特·格林伯格立场的术语：艺术经验纯粹是视觉的，观者被设想为 disembodied 的「我／眼」，其无私的观看把社会化的自我及其牵累剥离。亚当森以之与工艺的物质性相对，视之为现代艺术压制具体材料遭遇的规范观念。",
+      "description_en": "",
+      "body": [
+        {"field": "术语来源", "value": "Clement Greenberg 的批评，经 Michael Fried、Rosalind Krauss 等发展"},
+        {"field": "所指", "value": "艺术经验纯为视觉，观者是无身体的「我／眼」"},
+        {"field": "对立面", "value": "工艺对具体材料特性的直接接触"}
+      ],
+      "context": "见第二章「Material」：作者借 Caroline Jones 对「格林伯格效应」的研究，说明视觉性如何把工艺排除在艺术话语之外。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对术语所指、来源与对立面有明确陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "术语", "span": "L278", "quote": "His position has been described in the decades since using the shorthand term “opticality”—a defining idea in the history of modern painting and sculpture", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "格林伯格效应", "span": "L278", "quote": "What Jones calls “the Greenberg efect” rested on the idea that the experience of art was purely visual.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "与物质性对立", "span": "L276", "quote": "its grounding in material specificity is oppositional to the ambition of modern art to achieve a purely visual efect.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "materiality-of-craft",
+      "title_zh": "工艺的物质性",
+      "name_en": "materiality of craft",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["material specificity", "craft and material", "物质性"],
+      "location": "",
+      "description_zh": "亚当森的第二章原则：工艺总是意味着与某一具体材料特性的相遇，而非等同于抽象的「物质性」本身。与之相对，现代艺术的规范观念要求超越（亦即压抑）这一遭遇，追求纯粹视觉效果。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Glenn Adamson"},
+        {"field": "核心主张", "value": "工艺是与具体材料特性的直接相遇"},
+        {"field": "对立面", "value": "现代艺术的视觉超越与对材料的压抑"}
+      ],
+      "context": "见第二章开篇：作者把「物质／视觉」二元对立与第一章的「补充／自律」并置，作为工艺在现代艺术中的第二条差异轴线。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该原则的定义、对立面与历史位置有明确陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L276", "quote": "It would be better to say that craft always entails an encounter with the properties of a specific material.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "现代艺术的对立面", "span": "L276", "quote": "The normative idea of modern art, by contrast, involves the transcendence (which, as in the case of autonomy, is also a repression) of just this encounter.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "历史位置", "span": "L286", "quote": "since the days of the “Greenberg efect,” material specificity, like supplementarity, has been an indispensable point of reference.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "facture",
+      "title_zh": "制作痕迹（facture）",
+      "name_en": "facture",
+      "type": "term",
+      "sub_type": "technique_term",
+      "aliases": ["factura", "制作方式", "facture"],
+      "location": "",
+      "description_zh": "莫霍利-纳吉所概括的术语：某物被制作的方式会在成品中显现，这种显现即「facture」。过程艺术把作品视为制作过程留下的残余，并试图把艺术限制为 facture 本身。",
+      "description_en": "",
+      "body": [
+        {"field": "术语来源", "value": "Lázsló Moholy-Nagy，与俄国构成主义、德国现代主义的唯物主义倾向相关"},
+        {"field": "定义", "value": "成品中显现出的制作方式"},
+        {"field": "在过程艺术中", "value": "作品被等同于制作过程的残余"}
+      ],
+      "context": "见第二章「The Materialization of the Art Object, 1966–72」一节：作者以 facture 概括过程艺术对制作行为的关注。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出术语来源、定义及其在过程艺术中的用法"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L399", "quote": "“the way in which something has been produced shows itself in the finished product. The way it shows itself is what we call facture.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "作品观", "span": "L399", "quote": "This meant conceiving of the work as a residuum of the process by which it came into being.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "过程艺术的限制", "span": "L440", "quote": "they found it necessary to insist on a particularly reductive idea of craft: a limiting of craft to mere facture.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "workmanship-of-risk",
+      "title_zh": "风险工艺（workmanship of risk）",
+      "name_en": "workmanship of risk",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["workmanship of certainty", "风险性工艺", "确定性工艺"],
+      "location": "",
+      "description_zh": "大卫·派伊对「工艺／工业」「手工／机器」二分法的重新表述：风险工艺指结果质量不被预先决定，而取决于制作者在工作中的判断、细心与灵巧；与之相对的确定性工艺则依赖夹具、模具等预先设定。派伊以此把技艺界定为在风险中手动达成约束的能力，相当于木工中的夹具或陶瓷中的模具。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "David Pye"},
+        {"field": "风险工艺", "value": "结果质量不由预决，取决于判断、细心与灵巧"},
+        {"field": "技艺的位置", "value": "在风险工艺中手动达成约束，减少误差"}
+      ],
+      "context": "见第三章「Circular Thinking: David Pye and Michael Baxandall」：作者把派伊的这一区分视为二十世纪最精密的工艺技术论述。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该区分、定义与技艺观有系统陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L485", "quote": "In the workmanship of risk, “the quality of the result is not predetermined, but depends on the judgment, care and dexterity which the maker exercises as he works.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "技艺", "span": "L485", "quote": "He saw it as the capacity to achieve constraint manually within the context of the workmanship of risk.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "技艺的类比", "span": "L485", "quote": "Skill, then, is the human equivalent to a jig in woodworking or a mold in ceramics—it is control within a productive operation, the ability to reduce error.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/david-pye", "note": "派伊在《工艺的本性与艺术》中提出风险工艺与确定性工艺的区分"}
+      ]
+    },
+    {
+      "slug": "skill",
+      "title_zh": "技艺（skill）",
+      "name_en": "skill",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["skilled", "技艺", "craft skill"],
+      "location": "",
+      "description_zh": "亚当森所称全书枢纽的第三项原则：技艺是工艺作为「活动性、关系性概念」最完整的体现，而非固定类别。它不只是「知道怎么做」，更是知道如何让成品显得「恰到好处」；技艺从不免费，必须习得，也只能在文化语境中被理解。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Glenn Adamson（综合 Pye、Baxandall、Dewey、Albers 等）"},
+        {"field": "地位", "value": "全书枢纽，工艺最完整的体现"},
+        {"field": "核心", "value": "让成品显得「恰到好处」，且必须习得"}
+      ],
+      "context": "见第三章：作者以派伊与巴赞德尔对读，把技艺从「不可言说的天才」改写为受文化约束的判断力。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对技艺的地位、定义与习得性有明确陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "地位", "span": "L104", "quote": "This is the lynchpin of the book, in that skill is the most complete embodiment of craft as an active, relational concept rather than a fixed category.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L504", "quote": "The example of Baxandall suggests that skill is not just knowing how to make something, but rather knowing how to make something seem “just right.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "习得性", "span": "L491", "quote": "craft skill never comes for free; it must be learned.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "pastoral",
+      "title_zh": "田园牧歌（pastoral）",
+      "name_en": "pastoral",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["the pastoral", "田园牧歌式", "牧歌"],
+      "location": "",
+      "description_zh": "亚当森的第四项原则：田园牧歌同时占据两层意义——表层叙事与「把复杂放入简单」的象征结构，读者对这两层及自身觉察的觉察共同构成其趣味。工艺典型地兼具其正面与负面：既把制椅制罐视为关于生活方式与正直的象征姿态，也易滑向感伤的逃避主义。",
+      "description_en": "",
+      "body": [
+        {"field": "理论来源", "value": "William Empson《Some Versions of the Pastoral》；Raymond Williams 的批判"},
+        {"field": "核心结构", "value": "同时占据两层意义；「把复杂放入简单」"},
+        {"field": "工艺的双面", "value": "象征性的价值姿态 vs 感伤的逃避主义"}
+      ],
+      "context": "见第四章「Pastoral」：作者以科茨沃尔德、阿巴拉契亚、韩国、中西部四地为案例，展示田园牧歌如何塑造工艺运动的神话与现实。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该概念的结构、来源与工艺中的双面性有系统陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "核心特征", "span": "L660", "quote": "The crucial feature of pastoral, then—and the aspect of it that makes it so useful as a stance in everything from art to literature to the crafts—is that it occupies two levels of meaning simultaneously.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "恩普森的定义", "span": "L660", "quote": "In his 1935 study Some Versions of the Pastoral, the literary theorist William Empson broadly reinterpreted the mode as the general practice of “putting the complex into the simple.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺的双面性", "span": "L662", "quote": "it is striking how completely craft exemplifies both the positive and negative aspects of pastoral: its double structure—in which making a chair or pot is valued not only in itself but also as a symbolic gesture about the value of lifestyle, integrity, and so forth—but also its tendency towards sentimental escapism.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "amateurism",
+      "title_zh": "业余性（amateurism）",
+      "name_en": "amateurism",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["the amateur", "amateur", "业余主义"],
+      "location": "",
+      "description_zh": "亚当森的第五项原则：amateur 本义为「爱者」，业余活动的标志是对欲望对象缺乏批判距离，因而无法被纳入以自我反思为根基的现代艺术模型。当工艺以业余性现身时最具颠覆性；1945 年后它却成为工艺界的难题，专业人士竭力与嗜好划清界限。",
+      "description_en": "",
+      "body": [
+        {"field": "词源", "value": "拉丁语 amare（爱），amateur 意为「爱者」"},
+        {"field": "特征", "value": "对对象缺乏批判距离，自成封闭世界"},
+        {"field": "战后处境", "value": "被视为工艺的难题，专业人士与之划界"}
+      ],
+      "context": "见第五章「Amateur」：作者以阿内森、女性主义与凯利／艾敏三组案例，说明业余性如何被艺术家用作修辞与批判工具。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该概念的词源、特征与历史处境有系统陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "颠覆性", "span": "L867", "quote": "When craft manifests itself as an expression of amateurism, however, it becomes genuinely troublesome.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "词源与特征", "span": "L867", "quote": "“Amateur” means, roughly, “lover,” from the Latin amare (to love), and one of the hallmarks of amateur activity is a lack of critical distance from the object of desire.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "战后处境", "span": "L875", "quote": "After 1945, however, amateurism was seen as a great problem for the crafts, and professionals sought to distance themselves from association with hobbyism whenever possible.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "abject-craft",
+      "title_zh": "卑贱工艺（abject craft）",
+      "name_en": "abject craft",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["abject", "卑贱艺术", "abjection"],
+      "location": "",
+      "description_zh": "亚当森用以概括 1980 年代末至 1990 年代初艺术策略的概念：艺术家刻意利用工艺「低于低」的卑贱地位，因为工艺是文化失败的场所，被判定为劣等与贬值。正是在其卑下中，工艺得以打断艺术生产与展示那平滑的表面。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Glenn Adamson（综合 Julia Kristeva 的 abject 概念）"},
+        {"field": "策略", "value": "利用工艺「lower than low」的文化地位"},
+        {"field": "效果", "value": "以其不可消化性打断艺术的规范语言"}
+      ],
+      "context": "见第五章「Abject Craft: Mike Kelley and Tracey Emin」：作者把凯利与艾敏视为利用工艺卑贱性的两种对照案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该策略的时段、逻辑与效果有明确陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "策略", "span": "L986", "quote": "the most widespread strategy in the late 1980s and early 1990s was to exploit craft’s “abject” position, its “lower than low” status in the cultural hierarchy.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "原因", "span": "L986", "quote": "Craft has captured the attention of artists because it is a site of cultural failure, a field of activity that is resigned to inferiority and debasement", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "效果", "span": "L1000", "quote": "In its very lowness, craft disrupts the normally all-encompassing language of art.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "limewood-carving",
+      "title_zh": "椴木雕刻",
+      "name_en": "limewood carving",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["limewood sculpture", "椴木雕塑", "Lindenwood carving"],
+      "location": "德国",
+      "description_zh": "文艺复兴德国椴木雕塑的雕刻工序：椴木干燥时因收缩不均会从端部产生放射状裂缝，术语称「星裂」（starshake）。雕刻者据以安排构图，采用放射状延伸的竖向形体以避免切向收缩造成灾难性开裂；巴赞德尔称这种顺应材料的做法为「升华的星裂」，并以之判断不同雕刻者的风格与风险处理。",
+      "description_en": "",
+      "body": [
+        {"field": "材料", "value": "椴木（limewood / linden），本地出产、质地均匀多孔"},
+        {"field": "关键缺陷", "value": "星裂：干燥不均导致的端部放射状裂缝"},
+        {"field": "工序要点", "value": "以竖向放射形体规避切向收缩与开裂"}
+      ],
+      "context": "见第三章：作者借 Michael Baxandall《The Limewood Sculptors of Renaissance Germany》说明技艺即对材料风险的管理。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该工序的材料、缺陷与应对方式有实质描述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "材料缺陷", "span": "L497", "quote": "The typical cracking in a log of light hardwood like limewood is a radial pattern of splits running from its ends, for which the term is ‘starshake.’", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "构图策略", "span": "L497", "quote": "What Baxandall calls “sublimated starshake” can be detected in the lines of Renaissance sculptures, which feature radially extended, vertical forms that are unlikely to sufer tangential shrinkage, and hence disastrous cracking", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "技艺即风险管理", "span": "L499", "quote": "For Baxandall, skill as a management of risk is not just a technical matter. It is fixed firmly within the decision-making process and the stylistic sensibility of the sculptor.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "constantin-brancusi",
+      "title_zh": "康斯坦丁·布朗库西",
+      "name_en": "Constantin Brancusi",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Brancusi", "布朗库西", "Brandcusi"],
+      "location": "罗马尼亚／法国",
+      "description_zh": "罗马尼亚雕塑家，现代抽象雕塑的开创者，被亚当森称为笼罩工艺界的「庇护性阴影」。他既是技艺精湛的雕刻者，又坚称其雕刻技艺不应引人注目，只是达成形式的必要手段；他反复制作仅有细微差异的同一作品，并让桌子、长凳在「底座」与「独立作品」之间滑动，暴露出补充物与自律作品之间的混淆。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "罗马尼亚雕塑家，现代抽象雕塑先驱"},
+        {"field": "对工艺的态度", "value": "技艺仅为达成形式的手段，应自我抹除"},
+        {"field": "创作特征", "value": "反复制作近似变体；底座与作品界限滑动"}
+      ],
+      "context": "见第一章「Homage to Brancusi」：作者借 Anna Chave 的批判研究，把布朗库西重塑为工艺界崇拜对象的复杂根源。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、技艺观、创作方式与作品有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份", "span": "L155", "quote": "The Romanian sculptor Constantin Brancusi casts a long, sheltering shadow over the crafts", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "技艺观", "span": "L171", "quote": "He relentlessly propounded the idea that his skill in carving was not meant to draw attention to itself—that it was entirely a necessary means of achieving form.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "变体制作", "span": "L173", "quote": "Among Brancusi’s most surprising habits was his practice of making many iterations of works that difered only slightly from one another", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "底座与作品", "span": "L175", "quote": "Brancusi frequently presented the same object—usually in the form of a simple table or a small bench—as a base for a sculpture at one moment, and as a freestanding autonomous work at another.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/endless-column", "note": "来源称《无尽柱》为其著名作品，并被解读为柱子又是柱子的描绘"}
+      ]
+    },
+    {
+      "slug": "peter-voulkos",
+      "title_zh": "彼得·沃克斯",
+      "name_en": "Peter Voulkos",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["Voulkos", "彼得·沃克斯", "Peter Voulkas"],
+      "location": "美国",
+      "description_zh": "美国陶艺家。1954 年起在洛杉矶县艺术学院执教，建立传奇性的陶艺课程，形成「抽象表现主义陶艺」。其创作分两阶段：先以粗率的拼装成形，再依形体施以泥浆与釉料；他刻意否定黏土的各项材料特性，把陶推向雕塑，也把陶艺带入「唯有否认自己是陶工才能做前卫陶工」的终局。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国陶艺家、洛杉矶县艺术学院（后奥蒂斯）教师"},
+        {"field": "创作阶段", "value": "先拼装成形，再施泥浆与釉料"},
+        {"field": "历史评价", "value": "开启抽象表现主义陶艺，亦使陶艺陷入自我否定的终局"}
+      ],
+      "context": "见第二章「Ceramic Presence: Peter Voulkos」：作者把他视为战后陶艺与雕塑相互越界的核心人物。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、教学、创作工序与历史位置有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "履历", "span": "L300", "quote": "In 1954, fresh from the eye-opening experimental school Black Mountain College in North Carolina (see Chapter 3) and a residency at the Archie Bray Foundation in his native Montana, Peter Voulkos began teaching at the Los Angeles County Art Institute", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "创作工序", "span": "L314", "quote": "Voulkos’s process consisted of two stages. He first shaped the form through rough-and-tumble assembly, and then applied slips (clays in liquid suspension) and glazes in a manner suggested by the planes and crags that resulted from this rapid process.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "拉坯", "span": "L316", "quote": "When working at the wheel, however, Voulkos favored rough, thickly thrown cylinders without appreciable curvature.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "历史位置", "span": "L328", "quote": "Voulkos had helped to initiate an endgame in which the only way to be an avant garde potter would be to deny one’s status as a potter entirely.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/wheel-throwing", "note": "来源称其在拉坯时偏好粗厚、几乎无弧度的圆柱体"}
+      ]
+    },
+    {
+      "slug": "david-pye",
+      "title_zh": "大卫·派伊",
+      "name_en": "David Pye",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Pye", "大卫·派伊", "David Pye"],
+      "location": "英国",
+      "description_zh": "英国木工与工艺理论家，任教于伦敦皇家艺术学院。其《工艺的本性与艺术》被亚当森称为二十世纪最纯粹的「工艺理论」：他把「workmanship」限定为纯物理过程，提出风险工艺与确定性工艺之分，拒绝以「技艺」一词承载道德色彩，并据此批判拉斯金的道德化工艺观。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国木工、工艺理论家，皇家艺术学院教师"},
+        {"field": "代表作", "value": "《The Nature and Art of Workmanship》；《The Art of Workmanship》"},
+        {"field": "理论贡献", "value": "区分风险工艺与确定性工艺，把技艺还原为物理约束"}
+      ],
+      "context": "见第三章「Circular Thinking: David Pye and Michael Baxandall」：作者把派伊与艺术史家巴赞德尔并置，作为技艺论的两极。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、著作与理论贡献有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "著作评价", "span": "L476", "quote": "The most outstanding example is David Pye’s The Art of Workmanship, perhaps the purest piece of “craft theory” written in the twentieth century.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "对技艺一词的拒斥", "span": "L478", "quote": "In his defining work The Nature and Art of Workmanship, Pye wrote, “skill is not a word used in this book. It does not assist useful thought because it means something diferent in each diferent kind of work", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "方法", "span": "L483", "quote": "His method was to reserve the term “workmanship” for purely physical procedures, such as the actual moving of a hand plane over a board in order to smooth it, or the pressing of fingers into wet rotating clay in the attempt to make a bowl", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposer_of", "target": "concept/workmanship-of-risk", "note": "派伊提出风险工艺与确定性工艺的区分"}
+      ]
+    },
+    {
+      "slug": "gijs-bakker",
+      "title_zh": "希斯·巴克",
+      "name_en": "Gijs Bakker",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Bakker", "希斯·巴克", "Gijs Bakker"],
+      "location": "荷兰",
+      "description_zh": "荷兰设计师，1960 年代起从事首饰实验，与 Emmy van Leersum 合作，是荷兰与德国前卫首饰运动的核心人物，深刻影响了英国首饰界。其创作横跨家具与家居用品，并成为荷兰工业设计的领军者；Real Series 以真金宝石复刻廉价仿制首饰，把「真／假」并置为补充性的概念循环。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "荷兰设计师、前卫首饰家"},
+        {"field": "合作者", "value": "Emmy van Leersum"},
+        {"field": "代表系列", "value": "Real Series：真金宝石复刻廉价仿制首饰"}
+      ],
+      "context": "见第一章「Gijs Bakker」：作者把他视为当代以从容姿态处理工艺补充性的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、首饰实践与代表系列有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份", "span": "L249", "quote": "The Dutch designer Gijs Bakker could easily have featured earlier in this chapter, given that his experiments with jewelry began in the 1960s.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "影响", "span": "L249", "quote": "In fact, Bakker and his partner Emmy van Leersum were central to a Dutch and German avant garde jewelry movement that anticipated and deeply influenced Heron and other jewelers in Britain.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "Real Series", "span": "L259", "quote": "Bakker collected found costume jewels— made of worthless colored paste—and then hired a goldsmith to create miniature versions of those pieces using gold, silver, and precious stones.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "gord-peteran",
+      "title_zh": "戈德·彼得兰",
+      "name_en": "Gord Peteran",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Peteran", "戈德·彼得兰", "Gord Peteran"],
+      "location": "加拿大",
+      "description_zh": "加拿大艺术家，在自称为「the furnitural」的领域工作，以发现物与手工修补的结合探讨工艺的补充性。其《义肢》以黄铜支架临时撑起一把朽坏的旧木椅，刻意不让工艺隐藏自己的痕迹；《工作台（罗盘）》则在他人昂贵的工作台上嵌入罗盘，以玩笑方式质询田园牧歌式的 retreat。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "加拿大艺术家，工作于「the furnitural」领域"},
+        {"field": "方法", "value": "发现物＋手工装置，刻意显露修补痕迹"},
+        {"field": "代表作品", "value": "《义肢》（Prosthetic）；《工作台（罗盘）》"}
+      ],
+      "context": "见第一章「Gord Peteran」与第四章「Landscapes: Gord Peteran and Richard Slee」：作者把他视为以冷静幽默处理补充性与田园牧歌的当代案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、方法与两件作品有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份", "span": "L263", "quote": "This hybrid object is the work of the Canadian artist Gord Peteran, who might almost be taken for one of Droog’s design stable, if he were not so good at making unique art works.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "工作方法", "span": "L263", "quote": "Peteran began with a found antique chair, so rickety that it had lost its usefulness. He then built a device by hand, working with whatever brass bits and pieces he had ready to hand in his studio, in an attempt to prop up the chair.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "可逆性", "span": "L268", "quote": "At no point does the brass “enter the flesh of the patient,” as he has said, and it can therefore be removed without leaving a mark on the chair’s surface.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/prosthetic", "note": "来源把《义肢》归为其作品并详述其制作"}
+      ]
+    },
+    {
+      "slug": "yagi-kazuo",
+      "title_zh": "八木一夫",
+      "name_en": "Yagi Kazuo",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["Yagi Kazuo", "八木一夫", "Yagi"],
+      "location": "日本京都",
+      "description_zh": "日本陶艺家，生于京都陶艺世家，走泥社的核心成员。他造出「obuje-yaki」（窑烧物）一词，指称其非功能性的实验陶作；1960 年代的「shiwayose-de」（聚褶）作品把无数小泥片卷成短筒再压成坚实团块，以个体手作痕迹与外部压力形成的整体形状相对照。他强调黏土的本质在于手指挤压软泥时的感受。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "日本陶艺家，走泥社核心成员"},
+        {"field": "术语", "value": "obuje-yaki（窑烧物）"},
+        {"field": "代表技法", "value": "shiwayose-de（聚褶）：小泥片卷筒压成团块"}
+      ],
+      "context": "见第二章「Crawling Through Mud: Yagi Kazuo」：作者把他与沃克斯并置，说明日本陶艺在战后以不同方式越出传统。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、术语、技法与陶艺观有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份与术语", "span": "L380", "quote": "Born into a family of ceramists in Kyoto, Yagi was responsible for coining the (again, ironic) phrase obuje-yaki, “kiln-fired objects,” to describe the nonfunctional experimental wares that he and his colleagues made under Noguchi’s influence.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "聚褶技法", "span": "L382", "quote": "Made by rolling innumerable little squares of clay into short cylinders and pressing them into solid, simple masses", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "陶艺观", "span": "L391", "quote": "“It’s that feeling you get when you take soft clay and squish it between your fingers. That’s the essence of clay for me.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/sodeisha", "note": "来源称八木为走泥社的核心成员"}
+      ]
+    },
+    {
+      "slug": "robert-arneson",
+      "title_zh": "罗伯特·阿内森",
+      "name_en": "Robert Arneson",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Arneson", "罗伯特·阿内森", "Robert Arneson"],
+      "location": "美国加州",
+      "description_zh": "美国加州陶艺家，对工艺与业余性的关联极为敏感。他以「陶瓷是世上最迷人的嗜好」自嘲，把黏土当作禁忌物质来处理：1962 年起制作被割裂、涂红釉的「掏空罐」，次年展出臭名昭著的《Funk John》——一件带露骨排泄物的手筑陶瓷马桶，随后被审查并毁坏。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国加州陶艺家，加州大学戴维斯分校教师"},
+        {"field": "创作主题", "value": "以陶为禁忌物质，嘲弄工艺的业余与卑下"},
+        {"field": "代表作品", "value": "《Funk John》（1963）；「掏空罐」系列"}
+      ],
+      "context": "见第五章「“The World’s Most Fascinating Hobby”: Robert Arneson」：作者把他视为以业余性修辞自居边缘的陶艺家。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、自嘲修辞与具体作品有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "问题意识", "span": "L886", "quote": "Robert Arneson, the California potter, was almost unbearably aware of craft’s association with amateurism.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "自嘲", "span": "L886", "quote": "He ofered flip aphorisms that captured his conflicted sentiments, such as “ceramics is the world’s most fascinating hobby,”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "作品", "span": "L896", "quote": "In 1962, Arneson began a series of “eviscerated pots,” brown stoneware vessels that were slashed and painted with a bright red glaze, and the following year he exhibited his notorious Funk John, a handbuilt ceramic toilet with scatologically explicit contents.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/peter-voulkos", "note": "来源称沃克斯是其早期而重要的影响"}
+      ]
+    },
+    {
+      "slug": "warren-mackenzie",
+      "title_zh": "沃伦·麦肯齐",
+      "name_en": "Warren MacKenzie",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["MacKenzie", "沃伦·麦肯齐", "Warren Mackenzie"],
+      "location": "美国明尼苏达",
+      "description_zh": "美国明尼苏达陶艺家，与妻子 Alix 同为伯纳德·里奇在圣艾夫斯的学徒，是把日本民艺理念移植到美国中西部的关键人物。他拒绝把乡间陶工理想化，坦言迁居乡间出于廉价地产、建窑空间等现实考虑；他不追求「超级罐」，认为最好的罐几乎是在意料之外出现的。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国明尼苏达陶艺家"},
+        {"field": "师承", "value": "伯纳德·里奇在圣艾夫斯的学徒"},
+        {"field": "立场", "value": "拒绝理想化乡间陶工，以制作过程本身为旨趣"}
+      ],
+      "context": "见第四章「The Midwest」：作者把他视为中西部田园牧歌式陶艺中自觉而自省的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、师承与陶艺立场有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "师承", "span": "L745", "quote": "The credit for this goes mainly to the Minnesota potters Warren and Alix MacKenzie, who had been apprentices of Leach’s at his workshop in St. Ives, England.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "对民艺的修正", "span": "L749", "quote": "But he also has departed in certain respects from Yanagi and Leach’s thought, for example in his rejection of the idealization of the country potter", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "作品观", "span": "L749", "quote": "MacKenzie even seems quite unconcerned about his results at times, and tells his sympathetic audience that his pots are “extraordinary objects only and precisely because they are ordinary objects.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "student_of", "target": "person/bernard-leach", "note": "来源称麦肯齐夫妇是里奇在圣艾夫斯的学徒"}
+      ]
+    },
+    {
+      "slug": "breath",
+      "title_zh": "呼吸",
+      "name_en": "Breath",
+      "type": "work",
+      "sub_type": "glass",
+      "aliases": ["Breath (Wofenden)", "《呼吸》", "Emma Wofenden, Breath"],
+      "location": "英国",
+      "description_zh": "英国艺术家 Emma Wofenden 的玻璃作品：一个玻璃穹顶，内部被单一气球状空腔刺入，形似建筑或数学模型而非功能容器。圆柱体被干净地穿孔，再以艺术家一口气吹入熔融玻璃团而形成中空体积；作品无色、少技术炫技，把最苛刻的吹制工序缩减为一次基本的呼气，并以之讨论制作痕迹与材料的偶然性。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "Emma Wofenden"},
+        {"field": "媒介", "value": "玻璃"},
+        {"field": "形制", "value": "玻璃穹顶，内部贯穿气球状空腔"}
+      ],
+      "context": "见第二章「Breath: Dale Chihuly and Emma Woffenden」：作者把《呼吸》视为对奇胡利式玻璃炫技的反面，以极简工序讨论 facture。",
+      "controversy": "来源正文与图注均作「Wofenden」（单 f），与常见拼写 Woffenden 不同；本提案照录原文。",
+      "admission": {"role": "subject", "reason": "来源对其形制、材料与制作方式有实质描述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "形制", "span": "L448", "quote": "One answer presents itself in Breath, a work by the English artist Emma Wofenden (see Plate 8). It is a simple object: a glass dome, more suggestive of an architectural or mathematical model than a functional vessel, with a single balloonlike void protruding into its core.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "制作方式", "span": "L448", "quote": "The cylindrical form has been pierced cleanly and then penetrated by a hollow volume, which the title implies was fashioned with a single breath of the artist into a gather of molten glass.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "吹制", "span": "L448", "quote": "This is “glass blowing” in its most literal form.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "主题", "span": "L448", "quote": "But it is also, like Process Art, about facture: the residue of an encounter between the body and a particular material.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/glass-blowing", "note": "来源称其以艺术家一口气吹入熔融玻璃团成形"},
+        {"predicate": "instantiates", "target": "term/facture", "note": "来源称该作如过程艺术般讨论 facture"}
+      ]
+    },
+    {
+      "slug": "prosthetic",
+      "title_zh": "义肢",
+      "name_en": "Prosthetic",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Prosthetic (Peteran)", "《义肢》", "Gord Peteran, Prosthetic"],
+      "location": "加拿大",
+      "description_zh": "戈德·彼得兰 2001 年的作品：一把朽坏到失去用途的旧木椅，被手工打造的黄铜装置撑起。后腿以金属带缚紧，纵横轴杆赋予椅子刚性，金属板包覆脆弱处，金属圆盘悬在破碎的灯心草座面上方作为名义上的座面。椅子被恢复功能，却没有通常修复所要求的细心抹除——工艺在此 conspicuously 未能掩盖自己的痕迹。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "Gord Peteran"},
+        {"field": "年代", "value": "2001"},
+        {"field": "材料", "value": "发现物旧木椅、黄铜"},
+        {"field": "形制", "value": "黄铜支架临时撑起朽椅，可无痕拆卸"}
+      ],
+      "context": "见第一章「Gord Peteran」：作者把它作为补充性思维的最后一个案例，与巴克 Real Series 的概念结构相类比。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其材料、结构、制作与概念有实质描述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "缘起", "span": "L263", "quote": "An old wooden chair with a brass implement crawling atop it, like an alien life form, serves as our final example of supplementary thinking (Figure 1.9).", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "结构", "span": "L263", "quote": "The rear legs, threatening to split from rot, are bound with tight metal bands. Vertical and lateral shafts lend the chair rigidity, preventing the wounded chair from racking side to side. Flat metal plates wrap around especially weak spots in the wood. A metal disk serves as a notional seat, floating above the shredded rush upholstery.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "作品性质", "span": "L270", "quote": "Prosthetic is, in its totality, an autonomous artwork.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/gord-peteran", "note": "来源把《义肢》归为彼得兰的作品"},
+        {"predicate": "instantiates", "target": "concept/supplement", "note": "来源称其为补充性思维的最后一个案例"}
+      ]
+    },
+    {
+      "slug": "endless-column",
+      "title_zh": "无尽柱",
+      "name_en": "Endless Column",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["Colonne sans fin", "《无尽柱》", "Brancusi, Endless Column"],
+      "location": "罗马尼亚",
+      "description_zh": "布朗库西的著名雕塑，由叠置的同一单元构成，可被读作「一张张叠起来的小桌子」式的巨型餐具架，也可被读作一根同时描绘自身的柱子。斯科特·伯顿指出它体现「底座」与「作品」的滑动；夏娃据此认为它暴露了布朗库西对自律雕塑的深层怀疑——它也可能只是一座巨大而雕塑已失踪的底座。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "Constantin Brancusi"},
+        {"field": "形制", "value": "重复单元叠置的柱体"},
+        {"field": "解读", "value": "既是柱子又是柱子的描绘；底座与作品界限滑动"}
+      ],
+      "context": "见第一章「Homage to Brancusi」：作者借伯顿与 Chave 的解读，把《无尽柱》作为补充物与自律作品混淆的典型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其形制与两种解读有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "双重解读", "span": "L175", "quote": "He saw this “doubleness” as penetrating some of Brancusi’s famous works, such as Endless Column, which could be seen as “a mighty étagère, a quantity of little tables stacked on top of one another,” or perhaps as a column that is also a depiction of a column.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "底座疑义", "span": "L175", "quote": "this way of seeing the Endless Column raises the possibility that it is radically lacking as a work—it could be seen as nothing but an enormous base whose sculpture has gone missing.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/constantin-brancusi", "note": "来源称《无尽柱》为布朗库西的著名作品"}
+      ]
+    },
+    {
+      "slug": "sodeisha",
+      "title_zh": "走泥社",
+      "name_en": "Sodeisha",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["走泥社", "crawling through mud association", "Sōdeisha"],
+      "location": "日本",
+      "description_zh": "1948 年成立的日本陶艺团体，字面意为「在泥中爬行的协会」，名称戏仿中国古陶瓷上的纹样，也预示了核心成员八木一夫的关切。该团体在野口勇影响下探索非功能性的实验陶作，是战后日本陶艺越出传统的重要组织。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1948"},
+        {"field": "名称含义", "value": "「在泥中爬行的协会」，戏仿中国古陶瓷纹样"},
+        {"field": "核心成员", "value": "八木一夫"}
+      ],
+      "context": "见第二章「Crawling Through Mud: Yagi Kazuo」：作者以走泥社为线索，说明日本陶艺如何借野口勇的示范重思黏土。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对成立年代、名称含义与核心成员有明确陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "成立与名称", "span": "L380", "quote": "the most open-minded were a group assembled in 1948 under the name of Sodeisha, literally the “crawling through mud association.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "名称来源与核心成员", "span": "L380", "quote": "This was an ironic reference to the patterns found on some historic Chinese ceramics, but it also was a strong presentiment of the concerns of the group’s leading member, Yagi Kazuo.", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

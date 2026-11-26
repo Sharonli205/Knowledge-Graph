@@ -1,0 +1,3354 @@
+[
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/9dd300c4526d3ce460b914f3a72bea4707b92c4119ba24d517fa5fe16c9687b2.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    169,
+    172,
+    818,
+    555
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student drawing on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrariu m\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1926 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.9 x 12.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    728
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349497"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:373"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 373 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "401"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    926,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 374 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/55f3dec711bb7ab17464d06e2d811514528e6ca6ec41854cacfb04c293515d73.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    157,
+    149,
+    831,
+    529
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student drawing by Munts [?] on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquari um-Terrarium\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 12 February 1929 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    364,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.8 x 14.2 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349498"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:374"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "402"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/8b06fd6b366ca54866ff5e3fef1d2bfc06fe7ba98be6aa5c986215d1f1f51e24.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    152,
+    171,
+    840,
+    553
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student drawing on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrariu m\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1926 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.0 x 12.1 cm sheet: 9.8 x 12.8 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349499"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:375"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 375 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "403"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 376 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/3f3cabd1e0ecfc41aac6691daf4af0e41c4ca49e8eee18bf1151870bc9c2d3c7.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    72,
+    153,
+    926,
+    572
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student drawings on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrarium \" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "list",
+   "content": {
+    "list_type": "text_list",
+    "attribute": "unordered",
+    "list_items": [
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Date: between 1926 and 1930"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Technique and media: Gelatin silver print"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Dimensions: comp.: 8.8 x 14.0 cm"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "https://www.cca.qc.ca/en/search/details/collection/object/349500"
+       }
+      ]
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    673,
+    458,
+    750
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:376"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "404"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/27a7ae7f4124e90e09f6505c2a59e6981d5efee25c969272400626fa39b777dd.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    136,
+    137,
+    868,
+    546
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student drawings on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrarium \" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "list",
+   "content": {
+    "list_type": "text_list",
+    "attribute": "unordered",
+    "list_items": [
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Date: between 1926 and 1930"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Technique and media: Gelatin silver print"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Dimensions: comp.: 9.5 x 13.6 cm"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "https://www.cca.qc.ca/en/search/details/collection/object/349501"
+       }
+      ]
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    673,
+    458,
+    750
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:377"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 377 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "405"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/03bba7b25a08649271ef18faa8cd4990d9a994c52a70282129e00a74345e4a17.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    146,
+    186,
+    842,
+    535
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student drawings on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrarium \" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "list",
+   "content": {
+    "list_type": "text_list",
+    "attribute": "unordered",
+    "list_items": [
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Date: between 1926 and 1930"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Technique and media: Gelatin silver print"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Dimensions: comp.: 10.2 x 14.7 cm"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "https://www.cca.qc.ca/en/search/details/collection/object/349502"
+       }
+      ]
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    673,
+    460,
+    750
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:378"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 378 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "406"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/2d14faa3d67bc77e121304ec81e73b09a87e17ee5c2a952c39f225d132c0e248.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    146,
+    156,
+    835,
+    574
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student drawing on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrariu m\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    917,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1926 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    694,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.5 x 11.4 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    304,
+    728
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349503"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:379"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 379 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "407"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/b1dbfa441c6b174cded346a91f176732a6d345936365856fa4ae4d3d0a6d3909.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    72,
+    137,
+    926,
+    585
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student drawing on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrariu m\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1926 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 10.0 x 14.5 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    312,
+    728
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349504"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:380"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 380 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "408"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 381 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/a0bd8b059d46af8e55e46c0f410bc4106bb72ae06912826aa1b89fae44884882.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    115,
+    148,
+    860,
+    541
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student drawings on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrarium \" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "list",
+   "content": {
+    "list_type": "text_list",
+    "attribute": "unordered",
+    "list_items": [
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Date: between 1926 and 1930"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Technique and media: Gelatin silver print"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "Dimensions: comp.: 12.0 x 18.0 cm"
+       }
+      ]
+     },
+     {
+      "item_type": "text",
+      "item_content": [
+       {
+        "type": "text",
+        "content": "https://www.cca.qc.ca/en/search/details/collection/object/349505"
+       }
+      ]
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    672,
+    462,
+    751
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:381"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    302,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "409"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/2bdddc3aae948fb5068928f119afb824822370d91615fdb80f48311a161fd5b5.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    84,
+    121,
+    894,
+    606
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student drawings on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrarium \" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1926 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 10.0 x 13.5 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    314,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349506"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:382"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 382 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "410"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/c4f9012bc84b580a331e1c85bac61c786c1bb077b76e44e56e03258ba72715ba.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    72,
+    155,
+    926,
+    567
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student drawing on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrariu m\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1926 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.3 x 14.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349508"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    750
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:383"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 383 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "411"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    926,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 384 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    339,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/c764e6eaabac2ae0738eb0e39b0568a8bac671af25d8586a3909774e4776e13c.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    169,
+    206,
+    828,
+    514
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student drawing on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Aquarium-Terrariu m\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1926 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.4 x 14.5 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    307,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349509"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    735,
+    460,
+    750
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:384"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "412"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/0fa46de3930f9a1484dcff451df97cc152c8d0c5d4a65722b9e35ded00c9bf81.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    72,
+    131,
+    924,
+    595
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model by Konstantinovskii on the topic \"Exercise on the Expressiveness of Inner Space and Volume Sports Pavilion\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    912,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1929-1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    250,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 8.7 x 12.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349510"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:385"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 385 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "413"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 386 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/6ab255cb5134e87072c3b80122b9a9681771e9c949297b23ec4d95785b6914a4.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    72,
+    171,
+    926,
+    553
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model by M. Barshch on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Sport s Pavilion\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    922,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1929-1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    252,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 7.0 x 14.5 cm sheet: 8.1 x 15.3 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    713,
+    305,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349511"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:386"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "414"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/dd4474f2eec0b612d40eafd3093a82878075d8b9e932af3c87b788eaebc5e59c.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    72,
+    143,
+    926,
+    580
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model by S. Vlasov on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Sports Pavilion\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    915,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: 3 January 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    221,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 8.4 x 13.3 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349512"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    750
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:387"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 387 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "415"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/7f5051e2352ea401ec1def79f66811984f22b553d08049939464bb493a91b8ca.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    189,
+    186,
+    808,
+    535
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student drawings on the topic \"Exercise on the Expressiveness of Inner Space and Volume. Sports Pavilion\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: 3 January 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    221,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 11.0 x 14.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    314,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349513"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:388"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 388 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "416"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/c62c3db88bf4038d99416e6b7a631cb61c2ef8f52d617ccaea03bb77de41144a.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    136,
+    195,
+    848,
+    545
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model by Avksen't'ev on the topic \"Exercise on Creating the Expressive Spatial Design Composition o ut of the Architectural Volumes\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    921,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between January 1929 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    337,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.8 x 14.6 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349514"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:389"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 389 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "417"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/7cb70d76870346171896f9b50c6933f16396b7394d5f2ecd01603af853629ed4.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    183,
+    204,
+    823,
+    519
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Exercise on Creating the Expressive Spatial Design Composition out of the Archite ctural Volumes\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1929 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.9 x 14.8 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349515"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:390"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 390 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "418"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 391 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/120c267e4bba8a8fc189afea3f375884278df33a96c3806aa88965f7d0f684f4.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    154,
+    197,
+    840,
+    535
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Exercise on Creating the Expressive Spatial Design Composition out of the Archite ctural Volumes\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 2 May 1929 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    326,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.7 x 14.4 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349516"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:391"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    302,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "419"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 392 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/230b6a4c885d12697fb29cd024b6289043fba0ac4da51db4664671b5f40cc42a.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    72,
+    185,
+    926,
+    541
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Exercise on Creating the Expressive Spatial Design Composition out of the Archite ctural Volumes\" for the \"Space\" course at the Vkhutein (Moscow Higher Technical Institute), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1929 and 1930"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    694,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 7.0 x 14.3 cm sheet: 7.4 x 14.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349517"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:392"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "420"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ]
+]

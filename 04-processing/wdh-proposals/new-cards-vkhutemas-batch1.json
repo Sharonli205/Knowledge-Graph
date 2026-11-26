@@ -1,0 +1,567 @@
+{
+  "batch": "new-cards-vkhutemas-batch1",
+  "source_ids": [
+    "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05",
+    "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06",
+    "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07",
+    "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08",
+    "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch09",
+    "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10"
+  ],
+  "items": [
+    {
+      "slug": "material-setup",
+      "title_zh": "物质装置（库什纳）",
+      "name_en": "Material setup (Kushner)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["материальная установка", "установка на удовлетворение потребностей", "Material setup"],
+      "location": "",
+      "description_zh": "构成主义理论家鲍里斯·库什纳在1922年INKhUK报告中提出的概念。他把物定义为空间、时间与功能三要素的结合，认为工业生产的加速使物的消费时间趋近于零，物将让位于满足动态需求的“物质装置”。装置由标准构件组成，但本身不可标准化，是功能、形式与消费者的动态组合。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "鲍里斯·库什纳（Б. Кушнер）"},
+        {"field": "提出时间", "value": "1922年，INKhUK 报告"},
+        {"field": "核心命题", "value": "物由空间、时间、功能三要素构成；工业生产使“物”消亡，代之以满足动态需求的物质装置"},
+        {"field": "标准化", "value": "装置不可标准化，只能统一其构件（унификация）"}
+      ],
+      "context": "本段属于第6章“居住设备”，讨论新日常生活重建如何把社会订货转化为“无个性化、标准化、可变形”的物，库什纳的物质装置是其中最激进的物的消亡论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其提出者、提出场合、定义与标准化主张有连续实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "核心命题", "span": "L137", "quote": "«определяется тремя моментами: моментом пространственным, моментом времен- ным и моментом функциональным, и только при наличии этих моментов в совокупности мы имеем перед собой вещь»", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "核心命题", "span": "L151", "quote": "на смену «умирающим вещам» должны прийти новые типы комплексов, которые он назвал установ- кой", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/nikolai-kushner", "note": "库什纳1922年在INKhUK报告中提出物质装置概念"}
+      ]
+    },
+    {
+      "slug": "section-of-typification-stroikom",
+      "title_zh": "俄罗斯联邦建设委员会类型化工作室",
+      "name_en": "Section of Typification of Stroikom RSFSR",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": ["Секция типизации Стройкома РСФСР", "Section of Typification"],
+      "location": "莫斯科",
+      "description_zh": "1928年成立于俄罗斯联邦建设委员会（Стройком РСФСР）下设的类型化工作室，由莫伊塞·金兹堡领导，成员包括巴尔什、弗拉基米罗夫、帕斯捷尔纳克与苏姆-希克。它把住宅类型化与设备合理化结合，制定1930年推荐的标准设计与构造，并在莫斯科、斯维尔德洛夫斯克和萨拉托夫建成六栋试验示范住宅。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1928年，Стройком РСФСР 下设"},
+        {"field": "负责人", "value": "莫伊塞·金兹堡"},
+        {"field": "成员", "value": "М. Барщ、В. Владимиров、А. Пастернак、Г. Сум-Шик"},
+        {"field": "成果", "value": "1930年推荐标准设计集；莫斯科、斯维尔德洛夫斯克、萨拉托夫六栋试验示范住宅"}
+      ],
+      "context": "本段讨论20年代居住设备如何从社会订货走向国家层面的科学组织；类型化工作室是“标准化厨房单元”和F型居住单元的组织者。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成立年份、隶属、领导、成员与成果有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "成立", "span": "L315", "quote": "практически впервые стали разрабатываться в Секции типизации Стройкома РСФСР в 1928 году", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "成果", "span": "L348", "quote": "Результатом работы Секции типизации были, с одной стороны, разработка типовых проектов и конструкций", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "led_by", "target": "person/moisei-ginzburg", "note": "工作室由金兹堡领导，成员包括巴尔什、弗拉基米罗夫、帕斯捷尔纳克、苏姆-希克"}
+      ]
+    },
+    {
+      "slug": "standard-kitchen-element",
+      "title_zh": "标准化厨房单元（厨房柜）",
+      "name_en": "Standard kitchen element (kitchen-cabinet)",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["стандартный кухонный элемент", "кухня-шкаф", "Standard kitchen element"],
+      "location": "",
+      "description_zh": "1928年类型化工作室为批量工业生产设计的标准化厨房单元。它由四个部分组成，可形成最小0.7平方米占地的紧凑方案或完整配置；整体宽2米、高2.1米、深0.7米，集成炉灶、水槽、工作台、冷藏柜、餐具架、储物格、抽拉板与折叠工作面，并以折叠屏风关闭。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "类型化工作室（金兹堡小组）"},
+        {"field": "设计年代", "value": "1928年"},
+        {"field": "尺寸", "value": "宽2米，高2.1米，深0.7米"},
+        {"field": "构成", "value": "四个部分；可最小0.7平方米，也可完整配置"},
+        {"field": "功能", "value": "炉灶、水槽、工作台、冷藏柜、餐具架、储物格、抽拉板、折叠工作面、垃圾桶位、保温格"}
+      ],
+      "context": "该单元是类型化工作室把厨房压缩进小面积住宅的核心设备，出现在1928年F型居住单元方案及斯维尔德洛夫斯克、莫斯科的试验住宅中。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其设计主体、年代、尺寸、构成与功能有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "设计", "span": "L321", "quote": "Был разработан проект стандартного кухонного элемента для массового индустриального производства.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "尺寸", "span": "L321", "quote": "Общие размеры кухонного элемен- та: ширина—2 м, высота—2,1, глубина—0,7 м.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/section-of-typification-stroikom", "note": "由金兹堡领导的类型化工作室为批量生产设计"}
+      ]
+    },
+    {
+      "slug": "leningrad-izoram",
+      "title_zh": "列宁格勒工人青年造型艺术组织（IZORAM）",
+      "name_en": "Leningrad IZORAM",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["ИЗОРАМ", "ИЗО рабочей молодежи", "Leningrad IZORAM"],
+      "location": "列宁格勒",
+      "description_zh": "列宁格勒工人青年造型艺术组织，第一五年计划时期从工人业余美术小组发展而来，由画家莫伊塞·布罗德斯基指导。它从俱乐部美术小组的宣传工作扩展到新生活宣传与住宅设备设计，1930年起为列宁格勒木器托拉斯批量生产俱乐部家具，1931年在列宁格勒市住宅局的家具竞赛中获得一等奖。",
+      "description_en": "",
+      "body": [
+        {"field": "全称", "value": "ИЗО рабочей молодежи（工人青年造型艺术）"},
+        {"field": "形成", "value": "第一五年计划时期，由工人业余美术小组发展"},
+        {"field": "艺术指导", "value": "莫伊塞·布罗德斯基（М. Бродский）"},
+        {"field": "产品", "value": "1930年起以“ИзорАМ—Древтрест”品牌批量生产俱乐部家具"},
+        {"field": "获奖", "value": "1931年列宁格勒市住宅局家具竞赛一等奖"}
+      ],
+      "context": "本段讨论业余工人艺术如何进入家具生产，IZORAM被视为“自发的日常生活设计”路线，与职业设计师的标准化路线并行。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其起源、指导者、家具生产与获奖有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "性质", "span": "L612", "quote": "ИЗОРАМ (ИЗО рабочей молодежи) —одно из объединений, возникших в годы первой пятилетки", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "起源", "span": "L614", "quote": "«Ленинградский ИЗОРАМ,— писал И.Маца,—вырос из самоде- ятельных рабочих изокружков", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "生产", "span": "L651", "quote": "Мебель эта была принята к производству, и в 1930 году начался ее массовый выпуск под маркой «ИзорАМ— Древтрест».", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/petrograd-leningrad", "note": "列宁格勒的工人青年造型艺术组织"}
+      ]
+    },
+    {
+      "slug": "gostrakh-apartment-building",
+      "title_zh": "国家保险局住宅楼",
+      "name_en": "Gostrakh apartment building",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["жилой дом Госстраха", "Gostrakh apartment building"],
+      "location": "莫斯科",
+      "description_zh": "1926—1927年建于莫斯科的五层住宅楼，由莫伊塞·金兹堡设计，被视为把现代设备引入住宅的里程碑。每户（包括两室户）都有独立厨房、带淋浴的卫生间、镶木地板、燃气灶与燃气热水器；厨房设洗碗池、外墙冷藏柜和储藏室，室内有大量壁柜，楼内还有垃圾管道、阳台与凸窗。",
+      "description_en": "",
+      "body": [
+        {"field": "建造年代", "value": "1926—1927年"},
+        {"field": "地点", "value": "莫斯科"},
+        {"field": "建筑师", "value": "莫伊塞·金兹堡"},
+        {"field": "设备", "value": "独立厨房、淋浴卫生间、镶木地板、燃气灶与燃气热水器、垃圾管道、壁柜"}
+      ],
+      "context": "本段把它作为20年代住宅设备现代化的标志性案例，列举其厨卫、储藏与公共设施配置。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其建造年代、地点、建筑师与设备配置有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "建造", "span": "L268", "quote": "В 1926—1927 годах в Москве был построен пятиэтажный жилой дом Госстраха (арх. М.Гинзбург)", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "设备", "span": "L268", "quote": "Во всех квартирах, даже двухкомнатных,—свои кухни, уборные и ванные с душами.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/moisei-ginzburg", "note": "由建筑师金兹堡设计"},
+        {"predicate": "located_at", "target": "place/moscow", "note": "位于莫斯科"}
+      ]
+    },
+    {
+      "slug": "textile-faculty-vkhutemas",
+      "title_zh": "呼捷玛斯纺织系",
+      "name_en": "Textile Faculty of VKhUTEMAS",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["текстильный факультет Вхутемаса", "Textile Faculty of VKhUTEMAS"],
+      "location": "莫斯科",
+      "description_zh": "呼捷玛斯五个生产系之一，培养纺织工艺美术师。它由斯特罗加诺夫学校的织造、印花与刺绣三个工作室改组而成，初期设印花、织造、刺绣三科；20世纪20年代中期关闭刺绣科，并设立由诗人马雅可夫斯基之妹柳德米拉·马雅可夫斯卡娅主持的喷绘工作室。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "呼捷玛斯五个生产系之一，培养 художник-технолог"},
+        {"field": "前身", "value": "斯特罗加诺夫学校织造、印花、刺绣三个工作室"},
+        {"field": "初设分科", "value": "印花、织造、刺绣"},
+        {"field": "变化", "value": "20年代中期关闭刺绣科；设喷绘（аэрография）工作室，由 Л. Маяковская 主持"}
+      ],
+      "context": "本段说明纺织系如何从斯特罗加诺夫的手工艺传统转向“艺术家—工艺师”培养，并成为波波娃、斯捷潘诺娃几何织物进入生产的中介。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其在呼捷玛斯中的地位、前身、分科与调整有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "性质", "span": "L587", "quote": "был текстильный факультет, где готовили художников-технологов.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "前身", "span": "L587", "quote": "Этот факультет формировался на базе трех мастерских Строгановского училища—ткацкой, на- бивной и художественного шитья (вышивальной)", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/vkhutemas", "note": "纺织系是呼捷玛斯五个生产系之一"}
+      ]
+    },
+    {
+      "slug": "agitation-decorative-textile",
+      "title_zh": "宣传装饰织物",
+      "name_en": "Agitation-decorative textile",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["агитационно-декоративная ткань", "Agitation-decorative textile"],
+      "location": "",
+      "description_zh": "20世纪20年代末至30年代初在苏联纺织印染中形成的宣传性装饰方向，以织物图案宣传工业化、集体化、红军、体育与新象征。青年纺织艺术家推动其进入工厂，全苏纺织辛迪加下设艺术委员会加以推广；1933年人民委员会因图案庸俗化社会主义理念而限制此类织物。",
+      "description_en": "",
+      "body": [
+        {"field": "时期", "value": "20世纪20年代末—30年代初"},
+        {"field": "主题", "value": "工业化、集体化、红军、体育、新象征"},
+        {"field": "推动机构", "value": "全苏纺织辛迪加艺术委员会"},
+        {"field": "限制", "value": "1933年人民委员会禁止庸俗化社会主义理念的织物图案"}
+      ],
+      "context": "本段讨论织物图案从几何构成主义转向宣传主题，以及这种“纺织宣传”在1933年遭遇的官方批评。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其时间、主题、推动机构与官方限制有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "性质", "span": "L701", "quote": "В конце 20-х—начале 30-х годов новое направление в орнаментации тканей, которое ставило целью пропаганду средствами текстиля, стало заметным явлением в сфере предметно-художественного творчества.", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "主题", "span": "L701", "quote": "Молодые художники с увлечением работали над рисунками для тканей на темы: индустриализация и коллективизация, советский спорт", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "blue-blouse",
+      "title_zh": "蓝衬衫（Синяя блуза）",
+      "name_en": "Blue Blouse",
+      "type": "culture",
+      "sub_type": "movement",
+      "aliases": ["Синяя блуза", "синеблузник", "Blue Blouse"],
+      "location": "苏联",
+      "description_zh": "从俱乐部“活报剧”发展而来的青年舞台形式，其统一服装为蓝衬衫、黑裤（裙）、黑袜与黑鞋，演员被称为“синеблузник”。20年代后半期在城乡广泛建立团体，数量约七千个，并有专门杂志《Синяя блуза》；艺术家以可拆卸贴片设计舞台服装。",
+      "description_en": "",
+      "body": [
+        {"field": "起源", "value": "俱乐部“活报剧”（живая газета）"},
+        {"field": "统一服装", "value": "蓝衬衫、黑裤（裙）、黑袜、黑鞋"},
+        {"field": "规模", "value": "20年代后半期约七千个团体"},
+        {"field": "专门刊物", "value": "《Синяя блуза》"},
+        {"field": "服装手法", "value": "可拆卸贴片（аппликация）"}
+      ],
+      "context": "本段把“蓝衬衫”作为青年制服影响舞台的案例，说明“生产服装”观念如何在业余宣传剧场中落地。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其起源、服装、规模与刊物有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "起源", "span": "L831", "quote": "Влияние молодежной униформы сказалось и на такой новой форме эстрады, как «Синяя блуза», выросшей из клубной живой газеты.", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "服装", "span": "L833", "quote": "Костюм «синеблузника» — обязательная для всех участни- ков коллектива единая форма: синяя блуза, черные брюки (юбка), черные чулки и ботинки.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "规模", "span": "L835", "quote": "Коллективы «Синей блузы» были созданы во многих городах и селах.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "vera-mukhina",
+      "title_zh": "薇拉·穆希娜",
+      "name_en": "Vera Mukhina",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["В. Мухина", "Vera Mukhina"],
+      "location": "",
+      "description_zh": "苏联雕塑家与服装设计师。1925年与娜杰日达·拉马诺娃合作，用士兵呢设计女式大衣、用粗麻布设计男装，并参与利用弗拉基米尔毛巾等传统手工艺品的服装实验；阿尔金把两人的探索概括为简化女装形式、使用最廉价材料。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "雕塑家、服装设计师"},
+        {"field": "合作者", "value": "娜杰日达·拉马诺娃"},
+        {"field": "代表合作", "value": "1925年士兵呢女大衣、粗麻布男装"},
+        {"field": "方法", "value": "简化形式、利用廉价与手工材料"}
+      ],
+      "context": "本段在“拉马诺娃的实践与理论、穆希娜的草图”一节中，把穆希娜列为拉马诺娃在服装领域最重要的合作者。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其与拉马诺娃的合作作品及历史评价有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "合作作品", "span": "L159", "quote": "модели женского пальто из солдатско- го сукна и мужской костюм из сурового полотна", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch06", "field": "历史评价", "span": "L230", "quote": "в области упрощенных форм женской одежды и использования для последней простейших и дешевых материалов", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/nadezhda-lamanova", "note": "与拉马诺娃合作设计1925年士兵呢女大衣与粗麻布男装"}
+      ]
+    },
+    {
+      "slug": "ceramic-faculty-vkhutemas",
+      "title_zh": "呼捷玛斯陶瓷系",
+      "name_en": "Ceramic Faculty of VKhUTEMAS",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["керамический факультет Вхутемаса", "Ceramic Faculty of VKhUTEMAS"],
+      "location": "莫斯科",
+      "description_zh": "呼捷玛斯—呼捷因的陶瓷系，1920年8月由阿列克谢·菲利波夫倡议建立，设于原斯特罗加诺夫学校陶瓷工坊基础上，培养陶瓷—玻璃工业的高级艺术家—工艺师。首项大型任务是为1921年共产国际第三次代表大会代表绘制瓷器，约两千套；课程涵盖陶瓷工艺、矿物学、化学、玻璃、光学与陶瓷颜料。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1920年8月，菲利波夫倡议"},
+        {"field": "基础", "value": "斯特罗加诺夫学校陶瓷工坊"},
+        {"field": "培养目标", "value": "陶瓷、玻璃、釉陶等工业的艺术家—工艺师"},
+        {"field": "首项任务", "value": "1921年为共产国际三大代表绘制约两千套瓷器"},
+        {"field": "师资", "value": "А. Филиппов、Н. Гаттенбергер、А. Казанцев 等"}
+      ],
+      "context": "本段说明陶瓷系如何在生产与艺术之间定位，并详述菲利波夫的形式合理化教学与塔特林后来在陶瓷系的实验。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成立、基础、培养目标、首项任务与师资有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "成立", "span": "L310", "quote": "Равдель согласился с доводами Филиппова и поручил ему организацию на базе существовав- ших в СгхМ керамических мастерских нового факультета.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "培养目标", "span": "L310", "quote": "Необходимо было готовить не просто мастеров-керамистов, а специалистов с высшим  образованием", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "首项任务", "span": "L314", "quote": "Первой крупной работой факультета была роспись фарфоро- вой посуды для делегатов III конгресса Коминтерна (1921).", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/vkhutemas", "note": "陶瓷系是呼捷玛斯的生产系之一"},
+        {"predicate": "founded_by", "target": "person/alexei-filippov", "note": "菲利波夫1920年倡议并组织建立陶瓷系"}
+      ]
+    },
+    {
+      "slug": "dulevo-porcelain-factory",
+      "title_zh": "杜列沃瓷器厂",
+      "name_en": "Dulevo Porcelain Factory",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Дулевский фарфоровый завод", "фабрики в Дулеве", "Dulevo Porcelain Factory"],
+      "location": "莫斯科近郊杜列沃",
+      "description_zh": "莫斯科近郊杜列沃的瓷器厂，革命前属库兹涅佐夫，是俄国大众瓷器最大生产中心之一，产品也行销国外。菲利波夫小组曾详细分析该厂批量餐具的功能、生产经济与艺术缺陷；1921年陶瓷系学生在该厂为共产国际三大代表绘制瓷器。",
+      "description_en": "",
+      "body": [
+        {"field": "位置", "value": "莫斯科近郊杜列沃"},
+        {"field": "革命前业主", "value": "库兹涅佐夫"},
+        {"field": "地位", "value": "俄国大众瓷器最大生产中心之一，产品出口"},
+        {"field": "与呼捷玛斯关系", "value": "菲利波夫小组分析其批量餐具；1921年陶瓷系学生在此完成共产国际三大订货"}
+      ],
+      "context": "杜列沃在本文中既是革命前大众瓷器的代表，也是菲利波夫形式合理化研究与陶瓷系生产实践的对象。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其位置、业主、生产地位及与陶瓷系的关系有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "地位", "span": "L19", "quote": "Наиболее значительными центрами производства массового фарфора, шедшего также и на экспорт, были фабрики в Дулеве под Москвой (принадлежала Кузнецову)", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "研究", "span": "L222", "quote": "выпускавшуюся крупнейшим в стране Дулевским заводом массовую  посуду", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "实践", "span": "L314", "quote": "работая над ним на Дулевском фарфоровом заводе", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "alexei-filippov",
+      "title_zh": "阿列克谢·菲利波夫",
+      "name_en": "Alexei Filippov",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["А.В. Филиппов", "Alexei Filippov"],
+      "location": "",
+      "description_zh": "苏联陶瓷艺术家与理论家、呼捷玛斯陶瓷系创办人及系主任。1918—1931年先后在硅酸盐国家实验研究所艺术局、呼捷玛斯陶瓷系、中央艺术陶瓷实验室等机构主持餐具形式合理化研究，主张以“经济风格”取代“奢华风格”，并从消费、生产运输与艺术三方面分类餐具缺陷。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "陶瓷艺术家、理论家、教育家"},
+        {"field": "职务", "value": "呼捷玛斯陶瓷系创办人、系主任"},
+        {"field": "研究领域", "value": "餐具形式合理化、标准化"},
+        {"field": "任职机构", "value": "硅酸盐国家实验研究所（ГЭИС）、呼捷玛斯陶瓷系、中央艺术陶瓷实验室等"},
+        {"field": "主张", "value": "以“经济风格”取代“奢华风格”"}
+      ],
+      "context": "本段把菲利波夫的形式合理化工作视为与至上主义瓷器并行的另一条陶瓷设计路线，强调其功能分析与标准化贡献。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、任职、研究范围与主张有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "研究", "span": "L212", "quote": "деятельностью профессора А.В.Филиппова, руководившего этой работой последовательно (и одновременно) с 1918 по 1931 год", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "主张", "span": "L214", "quote": "Здесь момент не только технический и экономический, но и момент социаль- ный. Необходимо раскрепостить быт.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "leader_of", "target": "institution/ceramic-faculty-vkhutemas", "note": "菲利波夫是呼捷玛斯陶瓷系的创办人与系主任"}
+      ]
+    },
+    {
+      "slug": "ilya-chashnik",
+      "title_zh": "伊利亚·恰什尼克",
+      "name_en": "Ilya Chashnik",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["И. Чашник", "Ilya Chashnik"],
+      "location": "",
+      "description_zh": "马列维奇的学生、至上主义画家与设计师。1922年随马列维奇小组从维捷布斯克到彼得格勒，在国立瓷器厂与苏丁一起工作；1927年参加列宁格勒建筑师协会受木器托拉斯委托的工人住宅家具竞赛，试图把至上主义不仅用于家具构件，也用于室内整体形象。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "至上主义画家、设计师，马列维奇的学生"},
+        {"field": "迁至彼得格勒", "value": "1922年随马列维奇小组"},
+        {"field": "瓷器厂工作", "value": "与苏丁一起在国立瓷器厂工作"},
+        {"field": "家具竞赛", "value": "1927年列宁格勒建筑师协会工人住宅家具竞赛"}
+      ],
+      "context": "恰什尼克在本文中出现于两条线：彼得格勒国立瓷器厂的至上主义瓷器，以及1927年把至上主义引入家具与室内。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其师承、迁居、瓷器厂工作与家具竞赛有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "家具竞赛", "span": "L589", "quote": "И.Чашник попытался внедрить супрематическую стилистику не только в элементы мебели, но и в общий облик интерьера.", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05", "field": "室内", "span": "L589", "quote": "минимальное вклю- чение элементов супрематизма в мебель и обработка супрема- тическими композициями стен и потолка", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "瓷器厂", "span": "L89", "quote": "на Государственном фарфоровом заводе начинают работать Н.Суетин и И.Чашник", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/lomonosov-porcelain-factory", "note": "1922年起在国立（前皇家）瓷器厂与苏丁一起工作"}
+      ]
+    },
+    {
+      "slug": "alexander-sotnikov",
+      "title_zh": "亚历山大·索特尼科夫",
+      "name_en": "Alexander Sotnikov",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["А. Сотников", "Alexander Sotnikov"],
+      "location": "",
+      "description_zh": "呼捷因陶瓷系学生，在塔特林指导下设计儿童饮水器和冲泡茶壶。儿童饮水器采用一体流线形，无把手、壶嘴与盖，便于握持且落地可滚动不碎；茶壶同样取消突出部件，以侧面波纹防烫。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "呼捷因陶瓷系学生"},
+        {"field": "导师", "value": "弗拉基米尔·塔特林"},
+        {"field": "作品", "value": "儿童饮水器、冲泡茶壶"},
+        {"field": "设计特征", "value": "一体流线形、无突出部件、防烫波纹"}
+      ],
+      "context": "本段把索特尼科夫的作品作为塔特林“材料文化”与有机形式教学法的直接成果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、导师与两件设计作品有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "作品", "span": "L385", "quote": "Для эксперимента Татлин выбрал два изделия из фарфора— детский поильник и заварной чайник. Под его руководством их разработал студент А.Сотников.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07", "field": "设计特征", "span": "L385", "quote": "Его детский поильник очень удобен в употреблении и хорошо «ложится» в ладонь челове- ка.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "student_of", "target": "person/vladimir-tatlin", "note": "在塔特林指导下设计儿童饮水器与茶壶"}
+      ]
+    },
+    {
+      "slug": "lenin-mausoleum-sarcophagus",
+      "title_zh": "列宁墓石棺",
+      "name_en": "Sarcophagus for the Lenin Mausoleum",
+      "type": "work",
+      "sub_type": "artifact",
+      "aliases": ["саркофаг для Мавзолея В.И. Ленина", "Lenin Mausoleum sarcophagus"],
+      "location": "莫斯科红场",
+      "description_zh": "列宁墓石棺，1924年由康斯坦丁·梅尔尼科夫设计。1924年2月22日政府委员会限七日内征集方案，捷尔任斯基主持的委员会选中梅尔尼科夫方案；原方案为四棱长金字塔，因工艺困难简化，最终于1924年6月26日定稿，用橡木基座与四坡玻璃顶，仅有镰刀锤子象征，一直使用到卫国战争。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "康斯坦丁·梅尔尼科夫"},
+        {"field": "设计年代", "value": "1924年"},
+        {"field": "竞赛", "value": "1924年2月22日政府委员会限七日征集，捷尔任斯基主持评选"},
+        {"field": "定稿", "value": "1924年6月26日"},
+        {"field": "材料与形式", "value": "橡木基座、四坡玻璃顶，仅镰刀锤子象征"}
+      ],
+      "context": "本段是第9章“独特对象与动态形式概念”的开篇，把石棺设计作为梅尔尼科夫在极端工艺条件下处理结构与象征的案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其设计者、竞赛、定稿时间、材料与使用历史有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08", "field": "设计者", "span": "L17", "quote": "комиссия по увековечению памяти В.И.Ленина под председательством Ф.Э.Дзержинского признала лучшим проект архитектора К.Мельникова.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08", "field": "定稿", "span": "L21", "quote": "окончательный из которых, утвержденный комиссией, был закончен им 26 июня 1924 года.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08", "field": "使用", "span": "L31", "quote": "Созданный по проекту Мельникова саркофаг был сохранен затем в каменном мавзолее и выполнял свою роль до Великой Отечественной войны.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/konstantin-melnikov", "note": "由建筑师梅尔尼科夫设计"}
+      ]
+    },
+    {
+      "slug": "theory-of-moving-form",
+      "title_zh": "运动形式理论（克鲁季科夫）",
+      "name_en": "Theory of moving form (Krutikov)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["теория движущейся формы", "Theory of moving form"],
+      "location": "",
+      "description_zh": "建筑师格奥尔基·克鲁季科夫在20年代提出的动态形式理论，研究真正运动中的元素而非视觉上“行驶”的建筑。1927年他在呼捷因作《论移动元素的实验设置》报告，并把它用于1928年毕业设计《飞行城市》；分析部分含16张图表，讨论运动形式的视觉变形、运动构筑物的构图与动态元素的形式生成。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "格奥尔基·克鲁季科夫"},
+        {"field": "提出时间", "value": "1920年代，1927年报告"},
+        {"field": "研究对象", "value": "真正运动中的元素的形式生成"},
+        {"field": "应用", "value": "1928年毕业设计《飞行城市》，分析部分16张图表"}
+      ],
+      "context": "本段把克鲁季科夫与梅尔尼科夫、戈洛索夫、金兹堡、切尔尼霍夫的动态形式探索并列，强调他研究的是物理运动而非视觉动势。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其提出者、时间、研究对象与毕业设计应用有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08", "field": "研究对象", "span": "L125", "quote": "Специальным исследованием движущейся формы в 20-е годы занимался Г.Крутиков.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08", "field": "报告", "span": "L129", "quote": "В 1927 году Г.Крутиков выступает во Вхутеине с докладом «О постановке опытов с движущимся элементом», а затем, продолжая разрабатывать эту проблему, он", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08", "field": "分析", "span": "L135", "quote": "он графически анализирует зрительную деформацию движущейся формы, выделяя «два момента восприятия движущейся формы", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/georgy-krutikov", "note": "克鲁季科夫专门研究运动形式并用于飞行城市毕业设计"}
+      ]
+    },
+    {
+      "slug": "inkhuk-meeting-24-november-1921",
+      "title_zh": "INKhUK 1921年11月24日会议",
+      "name_en": "INKhUK meeting of 24 November 1921",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": ["заседание ИНХУКа 24 ноября 1921 года", "INKhUK meeting 24 November 1921"],
+      "location": "莫斯科",
+      "description_zh": "1921年11月24日INKhUK会议，布里克作关于INKhUK从教育人民委员部转归最高国民经济委员会的报告。后世文献把它传述为“25位大师放弃架上主义、转向生产”的历史时刻；本书考证当天出席者主要是建筑师、画家、雕塑家与理论家，且1921年底INKhUK中从事抽象形式实验的画家不超过10人。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1921年11月24日"},
+        {"field": "地点", "value": "莫斯科，INKhUK"},
+        {"field": "报告人", "value": "О.М. Брик"},
+        {"field": "报告内容", "value": "INKhUK 从 Наркомпрос 转归 ВСНХ"},
+        {"field": "史学考证", "value": "“25位大师”说为后世传说；实际抽象形式实验画家不超过10人"}
+      ],
+      "context": "本节以该会议为案例，辨析“从图像到构成”“从构成到生产”叙事中的传说与事实。",
+      "controversy": "来源明确指出“25位大师放弃架上主义”是逐渐形成的传说，与当日出席者和INKhUK实际画家数量不符。",
+      "admission": {"role": "subject", "reason": "来源对会议时间、报告人、内容及史学争议有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch09", "field": "会议", "span": "L29", "quote": "Действительно, 24 ноября 1921 года состоялось заседание ИНХУКа, и О.Брик делал на нем доклад о переходе ИНХУКа из ведения Наркомпроса в ВСНХ.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch09", "field": "史学考证", "span": "L31", "quote": "в составе Инху- Ка в конце 1921 года не было 25 художников, их было не более 10", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/from-image-to-construction", "note": "会议被置于“从图像到构成／从构成到生产”的叙事中讨论"}
+      ]
+    },
+    {
+      "slug": "neoengineering",
+      "title_zh": "新工程学（拉温斯基）",
+      "name_en": "Neoengineering (Lavinsky)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["Неоинженеризм", "Neoengineering"],
+      "location": "",
+      "description_zh": "拉温斯基于1922年1月26日在INKhUK所作报告《新工程学》，分理论部分与“弹簧上的城市”方案。他认为工业时代的形式生成有两条路径——旧形式的修复/风格化与新元素的发明；随着机器出现，形式生成从艺术家转向工程师，艺术家成为分析者而非创造者。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "安东·拉温斯基"},
+        {"field": "提出时间", "value": "1922年1月26日，INKhUK 报告"},
+        {"field": "组成", "value": "理论部分＋“弹簧上的城市”方案"},
+        {"field": "核心论点", "value": "工业时代艺术家从形式创造者变为分析者，形式生成转向工程师"}
+      ],
+      "context": "本段把拉温斯基的报告作为INKhUK中“艺术家—工程师”关系讨论的关键文本，并收录波波娃、布里克、拉多夫斯基的回应。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其提出者、时间、报告结构与核心论点有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch09", "field": "核心论点", "span": "L97", "quote": "«формообразование раньше исходило от художника». С изобретением машины начинается новый этап, труд художника теряет утилитарное значение, его роль падает.", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch09", "field": "核心论点", "span": "L99", "quote": "Здесь раз и навсегда нужно установить, что художник пошел к инженеру, а не инженер к художнику.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/anton-lavinsky", "note": "拉温斯基1922年1月26日在INKhUK作《新工程学》报告"}
+      ]
+    },
+    {
+      "slug": "culture-of-material",
+      "title_zh": "材料文化（塔特林课程）",
+      "name_en": "Culture of material (Tatlin's course)",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["Культура материала", "Культура материала вещи", "Culture of material"],
+      "location": "",
+      "description_zh": "塔特林在呼捷因开设的课程《物的材料文化》，1927年12月15日经艺术学科委员会批准，并曾提议设全系教研室。塔特林把它理解为艺术家识别与利用材料特性的能力，学生通过组合不同材料完成体积构图；课程最终被压缩为二年级的预备性课程。",
+      "description_en": "",
+      "body": [
+        {"field": "开设者", "value": "弗拉基米尔·塔特林"},
+        {"field": "批准", "value": "1927年12月15日，艺术学科委员会"},
+        {"field": "核心", "value": "识别并利用材料特性（金属、木、玻璃等）"},
+        {"field": "教学方式", "value": "材料组合的体积构图，辅以谈话式讲授"},
+        {"field": "结局", "value": "全系教研室未获批准，课程被压缩为二年级预备课程"}
+      ],
+      "context": "本段讨论塔特林在дерметфак的全面设计教学构想如何被既有系科结构压缩为一门预备课程，并与罗琴科、利西茨基的路线对照。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其开设者、批准时间、内涵、教学方式与结局有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10", "field": "批准", "span": "L977", "quote": "Программа дисциплины Татлина «Культура материала вещи», отражавшая его творческую концепцию, рассматривалась и была утверждена на заседании художественной предметной комиссии 15 декабря 1927 года.", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10", "field": "内涵", "span": "L1008", "quote": "Под культурой материала Татлин понимал умение художника видеть особенности и качества материала.", "scope": "source_claim"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10", "field": "教学方式", "span": "L1012", "quote": "По дисциплине Татлина «Культура материала» студенты выполняли задания по подбору материала, создавая объемные композиции с помощью различных материалов.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/vladimir-tatlin", "note": "塔特林提出并教授“材料文化”课程"}
+      ]
+    },
+    {
+      "slug": "first-graduates-dermetfak",
+      "title_zh": "呼捷因首批持证设计师毕业",
+      "name_en": "First graduates of Dermetfak",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "aliases": ["первый выпуск дерметфака", "First graduates of Dermetfak"],
+      "location": "莫斯科",
+      "description_zh": "呼捷因木工—金属加工系（дерметфак）的首批持证设计师毕业事件。1927年木工部三人——阿尔塔莫诺夫、季莫费耶夫、奥列舍夫——以集体设计的农村阅览室毕业；1928年3月30日与4月5日又有九人提交六个毕业设计；1929年初金属加工部罗琴科的首批八名学生毕业。",
+      "description_en": "",
+      "body": [
+        {"field": "首批", "value": "1927年木工部三人：Е. Артамонов、В. Тимофеев、М. Олешев"},
+        {"field": "首批题目", "value": "集体设计农村阅览室（建筑及设备）"},
+        {"field": "1928年", "value": "九人提交六个毕业设计，含冷藏船、贸易组织、火车站、工人俱乐部等"},
+        {"field": "1929年", "value": "金属加工部罗琴科首批八名学生毕业"}
+      ],
+      "context": "本节以毕业设计题目说明дерметфак如何从单件物品转向综合设备设计，并标志苏联第一批“工程师—艺术家”进入工业。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对首批毕业时间、人数、姓名与题目有实质陈述"},
+      "claims": [
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10", "field": "首批", "span": "L865", "quote": "В 1927 году на деревообделочном отделении дерметфака состоялся первый выпуск дипломированных дизайнеров", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10", "field": "首批", "span": "L865", "quote": "Дипломы получили три человека: Е. Арта- монов, В. Тимофеев и М. Олешев, выполнившие коллективный проект избы-читальни", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10", "field": "1928年", "span": "L867", "quote": "30 марта и 5 апреля 1928 года на деревообделочном отделении факультета состоялась защита шести дипломных проектов, представленных девятью дипломниками", "scope": "basic_fact"},
+        {"source_id": "pionery-sovetskogo-dizaina-1995-khan-magomedov-ch10", "field": "1929年", "span": "L907", "quote": "Первый выпуск окончивших отделение по обработке металла дерметфака состоялся в начале 1929 года.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "呼捷因位于莫斯科，毕业答辩在此举行"}
+      ]
+    }
+  ]
+}

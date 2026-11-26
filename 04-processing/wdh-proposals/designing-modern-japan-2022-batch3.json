@@ -1,0 +1,716 @@
+{
+  "batch": "designing-modern-japan-2022-batch3",
+  "source_ids": ["designing-modern-japan-2022"],
+  "items": [
+    {
+      "slug": "satsuma-ware",
+      "title_zh": "萨摩烧",
+      "name_en": "Satsuma ware",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["萨摩烧", "Satsuma", "Satsuma ware"],
+      "location": "日本",
+      "description_zh": "以金白彩绘为特征的日本出口瓷器类别。1867 年萨摩藩在巴黎万国博览会展出后，萨摩烧在欧洲爆红，导致京都、东京等远离萨摩的地方也开设仿制窑；1880 年代后热度衰退。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "出口装饰瓷器"},
+        {"field": "成名", "value": "1867 年巴黎万国博览会"},
+        {"field": "视觉特征", "value": "金白彩绘、器形与鎏金装饰繁复"},
+        {"field": "产地扩散", "value": "京都、东京等萨摩以外地区设窑仿制"},
+        {"field": "衰退", "value": "1880 年代后"}
+      ],
+      "context": "第一章以萨摩烧说明地方大名参与国际博览会如何把一个地域产品变成国际品类，并引发产地之外的生产扩散；作者借此指出「萨摩烧」的产地标签与实际生产地并不一致。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其 1867 年展出、欧洲流行、异地仿制窑与 1880 年代后衰退有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1867 年巴黎展出", "span": "L303", "quote": "In 1867, the Satsuma domain displayed gold-and-white porcelains in the Exposition Universelle in Paris.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "流行与异地设窑", "span": "L303", "quote": "The resulting popularity of Satsuma ware led to explosive sales of ‘Satsuma’ in Europe – and to the development of ‘Satsuma ware’ kilns in places like Kyoto and Tokyo, far from Satsuma itself.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "京都窑仿制", "span": "L307", "quote": "In the 1870s, some Kyoto kilns adopted the decorative style of Satsuma ware, complete with flourishes of form and gilt, to take advantage of the popularity of Satsuma ware in the European and American markets.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "1880 年代后衰退", "span": "L322", "quote": "Arita potters were not the only regional ceramics producers to revamp their product line-ups after the decline of Satsuma’s popularity in the 1880s.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "koransha",
+      "title_zh": "香兰社",
+      "name_en": "Kōransha",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Kōransha", "Koransha", "香蘭社"],
+      "location": "日本有田",
+      "description_zh": "1875 年由有田陶工为对标利摩日与塞夫勒而设立的西式股份公司，取代单一家族作坊。其推动机械化的董事另组精瓷会社（Seiji Gaisha），获政府 8,000 日元贷款进口利摩日机械；但新公司产品过贵、生产体系不适应既有作坊制度而失败。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1875"},
+        {"field": "地点", "value": "有田"},
+        {"field": "性质", "value": "西式股份公司（非单一家族企业）"},
+        {"field": "分拆", "value": "精瓷会社（Seiji Gaisha）"},
+        {"field": "政府贷款", "value": "8,000 日元，用于进口利摩日机械"},
+        {"field": "结局", "value": "新公司产品过贵、生产体系低效，失败"}
+      ],
+      "context": "第一章把香兰社作为有田瓷区应对西式工业化竞争的激进案例；作者引史家判断称其「变革太快」。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成立年、地点、公司性质、分拆、政府贷款与失败有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1875 年成立", "span": "L309", "quote": "Arita potters travelled to Vienna in 1873 for research and in 1875 established Kōransha as a Western-style incorporated company rather than a single family enterprise, to this end.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "分拆与政府贷款", "span": "L309", "quote": "After a split in opinion as to whether the Arita kilns should specialize in mechanically produced or hand-painted wares, Kōransha directors in favour of mechanization formed a new company, the Seiji Gaisha. An 8,000-yen loan from the Japanese government allowed them to import machinery from Limoges.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "失败原因", "span": "L309", "quote": "However, the new firm’s elaborate Western-style porcelains proved too expensive, and its Western-style production system was ineficient and unpopular compared to the established workshop system, leading it to founder; historians suggest that it attempted too much change too soon.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "hyochien",
+      "title_zh": "Hyōchien 彩绘作坊",
+      "name_en": "Hyōchien workshop",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["Hyōchien", "Hyochien", "Hyōchien workshop"],
+      "location": "日本东京",
+      "description_zh": "1873 年由 Kawahara Noritatsu（1845–1914）在东京设立的出口瓷器釉上彩作坊，源自为 1873 年维也纳世博会设立的陶瓷实验工场。专在别家瓷胎上绘西式写实场景，并提供适应市场求新的新生产体系。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1873"},
+        {"field": "创立者", "value": "Kawahara Noritatsu（1845–1914）"},
+        {"field": "地点", "value": "东京"},
+        {"field": "业务", "value": "出口瓷器的釉上彩绘"},
+        {"field": "来源", "value": "1873 年维也纳世博会陶瓷实验工场"},
+        {"field": "特色", "value": "西式写实场景彩绘；新的跨作坊生产体系"}
+      ],
+      "context": "第一章以 Hyōchien 说明出口陶瓷的分工：有田负责成形与釉下彩，东京负责釉上彩，形成跨地域生产链。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其创立者、年代、地点、业务来源与生产体系创新有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1873 年设立", "span": "L320", "quote": "It was then transported to Tokyo for overglaze enamelling by the Hyōchien decorating workshop, which had been established by Kawahara Noritatsu (1845–1914) in 1873 for the express purpose of decorating export ceramics.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "源自维也纳世博实验工场", "span": "L320", "quote": "The Hyōchien workshop had emerged from the ceramics experimental workshop established to produce work for the 1873 Vienna World’s Fair.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "专长与新生产体系", "span": "L320", "quote": "It specialized in the enamelling of Western-style realist scenes onto ceramics from other Japanese kilns. Significantly, it ofered not only new designs but a new production system, to adapt to market demand for novelty.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "跨作坊合作", "span": "L320", "quote": "The vase was formed, fired and underglazed in Arita by the Tsuj workshop under its eleventh-generation head, Tsuji Katsuzō (1847– 1929).", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/tokyo", "note": "来源称该作坊设于东京，负责有田瓷胎的釉上彩"}
+      ]
+    },
+    {
+      "slug": "eishinsha",
+      "title_zh": "Eishinsha 陶瓷窑",
+      "name_en": "Eishinsha kiln",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["Eishinsha", "Eishinsha kiln", "永進社"],
+      "location": "日本兵库",
+      "description_zh": "1876 年由 Sakurai Tsutomu（1843–1931）在神户附近创办的陶瓷窑与职业中心，目的是训练和雇佣失去收入的旧武士。选址于衰退的伊豆原（Izuhara）瓷区，聘 Nabeshima 窑失业匠师，仿塞夫勒开发白色透雕「篮编」瓷器。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1876"},
+        {"field": "创办者", "value": "Sakurai Tsutomu（1843–1931）"},
+        {"field": "地点", "value": "兵库县伊豆原（神户附近）"},
+        {"field": "目的", "value": "训练与雇佣失去收入的旧武士"},
+        {"field": "技术来源", "value": "Nabeshima 窑匠师；研究塞夫勒工艺"},
+        {"field": "特色产品", "value": "白瓷透雕「篮编」"}
+      ],
+      "context": "第一章把 Eishinsha 列为地方赞助由大名转为企业家与政治家的例子，说明废藩后地区产业与雇佣的转型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其创办者、年代、地点、目的、匠师来源与特色产品有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1876 年创办与目的", "span": "L328", "quote": "Sakurai Tsutomu (1843–1931), a domain oficial turned politician, co-founded the Eishinsha kiln near Kōbe in 1876 as a vocational centre to train and employ former samurai who had lost their incomes.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "选址与匠师", "span": "L328", "quote": "Eishinsha was very much a sign of the times: Sakurai chose a declining ceramics district, Izuhara, as the location for his project, capitalizing on its existing infrastructure, and hired experts in porcelain from Nabeshima kilns who had lost their domainal sponsorship to supervise and lead the project.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "仿塞夫勒与篮编", "span": "L328", "quote": "Eishinsha potters studied processes and products from Sèvres and developed a reputation for their porcelain ‘basketry’, fired in white porcelain and imitating openwork reticulated baskets.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "shibata-zeshin",
+      "title_zh": "柴田是真",
+      "name_en": "Shibata Zeshin",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["Shibata Zeshin", "柴田是真", "Zeshin"],
+      "location": "日本",
+      "description_zh": "1807–1891 年的漆艺家与画家，以漆艺「绘制」风景与静物于框装画面，形成绘画与漆艺的混合。明治维新后凭技艺、人脉与画风为国际博览会及私人客户承接订单，但作坊组织与工序基本未变。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1807–1891"},
+        {"field": "身份", "value": "漆艺家、画家"},
+        {"field": "画派", "value": "圆山四条派（Maruyama-Shijō）"},
+        {"field": "创新", "value": "以漆艺制作绘画性画面"},
+        {"field": "维新后", "value": "承接国际博览会与私人订单；作坊组织基本延续"}
+      ],
+      "context": "第一章用是真说明传统材料与技法如何被重新思考以服务新的国内外市场，同时指出其生产组织延续了德川时代。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其生卒、身份、画派、漆绘创新与维新后作坊延续有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "身份与漆绘创新", "span": "L284", "quote": "At the other end of the spectrum, the well-connected painter and lacquerware craftsman Shibata Zeshin (1807–1891) began using lacquer techniques to ‘paint’ landscapes and still-lifes onto framed pictorial surfaces, similar to the format of Western-style painting.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "京都学艺与画派", "span": "L290", "quote": "The Tokyo-born and -based Zeshin had studied painting and lacquerware in Kyoto, where he was afi liated with the prominent Maruyama -Shijō school of painting.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "维新后订单", "span": "L290", "quote": "After the Meiji Restoration, his acknowledged skill, existing patronage network and pictorial style gained his workshop commissions for international expositions and private clients.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "作坊延续", "span": "L290", "quote": "Zeshin’s workshop organization did not change greatly after the Meiji Restoration. His workshop found new clients, for whom it produced new types of objects, but the design process, working methods and organization of work within the studio remained similar to those in the Tokugawa period.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "suzuki-chokichi",
+      "title_zh": "铃木长吉",
+      "name_en": "Suzuki Chōkichi",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["Suzuki Chōkichi", "Suzuki Chokichi", "铃木长吉"],
+      "location": "日本",
+      "description_zh": "1848–1919 年的青铜铸工，以等身鸟兽纹大香炉闻名，并以 usubata 式多段嵌饰花瓶重述日本神话与历史。其作品由起立工商会社等出口商经销，后与狩野芳崖等一同被任命为东京美术学校教授。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1848–1919"},
+        {"field": "身份", "value": "青铜铸工"},
+        {"field": "代表产品", "value": "等身鸟兽纹香炉；usubata 式多段嵌饰花瓶"},
+        {"field": "纹样来源", "value": "日本神话、历史与浮世绘武士故事"},
+        {"field": "任教", "value": "东京美术学校教授"}
+      ],
+      "context": "第一章把铃木列为废刀令与排佛毁释后金工转向出口装饰物的代表；其学院任命显示工艺家进入近代美术教育体系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其生卒、身份、代表产品、出口渠道与教职有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "身份与香炉", "span": "L296", "quote": "Suzuki Chōkichi (1848–1919), a bronze caster, found a strong following for his immense incense burners with life-sized figures of birds and animals.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "神话历史纹样", "span": "L296", "quote": "Suzuki’s other innovation was to reference Japanese mythology and history, for example in multi-sectioned encrusted vases based on usubata, a kind of vase used in formal flower arrangements, but reimagined with new surface patterns from illustrated woodblock print books of storied warriors in famous battles.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "起立工商会社供应", "span": "L393", "quote": "Suppliers included many of the workshops mentioned already in this chapter, including the Eishinsha kiln and the metalworker Suzuki Chōkichi.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "东京美术学校教授", "span": "L439", "quote": "Exemplary artists and craftsmen like metalworker Suzuki Chōkichi and the painter Kanō Hōgai (1828–1888) who had trained in Tokugawa period ateliers were appointed as professors.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/tokyo-school-of-fine-arts", "note": "来源称其被任命为该校教授"}
+      ]
+    },
+    {
+      "slug": "shichininsha",
+      "title_zh": "七人社",
+      "name_en": "Shichininsha (Group of Seven)",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": ["Shichininsha", "Group of Seven", "七人社", "七人帮"],
+      "location": "日本东京",
+      "description_zh": "1926 年在杉浦非水推动下于东京成立的海报设计研究团体，通过三越展览与 1927 年创刊的《Afiches》（《海报》）研究并宣传有效海报设计方法。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1926"},
+        {"field": "地点", "value": "东京"},
+        {"field": "推动者", "value": "杉浦非水（Sugiura Hisui）"},
+        {"field": "活动", "value": "三越展览；出版《Afiches》"},
+        {"field": "刊物创刊", "value": "1927"}
+      ],
+      "context": "第二章商业美术一节把七人社视为设计师在城市中形成同行社群、以研究与出版建立专业认同的例子。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成立年、推动者、活动与刊物有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "成立与活动", "span": "L740", "quote": "In Tokyo, prompted by Sugiura Hisui, such artists formed the Shichininsha (Group of Seven) research group in 1926 as a vehicle for researching and publicizing efective poster design methods through activities such as exhibitions at Mitsukoshi and a journal, Afiches, published from 1927.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/tokyo", "note": "来源称该团体在东京成立"},
+        {"predicate": "influenced_by", "target": "person/sugiura-hisui", "note": "来源称该团体由杉浦非水促成"},
+        {"predicate": "publisher_of", "target": "publication/poster-magazine", "note": "来源称该团体 1927 年起出版《Afiches》，《海报》即该刊"}
+      ]
+    },
+    {
+      "slug": "meisen",
+      "title_zh": "铭仙（meisen）",
+      "name_en": "meisen",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["meisen", "铭仙", "銘仙"],
+      "location": "日本",
+      "description_zh": "以低质蚕茧为原料、经新缫丝法加工的丝织物。可混纺棉或人造丝，以合成染料印花后织造，成本低、色泽亮；1920–30 年代成为大众和服面料，1930 年占窄幅丝织物产量一半。",
+      "description_en": "",
+      "body": [
+        {"field": "原料", "value": "低质蚕茧"},
+        {"field": "关键工艺", "value": "不折断纤维的新缫丝法；合成染料印花后织造"},
+        {"field": "混纺", "value": "棉、人造丝（rayon）"},
+        {"field": "特征", "value": "耐用、色彩鲜艳、表面光滑有光泽"},
+        {"field": "市场", "value": "百货店与邮购，价格可及女工与店员"},
+        {"field": "占比", "value": "1930 年占窄幅丝织物一半"}
+      ],
+      "context": "第二章以铭仙说明现代主义视觉语言如何进入大众纺织品；作者反对把它简单判为「失去日本性」的仿制品。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其原料、工艺、混纺、市场与产量占比有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "原料与工艺", "span": "L722", "quote": "Meisen is created from lower-quality cocoons. Its production was enabled by the adoption of a new reeling technique that spun thread from the cocoons without snapping the fibres, in mechanized factory production.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "混纺与印花", "span": "L722", "quote": "Weavers and dyers began to combine synthetic dyes with meisen, stencilling patterns in synthetic dyes onto meisen before weaving. The silk thread could be mixed with cotton or rayon – produced by Japanese mills from the late 1920s – to create a distinctive smoothness and sheen.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "1930 年产量占比", "span": "L728", "quote": "By 1930, meisen accounted for half of the narrow-width silk cloth that was being produced, while silks generally commanded half of the total Japanese market in textiles.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "seikatsu-kaizen-domeikai",
+      "title_zh": "生活改善同盟会",
+      "name_en": "Seikatsu Kaizen Dōmeikai (Daily Life Improvement League)",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Seikatsu Kaizen Dōmeikai", "Daily Life Improvement League", "生活改善同盟会"],
+      "location": "日本",
+      "description_zh": "1917 年作为内务省「国民精神作兴」运动一环起步、后由官私学校校长、学者、企业家以及佛教与基督教妇女、青年团体支持的生活改善组织。以出版、展览与讲演推广「合理、科学」的家政与消费。",
+      "description_en": "",
+      "body": [
+        {"field": "起始", "value": "1917"},
+        {"field": "前身", "value": "内务省「国民精神作兴」运动的一环"},
+        {"field": "支持网络", "value": "学校校长、学者、企业家、宗教妇女与青年团体、家政研究团体"},
+        {"field": "出版物", "value": "《生活改善の栞》（1924）；《生活改善生计经济家庭百科全集》（1920，1,330 页）"},
+        {"field": "宗旨", "value": "教育公众、改善并提升国民日常生活"}
+      ],
+      "context": "第二章日常生活改良一节把同盟会视为把国家福利目标落到家庭物质环境与习惯的组织载体，并指出其讯息带有强烈性别分工。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其起源、支持网络、出版物与宗旨有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1917 年起源与支持网络", "span": "L756", "quote": "These included the Seikatsu Kaizen Dōmeikai (Daily Life Improvement League), which had begun in 1917 as an element of the Movement to Foster the Nation’s Strength launched by the Home Ministry, before becoming an organization backed by an assortment of state and private school principals, academics and entrepreneurs, while also being supported by Buddhist and Christian women’s and youth groups, female students and domestic economy research groups around Japan.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "1924 年小册子", "span": "L756", "quote": "A 1924 publication, Seikatsu kaizen no shiori (Guide to Daily Life Improvement), outlined their starting point: ‘from the perspective of morality, economy, hygiene and the like, daily life in our homes and society, aspects needing improvement are not few.’", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "组织目的", "span": "L756", "quote": "The organization’s purpose was clear: ‘to educate the social public and improve and elevate the daily life of the national people’.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "1920 年百科", "span": "L758", "quote": "In addition to exhibitions and lectures, in 1920, the League published a 1,330-page book, Seikatsu kaizen shosei keizai katei hyakka zensho (Complete Dictionary of Daily Life Reform and Domestic Economy).", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/daily-life-reform", "note": "同盟会是日常生活改良潮流的组织化载体之一"}
+      ]
+    },
+    {
+      "slug": "daily-life-improvement-exhibition-1919",
+      "title_zh": "1919 年生活改善展览会",
+      "name_en": "Daily Life Improvement Exhibition, 1919",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Daily Life Improvement Exhibition", "生活改善展览会", "1919 年生活改善展"],
+      "location": "日本东京",
+      "description_zh": "1919 年冬由文部省在东京教育博物馆举办、为期约两个月的展览，展出改革服装人台、住宅模型、餐桌布置与房间设计，约 11 万人参观；同系列还有 1918 年家政展览会。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1919 年冬，约两个月"},
+        {"field": "地点", "value": "东京教育博物馆"},
+        {"field": "主办", "value": "文部省，合作者为女校教育者、公共卫生与家政研究者"},
+        {"field": "参观人数", "value": "约 110,000"},
+        {"field": "内容", "value": "展板、海报、改革服人台、住宅模型、餐桌布置、房间设计"},
+        {"field": "同系列", "value": "1918 年家政展览会（Domestic Science Exhibition）"}
+      ],
+      "context": "第二章把两展视为日常生活改良从私人倡议转为国家教育政策的节点，展览同时配合讲演、示范、销售、儿童音乐会与电影放映。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源对其时间、地点、主办、规模与展陈内容有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "两展与主办", "span": "L754", "quote": "Following privately organized exhibitions earlier in the decade, civil servants in the Ministry of Education, working closely with girls’ school educators and public health and domestic economy researchers, organized two exhibitions at the Tokyo Education Museum: in 1918 the Domestic Science Exhibition and in 1919 the Daily Life Improvement Exhibition.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "规模与展陈", "span": "L754", "quote": "The latter, held over two months in winter 1919, saw roughly 110,000 visitors view panels, posters, mannequins in reform dress, housing models, table settings and rooms designed by domestic economy research groups, girls’ schoo groups, educators and architects.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "配套活动", "span": "L754", "quote": "Some visitors also attended lectures, demonstrations, products sales, children’s music concerts and film screenings.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/tokyo", "note": "展览在东京教育博物馆举行"},
+        {"predicate": "has_subject", "target": "concept/daily-life-reform", "note": "展览以日常生活改良为展示主题"}
+      ]
+    },
+    {
+      "slug": "monpe",
+      "title_zh": "股引（monpe）",
+      "name_en": "monpe",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["monpe", "もんぺ", "股引"],
+      "location": "日本",
+      "description_zh": "农妇田间穿着的一种宽松棉裤。1944 年后空袭迫使城市妇女疏散下乡时，她们以 monpe 取代和服，且常被城市女性贬低；战后继续穿着，1950 年代末又出现以合成纤维 biniron 制作的改良版。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "宽松棉裤"},
+        {"field": "原用途", "value": "农妇田间劳作"},
+        {"field": "战时采用", "value": "1944 年后城市妇女疏散下乡时以之取代和服"},
+        {"field": "战后", "value": "继续穿着"},
+        {"field": "改良版", "value": "1950 年代末以合成纤维 biniron 制作"}
+      ],
+      "context": "第三章以 monpe 说明总动员与空袭如何改变城市妇女的日常服装，并指出其战后延续；第四章则把它接入农村生活改良的衣料项目。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其形制、原用途、战时采用、战后延续与改良版有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1944 年后城市妇女改穿", "span": "L1050", "quote": "As Allied air raids made urban neighbourhoods dangerous, even uninhabitable, after 1944 and households fled to the countryside, women exchanged their kimono for monpe, baggy cotton trousers ordinarily worn by farmwomen working in the fields and disparaged by the urban women who now wore them.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "照片证据与战后延续", "span": "L1056", "quote": "Among children wearing Western-style dress, one of the two girls at the centre of the photograph wears monpe converted from a woman’s meisen kimono. Monpe wear continued after the war.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "1950 年代末改良", "span": "L1517", "quote": "Another proposal, in the late 1950s, was for rural women to adopt a revised form of monpe, the loose-fitting trousers women wore in the fields, made with a synthetic fabric (biniron) that dried more quickly than natural fibres.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "hyojunfuku",
+      "title_zh": "标准服（hyōjunfuku）",
+      "name_en": "hyōjunfuku (women’s standardized clothing)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["hyōjunfuku", "hyojunfuku", "标准服"],
+      "location": "日本",
+      "description_zh": "1942 年日本女性「标准服」竞赛征集的民用服装：V 领及膝连衣裙，像和服一样裹系，但用同料腰带而非装饰性 obi。剪裁混合和服与西式，基本停留在原型阶段。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1942"},
+        {"field": "形式", "value": "V 领及膝连衣裙"},
+        {"field": "结构", "value": "和服式裹系，同料腰带而非装饰性 obi"},
+        {"field": "剪裁", "value": "和服裁剪结合西式垂坠与袖型"},
+        {"field": "采纳", "value": "基本停留在原型阶段"}
+      ],
+      "context": "第三章将标准服与 1939 年男性国民服并置，说明总体战对民用服装标准化的尝试及其有限采纳。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其年代、形制、结构、剪裁与采纳程度有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1942 年竞赛与形式", "span": "L1050", "quote": "A competition for prosaically named women’s ‘standardized clothing’ (hyōjunfuku) followed in 1942. The winning entries took the form of simple, V-neck, below-the-knee dresses, wrapped and tied like kimono but with a sash of the same material rather than a decorative obi.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "剪裁混合", "span": "L1050", "quote": "Their proportions combined kimono cutting with Western dress styling, draping over the hips and ofering slightly pufed then narrowing sleeves.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "原型状态", "span": "L1050", "quote": "While some men did adopt the uniform, the women’s version remained largely a prototype.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "nine-eighteen-price-controls",
+      "title_zh": "「9.18」价格管制",
+      "name_en": "9.18 price controls",
+      "type": "event",
+      "sub_type": "economic_event",
+      "aliases": ["9.18 controls", "9.18 价格管制", "九一八价格管制"],
+      "location": "日本",
+      "description_zh": "1940 年 9 月起由商工省实施的消费品与批发品严格价格管制，以月日命名为「9.18」。对各类商品作细密分类定价，并规定产品「简化」与标准规格。",
+      "description_en": "",
+      "body": [
+        {"field": "开始", "value": "1940 年 9 月"},
+        {"field": "实施者", "value": "商工省（mci）"},
+        {"field": "机制", "value": "细密商品分类与定价"},
+        {"field": "配套", "value": "产品简化、标准规格"},
+        {"field": "分类示例", "value": "皮包分 598 种产品、16 个子类"}
+      ],
+      "context": "第三章把价格管制与「7.7 禁奢」视为总体战时期国家把设计纳入配给、分类与标准化体系的措施。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源对其起始时间、实施机构、分类机制与配套规格有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "时间与分类", "span": "L1012", "quote": "The mci established strict price controls for consumer as well as wholesale products, beginning in September 1940. These ‘9.18’ controls, known by the month and date they were launched, implemented minute classification systems for all possible consumer products.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "皮包分类例", "span": "L1012", "quote": "The category for leather bags included 598 diferent products divided into sixteen subcategories, based on an initial division between travelling bags – to be priced at 50 yen and below – and briefcases, to be priced at 20 yen or less.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "产品简化", "span": "L1012", "quote": "The regulations also stipulated product ‘simplification’: new standardized product types, accompanied by a requirement that manufacturers conform to specifications.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kon-wajiro",
+      "title_zh": "今和次郎",
+      "name_en": "Kon Wajirō",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Kon Wajirō", "Kon Wajiro", "今和次郎"],
+      "location": "日本",
+      "description_zh": "1888–1973 年的东京建筑师与研究者。1930 年代主持雪害地农村经济研究所的改良住宅项目，把生活改善同盟会提倡的家事合理化纳入设计；1956 年主持与五位年轻女性设计师的圆桌，讨论女性设计教育与工作。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1888–1973"},
+        {"field": "身份", "value": "建筑师、研究者"},
+        {"field": "项目", "value": "雪害地农村经济研究所改良住宅（1930 年代）"},
+        {"field": "战后", "value": "1956 年主持女性设计师圆桌"},
+        {"field": "其他参与", "value": "1950 年代末 monpe 改良项目"}
+      ],
+      "context": "第三章与第四章分别以今和次郎连接农村住宅改良、女性设计经验与战后生活改良网络。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其生卒、身份、住宅项目、圆桌与 monpe 项目参与有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "雪害地改良住宅项目", "span": "L978", "quote": "Activities included a competition for experimental improved housing, resulting in a project led by Tokyo architect Kon Wajirō (1888–1973) that incorporated suggestions for the rationalization of housework and reduction of spending that had been recommended by the Daily Life Improvement League a decade earlier.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "1956 年女性设计师圆桌", "span": "L1447", "quote": "A 1956 roundtable between the architect and researcher Kon Wajirō and five young female designers, all based in Tokyo, ofers unusual insight into women’s experiences in design education and work in post-war Japan.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "参与 monpe 改良", "span": "L1517", "quote": "but both fashion designer and educator Kuwasawa Yōko and researcher Kon Wajirō participated in this project.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/daily-life-reform", "note": "其改良住宅方案纳入生活改善同盟会此前建议的家事合理化"}
+      ]
+    },
+    {
+      "slug": "setsugai-chosajo",
+      "title_zh": "雪害地农村经济研究所",
+      "name_en": "Setsugai Chōsajo (Research Institute for the Economy of Rural Villages in Snow Regions)",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "aliases": ["Setsugai Chōsajo", "Snow Regions research institute", "雪害地农村经济研究所"],
+      "location": "日本山形县新庄",
+      "description_zh": "1933 年由内务省与农林省官员在山形县新庄共同创办的研究机构，属农村经济更生运动。曾办改良住宅竞赛，并在柳宗悦参与下把农家的竹、草、木器商品化。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1933"},
+        {"field": "地点", "value": "山形县新庄"},
+        {"field": "创办", "value": "内务省与农林省官员"},
+        {"field": "背景", "value": "农村经济更生运动"},
+        {"field": "活动", "value": "改良住宅竞赛；冬季副业产品商品化"},
+        {"field": "顾问参与", "value": "柳宗悦（1937 年起）"}
+      ],
+      "context": "第三章把该所视为国家、现代主义设计与民艺/农村「土产」材料三者交汇的机构，并提及 Charlotte Perriand 1940 年到此访问。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成立年、地点、创办者、背景、活动与柳宗悦参与有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1933 年成立与地点", "span": "L978", "quote": "In 1933, oficials in the Ministry of Home Afairs and the Ministry of Agriculture co-founded the Research Institute for the Economy of Rural Villages in Snow Regions (Setsugai Chōsajo) in Shinjō, a remote town in mountainous Yamagata prefecture in northern Japan.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "柳宗悦参与与商品化", "span": "L978", "quote": "In 1937, the institute’s director asked mingei movement founder Yanagi Muneyoshi (Sōetsu) to become involved", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "与 iari 合作原型", "span": "L982", "quote": "They also widened their experiments to include prototypes for products made for everyday use in farm households in the north, collaborating with the Shinjō institute, in yet another convergence of economic development through exports, modernist design and interest in rural ‘folk’ materials and methods.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/yanagi-soetsu", "note": "1937 年该所主任邀柳宗悦参与，随后将农家冬季副业产品商品化"},
+        {"predicate": "influenced_by", "target": "culture/mingei", "note": "柳宗悦以民艺理念参与该所产品商品化"}
+      ]
+    },
+    {
+      "slug": "maruni-mokko",
+      "title_zh": "丸二木工（Maruni Mokkō）",
+      "name_en": "Maruni Mokkō",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Maruni Mokkō", "Maruni Mokko", "丸二木工"],
+      "location": "日本广岛",
+      "description_zh": "广岛郊外山区的西式木家具制造商。战时转产木制鱼雷外壳、燃料箱与飞机翼；战后借占领军「Dependent Houses」合同转向民用家具；1970 年代转向彩绘与欧式硬木家具。",
+      "description_en": "",
+      "body": [
+        {"field": "地点", "value": "广岛县山区"},
+        {"field": "战时转产", "value": "木制鱼雷外壳、燃料箱、飞机翼"},
+        {"field": "战后", "value": "Dependent Houses 家具合同；军需木料转民用"},
+        {"field": "1970 年代", "value": "彩绘家具与欧式硬木家具"}
+      ],
+      "context": "第三章与第五章以丸二贯穿军需转产、占领期标准化与战后家具设计的三段连续，说明战争与占领如何为制造商积累技术与资本。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其地点、战时转产、战后转型与 1970 年代产品线有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "战时转产", "span": "L992", "quote": "As dwindling metal supplies forced the military to look to alternate materials, Maruni Mokkō, a manufacturer of Western-style wooden furniture in Hiroshima prefecture, used personal connections and existing technical skills to gain contracts for wooden torpedo casings, fuel tanks and aeroplane wings.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "战后 DH 家具畅销", "span": "L1179", "quote": "A variant on the dh card table and chairs, for example, became a strong seller for Maruni Mokkō, the furniture manufacturer in the mountains outside Hiroshima that had made wooden parts for military aircraft during the war.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "1970 年代产品线", "span": "L1796", "quote": "Product planners and designers at the high-end furniture manufacturer Maruni Mokkō presented both cheery painted furniture and heavier, more formal European styles constructed with Southeast Asian hardwoods, sold through established department stores such as Mitsukoshi and Takashimaya.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dependent-houses",
+      "title_zh": "占领军「Dependent Houses」住宅计划",
+      "name_en": "Dependent Houses (DH) programme",
+      "type": "event",
+      "sub_type": "other",
+      "aliases": ["Dependent Houses", "DH programme", "依赖住宅计划"],
+      "location": "日本",
+      "description_zh": "1946 年 1 月由 SCAP 指示日本政府为已婚占领军军官设计、建造并配家具的 20,000 户住宅计划。日方建筑师团队设计，iari 设计 38 件美式木家具，成为日本小厂学习标准化与量产的契机。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1946 年 1 月"},
+        {"field": "数量", "value": "20,000 户"},
+        {"field": "面积", "value": "80–150 平方米"},
+        {"field": "设计", "value": "日本建筑师团队，Krusé 少校指导"},
+        {"field": "家具", "value": "iari 设计 38 件美式木家具"},
+        {"field": "意义", "value": "标准化、量产与美式家具的实训"}
+      ],
+      "context": "第三章把 DH 视为占领期设计延续战时组织方式、并把美国式标准化引入日本家具业的典型；作者引 Noguchi Toshirō 称其为日本量产家具的「母亲」之一。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源对其时间、数量、面积、设计与家具配置、产业意义有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1946 年指示与数量", "span": "L1157", "quote": "In January 1946, at the height of the domestic housing crisis, scap authorities directed the Japanese government to design, build and furnish 20,000 houses for married Occupation oficers.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "iari 家具", "span": "L1157", "quote": "A team from the iari designed the houses’ furnishings: 38 pieces of simple, American-style wooden furniture.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "标准化意义", "span": "L1179", "quote": "Ultimately, however, the dh contracts would be credited with familiarizing even small manufacturers with the standardization, rationalization of production methods and simple products idealized by pre-war modernists and legislated by the wartime government.", "scope": "interpretive_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "从业者回忆", "span": "L1175", "quote": "While the furniture was meant for temporary use by the occupying forces, its style was contemporary, its build durable and it made a great impact on the manufacturing industry, so it should be commemorated by our nation’s furniture and manufacturing industries.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kuwasawa-design-school",
+      "title_zh": "桑泽设计研究所",
+      "name_en": "Kuwasawa Design School (KDS)",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Kuwasawa Design School", "KDS", "Kuwasawa Dezain Kenkyūjo", "桑泽设计研究所"],
+      "location": "日本东京",
+      "description_zh": "战后由时装设计师桑泽洋子（Kuwasawa Yōko, 1910–1977）在东京创办的新型设计学校。凭其人脉开设工业设计、洋裁与时装设计夜校，并邀 Akashi Kazuo 等业界人物授课；以同时教授时装与产品、平面设计著称。",
+      "description_en": "",
+      "body": [
+        {"field": "创办者", "value": "Kuwasawa Yōko（桑泽洋子，1910–1977）"},
+        {"field": "地点", "value": "东京"},
+        {"field": "时期", "value": "战后"},
+        {"field": "课程", "value": "工业设计、洋裁、时装设计等夜校"},
+        {"field": "师资", "value": "桑泽洋子、Akashi Kazuo 等业界人物"},
+        {"field": "特点", "value": "时装与产品/平面设计并置"}
+      ],
+      "context": "第四章教育一节把 KDS 列为战后私立设计教育扩张与女性进入时装设计的通道，并以之对比文化服装学院式的专门学校路径。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其创办者、地点、课程、师资与办学特点有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "创办与课程", "span": "L1451", "quote": "Among well-networked programmes, fashion designer Kuwasawa Yōko’s (1910–1977) Kuwasawa Design School (Kuwasawa Dezain Kenkyūjo, kds), an entirely new post-war school in Tokyo with significant profile, drew on her personal and professional connections.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "夜校与师资", "span": "L1451", "quote": "kds ofered night courses in industrial design, dressmaking and fashion design and other disciplines, taught by Kuwasawa and other key industry figures, including Akashi Kazuo.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "与文服路径对比", "span": "L1451", "quote": "kds was unusual for ofering fashion design alongside product and graphic design; most fashion programmes in higher education operated as part of clothing-specific schools like the storied Bunka Fashion College (Bunka Fukusō Gakuin), or in the home economics faculties of women’s universities and junior colleges.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/tokyo", "note": "来源称该校为东京的战后新学校"}
+      ]
+    },
+    {
+      "slug": "bunka-fashion-college",
+      "title_zh": "文化服装学院",
+      "name_en": "Bunka Fashion College (Bunka Fukusō Gakuin)",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Bunka Fashion College", "Bunka Fukusō Gakuin", "文化服装学院"],
+      "location": "日本东京",
+      "description_zh": "东京的服装专门学校，战后西式服装教育的主要机构之一。通过邀请 Dior、Cardin 等巴黎设计师、举办设计比赛与出版《Sōen》杂志，把西式时装推广为产业与消费对象；培养出高田贤三、松田光弘、金子功等 DC 品牌设计师。",
+      "description_en": "",
+      "body": [
+        {"field": "地点", "value": "东京"},
+        {"field": "性质", "value": "服装专门学校"},
+        {"field": "出版", "value": "《Sōen》，1960 年发行 35 万份"},
+        {"field": "活动", "value": "巴黎设计师访问、设计比赛、时装杂志"},
+        {"field": "校友", "value": "高田贤三、松田光弘、金子功等 DC 品牌设计师"}
+      ],
+      "context": "第四章与第五章把文服视为战后女性时装教育、DC 品牌与大众时装媒体之间的枢纽。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其地点、性质、出版、活动与校友有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "时装教育与出版", "span": "L1562", "quote": "In addition to training women, schools like Bunka and Doremē publicized Western-style fashion as an industry and consumer item, by hosting visits from prominent Paris designers like Christian Dior and Pierre Cardin, launching design competitions and publishing fashion magazines.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "《Sōen》发行量", "span": "L1562–1564", "quote": "Sōen, published by Bunka, had a circulation of\n350,000 in 1960", "scope": "bibliographic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "校友与 DC 品牌", "span": "L1780", "quote": "Media attention to the dc brands also promoted fashion schools like Bunka Fashion College (Bunka Fukusō Gakuin), alma mater of Takada, Matsuda, Kaneko and many other dc brand designers.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/tokyo", "note": "来源称文服位于东京，与 Doremē 并列"}
+      ]
+    },
+    {
+      "slug": "jaac-disbandment-1970",
+      "title_zh": "日宣美解散",
+      "name_en": "Disbandment of the Japan Advertising Artists’ Club, 1970",
+      "type": "event",
+      "sub_type": "closure",
+      "aliases": ["JAAC disbandment", "日宣美解散", "Nissenbi disbandment"],
+      "location": "日本东京",
+      "description_zh": "1969 年 8 月学生闯入日宣美（JAAC）年度竞赛评审会，要求解散该组织；经十个月的反思与冲突，日宣美于 1970 年 6 月 30 日解散。",
+      "description_en": "",
+      "body": [
+        {"field": "起因", "value": "1969 年 8 月学生闯入年度竞赛评审会"},
+        {"field": "过程", "value": "十个月反思与冲突"},
+        {"field": "结果", "value": "1970 年 6 月 30 日解散"},
+        {"field": "组织", "value": "日本广告美术会（JAAC / Nissenbi）"}
+      ],
+      "context": "第五章把日宣美解散视为 1960 年代设计界对商业化、国家项目与专业组织脱离社会议题的集中爆发。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源对事件起因、过程、结果与组织有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1969 年学生抗议", "span": "L1731", "quote": "In August 1969, a group of students invaded a meeting of the jury for the Japan Advertising Artists’ Club (jaac) annual competition and demanded the end of the organization.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "1970 年解散", "span": "L1731", "quote": "On 30 June 1970, the jaac disbanded after ten months of reflection and conflict.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "批评内容", "span": "L1731", "quote": "The activists critique – which many jaac members subsequently went on the record to say they recognized – had been the club and its members’ lack of engagement with the pressing issues of the time.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "haryu-ichiro",
+      "title_zh": "针生一郎",
+      "name_en": "Haryū Ichirō",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Haryū Ichirō", "Haryu Ichiro", "针生一郎"],
+      "location": "日本",
+      "description_zh": "1925–2010 年的日本设计评论家，《Design Review》（Dezain hihyō）的主要撰稿人。批评设计在「社会改良」时代制造了与工业污染相连的「设计污染」，主张以超越此点作为后万博的起点。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1925–2010"},
+        {"field": "身份", "value": "设计评论家"},
+        {"field": "主要刊物", "value": "《Dezain hihyō》（Design Review）"},
+        {"field": "核心批评", "value": "「设计污染」与工业污染相连"},
+        {"field": "主张", "value": "后万博须重新定义设计价值体系"}
+      ],
+      "context": "第五章以针生代表 1970 年前后设计界对大阪万博、国家增长项目与设计共谋关系的批判性反思。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其生卒、身份、刊物、核心批评与主张有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "身份与设计污染", "span": "L1727", "quote": "Critic Haryū Ichirō (1925–2010), a frequent contributor to the journal Dezain hihyō (Design Review) noted that ‘design in the age of social improvement has single-mindedly created design pollution, connected with industrial pollution. How to overcome this will be the post-Expo departure point.’", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "价值体系重估", "span": "L1727", "quote": "If the significant contribution that design and designers had made to national economic growth also resulted in environmental pollution and measurable human sufering, then not only the post-war Japanese social, economic and political compact but designers, operating within it and for it, needed to reconsider and redefine their value system.", "scope": "interpretive_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "与 Design Review 的关系", "span": "L1729", "quote": "The journal Design Review, created and powered by a group of politically, socially active designers and critics like Awazu and Haryū, was part of this movement too.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "jagda",
+      "title_zh": "日本平面设计师协会",
+      "name_en": "Japan Graphic Designers Association (JAGDA)",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["JAGDA", "Japan Graphic Designers Association", "日本平面设计师协会"],
+      "location": "日本",
+      "description_zh": "1978 年由 705 名多为小型独立设计事务所业主或雇员的设计师创立。创办者希望它像工会一样集体争取客户待遇；首份调查也把作品出版与展览推广、材料团购、保险与法律咨询等实务支持列为主要需求。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1978"},
+        {"field": "创始成员", "value": "705 名设计师，多为小型独立事务所业主或雇员"},
+        {"field": "性质", "value": "行业协会，创办者期望兼具工会功能"},
+        {"field": "诉求", "value": "集体谈判、作品推广、材料团购、保险与法律咨询"},
+        {"field": "1990 年代", "value": "会员称印刷媒体预算每年下降 30%"}
+      ],
+      "context": "第五章把 JAGDA 视为 1970 年代设计工作扩大、但费用与知识产权条件恶化后，设计师自我组织的结果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成立年、创始人数、性质与诉求有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "1978 年成立", "span": "L1881", "quote": "In 1978, 705 designers, mostly owners or employees at small independent design ofices, became founding members of the Japan Graphic Designers Association (jagda).", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "工会式目标", "span": "L1881", "quote": "Its founders intended jagda to serve as a union, with a collective voice that could lobby for better treatment from clients.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "实务支持诉求", "span": "L1881", "quote": "Significantly, members also wanted highly practical support: information sharing about materials and jobs, joint purchasing of materials and printing to bring down costs for small firms, and insurance, mutual aid and legal consulting for freelancers especially.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "21-21-design-sight",
+      "title_zh": "21_21 DESIGN SIGHT 设计展馆",
+      "name_en": "21_21 DESIGN SIGHT",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": ["21_21 DESIGN SIGHT", "21_21"],
+      "location": "日本东京",
+      "description_zh": "2007 年在东京中城（Tokyo Midtown，前防卫省用地）开馆的设计展览空间，由三宅一生、深泽直人、佐藤卓与策展人川上典李子推动，三井不动产提供场地，成为平面、产品、时装与工艺设计的展演枢纽。",
+      "description_en": "",
+      "body": [
+        {"field": "开馆", "value": "2007"},
+        {"field": "地点", "value": "东京中城（前防卫省用地）"},
+        {"field": "推动者", "value": "三宅一生、深泽直人、佐藤卓、川上典李子"},
+        {"field": "开发商", "value": "三井不动产"},
+        {"field": "功能", "value": "设计展览与创意问题解决的公共平台"}
+      ],
+      "context": "尾声把 21_21 列为设计界为自身建立机构记忆与公共展演空间的努力之一，并提及 2012 年 TEMA HIMA 展。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其开馆年、地点、推动者、开发商与功能有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "2007 年开馆与地点", "span": "L2033", "quote": "opened in 2007 on the grounds of Tokyo Midtown, a new real estate development on the site of former Ministry of Defence grounds in central Tokyo.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "推动者与目的", "span": "L2033", "quote": "Miyake, Fukasawa, Satoh and design journalist and curator Kawakami Noriko wanted to secure a venue for promoting a wide range of design through exhibitions as a form of creative problem solving and cultural practice.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "开发商整合", "span": "L2033", "quote": "Developer Mitsui Fudōsan incorporated spaces for design organizations and universities as well as shops, creating an accessible but high-end hub for graphic, product, fashion and craft design.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/tokyo", "note": "来源称其位于东京中城，即东京中心的前防卫省用地"}
+      ]
+    },
+    {
+      "slug": "cool-japan",
+      "title_zh": "酷日本（Cool Japan）",
+      "name_en": "Cool Japan",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["Cool Japan", "クールジャパン", "酷日本"],
+      "location": "日本",
+      "description_zh": "2012 年由经济产业省采纳的出口促进倡议，主要关联动漫、漫画、J-pop 等流行文化的全球推广，也支持中小企业与地方工艺制造的海外参展与品牌化。",
+      "description_en": "",
+      "body": [
+        {"field": "采纳", "value": "2012"},
+        {"field": "机构", "value": "经济产业省（METI）"},
+        {"field": "主要对象", "value": "动漫、漫画、J-pop 等流行文化"},
+        {"field": "兼及", "value": "中小企业、地方工业与工艺制造"},
+        {"field": "手段", "value": "海外展会参与、区域产品品牌化"}
+      ],
+      "context": "尾声把 Cool Japan 视为国家层面以文化软实力推动经济振兴的设计促进政策的当代形态，并指出其与地方工艺、中小企业出口支持的交集。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其采纳年、机构、对象、兼及范围与手段有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "2012 年采纳与范围", "span": "L2045", "quote": "The Cool Japan initiative, adopted by the Ministry of Economy, Trade and Industry in 2012 to promote exports from small and medium-sized firms in Japan’s creative industries, was most closely linked with support for the global popularization of Japanese pop culture forms such as anime, manga and J-pop music, but also supported small-scale industrial and crafts manufacturing.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "资助案例", "span": "L2109", "quote": "‘365 Charming Everyday Things’, a project led by itochu fashion system co., Ltd., launched during Maison et Objet, Paris, 2012, selling local products as part of the Cool Japan initiative.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/design-policy", "note": "酷日本是国家以设计/文化促进出口与经济振兴的政策倡议"}
+      ]
+    },
+    {
+      "slug": "great-east-japan-disaster-2011",
+      "title_zh": "东日本大地震（3.11）",
+      "name_en": "Great East Japan Earthquake (3.11)",
+      "type": "event",
+      "sub_type": "natural_disaster",
+      "aliases": ["3.11", "Great Tōhoku Disaster", "东日本大地震", "Great East Japan Earthquake"],
+      "location": "日本东北",
+      "description_zh": "2011 年 3 月的地震、海啸与核电站事故，重创日本东北数百个村镇。许多设计师以无偿项目回应，包括与社区居民合作开发面向城市消费者的产品、举办东北产品展、在避难所志愿服务与清理瓦砾。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "2011 年 3 月"},
+        {"field": "范围", "value": "日本东北"},
+        {"field": "灾害", "value": "地震、海啸、核电站事故"},
+        {"field": "设计回应", "value": "无偿项目、产品开发、展览、志愿行动"},
+        {"field": "相关实践", "value": "社区设计；TEMA HIMA 展"}
+      ],
+      "context": "尾声把 3.11 视为社区设计与设计界社会参与的关键转折，也是全书当代叙事的落点之一；作者列举了从产品开发到清理瓦砾的多种无偿回应。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源对其时间、范围、灾害构成与设计界回应有实质陈述"},
+      "claims": [
+        {"source_id": "designing-modern-japan-2022", "field": "灾害与社区设计关联", "span": "L2043", "quote": "Komyuniti dezain would become particularly relevant after the nuclear power plant failure and tsunami of March 2011, known in Japan as ‘3.11’ or the Great Tōhoku Disaster, devastated hundreds of towns and villages across northeastern Japan.", "scope": "basic_fact"},
+        {"source_id": "designing-modern-japan-2022", "field": "设计师回应", "span": "L2043", "quote": "Many designers responded to 3.11 with pro bono initiatives, from working with local community members to design products for urban consumers and producing exhibitions showcasing Tohoku products to volunteering in disaster shelters and clearing rubble.", "scope": "source_claim"},
+        {"source_id": "designing-modern-japan-2022", "field": "TEMA HIMA 展", "span": "L2057", "quote": "The TEMA HIMA exhibition, oneof many design communityinitiatives in response to the 3.11 disaster, aimed to raisevisitor awareness of the craft expertise and artistry of manufacturers in the Tohoku region.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# 证据：tokyo-higher-industrial-school
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-tokyo-higher-industrial-school-001 | units/institution/tokyo-higher-industrial-school | 前身与成立 | designing-modern-japan-2022 | L505 | In 1890, he was appointed principal of the newly renamed Tokyo Industrial School (Tōkyō Kōgyō Gakkō), previously the Tokyo Industrial Workers’ School (Tōkyō Shokkō Gakkō), founded in 1881 to train industrial schoolteachers and factory foremen for imported mechanized industries. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-tokyo-higher-industrial-school-002 | units/institution/tokyo-higher-industrial-school | 设计课程 | designing-modern-japan-2022 | L519 | the newly elevated Tokyo Higher Industrial School, where the design curriculum began in 1897 within the Industrial Teacher Training Institute, before moving to the main school in 1899. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-tokyo-higher-industrial-school-003 | units/institution/tokyo-higher-industrial-school | 领导者与转向 | designing-modern-japan-2022 | L528 | Under the leadership of Hirayama Eizō, a senior figure in the Patent Bureau who had studied at the Kunstgewerbeschule in Vienna in 1874–7, its focus shifted from crafts design and interior decoration to design for ‘modern’ light manufacturing | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-tokyo-higher-industrial-school-004 | units/institution/tokyo-higher-industrial-school | 停招 | designing-modern-japan-2022 | L530 | The industrial design department stopped taking new students in 1914. | basic_fact | book_designing-modern-japan-2022 | — |

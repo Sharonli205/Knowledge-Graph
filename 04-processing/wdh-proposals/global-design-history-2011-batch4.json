@@ -1,0 +1,591 @@
+{
+  "batch": "global-design-history-2011-batch4",
+  "source_ids": ["global-design-history-2011"],
+  "items": [
+    {
+      "slug": "theodor-moeller",
+      "title_zh": "特奥多尔·默勒（Theodor Möller）",
+      "name_en": "Theodor Möller",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": ["Theodor Moeller", "Möller", "默勒"],
+      "location": "普鲁士",
+      "description_zh": "普鲁士商业部长，穆特修斯的上级。1903–1907 年工艺学校改革由他下令推行，他明确要培养面向现代消费经济的新一代工匠与建筑工人。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "普鲁士商业部长"},
+        {"field": "与穆特修斯的关系", "value": "穆特修斯的上级"},
+        {"field": "政策目标", "value": "培训服务于现代消费经济的新一代工匠与建筑工人"}
+      ],
+      "context": "ch8 Maciuika 把普鲁士商业与贸易部写成现代主义设计原则的意外赞助者，Möller 是这条政策链上的部长级推动者。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出其官职、与穆特修斯的上下级关系及改革培训目标"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "官职与上级关系", "span": "L1361", "quote": "The reforms fulfilled a mandate issued by Muthesius’s superior in the Prussian government, Commerce Minister Theodor Möller.", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "政策目标", "span": "L1361", "quote": "Minister Möller explicitly sought to train a new generation of artisans, building trades workers, and other members of Prussia’s traditional “old” Mittelstand for service to a modern consumer economy.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "leader_of", "target": "institution/prussian-ministry-of-commerce-and-trade", "note": "来源称其为普鲁士商业部长、穆特修斯的上级"}
+      ]
+    },
+    {
+      "slug": "cheap-and-bad",
+      "title_zh": "「廉价而劣质」（cheap and bad）",
+      "name_en": "cheap and bad",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["cheap and bad", "廉价而劣质"],
+      "location": "德国",
+      "description_zh": "19 世纪德国出口产品的恶名标签。1876 年费城百年博览会德国展区的一位政府报告员以此形容德国工艺品，普鲁士商业部的工艺学校改革部分即为洗刷这一名声。",
+      "description_en": "",
+      "body": [
+        {"field": "所指", "value": "德国出口工艺品的低质恶名"},
+        {"field": "出处", "value": "1876 年费城百年博览会德国展区的政府报告"},
+        {"field": "提出者", "value": "Franz Reauleaux"}
+      ],
+      "context": "ch8 以这句话说明普鲁士商业部推动设计改革的国际市场压力。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该短语的出处、提出者与政策语境"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "含义与出处", "span": "L1361", "quote": "At the same time, the Commerce Ministry sought to overhaul a nineteenth-century German reputation for exporting products that one government official, reporting from the German section of the Philadelphia Centennial Exhibition in 1876, had notoriously labeled “cheap and bad.”", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "提出者", "span": "L1413", "quote": "The famous phrase “cheap and bad” issued from the pen of Franz Reauleaux, a government reporter writing his Letters from Philadelphia as a detailed review of German applied arts goods at the Centennial Exhibition of 1876 in Philadelphia.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "prussian-design-school-reform-1903-1907",
+      "title_zh": "普鲁士工艺学校改革（1903–1907）",
+      "name_en": "Prussian Kunstgewerbe- und Handwerkerschulen reform, 1903–1907",
+      "type": "event",
+      "sub_type": "other",
+      "aliases": ["普鲁士工艺学校改革", "Kunstgewerbe- und Handwerkerschulen reform"],
+      "location": "普鲁士",
+      "description_zh": "普鲁士商业与贸易部在 1903–1907 年间对约三十余所艺术、工艺与行业学校的改革，把英国艺术与手工艺运动的价值观转化为国家学校的原工业设计技术，自亚琛到柯尼斯堡、弗伦斯堡到布雷斯劳推行。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1903–1907"},
+        {"field": "推动机构", "value": "普鲁士商业与贸易部"},
+        {"field": "对象", "value": "约三十余所艺术、工艺与行业学校"},
+        {"field": "主持者", "value": "赫尔曼·穆特修斯"}
+      ],
+      "context": "ch8 把这场学校改革视为普鲁士国家把现代主义设计原则制度化的核心手段。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出改革起止年、推动机构、学校数量与地理范围"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "时间与对象", "span": "L1359", "quote": "the Prussian Commerce Ministry institutionalized a veritable catalogue of modernist design doctrines between 1903 and 1907 through the reform of its top three dozen schools for arts, crafts, and trades, or Kunstgewerbe- und Handwerkerschulen.", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "改革内容与范围", "span": "L1361", "quote": "the Commerce Ministry’s reforms transmuted the values of the British Arts and Crafts movement into the techniques of proto-industrial design at state schools from Aachen in the west to Königsberg in the east, and from Flensburg by the North Sea to Breslau in Silesia.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "das-groessere-deutschland",
+      "title_zh": "《大德意志》（Das Grössere Deutschland，1914）",
+      "name_en": "Das Grössere Deutschland",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Greater Germany (1914)", "Das Grössere Deutschland", "《大德意志》"],
+      "location": "德国",
+      "description_zh": "恩斯特·耶克与保罗·罗尔巴赫 1914 年的宣传出版物，Maciuika 将其列为耶克为泛德意志全球扩张主张制作的系列出版物之一，英译书名作 Greater Germany (1914)。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Ernst Jäckh 与 Paul Rohrbach"},
+        {"field": "出版年", "value": "1914"},
+        {"field": "英译名", "value": "Greater Germany"},
+        {"field": "性质", "value": "泛德意志扩张宣传出版物"}
+      ],
+      "context": "ch8 把该书放在耶克、瑙曼与施特雷泽曼的帝国经济方案中，作为「柏林—巴格达」与「Pax Germanica」宣传的一部分。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出书名、两位作者、出版年与宣传性质"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "书名与出版年", "span": "L1395", "quote": "To promote this cause Jäckh produced such publications as Germany in the Near East Following the Balkan War (1913), Greater Germany (1914), The Rising Crescent: On the Path to German and Turkish Union (1915), and Werkbund and Mitteleuropa (1916).", "scope": "bibliographic_fact"},
+        {"source_id": "global-design-history-2011", "field": "作者与德文书名", "span": "L1451", "quote": "Ernst Jäckh and Paul Rohrbach, Das Grössere Deutschland", "scope": "bibliographic_fact"},
+        {"source_id": "global-design-history-2011", "field": "宣传定位", "span": "L1397", "quote": "Jäckh’s pre-war publications are just the furthest projection of a pan-German global economic and political power scenario that squared with the evolving policies of government and the lobbying efforts of Germany’s largest industrial associations between 1911 and 1914.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/ernst-jaeckh", "note": "来源在注释中记该书作者为 Ernst Jäckh 与 Paul Rohrbach"},
+        {"predicate": "has_subject", "target": "concept/weltpolitik", "note": "来源称该书属于泛德意志全球经济与政治权力方案的宣传"}
+      ]
+    },
+    {
+      "slug": "werkbund-cologne-lectures-1914",
+      "title_zh": "1914 年科隆制造联盟年会演讲",
+      "name_en": "Werkbund Cologne Congress Lectures, 1914",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": ["制造联盟 1914 年科隆演讲", "Werkbund Cologne lectures 1914"],
+      "location": "科隆",
+      "description_zh": "1914 年 7 月制造联盟科隆年会上的两场主题演讲：穆特修斯《制造联盟的未来工作》与瑙曼数日后的《制造联盟与世界 economy》。Maciuika 将其视为泛德意志全球经济权力方案的一部分。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1914-07"},
+        {"field": "地点", "value": "科隆"},
+        {"field": "演讲一", "value": "穆特修斯《制造联盟的未来工作》"},
+        {"field": "演讲二", "value": "瑙曼《制造联盟与世界 economy》"}
+      ],
+      "context": "ch8 把两场演讲与耶克的宣传出版物并置，说明制造联盟领导层的议程与德国政府的全球竞争政策高度吻合。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出演讲时间、地点、演讲者与两篇演讲标题"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "演讲者与标题", "span": "L1397", "quote": "They are also of a piece with Muthesius’ July 1914 lecture at the Werkbund’s annual congress in Cologne, “The Future Work of the Werkbund,” and with Naumann’s address a few days later, “The Werkbund and the World Economy.”", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "后续影响", "span": "L1397", "quote": "Barely six weeks after these speeches and the heated Werkbund debates that so came to dominate pre-World War I German design history, the outbreak of World War I and the general mobilization of German military forces eclipsed the Werkbund’s expansive program for commercial domination.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/weltpolitik", "note": "来源把两场演讲视为制造联盟全球商业扩张议程的一部分"}
+      ]
+    },
+    {
+      "slug": "paul-schulze-naumburg",
+      "title_zh": "保罗·舒尔策-瑙姆堡（Paul Schulze-Naumburg）",
+      "name_en": "Paul Schulze-Naumburg",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Paul Schulze-Naumburg", "舒尔策-瑙姆堡"],
+      "location": "德国",
+      "description_zh": "德国建筑师与文化政治人物，其领导的 Kampfbund 于 1933 年与德意志制造联盟合并。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师、Kampfbund 领导者"},
+        {"field": "相关事件", "value": "1933 年制造联盟与 Kampfbund 合并"}
+      ],
+      "context": "ch8 的 Paul Betts 回应文把 1933 年合并视为制造联盟寻求国家赞助、走向纳粹化的标志。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出其姓名、所属组织与 1933 年合并事件"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "所属组织", "span": "L1463", "quote": "Paul Schulze-Naumburg’s Kampfbund", "scope": "entity_identity_only"},
+        {"source_id": "global-design-history-2011", "field": "1933 年合并", "span": "L1463", "quote": "In the aftermath of the Depression and the Nazi takeover in 1933, the Werkbund began to seek more state patronage, and famously voted for a merger with Paul Schulze-Naumburg’s Kampfbund in 1933.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "leader_of", "target": "institution/kampfbund", "note": "来源以「Paul Schulze-Naumburg 的 Kampfbund」指称该组织"}
+      ]
+    },
+    {
+      "slug": "kampfbund",
+      "title_zh": "战斗同盟（Kampfbund）",
+      "name_en": "Kampfbund",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Kampfbund", "战斗同盟"],
+      "location": "德国",
+      "description_zh": "保罗·舒尔策-瑙姆堡领导的文化政治组织。1933 年纳粹夺权后，德意志制造联盟投票与其合并。",
+      "description_en": "",
+      "body": [
+        {"field": "领导者", "value": "Paul Schulze-Naumburg"},
+        {"field": "相关事件", "value": "1933 年与德意志制造联盟合并"},
+        {"field": "政治语境", "value": "纳粹夺权后制造联盟寻求国家赞助"}
+      ],
+      "context": "ch8 的回应文把该组织作为制造联盟在 1933 年转向国家赞助、被纳粹整合的端点。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出组织名、领导者与 1933 年合并事实"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "名称与领导者", "span": "L1463", "quote": "Paul Schulze-Naumburg’s Kampfbund", "scope": "entity_identity_only"},
+        {"source_id": "global-design-history-2011", "field": "合并", "span": "L1463", "quote": "the Werkbund began to seek more state patronage, and famously voted for a merger with Paul Schulze-Naumburg’s Kampfbund in 1933.", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "政治背景", "span": "L1463", "quote": "In the aftermath of the Depression and the Nazi takeover in 1933", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "led_by", "target": "person/paul-schulze-naumburg", "note": "来源以「Paul Schulze-Naumburg 的 Kampfbund」指称该组织"}
+      ]
+    },
+    {
+      "slug": "werkbund-kampfbund-merger-1933",
+      "title_zh": "制造联盟与战斗同盟 1933 年合并",
+      "name_en": "Werkbund–Kampfbund merger, 1933",
+      "type": "event",
+      "sub_type": "political_event",
+      "aliases": ["Werkbund-Kampfbund merger 1933", "1933 年制造联盟合并"],
+      "location": "德国",
+      "description_zh": "1933 年经济大萧条与纳粹夺权之后，德意志制造联盟寻求更多国家赞助，投票决定与保罗·舒尔策-瑙姆堡的 Kampfbund 合并。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1933"},
+        {"field": "背景", "value": "大萧条与纳粹夺权"},
+        {"field": "主体", "value": "德意志制造联盟与 Kampfbund"},
+        {"field": "方式", "value": "制造联盟投票决定合并"}
+      ],
+      "context": "ch8 的回应文以此说明制造联盟从魏玛时期的去国家化转向纳粹时期的国家赞助。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出合并年份、双方主体、背景与投票方式"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "背景与动机", "span": "L1463", "quote": "In the aftermath of the Depression and the Nazi takeover in 1933, the Werkbund began to seek more state patronage", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "合并决定", "span": "L1463", "quote": "and famously voted for a merger with Paul Schulze-Naumburg’s Kampfbund in 1933.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "postwar-deimperialization-of-design-history",
+      "title_zh": "战后设计史的去帝国化",
+      "name_en": "postwar de-imperialization of design history",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["去帝国化史学", "postwar de-imperialization"],
+      "location": "",
+      "description_zh": "Paul Betts 对制造联盟史学失忆的解释：魏玛时期把现代主义重新标注为国际性，使早先「国家化／帝国化」设计的努力被否定、压抑或遗忘；一战与二战战败后的政治变化与学科分隔同样是长期史学盲点的成因。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Paul Betts"},
+        {"field": "核心命题", "value": "现代主义的国际化重标注掩盖了设计的帝国化历史"},
+        {"field": "成因", "value": "魏玛去国家化、战败后的政治变化、学科分隔"}
+      ],
+      "context": "ch8 的回应文末段解释为何制造联盟与帝国主义的联系长期未被设计史与德国史重视。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该史学机制、政治成因与后果有明确论证"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "魏玛机制", "span": "L1465", "quote": "The broader Weimar effort to retag modernism as fundamentally international in orientation and spirit meant that earlier efforts to nationalize (or “imperialize”) design were dismissed, repressed or forgotten.", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "政治成因", "span": "L1465", "quote": "But the point is that the changed political developments after military defeat in World War I (and again in World War II) were as decisive as parochial disciplinarity in accounting for this longstanding historiographical blindspot.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ramananda-chatterjee",
+      "title_zh": "拉曼南达·查特吉（Ramananda Chatterjee）",
+      "name_en": "Ramananda Chatterjee",
+      "type": "person",
+      "sub_type": "publisher",
+      "aliases": ["Ramananda Chatterjee", "拉曼南达·查特吉"],
+      "location": "印度",
+      "description_zh": "1865–1943，加尔各答出版人，1907 年创办英文插图期刊《现代评论》，该刊鼓吹民族主义并获全国读者。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1865–1943"},
+        {"field": "身份", "value": "出版人"},
+        {"field": "创办刊物", "value": "《现代评论》（Modern Review，1907）"}
+      ],
+      "context": "ch9 在讨论印度印刷文化与民族主义报刊时，把查特吉的《现代评论》作为核心案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出其生卒、出版人身份、创办刊物与年代"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "生卒", "span": "L1513", "quote": "Ramananda Chatterjee (1865–1943)", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "出版活动", "span": "L1513", "quote": "published in Calcutta by Ramananda Chatterjee", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "刊物立场", "span": "L1513", "quote": "Modern Review, which appeared in English, promoted nationalist views", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "fred-taylor",
+      "title_zh": "弗雷德·泰勒（Fred Taylor）",
+      "name_en": "Fred Taylor",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Fred Taylor", "弗雷德·泰勒"],
+      "location": "英国",
+      "description_zh": "1875–1963，英国海报艺术家，曾为伦敦地铁与伦敦东北铁路（LNER）创作海报；1930 年代印度国家铁路对英旅游宣传中，与 Austin Cooper 等英国艺术家一同绘制印度风景海报。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1875–1963"},
+        {"field": "身份", "value": "英国海报艺术家"},
+        {"field": "代表委托", "value": "伦敦地铁、LNER、印度国家铁路旅游海报"}
+      ],
+      "context": "ch9 在讨论印度国家铁路面向英国游客的广告活动时，列出泰勒等英国海报艺术家。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出其生卒、国籍、身份与两类海报委托"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "生卒与履历", "span": "L1529", "quote": "The artists were all British and included Austin Cooper (1890–1964) and Fred Taylor (1875–1963), who had done posters for the London Underground and the London and Northeastern Railway (LNER).", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "印度铁路项目", "span": "L1529", "quote": "To encourage tourists from Britain to see India by rail, the Indian State Railways, a company owned and managed by the Raj, used exotic imagery in an extensive advertising campaign during the 1930s.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "navyug",
+      "title_zh": "《新黎明》（Navyug）",
+      "name_en": "Navyug",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": ["Navyug", "《新黎明》"],
+      "location": "印度",
+      "description_zh": "印度民族主义报刊。1913 年 D. G. Phalke 在《狮报》（Kesari）与 Navyug 接受一系列采访，谈印度新兴电影业的资本形成困难。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "印度报刊"},
+        {"field": "相关人物", "value": "D. G. Phalke"},
+        {"field": "相关内容", "value": "1913 年印度电影业资本形成访谈"}
+      ],
+      "context": "ch9 的 Pinney 回应文以帕尔克的访谈说明印度电影业与民族主义报刊及本土资本的关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出刊名、1913 年访谈与所谈主题"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "1913 年访谈", "span": "L1599", "quote": "he gave a series of interviews to the Maharastrian nationalist B. G. Tilak’s newspaper, Kesari, and to Navyug", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "访谈主题", "span": "L1599", "quote": "in which he addressed the difficulties of capital formation in the nascent Indian film industry.", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "资本细节", "span": "L1601", "quote": "In this same article he then documented how he initially raised Rs 25,000 which was used to lever the larger sum that he required to start making his first films.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/d-g-phalke", "note": "来源称 1913 年帕尔克在 Navyug 接受关于印度电影资本的系列访谈"}
+      ]
+    },
+    {
+      "slug": "william-blake",
+      "title_zh": "威廉·布莱克（William Blake）",
+      "name_en": "William Blake",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["William Blake", "威廉·布莱克"],
+      "location": "英国",
+      "description_zh": "英国诗人与艺术家。Pinney 引 Almeida 与 Gilpin 指出，布莱克在形成一种反对帝国的艺术时大量借用印度资源：威尔金斯 1785 年《薄伽梵歌》译本、穆尔《印度万神殿》影响其《耶路撒冷》，其《尼布甲尼撒》被比作印度苦行者。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国诗人、艺术家"},
+        {"field": "印度资源", "value": "Wilkins 1785 年《薄伽梵歌》译本；Moor《印度万神殿》"},
+        {"field": "相关作品", "value": "《尼布甲尼撒》《耶路撒冷》"}
+      ],
+      "context": "ch9 的 Pinney 回应文用布莱克说明印度美学对欧洲浪漫主义与反帝国艺术的影响。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、印度资源来源与具体作品有实质陈述"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "反帝国立场", "span": "L1593", "quote": "For the poet and artist William Blake, Reynolds’ neoclassicial aestheticism sustained the evil of empire.", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "印度资源", "span": "L1593", "quote": "In formulating an Art opposed to Empire, Blake drew heavily on Indian sources – Charles Wilkins’ 1785 translation of the Bhagavad-gita affected him greatly and an Indian aspiration seems to be at work in a number of his images", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "《耶路撒冷》", "span": "L1593", "quote": "Blake’s Jerusalem from c.1804–1820 is clearly iconographically indebted to Moor’s Hindu Pantheon", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "paisley-ornamentation",
+      "title_zh": "佩斯利纹样（Paisley ornamentation）",
+      "name_en": "Paisley ornamentation",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["Paisley ornamentation", "佩斯利纹", "Paisley pattern"],
+      "location": "",
+      "description_zh": "一种涡卷花纹。Pinney 以马修·迪格比·怀亚特在布伦内尔帕丁顿车站车棚上使用佩斯利纹样为例，说明 1851 年博览会对英国设计的复杂影响：纹样可能经莫卧儿时期英国草药书、克什米尔手织工与苏格兰机器生产回流。",
+      "description_en": "",
+      "body": [
+        {"field": "纹样类型", "value": "涡卷植物纹"},
+        {"field": "应用实例", "value": "帕丁顿车站车棚"},
+        {"field": "传播路径", "value": "莫卧儿时期英国草药书—克什米尔手织工—苏格兰机器生产—回流克什米尔"}
+      ],
+      "context": "ch9 的 Pinney 回应文以佩斯利纹样反驳英国/印度二元对立的简化叙事。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出纹样名称、应用实例与跨地域传播路径"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "应用实例", "span": "L1589", "quote": "Mathew Digby Wyatt’s (Secretary to the 1851 Exhibition, EIC Surveyor and assistant to Brunel) use of Paisley ornamentation of Brunel’s Paddington Station train shed", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "传播路径", "span": "L1589", "quote": "here motifs probably emanating from English herbals circulating in the Mughal period incorporated by ‘Kashmiri’ handloom weavers, subsequently inflected by Scottish machine production and looped back through Kashmir became a central feature of one of the new [as Ruskin put it] ‘cathedrals’ of the industrial age", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "bromide-print",
+      "title_zh": "溴化银照片印制（bromide print）",
+      "name_en": "bromide print",
+      "type": "procedure",
+      "sub_type": "photographic_process",
+      "aliases": ["bromide print", "溴化银印相", "postcard-size bromide prints"],
+      "location": "德累斯顿",
+      "description_zh": "一种摄影印制方式。S. S. Brijbasi 的图像最初在德累斯顿以明信片尺寸的溴化银照片形式复制，随后主导泛印度市场。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "摄影印制工艺"},
+        {"field": "产物", "value": "明信片尺寸照片"},
+        {"field": "印制地", "value": "德累斯顿"},
+        {"field": "使用机构", "value": "S. S. Brijbasi"}
+      ],
+      "context": "ch9 的 Pinney 回应文以 Brijbasi 的德累斯顿溴化银明信片说明印度视觉文化的全球流动。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出工艺名称、产物形态、印制地与使用机构"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "印制方式与流转", "span": "L1607", "quote": "Brijbasi’s images (which would soon come to dominate the pan-Indian market) were initially reproduced photographically in Dresden in the form of postcard-size bromide prints.", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "产物形态", "span": "L1607", "quote": "postcard-size bromide prints", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/s-s-brijbasi", "note": "来源称 Brijbasi 的图像最初以明信片尺寸溴化银照片在德累斯顿复制"}
+      ]
+    },
+    {
+      "slug": "pan-asian-anticolonialism",
+      "title_zh": "泛亚洲反殖民主义",
+      "name_en": "pan-Asian anti-colonialism",
+      "type": "concept",
+      "sub_type": "ideology",
+      "aliases": ["pan-Asian anti-colonialism", "泛亚洲反殖民主义"],
+      "location": "",
+      "description_zh": "Pinney 用以定位 Havell 的思想脉络：Havell 应与 Abanindranath Tagore 一起放在泛亚洲反殖民主义中理解；这一脉络把印度、英国与甘地连接起来，并影响甘地对乡村与手工生产的本质化。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Pinney（转述）"},
+        {"field": "相关人物", "value": "E. B. Havell、Abanindranath Tagore、Gandhi"},
+        {"field": "核心", "value": "跨亚洲的反殖民艺术与思想联合"}
+      ],
+      "context": "ch9 的 Pinney 回应文在讨论 Havell 与印度艺术教育时提出这一脉络。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该脉络的名称、相关人物与思想内容"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "定义与定位", "span": "L1595", "quote": "Havell, by the way, also needs to be situated closely (alongside Abanindranath Tagore) in relation to a pan-Asian anti-colonialism.", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "思想流动", "span": "L1595", "quote": "But this flow of ideas – triangulating India, Britain, and Gandhi in South Africa – would form the basis of a much more significant aesthetic ‘intervention’", "scope": "interpretive_claim"},
+        {"source_id": "global-design-history-2011", "field": "艺术教育脉络", "span": "L1595", "quote": "Lockwood Kipling and Coomaraswamy both articulated within the sphere of art pedagogy and aesthetic theory positions that prefigured Gandhi’s own essentialization of the village, of artisanal – as opposed to industrial – production, and of a political ethic rooted in a civilizational ‘craft’.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "qualitaetsarbeit",
+      "title_zh": "质量工作（Qualitätsarbeit）",
+      "name_en": "Qualitätsarbeit",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["Qualitätsarbeit", "quality work", "质量工作"],
+      "location": "德国",
+      "description_zh": "制造联盟所标举的德国「质量工作」概念。AEG 家电与布鲁克曼的银器被视为其典范，并被期待转化为全球分销的德国出口品。",
+      "description_en": "",
+      "body": [
+        {"field": "原文", "value": "Qualitätsarbeit"},
+        {"field": "英译", "value": "quality work"},
+        {"field": "提出语境", "value": "制造联盟与德国出口政策"},
+        {"field": "典型产品", "value": "AEG 家电、Bruckmann 银器与餐具"}
+      ],
+      "context": "ch8 把「质量工作」放在 Weltpolitik 与 Weltwirtschaft 的出口战略中，说明设计质量如何被赋予商业与国家竞争意义。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出术语原文、英译、典型产品与政策语境"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "术语与典型产品", "span": "L1385", "quote": "In this vision, AEG appliances by the artist-architect Peter Behrens, or silverware and flatware from the firm of Werkbund president Peter Bruckmann, would move from being Werkbund exemplars of German “quality work,” or Qualitätsarbeit, to becoming leading German export items for distribution on a global scale.", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "政策语境", "span": "L1385", "quote": "The shorthand for Germany’s aggressive expansion into world markets at this time was known as “Weltpolitik,” or global politics, to secure well-designed German products a place in the “Weltwirtschaft,” or world economy.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "work/aeg-electric-kettle", "note": "来源把 AEG 家电列为德国「质量工作」的制造联盟典范"}
+      ]
+    },
+    {
+      "slug": "pax-germanica",
+      "title_zh": "德意志和平（Pax Germanica）",
+      "name_en": "Pax Germanica",
+      "type": "concept",
+      "sub_type": "ideology",
+      "aliases": ["Pax Germanica", "德意志和平"],
+      "location": "德国",
+      "description_zh": "耶克宣传出版物所鼓吹的、以德国霸权取代英国「不列颠和平」（Pax Britannica）的全球秩序设想，与「柏林—巴格达」铁路及泛德意志贸易集团方案相连。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Ernst Jäckh（宣传语境）"},
+        {"field": "对立概念", "value": "Pax Britannica"},
+        {"field": "相关方案", "value": "柏林—巴格达铁路、德奥经济协会、泛德意志贸易集团"}
+      ],
+      "context": "ch8 把「Pax Germanica」列为耶克爱国宣传出版物中的核心口号，用以说明制造联盟的全球扩张想象。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该概念的名称、提出语境、对立概念与相关方案"},
+      "claims": [
+        {"source_id": "global-design-history-2011", "field": "核心口号", "span": "L1395", "quote": "Jäckh’s patriotic and boosterist propaganda publications detailed ambitions for challenging England’s “Pax Britannica” with an alternative “Pax Germanica.”", "scope": "source_claim"},
+        {"source_id": "global-design-history-2011", "field": "商业支持", "span": "L1395", "quote": "German commercial, banking, and industrial interests generally backed these types of measures", "scope": "basic_fact"},
+        {"source_id": "global-design-history-2011", "field": "战略设想", "span": "L1393", "quote": "Jäckh optimistically and perhaps naively assumed that a German challenge to the British Empire at two of its “sorest spots,” namely Egypt and India, could succeed without provoking war.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/ernst-jaeckh", "note": "来源称耶克的宣传出版物鼓吹以 Pax Germanica 取代 Pax Britannica"},
+        {"predicate": "part_of", "target": "concept/weltpolitik", "note": "来源把该设想列为德国世界政治与全球经济扩张方案的一部分"}
+      ]
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "person/hans-poelzig",
+      "fact": "波尔齐希 1919 年首次演讲题为「Werkbund Tasks」，呼吁现代建筑与设计摆脱沙文主义与商业机会主义，主张手工生产与独立设计师的道德完整性。",
+      "source_id": "global-design-history-2011",
+      "span": "L1463",
+      "quote": "The first Werkbund president during the Weimar Republic, Hans Poelzig, devoted his first speech in 1919 (“Werkbund Tasks”) to calling for modern architecture and design’s break from jingoism and commercial opportunism"
+    },
+    {
+      "target": "person/hermann-muthesius",
+      "fact": "穆特修斯 1914 年 7 月在制造联盟科隆年会发表演讲《制造联盟的未来工作》。",
+      "source_id": "global-design-history-2011",
+      "span": "L1397",
+      "quote": "Muthesius’ July 1914 lecture at the Werkbund’s annual congress in Cologne, “The Future Work of the Werkbund,”"
+    },
+    {
+      "target": "institution/tata-iron-and-steel-company",
+      "fact": "TISCO 虽不生产成品，却收购并发展多家生产钢制或含钢工业品的子公司；这些子公司表现参差，但钢铁厂的整体成功激励其他印度企业家考虑同等规模的企业。",
+      "source_id": "global-design-history-2011",
+      "span": "L1497",
+      "quote": "TISCO acquired and developed various subsidiaries that did produce industrial products made of steel or that included steel in their manufacture."
+    },
+    {
+      "target": "person/alfred-chatterton",
+      "fact": "Chatterton 的铝器项目刺激了以既有手艺为基础的新企业，其中包括一家以铬鞣法生产水桶、鞋与凉鞋的制革厂。",
+      "source_id": "global-design-history-2011",
+      "span": "L1493",
+      "quote": "including a tannery where water buckets, shoes and sandals were manufactured, using the industrial technique of chrome tanning."
+    },
+    {
+      "target": "person/john-lockwood-kipling",
+      "fact": "Pinney 称 Birdwood 通过影响洛克伍德·吉卜林，把罗斯金、莫里斯、吉卜林、库马拉斯瓦米与甘地连成一个复杂网络；吉卜林与库马拉斯瓦米在艺术教育与美学理论中预演了甘地对乡村与手工生产的本质化。",
+      "source_id": "global-design-history-2011",
+      "span": "L1595",
+      "quote": "Birdwood – largely through his influence on John Lockwood Kipling (father of Rudyard) – is part of a complex network which connects John Ruskin, William Morris, Kipling himself and the aesthetician Ananda K. Coomaraswamy to Gandhi."
+    },
+    {
+      "target": "person/george-birdwood",
+      "fact": "Pinney 称伯德伍德因拒绝承认印度能产生「fine art」而饱受诟病，但把他简单视为东方主义者会抹去其罗斯金式／莫里斯式怀旧的复杂性。",
+      "source_id": "global-design-history-2011",
+      "span": "L1595",
+      "quote": "George Birdwood is now much vilified for his refusal to concede that India was capable of producing ‘fine art’."
+    },
+    {
+      "target": "person/raja-ravi-varma",
+      "fact": "来源称拉维·瓦尔玛也许是第一位从商业美术中获利的印度画家。",
+      "source_id": "global-design-history-2011",
+      "span": "L1519",
+      "quote": "The artist Ravi Varma was perhaps the first Indian painter to earn money from commercial art"
+    },
+    {
+      "target": "work/kalyan-khajina-poster",
+      "fact": "《卡利安的珍宝》1924 年海报是最早印制的电影海报之一，也是最早脱离拉维·瓦尔马审美的海报之一；佩因特身兼导演与海报设计师，试图模仿孟买 J.J. 艺术学校的现实主义风格。",
+      "source_id": "global-design-history-2011",
+      "span": "L1533",
+      "quote": "One of the earliest printed film posters, and among the first to depart from the Ravi Varma aesthetic, was Baburao Painter’s Kalyan Khajina (The Treasures of Kalyan) of 1924."
+    },
+    {
+      "target": "institution/indian-state-railways",
+      "fact": "1930 年代印度国家铁路为吸引英国游客，使用异域图像展开大规模广告宣传；海报艺术家全为英国人，包括 Austin Cooper 与 Fred Taylor。",
+      "source_id": "global-design-history-2011",
+      "span": "L1529",
+      "quote": "To encourage tourists from Britain to see India by rail, the Indian State Railways, a company owned and managed by the Raj, used exotic imagery in an extensive advertising campaign during the 1930s."
+    },
+    {
+      "target": "institution/s-s-brijbasi",
+      "fact": "Brijbasi 的图像最初在德累斯顿以明信片尺寸的溴化银照片形式复制，随后主导泛印度市场。",
+      "source_id": "global-design-history-2011",
+      "span": "L1607",
+      "quote": "Brijbasi’s images (which would soon come to dominate the pan-Indian market) were initially reproduced photographically in Dresden in the form of postcard-size bromide prints."
+    },
+    {
+      "target": "person/d-g-phalke",
+      "fact": "1913 年帕尔克在提拉克的《狮报》与 Navyug 接受系列采访，谈印度新兴电影业的资本形成困难。",
+      "source_id": "global-design-history-2011",
+      "span": "L1599",
+      "quote": "he gave a series of interviews to the Maharastrian nationalist B. G. Tilak’s newspaper, Kesari, and to Navyug"
+    },
+    {
+      "target": "person/e-b-havell",
+      "fact": "Havell 是手工浪漫主义者，与莫里斯及艺术与手工艺运动同人一样反对工业化。",
+      "source_id": "global-design-history-2011",
+      "span": "L1487",
+      "quote": "Havell was a craft romantic who shared an antagonism to industrialization with William Morris and others in the Arts and Crafts movement."
+    },
+    {
+      "target": "institution/madras-school-of-art",
+      "fact": "1898 年 Chatterton 获政府补助，在马德拉斯艺术学校启动铝制家用容器的设计与生产项目。",
+      "source_id": "global-design-history-2011",
+      "span": "L1493",
+      "quote": "he began a program in 1898 at the Madras School of Art to design and manufacture household vessels of aluminum"
+    },
+    {
+      "target": "person/baburao-painter",
+      "fact": "佩因特（1890–1954）既是《卡利安的珍宝》的导演，也是其海报设计师，试图模仿孟买 J.J. 艺术学校的现实主义风格。",
+      "source_id": "global-design-history-2011",
+      "span": "L1533",
+      "quote": "Painter (1890–1954), who was the film’s director as well as the poster designer, sought to imitate the realistic style of Bombay’s J. J. School of Art"
+    },
+    {
+      "target": "publication/modern-review",
+      "fact": "印刷史家 B. S. Kesavan 估计 20 世纪初印度有 500 余种报刊；《现代评论》为其中之一，1907 年由 Ramananda Chatterjee 在加尔各答创办，英文、民族主义、全国读者，石版插图后改半色调。",
+      "source_id": "global-design-history-2011",
+      "span": "L1513",
+      "quote": "The printing historian B. S. Kesavan estimates that more than 500 newspapers and journals existed in India at the beginning of the 20th century."
+    },
+    {
+      "target": "procedure/chrome-tanning",
+      "fact": "马德拉斯艺术学校铝器项目刺激的制革厂用水桶、鞋与凉鞋生产，采用工业铬鞣技术。",
+      "source_id": "global-design-history-2011",
+      "span": "L1493",
+      "quote": "including a tannery where water buckets, shoes and sandals were manufactured, using the industrial technique of chrome tanning."
+    },
+    {
+      "target": "institution/calcutta-art-studio",
+      "fact": "该工作室在 19 世纪开创的印度印刷文化，到 1920–30 年代随 Brijbasi 等出版商的兴起而大幅扩展；1908 年 Kali 香烟日历海报即由该工作室制作。",
+      "source_id": "global-design-history-2011",
+      "span": "L1511",
+      "quote": "the print culture inaugurated by the Calcutta Art Studio, the Ravi Varma Studio, and other studios in the 19th century was greatly expanded"
+    }
+  ]
+}

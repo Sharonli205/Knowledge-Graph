@@ -1,0 +1,7 @@
+原始文件: /Users/sharon/Desktop/Vkhutemas 2/DA-05_CCA呼捷马斯原始照片全集_470件_逐件馆藏记录.pdf
+原文页码范围：p.1–p.20
+题名: CCA: Vkhutemas photograph collection (470 items)
+语言/参数: en / en / is_ocr=False
+拆分方式: 解析分段
+work_id: da-05-cca-vkhutemas-photos-470
+source-id: da-05-cca-vkhutemas-photos-470-part01

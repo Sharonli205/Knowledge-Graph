@@ -1,0 +1,47 @@
+---
+title: "基础课程（Basic Course）"
+name_en: "Basic Course"
+type: "procedure"
+sub_type: "teaching_method"
+sources:
+  - citation: "《4 VKhUTEMAS: THE HIGHER STATEARTISTIC AND TECHNICAL WORKSHOPS》，L195"
+    location: "L195"
+    doc_id: "lodder-russian-constructivism-1983-ch03"
+created: 2026-11-26
+updated:
+  - date: 2026-11-26
+    note: "从 Vkhutemas 解析成果蒸馏建卡（new-cards-vkhutemas-w2-v2）"
+aliases: ["Basic Course", "Osnovnoi kurs", "基础课程", "基础部"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: "莫斯科"
+---
+
+# 基础课程（Basic Course）
+
+## 描述
+
+VKhUTEMAS 第一年的共同艺术训练，被 Lodder 视为该校最重要的成就，也是 INKhUK 影响最清楚的体现。课程最初由五门绘画性学科组成，1922年前后重组为四门，1923年又归并为平面与色彩、体量与空间、空间与体量三个“集中点”（kontsentry），为学生提供客观的艺术词汇。
+
+**English:** The first-year common artistic training at VKhUTEMAS, regarded by Lodder as the school's major achievement and the clearest reflection of INKhUK's influence; reorganised into three kontsentry by 1923.
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| 机构 | VKhUTEMAS 基础部 |
+| 时长 | 初为一年，1923年延长为两年，1926年缩为一年，1929年缩为一学期 |
+| 结构 | 1923年后为平面与色彩、体量与空间、空间与体量三个集中点 |
+
+## 来源语境
+
+第四章以基础课程说明 VKhUTEMAS 如何把 INKhUK 的形式分析转化为面向“艺术家—构成师”的教学体系。
+
+## 关系
+
+**与institution**
+- `procedure_used_by`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）（vkhutemas）](../institution/vkhutemas.md)。来源称基础课程是 VKhUTEMAS 的教学制度与主要成就。
+

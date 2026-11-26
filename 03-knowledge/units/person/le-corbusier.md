@@ -1,0 +1,63 @@
+---
+title: "勒·柯布西耶（le-corbusier）"
+name_en: "le-corbusier"
+type: "person"
+sub_type: "architect"
+sources:
+  - citation: "《世界设计史》ch22"
+    location: "新精神和纯粹主义"
+    doc_id: "ch22"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["le-corbusier", "勒·柯布西耶"]
+status: active
+conflicts: []
+evidence_status: "partially_verified"
+confidence: "high"
+links: []
+location: ""
+---
+
+# 勒·柯布西耶
+
+## 描述
+
+原名查尔斯-爱德华·杰尼尔，瑞士人。1920年与奥泽方、德尔梅创办《新精神》，宣扬纯粹形式与机器美学；1923年出版《走向新建筑》，提出“住宅是居住的机器”；1925年博览会上展出“新精神馆”。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| born | 1887 |
+| died | 1965 |
+| role | 建筑师、理论家 |
+
+### 分章摘要
+
+**ch22**：原名查尔斯-爱德华·杰尼尔，瑞士人。1920年与奥泽方、德尔梅创办《新精神》，宣扬纯粹形式与机器美学；1923年出版《走向新建筑》，提出“住宅是居住的机器”；1925年博览会上展出“新精神馆”。
+
+## 来源语境
+
+- 《世界设计史》ch22，新精神和纯粹主义（`ch22`）
+
+## 关系
+
+**与building**
+- `created_by`（入）：[新精神馆](../building/pavillon-de-l-esprit-nouveau.md)。新精神馆由勒·柯布西耶设计
+
+**与concept**
+- `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。勒·柯布西耶在《走向新建筑》中坚持机器美学的论战
+
+**与institution**
+- `member_of`（出）：[现代艺术家联盟（UAM）](../institution/uam.md)。勒·柯布西耶为UAM创始成员之一
+
+**与publication**
+- `authored_by`（入）：[走向新建筑](../publication/vers-une-architecture.md)。《走向新建筑》为勒·柯布西耶1923年的著作
+- `authored_by`（入）：[今日装饰艺术](../publication/l-art-decoratif-d-aujourd-hui.md)。文集收录《新精神》过往论文，为勒·柯布西耶所著
+
+**与person**
+- `teacher_of`（入）：[查尔斯·拉波拉特尼](../person/charles-leplattenier.md)。勒·柯布西耶是其最著名的学生

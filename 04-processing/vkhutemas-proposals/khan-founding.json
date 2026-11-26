@@ -1,0 +1,2910 @@
+{
+  "batch": "khan-founding",
+  "source_ids": [
+    "vkhutemas-1995-khan-magomedov-ch01"
+  ],
+  "items": [
+    {
+      "slug": "vkhutein",
+      "title_zh": "高等艺术工艺学院（Vkhutein）",
+      "name_en": "Vkhutein",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "ВХУТЕИН",
+        "Vkhutein"
+      ],
+      "location": "苏联",
+      "description_zh": "1927年秋由莫斯科高等艺术暨技术学院（VKhUTEMAS）改名而来的高等艺术工艺学校，延续至1930年。1927年首批三名木工系毕业生获“艺术家-工程师”称号；1929年金工系首批毕业8人。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "前身",
+          "value": "莫斯科高等艺术暨技术学院（VKhUTEMAS）"
+        },
+        {
+          "field": "存续",
+          "value": "1927年秋—1930年"
+        },
+        {
+          "field": "首批设计毕业生",
+          "value": "1927年，木工系3人，获“艺术家-工程师”称号"
+        }
+      ],
+      "context": "本来源在叙述1926年后诺维茨基治下的办学路线与设计教育成果时，使用ВХУТЕИН一名。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其改名、毕业与撤销有明确陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "名称沿革",
+          "span": "L2555",
+          "quote": "ВХУТЕМАС (с осени 1927 года ВХУТЕИН)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "首批设计毕业生",
+          "span": "L2637",
+          "quote": "В 1927 году получают первые дипломы молодые советские дизайнеры -- три выпускника Дерфака",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "关闭",
+          "span": "L1343",
+          "quote": "ВХУТЕ- ИНа в 1930 г.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "首批金工毕业",
+          "span": "L2695",
+          "quote": "на отделении по обработке металла (бывший Метфак) состоялся лишь в 1929 году",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "successor_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称VKhUTEMAS自1927年秋起改称VKhUTEIN"
+        }
+      ]
+    },
+    {
+      "slug": "stroganov-school",
+      "title_zh": "斯特罗加诺夫工艺美术学校",
+      "name_en": "Stroganov School of Art and Industry",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Строгановское художественно-промышленное училище",
+        "Строгановское училище",
+        "Stroganov School"
+      ],
+      "location": "莫斯科",
+      "description_zh": "近百年为艺术工业培养专家的工艺美术学校，学制八年，设公共科目、艺术科目、构图与工坊训练。其金属工艺等工坊的设备、材料、匠人由第一自由国家艺术工作室继承，后成为VKhUTEMAS生产系的基础。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "为艺术工业培养专家的工艺美术学校"
+        },
+        {
+          "field": "学制",
+          "value": "八年"
+        },
+        {
+          "field": "遗产",
+          "value": "工坊与师资转入第一自由国家艺术工作室，后入VKhUTEMAS"
+        }
+      ],
+      "context": "本来源把该校视为VKhUTEMAS生产系的前史与物质基础，同时批评其“风格化”教学。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其学制、教学与工坊继承有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "办学历史",
+          "span": "L306",
+          "quote": "Училище на протяжении почти ста лет готовило специалистов для художественной промышленности.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学制",
+          "span": "L310",
+          "quote": "Полная программа обучения была рассчитана на восемь лет.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "与VKhUTEMAS的关系",
+          "span": "L316",
+          "quote": "именно Строгановское училище стало базой развития основных производственных факультетов ВХУТЕМАСа",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "工坊继承",
+          "span": "L322",
+          "quote": "в наследство от Строгановского училища Первым ГСхМ, а затем и ВХУТЕМАСу",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "predecessor_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称该校1918年改组为第一自由国家艺术工作室"
+        }
+      ]
+    },
+    {
+      "slug": "muzhvz",
+      "title_zh": "莫斯科绘画雕塑建筑学校",
+      "name_en": "Moscow School of Painting, Sculpture and Architecture",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Московское училище живописи, ваяния и зодчества",
+        "МУЖВЗ",
+        "MUZhVZ"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1832年由写生班发展而来的莫斯科艺术学校，设四年制普通教育分部与四至六年的绘画、雕塑、建筑专业分部。1917年3月27日被临时政府承认为高等学校；其绘画、雕塑、建筑系构成VKhUTEMAS同名系的基础。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "起源",
+          "value": "1832年建立的写生班（Натурный класс）"
+        },
+        {
+          "field": "学制",
+          "value": "普通教育4年；绘画、雕塑4年；建筑6年"
+        },
+        {
+          "field": "1917年地位",
+          "value": "被临时政府承认为高等学校"
+        }
+      ],
+      "context": "本来源把该校与斯特罗加诺夫学校并列为VKhUTEMAS的两大前身。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其起源、学制、地位与院系继承有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "起源",
+          "span": "L326",
+          "quote": "возникшего в 1832 году Натурного класса",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "1917年地位",
+          "span": "L442",
+          "quote": "Мужвз было признано Временным правительством вы- сшим учебным заведением",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "院系继承",
+          "span": "L326",
+          "quote": "Живописный, Скульптурный и Архитектурный факультеты ВХУТЕМАСа сформировались в основном на базе",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "predecessor_of",
+          "target": "institution/second-gskhm",
+          "note": "来源称该校1918年改组为第二自由国家艺术工作室"
+        }
+      ]
+    },
+    {
+      "slug": "first-gskhm",
+      "title_zh": "第一自由国家艺术工作室",
+      "name_en": "First Free State Art Workshops",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Первые Свободные государственные художественные мастерские",
+        "Первые ГСхМ",
+        "First GSKhM"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1918年9月5日由斯特罗加诺夫工艺美术学校改组而成的艺术学校。凡年满16岁者均可入学，无须学历证明，全年招生；学生按艺术流派分组并选举导师。1918—1920年间成为新艺术流派与团体的形成中心。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1918年9月5日，由斯特罗加诺夫学校改组"
+        },
+        {
+          "field": "入学",
+          "value": "年满16岁、无须学历证明、全年招生"
+        },
+        {
+          "field": "教学组织",
+          "value": "按流派分设绘画工坊，学生分组并选举导师"
+        }
+      ],
+      "context": "本来源以该校说明1918年第一次改革的实际运作及其与VKhUTEMAS的连续性。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成立、招生、导师选举与流派作用有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "成立",
+          "span": "L518",
+          "quote": "преобразованы соответственно в Первые и Вторые Свободные государственные художественные мастерские",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "入学条件",
+          "span": "L522",
+          "quote": "все желаю- щие, достигшие 16 лет",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "导师选举",
+          "span": "L524",
+          "quote": "Если в организовавшейся группе не менее 20 человек, то она самостоятельно выбирает себе руководителя.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "历史作用",
+          "span": "L657",
+          "quote": "В 1918--1920 годы и Первые ГСхМ стали центром формирования новых творческих течений и группировок",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "successor_of",
+          "target": "institution/stroganov-school",
+          "note": "来源称斯特罗加诺夫学校改组为第一自由国家艺术工作室"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称第一、第二工作室合并后改组为VKhUTEMAS"
+        }
+      ]
+    },
+    {
+      "slug": "second-gskhm",
+      "title_zh": "第二自由国家艺术工作室",
+      "name_en": "Second Free State Art Workshops",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Вторые Свободные государственные художественные мастерские",
+        "Вторые ГСхМ",
+        "Second GSKhM"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1918年9月5日由莫斯科绘画雕塑建筑学校改组而成的艺术学校。1918年12月13日正式开幕，卢那察尔斯基出席致辞。保留旧结构，导师选举中流派斗争激烈，纳尔科姆普罗斯曾调整结果以保障左翼代表。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1918年9月5日，由莫斯科绘画雕塑建筑学校改组"
+        },
+        {
+          "field": "正式开幕",
+          "value": "1918年12月13日，卢那察尔斯基致辞"
+        },
+        {
+          "field": "导师选举",
+          "value": "各流派竞争激烈，纳尔科姆普罗斯修正结果"
+        }
+      ],
+      "context": "本来源以该校说明1918年改革在莫斯科绘画雕塑建筑学校一侧的复杂实施。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成立、开幕与导师选举有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "成立",
+          "span": "L518",
+          "quote": "преобразованы соответственно в Первые и Вторые Свободные государственные художественные мастерские",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "正式开幕",
+          "span": "L596",
+          "quote": "Официальное открытие ГСхМ состоялось в декабре 1918 года",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "导师选举",
+          "span": "L594",
+          "quote": "вынужден был скорректировать окончательный состав руководителей мастерских Вторых ГСхМ",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "successor_of",
+          "target": "institution/muzhvz",
+          "note": "来源称莫斯科绘画雕塑建筑学校改组为第二自由国家艺术工作室"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称第一、第二工作室合并后改组为VKhUTEMAS"
+        }
+      ]
+    },
+    {
+      "slug": "obmas",
+      "title_zh": "联合左翼工作室（Обмас）",
+      "name_en": "United Left Workshops (Obmas)",
+      "type": "institution",
+      "sub_type": "studio",
+      "aliases": [
+        "Объединенные левые мастерские",
+        "Обмас",
+        "Obmas"
+      ],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS建筑系内的左翼工作室联合体，实际取得自治分部地位并设有自己的科目委员会。学生在拉多夫斯基、多库恰耶夫、克林斯基等同一批教师指导下修完全部专业课程，是“空间”课程与构成主义进入建筑系的基地。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "所属",
+          "value": "VKhUTEMAS建筑系"
+        },
+        {
+          "field": "地位",
+          "value": "实际为自治分部，设自己的科目委员会"
+        },
+        {
+          "field": "核心教师",
+          "value": "拉多夫斯基、多库恰耶夫、克林斯基"
+        }
+      ],
+      "context": "本来源把Обмас视为青年教授在建筑系唯一完整实现“客观方法”教学的地方。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其自治地位、师资与教学完整性有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "地位",
+          "span": "L1353",
+          "quote": "фактически получили статус самостоятельного отделения",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "师资",
+          "span": "L1353",
+          "quote": "под руководством одних и тех же преподавателей (Н. Ладовский, Н. Докучаев, В. Кринский)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "构成主义传播",
+          "span": "L1643",
+          "quote": "мастерские Н. Ладовского и Н. Докучаева, созданные на базе Обмаса",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称Обмас是建筑系内的自治分部"
+        }
+      ]
+    },
+    {
+      "slug": "rabfak-iskusstv",
+      "title_zh": "艺术工人系（Рабфак искусств）",
+      "name_en": "Rabfak of Arts",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Рабфак искусств",
+        "Рабочий факультет искусств",
+        "Rabfak Iskusstv"
+      ],
+      "location": "莫斯科",
+      "description_zh": "四年制艺术工人预科，为缺乏普通教育与艺术准备的学生提供预备培训。其建立后，VKhUTEMAS于1923年4月废除了预备考试部（ИПО）。巴比切夫自1925年起任其造型艺术部主任。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "四年制工人预科"
+        },
+        {
+          "field": "作用",
+          "value": "替代ИПО，承担普通教育与艺术预备培训"
+        },
+        {
+          "field": "负责人",
+          "value": "巴比切夫自1925年任造型艺术部主任"
+        }
+      ],
+      "context": "本来源在说明VKhUTEMAS生源准备不足及ИПО被撤销时提到该机构。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其学制、替代ИПО及负责人有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学制",
+          "span": "L1946",
+          "quote": "Рабочего факультета) искусств с четырехгодичным сроком обучения",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "替代ИПО",
+          "span": "L1946",
+          "quote": "в апреле 1923 года ликвидировать ИПО",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "负责人",
+          "span": "L296",
+          "quote": "на Рабфаке Искусств (1921-1930гг.), где с 1925г. был заведующим Отделением ИЗО",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称该艺术工人系在VKhUTEMAS内承担预备培训"
+        }
+      ]
+    },
+    {
+      "slug": "basic-division",
+      "title_zh": "基础部（Основное отделение）",
+      "name_en": "Basic Division (Osnovnoye otdeleniye)",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Основное отделение",
+        "Основной факультет",
+        "Basic Division"
+      ],
+      "location": "苏联",
+      "description_zh": "1920年12月由各系公共分部改名而来的教学单位，1922—1923学年取得系级地位。所有学生必修两年，课程分为平面-色彩、体积-空间、空间-体积三个集中（后另设图形集中）；以“客观方法”的预科课程取代或并列于传统绘画、素描、雕塑。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1920年12月由公共分部改名"
+        },
+        {
+          "field": "升格",
+          "value": "1922—1923学年成为系"
+        },
+        {
+          "field": "学制",
+          "value": "全体学生必修两年"
+        },
+        {
+          "field": "课程结构",
+          "value": "平面-色彩、体积-空间、空间-体积三集中，后加图形集中"
+        }
+      ],
+      "context": "本来源把基础部视为VKhUTEMAS教学结构的凝结核心，并详述其课程与争议。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成立、升格、学制与课程结构有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "成立",
+          "span": "L1153",
+          "quote": "в декабре 1920 года переиме- новали в Основные отделения",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "升格",
+          "span": "L1211",
+          "quote": "получило статус факультета.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学制",
+          "span": "L1956",
+          "quote": "обязательное для всех двухгодичное Основное отделение",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "课程替代",
+          "span": "L1207",
+          "quote": "Живопись заменялась или сосуществовала с дисциплиной «Цвет»",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称基础部是VKhUTEMAS的系级教学单位"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/propaedeutic-disciplines",
+          "note": "来源称基础部以跨系预科课程为全体学生必修"
+        }
+      ]
+    },
+    {
+      "slug": "dermetfak",
+      "title_zh": "木金加工系（Дерметфак）",
+      "name_en": "Dermetfak (Woodworking and Metalworking Faculty)",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Дерметфак",
+        "Dermetfak"
+      ],
+      "location": "苏联",
+      "description_zh": "1926年秋由金属加工系与木工系合并而成的VKhUTEMAS/VKhUTEIN系。保留按材料划分的两个分部；罗琴科（金属）与利西茨基（木）主持“艺术设计”，克卢齐斯授“色彩”、拉姆佐夫授“空间”。是首批职业设计师的培养中心，1929年金工分部首批毕业8人。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1926年秋，由Метфак与Дерфак合并"
+        },
+        {
+          "field": "结构",
+          "value": "保留金属、木材两个分部"
+        },
+        {
+          "field": "主要教师",
+          "value": "罗琴科、利西茨基、克卢齐斯、拉姆佐夫"
+        },
+        {
+          "field": "首批毕业",
+          "value": "1929年金工分部8人"
+        }
+      ],
+      "context": "本来源把Дерметфак视为苏联设计学校形成的关键场所，并分析其专业名称与课程之争。",
+      "controversy": "来源记录了“艺术家-工艺师”与“艺术家-构造师”两种专业方向及艺术/工程课程比例的争论。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其合并、结构、师资与毕业有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "成立",
+          "span": "L2657",
+          "quote": "Осенью 1926 года Метфаки Дерфак были объединены в один факультет Дерметфак",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "专业设置",
+          "span": "L2685",
+          "quote": "предмет -- «Художественное проектирование» -- на отделении по обработке металла вел А. Родченко",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "预科教师",
+          "span": "L2685",
+          "quote": "Г. Клуцис («Цвет») и архи- тектор И. Ламцов («Пространство»)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "首批毕业",
+          "span": "L2695",
+          "quote": "на отделении по обработке металла (бывший Метфак) состоялся лишь в 1929 году",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称Дерметфак是VKhUTEMAS的系"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/artistic-construction",
+          "note": "来源称该系以艺术构造为主导专业方向"
+        }
+      ]
+    },
+    {
+      "slug": "art-production-subdepartment",
+      "title_zh": "艺术生产分部（ИЗО艺术生产科）",
+      "name_en": "Art-Production Subdepartment (IZO, Narkompros)",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Художественно-производственный подотдел",
+        "подотдел художественной промышленности"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1918年秋在莫斯科成立、隶属纳尔科姆普罗斯造型艺术部（ИЗО）的行政机构。罗扎诺娃领导，罗琴科任副手，罗扎诺娃去世后由阿韦林采夫接任。工作分两项：组织艺术生产学校-工坊与组织生产工坊；1919年10月在其基础上成立艺术工业委员会。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1918年秋，莫斯科"
+        },
+        {
+          "field": "隶属",
+          "value": "纳尔科姆普罗斯造型艺术部（ИЗО）"
+        },
+        {
+          "field": "领导",
+          "value": "罗扎诺娃，副手罗琴科；后为阿韦林采夫"
+        },
+        {
+          "field": "任务",
+          "value": "组织艺术生产学校-工坊与生产工坊"
+        }
+      ],
+      "context": "本来源用它说明VKhUTEMAS创建前艺术与生产结合的组织准备。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成立、隶属、领导与任务有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "成立",
+          "span": "L783",
+          "quote": "Осенью 1918 года в Москве был организован Художественно- производственный подотдел отдела Изо Наркомпроса",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "领导",
+          "span": "L783",
+          "quote": "который возглавила О. Розанова (заместитель А. Родченко)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "任务",
+          "span": "L783",
+          "quote": "2) организация производственных мастерских",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/narkompros-izo",
+          "note": "来源称该分部隶属纳尔科姆普罗斯造型艺术部"
+        }
+      ]
+    },
+    {
+      "slug": "nikolai-ladovsky",
+      "title_zh": "尼古拉·拉多夫斯基",
+      "name_en": "Nikolai Ladovsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Н. А. Ладовский",
+        "Николай Александрович Ладовский"
+      ],
+      "location": "苏联",
+      "description_zh": "建筑师，1917年毕业于莫斯科绘画雕塑建筑学校。1920—1930年任VKhUTEMAS建筑系教师，Живскульптарх与INKhUK成员，ASNOVA与ARU的创建者和领导者。在Обмас推行独特的初步教学法和“空间”课程，并主持INKhUK教育组。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1881–1941"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、VKhUTEMAS建筑系教师"
+        },
+        {
+          "field": "组织",
+          "value": "Живскульптарх、INKhUK成员；ASNOVA、ARU创建者与领导者"
+        }
+      ],
+      "context": "本来源把拉多夫斯基视为建筑系“客观方法”与空间课程的核心人物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其学历、教职、组织与教学法有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L1415",
+          "quote": "Закончил МУЖВЗ в 1917 г.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L1415",
+          "quote": "Преподавал на Архитек- турном факультете ВХУТЕМАСа (1920-1930 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L1415",
+          "quote": "создатель и руководитель АСНОВАи АРУ",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教学影响",
+          "span": "L1868",
+          "quote": "преподалась по методике Ладовского и его учениками",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1920—1930年任教于建筑系"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/inkhuk",
+          "note": "来源称其为INKhUK成员并主持教育组"
+        }
+      ]
+    },
+    {
+      "slug": "vladimir-krinsky",
+      "title_zh": "弗拉基米尔·克林斯基",
+      "name_en": "Vladimir Krinsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "В. Ф. Кринский",
+        "Владимир Федорович Кринский"
+      ],
+      "location": "苏联",
+      "description_zh": "建筑师，1910—1917年就读彼得堡艺术学院。1920—1930年在VKhUTEMAS建筑系教授建筑设计与基础部“空间”课程，Живскульптарх、INKhUK、ASNOVA成员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1890–1971"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、VKhUTEMAS建筑系教师"
+        },
+        {
+          "field": "组织",
+          "value": "Живскульптарх、INKhUK、ASNOVA成员"
+        }
+      ],
+      "context": "本来源在叙述建筑系空间课程与Обмас师资时列出克林斯基。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其学历、教职与组织身份有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L1193",
+          "quote": "Учился в Академии художеств в Петербурге(1910- 1917гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L1193",
+          "quote": "дисциплину «Пространство» на Основном отделении ВХУТЕМАСа (1920 - 1930гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L1193",
+          "quote": "Член Живскультарха, ИHХУКаиАСНОВА.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1920—1930年任教于建筑系"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/inkhuk",
+          "note": "来源称其为INKhUK成员"
+        }
+      ]
+    },
+    {
+      "slug": "nikolai-dokuchaev",
+      "title_zh": "尼古拉·多库恰耶夫",
+      "name_en": "Nikolai Dokuchaev",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Н. В. Докучаев",
+        "Николай Васильевич Докучаев"
+      ],
+      "location": "苏联",
+      "description_zh": "建筑师，1916年毕业于莫斯科绘画雕塑建筑学校，1917年毕业于彼得堡艺术学院。1920—1930年任VKhUTEMAS建筑系教师，INKhUK与ASNOVA成员；1923年起任法沃尔斯基治下的教务副校长，并与拉多夫斯基、克林斯基共同教授“空间”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1891–1944"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、VKhUTEMAS建筑系教师"
+        },
+        {
+          "field": "行政职务",
+          "value": "1923年起任教务副校长"
+        },
+        {
+          "field": "组织",
+          "value": "INKhUK、ASNOVA成员"
+        }
+      ],
+      "context": "本来源在Обмас、空间课程与法沃尔斯基改组部分多次提到多库恰耶夫。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其学历、教职、行政职务与组织身份有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L731",
+          "quote": "В 1916 г. окончил МУЖВ3 и в 1917 г. Академию художеств в Петербурге.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L731",
+          "quote": "Архитектурном факультете ВХУТЕМАСа(1920- 1930 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L731",
+          "quote": "ЧленИНХУКаиАСНОВА.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "行政职务",
+          "span": "L1924",
+          "quote": "проректором по учебной части при нем сначала был инженер А. Лолейт, а затем архитектор Н. Докучаев",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1920—1930年任教于建筑系"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/inkhuk",
+          "note": "来源称其为INKhUK成员"
+        }
+      ]
+    },
+    {
+      "slug": "alexei-babichev",
+      "title_zh": "阿列克谢·巴比切夫",
+      "name_en": "Alexei Babichev",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "А. В. Бабичев",
+        "Алексей Васильевич Бабичев"
+      ],
+      "location": "苏联",
+      "description_zh": "雕塑家。1904—1905年在杜金与尤翁私人工作室学习，1907—1912年就读莫斯科绘画雕塑建筑学校绘画部后转雕塑部；1913—1914年游历欧洲，在巴黎随布德尔进修。1918—1920年任教第一自由国家艺术工作室，1920—1924年任VKhUTEMAS雕塑系教师，1921—1930年在艺术工人系，1925年起任造型艺术部主任；INKhUK、AKhRR成员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1887–1963"
+        },
+        {
+          "field": "身份",
+          "value": "雕塑家、教师"
+        },
+        {
+          "field": "教职",
+          "value": "第一GSKhM（1918—1920）、VKhUTEMAS雕塑系（1920—1924）、艺术工人系（1921—1930）"
+        },
+        {
+          "field": "组织",
+          "value": "INKhUK、AKhRR成员"
+        }
+      ],
+      "context": "本来源在叙述斯特罗加诺夫学校与雕塑系时附有巴比切夫的小传，并提到他签署1923年INKhUK报告。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、学历、教职与组织身份有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L296",
+          "quote": "В 1907-1912гг. учился в Мужв3 сначала на Живопис- ном, а затем на скульптурном отделении.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "进修",
+          "span": "L296",
+          "quote": "совершенство- вал мастерство у А.Бурделя",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L296",
+          "quote": "на Скульптурном факультете ВХУТЕМАСа (1920- 1924 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L296",
+          "quote": "ЧленИНХУКа, АХРР.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1920—1924年任教于雕塑系"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/inkhuk",
+          "note": "来源称其为INKhUK成员"
+        }
+      ]
+    },
+    {
+      "slug": "lev-bruni",
+      "title_zh": "列夫·布鲁尼",
+      "name_en": "Lev Bruni",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Л. А. Бруни",
+        "Лев Александрович Бруни"
+      ],
+      "location": "苏联",
+      "description_zh": "画家与版画家。曾就读彼得堡捷尼舍娃学校与艺术学院（1910—1911）、巴黎朱利安学院（1912）。1924—1930年在VKhUTEMAS基础部（素描）、印刷系（素描、水彩）及绘画系纪念性分部任教；艺术世界、МакОВЕЦ、四艺术协会成员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1894–1948"
+        },
+        {
+          "field": "身份",
+          "value": "画家、版画家、教师"
+        },
+        {
+          "field": "教职",
+          "value": "VKhUTEMAS基础部、印刷系、纪念性绘画分部（1924—1930）"
+        },
+        {
+          "field": "组织",
+          "value": "艺术世界、МакОВЕЦ、四艺术协会"
+        }
+      ],
+      "context": "本来源在叙述法沃尔斯基任内“神秘主义”教师群体时把小布鲁尼列为新聘教师。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、学历、教职与组织身份有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L372",
+          "quote": "в школе-мастерской М.Тенишевойи вАкадемиихудо- жеств (1910-1911 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L374",
+          "quote": "на Полигра- фическом факультете(рисунок, акварель)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L374",
+          "quote": "Член объединений «Мир искусства», «Маковец»,«Четыреискусства».",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1924—1930年任教于VKhUTEMAS"
+        }
+      ]
+    },
+    {
+      "slug": "andrei-burov",
+      "title_zh": "安德烈·布罗夫",
+      "name_en": "Andrei Burov",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "А. К. Буров",
+        "Андрей Константинович Буров"
+      ],
+      "location": "苏联",
+      "description_zh": "建筑师。1918年入第二自由国家艺术工作室建筑系，1919—1921年在红军服役，1921—1925年就读VKhUTEMAS建筑系，毕业后留校任助教（1925—1927）；OSA成员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1900–1957"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、VKhUTEMAS毕业生与助教"
+        },
+        {
+          "field": "组织",
+          "value": "OSA成员"
+        }
+      ],
+      "context": "本来源在叙述两校沿革时以布罗夫为例说明第二GSKhM到VKhUTEMAS的建筑教育路径。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、学历、教职与组织身份有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "入学",
+          "span": "L408",
+          "quote": "В 1918 г. поступилна Архитектурный факультет Вторых ГСХМ.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L408",
+          "quote": "с 1921 по 1925 год учился наАрхитектурном факуль- тете ВХУТЕМАСа",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L410",
+          "quote": "ассис- тентом(1925-1927 гг.)",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1921—1925年就读并留校任助教"
+        }
+      ]
+    },
+    {
+      "slug": "viktor-balikhin",
+      "title_zh": "维克托·巴利欣",
+      "name_en": "Viktor Balikhin",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "В. С. Балихин",
+        "Виктор Степанович Балихин"
+      ],
+      "location": "苏联",
+      "description_zh": "建筑师，1924年毕业于VKhUTEMAS。1923—1929年在基础部教授“空间”，1928—1929年任基础部主任，并在建筑系教授“建筑构图”；ASNOVA成员。1917年时为莫斯科绘画雕塑建筑学校学生运动领导者之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1893–1953"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、VKhUTEMAS基础部教师"
+        },
+        {
+          "field": "职务",
+          "value": "基础部主任（1928—1929）"
+        },
+        {
+          "field": "组织",
+          "value": "ASNOVA成员"
+        }
+      ],
+      "context": "本来源在叙述1917—1918年学生运动与基础部空间课程时多次提到巴利欣。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、学历、教职与学生运动有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L334",
+          "quote": "Окончил ВХУТЕМАС в 1924 г.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "职务",
+          "span": "L334",
+          "quote": "деканОсновного отделения (в 1928-1929 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L336",
+          "quote": "ЧленaАСНОВА.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学生运动",
+          "span": "L442",
+          "quote": "студенты (возглавляли их В. Балихин и М. Иоффе) предложили админис- трации уйти",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其毕业于VKhUTEMAS并任教于基础部"
+        }
+      ]
+    },
+    {
+      "slug": "anton-lavinsky",
+      "title_zh": "安东·拉温斯基",
+      "name_en": "Anton Lavinsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "А. М. Лавинский",
+        "Антон Михайлович Лавинский"
+      ],
+      "location": "苏联",
+      "description_zh": "雕塑家、建筑师。1913年毕业于巴库技术学校建筑-施工分部，1914—1918年就读彼得堡艺术学院雕塑系。1920—1923年任VKhUTEMAS雕塑系教师，1923—1926年转木工系；INKhUK、LEF成员。与科罗廖夫共同开发“体积”课程；1923年10月1日被任命为木工系构图教授。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1893–1968"
+        },
+        {
+          "field": "身份",
+          "value": "雕塑家、建筑师、教师"
+        },
+        {
+          "field": "教职",
+          "value": "VKhUTEMAS雕塑系（1920—1923）、木工系（1923—1926）"
+        },
+        {
+          "field": "组织",
+          "value": "INKhUK、LEF成员"
+        }
+      ],
+      "context": "本来源把拉温斯基视为生产艺术派在雕塑系受排挤、后转入木工系的典型。",
+      "controversy": "来源记录雕塑系以其无雕塑文凭为由要求将其调离，法沃尔斯基1923年9月将其转任木工系。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、学历、教职、课程开发与调动有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L1381",
+          "quote": "учился на скульттурном факультетеАкаде- мии художеств в Петрограде",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L1381",
+          "quote": "затем на Деревообделочном(1923-1926гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L1381",
+          "quote": "Член ИНХУКа и ЛЕФа.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "课程开发",
+          "span": "L1882",
+          "quote": "разрабатывал на этом факультете пропедевтичес- кую дисциплину «Объем»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "任命",
+          "span": "L1892",
+          "quote": "профессором композиции на Деревообделочном фа- культете",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1920—1926年任教于雕塑系与木工系"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/inkhuk",
+          "note": "来源称其为INKhUK成员"
+        }
+      ]
+    },
+    {
+      "slug": "petr-novitsky",
+      "title_zh": "彼得·诺维茨基",
+      "name_en": "Petr Novitsky",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "П. Новицкий",
+        "П. И. Новицкий"
+      ],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS/VKhUTEIN第三任校长（1926—1930）。主张按创建法令培养“新型艺术家”，把生产系置于优先，视建筑师为“新艺术家的基本类型”。1929年撰文总结三年办学经验。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "职务",
+          "value": "VKhUTEMAS/VKhUTEIN校长（1926—1930）"
+        },
+        {
+          "field": "办学主张",
+          "value": "培养服务工业的“新型艺术家”，优先生产系"
+        }
+      ],
+      "context": "本来源对诺维茨基任内路线给予较多正面评价，并引其1929年文章。",
+      "controversy": "来源称其与造型艺术系关系紧张，而与生产系完全相互理解。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其任期、办学主张与言论有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "任期",
+          "span": "L1833",
+          "quote": "П. Новицкий (1926--1930 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "办学路线",
+          "span": "L2555",
+          "quote": "П. Новицкий проводил линию на выполнение тех задач, которые были поставлены перед ВхУтЕмаСом декретом о его создании.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "培养目标",
+          "span": "L2561",
+          "quote": "ВХУТЕИН готовит художников нового типа",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "建筑观",
+          "span": "L2579",
+          "quote": "архитектор является «основным типом нового художника»",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1926—1930年任校长"
+        },
+        {
+          "predicate": "leader_of",
+          "target": "institution/vkhutein",
+          "note": "来源称1927年改名后仍由其领导至1930年"
+        }
+      ]
+    },
+    {
+      "slug": "evgeny-ravdel",
+      "title_zh": "叶夫根尼·拉夫德尔",
+      "name_en": "Evgeny Ravdel",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "Е. Равдель"
+      ],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS第一任校长（1920—1923），1920年7月7日被纳尔科姆普罗斯任命为全权代表。推行把学校变为艺术技术学校的强硬路线，支持“客观方法”和生产艺术。1921年10月与绘画系教授冲突，经纳尔科姆普罗斯委员会调解后留任，但集体领导得到加强。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "职务",
+          "value": "VKhUTEMAS第一任校长（1920—1923）"
+        },
+        {
+          "field": "任命",
+          "value": "1920年7月7日任纳尔科姆普罗斯全权代表"
+        },
+        {
+          "field": "路线",
+          "value": "把VKhUTEMAS变为艺术技术学校，支持生产艺术"
+        }
+      ],
+      "context": "本来源把拉夫德尔视为青年教授与生产艺术派的保护者，其去职被视为生产艺术受挫。",
+      "controversy": "1921年10月绘画系架上画家要求其辞职；委员会调解后留任但加强集体领导。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其任命、任期、路线与冲突有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "任命",
+          "span": "L677",
+          "quote": "уполномоченным Наркомпросом Е. Равделем (назначен 7 июля)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "任期",
+          "span": "L1833",
+          "quote": "Е. Равдель (1920--1923 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "路线",
+          "span": "L821",
+          "quote": "Первый ректор ВХУТЕмАСа Е. Равдель проводил жесткую линию на превращение ВХУТЕМАСа вхудожественно-техническую школу.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "冲突",
+          "span": "L1853",
+          "quote": "Преподаватели-стан- ковисты требовали, чтобы Е. Равдель ушел с поста ректора.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1920—1923年任第一任校长"
+        }
+      ]
+    },
+    {
+      "slug": "aleksandr-vesnin",
+      "title_zh": "亚历山大·韦斯宁",
+      "name_en": "Aleksandr Vesnin",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "А. А. Веснин",
+        "Александр Александрович Веснин"
+      ],
+      "location": "苏联",
+      "description_zh": "建筑师、画家、戏剧美术家。1901—1912年就读彼得堡民用工程师学院，1909—1914年在莫斯科尤翁、杜金及塔特林工作室学习。1921—1930年任VKhUTEMAS基础部“色彩”及建筑系教师；INKhUK成员、OSA领导人、“十月”成员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1883–1959"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、画家、戏剧美术家"
+        },
+        {
+          "field": "教职",
+          "value": "VKhUTEMAS基础部“色彩”与建筑系（1921—1930）"
+        },
+        {
+          "field": "组织",
+          "value": "INKhUK成员、OSA领导人、“十月”成员"
+        }
+      ],
+      "context": "本来源把韦斯宁列为“四人组”之一，并记录其色彩课程与INKhUK活动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、学历、教职与组织身份有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学历",
+          "span": "L430",
+          "quote": "Учился в Институте гражданскихинженеров в Петер- 6yрге (1901-1912 гг.)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教职",
+          "span": "L432",
+          "quote": "на Основномотделении(дисципли- на «Цвет») и Архитектурном факультете ВХУТЕМАСа",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "组织",
+          "span": "L432",
+          "quote": "Член ИНХУКа. Руково- дитель ОСА,член объединения «Октябрь».",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其1921—1930年任教于基础部与建筑系"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/inkhuk",
+          "note": "来源称其为INKhUK成员"
+        }
+      ]
+    },
+    {
+      "slug": "david-shterenberg",
+      "title_zh": "大卫·施特伦贝格",
+      "name_en": "David Shterenberg",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "Д. П. Штеренберг",
+        "Давид Петрович Штеренберг"
+      ],
+      "location": "苏联",
+      "description_zh": "画家，1918年任纳尔科姆普罗斯造型艺术部（ИЗО）主任。1918年9月5日签署将斯特罗加诺夫学校与莫斯科绘画雕塑建筑学校分别改为第一、第二自由国家艺术工作室的决议。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家、纳尔科姆普罗斯造型艺术部（ИЗО）主任"
+        },
+        {
+          "field": "职务",
+          "value": "1918年领导ИЗО并签署1918年改革决议"
+        }
+      ],
+      "context": "本来源在叙述1918年改革时强调施特伦贝格的行政角色。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其职务与签署改革决议有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "职务",
+          "span": "L510",
+          "quote": "В отделе ИзО, которым руководил художник Д. Штеренберг",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "签署改革决议",
+          "span": "L518",
+          "quote": "Постановлением Наркомпроса, подпи- санным Правительственным Комиссаром по Делам Искусств Д. Штеренбергом",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/narkompros-izo",
+          "note": "来源称其领导纳尔科姆普罗斯造型艺术部"
+        }
+      ]
+    },
+    {
+      "slug": "olga-rozanova",
+      "title_zh": "奥尔加·罗扎诺娃",
+      "name_en": "Olga Rozanova",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "О. Розанова",
+        "Ольга Владимировна Розанова"
+      ],
+      "location": "苏联",
+      "description_zh": "画家。1918年秋起领导纳尔科姆普罗斯ИЗО的艺术生产分部，罗琴科为副手；她去世后由阿韦林采夫接任。曾为第一自由国家艺术工作室纺织工作室导师候选人。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家、艺术生产分部领导人"
+        },
+        {
+          "field": "职务",
+          "value": "艺术生产分部主任（1918年秋起），罗琴科为副手"
+        }
+      ],
+      "context": "本来源在叙述艺术与生产结合的组织准备及第一GSKhM导师名单时提到罗扎诺娃。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其领导职务、副手与导师候选身份有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "领导职务",
+          "span": "L783",
+          "quote": "который возглавила О. Розанова (заместитель А. Родченко)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "继任",
+          "span": "L783",
+          "quote": "а после ее смерти -- И. Аверинцев",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "导师候选",
+          "span": "L564",
+          "quote": "текстильная -- С. Малютин, О. Розанова, А. Экстер, Н. Давыдова",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/art-production-subdepartment",
+          "note": "来源称其领导ИЗО艺术生产分部"
+        }
+      ]
+    },
+    {
+      "slug": "anatoly-lunacharsky",
+      "title_zh": "阿纳托利·卢那察尔斯基",
+      "name_en": "Anatoly Lunacharsky",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "А. В. Луначарский",
+        "Анатолий Васильевич Луначарский"
+      ],
+      "location": "苏联",
+      "description_zh": "纳尔科姆普罗斯（人民教育委员会）首脑。1918年12月13日在第二自由国家艺术工作室开幕式致辞，强调艺术应进入日常生活；1923年10月支持法沃尔斯基的新领导并批准其计划与课程。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "纳尔科姆普罗斯首脑"
+        },
+        {
+          "field": "1918年活动",
+          "value": "在第二GSKhM开幕式致辞"
+        },
+        {
+          "field": "1923年活动",
+          "value": "支持法沃尔斯基领导并批准其计划"
+        }
+      ],
+      "context": "本来源一方面记录卢那察尔斯基对左翼艺术的批评，另一方面记录他对VKhUTEMAS新领导的行政支持。",
+      "controversy": "来源称其对“未来主义”持批评态度，曾与马雅科夫斯基公开争论。",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其职务与在VKhUTEMAS相关事件中的行动有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "职务",
+          "span": "L496",
+          "quote": "Народный Комис- сариат по просвещению (Наркомпрос) во главе с А. Луначарским",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "开幕式致辞",
+          "span": "L596",
+          "quote": "На открытии Вторых ГСхм 13 декабря с речью выступил А. Луначарский.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "1923年支持",
+          "span": "L1962",
+          "quote": "A. Луначарский поддержал новое руководство ВХУТЕМАСа",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/narkompros",
+          "note": "来源称其领导人民教育委员会"
+        }
+      ]
+    },
+    {
+      "slug": "conference-of-art-students-1918",
+      "title_zh": "1918年艺术学生代表大会",
+      "name_en": "Conference of Art Students (April 1918)",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": [
+        "Конференция учащихся искусству",
+        "Межгородская конференция учащихся художественных школ и студий"
+      ],
+      "location": "莫斯科／彼得格勒",
+      "description_zh": "1918年4月召开的艺术学校学生代表大会（来源亦称莫斯科-彼得格勒跨城市会议）。激进学生提出艺术绝对自由、自由选择导师、学校自治，决议要求建立“自由艺术学校”，成为1918年改革的直接思想来源。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1918年4月"
+        },
+        {
+          "field": "主张",
+          "value": "艺术自由、自由选择导师、学校自治"
+        },
+        {
+          "field": "影响",
+          "value": "促成“国家自由工作室”方案"
+        }
+      ],
+      "context": "本来源把该会议视为第一次改革的第一阶段顶点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、决议与影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "时间",
+          "span": "L454",
+          "quote": "Конференция учащихся искусству, состоявшаяся в апреле 1918 года",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "名称变体",
+          "span": "L466",
+          "quote": "Межгородс- кая (Москва, Питер) Конференция учащихся художественных школ и студий, бывшая в апреле 1918 г.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "决议",
+          "span": "L468",
+          "quote": "Эта конференция выработала новый тип художественной школы под названием Государственных Свободных Мастерских.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "first-reform-art-education-1918",
+      "title_zh": "1918年艺术教育改革",
+      "name_en": "First Reform of Art Education (1918)",
+      "type": "event",
+      "sub_type": "other",
+      "aliases": [
+        "Первая реформа художественного образования",
+        "First Reform"
+      ],
+      "location": "苏维埃俄国",
+      "description_zh": "纳尔科姆普罗斯于1918年9月5日将斯特罗加诺夫学校与莫斯科绘画雕塑建筑学校分别改组为第一、第二自由国家艺术工作室，全国艺术学校一并改制。改革实行自由入学、导师选举与流派平等，并以1918年4月12日废除美术学院的 法令 为前奏。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1918年"
+        },
+        {
+          "field": "关键法令",
+          "value": "1918年4月12日废除美术学院；1918年9月5日改组两校"
+        },
+        {
+          "field": "措施",
+          "value": "自由入学、导师选举、各流派平等"
+        }
+      ],
+      "context": "本来源把1918年改革视为VKhUTEMAS创建前的第一阶段。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、法令与措施有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "改组",
+          "span": "L518",
+          "quote": "преобразованы соответственно в Первые и Вторые Свободные государственные художественные мастерские",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "前奏法令",
+          "span": "L512",
+          "quote": "Декрет Совета Народных Комиссаров об упразднении Академии художеств",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "入学",
+          "span": "L522",
+          "quote": "все желаю- щие, достигшие 16 лет",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "all-russian-conference-art-education-1920",
+      "title_zh": "1920年全俄艺术教育会议",
+      "name_en": "All-Russian Conference of Teachers and Students of Art Education (1920)",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": [
+        "Всероссийская конференция учащих и учащихся Государственных Свободных Художественных Мастерских"
+      ],
+      "location": "苏维埃俄国",
+      "description_zh": "1920年6月由纳尔科姆普罗斯ИЗО召集的全俄艺术教育会议。决定：艺术学校应有实验室教学方法；学校分为高等与初等；学生平等参加管理；第一与第二自由国家艺术工作室合并。该会议直接导向VKhUTEMAS的创建。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1920年6月"
+        },
+        {
+          "field": "召集者",
+          "value": "纳尔科姆普罗斯ИЗО"
+        },
+        {
+          "field": "关键决定",
+          "value": "实验室教学法、学校分级、学生共管、合并第一与第二GSKhM"
+        }
+      ],
+      "context": "本来源把该会议视为第二次改革的决策环节。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、召集者与决议有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "召集",
+          "span": "L675",
+          "quote": "Всероссийскую конференцию учащих и учащихся Госу- дарственных Свободных Художественных Мастерских",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教学法决议",
+          "span": "L675",
+          "quote": "художественные школы должны иметь программы с лабораторным методом преподавания",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "合并决议",
+          "span": "L675",
+          "quote": "Первые и Вторые ГсхМ сливаются",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "creation-of-vkhutemas-1920",
+      "title_zh": "1920年VKhUTEMAS创建",
+      "name_en": "Creation of VKhUTEMAS (1920)",
+      "type": "event",
+      "sub_type": "founding",
+      "aliases": [
+        "создание ВХУТЕМАСа",
+        "Декрет о создании ВХУТЕМАСа"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1920年9月，纳尔科姆普罗斯全权代表拉夫德尔将合并后的第一、第二自由国家艺术工作室改组为莫斯科高等艺术暨技术学院（VKhUTEMAS）。列宁签署的人民委员会法令于1920年12月19日刊布，25日再见于《消息报》。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1920年9月改组；12月19日法令刊布"
+        },
+        {
+          "field": "签署人",
+          "value": "列宁"
+        },
+        {
+          "field": "法令定义",
+          "value": "为工业培养高级艺术大师及职业技术教育师资的专门艺术高等技术工业学校"
+        }
+      ],
+      "context": "本来源以该事件作为第二章的核心制度起点。",
+      "controversy": "既有卡片将设立日期记为1920年11月29日；本来源记法令刊布为12月19日。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其改组、法令刊布与学校定义有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "改组",
+          "span": "L677",
+          "quote": "объединенные Первые и Вторые Гсхм были реорганизованы во ВХУТЕМАС",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "法令刊布",
+          "span": "L679",
+          "quote": "создании ВХУТЕМАСа, подписанный В.И. Лениным, был опубликован 19 декабря 1920 года",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学校定义",
+          "span": "L813",
+          "quote": "Московские Высшие Государственные Художественно- Технические Мастерские есть специально-художественное вы- сшее техническо-промышленное учебное заведение",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "lenin-visit-vkhutemas-1921",
+      "title_zh": "列宁访问VKhUTEMAS学生公社",
+      "name_en": "Lenin's Visit to the VKhUTEMAS Student Commune (1921)",
+      "type": "event",
+      "sub_type": "political_event",
+      "aliases": [
+        "посещение Лениным ВХУТЕМАСа",
+        "25 февраля 1921"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1921年2月25日列宁访问VKhUTEMAS宿舍的学生公社，并与学生谈论艺术。学生多为未来主义拥护者，列宁对左翼艺术持批评态度；此行后卢那察尔斯基公开批评左翼艺术。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1921年2月25日"
+        },
+        {
+          "field": "地点",
+          "value": "VKhUTEMAS学生宿舍公社"
+        },
+        {
+          "field": "后果",
+          "value": "卢那察尔斯基随后公开批评左翼艺术"
+        }
+      ],
+      "context": "本来源用大量回忆录材料重建该事件，并讨论其被神话化的过程。",
+      "controversy": "来源指出不同回忆者对列宁反应的说法不一，事件在后来叙述中被逐渐神话化。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、地点、参与者与后果有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "时间",
+          "span": "L1241",
+          "quote": "25 февраля 1921 года он посетил студенческую коммуну в общежитии ВхУТЕмАСа",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "列宁立场",
+          "span": "L1243",
+          "quote": "крайне отрицательно относился к худо- жественному авангарду",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "反应",
+          "span": "L1273",
+          "quote": "был обескуражен тем, что он узнал о художественных симпатиях студентов ВХУТЕМАСа",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "objective-method",
+      "title_zh": "客观教学法",
+      "name_en": "Objective Method",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "объективный метод",
+        "объективный метод преподавания",
+        "Objective Method"
+      ],
+      "location": "苏联",
+      "description_zh": "1919—1920年起自由国家艺术工作室学生要求以“客观”方法取代个人工作室的“主观”方法。该方法以分析形式要素为基础，被“青年教授”引入VKhUTEMAS预科课程；1922年后受到波波娃等生产艺术派批评，认为其仍停留于再现性形式要素。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出背景",
+          "value": "1919—1920年学生反对个人工作室的主观教学"
+        },
+        {
+          "field": "方法核心",
+          "value": "分析形式要素，建立可重复的教学课程"
+        },
+        {
+          "field": "批评",
+          "value": "波波娃认为其仍以再现性形式要素为对象"
+        }
+      ],
+      "context": "本来源把“客观方法”视为VKhUTEMAS预科体系的方法论基础。",
+      "controversy": "生产艺术派批评该方法脱离材料与生产对象。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其起源、方法核心与批评有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "学生要求",
+          "span": "L637",
+          "quote": "Студенты выдвигали требования разработать «объективный» метод пре- подавания,чтобы заменить им «субъективные» методы индиви- дуальных мастерских.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "课程应用",
+          "span": "L1203",
+          "quote": "Разработка представителями «молодой» профессуры на базе внедрения «объективного метода» пропедевтических курсов",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "批评",
+          "span": "L1409",
+          "quote": "критика «объективного метода», который она считает лучшим из того, что «у нас сейчас существует в художественных школах»",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalized_by",
+          "target": "procedure/propaedeutic-disciplines",
+          "note": "来源称预科课程是在“客观方法”基础上开发的"
+        }
+      ]
+    },
+    {
+      "slug": "new-type-artist",
+      "title_zh": "“新型艺术家”",
+      "name_en": "Artist of the New Type",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "художник нового типа",
+        "новый тип художника",
+        "Artist of the New Type"
+      ],
+      "location": "苏联",
+      "description_zh": "诺维茨基任内提出的培养目标：艺术家首先是“物品质量与形式”的专家，服务于工业、组织日常生活并参与文化政治斗争。培养任务分为服务工业的生产系与服务文化-印刷需求的其余系，前者优先。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "诺维茨基"
+        },
+        {
+          "field": "核心定义",
+          "value": "物品质量与形式的专家，服务工业与日常生活"
+        },
+        {
+          "field": "培养结构",
+          "value": "生产系优先，其余系服务文化-印刷需求"
+        }
+      ],
+      "context": "本来源把该概念作为1926—1930年VKhUTEMAS/VKhUTEIN的官方办学路线。",
+      "controversy": "来源指出该路线与法沃尔斯基时期“培养一般艺术家”的取向相对立。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该概念的提出者、定义与培养结构有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "培养目标",
+          "span": "L2557",
+          "quote": "подготовке «художников нового типа»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "定义",
+          "span": "L2561",
+          "quote": "ВХУТЕИН готовит художников нового типа",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "艺术家定义",
+          "span": "L2563",
+          "quote": "Художник есть специалист по качеству и форме вещей.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "社会角色",
+          "span": "L2649",
+          "quote": "новый специалист должен быть не организатором производства запроектированных им изде- лий, а организатором жизни",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/petr-novitsky",
+          "note": "来源称诺维茨基系统阐述并推行该培养目标"
+        }
+      ]
+    },
+    {
+      "slug": "stationkovism",
+      "title_zh": "架上主义",
+      "name_en": "Stanovism (easel-art orientation)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "станковизм",
+        "станковисты",
+        "Stanovism"
+      ],
+      "location": "苏联",
+      "description_zh": "来源用以指VKhUTEMAS内部维护架上绘画与雕塑传统、反对生产艺术与构成主义的倾向。1923年INKhUK报告称绘画系被“旧架上传统”把持，生产派与架上派由此冲突。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "所指",
+          "value": "维护架上绘画/雕塑、反对生产艺术的倾向"
+        },
+        {
+          "field": "冲突",
+          "value": "1923年INKhUK报告批评绘画系“旧架上传统”占优势"
+        }
+      ],
+      "context": "本来源站在生产艺术派立场使用该词，带有论战色彩。",
+      "controversy": "该词在来源中是批评性标签，并非中性的风格名称。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其所指、冲突与使用语境有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "所指",
+          "span": "L1501",
+          "quote": "«чистовики» (художники и скульпторы-станковисты)",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "与构成主义对立",
+          "span": "L1505",
+          "quote": "Наряду с конструктивизмом, который отвергал традиционное прикладничество и станковое изобрази- тельное искусство",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "1923年报告",
+          "span": "L1553",
+          "quote": "Засилье на живописном факультете старых станковых традиций.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "派别冲突",
+          "span": "L1853",
+          "quote": "в борьбу производ- ственников и станковистов",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "propaedeutic-disciplines",
+      "title_zh": "预科课程体系",
+      "name_en": "VKhUTEMAS Propaedeutic Disciplines",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": [
+        "пропедевтические дисциплины",
+        "пропедевтика",
+        "Propaedeutic Disciplines"
+      ],
+      "location": "苏联",
+      "description_zh": "1920—1922年在“客观方法”基础上形成的跨系预科课程体系，以“色彩”“图形”“体积”“空间”取代或并列于传统绘画、素描、雕塑。1922—1923学年成为全体学生必修两年的课程，由罗琴科、波波娃、韦斯宁、拉温斯基、拉多夫斯基等青年教授任教。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "形成",
+          "value": "1920—1922年，在“客观方法”基础上"
+        },
+        {
+          "field": "核心课程",
+          "value": "色彩、图形、体积、空间"
+        },
+        {
+          "field": "学制",
+          "value": "1922—1923学年起全体学生必修两年"
+        }
+      ],
+      "context": "本来源把预科体系视为VKhUTEMAS对现代设计教育最重要的方法论贡献之一。",
+      "controversy": "传统教授认为其含有左翼形式主义要素并削弱专业训练。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其形成、课程组成与学制有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "课程替代",
+          "span": "L1207",
+          "quote": "Живопись заменялась или сосуществовала с дисциплиной «Цвет»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "名称",
+          "span": "L1217",
+          "quote": "Пропедевтические дисциплины назывались тогда «конструк- циями».",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "体系形成",
+          "span": "L1227",
+          "quote": "за три года существования ВХУТЕМАСа сформирова- лась система пропедевтических дисциплин на базе «объектив- ных методов» преподавания",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalizes",
+          "target": "concept/objective-method",
+          "note": "来源称预科课程建立在“客观方法”之上"
+        }
+      ]
+    },
+    {
+      "slug": "space-discipline",
+      "title_zh": "“空间”课程",
+      "name_en": "Space Discipline",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": [
+        "дисциплина «Пространство»",
+        "пространственная конструкция",
+        "Space course"
+      ],
+      "location": "苏联",
+      "description_zh": "拉多夫斯基在Обмас创立并在基础部讲授的预科课程，后由克林斯基、多库恰耶夫等共同教授。以空间构造分析为核心；1922—1923学年与色彩、图形、体积并列为预科“构造”课程，并持续至VKhUTEIN时期。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创建者",
+          "value": "拉多夫斯基"
+        },
+        {
+          "field": "共同授课",
+          "value": "克林斯基、多库恰耶夫"
+        },
+        {
+          "field": "课程内容",
+          "value": "空间构造分析"
+        }
+      ],
+      "context": "本来源把“空间”课程视为拉多夫斯基教学法最完整、持续时间最长的成果。",
+      "controversy": "建筑系旧教授曾联名反对全体学生必修该课程。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创建者、授课者、内容与持续时间有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "授课者",
+          "span": "L1217",
+          "quote": "пространственную конструк- цию -- Н. Ладовский, Н. Докучаев и В. Кринский",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "持续时间",
+          "span": "L1868",
+          "quote": "преподалась по методике Ладовского и его учениками",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "必修范围",
+          "span": "L1855",
+          "quote": "все студенты Архитектурного факультета обязаны на первых порах пройти через дисциплину «Пространство»",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/nikolai-ladovsky",
+          "note": "来源称该课程按拉多夫斯基方法讲授"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/vladimir-krinsky",
+          "note": "来源列该人为“空间”课程授课者"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/nikolai-dokuchaev",
+          "note": "来源列该人为“空间”课程授课者"
+        },
+        {
+          "predicate": "operationalizes",
+          "target": "concept/objective-method",
+          "note": "来源把空间课程列为客观方法的预科课程"
+        }
+      ]
+    },
+    {
+      "slug": "volume-discipline",
+      "title_zh": "“体积”课程",
+      "name_en": "Volume Discipline",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": [
+        "дисциплина «Объем»",
+        "объемная конструкция",
+        "Volume course"
+      ],
+      "location": "苏联",
+      "description_zh": "拉温斯基与科罗廖夫自1920年秋在雕塑系开发的预科课程，后在跨系基础部讲授。以简单几何形体的相互作用为训练；1922—1923学年与色彩、图形、空间并列为预科“构造”课程。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "开发者",
+          "value": "拉温斯基、科罗廖夫"
+        },
+        {
+          "field": "开始",
+          "value": "1920年秋，雕塑系"
+        },
+        {
+          "field": "训练内容",
+          "value": "简单几何形体的相互作用"
+        }
+      ],
+      "context": "本来源在叙述雕塑系基础部与预科体系时描述该课程。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其开发者、开始时间与训练内容有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "开发",
+          "span": "L1882",
+          "quote": "разрабатывал на этом факультете пропедевтичес- кую дисциплину «Объем»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "训练内容",
+          "span": "L1185",
+          "quote": "на Основном отделении обуча- ли приемам взаимодействия простых геометрических форм",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "授课者",
+          "span": "L1217",
+          "quote": "объемную конструкцию -- А. Лавинский",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/anton-lavinsky",
+          "note": "来源称其与科罗廖夫开发该课程"
+        },
+        {
+          "predicate": "operationalizes",
+          "target": "concept/objective-method",
+          "note": "来源把体积课程列为客观方法的预科课程"
+        }
+      ]
+    },
+    {
+      "slug": "color-discipline",
+      "title_zh": "“色彩”课程",
+      "name_en": "Color Discipline",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": [
+        "дисциплина «Цвет»",
+        "цветовая конструкция",
+        "Color course"
+      ],
+      "location": "苏联",
+      "description_zh": "基础部预科课程之一，由波波娃与韦斯宁主持，1922—1923学年称“色彩构造”。波波娃1921年起讲授；1923年她离开VKhUTEMAS后，其原初构想的“色彩”课程实际上中止。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "主持教师",
+          "value": "波波娃、韦斯宁"
+        },
+        {
+          "field": "课程名称",
+          "value": "色彩构造（1922—1923）"
+        },
+        {
+          "field": "中断",
+          "value": "1923年波波娃离开后原初构想中止"
+        }
+      ],
+      "context": "本来源在叙述基础部课程与波波娃被排挤时描述该课程。",
+      "controversy": "来源称波波娃与绘画系教授发生冲突，法沃尔斯基站在反对她的一边。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其教师、名称与中断有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "课程",
+          "span": "L1163",
+          "quote": "Дисциплина № 1 .- «Максимальнце выявление цвета». Пре- подаватели Л. Попова и А. Веснин.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "名称",
+          "span": "L1217",
+          "quote": "цветовую кон- струкцию -- А. Веснин и Л. Попова",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "中断",
+          "span": "L1878",
+          "quote": "разработанная с ее реша- ющим участием пропедевтическая дисциплина «Цвет»",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/liubov-popova",
+          "note": "来源称波波娃是该课程的主要开发者与教师"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/aleksandr-vesnin",
+          "note": "来源列韦斯宁为该课程授课教师"
+        },
+        {
+          "predicate": "operationalizes",
+          "target": "concept/objective-method",
+          "note": "来源把色彩课程列为客观方法的预科课程"
+        }
+      ]
+    },
+    {
+      "slug": "artistic-construction",
+      "title_zh": "艺术构造（设计）",
+      "name_en": "Artistic Construction (Design)",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "aliases": [
+        "художественное конструирование",
+        "художественно-техническое конструирование",
+        "Artistic Construction"
+      ],
+      "location": "苏联",
+      "description_zh": "1920年代中后期在金属加工系与木工系逐步取代“正面装饰加工”而成为主导专业方向的方法。罗琴科、拉温斯基、利西茨基推动其成为主要专业课，并压过“艺术工艺学”；1926年职称中出现“艺术家-构造师（木/金属）”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "核心",
+          "value": "以机器生产的物品构造与样品设计为中心"
+        },
+        {
+          "field": "推动者",
+          "value": "罗琴科、拉温斯基、利西茨基"
+        },
+        {
+          "field": "制度表现",
+          "value": "1926年设“艺术家-构造师”职称"
+        }
+      ],
+      "context": "本来源把艺术构造的兴起视为设计职业从装饰工艺中分离的关键。",
+      "controversy": "来源记录艺术教师与工程教师对“组织者”角色理解不同。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其核心、推动者与制度化有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "转向",
+          "span": "L2609",
+          "quote": "переориентировать специ- ализацию с лицевой обработки изделий на художественное конструирование",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "主导地位",
+          "span": "L2615",
+          "quote": "в основную профилирующую дисциплину и на подчи- нение ей второй дисциплины -- художественной технологии",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "职称",
+          "span": "L2635",
+          "quote": "художник-конструктор дерева и художник-технолог дерева",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "artist-constructor",
+      "title_zh": "“艺术家-构造师”",
+      "name_en": "Artist-Constructor",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": [
+        "художник-конструктор",
+        "Artist-Constructor"
+      ],
+      "location": "苏联",
+      "description_zh": "1926年纳尔科姆普罗斯为设计系毕业生确定的职称之一，与“艺术家-工艺师”并列，分木材与金属方向。它标志从装饰工匠向机器生产样品设计者的转变。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "出现时间",
+          "value": "1926年"
+        },
+        {
+          "field": "方向",
+          "value": "木材、金属"
+        },
+        {
+          "field": "对照职称",
+          "value": "艺术家-工艺师"
+        }
+      ],
+      "context": "本来源在讨论设计职业命名演变时使用该术语。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其出现时间、方向与对照职称有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "职称",
+          "span": "L2635",
+          "quote": "художник-конструктор дерева и художник-технолог дерева",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "原初职称",
+          "span": "L2633",
+          "quote": "получают звание -- художник- технолог по специальности",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "合并",
+          "span": "L2639",
+          "quote": "В названии новой профессии были объединены обе специ- альности: художник-технолог и художник-конструктор.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "artist-engineer",
+      "title_zh": "“艺术家-工程师”",
+      "name_en": "Artist-Engineer",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": [
+        "художник-инженер",
+        "Artist-Engineer"
+      ],
+      "location": "苏联",
+      "description_zh": "1927年首批三名木工系毕业生获授的职称，融合“艺术家-工艺师”与“艺术家-构造师”两种专业。该名称早在1922年基谢列夫的报告中已提出。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "授予时间",
+          "value": "1927年"
+        },
+        {
+          "field": "首批人数",
+          "value": "木工系3人"
+        },
+        {
+          "field": "名称来源",
+          "value": "1922年基谢列夫报告已提出"
+        }
+      ],
+      "context": "本来源用该职称说明设计专业从工艺师向通用设计者过渡。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其授予时间、人数与名称来源有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "授予",
+          "span": "L2637",
+          "quote": "три выпускника Дерфака,им присваивается звание художник-инженер",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "名称来源",
+          "span": "L2637",
+          "quote": "такое наименование новой профес- сии предлагалось еще в 1922 году (доклад В. Киселева и т.д.)",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dokladnaya-zapiska-inkhuka-1923",
+      "title_zh": "《关于VKhUTEMAS状况的报告》（INKhUK，1923）",
+      "name_en": "Report on the State of VKhUTEMAS (INKhUK, 1923)",
+      "type": "archive",
+      "sub_type": "document",
+      "aliases": [
+        "докладная записка о положении ВХУТЕМАСа",
+        "Записка Инхука"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1923年10—11月INKhUK全会决定起草、布里克主笔的报告。初稿11月6日由布里克、巴比切夫、罗琴科、斯捷潘诺娃签署；主张成立统一工业系并并入印刷系。后发表于《列夫》1924年第4期，改称“工业系联合”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "起草",
+          "value": "1923年10—11月，INKhUK全会决定，布里克主笔"
+        },
+        {
+          "field": "初稿",
+          "value": "1923年11月6日，布里克、巴比切夫、罗琴科、斯捷潘诺娃签署"
+        },
+        {
+          "field": "发表",
+          "value": "《列夫》1924年第4期"
+        }
+      ],
+      "context": "本来源用它说明生产艺术派争取改组VKhUTEMAS的高潮与失败。",
+      "controversy": "发表文本与初稿有差异：由“统一工业系”改为“工业系联合”。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其起草、签署、内容与发表有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "初稿签署",
+          "span": "L1577",
+          "quote": "первоначальный текст «докладной записки датирован 6 ноября 1923 года и подписан Бриком, Бабичевым, Родченко и Степано- вой",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "主张",
+          "span": "L1589",
+          "quote": "идею создания комплексного дизайнерского фа- культета",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "发表文本差异",
+          "span": "L1601",
+          "quote": "вместо создания «единого индустриального фа- культета» предлагается создать «объединение индустриальных факультетов»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "诊断",
+          "span": "L1597",
+          "quote": "Записка констатирует полный развал производственных факультетов.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/osip-brik",
+          "note": "来源称布里克主笔并领衔签署"
+        },
+        {
+          "predicate": "authored_by",
+          "target": "person/alexei-babichev",
+          "note": "来源称巴比切夫参与签署初稿"
+        },
+        {
+          "predicate": "authored_by",
+          "target": "person/alexander-rodchenko",
+          "note": "来源称罗琴科参与签署初稿"
+        },
+        {
+          "predicate": "authored_by",
+          "target": "person/varvara-stepanova",
+          "note": "来源称斯捷潘诺娃参与签署初稿"
+        }
+      ]
+    },
+    {
+      "slug": "osnovy-postroeniya-vkhutemasa-1923",
+      "title_zh": "《VKhUTEMAS作为高等学校的建设基础》（1923）",
+      "name_en": "Principles of Constructing VKhUTEMAS as a Higher School (1923)",
+      "type": "archive",
+      "sub_type": "document",
+      "aliases": [
+        "«Основы построения ВХУТЕМАСа как вуза»",
+        "Основы построения ВХУТЕМАСа"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1923年夏由法沃尔斯基团队制定的纲领性文件，作为对其接任后结构问题的首个答复。提出“从一般艺术-造型教育，经专门艺术教育，到专业教育”的原则；结构上保留两年制基础部（三集中），并把四个生产系合并为工业-生产系。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "制定",
+          "value": "1923年夏，法沃尔斯基任内"
+        },
+        {
+          "field": "教育原则",
+          "value": "一般艺术-造型教育→专门艺术教育→专业教育"
+        },
+        {
+          "field": "结构方案",
+          "value": "两年制基础部（三集中）；四个生产系合并"
+        }
+      ],
+      "context": "本来源用它说明法沃尔斯基对VKhUTEMAS结构的折中方案。",
+      "controversy": "该方案受到尤翁委员会与INKhUK两方面反对，最终仅基础部被保留。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其制定时间、教育原则与结构方案有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "制定",
+          "span": "L1950",
+          "quote": "Уже летом 1923 года были разработаны «Основы построения ВХУТЕмаСа как вуза»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "教育原则",
+          "span": "L1952",
+          "quote": "от общего художественно-пластического образования через специальное художественное к профессиональному образова- нИю",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "基础部",
+          "span": "L1956",
+          "quote": "обязательное для всех двухгодичное Основное отделение, в котором все общехудожественные дисциплины были разделены на три концентра",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+          "field": "生产系合并",
+          "span": "L1958",
+          "quote": "четыре производственных факультета объеди- нить в один Индустриально-производственный",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "institution/vkhutemas",
+      "fact": "来源记1920年9月由合并的第一、第二GSKhM改组为VKhUTEMAS；列宁签署的法令于1920年12月19日刊布（既有卡记11月29日）。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L677–L679",
+      "quote": "объединенные Первые и Вторые Гсхм были реорганизованы во ВХУТЕМАС"
+    },
+    {
+      "target": "institution/vkhutemas",
+      "fact": "来源列三任校长：拉夫德尔（1920—1923）、法沃尔斯基（1923—1926）、诺维茨基（1926—1930）。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1833",
+      "quote": "Е. Равдель (1920--1923 гг.), В. Фаворский (1923--1926 гг.), П. Новицкий (1926--1930 гг.)"
+    },
+    {
+      "target": "institution/vkhutemas",
+      "fact": "1927年秋起改称VKhUTEIN；1924年2月共有1445名学生，其中基础部463人。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L2555; L1543",
+      "quote": "ВХУТЕМАС (с осени 1927 года ВХУТЕИН)"
+    },
+    {
+      "target": "person/vladimir-favorsky",
+      "fact": "1923—1926年任VKhUTEMAS校长；主张以艺术门类而非产品用途重构学校，保留并强化基础部；其方案见《VKhUTEMAS作为高等学校的建设基础》。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1833; L1950",
+      "quote": "В. Фаворский (1923--1926 гг.)"
+    },
+    {
+      "target": "person/alexander-rodchenko",
+      "fact": "1923年10月1日被解除基础部主任及“图形”课程教职；此前主持基础部“构造”课程；后在金属加工系主持“艺术设计”。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1874; L2685",
+      "quote": "А. Родченко с 1 октября 1923 года был освобожден от должности заведующего Основным отделе- нием"
+    },
+    {
+      "target": "person/liubov-popova",
+      "fact": "1921—1924年任基础部“色彩”课程教师；1923年11月称被最终排挤出VKhUTEMAS；其离开后原初“色彩”课程实际中止。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1878; L1912",
+      "quote": "она окончательно устранена от работы во ВХУТЕМАСе и не получает там жалованье"
+    },
+    {
+      "target": "person/varvara-stepanova",
+      "fact": "1923年11月6日参与签署INKhUK《关于VKhUTEMAS状况的报告》初稿；1923—1924年出席INKhUK改组讨论。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1577",
+      "quote": "подписан Бриком, Бабичевым, Родченко и Степано- вой"
+    },
+    {
+      "target": "person/el-lissitzky",
+      "fact": "在Дерметфак木工分部主持主要专业课“艺术设计”。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L2685",
+      "quote": "на отделении по обработке дерева -- Л. Лисицкий"
+    },
+    {
+      "target": "person/vladimir-tatlin",
+      "fact": "1927年秋由诺维茨基推荐进入Дерметфак，教授“材料与物的文化”课程，其整体设计教学法未能充分展开。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L2675–L2687",
+      "quote": "В. Татлин появился на Дерметфаке осенью 1927 года."
+    },
+    {
+      "target": "person/osip-brik",
+      "fact": "1921年秋起任INKhUK主席团主席；1923年10月20日作《关于VKhUTEMAS状况》报告并主笔INKhUK报告。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1425; L1545",
+      "quote": "Выбранный осенью 1921 года новый Президиум ИнхуКа во главе с О. Бриком"
+    },
+    {
+      "target": "person/alexei-gan",
+      "fact": "为INKhUK构成主义工作组的教育分组编写课程方案，强调“科学共产主义”与“物质实验”。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1369",
+      "quote": "программа которой была разрабо- тана А. Ганом"
+    },
+    {
+      "target": "institution/inkhuk",
+      "fact": "1922年1月设教育组，拉多夫斯基主持首次组织会议；1921年秋至1922年秋由布里克领导，其后由阿尔瓦托夫领导。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1425–L1429; L1445",
+      "quote": "Педагогическая секция ИнхуКа была создана в январе 1922 года."
+    },
+    {
+      "target": "concept/production-art",
+      "fact": "1921年秋生产艺术思想在INKhUK占据优势；1922—1923年生产艺术派与构成主义者推动VKhUTEMAS生产系改组。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1233; L1405",
+      "quote": "осенью 1921 года, когда идеи производственного искусства возобладали в ИнхуКе"
+    },
+    {
+      "target": "publication/lef",
+      "fact": "1924年第4期刊登INKhUK集体文章《VKhUTEMAS的瓦解》与署名“Вхутемаска”的《左翼形而上学》。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch01",
+      "span": "L1531–L1533",
+      "quote": "В № 4 журнала «ЛЕФ» за 1923 год были опубликованы два материала"
+    }
+  ]
+}

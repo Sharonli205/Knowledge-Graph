@@ -1,0 +1,880 @@
+{
+  "batch": "core-articles-a",
+  "source_ids": [
+    "teaching-space-vkhutemas-2025",
+    "vkhutemas-russian-laboratory-exhibition-catalog",
+    "bookreview-bokov-avant-garde-as-method"
+  ],
+  "items": [
+    {
+      "slug": "nikolai-ladovsky",
+      "title_zh": "尼古拉·拉多夫斯基",
+      "name_en": "Nikolai Ladovsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Nikolai Ladovsky", "Nikolaj Ladowski", "Н. А. Ладовский"],
+      "location": "苏联",
+      "description_zh": "苏联建筑师、VKhUTEMAS 教师，理性主义者（Rationalists）核心人物。他主张建筑是操作空间的艺术、空间而非石材是建筑的材料，并发展出心理分析教学法；1923 年秋他向校长法沃尔斯基推荐六名学生到基础部任教，但本人从未在课程中教授 Space。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1881–1941"},
+        {"field": "身份", "value": "建筑师、VKhUTEMAS 教师，理性主义者"},
+        {"field": "空间主张", "value": "建筑是操作空间的艺术；空间是建筑的材料，而非石材"},
+        {"field": "教学", "value": "构思了 Space 课程结构，但从未亲自在课程中授课"}
+      ],
+      "context": "本来源以拉多夫斯基为空间课程的思想源头，讨论其教学主张、OBMAS 实验及其与法沃尔斯基的关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其生卒、教师身份、空间理论主张与推荐学生等实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "生卒", "span": "L33 \"The Basic division and Space\"", "quote": "Nikolai Ladovsky (1881–1941)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "空间主张", "span": "L33 \"The Basic division and Space\"", "quote": "These reflections led Ladovsky to declare that ‘Architecture is the art that operates with space’", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "空间主张", "span": "L33 \"The Basic division and Space\"", "quote": "‘Space is the material of architecture, and not stone.’", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "教学", "span": "L46 \"The Basic division and Space\"", "quote": "Despite having conceived its structure, Ladovsky never taught Space in its curriculum.", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "推荐基础部教师", "span": "L46 \"The Basic division and Space\"", "quote": "in the autumn of 1923, he recommended six of his former students to the new director of the school, Vladimir Favorsky", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "心理分析教学法", "span": "L35", "quote": "Zunächst wird die Psychoanalytische Methode, die von Nikolaj Ladowski, Wladimir Krinki und Nikolaj Dokutschajew entwickelt", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其为 VKhUTEMAS 教师"},
+        {"predicate": "member_of", "target": "culture/russian-rationalists", "note": "来源把拉多夫斯基列为理性主义者核心"},
+        {"predicate": "member_of", "target": "institution/zhivskulptarkh", "note": "来源称其空间实验始于 Zhivskul’ptarkh"}
+      ]
+    },
+    {
+      "slug": "vladimir-krinsky",
+      "title_zh": "弗拉基米尔·克林斯基",
+      "name_en": "Vladimir Krinsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Vladimir Krinsky", "Wladimir Krinki", "В. Ф. Кринский"],
+      "location": "苏联",
+      "description_zh": "苏联建筑师、VKhUTEMAS 教师，理性主义者之一，1923 年起主持基础部四门课中的 Space 课程。他把线、面与球体、圆柱、圆锥等几何形称为“永恒元素”，认为它们是帮助抵达具体形式的观念而非既定形式。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1890–1971"},
+        {"field": "身份", "value": "建筑师、VKhUTEMAS 教师，理性主义者"},
+        {"field": "课程", "value": "基础部 Space 课程负责人"}
+      ],
+      "context": "本来源把克林斯基作为 Space 课程的实际主持者，并引述其关于几何“永恒元素”的论述。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其生卒、理性主义者身份、课程主持与教学主张的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "生卒", "span": "L33 \"The Basic division and Space\"", "quote": "Vladimir Krinsky (1890–1971)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "身份", "span": "L33 \"The Basic division and Space\"", "quote": "VKhUTEMAS teachers collectively known as the Rationalists", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "教学主张", "span": "L44 \"The Basic division and Space\"", "quote": "he spoke about ‘the line, the plane, the geometrical shape (sphere, cylinder, cone)’ as ‘eternal elements’", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "课程", "span": "L46 \"The Basic division and Space\"", "quote": "Space [Prostranstvennyi, Vladimir Krinsky (1890–1971)]", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "心理分析教学法", "span": "L35", "quote": "die von Nikolaj Ladowski, Wladimir Krinki und Nikolaj Dokutschajew entwickelt", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其为 VKhUTEMAS 教师"},
+        {"predicate": "member_of", "target": "culture/russian-rationalists", "note": "来源把克林斯基列为理性主义者"}
+      ]
+    },
+    {
+      "slug": "nikolai-dokuchaev",
+      "title_zh": "尼古拉·多库恰耶夫",
+      "name_en": "Nikolai Dokuchaev",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Nikolai Dokuchaev", "Nikolaj Dokutschajew", "Н. В. Докучаев"],
+      "location": "苏联",
+      "description_zh": "苏联建筑师、VKhUTEMAS 教师，理性主义者之一；与拉多夫斯基、克林斯基共同发展心理分析教学法。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1891–1944"},
+        {"field": "身份", "value": "建筑师、VKhUTEMAS 教师，理性主义者"}
+      ],
+      "context": "本来源在论述理性主义者与心理分析教学法时列出多库恰耶夫。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其生卒、教师身份及共同发展教学法的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "生卒", "span": "L33 \"The Basic division and Space\"", "quote": "Nikolai Dokuchaev (1891–1944)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "身份", "span": "L33 \"The Basic division and Space\"", "quote": "VKhUTEMAS teachers collectively known as the Rationalists", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "心理分析教学法", "span": "L35", "quote": "die von Nikolaj Ladowski, Wladimir Krinki und Nikolaj Dokutschajew entwickelt", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其为 VKhUTEMAS 教师"},
+        {"predicate": "member_of", "target": "culture/russian-rationalists", "note": "来源把多库恰耶夫列为理性主义者"}
+      ]
+    },
+    {
+      "slug": "viktor-balikhin",
+      "title_zh": "维克托·巴利欣",
+      "name_en": "Viktor Balikhin",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": ["Viktor Balikhin", "Victor Balikhin", "В. С. Балихин"],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 教师，拉多夫斯基 1923 年推荐到基础部任教的学生之一；在空间课程的七位授课教师中被来源称为最突出者之一。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "VKhUTEMAS 基础部教师"},
+        {"field": "课程", "value": "Space 课程七位授课教师之一"}
+      ],
+      "context": "本来源以照片说明巴利欣评图，作为空间课程第五阶段（批评能力培养）的例子。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其被推荐任教、授课角色与评图活动的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "任教", "span": "L46 \"The Basic division and Space\"", "quote": "Viktor Balikhin, Sergey Glagolev, Mikhail Korzhev, Ivan Latmsov", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "授课角色", "span": "L191 \"Teaching Space (1923–7)\"", "quote": "one can see Victor Balikhin – one of the most prominent of the seven teachers who delivered the Space course – analysing a model while more than twenty students listen attentively", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其为基础部教师"},
+        {"predicate": "uses_procedure", "target": "procedure/space-course", "note": "来源称其是空间课程七位授课教师之一"}
+      ]
+    },
+    {
+      "slug": "ivan-lamtsov",
+      "title_zh": "伊万·拉姆佐夫",
+      "name_en": "Ivan Lamtsov",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": ["Ivan Lamtsov", "Ivan Latmsov", "И. В. Ламцов"],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 教师，拉多夫斯基推荐的基础部教师之一（来源另一处拼作 Ivan Latmsov）；1926 年 2 月设计“Mass and Weight”作业，并制作空间课程的视觉材料展板。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "VKhUTEMAS 基础部教师"},
+        {"field": "作业设计", "value": "Mass and Weight 作业，1926 年 2 月 8 日"}
+      ],
+      "context": "本来源以拉姆佐夫的作业与展板作为空间课程第二、第三阶段的例证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其任教推荐、具体作业设计与展板制作的实质陈述；拼写异文已列别名"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "任教", "span": "L46 \"The Basic division and Space\"", "quote": "Viktor Balikhin, Sergey Glagolev, Mikhail Korzhev, Ivan Latmsov", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "作业设计", "span": "L83 \"Teaching Space (1923–7)\"", "quote": "Devised by Ivan Lamtsov, the assignment provides instructions to intersect volumes in plan, section, and elevation.", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "视觉材料", "span": "L146 \"Teaching Space (1923–7)\"", "quote": "9 Presentation board of system of visual materials by Ivan Lamtsov during the Space course, c. 1926.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其为基础部教师"},
+        {"predicate": "uses_procedure", "target": "procedure/space-course", "note": "来源称其在空间课程中设计作业并制作视觉材料"}
+      ]
+    },
+    {
+      "slug": "alexander-vesnin",
+      "title_zh": "亚历山大·韦斯宁",
+      "name_en": "Alexander Vesnin",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Alexander Vesnin", "Alexander Wesnin", "А. А. Веснин"],
+      "location": "苏联",
+      "description_zh": "构成主义建筑师，1923 年起与波波娃共同主持 VKhUTEMAS 基础部的色彩课，后由克卢齐斯接任；到 1925 年，其思想吸引了越来越多学生。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1883–1959"},
+        {"field": "身份", "value": "建筑师，构成主义者"},
+        {"field": "课程", "value": "基础部 Colour 课程负责人（与波波娃）"}
+      ],
+      "context": "本来源在说明基础部四门课时列出韦斯宁为色彩课负责人，并称其思想在 1925 年前吸引大量学生。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其生卒、建筑立场与课程主持的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "生卒", "span": "L46 \"The Basic division and Space\"", "quote": "Alexander Vesnin (1883–1959)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "课程", "span": "L46 \"The Basic division and Space\"", "quote": "Colour [Tsvetovoi, Alexander Vesnin (1883–1959) and Lyubov Popova (1889–1924), further on Gustav Klutsis (1895–1938)]", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "影响", "span": "L21", "quote": "bis 1925 zogen die Ideen der meist konstruktivistischen Künstler, wie zum Beispiel Alexander Wesnin, immer mehr Studenten in ihren Bann und an die Kunstschule", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其主持基础部色彩课"},
+        {"predicate": "uses_procedure", "target": "procedure/colour-course", "note": "来源明确列出其为 Colour 课程负责人"}
+      ]
+    },
+    {
+      "slug": "anton-lavinsky",
+      "title_zh": "安东·拉文斯基",
+      "name_en": "Anton Lavinsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Anton Lavinsky", "А. М. Лавинский"],
+      "location": "苏联",
+      "description_zh": "建筑师，与科罗廖夫共同主持 VKhUTEMAS 基础部的体量课（Volume）。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1893–1968"},
+        {"field": "身份", "value": "建筑师"},
+        {"field": "课程", "value": "基础部 Volume 课程负责人（与科罗廖夫）"}
+      ],
+      "context": "本来源在说明基础部四门课时列出拉文斯基为体量课负责人。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其生卒与课程主持角色的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "生卒", "span": "L46 \"The Basic division and Space\"", "quote": "Volume [Obemnyi, Anton Lavinsky (1893–1968), and Boris Korolev (1884–1963)]", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其主持基础部体量课"},
+        {"predicate": "uses_procedure", "target": "procedure/volume-course", "note": "来源明确列出其为 Volume 课程负责人"}
+      ]
+    },
+    {
+      "slug": "boris-korolev",
+      "title_zh": "鲍里斯·科罗廖夫",
+      "name_en": "Boris Korolev",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Boris Korolev", "Б. Д. Королёв"],
+      "location": "苏联",
+      "description_zh": "雕塑家，与拉文斯基共同主持 VKhUTEMAS 基础部的体量课（Volume），该课以黏土模型分析体量在空间中的存在。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1884–1963"},
+        {"field": "身份", "value": "雕塑家"},
+        {"field": "课程", "value": "基础部 Volume 课程负责人（与拉文斯基）"}
+      ],
+      "context": "本来源在说明基础部四门课时列出科罗廖夫为体量课负责人。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其生卒与课程主持角色的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "生卒", "span": "L46 \"The Basic division and Space\"", "quote": "Boris Korolev (1884–1963)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "授课方式", "span": "L52 \"The Basic division and Space\"", "quote": "Volume, reminiscent of training in sculpture, analysed the presence of mass in space and its dynamic articulation rendered through clay models.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其主持基础部体量课"},
+        {"predicate": "uses_procedure", "target": "procedure/volume-course", "note": "来源明确列出其为 Volume 课程负责人"}
+      ]
+    },
+    {
+      "slug": "gustav-klutsis",
+      "title_zh": "古斯塔夫·克卢齐斯",
+      "name_en": "Gustav Klutsis",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Gustav Klutsis", "Г. Г. Клуцис"],
+      "location": "苏联",
+      "description_zh": "设计师，在韦斯宁与波波娃之后接任 VKhUTEMAS 基础部色彩课（Colour）。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1895–1938"},
+        {"field": "身份", "value": "设计师"},
+        {"field": "课程", "value": "基础部 Colour 课程后续负责人"}
+      ],
+      "context": "本来源在说明基础部色彩课负责人时，以“further on”标出克卢齐斯的接任。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其生卒与课程接任角色的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "生卒", "span": "L46 \"The Basic division and Space\"", "quote": "Gustav Klutsis (1895–1938)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "课程", "span": "L46 \"The Basic division and Space\"", "quote": "further on Gustav Klutsis (1895–1938)", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其接任基础部色彩课"},
+        {"predicate": "uses_procedure", "target": "procedure/colour-course", "note": "来源把克卢齐斯列为色彩课的后续负责人"}
+      ]
+    },
+    {
+      "slug": "anatoly-lunacharsky",
+      "title_zh": "阿纳托利·卢那察尔斯基",
+      "name_en": "Anatoly Lunacharsky",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": ["Anatoly Lunacharsky", "А. В. Луначарский"],
+      "location": "苏联",
+      "description_zh": "苏联教育人民委员部（Narkompros）艺术纲领的制定者，重组创作训练并强调艺术与工业的联系；1928 年评价 VKhUTEMAS 基础部已实现其设想。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "教育行政官员，Narkompros 艺术纲领制定者"},
+        {"field": "举措", "value": "重组创作训练，重视艺术与工业的联系"}
+      ],
+      "context": "本来源在叙述 VKhUTEMAS 前史与基础部成效时两次引用卢那察尔斯基。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源有其制定艺术纲领、重组训练与 1928 年评价的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "身份", "span": "L23", "quote": "Narkompros, the agency charged with the administration of public education, implemented a new artistic programme devised by Anatoly Lunacharsky.", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "举措", "span": "L23", "quote": "Lunacharsky reorganised the creative training, paying particular attention to the links between art and industry.", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "评价基础部", "span": "L221", "quote": "In 1928, Lunacharsky reflected on the Basic division at VKhUTEMAS, acknowledging that it had fulfilled the original vision he had set for art education", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/narkompros", "note": "来源称其制定 Narkompros 的新艺术纲领"}
+      ]
+    },
+    {
+      "slug": "konstantin-melnikov",
+      "title_zh": "康斯坦丁·梅尔尼科夫",
+      "name_en": "Konstantin Mel’nikov",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Konstantin Mel’nikov", "Konstantin Melnikov", "Konstantin Melinkow", "К. С. Мельников"],
+      "location": "苏联",
+      "description_zh": "苏联建筑师，曾短期与拉多夫斯基小组关联；与戈洛索夫共同主持 VKhUTEMAS 的实验建筑工作室，该室于 1920 年代中期关闭；1927–9 年设计 Zuev 与 Rusakov 工人俱乐部。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "工作室", "value": "VKhUTEMAS 实验建筑工作室主持人（与戈洛索夫）"},
+        {"field": "代表作品", "value": "Zuev 与 Rusakov 工人俱乐部，1927–9"}
+      ],
+      "context": "本来源以梅尔尼科夫的工人俱乐部说明空间教学在建成环境中的延续，并把他列为实验建筑工作室主持人。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其工作室主持、与拉多夫斯基小组关系及工人俱乐部的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "代表作品", "span": "L233 \"The future of Space\"", "quote": "The compelling work of Mel’nikov, particularly his 1927–9 Zuev and Rusakov workers’ clubs", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "与拉多夫斯基小组关系", "span": "L233 \"The future of Space\"", "quote": "Although Mel’nikov was afiliated with Ladovsky’s group for a short period of time", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "工作室", "span": "L35", "quote": "Die Werkstatt der Experimentellen Architektur, in der nur wenige Studenten versammelt waren, stand unter der Leitung von Ilja Golossow und Konstantin Melinkow", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "工作室关闭", "span": "L35", "quote": "Sie wurde bereits Mitte der 1920er Jahre geschlossen", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其主持 VKhUTEMAS 的实验建筑工作室"},
+        {"predicate": "member_of", "target": "institution/asnova", "note": "来源注 35 称其通过 ASNOVA 与理性主义者联系"}
+      ]
+    },
+    {
+      "slug": "ilya-golosov",
+      "title_zh": "伊利亚·戈洛索夫",
+      "name_en": "Ilya Golosov",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Ilya Golosov", "Ilja Golossow", "И. А. Голосов"],
+      "location": "苏联",
+      "description_zh": "苏联建筑师，与梅尔尼科夫共同主持 VKhUTEMAS 的实验建筑工作室。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "工作室", "value": "VKhUTEMAS 实验建筑工作室主持人（与梅尔尼科夫）"}
+      ],
+      "context": "本来源在概述三种建筑教学路径时列出戈洛索夫为实验建筑工作室负责人。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其共同主持实验建筑工作室的实质陈述"},
+      "claims": [
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "工作室", "span": "L35", "quote": "stand unter der Leitung von Ilja Golossow und Konstantin Melinkow", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其主持 VKhUTEMAS 的实验建筑工作室"}
+      ]
+    },
+    {
+      "slug": "ivan-zholtovsky",
+      "title_zh": "伊万·若尔托夫斯基",
+      "name_en": "Ivan Zholtovsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Ivan Zholtovsky", "Iwan Sholtowksi", "И. В. Жолтовский"],
+      "location": "苏联",
+      "description_zh": "苏联建筑师，主持 VKhUTEMAS 的“学院工作室”，代表“活的古典”；该室分素描、建筑形式学习、构图与设计、城市规划四部分。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "工作室", "value": "VKhUTEMAS 学院工作室主持人"},
+        {"field": "教学立场", "value": "“活的古典”，在社会主义条件下延续革命前原则"}
+      ],
+      "context": "本来源把若尔托夫斯基的学院工作室列为 VKhUTEMAS 三种建筑教学路径之一。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其工作室主持、教学立场与课程结构的实质陈述"},
+      "claims": [
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "工作室", "span": "L35", "quote": "Die dritte der bis 1926 existierenden Kunstwerkstätten nannte sich die Akademischen Werkstätten", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "教学立场", "span": "L35", "quote": "Sie vertrat die ‚lebendige Klassik‘ und wurde von Iwan Sholtowksi geführt", "scope": "source_claim"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "课程结构", "span": "L35", "quote": "war sie in vier Bereiche gegliedert: Grafik, Erlernen der Architekturformen, Komposition und Entwerfen sowie Stadtplanung", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其主持 VKhUTEMAS 的学院工作室"}
+      ]
+    },
+    {
+      "slug": "georgy-krutikov",
+      "title_zh": "格奥尔基·克鲁季科夫",
+      "name_en": "Georgy Krutikov",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Georgy Krutikov", "Georgi Krutikow", "Г. Т. Крутиков"],
+      "location": "苏联",
+      "description_zh": "在拉多夫斯基工作室工作的建筑师，研究后来以“飞行城市”之名流传的悬浮城市构想。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "所属", "value": "拉多夫斯基工作室"},
+        {"field": "构想", "value": "飞行城市"}
+      ],
+      "context": "本来源在介绍第三建筑教室与乌托邦方案时提到克鲁季科夫及其飞行城市图。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其所属工作室、飞行城市构想与图版的实质陈述"},
+      "claims": [
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "构想", "span": "L23", "quote": "Vor allem Georgi Krutikov befasste sich mit Konzepten, die später unter dem Namen Fliegende Stadt bekannt wurden", "scope": "source_claim"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "所属", "span": "L31", "quote": "Kommunehaus in der „Fliegenden Stadt“, Krutikow, 1928-1930, Atelier Ladowski (22)", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "来源称其在 VKhUTEMAS 拉多夫斯基工作室工作"}
+      ]
+    },
+    {
+      "slug": "basic-division",
+      "title_zh": "基础部",
+      "name_en": "Basic division",
+      "type": "institution",
+      "sub_type": "other",
+      "aliases": ["Basic division", "Osnovnoe otdelenie", "Core division", "Основное отделение"],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 前两年的共同基础部（Osnovnoe otdelenie，Bokov 称 Core division），以 Graphics、Colour、Volume、Space 四门课组织，学生须依次修完，Space 为终点。",
+      "description_en": "",
+      "body": [
+        {"field": "学制", "value": "两年"},
+        {"field": "课程", "value": "Graphics、Colour、Volume、Space 四门"},
+        {"field": "修读顺序", "value": "从 Graphics 开始，以 Space 结束"}
+      ],
+      "context": "本来源把基础部作为 VKhUTEMAS 教学法的枢纽，并详细重建其中的 Space 课程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其学制、四门课程构成与修读顺序的实质陈述；作为院系层级机构建卡"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "学制", "span": "L29", "quote": "two for the Basic division (Osnovnoe otdelenie)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "课程构成", "span": "L46 \"The Basic division and Space\"", "quote": "Space was formally established in 1923 as the core of four specialties courses in which the newBasic division was organised", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "课程构成", "span": "L48 \"The Basic division and Space\"", "quote": "The four courses – Graphics, Colour, Volume, and Space – defined the foundation of VKhUTEMAS’s teaching methodology", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "修读顺序", "span": "L48 \"The Basic division and Space\"", "quote": "It was made compulsory for all students to move through the four – starting from Graphics and concluding on Space", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "名称异文", "span": "L271 (note 5)", "quote": "Bokov names Osnovnoe otdelenie the Core division", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/vkhutemas", "note": "来源称其为 VKhUTEMAS 的前两年基础部"}
+      ]
+    },
+    {
+      "slug": "obmas",
+      "title_zh": "联合左翼工作室",
+      "name_en": "OBMAS",
+      "type": "institution",
+      "sub_type": "studio",
+      "aliases": ["OBMAS", "Ob’edinennye levye masterskie", "United Leftist Studios", "Объединённые левые мастерские"],
+      "location": "苏联",
+      "description_zh": "联合左翼工作室（Ob’edinennye levye masterskie），1920–23 年在 VKhUTEMAS 内运作的教学工作室，理性主义者在此发展心理分析教学法，并据此打磨出空间课程。",
+      "description_en": "",
+      "body": [
+        {"field": "存续", "value": "1920–23"},
+        {"field": "性质", "value": "VKhUTEMAS 内的教学工作室"},
+        {"field": "方法", "value": "心理分析教学法"}
+      ],
+      "context": "本来源把 OBMAS 视为空间课程正式设立前的实验场。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其年代、性质与方法发展的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "年代与性质", "span": "L46 \"The Basic division and Space\"", "quote": "OBMAS (Ob’edinennye levye masterskie, United Leftist Studios, 1920–23), a teaching studio active at VKhUTEMAS", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "方法", "span": "L46 \"The Basic division and Space\"", "quote": "where it developed the Psychoanalytical method (Psikhoanaliticheskiĭ metod)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "作用", "span": "L46 \"The Basic division and Space\"", "quote": "OBMAS represented the ultimate arena to refine the experiments and the pedagogy towards a new academic course: Space.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/vkhutemas", "note": "来源称其为 VKhUTEMAS 内活跃的教学工作室"}
+      ]
+    },
+    {
+      "slug": "asnova",
+      "title_zh": "新建筑师协会",
+      "name_en": "ASNOVA",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["ASNOVA", "Association of New Architects", "Assotsiatsiia novykh arkhitektorov", "АСНОВА"],
+      "location": "苏联",
+      "description_zh": "新建筑师协会（Association of New Architects），由一小群建筑师组成的组织；其成员在 VKhUTEMAS 基础部任教。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "建筑师协会"},
+        {"field": "与 VKhUTEMAS 关系", "value": "成员在基础部任教"}
+      ],
+      "context": "本来源以 ASNOVA 说明理性主义者的组织化，以及基础部师资的来源。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其全称、组织性质与成员任教于基础部的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "全称", "span": "L273 (note 6)", "quote": "ASNOVA (Assotsiatsiia novykh arkhitektorov / Association of New Architects)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "与 VKhUTEMAS 关系", "span": "L139 \"Teaching Space (1923–7)\"", "quote": "taught by architects who are members of the Association of New Architects (ASNOVA)", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "组织性质", "span": "L273 (note 6)", "quote": "It emerged as an organisation formed by a small group of architects", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/konstantin-melnikov", "note": "来源注 35 称梅尔尼科夫通过 ASNOVA 与理性主义者联系"}
+      ]
+    },
+    {
+      "slug": "free-art-studios",
+      "title_zh": "国立自由艺术工作室",
+      "name_en": "Free Art Studios",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Free Art Studios", "SGKhM", "GSChM", "Erste Staatliche Freie Kunstwerkstätten"],
+      "location": "苏联",
+      "description_zh": "1918 年在多个城市设立的国立自由艺术工作室（SGKhM/GSChM），包括莫斯科的斯特罗加诺夫工艺美术学校与列宁格勒的绘画雕塑建筑学校；1920 年 11 月整并为 VKhUTEMAS。",
+      "description_en": "",
+      "body": [
+        {"field": "设立", "value": "1918"},
+        {"field": "分布", "value": "多个城市，含莫斯科与列宁格勒"},
+        {"field": "后继", "value": "1920 年 11 月整并为 VKhUTEMAS"}
+      ],
+      "context": "本来源把自由艺术工作室视为 VKhUTEMAS 的直接前身。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其设立年代、城市分布与并入 VKhUTEMAS 的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "设立", "span": "L23", "quote": "In 1918, Free Art Studios (SGKhM) were established in several cities", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "分布", "span": "L23", "quote": "including the Stroganov School of Industrial and Applied Art (SKhPU) in Moscow and the School of Painting, Sculpture, and Architecture (UZhVZ) in Leningrad", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "后继", "span": "L23", "quote": "The first Free Art Studios went on to be restructured, later becoming a unified school in November 1920 – VKhUTEMAS – through a state decree signed by Lenin.", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "改组", "span": "L19", "quote": "in die Ersten Staatlichen Freien Kunstwerkstätten (GSChM) und Zweiten Staatlichen Freien Kunstwerkstätten umgewandelt wurden", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "predecessor_of", "target": "institution/vkhutemas", "note": "来源称其 1920 年 11 月整并为 VKhUTEMAS"}
+      ]
+    },
+    {
+      "slug": "stroganov-school",
+      "title_zh": "斯特罗加诺夫工艺美术学校",
+      "name_en": "Stroganov School of Industrial and Applied Art",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Stroganov School", "SKhPU", "Stronganow-Institut für Kunst und Industrie"],
+      "location": "苏联",
+      "description_zh": "莫斯科的工艺美术学校（SKhPU），1918 年与绘画雕塑建筑学校一道被改为国立自由艺术工作室，后成为 VKhUTEMAS 的前身之一。",
+      "description_en": "",
+      "body": [
+        {"field": "地点", "value": "莫斯科"},
+        {"field": "改组", "value": "1918 年改为国立自由艺术工作室"}
+      ],
+      "context": "本来源在叙述 VKhUTEMAS 前史时两次提到斯特罗加诺夫学校。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其地点、改组年代与并入自由艺术工作室的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "地点与校名", "span": "L23", "quote": "the Stroganov School of Industrial and Applied Art (SKhPU) in Moscow", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "改组", "span": "L19", "quote": "bis das Stronganow-Institut für Kunst und Industrie und die Schule für Malerei, Bildhauerei und Baukunst in die Ersten Staatlichen Freien Kunstwerkstätten (GSChM)", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "predecessor_of", "target": "institution/free-art-studios", "note": "来源称其 1918 年被改为国立自由艺术工作室"},
+        {"predicate": "located_at", "target": "place/moscow", "note": "来源称该校在莫斯科"}
+      ]
+    },
+    {
+      "slug": "vkhutein",
+      "title_zh": "高等艺术技术学院",
+      "name_en": "VKhUTEIN",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["VKhUTEIN", "Vkhutein", "Higher Artistic and Technical Institute", "Высший художественно-технический институт"],
+      "location": "苏联",
+      "description_zh": "1927 年由 VKhUTEMAS 改名而成的高等艺术技术学院，强调以更科学的方向配合国民经济生产，缩短或取消若干课程；1930 年因政治原因关闭。",
+      "description_en": "",
+      "body": [
+        {"field": "前身", "value": "VKhUTEMAS，1927 年改名"},
+        {"field": "方向", "value": "更科学化，配合国民经济生产"},
+        {"field": "关闭", "value": "1930 年，政治原因"}
+      ],
+      "context": "本来源把 VKhUTEIN 视为 VKhUTEMAS 的科学化改制阶段与其终结。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其改名年代、办学方向与关闭原因的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "改名", "span": "L219", "quote": "the school was renamed VKhUTEIN (Vysshiye khudozhestvenno–tekhnicheskii institut, Higher Artistic and Technical Institute)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "方向", "span": "L219", "quote": "to emphasise a more scientific focus aligned with the needs of national economic production, resulting in the shortening or elimination of several courses", "scope": "source_claim"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "改名", "span": "L21", "quote": "1927 wurde die Hochschule schließlich in WChUTEIN (Höheres Künstlerisch-Technisches Institut) umbenannt", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "关闭", "span": "L21", "quote": "1930 wurde die Schule schließlich aus politischen Gründen geschlossen", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "successor_of", "target": "institution/vkhutemas", "note": "来源称 1927 年 VKhUTEMAS 改名为 VKhUTEIN"}
+      ]
+    },
+    {
+      "slug": "zhivskulptarkh",
+      "title_zh": "绘画—雕塑—建筑综合集体",
+      "name_en": "Zhivskul’ptarkh",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Zhivskul’ptarkh", "Zhivskulptarkh", "Kollectiv zhivopisno–skulpturno–arkhitekturnogo sinteza"],
+      "location": "苏联",
+      "description_zh": "1918–19 年的绘画—雕塑—建筑综合集体，拉多夫斯基及其学生在此开始空间形式实验，其思辨偏重面的操作而非体量表达。",
+      "description_en": "",
+      "body": [
+        {"field": "存续", "value": "1918–19"},
+        {"field": "性质", "value": "绘画、雕塑、建筑综合集体"},
+        {"field": "取向", "value": "偏重面的操作而非体量表达"}
+      ],
+      "context": "本来源在注 8 中把 Zhivskul’ptarkh 列为拉多夫斯基空间实验的起点之一。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源有其年代、性质与形式取向的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "存续", "span": "L286 (note 8)", "quote": "Architectural Synthesis, 1918–19)", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "拉多夫斯基实验起点", "span": "L284 (note 8)", "quote": "started at Zhivskul’ptarkh", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "形式取向", "span": "L291 (note 8)", "quote": "Zhivskul’ptarkh speculations tended to concentrate less on the articulation of volume than on the manipulation of planes", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/nikolai-ladovsky", "note": "来源称拉多夫斯基的空间实验始于该集体"}
+      ]
+    },
+    {
+      "slug": "space-course",
+      "title_zh": "空间课程",
+      "name_en": "Space course",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["Space course", "Prostranstvennyi", "Пространство"],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 基础部四门课的核心与终点，1923 年正式设立，由克林斯基主持。课程要求学生把二维几何要素转译为透视图或模型，按 Surface、Frontal Space、Volumetric Form、Spatial Form、Mass and Weight、Deep Space 六类作业推进，教学中分七个阶段。",
+      "description_en": "",
+      "body": [
+        {"field": "设立", "value": "1923"},
+        {"field": "主持", "value": "Vladimir Krinsky"},
+        {"field": "作业", "value": "1924–26 年间 26 个，分六类"},
+        {"field": "教学阶段", "value": "七个：布置、视觉材料、建模、集体讨论、批评能力、委员会考核、展览"}
+      ],
+      "context": "本来源的核心任务即是重建 1923–1927 年空间课程的教学序列。",
+      "controversy": "来源指出既有研究（Khan-Magomedov、Bokov）对课程顺序的 reconstruction 仍不完整，原始模型多已失佚。",
+      "admission": {"role": "subject", "reason": "来源有其设立年代、主持者、作业分类与七阶段教学法的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "研究范围", "span": "L17", "quote": "This paper aims to analyse the sequential structure and delivery of the Space course at VKhUTEMAS between 1923 and 1927", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "设立", "span": "L46 \"The Basic division and Space\"", "quote": "Space was formally established in 1923 as the core of four specialties courses", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "地位", "span": "L52 \"The Basic division and Space\"", "quote": "Space became the central part of the new pedagogy, the key element in architectural-artistic education", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "教学阶段", "span": "L75 \"Teaching Space (1923–7)\"", "quote": "stage one – discussion and issuing of the assignment stage two – presentation of visual materials", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "作业数量与分类", "span": "L79 \"Teaching Space (1923–7)\"", "quote": "Bokov identifies twenty-six diferent assignments devised between 1924 and 1926 and divides them in six groups", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "六类作业", "span": "L79 \"Teaching Space (1923–7)\"", "quote": "1. Surface; 2. Frontal Space; 3. Volumetric Form; 4. Spatial Form; 5. Mass and Weight; 6. Deep Space.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/vkhutemas", "note": "来源称 Space 是 VKhUTEMAS 基础部的核心课程"},
+        {"predicate": "procedure_used_by", "target": "institution/basic-division", "note": "来源称基础部由四门课组织，Space 为终点"},
+        {"predicate": "procedure_used_by", "target": "person/vladimir-krinsky", "note": "来源称克林斯基为 Space 课程负责人"}
+      ]
+    },
+    {
+      "slug": "graphics-course",
+      "title_zh": "图形课程",
+      "name_en": "Graphics course",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["Graphics course", "Graficheskii", "Графика"],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 基础部四门课的第一门，由罗德琴科主持；把传统静物素描训练转为几何，以基本要素构成抽象构图。",
+      "description_en": "",
+      "body": [
+        {"field": "主持", "value": "Alexander Rodchenko"},
+        {"field": "内容", "value": "由静物素描转向几何与抽象构图"},
+        {"field": "顺序", "value": "四门课的第一门"}
+      ],
+      "context": "本来源把图形课视为学生进入空间课前的第一步。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其主持人、教学内容与课程顺序的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "主持", "span": "L46 \"The Basic division and Space\"", "quote": "Graphics [Graficheskii, Alexander Rodchenko (1891–1956)]", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "内容", "span": "L52 \"The Basic division and Space\"", "quote": "Graphics transformed the traditional drawing training from still life to geometry, devising abstract compositions with primary elements", "scope": "source_claim"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "顺序", "span": "L48 \"The Basic division and Space\"", "quote": "starting from Graphics and concluding on Space", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/vkhutemas", "note": "来源称其为基础部四门课之一"},
+        {"predicate": "procedure_used_by", "target": "institution/basic-division", "note": "来源称基础部以四门课组织"},
+        {"predicate": "procedure_used_by", "target": "person/alexander-rodchenko", "note": "来源称罗德琴科为图形课负责人"}
+      ]
+    },
+    {
+      "slug": "colour-course",
+      "title_zh": "色彩课程",
+      "name_en": "Colour course",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["Colour course", "Tsvetovoi", "Цвет"],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 基础部课程，先取得科学知识，再以色彩和谐或对比生成构图；由韦斯宁与波波娃主持，后由克卢齐斯接任。",
+      "description_en": "",
+      "body": [
+        {"field": "主持", "value": "Alexander Vesnin、Lyubov Popova，后为 Gustav Klutsis"},
+        {"field": "内容", "value": "以色彩和谐或对比生成构图"}
+      ],
+      "context": "本来源在说明四门基础课时概述色彩课的方法与师资更替。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其主持人、师资更替与教学内容的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "主持", "span": "L46 \"The Basic division and Space\"", "quote": "Colour [Tsvetovoi, Alexander Vesnin (1883–1959) and Lyubov Popova (1889–1924), further on Gustav Klutsis (1895–1938)]", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "内容", "span": "L52 \"The Basic division and Space\"", "quote": "Colour, after the acquisition of scientific knowledge, concentrated on generating compositions either through colour assonances or contrasts", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/vkhutemas", "note": "来源称其为基础部四门课之一"},
+        {"predicate": "procedure_used_by", "target": "institution/basic-division", "note": "来源称基础部以四门课组织"},
+        {"predicate": "procedure_used_by", "target": "person/liubov-popova", "note": "来源称波波娃与韦斯宁共同主持色彩课"},
+        {"predicate": "procedure_used_by", "target": "person/alexander-vesnin", "note": "来源称韦斯宁与波波娃共同主持色彩课"},
+        {"predicate": "procedure_used_by", "target": "person/gustav-klutsis", "note": "来源称克卢齐斯后续接任色彩课"}
+      ]
+    },
+    {
+      "slug": "volume-course",
+      "title_zh": "体量课程",
+      "name_en": "Volume course",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["Volume course", "Obemnyi", "Объём"],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 基础部课程，类似雕塑训练，用黏土模型分析体量在空间中的存在及其动态表达；由拉文斯基与科罗廖夫主持。",
+      "description_en": "",
+      "body": [
+        {"field": "主持", "value": "Anton Lavinsky、Boris Korolev"},
+        {"field": "内容", "value": "以黏土模型分析体量在空间中的存在与动态表达"}
+      ],
+      "context": "本来源在说明四门基础课时概述体量课的方法与师资。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其主持人、教学内容与方法的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "主持", "span": "L46 \"The Basic division and Space\"", "quote": "Volume [Obemnyi, Anton Lavinsky (1893–1968), and Boris Korolev (1884–1963)], and Space [Prostranstvennyi, Vladimir Krinsky (1890–1971)]", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "内容", "span": "L52 \"The Basic division and Space\"", "quote": "Volume, reminiscent of training in sculpture, analysed the presence of mass in space and its dynamic articulation rendered through clay models.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/vkhutemas", "note": "来源称其为基础部四门课之一"},
+        {"predicate": "procedure_used_by", "target": "institution/basic-division", "note": "来源称基础部以四门课组织"},
+        {"predicate": "procedure_used_by", "target": "person/anton-lavinsky", "note": "来源称拉文斯基与科罗廖夫共同主持体量课"},
+        {"predicate": "procedure_used_by", "target": "person/boris-korolev", "note": "来源称科罗廖夫与拉文斯基共同主持体量课"}
+      ]
+    },
+    {
+      "slug": "psychoanalytical-method",
+      "title_zh": "心理分析教学法",
+      "name_en": "Psychoanalytical method",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "aliases": ["Psychoanalytical method", "Psikhoanaliticheskiĭ metod", "Psychoanalytische Methode"],
+      "location": "苏联",
+      "description_zh": "理性主义者在 OBMAS 发展出的教学与设计方法，旨在拆解主观空间经验、探究空间感知的深层结构；后纳入基础部教学纲领。",
+      "description_en": "",
+      "body": [
+        {"field": "发展者", "value": "Ladovsky、Krinsky、Dokuchaev"},
+        {"field": "场所", "value": "OBMAS"},
+        {"field": "目标", "value": "拆解主观空间经验，探究空间感知的深层结构"}
+      ],
+      "context": "本来源把心理分析教学法列为 VKhUTEMAS 三种建筑教学路径之一，并说明其进入基础部。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其发展者、场所与教学目标的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "发展场所", "span": "L46 \"The Basic division and Space\"", "quote": "where it developed the Psychoanalytical method (Psikhoanaliticheskiĭ metod)", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "目标", "span": "L35", "quote": "Ziel der Psychoanalytischen Methode war es, die subjektive Raumerfahrung aufzuschlüsseln", "scope": "source_claim"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "发展者与纳入基础部", "span": "L35", "quote": "die von Nikolaj Ladowski, Wladimir Krinki und Nikolaj Dokutschajew entwickelt und in den Vereinigten Werkstätten (OBMAS) und auch im Lehrprogramm in die Grundlagenabteilung aufgenommen wurde", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/obmas", "note": "来源称该法在 OBMAS 发展"},
+        {"predicate": "proposed_by", "target": "person/nikolai-ladovsky", "note": "来源称由拉多夫斯基、克林斯基、多库恰耶夫共同发展"},
+        {"predicate": "proposed_by", "target": "person/vladimir-krinsky", "note": "来源称由拉多夫斯基、克林斯基、多库恰耶夫共同发展"},
+        {"predicate": "proposed_by", "target": "person/nikolai-dokuchaev", "note": "来源称由拉多夫斯基、克林斯基、多库恰耶夫共同发展"}
+      ]
+    },
+    {
+      "slug": "russian-rationalists",
+      "title_zh": "俄国理性主义者",
+      "name_en": "Russian Rationalists",
+      "type": "culture",
+      "sub_type": "movement",
+      "aliases": ["Rationalists", "Rationalisten", "рационалисты"],
+      "location": "苏联",
+      "description_zh": "1919 年前后形成的建筑师群体，以拉多夫斯基、克林斯基、多库恰耶夫为核心，主张建筑具有可被设计者调动的表现性质，追求绘画、雕塑、建筑的综合；后成为 VKhUTEMAS 建筑系“革新者”的中心。",
+      "description_en": "",
+      "body": [
+        {"field": "形成", "value": "1919 年前后"},
+        {"field": "核心", "value": "Ladovsky、Krinsky、Dokuchaev"},
+        {"field": "主张", "value": "建筑具表现性质；绘画、雕塑、建筑综合"}
+      ],
+      "context": "本来源用“Rationalists”指称 VKhUTEMAS 的这批教师，与意大利理性主义无关。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其形成年代、核心成员与主张的实质陈述；与既有意大利 rationalism 卡按国别与成员区分"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "身份", "span": "L33 \"The Basic division and Space\"", "quote": "VKhUTEMAS teachers collectively known as the Rationalists", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "形成", "span": "L25", "quote": "Bereits 1919 bildete sich die Gruppe der ‚Rationalisten‘ heraus, die auch später das Zentrum der ‚Neuerer‘ an der Architekturfakultät der WChUTEMAS formten", "scope": "source_claim"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "主张", "span": "L25", "quote": "Ziel dieser Gruppe war es, eine Synthese von Malerei, Bildhauerei und Architektur mit expressiv-plastischen, räumlichen und farbigen Ausdrucksformen zu erlangen", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "arkhitektura-1927",
+      "title_zh": "《建筑：呼捷玛斯建筑系作品，1920–1927》",
+      "name_en": "Arkhitektura: Raboty arkhitekturnogo fakulteta Vkhutemasa, 1920–1927",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Arkhitektura", "Архитектура"],
+      "location": "苏联",
+      "description_zh": "1927 年出版的 VKhUTEMAS 建筑系学生作品集，封面由埃尔·利西茨基设计，由 VKhUTEMAS 出版社刊行。",
+      "description_en": "",
+      "body": [
+        {"field": "出版年", "value": "1927"},
+        {"field": "内容", "value": "VKhUTEMAS 建筑系学生作品"},
+        {"field": "封面", "value": "El Lissitzky 设计"},
+        {"field": "出版者", "value": "Izd-vo Vkhutemasa"}
+      ],
+      "context": "本来源以该出版物说明 1927 年空间课程学生作品的公开呈现。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其出版年、内容、封面设计者与出版者的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "内容与封面", "span": "L219", "quote": "A 1927 publication, featuring a striking cover designed by El Lissitzky [22], celebrated several students’ works from VKhUTEMAS.", "scope": "basic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "书目信息", "span": "L378 (note 43)", "quote": "Arkhitektura: Raboty arkhitekturnogo fakulteta Vkhutemasa, 1920–1927 [Architecture: Works of the Architecture Faculty of VKhUTEMAS, 1920–1927] (Moscow: Izd-vo Vkhutemasa, 1927).", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "published_by", "target": "institution/vkhutemas", "note": "来源注 43 称由 Izd-vo Vkhutemasa 出版"},
+        {"predicate": "created_by", "target": "person/el-lissitzky", "note": "来源称封面由利西茨基设计"}
+      ]
+    },
+    {
+      "slug": "izvestiia-asnova",
+      "title_zh": "《新建筑师协会通报》",
+      "name_en": "Izvestiia ASNOVA",
+      "type": "publication",
+      "sub_type": "journal",
+      "aliases": ["Izvestiia ASNOVA", "Известия АСНОВА"],
+      "location": "苏联",
+      "description_zh": "ASNOVA 的刊物；1926 年第 1 期刊出拉多夫斯基《建筑理论建构基础》，同年也刊登他对 OBMAS 作业的说明。",
+      "description_en": "",
+      "body": [
+        {"field": "所属", "value": "ASNOVA"},
+        {"field": "1926 年第 1 期", "value": "Ladovsky《建筑理论建构基础》，p. 3"}
+      ],
+      "context": "本来源引用该刊以说明拉多夫斯基的空间理论与 OBMAS 作业逻辑。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其所属机构、期号、页码与所刊文章的实质陈述"},
+      "claims": [
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "所刊文章", "span": "L273 (note 6)", "quote": "was published in Izvestiia ASNOVA, 1 (1926), p. 3", "scope": "bibliographic_fact"},
+        {"source_id": "teaching-space-vkhutemas-2025", "field": "刊登说明", "span": "L131 \"Teaching Space (1923–7)\"", "quote": "published in a 1926 issue ofIzvestiia ASNOVA", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "published_by", "target": "institution/asnova", "note": "来源称其为 ASNOVA 的刊物"}
+      ]
+    },
+    {
+      "slug": "flying-city",
+      "title_zh": "飞行城市",
+      "name_en": "Flying City",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["Flying City", "Fliegende Stadt", "Летающий город"],
+      "location": "苏联",
+      "description_zh": "克鲁季科夫在拉多夫斯基工作室研究的悬浮城市构想，1928–30 年的“飞行城市公社住宅”图为其代表。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Georgy Krutikov"},
+        {"field": "所属", "value": "拉多夫斯基工作室"},
+        {"field": "代表图", "value": "飞行城市公社住宅，1928–30"}
+      ],
+      "context": "本来源在介绍第三建筑教室的乌托邦方案时提到飞行城市。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其名称、提出者与代表图版的实质陈述"},
+      "claims": [
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "名称与构想", "span": "L23", "quote": "Konzepten, die später unter dem Namen Fliegende Stadt bekannt wurden", "scope": "source_claim"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "代表图", "span": "L31", "quote": "Kommunehaus in der „Fliegenden Stadt“, Krutikow, 1928-1930, Atelier Ladowski (22)", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/georgy-krutikov", "note": "来源称克鲁季科夫研究后来被称为飞行城市的构想"}
+      ]
+    },
+    {
+      "slug": "international-red-stadium",
+      "title_zh": "国际红色体育场",
+      "name_en": "International Red Stadium",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": ["International Red Stadium", "Internationales Rotes Stadion", "MKS"],
+      "location": "苏联",
+      "description_zh": "拉多夫斯基 1926 年的莫斯科国际红色体育场方案；项目 1920 年动工、1925 年停工，规划 6 万座竞技场以及水上运动设施、球场、滑雪道、自行车赛道、网球场、旅馆、剧院、电站与港口。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Nikolai Ladovsky"},
+        {"field": "地点", "value": "莫斯科"},
+        {"field": "图版年份", "value": "1926"},
+        {"field": "项目起止", "value": "1920 年动工，1925 年停工"}
+      ],
+      "context": "本来源在评述图录“国际红色体育场”专辑时给出项目规模与未建成命运。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源有其设计者、地点、项目起止与规模的实质陈述；因未建成，按设计作品而非建筑建卡"},
+      "claims": [
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "设计者与图版", "span": "L41", "quote": "N. Ladowski, Internationales Rotes Stadion, Moskau, 1926 (210)", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "项目起止", "span": "L45", "quote": "Das unverwirklichte Projekt, das 1920 begonnen und 1925 durch einen Baustopp beendet wurde", "scope": "basic_fact"},
+        {"source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "field": "规模", "span": "L47", "quote": "60 000 Zuschauerplätzen, einer Wassersportanlage für 10 000 Zuschauer, Fußballplätzen, Skipisten, Radrennbahnen, Tenniscourts, einem Hotel, einem Theater, einem eigenen Kraftwerk sowie einem Hafen entstehen", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/nikolai-ladovsky", "note": "来源图注把该方案归于拉多夫斯基"}
+      ]
+    }
+  ],
+  "merge_notes": [
+    {"target": "institution/vkhutemas", "fact": "设有八个艺术与生产系：Architecture、Painting、Sculpture、Graphics、Textiles、Ceramics、Wood、Metalworking", "source_id": "teaching-space-vkhutemas-2025", "span": "L29", "quote": "consisting of eight art and production departments – Architecture, Painting, Sculpture, Graphics, Textiles, Ceramics, Wood, and Metalworking – integrating artistic culture with industrial production."},
+    {"target": "institution/vkhutemas", "fact": "五年学制：两年基础部、两年半专业、六个月毕业设计", "source_id": "teaching-space-vkhutemas-2025", "span": "L29", "quote": "the curriculum was delivered over five years: two for the Basic division (Osnovnoe otdelenie), two-and-a-half of specialisation, and six months for a final diploma project"},
+    {"target": "institution/vkhutemas", "fact": "1924–5 学年有 1,445 名学生，同期包豪斯为 127 名", "source_id": "teaching-space-vkhutemas-2025", "span": "L56", "quote": "during the 1924–5 academic year, VKhUTEMAS attracted 1,445 pupils, while the Bauhaus enrolled just 127."},
+    {"target": "institution/vkhutemas", "fact": "列宁于 1921 年 2 月 25 日访问该校", "source_id": "teaching-space-vkhutemas-2025", "span": "L269 (note 4)", "quote": "Lenin visited the school on 25 February 1921."},
+    {"target": "institution/vkhutemas", "fact": "1927 年改名为 VKhUTEIN，1930 年因政治原因关闭", "source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "span": "L21", "quote": "1930 wurde die Schule schließlich aus politischen Gründen geschlossen: Die Russische Avantgarde musste dem Sozialistischen Realismus weichen"},
+    {"target": "person/alexander-rodchenko", "fact": "1923 年起主持基础部四门课中的 Graphics（图形）课", "source_id": "teaching-space-vkhutemas-2025", "span": "L46 \"The Basic division and Space\"", "quote": "Graphics [Graficheskii, Alexander Rodchenko (1891–1956)]"},
+    {"target": "person/liubov-popova", "fact": "1923 年起与韦斯宁共同主持基础部 Colour（色彩）课，后由克卢齐斯接任", "source_id": "teaching-space-vkhutemas-2025", "span": "L46 \"The Basic division and Space\"", "quote": "Colour [Tsvetovoi, Alexander Vesnin (1883–1959) and Lyubov Popova (1889–1924), further on Gustav Klutsis (1895–1938)]"},
+    {"target": "person/vladimir-favorsky", "fact": "1923–6 年任 VKhUTEMAS 校长，接替 Efim Ravdel（1920–23）", "source_id": "teaching-space-vkhutemas-2025", "span": "L317 (note 15)", "quote": "Favorsky served as rector at VKhUTEMAS in 1923–6; he followed Efim Ravdel’s term (1920–23)"},
+    {"target": "person/el-lissitzky", "fact": "设计 1927 年 VKhUTEMAS 建筑系作品集《Arkhitektura》的封面", "source_id": "teaching-space-vkhutemas-2025", "span": "L219", "quote": "A 1927 publication, featuring a striking cover designed by El Lissitzky [22], celebrated several students’ works from VKhUTEMAS."},
+    {"target": "institution/narkompros", "fact": "1918 年组织了俄国几乎整个造型艺术教育体系，并将斯特罗加诺夫学校等改为国立自由艺术工作室", "source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "span": "L19", "quote": "1918 organisierte das Volkskommissariat für Bildungswesen (NARKOMPROS) nahezu das gesamte System der gestalterischen Ausbildung in Russland"},
+    {"target": "institution/inkhuk", "fact": "1920 年成立，其首要目标是把新兴现代运动系统化为科学研究与教学纲领；此前经历了 1919 年的客观分析小组", "source_id": "teaching-space-vkhutemas-2025", "span": "L289 (note 8)", "quote": "the principal goal of INKhUK was to systematise the"},
+    {"target": "person/kazimir-malevich", "fact": "1920 年代为 VKhUTEMAS 教师之一", "source_id": "teaching-space-vkhutemas-2025", "span": "L269 (note 4)", "quote": "Staf included artists such as Aristarkh Lentulov (1882–1943), Pyotr Konchalovskii (1876–1956), Ilya Mashkov (1881–1944), Alexander Rodchenko (1891–1956) and other members of the painters’ association ‘Jack of Diamonds’– as well as Kazimir Malevich (1879–1935) and Wassily Kandinsky (1866–1944)."},
+    {"target": "event/exposition-1925", "fact": "VKhUTEMAS 学生在 1925 年巴黎国际装饰艺术与现代工业博览会上因“新的分析方法、课程与实验性学生作业”获荣誉文凭", "source_id": "vkhutemas-russian-laboratory-exhibition-catalog", "span": "L21", "quote": "Die Studenten wurden beispielsweise 1925 in Paris auf der Exposition Internationale des Arts Décoratifs et Industriels Mordernes für ihre „neue analytische Methode, ihre Programme sowie experimentellen studentischen Arbeiten“ (13) mit einem Ehrendiplom ausgezeichnet"}
+  ]
+}

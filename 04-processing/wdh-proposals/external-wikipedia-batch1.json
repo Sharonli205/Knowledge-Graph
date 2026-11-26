@@ -1,0 +1,375 @@
+{
+  "chapter": "external-wikipedia-batch1",
+  "new_items": [],
+  "updates": [
+    {
+      "target": "units/person/henry-ford",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-henry-ford",
+          "field": "生卒（精确日期）",
+          "span": "Wikipedia: Henry Ford, 首段；accessed 2026-11-19",
+          "quote": "Henry Ford (July 30, 1863 – April 7, 1947) was an American industrialist and engineer.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-henry-ford",
+          "field": "出生地",
+          "span": "Wikipedia: Henry Ford, Early life；accessed 2026-11-19",
+          "quote": "Ford was born in a farmhouse in Greenfield Township, Michigan, and left home at the age of 16 to find work in Detroit.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-henry-ford",
+          "field": "创办福特汽车公司",
+          "span": "Wikipedia: Henry Ford, Ford Motor Company；accessed 2026-11-19",
+          "quote": "Ford & Malcomson was reincorporated as the Ford Motor Company on June 16, 1903",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-henry-ford",
+          "field": "日薪制",
+          "span": "Wikipedia: Henry Ford, Five-dollar wage；accessed 2026-11-19",
+          "quote": "Ford announced his $5-per-day program on January 5, 1914, raising the minimum daily pay from $2.34 to $5 for qualifying male workers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-henry-ford",
+          "field": "婚姻",
+          "span": "Wikipedia: Henry Ford, Marriage and family；accessed 2026-11-19",
+          "quote": "Ford married Clara Jane Bryant (1866–1950) on April 11, 1888, and supported himself by farming and running a sawmill.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记福特 1863-07-30 生于密歇根 Greenfield Township 农家、1947-04-07 卒于迪尔伯恩 Fair Lane 庄园；1903-06-16 福特与马尔科姆森合伙改组成立福特汽车公司；1914-01-05 宣布把最低日薪从 2.34 美元提高到 5 美元。卡内出生卒字段为空，来源语境称 ch17 已给 1863—1947 年份，此处只补精确日期与地点。"
+    },
+    {
+      "target": "units/person/hermann-muthesius",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-hermann-muthesius",
+          "field": "生卒",
+          "span": "Wikipedia: Hermann Muthesius, 首段；accessed 2026-11-19",
+          "quote": "Adam Gottlieb Hermann Muthesius (20 April 1861 – 29 October 1927), known as Hermann Muthesius, was a German architect, author and diplomat",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-hermann-muthesius",
+          "field": "出生地",
+          "span": "Wikipedia: Hermann Muthesius, Early life and education；accessed 2026-11-19",
+          "quote": "Muthesius was born in 1861 in the village of Großneuhausen near Erfurt",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-hermann-muthesius",
+          "field": "旅日任职",
+          "span": "Wikipedia: Hermann Muthesius, Career；accessed 2026-11-19",
+          "quote": "Muthesius spent 1887 to 1891 working for German construction firm Ende & Böckmann in Tokyo.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-hermann-muthesius",
+          "field": "制造联盟主席",
+          "span": "Wikipedia: Hermann Muthesius, The Muthesius Affair and the Deutscher Werkbund 小节；accessed 2026-11-19",
+          "quote": "served as its chairman from 1910 until 1916",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-hermann-muthesius",
+          "field": "去世",
+          "span": "Wikipedia: Hermann Muthesius, Death and legacy；accessed 2026-11-19",
+          "quote": "he died in a road accident after a site visit in Berlin.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记《英国之家》三卷于 1904、1905 年先后出版，并记穆特修斯 1910—1916 年任制造联盟主席、1927-10-29 在柏林看工地后遇车祸身亡；卡内称 1904 年出版三册，出版年份口径略有出入，保留原书。"
+    },
+    {
+      "target": "units/person/peter-behrens",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-peter-behrens",
+          "field": "生卒",
+          "span": "Wikipedia: Peter Behrens, 首段；accessed 2026-11-19",
+          "quote": "Peter Behrens (14 April 1868 – 27 February 1940) was a leading German architect, graphic and industrial designer",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-peter-behrens",
+          "field": "教育与籍贯",
+          "span": "Wikipedia: Peter Behrens, Career；accessed 2026-11-19",
+          "quote": "He studied painting in his native Hamburg, as well as in Düsseldorf and Karlsruhe, from 1886 to 1889.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-peter-behrens",
+          "field": "达姆施塔特艺术家村",
+          "span": "Wikipedia: Peter Behrens, Career；accessed 2026-11-19",
+          "quote": "In 1899 Behrens accepted the invitation of the Grand Duke Ernst-Ludwig of Hesse to be the second member of his recently inaugurated Darmstadt Artists' Colony, where Behrens built his own Jugendstil style house in 1901",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-peter-behrens",
+          "field": "维也纳教职",
+          "span": "Wikipedia: Peter Behrens, AEG；accessed 2026-11-19",
+          "quote": "In 1922, he accepted an invitation to teach at the Academy of Fine Arts Vienna, becoming head of the architecture school, a post he kept until 1936",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-peter-behrens",
+          "field": "门生",
+          "span": "Wikipedia: Peter Behrens, 首段；accessed 2026-11-19",
+          "quote": "Several of the leading names of European modernism worked for him when they were starting out in the 1910s, including Ludwig Mies van der Rohe, Le Corbusier and Walter Gropius.",
+          "scope": "source_claim"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 称贝伦斯自 1907 年起以顾问（consultant）身份而非雇员受聘 AEG，1909 年涡轮机工厂位于柏林 Moabit；并记其 1922—1936 年任维也纳美术学院建筑学校校长。卡内 1907—1914 年任期与原书一致，AEG 身份口径不同，保留原书。"
+    },
+    {
+      "target": "units/person/liubov-popova",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-lyubov-popova",
+          "field": "生卒（精确日期）",
+          "span": "Wikipedia: Lyubov Popova, 首段；accessed 2026-11-19",
+          "quote": "24 April 1889 – 25 May 1924",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-lyubov-popova",
+          "field": "出生与家庭",
+          "span": "Wikipedia: Lyubov Popova, Early life；accessed 2026-11-19",
+          "quote": "Popova was born in Ivanovskoe, near Moscow, to the wealthy family of Sergei Maximovich Popov, a very successful textile merchant and vigorous patron of the arts",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-lyubov-popova",
+          "field": "巴黎学习",
+          "span": "Wikipedia: Lyubov Popova, Early life；accessed 2026-11-19",
+          "quote": "Between 1912 and 1913, she began attending the studios of the Cubist painters Henri Le Fauconnier and Jean Metzinger at Académie de La Palette in Paris.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-lyubov-popova",
+          "field": "婚姻",
+          "span": "Wikipedia: Lyubov Popova, Suprematism；accessed 2026-11-19",
+          "quote": "In 1918 Popova married the art historian Boris von Eding, and gave birth to a son. Von Eding died the following year of typhoid fever.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-lyubov-popova",
+          "field": "去世",
+          "span": "Wikipedia: Lyubov Popova, Death and legacy；accessed 2026-11-19",
+          "quote": "Popova died at the peak of her artistic powers two days after the death of her son, from whom she had contracted scarlet fever in 1924 in Moscow.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记波波娃 1924-05-25 死于莫斯科，死前两日其子夭折，她因照护儿子感染猩红热；1924-12-21 至 1925-01 在莫斯科斯特罗加诺夫学院举办遗作展，展品含 77 幅绘画，同代人冠以“艺术家—构造者”之称。卡内仅记 1924 年遗作展，未及日期与规模。"
+    },
+    {
+      "target": "units/person/nikolai-ladovsky",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-nikolai-ladovsky",
+          "field": "生卒（精确日期）",
+          "span": "Wikipedia: Nikolai Ladovsky, 首段；accessed 2026-11-19",
+          "quote": "15 January 1881 – 18 October 1941",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-ladovsky",
+          "field": "出生地",
+          "span": "Wikipedia: Nikolai Ladovsky, Biography；accessed 2026-11-19",
+          "quote": "Ladovsky was born and died in Moscow.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-ladovsky",
+          "field": "教育",
+          "span": "Wikipedia: Nikolai Ladovsky, Biography；accessed 2026-11-19",
+          "quote": "His life prior to his training in the Moscow School of Painting, Sculpture and Architecture (1914–1917) remains unknown.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-ladovsky",
+          "field": "OBMAS",
+          "span": "Wikipedia: Nikolai Ladovsky, 1920-1930s: VKhUTEMAS school；accessed 2026-11-19",
+          "quote": "Ladovsky and his associates, Vladimir Krinsky and Nikolay Dokuchaev, were granted full freedom to set their own training program for the season of 1921–1922.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-ladovsky",
+          "field": "建成作品",
+          "span": "Wikipedia: Nikolai Ladovsky, Works；accessed 2026-11-19",
+          "quote": "Underground halls of Lubyanka (originally Dzerzhinskaya) station of Moscow Metro, commissioned in 1935.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记拉多夫斯基 1881-01-15 生于莫斯科、1941-10-18 卒于莫斯科，1914—1917 年就读莫斯科绘画雕塑建筑学校，1921—1922 学年与克林斯基、多库恰耶夫主持 OBMAS，1935 年完成卢比扬卡站地下大厅；其晚年与死因不明，有自杀一说，未可定论。"
+    },
+    {
+      "target": "units/person/alexander-rodchenko",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-alexander-rodchenko",
+          "field": "生卒（精确日期）",
+          "span": "Wikipedia: Alexander Rodchenko, 首段；accessed 2026-11-19",
+          "quote": "5 December [O.S. 23 November] 1891 – 3 December 1956",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-alexander-rodchenko",
+          "field": "出生与迁居",
+          "span": "Wikipedia: Alexander Rodchenko, Life and career；accessed 2026-11-19",
+          "quote": "Rodchenko was born in St. Petersburg to a working-class family who moved to Kazan after the death of his father, in 1909.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-alexander-rodchenko",
+          "field": "教育",
+          "span": "Wikipedia: Alexander Rodchenko, Life and career；accessed 2026-11-19",
+          "quote": "In 1910, Rodchenko began studies under Nicolai Fechin and Georgii Medvedev at the Kazan Art School, where he met Varvara Stepanova, whom he later married.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-alexander-rodchenko",
+          "field": "任教",
+          "span": "Wikipedia: Alexander Rodchenko, Life and career；accessed 2026-11-19",
+          "quote": "He taught from 1920 to 1930 at the Higher Technical-Artistic Studios (VKhUTEMAS/VKhUTEIN)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-alexander-rodchenko",
+          "field": "单色画",
+          "span": "Wikipedia: Alexander Rodchenko, The end of painting；accessed 2026-11-19",
+          "quote": "In 1921, Rodchenko executed the first true monochrome paintings, first displayed in the 5x5=25 exhibition in Moscow.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记罗德琴科 1891-12-05（俄历 11-23）生于圣彼得堡，1910 年在喀山艺术学校从费欣、梅德韦杰夫学习并结识斯捷潘诺娃，1921 年在 5×5=25 展展出红、蓝、黄三幅单色画，并称其设计 Dobrolyot（后 Aeroflot）的“带翼镰刀锤子”标识。"
+    },
+    {
+      "target": "units/institution/deutscher-werkbund",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-deutscher-werkbund",
+          "field": "创立者",
+          "span": "Wikipedia: Deutscher Werkbund, History；accessed 2026-11-19",
+          "quote": "The Werkbund was founded by Olbrich, Peter Behrens, Richard Riemerschmid, Bruno Paul and others in 1907",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-deutscher-werkbund",
+          "field": "首任主席",
+          "span": "Wikipedia: Deutscher Werkbund, History；accessed 2026-11-19",
+          "quote": "The architects include Peter Behrens, Theodor Fischer (who served as its first president), Josef Hoffmann, Bruno Paul, Max Laeuger and Richard Riemerschmid.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-deutscher-werkbund",
+          "field": "初始规模",
+          "span": "Wikipedia: Deutscher Werkbund, History；accessed 2026-11-19",
+          "quote": "The organization originally included twelve architects and twelve business firms.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-deutscher-werkbund",
+          "field": "会员数",
+          "span": "Wikipedia: Deutscher Werkbund, History；accessed 2026-11-19",
+          "quote": "By 1914, it had 1,870 members, including heads of museums.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-deutscher-werkbund",
+          "field": "解散与重建",
+          "span": "Wikipedia: Deutscher Werkbund, History；accessed 2026-11-19",
+          "quote": "existed through 1934, then re-established after World War II in 1950.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记制造联盟 1934 年宣告解散、战后重建，正文作 1950 年而年表作 1947 年，页面自相矛盾；又记 1914 年科隆展因一战爆发提前闭展、1920 年莉莉·赖希成为首位女性理事。卡内未及解散与重建，重建年份存疑。"
+    },
+    {
+      "target": "units/institution/aeg",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-aeg",
+          "field": "成立",
+          "span": "Wikipedia: AEG, 首段；accessed 2026-11-19",
+          "quote": "founded in 1883 by Emil Rathenau in Berlin.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aeg",
+          "field": "更名",
+          "span": "Wikipedia: AEG, History；accessed 2026-11-19",
+          "quote": "In 1883, Emil Rathenau founded Deutsche Edison-Gesellschaft für angewandte Elektricität in Berlin. In 1888, it was renamed as Allgemeine Elektricitäts-Gesellschaft.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aeg",
+          "field": "远距离输电",
+          "span": "Wikipedia: AEG, Foundation to 1940；accessed 2026-11-19",
+          "quote": "In 1891, Miller and Dobrovolski demonstrated the transmission of electrical power over a distance of 175 km (109 mi) from a hydroelectric power plant in Lauffen am Neckar to Frankfurt",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aeg",
+          "field": "Telefunken",
+          "span": "Wikipedia: AEG, Foundation to 1940；accessed 2026-11-19",
+          "quote": "In 1903, the competing radio companies AEG and Siemens & Halske merged, forming a joint subsidiary named Telefunken.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aeg",
+          "field": "解散",
+          "span": "Wikipedia: AEG, 首段；accessed 2026-11-19",
+          "quote": "AEG formally dissolved in 1996.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记 AEG 前身为 1883 年成立的德意志爱迪生公司，改名 AEG 的年份信息框作 1887、正文作 1888；1891 年完成劳芬至法兰克福 175 公里三相输电示范，1903 年与西门子合组 Telefunken，1996 年正式解散。卡内 founded 字段空缺可据此补齐。"
+    },
+    {
+      "target": "units/institution/vkhutemas",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-vkhutemas",
+          "field": "前身合并",
+          "span": "Wikipedia: Vkhutemas, 首段；accessed 2026-11-19",
+          "quote": "Vkhutemas was formed by a merger of two previous schools: the Moscow School of Painting, Sculpture and Architecture and the Stroganov School of Applied Arts.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vkhutemas",
+          "field": "规模",
+          "span": "Wikipedia: Vkhutemas, 首段；accessed 2026-11-19",
+          "quote": "The school had 100 faculty members[4] and an enrollment of 2,500 students.[5]",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vkhutemas",
+          "field": "金工木工系主任",
+          "span": "Wikipedia: Vkhutemas, Metalwork and woodwork；accessed 2026-11-19",
+          "quote": "The dean of this department was Alexander Rodchenko, who was appointed in February 1922.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vkhutemas",
+          "field": "解散",
+          "span": "Wikipedia: Vkhutemas, Renaming into Vkhutein in 1927 and Dissolution in 1930；accessed 2026-11-19",
+          "quote": "The school was dissolved on March 30, 1930, and was merged into various other programs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vkhutemas",
+          "field": "师资",
+          "span": "Wikipedia: Vkhutemas, Art faculty；accessed 2026-11-19",
+          "quote": "The leader figure of suprematist art, Kazimir Malevich, joined the teaching staff of Vkhutemas in 1925",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记呼捷玛斯由莫斯科绘画雕塑建筑学校与斯特罗加诺夫工艺学校合并而成，1920 年有教师 100 人、学生 2500 人；改名 VkhUTEIN 的年份页面自相矛盾（正文作 1926，节标题作 1927），卡内关系采 1927，保留原书；1930-03-30 解散后师生分流入六所学校。"
+    }
+  ]
+}

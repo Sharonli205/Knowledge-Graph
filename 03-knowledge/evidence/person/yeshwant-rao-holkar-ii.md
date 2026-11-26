@@ -1,0 +1,6 @@
+# 证据：叶什旺特·饶·霍尔卡尔二世
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-yeshwant-rao-holkar-ii-001 | person/yeshwant-rao-holkar-ii | 摘要 | ch34 | L83 | 在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant Rao Holkar II）及其夫人的住所。 | basic_fact | book_world-design-history | — |
+

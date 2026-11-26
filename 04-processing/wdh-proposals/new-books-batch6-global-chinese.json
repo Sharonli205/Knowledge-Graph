@@ -1,0 +1,853 @@
+{
+  "batch": "new-books-batch6-global-chinese",
+  "source_ids": [
+    "global-design-history-2011",
+    "chinese-arts-crafts-2006"
+  ],
+  "items": [
+    {
+      "slug": "venetian-glass-beads",
+      "title_zh": "威尼斯玻璃珠",
+      "name_en": "Venetian glass beads",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "威尼斯玻璃珠",
+        "Venetian glass beads",
+        "conterie",
+        "glass beads"
+      ],
+      "location": "威尼斯",
+      "description_zh": "文艺复兴时期威尼斯生产的各形各色玻璃珠，文献中称 rosette、smaltini、paternostrami、contarie、margaritine，用以仿制宝石或带多色纹样，技术在整个文艺复兴期间持续演进。威尼斯工匠与商人向塞维利亚、里斯本、阿姆斯特丹供货，再由西班牙、葡萄牙、荷兰商人转往亚洲、非洲和美洲市场。1590 年代初一份呈托斯卡纳大公的秘密报告把伊比利亚半岛和印度列为威尼斯珠、镜与水晶器的主要出口市场，年贸易额达数万杜卡特。佛罗伦萨人还诱引威尼斯工匠到比萨，仿制西非大理石色泽的圆珠供应安哥拉沿海。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "玻璃贸易珠"
+        },
+        {
+          "field": "产地",
+          "value": "威尼斯"
+        },
+        {
+          "field": "文献名称",
+          "value": "rosette、smaltini、paternostrami、contarie、margaritine"
+        },
+        {
+          "field": "贸易网络",
+          "value": "经塞维利亚、里斯本、阿姆斯特丹转往亚洲、非洲、美洲"
+        },
+        {
+          "field": "主要出口市场",
+          "value": "伊比利亚半岛与印度"
+        },
+        {
+          "field": "年贸易额",
+          "value": "数万杜卡特（1590 年代初）"
+        }
+      ],
+      "context": "《全球文艺复兴》章以威尼斯玻璃珠为例，说明仿宝石、多色小珠如何成为真正全球性的商品，串联起威尼斯生产与西、葡、荷的洲际转口贸易。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其名称、产地、技术演进、贸易网络与出口市场有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "名称与技术",
+          "span": "L353",
+          "quote": "A much wider and truly global market was available for glass beads in various shapes and colours (in the documentary sources called rosette, smaltini, paternostrami, contarie, margaritine) that imitated precious stones or had multicoloured designs within them, and whose technology underwent a continuous evolution throughout the Renaissance.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "贸易网络",
+          "span": "L353",
+          "quote": "Indeed, Venetian artisans and merchants supplied Seville, Lisbon and Amsterdam with a wide range of beads that the Spanish, Portuguese and Dutch traders afterwards exchanged for much more valuable products in the markets of Asia, Africa and America.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "出口市场与价值",
+          "span": "L353",
+          "quote": "According to a secret report written for the Grand Duke of Tuscany in the early 1590s, among the main export markets for Venetian beads, mirrors, and crystal objects in the shape of lions, ships or fountains were the Iberian peninsula and the Indies, a trade that was worth tens of thousands of ducats every year.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "比萨仿制西非珠",
+          "span": "L353",
+          "quote": "they started producing a peculiar type of round bead with a light blue-yellowish hue that imitated a Western African marble much in demand on the coastal markets of Angola.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "named_after",
+          "target": "place/venice",
+          "note": "威尼斯玻璃珠因威尼斯得名"
+        }
+      ]
+    },
+    {
+      "slug": "mexican-cochineal",
+      "title_zh": "墨西哥胭脂虫红",
+      "name_en": "Mexican cochineal",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": [
+        "墨西哥胭脂虫红",
+        "Mexican cochineal",
+        "cochineal",
+        "胭脂虫红"
+      ],
+      "location": "新西班牙（墨西哥）",
+      "description_zh": "取自特定仙人掌寄生昆虫的红色染料，由新西班牙原住民农民在西班牙殖民地主控制下生产，1540 年代初首次运抵威尼斯，随即占据最大市场份额，每年随皇家船队大量跨大西洋输往欧洲。其化学成分与传统胭脂红（kermes）相同，但着色力与牢度更高，因而迅速受到丝织业者欢迎。亚洲生丝以这种美洲染料染成猩红，再织入由撒哈拉以南非洲金线制成的金属线。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "红色染料"
+        },
+        {
+          "field": "来源",
+          "value": "仙人掌寄生昆虫"
+        },
+        {
+          "field": "产地",
+          "value": "新西班牙（墨西哥）"
+        },
+        {
+          "field": "输欧时间",
+          "value": "1540 年代初"
+        },
+        {
+          "field": "运输",
+          "value": "随皇家船队跨大西洋"
+        },
+        {
+          "field": "特性",
+          "value": "化学成分同 kermes，着色力与牢度更高"
+        },
+        {
+          "field": "用途",
+          "value": "为亚洲生丝染猩红"
+        }
+      ],
+      "context": "《全球文艺复兴》章以威尼斯猩红锦缎天鹅绒的原料链说明美洲胭脂虫红如何取代亚洲传统红色染料，进入欧洲奢侈品生产。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其来源、产地、输欧时间、化学比较与丝织用途有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "输入威尼斯",
+          "span": "L355",
+          "quote": "In the early 1540s, however, a new red dye arrived for the first time in Venice from the New World and quickly conquered the greatest share of the market.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "来源与生产",
+          "span": "L355",
+          "quote": "This was Mexican cochineal, a material obtained from the parasites of a particular species of cactus that was produced in New Spain by native peasants under the control of Spanish colonial landowners, and then massively exported across the Atlantic to Europe with the annual Royal Fleet.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "特性",
+          "span": "L355",
+          "quote": "Cochineal had the same chemical composition of traditional kermes but had a much higher colouring power and fastness, all qualities that made this dye immediately popular among silk cloth producers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "用于丝织",
+          "span": "L355",
+          "quote": "The Asian silks dyed with American pigments, and treated with Turkish or Italian alum as mordent, were then enriched for the weaving of brocades with metal thread made with strips of beaten gold, which by the middle of the sixteenth century was still reaching Venice from the mines of sub-Saharan Africa thanks to the intermediation of Muslim and Portuguese merchants.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "venetian-brocaded-velvet",
+      "title_zh": "威尼斯猩红锦缎天鹅绒",
+      "name_en": "Venetian crimson brocaded silk velvet",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "威尼斯猩红锦缎天鹅绒",
+        "Venetian crimson brocaded silk velvet",
+        "brocaded silk velvet",
+        "锦缎天鹅绒"
+      ],
+      "location": "威尼斯",
+      "description_zh": "16 世纪中叶威尼斯生产的一件猩红色锦缎丝绒，被来源称为“虚拟的”文艺复兴全球器物的最佳例子之一。其原料来自当时已知世界的各个角落：波斯至地中海东岸的厚重里海生丝、叙利亚细丝，以及 1540 年代后取代亚洲染料的美洲胭脂虫红；金线则经穆斯林与葡萄牙商人从撒哈拉以南非洲输入。这些全球材料最终由威尼斯工匠以融合东方与中东花样的文艺复兴纹样织成锦缎，再销往全球精英市场。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "锦缎丝绒"
+        },
+        {
+          "field": "产地",
+          "value": "威尼斯"
+        },
+        {
+          "field": "年代",
+          "value": "16 世纪中叶"
+        },
+        {
+          "field": "生丝来源",
+          "value": "里海地区、叙利亚"
+        },
+        {
+          "field": "染料",
+          "value": "墨西哥胭脂虫红"
+        },
+        {
+          "field": "金线",
+          "value": "撒哈拉以南非洲"
+        },
+        {
+          "field": "性质",
+          "value": "“虚拟的”文艺复兴全球器物"
+        }
+      ],
+      "context": "《全球文艺复兴》章以这件锦缎丝绒示范一件欧洲奢侈品如何由亚洲生丝、美洲染料与非洲黄金在同一生产链中聚合而成。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、产地、原料来源、生产组织与全球流通有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "作为全球器物",
+          "span": "L355",
+          "quote": "A piece of brocaded silk velvet with a crimson colour produced in Venice around the middle of the sixteenth century provides us with one of the best examples of a ‘virtual’ Renaissance global object, which could have been made – and probably was made – by processing and assembling together raw and semi-finished materials coming from all the known corners of the world.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "亚洲生丝",
+          "span": "L355",
+          "quote": "Indeed, for heavy fabrics such as brocades, Venetians commonly employed silk threads originating in different parts of Asia, where local reelers – usually women – joined together smaller or greater numbers of cocoons’ filaments in order to obtain a thread with variable degrees of thickness.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "生丝运输路线",
+          "span": "L355",
+          "quote": "Caravans loaded with thick silk produced in the regions around the Caspian Sea arrived from Persia to the eastern Mediterranean shores, where they were joined by hundreds of parcels of thinner Syrian threads and then carried on board ships to Venice.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "威尼斯织造",
+          "span": "L355",
+          "quote": "Finally, all these global materials were processed and then woven by Venetian artisans into a brocade with a typical Renaissance design",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "named_after",
+          "target": "place/venice",
+          "note": "威尼斯猩红锦缎天鹅绒因威尼斯生产而得名"
+        }
+      ]
+    },
+    {
+      "slug": "genoese-maiolica",
+      "title_zh": "热那亚马约利卡陶器",
+      "name_en": "Genoese maiolica",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "热那亚马约利卡陶器",
+        "Genoese maiolica",
+        "porcelletta",
+        "马约利卡"
+      ],
+      "location": "热那亚",
+      "description_zh": "16 世纪利古里亚热那亚生产的锡釉陶器，是来源所称最早的全球陶瓷之一。它一反多数意大利马约利卡模仿古典母题的做法，几乎只用白蓝装饰，仿效同时代的土耳其伊兹尼克器或明代瓷器。因比中国瓷器便宜，它在 16 世纪经安特卫普输往北欧，1550 年前又经西班牙进入美洲市场；墨西哥考古发现的陶片证实其在新世界的流行。当地人称之为 porcelletta（“小瓷器”），既标榜与中国瓷器的关联，也成为本地熟悉器物的昵称。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "锡釉陶器"
+        },
+        {
+          "field": "产地",
+          "value": "利古里亚热那亚"
+        },
+        {
+          "field": "装饰",
+          "value": "白蓝两色，仿伊兹尼克或明瓷"
+        },
+        {
+          "field": "别称",
+          "value": "porcelletta（小瓷器）"
+        },
+        {
+          "field": "外销",
+          "value": "经安特卫普至北欧；1550 年前经西班牙至美洲"
+        },
+        {
+          "field": "考古证据",
+          "value": "墨西哥发现陶片"
+        }
+      ],
+      "context": "《全球文艺复兴》章把热那亚马约利卡作为陶瓷全球矩阵的例证：设计源自土耳其或中国，生产与使用却在利古里亚本地。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其产地、装饰取向、外销路线、别称与考古证据有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "产地与全球性",
+          "span": "L378",
+          "quote": "If we look at the European production, one of the first examples of global ceramics is sixteenth-century maiolica made in the Ligurian city of Genoa, then a newly established centre of ceramic production.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "白蓝装饰与仿效对象",
+          "span": "L378",
+          "quote": "Genoese maiolica was distinctive for its rejection of all of these visual conventions. Instead, relying almost exclusively on white-and-blue decoration, it imitated its contemporary Asian counterparts, either Turkish Iznikware or Ming porcelain.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "价格与全球市场",
+          "span": "L380",
+          "quote": "Being much cheaper than its Chinese counterpart, in the course of the sixteenth century Genoese maiolica flooded the markets worldwide.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "输往北欧与美洲",
+          "span": "L380",
+          "quote": "Distributed via Antwerp to Northern Europe, by 1550 it had also become prominent among glazed earthenware exported via Spain to the American market.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "porcelletta 别称",
+          "span": "L380",
+          "quote": "Known locally as ‘porcelletta or ‘little porcelain’, Genoese maiolica obviously claimed a connection with its superior Chinese prototype.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "table-carpet",
+      "title_zh": "桌毯",
+      "name_en": "Table carpet",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "桌毯",
+        "Table carpet",
+        "table carpets"
+      ],
+      "location": "土耳其或埃及",
+      "description_zh": "土耳其或埃及制造、专为西欧高腿桌设计的十字形地毯。自 15 世纪初起，地毯经叙利亚、埃及或奥斯曼市场进入意大利富裕家庭，被用来覆盖桌面、箱柜、写字台与躺椅（lettucci）等各种表面。地毯业整体对欧洲定制需求抵触，纹章定制因工序缓慢而难以满足；桌毯的十字形制则是少见的例外。1473 年佛罗伦萨驻君士坦丁堡领事卡洛·巴尔切利致洛伦佐·美第奇的函件，即为所寄土耳其地毯缺少美第奇纹章致歉。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "桌毯"
+        },
+        {
+          "field": "产地",
+          "value": "土耳其或埃及"
+        },
+        {
+          "field": "设计",
+          "value": "十字形，适配西欧高腿桌"
+        },
+        {
+          "field": "欧洲用途",
+          "value": "覆盖桌、箱、写字台、躺椅"
+        },
+        {
+          "field": "定制阻力",
+          "value": "纹章地毯工序缓慢"
+        },
+        {
+          "field": "相关文献",
+          "value": "1473 年巴尔切利致洛伦佐·美第奇函"
+        }
+      ],
+      "context": "《全球文艺复兴》章以地毯说明全球器物在欧洲的“再语境化”：原本用于祈祷与铺地的地毯，在意大利被搬上桌面并成为身份陈列。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其产地、形制、欧洲用途与定制阻力有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "输入与欧洲用途",
+          "span": "L359",
+          "quote": "Generally purchased on the markets of Syria, Egypt or the Ottoman Empire, from the early fifteenth century carpets became a popular furnishing within wealthy Italian domestic interiors, where they were used to cover all kinds of surfaces, from tables to chests, from writing desks to day-beds (lettucci).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "十字形桌毯",
+          "span": "L359",
+          "quote": "A marked resistance to customization is also visible in the shapes available, which only rarely were intended specifically for Western furniture, as with table carpets made in Turkey or Egypt, with the cruciform design conceived especially to fit the high-legged tables of Western Europe (see Figure 1.1).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "纹章定制",
+          "span": "L359",
+          "quote": "A letter from the Florentine consul in Constantinople, Carlo Baroncelli, to Lorenzo the Magnificent in Florence in 1473 apologizes for the fact that the Turkish carpet that he is sending lacks the Medici arms because the manufacturing process of an armorial carpet is punishingly slow.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "huizhou-woodcarving",
+      "title_zh": "徽州木雕",
+      "name_en": "Huizhou woodcarving",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": [
+        "徽州木雕",
+        "Huizhou woodcarving",
+        "Huizhou carving"
+      ],
+      "location": "安徽徽州",
+      "description_zh": "流行于安徽徽州的木雕流派，与东阳木雕、潮州金漆木雕、福建龙眼木雕并称。用材多为松、杉、樟、楠、银杏等软质或硬度较低的木材；其所重不在木材质地，而在题材内容、雕刻技法与构图线条的完美，对周边地区影响很大。明清时期集中于建筑与家具装饰，以巨幅雕画著称，题材多为“男耕女织”、渔樵耕读、神话传说、历史故事与古典小说等。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "产地",
+          "value": "安徽徽州"
+        },
+        {
+          "field": "用材",
+          "value": "松、杉、樟、楠、银杏等软质或较软木材"
+        },
+        {
+          "field": "特点",
+          "value": "重题材内容、雕刻技法、构图与线条"
+        },
+        {
+          "field": "影响",
+          "value": "对周边地区影响很大"
+        },
+        {
+          "field": "明清用途",
+          "value": "建筑与家具装饰"
+        },
+        {
+          "field": "代表形式",
+          "value": "巨幅雕画"
+        }
+      ],
+      "context": "《木雕》一节在述东阳、潮州、福州木雕后，专段述徽州木雕的用材、取向、影响与明清建筑家具装饰题材；此前仅在四大木雕产地并称中提及。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其产地、用材、艺术取向、影响范围与明清题材有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "四大木雕并称",
+          "span": "L1075",
+          "quote": "the best known includes the Dongyang woodcarving in Zhejiang Province, the golden-lacquer woodcarving in Guangdong Province, longan woodcarving in Fujian Province and Huizhou woodcarving in Anhui Province.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "用材",
+          "span": "L1097",
+          "quote": "Wood used in Huizhou woodcarving includes soft or less hard species such as pine, China fir, camphor tree, nanmu, gingko, etc.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "艺术取向与影响",
+          "span": "L1097",
+          "quote": "What Huizhou woodcarving stresses is not the quality of wood, but the content of subject matters, the skills at carving, and the perfection of composition and lines, which has exerted a great influence on the surrounding areas.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "明清用途与题材",
+          "span": "L1103",
+          "quote": "on architecture and furniture decoration, well-known for its giant-sized carved paintings whose themes are mostly “men farming and women weaving,” fishing, woodcutting, plowing, studying, fairy tales, legends, historical stories, classic novels, and so on and so forth.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "shu-embroidery",
+      "title_zh": "蜀绣",
+      "name_en": "Shu-embroidery",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "蜀绣",
+        "Shu-embroidery",
+        "Sichuan embroidery",
+        "川绣"
+      ],
+      "location": "四川成都",
+      "description_zh": "又称四川刺绣，以成都为基地的古老地方工艺。据常璩《华阳国志》，蜀绣与蜀锦同为四川特产。蜀绣作品主要有被面、枕套、服装、鞋与画屏，多为日用品；纹样多为花鸟、虫鱼、民间吉语与传统图案，富有喜庆气息。清中后期在传统地方针法基础上吸收顾绣与苏绣之长，迅速崛起为全国最重要的商品性刺绣品种之一。其针法整齐、光亮平滑，线条清晰、色彩艳丽，边缘齐整如刀切。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "别称",
+          "value": "四川刺绣"
+        },
+        {
+          "field": "中心",
+          "value": "成都"
+        },
+        {
+          "field": "文献依据",
+          "value": "常璩《华阳国志》"
+        },
+        {
+          "field": "代表产品",
+          "value": "被面、枕套、服装、鞋、画屏"
+        },
+        {
+          "field": "纹样",
+          "value": "花鸟、虫鱼、民间吉语、传统图案"
+        },
+        {
+          "field": "风格",
+          "value": "针法整齐、光亮平滑、线条清晰、色彩艳丽"
+        }
+      ],
+      "context": "《刺绣》章在明清四大名绣中分述蜀绣的产地、典籍依据、产品题材与清末吸收顾绣苏绣后的商品化崛起。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其别称、中心、文献依据、产品、纹样、发展历程与针法特征有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "别称与产地",
+          "span": "L784",
+          "quote": "Shu-embroidery, also known as Sichuan embroidery, is an age-old local craft based on Chengdu of Sichuan Province.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "产品",
+          "span": "L784",
+          "quote": "Shu-embroidery works mainly include quilt covers, pillow cases, garments, shoes and painted screens, mostly articles of everyday use.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "清末崛起",
+          "span": "L784",
+          "quote": "Since the middle and later period of Qing Dynasty, on the basis of traditional local embroidery technique, Shu-embroidery took in the strong points in Gu-embroidery and Su-embroidery and sprang up overnight to become one of most important commodity embroidery varieties in the country.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "针法特征",
+          "span": "L784",
+          "quote": "Shu-embroidery features neat stitching, smoothness and brightness, with lines clear, color gorgeous, pattern-edge uniform as if cut with knife.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "xiang-embroidery",
+      "title_zh": "湘绣",
+      "name_en": "Xiang-embroidery",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "湘绣",
+        "Xiang-embroidery",
+        "Hunan embroidery",
+        "fine wool embroidery",
+        "细绒绣"
+      ],
+      "location": "湖南长沙",
+      "description_zh": "湖南刺绣作品的总称，以长沙为枢纽。起初长沙商人开设“顾绣庄”，以迎合因镇压太平天国而新贵的高官，随后湘绣迅速压倒顾绣。湘绣以丝绒线绣花为特色，丝绒经特定溶液处理以防起球，当地人称之为“细绒绣”。其以传统绘画为题材，形象生动、风格奔放，被誉为“绣花能生香、绣鸟能听声、绣虎能奔跑、绣人能传神”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "定义",
+          "value": "湖南刺绣作品总称"
+        },
+        {
+          "field": "中心",
+          "value": "长沙"
+        },
+        {
+          "field": "起源",
+          "value": "长沙商人设顾绣庄"
+        },
+        {
+          "field": "别称",
+          "value": "细绒绣"
+        },
+        {
+          "field": "特色",
+          "value": "以丝绒绣花，绒线防起球处理"
+        },
+        {
+          "field": "题材与风格",
+          "value": "传统绘画，形象生动、风格奔放"
+        }
+      ],
+      "context": "《刺绣》章在四大名绣中分述湘绣的缘起、长沙顾绣庄、压倒顾绣的过程，以及丝绒绣花与绘画题材特征。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其定义、中心、缘起、别称、工艺特征与题材风格有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "定义与中心",
+          "span": "L786",
+          "quote": "Xiang-embroidery is the general name of embroidered works made in Hu'nan Province, Changsha being a hub.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "顾绣庄缘起",
+          "span": "L786",
+          "quote": "At first merchants in Changsha set up the \"Gu-embroidery Shop\" to cater for the newly appointed high official who rose to power by suppressing the Taiping Revolution.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "压倒顾绣",
+          "span": "L786",
+          "quote": "Soon it had prevailed over Gu-embroidery.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "丝绒绣花",
+          "span": "L793",
+          "quote": "Xiang-embroidery is characterized by using silk floss to embroider flowers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "细绒绣别称",
+          "span": "L793",
+          "quote": "Xiang-embroidery is called “fine wool embroidery” by local people.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "绘画题材与风格",
+          "span": "L793",
+          "quote": "Using traditional painting as subject matter, Xiang-embroidery boasts vivid and lifelike shape and unconstrained style, well commended as “flowers embroidered seemingly fragrant, birds embroidered seemingly chirping, tigers embroidered seemingly running and figures embroidered seemingly true to life.”",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "shadow-play",
+      "title_zh": "皮影戏",
+      "name_en": "Shadow play",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "皮影戏",
+        "Shadow play",
+        "影子戏",
+        "灯影戏"
+      ],
+      "location": "中国",
+      "description_zh": "以皮革或纸板影人在灯照屏幕后表演的民间戏曲，艺人一边操纵影人一边配乐演唱，是民间工艺与戏剧表演结合的中国特有艺术形式。来源称其实际始于北宋并渐盛；北宋都城娱乐场所中，皮影戏与说唱、相声、鼓书等并列为民间艺术，南宋临安还成立了名为“绘革社”的皮影戏班。地域流派中，陕西皮影造型质朴、做工精细而富装饰性，分东、西两路；唐山皮影以驴皮刻制、分成六部分并以铁丝丝线连接，另加三根签子操纵，动作灵巧如真人。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "定义",
+          "value": "灯照屏幕、幕后操纵影人并配乐演唱的民间戏曲"
+        },
+        {
+          "field": "影人材料",
+          "value": "皮革或纸板"
+        },
+        {
+          "field": "起源",
+          "value": "实际始于北宋"
+        },
+        {
+          "field": "宋代组织",
+          "value": "临安“绘革社”"
+        },
+        {
+          "field": "地域流派",
+          "value": "陕西皮影、唐山皮影、陇东皮影等"
+        },
+        {
+          "field": "唐山特色",
+          "value": "驴皮刻制，分六部分，铁丝丝线连接，三根签子操纵"
+        }
+      ],
+      "context": "《剪影》一节先述影戏定义与演出方式，再考其源流至北宋，列举临安绘革社及陕西、唐山、陇东等地域流派。皮影雕刻工序另见 procedure/shadow-puppet-making。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其定义、演出方式、源流、宋代组织与地域流派有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "定义",
+          "span": "L1431",
+          "quote": "Shadow play is a popular folk opera belonging in the category of puppy show in which performers use leather or cardboard silhouettes to enact plays.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "演出方式",
+          "span": "L1431",
+          "quote": "A light is shone onto a screen, behind which performers operate the silhouettes while singing to the company of music.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "源流",
+          "span": "L1437",
+          "quote": "Actually shadow play in China started from the Northern Song Dynasty and gradually prospered.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "临安绘革社",
+          "span": "L1437",
+          "quote": "In the capital city of Lin'an (now Hangzhou), a shadow play troupe named \"Painted-Leather Society\" was established.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "陕西流派",
+          "span": "L1452",
+          "quote": "The shadow play in Shaanxi is plain and simple in figure shape, exquisite in workmanship and very decorative.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "唐山流派",
+          "span": "L1454",
+          "quote": "The Tangshan shadow play is one of the important branches in which the figures are carved from donkey hide and separated into six parts joined with iron wire and silk thread so that they are easy to be turned round.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "rod-puppet",
+      "title_zh": "杖头木偶",
+      "name_en": "Rod puppet",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "杖头木偶",
+        "Rod puppet",
+        "rod puppet show",
+        "托偶"
+      ],
+      "location": "中国",
+      "description_zh": "以“命杆”连接偶头、两根“手杆”连接偶手的木偶戏类型，在各类木偶戏中最为流行。按表演风格与造型可分为大、中、小三型：小型又称“精偶”，长约 40 厘米，制作精巧、动作准确，文武角色皆能；大型长 1.4 米、重 5 公斤，可表演穿衣、点火、叩头、挥剑等动作。设计巧妙者眼、口皆可活动，有时还与儿童扮演的“人偶”同台，营造真假交融的效果。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "定义",
+          "value": "以命杆与手杆操纵的木偶戏"
+        },
+        {
+          "field": "流行度",
+          "value": "各类木偶戏中最流行"
+        },
+        {
+          "field": "类型",
+          "value": "大型、中型、小型"
+        },
+        {
+          "field": "小型偶",
+          "value": "又称精偶，约 40 厘米"
+        },
+        {
+          "field": "大型偶",
+          "value": "长 1.4 米，重 5 公斤"
+        },
+        {
+          "field": "操纵结构",
+          "value": "命杆连头，两根手杆连手"
+        }
+      ],
+      "context": "《木偶》一节分述杖头、布袋、提线、铁线等类型；杖头木偶段说明其流行度、三型尺寸与命杆手杆结构。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其定义、流行度、类型尺寸与操纵结构有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "流行度",
+          "span": "L1405",
+          "quote": "Of different varieties of puppet show, the rod puppet show is the most popular.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "三型分类",
+          "span": "L1405",
+          "quote": "The rod puppet show falls into three types: large-sized, medium-sized and small-sized according to performing style and figure designs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "小型偶",
+          "span": "L1405",
+          "quote": "The small-sized puppets, also known as refined puppets, about 40 centimeters in length, are exquisite, precise in movements and adept at playing both civil and martial roles.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "大型偶",
+          "span": "L1405",
+          "quote": "Large-sized puppets are 1.4 meters long, five kilos heavy, can play putting on clothes, lighting a fire, kowtowing, wielding a sword, etc.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "chinese-arts-crafts-2006",
+          "field": "操纵结构",
+          "span": "L1405",
+          "quote": "The rod puppets are worked by a “life-rod” connecting the puppet head and two “hand rods” joining the hands of the puppet.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

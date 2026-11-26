@@ -1,0 +1,7 @@
+# 证据：koransha
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-koransha-001 | units/institution/koransha | 1875 年成立 | designing-modern-japan-2022 | L309 | Arita potters travelled to Vienna in 1873 for research and in 1875 established Kōransha as a Western-style incorporated company rather than a single family enterprise, to this end. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-koransha-002 | units/institution/koransha | 分拆与政府贷款 | designing-modern-japan-2022 | L309 | After a split in opinion as to whether the Arita kilns should specialize in mechanically produced or hand-painted wares, Kōransha directors in favour of mechanization formed a new company, the Seiji Gaisha. An 8,000-yen loan from the Japanese government allowed them to import machinery from Limoges. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-koransha-003 | units/institution/koransha | 失败原因 | designing-modern-japan-2022 | L309 | However, the new firm’s elaborate Western-style porcelains proved too expensive, and its Western-style production system was ineficient and unpopular compared to the established workshop system, leading it to founder; historians suggest that it attempted too much change too soon. | interpretive_claim | book_designing-modern-japan-2022 | — |

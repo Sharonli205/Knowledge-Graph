@@ -1,0 +1,9 @@
+# 证据：genoese-maiolica
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-genoese-maiolica-001 | units/term/genoese-maiolica | 产地与全球性 | global-design-history-2011 | L378 | If we look at the European production, one of the first examples of global ceramics is sixteenth-century maiolica made in the Ligurian city of Genoa, then a newly established centre of ceramic production. | basic_fact | book_global-design-history-2011 | — |
+| evd-genoese-maiolica-002 | units/term/genoese-maiolica | 白蓝装饰与仿效对象 | global-design-history-2011 | L378 | Genoese maiolica was distinctive for its rejection of all of these visual conventions. Instead, relying almost exclusively on white-and-blue decoration, it imitated its contemporary Asian counterparts, either Turkish Iznikware or Ming porcelain. | basic_fact | book_global-design-history-2011 | — |
+| evd-genoese-maiolica-003 | units/term/genoese-maiolica | 价格与全球市场 | global-design-history-2011 | L380 | Being much cheaper than its Chinese counterpart, in the course of the sixteenth century Genoese maiolica flooded the markets worldwide. | basic_fact | book_global-design-history-2011 | — |
+| evd-genoese-maiolica-004 | units/term/genoese-maiolica | 输往北欧与美洲 | global-design-history-2011 | L380 | Distributed via Antwerp to Northern Europe, by 1550 it had also become prominent among glazed earthenware exported via Spain to the American market. | basic_fact | book_global-design-history-2011 | — |
+| evd-genoese-maiolica-005 | units/term/genoese-maiolica | porcelletta 别称 | global-design-history-2011 | L380 | Known locally as ‘porcelletta or ‘little porcelain’, Genoese maiolica obviously claimed a connection with its superior Chinese prototype. | basic_fact | book_global-design-history-2011 | — |

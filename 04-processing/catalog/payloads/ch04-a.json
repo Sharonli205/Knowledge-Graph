@@ -1,0 +1,347 @@
+{
+  "cards": [
+    {
+      "slug": "benedictine-order",
+      "title_zh": "本笃会（Benedictine Order）",
+      "name_en": "Benedictine Order",
+      "type": "institution",
+      "sub_type": "religious_community",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入劳动与礼拜兼容的主张",
+      "desc_zh": "中世纪修道会，强调人类劳作与冥想、礼拜仪式诵读之间的兼容性，被来源与采用机械装置组合的西多会对照。",
+      "desc_en": "A medieval monastic order that held manual labour compatible with contemplation and liturgical recitation, contrasted by the source with the machine-using Cistercians.",
+      "fields": [
+        ["机构性质", "修道会"],
+        ["核心主张", "人类劳作同冥想及礼拜仪式诵读之间具有兼容性 [S1，手工艺与科技]"],
+        ["对照对象", "12 世纪的西多会，因采用机械装置组合而声名远播 [S1，手工艺与科技]"],
+        ["在论证中的作用", "说明修道会对体力劳动与技术的态度并不一致 [S1，手工艺与科技]"]
+      ],
+      "context": "来源用两个修会的差异说明中世纪宗教团体对技术的接受度不同：本笃会强调的是劳动与灵修的并存，西多会则以机械装置闻名。来源未给出会规条文或具体修道院案例。",
+      "relations": [],
+      "evidence": [
+        ["核心主张／对照对象", "手工艺与科技", "「虽然本笃会（Benedictine order）强调人类劳作同冥想及礼拜仪式诵读之间的兼容性，但是12世纪具有远见卓识的西多会（Cistercian order）却因采用机械装置组合而声名远播。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "technics-and-civilization",
+      "title_zh": "《技术与文明》（Technics and Civilization）",
+      "name_en": "Technics and Civilization",
+      "type": "publication",
+      "sub_type": "book",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入机械钟与时间商品化的论点",
+      "desc_zh": "刘易斯·芒福德的著作，来源据其中论断提出时钟是中世纪后期的重大发明，并引其对时间量化与劳动商品化关系的分析。",
+      "desc_en": "Lewis Mumford's book, cited by the source for the claim that the clock was the great late-medieval invention and for its analysis of quantified time and the commodification of labour.",
+      "fields": [
+        ["书名", "《技术与文明》"],
+        ["作者", "刘易斯·芒福德 [S1，手工艺与科技]"],
+        ["被引论点", "时钟是中世纪后期的重大发明；13 世纪晚期已有机械钟表记录，现代时钟 1370 年制成于巴黎 [S1，手工艺与科技]"],
+        ["理论主张", "时间的可量化有利于非连续时段内体力劳动的商品化，此计算形式成为资本主义发展的必要条件 [S1，手工艺与科技]"]
+      ],
+      "context": "来源以转述方式引用芒福德，未标注页码或版本。引文中的年代（13 世纪晚期、1370 年）属该书主张，本书未另行核证。",
+      "relations": [
+        ["与人物", "authored_by", "入", "刘易斯·芒福德", "../person/lewis-mumford.md", "该书为芒福德著作 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["被引论点", "手工艺与科技", "「刘易斯·芒福德认为时钟是中世纪后期的重大发明。他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成。」", "source_claim"],
+        ["理论主张", "手工艺与科技", "「芒福德写道，时间的可量化，因此有利于非连续时段内体力劳动的商品化，这一计算形式成为资本主义发展的必要条件，即通过可量化的体力劳动换取金钱和物品。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "horse-collar",
+      "title_zh": "马颈圈（horse collar）",
+      "name_en": "horse collar",
+      "type": "work",
+      "sub_type": "product",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入起源、传入时间与拖力倍增效应",
+      "desc_zh": "套在马肩胸部、使马匹可以用全力拖拉重负的挽具，最早起源于中国，8 世纪传入欧洲，使役畜拖力增至公牛的 3—4 倍。",
+      "desc_en": "A harness collar fitted to the horse's chest that let the animal pull with its full strength, originating in China and reaching Europe in the eighth century, raising draught power three- to fourfold over oxen.",
+      "fields": [
+        ["作品名", "马颈圈"],
+        ["类型", "畜力挽具"],
+        ["起源", "最早起源于中国；第一款胸部颈圈马具于 8 世纪被引入欧洲 [S1，手工艺与科技]"],
+        ["技术要点", "不像旧式挽具那样扼住喉咙影响呼吸，可使马匹使用全部力气拖拉重负 [S1，手工艺与科技]"],
+        ["效果", "役畜拖力增长到此前公牛拖力的三到四倍 [S1，手工艺与科技]"],
+        ["配套变革", "马匹取代公牛成为更理想的役畜；公牛需木质牛轭与二轮车或犁具结合 [S1，手工艺与科技]"]
+      ],
+      "context": "来源把颈圈放在「马匹取代公牛」的技术链条中：先是拖力效率，后是马蹄铁与马镫。三者的中国起源被明确点出，但传播路径未描述。",
+      "relations": [
+        ["与作品", "influenced", "出", "重轮犁", "../work/heavy-plough.md", "拖力提升使马匹可拉动需畜力的重型犁具 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["技术要点／效果", "手工艺与科技", "「而马匹使用的是颈圈，不会像之前的挽具一样因被扼住喉咙而影响呼吸。马匹颈圈最早起源于中国，第一款胸部颈圈马具于8世纪被引入欧洲。颈圈是马具的最终形态，它可以让马匹使用全部力气拖拉重负。这一设计使得役畜的拖力增长到此前公牛拖力的三到四倍。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "horseshoe",
+      "title_zh": "马蹄铁（horseshoe）",
+      "name_en": "horseshoe",
+      "type": "work",
+      "sub_type": "product",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入功能与普及时间",
+      "desc_zh": "钉于马蹄上的承重铁片，用于防止马蹄受伤以致无法工作；中世纪之前未受重视，10 世纪左右广泛应用。",
+      "desc_en": "An iron plate nailed to the hoof to keep the horse from injuring itself and losing work capacity; neglected before the Middle Ages and widely adopted around the tenth century.",
+      "fields": [
+        ["作品名", "马蹄铁"],
+        ["类型", "畜力配件"],
+        ["功能", "承重铁片，防止马蹄受伤而无法正常工作 [S1，手工艺与科技]"],
+        ["普及时间", "中世纪之前并未获得重视，10 世纪左右得到广泛应用 [S1，手工艺与科技]"],
+        ["材料", "铁 [S1，手工艺与科技]"]
+      ],
+      "context": "来源把马蹄铁列为「改善马匹作为役畜效率」的第二项发明，与颈圈、马镫构成一组。来源未讨论钉掌工艺或地区差异。",
+      "relations": [],
+      "evidence": [
+        ["功能／普及时间", "手工艺与科技", "「另一项改善马匹作为役畜效率的发明便是马蹄铁，这一发明在中世纪之前并未获得重视，但在10世纪左右得到广泛应用。马蹄铁是指钉于马蹄上的承重铁片，用于防止因马蹄受伤而无法正常工作。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "stirrup",
+      "title_zh": "马镫（stirrup）",
+      "name_en": "stirrup",
+      "type": "work",
+      "sub_type": "product",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入结构、功能与骑兵作战意义",
+      "desc_zh": "悬挂在马鞍两侧的轻型框架或吊环，用于固定骑手脚部，使骑手可在投掷或挥剑时把身体稳定地倚靠在马匹上。",
+      "desc_en": "A light frame or loop hung on either side of the saddle, securing the rider's feet and letting the rider brace against the horse while throwing or striking.",
+      "fields": [
+        ["作品名", "马镫"],
+        ["类型", "骑乘装备"],
+        ["形制", "悬挂在马鞍两侧的轻型框架或吊环 [S1，手工艺与科技]"],
+        ["功能", "固定骑手脚部；使骑手在投掷物品或挥舞刀剑时身体稳定地倚靠马匹 [S1，手工艺与科技]"],
+        ["来源判断", "马镫与马具可能也是从中国传入欧洲 [S1，手工艺与科技]"],
+        ["史学观点", "小林恩·怀特认为中世纪马镫有助于马匹与骑手在作战中达到最完美状态 [S1，手工艺与科技]"]
+      ],
+      "context": "来源引怀特的「马镫—封建骑兵」论点，把技术物件与军事社会结构相连。该论点在史学界有争议，但本书只作转述，未展开辩论。",
+      "relations": [],
+      "evidence": [
+        ["形制／功能", "手工艺与科技", "「马镫是悬挂在马鞍两侧的轻型框架或吊环，用于固定骑手脚部，使骑手能够在投掷物品或者挥舞刀剑时将身体稳定地倚靠在马匹上。」", "source_claim"],
+        ["史学观点", "手工艺与科技", "「历史学家小林恩·怀特（Lynn White Jr.）认为，中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "chain-mail",
+      "title_zh": "锁子甲（chain mail）",
+      "name_en": "chain mail",
+      "type": "work",
+      "sub_type": "weapon",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入结构、发明归属与被取代时间",
+      "desc_zh": "由小铁环相连形成网格曲面的盔甲，中世纪士兵最初依靠它防护；发明归功于巴比伦人，13 世纪晚期至 14 世纪早期被板甲与头盔取代。",
+      "desc_en": "Armour of interlinked iron rings forming a curved mesh, the earliest protection of medieval soldiers, credited to the Babylonians and replaced by plate armour and helmets in the late thirteenth or early fourteenth century.",
+      "fields": [
+        ["作品名", "锁子甲"],
+        ["结构", "由小铁环相连形成网格曲面 [S1，手工艺与科技]"],
+        ["发明归属", "归功于巴比伦人，随后传至世界各地 [S1，手工艺与科技]"],
+        ["被取代", "13 世纪晚期或 14 世纪早期为胸、腿板甲及头盔取代 [S1，手工艺与科技]"]
+      ],
+      "context": "来源以锁子甲→板甲的替换说明盔甲工艺随武器变化而演进。发明归属只用「归功于」一语，未给证据。",
+      "relations": [
+        ["与作品", "predecessor_of", "出", "板甲", "../work/plate-armour.md", "锁子甲后被板甲与头盔取代 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["结构／发明归属／被取代", "手工艺与科技", "「中世纪士兵最初受锁子甲的保护，这是一种由小铁环相连形成网格曲面所组成的盔甲。锁子甲的发明归功于巴比伦人，随后被传至世界各地。在13世纪晚期或14世纪早期，锁子甲被胸部、腿部的板甲及头盔所取代。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "plate-armour",
+      "title_zh": "板甲（plate armour）",
+      "name_en": "plate armour",
+      "type": "work",
+      "sub_type": "weapon",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入结构、制造者与失效原因",
+      "desc_zh": "由多块金属板链接成整套的盔甲，取代锁子甲；由擅长制作骑士与战马专用装甲板的铁匠制成，15 世纪因火器兴起而转用于仪式。",
+      "desc_en": "Armour assembled from interlinked metal plates that replaced mail, made by smiths skilled in fitting plates to knight and horse, and relegated to ceremonial use once firearms dominated in the fifteenth century.",
+      "fields": [
+        ["作品名", "板甲"],
+        ["结构", "由链接在一起的各式各样的金属板组成一整套 [S1，手工艺与科技]"],
+        ["制造者", "技艺精湛的铁匠，擅长制作适合骑士与战马的特殊装甲板 [S1，手工艺与科技]"],
+        ["失效原因", "15 世纪枪支取代刀剑成为主要作战武器，装甲板失去效力 [S1，手工艺与科技]"],
+        ["后期用途", "主要被用于仪式 [S1，手工艺与科技]"]
+      ],
+      "context": "来源把板甲视为「武器—装甲—工匠技能」三者互动的产物：火器改变了装甲的功能，也改变了铁匠的技能用途。来源未描述具体甲式或制造工坊。",
+      "relations": [
+        ["与作品", "successor_of", "出", "锁子甲", "../work/chain-mail.md", "板甲取代锁子甲 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["结构／制造者", "手工艺与科技", "「一整套盔甲由链接在一起的各式各样的金属板组成。盔甲由技艺精湛的铁匠制成，他们擅长制作适合装备骑士以及战马的特殊装甲板。」", "source_claim"],
+        ["失效原因／后期用途", "手工艺与科技", "「15世纪中，枪支取代刀剑成为主要作战武器，装甲板便失去效力，此后主要被用于仪式。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "bellifortis",
+      "title_zh": "《战争防御工事》（Bellifortis）",
+      "name_en": "Bellifortis",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入内容范围与标准化主张",
+      "desc_zh": "15 世纪康拉德·凯泽所著的军事技术手册，涵盖攻城锤、大炮、战车、火箭、战舰及刑具，并强调枪支生产的标准方法。",
+      "desc_en": "A fifteenth-century military-technical manual by Konrad Keyser covering siege rams, cannon, war carts, rockets, warships and instruments of torture, and stressing standard methods of gun production.",
+      "fields": [
+        ["书名", "《战争防御工事》（Bellifortis）"],
+        ["作者", "康拉德·凯泽 [S1，手工艺与科技]"],
+        ["成书", "15 世纪 [S1，手工艺与科技]"],
+        ["内容", "讨论新旧技术，详述攻城锤、大炮、战车、火箭、战舰及刑具 [S1，手工艺与科技]"],
+        ["技术主张", "强调枪支生产的标准方法 [S1，手工艺与科技]"],
+        ["后续发展", "1540 年一套系统按标准内径与弹数对枪支分类，补充完善了书中的标准化概念 [S1，手工艺与科技]"]
+      ],
+      "context": "来源以该书说明军事技术如何从经验走向标准化：先有手册规定生产方法，后有分类系统。来源未给出该书版本、插图或流传情况。",
+      "relations": [
+        ["与人物", "authored_by", "入", "康拉德·凯泽", "../person/konrad-keyser.md", "该书为凯泽所著 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["内容／技术主张", "手工艺与科技", "「15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事技术内容，其中叙述了枪支制造的问题。这一论著讨论了新旧技术，并详细描述了战争武器，包括攻城锤、大炮、战车、火箭、战舰及刑具。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "konrad-keyser",
+      "title_zh": "康拉德·凯泽（Konrad Keyser）",
+      "name_en": "Konrad Keyser",
+      "type": "person",
+      "sub_type": "writer",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入著作与军事技术标准化贡献",
+      "desc_zh": "15 世纪军事技术作者，《战争防御工事》的作者，该书系统叙述枪支制造并强调生产的标准方法。",
+      "desc_en": "Fifteenth-century author of Bellifortis, a treatise on gun manufacture that stressed standardised production methods.",
+      "fields": [
+        ["身份", "军事技术作者 [S1，手工艺与科技]"],
+        ["代表著作", "《战争防御工事》（Bellifortis），15 世纪 [S1，手工艺与科技]"],
+        ["贡献", "在书中强调枪支生产的标准方法，为后来的标准化分类系统所补充 [S1，手工艺与科技]"]
+      ],
+      "context": "来源只以著作提及凯泽，未提供生卒、国籍或职业背景。其历史意义由著作内容间接体现。",
+      "relations": [
+        ["与出版物", "author_of", "出", "《战争防御工事》", "../publication/bellifortis.md", "该书为凯泽所著 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["代表著作", "手工艺与科技", "「值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis）」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "dagobert",
+      "title_zh": "达戈贝特（Dagobert）",
+      "name_en": "Dagobert",
+      "type": "person",
+      "sub_type": "political_leader",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入王朝归属与铁质折叠椅的委托",
+      "desc_zh": "法国墨洛温王朝国王，其铁质折叠椅由 X 形凳子演变而来，是 7 世纪金属工艺的代表器物。",
+      "desc_en": "Merovingian king of the Franks whose iron folding chair, derived from the X-shaped stool, exemplifies seventh-century metalwork.",
+      "fields": [
+        ["身份", "法国墨洛温王朝国王 [S1，手工艺与科技]"],
+        ["相关器物", "铁质折叠椅（图 4.01），可追溯至 7 世纪 [S1，手工艺与科技]"],
+        ["器物特征", "椅背与扶手有复杂纹饰，动物造型作椅腿 [S1，手工艺与科技]"]
+      ],
+      "context": "来源只以折叠椅的所属关系提到达戈贝特，未叙述其统治或宫廷。该椅的形制被读作罗马克尔利斯椅与埃及王座的过渡形态。",
+      "relations": [
+        ["与作品", "patron_of", "出", "达戈贝特折叠椅", "../work/dagobert-folding-chair.md", "折叠椅以达戈贝特为名 [S1，手工艺与科技]"],
+        ["与政治主体", "leader_of", "出", "墨洛温王朝", "../political_entity/merovingian-franks.md", "达戈贝特为墨洛温王朝国王 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["身份／相关器物", "手工艺与科技", "「一些早期家具样式被保存了下来，其中包括X形凳子，它还启发了法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅（图4.01）的产生。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "merovingian-franks",
+      "title_zh": "墨洛温王朝（Merovingian）",
+      "name_en": "Merovingian dynasty",
+      "type": "political_entity",
+      "sub_type": "kingdom",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入王朝与折叠椅的年代关联",
+      "place": "法兰克王国",
+      "desc_zh": "法兰克人的早期王朝，7 世纪时其宫廷拥有铁质折叠椅一类高水准金属器物。",
+      "desc_en": "The early Frankish dynasty whose court in the seventh century possessed metalwork of the order of the iron folding chair.",
+      "fields": [
+        ["政体类型", "法兰克王国王朝"],
+        ["相关君主", "达戈贝特 [S1，手工艺与科技]"],
+        ["相关器物年代", "7 世纪 [S1，手工艺与科技]"],
+        ["在来源中的位置", "作为早期中世纪金属工艺水准的例证 [S1，手工艺与科技]"]
+      ],
+      "context": "来源只在折叠椅的语境中提到墨洛温王朝，未叙述其疆域、制度或与其他政权的关系。",
+      "relations": [
+        ["与人物", "led_by", "入", "达戈贝特", "../person/dagobert.md", "达戈贝特为墨洛温王朝国王 [S1，手工艺与科技]"]
+      ],
+      "evidence": [
+        ["相关君主", "手工艺与科技", "「法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "treadle-loom",
+      "title_zh": "踏板梭织机（treadle loom）",
+      "name_en": "treadle loom",
+      "type": "work",
+      "sub_type": "machine",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入替代关系、传播时间与行会冲突",
+      "desc_zh": "以踏板驱动、取代简单纺织机的织造机械，12 世纪在整个欧洲迅速传播，并因机械化对工人自由的要求而与行会发生冲突。",
+      "desc_en": "A foot-powered loom that replaced the simple loom, spreading rapidly across Europe in the twelfth century and colliding with the guilds over the freedom it demanded of weavers.",
+      "fields": [
+        ["作品名", "踏板梭织机"],
+        ["类型", "织造机械"],
+        ["替代对象", "简单的纺织机 [S1，手工艺与科技]"],
+        ["使用地区", "弗兰德斯及英格兰地区的纺织业 [S1，手工艺与科技]"],
+        ["传播", "这些新工艺在 12 世纪的整个欧洲迅速传播 [S1，手工艺与科技]"],
+        ["社会后果", "机械化初期要求纺织工人更为自由，造成与行会的冲突，工作坊与工人开始搬离行会控制的市区 [S1，手工艺与科技]"]
+      ],
+      "context": "来源把织机与纺轮并举，说明中世纪「对省力设备的兴趣更浓」，并指出技术采用导致行会体制的空间外溢。这是本章少见的「技术—制度冲突」叙述。",
+      "relations": [],
+      "evidence": [
+        ["替代对象／使用地区／传播", "手工艺与科技", "「这在弗兰德斯及英格兰地区的纺织业表现得尤为明显。这些地区用踏板梭织机取代简单的纺织机，并且用纺轮取代了圈线杆或纺纱杆」「这些新工艺在12世纪的整个欧洲迅速传播。」", "source_claim"],
+        ["社会后果", "手工艺与科技", "「机械化初期要求纺织工人更为自由，由此造成与行会间的冲突。因此，纺织工作坊和纺织工人开始搬离行会控制的市区。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "spinning-wheel",
+      "title_zh": "纺轮（spinning wheel）",
+      "name_en": "spinning wheel",
+      "type": "work",
+      "sub_type": "machine",
+      "citation": "《世界设计史》第 4 章，中世纪欧洲",
+      "source_location": "中世纪欧洲；手工艺与科技",
+      "doc_id": "ch04",
+      "note": "录入替代的旧式工具与配套变革",
+      "desc_zh": "取代圈线杆或纺纱杆的纺线装置，与踏板梭织机一同构成中世纪纺织业的主要省力化改造。",
+      "desc_en": "A spinning device that replaced the distaff and spindle, part of the same labour-saving transformation of medieval textile production as the treadle loom.",
+      "fields": [
+        ["作品名", "纺轮"],
+        ["类型", "纺线装置"],
+        ["替代对象", "圈线杆或纺纱杆——末端分开、夹着待纺亚麻或羊毛的杆 [S1，手工艺与科技]"],
+        ["使用地区", "弗兰德斯及英格兰地区 [S1，手工艺与科技]"],
+        ["传播", "12 世纪在整个欧洲迅速传播 [S1，手工艺与科技]"]
+      ],
+      "context": "来源把纺轮列入省力设备的清单，未描述其结构（如是否带脚踏、轮径）或与后来珍妮纺纱机的技术关联。",
+      "relations": [],
+      "evidence": [
+        ["替代对象／使用地区", "手工艺与科技", "「并且用纺轮取代了圈线杆或纺纱杆，这些杆在末端分开，夹着待纺成线的亚麻或羊毛。」", "source_claim"]
+      ]
+    }
+  ]
+}

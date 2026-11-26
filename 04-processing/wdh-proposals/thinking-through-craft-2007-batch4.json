@@ -1,0 +1,690 @@
+{
+  "batch": "thinking-through-craft-2007-batch4",
+  "source_ids": ["thinking-through-craft-2007"],
+  "items": [
+    {
+      "slug": "susanna-heron",
+      "title_zh": "苏珊娜·赫伦",
+      "name_en": "Susanna Heron",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Heron, Susanna", "Susanna Heron"],
+      "location": "英国",
+      "description_zh": "英国珠宝艺术家，1980 年在伦敦工艺委员会画廊举办「Bodywork」展，以塑料几何件重塑表演性身体珠宝与自主抽象形式的关系。其 1977 年项圈意在测试平面圆环的可佩戴极限，并借摄影使首饰照片与首饰本身同具作品地位。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国珠宝艺术家"},
+        {"field": "代表作", "value": "Bodywork（1980 年展览）；Neck Curve（1979–80）"},
+        {"field": "手法", "value": "刚性亚克力、柔性聚酯与树脂镶嵌的平面几何件"},
+        {"field": "影响来源", "value": "Oskar Schlemmer 1927 年舞蹈电影"}
+      ],
+      "context": "第一章讨论战后工作室首饰「自主 vs 补充」的两难，Heron 被作为以「移置」策略处理首饰补充性的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其展览、作品、手法与影响来源有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "展览", "span": "L206", "quote": "And Susanna Heron reshufled the relations between performative body jewelry and autonomous abstract form in an exhibition held at the Crafts Council Gallery in London in 1980 entitled “Bodywork.”", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "影响来源", "span": "L211", "quote": "Heron’s plastic shapes, for example, might remind one of formalist paintings by the likes of Ellsworth Kelly and Kenneth Noland, but were in fact inspired by a much earlier source: a 1927 film showing a dance staged by the Dada artist Oskar Schlemmer.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "颈饰实验", "span": "L211", "quote": "In describing one neckpiece that she had made in 1977, which created the efect of a Saturn-like ring around the head and shoulders, she declared that she had wanted “to see how wide I could make a flat circle without it becoming unwearable.”", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "摄影与作品", "span": "L213", "quote": "If Margaret DePatta and Art Smith had expressed their ideas about jewelry through the medium of photography, then Heron took the next logical step, intentionally creating a situation in which photographs of her jewelry in use had as much a claim to the status of artwork as the jewelry itself.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "与工艺界", "span": "L215", "quote": "As Tanya Harrod has noted, Heron’s antagonism towards the problematic position of jewelry was matched by an equally conscious attempt to achieve a break from the institutional realm of the “crafts.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/oskar-schlemmer", "note": "来源称其塑料首饰形态受 1927 年 Schlemmer 编舞电影启发"}
+      ]
+    },
+    {
+      "slug": "art-smith",
+      "title_zh": "阿特·史密斯",
+      "name_en": "Art Smith",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Smith, Art"],
+      "location": "美国",
+      "description_zh": "美国非裔珠宝艺术家，曼哈顿下城工作室群体成员，受大众超现实主义影响。其作品以人体为骨架（armature），依赖佩戴行为激活，并在「black is beautiful」年代以非裔模特强化政治意味。代表作《Mobile Neckpiece》（约 1969）。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国珠宝艺术家"},
+        {"field": "流派", "value": "受大众超现实主义影响的珠宝一脉"},
+        {"field": "代表作", "value": "Mobile Neckpiece（约 1969，质感青铜）"},
+        {"field": "手法", "value": "负空间；以人体为骨架"}
+      ],
+      "context": "第一章把 Smith 作为「以身体为骨架」一极的代表，与主张首饰自主的 Margaret DePatta 对举。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其流派位置、手法、代表作与政治意味有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "流派归属", "span": "L204", "quote": "A group of jewelers who were influenced by popular Surrealism (Dalí rather than Bataille) formed the core of this tendency: among them Sam Kramer, Ed Weiner and Art Smith, all of whom had shops in the lower part of Manhattan.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "以人体为骨架", "span": "L204", "quote": "Toni Greenbaum contrasts his production to the superficially similar works of Calder, who (like Smith) made much use of twisted and spiraling wire: “where Alexander Calder’s jewelry could exist artistically—independent of the body—Smith’s relied on the human form as armature.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "负空间", "span": "L204", "quote": "Smith himself noted that he used negative space “very accurately, very concretely.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "政治意味", "span": "L204", "quote": "The fact that his chosen models were African-American, like the artist himself, gave this performance an implicitly political charge: in an age when the slogan “black is beautiful” was current, Smith was clearly celebrating the skin beneath the ornament.", "scope": "interpretive_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "代表作", "span": "L209", "quote": "Figure 1.6 Art Smith, Mobile Neckpiece, ca. 1969. Textured bronze. American Craft Council archive. Photograph by Lida Moser.", "scope": "bibliographic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "real-series",
+      "title_zh": "真实系列（Real Series）",
+      "name_en": "Real Series",
+      "type": "work",
+      "sub_type": "jewelry",
+      "aliases": ["Real Series (Bakker)", "Bakker Real Series"],
+      "location": "荷兰",
+      "description_zh": "Gijs Bakker 的当代首饰系列：收集毫无价值的彩色仿宝石旧首饰，再聘金匠以金、银与真宝石复制成微缩版本，二者合成一件胸针或戒指。真假并置构成关于「补充」的概念循环。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "Gijs Bakker"},
+        {"field": "媒材", "value": "金、银、宝石与彩色仿宝石"},
+        {"field": "手法", "value": "现成物与微缩复制件并置"},
+        {"field": "主题", "value": "真/假、现成物与手工、补充逻辑"}
+      ],
+      "context": "第一章「Props: Gijs Bakker, Gord Peteran」一节，以 Real Series 说明 Bakker 把补充性从问题转化为从容的艺术操作。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其构成、媒材与概念意图有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "构成", "span": "L259", "quote": "One of his most recent creations is called the Real Series (see Plate 5). For this return to his original métier of jewelry, which is produced without a direct afiliation to Droog, Bakker collected found costume jewels— made of worthless colored paste—and then hired a goldsmith to create miniature versions of those pieces using gold, silver, and precious stones.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "真假难辨", "span": "L259", "quote": "The elegance of this conceptual loop is compounded by the fact that initially, one cannot tell the diference between the paste and the precious stones.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "补充逻辑", "span": "L259", "quote": "All of this amounts to a brilliant exercise in the supplemental. The Real Series jewels are like miniature ecologies of lack, in which each of the two components—one mass produced, the other hand-crafted—ornaments the other, and in so doing, exposes its own vanity.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/gijs-bakker", "note": "来源称其为 Bakker 的近作，由他收集现成首饰并聘金匠制作"},
+        {"predicate": "instantiates", "target": "concept/supplement", "note": "来源称其为「补充」的精彩演练，真假互补并互相暴露虚荣"}
+      ]
+    },
+    {
+      "slug": "emma-woffenden",
+      "title_zh": "艾玛·沃芬登",
+      "name_en": "Emma Woffenden",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Woffenden, Emma", "Emma Wofenden"],
+      "location": "英国",
+      "description_zh": "英国玻璃艺术家，作品《Breath》（1992）以单一呼吸吹入熔融玻璃形成中空泡体。它被视为 Chihuly 式玻璃奇观的反面，把「吹玻璃」还原为身体与材料相遇的痕迹。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国玻璃艺术家"},
+        {"field": "代表作", "value": "Breath（1992，玻璃）"},
+        {"field": "馆藏", "value": "Victoria & Albert Museum"},
+        {"field": "立场", "value": "反 Chihuly 式技术奇观，强调事实性"}
+      ],
+      "context": "第二章「Breath: Dale Chihuly and Emma Woffenden」以 Woffenden 的 Breath 作为对 Chihuly 商业玻璃的自觉反题。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、作品形制、制作方式与艺术立场有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份与作品", "span": "L448", "quote": "One answer presents itself in Breath, a work by the English artist Emma Wofenden (see Plate 8). It is a simple object: a glass dome, more suggestive of an architectural or mathematical model than a functional vessel, with a single balloonlike void protruding into its core.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "制作方式", "span": "L448", "quote": "The cylindrical form has been pierced cleanly and then penetrated by a hollow volume, which the title implies was fashioned with a single breath of the artist into a gather of molten glass.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "艺术定位", "span": "L448", "quote": "The downwards, drooping curve created by Wofenden’s exhalation has a pathos reminiscent of Eva Hesse’s or Robert Morris’s equally gravitational work, but here, the material is less incidental, the means still more direct.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/breath", "note": "来源称 Breath 为 Emma Wofenden 的作品"}
+      ]
+    },
+    {
+      "slug": "robert-morris",
+      "title_zh": "罗伯特·莫里斯",
+      "name_en": "Robert Morris",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Morris, Robert"],
+      "location": "美国",
+      "description_zh": "美国艺术家，Process Art 的关键理论家与代表艺术家。1961 年《Box With the Sound of Its Own Making》以胡桃木盒内录下自身制作声响，1967 年毛毡《Untitled》让材料在切割与悬挂后自行垂落，主张制作活动本身也有形式。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "艺术家、Process Art 理论家"},
+        {"field": "代表作", "value": "Box With the Sound of Its Own Making（1961）；Untitled（1967，毛毡）"},
+        {"field": "主张", "value": "制作活动本身具有形式，应据行动与材料的限度判断成败"}
+      ],
+      "context": "第二章「The Materialization of the Art Object, 1966–72」把 Morris 列为 Process Art 的核心理论家与艺术家。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其理论地位、两件代表作与核心主张有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "理论地位", "span": "L401", "quote": "The key theorist of Process Art was also one of its leading artists, Robert Morris.", "scope": "interpretive_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "制作的形式", "span": "L403", "quote": "I believe there are ‘forms’ to be found within the activity of making as much as within the end products.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "两件代表作", "span": "L407", "quote": "To better understand this formulation we might contrast one of Morris’s earliest sculptures, 1961’s Box With the Sound of Its Own Making, with an untitled 1967 work in felt.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "抹除设计痕迹", "span": "L412", "quote": "Morris allowed material circumstances to overwhelm and eradicate any lasting evidence of his “design” of the object, including the imprint of his hands.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "culture/process-art", "note": "来源称其为 Process Art 的关键理论家与代表艺术家"},
+        {"predicate": "creator_of", "target": "work/box-with-the-sound-of-its-own-making", "note": "来源称该作为 Morris 最早期的雕塑之一"}
+      ]
+    },
+    {
+      "slug": "eva-hesse",
+      "title_zh": "伊娃·黑塞",
+      "name_en": "Eva Hesse",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Hesse, Eva"],
+      "location": "美国",
+      "description_zh": "美国艺术家，以乳胶、橡胶、玻璃纤维等材料进行过程性雕塑。《Addendum》（1967）中绳缆与规则性对抗、落地后自行卷曲；其作品以材料自身倾向参与成形，早期并从纺织厂废料取材。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "艺术家"},
+        {"field": "常用材料", "value": "乳胶、橡胶、玻璃纤维"},
+        {"field": "代表作", "value": "Addendum（1967）；Right After（1969）"},
+        {"field": "方法", "value": "材料部分受控、部分自发起形"}
+      ],
+      "context": "第二章把 Hesse 与 Morris、Serra 并列为以材料属性造形的 Process Artists。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其材料、代表作、创作方法与取材来源有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "创作方法", "span": "L423", "quote": "Eva Hesse’s work also exemplifies this craft-like approach to making art, which uses the properties of particular materials as a means for making form.", "scope": "interpretive_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "Addendum", "span": "L425", "quote": "Hesse herself noted this fact, writing of the sculpture Addendum (1967) that “the cord opposes the regularity. When it reaches the floor it curls and it sits irregularly.”", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "材料选择", "span": "L425", "quote": "Hesse’s sculpture has often been described as more subjective than that of other (male) Process Artists because the materials in which she most frequently worked—latex, rubber and fiberglass—resemble skin, hair and flesh.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "废料取材", "span": "L432", "quote": "In her earliest sculptures she had been drawn to waste materials, beginning with textile factory refuse during a stay in Germany.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "culture/process-art", "note": "来源把 Hesse 归入 1960 年代末的 Process Artists"}
+      ]
+    },
+    {
+      "slug": "richard-serra",
+      "title_zh": "理查德·塞拉",
+      "name_en": "Richard Serra",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Serra, Richard"],
+      "location": "美国",
+      "description_zh": "美国雕塑家。1969 年短片《Catching Lead》以手接落下的铅块呈现艺术家意图的界限；同年《Casting》在惠特尼美术馆把熔铅掷向墙脚，形成同时指涉「铸造」与「投掷」的楔形。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "雕塑家"},
+        {"field": "代表作", "value": "Catching Lead（1969，电影）；Casting（1969）；Props"},
+        {"field": "材料", "value": "铅"}
+      ],
+      "context": "第二章以 Serra 的铅作说明 Process Art 如何把「事实性」推到材料与行动的极限。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、电影、铅雕与材料运用有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "电影", "span": "L414", "quote": "Richard Serra’s short film Catching Lead, while very diferent from Untitled, elegantly illustrates this point.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "Props", "span": "L419", "quote": "A similar lack of closure occurs in Serra’s ingenious Props, which are constructed of lead slabs, cubes, and pipes.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "Casting", "span": "L421", "quote": "He made use of this property in Casting, first executed at the Whitney Museum in 1969.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "铸造过程", "span": "L421", "quote": "To make this sculpture, Serra melted lead in a brazier and flung it at the base of a wall, gradually making a long wedge of metal.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "culture/process-art", "note": "来源把 Serra 列为 1960 年代末的 Process Artists"},
+        {"predicate": "creator_of", "target": "work/catching-lead", "note": "来源称 Catching Lead 为 Serra 的短片"},
+        {"predicate": "creator_of", "target": "work/casting", "note": "来源称 Casting 由 Serra 在惠特尼美术馆首作"}
+      ]
+    },
+    {
+      "slug": "box-with-the-sound-of-its-own-making",
+      "title_zh": "《自带制作之声的盒子》（Box With the Sound of Its Own Making）",
+      "name_en": "Box With the Sound of Its Own Making",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["Box With the Sound of Its Own Making (Morris)"],
+      "location": "美国",
+      "description_zh": "Robert Morris 1961 年的胡桃木立方体，内藏录音机播放盒子自身被锯、钻、拧的制作声响。Rosalind Krauss 称其既是对木工的「我思」，又戏仿自足指涉的闭环。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "Robert Morris"},
+        {"field": "年代", "value": "1961"},
+        {"field": "材质", "value": "胡桃木板、录音机"},
+        {"field": "主题", "value": "行动与结果的完全重叠、自足指涉"}
+      ],
+      "context": "第二章以该作与 1967 年毛毡《Untitled》对举，说明 Morris 从「闭环」走向「开放」的过程观。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其材质、构成、声响内容与评论有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "形制", "span": "L407", "quote": "The former is, as its title suggests, a simple cube made of walnut boards, which contains a tape recorder playing the sounds of the box’s own manufacture—sawing, drilling and screwing.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "Krauss 评论", "span": "L407", "quote": "As Rosalind Krauss has written: “even as it performs a kind of cogito of carpentry, Box With the Sound of Its Own Making burlesques the idea of the closed circuit of self-reference.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/robert-morris", "note": "来源称该作为 Morris 最早期的雕塑之一"}
+      ]
+    },
+    {
+      "slug": "catching-lead",
+      "title_zh": "《接铅》（Catching Lead）",
+      "name_en": "Catching Lead",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": ["Catching Lead (film)"],
+      "location": "美国",
+      "description_zh": "Richard Serra 1969 年的三分钟短片：画面右缘伸出一只手，铅锭不断从上方落下，手有时接住、多半接不住。作者以此呈现艺术家意图的精确界限。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "Richard Serra"},
+        {"field": "年代", "value": "1969"},
+        {"field": "媒介", "value": "电影"},
+        {"field": "时长", "value": "三分钟"},
+        {"field": "主题", "value": "艺术家意图的界限"}
+      ],
+      "context": "第二章用该片说明 Process Art 中「失败」比「成功」更能标示意图的边界。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其画面、时长、动作与论点有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "画面", "span": "L414", "quote": "It shows a forearm and hand (Serra’s own) extending from the right margin of the screen.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "时长与动作", "span": "L414", "quote": "For the three-minute duration of the film, ingots of lead fall regularly from the upper edge of the screen. The hand tries to catch them— sometimes successfully, more often not.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "论点", "span": "L414", "quote": "While a viewer first thinks that the moments in which an ingot is caught are the victories for the artist (or at least, the struggling hand), the message of the film could as easily be the opposite: the failures are the interesting moments, for they indicate the precise limits of the artist’s intentionality.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/richard-serra", "note": "来源称该片为 Serra 的短片"},
+        {"predicate": "instantiates", "target": "culture/process-art", "note": "来源将其作为 Process Art 以行动与材料限度造形的例证"}
+      ]
+    },
+    {
+      "slug": "casting",
+      "title_zh": "《铸造/投掷》（Casting）",
+      "name_en": "Casting",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["Casting (Serra)"],
+      "location": "美国",
+      "description_zh": "Richard Serra 1969 年首展于惠特尼美术馆的铅雕塑：在火盆中熔铅掷向墙脚，逐渐积成长楔形，硬化后撬下拖入室内。标题双关「翻模」与「投掷」。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "Richard Serra"},
+        {"field": "年代", "value": "1969"},
+        {"field": "首展", "value": "惠特尼美术馆"},
+        {"field": "材料", "value": "铅"},
+        {"field": "手法", "value": "熔铅投掷成楔"}
+      ],
+      "context": "第二章以 Casting 说明 Serra 如何把秩序（方形后缘）与混乱（飞溅前缘）并置进同一事实性之中。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其年代、地点、制作过程与标题双关有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "首展", "span": "L421", "quote": "He made use of this property in Casting, first executed at the Whitney Museum in 1969.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "制作过程", "span": "L421", "quote": "To make this sculpture, Serra melted lead in a brazier and flung it at the base of a wall, gradually making a long wedge of metal.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "标题双关", "span": "L421", "quote": "The punning title Casting manages to sum up both aspects of the work in one word, both in the sense of “molding” (represented by the squared rear edges of the wedges) and “throwing” (represented by the rough, splashed front edges).", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/richard-serra", "note": "来源称 Casting 由 Serra 制作"},
+        {"predicate": "instantiates", "target": "culture/process-art", "note": "来源将其作为 Process Art 以材料与行动造形的例证"}
+      ]
+    },
+    {
+      "slug": "social-frontier",
+      "title_zh": "《社会边疆》（Social Frontier）",
+      "name_en": "Social Frontier",
+      "type": "publication",
+      "sub_type": "journal",
+      "aliases": ["Social Frontier (journal)"],
+      "location": "美国",
+      "description_zh": "美国左翼教育期刊，1930 年代进步主义教育者的论坛，也刊登托洛茨基等共产主义人物文章。1939–43 年由 Harold Rugg 任战时主编。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "左翼期刊"},
+        {"field": "关联群体", "value": "哥伦比亚大学师范学院的进步主义教育者"},
+        {"field": "刊登", "value": "托洛茨基等共产主义人物文章"},
+        {"field": "战时主编（1939–43）", "value": "Harold Rugg"}
+      ],
+      "context": "第三章「Learning by Doing」以《Social Frontier》说明 1930 年代进步主义教育被政治化的过程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其政治属性、撰稿人、主编与出版时段有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "刊物性质", "span": "L520", "quote": "Counts and the other Teachers College theorists put forward their ideas in the Social Frontier, a leftist journal that also printed articles by communist luminaries such as Leon Trotsky.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "主编", "span": "L522", "quote": "Harold Rugg, the wartime editor of Social Frontier (in its last years of publication from 1939–43)", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "非正统马克思主义", "span": "L520", "quote": "While the Social Frontier did not necessarily embody an orthodox Marxist position, contributors such as Earl Browder, who was indeed afiliated with the Communist Party, were not afraid to demand that educators “open wide the door of the school for the examination of all social and economic problems”", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "george-counts",
+      "title_zh": "乔治·康茨",
+      "name_en": "George Counts",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": ["Counts, George S.", "George S. Counts"],
+      "location": "美国",
+      "description_zh": "美国进步主义教育者，哥伦比亚大学师范学院成员。《Dare the School Build a New Social Order?》警告「工业封建主义」的反民主后果，主张以政治取向课程取代「三R」，并强调方法重于课程内容。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "进步主义教育者"},
+        {"field": "机构", "value": "哥伦比亚大学师范学院"},
+        {"field": "代表作", "value": "Dare the School Build a New Social Order?"},
+        {"field": "主张", "value": "以方法而非课程内容为重"}
+      ],
+      "context": "第三章以 Counts 与 Rugg 代表 1930 年代进步主义教育对工业取向职业教育的批判。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其机构、文章、论点与教育主张有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "机构归属", "span": "L518", "quote": "Faculty at the Teachers College at Columbia University, a center of Progressivism that included in its numbers such prominent figures as George Counts and Harold Rugg, launched attacks on the industrial orientation that vocational instruction had taken.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "文章主张", "span": "L518", "quote": "George Counts’s essay “Dare the School Build a New Social Order?” warned darkly of the anti-democratic implications of an “industrial feudalism” in which the means of technical production are concentrated “in the hands of a small class.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "课程主张", "span": "L518", "quote": "He argued for an alternative model of teaching which would eschew the traditional “three Rs” for a politically oriented curriculum, and which would place emphasis on the experience of skill in a general sense, rather than the acquisition of particular economically useful skills: “the important consideration is not the content of the course pursued but rather the method by which the pupil works.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/social-frontier", "note": "来源称 Counts 等人在《Social Frontier》上发表其主张"}
+      ]
+    },
+    {
+      "slug": "harold-rugg",
+      "title_zh": "哈罗德·拉格",
+      "name_en": "Harold Rugg",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": ["Rugg, Harold"],
+      "location": "美国",
+      "description_zh": "美国进步主义教育者，1939–43 年《Social Frontier》战时主编，格林尼治村先锋圈成员。著有儿童教科书《Man At Work: His Arts and Crafts》，主张每个孩子都应成为「自我表达的工匠」。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "进步主义教育者"},
+        {"field": "职务", "value": "《Social Frontier》战时主编（1939–43）"},
+        {"field": "著作", "value": "Man At Work: His Arts and Crafts"},
+        {"field": "主张", "value": "工艺具有内在道德完整性，每个孩子都应成为自我表达的工匠"}
+      ],
+      "context": "第三章把 Rugg 作为「进步主义者并非反现代主义者」的例证：他主张工艺与工业是社会变革的天然伙伴。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其职务、著作、社交圈与工艺教育主张有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "主编与社交圈", "span": "L522", "quote": "Harold Rugg, the wartime editor of Social Frontier (in its last years of publication from 1939–43) and a member of the Greenwich Village avant-garde (alongside figures like John Marin, Marsden Hartley, Alfred Stieglitz and Georgia O’Keefe), can be taken as an exemplar of this point of view.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "教科书", "span": "L522", "quote": "In one of these, entitled Man At Work: His Arts and Crafts, Rugg wrote to his readership of schoolchildren that the social function of art holds “as true for you as curtain makers or as garden-makers or as playwriters or craftsmen of any kind, just as they have held true for the great builders, painters and sculptors throughout history”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺观", "span": "L522", "quote": "For Rugg, any craft had inherent moral integrity as a creative experience, so it followed that every child should be educated to become “selfexpressive craftsmen with words or tone, with clay, wood, or stone, with light or shade.”", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "the-language-of-post-modern-architecture",
+      "title_zh": "《后现代建筑语言》（The Language of Post-Modern Architecture）",
+      "name_en": "The Language of Post-Modern Architecture",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["The Language of Post-Modern Architecture (1977)"],
+      "location": "",
+      "description_zh": "Charles Jencks 1977 年的代表作，提出「双重编码」：后现代建筑一半现代、一半因袭，以同时向公众与建筑师少数群体传达意义。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Charles Jencks"},
+        {"field": "出版年", "value": "1977"},
+        {"field": "核心概念", "value": "双重编码（double coding）"}
+      ],
+      "context": "第三章「Charles Jencks: Labelism」称该书为 Jencks 最有影响的著作，并以其界定后现代建筑的编码机制。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其作者、年代、核心概念与论点有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "书目", "span": "L589", "quote": "In his most influential book, The Language of Post-Modern Architecture (1977), Jencks described the efect that could be realized through what he called “double coding.”", "scope": "bibliographic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "双重编码", "span": "L589", "quote": "Jencks explained that “Post-modern architecture is doubly-coded, half-Modern and halfconventional, in its attempt to communicate with both the public and a concerned minority, usually architects,”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "精英与公众的断裂", "span": "L589", "quote": "noting that unlike a traditional society, in which “the architect, craftsman, and public implicitly understand the same meanings in buildings,” there is in contemporary culture an “inevitable disjunction between the elites who create the environment and the various publics that inhabit and use it.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/charles-jencks", "note": "来源称该书为 Jencks 最有影响的著作"},
+        {"predicate": "has_subject", "target": "concept/double-coding", "note": "该书提出并阐述「双重编码」概念"}
+      ]
+    },
+    {
+      "slug": "thematic-house",
+      "title_zh": "主题住宅（Thematic House）",
+      "name_en": "Thematic House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Thematic House, London"],
+      "location": "伦敦",
+      "description_zh": "Charles Jencks 在伦敦的自宅，被他作为「象征建筑」的样板加以设计与宣传。以古典、神话与文学母题的堆叠构成戏剧性场景，Harrod 称其「几乎既不 ad hoc 也不另类」。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Charles Jencks"},
+        {"field": "地点", "value": "伦敦"},
+        {"field": "类型", "value": "自宅"},
+        {"field": "风格", "value": "象征建筑、后现代"}
+      ],
+      "context": "第三章以 Thematic House 说明 Jencks 的多元主义如何滑向其自称要避免的精英主义。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其设计者、地点、性质与风格有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "设计与地点", "span": "L591", "quote": "It is no coincidence that the grand finale of Jencks’s period of centrality to architectural discourse was the design and ensuing publicity campaign of his own home in London. Called “the Thematic House,” the space was (as Harrod notes) “hardly ad hoc or alternative.”", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "风格描述", "span": "L591", "quote": "A pretentious arrangement of classical, mythological, and literary motifs, the house was a temple to “symbolic architecture,” a theatrical spectacle in which every scene was premised on its own postmodern cipher.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/charles-jencks", "note": "来源称该宅为 Jencks 自宅并由他设计"},
+        {"predicate": "instantiates", "target": "concept/double-coding", "note": "来源称其为「象征建筑」的样板，每场景以后现代密码为前提"},
+        {"predicate": "located_at", "target": "place/london", "note": "来源称其位于伦敦"}
+      ]
+    },
+    {
+      "slug": "tadao-ando",
+      "title_zh": "安藤忠雄",
+      "name_en": "Tadao Ando",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Ando, Tadao"],
+      "location": "日本",
+      "description_zh": "日本建筑师，除随传统木匠短期学徒外未受正规建筑训练。Frampton 视其为「构造性句法」理论的当代最佳范例，称其为「建造者而非建筑师」，并以细部表达建筑身份。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "国籍", "value": "日本"},
+        {"field": "师承", "value": "传统日本木匠的短期学徒"},
+        {"field": "Frampton 评价", "value": "「a builder rather than an architect」"},
+        {"field": "主张", "value": "细部是表达身份的最重要元素"}
+      ],
+      "context": "第三章「Kenneth Frampton: Crafting Architecture」把 Ando 作为 Frampton「构造性句法」理论的当代最佳范例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其训练背景、Frampton 评价与细部主张有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "训练背景", "span": "L630", "quote": "The Japanese architect Tadao Ando, who was untrained in the discipline apart from a brief apprenticeship with a traditional Japanese carpenter, is perhaps the best contemporary exemplar of this theory of “tectonic syntax.”", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "细部主张", "span": "L630", "quote": "Frampton has approvingly quoted Ando as writing: “Detail exists as the most important element in expressing identity . . . Thus to me the detail is an element which achieves the physical composition of architecture, but at the same time, it is a generator of an image of architecture.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "Frampton 评价", "span": "L630", "quote": "Ando is in Frampton’s view “a builder rather than an architect” (note the inversion of Jencks’s description of his own emblematic architect, Venturi), whose work achieves through exacting craftsmanship “the palpability of things in all their characteristic purity.”", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "allen-eaton",
+      "title_zh": "艾伦·伊顿",
+      "name_en": "Allen H. Eaton",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["Eaton, Allen H.", "Allen H. Eaton"],
+      "location": "美国",
+      "description_zh": "美国作家，1937 年《Handicrafts of the Southern Highlands》作者，配 Doris Ullman 摄影。该书以文字传达阿巴拉契亚工艺传教的家长式态度。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "作家"},
+        {"field": "代表作", "value": "Handicrafts of the Southern Highlands（1937）"},
+        {"field": "摄影", "value": "Doris Ullman"},
+        {"field": "主题", "value": "阿巴拉契亚工艺复兴"}
+      ],
+      "context": "第四章「Appalachia」把 Eaton 的书与 Agee/Evans 的《Let Us Now Praise Famous Men》并置，作为以摄影与文字包装山地工艺的两种文本。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其著作、摄影合作者与写作态度有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "著作", "span": "L706", "quote": "Less well known, but similar in tactics and intent, was the 1937 publication Handicrafts of the Southern Highlands by Allen H. Eaton, with images by Doris Ullman.", "scope": "bibliographic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "写作风格", "span": "L706", "quote": "Eaton, for his part, may not have been the writer that Agee was, but he conveys the attitudes of craft missionary work with great efectiveness:", "scope": "interpretive_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "文本例证", "span": "L712", "quote": "That great penalties have been paid by many mountain families for the privations they have endured and that a heavy toll has been taken in both physical and mental debilities, are grim facts which those who know the situation admit.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "doris-ullman",
+      "title_zh": "多丽丝·乌尔曼",
+      "name_en": "Doris Ullman",
+      "type": "person",
+      "sub_type": "photographer",
+      "aliases": ["Ullman, Doris"],
+      "location": "美国",
+      "description_zh": "美国摄影师，Works Progress Administration 摄影队成员，与 Walker Evans 同侪。为 Eaton《Handicrafts of the Southern Highlands》提供精心摆拍、有时使用服装与道具的图像；1934 年去世，早于该书出版。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "WPA 摄影队摄影师"},
+        {"field": "代表作", "value": "「Corn Husk Seats」（Eaton 1937 插图）"},
+        {"field": "方法", "value": "摆拍，使用服装与道具"},
+        {"field": "卒年", "value": "1934"}
+      ],
+      "context": "第四章以 Ullman 的摆拍图像说明阿巴拉契亚工艺如何被摄影「构框」为可供中产消费的景观。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其机构、合作书、摄影方法与卒年有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份与方法", "span": "L706", "quote": "Evans’s colleague in the Works Progress Administration corps of photographers, Ullman (who died in 1934, before the book was published) contributed images that were carefully staged, sometimes using costumes and props for efect (Figure 4.4).", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "图版说明", "span": "L710", "quote": "In Allen H. Eaton, Handicrafts of the Southern Highlands, 1937. The caption for the image reads: “Mrs. Lucy Lakes of Berea, Kentucky, is an expert weaver of corn husks. Her hands are shown here splicing, twisting, and braiding the corn husks for a stool seat.”", "scope": "bibliographic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "studio-potter",
+      "title_zh": "《工作室陶艺家》（Studio Potter）",
+      "name_en": "Studio Potter",
+      "type": "publication",
+      "sub_type": "journal",
+      "aliases": ["Studio Potter (journal)"],
+      "location": "美国",
+      "description_zh": "新罕布什尔陶艺家 Gerry Williams 于 1972 年创办的陶艺期刊，自我定位为「不敬、有主见、偶有拼写错误、土气」的刊物，作为《Craft Horizons》/《American Craft》主流展示模式的对立面。",
+      "description_en": "",
+      "body": [
+        {"field": "创办者", "value": "Gerry Williams"},
+        {"field": "创办年", "value": "1972"},
+        {"field": "类型", "value": "期刊"},
+        {"field": "定位", "value": "服务领域而非个人展示"},
+        {"field": "对立刊物", "value": "Craft Horizons / American Craft"}
+      ],
+      "context": "第四章「The Midwest」把《Studio Potter》作为中西部田园陶艺群体的机关刊物与意识形态载体。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其创办者、年代、性质与编辑定位有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "创办", "span": "L745", "quote": "This was Studio Potter, founded by New Hampshire ceramist Gerry Williams in 1972 as an “irreverent, opinionated, occasionally misspelled, and earthy” periodical.", "scope": "bibliographic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "编辑定位", "span": "L745", "quote": "It was intended as a “service to the field . . . rather than a display vehicle for individuals’ work,” an antidote to the mainstream presentation of Craft Horizons and its successor American Craft, and it wore its reverence for pastoral retreat like a badge of honor.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "lucy-lippard",
+      "title_zh": "露西·利帕德",
+      "name_en": "Lucy Lippard",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["Lippard, Lucy R.", "Lucy R. Lippard"],
+      "location": "美国",
+      "description_zh": "美国艺术批评家。1966 年策划「Eccentric Abstraction」展，其著作标题《Six Years: The Dematerialization of the Art Object》成为本来源章节标题的反转对象。她以「感动观者的元素」提出民粹主义质量定义，并评论 Womanhouse 是「留着围裙、炫耀它、把它变成艺术」。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "艺术批评家"},
+        {"field": "策划", "value": "Eccentric Abstraction（1966，Fischbach Gallery）"},
+        {"field": "著作", "value": "Six Years: The Dematerialization of the Art Object, 1966–72"},
+        {"field": "主张", "value": "质量随观者位置而变，无普遍标准"}
+      ],
+      "context": "第五章「Feminism and the Politics of Amateurism」引 Lippard 的质量观，并以其对 Womanhouse 的评论说明女性主义对业余工艺的策略。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其策划展、著作、质量观与评论有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "批评家身份", "span": "L946", "quote": "Nor was this an unusual viewpoint. The leading critic Lucy Lippard ofered phrasing that softens but maintains Ringgold’s core assertion:", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "质量定义", "span": "L948", "quote": "A populist definition of quality in art might be “that element that moves the viewer.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "策划展", "span": "L397", "quote": "For the 1966 show “Eccentric Abstraction” at the Fischbach Gallery, the critic selected a group of artists including the weaver Alice Adams, sculptors Eva Hesse, Louise Bourgeois, and Bruce Nauman, and the ceramist Ken Price, all of whom seemed to her to be reviving Surrealism in American art.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "Womanhouse 评论", "span": "L962", "quote": "Lucy Lippard wrote that rather than “untying the apron strings,” the artists involved in Womanhouse were “keeping the apron on, flaunting it, and turning it into art,”", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "womanspace",
+      "title_zh": "女性空间（Womanspace）",
+      "name_en": "Womanspace",
+      "type": "institution",
+      "sub_type": "gallery",
+      "aliases": ["Womanspace (Los Angeles)", "Womanspace Gallery"],
+      "location": "洛杉矶",
+      "description_zh": "洛杉矶女性主义合作画廊，试图以抵制等级、宣传主义与商业化来「绕开明星制度」，是 1970 年代女性主义艺术运动合作画廊的代表。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "合作画廊"},
+        {"field": "地点", "value": "洛杉矶"},
+        {"field": "策略", "value": "绕开明星制度，抵制等级、宣传主义与商业化"}
+      ],
+      "context": "第五章以 Womanspace 说明女性主义相对主义质量观如何落实为合作画廊的运营方式。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其地点、性质与运营策略有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份", "span": "L950", "quote": "This relativistic strain in Feminist thought was also reflected in the conduct of the movement’s cooperative galleries, such as Womanspace in Los Angeles", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "运营策略", "span": "L950", "quote": "which tried to “circumvent the ‘star system’” by resisting the typical hierarchy, promotionalism, and commercialism of art galleries.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "faith-ringgold",
+      "title_zh": "费思·林戈尔德",
+      "name_en": "Faith Ringgold",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Ringgold, Faith"],
+      "location": "美国",
+      "description_zh": "美国非裔画家与绗缝艺术家。她以「质量是白人盎格鲁-撒克逊新教徒男性所做的事……是富人的昂贵装饰」一语，把博物馆收藏的质量标准指认为排斥性意识形态。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "画家、绗缝艺术家"},
+        {"field": "族裔", "value": "非裔美国人"},
+        {"field": "主张", "value": "质量标准是排斥性意识形态壁垒"}
+      ],
+      "context": "第五章引 Ringgold 对「质量」的攻击，作为女性主义与少数族裔艺术家挑战博物馆标准的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份与质量观有具体引述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "语境", "span": "L946", "quote": "Many women writing from this position identified quality itself—the conceptual foundation of museum collecting—as an ideological barrier, constructed for the express purpose of fencing out the art of women, minorities, and the working class.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "质量观", "span": "L946", "quote": "The African-American painter and quilt artist Faith Ringgold put it this way: “Quality is something that a white Anglo-Saxon protestant man does . . . Quality is expensive decoration for rich people who happen to be blind.”", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "american-craft-council",
+      "title_zh": "美国工艺委员会（American Craft Council）",
+      "name_en": "American Craft Council",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["ACC"],
+      "location": "美国",
+      "description_zh": "美国工艺界全国性组织，与英国工艺委员会并行进行再定义：改版其期刊《American Craft》，并考虑重新进入当代艺术展览。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "工艺组织"},
+        {"field": "刊物", "value": "American Craft"},
+        {"field": "动向", "value": "改版期刊、考虑重返当代艺术展览"},
+        {"field": "对应机构", "value": "British Crafts Council"}
+      ],
+      "context": "结论以美国与英国工艺委员会的再定义，说明「craft」一词自身的身份危机。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其刊物、再定义方向与对应机构有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "再定义", "span": "L1022", "quote": "The American Craft Council and its sister organization, the British Crafts Council, are consciously undertaking parallel processes of re-definition, the former revamping its journal American Craft and considering re-entry into the fray of contemporary art exhibitions, and the latter closing its London exhibition space (to much dismay amongst loyalists) and restructuring itself as a development and support organization.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "再定义的动因", "span": "L1022", "quote": "Each of these individual institutions has its own story, related more to questions of commercial viability than theoretical integrity, and it is too early to predict the outcome of any of these attempts at rebranding and redirection.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "british-crafts-council",
+      "title_zh": "英国工艺委员会（British Crafts Council）",
+      "name_en": "British Crafts Council",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Crafts Council (UK)", "Crafts Council"],
+      "location": "伦敦",
+      "description_zh": "英国工艺界全国性组织，与美国工艺委员会并行再定义：关闭伦敦展览空间，重组为发展与支持型组织。其 Crafts Council Gallery 曾于 1980 年举办 Heron 的「Bodywork」展。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "工艺组织"},
+        {"field": "动向", "value": "关闭伦敦展览空间、重组为发展支持组织"},
+        {"field": "画廊", "value": "Crafts Council Gallery（1980 年 Bodywork 展）"}
+      ],
+      "context": "结论以英国工艺委员会的裁撤与重组说明工艺机构面对「后工作室」处境时的收缩。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其重组方向与画廊展览有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "重组", "span": "L1022", "quote": "the latter closing its London exhibition space (to much dismay amongst loyalists) and restructuring itself as a development and support organization.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "画廊展览", "span": "L206", "quote": "And Susanna Heron reshufled the relations between performative body jewelry and autonomous abstract form in an exhibition held at the Crafts Council Gallery in London in 1980 entitled “Bodywork.”", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/london", "note": "来源称其关闭的是伦敦展览空间"}
+      ]
+    },
+    {
+      "slug": "work-practice-site",
+      "title_zh": "作品、实践、场域（work, practice, site）",
+      "name_en": "work, practice, site",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["work / practice / site", "work-practice-site"],
+      "location": "",
+      "description_zh": "Adamson 在结论中提出的三个当代艺术通用词：任何被制作之物皆可为「作品」，任何艺术家所做之事皆可为「实践」，任何发生之处皆可为「场域」。三者的无定义性支撑了当代多形态生产，并取代传统门类与媒介的秩序。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Glenn Adamson（本来源作者）"},
+        {"field": "三个词", "value": "work、practice、site"},
+        {"field": "功能", "value": "取代传统门类与媒介，支撑多形态生产"},
+        {"field": "场域", "value": "混淆生产地点与接受地点"}
+      ],
+      "context": "结论章以 work/practice/site 三个「无定义」词说明当代艺术如何以通用范畴取代门类，并由此引出「craft」的身份危机。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对三个词的定义、功能与相互关系有系统陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "三个词", "span": "L1014", "quote": "Work, practice, and site: three words that contemporary art would have a tough time getting along without. Anything made by an artist can be a work; anything an artist does can be a practice; and anywhere this happens can be a site.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "work", "span": "L1016", "quote": "Thus, whether an artist makes something from paint and canvas, metal, or videotape, whether it is the size of a building, or so small as to be invisible to the naked eye and whether it is encountered in a gallery, a city park, or on a computer screen, that thing (even if it is not a “thing” at all) can still be called a “work.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "practice", "span": "L1018", "quote": "Equally useful is “practice,” which, bolstered by its homology with “praxis” (a Marxist philosophical term meaning roughly “theoretical knowledge put to use”), has become the universal occupation of today’s creative class.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "site", "span": "L1020", "quote": "“Site,” meanwhile, is the word of choice not only for artists but even for institutions such as SITE: Santa Fe—an art museum in all but name. Site conflates the place of an artwork’s production with that of its reception, and in this respect alone represents an improvement upon the now old-fashioned term “studio.”", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

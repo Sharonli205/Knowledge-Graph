@@ -1,0 +1,43 @@
+---
+title: "日本风（japonisme）"
+name_en: "japonisme"
+type: "culture"
+sub_type: "style"
+sources:
+  - citation: "《世界设计史》ch15"
+    location: "德川时代晚期和明治时代早期的日本"
+    doc_id: "ch15"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["japonisme", "日本风"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: ""
+---
+
+# 日本风
+
+## 描述
+
+法国对日本艺术与工艺的崇尚，主要倡导者与经销者为齐格弗里德·平，他出版评论集《艺术日本》；在英美则成为工艺美术运动的重要组成部分。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+### 分章摘要
+
+**ch15**：法国对日本艺术与工艺的崇尚，主要倡导者与经销者为齐格弗里德·平，他出版评论集《艺术日本》；在英美则成为工艺美术运动的重要组成部分。
+
+## 来源语境
+
+- 《世界设计史》ch15，德川时代晚期和明治时代早期的日本（`ch15`）
+
+## 关系
+
+（迁移时暂无关系）

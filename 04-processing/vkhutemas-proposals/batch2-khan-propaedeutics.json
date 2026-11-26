@@ -1,0 +1,2333 @@
+{
+  "batch": "batch2-khan-propaedeutics",
+  "source_ids": [
+    "vkhutemas-1995-khan-magomedov-ch02",
+    "vkhutemas-1995-khan-magomedov-ch03"
+  ],
+  "items": [
+    {
+      "slug": "ispytatelno-podgotovitelnoe-otdelenie",
+      "title_zh": "试验预备部（ИПО）",
+      "name_en": "Testing and Preparatory Division (IPO)",
+      "type": "institution",
+      "sub_type": "other",
+      "aliases": [
+        "Испытательно-подготовительное отделение",
+        "ИПО",
+        "ИПо",
+        "IPO"
+      ],
+      "location": "苏联",
+      "description_zh": "VKhUTEMAS 1920年条例设立的试验预备部，全体新生须经此接受普通教育与初步艺术训练；1921年在其基础上改设艺术工人系。",
+      "description_en": "Testing and Preparatory Division established by the 1920 VKhUTEMAS statute, through which all incoming students had to pass; in 1921 it became the basis of the Arts Workers' Faculty.",
+      "body": [
+        {
+          "field": "设立",
+          "value": "1920年，据《VKhUTEMAS条例》"
+        },
+        {
+          "field": "入学",
+          "value": "年满16岁，无须任何学历证明"
+        },
+        {
+          "field": "学制",
+          "value": "四年总学制中的一年，最多可停留三年"
+        },
+        {
+          "field": "后继",
+          "value": "1921年在其基础上改设艺术工人系"
+        }
+      ],
+      "context": "本来源在叙述 VKhUTEMAS 1920年结构与招生制度时说明 ИПО 的筛选功能。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对 ИПО 的设立、招生、学制与改组有连续的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "机构设置",
+          "span": "L933 (p.121–140)",
+          "quote": "Кроме того там структурно выделено Испытательно-подготовительное отделение (Ипо)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "入学条件",
+          "span": "L933 (p.121–140)",
+          "quote": "На ИпО принимались все желающие не моложе 16 лет, причем не требовалось никаких документов об образовании.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "学制",
+          "span": "L933 (p.121–140)",
+          "quote": "Для обучения на Ипо по общей программе отводился год из четырехлетнего срока обучения во ВХУТЕМАСе.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "改组",
+          "span": "L943 (p.121–140)",
+          "quote": "Это потребовало уже в 1921 году создать на базе Ипо Рабфакискусств",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称 ИПО 是 VKhUTEMAS 内全体新生必经的预备部"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "institution/rabfak-iskusstv",
+          "note": "来源称1921年在 ИПО 基础上改设艺术工人系"
+        }
+      ]
+    },
+    {
+      "slug": "moskovskii-politekhnicheskii-institut",
+      "title_zh": "莫斯科理工学院（МПИ）",
+      "name_en": "Moscow Polytechnic Institute (MPI)",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Московский политехнический институт",
+        "МПИ",
+        "Mpi",
+        "MPI"
+      ],
+      "location": "莫斯科",
+      "description_zh": "莫斯科的高等工科院校。戈洛索夫在此讲授建筑构成课，并与梅尔尼科夫共同主持 VKhUTEMAS 建筑系工作室。",
+      "description_en": "Moscow higher technical school where Ilya Golosov taught his architectural composition course and co-led a VKhUTEMAS architecture studio with Konstantin Melnikov.",
+      "body": [
+        {
+          "field": "所在地",
+          "value": "莫斯科"
+        },
+        {
+          "field": "关联课程",
+          "value": "建筑构成（архитектурное построение）"
+        },
+        {
+          "field": "关联教师",
+          "value": "伊利亚·戈洛索夫"
+        }
+      ],
+      "context": "本来源以 МПИ 作为戈洛索夫建筑预科教学法的首倡场所。",
+      "controversy": "",
+      "admission": {
+        "role": "context",
+        "reason": "来源对 МПИ 与戈洛索夫课程、VKhUTEMAS 工作室的关系有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "教师",
+          "span": "L998 (p.181–200)",
+          "quote": "преподавал на архитектурном факультете Московского политехнического института (Мпи)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课程",
+          "span": "L1038 (p.201–220)",
+          "quote": "курсом построения архитектурной композиции",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/moscow",
+          "note": "机构名称与上下文均指莫斯科"
+        },
+        {
+          "predicate": "has_member",
+          "target": "person/ilya-golosov",
+          "note": "来源称戈洛索夫在 МПИ 建筑系任教"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/arkhitekturnoe-postroenie",
+          "note": "来源称戈洛索夫在 МПИ 以建筑构成课取代建筑制图"
+        }
+      ]
+    },
+    {
+      "slug": "edinyi-khudozhestvennyi-rabfak",
+      "title_zh": "统一艺术工人系（ЕХР）",
+      "name_en": "Unified Arts Workers' Faculty (EKhR)",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Единый художественный рабфак",
+        "ЕХР",
+        "EKhR"
+      ],
+      "location": "苏联",
+      "description_zh": "1921年由 VKhUTEMAS 试验预备部改设的艺术工人系，最初仅设造型艺术部；1923年增设戏剧、音乐部并改为独立的统一艺术工人系，1924年增设文学部。",
+      "description_en": "Arts Workers' Faculty created in 1921 on the basis of the VKhUTEMAS preparatory division; in 1923 it added theatre and music departments and became the independent Unified Arts Workers' Faculty, adding a literary department in 1924.",
+      "body": [
+        {
+          "field": "前身",
+          "value": "VKhUTEMAS 试验预备部（ИПО）"
+        },
+        {
+          "field": "1923年",
+          "value": "增设戏剧、音乐部，改为独立中等学校 ЕХР"
+        },
+        {
+          "field": "1924年",
+          "value": "增设文学部"
+        }
+      ],
+      "context": "本来源在叙述艺术工人系制度沿革时给出 ЕХР 的成立与分部。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对 ЕХР 的前身、1923年改组与1924年增部有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "成立",
+          "span": "L1385 (p.141–160)",
+          "quote": "был преобразован Рабфак искусств",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "1923年改组",
+          "span": "L1385 (p.141–160)",
+          "quote": "преобразовывается в самостоятельное среднее учебное заведение -- Единый художественный рабфак (ЕХР)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "1924年",
+          "span": "L1387 (p.141–160)",
+          "quote": "Наконец, в 1924 году, на Рабфаке открывается четвертое литературное отделение.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "successor_of",
+          "target": "institution/rabfak-iskusstv",
+          "note": "来源称艺术工人系1923年改组为独立的 ЕХР"
+        }
+      ]
+    },
+    {
+      "slug": "central-executive-committee-of-apprentices",
+      "title_zh": "学徒中央执行委员会",
+      "name_en": "Central Executive Committee of Apprentices",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "Центральный Исполком подмастерьев",
+        "Исполком подмастерьев"
+      ],
+      "location": "苏联",
+      "description_zh": "1920年6月9日全俄自由艺术工作室学徒代表会议决定设立的中央机构，统辖各地学徒自治组织。",
+      "description_en": "Central body created by the 9 June 1920 assembly of apprentice delegates from the free state art workshops, coordinating local apprentice self-government bodies.",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1920年6月9日"
+        },
+        {
+          "field": "组成",
+          "value": "5人，其中4人来自第一、第二ГСХМ"
+        },
+        {
+          "field": "职能",
+          "value": "统辖各地学徒自治系统"
+        }
+      ],
+      "context": "本来源在叙述1920年全俄艺术教育会议期间学徒代表的独立组织活动时提到该委员会。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对委员会的成立日期、人数构成与职能有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "成立",
+          "span": "L550 (p.101–120)",
+          "quote": "постановило создать автономную систему организации подмастерьев",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "组成",
+          "span": "L550 (p.101–120)",
+          "quote": "На Собрании был образован Исполком в составе 5 человек",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "maketnyi-metod-proektirovaniya",
+      "title_zh": "模型化设计法",
+      "name_en": "Model-based design method",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "aliases": [
+        "макетный метод",
+        "макетирование",
+        "подача проекта в виде макета"
+      ],
+      "location": "苏联",
+      "description_zh": "拉多夫斯基在 ОБМАС 推行的设计方法：学生先在黏土模型中推敲体量—空间构图，再转绘于纸面；该方法后并入“空间”课程。",
+      "description_en": "Design method introduced by Ladovsky at OBMAS: students worked out volume-spatial compositions in clay models before transferring them to paper; it was later carried into the Space course.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "尼古拉·拉多夫斯基"
+        },
+        {
+          "field": "场所",
+          "value": "ОБМАС"
+        },
+        {
+          "field": "材料",
+          "value": "黏土"
+        },
+        {
+          "field": "影响",
+          "value": "转入基础部“空间”课程"
+        }
+      ],
+      "context": "本来源把模型化设计视为拉多夫斯基心理分析教学法的组成部分，并强调其对理性主义建筑师的塑造。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对方法的操作方式、场所与课程转移有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "方法",
+          "span": "L386 (p.161–180)",
+          "quote": "Ладовский ввел и еще одно новшество -- подачу проекта в виде макета",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课程转移",
+          "span": "L394 (p.161–180)",
+          "quote": "была перенесена затем на пропедевтическую дисциплину «Пространство»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "训练重点",
+          "span": "L398 (p.161–180)",
+          "quote": "Материал,цвети фактура в этом случае не имели значения",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/nikolai-ladovsky",
+          "note": "来源称该方法为拉多夫斯基在 ОБМАС 引入"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/obmas",
+          "note": "来源称该方法在 ОБМАС 中形成"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/vkhutemas",
+          "note": "来源称该方法转入基础部“空间”课程"
+        }
+      ]
+    },
+    {
+      "slug": "arkhitekturnoe-postroenie",
+      "title_zh": "“建筑构成”课程（Архитектурное построение）",
+      "name_en": "Architectural Construction course",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": [
+        "Архитектурное построение",
+        "архитектурное построение",
+        "建筑构成课"
+      ],
+      "location": "苏联",
+      "description_zh": "戈洛索夫以“建筑构成”取代传统建筑制图（古典柱式临摹）的预科课程，先于莫斯科理工学院、后在 VKhUTEMAS 讲授，围绕体量、形式、处理、表现手段、空间关系与节奏展开。",
+      "description_en": "Golosov's propaedeutic course replacing traditional architectural drawing and copying of classical orders, taught first at the Moscow Polytechnic Institute and then at VKhUTEMAS, organized around masses, forms, treatment, means of expression, spatial relations and rhythm.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "伊利亚·戈洛索夫"
+        },
+        {
+          "field": "替代",
+          "value": "建筑制图与古典柱式临摹"
+        },
+        {
+          "field": "首开",
+          "value": "МПИ，最早文本1920年12月"
+        },
+        {
+          "field": "课程主题",
+          "value": "建筑体量、形式、体量与形式的处理、表现手段、空间关系、节奏"
+        }
+      ],
+      "context": "本来源把该课程视为戈洛索夫建筑有机体理论的教学化，并与拉多夫斯基的空间课程并列为建筑系两种预科方法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对课程名称、替代对象、讲授场所、主题顺序有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课程设立",
+          "span": "L1038 (p.201–220)",
+          "quote": "назвав этот предмет «архитектурное построение».",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "讲授场所",
+          "span": "L1054 (p.201–220)",
+          "quote": "В МПИ И. Голосов преподавал «Архитектурное построение»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课程传播",
+          "span": "L1056 (p.201–220)",
+          "quote": "давались И. Голосовым сначала в МПИ, затем во ВХУТЕМАСе",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课程主题",
+          "span": "L1042 (p.201–220)",
+          "quote": "На первое место И. Голосов ставил тему «Архитектурные массы»",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/ilya-golosov",
+          "note": "来源称该课程由戈洛索夫提出并讲授"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/moskovskii-politekhnicheskii-institut",
+          "note": "来源称戈洛索夫在 МПИ 以该课取代建筑制图"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/vkhutemas",
+          "note": "来源称同一套作业先用于 МПИ、后用于 VKhUTEMAS"
+        }
+      ]
+    },
+    {
+      "slug": "metod-ot-konkretnogo-k-abstraktnomu",
+      "title_zh": "“从具体到抽象”教学法",
+      "name_en": "Concrete-to-abstract teaching method",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": [
+        "метод «от конкретного -- к абстрактному»",
+        "от конкретного к абстрактному"
+      ],
+      "location": "苏联",
+      "description_zh": "巴比切夫在艺术工人系推行的教学法，与 VKhUTEMAS 的“从抽象到具体”相衔接；雕塑教学由复杂到简单，最终落在简单几何体的体量组合规律上。",
+      "description_en": "Teaching method promoted by Babichev at the Arts Workers' Faculty, designed to connect with VKhUTEMAS's abstract-to-concrete method; sculpture teaching moved from complex to simple and ended with volume-composition laws of simple geometric forms.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "阿列克谢·巴比切夫"
+        },
+        {
+          "field": "场所",
+          "value": "艺术工人系（Рабфак искусств）"
+        },
+        {
+          "field": "路径",
+          "value": "从具体到抽象"
+        },
+        {
+          "field": "对接",
+          "value": "VKhUTEMAS 的“从抽象到具体”"
+        }
+      ],
+      "context": "本来源用该方法说明艺术工人系与 VKhUTEMAS 预科之间的课程衔接问题。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对方法的名称、方向、提出者与课程衔接有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "方法",
+          "span": "L1413 (p.141–160)",
+          "quote": "предусматривал обучение «от конкретного -- к абстрактному»",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "雕塑教学",
+          "span": "L333 (p.161–180)",
+          "quote": "На Рабфаке преподавание скульптурышло как бы от сложного кпростому",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/alexei-babichev",
+          "note": "来源称该方法由巴比切夫在艺术工人系推行"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/rabfak-iskusstv",
+          "note": "来源称该方法用于艺术工人系造型艺术部"
+        }
+      ]
+    },
+    {
+      "slug": "teoriya-postroeniya-arkhitekturnykh-organizmov",
+      "title_zh": "建筑有机体构成理论",
+      "name_en": "Theory of the Construction of Architectural Organisms",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "теория построения архитектурных организмов",
+        "建筑有机体理论"
+      ],
+      "location": "苏联",
+      "description_zh": "戈洛索夫1920—1924年形成的建筑理论，以“建筑体量”为核心，区分体量与形式，并以此组织建筑预科教学。",
+      "description_en": "Architectural theory developed by Golosov in 1920–1924, centred on architectural mass and on the distinction between mass and form, and used to organize architectural propaedeutic teaching.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "伊利亚·戈洛索夫"
+        },
+        {
+          "field": "形成",
+          "value": "1920—1924年"
+        },
+        {
+          "field": "核心",
+          "value": "建筑体量（крупная объемная форма）"
+        },
+        {
+          "field": "应用",
+          "value": "МПИ 与 VKhUTEMAS 的建筑预科"
+        }
+      ],
+      "context": "本来源把该理论视为戈洛索夫建筑预科课程的方法论基础。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对理论的形成年代、核心概念与教学应用有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "形成",
+          "span": "L1000 (p.181–200)",
+          "quote": "И. Голосов разрабатывает теорию построения архитектурных организмов",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "年代",
+          "span": "L1038 (p.201–220)",
+          "quote": "разрабатывалась И. Голосовым в 1920--1924 годах",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "核心区分",
+          "span": "L1004 (p.181–200)",
+          "quote": "отличает от формы еенейтральность квесу, структуре,материалу, плотности",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/ilya-golosov",
+          "note": "来源称该理论由戈洛索夫提出"
+        },
+        {
+          "predicate": "operationalized_by",
+          "target": "procedure/arkhitekturnoe-postroenie",
+          "note": "来源称该理论用于建筑预科课程“建筑构成”"
+        }
+      ]
+    },
+    {
+      "slug": "teoriya-dvizheniya-v-arkhitekture",
+      "title_zh": "建筑中的运动理论",
+      "name_en": "Theory of Movement in Architecture",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "теория движения в архитектуре",
+        "движение в массах"
+      ],
+      "location": "苏联",
+      "description_zh": "戈洛索夫建筑有机体理论的组成部分，研究体量内部“运动”及其几何属性，并将其视为形式生成规律的依据。",
+      "description_en": "Component of Golosov's theory of architectural organisms examining the 'movement' internal to masses and its geometric properties as a basis for laws of form generation.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "伊利亚·戈洛索夫"
+        },
+        {
+          "field": "所属",
+          "value": "建筑有机体构成理论"
+        },
+        {
+          "field": "核心",
+          "value": "体量中的运动及其几何属性"
+        }
+      ],
+      "context": "本来源在概述戈洛索夫理论时将其运动理论列为该理论的组成部分。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对运动理论的归属、核心对象与理论作用有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "理论内容",
+          "span": "L1016 (p.181–200)",
+          "quote": "Важное значение И. Голосов придавал выявлению «движения, заключенного в массах».",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "几何基础",
+          "span": "L1016 (p.181–200)",
+          "quote": "Именно в этом внутреннем движении, которое он связывал с геометрическими свойствами масс",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "理论归属",
+          "span": "L1006 (p.181–200)",
+          "quote": "теорию построения архитектурных организмов и ее составнуючасть",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/ilya-golosov",
+          "note": "来源称该理论为戈洛索夫理论的一部分"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/teoriya-postroeniya-arkhitekturnykh-organizmov",
+          "note": "来源称运动理论是建筑有机体理论的组成部分"
+        }
+      ]
+    },
+    {
+      "slug": "liniya-tyagoteniya",
+      "title_zh": "“引力线”",
+      "name_en": "Line of attraction",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "линия тяготения",
+        "линии тяготения"
+      ],
+      "location": "苏联",
+      "description_zh": "戈洛索夫提出的术语，指建筑有机体各要素张力之合力所显示的趋向线，分主动（垂直）与被动（水平）两种，用以组织整体构图。",
+      "description_en": "Term coined by Golosov for the directional line produced by the resultant of all elemental tensions in an architectural organism, distinguished as active (vertical) and passive (horizontal) and used to organize composition.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "伊利亚·戈洛索夫"
+        },
+        {
+          "field": "定义",
+          "value": "各要素张力的合力所显示的趋向线"
+        },
+        {
+          "field": "类型",
+          "value": "主动（垂直）、被动（水平）"
+        }
+      ],
+      "context": "本来源把“引力线”作为戈洛索夫建筑有机体理论的新概念加以解释。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对术语的提出、定义与类型区分有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "提出",
+          "span": "L1026 (p.201–220)",
+          "quote": "И. Голосов вводит в свою теорию еще одно новое понятие - «линия тяготения».",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "定义",
+          "span": "L1026 (p.201–220)",
+          "quote": "Вот эту равнодействующую И. Голосов и называл «линией тяготения»",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "类型",
+          "span": "L1028 (p.201–220)",
+          "quote": "И. Голосов различает «активную» (или вертикальную) линию тяготения и «пассивную» (горизонтальную).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/ilya-golosov",
+          "note": "来源称该术语由戈洛索夫引入其理论"
+        }
+      ]
+    },
+    {
+      "slug": "subektivnaya-massa",
+      "title_zh": "“主观体量”",
+      "name_en": "Subjective mass",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "субъективная масса"
+      ],
+      "location": "苏联",
+      "description_zh": "戈洛索夫术语，指不以其他体量相对位置为转移的体量，是整体构图的核心与集中体现建筑体量—空间理念的中心。",
+      "description_en": "Golosov's term for a mass independent of the relative positions of other masses, serving as the compositional nucleus and centre in which the building's volume-spatial idea is concentrated.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "伊利亚·戈洛索夫"
+        },
+        {
+          "field": "定义",
+          "value": "不依赖其他体量相对位置的体量"
+        },
+        {
+          "field": "作用",
+          "value": "统辖其余体量并集中整体构图理念"
+        }
+      ],
+      "context": "本来源在解释戈洛索夫体量分类时给出主观体量的定义与构图作用。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对术语的定义、构图作用与与其他体量的关系有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "定义",
+          "span": "L1010 (p.181–200)",
+          "quote": "которая не зависит от взаиморасположения других связанных с нею масс",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "构图作用",
+          "span": "L1010 (p.181–200)",
+          "quote": "подчинение всех остальных входящих в общую композицию масс",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/ilya-golosov",
+          "note": "来源称该术语为戈洛索夫体量分类的一部分"
+        }
+      ]
+    },
+    {
+      "slug": "obektivnaya-massa",
+      "title_zh": "“客观体量”",
+      "name_en": "Objective mass",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "объективная масса"
+      ],
+      "location": "苏联",
+      "description_zh": "戈洛索夫术语，指服从主观体量的次要体量；在构图中不应自身完整封闭，以便与更大构图连接。",
+      "description_en": "Golosov's term for secondary masses subordinate to the subjective mass; they should not be compositionally self-complete, so that they can connect to a larger composition.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "伊利亚·戈洛索夫"
+        },
+        {
+          "field": "关系",
+          "value": "服从主观体量"
+        },
+        {
+          "field": "构图要求",
+          "value": "不应自身完整封闭"
+        }
+      ],
+      "context": "本来源在解释戈洛索夫体量分类时给出客观体量的从属关系与构图要求。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对术语的从属关系与构图要求有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "从属关系",
+          "span": "L1014 (p.181–200)",
+          "quote": "Объективная масса всегда подчиняется субъективной массе, зависит от нее.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "构图要求",
+          "span": "L1032 (p.201–220)",
+          "quote": "не должны быть абсолютно композиционно завершенными сами по себе",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/ilya-golosov",
+          "note": "来源称该术语为戈洛索夫体量分类的一部分"
+        }
+      ]
+    },
+    {
+      "slug": "otdelno-zhivushchie-massy",
+      "title_zh": "“独立存在的体量”",
+      "name_en": "Separately living masses",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "отдельно живущие массы"
+      ],
+      "location": "苏联",
+      "description_zh": "戈洛索夫术语，指从各方向看价值均等的体量（立方、圆柱、金字塔、圆锥、竖长方体等），可独立参与构图。",
+      "description_en": "Golosov's term for volumes equivalent from all sides — cube, cylinder, pyramid, cone, vertical parallelepiped and similar — which can function as independent compositional elements.",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "伊利亚·戈洛索夫"
+        },
+        {
+          "field": "例子",
+          "value": "立方、圆柱、金字塔、圆锥、竖长方体"
+        }
+      ],
+      "context": "本来源在分析戈洛索夫对不同体量构图属性的分类时提出该术语。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对术语的提出与所指体量类型有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "提出与所指",
+          "span": "L1034 (p.201–220)",
+          "quote": "И. Голосов вводит понятие «отдельно живущих масс»",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/ilya-golosov",
+          "note": "来源称该术语由戈洛索夫引入"
+        }
+      ]
+    },
+    {
+      "slug": "polozhenie-o-vkhutemase-1920",
+      "title_zh": "《VKhUTEMAS 条例》（1920）",
+      "name_en": "Statute of VKhUTEMAS (1920)",
+      "type": "archive",
+      "sub_type": "document",
+      "aliases": [
+        "Положение о ВХУТЕМАСе 1920 года",
+        "первое Положение о ВХУТЕМАСе"
+      ],
+      "location": "苏联",
+      "description_zh": "1920年依据人民委员会法令制定的第一部 VKhUTEMAS 条例，规定八个专业系与试验预备部，并保留自由工作室时期的自治形式。",
+      "description_en": "First VKhUTEMAS statute, drafted in accordance with the Sovnarkom decree in 1920; it listed eight special faculties, the preparatory division, and retained forms of self-government from the free workshops.",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1920"
+        },
+        {
+          "field": "系",
+          "value": "八个专业系"
+        },
+        {
+          "field": "预备部",
+          "value": "试验预备部（ИПО）"
+        },
+        {
+          "field": "自治",
+          "value": "系主任一年一选；工作室导师由学生两年一选"
+        }
+      ],
+      "context": "本来源在梳理 VKhUTEMAS 结构沿革时把1920年条例作为第一个结构方案。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对条例的年代、系科设置、预备部与自治条款有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "系科设置",
+          "span": "L933 (p.121–140)",
+          "quote": "В этом первом Положении, которое датируется 1920 годов, перечислены восемь специальных факультетов",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "自治条款",
+          "span": "L947 (p.121–140)",
+          "quote": "Деканы факультетов избирались общим собранием",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "工作室导师选举",
+          "span": "L947 (p.121–140)",
+          "quote": "руководители художественных мастерских избирались студентами сроком на два года",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "programma-laboratorii-zhivopisi-1920",
+      "title_zh": "《绘画研究实验室组织纲领》（1920）",
+      "name_en": "Program for the Organization of a Painting Research Laboratory (1920)",
+      "type": "archive",
+      "sub_type": "document",
+      "aliases": [
+        "Программа организации лаборатории по изучению живописи",
+        "绘画研究实验室纲领"
+      ],
+      "location": "苏联",
+      "description_zh": "罗德琴科1920年12月提出的纲领，主张按色彩、形式、构成、肌理、材料五部进行绘画技术分析。",
+      "description_en": "Program drafted by Rodchenko in December 1920 proposing five departments for the analysis of painting technique: colour, form, construction, texture and material.",
+      "body": [
+        {
+          "field": "作者",
+          "value": "亚历山大·罗德琴科"
+        },
+        {
+          "field": "时间",
+          "value": "1920年12月"
+        },
+        {
+          "field": "五部",
+          "value": "色彩、形式、构成、肌理、材料"
+        },
+        {
+          "field": "目标",
+          "value": "独立于创作者个性的绘画技术知识与经验"
+        }
+      ],
+      "context": "本来源用该纲领说明罗德琴科把 INKhUK 的“客观分析”方法引入 VKhUTEMAS 的最初尝试。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对纲领的作者、时间、五部分科与目标有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "作者与时间",
+          "span": "L31 (p.150–160)",
+          "quote": "1920 года «Программа организации лаборатории по изучению живописи».",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "目标",
+          "span": "L31 (p.150–160)",
+          "quote": "дать учащимся научно-техническое знание и опыт в областях живописной техники",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "五部分科",
+          "span": "L31 (p.150–160)",
+          "quote": "предусматривались пять отделений для изучения отдельных элементов живописи",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/alexander-rodchenko",
+          "note": "来源称该纲领由罗德琴科1920年12月制定"
+        }
+      ]
+    },
+    {
+      "slug": "student-assembly-june-1920",
+      "title_zh": "1920年6月9日学徒代表集会",
+      "name_en": "Apprentice Delegates' Assembly of 9 June 1920",
+      "type": "event",
+      "sub_type": "political_event",
+      "aliases": [
+        "Собрание подмастерьев 9 июня 1920",
+        "отдельное Собрание делегатов Конференции"
+      ],
+      "location": "莫斯科",
+      "description_zh": "1920年6月全俄自由艺术工作室学徒代表在会议期间单独召开的集会，决定建立以中央执行委员会为首的学徒自治系统。",
+      "description_en": "Separate assembly of apprentice delegates held in June 1920 during the All-Russian conference of free art workshops; it resolved to create an autonomous apprentice organization headed by a Central Executive Committee.",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1920年6月9日"
+        },
+        {
+          "field": "地点",
+          "value": "莫斯科"
+        },
+        {
+          "field": "决定",
+          "value": "建立学徒自治系统"
+        },
+        {
+          "field": "执行机构",
+          "value": "5人执行委员会"
+        }
+      ],
+      "context": "本来源在叙述1920年全俄艺术教育会议时把学徒代表的独立集会作为改革诉求的一部分。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对集会的日期、地点、决定与执行机构有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "地点",
+          "span": "L548 (p.101–120)",
+          "quote": "В июне 1920 года в Москве состоялась",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "集会与决定",
+          "span": "L550 (p.101–120)",
+          "quote": "постановило создать автономную систему организации подмастерьев",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "执行机构",
+          "span": "L550 (p.101–120)",
+          "quote": "На Собрании был образован Исполком в составе 5 человек",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/moscow",
+          "note": "来源称该集会发生在莫斯科举行的全俄会议期间"
+        }
+      ]
+    },
+    {
+      "slug": "sergei-stroganov",
+      "title_zh": "谢尔盖·斯特罗加诺夫",
+      "name_en": "Sergei Stroganov",
+      "type": "person",
+      "sub_type": "patron",
+      "aliases": [
+        "С. Строганов",
+        "Сергей Строганов"
+      ],
+      "location": "俄罗斯帝国",
+      "description_zh": "俄国实业家、艺术赞助人，1825年在莫斯科创办绘画学校，即斯特罗加诺夫工艺美术学校的前身；1843年将学校移交国家。",
+      "description_en": "Russian industrialist and art patron who founded a drawing school in Moscow in 1825, the predecessor of the Stroganov School of Industrial and Applied Art; in 1843 he transferred the school to the state.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "实业家、艺术赞助人"
+        },
+        {
+          "field": "创办",
+          "value": "1825年莫斯科绘画学校"
+        },
+        {
+          "field": "移交",
+          "value": "1843年移交国家"
+        }
+      ],
+      "context": "本来源在追溯斯特罗加诺夫学校前史时说明其创办人与移交年代。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其创办学校与移交国家的行为有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "创办",
+          "span": "L17 (p.92–100)",
+          "quote": "основанной в Москве в 1825 году С.Строгановым рисовальной школы",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "移交",
+          "span": "L21 (p.92–100)",
+          "quote": "В 1843 году С. Строганов передал школу государству.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/stroganov-school",
+          "note": "来源称其1825年创办的绘画学校是斯特罗加诺夫学校的前身"
+        }
+      ]
+    },
+    {
+      "slug": "sergei-noakovsky",
+      "title_zh": "谢尔盖·诺阿科夫斯基",
+      "name_en": "Sergei Noakovsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "С. Ноаковский",
+        "Сергей Ноаковский"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "建筑师、美术教育家，在斯特罗加诺夫学校与莫斯科绘画雕塑建筑学校讲授风格与构图，并参与第一自由国家艺术工作室的改组。",
+      "description_en": "Architect and art educator who taught styles and composition at the Stroganov School and the Moscow School of Painting, Sculpture and Architecture, and helped reorganize the First Free State Art Workshops.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师、美术教育家"
+        },
+        {
+          "field": "任教",
+          "value": "斯特罗加诺夫学校、МУЖВЗ"
+        },
+        {
+          "field": "改组",
+          "value": "参与第一ГСХМ改组"
+        }
+      ],
+      "context": "本来源在叙述斯特罗加诺夫学校课程与第一ГСХМ改组时多次提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其任教科目与参与改组的行动有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "任教",
+          "span": "L55 (p.92–100)",
+          "quote": "С. Ноаковский,Л. Браиловский, Л. Кекушев, Ф. Шехтель, Н. Курдюков",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "改组",
+          "span": "L526 (p.101–120)",
+          "quote": "В реорганизации Первых Гсхм большую помощь оказали С. Ноаковский, Ф. Федоровский, А. Грищенко и Г. Якулов.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "课程指导",
+          "span": "L425 (p.101–120)",
+          "quote": "руков. С.Ноаковский",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/stroganov-school",
+          "note": "来源称其为斯特罗加诺夫学校“风格研究”教师"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/moscow-school-of-painting-sculpture-architecture",
+          "note": "来源称其指导 МУЖВЗ 课程设计"
+        }
+      ]
+    },
+    {
+      "slug": "fedor-fedorovsky",
+      "title_zh": "费奥多尔·费多罗夫斯基",
+      "name_en": "Fedor Fedorovsky",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Ф. Федоровский",
+        "Федор Федоровский"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "画家，主持斯特罗加诺夫学校装饰工坊，并参与第一自由国家艺术工作室的改组及其绘画与装饰工坊领导。",
+      "description_en": "Painter who directed the decorative workshop at the Stroganov School, helped reorganize the First Free State Art Workshops, and led its painting and decorative workshops.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "工坊",
+          "value": "斯特罗加诺夫学校装饰工坊"
+        },
+        {
+          "field": "改组",
+          "value": "第一ГСХМ"
+        }
+      ],
+      "context": "本来源在斯特罗加诺夫学校与第一ГСХМ的工坊名单中记录其职务。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其工坊职务与参与改组有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "工坊",
+          "span": "L61 (p.92–100)",
+          "quote": "Ф. Федоровский (декоратив-",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "改组",
+          "span": "L526 (p.101–120)",
+          "quote": "В реорганизации Первых Гсхм большую помощь оказали С. Ноаковский, Ф. Федоровский, А. Грищенко и Г. Якулов.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "第一ГСХМ职务",
+          "span": "L540 (p.101–120)",
+          "quote": "художники -- С. Малютин, Ф. Малявин, Н. Ульянов, Б. Григорьев, И. Федоров, Ф. Федоровский",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/stroganov-school",
+          "note": "来源称其主持该校装饰工坊"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称其参与改组并任绘画工坊导师"
+        }
+      ]
+    },
+    {
+      "slug": "aleksandr-grishchenko",
+      "title_zh": "亚历山大·格里先科",
+      "name_en": "Aleksandr Grishchenko",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "А. Грищенко",
+        "A. Грищенко",
+        "Александр Грищенко"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "画家，参与第一自由国家艺术工作室的改组，并任该工作室绘画工坊导师。",
+      "description_en": "Painter who helped reorganize the First Free State Art Workshops and led one of its painting workshops.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "职务",
+          "value": "第一ГСХМ绘画工坊导师"
+        },
+        {
+          "field": "改组",
+          "value": "参与第一ГСХМ改组"
+        }
+      ],
+      "context": "本来源在第一ГСХМ改组与工坊导师名单中提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其参与改组与工坊导师身份有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "改组",
+          "span": "L526 (p.101–120)",
+          "quote": "В реорганизации Первых Гсхм большую помощь оказали С. Ноаковский, Ф. Федоровский, А. Грищенко и Г. Якулов.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "第一ГСХМ职务",
+          "span": "L540 (p.101–120)",
+          "quote": "A. Кончаловский, A. Лентулов, A. Грищенко, A. Шевченко, К. Малевич",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称其参与改组并任绘画工坊导师"
+        }
+      ]
+    },
+    {
+      "slug": "georgii-yakulov",
+      "title_zh": "格奥尔基·亚库洛夫",
+      "name_en": "Georgii Yakulov",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Г. Якулов",
+        "Георгий Якулов"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "画家、舞台美术家，参与第一自由国家艺术工作室的改组。",
+      "description_en": "Painter and stage designer who helped reorganize the First Free State Art Workshops.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家、舞台美术家"
+        },
+        {
+          "field": "改组",
+          "value": "参与第一ГСХМ改组"
+        }
+      ],
+      "context": "本来源在第一ГСХМ改组名单中提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源称其对第一ГСХМ改组提供了重要帮助，属超出名字的陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "改组",
+          "span": "L526 (p.101–120)",
+          "quote": "В реорганизации Первых Гсхм большую помощь оказали С. Ноаковский, Ф. Федоровский, А. Грищенко и Г. Якулов.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称其参与第一ГСХМ改组"
+        }
+      ]
+    },
+    {
+      "slug": "aristarkh-lentulov",
+      "title_zh": "阿里斯塔尔赫·连图洛夫",
+      "name_en": "Aristarkh Lentulov",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "А. Лентулов",
+        "Аристарх Лентулов"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "画家，第一自由国家艺术工作室的绘画工坊导师，1918—1919年任该工作室驻教育人民委员部全权代表。",
+      "description_en": "Painter, leader of a painting workshop at the First Free State Art Workshops and its plenipotentiary to the People's Commissariat for Education in 1918–1919.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "职务",
+          "value": "第一ГСХМ全权代表、绘画工坊导师"
+        }
+      ],
+      "context": "本来源在第一ГСХМ的管理与工坊名单中记录其职务。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其全权代表与工坊导师身份有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "全权代表",
+          "span": "L546 (p.101–120)",
+          "quote": "Уполномоченным по делам Первых ГсхМ от Наркомпроса был назначен художник А. Лентулов.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "工坊导师",
+          "span": "L540 (p.101–120)",
+          "quote": "A. Кончаловский, A. Лентулов, A. Грищенко, A. Шевченко, К. Малевич",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称其任第一ГСХМ全权代表与绘画工坊导师"
+        }
+      ]
+    },
+    {
+      "slug": "ivan-mashkov",
+      "title_zh": "伊万·马什科夫",
+      "name_en": "Ivan Mashkov",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "И. Машков",
+        "Иван Машков"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "画家，第二自由国家艺术工作室的绘画工坊导师，1918—1919年任该工作室驻教育人民委员部全权代表，1919年由布里克接替。",
+      "description_en": "Painter, leader of a painting workshop at the Second Free State Art Workshops and its plenipotentiary to the People's Commissariat for Education; Osip Brik replaced him in 1919.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "职务",
+          "value": "第二ГСХМ全权代表、绘画工坊导师"
+        },
+        {
+          "field": "继任",
+          "value": "1919年由奥西普·布里克接替"
+        }
+      ],
+      "context": "本来源在第二ГСХМ的管理与工坊名单中记录其职务。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其全权代表身份、继任者与工坊导师身份有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "全权代表",
+          "span": "L536 (p.101–120)",
+          "quote": "Уполномоченным по делам Вторых ГсхМ от Наркомпроса был назначен художник И. Машков",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/second-gskhm",
+          "note": "来源称其任第二ГСХМ全权代表与绘画工坊导师"
+        }
+      ]
+    },
+    {
+      "slug": "nadezhda-udaltsova",
+      "title_zh": "娜杰日达·乌达利佐娃",
+      "name_en": "Nadezhda Udaltsova",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Н. Удальцова",
+        "Надежда Удальцова"
+      ],
+      "location": "苏联",
+      "description_zh": "画家，VKhUTEMAS 绘画系预科工作室导师，与罗德琴科、波波娃同为预科课程建设中最活跃者；其工作室以无实物自由构图训练平面与色彩节奏。",
+      "description_en": "Painter and VKhUTEMAS propaedeutic workshop leader, among the most active builders of the propaedeutic courses alongside Rodchenko and Popova; her workshop used free compositions without a model to train plane and colour rhythm.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "职务",
+          "value": "VKhUTEMAS 绘画系预科工作室导师"
+        },
+        {
+          "field": "活跃领域",
+          "value": "预科课程建设"
+        }
+      ],
+      "context": "本来源在叙述绘画系预科工作室的分化与任务时多次提到她。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其预科工作室导师身份、课程建设作用与作业类型有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课程建设",
+          "span": "L27 (p.150–160)",
+          "quote": "проявили А. Родченко, Л. Попова и Н. Удальцова",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "工作室",
+          "span": "L63 (p.150–160)",
+          "quote": "Мастерская Н.Удальцовой",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "作业类型",
+          "span": "L63 (p.150–160)",
+          "quote": "Свободные компози- ции - без натуры.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其为绘画系预科工作室导师"
+        }
+      ]
+    },
+    {
+      "slug": "aleksandra-exter",
+      "title_zh": "亚历山德拉·埃克斯特",
+      "name_en": "Aleksandra Exter",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "А. Экстер",
+        "A. Экстер",
+        "Александра Экстер"
+      ],
+      "location": "苏联",
+      "description_zh": "画家、舞台美术家，VKhUTEMAS 绘画系预科工作室导师，负责“空间中的色彩”课题。",
+      "description_en": "Painter and stage designer, VKhUTEMAS propaedeutic workshop leader responsible for the theme of colour in space.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家、舞台美术家"
+        },
+        {
+          "field": "职务",
+          "value": "VKhUTEMAS 预科工作室导师"
+        },
+        {
+          "field": "课题",
+          "value": "空间中的色彩"
+        }
+      ],
+      "context": "本来源在列举绘画系预科工作室分工时说明其负责的色彩课题。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其预科工作室导师身份与具体课题有陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "工作室导师",
+          "span": "L27 (p.150–160)",
+          "quote": "Этими пропедевтическими мастерскими руководили Л. Попова и А. Веснин, А. Осьмеркин, А. Экстер, И. Клюн",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课题",
+          "span": "L69 (p.150–160)",
+          "quote": "в третьей -- цвет в пространстве (A. Экстер)",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其为绘画系预科工作室导师"
+        }
+      ]
+    },
+    {
+      "slug": "ivan-klyun",
+      "title_zh": "伊万·克柳恩",
+      "name_en": "Ivan Klyun",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "И. Клюн",
+        "Иван Клюн"
+      ],
+      "location": "苏联",
+      "description_zh": "画家，VKhUTEMAS 绘画系预科工作室导师，负责“平面上的色彩”课题。",
+      "description_en": "Painter and VKhUTEMAS propaedeutic workshop leader responsible for the theme of colour on the plane.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "职务",
+          "value": "VKhUTEMAS 预科工作室导师"
+        },
+        {
+          "field": "课题",
+          "value": "平面上的色彩"
+        }
+      ],
+      "context": "本来源在列举绘画系预科工作室分工时说明其负责的色彩课题。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其预科工作室导师身份与具体课题有陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "工作室导师",
+          "span": "L27 (p.150–160)",
+          "quote": "Этими пропедевтическими мастерскими руководили Л. Попова и А. Веснин, А. Осьмеркин, А. Экстер, И. Клюн",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课题",
+          "span": "L69 (p.150–160)",
+          "quote": "в другой -- изучали цвет на плоскости (И. Клюн)",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其为绘画系预科工作室导师"
+        }
+      ]
+    },
+    {
+      "slug": "aleksandr-osmerkin",
+      "title_zh": "亚历山大·奥斯梅尔金",
+      "name_en": "Aleksandr Osmerkin",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "А. Осьмеркин",
+        "Александр Осьмеркин"
+      ],
+      "location": "苏联",
+      "description_zh": "画家，VKhUTEMAS 绘画系预科工作室导师，负责“以色彩显现形式”课题。",
+      "description_en": "Painter and VKhUTEMAS propaedeutic workshop leader responsible for the theme of revealing form through colour.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "职务",
+          "value": "VKhUTEMAS 预科工作室导师"
+        },
+        {
+          "field": "课题",
+          "value": "以色彩显现形式"
+        }
+      ],
+      "context": "本来源在列举绘画系预科工作室分工时说明其负责的色彩课题。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其预科工作室导师身份与具体课题有陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "工作室导师",
+          "span": "L27 (p.150–160)",
+          "quote": "Этими пропедевтическими мастерскими руководили Л. Попова и А. Веснин, А. Осьмеркин, А. Экстер, И. Клюн",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课题",
+          "span": "L69 (p.150–160)",
+          "quote": "В одной мастерской учили студентов выявлять формуцветом (А. Осьмеркин)",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其为绘画系预科工作室导师"
+        }
+      ]
+    },
+    {
+      "slug": "aleksandr-drevin",
+      "title_zh": "亚历山大·德列温",
+      "name_en": "Aleksandr Drevin",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "А. Древин",
+        "A. Древин",
+        "Александр Древин"
+      ],
+      "location": "苏联",
+      "description_zh": "画家，VKhUTEMAS 绘画系预科工作室导师，负责“形式与色彩的同时性”课题。",
+      "description_en": "Painter and VKhUTEMAS propaedeutic workshop leader responsible for the theme of the simultaneity of form and colour.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "职务",
+          "value": "VKhUTEMAS 预科工作室导师"
+        },
+        {
+          "field": "课题",
+          "value": "形式与色彩的同时性"
+        }
+      ],
+      "context": "本来源在列举绘画系预科工作室分工时说明其负责的色彩课题。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其预科工作室导师身份与具体课题有陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "工作室导师",
+          "span": "L27 (p.150–160)",
+          "quote": "Этими пропедевтическими мастерскими руководили Л. Попова и А. Веснин, А. Осьмеркин, А. Экстер, И. Клюн",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "课题",
+          "span": "L69 (p.150–160)",
+          "quote": "в четвертой -- одновременность формы и цвета (A. Древин)",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/vkhutemas",
+          "note": "来源称其为绘画系预科工作室导师"
+        }
+      ]
+    },
+    {
+      "slug": "mikhail-vrubel",
+      "title_zh": "米哈伊尔·弗鲁贝尔",
+      "name_en": "Mikhail Vrubel",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "М. Врубель",
+        "Михаил Врубель"
+      ],
+      "location": "俄罗斯帝国",
+      "description_zh": "画家，在斯特罗加诺夫学校讲授“花卉风格化”课程。",
+      "description_en": "Painter who taught the course 'Stylization of Flowers' at the Stroganov School.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家"
+        },
+        {
+          "field": "课程",
+          "value": "花卉风格化"
+        }
+      ],
+      "context": "本来源在列举斯特罗加诺夫学校新增课程与教师时提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其在斯特罗加诺夫学校讲授的具体课程有陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "课程",
+          "span": "L55 (p.92–100)",
+          "quote": "«стилизация цветов» (преподавал художник М. Врубель)",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/stroganov-school",
+          "note": "来源称其在斯特罗加诺夫学校讲授花卉风格化"
+        }
+      ]
+    },
+    {
+      "slug": "nikolai-kurdyukov",
+      "title_zh": "尼古拉·库尔久科夫",
+      "name_en": "Nikolai Kurdyukov",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Н. Курдюков",
+        "Н.Курдюков",
+        "Николай Курдюков"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "建筑师、美术教育家，在斯特罗加诺夫学校与莫斯科绘画雕塑建筑学校讲授风格与构图；1910年设计 МУЖВЗ 展览厅。",
+      "description_en": "Architect and art educator who taught styles and composition at the Stroganov School and the Moscow School of Painting, Sculpture and Architecture; designed the MUZhVZ exhibition hall in 1910.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "任教",
+          "value": "斯特罗加诺夫学校、МУЖВЗ"
+        },
+        {
+          "field": "作品",
+          "value": "МУЖВЗ展览厅（1910）"
+        }
+      ],
+      "context": "本来源在斯特罗加诺夫学校课程与 МУЖВЗ 建筑图片说明中提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其任教科目与展览厅设计有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "任教",
+          "span": "L55 (p.92–100)",
+          "quote": "С. Ноаковский,Л. Браиловский, Л. Кекушев, Ф. Шехтель, Н. Курдюков",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "作品",
+          "span": "L388 (p.101–120)",
+          "quote": "Выставочный зал МужВ3 (построен в 1910 г. по проекту архит. Н.Курдюкова",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/stroganov-school",
+          "note": "来源称其为斯特罗加诺夫学校“风格研究”教师"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/moscow-school-of-painting-sculpture-architecture",
+          "note": "来源称其为 МУЖВЗ 教师并设计其展览厅"
+        }
+      ]
+    },
+    {
+      "slug": "fyodor-shekhtel",
+      "title_zh": "费奥多尔·舍赫捷利",
+      "name_en": "Fyodor Shekhtel",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Ф. Шехтель",
+        "Федор Шехтель",
+        "Фёдор Шехтель"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "建筑师，在斯特罗加诺夫学校讲授风格与构图，后为第一自由国家艺术工作室建筑工坊导师；ОБМАС 学生中有来自其工作室者。",
+      "description_en": "Architect who taught styles and composition at the Stroganov School and later led an architecture workshop at the First Free State Art Workshops; some OBMAS students came from his workshop.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "任教",
+          "value": "斯特罗加诺夫学校、第一ГСХМ"
+        },
+        {
+          "field": "关联",
+          "value": "ОБМАС 学生来源工作室之一"
+        }
+      ],
+      "context": "本来源在斯特罗加诺夫学校课程、第一ГСХМ工坊与 ОБМАС 学生来源名单中多次提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其任教科目、建筑工坊导师身份与 ОБМАС 学生来源有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "任教",
+          "span": "L55 (p.92–100)",
+          "quote": "С. Ноаковский,Л. Браиловский, Л. Кекушев, Ф. Шехтель, Н. Курдюков",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "第一ГСХМ职务",
+          "span": "L540 (p.101–120)",
+          "quote": "архитекторы -- Л. Веснин, С. Чернышев, Ф. Шехтель.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "ОБМАС学生来源",
+          "span": "L400 (p.161–180)",
+          "quote": "И. Жолтовского, А. Щусева, И. Рыльского, Л. Веснина, С. Чернышева, Ф. Шехтеля",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/stroganov-school",
+          "note": "来源称其为斯特罗加诺夫学校“风格研究”教师"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称其为第一ГСХМ建筑工坊导师"
+        }
+      ]
+    },
+    {
+      "slug": "sergei-chernyshev",
+      "title_zh": "谢尔盖·切尔内绍夫",
+      "name_en": "Sergei Chernyshev",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "С. Чернышев",
+        "Сергей Чернышев"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "建筑师，第一自由国家艺术工作室建筑工坊导师；ОБМАС 学生中有来自其工作室者。",
+      "description_en": "Architect who led an architecture workshop at the First Free State Art Workshops; some OBMAS students came from his workshop.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "职务",
+          "value": "第一ГСХМ建筑工坊导师"
+        },
+        {
+          "field": "关联",
+          "value": "ОБМАС 学生来源工作室之一"
+        }
+      ],
+      "context": "本来源在第一ГСХМ建筑工坊与 ОБМАС 学生来源名单中提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其建筑工坊导师身份与 ОБМАС 学生来源有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "工坊导师",
+          "span": "L540 (p.101–120)",
+          "quote": "архитекторы -- Л. Веснин, С. Чернышев, Ф. Шехтель.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "ОБМАС学生来源",
+          "span": "L400 (p.161–180)",
+          "quote": "И. Жолтовского, А. Щусева, И. Рыльского, Л. Веснина, С. Чернышева, Ф. Шехтеля",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称其为第一ГСХМ建筑工坊导师"
+        }
+      ]
+    },
+    {
+      "slug": "ivan-rylsky",
+      "title_zh": "伊万·雷利斯基",
+      "name_en": "Ivan Rylsky",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "И. Рыльский",
+        "Иван Рыльский"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "建筑师，第二自由国家艺术工作室建筑工坊导师；ОБМАС 学生中有来自其工作室者。",
+      "description_en": "Architect who led an architecture workshop at the Second Free State Art Workshops; some OBMAS students came from his workshop.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "职务",
+          "value": "第二ГСХМ建筑工坊导师"
+        },
+        {
+          "field": "关联",
+          "value": "ОБМАС 学生来源工作室之一"
+        }
+      ],
+      "context": "本来源在第二ГСХМ建筑工坊与 ОБМАС 学生来源名单中提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其建筑工坊导师身份与 ОБМАС 学生来源有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "工坊导师",
+          "span": "L532 (p.101–120)",
+          "quote": "И. Жолтовский, И. Рыльский, А. Щусев.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "ОБМАС学生来源",
+          "span": "L400 (p.161–180)",
+          "quote": "И. Жолтовского, А. Щусева, И. Рыльского, Л. Веснина, С. Чернышева, Ф. Шехтеля",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/second-gskhm",
+          "note": "来源称其为第二ГСХМ建筑工坊导师"
+        }
+      ]
+    },
+    {
+      "slug": "leonid-vesnin",
+      "title_zh": "列昂尼德·韦斯宁",
+      "name_en": "Leonid Vesnin",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Л. Веснин",
+        "Леонид Веснин"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "建筑师，第一自由国家艺术工作室建筑工坊导师；ОБМАС 学生中有来自其工作室者。",
+      "description_en": "Architect who led an architecture workshop at the First Free State Art Workshops; some OBMAS students came from his workshop.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "职务",
+          "value": "第一ГСХМ建筑工坊导师"
+        },
+        {
+          "field": "关联",
+          "value": "ОБМАС 学生来源工作室之一"
+        }
+      ],
+      "context": "本来源在第一ГСХМ建筑工坊与 ОБМАС 学生来源名单中提到他。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其建筑工坊导师身份与 ОБМАС 学生来源有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+          "field": "工坊导师",
+          "span": "L540 (p.101–120)",
+          "quote": "архитекторы -- Л. Веснин, С. Чернышев, Ф. Шехтель.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+          "field": "ОБМАС学生来源",
+          "span": "L400 (p.161–180)",
+          "quote": "И. Жолтовского, А. Щусева, И. Рыльского, Л. Веснина, С. Чернышева, Ф. Шехтеля",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/first-gskhm",
+          "note": "来源称其为第一ГСХМ建筑工坊导师"
+        }
+      ]
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "procedure/colour-course",
+      "fact": "1922年波波娃与韦斯宁已在跨系层面垄断“色彩”课程；其课程分“最低纲领”与“最高纲领”。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L81 (p.150–160)",
+      "quote": "Попова и Веснин уже монопольно вели пропедевтическую дисциплину «Цвет»"
+    },
+    {
+      "target": "procedure/colour-course",
+      "fact": "“最低纲领”含四个主题：平面上的色彩体量、平面上的色彩空间、平面上色彩材料的并置、空间中色彩材料的并置。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L87–L97 (p.150–160)",
+      "quote": "Общаядля всехстудентов программа-минимумпо дисциплине «Цвет» включала четыре темы"
+    },
+    {
+      "target": "procedure/graphics-course",
+      "fact": "罗德琴科的图形作业有严格形式限制：只用简单几何形、直线与圆弧，空间深度只靠矩形轴测，不用透视缩短。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L185 (p.161–180)",
+      "quote": "имеличеткие формообразующиеограничения"
+    },
+    {
+      "target": "procedure/volume-course",
+      "fact": "科罗廖夫为雕塑系代理系主任，拉文斯基任该系基础部主任，二人共同主持工作室并制定体量预科课程。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L309 (p.161–180)",
+      "quote": "первый был продеканом факультета,авторой заведовалОсновным отделением факультета"
+    },
+    {
+      "target": "procedure/volume-course",
+      "fact": "巴比切夫不采用立体主义风格，主张从简单到复杂、从抽象几何组合进入体量—塑性构图。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L327 (p.161–180)",
+      "quote": "A. Бабичев никогда не увлекался кубизмом"
+    },
+    {
+      "target": "procedure/psychoanalytical-method",
+      "fact": "奥布马斯心理分析教学法的作业主题包括：几何属性、物理—力学属性（质量与重量、质量与稳定/平衡）、构造、空间、平面上的动态/节奏/关系/比例、垂直方向上的同类问题。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L408–L422 (p.181–200)",
+      "quote": "Среди программ отвлеченных и производственных заданий"
+    },
+    {
+      "target": "procedure/psychoanalytical-method",
+      "fact": "研究者从私人档案中辨识出70余个奥布马斯方案与15份抽象/生产作业纲领，据此重构该方法。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L518 (p.181–200)",
+      "quote": "В частных архивах удалось выявить более 70 проектов"
+    },
+    {
+      "target": "institution/basic-division",
+      "fact": "跨系艺术预科构想至1922年秋由四门课教师完成，1922—1923学年以一年制试行，1923年秋改为两年制基础部。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L37 (p.150–160)",
+      "quote": "концепция межфакультетской художественной пропедевтики была отработана"
+    },
+    {
+      "target": "institution/basic-division",
+      "fact": "罗德琴科是第一任跨系基础部主任。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L35 (p.150–160)",
+      "quote": "он был первым деканом общего Основного отделения"
+    },
+    {
+      "target": "institution/vkhutemas",
+      "fact": "1920年第一部条例列八个专业系：绘画—壁画、雕塑、建筑、印刷、纺织、陶瓷—玻璃、冶金、木工。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L933 (p.121–140)",
+      "quote": "перечислены восемь специальных факультетов"
+    },
+    {
+      "target": "institution/vkhutemas",
+      "fact": "1924—1925年法沃尔斯基方案将全部专业系并为三个系：平面—色彩系、体量系、空间系，另设教育系。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L957 (p.121–140)",
+      "quote": "Все специальные факультеты объединялись в три новых факультета"
+    },
+    {
+      "target": "institution/vkhutemas",
+      "fact": "1929年秋决定撤销基础部，同时保留既有专业系结构。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L981 (p.121–140)",
+      "quote": "Было решено упразднить Основное отделение"
+    },
+    {
+      "target": "institution/first-gskhm",
+      "fact": "1918—1919年第一ГСХМ设14个绘画、4个雕塑、3个建筑工作室，另有装饰—建筑、纺织、金属、印刷、戏剧—装饰、装饰—绘画、陶瓷等工坊。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L526 (p.101–120)",
+      "quote": "Первые ГсхМ состояли из 14 живописных, 4 скульптурных и 3 архитектурных мастерских"
+    },
+    {
+      "target": "institution/first-gskhm",
+      "fact": "1919年1月1日第一ГСХМ登记学生718人；连图洛夫任驻教育人民委员部全权代表。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L544–L546 (p.101–120)",
+      "quote": "На 1 января 1919 г. числилось 718 учащихся."
+    },
+    {
+      "target": "institution/second-gskhm",
+      "fact": "1919年1月1日第二ГСХМ有1200名学生；马什科夫任全权代表，1919年由布里克接替。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L534–L536 (p.101–120)",
+      "quote": "На 1 января 1919 года Вторые ГсхМ имели 1200 учащихся"
+    },
+    {
+      "target": "institution/stroganov-school",
+      "fact": "学校源于1825年斯特罗加诺夫在莫斯科创办的绘画学校；至1917年已有约二十个教学—生产工坊。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L17, L67 (p.92–100)",
+      "quote": "основанной в Москве в 1825 году С.Строгановым рисовальной школы"
+    },
+    {
+      "target": "institution/stroganov-school",
+      "fact": "至1917年工坊数量已约二十个，涵盖金属、陶瓷、木工、纺织、印刷、装饰—戏剧等。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L67 (p.92–100)",
+      "quote": "к 1917 году было уже около двух десятков"
+    },
+    {
+      "target": "institution/moscow-school-of-painting-sculpture-architecture",
+      "fact": "1832年由马科夫斯基与亚斯特列比洛夫创办为“写生班”（1833年改绘画班）；1866年并入莫斯科建筑学校后改称现名。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L327 (p.101–120)",
+      "quote": "было основано в 1832 г. Е. Маковским и А. Ястребиловым как Натурный класс"
+    },
+    {
+      "target": "institution/moscow-school-of-painting-sculpture-architecture",
+      "fact": "学制为画家与雕塑家八年、建筑师十年。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L341 (p.101–120)",
+      "quote": "для живописцев и скульпторов, а для архитекторов -- десяти."
+    },
+    {
+      "target": "institution/rabfak-iskusstv",
+      "fact": "1921年在 ИПО 基础上设立艺术工人系，最初仅设造型艺术部。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L1385–L1387 (p.141–160)",
+      "quote": "был преобразован Рабфак искусств"
+    },
+    {
+      "target": "institution/rabfak-iskusstv",
+      "fact": "艺术工人系学制定为四年，并可按学生准备程度缩短。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L1393 (p.141–160)",
+      "quote": "срок обучения на Рабфаке искусств был установлен в четыре года"
+    },
+    {
+      "target": "person/alexander-rodchenko",
+      "fact": "罗德琴科是第一任跨系基础部主任。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L35 (p.150–160)",
+      "quote": "он был первым деканом общего Основного отделения"
+    },
+    {
+      "target": "person/liubov-popova",
+      "fact": "波波娃在跨系基础部的总体构想与组织设计上贡献很大，并与韦斯宁共同负责“色彩”课。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L35 (p.150–160)",
+      "quote": "большую активность проявила л. Попова, которая много сделала при разработке общей концепции"
+    },
+    {
+      "target": "person/alexander-vesnin",
+      "fact": "韦斯宁与波波娃共同主持绘画系预科工作室。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L69 (p.150–160)",
+      "quote": "Л. Попова и А. Веснин, совместно руководившие мастерской"
+    },
+    {
+      "target": "person/nikolai-ladovsky",
+      "fact": "拉多夫斯基在 ОБМАС 引入以黏土模型推敲方案、再转绘纸面的设计方法。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L386 (p.161–180)",
+      "quote": "подачу проекта в виде макета"
+    },
+    {
+      "target": "person/alexei-babichev",
+      "fact": "巴比切夫1925—1930年任艺术工人系造型艺术部主任（其“从具体到抽象”教学法见本批 procedure/metod-ot-konkretnogo-k-abstraktnomu）。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch02",
+      "span": "L1403 (p.141–160)",
+      "quote": "с 1925 по 1930 год был заведующим отделением ИЗ0"
+    },
+    {
+      "target": "person/ilya-golosov",
+      "fact": "戈洛索夫与梅尔尼科夫共同主持 VKhUTEMAS 建筑系工作室，同时在 МПИ 建筑系任教。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L998, L1000 (p.181–200)",
+      "quote": "преподавал на архитектурном факультете Московского политехнического института (Мпи)"
+    },
+    {
+      "target": "procedure/space-course",
+      "fact": "1923年秋起，在两年制基础部中，克林斯基与奥布马斯学生依据拉多夫斯基的心理分析教学法开设独立的“空间”预科课程。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L404 (p.181–200)",
+      "quote": "преподавалась самостоятельная пропедевтическая дисциплина «Пространство»"
+    },
+    {
+      "target": "person/vladimir-krinsky",
+      "fact": "克林斯基与多库恰耶夫、拉多夫斯基共同在奥布马斯推行心理分析教学法。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L518 (p.181–200)",
+      "quote": "который он внедрял в Обмасе вместе со своими коллегами Н. Докучаевым и В. Кринским."
+    },
+    {
+      "target": "person/nikolai-dokuchaev",
+      "fact": "多库恰耶夫与拉多夫斯基、克林斯基共同在奥布马斯推行心理分析教学法。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L518 (p.181–200)",
+      "quote": "который он внедрял в Обмасе вместе со своими коллегами Н. Докучаевым и В. Кринским."
+    },
+    {
+      "target": "institution/obmas",
+      "fact": "奥布马斯存续三年（1920—1923），是“空间”课程与理性主义形式生成概念的实验场。",
+      "source_id": "vkhutemas-1995-khan-magomedov-ch03",
+      "span": "L382 (p.161–180)",
+      "quote": "Три года существования Обмаса (1920-- 1923)"
+    }
+  ]
+}

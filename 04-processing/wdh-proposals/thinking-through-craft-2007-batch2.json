@@ -1,0 +1,713 @@
+{
+  "batch": "thinking-through-craft-2007-batch2",
+  "source_ids": ["thinking-through-craft-2007"],
+  "items": [
+    {
+      "slug": "black-mountain-college",
+      "title_zh": "黑山学院（Black Mountain College）",
+      "name_en": "Black Mountain College",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Black Mountain College", "黑山学院"],
+      "location": "美国北卡罗来纳州",
+      "description_zh": "1933 年创办于美国北卡罗来纳州的实验性文理学院，既是战后先锋艺术的熔炉，也是工艺教育史上的里程碑。其组织者来自进步主义重镇罗林斯大学，安妮与约瑟夫·亚伯斯任教使它在教育理论上独具意义。学生参与制陶等工艺生产，主要为自给自足并向附近阿什维尔的手工艺销售供货，而非为工业开发模型。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1933"},
+        {"field": "地点", "value": "美国北卡罗来纳州"},
+        {"field": "师资", "value": "安妮·亚伯斯、约瑟夫·亚伯斯"},
+        {"field": "教学特征", "value": "以材料与制作经验为核心，不指向工业模型"}
+      ],
+      "context": "第三章以黑山学院作为从包豪斯到美国的工艺教学转折点：亚伯斯把包豪斯基础课的实验精神带到美国，却剥离其工业导向。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出创办年代、地点、师资与工艺教学取向的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "创办年代与地点", "span": "L534", "quote": "in 1933 in North Carolina. The school is widely celebrated for its history as a cauldron of the postwar avant-garde but it was also a notable milestone in educational practice.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "组织者与师资", "span": "L534", "quote": "The organizers of the college had come from Rollins University, which was itself a bastion of Progressivism; but what really made Black Mountain unique from the point of view of educational theory was the presence of Anni and Josef Albers on the faculty.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "学生的工艺生产", "span": "L542", "quote": "Black Mountain students engaged in craft production partly with a view to becoming economically self-suficient; but they did so mainly by producing necessities for themselves (including the building of the school itself) and goods for informal craft sales in nearby Asheville.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "非工业导向", "span": "L542", "quote": "There was also nothing in his teaching that implied that the Black Mountain students should develop models for industry", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/josef-albers", "note": "来源称安妮与约瑟夫·亚伯斯为黑山学院教师"}
+      ]
+    },
+    {
+      "slug": "charles-jencks",
+      "title_zh": "查尔斯·詹克斯（Charles Jencks）",
+      "name_en": "Charles Jencks",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Charles Jencks", "查尔斯·詹克斯", "Jencks"],
+      "location": "美国／英国",
+      "description_zh": "建筑评论家与理论家，以标签与图表为修辞武器，推广了「后现代主义」一词，并制造了 Adhocism、Late Modernism、neo-vernacular 等大量分类。他主张多元主义与「相对相对主义」，在《Adhocism》中把即兴拼凑与近似工艺推崇为一种开放、反精确的技艺观。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑评论家、理论家"},
+        {"field": "关键词", "value": "后现代主义、Adhocism、多元主义"},
+        {"field": "著作", "value": "《Adhocism》（1972，与 Nathan Silver 合著）；《The Language of Post-Modern Architecture》（1977）"}
+      ],
+      "context": "第三章把詹克斯与弗兰姆普顿并置：两人同样从「开放技能」出发，却分别走向后现代多元主义与批判地域主义的建构论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、术语制造、代表作与多元主义立场有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "修辞武器", "span": "L577", "quote": "The great weapons in Jencks’s rhetorical arsenal are the label and the diagram, and he has been an inveterate compiler of both.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "与后现代主义", "span": "L577", "quote": "Though the word “postmodernism” itself has been his greatest success in the labeling department (he did not coin the term but was responsible for its popularization)", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "多元主义立场", "span": "L573", "quote": "From the beginning Jencks was determined to embrace pluralism, a “relative relativism”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposer_of", "target": "concept/adhocism", "note": "来源称《Adhocism》由詹克斯与 Nathan Silver 合著，并提出「ad hoc」这一说法"}
+      ]
+    },
+    {
+      "slug": "kenneth-frampton",
+      "title_zh": "肯尼思·弗兰姆普顿（Kenneth Frampton）",
+      "name_en": "Kenneth Frampton",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Kenneth Frampton", "肯尼思·弗兰姆普顿", "Frampton"],
+      "location": "英国／美国",
+      "description_zh": "建筑理论家，政治立场为马克思主义，却以海德格尔与汉娜·阿伦特为思想资源，主张建筑是植根于生活世界的工艺实践。他借塞克勒的「建构」概念与森佩尔的材料、节点论，把建筑视为完全绑定于「通过工艺思考」的建构文化，1995 年《Studies in Tectonic Culture》为集大成之作。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑理论家、建筑教育者"},
+        {"field": "思想资源", "value": "海德格尔、汉娜·阿伦特、戈特弗里德·森佩尔"},
+        {"field": "代表作", "value": "《Studies in Tectonic Culture》（1995）"}
+      ],
+      "context": "第三章以弗兰姆普顿为「建筑作为工艺」一脉的代表，并把他与詹克斯的争论视为后现代理论内部被忽视的工艺之争。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其理论立场、思想来源、核心概念与代表作有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "工艺建筑主张", "span": "L573", "quote": "Frampton has championed a craft-based architecture that would dramatize the physical connections between a society and its locality.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "学习观", "span": "L639", "quote": "In Frampton’s view, one learns architecture by doing.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "建筑与大学", "span": "L639", "quote": "architecture is a craft-based practice closely tied to the lifeworld and, for this reason, it sits uncomfortably within the university.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "代表作", "span": "L628", "quote": "The capstone to this line of thinking was the 1995 magnum opus Studies in Tectonic Culture.", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "proposer_of", "target": "concept/tectonics-architecture", "note": "来源称弗兰姆普顿在《Studies in Tectonic Culture》中系统提出建筑作为「建构」的观念"},
+        {"predicate": "influenced_by", "target": "person/gottfried-semper", "note": "来源称弗兰姆普顿是森佩尔的思想后裔，借其材料与节点论建立建筑的道德基础"}
+      ]
+    },
+    {
+      "slug": "adhocism",
+      "title_zh": "即兴拼凑（Adhocism）",
+      "name_en": "Adhocism",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["Adhocism", "ad hoc", "即兴拼凑"],
+      "location": "",
+      "description_zh": "詹克斯与内森·西尔弗 1972 年提出的观念，指为眼前目的即兴拼凑、以「手边之物」应付问题的松散方法。它把加州「木匠」式近似工艺与列维-斯特劳斯的 bricoleur 奉为开放技能的典范，与精确工艺相对。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "查尔斯·詹克斯与内森·西尔弗"},
+        {"field": "时间", "value": "1972"},
+        {"field": "核心", "value": "为眼前目的即兴拼凑、以手边之物应付问题"},
+        {"field": "对立面", "value": "精确、专门的工艺技能"}
+      ],
+      "context": "第三章以「即兴拼凑」说明詹克斯如何把杜威、亚伯斯的开放技能观倒转为反工艺的拼凑美学。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该观念的提出者、年代、定义与思想来源"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L585", "quote": "adhocism consists of a general and loose approach to a problem rather than a tight and specific one.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "术语来源", "span": "L579", "quote": "He adopted the phrase “ad hoc” (“for this” in Latin) to convey the motivations that lay behind such anticraftsmanship", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "人类学依据", "span": "L585", "quote": "Jencks appealed to Claude Levi-Strauss’ anthropological theory of the bricoleur", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "社会语境", "span": "L579", "quote": "the book examined the phenomenon of self-built housing that was strongly associated with the counterculture of the time.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/charles-jencks", "note": "来源称詹克斯与 Nathan Silver 合著《Adhocism》并提出该观念"}
+      ]
+    },
+    {
+      "slug": "tectonics-architecture",
+      "title_zh": "建筑建构（tectonics）",
+      "name_en": "tectonics (architecture)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["tectonics", "tectonic", "建构", "建构文化"],
+      "location": "",
+      "description_zh": "弗兰姆普顿的建筑观念：建筑完全绑定于「通过工艺思考」。他借塞克勒 1963 年的「建构」概念，主张结构是不可见的概念，经由建造实现、通过建构获得视觉表达；此说上承森佩尔对材料与节点的讨论，并带有海德格尔式的工艺本体论。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "肯尼思·弗兰姆普顿（借自 Eduard Sekler）"},
+        {"field": "概念来源", "value": "塞克勒 1963 年《Structure, Construction, and Tectonics》"},
+        {"field": "核心", "value": "结构经建造实现、由建构获得视觉表达"}
+      ],
+      "context": "第三章末节把「建构」视为弗兰姆普顿理论的顶点：建筑因此不是图像或风格，而是通过材料与节点展开的工艺知识。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该概念的定义、来源与理论归属有明确陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "概念来源", "span": "L628", "quote": "Frampton borrowed this term from the 1963 essay “Structure, Construction, and Tectonics” by the eminent Harvard architectural historian Eduard Sekler", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "定义", "span": "L628", "quote": "structure, an intangible concept, is realized through construction and given visual expression through tectonics.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "哲学归属", "span": "L628", "quote": "Frampton elaborated this idea into a Heideggerian account of craft, writing that tectonic architecture inhabits “that state of afairs in which knowing and making are inextricably linked", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "词源与森佩尔", "span": "L628", "quote": "Beginning from the observation that “architecture” derives from the Greek for “master carpenter” (archi tekton), Frampton returns us to Semper’s discussion of process and material", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/kenneth-frampton", "note": "来源称弗兰姆普顿把「建构」发展为完整的建筑理论"},
+        {"predicate": "influenced_by", "target": "person/gottfried-semper", "note": "来源称该概念回到森佩尔关于过程与材料的讨论"}
+      ]
+    },
+    {
+      "slug": "sapperton-workshop",
+      "title_zh": "萨珀顿作坊（Sapperton workshop）",
+      "name_en": "Sapperton workshop",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["Sapperton workshop", "萨珀顿作坊", "Barnsley and Gimson workshop"],
+      "location": "英国格洛斯特郡萨珀顿附近",
+      "description_zh": "1894 年前后由欧内斯特与西德尼·巴恩斯利兄弟及友人欧内斯特·吉姆森在萨珀顿附近设立的作坊。三人家境优渥，不靠工艺谋生，迁居乡间后无意介入或扰乱当地现实；其家具把地方 vernacular 细节作为象征性装饰，嫁接到中产阶级趣味的柜桌等物上。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1894"},
+        {"field": "地点", "value": "英国萨珀顿附近"},
+        {"field": "成员", "value": "欧内斯特·巴恩斯利、西德尼·巴恩斯利、欧内斯特·吉姆森"},
+        {"field": "性质", "value": "乡间家具与金属工艺作坊"}
+      ],
+      "context": "第四章「科茨沃尔德」一节以萨珀顿作坊与阿什比的手工艺行会作对照：前者规模有限、非意识形态化，后者则把牧歌理想推向失败。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出作坊成立年代、地点、成员与工艺取向的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "成立与成员", "span": "L682", "quote": "a group of three architects—the brothers Ernest and Sidney Barnsley, and their friend Ernest Gimson—who established a workshop near Sapperton in 1894 and continued working in the area.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "对乡间的态度", "span": "L684", "quote": "When they moved to the countryside, they had little desire to either engage with or disturb the realities of their new environment.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "西德尼·巴恩斯利", "span": "L684", "quote": "Sidney Barnsley, a good candidate for history’s first “studio furniture maker,” was the most avid of the trio, working by himself in his own shop and executing only his own designs.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/ernest-gimson", "note": "来源称吉姆森与巴恩斯利兄弟在萨珀顿附近共同设立作坊"}
+      ]
+    },
+    {
+      "slug": "allanstand-cottage-industries",
+      "title_zh": "阿兰斯坦农舍工业（Allanstand Cottage Industries）",
+      "name_en": "Allanstand Cottage Industries",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Allanstand Cottage Industries", "Allanstand", "阿兰斯坦"],
+      "location": "美国北卡罗来纳州阿什维尔",
+      "description_zh": "美国阿巴拉契亚的工艺企业，由富有的长老会家庭出身、曾在耶鲁学艺术的弗朗西斯·路易莎·古德里奇在 1920 年代经营，总部位于北卡罗来纳州阿什维尔。古德里奇以「拯救并发展山间古老工艺」自任，力图使高地工艺具备商业可行性，与阿什比式的牧歌主义同样理想化，但策略截然不同。",
+      "description_en": "",
+      "body": [
+        {"field": "经营者", "value": "弗朗西斯·路易莎·古德里奇"},
+        {"field": "总部", "value": "美国北卡罗来纳州阿什维尔"},
+        {"field": "时间", "value": "1920 年代"},
+        {"field": "业务", "value": "组织并销售阿巴拉契亚山间手工艺"}
+      ],
+      "context": "第四章「阿巴拉契亚」一节将古德里奇的商业策略与阿什比的乡间实验对比：同样抱持牧歌理想，却选择把工艺市场化而非建立自足社群。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出企业名称、经营者、地点、年代与经营目标的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "经营者与地点", "span": "L702", "quote": "By the 1920s she was running a sort of craft empire called Allanstand Cottage Industries, based in Ashville, North Carolina.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "经营目标", "span": "L702", "quote": "Assigning herself the responsibility “to save from extinction and to develop the old-time crafts of the mountains,” she worked tirelessly to make Highlands craft activity commercially viable.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "经营者背景", "span": "L702", "quote": "Frances Louisa Goodrich, who came from wealthy Presbyterian stock, had studied art at Yale prior to her own move to Appalachia.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "philip-leider-summer-vacation",
+      "title_zh": "《我如何度过暑假……》（Philip Leider）",
+      "name_en": "How I Spent My Summer Vacation... Or, Art and Politics in Nevada, Berkeley, San Francisco and Utah",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": ["How I Spent My Summer Vacation", "我如何度过暑假", "Art and Politics in Nevada, Berkeley, San Francisco and Utah"],
+      "location": "美国",
+      "description_zh": "菲利普·莱德 1970 年夏末发表于《Artforum》的游记式文章，被亚当森称为论牧歌工艺的最佳单篇。文章记录作者沿美国西海岸的朝圣，把海泽的《双重否定》、伯克利的左翼画廊、峡谷公社与史密森的《螺旋防波堤》并置为艺术社会相关性的几种方案，流露出对牧歌工艺伦理的迷恋与幻灭。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "菲利普·莱德（Philip Leider）"},
+        {"field": "发表", "value": "《Artforum》，1970 年夏末"},
+        {"field": "体裁", "value": "游记式文章"},
+        {"field": "主题", "value": "艺术的政治潜能与牧歌工艺伦理"}
+      ],
+      "context": "第四章「两种牧歌」一节以莱德文章代表城市批评家向乡野的出走，与家具师阿特·卡彭特的相反方向形成对照。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作者、发表刊物、时间、体裁与内容结构的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "篇名与评价", "span": "L758", "quote": "The greatest single piece of writing on pastoral craft is without doubt Philip Leider’s “How I Spent My Summer Vacation . . . Or, Art and Politics in Nevada, Berkeley, San Francisco and Utah.”", "scope": "bibliographic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "发表与主旨", "span": "L758", "quote": "Published in Artforum at the end of the summer of 1970, just prior to the Leider’s resignation as editor of the journal, the article is a document of disillusionment with the political potential of art, and his corresponding flirtation with a pastoral craft ethos as a possible solution.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "形式", "span": "L758", "quote": "The piece takes the form of a bittersweet travelogue, describing a pilgrimage undertaken by the author across the West Coast.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/pastoral", "note": "来源称该文是论牧歌工艺的最佳单篇，记录作者对牧歌工艺伦理的迷恋与幻灭"}
+      ]
+    },
+    {
+      "slug": "art-carpenter",
+      "title_zh": "阿特·卡彭特（Art Carpenter）",
+      "name_en": "Art Carpenter",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Art Carpenter", "Arthur Espenet Carpenter", "阿特·卡彭特"],
+      "location": "美国加州博利纳斯",
+      "description_zh": "湾区牧歌工艺社群的「圣人」，旧金山反文化一代家具学徒不甚情愿的导师。1959 年迁居乡间后亲手建造作坊与住宅，包括仿富勒穹顶的手工穹顶结构；其家具把斯堪的纳维亚设计的形式修养与不事雕琢的技术态度结合，标志性的圆润边角以电动铣刀高效做出，却看似手工打磨。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "湾区家具师、反文化工艺导师"},
+        {"field": "地点", "value": "美国加州博利纳斯"},
+        {"field": "风格", "value": "斯堪的纳维亚形式修养＋不事雕琢的技术态度"},
+        {"field": "代表作", "value": "Wishbone chair（1969）；「California Roundover」边角"}
+      ],
+      "context": "第四章以卡彭特的《The Rise of Artiture》说明牧歌态度如何在 1980 年代商业化的工艺界中与「艺术家具」正面相撞。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、迁居、建造活动、家具风格与影响有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份", "span": "L768", "quote": "The sage of the Bay Area pastoral craft community, Carpenter was throughout his career a somewhat reluctant mentor to generations of countercultural apprentices.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "乡间建造", "span": "L768", "quote": "He built his own shop and house by hand following his move to the countryside in 1959, including a number of dome-shaped structures that replicate in hand-crafted form the general outlines of Fuller’s geodesic structures.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "风格来源", "span": "L770", "quote": "His work combines formal sophistication derived from Scandinavian design with a rough-and-ready lack of pretense regarding technique.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺特征", "span": "L774", "quote": "The hallmark of his style, an all-over softness of edges and corners, was made eficiently using a motor-driven router with minimal hand finishing, but it seemed to be the product of patient rasping and sanding.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "carl-andre",
+      "title_zh": "卡尔·安德烈（Carl Andre）",
+      "name_en": "Carl Andre",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Carl Andre", "卡尔·安德烈"],
+      "location": "美国",
+      "description_zh": "美国极简主义雕塑家，自称其雕塑具有明确的工艺性格。他把艺术视为农业的分支、把自己视为马克思主义意义上的工匠，主张「像穷人一样创作」；曾参与创立艺术工作者联盟，其作品从木作「变态木工」转向耐火砖、金属板与散布物，把工艺的价值结构升华为「雕塑作为场所」。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国极简主义雕塑家"},
+        {"field": "主张", "value": "艺术是农业的分支；像穷人一样创作"},
+        {"field": "代表作品", "value": "《Lever》等耐火砖与散布作品"},
+        {"field": "工艺起点", "value": "木作「变态木工」与径向锯"}
+      ],
+      "context": "第四章「北南东西」一节把安德烈的工匠自我塑造与史密森的反工艺立场并置，说明牧歌结构在极简主义之后的两种走向。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、工匠立场、政治活动与作品转向有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "作品的工艺性格", "span": "L812", "quote": "While these gestures might seem entirely abstract—pointing towards the realm of the conceptual rather than the physical, perhaps—Andre saw his sculpture as having a specifically crafted character.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "政治活动", "span": "L812", "quote": "He had been instrumental in the founding of the Art Workers Coalition, a New York group that protested various conservative tendencies within the art bureaucracy with which they worked.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "艺术与农业", "span": "L812", "quote": "Given: art is a branch of agriculture. Hence we must farm to sustain life . . . Life is the link between politics and art.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "生产的道德经济学", "span": "L812", "quote": "Andre insisted that his work was performed within a morally charged calculus of production, in which materials and procedures should be guided by the practical concerns of eficiency, availability and ecology.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "木作阶段", "span": "L818", "quote": "He continued to create pieces of what he called “perverse carpentry” until about 1964", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "robert-smithson",
+      "title_zh": "罗伯特·史密森（Robert Smithson）",
+      "name_en": "Robert Smithson",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Robert Smithson", "罗伯特·史密森", "Smithson"],
+      "location": "美国",
+      "description_zh": "美国大地艺术与观念艺术家，以熵为核心，把自然视为崇高而敌意的力量，并明确反对工艺与「主观工艺性」。其《螺旋防波堤》位于犹他州大盐湖罗泽尔角，邻近废弃油井与横贯大陆铁路金钉所在地，以工业尺度的机械作业把岩石倾入水中。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国大地艺术、观念艺术家"},
+        {"field": "核心", "value": "熵；自然作为崇高而敌意的力量"},
+        {"field": "代表作", "value": "《Spiral Jetty》（1970）"},
+        {"field": "对工艺的立场", "value": "明确反对「主观工艺性」与私人工作室工艺观"}
+      ],
+      "context": "第四章把史密森视为牧歌的掘墓人：他以熵与工业尺度否定向自然 retreat 的慰藉，也否定工艺作为艺术范式。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其自然观、反工艺立场、代表作与作品地点有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "自然与熵", "span": "L838", "quote": "For him, every encounter with nature was inevitably a demonstration of the sublime forces of entropy, which swallowed artistic subjectivity into a vast downward spiral", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "反工艺", "span": "L846", "quote": "Smithson directly opposed himself to craft, and instead sought to operate at the scale of industry.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "对工艺的判断", "span": "L846", "quote": "As early as 1965, he had praised Donald Judd for his lack of “sentimental notions about ‘labor’” and “subjective craftsmanship,” and by 1968 he was ready to declare that “the private studio notions of ‘craft’ [have] collapsed.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "牧歌过时论", "span": "L842", "quote": "the ‘pastoral,’ it seems, is outmoded. The gardens of history are being replaced by the gardens of time.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/spiral-jetty", "note": "来源称《Spiral Jetty》为史密森著名的大地作品"}
+      ]
+    },
+    {
+      "slug": "spiral-jetty",
+      "title_zh": "螺旋防波堤（Spiral Jetty）",
+      "name_en": "Spiral Jetty",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["Spiral Jetty", "螺旋防波堤", "螺旋堤"],
+      "location": "美国犹他州大盐湖罗泽尔角",
+      "description_zh": "史密森 1970 年在大盐湖罗泽尔角建造的螺旋形大地作品，以黑岩、盐晶、泥土与红水（藻类）构成。它可无限向内旋转，随自然元素改变并覆上盐壳；作品附有史密森拍摄的影片，记录拖拉机、自卸卡车与前装载机「吞食」岩石的工业场景。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "罗伯特·史密森"},
+        {"field": "时间", "value": "1970"},
+        {"field": "地点", "value": "美国犹他州大盐湖罗泽尔角"},
+        {"field": "材料", "value": "黑岩、盐晶、泥土、红水（藻类）"}
+      ],
+      "context": "第四章以《螺旋防波堤》对照安德烈的《Lever》：前者以熵和工业机械否定牧歌，后者仍指向「别处」的理想。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作品创作者、时间、地点、材料与工业制作方式的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "形式特征", "span": "L807", "quote": "Smithson’s famous spiral earthwork, similarly, could continue to “turn in on itself” to infinity.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "牧歌的反讽", "span": "L844", "quote": "The helicopter maneuvered the sun’s reflection through the Spiral Jetty until it reached the center . . . Et in Utah ego.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "工业语境", "span": "L846", "quote": "Spiral Jetty was the logical continuation of a series of works that referred to industrial landscapes", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "地点", "span": "L846", "quote": "Rozel Point, on the Great Salt Lake in Utah—was adjacent both to an abandoned oil well and to Promontory Point, where the Golden Spike was driven to symbolically connect the transcontinental railroad in 1869.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/robert-smithson", "note": "来源称《Spiral Jetty》为史密森的著名大地作品"}
+      ]
+    },
+    {
+      "slug": "richard-slee",
+      "title_zh": "理查德·斯利（Richard Slee）",
+      "name_en": "Richard Slee",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Richard Slee", "理查德·斯利"],
+      "location": "英国",
+      "description_zh": "被誉为英国首席陶瓷艺术家，但其确切意义连最忠实的仰慕者也难以把握；其创作以「模糊与经济」为少数统一倾向。1990 年代中期的风景系列以陶瓷小丘点缀拾来的塑料或玻璃小摆件，被艾莉森·布里顿称为「小而反讽的牧歌、『英格兰的碎片』」。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国陶瓷艺术家"},
+        {"field": "关键词", "value": "模糊与经济；反讽牧歌"},
+        {"field": "系列", "value": "1990 年代中期风景系列"},
+        {"field": "评价者", "value": "Alison Britton、Garth Clark"}
+      ],
+      "context": "第四章末节以斯利的「小反讽牧歌」收束牧歌主题：作品在艺术、收藏品、商品与「宠物石」之间保持不确定。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其地位、创作原则、风景系列与评论有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "地位", "span": "L857", "quote": "who is almost universally hailed as Britain’s leading ceramic artist, but whose exact significance has proved elusive even to his most dedicated admirers.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "创作原则", "span": "L857", "quote": "The countervailing principles of “ambiguity and economy,” in Nicholas Rena’s words, are the only unifying tendencies (apart from the use of ceramics) that bind Slee’s wildly diverse work together.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "风景系列", "span": "L859", "quote": "The works that show Slee’s pastoral credentials most clearly are a series of landscapes, made in the mid-1990s, which feature ceramic hillocks dotted with found plastic or glass knickknacks", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "评论", "span": "L859", "quote": "small and ironic pastorals, ‘pieces of England,’", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "womanhouse",
+      "title_zh": "《女人屋》（Womanhouse）",
+      "name_en": "Womanhouse",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": ["Womanhouse", "女人屋"],
+      "location": "美国加州瓦伦西亚",
+      "description_zh": "1972 年由朱迪·芝加哥与米里亚姆·夏皮罗及加州艺术学院女性艺术项目的学生合作，将一栋待拆的郊区住宅整体改造为装置。室内以传统上与女性相关的装饰工艺、材料与意象重塑，批判女性被婴儿化地禁锢于家庭；空间还举办意识提升活动与表演。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1972"},
+        {"field": "地点", "value": "美国加州瓦伦西亚"},
+        {"field": "创作者", "value": "朱迪·芝加哥、米里亚姆·夏皮罗及加州艺术学院学生"},
+        {"field": "性质", "value": "将待拆郊区住宅改造为女性主义装置"}
+      ],
+      "context": "第五章「女性主义与业余政治」把《Womanhouse》视为女性主义艺术在边缘地带、以反规范质量观运作的典型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作品时间、地点、合作者、改造方式与批评意图的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "基本性质", "span": "L958", "quote": "Womanhouse was a transformation of a suburban house that was slated for demolition.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺与批评意图", "span": "L958", "quote": "Its interiors were completely reshaped into art installations that employed ornamental craft techniques, materials, and imagery traditionally associated with women, all aimed at a critique of women’s infantilizing consignment to the home.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "合作者", "span": "L958", "quote": "The first of these was a collaborative efort, staged by Chicago in partnership with Miriam Schapiro and their students in the Women’s Art Program at the California Institute of the Arts (CalArts)", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/judy-chicago", "note": "来源称《Womanhouse》由芝加哥与夏皮罗及学生合作实施"},
+        {"predicate": "created_by", "target": "person/miriam-schapiro", "note": "来源称《Womanhouse》由芝加哥与夏皮罗及学生合作实施"}
+      ]
+    },
+    {
+      "slug": "crocheted-environment",
+      "title_zh": "《钩织环境／子宫室》（Crocheted Environment / Womb Room）",
+      "name_en": "Crocheted Environment (Womb Room)",
+      "type": "work",
+      "sub_type": "textile",
+      "aliases": ["Crocheted Environment", "Womb Room", "钩织环境", "子宫室"],
+      "location": "美国加州洛杉矶",
+      "description_zh": "费丝·怀尔丁在《Womanhouse》中的钩织环境装置，又称《子宫室》。怀尔丁自幼在巴拉圭乌托邦公社受编织等工艺训练，后随纤维艺术家沃尔特·诺丁汉学习；该作与阿巴卡诺维奇 1971–72 年在洛杉矶展出的纤维环境相近，后被窃。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "费丝·怀尔丁"},
+        {"field": "时间", "value": "1971"},
+        {"field": "材料", "value": "钩织纤维"},
+        {"field": "所属项目", "value": "《Womanhouse》"}
+      ],
+      "context": "第五章以该作说明《Womanhouse》如何把钩织等业余工艺放大为环境，并连接美国纤维艺术与女性主义两个原本分离的圈子。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作品名称、创作者、材料、所属项目与后续命运的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "名称与归属", "span": "L964", "quote": "Faith Wilding’s Crocheted Environment, or Womb Room", "scope": "entity_identity_only"},
+        {"source_id": "thinking-through-craft-2007", "field": "创作者训练", "span": "L964", "quote": "Wilding, who had been trained in weaving and other crafts during her upbringing at a utopian commune in Paraguay, also studied with fiber artist Walter Nottingham in River Falls, Wisconsin, prior to moving to the Los Angeles area in 1969.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "与纤维艺术的关系", "span": "L964", "quote": "Indeed, Crocheted Environment was strikingly similar to the fiber environments by the great Polish weaver Magdalena Abakanowicz that had been exhibited in museums around the Los Angeles area in 1971 and 1972.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "被窃", "span": "L966", "quote": "To Wilding’s dismay, Crocheted Environment was stolen; “someone just cut the whole thing of at the roots, so to speak.”", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/faith-wilding", "note": "来源称该作为怀尔丁在《Womanhouse》中的贡献"},
+        {"predicate": "part_of", "target": "work/womanhouse", "note": "来源称该作是《Womanhouse》中最明确使用工艺技法的装置"}
+      ]
+    },
+    {
+      "slug": "the-dinner-party",
+      "title_zh": "《晚宴》（The Dinner Party）",
+      "name_en": "The Dinner Party",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": ["The Dinner Party", "晚宴"],
+      "location": "美国纽约布鲁克林",
+      "description_zh": "朱迪·芝加哥 1974–1979 年制作的大型装置，以等边三角形餐桌与写有 999 位女性名字的瓷砖构成，感觉更像堡垒而非家庭餐室。作品以瓷绘与刺绣等业余工艺完成，却以「超越评判」的权威作品自期；现永久安装于布鲁克林博物馆，被视为女性主义艺术的首要纪念碑。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "朱迪·芝加哥"},
+        {"field": "时间", "value": "1974–1979"},
+        {"field": "媒介", "value": "瓷绘、刺绣"},
+        {"field": "现藏", "value": "布鲁克林博物馆"},
+        {"field": "形制", "value": "等边三角形餐桌；999 位女性名字"}
+      ],
+      "context": "第五章把《晚宴》视为《Womanhouse》之后的一次「大胆逆转」：从反规范质量观转向争取机构授权的权威作品。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作品时间、形制、媒介、收藏地与艺术史地位的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "创作时间", "span": "L956", "quote": "The Dinner Party (executed between 1974 and 1979).", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "形制", "span": "L966", "quote": "With its equilateral triangular shape and interior territory of interlocking tiles painted with the names of 999 women, the installation has more the feeling of a fortification than a domestic dining room.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "风格来源", "span": "L966", "quote": "Chicago’s design for the installation referred to her own past (before her overtly Feminist days) as a sculptor of the “Finish fetish” school", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "艺术史地位", "span": "L984", "quote": "It is now considered the primary monument of Feminist art itself", "scope": "interpretive_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "收藏地", "span": "L984", "quote": "The Dinner Party is now permanently installed at the Brooklyn Museum.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/judy-chicago", "note": "来源称《晚宴》为朱迪·芝加哥的装置项目"}
+      ]
+    },
+    {
+      "slug": "judy-chicago",
+      "title_zh": "朱迪·芝加哥（Judy Chicago）",
+      "name_en": "Judy Chicago",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Judy Chicago", "朱迪·芝加哥"],
+      "location": "美国",
+      "description_zh": "美国第一代女性主义艺术家中最具影响力者之一。她与夏皮罗等创办加州艺术学院女性艺术项目并制作《Womanhouse》，随后以 1974–79 年《The Dinner Party》转向追求机构认可的权威作品；她以传统行会式等级组织两百名志愿女性执行刺绣与陶瓷，自身保持「大师」位置。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国女性主义艺术家"},
+        {"field": "项目", "value": "《Womanhouse》（1972）；《The Dinner Party》（1974–79）"},
+        {"field": "教学", "value": "加州艺术学院女性艺术项目"},
+        {"field": "组织方式", "value": "传统行会式等级，自身为「大师」"}
+      ],
+      "context": "第五章以芝加哥的两次项目说明女性主义艺术家在「业余」与「专业」之间的策略摆荡。",
+      "controversy": "来源记载她被指虐待执行《晚宴》刺绣与陶瓷的工艺女性，且这些劳动者在出版物与展览中鲜少被承认；此处照录来源的批评，不代为裁决。",
+      "admission": {"role": "subject", "reason": "来源对其地位、项目、教学、组织方式与争议有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "地位", "span": "L952", "quote": "When Judy Chicago—perhaps the most influential of the first-generation Feminist artists in America—was asked about the problem of the commodification of art, she responded:", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "创作抱负", "span": "L978", "quote": "I wanted to make a piece that was beyond judgment.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "瓷绘课经验", "span": "L976", "quote": "she recalled a china painting class she took in 1972 in preparation for the execution of The Dinner Party as “a perfect metaphor for women’s domesticated and trivialized circumstances.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "行会式等级", "span": "L980", "quote": "She maintained a hierarchy patterned on a traditional guild, in which her own role as master artist was clearly demarcated from the subservient role played by her assistants.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/womanhouse", "note": "来源称她与夏皮罗及学生合作实施《Womanhouse》"},
+        {"predicate": "creator_of", "target": "work/the-dinner-party", "note": "来源称《The Dinner Party》为她的装置项目"}
+      ]
+    },
+    {
+      "slug": "miriam-schapiro",
+      "title_zh": "米里亚姆·夏皮罗（Miriam Schapiro）",
+      "name_en": "Miriam Schapiro",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Miriam Schapiro", "米里亚姆·夏皮罗"],
+      "location": "美国",
+      "description_zh": "美国女性主义艺术家，与朱迪·芝加哥共同主持加州艺术学院女性艺术项目并合作《Womanhouse》。其艺术生涯长期被视为丈夫事业的附庸；1973 年后转向以织物与绘画结合的「femmages」，把女性主义分析带入装饰性补缀。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国女性主义艺术家"},
+        {"field": "合作", "value": "与朱迪·芝加哥合作《Womanhouse》"},
+        {"field": "后期创作", "value": "femmages（织物与绘画结合）"}
+      ],
+      "context": "第五章把夏皮罗与伊娃·海瑟并列为艺术生涯长期被视作丈夫附庸的女性艺术家，并以 femmages 说明她对装饰性补缀的女性主义重估。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、合作项目、职业处境与后期创作有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "职业处境", "span": "L920", "quote": "as in the cases of Eva Hesse and Miriam Schapiro, both of whose artistic careers were long considered to be addenda to those of their husbands", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "教学环境", "span": "L958", "quote": "Schapiro remembers the school as “a grand melée of radical procedures,” including avant-garde dance and the craft-based, “nomadic” design ethic being taught by Victor Papanek.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "后期创作", "span": "L966", "quote": "Schapiro to her fabric-and-paint “femmages,” which brought a Feminist analysis to the decorative supplement", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/womanhouse", "note": "来源称她与芝加哥及学生合作实施《Womanhouse》"}
+      ]
+    },
+    {
+      "slug": "faith-wilding",
+      "title_zh": "费丝·怀尔丁（Faith Wilding）",
+      "name_en": "Faith Wilding",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Faith Wilding", "费丝·怀尔丁"],
+      "location": "美国",
+      "description_zh": "美国女性主义艺术家，在巴拉圭乌托邦公社长大并受编织等工艺训练，后随纤维艺术家沃尔特·诺丁汉学习。她参与加州艺术学院女性艺术项目与《Womanhouse》，其钩织环境《子宫室》以大规模钩织构成纤维环境，并称《Womanhouse》旨在「尖锐批判女性创造力被禁锢于有限领域」。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国女性主义艺术家"},
+        {"field": "训练", "value": "巴拉圭乌托邦公社；纤维艺术家 Walter Nottingham"},
+        {"field": "作品", "value": "《Crocheted Environment / Womb Room》"},
+        {"field": "参与项目", "value": "《Womanhouse》"}
+      ],
+      "context": "第五章以怀尔丁的《子宫室》说明美国女性主义与纤维艺术两个圈子在《Womanhouse》中的罕见交汇。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成长、训练、作品与项目参与有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "项目参与", "span": "L964", "quote": "The space served as the setting for consciousness-raising sessions and performances by Faith Wilding and the other students in the CalArts program", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺训练", "span": "L964", "quote": "Wilding, who had been trained in weaving and other crafts during her upbringing at a utopian commune in Paraguay, also studied with fiber artist Walter Nottingham in River Falls, Wisconsin, prior to moving to the Los Angeles area in 1969.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "对《Womanhouse》的定位", "span": "L964", "quote": "The space exemplified the ambition that Wilding ascribed to Womanhouse in general: to stage “a sharp critique of the confinement of female creativity to a limited sphere.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/crocheted-environment", "note": "来源称《Crocheted Environment》为怀尔丁在《Womanhouse》中的贡献"}
+      ]
+    },
+    {
+      "slug": "mike-kelley",
+      "title_zh": "迈克·凯利（Mike Kelley）",
+      "name_en": "Mike Kelley",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Mike Kelley", "迈克·凯利"],
+      "location": "美国洛杉矶",
+      "description_zh": "美国艺术家，1980 年代末至 1990 年代初以使用业余工艺（拾得物、毛毡贴布、编织）的作品闻名。他把工艺描述为文化上「不可见」且被贬低的领域，视之为一种媚俗；其策略是找出看似有固定意识形态内容的形式语言，再制造相反的形势使之失稳。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国艺术家"},
+        {"field": "媒介", "value": "拾得物、毛毡贴布、编织"},
+        {"field": "代表作", "value": "《More Love Hours Than Can Ever Be Repaid》"},
+        {"field": "工艺观", "value": "工艺是文化上不可见、被贬低的媚俗"}
+      ],
+      "context": "第五章「卑贱工艺」以凯利与艾敏为两种对照案例：凯利的工艺使用是普遍化、人类学的，指向文化心理而非艺术家心理。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、媒介、代表作、工艺观与策略有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "创作转向", "span": "L988", "quote": "he achieved perhaps his greatest notoriety in the late 1980s and early 1990s with a series of works employing hobbyist craft, including both found objects and hand techniques such as felt appliqué and knitting.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺观", "span": "L992", "quote": "He has described craft as culturally “invisible” and degraded", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "媚俗判断", "span": "L992", "quote": "For Kelley, craft is a species of kitsch, and the expenditures of efort and skill that are lavished on craft objects reap only pity.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/more-love-hours-than-can-ever-be-repaid", "note": "来源称该作为凯利使用业余工艺的代表作"}
+      ]
+    },
+    {
+      "slug": "more-love-hours-than-can-ever-be-repaid",
+      "title_zh": "《多到永远无法偿还的爱之工时》（More Love Hours Than Can Ever Be Repaid）",
+      "name_en": "More Love Hours Than Can Ever Be Repaid",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["More Love Hours Than Can Ever Be Repaid", "More Love Hours", "多到永远无法偿还的爱之工时"],
+      "location": "美国",
+      "description_zh": "凯利以拾得的填充动物缝在一张拾得的手工被子上构成的作品，标题与材料共同唤起家庭工艺活动的过度与悲情。他把这些廉价动物当作绘画的笔触，作品只在非对称的礼物经济中成立；工艺的「不可消化性」使其无法被艺术的规范统计语言收编。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "迈克·凯利"},
+        {"field": "材料", "value": "拾得填充动物、拾得手工被子"},
+        {"field": "主题", "value": "家庭工艺的过度与悲情"},
+        {"field": "价值系统", "value": "非对称的礼物经济"}
+      ],
+      "context": "第五章以该作说明凯利如何把「低」工艺搬入绘画构图，却拒绝芝加哥式的拔高宣言，只留下形式世界之间的不适。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作品材料、构成、主题与价值逻辑的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "材料与主题", "span": "L988", "quote": "More Love Hours Than Can Ever Be Repaid—a collection of found stufed animals sewn on to a found handmade quilt—evokes the wretched excess and pathos of domestic craft activity", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "构图方式", "span": "L996", "quote": "in More Love Hours Than Can Ever Be Repaid, Kelley employs brightly-colored, found stufed animals as if they were the individual brushstrokes of a painting.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "礼物经济", "span": "L1000", "quote": "the plenitude of craft labor expended on these worthless objects, which Kelley found abandoned in thrift stores, makes sense only within an asymmetrical emotional economy of gift-giving.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/mike-kelley", "note": "来源称该作为凯利的代表作"},
+        {"predicate": "instantiates", "target": "concept/abject-craft", "note": "来源以该作说明凯利利用工艺的卑贱地位制造形式不适"}
+      ]
+    },
+    {
+      "slug": "tracey-emin",
+      "title_zh": "翠西·艾敏（Tracey Emin）",
+      "name_en": "Tracey Emin",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Tracey Emin", "翠西·艾敏"],
+      "location": "英国",
+      "description_zh": "英国艺术家，以特纳奖得主身份与高度自我商品化的公众形象著称。其艺术以刺绣、贴布等被贬低的工艺语言讲述个人拒绝史，把私密自白与身体暴露制造成真实性的效果；与凯利不同，她的工艺使用是具体而自传性的自我肖像。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国艺术家、特纳奖得主"},
+        {"field": "媒介", "value": "刺绣、贴布、自白叙事"},
+        {"field": "代表作", "value": "《Everyone I Have Ever Slept With, 1963–1995》（1995）"},
+        {"field": "工艺使用", "value": "具体、自传性的自我肖像"}
+      ],
+      "context": "第五章把艾敏视为凯利的对照：凯利让观众反思文化心理，艾敏则让观众面对艺术家个人的创伤叙事。",
+      "controversy": "来源转述 Rosalind Krauss 的批评，认为艾敏以「女性即创伤」的既有「真理」重复了本应被解构的确定性；此处照录，不代为裁决。",
+      "admission": {"role": "subject", "reason": "来源对其身份、媒介、代表作、工艺使用方式与争议有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "公众形象", "span": "L1002", "quote": "Her art functions as a confirmation of her celebrity rather than vice versa.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "不应轻率贬低", "span": "L1002", "quote": "Just as it would be a mistake to criticize Kelley for lampooning the tropes of Feminist art, it would equally be incorrect to see Emin as glibly indulgent.", "scope": "interpretive_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "工艺与自传", "span": "L1004", "quote": "Emin’s work maps tales of personal rejection through a marginalized craft language.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "代表作", "span": "L1004", "quote": "her most famous work, Everyone I Have Ever Slept With, 1963–1995 (1995), a tent with the names of Emin’s sleeping partners (both sexual and Platonic) appliquéd to the interior", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "simon-starling",
+      "title_zh": "西蒙·斯塔林（Simon Starling）",
+      "name_en": "Simon Starling",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Simon Starling", "西蒙·斯塔林"],
+      "location": "英国",
+      "description_zh": "英国艺术家，特纳奖得主，以《Shedboatshed》闻名。该作把莱茵河畔拾得的棚屋改造成筏子、顺流划下、再在巴塞尔博物馆重新搭建，让木工工艺在「craft」的双重意义（活动与物类）之间转换，展示一种高度自觉的在世方式。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国艺术家、特纳奖得主"},
+        {"field": "代表作", "value": "《Shedboatshed》"},
+        {"field": "方法", "value": "让思考完全通过制作过程展开"}
+      ],
+      "context": "第六章结论以斯塔林为「通过工艺思考」的当代范例：作品不预设工艺的优越伦理，却以手工活动处理庇护与迁徙的普遍议题。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、获奖、代表作与方法有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "特纳奖与工艺", "span": "L1024", "quote": "In Britain, meanwhile, three of the recent winners of Britain’s prestigious Turner Prize are deeply involved with issues of craft: Tracey Emin, Grayson Perry, and Simon Starling.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "作品意义", "span": "L1026", "quote": "His prize-winning work Shedboatshed might possibly be a sign of things to come: a work in which all the thinking operates through process, but which makes no assumptions about the preconditions or results of that endeavor.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "作品过程", "span": "L1026", "quote": "Starling’s work consists of a shed that the artist found along the banks of the Rhine river, transformed into a raft, paddled down the river, and re-erected at a museum in Basel", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/shedboatshed", "note": "来源称《Shedboatshed》为斯塔林的获奖作品"}
+      ]
+    },
+    {
+      "slug": "shedboatshed",
+      "title_zh": "《棚屋船棚屋》（Shedboatshed）",
+      "name_en": "Shedboatshed",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["Shedboatshed", "棚屋船棚屋"],
+      "location": "瑞士巴塞尔",
+      "description_zh": "西蒙·斯塔林获特纳奖的作品：莱茵河畔拾得的棚屋被改造成筏子，顺流划下后在巴塞尔博物馆重新搭建。木工（woodcraft）变为水上交通工具（watercraft）再变回木工；作品不宣称某种优越的工艺伦理，却通过手工活动处理庇护与迁徙的普遍议题。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "西蒙·斯塔林"},
+        {"field": "材料", "value": "莱茵河畔拾得的棚屋"},
+        {"field": "过程", "value": "改造成筏子、顺流划下、在巴塞尔博物馆重建"},
+        {"field": "双关", "value": "woodcraft / watercraft"}
+      ],
+      "context": "第六章结论把《Shedboatshed》视为工艺在当代艺术中「通过过程思考」的典范，并称弗兰姆普顿也会认可其自觉的在世方式。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作品材料、转化过程、展示地点与理论意义的实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "作品过程", "span": "L1026", "quote": "Starling’s work consists of a shed that the artist found along the banks of the Rhine river, transformed into a raft, paddled down the river, and re-erected at a museum in Basel", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "双关", "span": "L1026", "quote": "Woodcraft turns into a watercraft, and back again.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "手工中介", "span": "L1026", "quote": "Starling’s personal interaction with the universal concerns of shelter and transit could only occur through the medium of artisanal activity.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "与弗兰姆普顿的呼应", "span": "L1026", "quote": "But Starling is nonetheless staging artisanal work through art in a way that Kenneth Frampton would doubtless approve of: a highly aware way of being-in-the-world.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/simon-starling", "note": "来源称《Shedboatshed》为斯塔林的获奖作品"}
+      ]
+    },
+    {
+      "slug": "grayson-perry",
+      "title_zh": "格雷森·佩里（Grayson Perry）",
+      "name_en": "Grayson Perry",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Grayson Perry", "格雷森·佩里"],
+      "location": "英国",
+      "description_zh": "英国陶艺家、特纳奖得主，以自白式自传陶瓷闻名；其制陶技能在成人教育课堂习得。他把工艺界比作「潟湖」、艺术界比作「海洋」，批评工艺界庇护想象力不足以出海者，并称其体制在保存某种无法自我照看之物。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国陶艺家、特纳奖得主"},
+        {"field": "媒介", "value": "自白式自传陶瓷"},
+        {"field": "技能来源", "value": "成人教育课堂"},
+        {"field": "观点", "value": "工艺界是潟湖，艺术界是海洋"}
+      ],
+      "context": "第六章结论以佩里的「潟湖」比喻说明工艺界作为受保护退隐空间的牧歌结构，及其对「工作室工艺」自我保存的批评。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、获奖、陶瓷主题、技能来源与工艺界批评有实质陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "技能来源", "span": "L1004", "quote": "the potter Grayson Perry (who learned the skills necessary to make his confessional autobiographical ceramics in an adult education class)", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "陶瓷主题", "span": "L1024", "quote": "Perry’s work, which employs pottery as a vehicle for the exposure of a hair-raisingly frank interior monologue.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "潟湖比喻", "span": "L1030", "quote": "I see the craft world as a kind of lagoon and the art world in general as the ocean. Some artists shelter in this lagoon, because their imagination isn’t robust enough to go out into the wider sea.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "对工艺界的批评", "span": "L1030", "quote": "Although there are some very good things being made, the craft world at the moment is set up to preserve something that can’t look after itself.", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,2148 @@
+{
+  "batch": "designing-modern-japan-2022-batch1",
+  "source_ids": [
+    "designing-modern-japan-2022"
+  ],
+  "items": [
+    {
+      "slug": "philadelphia-centennial-exposition-1876",
+      "title_zh": "费城百年博览会（Centennial Exposition, Philadelphia, 1876）",
+      "name_en": "Centennial Exposition, Philadelphia, 1876",
+      "type": "event",
+      "sub_type": "world_fair",
+      "aliases": [
+        "Philadelphia Centennial Exposition",
+        "1876 年费城世界博览会"
+      ],
+      "location": "美国费城",
+      "description_zh": "1876 年在费城举办、纪念美国独立一百年的国际博览会。日本政府委托有田烧制大型装饰瓷瓶参展，构成日本国家展区的主体，是日本以工艺展品参与国际贸易与外交的早期场合。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1876"
+        },
+        {
+          "field": "地点",
+          "value": "美国费城"
+        },
+        {
+          "field": "主题",
+          "value": "纪念美国独立一百年"
+        },
+        {
+          "field": "日方展品",
+          "value": "有田烧装饰瓷瓶等工艺展品"
+        }
+      ],
+      "context": "全书开篇以费城展出的有田瓷瓶为引，说明明治政府如何借国际博览会展示工艺能力、争取出口与外交承认。",
+      "controversy": "",
+      "admission": {
+        "role": "context",
+        "reason": "来源给出时间、地点、纪念主题与日方参展方式的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "时间与地点",
+          "span": "L142",
+          "quote": "In 1876, dozens of porcelain vases from Japan went on display in Philadelphia.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "主题",
+          "span": "L148",
+          "quote": "The vases were commissioned by the Japanese government to form part of the Japanese national display at the Centennial Exposition, held to commemorate the one hundredth anniversary of American independence.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "历史定位",
+          "span": "L364",
+          "quote": "The Philadelphia Centennial Exposition was neither the first time that Japanese products had been shown at an international exposition nor a Japanese government’s first foray into trade and diplomacy through exposition participation.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "展品性质",
+          "span": "L148",
+          "quote": "The vases were exhibition pieces, made specifically for display at an international exposition",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "arita-export-vases-1876",
+      "title_zh": "有田烧费城展瓷瓶（Arita vases, 1876）",
+      "name_en": "Arita export vases for the Philadelphia Centennial, 1876",
+      "type": "work",
+      "sub_type": "ceramic",
+      "aliases": [
+        "Arita vases",
+        "Philadelphia vases"
+      ],
+      "location": "日本有田",
+      "description_zh": "1876 年费城百年博览会日本国家展区的大型装饰瓷瓶，由有田的辻（Tsuji）工坊成型烧制、东京桧屋（Hyōchien）工坊加彩。器形高大、装饰繁复，专为国际博览会展示而作。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "产地",
+          "value": "有田"
+        },
+        {
+          "field": "年代",
+          "value": "1876"
+        },
+        {
+          "field": "材质",
+          "value": "釉上彩瓷"
+        },
+        {
+          "field": "委托者",
+          "value": "日本政府"
+        },
+        {
+          "field": "制作",
+          "value": "辻工坊成型素烧，桧屋工坊釉上彩"
+        }
+      ],
+      "context": "作者以这批瓷瓶说明明治初期工艺产业如何以既有技术、材料与纹样组合回应海外市场，并指出其设计逻辑服从国际博览会的展示惯例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其产地、制作分工、委托者与展示目的有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "产地",
+          "span": "L144",
+          "quote": "The vases were designed and made in Arita, a porcelain district in western Japan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "产业基础",
+          "span": "L145",
+          "quote": "In the seventeenth century, Arita developed a specialized industry in highly decorative overglaze porcelains, versatile in Chinese motifs, forms and colours.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "制作",
+          "span": "L320",
+          "quote": "The vase was formed, fired and underglazed in Arita by the Tsuj workshop under its eleventh-generation head, Tsuji Katsuzō (1847– 1929).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "加彩",
+          "span": "L320",
+          "quote": "It was then transported to Tokyo for overglaze enamelling by the Hyōchien decorating workshop",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "vienna-worlds-fair-1873",
+      "title_zh": "维也纳世界博览会（Vienna World’s Fair, 1873）",
+      "name_en": "Vienna World’s Fair, 1873",
+      "type": "event",
+      "sub_type": "world_fair",
+      "aliases": [
+        "1873 年维也纳世博会",
+        "Weltausstellung 1873"
+      ],
+      "location": "奥地利维也纳",
+      "description_zh": "1873 年维也纳世界博览会，明治政府首次系统组织日本参展。Sano Tsunetami 与 Gottfried Wagener 选择漆器、陶瓷、金属器等奢侈品工艺为展示重点，日本展品获 198 项奖章，推动欧洲日本主义热潮。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1873"
+        },
+        {
+          "field": "地点",
+          "value": "维也纳"
+        },
+        {
+          "field": "组织者",
+          "value": "Sano Tsunetami、Gottfried Wagener"
+        },
+        {
+          "field": "获奖",
+          "value": "198 项奖章"
+        }
+      ],
+      "context": "本章把维也纳参展视为明治政府第一次有策略地以「工艺」代表日本工业与美学水平，并由此催生产品设计部门与龙池会。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对参展组织、展品选择逻辑与获奖结果有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "组织",
+          "span": "L376",
+          "quote": "For the 1873 Vienna World’s Fair, five years into the new Meiji government, the government appointed Sano Tsunetami",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "展品策略",
+          "span": "L376",
+          "quote": "Wagener and Sano determined that luxury crafts were the manufactures that would best represent Japan’s excellence in technological development and aesthetic achievement",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "结果",
+          "span": "L389",
+          "quote": "Japan’s exhibit won 198 prizes and medals, and the Viennese joined the rush to acquire Japanese things and aesthetics.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "seihin-gakari",
+      "title_zh": "产品设计部门（Seihin-gakari）",
+      "name_en": "Product Design Department (Seihin-gakari)",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Seihin-gakari",
+        "製品掛",
+        "Product Design Department"
+      ],
+      "location": "日本东京",
+      "description_zh": "1876 年为筹备费城百年博览会设立的政府产品设计部门，隶属内务省系统，由 Sano Tsunetami 领导。其职能是调查海外需求趋势、绘制产品图样并指导各地工艺生产者。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1876"
+        },
+        {
+          "field": "领导者",
+          "value": "Sano Tsunetami"
+        },
+        {
+          "field": "职能",
+          "value": "调查海外需求、绘制产品图样、指导生产者"
+        },
+        {
+          "field": "隶属",
+          "value": "内务省"
+        }
+      ],
+      "context": "作者把该部门视为明治国家把设计纳入行政的早期实例：其图样集《Onchi zuroku》被借给各地工坊，设计由此成为政策工具。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成立时间、领导、职能与制度意义的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成立",
+          "span": "L403",
+          "quote": "Another result of the civil servants’ experiences at the Vienna World’s Fair was a new government Product Design Department, the Seihin-gakari.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "职能",
+          "span": "L403",
+          "quote": "its oficial mandate was ‘to take charge in advising on trends in overseas demand objects, preparing product drawings and supporting and guiding producers in the various crafts areas’",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "领导",
+          "span": "L403",
+          "quote": "It was led by Sano Tsunetami, now a prominent figure in the Ministry of the Interior.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "led_by",
+          "target": "person/sano-tsunetami",
+          "note": "来源称该部门由内务省的 Sano Tsunetami 领导"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/design-policy",
+          "note": "该部门的图样指导被作者视为设计成为国家政策工具的例证"
+        }
+      ]
+    },
+    {
+      "slug": "onchi-zuroku",
+      "title_zh": "《Onchi zuroku》产品设计图集",
+      "name_en": "Onchi zuroku",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": [
+        "Onchi zuroku",
+        "恩地図録"
+      ],
+      "location": "日本",
+      "description_zh": "产品设计部门编纂并借给各地工坊的设计图集，1875 年出第一卷，至 1885 年共 84 卷、逾 4000 图样。图样涵盖陶瓷、漆器、金工、织物、家具等，被作者视为设计成为国家政策工具的例证。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "编者",
+          "value": "Product Design Department（Seihin-gakari）"
+        },
+        {
+          "field": "出版时间",
+          "value": "1875–1885"
+        },
+        {
+          "field": "卷数",
+          "value": "84"
+        },
+        {
+          "field": "图样数",
+          "value": "4000 余"
+        }
+      ],
+      "context": "作者把《Onchi zuroku》与江户时代雏形本（hinagata-bon）相比较，指出其不再作为商品或时尚指南，而是促成出口商品的中间物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其编纂者、卷数、图样内容与制度功能有明确陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "内容",
+          "span": "L405",
+          "quote": "Commissioners compiled designs, which covered ceramics, lacquerware, metalwork, basketry, embroidery, textiles, leather and cloisonné and furniture, into books known as the Onchi zuroku",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "规模",
+          "span": "L405",
+          "quote": "The first volume appeared in 1875; publication spanned 84 volumes and more than 4,000 designs before ending in 1885.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "制度意义",
+          "span": "L409",
+          "quote": "Design had become a policy tool within national government, for some politicians and civil servants at least.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/seihin-gakari",
+          "note": "来源称该图集由产品设计部门编纂"
+        }
+      ]
+    },
+    {
+      "slug": "ryuchikai",
+      "title_zh": "龙池会（Ryūchikai）",
+      "name_en": "Ryūchikai (Dragon Pond Society)",
+      "type": "institution",
+      "sub_type": "society",
+      "aliases": [
+        "Ryūchikai",
+        "Dragon Pond Society",
+        "龍池会"
+      ],
+      "location": "日本东京",
+      "description_zh": "1879 年由 Sano Tsunetami、Hirayama Eizō、Kawase Hideharu 及出口商组成的研讨团体，旨在探讨「现代日本设计」应为何物。它以「殖产兴业」为纲，同时主张保护日本前近代艺术遗产。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1879"
+        },
+        {
+          "field": "发起",
+          "value": "Sano Tsunetami、Hirayama Eizō、Kawase Hideharu 等"
+        },
+        {
+          "field": "宗旨",
+          "value": "促进本土工艺生产、保护前近代艺术遗产"
+        }
+      ],
+      "context": "作者称龙池会既是设计观念的试验场，也反映了明治国家拥抱西式风俗后兴起的国粹主义情绪。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成立年代、成员、双重宗旨与活动方式的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成立",
+          "span": "L411",
+          "quote": "In 1879, department members including Sano and Hirayama joined with Kawase Hideharu (1840–1928), the head of the government’s Bureau of Commerce, and influential exporters such as Matsuda Gisuke of the Kiriū Kōshō Kaisha to create a study and discussion group, the Ryūchikai (Dragon Pond Society), to pursue that question.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "宗旨",
+          "span": "L411",
+          "quote": "Led by Sano, the Ryūchikai’s dual mandate was to promote indigenous crafts and arts production as part of the ‘increase production and promote industry’ policy, and to protect Japan’s premodern artistic heritage",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "实际功能",
+          "span": "L411",
+          "quote": "In practice, it functioned as a test bed for generating design ideas and debating what actual ‘modern Japanese design’ might be",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/sano-tsunetami",
+          "note": "来源称该会由 Sano 等人于 1879 年发起并领导"
+        }
+      ]
+    },
+    {
+      "slug": "sano-tsunetami",
+      "title_zh": "佐野常民（Sano Tsunetami）",
+      "name_en": "Sano Tsunetami",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "Sano Tsunetami",
+        "佐野常民"
+      ],
+      "location": "日本",
+      "description_zh": "长崎出身的高级文官，曾参加 1867 年巴黎博览会的佐贺藩代表团。明治政府任命其组织 1873 年维也纳世博会参展，后领导产品设计部门与龙池会。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1823–1902"
+        },
+        {
+          "field": "出身",
+          "value": "长崎"
+        },
+        {
+          "field": "身份",
+          "value": "高级文官"
+        },
+        {
+          "field": "经历",
+          "value": "佐贺藩代表团、维也纳世博会组织者、产品设计部门负责人、龙池会领导者"
+        }
+      ],
+      "context": "作者以 Sano 的职涯串起博览会、产品设计部门与龙池会，说明明治设计政策由少数官僚网络推动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、出身、官职与三项具体设计政策活动的陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "身份",
+          "span": "L376",
+          "quote": "the government appointed Sano Tsunetami (1823–1902), a high-ranking civil servant from Nagasaki who had been part of the Saga delegation in 1867, to organize Japan’s contribution.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "背景",
+          "span": "L376",
+          "quote": "Sano had a pre-Restoration background in rangaku and metal refining and previously ran the Saga domain experimental foundry.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "职务",
+          "span": "L403",
+          "quote": "It was led by Sano Tsunetami, now a prominent figure in the Ministry of the Interior.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "gottfried-wagener",
+      "title_zh": "戈特弗里德·瓦格纳（Gottfried Wagener）",
+      "name_en": "Gottfried Wagener",
+      "type": "person",
+      "sub_type": "engineer",
+      "aliases": [
+        "Gottfried Wagener",
+        "Wagener"
+      ],
+      "location": "日本",
+      "description_zh": "德国化学家，1869 年到日本，先为长崎一家肥皂厂任首席化学师，后受聘参与政府工艺与博览会事务。1872 年受奥地利政府推荐，领导日本参加 1873 年维也纳世博会的团队。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1831–1892"
+        },
+        {
+          "field": "国籍",
+          "value": "德国"
+        },
+        {
+          "field": "身份",
+          "value": "化学家、政府技术顾问"
+        },
+        {
+          "field": "在日时间",
+          "value": "1869 年起"
+        }
+      ],
+      "context": "作者把 Wagener 视为「雇用外国人」（oyatoi gaikokujin）制度意外服务于工艺设计的例子，其选件逻辑塑造了日本参加国际博览会的视觉策略。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出其到日时间、职业身份、任命过程与选件方法的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "到日与职业",
+          "span": "L358",
+          "quote": "Wagener, the observer who commented on industrial design, arrived in Japan in 1869 to serve as chief chemist for a foreign-owned soap factory in Nagasaki but was soon consulted by the nearby former Nabeshima kilns.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "任命",
+          "span": "L358",
+          "quote": "In 1872, however, his familiarity with glaze chemistry and more general interest in the applied arts led the Austrian government to recommend him as the right person to lead the new government’s international exposition team for the Vienna World’s Fair the following year.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "选件方法",
+          "span": "L389",
+          "quote": "Wagener stressed objects that were particularly large or small, required noticeable technical skill or employed techniques not available in Europe",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "对日本设计的评论",
+          "span": "L346",
+          "quote": "leading one foreign observer, Gottfried Wagener (1831–1892), to comment that Japanese artists had a dislike of industrial design and would not master it.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "design-policy",
+      "title_zh": "设计政策（design policy）",
+      "name_en": "design policy",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "design policy",
+        "设计政策"
+      ],
+      "location": "日本",
+      "description_zh": "贯穿全书的分析概念：设计被视为服务于经济发展、政治稳定或社会凝聚的政策杠杆；国家通过法规、教育、博览会与咨询机构将其制度化。作者主张设计史必须与政策、法律和经济结构一并书写。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "核心主张",
+          "value": "设计作为政策杠杆"
+        },
+        {
+          "field": "制度载体",
+          "value": "法规、教育、博览会、设计咨询机构"
+        },
+        {
+          "field": "分析要求",
+          "value": "设计史须纳入政策、法律与经济结构"
+        }
+      ],
+      "context": "导论提出全书论点；第一章以产品设计部门与《Onchi zuroku》说明设计如何进入国家行政，第二章起追踪政策与商业的互动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对设计作为政策工具的命题、制度载体与史学主张有反复陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "核心命题",
+          "span": "L96",
+          "quote": "design as a policy lever for economic development, political stability or social cohesion.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "史学主张",
+          "span": "L116",
+          "quote": "it insists that design history misses a trick when we overlook how policy, law and economics structure what is possible in design.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "研究现状",
+          "span": "L475",
+          "quote": "Japanese design policy in this period has been little studied outside Japan itself.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "历史判断",
+          "span": "L409",
+          "quote": "Design had become a policy tool within national government, for some politicians and civil servants at least.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "cultured-living",
+      "title_zh": "百元文化生活（100-yen cultured living）",
+      "name_en": "100-yen cultured living",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "100-yen cultured living",
+        "百元文化生活"
+      ],
+      "location": "日本东京",
+      "description_zh": "1934 年 Kageyama 夫妇照片所体现的都市中产生活方式：以设计规划家庭消费、饮食、家具与室内陈设。作者称其意味「一种精心规划的生活，主要由设计生产」。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1930 年代"
+        },
+        {
+          "field": "地点",
+          "value": "东京原宿"
+        },
+        {
+          "field": "载体",
+          "value": "同居公寓、家具、食品包装、摄影"
+        },
+        {
+          "field": "含义",
+          "value": "以设计规划的生活"
+        }
+      ],
+      "context": "第二章开篇以 Kageyama Kōyō 1934 年的早餐照片阐释这一概念，并把它与家庭圆桌（kazoku danran）等社会改革主张相连。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出该词的具体含义、图像载体与相关社会改革语境的陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "定义",
+          "span": "L465",
+          "quote": "In this context, ‘100-yen cultured living’ meant a carefully planned life, produced largely through design.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "社会群体",
+          "span": "L461",
+          "quote": "In doing so, it captures the material world of members of the new urban middle class in early twentieth-century Japan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "家庭改革语境",
+          "span": "L463",
+          "quote": "Their choice to eat together at a common table rather than at individual trays was novel, too, and reflects the impact both of fashionability and of social reformers’ attempts after 1900 to transform Japanese households into family-centred units, known as the kazoku danran (family circle)",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "daily-life-reform",
+      "title_zh": "日常生活改良（daily life reform）",
+      "name_en": "daily life reform",
+      "type": "concept",
+      "sub_type": "ideology",
+      "aliases": [
+        "daily life reform",
+        "seikatsu kaizen",
+        "生活改善"
+      ],
+      "location": "日本",
+      "description_zh": "1910 年代末起的改革潮流，官僚与教育者把日常生活活动及其环境的重新设计视为提升国民福祉的工具。改革者多用「合理化」「改良」等词，但其实践属于设计范畴，目标直指日本社会本身。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "兴起",
+          "value": "1910 年代末"
+        },
+        {
+          "field": "行动者",
+          "value": "官僚、教育者、设计师"
+        },
+        {
+          "field": "手段",
+          "value": "住宅、服装、家事与空间的重新设计"
+        },
+        {
+          "field": "目标",
+          "value": "国民福祉与社会改造"
+        }
+      ],
+      "context": "第二章末节把日常生活改良与商业化设计并置，指出两者共享「以物与环境改造行为」的逻辑。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该潮流的行动者、手段、用语与目标有明确陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "兴起",
+          "span": "L750",
+          "quote": "From the late 1910s, bureaucrats and educators increasingly saw the redesign of everyday life activities and their environment as a tool for improving national welfare.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "目标",
+          "span": "L750",
+          "quote": "At their most ambitious, daily life reformers wanted to redesign nothing less than Japanese society.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "用语",
+          "span": "L750",
+          "quote": "Reformers did not specifically use the language of design, preferring to talk of ‘rationalization’, ‘reform’ and ‘improvement’.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tejima-seiichi",
+      "title_zh": "手岛精一（Tejima Seiichi）",
+      "name_en": "Tejima Seiichi",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": [
+        "Tejima Seiichi",
+        "手島精一"
+      ],
+      "location": "日本",
+      "description_zh": "明治时期职业教育制度的主要推动者，曾任东京工业学校校长、文部省实业教育局局长。他把设计视为国家紧迫事务，主张小学也须教授产品图样。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1850–1918"
+        },
+        {
+          "field": "身份",
+          "value": "官僚、学校管理者"
+        },
+        {
+          "field": "职务",
+          "value": "东京工业学校校长、文部省实业教育局局长"
+        },
+        {
+          "field": "主张",
+          "value": "设计教育应纳入国民教育"
+        }
+      ],
+      "context": "作者以 Tejima 说明 1890 年代日本职业教育从地方主导转向国家体系，设计由此进入课程标准。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、职务、改革作用与设计教育主张的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "身份",
+          "span": "L505",
+          "quote": "The government bureaucrat and school administrator Tejima Seiichi (1850–1918) played a central role in establishing vocational education in Meiji Japan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "职务",
+          "span": "L505",
+          "quote": "In 1890, he was appointed principal of the newly renamed Tokyo Industrial School (Tōkyō Kōgyō Gakkō)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "设计主张",
+          "span": "L511",
+          "quote": "Tejima, one of the driving forces behind the national government’s new policies, had identified design as a matter of national urgency.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "言论",
+          "span": "L511",
+          "quote": "As Tejima wrote in the oficial report of the Third National Industrial Exposition in 1890, ‘The textiles, ceramics and porcelains that are important to our country have no merit when they do not have design drawings.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "yasuda-rokuzo",
+      "title_zh": "安田禄造（Yasuda Rokuzō）",
+      "name_en": "Yasuda Rokuzō",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": [
+        "Yasuda Rokuzō",
+        "安田禄造"
+      ],
+      "location": "日本",
+      "description_zh": "设计教育者与文官，东京高等工业学校工业设计系毕业生及前讲师。1916–17 年发表产业政策报告，主张把设计纳入以经济为导向的工业工艺，并批评日本产品过度装饰、带有「地方气味」。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "设计教育者、文官"
+        },
+        {
+          "field": "报告",
+          "value": "1916–17 年产业政策建议"
+        },
+        {
+          "field": "主张",
+          "value": "设计面向经济型工业工艺"
+        },
+        {
+          "field": "批评",
+          "value": "过度装饰、地域气过重"
+        }
+      ],
+      "context": "作者把 Yasuda 的报告视为 1910 年代设计政策辩论的关键文本，其建议多在此后数十年被同僚与学生实施。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其身份、报告年代、政策主张与批评内容的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "身份与报告",
+          "span": "L566",
+          "quote": "In 1916–17, design educator and civil servant Yasuda Rokuzō, a graduate and former lecturer in the Tokyo Higher Industrial School’s industrial design department, published a strongly worded vision for a new industrial policy and the place for design within it.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "批评",
+          "span": "L568",
+          "quote": "For the most part our minds still dream of industrial crafts from the Tokugawa period of isolation. We are contented with industrial crafts that are like antiques.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "对产品的批评",
+          "span": "L570",
+          "quote": "He accused Japanese designs of being overly decorative and non-functional and of being too obviously Japanese, imbued with what he called the ‘stench of their local region’.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "south-manchuria-railway-company",
+      "title_zh": "南满洲铁道株式会社（South Manchuria Railway Company）",
+      "name_en": "South Manchuria Railway Company (Mantetsu)",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Mantetsu",
+        "SMRC",
+        "南満洲鉄道",
+        "満鉄"
+      ],
+      "location": "中国东北",
+      "description_zh": "1911 年设立的半官方公司，实际掌管中国东北的铁路、基础设施与经济行政。至 1945 年投资七十余家公司，其规划者与建筑师把满洲当作现代主义城市实验场。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1911"
+        },
+        {
+          "field": "性质",
+          "value": "半官方公司"
+        },
+        {
+          "field": "职能",
+          "value": "铁路、基础设施、经济行政"
+        },
+        {
+          "field": "规模",
+          "value": "1945 年投资七十余家公司"
+        }
+      ],
+      "context": "第三章以满铁说明设计如何服务于帝国扩张：铁路、城市规划、宣传画报与列车形象共同构成「现代性」叙事。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成立年代、半官方性质、行政职能与投资规模的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成立与性质",
+          "span": "L892",
+          "quote": "Regional administration remained the purview of the South Manchuria Railway Company, a semi-public corporation established in 1911.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "规模",
+          "span": "L892",
+          "quote": "By 1945, Mantetsu owned and invested in over seventy companies, across transport (rails, shipping and airline), industry (steel, chemicals, oil, cement, textiles, sugar), commerce, construction, lumber, minerals (coal and gold), electric and gas power, real estate, telecommunications and the press, and hotel chains.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "规划实验",
+          "span": "L894",
+          "quote": "For social scientists, planners and architects associated with Mantetsu, Manchuria provided the mental space and physical location for a modernist experiment",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/colonial-modernity",
+          "note": "满铁的城市规划与基础设施被作者描述为殖民现代性的实例"
+        }
+      ]
+    },
+    {
+      "slug": "kenmochi-isamu",
+      "title_zh": "剑持勇（Kenmochi Isamu）",
+      "name_en": "Kenmochi Isamu",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Kenmochi Isamu",
+        "剣持勇"
+      ],
+      "location": "日本",
+      "description_zh": "战后日本工业设计的关键人物，曾任工业艺术研究所（IAI）设计部部长，1952 年受通产省派遣赴美考察半年。他在 1955 年 Hälsingborg 展提出「Japanese Modern」，后主持 Kenmochi Design Associates。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "工业设计师"
+        },
+        {
+          "field": "职务",
+          "value": "IAI 设计部部长"
+        },
+        {
+          "field": "1952 年",
+          "value": "受通产省派遣赴美考察"
+        },
+        {
+          "field": "概念",
+          "value": "Japanese Modern"
+        },
+        {
+          "field": "事务所",
+          "value": "Kenmochi Design Associates"
+        }
+      ],
+      "context": "第四章以 Kenmochi 的赴美考察与 Hälsingborg 样板间说明日本设计如何透过国际网络学习「好设计」，并以此重定位出口产品。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其职务、赴美考察、设计概念与事务所的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "职务",
+          "span": "L1255",
+          "quote": "influential Japanese designers like Kenmochi Isamu, head of the iai Design Section, could identify u.s. designers like the Eameses and institutions like moma as the forefront of modern taste",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "赴美考察",
+          "span": "L1260",
+          "quote": "In 1952, miti posted Kenmochi to the United States for six months.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "设计概念",
+          "span": "L1274",
+          "quote": "Kenmochi brought these two categories together through a unifying aesthetic he called ‘Japanese Modern’ and ‘Modern Japanese Style’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "事务所",
+          "span": "L1651",
+          "quote": "Kenmochi Design Associates, the consultancy led by Kenmochi Isamu, the former Industrial Arts Institute (iai) Design Section chief, designed the benches and other outdoor seating",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/japan-design-committee",
+          "note": "来源称日本设计委员会成员包括 Kenmochi"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/industrial-art-research-institute",
+          "note": "来源称其为工业艺术研究所设计部部长"
+        }
+      ]
+    },
+    {
+      "slug": "japan-design-committee",
+      "title_zh": "日本设计委员会（Japan Design Committee）",
+      "name_en": "Japan Design Committee",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "Nihon Dezain Komitī",
+        "日本デザインコミッティー"
+      ],
+      "location": "日本东京",
+      "description_zh": "由建筑师、设计师与评论家组成的团体，成员包括 Kenmochi Isamu 与 Katsumie Masaru。它在松屋银座设置常设的「Good Design Selection」销售与教育展示，并参与通产省设计咨询委员会。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成员",
+          "value": "建筑师、设计师、评论家"
+        },
+        {
+          "field": "代表项目",
+          "value": "松屋银座 Good Design Selection"
+        },
+        {
+          "field": "关联",
+          "value": "通产省设计咨询委员会"
+        }
+      ],
+      "context": "作者把该委员会视为 1950 年代「好设计」运动把设计教育、销售与政策连接起来的组织节点。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成员构成、常设展示项目与政策参与的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成员与项目",
+          "span": "L1290",
+          "quote": "The Japan Design Committee (Nihon Dezain Komitī), a group of architects, designers and critics including Kenmochi and Katsumie, selected objects for a permanent sales and didactic display at the Matsuya Ginza department store, named the Good Design Selection (Guddo Dezain Sentei).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "政策参与",
+          "span": "L1301",
+          "quote": "miti established a design advisory committee (Ishō Shōrei Shingikai) comprised of internationally respected designers and architects, many of them also members of the Japan Design Committee responsible for Matsuya’s Good Design Selection.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "相关刊物",
+          "span": "L1290",
+          "quote": "Design critic and educator Katsumie Masaru (1909–1983) founded a magazine, Ribingu dezain (Living Design), in 1955.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "guddo-dezain",
+      "title_zh": "日本「好设计」运动（guddo dezain）",
+      "name_en": "guddo dezain",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "guddo dezain",
+        "Guddo Dezain Sentei",
+        "グッドデザイン"
+      ],
+      "location": "日本",
+      "description_zh": "1950 年代中期日本设计界推行的理念与运动，以简洁、功能性、材料本色为准则，既用于教育消费者，也用于提升出口产品形象。其推行者刻意使用英文音译 guddo dezain，以对接战后美国而非战前合理化运动。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1950 年代中期"
+        },
+        {
+          "field": "准则",
+          "value": "简洁、功能、材料本色"
+        },
+        {
+          "field": "制度",
+          "value": "G-Mark、Good Design Selection"
+        },
+        {
+          "field": "用语",
+          "value": "英文音译 guddo dezain"
+        }
+      ],
+      "context": "第四章把「好设计」置于通产省出口政策与 MoMA 国际现代主义之间，指出其既是美学标准也是贸易策略。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该运动的主张、制度载体、用语选择与国际语境有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "运动主张",
+          "span": "L1284",
+          "quote": "Today’s good design movement is a new design eye-opener for our nation’s wide variety of industrial crafts objects and daily life goods.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "用语",
+          "span": "L1295",
+          "quote": "Significantly, however, its promoters wrote and spoke of guddo dezain rather than translating the concept.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "国际共同体",
+          "span": "L1295",
+          "quote": "‘Good design’ allowed privileged designers like Kenmochi and his iai colleagues to participate in an international community linked by shared beliefs",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "用语选择",
+          "span": "L1301",
+          "quote": "Using the English transliteration allowed them to align their work with post-war America rather than the prewar and wartime campaigns for design and daily life rationalization.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "institution/japan-design-committee",
+          "note": "该委员会主持松屋银座的 Good Design Selection，是这一理念的制度实例"
+        }
+      ]
+    },
+    {
+      "slug": "japan-industrial-design-association",
+      "title_zh": "日本工业设计师协会（JIDA）",
+      "name_en": "Japan Industrial Design Association (JIDA)",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "JIDA",
+        "jida",
+        "日本インダストリアルデザイナー協会"
+      ],
+      "location": "日本",
+      "description_zh": "1952 年由四十名产品与工业设计师组成的全国性专业组织，入会须有五年经验并设计过至少三件投产产品。它是 1957 年国际工业设计协会理事会（ICSID）的创始成员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1952"
+        },
+        {
+          "field": "创始人数",
+          "value": "40"
+        },
+        {
+          "field": "入会条件",
+          "value": "五年经验、三件投产产品"
+        },
+        {
+          "field": "国际",
+          "value": "ICSID 创始成员（1957）"
+        }
+      ],
+      "context": "作者以 JIDA 说明战后工业设计师如何以专业组织争取职业承认、议价能力与国际连结。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成立年代、人数、入会标准与国际成员身份的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成立",
+          "span": "L1422",
+          "quote": "In 1952, a group of forty product and industrial designers formed the Japan Industrial Design Association (jida).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "入会条件",
+          "span": "L1424",
+          "quote": "jida, for example, required prospective members to have at least five years’ professional experience and to have designed at least three products for manufacture",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "国际成员",
+          "span": "L1599",
+          "quote": "the International Council of Societies of Industrial Design (icsid, now the World Design Organization), of which jida was a founding member in 1957.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "japan-advertising-artists-club",
+      "title_zh": "日本广告美术会（JAAC / Nissenbi）",
+      "name_en": "Japan Advertising Artists’ Club (JAAC)",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "JAAC",
+        "Nissenbi",
+        "日宣美"
+      ],
+      "location": "日本东京",
+      "description_zh": "1951 年在东京成立的平面设计专业组织，通称 Nissenbi。1969 年学生闯入其评审会抗议，1970 年 6 月组织解散。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1951"
+        },
+        {
+          "field": "地点",
+          "value": "东京"
+        },
+        {
+          "field": "通称",
+          "value": "Nissenbi"
+        },
+        {
+          "field": "解散",
+          "value": "1970"
+        }
+      ],
+      "context": "作者以 JAAC 的解散标记 1960 年代末日本设计界对商业化与国家项目的自我批判。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成立年代、地点、别名与解散经过的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成立",
+          "span": "L1422",
+          "quote": "In 1951, they established a professional organization in Tokyo, the Japan Advertising Artists’ Club (jaac, known as Nissenbi), one of several graphic design organizations active in Tokyo that decade.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "学生抗议",
+          "span": "L1731",
+          "quote": "In August 1969, a group of students invaded a meeting of the jury for the Japan Advertising Artists’ Club (jaac) annual competition and demanded the end of the organization.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "解散",
+          "span": "L1731",
+          "quote": "On 30 June 1970, the jaac disbanded after ten months of reflection and conflict.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "person/kamekura-yusaku",
+          "note": "来源称 Kamekura 等人在战时合作后于 1951 年共同创立该组织"
+        }
+      ]
+    },
+    {
+      "slug": "nippon-design-center",
+      "title_zh": "日本设计中心（Nippon Design Center）",
+      "name_en": "Nippon Design Center (NDC)",
+      "type": "institution",
+      "sub_type": "design_team",
+      "aliases": [
+        "NDC",
+        "Nippon Design Center",
+        "日本デザインセンター"
+      ],
+      "location": "日本东京",
+      "description_zh": "1959 年由八家大型企业出资设立的综合性视觉传达咨询公司，客户包括新日铁与丰田。它承担 1964 年东京奥运的图形设计与官方设计规范，也参与大阪世博。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1959"
+        },
+        {
+          "field": "出资",
+          "value": "八家大型企业"
+        },
+        {
+          "field": "代表项目",
+          "value": "东京 1964 奥运图形、大阪 Expo 70"
+        },
+        {
+          "field": "核心人物",
+          "value": "Kamekura Yūsaku、Tanaka Ikkō、Hara Hiromu"
+        }
+      ],
+      "context": "作者把 NDC 视为 1960 年代企业资本、设计师与国家级活动结合的典型，其跨媒体广告业务改变了设计工作的组织方式。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成立年代、出资结构、代表项目与核心成员的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成立",
+          "span": "L1470",
+          "quote": "the Nippon Design Center, established in 1959 as the creative consultancy for eight major corporations including Nippon Steel and Toyota.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "出资与业务",
+          "span": "L1576",
+          "quote": "The new comprehensive visual communication consultancy Nippon Design Center, launched in 1959 with investment from corporations including Toshiba, Toyota and beverage maker Asahi, must be understood in this context.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "核心人物",
+          "span": "L1576",
+          "quote": "Run by well-connected graphic designers, photographers and illustrators including Kamekura Yūsaku, Tanaka Ikkō and Hara Hiromu, the ndc provided advertising campaigns for their backers across media channels including radio, television and environmental graphics, including neon signs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "奥运项目",
+          "span": "L1613",
+          "quote": "Design critic and editor Katsumie Masaru was appointed as overal lead, and the Nippon Design Center commissioned to provide graphics.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "person/kamekura-yusaku",
+          "note": "来源称 NDC 由 Kamekura 等知名平面设计师运营"
+        }
+      ]
+    },
+    {
+      "slug": "gk-design",
+      "title_zh": "GK 设计（gk Design）",
+      "name_en": "gk Design",
+      "type": "institution",
+      "sub_type": "design_team",
+      "aliases": [
+        "GK Design",
+        "gk Design",
+        "GKデザイン"
+      ],
+      "location": "日本东京",
+      "description_zh": "1954 年由 Koike Iwatarō 与其东京艺术大学七名学生组成的团队，1957 年正式注册为公司。早期为 Yamaha 设计钢琴、音响与摩托车，后负责大阪世博的街道家具与导视系统。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1954"
+        },
+        {
+          "field": "注册",
+          "value": "1957"
+        },
+        {
+          "field": "发起",
+          "value": "Koike Iwatarō 与七名学生"
+        },
+        {
+          "field": "代表项目",
+          "value": "Yamaha 产品、大阪 Expo 70 街道家具"
+        }
+      ],
+      "context": "作者以 GK 设计说明战后设计事务所的学院起源与公共项目转向，Ekuan Kenji 的社会性写作也由此展开。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出成立年代、成员来源、注册时间与代表项目的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "成立",
+          "span": "L1410",
+          "quote": "gk Design began in 1954 as the brainchild of educator Koike Iwatarō (1913–1992), and seven students, male and female, in Koike’s design programme at Tokyo University of the Arts",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "注册",
+          "span": "L1416",
+          "quote": "The group won a Special Prize at the Mainichi Industrial Design Competition in 1954 while still students, and incorporated gk Design upon their graduation in 1957.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "影响",
+          "span": "L1416",
+          "quote": "gk Design would become a major consultancy with international impact, thanks not least to Ekuan’s inspirational writing and personality.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "世博项目",
+          "span": "L1651",
+          "quote": "Ekuan Kenji of gk Design organized the design of street furniture and wayfinding on the Expo site.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tokyo-1964-olympic-games",
+      "title_zh": "1964 年东京奥运会设计（Tokyo 1964）",
+      "name_en": "Tokyo 1964 Olympic Games design",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "aliases": [
+        "Tokyo 1964",
+        "1964 年东京奥运会",
+        "東京オリンピック"
+      ],
+      "location": "日本东京",
+      "description_zh": "1964 年东京夏季奥运会，亚洲首次举办的奥运会，也是日本首次主办的大型国际活动。组委会设设计总部，由 Katsumie Masaru 统筹、Nippon Design Center 提供图形，形成统一的视觉识别系统。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1964"
+        },
+        {
+          "field": "地点",
+          "value": "东京"
+        },
+        {
+          "field": "设计总负责",
+          "value": "Katsumie Masaru"
+        },
+        {
+          "field": "图形",
+          "value": "Nippon Design Center"
+        },
+        {
+          "field": "规范",
+          "value": "Helvetica、Tokutai Gothic、和纸、西阵织"
+        }
+      ],
+      "context": "第四章末节以东京奥运说明设计如何被用于国家形象重建，同时暴露设计师与组委会之间关于无偿劳动与战时动员记忆的张力。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对奥运会的历史地位、设计组织、视觉规范与材料选择有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "历史地位",
+          "span": "L1611",
+          "quote": "The Olympics were the first to be held in Asia, after the 1940 Summer Olympics in Tokyo were cancelled, and the first major international event to be held in Japan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "设计组织",
+          "span": "L1613",
+          "quote": "the Olympic organizing committee invited prominent and well-connected designers to form a Design Headquarters and to create an overall branding strategy.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "会徽",
+          "span": "L1615",
+          "quote": "Kamekura’s oficial emblem for the games, a solid red circle on a white background, interlocked gold rings and ‘Tokyo 1964’ underneath",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "字体规范",
+          "span": "L1619",
+          "quote": "the style guide mandated Neue Haas Grotesk (Helvetica) for roman letters and Tokutai Gothic, a particularly fat Gothic typeface, to draw the eye to the Japanese lettering.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "材料",
+          "span": "L1619",
+          "quote": "The design team also specified washi, Japanese paper, for tickets, and Nishijin silk for the medal ribbons.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/tokyo",
+          "note": "来源称该届奥运会在东京举行"
+        }
+      ]
+    },
+    {
+      "slug": "osaka-expo-70",
+      "title_zh": "大阪世界博览会（Osaka Expo 70）",
+      "name_en": "Osaka Expo 70",
+      "type": "event",
+      "sub_type": "world_fair",
+      "aliases": [
+        "Expo 70",
+        "大阪万博",
+        "Osaka World Exposition 1970"
+      ],
+      "location": "日本大阪",
+      "description_zh": "1970 年大阪世界博览会，吸引 6400 万人次，计划投资为 1964 年东京奥运的五倍。其设计由十三人设计小委员会统筹，强调信息系统、控制系统与模块化街道家具，象征日本从重工业转向信息产业。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1970"
+        },
+        {
+          "field": "地点",
+          "value": "大阪"
+        },
+        {
+          "field": "参观",
+          "value": "6400 万人次"
+        },
+        {
+          "field": "投资",
+          "value": "东京奥运的五倍"
+        },
+        {
+          "field": "设计核心",
+          "value": "Kamekura Yūsaku、Kenmochi Isamu、Mano Zenichi"
+        }
+      ],
+      "context": "第五章开篇以 Expo 70 说明产业政策从重工业转向信息与消费，并把博览会同时呈现为国家成就与设计师自我批判的对象。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对参观人数、投资规模、设计组织与信息系统主题有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "规模",
+          "span": "L1649",
+          "quote": "The Osaka World Exposition 1970 drew 64 million visitors, including over half of Japan’s population.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "投资",
+          "span": "L1649",
+          "quote": "To this end, planned investment was five times the national investment in the 1964 Tokyo Olympics.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "设计组织",
+          "span": "L1651",
+          "quote": "At the core organizing committee level, a thirteen-member Design Small Committee comprised of luminaries of post-war graphic and industrial design including Kamekura Yūsaku, Kenmochi Isamu and Mano Zenichi, lead designer at Matsushita, oversaw the visual identity and design guidelines for the event.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "控制系统",
+          "span": "L1677",
+          "quote": "engineers and designers at Osaka 70 embedded control systems into the site and pavilion infrastructure alike.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "matsushita-dx-350-radio",
+      "title_zh": "松下 DX-350 收音机（Matsushita DX-350 radio）",
+      "name_en": "Matsushita DX-350 radio",
+      "type": "work",
+      "sub_type": "product",
+      "aliases": [
+        "DX-350",
+        "National DX-350"
+      ],
+      "location": "日本",
+      "description_zh": "松下电器 1952 年推出的酚醛树脂外壳收音机，由 Mano Zenichi 设计，1953 年获第二届每日工业设计竞赛大奖。其在木质收音机为主流的年代采用塑料外壳，被视为日本战后家电造型设计的代表。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设计",
+          "value": "1952"
+        },
+        {
+          "field": "设计者",
+          "value": "Mano Zenichi"
+        },
+        {
+          "field": "制造",
+          "value": "松下电器"
+        },
+        {
+          "field": "材质",
+          "value": "酚醛树脂、纤维板、电子零件"
+        },
+        {
+          "field": "获奖",
+          "value": "1953 年每日工业设计竞赛大奖"
+        }
+      ],
+      "context": "作者以 DX-350 说明战后家电企业如何把「造型设计」纳入销售策略，并以设计竞赛获得公共认可。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出设计年代、设计者、材质、制造者与获奖记录的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "名称与年代",
+          "span": "L1278",
+          "quote": "Matsushita dx-350 radio, plastic, fibreboard and electronic parts, designed 1952.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "获奖",
+          "span": "L1278",
+          "quote": "Matsushita lead designer Mano Zenichi’s design won the grand prize in the second annual Mainichi Industrial Design Competition in 1953.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "材质特点",
+          "span": "L1278",
+          "quote": "The radio was unusual for its phenol resin plastic cabinet at a time when many radios used wood, a less expensive material with better local manufacturing infrastructure across Japan.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mano-zenichi",
+          "note": "来源称该收音机由松下主任设计师 Mano Zenichi 设计"
+        }
+      ]
+    },
+    {
+      "slug": "mano-zenichi",
+      "title_zh": "真野善一（Mano Zenichi）",
+      "name_en": "Mano Zenichi",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Mano Zenichi",
+        "真野善一"
+      ],
+      "location": "日本",
+      "description_zh": "松下电器工业设计负责人，1951 年受 Matsushita Kōnosuke 之聘主持新设设计部，此前为工业设计教育者。他设计的 DX-350 收音机获 1953 年每日工业设计竞赛大奖，后任大阪世博设计小委员会成员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "工业设计师、设计教育者"
+        },
+        {
+          "field": "职务",
+          "value": "松下电器设计部负责人"
+        },
+        {
+          "field": "代表作品",
+          "value": "DX-350 收音机"
+        },
+        {
+          "field": "世博职务",
+          "value": "设计小委员会成员"
+        }
+      ],
+      "context": "作者以 Mano 的任命与部门规模说明日本家电企业设计部门的早期形态：设计仍被视为造型顾问，尚未进入工程决策。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其聘任、职务、代表作品与世博角色的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "聘任",
+          "span": "L1355",
+          "quote": "Matsushita Kōnosuke (1894–1989), founder and president of the eponymous Osaka-based company responsible for the National and Panasonic brands, instituted a design division at Matsushita Denki in 1951, hiring industrial design educator Mano Zenichi to lead the new initiative.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "部门规模",
+          "span": "L1357",
+          "quote": "The product design section at Matsushita Denki was composed of section chief Mano, two designers working on radio cabinets and one student intern.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "世博角色",
+          "span": "L1651",
+          "quote": "including Kamekura Yūsaku, Kenmochi Isamu and Mano Zenichi, lead designer at Matsushita",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "information-industries",
+      "title_zh": "信息产业转向（information industries）",
+      "name_en": "information industries",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "information industries",
+        "information economy",
+        "情報産業"
+      ],
+      "location": "日本",
+      "description_zh": "1960 年代末起日本产业政策与大型制造业的重心转向：从重工业与低端电器转向高技能的信息经济，并以电子、信息技术、汽车、时尚等高附加值部门为核心。大阪世博把这一转向呈现为国家的技术领导力。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "转向时间",
+          "value": "1960 年代末"
+        },
+        {
+          "field": "推动者",
+          "value": "通产省、大型机电企业"
+        },
+        {
+          "field": "重点",
+          "value": "电子、信息技术、汽车、时尚"
+        },
+        {
+          "field": "象征",
+          "value": "大阪 Expo 70"
+        }
+      ],
+      "context": "第五章把 1970 年代后的设计实践放在信息产业政策下解释，指出设计工作随高附加值部门扩张而增加。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对政策转向的时间、推动者、重点部门与世博象征有明确陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "政策转向",
+          "span": "L1641",
+          "quote": "In the late 1960s, leaders at Japan’s large industrial manufacturing firms and policymakers in the Ministry of International Trade and Industry (miti) alike shifted their focus from supporting heavy industry and lower-end electrical goods towards the creation of a high-skilled, information economy.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "消费转向",
+          "span": "L1641",
+          "quote": "A second planned shift entailed moving from a vision of economic growth based in production to one of a more mature economy in which consumption played a larger part",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "IT 投资",
+          "span": "L1673",
+          "quote": "Investment in IT production capacity was part of a larger attempt by bureaucrats and the leaders of large mechanical electrical manufacturing firms to reshape Japan’s industrial landscape to ‘knowledge-intensive areas such as computers and robotics.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "产业置换",
+          "span": "L1673",
+          "quote": "The new direction displaced both zakka and heavy industry for new forms of value-added manufacturing, including information technology.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "corporate-identity",
+      "title_zh": "企业识别（corporate identity / CI）",
+      "name_en": "corporate identity (CI)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "CI",
+        "corporate identity",
+        "corporaturgy",
+        "コーポレートアイデンティティ"
+      ],
+      "location": "日本",
+      "description_zh": "1980 年前后日本大型制造商与零售商普遍采用的策略：设计对象从具体产品与品牌转向企业本身，以形象广告、包装与空间传达公司认同。评论者 Nakanishi Motoo 称之为从 CI 到文化战略、再到「corporaturgy」的阶段。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1980 年前后"
+        },
+        {
+          "field": "对象",
+          "value": "企业本身"
+        },
+        {
+          "field": "手段",
+          "value": "形象广告、包装、零售空间、文化设施"
+        },
+        {
+          "field": "评论",
+          "value": "Nakanishi Motoo 提出「corporaturgy」"
+        }
+      ],
+      "context": "第五章以 Seibu、Suntory、Tōkyū 等企业为例，说明 CI 如何把设计整合进经营战略，并把文化设施纳入品牌叙事。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该策略的时间、对象、手段与评论者概念有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "总体判断",
+          "span": "L1903",
+          "quote": "Underlying all of this was corporate investment in design as business strategy.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "对象转移",
+          "span": "L1929",
+          "quote": "As influential manufacturers and retailers embraced ci around 1980, the subject of designers work shifted increasingly from products like the Sony Walkman or brands like íxí:z to the firms behind them.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "设计要求",
+          "span": "L1929",
+          "quote": "Manufacturers’ and retailers’ turn to corporate identity required designers to retune their designs, whether for advertising graphics, packaging, products or retail interiors.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "阶段命名",
+          "span": "L1939",
+          "quote": "From ci to cultural strategy, and now to the era of corporaturgy",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tahinshuka",
+      "title_zh": "多品种化（tahinshuka）",
+      "name_en": "tahinshuka (product proliferation)",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "tahinshuka",
+        "多品種化",
+        "product proliferation"
+      ],
+      "location": "日本",
+      "description_zh": "1980 年代日本家电业务多品种化策略：同一年内以细微差异推出多款产品、频繁改型，以覆盖细分人群并维持广告节奏。1991 年日本市场上有 348 种冰箱，被经济学家批评为「产品过度多样化」。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时期",
+          "value": "1980 年代"
+        },
+        {
+          "field": "做法",
+          "value": "多品种、频繁改型、细分人群"
+        },
+        {
+          "field": "例证",
+          "value": "1991 年 348 种冰箱"
+        },
+        {
+          "field": "批评",
+          "value": "过度多样化"
+        }
+      ],
+      "context": "第五章以 Sanyo 的多条产品线与 Sony Handycam 的微型化说明多品种化如何制造持续的新品与广告需求，并在泡沫破裂后失去效力。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出该策略的时期、做法、具体例证与批评的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "策略",
+          "span": "L1911",
+          "quote": "Growing afluence further accelerated corporate use of the tahinshu strategy.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "例证",
+          "span": "L1911",
+          "quote": "In 1991, towards the end of the economic bubble, some 348 types of refrigerator were on the market in Japan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "企业实践",
+          "span": "L1917",
+          "quote": "At Sanyo, the electrical goods manufacturer, the design team styled multiple product lines for diferent user groups",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "批评",
+          "span": "L1917",
+          "quote": "Eventually, a prominent economist would describe the tahinshuka model as the ‘overdiversification of products, frequent model changes and useless versatility’.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kokuminfuku",
+      "title_zh": "国民服（kokuminfuku）",
+      "name_en": "kokuminfuku (national citizens’ clothing)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "kokuminfuku",
+        "国民服",
+        "national citizens’ clothing"
+      ],
+      "location": "日本",
+      "description_zh": "1939 年由大日本国民服协会提出、经全国竞赛宣传的男性民用制服，包括简裁军装式日常服、简易西装、鞋靴与军式帽，统一采用卡其色「国防色」。1942 年又举办女性「标准服」竞赛。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出",
+          "value": "1939 年，大日本国民服协会"
+        },
+        {
+          "field": "构成",
+          "value": "军装式日常服、简易西装、鞋靴、军式帽"
+        },
+        {
+          "field": "颜色",
+          "value": "国防色（卡其）"
+        },
+        {
+          "field": "女性版本",
+          "value": "1942 年「标准服」竞赛"
+        }
+      ],
+      "context": "第三章讨论总体战时期对民用服装的标准化，指出这些方案多以「国防」为名，实际采纳程度有限，女性标准服基本停留在原型阶段。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该服装的提出者、年代、构成、颜色与女性版本有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "提出",
+          "span": "L1050",
+          "quote": "By contrast, the 1939 recommendations of the Great Japan Peoples Clothing Association, an industry organization composed of representatives from textiles companies and government agencies, aimed at convincing men to adopt a civilian uniform.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "名称与构成",
+          "span": "L1050",
+          "quote": "Known as ‘national citizens’ clothing’ (kokuminfuku) and publicized through a national competition, the association’s proposal comprised simply-cut and styled military-style suits for everyday wear",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "颜色",
+          "span": "L1050",
+          "quote": "all in ‘national defence colour’ (kokubōshoku), meaning khaki.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "女性版本",
+          "span": "L1050",
+          "quote": "A competition for prosaically named women’s ‘standardized clothing’ (hyōjunfuku) followed in 1942.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "electrified-life",
+      "title_zh": "电气化生活（electrified life / denka seikatsu）",
+      "name_en": "electrified life (denka seikatsu)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "electrified life",
+        "denka seikatsu",
+        "電気化生活"
+      ],
+      "location": "日本",
+      "description_zh": "1950—60 年代日本家庭以家电改造日常生活的进程：电视、冰箱、洗衣机等成为家庭标配，家电指南与广告教导女性成为熟练使用者。作者以此说明国内消费市场如何成为战后设计业的重要基础。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时期",
+          "value": "1950—60 年代"
+        },
+        {
+          "field": "标志",
+          "value": "电视、冰箱、洗衣机普及"
+        },
+        {
+          "field": "载体",
+          "value": "家电指南、广告、住宅设备"
+        },
+        {
+          "field": "意义",
+          "value": "国内消费成为设计业基础"
+        }
+      ],
+      "context": "第四章以《电气化生活指南》（1962）封面与家庭拥有率数据说明家电如何进入日常生活，并把家庭主妇塑造为使用者与兼职劳动者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该进程的时间、标志性商品、媒介与家庭拥有率有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "代表出版物",
+          "span": "L1507",
+          "quote": "The photograph, by photographer Ōhashi Haruzō (b. 1927), appeared as the front cover to Denka seikatsu annai: Hyūzu kara kūrā made (A Guide to Electrified Life: From Fuses to Air Conditioners), a manual for domestic electrical appliances published in Tokyo in 1962.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "市场形成",
+          "span": "L1509",
+          "quote": "As incomes rose in the 1950s, domestic consumers became an important market for such products as well.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "电视普及",
+          "span": "L1509",
+          "quote": "By 1961, 62.5 per cent of urban households and 28.5 per cent of rural households owned a television set, respectively a 40 per cent and 150 per cent jump in ownership in one year alone.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "designing-modern-japan-2022",
+          "field": "家电普及",
+          "span": "L1566",
+          "quote": "In 1965, 90 per cent of households owned a television. By 1970, 90 per cent of households owned a refrigerator and a washing machine as well.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "institution/industrial-art-research-institute",
+      "fact": "来源把该所的三项政策目标概括为：把工业研究与合理化方法应用于工艺产业、在有利或战略市场强化出口工艺、在国内市场普及这些产品。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L586",
+      "quote": "The iari’s remit could be succinctly condensed into three policy goals: to apply industrial research and rationalization methods to crafts industries, to strengthen export crafts in lucrative or strategic markets, and to popularize these products in the domestic market, with its growing purchasing power."
+    },
+    {
+      "target": "institution/ministry-of-commerce-and-industry",
+      "fact": "来源称 1925 年新设商工省以统辖国家产业战略与绩效；既有卡记 1925 年成立，可补充其设立目的。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L578",
+      "quote": "in 1925 a new Ministry of Commerce and Industry (Shōkōshō; mci) was created to oversee national industrial strategy and performance."
+    },
+    {
+      "target": "institution/mitsukoshi",
+      "fact": "来源称三越于 1909 年设立图案部（zuan-ka），负责书籍杂志封面、陶瓷漆器等奢侈品工艺设计及商店全部宣传品。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L620",
+      "quote": "In 1909, Mitsukoshi launched a design department (zuan-ka) for graphic and product design."
+    },
+    {
+      "target": "event/noten-exhibition",
+      "fact": "来源称 1912 年 Makino Nobuaki 委托设计教育者与文官检讨出口工艺，促成 1913 年开办全国性的设计与应用工艺展览，即 Nōten。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L564",
+      "quote": "The review he commissioned resulted in new initiatives, including a national Exhibition for Design and Applied Crafts, launched in 1913."
+    },
+    {
+      "target": "person/kamekura-yusaku",
+      "fact": "来源称其 1964 年东京奥运官方会徽为白底实心红圆、交叠金环与「Tokyo 1964」字样。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L1615",
+      "quote": "Kamekura’s oficial emblem for the games, a solid red circle on a white background, interlocked gold rings and ‘Tokyo 1964’ underneath"
+    },
+    {
+      "target": "culture/mingei",
+      "fact": "来源称柳宗悦 1914 年接触朝鲜王朝陶瓷，1924 年在首尔设立朝鲜民族美术馆，1926 年与富本宪吉、河井宽次郎、滨田庄司发表《日本民艺美术馆设立趣意书》。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L840",
+      "quote": "In 1914, the Tokyo collector Yanagi Muneyoshi (Sōetsu, 1889–1961)"
+    },
+    {
+      "target": "work/asia-express",
+      "fact": "来源称亚细亚号由川崎重工业制造、1934 年运营，大连至新京八小时半、最高时速 130 公里；满铁与日本国际观光局以模型、明信片、邮票、纪录片与小学教科书等媒介宣传其形象。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L908",
+      "quote": "Launched in 1934, it swept passengers and post from Dairen to Shinkyō in eight and a half hours, at a top speed of 130 kilometres per hour."
+    },
+    {
+      "target": "institution/nippon-kobo",
+      "fact": "来源称该机构 1934 年起制作画报 nippon，刊物先私人出版，后获外务省与钟纺支持；1930 年代末又为东南亚占领区制作多语杂志。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L938",
+      "quote": "The magazine was first published privately, then supported by the Ministry of Foreign Afairs and Kanebō, a major textiles firm"
+    },
+    {
+      "target": "concept/colonial-modernity",
+      "fact": "来源以「殖民现代性」描述日治台湾与朝鲜：日式制度与都市消费被扩展进来，但包裹在歧视性控制框架中；殖民政府并以车站、桥梁、医院、神社与行政建筑等视觉符号宣示统治。",
+      "source_id": "designing-modern-japan-2022",
+      "span": "L874",
+      "quote": "Under this regime, Koreans and Taiwanese could participate in what some critical historians have described as ‘colonial modernity’: an extension of Japanese systems and economic and cultural developments"
+    }
+  ]
+}

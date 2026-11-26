@@ -1,0 +1,314 @@
+{
+  "batch": "chinese-arts-crafts-2006-batch5",
+  "source_ids": ["chinese-arts-crafts-2006"],
+  "items": [
+    {
+      "slug": "taohuawu-new-year-picture",
+      "title_zh": "桃花坞年画",
+      "name_en": "Taohuawu New Year picture",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["桃花坞年画", "桃花坞木版年画", "Taohuawu New Year picture", "Taohuawu nianhua", "Taohuawu woodcut New Year picture"],
+      "location": "江苏苏州",
+      "description_zh": "苏州城北桃花坞所产木版年画，为江南主要的民间木版年画。其名源于明弘治年间唐寅在桃花坞所筑「桃花坞」草堂。渊源于宋代雕版印刷，由绣像发展而来，明代成为民间艺术门类，清雍正、乾隆间兴盛。构图对称、色彩绚烂，题材含故事、戏曲、社交礼俗、时事、新闻、美女、婴戏、灶王、神马等。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "江苏苏州城北桃花坞"},
+        {"field": "得名", "value": "明弘治间唐寅筑桃花坞草堂"},
+        {"field": "渊源", "value": "宋代雕版印刷，由绣像发展而来"},
+        {"field": "兴盛", "value": "明发展成民间艺术，清雍正、乾隆间兴盛"},
+        {"field": "艺术特征", "value": "构图对称、色彩绚烂、题材多样"}
+      ],
+      "context": "《年画》一节在述清代三大年画中心时，以专段考述桃花坞年画的得名、源流、兴衰与艺术特征。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产地、得名、渊源、兴衰与艺术特征有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "定义与产地", "span": "L1281", "quote": "Taòhuawu woodcut New Year pictures are chief folk woodcut pictures in the region south of the Yangtze, so named because the pictures are produced in a place called Taohuawu in the northern outskirts of Suzhou.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "得名", "span": "L1281", "quote": "In the Hongzhi Period (1488-1505) of Ming Dynasty, the artist Tang Yin (1470-1523) built a cottage named Taohua Hut, hence the name Taohuawu.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "渊源", "span": "L1281", "quote": "Taohuawu New Year pictures originated from the carving printing craft in the Song Dynasty, derived from embroidered portraits.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "兴衰", "span": "L1281", "quote": "It developed into a genre of folk arts in the Ming Dynasty and flourished in the reign of Yongzheng and Qianlong.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "艺术特征", "span": "L1281", "quote": "The pictures feature symmetric composition, resplendent coloring, diversified themes including tales, dramas, social etiquettes, current affairs, news, beauties, babies, even kitchen god, holy horses, etc..", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "operationalized_by", "target": "procedure/new-year-picture-woodblock-printing", "note": "来源称桃花坞年画源于宋代雕版印刷，属木版年画一路"}
+      ]
+    },
+    {
+      "slug": "yangjiabu-new-year-picture",
+      "title_zh": "杨家埠年画",
+      "name_en": "Yangjiabu New Year picture",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["杨家埠年画", "杨家埠木版年画", "Yangjiabu New Year picture", "Yangjiabu nianhua", "Yangjiabu woodcut New Year picture"],
+      "location": "山东潍坊",
+      "description_zh": "山东潍坊杨家埠木版年画，明末兴起、清代兴盛，有四百余年历史，乾隆朝最盛。当时杨家埠村号称「百画铺、千画样、万印版」，年销数千万张，与天津杨柳青、苏州桃花坞并称。其画故事生动、装饰精美、韵味悠长，适合大众口味且便于印制。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "山东潍坊杨家埠"},
+        {"field": "兴起", "value": "明末"},
+        {"field": "盛期", "value": "清乾隆"},
+        {"field": "历史", "value": "四百余年"},
+        {"field": "产销规模", "value": "百画铺、千画样、万印版，年销数千万张"},
+        {"field": "艺术特征", "value": "故事生动、装饰精美、韵味悠长、便于印制"}
+      ],
+      "context": "《年画》一节在述清代三大年画中心时，专段述杨家埠年画的兴起、盛期、产销规模与艺术特征。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产地、兴起与盛期、产销规模与艺术特征有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "兴起与历史", "span": "L1266", "quote": "Yangjiabu woodcut New Year pictures, starting from the last years of Ming Dynasty and flourishing in Qing Dynasty, has a history of over four hundred years. It was in the prime in the Qianlong reign.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "产销规模", "span": "L1279", "quote": "known as having \"hundred picture shops, thousand picture types and ten thousand printing plates,\" with dozens of million pictures sold annually, well matched with Tianjin Yangliuqing and Suzhou Taohuawu.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "艺术特征", "span": "L1279", "quote": "Yangjiabu pictures feature lively story, exquisite ornament and lasting appeal, suited to public taste and convenient in printing as well.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "operationalized_by", "target": "procedure/new-year-picture-woodblock-printing", "note": "来源称杨家埠年画为木版年画，便于印制"}
+      ]
+    },
+    {
+      "slug": "dongyang-woodcarving",
+      "title_zh": "东阳木雕",
+      "name_en": "Dongyang woodcarving",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["东阳木雕", "Dongyang woodcarving", "Dongyang carving"],
+      "location": "浙江东阳",
+      "description_zh": "浙江东阳的木雕流派，东阳素有「雕刻之乡」之称。始于唐，宋代发展，明清普及。以浮雕为精华，图案深度约二至五毫米，讲究「满花」，即在器物整个表面雕满纹样，使背景全被覆盖而呈立体效果，形成独特风格。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "浙江东阳"},
+        {"field": "起始", "value": "唐"},
+        {"field": "发展", "value": "宋"},
+        {"field": "普及", "value": "明清"},
+        {"field": "核心技法", "value": "浮雕，深约二至五毫米"},
+        {"field": "艺术风格", "value": "满花：全面雕满纹样、背景全覆盖"}
+      ],
+      "context": "《竹刻、木雕、牙雕》章的「木雕」一节在列举长江流域名雕时，专段述东阳木雕的产地、历史、浮雕深度与「满花」风格。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产地、历史、核心技法与风格有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "产地与历史", "span": "L1077", "quote": "Dongyang County of Zhejiang Province has always been celebrated for being the \"home of carving.\" Dongyang woodcarving started from the Tang Dynasty, developed in the Song Dynasty and became popular in the Ming and Qing dynasties.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "浮雕深度", "span": "L1088", "quote": "Relief carving is the essence of Dongyang woodcarving in which the depth of the patterns ranges between two and five millimeters.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "满花风格", "span": "L1088", "quote": "The designs of Dongyang woodcarving lays stress on “carving all over the background,” which means to have patterns carved over the entire surface of the object so that it has three dimensional display while the background is fully covered. That is a unique artistic style.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "chaozhou-woodcarving",
+      "title_zh": "潮州木雕",
+      "name_en": "Chaozhou woodcarving",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["潮州木雕", "金漆木雕", "Chaozhou woodcarving", "gold lacquer woodcarving", "golden-lacquer woodcarving"],
+      "location": "广东潮州",
+      "description_zh": "广东潮州的金漆木雕，因表面贴金而得名。原为古代建筑装饰艺术，后受地方艺术影响，成为具地方色彩的雕刻流派。潮州人特制一种漆，既使金箔附着木面，又防潮防腐。历史可上溯至唐或更早，清代为鼎盛期，镂空由单层发展为多层穿透，形成远近大小对比强烈的效果。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "广东潮州"},
+        {"field": "别称", "value": "金漆木雕"},
+        {"field": "历史", "value": "唐及以前"},
+        {"field": "盛期", "value": "清"},
+        {"field": "工艺", "value": "贴金箔，特制漆防潮防腐"},
+        {"field": "镂空发展", "value": "由单层到多层穿透"}
+      ],
+      "context": "《木雕》一节在述东阳木雕后，专段述潮州金漆木雕的得名、源流、贴金防腐用漆与清代镂空技法的演进。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产地、别称、源流、用漆工艺与镂空演进有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "名称与产地", "span": "L1090", "quote": "Gold lacquer woodcarving is a specialty of the Chaozhou region in Guangdong Province, otherwise known as Chaozhou woodcarving, so named because of the gold coating on the surface.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "源流", "span": "L1090", "quote": "Gold lacquer woodcarving at first was a decorative art used in architecture in ancient China. Later on it was influenced by local art and became a school of woodcarving featuring local flavor.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "用漆与贴金", "span": "L1090", "quote": "In Chaozhou, local people have specially compounded a kind of lacquer which not only enables the gold foil to adhere to the surface of the wood, but also makes it moisture-proof and rot-proof.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "历史与盛期", "span": "L1090", "quote": "The history of Chaozhou woodcarving can be traced back to the Tang Dynasty and earlier. The Qing Dynasty is the heyday of its development when the fretwork developed from single-layer to multi-layer piercing, producing thus an artistic effect of a strong contrast between far and near, large and small.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "fuzhou-woodcarving",
+      "title_zh": "福州木雕",
+      "name_en": "Fuzhou woodcarving",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["福州木雕", "龙眼木雕", "Fuzhou woodcarving", "Fujian longan carving", "longan woodcarving"],
+      "location": "福建福州",
+      "description_zh": "福建福州以龙眼木为材的木雕，由家具装饰与佛像雕刻发展而来，明末清初成熟。龙眼木质地稍脆、纹理细、色红褐，老树根盘曲奇崛，宜于雕刻，故根雕成为福州木雕的独特品种。匠人因材施艺，以斧劈凿刻将盘根错节雕成人物鸟兽，造型生动夸张；打磨后呈古朴的黄铜色或橙色，历久不褪。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "福建福州"},
+        {"field": "材料", "value": "龙眼木"},
+        {"field": "成熟", "value": "明末清初"},
+        {"field": "源流", "value": "家具装饰与佛像雕刻"},
+        {"field": "特色品种", "value": "根雕"},
+        {"field": "色泽", "value": "打磨后黄铜色或橙色，历久不褪"}
+      ],
+      "context": "《木雕》一节在述潮州木雕后，专段述福州龙眼木雕的源流、材料、根雕特色、因材施艺与打磨后的色泽。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产地、材料、源流、根雕特色与工艺有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "源流", "span": "L1092", "quote": "Fujian longan (Euphoria longan, evergreen tree) carving developed from furniture decoration and statue-of-Buddha carving, matured around the end of Ming Dynasty and the beginning of Qing Dynasty.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "材料", "span": "L1092", "quote": "Longan is slightly brittle in texture, fine grained, reddish brown in color, mainly growing in the southern area of Fujian Province.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "根雕特色", "span": "L1092", "quote": "The trunk in particular the roots of old-age longan, often grows to be either spectacular or grotesque, which is an ideal wood for engraving. Root carving therefore becomes the unique variety of Fuzhou woodcarving.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "因材施艺", "span": "L1092", "quote": "Local artisans, making the best use of its natural shape, by chopping with axe or cutting with chisel, have the twisted roots with their rough nodes carved into all sorts of figures, birds and beasts in shapes vivid and artistically exaggerated.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "打磨色泽", "span": "L1092", "quote": "Fuzhou woodcarving when smoothed and polished can reveal unsophisticated brass yellow or orange color that will never fade.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "qing-style-furniture",
+      "title_zh": "清式家具",
+      "name_en": "Qing-style furniture",
+      "type": "term",
+      "sub_type": "classification",
+      "aliases": ["清式家具", "Qing-style furniture", "Qing-type furniture", "Qing dynasty furniture"],
+      "location": "中国",
+      "description_zh": "清代家具风格，尚深色而轻黄色，追求奢华威严。清皇室尤重紫檀，故紫檀成为首选用材，现存器物多为宫廷所制、雕刻精细。清中期黄花梨、紫檀等奇缺，红木遂大量进口使用；红木质似紫檀、坚硬雄浑，但不够坚韧、易随干湿冷热变形，不宜精雕。与明式之素雅相对，清式以繁复雕饰见长，工艺达传统家具之顶峰。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "清"},
+        {"field": "审美", "value": "尚深色、奢华威严"},
+        {"field": "主用材", "value": "紫檀；清中期后大量用红木"},
+        {"field": "风格", "value": "繁复雕饰"},
+        {"field": "与明式对比", "value": "明式素雅，清式繁复"},
+        {"field": "工艺地位", "value": "达传统家具工艺顶峰"}
+      ],
+      "context": "《家具》一节在述明式家具用材与做法后，转述清式家具的审美、用材变化、红木特性及其与明式的对比。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其审美、用材、红木特性、与明式对比及工艺地位有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "审美与主用材", "span": "L944", "quote": "The Qing Dynasty people valued dark color instead of yellow. They were partial to luxury and majesty. As the Qing royal family favored red sandalwood in particular, it became the first choice for the material used in making furniture.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "用材短缺与红木", "span": "L944", "quote": "In the middle of Qing Dynasty, huanghuali, red sandalwood, etc., became extremely in short supply. Then red wood started to be imported and used extensively.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "红木特性", "span": "L944", "quote": "Red wood is similar in quality to red sandalwood. It is of hard texture, and appears grand and majestic. Its main disadvantages are such as not tenacious enough to be easily carved and it is susceptible to changing shape when affected with damp, dryness, cold, or heat and is therefore unfit for meticulous carving.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "与明式对比与工艺地位", "span": "L946", "quote": "The Ming-style furniture excels in plain shape while the Qing-style one is good at multifarious and elaborate decoration. The crafts in making furniture in the Qing Dynasty were so consummate that they had reached the apex of traditional furniture crafts.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "chinese-furniture-six-categories",
+      "title_zh": "中国传统家具六大类",
+      "name_en": "six categories of traditional Chinese furniture",
+      "type": "term",
+      "sub_type": "classification",
+      "aliases": ["中国传统家具六大类", "家具六大类", "six categories of traditional Chinese furniture", "six major categories of furniture"],
+      "location": "中国",
+      "description_zh": "明清时期中国传统家具品种已完备，分为椅凳、桌案、柜橱、床榻、架具、屏风六大类。椅有官帽椅、玫瑰椅、灯挂椅、圈椅、交椅、方凳、长凳、鼓凳等；桌案有炕桌、茶几、香几、书桌、平桌、翘头案、夹几、琴桌、条案、方桌、八仙桌、月牙桌等。明清家具常以金属作辅助构件，以加固保护并增添光泽。",
+      "description_en": "",
+      "body": [
+        {"field": "时代", "value": "明清"},
+        {"field": "类别", "value": "椅凳、桌案、柜橱、床榻、架具、屏风六类"},
+        {"field": "椅类举例", "value": "官帽椅、玫瑰椅、灯挂椅、圈椅、交椅、方凳、长凳、鼓凳"},
+        {"field": "桌案举例", "value": "炕桌、茶几、香几、书桌、平桌、翘头案、夹几、琴桌、条案、方桌、八仙桌、月牙桌"},
+        {"field": "金属辅件", "value": "加固保护、增添光泽"}
+      ],
+      "context": "《家具》一节在述明清家具工艺后，按椅凳、桌案、柜橱、床榻、架具、屏风六类开列品种，并说明金属辅件的用途。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对六大类划分、各类品种举例与金属辅件用途有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "六大类", "span": "L950", "quote": "By the Ming and Qing dynasties, traditional furniture had already completed in varieties, which fell into six major categories: chairs (stool); side tables; cupboards (cabinet); beds (couch); stands (rack) and screens.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "椅类品种", "span": "L950", "quote": "Chairs include official-headgear shaped chair, rose chair, lamp-hanging chair, round-backed armchair, folding chair, square stool, long stool, drum-shaped stool.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "金属辅件", "span": "L956", "quote": "The furniture in the Ming and Qing dynasties often used metals as auxiliary components to further protect and reinforce the furniture, and to add luster as well.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "huanghuali",
+      "title_zh": "黄花梨",
+      "name_en": "huang-hua-li-mu (huanghuali)",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["黄花梨", "黄花梨木", "huang-hua-li-mu", "huanghuali", "yellow rosewood"],
+      "location": "中国",
+      "description_zh": "黄花梨，一种硬木（rosewood），明式家具的代表性用材。明式家具选材考究，常用紫檀、黄花梨等硬木，打磨上蜡后显现天然纹理与清新光泽，契合明代文人崇尚素雅自然的品味。文人重黄轻黑，黄花梨纹理细、色如琥珀、触感如玉，故明末至清初最受推重。清中期黄花梨等奇缺。",
+      "description_en": "",
+      "body": [
+        {"field": "类别", "value": "硬木（rosewood）"},
+        {"field": "色泽", "value": "黄色，色如琥珀"},
+        {"field": "质感", "value": "纹理细、触感如玉"},
+        {"field": "使用", "value": "明末至清初明式家具首选用材"},
+        {"field": "清中期", "value": "奇缺"}
+      ],
+      "context": "《家具》一节在述明式家具用材时，先总述硬木打磨上蜡之美，再专述黄花梨的纹理、色泽与在明末清初的首选地位；后文又提清中期短缺。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其类别、色泽、质感、使用地位与清中期短缺有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "明式选材与品味", "span": "L937", "quote": "In Ming-style furniture making, materials were most particular about. Usually hard wood such as red sandalwood, huang-hua-li-mu (a species of rosewood) and the like, was chosen, which when polished with wax, reveals their natural grain and freshening luster, fully in accord with the taste of the men of letters in the Ming Dynasty who are always after primitive simplicity and elegance.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "黄花梨特征与首选", "span": "L937", "quote": "As they advocated nature, they preferred yellow color to dark color, and huang-hua-li-mu which is fine in grain, having the color of amber and the touch of jade, became the first to be chosen in the late Ming Dynasty down to the early Qing Dynasty.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "清中期短缺", "span": "L944", "quote": "In the middle of Qing Dynasty, huanghuali, red sandalwood, etc., became extremely in short supply.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kite",
+      "title_zh": "风筝",
+      "name_en": "kite",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["风筝", "纸鸢", "纸鸦", "纸鸱", "kite", "Chinese kite"],
+      "location": "中国",
+      "description_zh": "中国最具代表性的民间玩具之一，集观赏、娱乐、竞技、健身于一体，与民俗、节令、科技、历史相关。清明前后踏青放风筝；旧时人患病或遇厄，将名字写于风筝上，断线放走以祈厄运随风筝而去。起源说法不一，较可靠者称始于南北朝，时称「纸鸦」「纸鸱」；早期用于军事、通信、测量、宣传，五代以后才成为娱乐。宋代风筝普及、制风筝成为职业，清明放风筝之俗渐立；明清为盛期。",
+      "description_en": "",
+      "body": [
+        {"field": "类别", "value": "民间玩具"},
+        {"field": "功能", "value": "观赏、娱乐、竞技、健身"},
+        {"field": "节令", "value": "清明前后踏青放飞"},
+        {"field": "起源", "value": "较可靠者称始于南北朝"},
+        {"field": "早期用途", "value": "军事、通信、测量、宣传"},
+        {"field": "转型", "value": "五代以后成为娱乐"},
+        {"field": "盛期", "value": "明清"}
+      ],
+      "context": "《风筝》一节先总述风筝作为民间玩具的性质、功能与清明习俗，再考其名称、起源、用途变迁与宋明清的发展。",
+      "controversy": "来源并列墨翟、公输般「木鸢」、韩信「纸鸢」与南北朝「纸鸦」等起源异说，并自称「据更可靠的材料」定于南北朝；本条照录，不裁决诸说。",
+      "admission": {"role": "subject", "reason": "来源对风筝的性质、功能、节令习俗、起源异说与用途变迁有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "性质与功能", "span": "L1341", "quote": "Kite is one of the most typical Chinese folk toys. It incorporates into a whole appreciation, entertainment, competition, exercise, and is closely connected with folkways, festivals, science and technology, history, etc., fully revealing the rich content of folk toys.", "scope": "source_claim"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "清明习俗", "span": "L1341", "quote": "Flying kites often occurs on the occasion when people go for an outing around the Pure Brightness Day.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "起源", "span": "L1343", "quote": "According to more reliable source, the kite originated in the Northern and Southern Dynasties. It was named “paper crow” or “paper owl” at that time.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "用途变迁", "span": "L1343", "quote": "The kite was not used as a toy but used in military affairs, correspondence, measurement, publicity, etc. It was after the Five Dynasties that the kite became popular and turned to be a means of entertainment.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "宋代普及", "span": "L1351", "quote": "By the Song Dynasty, kite-flying was popularized; kite-making became an occupation. Gradually the custom of flying kites at the Pure Brightness Festival was established.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "operationalized_by", "target": "procedure/kite-making", "note": "来源另述风筝以扎架、糊纸、彩绘、试飞四步制成"}
+      ]
+    },
+    {
+      "slug": "da-afu",
+      "title_zh": "大阿福",
+      "name_en": "Da Afu",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["大阿福", "阿福", "Da Afu", "Afu"],
+      "location": "江苏无锡",
+      "description_zh": "无锡惠山泥人的代表性形象，早期惠山泥人以儿童玩具为主，模印、彩绘简朴，以大阿福为代表。民间传说大阿福源于纪念为民除害的孩童「沙」；历代匠人所塑形象虽异，基本造型始终是怀抱狮子、身穿带五个「福」字衣的丰满娃娃，面容安详、含笑、憨厚端庄，寓意有福。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "江苏无锡惠山"},
+        {"field": "类别", "value": "泥人、儿童玩具"},
+        {"field": "早期工艺", "value": "模印、彩绘简朴"},
+        {"field": "造型", "value": "丰满娃娃、怀抱狮子、衣饰五个「福」字"},
+        {"field": "寓意", "value": "福"}
+      ],
+      "context": "《玩具》一节在述惠山泥人源流与制作后，专述大阿福的传说、造型特征与「福」的寓意。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产地、类别、早期工艺、造型与寓意有实质陈述"},
+      "claims": [
+        {"source_id": "chinese-arts-crafts-2006", "field": "早期代表", "span": "L1306", "quote": "At the early stage Huishan clay figurines centered on toys for kids, produced with molds, simply painted, represented by Da Afu.", "scope": "basic_fact"},
+        {"source_id": "chinese-arts-crafts-2006", "field": "造型与寓意", "span": "L1313", "quote": "Many years have passed. Though the images of Afu differ in the hands of different craftspeople through the ages, the basic shape remains a plump full-grown doll in a jacket bearing five characters fu (blessing), with a lion in hug, looked serene, smile disclosed, honest, sincere and dignified. The message Da Afu brings is always fu, meaning blessing.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "operationalized_by", "target": "procedure/huishan-clay-figurine-making", "note": "来源称大阿福为惠山泥人以模印与彩绘制作的早期代表"}
+      ]
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "place/fuzhou",
+      "fact": "福州木雕以龙眼木老树根为材，因材施艺，根雕成为福州木雕的独特品种；打磨后呈黄铜色或橙色，历久不褪。",
+      "source_id": "chinese-arts-crafts-2006",
+      "span": "L1092",
+      "quote": "Root carving therefore becomes the unique variety of Fuzhou woodcarving."
+    },
+    {
+      "target": "term/ming-style-furniture",
+      "fact": "明式家具以黄花梨等硬木为材，文人重黄轻黑，黄花梨纹理细、色如琥珀、触如玉，明末至清初为首选用材。",
+      "source_id": "chinese-arts-crafts-2006",
+      "span": "L937",
+      "quote": "As they advocated nature, they preferred yellow color to dark color, and huang-hua-li-mu which is fine in grain, having the color of amber and the touch of jade, became the first to be chosen in the late Ming Dynasty down to the early Qing Dynasty."
+    }
+  ]
+}

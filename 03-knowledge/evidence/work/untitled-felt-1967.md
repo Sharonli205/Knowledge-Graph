@@ -1,0 +1,9 @@
+# 证据：untitled-felt-1967
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-untitled-felt-1967-001 | units/work/untitled-felt-1967 | 年代与材质 | thinking-through-craft-2007 | L407 | To better understand this formulation we might contrast one of Morris’s earliest sculptures, 1961’s Box With the Sound of Its Own Making, with an untitled 1967 work in felt. | basic_fact | book_thinking-through-craft-2007 | — |
+| evd-untitled-felt-1967-002 | units/work/untitled-felt-1967 | 制作动作 | thinking-through-craft-2007 | L407 | Morris cut slits in a sheet of felt, hung it from the wall at two fixed points, and let it flop in a tumbled skein to the floor | basic_fact | book_thinking-through-craft-2007 | — |
+| evd-untitled-felt-1967-003 | units/work/untitled-felt-1967 | 成形逻辑 | thinking-through-craft-2007 | L412 | Its form is nothing more than the direct result of the acts of slicing and hanging that initiated the sculpture, and the natural drape of the thick, soft material. | source_claim | book_thinking-through-craft-2007 | — |
+| evd-untitled-felt-1967-004 | units/work/untitled-felt-1967 | 抹除设计痕迹 | thinking-through-craft-2007 | L412 | Morris allowed material circumstances to overwhelm and eradicate any lasting evidence of his “design” of the object, including the imprint of his hands. | source_claim | book_thinking-through-craft-2007 | — |
+| evd-untitled-felt-1967-005 | units/work/untitled-felt-1967 | 秩序与混沌 | thinking-through-craft-2007 | L421 | Just as Morris’s Untitled marks a passage from two fixed points to the chaos of tumbled felt on the floor, Serra has found a way to invest facture with a juxtaposition of order and chaos. | interpretive_claim | book_thinking-through-craft-2007 | — |

@@ -1,0 +1,498 @@
+{
+  "chapter": "external-wikipedia-batch2",
+  "new_items": [],
+  "updates": [
+    {
+      "target": "units/institution/general-motors",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-general-motors",
+          "field": "成立日期与创办人",
+          "span": "Wikipedia: General Motors, 首段；accessed 2026-11-19",
+          "quote": "The company originated as a holding company for Buick established on September 16, 1908, by William C. Durant.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-general-motors",
+          "field": "总部",
+          "span": "Wikipedia: General Motors, 首段；accessed 2026-11-19",
+          "quote": "is an American multinational automotive manufacturing company headquartered in Detroit, Michigan, United States.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-general-motors",
+          "field": "1909年并购",
+          "span": "Wikipedia: General Motors, Founding and consolidation；accessed 2026-11-19",
+          "quote": "Under Durant, GM went on to acquire Cadillac, Elmore, Welch, Cartercar, Oakland (the predecessor of Pontiac), the Rapid Motor Vehicle Company of Pontiac, Michigan, and the Reliance Motor Car Company of Detroit, Michigan (predecessor of GMC) in 1909.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-general-motors",
+          "field": "洽购福特汽车",
+          "span": "Wikipedia: General Motors, Founding and consolidation；accessed 2026-11-19",
+          "quote": "Durant, with the board's approval, also tried acquiring Ford Motor Company in 1909, for $8 million",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-general-motors",
+          "field": "1929年入股欧宝",
+          "span": "Wikipedia: General Motors, Growth and acquisitions；accessed 2026-11-19",
+          "quote": "The same year, GM acquired 80% of Opel, which at that time had a 37.5% market share in Europe, for $26 million.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记通用汽车 1908-09-16 由 William C. Durant 以别克控股公司形式创办，总部底特律；1916 年改组成立 General Motors Corporation。1909 年一并收购凯迪拉克、Oakland（庞蒂亚克前身）与 Rapid/Reliance（GMC 前身），并曾洽购福特未成；1929 年以 2600 万美元购入欧宝 80%，1931 年补齐余股。冲突：卡内称凯迪拉克 1908 年并入，Wikipedia 的通用汽车页与凯迪拉克页均记 1909 年收购，保留原书说法。"
+    },
+    {
+      "target": "units/institution/cadillac",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-cadillac",
+          "field": "成立",
+          "span": "Wikipedia: Cadillac, Founding；accessed 2026-11-19",
+          "quote": "A new company called the Cadillac Automobile Company was established on August 22, 1902, converting the Henry Ford Company factory at Cass Street and Amsterdam Avenue.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-cadillac",
+          "field": "前身",
+          "span": "Wikipedia: Cadillac, Founding；accessed 2026-11-19",
+          "quote": "Cadillac was formed from the remnants of the Henry Ford Company.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-cadillac",
+          "field": "名称由来",
+          "span": "Wikipedia: Cadillac, Founding；accessed 2026-11-19",
+          "quote": "It was named after French explorer Antoine Laumet de La Mothe, sieur de Cadillac, who had founded Detroit in 1701.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-cadillac",
+          "field": "1908年杜瓦奖与标准化零件",
+          "span": "Wikipedia: Cadillac, 首段；accessed 2026-11-19",
+          "quote": "Cadillac had the first U.S. car to win the Royal Automobile Club of the United Kingdom's Dewar Trophy by successfully demonstrating the interchangeability of its component parts during a reliability test in 1908; this spawned the firm's slogan \"Standard of the World\".",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-cadillac",
+          "field": "首批车型",
+          "span": "Wikipedia: Cadillac, First automobiles；accessed 2026-11-19",
+          "quote": "Cadillac's first automobiles, the Runabout and Tonneau, were completed in October 1902.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记凯迪拉克 1902-08-22 由亨利·福特公司余部改组而成，利兰以单缸发动机说服墨菲与鲍恩继续造车；品牌名取自 1701 年创建底特律的法国探险家 Antoine de la Mothe Cadillac；首批 Runabout 与 Tonneau 于 1902 年 10 月完成。冲突：卡内称 1908 年并入通用汽车，Wikipedia 明确记 1909-07-29 被收购，保留原书。"
+    },
+    {
+      "target": "units/institution/ncr",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-ncr",
+          "field": "成立",
+          "span": "Wikipedia: NCR Voyix, 首段；accessed 2026-11-19",
+          "quote": "NCR was founded in Dayton, Ohio, in 1884.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ncr",
+          "field": "前身与产品起源",
+          "span": "Wikipedia: NCR Voyix, Early years；accessed 2026-11-19",
+          "quote": "The company began as the National Manufacturing Company of Dayton, Ohio, and was established to manufacture and sell the first mechanical cash register invented in 1879 by James Ritty.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ncr",
+          "field": "帕特森兄弟收购与改名",
+          "span": "Wikipedia: NCR Voyix, Early years；accessed 2026-11-19",
+          "quote": "In 1884, the company and patents were bought by John Henry Patterson and his brother Frank Jefferson Patterson, and the firm was renamed the National Cash Register Company.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ncr",
+          "field": "销售培训学校",
+          "span": "Wikipedia: NCR Voyix, Early years；accessed 2026-11-19",
+          "quote": "He established the first sales training school in 1893 and introduced a comprehensive social welfare program for his factory workers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ncr",
+          "field": "反托拉斯诉讼",
+          "span": "Wikipedia: NCR Voyix, Early years；accessed 2026-11-19",
+          "quote": "In 1913, the company's market share was dominant and it was successfully prosecuted under the Sherman Antitrust Act of 1890.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记 NCR 1884 年成立于俄亥俄州代顿，前身为 National Manufacturing Company，销售 1879 年 James Ritty 发明的首台机械收银机；同年帕特森兄弟购入公司与专利并改名。帕特森 1893 年创办首所销售培训学校；1913 年因市场支配地位被依《谢尔曼反托拉斯法》起诉。"
+    },
+    {
+      "target": "units/institution/aiga",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-aiga",
+          "field": "筹备发起人",
+          "span": "Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19",
+          "quote": "In 1911, Frederic Goudy, Alfred Stieglitz, and W. A. Dwiggins came together to discuss the creation of an organization that was committed to individuals passionate about communication design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aiga",
+          "field": "成立宣布",
+          "span": "Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19",
+          "quote": "During the eighth annual exhibition of “The Books of the Year” on November 12, 1913, John G. Agar, president of the National Arts Club, announced the formation of The American Institute of Graphic Arts.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aiga",
+          "field": "筹委会与正式成立",
+          "span": "Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19",
+          "quote": "The committee formed included Charles DeKay and William B. Howland and officially formed the American Institute of Graphic Arts in 1914.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aiga",
+          "field": "首任主席",
+          "span": "Wikipedia: American Institute of Graphic Arts, History；accessed 2026-11-19",
+          "quote": "Howland, publisher and editor of The Outlook, was elected president.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-aiga",
+          "field": "2005年改名",
+          "span": "Wikipedia: American Institute of Graphic Arts, 首段；accessed 2026-11-19",
+          "quote": "In 2005, AIGA changed its name to \"AIGA, the professional association for design\", dropping the \"American Institute of Graphic Arts\" to welcome all design disciplines.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记 AIGA 的动议可追到 1911 年 Goudy、Stieglitz、Dwiggins 的商议，1913-11-12 在 National Arts Club 书展上宣布组建，1914 年正式成立，Howland 任首任主席；2005 年改名为「AIGA, the professional association for design」。这补充了卡内「1914 年纽约成立」之前的筹备脉络。"
+    },
+    {
+      "target": "units/person/charles-kettering",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-charles-kettering",
+          "field": "全名与生卒",
+          "span": "Wikipedia: Charles F. Kettering, 首段；accessed 2026-11-19",
+          "quote": "Charles Franklin Kettering (August 29, 1876 – November 25, 1958)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-charles-kettering",
+          "field": "出生地",
+          "span": "Wikipedia: Charles F. Kettering, Early life；accessed 2026-11-19",
+          "quote": "Charles was born in Loudonville, Ohio, United States, the fourth of five children of Jacob Henry Kettering and Martha (Hunter) Kettering.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-charles-kettering",
+          "field": "通用汽车研究主管",
+          "span": "Wikipedia: Charles F. Kettering, 首段；accessed 2026-11-19",
+          "quote": "He was a founder of Delco, and was head of research at General Motors from 1920 to 1947.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-charles-kettering",
+          "field": "电动收银机年份",
+          "span": "Wikipedia: Charles F. Kettering, NCR；accessed 2026-11-19",
+          "quote": "Kettering invented an easy credit approval system, a precursor to today's credit cards, and the electric cash register in 1906, which made ringing up sales physically much easier for sales clerks.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-charles-kettering",
+          "field": "四乙基铅",
+          "span": "Wikipedia: Charles F. Kettering, Leaded gas；accessed 2026-11-19",
+          "quote": "Thomas Midgley Jr. and Kettering identified tetraethyllead (TEL) in December 1921 as an additive that would eliminate engine knocking at a dilution of one thousand to one.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 补凯特林全名 Charles Franklin Kettering、生于俄亥俄州 Loudonville、持有 186 项专利；1906 年在 NCR 造出电动收银机，1920–1947 年任通用汽车研究主管，1921 年与 Midgley 发现四乙基铅抗爆剂。卡内「1904 年加入 NCR」与页面「1904–1909 年在 NCR」一致。"
+    },
+    {
+      "target": "units/person/herman-hollerith",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-herman-hollerith",
+          "field": "生卒与身份",
+          "span": "Wikipedia: Herman Hollerith, 首段；accessed 2026-11-19",
+          "quote": "Herman Hollerith (February 29, 1860 – November 17, 1929) was a German-American statistician, inventor, and businessman who developed an electromechanical tabulating machine for punched cards to assist in summarizing information and, later, in accounting.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-herman-hollerith",
+          "field": "专利",
+          "span": "Wikipedia: Herman Hollerith, Inventions and businesses；accessed 2026-11-19",
+          "quote": "Titled \"Art of Compiling Statistics\", it was filed on September 23, 1884; U.S. Patent 395,782 was granted on January 8, 1889.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-herman-hollerith",
+          "field": "教育",
+          "span": "Wikipedia: Herman Hollerith, Biography；accessed 2026-11-19",
+          "quote": "He entered the City College of New York in 1875, graduated from the Columbia School of Mines with an Engineer of Mines degree in 1879 at age 19, and, in 1890, earned a Doctor of Philosophy based on his development of the tabulating system.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-herman-hollerith",
+          "field": "制表机器公司",
+          "span": "Wikipedia: Herman Hollerith, Inventions and businesses；accessed 2026-11-19",
+          "quote": "In 1896, Hollerith founded the Tabulating Machine Company (in 1905 renamed The Tabulating Machine Company).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-herman-hollerith",
+          "field": "CTR 合并",
+          "span": "Wikipedia: Herman Hollerith, Inventions and businesses；accessed 2026-11-19",
+          "quote": "In 1911, four corporations, including Hollerith's firm, were amalgamated to form a fifth company, the Computing-Tabulating-Recording Company (CTR).",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记霍尔瑞斯生于纽约州布法罗，哥伦比亚矿业学院 1879 年毕业、1890 年获博士；制表系统专利申请于 1884-09-23，1889-01-08 获美国专利 395,782；1896 年创办 Tabulating Machine Company，1911 年并入 CTR。冲突：卡内称 1881 年设计打孔卡，页面将首次专利申请记为 1884 年，保留原书并记此差异。"
+    },
+    {
+      "target": "units/person/camillo-olivetti",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-camillo-olivetti",
+          "field": "全名与生卒",
+          "span": "Wikipedia: Camillo Olivetti, 首段；accessed 2026-11-19",
+          "quote": "Samuel David Camillo Olivetti[1] (13 August 1868 – December 1943) was an Italian electrical engineer and founder of Olivetti & Co., SpA., the Italian manufacturer of computers, printers and other business machines.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-camillo-olivetti",
+          "field": "出生地与家庭",
+          "span": "Wikipedia: Camillo Olivetti, Biography；accessed 2026-11-19",
+          "quote": "Samuel David Camillo Olivetti was born in 1868 in a bourgeois Jewish family in Ivrea, Piedmont.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-camillo-olivetti",
+          "field": "1893年赴美",
+          "span": "Wikipedia: Camillo Olivetti, Biography；accessed 2026-11-19",
+          "quote": "In 1893 he accompanied his teacher to the United States of America, who had been invited to lecture at the International Congress of Electrotechnics in Chicago.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-camillo-olivetti",
+          "field": "1896年精密电气工坊",
+          "span": "Wikipedia: Camillo Olivetti, Biography；accessed 2026-11-19",
+          "quote": "In 1896 he established a workshop in Ivrea producing electrical measuring instruments, one of the first Italian companies specializing in precision electrical equipment.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-camillo-olivetti",
+          "field": "子嗣继业",
+          "span": "Wikipedia: Camillo Olivetti, 首段；accessed 2026-11-19",
+          "quote": "The company was later run by his son Adriano.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记奥利维蒂全名 Samuel David Camillo Olivetti，生于伊夫雷亚犹太家庭，1893 年随导师 Ferraris 赴芝加哥并访爱迪生实验室，1896 年在伊夫雷亚开办精密电气测量仪器工坊，公司后由其子 Adriano 接手。卡内「MI 型机」页面写作「M1」，属型号写法差异，非事实冲突。"
+    },
+    {
+      "target": "units/person/ettore-bugatti",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-ettore-bugatti",
+          "field": "全名与生卒",
+          "span": "Wikipedia: Ettore Bugatti, 首段；accessed 2026-11-19",
+          "quote": "Ettore Arco Isidoro Bugatti (15 September 1881 – 21 August 1947) was an Italian-French[1] automobile designer and manufacturer.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ettore-bugatti",
+          "field": "出生与家庭",
+          "span": "Wikipedia: Ettore Bugatti, Family origin and early life；accessed 2026-11-19",
+          "quote": "Bugatti was born into an artistic family in Milan, Italy.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ettore-bugatti",
+          "field": "Type 1",
+          "span": "Wikipedia: Ettore Bugatti, Family origin and early life；accessed 2026-11-19",
+          "quote": "with Prinetti & Stucchi constructed his \"Bugatti Type 1\" in 1898.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ettore-bugatti",
+          "field": "法国国籍",
+          "span": "Wikipedia: Ettore Bugatti, 首段；accessed 2026-11-19",
+          "quote": "He received French citizenship in 1946",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-ettore-bugatti",
+          "field": "去世与安葬",
+          "span": "Wikipedia: Ettore Bugatti, 首段；accessed 2026-11-19",
+          "quote": "Bugatti died in Paris and is buried in Dorlisheim, France.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记布加蒂全名 Ettore Arco Isidoro Bugatti，1881-09-15 生于米兰艺术世家（父 Carlo Bugatti 为新艺术家具与珠宝设计师，弟 Rembrandt 为动物雕塑家）；1898 年与 Prinetti & Stucchi 造出 Type 1；1946 年入法国籍，1947-08-21 卒于巴黎、葬于 Dorlisheim。"
+    },
+    {
+      "target": "units/person/vsevolod-meyerhold",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-vsevolod-meyerhold",
+          "field": "本名与出生",
+          "span": "Wikipedia: Vsevolod Meyerhold, Early life；accessed 2026-11-19",
+          "quote": "Vsevolod Meyerhold was born Karl Kasimir Theodor Meyerhold in Penza on 9 February [O.S. 28 January] 1874 to Russian-German wine manufacturer Friedrich Emil Meyerhold and his Baltic German wife, Alvina Danilovna (née van der Neese).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vsevolod-meyerhold",
+          "field": "结局",
+          "span": "Wikipedia: Vsevolod Meyerhold, 首段；accessed 2026-11-19",
+          "quote": "He was tortured, his wife was murdered, and he was executed on 2 February 1940.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vsevolod-meyerhold",
+          "field": "自建剧院",
+          "span": "Wikipedia: Vsevolod Meyerhold, Career under communism；accessed 2026-11-19",
+          "quote": "After returning to Moscow, Meyerhold founded his own theatre in 1920, which was known from 1923 as the Meyerhold Theatre until 1938.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vsevolod-meyerhold",
+          "field": "国立高等戏剧工作室",
+          "span": "Wikipedia: Vsevolod Meyerhold, His influence；accessed 2026-11-19",
+          "quote": "In autumn 1921, Meyerhold was appointed head of the State Higher Theatre Workshops, in Moscow, where one of his first students was Sergei Eisenstein",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-vsevolod-meyerhold",
+          "field": "1939年被捕",
+          "span": "Wikipedia: Vsevolod Meyerhold, 首段；accessed 2026-11-19",
+          "quote": "During the Great Purge, Meyerhold was arrested in June 1939.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记梅耶赫德本名 Karl Kasimir Theodor Meyerhold，生于奔萨，1940-02-02 被处决；1920 年自建剧院，1923 年起称梅耶赫德剧院至 1938 年；1921 年秋任莫斯科国立高等戏剧工作室负责人，艾森斯坦为其首批学生之一。这补充了卡内仅有生卒年与导演身份的背景。"
+    },
+    {
+      "target": "units/person/el-lissitzky",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-el-lissitzky",
+          "field": "本名与出生",
+          "span": "Wikipedia: El Lissitzky, Early years；accessed 2026-11-19",
+          "quote": "Lazar Markovich Lissitzky was born on 23 November 1890[a] in Pochinok, a small Jewish community 50 kilometres (31 mi) southeast of Smolensk, Russian Empire.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-el-lissitzky",
+          "field": "去世",
+          "span": "Wikipedia: El Lissitzky, Later life；accessed 2026-11-19",
+          "quote": "He died on 30 December 1941, in Moscow.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-el-lissitzky",
+          "field": "UNOVIS 共同创办",
+          "span": "Wikipedia: El Lissitzky, UNOVIS；accessed 2026-11-19",
+          "quote": "On 17 January 1920, Malevich and Lissitzky co-founded the short-lived Molposnovis group",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-el-lissitzky",
+          "field": "呼捷玛斯任教",
+          "span": "Wikipedia: El Lissitzky, UNOVIS；accessed 2026-11-19",
+          "quote": "In 1921 he also started to teach at Vkhutemas, but soon left Moscow for Germany; he stayed in Berlin for several years.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-el-lissitzky",
+          "field": "1921年赴德",
+          "span": "Wikipedia: El Lissitzky, Weimar period；accessed 2026-11-19",
+          "quote": "He took a job as a cultural representative, \"cultural emissary\", of Soviet Russia and moved to Weimar Berlin where he was to establish contacts between Russian and German artists.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：Wikipedia 记利西茨基本名 Lazar Markovich Lissitzky，生于斯摩棱斯克省 Pochinok 的犹太社区，1941-12-30 卒于莫斯科；1920-01-17 与马列维奇共同创办 UNOVIS 前身 Molposnovis；1921 年任教呼捷玛斯后以文化代表身份迁往魏玛柏林。卡内「由夏加尔引入维特伯斯克」与页面一致（1919 年 5 月）。"
+    },
+    {
+      "target": "units/person/nikolai-tarabukin",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-nikolai-tarabukin",
+          "field": "全名与生卒",
+          "span": "Wikipedia: Тарабукин, Николай Михайлович, 首段；accessed 2026-11-19",
+          "quote": "Никола́й Миха́йлович Тарабу́кин (6 сентября 1889, с. Спасское, Спасский уезд, Казанская губерния, Российская империя — 21 февраля 1956, Москва, СССР) — российский и советский искусствовед, философ, театровед, теоретик искусства и отечественного дизайна.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-tarabukin",
+          "field": "教育",
+          "span": "Wikipedia: Тарабукин, Николай Михайлович, Биография；accessed 2026-11-19",
+          "quote": "В 1911 году окончил Ярославскую гимназию и поступил на историко-филологический факультет Московского университета",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-tarabukin",
+          "field": "INKhUK 任期与职务",
+          "span": "Wikipedia: Тарабукин, Николай Михайлович, Биография；accessed 2026-11-19",
+          "quote": "В 1921—1924 годах был действительным членом и учёным секретарём Института художественной культуры",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-tarabukin",
+          "field": "GAKhN",
+          "span": "Wikipedia: Тарабукин, Николай Михайлович, Биография；accessed 2026-11-19",
+          "quote": "В 1924—1930 годах работал в Государственной академии художественных наук (ГАХН).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-tarabukin",
+          "field": "1920–1921 年教学",
+          "span": "Wikipedia: Тарабукин, Николай Михайлович, Биография；accessed 2026-11-19",
+          "quote": "В 1920—1921 годах читал лекции по истории пространственных искусств в Государственной Хоровой академии, проводил занятия по истории русского искусства в бывшей Первой гимназии, преподавал в Пролеткульте и ВХУТЕМАСе.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：俄文维基记塔拉布金生卒为 1889-09-06 至 1956-02-21，生于喀山省斯帕斯科耶、卒于莫斯科；1911 年入莫斯科大学历史语文系，1912 年转杰米多夫法律学堂；1921–1924 年任 INKhUK 正式成员与学术秘书，1924–1930 年在 GAKhN，1920–1921 年已在无产阶级文化协会与呼捷玛斯授课。卡内「1921 年改组后任秘书」与之相容，页面给出任期下限 1924。"
+    },
+    {
+      "target": "units/person/nikolai-chuzhak",
+      "add_claims": [
+        {
+          "source_id": "web-wikipedia-nikolai-chuzhak",
+          "field": "本名与生卒",
+          "span": "Wikipedia: Чужак, Николай Фёдорович, 首段；accessed 2026-11-19",
+          "quote": "Никола́й Фёдорович Чужа́к (настоящая фамилия — Насимо́вич) (20 августа 1876, Нижний Новгород — 3 сентября 1937, Ленинград) — русский советский журналист, литературный критик, публицист, редактор, революционер.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-chuzhak",
+          "field": "加入 LEF",
+          "span": "Wikipedia: Чужак, Николай Фёдорович, Биография；accessed 2026-11-19",
+          "quote": "С конца 1922 г. — в Москве, член ЛЕФ (один из авторов его основных теорий: «искусство — жизнестроение», ориентация на «литературу факта»).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-chuzhak",
+          "field": "《创作》杂志",
+          "span": "Wikipedia: Чужак, Николай Фёдорович, Биография；accessed 2026-11-19",
+          "quote": "Инициатор и редактор футуристического журнала «Творчество», вошел в литературную группу с одноименным названием.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-chuzhak",
+          "field": "《事实文学》",
+          "span": "Wikipedia: Чужак, Николай Фёдорович, Избранные публикации；accessed 2026-11-19",
+          "quote": "Литература факта, 1929",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "web-wikipedia-nikolai-chuzhak",
+          "field": "1926–1932 年编辑工作",
+          "span": "Wikipedia: Чужак, Николай Фёдорович, Биография；accessed 2026-11-19",
+          "quote": "В 1926—1932 годах — редактор изданий Всероссийского общества бывших политкаторжан и ссыльнопоселенцев.",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "外部补足：俄文维基记丘扎克本姓 Насимович，1876-08-20 生于下诺夫哥罗德，1937-09-03 卒于列宁格勒；1922 年底赴莫斯科加入 LEF，为「艺术即生活建设」与「事实文学」理论的作者之一；曾创办并主编未来主义杂志《创作》，1929 年出版《事实文学》，1926–1932 年编辑老政治苦役犯与流放者协会出版物。卡内「1923 年采用生活建设一词」页面未给具体年份，二者不冲突。"
+    }
+  ]
+}

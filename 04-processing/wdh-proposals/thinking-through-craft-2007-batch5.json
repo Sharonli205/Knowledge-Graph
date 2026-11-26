@@ -1,0 +1,182 @@
+{
+  "batch": "thinking-through-craft-2007-batch5",
+  "source_ids": ["thinking-through-craft-2007"],
+  "items": [
+    {
+      "slug": "carlo-scarpa",
+      "title_zh": "卡洛·斯卡帕",
+      "name_en": "Carlo Scarpa",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Scarpa, Carlo", "卡洛·斯卡帕"],
+      "location": "",
+      "description_zh": "被肯尼思·弗兰姆普顿列入其建筑谱系的历史建筑师之一，与赖特、密斯、阿尔托、康并列。弗兰姆普顿称斯卡帕把节点不仅发展为功能连接，也发展为对工艺作为目的本身的恋物式庆祝，并称其绘图与建造之间几乎不间断。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "建筑史位置", "value": "被弗兰姆普顿列入其「建构」谱系的历史人物之一"},
+        {"field": "节点观", "value": "节点不仅是功能连接，也是对工艺作为目的本身的恋物式庆祝"},
+        {"field": "绘图与建造", "value": "绘图与建造之间几乎不间断的姿态冲动"}
+      ],
+      "context": "见第三章「Charles Jencks and Kenneth Frampton: The Ad Hoc and the Tectonic」。亚当森借弗兰姆普顿的论述，把斯卡帕作为以工艺和节点为核心的建筑范例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其在弗兰姆普顿谱系中的位置、节点观与绘图—建造关系有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "谱系位置", "span": "L622", "quote": "Frampton’s pantheon included historical figures such as Frank Lloyd Wright, Mies van der Rohe, Alvar Aalto, Carlo Scarpa, and Louis Kahn", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "节点观", "span": "L630", "quote": "or Carlo Scarpa, who “evolved his joints not only as functional connections but as fetishized celebrations of craft as an end in itself.”", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "绘图与建造", "span": "L630", "quote": "he describes Scarpa as possessing a “gesturing impulse passing almost without a break from the act of drafting to the act of making.”", "scope": "interpretive_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "统一美学", "span": "L630", "quote": "Both of these figures were notable for their drawings as well as their buildings, and Frampton was fascinated by their ability to pursue a unified aesthetic from the moment of setting pencil to paper to the final exquisite detailing of the tectonic structure", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "untitled-felt-1967",
+      "title_zh": "《无题》（毛毡，1967）",
+      "name_en": "Untitled (1967, felt)",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["Untitled, 1967", "Morris felt Untitled", "罗伯特·莫里斯《无题》"],
+      "location": "",
+      "description_zh": "罗伯特·莫里斯 1967 年的毛毡雕塑：在毛毡上切口，以两点悬挂于墙，任其以翻卷的团块垂落至地面。其形态只是切割与悬挂动作以及厚软材料自然垂坠的直接结果；莫里斯让材料状况压倒并抹除其「设计」与手痕。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "罗伯特·莫里斯"},
+        {"field": "创作时间", "value": "1967"},
+        {"field": "媒介", "value": "雕塑"},
+        {"field": "材质", "value": "毛毡"},
+        {"field": "制作方式", "value": "在毛毡上切口、两点悬挂、任其垂落成翻卷的团块"}
+      ],
+      "context": "见第二章「The Materialization of the Art Object, 1966–72」。亚当森把此作与莫里斯 1961 年的《自带制作之声的盒子》对照，用以说明开放-ended 的过程艺术如何取消行动与结果之间的预测关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其年代、材质、制作动作、成形逻辑与作者意图有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "年代与材质", "span": "L407", "quote": "To better understand this formulation we might contrast one of Morris’s earliest sculptures, 1961’s Box With the Sound of Its Own Making, with an untitled 1967 work in felt.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "制作动作", "span": "L407", "quote": "Morris cut slits in a sheet of felt, hung it from the wall at two fixed points, and let it flop in a tumbled skein to the floor", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "成形逻辑", "span": "L412", "quote": "Its form is nothing more than the direct result of the acts of slicing and hanging that initiated the sculpture, and the natural drape of the thick, soft material.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "抹除设计痕迹", "span": "L412", "quote": "Morris allowed material circumstances to overwhelm and eradicate any lasting evidence of his “design” of the object, including the imprint of his hands.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "秩序与混沌", "span": "L421", "quote": "Just as Morris’s Untitled marks a passage from two fixed points to the chaos of tumbled felt on the floor, Serra has found a way to invest facture with a juxtaposition of order and chaos.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/robert-morris", "note": "来源称此作为莫里斯 1967 年的毛毡作品"},
+        {"predicate": "instantiates", "target": "culture/process-art", "note": "来源把此作列为 1960 年代末过程艺术以材料与制作过程造形的范例"}
+      ]
+    },
+    {
+      "slug": "addendum-1967",
+      "title_zh": "《附录》（1967）",
+      "name_en": "Addendum (1967)",
+      "type": "work",
+      "sub_type": "sculpture",
+      "aliases": ["Addendum", "伊娃·黑塞《附录》"],
+      "location": "",
+      "description_zh": "伊娃·黑塞 1967 年的雕塑。黑塞自述其中「绳缆对抗规则性，触及地面时卷曲并不规则地停驻」；亚当森以此说明黑塞布置的情境：材料一部分被保持在形式中，一部分按自身意志成形。",
+      "description_en": "",
+      "body": [
+        {"field": "创作者", "value": "伊娃·黑塞"},
+        {"field": "创作时间", "value": "1967"},
+        {"field": "结构要素", "value": "绳缆"},
+        {"field": "成形方式", "value": "材料部分受控、部分按自身倾向卷曲成形"}
+      ],
+      "context": "见第二章「The Materialization of the Art Object, 1966–72」。亚当森把《附录》与莫里斯、塞拉的作品并置，说明过程艺术中「构图与非构图」之间的持续博弈。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出作品的年代、作者自述、结构要素与成形方式，超出单纯提及"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "作者自述", "span": "L425", "quote": "Hesse herself noted this fact, writing of the sculpture Addendum (1967) that “the cord opposes the regularity. When it reaches the floor it curls and it sits irregularly.”", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "成形方式", "span": "L425", "quote": "As in Morris’s and Serra’s works, Hesse staged situations in which material is partly held in form and partly takes a form of its own volition (“it curls and it sits”).", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/eva-hesse", "note": "来源称《附录》为黑塞 1967 年的雕塑"},
+        {"predicate": "instantiates", "target": "culture/process-art", "note": "来源把黑塞与莫里斯、塞拉并列为以材料属性造形的过程艺术家"}
+      ]
+    },
+    {
+      "slug": "thinking-in-situations",
+      "title_zh": "情境中思考（thinking in situations）",
+      "name_en": "thinking in situations",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["thinking in situations", "在情境中思考"],
+      "location": "",
+      "description_zh": "约瑟夫·亚伯斯概括的工艺学习原则：实际工作就是在具体情境中思考。经验过做错并知道为何错、也做对过，才会留下；这不能靠阅读印刷物获得，而要靠观看与动手。亚当森把它与杜威的「准备状态」并置。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "约瑟夫·亚伯斯"},
+        {"field": "核心", "value": "实际工作即情境中的思考，知识来自做中学而非书本"},
+        {"field": "语境", "value": "从包豪斯到黑山学院的工艺教育"}
+      ],
+      "context": "见第三章「Thinking in Situations: Josef Albers—from the Bauhaus to Black Mountain」。亚当森以此原则说明亚伯斯非工具主义的材料教学，并在讨论詹克斯与弗兰姆普顿时再次引用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该原则的表述、提出者、学习机制与后续引用，超出单纯提及"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "原则表述", "span": "L553", "quote": "If you have experienced and have done wrongly and know why it is wrong, and have done rightly—that sticks with you. And not by reading printed matter. You have to watch . . . all this practical work is thinking in situations.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "学习机制", "span": "L548", "quote": "Learning is done not through the mastery of theory or knowledge, but the inductive experience of doing.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "与杜威并置", "span": "L593", "quote": "comparable to Dewey’s notion of “readiness” or Albers’s principle of “thinking in situations.”", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/josef-albers", "note": "来源称这是亚伯斯的原则，出自其包豪斯与黑山学院的教学经验"}
+      ]
+    },
+    {
+      "slug": "turner-prize",
+      "title_zh": "特纳奖（Turner Prize）",
+      "name_en": "Turner Prize",
+      "type": "event",
+      "sub_type": "competition",
+      "aliases": ["Turner Prize", "特纳奖"],
+      "location": "英国",
+      "description_zh": "英国的重要当代艺术奖。亚当森在结论中指出，截至本书写作，近期得主中有三位——翠西·艾敏、格雷森·佩里与西蒙·斯塔林——都深度涉及工艺议题；佩里是陶艺家，艾敏则以刺绣、贴布等边缘化工艺语言叙述个人经历。",
+      "description_en": "",
+      "body": [
+        {"field": "国别", "value": "英国"},
+        {"field": "性质", "value": "当代艺术奖"},
+        {"field": "近期得主与工艺", "value": "翠西·艾敏、格雷森·佩里、西蒙·斯塔林均深度涉及工艺议题"},
+        {"field": "代表得主身份", "value": "格雷森·佩里为陶艺家"}
+      ],
+      "context": "见第六章「Conclusion」。亚当森以特纳奖得主为例，论证工艺在当代艺术中重新变得时髦，且并未惠及作为独立分支的工作室工艺。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对该奖的国别、声望、近期得主及其与工艺的关系有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "近期得主与工艺", "span": "L1024", "quote": "In Britain, meanwhile, three of the recent winners of Britain’s prestigious Turner Prize are deeply involved with issues of craft: Tracey Emin, Grayson Perry, and Simon Starling.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "佩里身份", "span": "L1004", "quote": "Like her fellow Turner prizewinner, the potter Grayson Perry (who learned the skills necessary to make his confessional autobiographical ceramics in an adult education class), Emin’s work maps tales of personal rejection through a marginalized craft language.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "michael-baxandall",
+      "title_zh": "迈克尔·巴赞德尔",
+      "name_en": "Michael Baxandall",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Baxandall, Michael", "迈克尔·巴赞德尔"],
+      "location": "",
+      "description_zh": "艺术史家、前维多利亚与阿尔伯特博物馆雕塑策展人，以把材料与文化问题结合进艺术史著称。《十五世纪意大利的绘画与经验》（1972）论证贵重材料消费、祭坛画尺寸与工时由赞助人而非艺术家决定；《文艺复兴德国椴木雕塑家》（1980）以材料风险解释雕刻风格，并提出「升华的星裂」。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "艺术史家、前维多利亚与阿尔伯特博物馆雕塑策展人"},
+        {"field": "代表作", "value": "《十五世纪意大利的绘画与经验》（1972）；《文艺复兴德国椴木雕塑家》（1980）"},
+        {"field": "方法", "value": "把材料问题与文化问题结合进艺术史"},
+        {"field": "关键概念", "value": "升华的星裂；技艺即对风险的管理"}
+      ],
+      "context": "见第三章「Circular Thinking: David Pye and Michael Baxandall」。亚当森以巴赞德尔说明技艺不仅是技术，而是固定在雕刻者的决策过程与风格感受力之中。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、两部著作、方法与关键概念均有具体陈述"},
+      "claims": [
+        {"source_id": "thinking-through-craft-2007", "field": "身份", "span": "L495", "quote": "A former curator of sculpture at the Victoria & Albert Museum, Baxandall is best known for his binding together of material and cultural matters in art history.", "scope": "basic_fact"},
+        {"source_id": "thinking-through-craft-2007", "field": "十五世纪研究", "span": "L495", "quote": "in Painting and Experience in Fifteenth-Century Italy (1972), he showed how the consumption of costly materials such as gold and lapis lazuli, the relative size of altarpiece paintings, and the amount of time spent by a workshop master compared to his assistants, were dictated by patrons rather than artists.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "升华的星裂", "span": "L497", "quote": "What Baxandall calls “sublimated starshake” can be detected in the lines of Renaissance sculptures, which feature radially extended, vertical forms that are unlikely to sufer tangential shrinkage, and hence disastrous cracking", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "技艺即风险管理", "span": "L499", "quote": "For Baxandall, skill as a management of risk is not just a technical matter. It is fixed firmly within the decision-making process and the stylistic sensibility of the sculptor.", "scope": "source_claim"},
+        {"source_id": "thinking-through-craft-2007", "field": "恰到好处", "span": "L504", "quote": "The example of Baxandall suggests that skill is not just knowing how to make something, but rather knowing how to make something seem “just right.”", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "person/josef-albers",
+      "fact": "亚当森引亚伯斯 1965 年访谈中的木工示范：实际工作就是在情境中思考（thinking in situations）；经验过做错并知道为何错、也做对过才会留下，不能靠阅读印刷物获得。",
+      "source_id": "thinking-through-craft-2007",
+      "span": "L553",
+      "quote": "If you have experienced and have done wrongly and know why it is wrong, and have done rightly—that sticks with you. And not by reading printed matter. You have to watch . . . all this practical work is thinking in situations."
+    }
+  ]
+}

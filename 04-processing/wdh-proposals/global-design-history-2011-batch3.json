@@ -1,0 +1,1349 @@
+{
+  "batch": "global-design-history-2011-batch3",
+  "source_ids": [
+    "global-design-history-2011"
+  ],
+  "items": [
+    {
+      "slug": "werkbund-debate-1914",
+      "title_zh": "1914 年制造联盟论战",
+      "name_en": "Werkbund debate of 1914",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": [
+        "Werkbund debates of 1914",
+        "1914 Werkbund debate",
+        "1914 年制造联盟辩论"
+      ],
+      "location": "科隆",
+      "description_zh": "1914 年制造联盟科隆年会前后围绕类型化（Typisierung）与艺术个人主义的论战。穆特修斯阵营主张以「工业类型的制造」为联盟产业活动的新重心，凡·德·维尔德阵营则捍卫「艺术个人主义」；这场冲突长期被写成现代主义目的论的核心事件。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1914"
+        },
+        {
+          "field": "地点",
+          "value": "科隆"
+        },
+        {
+          "field": "一方",
+          "value": "赫尔曼·穆特修斯及其支持者，主张类型化（Typisierung）"
+        },
+        {
+          "field": "另一方",
+          "value": "亨利·凡·德·维尔德及其支持者，主张艺术个人主义"
+        },
+        {
+          "field": "史学定位",
+          "value": "被叙述为标准化与机器抽象不可避免的现代主义目的论核心"
+        }
+      ],
+      "context": "Maciuika 在 ch8 开篇批评既有设计史与建筑史把 1914 年论战美学化，并把它简化为「个人主义者」对「工业类型支持者」的现代主义目的论。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出论战时间、地点、双方主张、参与者与史学评价的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "史学对象",
+          "span": "L1367",
+          "quote": "a series of more or less aesthetically oriented accounts of the famous “Werkbund debates” of 1914.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "双方主张",
+          "span": "L1367",
+          "quote": "This well-known conflict pitted backers of Hermann Muthesius, who forcefully promoted the “making of industrial types” (Typisierung) as the new focus of Werkbund industries activities, against the supporters of Henry van de Velde, an artist, designer, and passionate defender of “artistic individualism.”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "史学解释",
+          "span": "L1369",
+          "quote": "the pitting of “individualists” against the “backers of industrial types” was at the core of a modernist teleology",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "历史影响",
+          "span": "L1397",
+          "quote": "the heated Werkbund debates that so came to dominate pre-World War I German design history",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_subject",
+          "target": "concept/typisierung",
+          "note": "论战核心之一即穆特修斯推动的类型化主张"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "person/hermann-muthesius",
+          "note": "论战一方的主将"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "person/henry-van-de-velde",
+          "note": "论战另一方的主将"
+        }
+      ]
+    },
+    {
+      "slug": "werkbund-consular-network",
+      "title_zh": "制造联盟领事网络",
+      "name_en": "Werkbund consular network",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Werkbund consular network",
+        "制造联盟领事宣传网络"
+      ],
+      "location": "",
+      "description_zh": "1913 年前后德国总理府与外交部借驻外使馆、领事馆扩大制造联盟的网络：向里约热内卢、贝鲁特、加尔各答、热那亚等外交据点下达关于制造联盟的指示，并索取当地德国企业与专业人士名录，以便分发制造联盟宣传品。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1913"
+        },
+        {
+          "field": "推动者",
+          "value": "德国总理府与外交部，配合耶克、瑙曼、穆特修斯、施特雷泽曼"
+        },
+        {
+          "field": "覆盖据点",
+          "value": "里约热内卢、贝鲁特、加尔各答、热那亚等"
+        },
+        {
+          "field": "手段",
+          "value": "领事指示、德国企业与专业人士名录、宣传品分发"
+        }
+      ],
+      "context": "Maciuika 以此说明制造联盟的海外扩张并非民间协会的自然成长，而是被政府力量全面动员，服务于威廉帝国的全球商业扩张。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、推动机构、覆盖城市与运作手段有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "网络扩张",
+          "span": "L1383",
+          "quote": "By 1913, and working with Jäckh, Naumann, Muthesius, and Gustav Stresemann (who was also a Werkbund member), the Chancellor’s office and the Foreign Office were enlarging the Werkbund’s network by contacting German embassies and consulates around the world.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "据点与指示",
+          "span": "L1383",
+          "quote": "German diplomatic outposts in Rio de Janeiro, Beirut, Calcutta, Genoa, and other cities received instructions about the Werkbund and its central role in improving the quality of German products and supporting German culture through the cooperation of artists, manufacturers, and merchants.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "宣传渠道",
+          "span": "L1383",
+          "quote": "The Chancellor’s Office also requested that consulates furnish it with addresses of all German businesses and professionals operating in foreign territory who could serve as conduits for Werkbund propaganda",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/weltpolitik",
+          "note": "领事网络服务于德国世界政治与世界市场扩张"
+        }
+      ]
+    },
+    {
+      "slug": "die-hilfe",
+      "title_zh": "《援助》（Die Hilfe）",
+      "name_en": "Die Hilfe",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Die Hilfe",
+        "Assistance (Die Hilfe)",
+        "《援助》"
+      ],
+      "location": "德国",
+      "description_zh": "弗里德里希·瑙曼主持的刊物《援助》，在 1913 年前后持强烈的帝国主义路线。恩斯特·耶克是其常规撰稿人，并借该刊及其他出版项目鼓吹德国主导的扩张性联盟。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "主办",
+          "value": "弗里德里希·瑙曼"
+        },
+        {
+          "field": "立场",
+          "value": "强烈的帝国主义路线"
+        },
+        {
+          "field": "撰稿人",
+          "value": "恩斯特·耶克"
+        }
+      ],
+      "context": "Maciuika 在讨论耶克与瑙曼的战前舆论准备时，引费舍尔之说称《援助》总体持强烈帝国主义路线。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出刊名、主办者、政治立场与撰稿人的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "政治立场",
+          "span": "L1391",
+          "quote": "Friedrich Naumann’s Assistance (Die Hilfe) generally “took a strongly imperialist line,”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "耶克的角色",
+          "span": "L1391",
+          "quote": "while Jäckh, a regular contributor, launched a series of additional publishing projects to spell out the terms for a bold, expansive, German-led alliance.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/friedrich-naumann",
+          "note": "来源称其为瑙曼的刊物《援助》"
+        }
+      ]
+    },
+    {
+      "slug": "berlin-baghdad-railway",
+      "title_zh": "柏林—巴格达铁路",
+      "name_en": "Berlin–Baghdad railway",
+      "type": "work",
+      "sub_type": "system",
+      "aliases": [
+        "Berlin to Baghdad line",
+        "Berlin–Baghdad railway",
+        "柏林—巴格达线"
+      ],
+      "location": "中东",
+      "description_zh": "德国工业界鼓吹的「柏林—巴格达线」：一条越过德国、奥匈、巴尔干与土耳其、最终抵达波斯湾的铁路与贸易轴心。耶克等把它视为挑战英国在埃及与印度「最痛处」的手段。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "铁路线与贸易轴心"
+        },
+        {
+          "field": "路线",
+          "value": "德国—奥匈—巴尔干—土耳其—波斯湾"
+        },
+        {
+          "field": "首倡",
+          "value": "1887 年由奥斯曼苏丹阿卜杜勒·哈米德二世构想"
+        },
+        {
+          "field": "推动者",
+          "value": "耶克及德国工业界派系"
+        }
+      ],
+      "context": "Maciuika 以此说明经济与军事扩张如何与制造联盟设计师及企业的全球商业成功相契合；注释补充其 1887 年首倡与「德国银行在海外最壮观的工程」之评价。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出路线、贸易轴心性质、首倡者与战略意图的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "路线与性质",
+          "span": "L1393",
+          "quote": "He was certainly not alone among factions of German industry in advocating a “Berlin to Baghdad line”—a rail line and axis of trade projected to stretch well beyond Germany, Austria-Hungary, through the Balkans and Turkey, and ultimately to the Persian Gulf.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "战略意图",
+          "span": "L1393",
+          "quote": "Jäckh optimistically and perhaps naively assumed that a German challenge to the British Empire at two of its “sorest spots,” namely Egypt and India, could succeed without provoking war.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "首倡与评价",
+          "span": "L1449",
+          "quote": "The historian Karl Erich Born calls the Berlin–Baghdad railway project, which was first conceived by the Ottoman Sultan Abdul Hamid II in 1887, “the most spectacular enterprise undertaken abroad by German banks.”",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/mitteleuropa",
+          "note": "铁路被视为德国主导的中欧—近东贸易集团的一环"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/baghdad",
+          "note": "线路以其终点巴格达命名"
+        }
+      ]
+    },
+    {
+      "slug": "deutschland-im-orient-nach-dem-balkankrieg",
+      "title_zh": "《巴尔干战争后德国在东方的地位》（1913）",
+      "name_en": "Deutschland im Orient nach dem Balkankrieg",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Germany in the Near East Following the Balkan War",
+        "Deutschland im Orient nach dem Balkankrieg",
+        "《巴尔干战争后德国在东方的地位》"
+      ],
+      "location": "斯特拉斯堡",
+      "description_zh": "恩斯特·耶克 1913 年在斯特拉斯堡出版的宣传著作，论述巴尔干战争后德国在近东的扩张。耶克在其中称巴格达与铁路可以威胁英国「最痛处」，即印度与埃及边境。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "恩斯特·耶克"
+        },
+        {
+          "field": "出版年",
+          "value": "1913"
+        },
+        {
+          "field": "出版地",
+          "value": "斯特拉斯堡"
+        },
+        {
+          "field": "出版者",
+          "value": "Verlag Singer"
+        },
+        {
+          "field": "主题",
+          "value": "德国在近东与奥斯曼的扩张"
+        }
+      ],
+      "context": "Maciuika 把该书列为耶克战前一系列「爱国的、鼓吹式宣传出版物」之一，用以说明制造联盟与德国近东政策的合流。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出作者、年代、出版地与核心论断的书目及内容陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "书目",
+          "span": "L1395",
+          "quote": "To promote this cause Jäckh produced such publications as Germany in the Near East Following the Balkan War (1913), Greater Germany (1914), The Rising Crescent: On the Path to German and Turkish Union (1915), and Werkbund and Mitteleuropa (1916).",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "出版信息",
+          "span": "L1451",
+          "quote": "Ernst Jäckh, Deutschland im Orient nach dem Balkankrieg",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "核心论断",
+          "span": "L1445",
+          "quote": "Baghdad and the Railway can threaten England at its sorest spots –",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/ernst-jaeckh",
+          "note": "来源明列耶克为此书作者"
+        }
+      ]
+    },
+    {
+      "slug": "der-aufsteigende-halbmond",
+      "title_zh": "《上升的新月》（1915）",
+      "name_en": "Der aufsteigende Halbmond",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "The Rising Crescent",
+        "Der aufsteigende Halbmond",
+        "《上升的新月》"
+      ],
+      "location": "斯图加特",
+      "description_zh": "恩斯特·耶克 1915 年出版的著作，副标题《通往德土同盟之路》，由斯图加特 Deutsche Verlags-Anstalt 出版。它属于耶克鼓吹德国—土耳其同盟与「Pax Germanica」的宣传出版物系列。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "恩斯特·耶克"
+        },
+        {
+          "field": "出版年",
+          "value": "1915"
+        },
+        {
+          "field": "出版地",
+          "value": "斯图加特"
+        },
+        {
+          "field": "出版者",
+          "value": "Deutsche Verlags-Anstalt"
+        },
+        {
+          "field": "副标题",
+          "value": "Auf dem Weg zum Deutsch–Türkischen Bündnis"
+        }
+      ],
+      "context": "Maciuika 将它与《巴尔干战争后德国在东方的地位》《大德意志》《制造联盟与中欧》并列为耶克战前扩张纲领的出版物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出作者、出版年、出版地、出版者与副标题的实质书目信息"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "书名与年代",
+          "span": "L1395",
+          "quote": "The Rising Crescent: On the Path to German and Turkish Union (1915)",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "出版信息",
+          "span": "L1451",
+          "quote": "Ernst Jäckh, Der aufsteigende Halbmond: Auf dem Weg zum Deutsch–Türkischen Bündnis (Stuttgart: Deutsche Verlags-Anstalt, 1915)",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "宣传目标",
+          "span": "L1395",
+          "quote": "Jäckh’s patriotic and boosterist propaganda publications detailed ambitions for challenging England’s “Pax Britannica” with an alternative “Pax Germanica.”",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/ernst-jaeckh",
+          "note": "来源明列耶克为此书作者"
+        }
+      ]
+    },
+    {
+      "slug": "berliner-tageblatt",
+      "title_zh": "《柏林日报》（Berliner Tageblatt）",
+      "name_en": "Berliner Tageblatt",
+      "type": "institution",
+      "sub_type": "newspaper",
+      "aliases": [
+        "Berliner Tageblatt",
+        "《柏林日报》"
+      ],
+      "location": "柏林",
+      "description_zh": "鲁道夫·莫斯主办的《柏林日报》。1914 年制造联盟论战后，耶克、穆特修斯、瑙曼与布鲁克曼借该报等媒体力量压制凡·德·维尔德等「个人主义者」的异议。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "主办",
+          "value": "鲁道夫·莫斯（Rudolf Mosse）"
+        },
+        {
+          "field": "类型",
+          "value": "报纸"
+        },
+        {
+          "field": "用途",
+          "value": "制造联盟领导层压制论战异议、推行类型化纲领"
+        }
+      ],
+      "context": "Maciuika 以该报说明制造联盟领导层在科隆论战后如何动员媒体，把「类型」纲领推向生产与出口。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出主办者、报纸性质及其在论战中的具体用途"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "主办与用途",
+          "span": "L1399",
+          "quote": "Jäckh, Muthesius, Naumann, and Bruckmann would unflinchingly use the power of the press, and particularly Rudolf Mosse’s newspaper, the Berliner Tageblatt, to dissipate and eventually to dismiss entirely the dissension arising from Henry van de Velde and other Werkbund “individualists.”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "宣传方向",
+          "span": "L1399",
+          "quote": "Well into World War I, the Werkbund leadership’s propaganda and policy efforts pointed the way toward a far-reaching program of “types” for manufacturing, production, and export.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "warenbuch",
+      "title_zh": "《商品图录》（Warenbuch）",
+      "name_en": "Warenbuch",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": [
+        "Warenbuch",
+        "《商品图录》",
+        "商品样本册"
+      ],
+      "location": "德国",
+      "description_zh": "把经典化设计品汇编成册、分发给制造商与规划者以供批量生产与出口的《商品图录》。它在二战期间以「与一战首次撮合国家与设计相似」的方式被重新发行。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "经典化设计品图录"
+        },
+        {
+          "field": "功能",
+          "value": "指导批量生产与出口"
+        },
+        {
+          "field": "再版",
+          "value": "第二次世界大战期间重新发行"
+        }
+      ],
+      "context": "评论者 Paul Betts 在 ch8 回应文中指出，制造联盟式的国家—设计融合在二战以 Warenbuch 等形式重现。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其内容性质、分发对象、功能与再版时机的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "内容与功能",
+          "span": "L1463",
+          "quote": "with many similarities, including a renewed Warenbuch of canonized design objects distributed to manufacturers and planners for mass production and export.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "历史脉络",
+          "span": "L1463",
+          "quote": "the fusion of state and design—first brokered in World War I—saw its revival in the Second World War",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/deutscher-werkbund",
+          "note": "作为制造联盟国家—设计融合纲领的产物"
+        }
+      ]
+    },
+    {
+      "slug": "amt-der-industriellen-formgestaltung",
+      "title_zh": "工业造型局（Amt der industriellen Formgestaltung）",
+      "name_en": "Amt der industriellen Formgestaltung",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Amt der industriellen Formgestaltung",
+        "工业造型局"
+      ],
+      "location": "东德",
+      "description_zh": "东德政府在 1951 年西德设立 Rat für Formgebung 数年后成立的对应机构，负责在冷战阵营内对外推广德国设计。它与西德设计理事会共同延续了制造联盟「国家级文化机构」的构想。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "国别",
+          "value": "东德"
+        },
+        {
+          "field": "成立",
+          "value": "1951 年后数年"
+        },
+        {
+          "field": "职能",
+          "value": "在冷战阵营内对外推广德国设计"
+        },
+        {
+          "field": "对应机构",
+          "value": "西德 Rat für Formgebung"
+        }
+      ],
+      "context": "评论者 Paul Betts 以此说明制造联盟的「国家级文化机构」构想越过 1945 年延续到冷战双方。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出设立国、相对年代、职能与对应机构的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "设立与职能",
+          "span": "L1463",
+          "quote": "the East German government followed a few years later with the Amt der industriellen Formgestaltung, both of which were charged with promoting German design abroad in their respective Cold War orbits.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "对照机构",
+          "span": "L1463",
+          "quote": "In 1951 the West German government founded a new design council in Frankfurt, the Rat für Formgebung",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "the-indian-craftsman",
+      "title_zh": "《印度工匠》（1909）",
+      "name_en": "The Indian Craftsman",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "The Indian Craftsman",
+        "《印度工匠》"
+      ],
+      "location": "伦敦",
+      "description_zh": "阿南达·库马拉斯瓦米 1909 年在伦敦出版的书，由查尔斯·罗伯特·阿什比作序。阿什比借该书把印度投射为欧洲因工业化而失去的理想的保存地。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "Ananda K. Coomaraswamy"
+        },
+        {
+          "field": "出版年",
+          "value": "1909"
+        },
+        {
+          "field": "出版地",
+          "value": "伦敦"
+        },
+        {
+          "field": "出版者",
+          "value": "Probsthain & Co."
+        },
+        {
+          "field": "序言作者",
+          "value": "Charles Robert Ashbee"
+        }
+      ],
+      "context": "Maciuika 之前的 Margolin 章节以该书说明库马拉斯瓦米与工艺美术运动的联系，以及阿什比对印度的浪漫化投射。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出作者、年代、出版地、出版者与序言作者的书目及内容陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "书目与序言",
+          "span": "L1489",
+          "quote": "One consequence of Coomaraswamy’s Arts and Crafts connection was his 1909 book The Indian Craftsman, for which Ashbee wrote the foreword.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "出版信息",
+          "span": "L1557",
+          "quote": "Ananda K. Coomaraswamy, The Indian Craftsman (London: Probsthain & Co., 1909)",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "阿什比的投射",
+          "span": "L1489",
+          "quote": "Ashbee projected onto India all the ideals he felt Europe had lost through industrialization.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/ananda-coomaraswamy",
+          "note": "来源明列库马拉斯瓦米为此书作者"
+        }
+      ]
+    },
+    {
+      "slug": "salem-weaving-factory",
+      "title_zh": "塞勒姆织造厂（Salem Weaving Factory）",
+      "name_en": "Salem Weaving Factory",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Salem Weaving Factory",
+        "塞勒姆织造厂"
+      ],
+      "location": "印度",
+      "description_zh": "阿尔弗雷德·查特顿协助建立的织造厂，生产披肩、棉织品与丝织物。它属于查特顿以既有工艺技能为基础、在印度推动的中小型企业之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "建立",
+          "value": "阿尔弗雷德·查特顿协助建立"
+        },
+        {
+          "field": "产品",
+          "value": "披肩、棉织品、丝织物"
+        },
+        {
+          "field": "性质",
+          "value": "以既有工艺技能为基础的中小型企业"
+        }
+      ],
+      "context": "Margolin 在讨论查特顿推动印度工业化的成绩时，把该厂与印度铝业公司、制革厂并列为实例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出建立者、产品与在工业化方案中的位置"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "建立与产品",
+          "span": "L1493",
+          "quote": "Chatterton also helped to establish the Salem Weaving Factory, which produced shawls, cotton goods, and silk cloths.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "企业性质",
+          "span": "L1493",
+          "quote": "stimulated the creation of other enterprises that were based on existing craft skills",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/alfred-chatterton",
+          "note": "来源称查特顿协助建立该厂"
+        }
+      ]
+    },
+    {
+      "slug": "film-booklet-advertising",
+      "title_zh": "电影说明书广告（film booklet）",
+      "name_en": "film booklet advertising",
+      "type": "procedure",
+      "sub_type": "other",
+      "aliases": [
+        "film booklet",
+        "电影说明书",
+        "电影宣传册"
+      ],
+      "location": "印度",
+      "description_zh": "1920 年代起在印度出现的电影宣传形式：在彩绘横幅、海报与印刷传单之外，增加包含剧照与剧情摘要的「电影说明书」。它属于印度早期电影广告手段的扩展。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "电影印刷宣传形式"
+        },
+        {
+          "field": "出现时间",
+          "value": "1920 年代起"
+        },
+        {
+          "field": "内容",
+          "value": "剧照与剧情摘要"
+        },
+        {
+          "field": "并列手段",
+          "value": "彩绘横幅、海报、印刷传单"
+        }
+      ],
+      "context": "Margolin 在 ch9 讨论印度电影宣传时，把电影说明书列为 1920 年代起补充海报与传单的新广告形式。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出出现时间、内容构成与并列宣传手段的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "出现与内容",
+          "span": "L1533",
+          "quote": "Beginning in the 1920s, posters and handbills were supplemented by a new form of advertising, the film booklet, which contained pictures of the film as well as a summary of it.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "并列手段",
+          "span": "L1533",
+          "quote": "Early film advertising included painted banners, posters, and printed handbills.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "automobile-factory-committee",
+      "title_zh": "汽车工厂委员会（Automobile Factory Committee）",
+      "name_en": "Automobile Factory Committee",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": [
+        "Automobile Factory Committee",
+        "汽车工厂委员会"
+      ],
+      "location": "孟买",
+      "description_zh": "1935 年孟买工业家会议后成立的委员会，其 1936 年报告对建立印度汽车厂表达疑虑，英属印度政府不愿提供支持更强化了这种悲观。若干项目其后在该委员会之外独立启动。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "缘起",
+          "value": "1935 年孟买工业家会议讨论建立汽车厂"
+        },
+        {
+          "field": "报告",
+          "value": "1936 年报告表达疑虑"
+        },
+        {
+          "field": "外部因素",
+          "value": "英属印度政府不愿提供支持"
+        },
+        {
+          "field": "后续",
+          "value": "若干项目在委员会之外独立启动"
+        }
+      ],
+      "context": "Margolin 以该委员会说明印度汽车工业在殖民政府缺位下的迟疑起步。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出成立语境、报告年代、结论与外部反应的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "缘起",
+          "span": "L1499",
+          "quote": "In 1935, a group of industrialists met in Bombay to discuss the establishment of an automobile factory.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "报告与结论",
+          "span": "L1499",
+          "quote": "a 1936 report by an Automobile Factory Committee expressed doubts, which were reinforced by the Raj’s reluctance to provide any support.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "后续",
+          "span": "L1499",
+          "quote": "several projects were initiated independently of the committee",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/bombay",
+          "note": "委员会缘于孟买工业家会议"
+        }
+      ]
+    },
+    {
+      "slug": "mirza-ismail",
+      "title_zh": "米尔扎·伊斯梅尔（Mirza Ismail）",
+      "name_en": "Mirza Ismail",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "Mirza Ismail",
+        "米尔扎·伊斯梅尔"
+      ],
+      "location": "迈索尔",
+      "description_zh": "代表迈索尔国王的高级官员。1940 年沃尔昌德创办印度斯坦飞机公司时得到他的协助；迈索尔王国后来拒绝跟进投资，并在缺乏经验的情况下把管理权交给英国政府。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "代表迈索尔国王的高级官员"
+        },
+        {
+          "field": "行为",
+          "value": "1940 年协助沃尔昌德创办印度斯坦飞机公司"
+        },
+        {
+          "field": "关联政权",
+          "value": "迈索尔王国"
+        }
+      ],
+      "context": "Margolin 在叙述印度斯坦飞机公司的创办与迈索尔王国的态度时提及伊斯梅尔。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出其身份、代表对象与具体行为"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "身份与行为",
+          "span": "L1507",
+          "quote": "Walchand also founded Hindustan Aircraft in 1940 with assistance from Mirza Ismail, a high-ranking official who represented the King of Mysore.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "迈索尔王国态度",
+          "span": "L1507",
+          "quote": "The Kingdom of Mysore refused to follow suit, although due to a lack of experience, it decided to yield management control to the British government.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "illustrated-weekly-of-india",
+      "title_zh": "《印度画报周刊》（The Illustrated Weekly of India）",
+      "name_en": "The Illustrated Weekly of India",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Illustrated Weekly of India",
+        "The Illustrated Weekly of India",
+        "《印度画报周刊》"
+      ],
+      "location": "印度",
+      "description_zh": "面向印度受教育阶层的英文画报，前身为 1880 年创办的《印度时报周刊版》（Times of India Weekly Edition），1923 年改名。它属于 1920–30 年代印度画报杂志扩张的一部分。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "前身",
+          "value": "Times of India Weekly Edition（1880）"
+        },
+        {
+          "field": "改名",
+          "value": "1923"
+        },
+        {
+          "field": "语言",
+          "value": "英语"
+        },
+        {
+          "field": "读者",
+          "value": "印度受教育阶层"
+        }
+      ],
+      "context": "Margolin 在讨论印度印刷文化与画报时，把它与《现代评论》《吉祥》并列为受教育的英语读者阅读的 pictorial magazines。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出前身、改名年代、语言与读者群的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "前身与改名",
+          "span": "L1515",
+          "quote": "The educated class also read English-language pictorial magazines such as the Illustrated Weekly of India, which had started as the Times of India Weekly Edition in 1880 but was renamed in 1923.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "时代背景",
+          "span": "L1515",
+          "quote": "by the 1920s and 1930s a number of other illustrated magazines had appeared.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "art-deco-in-india",
+      "title_zh": "印度装饰艺术风格（Art Deco in India）",
+      "name_en": "Art Deco in India",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": [
+        "Art Deco in India",
+        "印度 Art Deco",
+        "印度装饰艺术"
+      ],
+      "location": "印度",
+      "description_zh": "1930 年代经电影海报进入印度的装饰艺术风格。设计师把它当作现代性的标志；其意义在于创造把传统印度文字与现代西方字形混合起来的混合图形形式。战后该风格在印度很少使用。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "传入途径",
+          "value": "电影海报"
+        },
+        {
+          "field": "活跃年代",
+          "value": "1930 年代"
+        },
+        {
+          "field": "特征",
+          "value": "传统印度文字与现代西方字形混合的 hybrid graphic forms"
+        },
+        {
+          "field": "战后命运",
+          "value": "很少使用"
+        },
+        {
+          "field": "上位风格",
+          "value": "Art Deco"
+        }
+      ],
+      "context": "Margolin 在 ch9 视觉文化一节说明 Art Deco 如何借电影海报进入印度，并成为混合字形实验的载体。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出传入途径、年代、形式特征与历史意义的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "传入途径",
+          "span": "L1535",
+          "quote": "Art Deco graphics entered India by way of film posters, whose designers adopted the style as a sign of modernity.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "年代",
+          "span": "L1535",
+          "quote": "As in the West, the stylized Art Deco graphics were associated with the 1930s and were rarely used in the postwar years.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "形式意义",
+          "span": "L1535",
+          "quote": "Their significance in India, however, was to create hybrid graphic forms that mingled traditional Indian scripts with modern Western lettering styles.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "culture/art-deco",
+          "note": "印度地区的 Art Deco 分支"
+        }
+      ]
+    },
+    {
+      "slug": "swadeshi-records",
+      "title_zh": "国货唱片公司（Swadeshi Records Ltd）",
+      "name_en": "Swadeshi Records Ltd",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Swadeshi Records Ltd",
+        "Swadeshi Records",
+        "国货唱片公司"
+      ],
+      "location": "印度",
+      "description_zh": "H. Bose 创办的唱片公司，目的是让印度人不必依赖印度留声机公司（即 EMI）。它属于驱动塔塔与比拉的斯瓦黛西潮流在机械复制艺术中的延伸。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创办者",
+          "value": "H. Bose"
+        },
+        {
+          "field": "目的",
+          "value": "使印度人不必依赖印度留声机公司（EMI）"
+        },
+        {
+          "field": "领域",
+          "value": "唱片与机械复制"
+        }
+      ],
+      "context": "评论者 Christopher Pinney 以该公司说明斯瓦黛西运动如何进入留声机等机械复制产业。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出创办者、创办目的与所属运动的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "创办者与目的",
+          "span": "L1597",
+          "quote": "H. Bose founded Swadeshi Records Ltd so that Indians would not be forced to rely on the Gramophone Company of India (i.e., EMI).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "运动脉络",
+          "span": "L1599",
+          "quote": "The swadeshi currents that drove Tata and Birla also informed the arts of mechanical reproduction.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "culture/swadeshi-movement",
+          "note": "斯瓦黛西运动在唱片与机械复制业的体现"
+        }
+      ]
+    },
+    {
+      "slug": "kesari",
+      "title_zh": "《狮报》（Kesari）",
+      "name_en": "Kesari",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Kesari",
+        "《狮报》",
+        "Kesari newspaper"
+      ],
+      "location": "印度",
+      "description_zh": "马拉地民族主义者 B. G. 提拉克主持的报纸。1913 年 D. G. 帕尔克在《狮报》与 Navyug 接受一系列采访，谈印度新兴电影业的资本形成困难。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "主办",
+          "value": "B. G. Tilak"
+        },
+        {
+          "field": "性质",
+          "value": "马拉地民族主义报纸"
+        },
+        {
+          "field": "相关事件",
+          "value": "1913 年帕尔克关于印度电影资本的访谈"
+        },
+        {
+          "field": "并列刊物",
+          "value": "Navyug"
+        }
+      ],
+      "context": "Pinney 在 ch9 回应文中以帕尔克的访谈说明印度电影业与民族主义报刊及本土资本的关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出主办者、政治性质与具体刊载内容的实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "主办与访谈",
+          "span": "L1599",
+          "quote": "he gave a series of interviews to the Maharastrian nationalist B. G. Tilak’s newspaper, Kesari, and to Navyug in which he addressed the difficulties of capital formation in the nascent Indian film industry.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "帕尔克的动机",
+          "span": "L1599",
+          "quote": "D. G. Phalke, the father of Indian cinema, was prompted to make films because he thought Indians had the right to see their own gods on the screen, not just those of the Christian colonizers.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_subject",
+          "target": "person/d-g-phalke",
+          "note": "1913 年刊载帕尔克关于印度电影资本形成的访谈"
+        }
+      ]
+    },
+    {
+      "slug": "indian-lettering-and-type-design",
+      "title_zh": "印度字体与字形设计",
+      "name_en": "Indian lettering and type design",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Indian type design",
+        "Indian lettering",
+        "印度字体设计"
+      ],
+      "location": "印度",
+      "description_zh": "20 世纪初印度的字体与字形设计状况：多语种字体与印刷机遍布全国，能印制官方文件、报刊与书籍；艺术家为海报等印刷品发明新字形，但作者判断当时印度的商业文化尚不足以支撑更广泛的字体设计活动。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "条件",
+          "value": "多语种字体可得，印刷机遍布全国"
+        },
+        {
+          "field": "实践",
+          "value": "艺术家为海报及其他印刷品发明新字形"
+        },
+        {
+          "field": "判断",
+          "value": "商业文化尚不发达，字体设计活动有限"
+        },
+        {
+          "field": "文字环境",
+          "value": "印地语与 Devanagari 字体占优势"
+        }
+      ],
+      "context": "Margolin 在印刷文化一节把字体供应、字形创新与商业文化发展程度联系起来，作出印度字体设计尚不发达的判断。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对字体供应、字形实践与发展程度判断有具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "字体与印刷条件",
+          "span": "L1511",
+          "quote": "Type fonts were available in most, if not all, indigenous languages and presses existed throughout the country, producing a wide range of materials from official documents to newspapers, books, and magazines.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "字形实践与判断",
+          "span": "L1511",
+          "quote": "Artists invented new forms of lettering for posters and other printed matter but India in these years was not a sufficiently developed commercial culture to warrant more extensive activity in type design.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "foreign-consumer-goods-in-colonial-india",
+      "title_zh": "外资消费品公司在殖民地印度的扩张",
+      "name_en": "foreign consumer-goods firms in colonial India",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "foreign consumer-goods firms in India",
+        "外资消费品公司",
+        "外资品牌进入印度"
+      ],
+      "location": "印度",
+      "description_zh": "第一次世界大战结束时，印度已出现足够大的消费型中产阶层，吸引大型外国公司在印度设厂或展开认真营销：Lever 与 Associated Biscuit 卖肥皂与饼干，捷克 Bata 卖鞋，Dunlop 卖轮胎，General Electric 与 Phillips 卖灯泡，Kodak 卖相机。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "第一次世界大战结束后"
+        },
+        {
+          "field": "条件",
+          "value": "印度消费型中产阶层成形"
+        },
+        {
+          "field": "方式",
+          "value": "在印度设厂或展开营销"
+        },
+        {
+          "field": "代表企业",
+          "value": "Lever、Associated Biscuit Manufacturers、Bata、Dunlop、General Electric、Phillips、Kodak"
+        }
+      ],
+      "context": "Margolin 以此说明外资消费品公司如何因印度中产市场的出现而进入殖民地印度，并采取不同的广告策略。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出时间、市场条件、进入方式与具体企业名单"
+      },
+      "claims": [
+        {
+          "source_id": "global-design-history-2011",
+          "field": "市场条件",
+          "span": "L1521",
+          "quote": "By the end of World War I, there was a sufficient consumer-oriented Indian middle class to entice some of the large companies from abroad to establish manufacturing facilities in India or else begin serious marketing operations there.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "企业名单",
+          "span": "L1521",
+          "quote": "The Czech firm Bata intended to compete with indigenous tanning factories to market shoes, while Dunlop promoted tires and General Electric and Phillips sold light bulbs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "global-design-history-2011",
+          "field": "柯达",
+          "span": "L1521",
+          "quote": "Kodak also set up operations in India to sell cameras to the rising middle class.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_part",
+          "target": "institution/bata-shoe-works",
+          "note": "Bata 是该外资消费品扩张的成员企业"
+        },
+        {
+          "predicate": "has_part",
+          "target": "institution/eastman-kodak-company",
+          "note": "Kodak 是该外资消费品扩张的成员企业"
+        }
+      ]
+    }
+  ],
+  "merge_notes": [
+    {
+      "target": "person/friedrich-naumann",
+      "fact": "来源称瑙曼的刊物《援助》(Die Hilfe) 总体上持强烈的帝国主义路线，耶克是其常规撰稿人。",
+      "source_id": "global-design-history-2011",
+      "span": "L1391",
+      "quote": "Friedrich Naumann’s Assistance (Die Hilfe) generally “took a strongly imperialist line,”"
+    },
+    {
+      "target": "concept/typisierung",
+      "fact": "1914 年制造联盟论战把穆特修斯推动的类型化(Typisierung)与凡·德·维尔德的艺术个人主义对峙起来。",
+      "source_id": "global-design-history-2011",
+      "span": "L1367",
+      "quote": "This well-known conflict pitted backers of Hermann Muthesius, who forcefully promoted the “making of industrial types” (Typisierung) as the new focus of Werkbund industries activities, against the supporters of Henry van de Velde"
+    },
+    {
+      "target": "culture/art-deco",
+      "fact": "Art Deco 图形经电影海报进入印度，其意义在于创造混合传统印度文字与现代西方字形的混合图形形式。",
+      "source_id": "global-design-history-2011",
+      "span": "L1535",
+      "quote": "Art Deco graphics entered India by way of film posters, whose designers adopted the style as a sign of modernity."
+    },
+    {
+      "target": "concept/swadeshi",
+      "fact": "H. Bose 创办 Swadeshi Records Ltd，使印度人不必依赖印度留声机公司(EMI)，显示斯瓦黛西潮流进入机械复制产业。",
+      "source_id": "global-design-history-2011",
+      "span": "L1597",
+      "quote": "H. Bose founded Swadeshi Records Ltd so that Indians would not be forced to rely on the Gramophone Company of India (i.e., EMI)."
+    },
+    {
+      "target": "institution/deutscher-werkbund",
+      "fact": "1913 年德国总理府与外交部借驻外使馆与领事馆扩大制造联盟网络，并索取当地德国企业名录以分发宣传品。",
+      "source_id": "global-design-history-2011",
+      "span": "L1383",
+      "quote": "the Chancellor’s office and the Foreign Office were enlarging the Werkbund’s network by contacting German embassies and consulates around the world."
+    },
+    {
+      "target": "person/ernst-jaeckh",
+      "fact": "耶克为鼓吹德国扩张出版了《巴尔干战争后德国在东方的地位》(1913)、《大德意志》(1914)、《上升的新月》(1915)与《制造联盟与中欧》(1916)等宣传著作。",
+      "source_id": "global-design-history-2011",
+      "span": "L1395",
+      "quote": "To promote this cause Jäckh produced such publications as Germany in the Near East Following the Balkan War (1913), Greater Germany (1914), The Rising Crescent: On the Path to German and Turkish Union (1915), and Werkbund and Mitteleuropa (1916)."
+    },
+    {
+      "target": "person/alfred-chatterton",
+      "fact": "查特顿协助建立塞勒姆织造厂，生产披肩、棉织品与丝织物。",
+      "source_id": "global-design-history-2011",
+      "span": "L1493",
+      "quote": "Chatterton also helped to establish the Salem Weaving Factory, which produced shawls, cotton goods, and silk cloths."
+    },
+    {
+      "target": "person/ananda-coomaraswamy",
+      "fact": "库马拉斯瓦米 1909 年出版《印度工匠》，由阿什比作序。",
+      "source_id": "global-design-history-2011",
+      "span": "L1489",
+      "quote": "One consequence of Coomaraswamy’s Arts and Crafts connection was his 1909 book The Indian Craftsman, for which Ashbee wrote the foreword."
+    }
+  ]
+}

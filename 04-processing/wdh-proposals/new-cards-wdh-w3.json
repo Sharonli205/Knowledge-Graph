@@ -1,0 +1,1336 @@
+{
+  "batch": "wdh-w3",
+  "source_ids": [
+    "ch08",
+    "ch07"
+  ],
+  "items": [
+    {
+      "slug": "london-mechanics-institute",
+      "title_zh": "伦敦机械学院",
+      "name_en": "London Mechanics Institute",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "London Mechanics Institute",
+        "伦敦机械学院"
+      ],
+      "location": "伦敦",
+      "description_zh": "1823年末成立于伦敦的工人教育机构，致力于向工人阶层推广机械艺术。它提供关于科学原理与实用艺术的讲座和短期课程，并设立图书馆、维护机械模型以激发研究。到1841年，英国已成立七百多家类似机构。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1823年末"
+        },
+        {
+          "field": "地点",
+          "value": "伦敦"
+        },
+        {
+          "field": "宗旨",
+          "value": "向工人阶层推广机械艺术"
+        },
+        {
+          "field": "规模",
+          "value": "1841年英国已有七百多家类似机构"
+        }
+      ],
+      "context": "第8章“起源于英国”一节把伦敦机械学院列为工业革命时期面向工人的技术教育机构之一。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出成立时间、宗旨、课程与藏书职能以及1841年的机构数量，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "成立",
+          "span": "L37",
+          "quote": "1823年末，伦敦机械学院（London Mechanics Institute）成立，致力于向工人阶层推广机械艺术，由此培养出特里维西克和史蒂芬孙所展现的创新精神。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "规模",
+          "span": "L37",
+          "quote": "到了1841年，英国成立了七百多家类似的机构。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "职能",
+          "span": "L37",
+          "quote": "他们提供了关于科学原理和实用艺术的讲座及短期课程，并且设立图书馆、维护各种机械模型以激发新的研究。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "1823年末伦敦机械学院在伦敦成立"
+        }
+      ]
+    },
+    {
+      "slug": "william-hogarth",
+      "title_zh": "威廉·荷加斯",
+      "name_en": "William Hogarth",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "William Hogarth",
+        "威廉·荷加斯"
+      ],
+      "location": "英国",
+      "description_zh": "英国版画家、雕刻师，商店传单印刷雕刻工中的佼佼者。其代表作是系列组画和讽刺版画《浪子回头》，完成于1732—1735年间。在专业图形设计出现前，像他一样的画师和雕刻师成为第一批广告设计师。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1697—1764"
+        },
+        {
+          "field": "身份",
+          "value": "版画家、雕刻师"
+        },
+        {
+          "field": "代表作",
+          "value": "《浪子回头》（A Rake's Progress，1732—1735）"
+        }
+      ],
+      "context": "第8章“排版、印刷与广告”一节以荷加斯说明商店传单的版画插图与广告设计。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其国籍、生卒、职业、代表作年代及其作为第一批广告设计师的定位。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "身份",
+          "span": "L389",
+          "quote": "英国版画家威廉·荷加斯（William Hogarth, 1697—1764年）是当时商店传单印刷雕刻工中的佼佼者之一，他的代表作是系列组画和讽刺版画《浪子回头》（A Rake's Progress，完成于1732—1735年间）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "技艺",
+          "span": "L389",
+          "quote": "和比威克一样，在成为艺术家之前，荷加斯曾在年轻时学习金属雕版术。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "广告设计",
+          "span": "L389",
+          "quote": "在图形设计专业出现前，像他一样的画师和雕刻师成为第一批广告设计师。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "friedrich-koenig",
+      "title_zh": "弗雷德里希·康尼格",
+      "name_en": "Friedrich Koenig",
+      "type": "person",
+      "sub_type": "inventor",
+      "aliases": [
+        "Friedrich Koenig",
+        "弗雷德里希·康尼格"
+      ],
+      "location": "德国/英国",
+      "description_zh": "德国印刷匠，发明蒸汽滚筒印刷机，在印刷速度上取得重大突破。他1804年来到伦敦筹资，1810年获得专利，1814年制成蒸汽驱动的改良机型。《泰晤士报》因采用其印刷机而扩大发行量，机器每小时可印一千份。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1774—1833"
+        },
+        {
+          "field": "国籍",
+          "value": "德国"
+        },
+        {
+          "field": "发明",
+          "value": "蒸汽滚筒印刷机"
+        },
+        {
+          "field": "印刷速度",
+          "value": "每小时一千份"
+        }
+      ],
+      "context": "第8章“印刷技术”一节把康尼格的蒸汽滚筒印刷机列为印刷速度的重大突破。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其国籍、生卒、来伦敦时间、专利与改良年份、印刷速度及《泰晤士报》的应用，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "身份",
+          "span": "L491",
+          "quote": "德国印刷匠弗雷德里希·康尼格（Friedrich Koenig, 1774—1833年）发明的蒸汽滚筒印刷机在印刷速度上取得了重大突破。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "经历",
+          "span": "L491",
+          "quote": "康尼格1804年来到伦敦，并从一位英国资助人那里获得了发明所需的资金。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "应用",
+          "span": "L491",
+          "quote": "《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持，并受益于印刷速度的极大提升而扩大了报纸的发行量。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "印刷速度",
+          "span": "L491",
+          "quote": "康尼格印刷机的印制速度是每小时一千份，而螺旋冲压印刷机只有其四分之一。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "samuel-colt",
+      "title_zh": "萨缪尔·柯尔特",
+      "name_en": "Samuel Colt",
+      "type": "person",
+      "sub_type": "inventor",
+      "aliases": [
+        "Samuel Colt",
+        "萨缪尔·柯尔特"
+      ],
+      "location": "美国",
+      "description_zh": "美国武器制造商，继续改良通用零部件生产系统。其左轮手枪的弹药转轮在击发后自动旋转；首笔手工制作生意失败后，因左轮手枪在佛罗里达和德克萨斯对抗土著人的战斗中有效而获得政府1,000支订单。1855年，他建成当时世界上最大的私人武器制造厂。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1814—1862"
+        },
+        {
+          "field": "身份",
+          "value": "武器制造商"
+        },
+        {
+          "field": "产品",
+          "value": "左轮手枪"
+        },
+        {
+          "field": "1855",
+          "value": "建成世界上最大的私人武器制造厂"
+        }
+      ],
+      "context": "第8章“北美殖民地和美国”一节以柯尔特说明通用零部件生产系统在美国的延续。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、产品结构、订单来源、生产系统与1855年工厂规模，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "身份",
+          "span": "L639",
+          "quote": "稍晚于特里，武器制造商萨缪尔·柯尔特（Samuel Colt, 1814—1862年）继续对通用零部件生产系统进行改良。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "产品",
+          "span": "L639",
+          "quote": "他的产品是一种左轮手枪，其弹药转轮在击发后自动旋转（图8.21）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "订单",
+          "span": "L639",
+          "quote": "柯尔特第一单手工制作左轮手枪的生意失败了，但是左轮手枪在佛罗里达州（Florida）和德克萨斯州（Texas）对抗土著人的战斗中十分有效，这促使美国政府向他订购了1,000支手枪。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "生产规模",
+          "span": "L639",
+          "quote": "尽管其他军火商也生产出有效的武器，但柯尔特系统应用了伊莱·惠特尼和其他先驱者开创的大规模生产方式，其制造流程包含了超过1,400件机械工具的协同运作；1855年，他因此建成了世界上最大的私人武器制造厂。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "matthias-william-baldwin",
+      "title_zh": "马蒂亚斯·威廉·鲍德温",
+      "name_en": "Matthias William Baldwin",
+      "type": "person",
+      "sub_type": "engineer",
+      "aliases": [
+        "Matthias William Baldwin",
+        "马蒂亚斯·威廉·鲍德温"
+      ],
+      "location": "美国",
+      "description_zh": "美国机车制造业的代表人物。他为查尔斯·威尔逊·皮尔博物馆制造微型机车时压上全部身家，随后创办了一家制造真正机车的成功企业。快速发展的轨道交通为鲍德温机车制造公司等企业提供了现成市场。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1795—1866"
+        },
+        {
+          "field": "身份",
+          "value": "机车制造商"
+        },
+        {
+          "field": "企业",
+          "value": "鲍德温机车制造公司"
+        }
+      ],
+      "context": "第8章“北美殖民地和美国”一节把鲍德温列为美国机车制造业的翘楚。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、行业地位、创业经过与公司市场，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "身份",
+          "span": "L653",
+          "quote": "马蒂亚斯·威廉·鲍德温（Matthias William Baldwin, 1795—1866年）是美国机车制造业的翘楚，他看到了新技术中蕴含的机遇。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "创业",
+          "span": "L653",
+          "quote": "在为查尔斯·威尔逊·皮尔（Charles Wilson Peale）博物馆制造一种微型机车的订单上，他压上了全部身家，并最终创办了一家制造真正机车的成功企业。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "市场",
+          "span": "L653",
+          "quote": "快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂和位于新罕布什尔州（New Hampshire）曼彻斯特（Manchester）的阿莫斯克亚格（Amoskeag）机车制造厂等其他公司提供了现成的市场。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "darius-wells",
+      "title_zh": "达利斯·威尔斯",
+      "name_en": "Darius Wells",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": [
+        "Darius Wells",
+        "达利斯·威尔斯"
+      ],
+      "location": "纽约",
+      "description_zh": "美国活字雕刻师、木刻活字制造商。1828年出版历史上已知的第一份木刻活字目录。他发明的侧边剉铣机与威廉·莱文沃斯1834年引入的比例画图仪结合后，人们可以制造规格统一的字母活字并较快生产。他在目录中称木刻活字比金属活字更廉价、更耐久、更精准。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1800—1875"
+        },
+        {
+          "field": "身份",
+          "value": "活字雕刻师、木刻活字制造商"
+        },
+        {
+          "field": "1828",
+          "value": "出版已知第一份木刻活字目录"
+        },
+        {
+          "field": "发明",
+          "value": "侧边剉铣机"
+        }
+      ],
+      "context": "第8章“传单、海报与木制活字”一节以威尔斯说明美国木刻活字的量产。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、职业身份、1828年目录、侧边剉铣机与莱文沃斯比例画图仪的结合，以及木刻活字的优点，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "身份",
+          "span": "L692",
+          "quote": "Wells, 1800—1875 年）将自己视为活字雕刻师，于 1828 年出版了历史上已知的第一份木刻活字目录。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "技术",
+          "span": "L692",
+          "quote": "他最初自行雕刻活字，但当他发明的侧边剉铣机与威廉·莱文沃斯（William Leavenworth, 1799—1860 年）1834 年引入的比例画图仪相结合后，人们可以制造规格统一的字母活字并以较快速度进行生产。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "评价",
+          "span": "L692",
+          "quote": "在他的活字目录中，威尔斯列举了木刻活字较金属活字的优点：更廉价、更耐久、更为精准。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "waverly",
+      "title_zh": "《威弗利》",
+      "name_en": "Waverly",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Waverly",
+        "威弗利",
+        "沃特·斯科特爵士的历史小说《威弗利》"
+      ],
+      "location": "英国",
+      "description_zh": "沃特·斯科特爵士的历史小说，来源将其视为18世纪哥特式风格兴起的源头。哥特式家具借鉴高耸的哥特式教堂装饰，却被不恰当地用于椅子、桌子和其他家具。来源以此说明历史元素被杂糅进家具设计。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "沃特·斯科特爵士"
+        },
+        {
+          "field": "体裁",
+          "value": "历史小说"
+        },
+        {
+          "field": "影响",
+          "value": "哥特式风格兴起"
+        }
+      ],
+      "context": "第8章“起源于英国”一节在家具风格段落中以《威弗利》解释哥特式风格的来源。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出作者、体裁及其与哥特式家具风格的关系，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "作者与影响",
+          "span": "L61",
+          "quote": "哥特式风格的兴起源于沃特·斯科特爵士的历史小说《威弗利》（Waverly）。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ch08",
+          "field": "风格特征",
+          "span": "L61",
+          "quote": "哥特式家具大都借鉴了高耸的哥特式教堂的装饰设计，然而这种风格被不恰当地应用到了椅子、桌子和其他家具的装饰中。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "ch08",
+          "field": "设计影响",
+          "span": "L61",
+          "quote": "除了亚当兄弟严格遵循古典形式和元素之外，历史对于家居设计的主要影响在于风格混杂家具产品的出现，其中包含历史渊源的设计元素常被杂糅拼接在一起。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "marc-seguin",
+      "title_zh": "马克·赛甘",
+      "name_en": "Marc Seguin",
+      "type": "person",
+      "sub_type": "engineer",
+      "aliases": [
+        "Marc Seguin",
+        "Marc Seguin Sr.",
+        "马克·赛甘"
+      ],
+      "location": "法国",
+      "description_zh": "法国工程师，以悬索桥发明者身份见于来源。他设计了一种比英国人用于火车头的锅炉效率更高的锅炉，乔治·史蒂芬孙将其用于“火箭号”并赢得1829年利物浦－曼彻斯特铁路竞争。1824—1833年，赛甘与兄弟卡米尔共同负责建造圣埃蒂安到里昂的法国第一条铁路。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1786—1875"
+        },
+        {
+          "field": "身份",
+          "value": "工程师、悬索桥发明者"
+        },
+        {
+          "field": "技术贡献",
+          "value": "高效锅炉"
+        },
+        {
+          "field": "铁路",
+          "value": "1824—1833年建造圣埃蒂安—里昂铁路"
+        }
+      ],
+      "context": "第8章“法国”一节把赛甘列为大革命后法国热衷发明创造的工程师之一。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、悬索桥发明者身份、锅炉效率、史蒂芬孙采用及其铁路建设经历，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "身份",
+          "span": "L525",
+          "quote": "1804年，拿破仑·波拿巴加冕为拿破仑一世，帝国统治时期从1804年延续至1815年。在其统治末期，另一位发明了悬索桥的工程师马克·赛甘（Marc Seguin Sr., 1786—1875年）设计了一种比英国人用在火车头上效率更高的锅炉。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "技术应用",
+          "span": "L525",
+          "quote": "乔治·史蒂芬孙将其用到了自己的“火箭号”火车头上，并赢得了1829年“利物浦－曼彻斯特”铁路线的竞争。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "铁路建设",
+          "span": "L525",
+          "quote": "赛甘和其兄弟卡米尔（Camille）在1824年到1833年间共同负责建造了从圣埃蒂安（Saint-Étienne）到里昂（Lyon）的法国第一条铁路。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "person/george-stephenson",
+          "note": "来源称史蒂芬孙把赛甘设计的高效锅炉用于“火箭号”"
+        }
+      ]
+    },
+    {
+      "slug": "russian-samovar",
+      "title_zh": "俄式茶壶",
+      "name_en": "Russian Samovar",
+      "type": "work",
+      "sub_type": "metalwork",
+      "aliases": [
+        "俄式茶壶",
+        "黄铜俄式茶壶",
+        "Russian Samovar",
+        "samovar"
+      ],
+      "location": "俄罗斯",
+      "description_zh": "一种进入大众市场的黄铜金属茶壶，底部有水龙头，中部金属管填满炭火或其他材料以加热容器内的水。伊万·费奥多罗维奇·利西岑与兄弟纳扎尔在父亲黄铜厂学艺，是俄罗斯记载最早的俄式茶壶制造商，但并非发明者。他们1788年开设工厂，其他工厂随之模仿；多数茶壶面向大众，也有工匠为贵族制作银质或珐琅装饰茶壶。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "材质",
+          "value": "黄铜"
+        },
+        {
+          "field": "结构",
+          "value": "底部水龙头、中部金属管填炭火"
+        },
+        {
+          "field": "最早制造商",
+          "value": "利西岑兄弟"
+        },
+        {
+          "field": "1788",
+          "value": "利西岑兄弟开设茶壶工厂"
+        }
+      ],
+      "context": "第8章“俄罗斯”一节把俄式茶壶作为进入大众市场的产品，并叙述利西岑兄弟的生产。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出器物的材质、结构、加热方式、最早制造商、1788年工厂及不同市场层级的产品，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "结构",
+          "span": "L599",
+          "quote": "底部有水龙头，并且在中间装金属管填满炭火或其他材料来加热容器内的水（图8.19）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "最早制造商",
+          "span": "L599",
+          "quote": "伊万·费奥多罗维奇·利西岑（Ivan Fyodorovich Lisitsyn，生卒年不详）和他的兄弟纳扎尔·费奥多罗维奇（Nazar Fyodorovich，生卒年不详）曾在其父的黄铜厂中学习金属加工技艺，是俄罗斯记载最早的俄式茶壶制造商，而他们并不是这一器物的发明者。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "生产",
+          "span": "L599",
+          "quote": "他们在1788年开设了一家工厂生产面向市场销售的俄式茶壶，其他工厂随之跟风模仿。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "市场分层",
+          "span": "L599",
+          "quote": "大多数茶壶是为大众生产的，但也有一些工匠为贵族市场生产了使用银等贵金属和包裹多彩珐琅的茶壶。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "cabinet-maker-and-upholsterers-guide",
+      "title_zh": "《木匠与家具商指南》",
+      "name_en": "The Cabinet-Maker and Upholsterer's Guide",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": [
+        "The Cabinet-Maker and Upholsterer's Guide",
+        "木匠与家具商指南",
+        "《木匠与家具商指南》"
+      ],
+      "location": "英国",
+      "description_zh": "乔治·赫波怀特1788年出版的家具产品图册，是18世纪家具制造商广为使用的产品册之一。来源把它与谢拉顿1793—1794年的四卷《木匠与家具商绘图册》并列为推广新古典主义风格的出版物。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "出版",
+          "value": "1788年"
+        },
+        {
+          "field": "作者",
+          "value": "乔治·赫波怀特（George Hepplewhite）"
+        },
+        {
+          "field": "类型",
+          "value": "家具产品图册"
+        },
+        {
+          "field": "风格",
+          "value": "新古典主义"
+        }
+      ],
+      "context": "第8章“起源于英国”一节在家具制造商产品册段落中介绍《木匠与家具商指南》。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出出版年份、作者、产品册性质及其推广新古典主义风格的作用，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch08",
+          "field": "出版",
+          "span": "L69",
+          "quote": "18世纪家具制造商的另一广为使用的产品册是赫波怀特（约1727—1786年）1788年出版的《木匠与家具商指南》（The Cabinet-Maker and Upholsterer's Guide）",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "风格",
+          "span": "L69",
+          "quote": "18世纪60年代以来，齐本德尔与乔治·赫波怀特（George Hepplewhite）以及其他家具制造商所做的相同，他们都将采用罗伯特·亚当的新古典风格作为特色。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch08",
+          "field": "影响",
+          "span": "L69",
+          "quote": "这两本书都推广了新古典主义风格。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "pedro-ocharte",
+      "title_zh": "佩德罗·欧恰特",
+      "name_en": "Pedro Ocharte",
+      "type": "person",
+      "sub_type": "publisher",
+      "aliases": [
+        "Pedro Ocharte",
+        "佩德罗·欧恰特"
+      ],
+      "location": "墨西哥",
+      "description_zh": "与胡安·帕布洛有关的第二位印刷商，也是帕布洛的女婿，1549年前后从法国来到墨西哥。1563—1592年间，他出版了一系列宗教和世俗书籍。他去世后，儿子梅尔吉奥继承了其在墨西哥的出版事业。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "生年不详—1592"
+        },
+        {
+          "field": "身份",
+          "value": "印刷商、出版商"
+        },
+        {
+          "field": "来墨",
+          "value": "1549年前后从法国来到墨西哥"
+        },
+        {
+          "field": "出版活动",
+          "value": "1563—1592年出版宗教和世俗书籍"
+        }
+      ],
+      "context": "第7章“美洲的印刷业”一节把欧恰特列为与胡安·帕布洛有关的第二位印刷商。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其与帕布洛的亲属关系、来墨时间、出版年限与出版物类型、子嗣继承，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "身份",
+          "span": "L143",
+          "quote": "与胡安·帕布洛有关的第二个印刷商是他的女婿佩德罗·欧恰特（Pedro Ocharte，生年不详—1592 年），他在 1549 年前后从法国来到墨西哥。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "出版活动",
+          "span": "L143",
+          "quote": "在 1563—1592 年间，欧恰特出版了一系列宗教和世俗书籍。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "继承",
+          "span": "L143",
+          "quote": "在欧恰特去世之后，他的儿子梅尔吉奥（Melchoir, 1571—约 1616 年）继承了他在墨西哥的出版事业。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "antonio-de-espinosa",
+      "title_zh": "安东尼奥·德·埃斯皮诺萨",
+      "name_en": "Antonio de Espinosa",
+      "type": "person",
+      "sub_type": "publisher",
+      "aliases": [
+        "Antonio de Espinosa",
+        "安东尼奥·德·埃斯皮诺萨"
+      ],
+      "location": "塞维利亚/墨西哥",
+      "description_zh": "来自塞维利亚的铸字工，被称为墨西哥真正制造铅字的第一人。他为胡安·帕布洛设计新字样，提升其第一批出版物的质量，后开设自己的出版社。1571年莫利纳《西墨双语词典》中，他以罗马字体处理标题首字母，正文插图周围使用圆润的哥特字体。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "籍贯",
+          "value": "塞维利亚"
+        },
+        {
+          "field": "身份",
+          "value": "铸字工"
+        },
+        {
+          "field": "成就",
+          "value": "墨西哥第一位真正制造铅字者"
+        },
+        {
+          "field": "1571",
+          "value": "莫利纳《西墨双语词典》的字体处理"
+        }
+      ],
+      "context": "第7章“美洲的印刷业”一节把埃斯皮诺萨列为墨西哥铅字制造的开创者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其籍贯、职业、在墨西哥的铅字制造首创、为帕布洛设计字样、自营出版社及莫利纳词典的字体处理，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "身份",
+          "span": "L143",
+          "quote": "墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa, 生年不详—1630 年）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "与帕布洛",
+          "span": "L143",
+          "quote": "他为胡安·帕布洛设计了新的字样，帮助他提高了第一批出版物的质量。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "自营出版社",
+          "span": "L143",
+          "quote": "埃斯皮诺萨最终开始了自己的出版社生意，在出版物设计和发行量方面都超过了之前供职的公司。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "字体处理",
+          "span": "L143",
+          "quote": "期间值得一提的是阿隆索·德·莫利纳（Alonso de Molina）1571 年的《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano），埃斯皮诺萨在处理书中标题首字母时使用了罗马字体，在围绕插图的正文中使用了圆润的哥特字体。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "benjamin-harris",
+      "title_zh": "本杰明·哈里斯",
+      "name_en": "Benjamin Harris",
+      "type": "person",
+      "sub_type": "publisher",
+      "aliases": [
+        "Benjamin Harris",
+        "本杰明·哈里斯"
+      ],
+      "location": "北美殖民地",
+      "description_zh": "印刷商，1690年发行北美殖民地首份报纸《国内外公共事件报》。报纸从早先的单张活页扩展到四页，并留出末页空白供读者发表意见。因无出版许可证，报纸出版一期即遭英国当局查封，哈里斯被关进监狱。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1673—1716"
+        },
+        {
+          "field": "身份",
+          "value": "印刷商"
+        },
+        {
+          "field": "1690",
+          "value": "发行殖民地首份报纸"
+        },
+        {
+          "field": "结局",
+          "value": "一期后报纸被查封、本人入狱"
+        }
+      ],
+      "context": "第7章“美国殖民地的书籍与报纸”一节以哈里斯说明殖民地新闻出版业的开端。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、1690年首份殖民地报纸、版面扩展与末页留白、查封与入狱，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "发行",
+          "span": "L249",
+          "quote": "本杰明·哈里斯（Benjamin Harris, 1673—1716年）于1690年发行了殖民地首份报纸《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "版面",
+          "span": "L249",
+          "quote": "报纸在早先的活页单张格式的基础上扩展到四页，留出最后一张空白页供读者发表意见。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "结局",
+          "span": "L249",
+          "quote": "因为没有出版许可证，报纸出版了一期之后就遭英国当局查封，哈里斯也被关进了监狱。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "author_of",
+          "target": "publication/publick-occurrences",
+          "note": "来源称哈里斯于1690年发行《国内外公共事件报》"
+        }
+      ]
+    },
+    {
+      "slug": "honami-koetsu",
+      "title_zh": "本阿弥光悦",
+      "name_en": "Hon'ami Koetsu",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Hon'ami Koetsu",
+        "本阿弥光悦",
+        "本阿弥光悦（Hon’ami Koetsu）"
+      ],
+      "location": "日本",
+      "description_zh": "日本书法家、茶道陶艺创始人和漆器制作师。他与角仓素庵合作出版书籍，书籍以京都左贺区命名。来源推测他以书法技艺制作印刷雕版并负责艺术指导；其书籍多用日语、面向小众鉴赏家，如《伊势物语》。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1558—1637"
+        },
+        {
+          "field": "身份",
+          "value": "书法家、茶道陶艺创始人、漆器制作师"
+        },
+        {
+          "field": "合作者",
+          "value": "角仓素庵"
+        },
+        {
+          "field": "出版地",
+          "value": "京都左贺区（Saga）"
+        }
+      ],
+      "context": "第7章“印刷与书法”一节把本阿弥光悦与角仓素庵并列为日本个人活字印刷的主要贡献者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、书法与工艺身份、与角仓素庵的合作、书籍命名、雕版与艺术指导及读者定位，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "身份",
+          "span": "L452",
+          "quote": "本阿弥光悦是一位著名的书法家、茶道陶艺的创始人和漆器制作师；角仓素庵是来自商业圈的一位知识分子。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "出版",
+          "span": "L452",
+          "quote": "他们的书籍根据印刷所在地命名，即京都的左贺区（Saga）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "技艺",
+          "span": "L452",
+          "quote": "本阿弥光悦很可能是以书法技艺制作印刷雕版，并负责书籍的艺术指导。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ch07",
+          "field": "读者与语言",
+          "span": "L452",
+          "quote": "大部分书籍使用了日语而非中文，内容主要是为小众的鉴赏家欣赏的文学作品，如《伊势物语》（Ise monogatari，图7.19）。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "publication/ise-monogatari",
+          "note": "来源称本阿弥光悦很可能以书法技艺制作印刷雕版并负责书籍艺术指导"
+        }
+      ]
+    },
+    {
+      "slug": "publick-occurrences",
+      "title_zh": "《国内外公共事件报》",
+      "name_en": "Publick Occurrences Both Foreign and Domestik",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Publick Occurrences Both Foreign and Domestik",
+        "国内外公共事件报",
+        "《国内外公共事件报》"
+      ],
+      "location": "北美殖民地",
+      "description_zh": "1690年由本杰明·哈里斯在北美殖民地发行的首份报纸。它把早先的活页单张扩展为四页，并留出末页空白供读者发表意见。因无出版许可证，报纸仅出版一期便被英国当局查封。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创刊",
+          "value": "1690年"
+        },
+        {
+          "field": "创办者",
+          "value": "本杰明·哈里斯"
+        },
+        {
+          "field": "版面",
+          "value": "四页，末页留白供读者发表意见"
+        },
+        {
+          "field": "命运",
+          "value": "出版一期后遭查封"
+        }
+      ],
+      "context": "第7章“美国殖民地的书籍与报纸”一节把该报列为殖民地首份报纸。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出创刊年、创办者、版面结构与仅出一期即被查封的命运，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "创刊",
+          "span": "L249",
+          "quote": "本杰明·哈里斯（Benjamin Harris, 1673—1716年）于1690年发行了殖民地首份报纸《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "版面",
+          "span": "L249",
+          "quote": "报纸在早先的活页单张格式的基础上扩展到四页，留出最后一张空白页供读者发表意见。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "命运",
+          "span": "L249",
+          "quote": "因为没有出版许可证，报纸出版了一期之后就遭英国当局查封，哈里斯也被关进了监狱。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/benjamin-harris",
+          "note": "来源称哈里斯于1690年发行该报"
+        }
+      ]
+    },
+    {
+      "slug": "ise-monogatari",
+      "title_zh": "《伊势物语》",
+      "name_en": "Ise Monogatari",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Ise monogatari",
+        "伊势物语",
+        "《伊势物语》"
+      ],
+      "location": "日本",
+      "description_zh": "日本古典文学作品，1608年由本阿弥光悦、角仓素庵刊行。来源把它视为活字印刷能够制作高水平美学作品的例证，并指出按不同书法风格刻字并不容易。其书籍多用日语而非中文，内容面向小众鉴赏家。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "刊行",
+          "value": "1608年"
+        },
+        {
+          "field": "刊行者",
+          "value": "本阿弥光悦、角仓素庵"
+        },
+        {
+          "field": "语言",
+          "value": "日语"
+        },
+        {
+          "field": "读者",
+          "value": "小众鉴赏家"
+        }
+      ],
+      "context": "第7章“印刷与书法”一节以《伊势物语》说明日本活字印刷的美学水平。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出刊行年份、刊行者、语言与读者定位，并以它为例评价活字印刷的美学水平，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "刊行",
+          "span": "L463",
+          "quote": "图7.19：本阿弥光悦、角仓素庵，《伊势物语》，1608年。",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "语言与读者",
+          "span": "L452",
+          "quote": "大部分书籍使用了日语而非中文，内容主要是为小众的鉴赏家欣赏的文学作品，如《伊势物语》（Ise monogatari，图7.19）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "印刷评价",
+          "span": "L454",
+          "quote": "《伊势物语》是活字印刷可以制作出高水平美学作品的例证，而根据不同的书法风格刻字确实不易。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/honami-koetsu",
+          "note": "来源称本阿弥光悦很可能以书法技艺制作印刷雕版并负责书籍艺术指导"
+        }
+      ]
+    },
+    {
+      "slug": "plains-indians",
+      "title_zh": "平原印第安文化",
+      "name_en": "Plains Indians",
+      "type": "culture",
+      "sub_type": "tradition",
+      "aliases": [
+        "Plains Indians",
+        "平原印第安人",
+        "平原印第安文化"
+      ],
+      "location": "北美",
+      "description_zh": "北美平原的游牧印第安人群体，以轻便可携带的圆锥形帐篷适应迁徙生活。帐篷以三四根长杆为骨架，外覆防水兽皮，顶部开口利于排烟，迁徙时可折叠用马匹运输。帐篷在平原部落中属于妇女的财产和活计，其设计体现先进的材料与结构知识。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "居所",
+          "value": "圆锥形帐篷"
+        },
+        {
+          "field": "结构",
+          "value": "三四根长杆骨架、外覆防水兽皮"
+        },
+        {
+          "field": "运输",
+          "value": "迁徙时折叠用马匹运输"
+        },
+        {
+          "field": "归属",
+          "value": "帐篷是妇女的财产和活计"
+        }
+      ],
+      "context": "第7章“第一代美国人”一节以平原印第安人的圆锥形帐篷说明其材料与结构知识。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出游牧生活方式、帐篷结构、排烟与运输方式、妇女的财产归属及其材料知识，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "居所",
+          "span": "L159",
+          "quote": "游牧的平原（Plains）印第安人发明了一种轻便可携带以供居住的圆锥形帐篷（图7.08）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "结构",
+          "span": "L159",
+          "quote": "帐篷由三四根长杆组成骨架，再用一些杆子搭好，外面蒙上防水的兽皮，可用来抵御草原上的风沙雨水。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "运输",
+          "span": "L159",
+          "quote": "在迁徙时，帐篷可以折叠起来用马匹运输。如此一来，帐篷也为运输其他用品提供了载体。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "归属",
+          "span": "L161",
+          "quote": "圆锥形帐篷在平原部落中是妇女的财产和活计。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "william-and-mary-style",
+      "title_zh": "威廉-玛丽风格",
+      "name_en": "William and Mary Style",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": [
+        "William and Mary style",
+        "威廉-玛丽风格",
+        "威廉－玛丽风格"
+      ],
+      "location": "北美殖民地/英国",
+      "description_zh": "1700年由新任皇家总督引入北美殖民地的巴洛克家具风格。它受意大利和荷兰风格影响，遵循英国家具工匠格利特·杰森的设计思想，代表富裕殖民者与英国皇室的品位。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "传入",
+          "value": "1700年"
+        },
+        {
+          "field": "风格来源",
+          "value": "巴洛克风格"
+        },
+        {
+          "field": "影响",
+          "value": "意大利和荷兰风格"
+        },
+        {
+          "field": "代表人物",
+          "value": "格利特·杰森（Gerrit Jensen）"
+        }
+      ],
+      "context": "第7章“英国殖民者的到来”一节把威廉-玛丽风格列为殖民地引入的巴洛克家具风格。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出传入年份、巴洛克来源、意大利与荷兰影响、格利特·杰森的设计思想及其阶层品位，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "传入",
+          "span": "L200",
+          "quote": "1700年，新任皇家总督向殖民地引进了装饰华丽堂皇的巴洛克风格家具。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "风格",
+          "span": "L200",
+          "quote": "在精巧的意大利和荷兰风格影响下，这种“威廉-玛丽”（William and Mary）风格遵循了英国家具工匠格利特·杰森（Gerrit Jensen, 1680—1715年）的设计思想，代表了富裕的殖民者和英国皇室的品位（图7.09）。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "korean-printing-office",
+      "title_zh": "朝鲜印刷处",
+      "name_en": "Korean Printing Office",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Printing Office",
+        "朝鲜印刷处"
+      ],
+      "location": "朝鲜",
+      "description_zh": "1392年朝鲜国王设立的官方印刷机构，专门制作活字和印刷图书。来源指出朝鲜活字印刷早于德国，标志着排版印刷术源于东亚；但在活字技术出现后，一些朝鲜印刷匠仍继续使用木制活字。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设立",
+          "value": "1392年"
+        },
+        {
+          "field": "职能",
+          "value": "制作活字、印刷图书"
+        },
+        {
+          "field": "意义",
+          "value": "朝鲜活字印刷早于德国"
+        }
+      ],
+      "context": "第7章“朝鲜”一节把印刷处列为朝鲜国王设立的官方活字制作与印刷机构。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出设立年份、官方职能、活字印刷早于德国的判断及木制活字的继续使用，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "设立",
+          "span": "L482",
+          "quote": "1392年，朝鲜国王设立印刷处(Printing Office)，专门制作活字和印刷图书。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "意义",
+          "span": "L482",
+          "quote": "朝鲜的活字印刷早于德国，这标志着排版印刷术源于东亚。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ch07",
+          "field": "木制活字",
+          "span": "L482",
+          "quote": "然而，在出现了排版印刷技术之后，一些朝鲜印刷匠继续使用着木制活字进行印刷。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "atakebune",
+      "title_zh": "安宅船",
+      "name_en": "Atakebune",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": [
+        "Atakebune",
+        "安宅船",
+        "tekkosen",
+        "大铁甲船"
+      ],
+      "location": "日本",
+      "description_zh": "日本战国时代最大的近海战船。1576年织田信长下令建造六艘铁甲安宅船，被称为历史上第一艘铁甲战船；装备火炮和大口径步枪后击败敌方木质船。因吨位巨大，它们更像漂浮的堡垒，不能靠帆驱动，只能依靠划桨手。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时代",
+          "value": "日本战国时代"
+        },
+        {
+          "field": "1576",
+          "value": "织田信长下令建造六艘铁甲安宅船"
+        },
+        {
+          "field": "动力",
+          "value": "划桨"
+        },
+        {
+          "field": "别称",
+          "value": "tekkosen（大铁甲船）"
+        }
+      ],
+      "context": "第7章“日本：镰仓时代到江户时代早期”一节以安宅船说明战国时代近海海军的最大战船。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出船型地位、1576年铁甲船建造、武器配置、别称与划桨动力，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch07",
+          "field": "船型",
+          "span": "L418",
+          "quote": "每一位将军都拥有几百艘船只，其中最大的船只叫作“安宅船”（Atakebune）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "铁甲船",
+          "span": "L418",
+          "quote": "1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "作战",
+          "span": "L418",
+          "quote": "装备上火炮和大口径步枪之后，织田信长的战船击败了敌方的木质船。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch07",
+          "field": "动力",
+          "span": "L418",
+          "quote": "由于它们巨大的吨位，这些船在日本被称作“tekkosen（大铁甲船）”，相比战船来说，它们更像是漂浮的堡垒。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ch07",
+          "field": "动力",
+          "span": "L418",
+          "quote": "这样的庞然大物已经不能靠帆驱动，只能依靠划桨手提供动力。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/oda-nobunaga",
+          "note": "1576年织田信长下令建造六艘铁甲安宅船"
+        }
+      ]
+    }
+  ]
+}

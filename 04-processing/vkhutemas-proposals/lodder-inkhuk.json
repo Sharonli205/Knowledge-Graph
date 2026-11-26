@@ -1,0 +1,966 @@
+{
+  "batch": "lodder-inkhuk",
+  "source_ids": ["lodder-russian-constructivism-1983-ch02"],
+  "items": [
+    {
+      "slug": "general-working-group-of-objective-analysis",
+      "title_zh": "客观分析总工人小组",
+      "name_en": "General Working Group of Objective Analysis",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": ["Obshchaya rabochaya gruppa ob'ektivnogo analiza", "总目标分析工人小组"],
+      "location": "苏联",
+      "description_zh": "1920年11月23日在 INKhUK 内首次开会的分析小组，纲领由巴巴切夫制定，主张分析已完成作品中客观的形式要素，而非创作心理或审美感知心理，并在实验室工作中讨论“构图与构成”。",
+      "description_en": "A working group within INKhUK whose first meeting was held on 23 November 1920; its programme was worked out by Babichev and it analysed the objective elements of the finished work of art rather than the psychology of creation or perception.",
+      "body": [
+        {"field": "首次会议", "value": "1920-11-23"},
+        {"field": "隶属", "value": "INKhUK"},
+        {"field": "纲领制定者", "value": "巴巴切夫"}
+      ],
+      "context": "本来源用该小组说明 INKhUK 从康定斯基的心理主义转向客观分析，并由此产生构图—构成之辩。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其首次会议、纲领制定者、分析对象与实验室任务均有实质陈述，且为理解 INKhUK 转向不可替代的组织端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "首次会议", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "which held its first meeting on 23 November 1920", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "纲领", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "The group's programme had been worked out by Babichev", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "分析对象", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "The task of the group is the theoretical analysis of the basic elements of a work of art.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "实验室任务", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "all members were presented with work on the theme 'composition and construction'", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/inkhuk", "note": "来源称该小组是 INKhUK 内部的组织，首次会议于 1920 年 11 月 23 日举行。"},
+        {"predicate": "has_member", "target": "person/aleksandr-babichev", "note": "来源称小组纲领由巴巴切夫制定。"}
+      ]
+    },
+    {
+      "slug": "first-working-group-of-constructivists",
+      "title_zh": "构成主义第一工人小组",
+      "name_en": "First Working Group of Constructivists",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": ["Pervaya rabochaya gruppa konstruktivistov", "构成主义第一小组"],
+      "location": "苏联",
+      "description_zh": "1921年在 INKhUK 内成立的构成主义小组：核心于1920年12月13日由甘、斯捷潘诺娃、罗德琴科组成，正式成立于1921年3月18日，后又加入斯坦伯格兄弟、梅杜涅茨基与约甘松。以科学共产主义和历史唯物主义为唯一意识形态基础，提出 tectonics、construction、faktura 三要素。",
+      "description_en": "The Constructivist group formed within INKhUK: its nucleus of Gan, Stepanova and Rodchenko dates from 13 December 1920, with official establishment on 18 March 1921 and the later addition of the Stenberg brothers, Medunetskii and Ioganson. Its only ideological foundation was scientific communism based on historical materialism.",
+      "body": [
+        {"field": "核心成立", "value": "1920-12-13"},
+        {"field": "正式成立", "value": "1921-03-18"},
+        {"field": "核心成员", "value": "甘、斯捷潘诺娃、罗德琴科"},
+        {"field": "扩增成员", "value": "斯坦伯格兄弟、梅杜涅茨基、约甘松"},
+        {"field": "意识形态基础", "value": "以历史唯物主义为基础的科学共产主义"}
+      ],
+      "context": "本来源把该小组视为 INKhUK 内构成主义美学形成与组织化的关键，并详述其纲领与三要素。",
+      "controversy": "来源指出小组核心成立日期（1920-12-13，据1922年报告）与正式成立日期（1921-03-18，据存世文件）存在差异，现有文献难以调和。",
+      "admission": {"role": "subject", "reason": "来源对其成立日期、成员、意识形态基础与理论纲领有大量实质陈述，是本章的核心机构端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "核心成立", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "the nucleus of the group was set up on 13 December 1920 and consisted solely of Aleksei Gan, Varvara Stepanova and Aleksandr Rodchenko", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "正式成立", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "surviving documents suggest the date of 18 March 1921 for the official establishment of the group", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "成员", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "which by then also included the Stenberg brothers, Konstantin Medunetskii and Karl Ioganson", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "意识形态基础", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "the Constructivists' only ideological foundation was ‘scientific communism, based on the theory of historical materialism'", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "三要素", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "The tectonic (tektonika) was defined as emerging from the ideological tenets of communism", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/inkhuk", "note": "来源称小组于1921年3月在 INKhUK 内正式成立。"},
+        {"predicate": "founded_by", "target": "person/alexei-gan", "note": "来源称小组由甘、斯捷潘诺娃与罗德琴科组织成立。"},
+        {"predicate": "founded_by", "target": "person/alexander-rodchenko", "note": "来源称小组由甘、斯捷潘诺娃与罗德琴科组织成立。"},
+        {"predicate": "founded_by", "target": "person/varvara-stepanova", "note": "来源称小组由甘、斯捷潘诺娃与罗德琴科组织成立。"},
+        {"predicate": "has_member", "target": "person/karl-ioganson", "note": "来源称正式成立时小组已包括约甘松。"},
+        {"predicate": "has_member", "target": "person/konstantin-medunetskii", "note": "来源称正式成立时小组已包括梅杜涅茨基。"},
+        {"predicate": "has_member", "target": "person/georgii-stenberg", "note": "来源称正式成立时小组已包括斯坦伯格兄弟。"},
+        {"predicate": "has_member", "target": "person/vladimir-stenberg", "note": "来源称正式成立时小组已包括斯坦伯格兄弟。"}
+      ]
+    },
+    {
+      "slug": "working-group-of-architects",
+      "title_zh": "建筑师工人小组",
+      "name_en": "Working Group of Architects",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": ["建筑师小组"],
+      "location": "苏联",
+      "description_zh": "1921年3月26日由拉多夫斯基与克林斯基在 INKhUK 内组成的建筑师小组，是客观分析总工人小组分化后的分组之一。",
+      "description_en": "A group of architects formed on 26 March 1921 within INKhUK by Ladovskii and Krinskii, one of the groups into which the Group of Objective Analysis divided.",
+      "body": [
+        {"field": "成立", "value": "1921-03-26"},
+        {"field": "成员", "value": "拉多夫斯基、克林斯基"}
+      ],
+      "context": "本来源在叙述 INKhUK 内部分化时列出该组。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出其成立日期与成员，是 INKhUK 内部分化关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "成立", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the Working Group of Architects (Ladovskii and Krinskii) set up on 26 March", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "分化背景", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the Group of Objective Analysis divided into different groups", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/inkhuk", "note": "来源称该组是 INKhUK 内客观分析小组分化出的建筑师分组。"},
+        {"predicate": "has_member", "target": "person/nikolai-ladovsky", "note": "来源称该组由拉多夫斯基与克林斯基组成。"}
+      ]
+    },
+    {
+      "slug": "working-group-of-objectivists",
+      "title_zh": "客观主义者工人小组",
+      "name_en": "Working Group of Objectivists",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": ["客观主义者小组"],
+      "location": "苏联",
+      "description_zh": "1921年4月15日首次开会的 INKhUK 内部分组，成员包括德列文、乌达尔佐娃、波波娃与韦斯宁。",
+      "description_en": "An internal INKhUK group whose first session was held on 15 April 1921, comprising Drevin, Udal'tsova, Popova and Vesnin.",
+      "body": [
+        {"field": "首次会议", "value": "1921-04-15"},
+        {"field": "成员", "value": "德列文、乌达尔佐娃、波波娃、韦斯宁"}
+      ],
+      "context": "本来源在叙述 INKhUK 内部分化时列出该组，并说明波波娃未加入构成主义第一小组而进入此组。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出其首次会议日期与成员，是波波娃组织归属关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "首次会议", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the Working Group of Objectivists (Drevin, Udal'tsova, Popova and Vesnin) which held its first session on 15 April", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "分化背景", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the Group of Objective Analysis divided into different groups", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/inkhuk", "note": "来源称该组是 INKhUK 内客观分析小组分化出的分组。"},
+        {"predicate": "has_member", "target": "person/liubov-popova", "note": "来源称波波娃属于该组。"}
+      ]
+    },
+    {
+      "slug": "academy-of-artistic-sciences",
+      "title_zh": "艺术科学院",
+      "name_en": "Academy of Artistic Sciences",
+      "type": "institution",
+      "sub_type": "academy",
+      "aliases": ["Academy of Artistic Sciences"],
+      "location": "苏联",
+      "description_zh": "1922年1月1日 INKhUK 正式隶属的科学院机构。",
+      "description_en": "The academy to which INKhUK became officially affiliated on 1 January 1922.",
+      "body": [
+        {"field": "INKhUK 隶属", "value": "1922-01-01"}
+      ],
+      "context": "本来源以此说明 INKhUK 在1922年初的组织归属变化。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源明确给出 INKhUK 于1922年1月1日正式隶属该科学院，构成机构沿革关系的一端。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "INKhUK 隶属", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "By 1 January 1922 when the Institute became officially affiliated to the Academy of Artistic Sciences", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "has_part", "target": "institution/inkhuk", "note": "来源称 INKhUK 于1922年1月1日正式隶属该科学院。"}
+      ]
+    },
+    {
+      "slug": "new-lessner-factory-production-laboratory",
+      "title_zh": "新莱斯纳工厂生产实验室",
+      "name_en": "New Lessner Factory Production Laboratory",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["proizvodstvennaya laboratoriya", "Novyi Lessner"],
+      "location": "彼得格勒",
+      "description_zh": "阿尔瓦托夫与塔特林在彼得格勒新莱斯纳工厂设立的生产实验室。",
+      "description_en": "A production laboratory set up by Arvatov and Tatlin at the New Lessner Factory in Petrograd.",
+      "body": [
+        {"field": "设立者", "value": "阿尔瓦托夫、塔特林"},
+        {"field": "地点", "value": "彼得格勒新莱斯纳工厂"}
+      ],
+      "context": "本来源用它说明 INKhUK 成员把生产艺术理论付诸工厂实践的一种尝试。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源明确给出其设立者、名称与地点，是生产艺术实践关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "设立", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Arvatov and Tatlin set up a production laboratory (proizvodstvennaya laboratoriya) at the,New Lessner (Novyi Lessner) Factory in Petrograd.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/boris-arvatov", "note": "来源称该生产实验室由阿尔瓦托夫与塔特林设立。"},
+        {"predicate": "founded_by", "target": "person/vladimir-tatlin", "note": "来源称该生产实验室由阿尔瓦托夫与塔特林设立。"}
+      ]
+    },
+    {
+      "slug": "proletkult",
+      "title_zh": "无产阶级文化协会",
+      "name_en": "Proletkul't",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Proletkul't", "无产阶级文化组织"],
+      "location": "苏联",
+      "description_zh": "与 INKhUK 建立联系、并在 INKhUK 成员参与下按生产主义方向改组的文化组织；阿尔瓦托夫、布里克与库什纳在其中尤为活跃。",
+      "description_en": "A cultural organisation with which INKhUK established links and which was reorganised on a Productivist basis with the involvement of INKhUK members; Arvatov, Brik and Kushner were particularly active in it.",
+      "body": [
+        {"field": "与 INKhUK 关系", "value": "建立联系并参与其生产主义改组"},
+        {"field": "活跃成员", "value": "阿尔瓦托夫、布里克、库什纳、塔拉布金"}
+      ],
+      "context": "本来源用它说明 INKhUK 的生产主义影响扩展到更广的文化组织。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源对其与 INKhUK 的联系、改组方向与活跃成员有实质陈述，是成员关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "与 INKhUK 关系", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "INKhUK also established links with Proletkul't and played a large part in the reorganisation of Proletkul't on a Productivist basis.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "活跃成员", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Arvatov, Brik and Kushner were particularly active in this respect", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "其他参与", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "including Tarabukin, who gave lectures, and Tatlin who was active in Petrograd", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/boris-arvatov", "note": "来源称阿尔瓦托夫在 Proletkul't 中尤为活跃。"},
+        {"predicate": "has_member", "target": "person/nikolai-kushner", "note": "来源称库什纳在 Proletkul't 中尤为活跃。"},
+        {"predicate": "has_member", "target": "person/osip-brik", "note": "来源称布里克在 Proletkul't 中尤为活跃。"},
+        {"predicate": "has_member", "target": "person/nikolai-tarabukin", "note": "来源称塔拉布金在 Proletkul't 讲课。"}
+      ]
+    },
+    {
+      "slug": "art-and-production-subsection-of-izo",
+      "title_zh": "IZO 艺术与生产分部",
+      "name_en": "Art and Production Subsection of IZO",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": ["Art and Production Subsection", "IZO 艺术与生产分部"],
+      "location": "苏联",
+      "description_zh": "人民教育委员会艺术部（IZO）下设的艺术与生产分部，1921年在莫斯科出版文集《生产中的艺术》。",
+      "description_en": "The Art and Production Subsection of IZO, which published the collection Art in Production in Moscow in 1921.",
+      "body": [
+        {"field": "上级", "value": "人民教育委员会艺术部（IZO）"},
+        {"field": "出版", "value": "《生产中的艺术》（1921）"}
+      ],
+      "context": "本来源在讨论《生产中的艺术》文集时指出其出版单位。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源明确其为《生产中的艺术》的出版者，且隶属于 IZO，是出版关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "出版单位", "span": "ART IN PRODUCTION", "quote": "Published by the Art and Production Subsection of IZO", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/narkompros-izo", "note": "来源称该分部隶属于 IZO。"},
+        {"predicate": "publisher_of", "target": "publication/art-in-production", "note": "来源称《生产中的艺术》由该分部出版。"}
+      ]
+    },
+    {
+      "slug": "veshch-gegenstand-objet",
+      "title_zh": "《物品》（Veshch/Gegenstand/Objet）",
+      "name_en": "Veshch/Gegenstand/Objet",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": ["Veshch", "Gegenstand", "Objet", "Object"],
+      "location": "柏林",
+      "description_zh": "李西茨基1922年初在柏林组织的期刊，其平台主张艺术是创造新客体，并宣布“构成方法”与“艺术作为生活的组织”，被视为通往构成主义的中间站。",
+      "description_en": "A journal organised by Lissitzky in Berlin in early 1922; its platform proclaimed art as the creation of new objects and the constructive method, and was a half-way house on the way to Constructivism.",
+      "body": [
+        {"field": "创办", "value": "1922年初"},
+        {"field": "地点", "value": "柏林"},
+        {"field": "组织者", "value": "李西茨基"},
+        {"field": "平台", "value": "艺术作为新客体的创造；构成方法"}
+      ],
+      "context": "本来源用它说明 INKhUK 的“物”意识形态及构成主义形成前的过渡立场。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其创办时间、地点、组织者与理论平台均有实质陈述，是出版物与人物关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "创办", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "organised by a member of the Institute, Lissitzky, in Berlin in the beginning of 1922", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "平台", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Art as the creation of new objects", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "思想定位", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Object's platform was a kind of half-way house on the way to Constructivism.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/el-lissitzky", "note": "来源称该期刊由李西茨基在柏林组织。"}
+      ]
+    },
+    {
+      "slug": "art-in-production",
+      "title_zh": "《生产中的艺术》",
+      "name_en": "Art in Production",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Art in Production"],
+      "location": "莫斯科",
+      "description_zh": "1921年在莫斯科出版的文集，由 IZO 艺术与生产分部刊行，收录布里克、菲利波夫、沃罗诺夫、什捷伦贝格、阿尔金等人的文章；文章之间缺乏统一观点，显示“生产艺术”一词当时并不明确。",
+      "description_en": "A collection of articles published in Moscow in 1921 by the Art and Production Subsection of IZO; its contributions lacked a coherent viewpoint, showing that the term production art was not yet specific.",
+      "body": [
+        {"field": "出版", "value": "1921"},
+        {"field": "出版地", "value": "莫斯科"},
+        {"field": "出版者", "value": "IZO 艺术与生产分部"},
+        {"field": "性质", "value": "文章合集，观点不统一"}
+      ],
+      "context": "本来源用它说明 INKhUK 之外的生产艺术讨论状况及术语的模糊性。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其出版时间、地点、出版者、撰稿人与内部观点分歧有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "出版", "span": "ART IN PRODUCTION", "quote": "a small collection of articles appeared in Moscow under the title Art in Production", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "观点状况", "span": "ART IN PRODUCTION", "quote": "the collection nevertheless did not seem to represent any coherent viewpoint", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "术语模糊", "span": "ART IN PRODUCTION", "quote": "the term production art' was not specific", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "published_by", "target": "institution/art-and-production-subsection-of-izo", "note": "来源称该文集由 IZO 艺术与生产分部出版。"},
+        {"predicate": "has_subject", "target": "concept/production-art", "note": "来源称该文集讨论生产艺术，但各文观点并不统一。"}
+      ]
+    },
+    {
+      "slug": "from-the-easel-to-the-machine",
+      "title_zh": "《从画架到机器》",
+      "name_en": "From the Easel to the Machine",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["From the Easel to the Machine"],
+      "location": "苏联",
+      "description_zh": "塔拉布金阐述其生产艺术理论的著作，代表以艺术形式要素发展论证生产艺术必然性的路径。",
+      "description_en": "Tarabukin's book expounding his theory of production art, representative of the approach that argued from the formal development of art to the inevitability of production art.",
+      "body": [
+        {"field": "作者", "value": "塔拉布金"},
+        {"field": "理论路径", "value": "从艺术形式要素的发展论证生产艺术的必然性"}
+      ],
+      "context": "本来源把它作为生产艺术两条理论路径中“形式分析”路径的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源明确其作者与理论立场，是著作关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "作者与立场", "span": "ART IN PRODUCTION", "quote": "Tarabukin's arguments, which he explained in From the Easel to the Machine were characteristic of the first theoretical trend", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "核心论证", "span": "NIKOLAI TARABUKIN", "quote": "Tarabukin viewed the history of painting since Impressionism as a gradual but steady purifying of art", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/nikolai-tarabukin", "note": "来源称该书阐述塔拉布金的论点。"},
+        {"predicate": "has_subject", "target": "concept/production-art", "note": "来源称该书以生产艺术为论述对象。"}
+      ]
+    },
+    {
+      "slug": "theses-for-the-paper-constructivism",
+      "title_zh": "《构成主义》报告提纲",
+      "name_en": "Theses for the paper Constructivism",
+      "type": "archive",
+      "sub_type": "manuscript",
+      "aliases": ["Theses for the paper Constructivism"],
+      "location": "苏联",
+      "description_zh": "斯坦伯格兄弟与梅杜涅茨基1922年2月4日在 INKhUK 作《构成主义》报告所留下的手稿提纲，强调经济、效用、节奏与材料等实践形式问题。",
+      "description_en": "A surviving manuscript outline for the paper Constructivism delivered at INKhUK on 4 February 1922 by the Stenberg brothers and Medunetskii, stressing economy, utility, rhythm and material.",
+      "body": [
+        {"field": "报告时间", "value": "1922-02-04"},
+        {"field": "作者", "value": "斯坦伯格兄弟、梅杜涅茨基"},
+        {"field": "性质", "value": "报告提纲手稿"}
+      ],
+      "context": "本来源用它说明第一工人小组内部从意识形态转向实践、形式与实验研究。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其报告时间、作者与手稿内容有实质陈述，是档案与人物关系的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "报告", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "the Stenberg brothers and Medunetskii presented a paper at INKhUK on 4 February 1922 entitled Constructivism", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "手稿", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "Theses for the paper Constructivism", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "内容", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "Constructivism as economy – space", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/georgii-stenberg", "note": "来源称该报告由斯坦伯格兄弟与梅杜涅茨基所作。"},
+        {"predicate": "authored_by", "target": "person/vladimir-stenberg", "note": "来源称该报告由斯坦伯格兄弟与梅杜涅茨基所作。"},
+        {"predicate": "authored_by", "target": "person/konstantin-medunetskii", "note": "来源称该报告由斯坦伯格兄弟与梅杜涅茨基所作。"}
+      ]
+    },
+    {
+      "slug": "nikolai-tarabukin",
+      "title_zh": "尼古拉·塔拉布金",
+      "name_en": "Nikolai Tarabukin",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Tarabukin", "塔拉布金"],
+      "location": "苏联",
+      "description_zh": "艺术理论家，1921年 INKhUK 改组后任秘书；主张艺术即 masterstvo（娴熟活动），以《从画架到机器》论证生产艺术的必然性，并提出“生产 masterstvo”作为艺术与工业的融合，同时批评构成主义者仍是审美主义者。",
+      "description_en": "Art theorist and secretary of INKhUK after its 1921 reorganisation; author of From the Easel to the Machine, he defined art as masterstvo and posited production masterstvo as the fusion of art and industry, while condemning the Constructivists as aesthetes.",
+      "body": [
+        {"field": "身份", "value": "艺术理论家"},
+        {"field": "INKhUK 职务", "value": "秘书（1921年改组后）"},
+        {"field": "代表著作", "value": "《从画架到机器》"},
+        {"field": "核心概念", "value": "艺术即 masterstvo；生产 masterstvo"}
+      ],
+      "context": "本来源以塔拉布金代表生产艺术理论中从艺术形式发展出发的路径，并详述其对构成主义的批评。",
+      "controversy": "来源指出塔拉布金虽批评构成主义，却承认其抽象构成可作为通向生产的“实验室实验”。",
+      "admission": {"role": "subject", "reason": "来源对其职务、著作、核心概念与对构成主义的批评有大量实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "INKhUK 职务", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Tarabukin became the secretary", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "艺术定义", "span": "NIKOLAI TARABUKIN", "quote": "art was masterstvo, in other words a skilled activity", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "艺术定义", "span": "NIKOLAI TARABUKIN", "quote": "Art is the most perfect activity directed towards the mounting [oformlenie] of material.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "生产 masterstvo", "span": "NIKOLAI TARABUKIN", "quote": "he defined as fusion between art and industry", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "对构成主义的批评", "span": "NIKOLAI TARABUKIN", "quote": "condemned the Constructivists as being mere aesthetes", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/inkhuk", "note": "来源称塔拉布金在1921年改组后任 INKhUK 秘书。"},
+        {"predicate": "author_of", "target": "publication/from-the-easel-to-the-machine", "note": "来源称《从画架到机器》阐述其论点。"}
+      ]
+    },
+    {
+      "slug": "boris-arvatov",
+      "title_zh": "鲍里斯·阿尔瓦托夫",
+      "name_en": "Boris Arvatov",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Arvatov", "阿尔瓦托夫"],
+      "location": "苏联",
+      "description_zh": "马克思主义理论家，1921年进入 INKhUK，生产艺术的主要倡导者；从社会学与技术角度论证艺术功能，提出“社会与技术一元论”，主张艺术家转变为“艺术家—构成师”，并与塔特林在彼得格勒新莱斯纳工厂设立生产实验室。",
+      "description_en": "Marxist theorist who joined INKhUK in 1921 and became a leading advocate of production art; he argued from sociology and technology, proposed social and technical monism, and called for the artist-constructor, setting up a production laboratory with Tatlin at the New Lessner Factory.",
+      "body": [
+        {"field": "身份", "value": "马克思主义理论家、生产艺术理论家"},
+        {"field": "INKhUK 加入", "value": "1921"},
+        {"field": "核心概念", "value": "社会与技术一元论；艺术家—构成师"},
+        {"field": "实践", "value": "与塔特林设立新莱斯纳工厂生产实验室"}
+      ],
+      "context": "本来源以阿尔瓦托夫代表生产艺术理论中从社会学出发的路径，并详述其“社会与技术一元论”。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其加入 INKhUK、理论路径、核心概念与工厂实践有大量实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "加入 INKhUK", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "several new members such as Arvatov and Kushner, both of whom were fervent Marxists and adherents of the concept of production art, entered the Institute", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "理论路径", "span": "ARVATOV AND LEF", "quote": "Arvatov saw the specific qualities of art in terms of sociology", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "艺术家角色", "span": "ARVATOV AND LEF", "quote": "organiser of ideas'to being an organiser of objects", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "艺术家—构成师", "span": "ARVATOV AND LEF", "quote": "It could only be done by a new social type – the artist-constructor.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "社会与技术一元论", "span": "ARVATOV AND LEF", "quote": "best characterised as social and technical monism", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/inkhuk", "note": "来源称阿尔瓦托夫于1921年进入 INKhUK。"}
+      ]
+    },
+    {
+      "slug": "nikolai-kushner",
+      "title_zh": "尼古拉·库什纳",
+      "name_en": "Nikolai Kushner",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Kushner", "库什纳"],
+      "location": "苏联",
+      "description_zh": "生产艺术理论家，1921年 INKhUK 改组后入会，并在 Proletkul't 与呼捷玛斯广泛讲学；1922年3—4月作四篇报告，讨论文化生产、工程师在 production 中的角色，主张艺术家应成为技术办公室中的新型工程师。",
+      "description_en": "Theorist of production art who joined INKhUK after the 1921 reorganisation and lectured widely in Proletkul't and at VKhUTEMAS; in four papers of March-April 1922 he analysed the production of culture and the engineer's role, arguing that the artist should become a new type of engineer in the technical office.",
+      "body": [
+        {"field": "身份", "value": "生产艺术理论家"},
+        {"field": "INKhUK 加入", "value": "1921（改组后）"},
+        {"field": "讲学", "value": "Proletkul't、呼捷玛斯"},
+        {"field": "报告", "value": "《文化的生产》《工程师在 production 中的角色》《生产中的艺术家》等四篇"}
+      ],
+      "context": "本来源把库什纳视为比布里克更严肃的生产艺术理论家，并详述其工程师类型学与艺术家角色主张。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其入会时间、讲学机构、四篇报告与理论主张有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "加入 INKhUK", "span": "CONSOLIDATING THE CONSTRUCTIVIST POSITION IN INKhUK", "quote": "He had become a member of INKhUK in 1921 after the reorganisation", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "理论立场", "span": "CONSOLIDATING THE CONSTRUCTIVIST POSITION IN INKhUK", "quote": "the theory of production art must be built upon the basis of mass production", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "工程师类型", "span": "CONSOLIDATING THE CONSTRUCTIVIST POSITION IN INKhUK", "quote": "the engineer-constructor working in the technical office where the calculations were made and designs drawn up", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "艺术家角色", "span": "CONSOLIDATING THE CONSTRUCTIVIST POSITION IN INKhUK", "quote": "Kushner saw the artist in industry not as an executor of objects, but as a new type of engineer", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/inkhuk", "note": "来源称库什纳于1921年改组后成为 INKhUK 成员。"}
+      ]
+    },
+    {
+      "slug": "nikolai-chuzhak",
+      "title_zh": "尼古拉·丘扎克",
+      "name_en": "Nikolai Chuzhak",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Chuzhak", "丘扎克"],
+      "location": "苏联",
+      "description_zh": "LEF 理论家，1923年采用“生活建设”（zhiznestroenie）一词指称新的生产艺术，认为其最有前途的表现是构成主义，并称构成主义者是唯一从实际工作出发的理论家。",
+      "description_en": "LEF theorist who in 1923 adopted the term life-building (zhiznestroenie) for the new production art, considered Constructivism its most promising expression, and called the Constructivists the only theoreticians coming from practical work.",
+      "body": [
+        {"field": "身份", "value": "LEF 理论家"},
+        {"field": "术语", "value": "生活建设（zhiznestroenie）"},
+        {"field": "立场", "value": "构成主义是生产艺术最有前途的表现"}
+      ],
+      "context": "本来源在结尾以丘扎克对构成主义的高度评价收束生产艺术理论讨论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其术语、立场与对构成主义的评价有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "术语", "span": "ARVATOV AND LEF", "quote": "Chuzhak adopted the term 'life-building' (zhiznestroenie) to denote the new production art", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "立场", "span": "ARVATOV AND LEF", "quote": "he considered its most promising expression to be Constructivism", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "评价", "span": "ARVATOV AND LEF", "quote": "Constructivists are the only theoreticians [coming] from practical work", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "aleksandr-babichev",
+      "title_zh": "亚历山大·巴巴切夫",
+      "name_en": "Aleksandr Babichev",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Babichev", "巴巴切夫"],
+      "location": "苏联",
+      "description_zh": "雕塑家，客观分析总工人小组纲领的制定者，并在 INKhUK 改组后进入管理层；他把构成定义为“通过揭示功能而获得的材料形式的有机统一”，把构图定义为“形式的连续相互关系”。",
+      "description_en": "Sculptor who worked out the programme of the General Working Group of Objective Analysis and joined INKhUK's administration after its reorganisation; he defined construction as the organic unity of material forms obtained through the exposure of their functions, and composition as the continuous interrelation of forms.",
+      "body": [
+        {"field": "身份", "value": "雕塑家"},
+        {"field": "职务", "value": "INKhUK 管理层成员（1921年改组后）"},
+        {"field": "纲领", "value": "客观分析总工人小组纲领制定者"},
+        {"field": "定义", "value": "构成=材料形式的有机统一；构图=形式的连续相互关系"}
+      ],
+      "context": "本来源用巴巴切夫说明客观分析小组的方法论，并在构图—构成之辩中给出其定义。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、职务、纲领制定与构图/构成定义有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "纲领", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "The group's programme had been worked out by Babichev", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "职务", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Babichev and Ladovskii members of the administration", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构成定义", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "construction is the organic unity of material forms obtained through the exposure of their functions", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构图定义", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "composition is the continuous interrelation of forms", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/inkhuk", "note": "来源称巴巴切夫在改组后进入 INKhUK 管理层。"}
+      ]
+    },
+    {
+      "slug": "karl-ioganson",
+      "title_zh": "卡尔·约甘松",
+      "name_en": "Karl Ioganson",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Ioganson", "约甘松"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组成员，主张构成只能是真实空间中对具体材料的具体利用；在1922年报告中提出从绘画经雕塑、构成走向技术与发明的路径。",
+      "description_en": "Member of the First Working Group of Constructivists who insisted that construction is the specific utilisation of specific materials and exists only in real space; in a 1922 paper he traced a path from painting through sculpture and construction to technology and invention.",
+      "body": [
+        {"field": "身份", "value": "艺术家、构成主义第一小组成员"},
+        {"field": "主张", "value": "构成只能在真实空间中利用具体材料"},
+        {"field": "路径", "value": "绘画→雕塑→构成→技术→发明"}
+      ],
+      "context": "本来源用约甘松说明第一工人小组内部最彻底的功利主义与反艺术立场。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其小组成员身份、构成定义与理论路径有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "成员", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "which by then also included the Stenberg brothers, Konstantin Medunetskii and Karl Ioganson", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构成定义", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "there is only construction in real space", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "理论路径", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "From painting to sculpture, from sculpture to construction, from construction to technology and invention", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构成类型", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "postulated the existence of two types of construction", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/first-working-group-of-constructivists", "note": "来源称约甘松在小组正式成立时已加入。"}
+      ]
+    },
+    {
+      "slug": "konstantin-medunetskii",
+      "title_zh": "康斯坦丁·梅杜涅茨基",
+      "name_en": "Konstantin Medunetskii",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Medunetskii", "梅杜涅茨基"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组成员，与斯坦伯格兄弟合作；认为绘画中的构成只产生视觉效果，技术构成才体现力本身，并指责塔特林的塔是乌托邦。",
+      "description_en": "Member of the First Working Group of Constructivists who worked with the Stenberg brothers; he held that painterly construction realises visual effects while technical construction realises force itself, and he accused Tatlin's Tower of being utopian.",
+      "body": [
+        {"field": "身份", "value": "艺术家、构成主义第一小组成员"},
+        {"field": "主张", "value": "绘画构成=视觉效果；技术构成=力本身"},
+        {"field": "论战", "value": "指责塔特林的塔为乌托邦"}
+      ],
+      "context": "本来源用梅杜涅茨基说明第一工人小组与塔特林/OBMOKhU 之间的路线冲突。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成员身份、构成观点与论战言行有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "成员", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "which by then also included the Stenberg brothers, Konstantin Medunetskii and Karl Ioganson", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构成观点", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "in a painterly construction we realise visual effects, but in a technical one, the force itself. What is construction in technology, is composition in painting.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "论战", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "Medunetskii retaliated by accusing Tatlin's Tower of being utopian", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/first-working-group-of-constructivists", "note": "来源称梅杜涅茨基在小组正式成立时已加入。"}
+      ]
+    },
+    {
+      "slug": "georgii-stenberg",
+      "title_zh": "格奥尔基·斯坦伯格",
+      "name_en": "Georgii Stenberg",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Georgii Stenberg", "斯坦伯格兄弟"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组成员，与兄弟弗拉基米尔及梅杜涅茨基合作；1922年2月4日在 INKhUK 作《构成主义》报告，其提纲强调经济、效用与节奏。",
+      "description_en": "Member of the First Working Group of Constructivists who worked with his brother Vladimir and Medunetskii; on 4 February 1922 he presented the paper Constructivism at INKhUK, whose theses stressed economy, utility and rhythm.",
+      "body": [
+        {"field": "身份", "value": "艺术家、构成主义第一小组成员"},
+        {"field": "合作", "value": "弗拉基米尔·斯坦伯格、梅杜涅茨基"},
+        {"field": "报告", "value": "《构成主义》（1922-02-04）"}
+      ],
+      "context": "本来源用斯坦伯格兄弟说明第一工人小组的形式与实验研究路径。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成员身份、合作者与报告活动有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "成员", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "which by then also included the Stenberg brothers, Konstantin Medunetskii and Karl Ioganson", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "报告", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "the Stenberg brothers and Medunetskii presented a paper at INKhUK on 4 February 1922 entitled Constructivism", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "提纲内容", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "The first laboratory works and their agitational significance", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/first-working-group-of-constructivists", "note": "来源称斯坦伯格兄弟在小组正式成立时已加入。"}
+      ]
+    },
+    {
+      "slug": "vladimir-stenberg",
+      "title_zh": "弗拉基米尔·斯坦伯格",
+      "name_en": "Vladimir Stenberg",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Vladimir Stenberg", "斯坦伯格兄弟"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组成员，与兄弟格奥尔基及梅杜涅茨基合作；在1921年12月 INKhUK 讨论中反驳对 OBMOKhU 的乌托邦指责，强调其构成以材料工作为基础。",
+      "description_en": "Member of the First Working Group of Constructivists who worked with his brother Georgii and Medunetskii; in the December 1921 INKhUK discussion he rejected the charge that OBMOKhU's work was utopian and stressed that its constructions were based on work with materials.",
+      "body": [
+        {"field": "身份", "value": "艺术家、构成主义第一小组成员"},
+        {"field": "合作", "value": "格奥尔基·斯坦伯格、梅杜涅茨基"},
+        {"field": "立场", "value": "OBMOKhU 的构成以材料工作为基础"}
+      ],
+      "context": "本来源用弗拉基米尔·斯坦伯格说明第一工人小组与 OBMOKhU 的实践取向。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成员身份、合作者与论战立场有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "成员", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "which by then also included the Stenberg brothers, Konstantin Medunetskii and Karl Ioganson", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "论战立场", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "they were striving to show practical ways of working and using new materials", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/first-working-group-of-constructivists", "note": "来源称斯坦伯格兄弟在小组正式成立时已加入。"}
+      ]
+    },
+    {
+      "slug": "nikolai-ladovsky",
+      "title_zh": "尼古拉·拉多夫斯基",
+      "name_en": "Nikolai Ladovskii",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Ladovskii", "拉多夫斯基"],
+      "location": "苏联",
+      "description_zh": "建筑师，INKhUK 改组后进入管理层，并参与建筑师工人小组；在构图—构成之辩中以三维构成立论，认为构成的主要标志是多余材料/要素的缺席，构图的主要特征是层级与协调。",
+      "description_en": "Architect who joined INKhUK's administration after its reorganisation and took part in the Working Group of Architects; in the composition-construction debate he argued from three-dimensional construction, defining construction by the absence of excess material and composition by hierarchy and co-ordination.",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "职务", "value": "INKhUK 管理层成员；建筑师工人小组成员"},
+        {"field": "构成定义", "value": "多余材料/要素的缺席"},
+        {"field": "构图定义", "value": "层级与协调"}
+      ],
+      "context": "本来源用拉多夫斯基说明构图—构成之辩中建筑师的三维立场。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其职务、分组归属与构图/构成定义有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "职务", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Babichev and Ladovskii members of the administration", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构成定义", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "a technical construction is the combination of shaped material elements in accordance with a definite scheme for achieving a forceful effect", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构图定义", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "The main distinguishing feature of a composition is hierarchy andco-ordination.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "分组", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the Working Group of Architects (Ladovskii and Krinskii) set up on 26 March", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/inkhuk", "note": "来源称拉多夫斯基在改组后进入 INKhUK 管理层。"}
+      ]
+    },
+    {
+      "slug": "composition-construction-debate",
+      "title_zh": "构图—构成之辩",
+      "name_en": "Composition-Construction Debate",
+      "type": "concept",
+      "sub_type": "other",
+      "aliases": ["composition and construction debate", "构图与构成之争"],
+      "location": "苏联",
+      "description_zh": "1921年春在 INKhUK 客观分析总工人小组内展开的系列讨论，围绕构图与构成的性质及区分。一派认为构成可作为二维艺术作品中的纯审美原则，另一派（构成主义第一工人小组）认为材料是构成的组成部分，因而构成与真实对象及功利目的相关。",
+      "description_en": "A series of discussions held in INKhUK's General Working Group of Objective Analysis in spring 1921 over the nature and distinction of composition and construction. One side allowed construction as a purely aesthetic principle in a two-dimensional artwork; the other, centred on the First Working Group of Constructivists, held that material was integral to construction and therefore tied it to real, utilitarian objects.",
+      "body": [
+        {"field": "时间", "value": "1921年春"},
+        {"field": "场所", "value": "INKhUK 客观分析总工人小组"},
+        {"field": "核心分歧", "value": "构成是二维审美原则，还是与材料/真实对象/功利目的相关"},
+        {"field": "关键人物", "value": "波波娃、约甘松、斯捷潘诺娃、塔拉布金、罗德琴科、巴巴切夫、拉多夫斯基等"}
+      ],
+      "context": "本来源把这场辩论视为构成主义美学从 INKhUK 中分化出来的直接理论契机。",
+      "controversy": "来源指出与会者对构图与构成的理解“不同且常常冲突”，仅达成一个并非人人接受的临时表述。",
+      "admission": {"role": "subject", "reason": "来源对其时间、场所、双方立场与关键人物有大量实质陈述，是本章核心概念。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "时间与场所", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "These debates took place soon after the creation of the General Working Group of Objective Analysis at its meetings held in the spring of 1921", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "关键人物", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "The main protagonists in the debate were Popova, Ioganson, Bubnova, Bryusova, Stepanova, Korolev, Tarabukin, Rodchenko", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "核心分歧", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "a basic divergence emerged between those artists who considered that construction could exist as a purely aesthetic principle within a two-dimensional art work", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构成临时表述", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "Construction is the effective organisation of material elements.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "构图临时表述", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "Composition is an arrangement according to a defined and conventional signification.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "institution/first-working-group-of-constructivists", "note": "来源称辩论中的分歧直接促成构成主义第一工人小组的形成。"},
+        {"predicate": "influenced", "target": "culture/constructivism", "note": "来源称构成主义美学正是在 INKhUK 的这场辩论与理论发展中形成。"}
+      ]
+    },
+    {
+      "slug": "konstruktsiya",
+      "title_zh": "构成（konstruktsiya）",
+      "name_en": "konstruktsiya",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["construction", "konstruktsiya", "构成"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组三要素之一，指对这些材料进行结构化与组织的过程；在构图—构成之辩中被临时表述为“材料要素的有效组织”，并以多余要素的缺席为标志。",
+      "description_en": "One of the three principles of the First Working Group of Constructivists: the process of structuring and organising materials. In the debate it was provisionally defined as the effective organisation of material elements, marked by the absence of superfluous elements.",
+      "body": [
+        {"field": "所属纲领", "value": "构成主义第一工人小组三要素之一"},
+        {"field": "定义", "value": "结构化与组织材料的过程"},
+        {"field": "标志", "value": "多余要素的缺席"}
+      ],
+      "context": "本来源在小组纲领与构图—构成之辩两处给出该术语的定义。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该术语给出明确定义，并与第一工人小组纲领直接关联。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "定义", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "Construction (konstruktsiya) represented the process of structuring and organising these materials", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "临时表述", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "Construction is the effective organisation of material elements.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "标志", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "The absence of any superfluous elements", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "institution/first-working-group-of-constructivists", "note": "来源称该术语是第一工人小组纲领的三要素之一。"}
+      ]
+    },
+    {
+      "slug": "tektonika",
+      "title_zh": "构造（tektonika）",
+      "name_en": "tektonika",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["tectonics", "tektonika", "构造"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组三要素之一，一方面源于共产主义的意识形态原则，另一方面源于工业材料的合目的使用；甘称其把意识形态与形式统一起来。",
+      "description_en": "One of the three principles of the First Working Group of Constructivists, emerging on the one hand from the ideological tenets of communism and on the other from the expedient use of industrial materials; Gan described it as uniting the ideological and the formal.",
+      "body": [
+        {"field": "所属纲领", "value": "构成主义第一工人小组三要素之一"},
+        {"field": "来源", "value": "共产主义意识形态 + 工业材料的合目的使用"},
+        {"field": "功能", "value": "统一意识形态与形式"}
+      ],
+      "context": "本来源在小组纲领与甘的《构成主义》中分别界定该术语。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该术语给出明确定义，并与第一工人小组纲领直接关联。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "定义", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "The tectonic (tektonika) was defined as emerging from the ideological tenets of communism", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "甘的定义", "span": "ALEKSEI GAN", "quote": "emerges and is formed on the one hand from the characteristics of communism", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "institution/first-working-group-of-constructivists", "note": "来源称该术语是第一工人小组纲领的三要素之一。"}
+      ]
+    },
+    {
+      "slug": "faktura",
+      "title_zh": "肌理（faktura）",
+      "name_en": "faktura",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["faktura", "肌理", "材料质感"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组三要素之一，指有意识地加工材料、并以合目的而不妨碍构造或构成的方式使用材料；甘强调 faktura 是对材料整体的加工，而非仅加工某一面向。",
+      "description_en": "One of the three principles of the First Working Group of Constructivists: the conscious working of material and its expedient use without hampering tectonics or construction; Gan stressed that faktura works the material as a whole, not one aspect of it.",
+      "body": [
+        {"field": "所属纲领", "value": "构成主义第一工人小组三要素之一"},
+        {"field": "定义", "value": "有意识地加工并合目的使用材料"},
+        {"field": "甘的补充", "value": "加工材料整体，而非单一面向"}
+      ],
+      "context": "本来源在小组纲领与甘的《构成主义》中分别界定该术语。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该术语给出明确定义，并与第一工人小组纲领直接关联。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "定义", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "faktura was the conscious working of the material and using it in an expedient and appropriate manner", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "甘的补充", "span": "ALEKSEI GAN", "quote": "Faktura is the working of the material as a whole and not the working of one aspect of it", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "institution/first-working-group-of-constructivists", "note": "来源称该术语是第一工人小组纲领的三要素之一。"}
+      ]
+    },
+    {
+      "slug": "production-masterstvo",
+      "title_zh": "生产技艺（production masterstvo）",
+      "name_en": "production masterstvo",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["production masterstvo", "生产技艺"],
+      "location": "苏联",
+      "description_zh": "塔拉布金提出的概念，指艺术与工业的融合；不是二者表面的连接，而是工作过程与创造过程的有机互动，只能由在机器旁工作的“艺术家—工程师”或“艺术家—工人”实现。",
+      "description_en": "Tarabukin's concept of the fusion of art and industry, achieved not by a superficial connection but by the organic interaction of the work process and the creative process, and realisable only by artist-engineers or artist-workers working at the machine.",
+      "body": [
+        {"field": "提出者", "value": "塔拉布金"},
+        {"field": "定义", "value": "艺术与工业的有机融合"},
+        {"field": "实现者", "value": "艺术家—工程师 / 艺术家—工人"}
+      ],
+      "context": "本来源用它概括塔拉布金对生产艺术正面纲领的表述，并与构成主义的“实验室”角色对照。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该概念的定义、提出者与实现条件有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "定义", "span": "NIKOLAI TARABUKIN", "quote": "he defined as fusion between art and industry", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "实现方式", "span": "NIKOLAI TARABUKIN", "quote": "The problem of production masterstvo is not resolved by a superficial connection between art and production but by their organic interaction", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "实现者", "span": "NIKOLAI TARABUKIN", "quote": "This fusion could only be achieved by artist-engineers' or 'artist-workers' working at the machine.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/nikolai-tarabukin", "note": "来源称该概念由塔拉布金提出并定义。"}
+      ]
+    },
+    {
+      "slug": "intellectual-production",
+      "title_zh": "智力生产（intellectual production）",
+      "name_en": "intellectual production",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["intellectual production", "智力生产"],
+      "location": "苏联",
+      "description_zh": "构成主义第一工人小组使用的术语，被当作“构成主义”的等价词，指一种不同于艺术活动、更接近现代设计观念的全新活动类型。",
+      "description_en": "A term used by the First Working Group of Constructivists as an equivalent for Constructivism, denoting a new type of activity distinct from artistic activity and closer to the modern idea of design.",
+      "body": [
+        {"field": "使用群体", "value": "构成主义第一工人小组"},
+        {"field": "等价于", "value": "构成主义"},
+        {"field": "性质", "value": "不同于艺术活动的新活动类型"}
+      ],
+      "context": "本来源用它说明第一工人小组如何把艺术要素转用于一种非艺术的新活动。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源明确给出该术语的等价关系与性质。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "等价关系", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "This term, 'intellectual production', was used as an equivalent for Constructivism.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "性质", "span": "THE FIRST WORKING GROUP OF CONSTRUCTIVISTS", "quote": "which corresponds more to our idea of design", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "institution/first-working-group-of-constructivists", "note": "来源称该术语是第一工人小组使用的构成主义等价词。"}
+      ]
+    },
+    {
+      "slug": "artist-constructor",
+      "title_zh": "艺术家—构成师（artist-constructor）",
+      "name_en": "artist-constructor",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": ["artist-constructor", "engineer-constructor", "艺术家—构成师"],
+      "location": "苏联",
+      "description_zh": "生产艺术理论设想的新型社会角色，兼具艺术技能与技术知识，在工业企业中从事“构成性工程”；阿尔瓦托夫与库什纳都用它描述艺术家的未来位置，阿瓦托夫还主张把艺术学校改造为综合技术学校以培养此类人才。",
+      "description_en": "A new social role envisaged by production-art theory, combining artistic skill with technical knowledge and practising constructive engineering in industrial enterprises; Arvatov and Kushner used it to describe the artist's future position, and Arvatov called for turning art schools into polytechnics to train such people.",
+      "body": [
+        {"field": "性质", "value": "生产艺术设想的新型社会角色"},
+        {"field": "能力", "value": "艺术技能 + 技术知识"},
+        {"field": "场所", "value": "工业企业/技术办公室"},
+        {"field": "培养", "value": "把艺术学校改造为综合技术学校"}
+      ],
+      "context": "本来源在阿尔瓦托夫与库什纳的理论中反复使用该角色，作为艺术进入生产的理想承担者。",
+      "controversy": "来源指出该理想要求几乎超人的双重专业能力，只能由全新的职业训练产生。",
+      "admission": {"role": "subject", "reason": "来源对该角色的能力、场所、提出者与培养路径有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "角色", "span": "ARVATOV AND LEF", "quote": "It could only be done by a new social type – the artist-constructor.", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "培养", "span": "ARVATOV AND LEF", "quote": "transform the art schools into polytechnics, producing engineerconstructors", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "术语并用", "span": "ARVATOV AND LEF", "quote": "These new engineer-constructors, or artist-constructors", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/boris-arvatov", "note": "来源称阿尔瓦托夫把该角色视为艺术进入生产的关键承担者。"},
+        {"predicate": "proposed_by", "target": "person/nikolai-kushner", "note": "来源称库什纳把工业中的艺术家视为技术办公室里的新型工程师。"}
+      ]
+    },
+    {
+      "slug": "social-and-technical-monism",
+      "title_zh": "社会与技术一元论",
+      "name_en": "social and technical monism",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["social and technical monism", "社会与技术一元论"],
+      "location": "苏联",
+      "description_zh": "阿尔瓦托夫理论的核心特征，主张把包括艺术在内的一切人类活动服从于社会与技术合目的性原则；在艺术中它把创造过程定义为技术过程，否认个人的精神冲动，导向自觉的功利主义。",
+      "description_en": "The core of Arvatov's thought: the subordination of all human activity, including art, to the principle of social and technical expediency. In art it defines the creative process as technical, denies individual spiritual impulses, and leads to conscious utilitarianism.",
+      "body": [
+        {"field": "提出者", "value": "阿尔瓦托夫"},
+        {"field": "核心", "value": "一切活动服从社会与技术合目的性"},
+        {"field": "艺术后果", "value": "创造过程技术化、自觉功利主义"}
+      ],
+      "context": "本来源用它概括阿尔瓦托夫的生产艺术哲学，并称其为“技术哲学”。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该理论的核心、提出者与艺术后果有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "核心", "span": "ARVATOV AND LEF", "quote": "best characterised as social and technical monism", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "主张", "span": "ARVATOV AND LEF", "quote": "strove to subordinate all forms of human activity, including art, to the principle of social and technical expediency", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "技术哲学", "span": "ARVATOV AND LEF", "quote": "The philosophy of production art was a 'philosophy of technology'.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/boris-arvatov", "note": "来源称该理论是阿尔瓦托夫思想的核心特征。"}
+      ]
+    },
+    {
+      "slug": "life-building",
+      "title_zh": "生活建设（zhiznestroenie）",
+      "name_en": "life-building",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["zhiznestroenie", "生活建设"],
+      "location": "苏联",
+      "description_zh": "丘扎克1923年在 LEF 中采用的术语，用来指称新的生产艺术，并认为其最有前途的表现是构成主义。",
+      "description_en": "A term adopted by Chuzhak in LEF in 1923 to denote the new production art, whose most promising expression he considered to be Constructivism.",
+      "body": [
+        {"field": "提出者", "value": "丘扎克"},
+        {"field": "含义", "value": "新的生产艺术"},
+        {"field": "关联", "value": "构成主义是其最有前途的表现"}
+      ],
+      "context": "本来源用该术语概括生产艺术向“生活建设”的扩展。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源明确给出该术语的提出者、含义与关联判断。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "术语", "span": "ARVATOV AND LEF", "quote": "Chuzhak adopted the term 'life-building' (zhiznestroenie) to denote the new production art", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "关联", "span": "ARVATOV AND LEF", "quote": "he considered its most promising expression to be Constructivism", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/nikolai-chuzhak", "note": "来源称丘扎克采用该术语指称新的生产艺术。"}
+      ]
+    },
+    {
+      "slug": "artistic-production",
+      "title_zh": "艺术性生产（artistic production）",
+      "name_en": "artistic production",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["khudozhestvennoe proizvodstvo", "艺术性生产"],
+      "location": "苏联",
+      "description_zh": "布里克在《生产中的艺术》中定义的术语，指对生产过程持有意识的创造性关系；目标不是装饰精美的物品，而是有意识地制造的物品，并使工人成为生产过程的自觉参与者。",
+      "description_en": "Brik's term in Art in Production for a consciously creative relationship to the production process; the aim was not a decorated object but a consciously made object, with the worker becoming a conscious participant in production.",
+      "body": [
+        {"field": "提出者", "value": "布里克"},
+        {"field": "定义", "value": "对生产过程持有意识的创造性关系"},
+        {"field": "目标", "value": "有意识地制造物品，工人成为自觉参与者"}
+      ],
+      "context": "本来源用它说明布里克对生产艺术的理解，并指出他未说明如何具体实现。",
+      "controversy": "来源指出布里克没有澄清“有意识地制造的物品”如何在实践中产生。",
+      "admission": {"role": "subject", "reason": "来源对该术语的定义、提出者与目标有实质陈述。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "定义", "span": "ART IN PRODUCTION", "quote": "by the term artistic production we simply mean a consciously creative relationship to the production process", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "目标", "span": "ART IN PRODUCTION", "quote": "The aim was not a beautifully decorated object, but a consciously made object", "scope": "source_claim"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "工人角色", "span": "ART IN PRODUCTION", "quote": "We want the worker to cease being a mechanical executor of some type of plan unfamiliar to him.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/osip-brik", "note": "来源称该术语由布里克在《生产中的艺术》中提出。"}
+      ]
+    },
+    {
+      "slug": "the-constructivists-exhibition",
+      "title_zh": "“构成主义者”展览",
+      "name_en": "The Constructivists (Konstruktivisty)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Konstruktivisty", "构成主义者展"],
+      "location": "莫斯科",
+      "description_zh": "1922年1月在莫斯科诗人咖啡馆举办的展览，展出斯坦伯格兄弟与梅杜涅茨基的作品。",
+      "description_en": "An exhibition held at the Kafe Poetov in Moscow in January 1922, showing the work of the Stenberg brothers and Medunetskii.",
+      "body": [
+        {"field": "时间", "value": "1922-01"},
+        {"field": "地点", "value": "莫斯科诗人咖啡馆"},
+        {"field": "参展者", "value": "斯坦伯格兄弟、梅杜涅茨基"}
+      ],
+      "context": "本来源把它列为 INKhUK 成员在莫斯科举办的展览之一。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出其时间、地点与参展者，是展览事件的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "时间地点", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "The Constructivists (Konstruktivisty) at the Kafe Poetov in Moscow in January 1922", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "参展者", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "which showed the work of the Stenberg brothers and Medunetskii", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "来源称展览在莫斯科诗人咖啡馆举行。"},
+        {"predicate": "instantiates", "target": "culture/constructivism", "note": "来源称该展览展示构成主义者的作品。"}
+      ]
+    },
+    {
+      "slug": "five-by-five-25-exhibition",
+      "title_zh": "5 × 5 = 25 展览",
+      "name_en": "5 × 5 = 25 Exhibition",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["5 × 5 = 25", "5x5=25"],
+      "location": "莫斯科",
+      "description_zh": "1921年9月在莫斯科举行的展览，参展者包括亚历山大·韦斯宁、柳博芙·波波娃、亚历山大·罗德琴科、瓦尔瓦拉·斯捷潘诺娃与亚历山德拉·埃克斯特。",
+      "description_en": "An exhibition held in Moscow in September 1921 with Aleksandr Vesnin, Lyubov' Popova, Aleksandr Rodchenko, Varvara Stepanova and Aleksandra Ekster.",
+      "body": [
+        {"field": "时间", "value": "1921-09"},
+        {"field": "地点", "value": "莫斯科"},
+        {"field": "参展者", "value": "韦斯宁、波波娃、罗德琴科、斯捷潘诺娃、埃克斯特"}
+      ],
+      "context": "本来源把它列为 INKhUK 成员在同一时期举办的展览之一。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源给出其时间、地点与参展者，是展览事件的端点。"},
+      "claims": [
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "时间", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "in September the 5 × 5 =25 exhibition", "scope": "basic_fact"},
+        {"source_id": "lodder-russian-constructivism-1983-ch02", "field": "参展者", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "with Aleksandr Vesnin, Lyubov' Popova, Aleksandr Rodchenko, Varvara Stepanova and Aleksandra Ekster", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "来源称该展览在莫斯科举行。"},
+        {"predicate": "instantiates", "target": "culture/constructivism", "note": "来源把该展览列为构成主义相关活动。"}
+      ]
+    }
+  ],
+  "merge_notes": [
+    {"target": "institution/inkhuk", "fact": "客观分析总工人小组于1920年11月23日在 INKhUK 内首次开会。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "which held its first meeting on 23 November 1920"},
+    {"target": "institution/inkhuk", "fact": "康定斯基于1921年1月27日宣布离开 INKhUK。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "culminated in Kandinskii announcing his departure from the Institute on 27 January 1921"},
+    {"target": "institution/inkhuk", "fact": "1921年改组后布里克任主席，巴巴切夫与拉多夫斯基任管理层成员，塔拉布金任秘书。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Brik became the president, Babichev and Ladovskii members of the administration, and Tarabukin became the secretary."},
+    {"target": "institution/inkhuk", "fact": "1922年1月1日 INKhUK 正式隶属艺术科学院。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "By 1 January 1922 when the Institute became officially affiliated to the Academy of Artistic Sciences"},
+    {"target": "person/wassily-kandinsky", "fact": "康定斯基于1921年1月27日宣布离开 INKhUK。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "culminated in Kandinskii announcing his departure from the Institute on 27 January 1921"},
+    {"target": "person/alexander-rodchenko", "fact": "罗德琴科在辩论中称“真正的构成是功利必然性”。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the real construction is utilitarian necessity"},
+    {"target": "person/varvara-stepanova", "fact": "斯捷潘诺娃是构成主义第一工人小组创始成员，并给出构图/构成的精确区分。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "Only construction demands the absence of both excess materials and excess elements"},
+    {"target": "person/liubov-popova", "fact": "波波娃未加入构成主义第一工人小组，后属于客观主义者工人小组。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "she did not become a member of the First Working Group of Constructivists"},
+    {"target": "person/alexei-gan", "fact": "甘1922年的《构成主义》一书基于第一工人小组的理论立场与实践经验，并带有鼓动性质。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "ALEKSEI GAN", "quote": "the ideas of the group were elaborated and publicised by Gan in his book Constructivism published in 1922"},
+    {"target": "publication/constructivism-manifesto", "fact": "本来源把甘1922年的 Constructivism 称为基于第一工人小组立场的鼓动性著作，待与既有卡合并。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "ALEKSEI GAN", "quote": "the ideas of the group were elaborated and publicised by Gan in his book Constructivism published in 1922"},
+    {"target": "person/osip-brik", "fact": "布里克在1921年11月24日提议已拒绝架上绘画的艺术家开始“生产中的实际工作”。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "Brik proposed that artists who had rejected easel painting should commence"},
+    {"target": "person/osip-brik", "fact": "布里克在《生产中的艺术》中定义“艺术性生产”为对生产过程的自觉创造关系。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "ART IN PRODUCTION", "quote": "by the term artistic production we simply mean a consciously creative relationship to the production process"},
+    {"target": "person/vladimir-tatlin", "fact": "塔特林与阿尔瓦托夫在彼得格勒新莱斯纳工厂设立生产实验室。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "Arvatov and Tatlin set up a production laboratory (proizvodstvennaya laboratoriya) at the,New Lessner (Novyi Lessner) Factory in Petrograd."},
+    {"target": "culture/constructivism", "fact": "构成主义第一工人小组于1921年3月在 INKhUK 内成立，构成主义美学由此形成。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "INKhUK: THE INSTITUTE OF ARTISTIC CULTURE", "quote": "the First Working Group of Constructivists (Pervaya rabochaya gruppa konstruktivistov) was set up within the Institute in March 1921"},
+    {"target": "concept/production-art", "fact": "1920年代生产艺术的主要理论家为阿尔瓦托夫、库什纳、塔拉布金与布里克。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "ART IN PRODUCTION", "quote": "During the 1920s Arvatov, Kushner, Tarabukin and Brik were the chief theorists who undertook this task."},
+    {"target": "publication/lef", "fact": "LEF 于1922—1923年间采用生产主义纲领。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "ART IN PRODUCTION", "quote": "Furnace and LEF, both of which adopted Productivist programmes in 1922 and 1923"},
+    {"target": "institution/vkhutemas", "fact": "INKhUK 与呼捷玛斯建立更紧密联系，并把呼捷玛斯视为实现构成主义实践训练的核心机构。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the establishment of closer links with the Higher Artistic and Technical Workshops, the vKhUTEMAs"},
+    {"target": "institution/inkhuk", "fact": "1921年客观分析小组分化为建筑师工人小组与客观主义者工人小组等。", "source_id": "lodder-russian-constructivism-1983-ch02", "span": "THE COMPOSITION-CONSTRUCTION DEBATE", "quote": "the Group of Objective Analysis divided into different groups"}
+  ]
+}

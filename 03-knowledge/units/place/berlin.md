@@ -1,0 +1,52 @@
+---
+title: "柏林（berlin）"
+name_en: "berlin"
+type: "place"
+sub_type: "city"
+sources:
+  - citation: "《世界设计史》ch21"
+    location: "前卫艺术：达达主义与构成派；§米斯时代"
+    doc_id: "ch21"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["berlin", "柏林"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: ""
+---
+
+# 柏林
+
+## 描述
+
+达达俱乐部与第一国际达达展的所在地，也是德国构成派、商业艺术与画报出版的中心；1932年末包豪斯迁入柏林一间空置电话工厂，1933年8月关闭。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+### 分章摘要
+
+**ch21**：达达俱乐部与第一国际达达展的所在地，也是德国构成派、商业艺术与画报出版的中心；1932年末包豪斯迁入柏林一间空置电话工厂，1933年8月关闭。
+
+## 来源语境
+
+- 《世界设计史》ch21，前卫艺术：达达主义与构成派；§米斯时代（`ch21`）
+
+## 关系
+
+**与event**
+- `occurred_at`（入）：[第一国际达达展](../event/first-international-dada-fair.md)。1920年夏第一国际达达展在柏林举办
+- `occurred_at`（入）：[包豪斯关闭](../event/bauhaus-closure.md)。柏林校舍于1933年8月关闭
+- `occurred_at`（入）：[首届俄国艺术展（Erste Russische Kunstausstellung, Berlin 1922）](../event/erste-russische-kunstausstellung-1922.md)。来源称展览在柏林 Van Diemen 画廊开幕。
+
+**与institution**
+- `located_at`（入）：[包豪斯](../institution/bauhaus.md)。1932年末包豪斯迁至柏林一间空置电话工厂
+- `located_at`（入）：[马利克出版社](../institution/malik-verlag.md)。马利克出版社为柏林左翼出版社
+- `located_at`（入）：[柏林皇家瓷厂（KPM）](../institution/kpm-berlin.md)。柏林皇家瓷厂位于柏林
+- `located_at`（入）：[德土联合会](../institution/german-turkish-union.md)。来源称其办公室位于柏林、与制造联盟同楼

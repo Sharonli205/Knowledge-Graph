@@ -1,0 +1,2452 @@
+{
+ "chapter": "ch37",
+ "source_id": "ch37",
+ "new_items": [
+  {
+   "slug": "thomas-inskip",
+   "title_zh": "托马斯·英斯基普",
+   "name_en": "Thomas Inskip",
+   "type": "person",
+   "sub_type": "official",
+   "aliases": [
+    "Thomas Inskip",
+    "英斯基普"
+   ],
+   "location": "英国",
+   "description_zh": "英国官员，1936年被任命为国防部长，负责监督和推行英国的军备振兴计划，但未能顺利推进，直到1940年丘吉尔出任首相兼国防部长后局面才改善。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "职务",
+     "value": "英国国防部长（1936年起）"
+    },
+    {
+     "field": "职责",
+     "value": "监督和推行英国军备振兴计划"
+    }
+   ],
+   "context": "ch37「英国」一节以英斯基普的任命说明英国战前军备整顿的组织安排，并指出其推进不力。",
+   "controversy": "",
+   "admission": {
+    "role": "actor",
+    "reason": "来源给出任命年份、职务、职责及施政结果，构成可追溯的具体陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "职务",
+     "span": "L109",
+     "quote": "1936年，政府任命托马斯·英斯基普（Thomas Inskip）爵士出任国防部长，其职能是监督和推行英国的军备振兴计划。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "施政结果",
+     "span": "L109",
+     "quote": "但是，无论托马斯还是他的继任者，都没能顺利地推进工作。",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "geoffrey-pyke",
+   "title_zh": "杰弗里·派克",
+   "name_en": "Geoffrey Pyke",
+   "type": "person",
+   "sub_type": "inventor",
+   "aliases": [
+    "Geoffrey Pyke",
+    "派克"
+   ],
+   "location": "英国",
+   "description_zh": "英国军事发明者，推动以冰和木质纤维建造巨型航母的哈巴库克计划，促成皮克雷特材料的发明；计划叫停后又提出以皮克雷特舰艇支持两栖登陆的“河流动力”系统。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "生卒",
+     "value": "1893–1948"
+    },
+    {
+     "field": "身份",
+     "value": "军事发明者"
+    },
+    {
+     "field": "计划",
+     "value": "哈巴库克（Habbakuk）、皮克雷特（pykrete）、“河流动力”"
+    }
+   ],
+   "context": "ch37「英国」一节把派克的发明与丘吉尔推动沟槽挖掘装甲车的做法并置，说明英国非常规武器研发的风格。",
+   "controversy": "",
+   "admission": {
+    "role": "actor",
+    "reason": "来源给出姓名、生卒、计划内容、材料发明与计划结局，足以独立成卡。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "计划",
+     "span": "L136",
+     "quote": "与丘吉尔推广沟槽挖掘装甲车的做法极其类似，杰弗里·派克（Geoffrey Pyke, 1893—1948）推行的一些军事发明和想法中包括哈巴库克（Habbakuk）计划，这是由冰和木质纤维为材料建造的巨型航母。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "材料",
+     "span": "L136",
+     "quote": "研究的一个结果是一种新型材料皮克雷特（pykrete）的发明，这是一种水和木浆的混合物，它的融化慢于冰，并能够承受强大的弹道冲击。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "后续方案",
+     "span": "L136",
+     "quote": "他称这个系统为“河流动力”，然而这个计划并没有受到支持。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "john-dolphin",
+   "title_zh": "约翰·多尔芬",
+   "name_en": "John Dolphin",
+   "type": "person",
+   "sub_type": "engineer",
+   "aliases": [
+    "John Dolphin",
+    "多尔芬"
+   ],
+   "location": "英国",
+   "description_zh": "英国工程师和发明家，1940年7月起负责绝密实验室第九站，设计威尔士自行车、威尔曼微型潜艇与威尔士飞船等陆海运输装备。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "生卒",
+     "value": "1905–1973"
+    },
+    {
+     "field": "职务",
+     "value": "第九站负责人（1940年7月起）"
+    },
+    {
+     "field": "代表项目",
+     "value": "Welbike、Welman、Welfreighter"
+    }
+   ],
+   "context": "ch37「英国」一节把第九站置于特别行动处的秘密装备开发体系中，多尔芬的项目均以“Wel”为前缀。",
+   "controversy": "",
+   "admission": {
+    "role": "actor",
+    "reason": "来源给出任职时间、机构、项目与设计内容，构成可建卡的实质陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "机构",
+     "span": "L138",
+     "quote": "特种作战指挥部有个绝密实验室被称为第九站，其职责是开发专业的军事装备。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "职务",
+     "span": "L138",
+     "quote": "它成立于1940年7月，英国工程师和发明家约翰·多尔芬（John Dolphin, 1905—1973）负责这一部门并于任期内担纲设计了一些陆上和海上的运输设备。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "项目",
+     "span": "L147",
+     "quote": "威尔曼是一种不带潜望镜的微型潜艇，它只能容载一个人，通过位于顶端上的钢化玻璃进行观察。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "项目",
+     "span": "L149",
+     "quote": "威尔士飞船的外观看起来像一个传统的摩托艇，拥有一个额外插入的空桅杆和帆彼此连接起来将其掩饰成为一艘渔船。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "founder_of",
+     "target": "units/institution/station-ix",
+     "note": "多尔芬负责组建并领导第九站"
+    },
+    {
+     "predicate": "creator_of",
+     "target": "units/work/welbike",
+     "note": "多尔芬与哈里·李斯特共同设计威尔士自行车"
+    }
+   ]
+  },
+  {
+   "slug": "sydney-camm",
+   "title_zh": "西德尼·卡姆",
+   "name_en": "Sydney Camm",
+   "type": "person",
+   "sub_type": "engineer",
+   "aliases": [
+    "Sydney Camm",
+    "西德尼·卡姆"
+   ],
+   "location": "英国",
+   "description_zh": "英国飞机设计师，1923年加入霍克飞机公司，两年后成为首席设计师；设计单翼战斗机“飓风”，并参与霍克台风、霍克风暴等机型。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "生卒",
+     "value": "1893–1966"
+    },
+    {
+     "field": "职务",
+     "value": "霍克飞机公司首席设计师"
+    },
+    {
+     "field": "代表作品",
+     "value": "飓风战斗机、霍克台风、霍克风暴"
+    }
+   ],
+   "context": "ch37「英国」一节点出飓风与喷火是不列颠之战中最有效的两款战斗机，并说明飓风的木质结构与便于维修的特点。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出加入公司年份、晋升、代表机型与设计特征，足以独立成卡。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "职务",
+     "span": "L171",
+     "quote": "单翼战斗机“飓风”是由西德尼·卡姆（Sydney Camm, 1893—1966）设计的，他在1923年加入了霍克战斗机公司（Hawker Aircraft Ltd）并在两年中晋升为首席设计师。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "作品",
+     "span": "L171",
+     "quote": "除了飓风战斗机外，卡姆与他的团队还在两次世界大战期间设计了许多其他的飞机，包括霍克台风式战斗机与霍克风暴式战斗机。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "member_of",
+     "target": "units/institution/hawker-aircraft",
+     "note": "1923年加入霍克，两年后任首席设计师"
+    },
+    {
+     "predicate": "creator_of",
+     "target": "units/work/hawker-hurricane",
+     "note": "卡姆设计飓风战斗机"
+    }
+   ]
+  },
+  {
+   "slug": "beatrice-shilling",
+   "title_zh": "比阿特丽斯·希林",
+   "name_en": "Beatrice Shilling",
+   "type": "person",
+   "sub_type": "engineer",
+   "aliases": [
+    "Beatrice Shilling",
+    "比阿特丽斯·希林"
+   ],
+   "location": "英国",
+   "description_zh": "英国航空工程师，二战期间在英国皇家空军研发中心工作，发现并解决了发动机化油器问题。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "生卒",
+     "value": "1909–1990"
+    },
+    {
+     "field": "身份",
+     "value": "航空工程师"
+    },
+    {
+     "field": "贡献",
+     "value": "解决发动机化油器问题"
+    }
+   ],
+   "context": "ch37「英国」一节在叙述皇家空军研发中心战后转为单纯研发机构时，特别举出希林的化油器改进。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出姓名、生卒、机构与具体技术贡献。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "贡献",
+     "span": "L173",
+     "quote": "二战期间机构中的航空工程师比阿特丽斯·希林（Beatrice Shilling, 1909—1990）发现了解决发动机化油器问题的方法。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "percy-hobart",
+   "title_zh": "帕西·霍巴特",
+   "name_en": "Percy Hobart",
+   "type": "person",
+   "sub_type": "official",
+   "aliases": [
+    "Percy Hobart",
+    "霍巴特"
+   ],
+   "location": "英国",
+   "description_zh": "英国装甲战专家，以他命名的“霍巴特”是一批加装专用设备、用于诺曼底登陆的特种坦克，包括喷火坦克“鳄鱼”、工兵装甲车、架桥车与装甲推土机等。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "身份",
+     "value": "装甲战专家"
+    },
+    {
+     "field": "相关装备",
+     "value": "霍巴特（Hobart's Funnies）特种坦克"
+    }
+   ],
+   "context": "ch37「英国」一节把霍巴特改装坦克作为英国登陆作战工程保障的核心。",
+   "controversy": "",
+   "admission": {
+    "role": "actor",
+    "reason": "来源以其名字指认一类特种装甲车辆并列举多种改装，构成实质陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "相关装备",
+     "span": "L153",
+     "quote": "以装甲战专家帕西·霍巴特（Percy Hobart）的名字命名的霍巴特（Hobart's Funnies），是一种被安装了额外的设备用于特殊用途的入侵坦克。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "改装类型",
+     "span": "L153",
+     "quote": "装甲推土机则是将传统的卡特彼勒履带推土机配备了装甲设备，用来清除入侵障碍，并通过清除瓦砾和填平弹坑创建四通八达的道路。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "alphonse-chapanis",
+   "title_zh": "阿尔方斯·查帕尼斯",
+   "name_en": "Alphonse Chapanis",
+   "type": "person",
+   "sub_type": "scholar",
+   "aliases": [
+    "Alphonse Chapanis",
+    "查帕尼斯"
+   ],
+   "location": "美国",
+   "description_zh": "美国心理学家，人机工程学与人类行为工程的先驱；在空军航空医学实验室为B-17控制面板设计形状编码，以圆形与三角形区分着陆与起飞控制，减少跑道事故。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "身份",
+     "value": "心理学家、人机工程学先驱"
+    },
+    {
+     "field": "机构",
+     "value": "俄亥俄州代顿市空军航空医学实验室"
+    },
+    {
+     "field": "贡献",
+     "value": "B-17控制面板形状编码"
+    }
+   ],
+   "context": "ch37「科学研究与发展办公室」一节以B-17控制面板误操作说明航空医学研究如何推动硬件与使用者关系的设计思考。",
+   "controversy": "原文记其生卒为“1917—1902”，卒年早于生年，疑为排印错误，本卡不据此填写生卒。",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出姓名、身份、机构与具体设计方法，足以独立成卡。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "身份",
+     "span": "L496",
+     "quote": "实验室的一名心理学家阿尔方斯·查帕尼斯（Alphonse Chapanis, 1917—1902）是人机工程学和人类行为工程的先锋人物",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "方法",
+     "span": "L496",
+     "quote": "他设计了一套形状编码来解决这一问题，将着陆的控制装置上端附上圆形，而起飞控制装置端的设计为三角形，使得这两种控制功能只需要通过",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "proposer_of",
+     "target": "units/procedure/shape-coding",
+     "note": "查帕尼斯提出以形状区分控制装置的方法"
+    }
+   ]
+  },
+  {
+   "slug": "kono-fumimaro",
+   "title_zh": "小野夫郎",
+   "name_en": "Kono Fumimaro",
+   "type": "person",
+   "sub_type": "political_leader",
+   "aliases": [
+    "Kono Fumimaro",
+    "小野夫郎"
+   ],
+   "location": "日本",
+   "description_zh": "日本政治人物，1937年起领导议会并参与对华军事行动；1938年提出“新秩序”，1940年成立大政翼赞会以取代议会制的中央控制权，推行集体文化与战争动员。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "职务",
+     "value": "日本议会领导人（1937年起）"
+    },
+    {
+     "field": "政策",
+     "value": "“新秩序”、大政翼赞会"
+    }
+   ],
+   "context": "ch37「日本」一节把“新秩序”与大政翼赞会作为日本日常生活文化军事化的组织手段。",
+   "controversy": "",
+   "admission": {
+    "role": "actor",
+    "reason": "来源给出任职时间、政策主张与组织创立，构成明确的政治行动陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "政策",
+     "span": "L300",
+     "quote": "自1937年就开始领导议会并且一直参与对中国的军事攻击的小野夫郎（Kono Fumimaro）于1938年提出了所谓的“新秩序”，这项新的政策预示着日本日常生活文化的重大转变，自此正式把日常生活文化作为战争动员的一部分。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "组织",
+     "span": "L300",
+     "quote": "为了实现目标，小野在1940年成立了“大政翼赞会”，意在取代议会制的中央控制权。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "founder_of",
+     "target": "units/institution/imperial-rule-assistance-association",
+     "note": "小野1940年成立大政翼赞会"
+    }
+   ]
+  },
+  {
+   "slug": "horikoshi-jiro",
+   "title_zh": "堀次弘郎",
+   "name_en": "Horikoshi Jiro",
+   "type": "person",
+   "sub_type": "engineer",
+   "aliases": [
+    "Horikoshi Jiro",
+    "堀次弘郎"
+   ],
+   "location": "日本",
+   "description_zh": "日本飞机设计师，三菱重工首席设计师，1937年起领导零式战斗机设计团队，并参与多款三菱战斗机设计。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "生卒",
+     "value": "1903–1982"
+    },
+    {
+     "field": "职务",
+     "value": "三菱重工首席设计师"
+    },
+    {
+     "field": "代表作品",
+     "value": "零式战斗机（三菱A6M）"
+    }
+   ],
+   "context": "ch37「日本」一节以零式的轻量化与“超硬铝”说明日本海军对航程与机动性的取舍。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出姓名、生卒、公司职务、设计团队与代表机型。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "职务",
+     "span": "L326",
+     "quote": "三菱A6M的设计工作开始于1937年的三菱重工，设计团队由公司的首席设计师堀次弘郎（Horikoshi Jiro, 1903—1982）领导，堀次弘郎也参与过很多三菱其他战斗机的设计。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "creator_of",
+     "target": "units/work/mitsubishi-a6m",
+     "note": "堀次弘郎领导零式战斗机设计团队"
+    }
+   ]
+  },
+  {
+   "slug": "nambu-kijiro",
+   "title_zh": "南阜基次郎",
+   "name_en": "Nambu Kijiro",
+   "type": "person",
+   "sub_type": "designer",
+   "aliases": [
+    "Nambu Kijiro",
+    "南阜基次郎",
+    "南埠基次郎"
+   ],
+   "location": "日本",
+   "description_zh": "日本小型武器设计师，阿里萨卡的得力助手，设计南阜十四式半自动手枪；1924年退役后成立南阜武器制造公司，承接陆军与海军的随身武器及机枪订单。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "生卒",
+     "value": "1869–1949"
+    },
+    {
+     "field": "身份",
+     "value": "小型武器设计师"
+    },
+    {
+     "field": "代表作品",
+     "value": "南阜十四式半自动手枪"
+    },
+    {
+     "field": "企业",
+     "value": "南阜武器制造公司（1924年成立）"
+    }
+   ],
+   "context": "ch37「日本·军事装备」一节把南阜十四式与德国鲁格手枪比较，说明日本小型武器的独立设计路线。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出姓名、生卒、身份、代表武器与企业，足以独立成卡。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "身份",
+     "span": "L314",
+     "quote": "南阜基次郎（Nambu Kijiro, 1869—1949）是一个多产小型武器设计师，阿里萨卡的得力干将，他负责设计了南阜十四式手枪。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "作品",
+     "span": "L314",
+     "quote": "这是一款半自动手枪，与德国的鲁格手枪有些相像，但是在弹簧的设计上有所不同（图37.09）。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "企业",
+     "span": "L314",
+     "quote": "1924年南阜从军队退休，成立了南阜武器制造公司，并获得了陆军和海军的大量的随身携带武器以及轻型和重型机枪的订单。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "ohta-mitsuo",
+   "title_zh": "大田三郎",
+   "name_en": "Ohta Mitsuo",
+   "type": "person",
+   "sub_type": "official",
+   "aliases": [
+    "Ohta Mitsuo",
+    "大田三郎"
+   ],
+   "location": "日本",
+   "description_zh": "日本海军少将，与东京大学航空研究所学生共同设想火箭动力自杀式攻击机MXY-7，由航空技术厂工程师绘制图纸，供神风特攻使用。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "身份",
+     "value": "日本海军少将"
+    },
+    {
+     "field": "关联装备",
+     "value": "MXY-7樱花特攻机"
+    }
+   ],
+   "context": "ch37「日本·军事装备」一节把MXY-7的构想归于大田三郎与东京大学航空研究所学生，图纸由航空技术厂完成。",
+   "controversy": "",
+   "admission": {
+    "role": "actor",
+    "reason": "来源给出军衔、姓名、共同构想者与具体武器项目，构成实质陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "构想",
+     "span": "L334",
+     "quote": "美国海军给它取了个外号叫作“傻子”，海军少将大田三郎（Ohta Mitsuo）和东京大学航空研究所的学生共同设想出这架火箭动力飞机，并由航空技术厂的工程师绘制图纸（图37.10）。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "creator_of",
+     "target": "units/work/yokosuka-mxy-7",
+     "note": "大田三郎与东京大学航空研究所学生共同设想MXY-7"
+    }
+   ]
+  },
+  {
+   "slug": "junkers",
+   "title_zh": "容克飞机汽车制造厂",
+   "name_en": "Junkers Flugzeug und Motorenwerke",
+   "type": "institution",
+   "sub_type": "company",
+   "aliases": [
+    "Junkers",
+    "容克",
+    "Junkers Flugzeug und Motorenwerke"
+   ],
+   "location": "德国",
+   "description_zh": "德国最大的军用飞机制造商之一，制造容克88多用途轰炸机；该机兼具俯冲轰炸、夜战、投雷与侦察功能。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "军用飞机制造商"
+    },
+    {
+     "field": "代表产品",
+     "value": "容克88（Junkers Ju 88）"
+    }
+   ],
+   "context": "ch37「德国」一节把容克列为德国最大军用飞机制造商之一，并称Ju 88是德国空军最成功的机型。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出企业名称、行业地位与代表产品，构成实质陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "行业地位",
+     "span": "L45",
+     "quote": "德国最大的军用飞机制造有商容克飞机汽车制造厂（Junkers Flugzeug und Motorenwerke）",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "代表产品",
+     "span": "L47",
+     "quote": "德国空军最成功的一款飞机是容克88轰炸机（Junkers Ju 88）。",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "creator_of",
+     "target": "units/work/junkers-ju-88",
+     "note": "容克制造Ju 88轰炸机"
+    }
+   ]
+  },
+  {
+   "slug": "telefunken",
+   "title_zh": "德律风根",
+   "name_en": "Telefunken",
+   "type": "institution",
+   "sub_type": "company",
+   "aliases": [
+    "Telefunken",
+    "德律风根"
+   ],
+   "location": "德国",
+   "description_zh": "德国无线电企业，工程师约翰内斯·彭德尔在此研发雷达增强装置，其“罗圈腿”天线与Y装置被德国空军用于夜间轰炸与地面引导。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "无线电与雷达企业"
+    },
+    {
+     "field": "相关人员",
+     "value": "约翰内斯·彭德尔"
+    },
+    {
+     "field": "技术",
+     "value": "Knickbein天线、Y装置"
+    }
+   ],
+   "context": "ch37「德国」一节以彭德尔在德律风根的工作说明德国空军轰炸优势的技术来源。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出企业名称、工程师与技术成果，构成实质陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "技术人员",
+     "span": "L49",
+     "quote": "德国空军的轰炸优势仰仗于就职于德律风根（Telefunken）的工程师约翰内斯·彭德尔（Johannes Plendl, 1900—1992）发明的雷达增强装置。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "技术",
+     "span": "L49",
+     "quote": "德国在战争的早期阶段的关键的雷达装置被称为尼克宾（Knickbein）或者说“罗圈腿”天线",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "opel",
+   "title_zh": "欧宝",
+   "name_en": "Opel",
+   "type": "institution",
+   "sub_type": "company",
+   "aliases": [
+    "Opel",
+    "欧宝"
+   ],
+   "location": "德国",
+   "description_zh": "通用汽车公司的德国子公司，为Ju 88生产配件、机身面板、座舱檐篷、液压设备与起落架，并生产鱼雷雷管、齿轮与陆军弹药；1940年底被移交德国，战后通用公布战时利润并于1948年恢复制造欧宝汽车。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "母公司",
+     "value": "通用汽车公司"
+    },
+    {
+     "field": "战时产品",
+     "value": "Ju 88配件、机身面板、液压设备、鱼雷雷管、弹药"
+    },
+    {
+     "field": "战后",
+     "value": "1948年恢复汽车制造"
+    }
+   ],
+   "context": "ch37「德国」一节以欧宝为例说明美国企业子公司参与德国侵略战争，并讨论战后利润问题。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出母子公司关系、产品清单、移交与战后恢复时间。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "战时生产",
+     "span": "L65",
+     "quote": "欧宝（Opel）是通用汽车公司的子公司，它为Ju88战斗机生产配件，为容克飞机生产机身面板、客舱檐篷、液压设备和起落架，也生产鱼雷雷管，飞机马达齿轮和陆军弹药等。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "战后",
+     "span": "L65",
+     "quote": "德国投降后，通用汽车公司公布了战时利润，并于1948年开始恢复制造欧宝汽车。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "part_of",
+     "target": "units/institution/general-motors",
+     "note": "欧宝是通用汽车公司的子公司"
+    }
+   ]
+  },
+  {
+   "slug": "national-defense-research-committee",
+   "title_zh": "国家发展与改革委员会（NDRC）",
+   "name_en": "National Defense Research Committee",
+   "type": "institution",
+   "sub_type": "government_agency",
+   "aliases": [
+    "NDRC",
+    "国防研究委员会",
+    "国家发展与改革委员会"
+   ],
+   "location": "美国",
+   "description_zh": "1940年7月由罗斯福总统成立，负责与战争有关的武器科学研究；1941年升格为科学研究与发展局（OSRD）。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "成立",
+     "value": "1940年7月"
+    },
+    {
+     "field": "目的",
+     "value": "进行与战争有关的武器的科学研究"
+    },
+    {
+     "field": "后继机构",
+     "value": "科学研究与发展局（OSRD）"
+    }
+   ],
+   "context": "ch37「科学研究与发展办公室」一节交代OSRD的前身；原文同时使用“国家发展与改革委员会”与“国防研究委员会”两种译名。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出成立时间、总统决定、职能与升格关系。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "成立",
+     "span": "L480",
+     "quote": "1940年7月，罗斯福总统成立了国家发展与改革委员会（NDRC），其目的是进行与战争有关的武器的科学研究。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "升格",
+     "span": "L480",
+     "quote": "布什认为，只有把国防研究委员会从咨询机构发展为一个全新的机构“科学研究和发展局（OSRD）”，这些问题才会得到解决。",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "ch37",
+     "field": "后继成立",
+     "span": "L480",
+     "quote": "科学研究和发展办公室最终在1941年成立了",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "predecessor_of",
+     "target": "units/institution/osrd",
+     "note": "NDRC升格为OSRD"
+    }
+   ]
+  },
+  {
+   "slug": "office-of-strategic-services",
+   "title_zh": "战略服务办公室",
+   "name_en": "Office of Strategic Services",
+   "type": "institution",
+   "sub_type": "government_agency",
+   "aliases": [
+    "OSS",
+    "战略服务办公室"
+   ],
+   "location": "美国",
+   "description_zh": "美国战时情报机构，由比尔·多诺凡负责；曾计划建立采用先进演示技术的情报室，并设立视觉呈现部门，由唐纳德·麦克劳林领导图形团队制作报告、图表与地图。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "负责人",
+     "value": "比尔·多诺凡"
+    },
+    {
+     "field": "部门",
+     "value": "视觉呈现部门、特殊展品部门"
+    },
+    {
+     "field": "战后",
+     "value": "成为中央情报局"
+    }
+   ],
+   "context": "ch37「美国·设计师的角色」一节以情报室计划说明工业设计师参与军事信息呈现。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出机构负责人、部门设置与具体项目。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "负责人",
+     "span": "L474",
+     "quote": "设置情报室最初是比尔·多诺凡（Bill Donovan）的主意，他不久之前刚刚被任命为美国新的情报机构“战略服务办公室”的负责人。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "部门",
+     "span": "L476",
+     "quote": "战略服务办公室建立了一个视觉呈现部门，图形部分的带头人是唐纳德·麦克劳林（Donal McLaughlin, 1907—2009）",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "bell-labs",
+   "title_zh": "贝尔电话实验室",
+   "name_en": "Bell Telephone Laboratories",
+   "type": "institution",
+   "sub_type": "company",
+   "aliases": [
+    "Bell Labs",
+    "贝尔实验室",
+    "贝尔电话实验室"
+   ],
+   "location": "美国",
+   "description_zh": "美国电话与电子研究机构，工程师以金属装置或继电器制造计算机器；乔治·斯蒂比兹在此研制复杂数字计数机，但实验室对通用计算机不感兴趣，转而专注M-9火炮指挥仪等战时项目。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "电话与电子研究机构"
+    },
+    {
+     "field": "成果",
+     "value": "继电器计算机、复杂数字计数机、M-9火炮指挥仪"
+    },
+    {
+     "field": "相关人员",
+     "value": "乔治·R.斯蒂比兹"
+    }
+   ],
+   "context": "ch37「初代计算机」一节把贝尔实验室的继电器计算与哈佛马克一号、ENIAC并列为战时计算的三条路线。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出机构、技术路线、代表成果与研发取向。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "技术路线",
+     "span": "L523",
+     "quote": "贝尔电话实验室的工程师们开发了一系列使用了金属装置或继电器的计算机器，通过这些金属装置或继电器的开关来控制电流。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "研发取向",
+     "span": "L523",
+     "quote": "然而，虽然取得了这样的进步和成功，贝尔实验室对建立通用计算机却不感兴趣，而是专注于战时项目",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "计算机",
+     "span": "L523",
+     "quote": "竣工于1940年的“复杂数字计数机”",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "战时项目",
+     "span": "L523",
+     "quote": "而是专注于战时项目，比如可以帮助炮手追踪移动目标的M-9火炮指挥仪的研制。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "hawker-aircraft",
+   "title_zh": "霍克飞机公司",
+   "name_en": "Hawker Aircraft Ltd",
+   "type": "institution",
+   "sub_type": "company",
+   "aliases": [
+    "Hawker Aircraft Ltd",
+    "霍克战斗机公司",
+    "霍克飞机公司"
+   ],
+   "location": "英国",
+   "description_zh": "英国飞机制造商，西德尼·卡姆1923年加入并于两年后任首席设计师，研制飓风、台风与风暴等战斗机。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "飞机制造商"
+    },
+    {
+     "field": "首席设计师",
+     "value": "西德尼·卡姆"
+    },
+    {
+     "field": "代表产品",
+     "value": "飓风、台风、风暴"
+    }
+   ],
+   "context": "ch37「英国」一节以霍克说明英国战前战斗机研发的私营企业基础。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出公司名称、人员与产品谱系。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "人员",
+     "span": "L171",
+     "quote": "单翼战斗机“飓风”是由西德尼·卡姆（Sydney Camm, 1893—1966）设计的，他在1923年加入了霍克战斗机公司（Hawker Aircraft Ltd）并在两年中晋升为首席设计师。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "has_member",
+     "target": "units/person/sydney-camm",
+     "note": "卡姆1923年加入霍克，两年后任首席设计师"
+    },
+    {
+     "predicate": "creator_of",
+     "target": "units/work/hawker-hurricane",
+     "note": "霍克研制飓风战斗机"
+    }
+   ]
+  },
+  {
+   "slug": "v-1-rocket",
+   "title_zh": "V1火箭",
+   "name_en": "V-1",
+   "type": "work",
+   "sub_type": "vehicle",
+   "aliases": [
+    "V1",
+    "V-1",
+    "复仇武器"
+   ],
+   "location": "德国",
+   "description_zh": "德国在佩纳明德研制的火箭武器，与V2同被戈培尔称为“复仇武器”，被寄望用于击败英国。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "火箭武器"
+    },
+    {
+     "field": "开发地",
+     "value": "佩纳明德"
+    },
+    {
+     "field": "称谓",
+     "value": "复仇武器"
+    }
+   ],
+   "context": "ch37「德国」一节把V1、V2列为战争后期才出现的“超级武器”，并指出其使用改变了军事交战条款。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出名称、开发主体、地点与宣传称谓，足以独立成卡。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "开发",
+     "span": "L80",
+     "quote": "德国最雄心勃勃的武器发展计划是V1和V2型火箭的设计，该计划由一组位于佩纳明德的科学家开发，佩纳明德是一个位于波罗的海附近的偏远岛屿。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "称谓",
+     "span": "L80",
+     "quote": "戈培尔（Goebbels）称这些火箭为复仇武器，并对它们的威力寄予厚望，认为它们可以帮助德国击败英国。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "hawker-hurricane",
+   "title_zh": "飓风战斗机",
+   "name_en": "Hawker Hurricane",
+   "type": "work",
+   "sub_type": "vehicle",
+   "aliases": [
+    "飓风",
+    "Hawker Hurricane"
+   ],
+   "location": "英国",
+   "description_zh": "英国单翼战斗机，由西德尼·卡姆设计，采用木质结构，1938年服役；机身有由座舱形成的驼背式轮廓以提高飞行员视野，便于维修与处理，在不列颠战役中约占英国空军的60%。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "单翼战斗机"
+    },
+    {
+     "field": "设计者",
+     "value": "西德尼·卡姆"
+    },
+    {
+     "field": "服役",
+     "value": "1938年"
+    },
+    {
+     "field": "结构",
+     "value": "木质"
+    }
+   ],
+   "context": "ch37「英国」一节把飓风与喷火并列为英国最有效的两款战斗机，并强调飓风的木质结构与可维护性。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出设计者、结构、服役时间、外形特征与战役表现。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "设计",
+     "span": "L171",
+     "quote": "单翼战斗机“飓风”是由西德尼·卡姆（Sydney Camm, 1893—1966）设计的，他在1923年加入了霍克战斗机公司（Hawker Aircraft Ltd）并在两年中晋升为首席设计师。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "外形",
+     "span": "L171",
+     "quote": "飓风战斗机拥有一个驼背式轮廓，这是由位于机身上部的驾驶员座舱所形成的，这一设计能够提高飞行员的视野。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "服役",
+     "span": "L171",
+     "quote": "飓风战斗机于1938年进入部队服役，其优势表现在便于维修与处理。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "战役占比",
+     "span": "L173",
+     "quote": "飓风战斗机在不列颠战役中发挥了重要的作用，约占英国空军的60%。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "created_by",
+     "target": "units/person/sydney-camm",
+     "note": "卡姆设计飓风战斗机"
+    }
+   ]
+  },
+  {
+   "slug": "b-17-flying-fortress",
+   "title_zh": "B-17轰炸机",
+   "name_en": "B-17",
+   "type": "work",
+   "sub_type": "vehicle",
+   "aliases": [
+    "B-17",
+    "飞行堡垒",
+    "Flying Fortress"
+   ],
+   "location": "美国",
+   "description_zh": "美国重型轰炸机，1935年完成设计，数年后服役；多枪装置与远程重弹能力使其获“飞行堡垒”之称，改进型采用有机玻璃鼻锥，在二战中投下的炸弹多于美国其他机型。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "重型轰炸机"
+    },
+    {
+     "field": "设计完成",
+     "value": "1935年"
+    },
+    {
+     "field": "绰号",
+     "value": "飞行堡垒"
+    },
+    {
+     "field": "特征",
+     "value": "多枪装置、有机玻璃鼻锥"
+    }
+   ],
+   "context": "ch37「美国·飞机设计」一节把B-17与B-24、B-29并列为美国重型轰炸机的三型主力。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出设计年代、服役、特征、绰号与战果比较。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "设计",
+     "span": "L430",
+     "quote": "第一架重型轰炸机是B-17，设计完成于1935年，几年之后投入使用。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "特征",
+     "span": "L430",
+     "quote": "多枪装置以及长距离运输重型炸弹的能力为其赢得了“飞行堡垒”的赞誉。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "改进",
+     "span": "L430",
+     "quote": "B-17在战争之前和战争之后经历了一些更新换代，其显著的改进之一就是采用了有机玻璃制造的鼻锥",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "战果",
+     "span": "L432",
+     "quote": "B-17因在二战中投下了比美国的其他机型更多的炸弹而知名",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "cultivator-no-6",
+   "title_zh": "耕种者6号",
+   "name_en": "Cultivator No. 6",
+   "type": "work",
+   "sub_type": "vehicle",
+   "aliases": [
+    "Cultivator No. 6",
+    "耕种者6号",
+    "挖掘装甲车"
+   ],
+   "location": "英国",
+   "description_zh": "英国沟槽挖掘装甲车，由巨大犁与旋转圆筒构成，可挖出5英尺深8英尺宽的壕沟；样机长80英尺、重100多吨，靠履带推进，1943年项目取消。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "沟槽挖掘装甲车"
+    },
+    {
+     "field": "尺寸",
+     "value": "长80英尺、重100多吨"
+    },
+    {
+     "field": "壕沟",
+     "value": "5英尺深、8英尺宽"
+    },
+    {
+     "field": "结局",
+     "value": "1943年取消"
+    }
+   ],
+   "context": "ch37「英国」一节以丘吉尔推动的耕种者6号说明一战构想延续到二战并因战局变化而失效。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出名称、构造、尺寸、功能与项目结局。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "构造",
+     "span": "L113",
+     "quote": "这项设计是由一个巨大的犁与一个旋转圆筒构成的，它们一起运动从两个方向进行挖掘，形成5英尺深8英尺宽的壕沟。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "尺寸",
+     "span": "L113",
+     "quote": "长80英尺，重100多吨的装甲车靠坦克履带推进前行（图37.04）。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "结局",
+     "span": "L113",
+     "quote": "当被命名为耕种者6号的挖掘装甲车样机终于投产时，德国已经占领了法国，致使它的潜在用途无用武之处。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "commissioned_by",
+     "target": "units/person/winston-churchill",
+     "note": "丘吉尔推动并以绝密部门研制该车"
+    }
+   ]
+  },
+  {
+   "slug": "panjandrum",
+   "title_zh": "潘扬德朗",
+   "name_en": "Panjandrum",
+   "type": "work",
+   "sub_type": "weapon",
+   "aliases": [
+    "Panjandrum",
+    "潘扬德朗"
+   ],
+   "location": "英国",
+   "description_zh": "英国海军部杂项武器发展董事局试验的火箭推进爆破装置，由两个大轮与一个轴组成、装满炸药，用于破坏防御工事；因发射后偏向一侧无法稳定，被排除出诺曼底登陆武器名单。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "火箭推进爆破装置"
+    },
+    {
+     "field": "构造",
+     "value": "两个大轮与一个轴，装满炸药"
+    },
+    {
+     "field": "目的",
+     "value": "破坏防御工事、为坦克清障"
+    },
+    {
+     "field": "结局",
+     "value": "未用于诺曼底登陆"
+    }
+   ],
+   "context": "ch37「英国」一节把它作为该部门“未做可信实验”的重大失误。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出构造、动力、用途、失败原因与项目结局。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "构造",
+     "span": "L124",
+     "quote": "这是一种由两个大轮子和一个轴组成的机器，上面装满炸药，以火箭的动力来推进前进（图37.05）。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "失败",
+     "span": "L124",
+     "quote": "但是，如何稳定这个机器成了一个重要问题，使用中一旦火箭发射，它就会偏向一侧。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "created_by",
+     "target": "units/person/nevil-shute-norway",
+     "note": "图注将其列为设计者之一，项目属海军部杂项武器发展董事局"
+    }
+   ]
+  },
+  {
+   "slug": "family-air-raid-shelter",
+   "title_zh": "家庭防空洞",
+   "name_en": "",
+   "type": "work",
+   "sub_type": "shelter",
+   "aliases": [
+    "家庭防空洞"
+   ],
+   "location": "英国",
+   "description_zh": "英国内政部要求下由威廉·帕特森与卡尔·克里森设计的家用防空洞，以波纹钢板弯成拱形、安装在房屋外；1939年2月至战争爆发下发150万个，战争爆发后又安装200万个。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "家用防空洞"
+    },
+    {
+     "field": "材料",
+     "value": "波纹钢板"
+    },
+    {
+     "field": "安装",
+     "value": "房屋外"
+    },
+    {
+     "field": "数量",
+     "value": "战前150万个，开战后追加200万个"
+    }
+   ],
+   "context": "ch37「运筹学」一节把家庭防空洞与莫里森防空室并列为英国民防设计的两种方案。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出设计者、材料、构造、安装方式与生产数量。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "设计",
+     "span": "L228",
+     "quote": "莫里森防空室问世两年之后，在内政部的要求下，威廉·帕特森（William Patterson）和卡尔·克里森（Karl Kerrison）又设计出了家庭防空洞。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "构造",
+     "span": "L228",
+     "quote": "这个防空洞就是波纹钢板形成的一个弯曲架构，安装在房子外面。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "数量",
+     "span": "L228",
+     "quote": "1939年2月到战争爆发期间，共下发了150万个家庭防空洞，战争爆发之后又安装了200万个。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "victory-ware",
+   "title_zh": "胜利之皿",
+   "name_en": "",
+   "type": "work",
+   "sub_type": "ceramic",
+   "aliases": [
+    "胜利之皿"
+   ],
+   "location": "英国",
+   "description_zh": "英国实用家具计划配套的廉价陶器，由韦奇伍德公司制造，外形简单，以白色、奶油色和棕色为主。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "类型",
+     "value": "廉价陶器"
+    },
+    {
+     "field": "制造商",
+     "value": "韦奇伍德公司"
+    },
+    {
+     "field": "颜色",
+     "value": "白色、奶油色、棕色"
+    },
+    {
+     "field": "形制",
+     "value": "外形简单"
+    }
+   ],
+   "context": "ch37「家庭实用方案和其他措施」一节把胜利之皿作为道尔顿解决材料短缺的日用品方案。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出名称、制造商、形制与色彩规定。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "制造",
+     "span": "L240",
+     "quote": "这些被称为“胜利之皿”的陶器是由韦奇伍德公司（Wedgwood firm）制造的，这家公司从18世纪就开始批量生产陶器。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "形制",
+     "span": "L240",
+     "quote": "作为经济实用型家具计划的一部分，道尔顿规定这些器皿外形要简单，颜色要以白色、奶油色和棕色为主。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "part_of",
+     "target": "units/concept/utility-furniture-scheme",
+     "note": "胜利之皿是实用家具计划的配套日用品方案"
+    }
+   ]
+  },
+  {
+   "slug": "ns-frauen-warte",
+   "title_zh": "《黑体疣》",
+   "name_en": "NS-Frauen-Warte",
+   "type": "publication",
+   "sub_type": "periodical",
+   "aliases": [
+    "NS-Frauen-Warte",
+    "《黑体疣》"
+   ],
+   "location": "德国",
+   "description_zh": "德国全国社会主义妇女联盟1935年至1945年出版的插图杂志，发行量巨大，是向妇女进行战时宣传的主要载体，封面在黑白照片、彩色照片与手绘插图之间变化。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "出版者",
+     "value": "全国社会主义妇女联盟"
+    },
+    {
+     "field": "年代",
+     "value": "1935–1945"
+    },
+    {
+     "field": "类型",
+     "value": "摄影插图杂志"
+    }
+   ],
+   "context": "ch37「宣传·德国」一节把它列为纳粹国内插图杂志宣传的代表。",
+   "controversy": "原书译名作《黑体疣》，与德文刊名NS-Frauen-Warte的字面不符，此处照录原书译名。",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出出版者、年代、读者对象与版式特征。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "出版",
+     "span": "L582",
+     "quote": "由全国社会主义妇女联盟1935年—1945年期间出版的《黑体疣》（NS-Frauen-Warte）鼓励读者在战争中发挥自己的作用。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "版式",
+     "span": "L582",
+     "quote": "它主要是一本摄影出版物，但是封面却很多变，时而是黑白照片，时而是彩色照片，有时也用手绘插图。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "shashin-shuho",
+   "title_zh": "《图画周刊》",
+   "name_en": "Shashin shuho",
+   "type": "publication",
+   "sub_type": "periodical",
+   "aliases": [
+    "Shashin shuho",
+    "《图画周刊》"
+   ],
+   "location": "日本",
+   "description_zh": "日本内阁情报局1938年2月开始出版的摄影宣传杂志，把颂扬军队与生活故事结合起来，是内阁信息局国内宣传的重要载体，一直出版到1945年6月。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "出版者",
+     "value": "内阁情报局"
+    },
+    {
+     "field": "创刊",
+     "value": "1938年2月"
+    },
+    {
+     "field": "终刊",
+     "value": "1945年6月"
+    },
+    {
+     "field": "类型",
+     "value": "摄影宣传杂志"
+    }
+   ],
+   "context": "ch37「宣传·日本」一节把《图画周刊》与《前线》并列为日本新闻摄影宣传的主要刊物。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出出版者、创刊与终刊时间、内容方针与宣传地位。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "创刊",
+     "span": "L770",
+     "quote": "1938年2月，内阁情报局开始出版一本摄影宣传杂志《图画周刊》。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "终刊",
+     "span": "L770",
+     "quote": "Shashin shuho是内阁信息局国内宣传的重要载体，它一直出版到了1945年6月，也就是美国在广岛投下了一枚原子弹之前一个月。",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "battle-of-britain",
+   "title_zh": "不列颠之战",
+   "name_en": "Battle of Britain",
+   "type": "event",
+   "sub_type": "military_event",
+   "aliases": [
+    "不列颠之战",
+    "Battle of Britain"
+   ],
+   "location": "英国",
+   "description_zh": "第二次世界大战期间英国与纳粹德国之间的空战，英国依靠道丁系统提前预警、飓风与喷火战斗机以及更充分的战前准备击败德国。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "时间",
+     "value": "第二次世界大战期间"
+    },
+    {
+     "field": "交战方",
+     "value": "英国、纳粹德国"
+    },
+    {
+     "field": "结果",
+     "value": "英国获胜"
+    },
+    {
+     "field": "关键因素",
+     "value": "道丁系统、飓风与喷火、战前准备"
+    }
+   ],
+   "context": "ch37「英国」一节以不列颠之战说明雷达、集成防空系统与飞机生产的综合效果。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出交战方、时间、结果与关键因素，构成一次性事件陈述。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "预警",
+     "span": "L185",
+     "quote": "道丁系统能够对纳粹德国空军的袭击提前预警，这为英国在不列颠之战中获胜发挥了重要的作用。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "结果",
+     "span": "L177",
+     "quote": "最终在不列颠之战中，英国因为比德国更充分的战前准备而最终击败了德国。",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "pearl-harbor-attack",
+   "title_zh": "珍珠港事件",
+   "name_en": "Attack on Pearl Harbor",
+   "type": "event",
+   "sub_type": "military_event",
+   "aliases": [
+    "珍珠港事件",
+    "轰炸珍珠港",
+    "Attack on Pearl Harbor"
+   ],
+   "location": "珍珠港",
+   "description_zh": "1941年12月日本对珍珠港的轰炸，促使美国对日宣战，拉开美日之战并最终以日本战败告终。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "时间",
+     "value": "1941年12月"
+    },
+    {
+     "field": "行动",
+     "value": "日本轰炸珍珠港"
+    },
+    {
+     "field": "后果",
+     "value": "美国对日宣战"
+    }
+   ],
+   "context": "ch37「简介」与「日本」两节都把珍珠港作为美国参战与太平洋战争全面爆发的转折点。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出时间、行动者、行动与后果。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "后果",
+     "span": "L13",
+     "quote": "美国的战前军事动员在1941年12月日本轰炸珍珠港之前就已经开始了，但是直到日军轰炸珍珠港事件发生之后才真正促使了美国对日宣战。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "战争转折",
+     "span": "L302",
+     "quote": "日本于1941年12月轰炸了珍珠港，自此拉开了美日之战的序幕，并在4年之后终以日本的战败而告终",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "nazi-new-order",
+   "title_zh": "纳粹新秩序",
+   "name_en": "New Order",
+   "type": "concept",
+   "sub_type": "ideology",
+   "aliases": [
+    "新秩序",
+    "New Order",
+    "纳粹新秩序"
+   ],
+   "location": "德国",
+   "description_zh": "纳粹在1940年征服西欧后推行的欧洲统治构想，主张把占领国在德国统治下联结起来，并排除犹太人、布尔什维克者等被计划根除的群体；配套宣传提出“欧洲堡垒”说。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "提出背景",
+     "value": "1940年德国征服法国、荷兰、比利时等"
+    },
+    {
+     "field": "核心内容",
+     "value": "占领国在德国统治下联结"
+    },
+    {
+     "field": "排除对象",
+     "value": "犹太人、布尔什维克者等"
+    },
+    {
+     "field": "配套说法",
+     "value": "“欧洲堡垒”"
+    }
+   ],
+   "context": "ch37「宣传·德国」一节把新秩序作为纳粹宣传的核心口径，并说明其从自信到斯大林格勒失败后绝望的变化。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出提出背景、内容、排除对象与宣传配套说法，构成观念整体。"
+   },
+   "claims": [
+    {
+     "source_id": "ch37",
+     "field": "内容",
+     "span": "L551",
+     "quote": "1940年闪电战爆发，德国一气呵成征服了法国、荷兰王国、比利时和其他欧洲国家，纳粹开始推行他们的新秩序理念，其内容就是将这些国家在德国的统治下联结起来。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "排除对象",
+     "span": "L551",
+     "quote": "而这个新秩序下没有犹太人、布尔什维克者，以及其他德国人计划根除的不良分子。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "宣传配套",
+     "span": "L551",
+     "quote": "为了巩固这种新秩序并应对盟军的入侵，纳粹提出了“欧洲堡垒”说，声称德国将保护欧洲免受盟军入侵。",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  }
+ ],
+ "updates": [
+  {
+   "target": "units/person/winston-churchill",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "首相任期",
+     "span": "L109",
+     "quote": "这一情况直到曾任海军大臣的温斯顿·丘吉尔（Winston Churchill）于1940年5月出任首相才得到改善。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "兼任职务",
+     "span": "L109",
+     "quote": "当时丘吉尔兼任国防部长一职，在促进新武器的发展以及增加武器产量方面起到非常积极的作用。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "机构创建",
+     "span": "L111",
+     "quote": "为了研制这种特种装甲车，他成立了海军陆地设备供应部这样的绝密部门。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [
+    {
+     "predicate": "patron_of",
+     "target": "units/work/cultivator-no-6",
+     "note": "丘吉尔推动并以绝密部门研制耕种者6号"
+    }
+   ],
+   "add_note": "ch37 补充：1936年英斯基普受命整顿军备未果，1940年5月丘吉尔任首相兼国防部长后局面改善；他为一战沟槽挖掘装甲车设立海军陆地设备供应部，该车即后来的耕种者6号。"
+  },
+  {
+   "target": "units/person/albert-speer",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "机构",
+     "span": "L25",
+     "quote": "斯佩尔建立了中央计划委员会，由这个组织负责设计、规划和武器制造三个基本服务职责。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "生产策略",
+     "span": "L25",
+     "quote": "他提出减少生产武器的种类的方式，以此来控制武器零件的供应量。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "反例",
+     "span": "L25",
+     "quote": "然而欧宝三吨卡车改造换装的实例证明了改造新产品实际上的确是一个昂贵的浪费。",
+     "scope": "source_claim"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 具体化了斯佩尔的中央计划委员会、管理委员会与生产“环”的组织方式，并给出欧宝三吨卡车改装失败作为“减少种类”主张的反例。"
+  },
+  {
+   "target": "units/person/fritz-todt",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "机构",
+     "span": "L23",
+     "quote": "同年，希特勒建立了豪普塔特·费尔技术中心办公室(Hauptamt für Technik)，由工程师弗里兹·托德（Fritz Todt, 1891—1942）负责。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "职务",
+     "span": "L23",
+     "quote": "1940年德国正式宣战的时候，托德被任命为德国军需部长。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "卒年",
+     "span": "L23",
+     "quote": "1942年年初，托德死于飞机失事，军需部长的职位由建筑师艾尔伯特·斯佩尔（Albert Speer）取代。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 明确技术中心办公室成立于1936年、托德1940年任军需部长、1942年初死于飞机失事，并交代斯佩尔接任。"
+  },
+  {
+   "target": "units/person/konrad-zuse",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "Z1",
+     "span": "L57",
+     "quote": "楚泽的第一台机器Z1于1941年问世，早于同类发明两年的时间。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "Z3",
+     "span": "L59",
+     "quote": "但是由于存储能力的不足，Z3在常规运行时失败了。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "S1",
+     "span": "L59",
+     "quote": "他还建了一个中继机S1，在赫舍尔父子公司使用了35个女性控制员，这一发明犹如一枚飞行炸弹横空问世。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 给出Z1的1941年完成时间、Z3因存储不足而失败，以及Z1/S1在赫舍尔父子公司使用女性控制员的情况。"
+  },
+  {
+   "target": "units/person/joseph-goebbels",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "宣传命名",
+     "span": "L551",
+     "quote": "他还把V1和V2火箭命名为“秘密武器”，将失败奇迹般转化为胜利的期望寄托其上。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "宣传工作室",
+     "span": "L566",
+     "quote": "戈培尔在宣传部建立了宣传工作室，他在那里汇聚了一批才华横溢的艺术家和撰稿人承担特殊任务。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [
+    {
+     "predicate": "leader_of",
+     "target": "units/institution/reich-ministry-of-public-enlightenment-and-propaganda",
+     "note": "戈培尔领导宣传部并设宣传工作室"
+    }
+   ],
+   "add_note": "ch37 补出戈培尔把V1/V2称为“秘密武器”的宣传命名，以及宣传部内宣传工作室的组织方式。"
+  },
+  {
+   "target": "units/person/hugh-dowding",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "系统作用",
+     "span": "L185",
+     "quote": "道丁系统能够对纳粹德国空军的袭击提前预警，这为英国在不列颠之战中获胜发挥了重要的作用。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "系统整合",
+     "span": "L185",
+     "quote": "他的防空集成系统将例如英国皇家空军战斗机司令部、防空司令部、雷达搜索系统及许多其他不同服务中的多个部门联系在一起。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 具体说明道丁系统的预警作用与跨部门整合范围，可作为其“世界首个集成防空系统”评价的语境。"
+  },
+  {
+   "target": "units/person/abram-games",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "海报",
+     "span": "L701",
+     "quote": "盖姆斯的流体变化图像风格的另一个例子是海报《你说的话可能会杀死你的同志》，描绘了一个士兵嘴巴发出的声波变成了一个尖刀，刺穿了他的三名战友（图37.25）。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "审查",
+     "span": "L703",
+     "quote": "其中一张海报的中央形象就是一个在废墟中佝偻着身子的男孩，这张海报最终被丘吉尔要求停止流通。",
+     "scope": "source_claim"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 以《你说的话可能会杀死你的同志》说明其超现实变形手法，并记载一张描绘废墟男孩的海报被丘吉尔要求停发。"
+  },
+  {
+   "target": "units/institution/ministry-of-information",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "艺术总监",
+     "span": "L669",
+     "quote": "常规宣传部门的艺术总监和工作室经理是商业设计师埃德温·恩布尔顿（Edwin Embleton, 1907—2000）",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "展览",
+     "span": "L671",
+     "quote": "新闻部还开设展览会，并且聘请工业设计师米沙·布莱克（Misha Black）为主策展官。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 明确常规宣传部门由埃德温·恩布尔顿主持，并说明新闻部办展览、聘米沙·布莱克为策展官。"
+  },
+  {
+   "target": "units/publication/picture-post",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "摄影师",
+     "span": "L707",
+     "quote": "《图片邮报》最早的两名摄影师是德国移民费力克斯·曼(Felix Man, 1893—1985)和卡尔·赫顿(Karl Hutton, 1893—1960)，他们都曾在德国的插图出版社工作。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "发行量",
+     "span": "L707",
+     "quote": "《图片邮报》在1943年时每周有近200万的发行量，有广泛的读者群。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 补出创刊初期两名德国移民摄影师与1943年每周近200万份的发行规模。"
+  },
+  {
+   "target": "units/institution/tass-window",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "竞争对手",
+     "span": "L748",
+     "quote": "塔斯社海报制作的主要竞争对手是伊斯库斯托（Iskusstvo）出版社，虽然与塔斯社的1240张海报相比，伊斯库斯托出版社的880张海报显得数量更少，但是伊斯库斯托出版社总的发行量却要更多。",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "ch37",
+     "field": "印刷",
+     "span": "L748",
+     "quote": "这是因为所有的伊斯库斯托海报都是采用平版印刷机生产。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 给出塔斯社1240张与伊斯库斯托880张的产量对比，并指出后者以平版印刷获得更大总发行量。"
+  },
+  {
+   "target": "units/institution/imperial-rule-assistance-association",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "文化部",
+     "span": "L338",
+     "quote": "日常生活运动中的领导人物是三木（Miki Kiyoshi, 1897—1945），他提出了建立大政翼赞会文化部来负责日常生活问题。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "统一服装",
+     "span": "L340",
+     "quote": "在40年代初期，超过 $10\\%$ 的日本男子穿的都是这种衣服。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [
+    {
+     "predicate": "has_member",
+     "target": "units/person/kono-fumimaro",
+     "note": "小野夫郎1940年成立大政翼赞会"
+    }
+   ],
+   "add_note": "ch37 补出三木提出设立文化部负责日常生活问题，以及男性统一服装在1940年代初期覆盖逾一成日本男子。"
+  },
+  {
+   "target": "units/institution/industrial-arts-research-institute",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "替代材料",
+     "span": "L348",
+     "quote": "他们采用竹子和其他材料（木头、纸张和黏土）来替代钢铁制作日用品，钢铁则优先用来满足战争需要。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "竞赛",
+     "span": "L348",
+     "quote": "工艺美术研究所为此组织了一系列的展览，包括1941年被称为“简约而健康的物品”的生产竞赛。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 明确其以竹、木、纸、黏土替代钢铁的日用品路线，以及1941年“简约而健康的物品”生产竞赛。"
+  },
+  {
+   "target": "units/work/yokosuka-mxy-7",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "绰号",
+     "span": "L334",
+     "quote": "美国海军给它取了个外号叫作“傻子”",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "服役",
+     "span": "L334",
+     "quote": "MXY-7攻击机在从1945年开始服役直至战争结束。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [
+    {
+     "predicate": "created_by",
+     "target": "units/person/ohta-mitsuo",
+     "note": "大田三郎与东京大学航空研究所学生共同设想该机"
+    }
+   ],
+   "add_note": "ch37 补出美军绰号“傻子”与1945年服役至战争结束的时间范围。"
+  },
+  {
+   "target": "units/work/king-tiger",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "火力装甲",
+     "span": "L43",
+     "quote": "它的装甲几乎是坚不可摧的，它拥有超过20英尺长的主炮，可以从相当远的距离穿透其他车辆的装甲。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "缺点",
+     "span": "L43",
+     "quote": "许多“虎王”因在战场上燃料耗尽而不得不被遗弃或摧毁。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 具体化虎王的装甲与主炮优势，并指出燃料耗尽导致大量车辆被遗弃或摧毁。"
+  },
+  {
+   "target": "units/institution/krupp",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "战时规模",
+     "span": "L63",
+     "quote": "到1943年年底，该公司在它下属的船厂、枪店、工具厂、装甲厂雇佣了超过115000名工人。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "强迫劳动",
+     "span": "L63",
+     "quote": "克虏伯公司还使用奴工进行劳动，到1944年年末，共有70000多名这样的奴工被使用参与生产。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 把克虏伯从一战军备史延伸到二战：1943年底逾11.5万工人，1944年末使用逾7万名奴工，并为纳粹供应枪支、坦克与潜艇。"
+  },
+  {
+   "target": "units/institution/dehomag",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "成立",
+     "span": "L67",
+     "quote": "德霍玛创建于1910年，出售赫尔曼·霍勒瑞斯（Herman Hollerith）设计的制表机。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "种族数据",
+     "span": "L67",
+     "quote": "1933年年初，纳粹党利用德霍玛的设备和IBM的打孔卡收集到犹太人血统数据，并于1935年出台了一系列严厉的种族主义政策。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "集中营管理",
+     "span": "L67",
+     "quote": "德霍玛的员工还与纳粹官员合作，为其设计定制穿孔卡片为各种项目服务，用来管理奴工进行劳动，运送囚犯到集中营，并追踪他们的行动轨迹。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 补出德霍玛1910年成立、1933年用于收集犹太人血统数据，以及定制穿孔卡管理奴工与集中营的具体用途。"
+  },
+  {
+   "target": "units/person/willy-messerschmitt",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "生卒",
+     "span": "L45",
+     "quote": "梅塞施密特公司是以其首席飞机设计师威利·梅塞施密特（Willy Messerschmitt, 1898—1978）的名字命名的。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "产量对比",
+     "span": "L45",
+     "quote": "在1943年，德国的飞机产量下降到了对手的百分之二十",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "ch37",
+     "field": "决策失误",
+     "span": "L53",
+     "quote": "正是空军部的不作为和优柔寡断，使得这个本该在德国的空防中发挥强大作用的战斗机未能发挥作用。",
+     "scope": "interpretive_claim"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 给出其生卒1898—1978，并把Me-262延迟归因于空军部不作为，而非单纯技术问题。"
+  },
+  {
+   "target": "units/person/ferdinand-porsche",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "车型",
+     "span": "L75",
+     "quote": "保时捷还专为军方设计了另一款车型，如酷贝尔瓦根一样，这款车也是在大众底盘基础上制造的，被称为166型游车（Schwimmwagen Type 166）",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "未投产车型",
+     "span": "L75",
+     "quote": "施奈劳佩雪地履带车（Schneeraupe），它专为俄国前线的条件而设计，但是因为成本问题而没有投入生产。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 补出166型游车与施奈劳佩雪地履带车两款大众底盘军用车型，后者因成本未投产。"
+  },
+  {
+   "target": "units/person/andrew-jackson-higgins",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "性能",
+     "span": "L414",
+     "quote": "它的性能大大超越了美国生产的其他型号。",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "ch37",
+     "field": "型号",
+     "span": "L416",
+     "quote": "不久之后LCVP的新版本LCPL也面世了，LCPL增设了一个封闭的驾驶舱，但是取消了斜坡。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 评价希金斯登陆舰性能超过美国其他型号，并补出增设封闭驾驶舱、取消斜坡的LCPL衍生型。"
+  },
+  {
+   "target": "units/person/henry-dreyfuss",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "军事项目",
+     "span": "L472",
+     "quote": "德雷夫斯还承担了陆军军械部重新设计飞机枪架的项目，将枪架部件重组使得部署和装卸的时间从15分钟减少到了3分半钟。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "设计领域",
+     "span": "L472",
+     "quote": "工业设计师进行的其他项目包括伪装、颜色编码和仿真模型的建设。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 补充德雷福斯为陆军军械部重设计飞机枪架、把部署装卸时间从15分钟降至3分半钟，并把伪装、颜色编码与仿真模型列为设计师的战时项目。"
+  },
+  {
+   "target": "units/person/charles-coiner",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "识别系统",
+     "span": "L840",
+     "quote": "该程序的基本符号 CD 由红色字母组成，这些字母在白色的三角形里面形成了一个圆圈，白色三角形又位于一个蓝色的磁盘包围圈内。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "职责图标",
+     "span": "L840",
+     "quote": "科纳还开发了一个具有独立图标的视觉系统来鉴别公民防卫队的不同职责的协助工人",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "国家战争基金",
+     "span": "L840",
+     "quote": "1943年他还为国家战争基金会制作了一个身份识别程序。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 具体描述民防CD标识的构成、按职责区分的图标系统，以及1943年为国家战争基金会制作的识别程序。"
+  },
+  {
+   "target": "units/person/herbert-bayer",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "展览",
+     "span": "L849",
+     "quote": "1942年建立的“胜利之路”是由摄影师爱德华·史泰钦（Edward Steichen）制作的，介绍文本则由诗人卡尔·桑德堡（Carl Sandburg）撰写",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "展览设计",
+     "span": "L851",
+     "quote": "他设计了一个沉浸式展示方式，通过一个大型步入式球体将地图、地球仪、图表和其他用具都囊括进去，讲述了航空是如何改变这个世界的。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 补出拜耶负责的“胜利之路”与“飞向和平”两展，后者以大型步入式球体作沉浸式展示。"
+  },
+  {
+   "target": "units/person/charlotte-perriand",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "顾问",
+     "span": "L250",
+     "quote": "从1941年到1943年，她担任了英国商业气体联合会（British Commercial Gas Association）的顾问，1944年她和这个联合会共同出版了一本名为《厨房规划》的书册",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "日本邀请",
+     "span": "L356",
+     "quote": "到了1940年年初，由建筑师坂仓俊佐（Sakakura Junzo）提议，日本商务和文化部邀请她去日本协助设计出口产品。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "展览",
+     "span": "L362",
+     "quote": "她于1941年春天离开日本之前在东京和大阪的高岛屋（Takashimaya）百货公司举办了“传统—选择—创造”的展览",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 补出佩里安1941—1943年任英国商业气体联合会顾问、1944年合著《厨房规划》，以及她1940年受坂仓俊佐提议赴日、1941年春办“传统—选择—创造”展。"
+  },
+  {
+   "target": "units/institution/museum-of-modern-art",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "海报比赛",
+     "span": "L847",
+     "quote": "第一次海报比赛“国防宣传海报”于1941年4月进行",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "参赛规模",
+     "span": "L847",
+     "quote": "超过2200张海报在比赛中被录入，其中大约200张在现代艺术博物馆展出",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 补出MoMA 1941年4月首次举办“国防宣传海报”比赛，以及1942年全国战争海报比赛逾2200件参赛、约200件展出的规模。"
+  },
+  {
+   "target": "units/institution/mit-radiation-lab",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "SCR-584",
+     "span": "L482",
+     "quote": "它的使用使英国炮手击落了 $85\\%$ 的德国V1火箭",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "系统集成",
+     "span": "L484",
+     "quote": "这相当于把辐射实验室指定为一个“系统集成商”",
+     "scope": "source_claim"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 给出SCR-584使英军击落85%的V1，并把辐射实验室的角色概括为“系统集成商”。"
+  },
+  {
+   "target": "units/institution/war-production-board",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "配给",
+     "span": "L384",
+     "quote": "战时生产委员会还建立了关键材料（汽油、金属、橡胶、纸张和塑料等）的配给机制。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "民用生产禁令",
+     "span": "L384",
+     "quote": "到了1942年5月初，更以一项清扫命令停止了超过400种民用产品的生产。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [],
+   "add_note": "ch37 具体列出汽油、金属、橡胶、纸张与塑料的配给机制，以及1942年5月停止400多种民用产品生产的清扫命令。"
+  },
+  {
+   "target": "units/institution/osrd",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "合作规模",
+     "span": "L482",
+     "quote": "国家发展和改革委员会以及科学研究和发展局，与全美300多个研究和工业实验室合作，共同执行了超过2000个项目，并生产了200多个新设备。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [
+    {
+     "predicate": "successor_of",
+     "target": "units/institution/national-defense-research-committee",
+     "note": "OSRD由NDRC升格而成"
+    }
+   ],
+   "add_note": "ch37 明确OSRD与全美300多个实验室合作、执行逾2000个项目、生产200多种新设备，并交代其由NDRC升格而来。"
+  },
+  {
+   "target": "units/person/hugh-dalton",
+   "add_claims": [
+    {
+     "source_id": "ch37",
+     "field": "机构",
+     "span": "L134",
+     "quote": "这个部门于1940年7月由战时经济部长休·道尔顿（Hugh Dalton, 1887—1962）负责。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "职务",
+     "span": "L134",
+     "quote": "道尔顿在两年后被提升为贸易委员会主席，在那里他负责实用家具和实用服装计划。",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "ch37",
+     "field": "服装方案",
+     "span": "L260",
+     "quote": "1941年，贸易部推出了“经济服装方案”，旨在以短缺的资源和劳动力为需要面对的问题来生产服装。",
+     "scope": "basic_fact"
+    }
+   ],
+   "add_relations": [
+    {
+     "predicate": "founder_of",
+     "target": "units/institution/soe",
+     "note": "道尔顿1940年7月起负责特别行动处"
+    }
+   ],
+   "add_note": "ch37 补出道尔顿在负责实用家具计划之前，于1940年7月负责特别行动处，两年后升任贸易委员会主席并主管实用家具与实用服装计划。"
+  }
+ ],
+ "pending": [
+  {
+   "name": "伊斯库斯托（Iskusstvo）出版社",
+   "reason": "ch37 L748 只说明它是塔斯社海报的主要竞争对手、出版880张平版海报；既有 iskusstvo-kommuny 为同名苏俄刊物，无法确认出版社与刊物是否同一机构，暂不建卡。",
+   "span": "L748"
+  },
+  {
+   "name": "豪普塔特·费尔技术中心办公室（Hauptamt für Technik）",
+   "reason": "ch37 L23 说托德1936年负责该办公室、两年后创立同名机构，但未说明它与“托德组织”是否为同一机构，机构身份未定。",
+   "span": "L23"
+  },
+  {
+   "name": "阿兰-弗尼尔小组（Alain Fournier）",
+   "reason": "ch37 L617 称其为1940年成立、由五名里昂年轻艺术家组成的小组，成员姓名不全，且与法国诗人阿兰-弗尼耶同名，易混。",
+   "span": "L617"
+  },
+  {
+   "name": "P43坦克",
+   "reason": "ch37 L90 只说它替代笨重的P40、设计仅停留在几个木制模型实验阶段，未给正式型号与设计者，暂不建卡。",
+   "span": "L90"
+  },
+  {
+   "name": "南埠/南阜十四式手枪",
+   "reason": "ch37 L311 图注作“南埠手枪”，L314 正文作“南阜十四式手枪”，译名不一致；武器对象本身可辨，但名称与型号关系需核对后再建。",
+   "span": "L311–L314"
+  },
+  {
+   "name": "沃纳（Werner）团队",
+   "reason": "ch37 L578 仅列“沃纳（Werner, 1848—1949）团队”为纳粹海报设计者之一，未说明是个人、工作室还是公司，身份不明。",
+   "span": "L578"
+  },
+  {
+   "name": "日本竹床制造有限公司",
+   "reason": "ch37 L350 只说卡瓦伊藤次郎在京都创办该企业、其家中家具多为竹制，未给产品、年代或规模，企业身份证据不足。",
+   "span": "L350"
+  }
+ ]
+}

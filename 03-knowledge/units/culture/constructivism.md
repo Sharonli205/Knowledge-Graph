@@ -1,0 +1,79 @@
+---
+title: "构成主义（constructivism）"
+name_en: "constructivism"
+type: "culture"
+sub_type: "movement"
+sources:
+  - citation: "《世界设计史》ch20"
+    location: "艺术部、人民教育委员会"
+    doc_id: "ch20"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["constructivism", "构成主义"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: ""
+---
+
+# 构成主义
+
+## 描述
+
+1921年3月艺术文化学院内成立第一小组后形成的运动，把构成主义作为关涉材料组织与产品制造中画家角色的创作方式，强烈反对“为艺术而艺术”，提倡满足当代社会需求的共产主义形式。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+### 分章摘要
+
+**ch20**：1921年3月艺术文化学院内成立第一小组后形成的运动，把构成主义作为关涉材料组织与产品制造中画家角色的创作方式，强烈反对“为艺术而艺术”，提倡满足当代社会需求的共产主义形式。
+
+## 来源语境
+
+- 《世界设计史》ch20，艺术部、人民教育委员会（`ch20`）
+
+## 关系
+
+**与building**
+- `instantiates`（入）：[第三国际纪念塔](../building/monument-to-the-third-international.md)。原书称纪念塔为战时共产主义时期设计讨论画上句点，是新形式的象征
+- `instantiates`（入）：[纳康芬公寓](../building/narkomfin.md)。来源称其为功能决定形式的典型
+
+**与person**
+- `proposed_by`（出）：[阿列克谢·甘](../person/alexei-gan.md)。甘于1922年发表宣言《构成主义》
+- `member_of`（入）：[莫伊塞·金兹堡](../person/moisei-ginzburg.md)。来源称其为构成主义理论旗手
+- `influenced_by`（入）：[马克斯·布肖茨](../person/max-burchartz.md)。深受构成主义与风格派影响
+
+**与publication**
+- `has_subject`（入）：[构成主义（甘的宣言）](../publication/constructivism-manifesto.md)。宣言以构成主义为主题，重申反对为艺术而艺术，提倡共产主义在工业生产中的表达
+- `has_subject`（入）：[《风格与时代》](../publication/style-and-era.md)。该书系统阐述构成主义的功能决定形式理论
+- `has_subject`（入）：[《现代建筑》杂志（Современная архитектура）](../publication/sovremennaya-arkhitektura.md)。来源称该刊是构成主义的实验场与宣传刊物
+- `has_subject`（入）：[《建筑》杂志（Архитектура，莫斯科建筑学会机关刊）](../publication/arkhitektura-mao.md)。来源称该封面是早期构成主义书籍图形的经典
+
+**与work**
+- `instantiates`（入）：[工人俱乐部模型](../work/workers-club-model.md)。原书称该设计集中基本要素并传达共产主义的纪律性
+- `instantiates`（入）：[《慷慨的乌龟》舞台与服装设计](../work/magnanimous-cuckold-design.md)。来源称该设计体现了戏剧构成主义
+- `instantiates`（入）：[《大地翻身》舞台设计](../work/earth-on-end-set.md)。来源称该剧是构成主义宣传剧
+
+**与institution**
+- `instantiates`（入）：[构成主义第一工人小组](../institution/first-working-group-of-constructivists.md)。该小组以构成主义名义发布宣言与口号
+
+**与event**
+- `has_subject`（入）：[《构成主义》1922 年出版](../event/publication-of-konstruktivizm-1922.md)。该出版物以构成主义为题并阐述其纲领
+- `instantiates`（入）：[“构成主义者”展览](../event/the-constructivists-exhibition.md)。来源称该展览展示构成主义者的作品。
+- `instantiates`（入）：[5 × 5 = 25 展览](../event/five-by-five-25-exhibition.md)。来源把该展览列为构成主义相关活动。
+
+**与culture**
+- `influenced_by`（入）：[俄国理性主义者](../culture/russian-rationalists.md)。来源称理性主义在吸收构成主义理论的基础上形成
+- `part_of`（入）：[印刷构成主义](../culture/polygraphic-constructivism.md)。来源称其为构成主义在印刷艺术中的表现
+- `influenced_by`（入）：[工作室首饰](../culture/studio-jewelry.md)。来源称构成主义与超现实主义是工作室首饰不可否认的主要影响
+
+**与concept**
+- `influenced`（入）：[构图—构成之辩](../concept/composition-construction-debate.md)。来源称构成主义美学正是在 INKhUK 的这场辩论与理论发展中形成。
+- `influenced`（入）：[空间构成（空间结构实验）](../concept/spatial-constructions.md)。来源称空间构成实验是早期构成主义风格形成的重要来源
+- `influenced`（入）：[对象主义（objectivism）](../concept/objectivism.md)。来源称对象主义很快并入尚在萌芽中的构成主义

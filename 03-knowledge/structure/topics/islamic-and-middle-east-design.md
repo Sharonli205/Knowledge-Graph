@@ -1,0 +1,45 @@
+# 伊斯兰与中东设计
+
+## 研究问题
+伊斯兰世界与中东如何通过宗教建筑、书写、机械与殖民现代性组织设计？
+
+## 成员 KU
+- [凯鲁万大清真寺（Great Mosque of Kairouan）](../../units/building/great-mosque-of-kairouan.md) — 宗教建筑实例
+- [苏丹艾哈迈德清真寺（Sultan Ahmed Mosque）](../../units/building/sultan-ahmed-mosque.md) — 宗教建筑实例
+- [奥斯曼洛可可风格（Ottoman Rococo）](../../units/culture/ottoman-rococo.md) — 风格实例
+- [阿拉伯语书写体系（arabic-script）](../../units/term/arabic-script.md) — 书写体系
+- [大马士革钢（damascus-steel）](../../units/term/damascus-steel.md) — 材料/工艺
+- [阿拉伯语整行铸排（arabic-linotype-composition）](../../units/procedure/arabic-linotype-composition.md) — 印刷技术
+- [《阿拉伯语字母表》（Alphabetum Arabicum）](../../units/publication/alphabetum-arabicum.md) — 印刷文本
+- [艾尔·加扎利（al-jazari）](../../units/person/al-jazari.md) — 机械设计者
+- [艾尔·加扎利水钟（al-jazari-water-clock）](../../units/work/al-jazari-water-clock.md) — 机械实例
+- [1936—1939年阿拉伯起义（arab-revolt）](../../units/event/arab-revolt.md) — 殖民现代性事件
+- [巴格达（baghdad）](../../units/place/baghdad.md) — 核心城市
+- [奥斯曼帝国（ottoman-empire）](../../units/political_entity/ottoman-empire.md) — 政治语境
+- [穆特菲卡印刷所（Muteferrika Press）](../../units/institution/muteferrika-press.md) — 印刷机构（与 Ottoman Topic 交叉）
+
+- [土耳其织毯（turkish-carpet）](../../units/work/turkish-carpet.md) — 核心（织毯工艺）
+- [伊兹尼克瓷砖（iznik-tiles）](../../units/work/iznik-tiles.md) — 核心（建筑陶瓷）
+- [印度大马士革钢刃剑（damascus-steel-sword）](../../units/work/damascus-steel-sword.md) — 证据（金属工艺）
+- [波斯纸币（persian-banknotes）](../../units/work/persian-banknotes.md) — 证据（印刷与国家形象）
+- [《巴勒斯坦商业艺术》（commercial-art-of-palestine）](../../units/publication/commercial-art-of-palestine.md) — 证据（商业艺术职业化）
+- [《今日伊朗》（iran-e-emruz）](../../units/publication/iran-e-emruz.md) — 证据（国家现代化宣传）
+- [1939年纽约世界博览会巴勒斯坦馆（palestine-pavilion-new-york-1939）](../../units/work/palestine-pavilion-new-york-1939.md) — 证据（殖民展示）
+- [巴勒斯坦（英国托管地）（mandate-palestine）](../../units/political_entity/mandate-palestine.md) — 证据（殖民现代性制度）
+- [阿拉伯语言研究院（academy-of-the-arabic-language）](../../units/institution/academy-of-the-arabic-language.md) — 证据（书写标准化）
+- [东方织毯公司（oriental-carpet-company）](../../units/institution/oriental-carpet-company.md) — 证据（地毯劳动分工）
+- [东方地毯制造有限公司（oriental-carpet-manufacturers）](../../units/institution/oriental-carpet-manufacturers.md) — 证据（殖民地毯工业）
+
+## 边界
+不含欧洲伊斯兰风；不含当代中东政治。
+
+## 缺口
+库内无 muqarnas（钟乳拱）、书法（calligraphy）与地毯纹样类型学的独立 KU；现有 `arabic-script` 只覆盖书写体系，`turkish-carpet`/`iznik-tiles` 只覆盖器物实例。上述内容是本 Topic 的结构缺口，不硬建卡。
+
+## 支撑关系与来源
+核心关系为 `instantiates`（建筑/器物→伊斯兰/奥斯曼风格）、`uses_procedure`（书写/金属工艺）、`located_at`（机构→城市）。
+
+## 所属
+- Theme: [国家、帝国与设计政策](../themes/state-and-empire.md), [全球贸易与跨文化器物](../themes/global-exchange.md)
+- Dimension: [制度与政策](../dimensions/institution-and-policy.md), [流通与展示](../dimensions/circulation-and-display.md)
+- Domain: [世界设计史](../domains/world-design-history.md)

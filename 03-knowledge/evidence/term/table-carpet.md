@@ -1,0 +1,7 @@
+# 证据：table-carpet
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-table-carpet-001 | units/term/table-carpet | 输入与欧洲用途 | global-design-history-2011 | L359 | Generally purchased on the markets of Syria, Egypt or the Ottoman Empire, from the early fifteenth century carpets became a popular furnishing within wealthy Italian domestic interiors, where they were used to cover all kinds of surfaces, from tables to chests, from writing desks to day-beds (lettucci). | basic_fact | book_global-design-history-2011 | — |
+| evd-table-carpet-002 | units/term/table-carpet | 十字形桌毯 | global-design-history-2011 | L359 | A marked resistance to customization is also visible in the shapes available, which only rarely were intended specifically for Western furniture, as with table carpets made in Turkey or Egypt, with the cruciform design conceived especially to fit the high-legged tables of Western Europe (see Figure 1.1). | basic_fact | book_global-design-history-2011 | — |
+| evd-table-carpet-003 | units/term/table-carpet | 纹章定制 | global-design-history-2011 | L359 | A letter from the Florentine consul in Constantinople, Carlo Baroncelli, to Lorenzo the Magnificent in Florence in 1473 apologizes for the fact that the Turkish carpet that he is sending lacks the Medici arms because the manufacturing process of an armorial carpet is punishingly slow. | source_claim | book_global-design-history-2011 | — |

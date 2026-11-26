@@ -1,0 +1,67 @@
+---
+title: "艺术与手工艺运动（arts-and-crafts-movement）"
+name_en: "arts-and-crafts-movement"
+type: "culture"
+sub_type: "movement"
+sources:
+  - citation: "《世界设计史》ch10"
+    location: "英国艺术与手工艺运动"
+    doc_id: "ch10"
+  - citation: "《世界设计史》ch31"
+    location: "全国工艺品运动"
+    doc_id: "ch31"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["arts-and-crafts-movement", "艺术与手工艺运动"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: ""
+---
+
+# 艺术与手工艺运动
+
+## 描述
+
+源自英国的设计运动，经莫里斯与阿什比的著作与实践影响加拿大、澳大利亚与新西兰；在三国主要体现为手工艺协会、学院课程、室内与家具设计，并因缺少制造业而难以转化为生产。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| named | 1887 |
+
+### 分章摘要
+
+**ch10**：1887年后用于描述以莫里斯为首的一群英国设计师，共同信念是设计不止于为市场生产劣质商品；实际并无共同美学，也非一致地偏好技艺而非机器。
+
+**ch31**：源自英国的设计运动，经莫里斯与阿什比的著作与实践影响加拿大、澳大利亚与新西兰；在三国主要体现为手工艺协会、学院课程、室内与家具设计，并因缺少制造业而难以转化为生产。
+
+## 来源语境
+
+- 《世界设计史》ch10，英国艺术与手工艺运动（`ch10`）
+- 《世界设计史》ch31，全国工艺品运动（`ch31`）
+
+## 关系
+
+**与building**
+- `instantiates`（入）：[红屋](../building/red-house.md)。红屋以朴素红砖与简洁室内指出新方向
+
+**与event**
+- `instantiates`（入）：[布鲁塞尔艺术与手工艺展](../event/brussels-exhibition-1891.md)。协会首次海外展览传播手工艺复兴理想
+
+**与person**
+- `proposed_by`（出）：[T. J. 科布登-桑德森](../person/t-j-cobden-sanderson.md)。科布登-桑德森提议使用该词
+- `influenced_by`（入）：[赫伯特·贝克（Herbert Baker）](../person/herbert-baker.md)。来源称其具有工艺美术运动感性
+
+**与publication**
+- `has_subject`（入）：[《工作室》](../publication/the-studio.md)。该刊推动艺术与手工艺运动的传播
+
+**与work**
+- `instantiates`（入）：[萨塞克斯椅](../work/sussex-chair.md)。以通用部件实现小批量生产

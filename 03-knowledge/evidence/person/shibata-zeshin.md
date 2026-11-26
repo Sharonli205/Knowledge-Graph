@@ -1,0 +1,8 @@
+# 证据：shibata-zeshin
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-shibata-zeshin-001 | units/person/shibata-zeshin | 身份与漆绘创新 | designing-modern-japan-2022 | L284 | At the other end of the spectrum, the well-connected painter and lacquerware craftsman Shibata Zeshin (1807–1891) began using lacquer techniques to ‘paint’ landscapes and still-lifes onto framed pictorial surfaces, similar to the format of Western-style painting. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-shibata-zeshin-002 | units/person/shibata-zeshin | 京都学艺与画派 | designing-modern-japan-2022 | L290 | The Tokyo-born and -based Zeshin had studied painting and lacquerware in Kyoto, where he was afi liated with the prominent Maruyama -Shijō school of painting. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-shibata-zeshin-003 | units/person/shibata-zeshin | 维新后订单 | designing-modern-japan-2022 | L290 | After the Meiji Restoration, his acknowledged skill, existing patronage network and pictorial style gained his workshop commissions for international expositions and private clients. | basic_fact | book_designing-modern-japan-2022 | — |
+| evd-shibata-zeshin-004 | units/person/shibata-zeshin | 作坊延续 | designing-modern-japan-2022 | L290 | Zeshin’s workshop organization did not change greatly after the Meiji Restoration. His workshop found new clients, for whom it produced new types of objects, but the design process, working methods and organization of work within the studio remained similar to those in the Tokugawa period. | source_claim | book_designing-modern-japan-2022 | — |

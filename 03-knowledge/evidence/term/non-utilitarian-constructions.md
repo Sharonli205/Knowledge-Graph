@@ -1,0 +1,8 @@
+# 证据：non-utilitarian-constructions
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-non-utilitarian-constructions-001 | units/term/non-utilitarian-constructions | 术语功能 | lodder-russian-constructivism-1983-ch01 | L158 | To solve the problem of a term which will emphasise the relationship between the two periods and yet still express the differences between them | source_claim | book_lodder-russian-constructivism-1983 | — |
+| evd-non-utilitarian-constructions-002 | units/term/non-utilitarian-constructions | 定义 | lodder-russian-constructivism-1983-ch01 | L158 | I have adopted the term non-utilitarian constructions'to describe those works conceived without the implicitly ideological, industrial and social commitment of the Constructivists | basic_fact | book_lodder-russian-constructivism-1983 | — |
+| evd-non-utilitarian-constructions-003 | units/term/non-utilitarian-constructions | 形式语言关系 | lodder-russian-constructivism-1983-ch01 | L156 | the three-dimensional works of the pre-revolutionary period did provide the formal language of the movement | interpretive_claim | book_lodder-russian-constructivism-1983 | — |
+| evd-non-utilitarian-constructions-004 | units/term/non-utilitarian-constructions | 与实验室工作的关系 | lodder-russian-constructivism-1983-ch01 | L188 | the investigations which comprised laboratory work were direct continuations of these artists’ previous work in the area of non-utilitarian constructions. | source_claim | book_lodder-russian-constructivism-1983 | — |

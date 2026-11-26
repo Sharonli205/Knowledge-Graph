@@ -1,0 +1,59 @@
+---
+title: "弗兰克·劳埃德·赖特（frank-lloyd-wright）"
+name_en: "frank-lloyd-wright"
+type: "person"
+sub_type: "architect"
+sources:
+  - citation: "《世界设计史》ch13"
+    location: "美国工艺美术运动"
+    doc_id: "ch13"
+  - citation: "《世界设计史》ch28"
+    location: "现代设计：第一波；§大批量制造产品的现代设计；§设计学校"
+    doc_id: "ch28"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+aliases: ["frank-lloyd-wright", "弗兰克·劳埃德·赖特"]
+status: active
+conflicts: []
+evidence_status: "partially_verified"
+confidence: "high"
+links: []
+location: ""
+---
+
+# 弗兰克·劳埃德·赖特
+
+## 描述
+
+美国现代主义建筑代表，1911年前即在欧洲有影响；1936年为约翰逊石蜡公司设计开敞办公大楼及成套家具；反对包豪斯教育方式因其不源自美国，1930年在普林斯顿课程中主张建立企业资助的“工业造型中心”，1932年创办塔利埃森团。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| born |  |
+| died |  |
+| role | 建筑师、设计教育家 |
+
+### 分章摘要
+
+**ch13**：美国建筑师，1901年3月6日在霍尔馆向芝加哥工艺美术社团演讲“机器的工艺美术”，主张机器若用得恰当可创造极高审美品质，反驳莫里斯对机器的抵触；他为罗比住宅等设计整体家具。
+
+**ch28**：美国现代主义建筑代表，1911年前即在欧洲有影响；1936年为约翰逊石蜡公司设计开敞办公大楼及成套家具；反对包豪斯教育方式因其不源自美国，1930年在普林斯顿课程中主张建立企业资助的“工业造型中心”，1932年创办塔利埃森团。
+
+## 来源语境
+
+- 《世界设计史》ch13，美国工艺美术运动（`ch13`）
+- 《世界设计史》ch28，现代设计：第一波；§大批量制造产品的现代设计；§设计学校（`ch28`）
+
+## 关系
+
+**与building**
+- `created_by`（入）：[罗比住宅](../building/robbie-house.md)。赖特设计罗比住宅及其家具
+
+**与work**
+- `created_by`（入）：[约翰逊石蜡公司办公大楼室内](../work/johnson-wax-headquarters-interior.md)。赖特为约翰逊石蜡公司设计办公空间与家具

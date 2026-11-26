@@ -1,0 +1,3391 @@
+[
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/05d73bc5b03d99f5e0cce5d5c437d4138c302ea179932965e885352e1f437967.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    117,
+    142,
+    867,
+    567
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Partial Division of Surface (Vertical and Horizontal, Relief and Shade)\" for the \"Spa ce\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 5.1 x 6.7 cm sheet: 6.3 x 7.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    295,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349122"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:033"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 33 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "61"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    926,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/db942b63fa7c81d28ab8231cca177b268eb766315239594a938f3e473ddbba19.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    230,
+    108,
+    746,
+    605
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student drawings on the topic \"Partial Division of Surface (Vertical and Horizontal, Relief and Shade)\" for the \"Sp ace\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    924,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 8.2 x 5.8 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349123"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:034"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 34 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "62"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/d7a50ac10d6dcb858105b33df31836d14e82404cc41176217181ec1668da781e.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    136,
+    204,
+    853,
+    526
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Partial Division of Surface (Vertical and Horizontal, Relief and Shade)\" for the \"Spa ce\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 3.2 x 5.1 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349124"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:035"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 35 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "63"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 36 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    331,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/ac314a4bce43ce0b70c677cd9ec0ae46649ea2ddc5ea72e7e39a8b2169732047.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    94,
+    289,
+    897,
+    428
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photographs of student models on the topic \"Partial Division of Surface (Vertical and Horizontal, Relief and Shade)\" for the \"Sp ace\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    921,
+    662
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    694,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 3.9 x 18.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "secondary support: 4.4 x 18.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    730,
+    302,
+    744
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349125"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:036"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    938,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "64"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/043fbe1fe07c3fc7e8ce09ddd07ed93df2df2152a4dcf9a780c8e196ca582ba9.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    95,
+    136,
+    897,
+    589
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student models on the topic \"Partial Division of Surface (Vertical and Horizontal, Relief and Shade)\" for the \"Spa ce\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    921,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 12.1 x 15.8 cm secondary support: 12.7 x 16.2 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    312,
+    744
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349126"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:037"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 37 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "65"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/d9229ca3f71c5cac6be0e650e2830c4e9246e4f018fd11902696337e117f91f6.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    223,
+    106,
+    774,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    914,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: composition: 3,3 x 2,3 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    336,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349127"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:038"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 38 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "66"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/2800bb3dc1a3db1a6a79cfde7e22b4b4ef233d5a9fa4162615bd1fc8c72d1197.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    208,
+    108,
+    789,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    662
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 3.6 x 2.8 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349128"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:039"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 39 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "67"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/fdf4bea76d9c3875cf414335f29b4538d30badb68034de26a00a0c7aa809fcb9.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    203,
+    108,
+    794,
+    618
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 6.5 x 4.7 cm sheet: 6.6 x 5.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    713,
+    295,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349129"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:040"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 40 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "68"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/0eaaa4cc0efdeaf507564408017373bd2e6050d2668feadedf737ebdaec24d06.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    231,
+    109,
+    715,
+    618
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 6.9 x 4.8 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349131"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:041"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    302,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 41 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "69"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 42 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/d97cd98622f9b1733e273e3a7c15a7bfbd2839e17d938dee0551b06b9ef9aab9.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    287,
+    109,
+    668,
+    618
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    662
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 6.9 x 3.6 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349132"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:042"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "70"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/8e1e441f552d8356af1326cd4e265b5def7330a62946c45bcda74cd5bbe9d659.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    189,
+    108,
+    808,
+    618
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 7.7 x 6.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349133"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:043"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 43 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "71"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    926,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/25d705bd74a82974f8568d372ba82961ba48b0e46db29a64d5dd0f3d2dbe62f4.jpg"
+    },
+    "image_caption": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ],
+    "image_footnote": []
+   },
+   "bbox": [
+    213,
+    108,
+    771,
+    618
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 10.3 x 8.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    714,
+    304,
+    728
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349134"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:044"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 44 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "72"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/6e90b905d6d67b64eb18de7accd329119210dba88c50c1242c68f9f1a553d0b5.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    223,
+    108,
+    751,
+    610
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student models by M. Nikitin on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\" for the \"Space\" co urse at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    924,
+    662
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 12.0 x 8.5 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    713,
+    304,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349135"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:045"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 45 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "73"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/f1d45b7634503342f961dfcbe643985b27d2e2fc0c46b9397a2e3c47dbd15e16.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    255,
+    108,
+    742,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    662
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 11.6 x 7.2 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    304,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349136"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:046"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 46 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "74"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 47 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/887108a07ec4ff7afa937907348d7c8b028dc044f93b5db78fdb1751960b35bf.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    72,
+    115,
+    924,
+    611
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.1 x 6.9 cm sheet: 9.6 x 7.4 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    295,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349137"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:047"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "75"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/5f0bd70272a27fb14e8f56b7c72ac6d82093940a48b26136ef367ceffa01a838.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Frontal Surface. Vertically Limited Rhythmical Row\", for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    235,
+    109,
+    749,
+    618
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 12.3 x 8.3 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    304,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349138"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:048"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 48 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "76"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 49 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/be783350c467827151f41a8706e16f60fe659e9ad5d3917709f1216bfbaba988.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    157,
+    150,
+    848,
+    527
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model by N. Dolgorukov on the topic \"Combination of Rhythm and Measure on Frontal Surface\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 3.3 x 4.9 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349139"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    750
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:049"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "77"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/c81c92d5450452a4554804f38ee3b5be7eb6093879dac774a0d4a965d1e9ca63.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    205,
+    105,
+    791,
+    618
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Combination of Rhythm and Measure on Frontal Surface\" for the \"Space\" course a t the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 5.7 x 4.3 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349140"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:050"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 50 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "78"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 51 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/13aec16132c760fc9fc83aba6c1f5de1c9b52a1b253d49332102225d7405b179.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    124,
+    229,
+    872,
+    490
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model and a drawing on the topic \"Combination of Rhythm and Measure on Frontal Surface\" for the \"S pace\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    924,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 8.0 x 16.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349142"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:051"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    302,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "79"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/a984c20715c50c0be81558c1aea629e937b8345b275dd125680389be9fb6cfee.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    169,
+    104,
+    831,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Meeting Vertical Rhythmical Rows on Frontal Surface\" for the \"Space\" course at t he Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    922,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 5.0 x 5.6 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349144"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:052"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 52 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    329,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "80"
+     }
+    ]
+   },
+   "bbox": [
+    907,
+    957,
+    927,
+    967
+   ]
+  }
+ ]
+]

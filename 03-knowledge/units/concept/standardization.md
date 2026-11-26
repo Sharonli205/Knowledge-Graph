@@ -1,0 +1,50 @@
+---
+title: "标准化（standardization）"
+name_en: "standardization"
+type: "concept"
+sub_type: "concept"
+sources:
+  - citation: "《世界设计史》ch17"
+    location: "简介；§德意志制造联盟及其影响"
+    doc_id: "ch17"
+created: 2026-11-12
+updated:
+  - date: 2026-11-12
+    note: 从 My-Agent 迁移；结构迁移，非语义重审
+  - date: 2026-11-19
+    note: "ch17 深蒸馏：补逐字证据与关系"
+aliases: ["standardization", "标准化"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+location: ""
+---
+
+# 标准化
+
+## 描述
+
+使部件与形式统一以适配不同系统的做法。文中既指家电需在同一电流制式下工作，也指穆特修斯主张的产品形式标准与贝伦斯在AEG建立的一贯视觉规范。
+
+**English:** 未核（迁移；待翻译）。
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| domain | 工业生产 |
+
+### 分章摘要
+
+**ch17**：使部件与形式统一以适配不同系统的做法。文中既指家电需在同一电流制式下工作，也指穆特修斯主张的产品形式标准与贝伦斯在AEG建立的一贯视觉规范。
+
+## 来源语境
+
+- 《世界设计史》ch17，简介；§德意志制造联盟及其影响（`ch17`）
+- ch17 的“标准化”同时覆盖家电电流制式与企业视觉规范两个层面；旧卡把两者合并为一句，未给原文。
+
+## 关系
+
+（迁移时暂无关系）

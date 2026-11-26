@@ -1,0 +1,1296 @@
+{
+  "batch": "wdh-w2",
+  "source_ids": [
+    "ch18",
+    "ch21"
+  ],
+  "items": [
+    {
+      "slug": "oskar-kokoschka",
+      "title_zh": "奥斯卡·柯克西卡",
+      "name_en": "Oskar Kokoschka",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Oskar Kokoschka",
+        "Oskar Kokoshka",
+        "奥斯卡·柯克西卡"
+      ],
+      "location": "维也纳",
+      "description_zh": "在维也纳活动的艺术家，与奥本海姆、席勒一样以平版印刷海报为艺术展和戏剧表演做宣传。1908年维也纳艺术展中，他为戏剧表演绘制的海报以《圣母怜子》为题，描绘两个危险人物，海报上下被大量黑色字体包围；同年以木版画表现诗作《睡梦中的男孩》，并运用弗洛伊德梦的解析理论。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "艺术家、版画家"
+        },
+        {
+          "field": "生卒",
+          "value": "1886—1980"
+        },
+        {
+          "field": "活动地",
+          "value": "维也纳"
+        }
+      ],
+      "context": "ch18「表现主义」一节把柯克西卡与奥本海姆、席勒并列为维也纳用海报宣传艺术展与戏剧的艺术家。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、年代、作品与创作手法的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "身份",
+          "span": "L42",
+          "quote": "在维也纳，艺术家奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）、马克斯·奥本海姆（Max Oppenheim, 1885—1954 年）和埃贡·席勒（Egon Schiele, 1890—1918 年）有感而发地创作了平版印刷的海报去为艺术展和戏剧表演做宣传。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "作品",
+          "span": "L42",
+          "quote": "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报，展现了他对《圣母怜子》（Pietà）特有的诠释，海报描绘的是两个危险人物，画面的顶部和底部都被大量黑色的字体所包围。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "创作",
+          "span": "L44",
+          "quote": "柯克西卡曾经用木版画去表现他1908年创作的诗“睡梦中的男孩”（Die Träumenden Knaben）（Dreaming Boys），并运用了弗洛伊德对梦的解析的理论。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "culture/expressionism",
+          "note": "在表现主义章节中与桥社艺术家并列的维也纳艺术家"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "francis-picabia",
+      "title_zh": "弗朗西斯·皮卡比亚",
+      "name_en": "Francis Picabia",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Francis Picabia",
+        "弗朗西斯·皮比亚",
+        "弗朗西斯·皮卡比亚"
+      ],
+      "location": "巴黎／纽约",
+      "description_zh": "出生在巴黎的法国和西班牙混血艺术家，在纽约参与斯蒂格利茨的《291》杂志，创作一组被称为“机械化”的肖像画。1917年在巴塞罗那创办文学报《391》，1918年抵达苏黎世后继续出版该报，并为扎拉编辑的《达达》第4—5期创作机器图纸。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "艺术家"
+        },
+        {
+          "field": "生卒",
+          "value": "1879—1953"
+        },
+        {
+          "field": "活动地",
+          "value": "纽约、巴塞罗那、苏黎世"
+        }
+      ],
+      "context": "ch18「纽约的杜尚与皮卡比亚」与「苏黎世达达主义的衰落」两节记其杂志与图像活动。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、年代、刊物创办与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "作品",
+          "span": "L528",
+          "quote": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "创办刊物",
+          "span": "L532",
+          "quote": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。他将之称为《391》，以此向斯蒂格利茨致敬。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "活动",
+          "span": "L532",
+          "quote": "皮比亚于1918年抵达苏黎世，与达达主义者保持联系，并出版了另一期《391》报纸，也为扎拉做编辑的《达达》第4-5期创作了机器图纸。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "culture/dada",
+          "note": "其共享的图像概念关系对达达主义实践产生重要影响"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "richard-huelsenbeck",
+      "title_zh": "理查德·胡森贝克",
+      "name_en": "Richard Huelsenbeck",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": [
+        "Richard Huelsenbeck",
+        "理查德·胡森贝克"
+      ],
+      "location": "柏林／苏黎世",
+      "description_zh": "达达运动的主要发起人之一，在苏黎世参与伏尔泰酒馆的活动，并与简科、扎拉共同发表“同时诗”。1918年前后回到柏林，把“达达”之名带回德国。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "作家、达达发起人"
+        },
+        {
+          "field": "生卒",
+          "value": "1892—1974"
+        },
+        {
+          "field": "活动地",
+          "value": "苏黎世、柏林"
+        }
+      ],
+      "context": "ch18「起源于苏黎世」一节记其苏黎世活动与返柏林；ch21开篇亦提及他1917年初带回达达之名（本卡引ch18）。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、运动角色与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "身份",
+          "span": "L490",
+          "quote": "这吸引了其他人到伏尔泰酒馆，包括特里斯坦·扎拉（Tristan Tzara, 1896—1963年），来自罗马尼亚的马塞尔·简科（MarcelJanco, 1895—1985年），理查德·胡森贝克（Richard Huelsenbeck, 1892—1974年），来自德国的汉斯·里希特（Hans Richter）和来自法国的汉斯·（简）·爱坡（Hans（Jean）Arp, 1887—1966年）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "运动",
+          "span": "L490",
+          "quote": "这些都是达达运动的主要发起人，这场运动从1916年到1919年活跃在苏黎世。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "作品",
+          "span": "L492",
+          "quote": "杂志最具创新性的贡献是其出版的理查德·胡森贝克、马塞尔·简科和特里斯坦·扎拉的“同时诗”（poème simultanée）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "活动",
+          "span": "L534",
+          "quote": "前一年，胡森贝克回到柏林",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "culture/dada",
+          "note": "达达运动主要发起人之一"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "emmy-hennings",
+      "title_zh": "艾美·亨宁",
+      "name_en": "Emmy Hennings",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Emmy Hennings",
+        "艾美·亨宁"
+      ],
+      "location": "苏黎世",
+      "description_zh": "德国演员、诗人与歌舞表演者，雨果·鲍尔的搭档。1916年创立伏尔泰酒馆，并在那里参与包括舞者、音乐家和诗人参加的挑衅表演。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "演员、诗人、歌舞表演者"
+        },
+        {
+          "field": "生卒",
+          "value": "1885—1948"
+        },
+        {
+          "field": "活动地",
+          "value": "苏黎世"
+        }
+      ],
+      "context": "ch18「起源于苏黎世」一节记其与鲍尔创办伏尔泰酒馆。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、年代与机构创办的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "创办机构",
+          "span": "L488",
+          "quote": "其中有两个德国人，雨果·鲍尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "活动",
+          "span": "L488",
+          "quote": "在那里，他们有新的挑衅表演，包括舞者、音乐家和诗人。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/cabaret-voltaire",
+          "note": "1916年创立伏尔泰酒馆"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "hans-arp",
+      "title_zh": "汉斯·阿尔普",
+      "name_en": "Hans Arp",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Hans Arp",
+        "Jean Arp",
+        "汉斯·爱坡",
+        "汉斯·阿尔普"
+      ],
+      "location": "法国／苏黎世",
+      "description_zh": "来自法国的艺术家，达达运动主要发起人之一。为伏尔泰酒馆的第一份出版物制作印在金箔上的小木刻，并与简科共同为达达出版物和苏黎世事件制作大部分图片。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "艺术家、达达发起人"
+        },
+        {
+          "field": "生卒",
+          "value": "1887—1966"
+        },
+        {
+          "field": "活动地",
+          "value": "苏黎世"
+        }
+      ],
+      "context": "ch18「起源于苏黎世」一节记其伏尔泰酒馆与达达出版物的图像工作。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、运动角色与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "身份",
+          "span": "L490",
+          "quote": "来自法国的汉斯·（简）·爱坡（Hans（Jean）Arp, 1887—1966年）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "作品",
+          "span": "L492",
+          "quote": "它的特点是一个强烈的红色封面和一个由汉斯·爱坡印在金箔上的小木刻。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "活动",
+          "span": "L509",
+          "quote": "马塞尔·简科以及汉斯·爱坡为达达出版物和苏黎世的事件制作了大部分图片。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "culture/dada",
+          "note": "达达运动主要发起人之一"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "ardengo-soffici",
+      "title_zh": "阿尔登格·索菲奇",
+      "name_en": "Ardengo Soffici",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Ardengo Soffici",
+        "阿尔登格·索菲奇"
+      ],
+      "location": "佛罗伦萨",
+      "description_zh": "意大利艺术家与作家，1913年与帕皮尼共同开创文化和政治报纸《拉谢巴》，出版持续到1915年。他创作视觉诗《在车站的自助餐》，并在1915年出版的《BIF & ZF + 18》中转载该作。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "艺术家、作家"
+        },
+        {
+          "field": "生卒",
+          "value": "1879—1964"
+        },
+        {
+          "field": "活动地",
+          "value": "佛罗伦萨"
+        }
+      ],
+      "context": "ch18「意大利未来主义」一节记其办刊与视觉诗实验。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、年代、刊物创办与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "创办刊物",
+          "span": "L412",
+          "quote": "Soffici, 1879—1964年）开创了一份文化和政治报纸《拉谢巴》（Lacerba），此报纸的出版一直持续到1915年（图18.14）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "作品",
+          "span": "L420",
+          "quote": "他分享了马里内蒂和阿波利奈尔的创作，同时对创作视觉叙事感兴趣，这也反映在他的视觉诗“在车站的自助餐”（Al Buffet della Stazione）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "出版",
+          "span": "L420",
+          "quote": "在《拉谢巴》之后，索菲奇在他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》（BIF &ZF + 18: Simultaneità e Chimismi Lirici）中，连同其他排版形式的诗一起，转载了“在车站的自助餐”。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "publication/lacerba",
+          "note": "与帕皮尼共同开创《拉谢巴》"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "francesco-cangiullo",
+      "title_zh": "弗朗切斯科·坎吉洛",
+      "name_en": "Francesco Cangiullo",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Francesco Cangiullo",
+        "弗朗切斯科·坎吉洛"
+      ],
+      "location": "意大利",
+      "description_zh": "意大利未来主义艺术家，以“自由词图像”创作无文字照片。1915年的《合唱女郎》用字母组合成跳舞的人物轮廓并置于运动形态；1919年出版《咖啡协奏曲：惊喜字母表》。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "艺术家、诗人"
+        },
+        {
+          "field": "生卒",
+          "value": "1884—1976"
+        }
+      ],
+      "context": "ch18「意大利未来主义」一节记其在《拉谢巴》上的自由词图像实验。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、创作方法与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "创作方法",
+          "span": "L412",
+          "quote": "坎吉洛以他的“avole parolibere”或“自由词图像”（freeword pictures）远离自由话语的文本作为起源，在他给生活带来的信件中提供无文字的照片。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "作品",
+          "span": "L412",
+          "quote": "在“合唱女郎”（Chorus Girls）中，一组1915年的无文字照片，坎吉洛用字母组合成跳舞的人物轮廓，然后把他们放置成运动的形态。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "culture/futurism",
+          "note": "意大利未来主义自由词图像作者"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "vasily-kamensky",
+      "title_zh": "瓦西里·卡门斯基",
+      "name_en": "Vasily Kamensky",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": [
+        "Vasily Kamensky",
+        "瓦西里·卡门斯基"
+      ],
+      "location": "俄国",
+      "description_zh": "俄国未来主义诗人，创造“钢筋混凝土的诗”，即在箱形框架内组织部分文本。其签名书《1914与牛跳探戈》印在华丽壁纸上并切去右角，以直线或不规则线分隔页面、混合字体与字号，把页面作为安排文字的空间。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "诗人"
+        },
+        {
+          "field": "生卒",
+          "value": "1884—1961"
+        }
+      ],
+      "context": "ch18「俄国的未来主义」一节记其钢筋混凝土诗与书籍排版实验。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、年代、创作方法与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "创作方法",
+          "span": "L457",
+          "quote": "然而，诗人瓦西里·卡门斯基（Vasily Kamensky, 1884—1961年）这样做了，创作了他称之为的“钢筋混凝土的诗”（ferroconcrete poems）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "作品",
+          "span": "L457",
+          "quote": "卡门斯基的签名书《1914与牛跳探戈》（Tango with Cows of 1914）是印在华丽的壁纸上，右角落被切断，以此破坏页面的方形形状（彩图68）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "目的",
+          "span": "L457",
+          "quote": "他的目的是将页面作为一个空间来安排文字，并传达文字间的活动的感觉。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "culture/futurism",
+          "note": "俄国未来主义诗人"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "work/tango-with-cows",
+          "note": "创作《1914与牛跳探戈》"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "poesia",
+      "title_zh": "《诗歌号》",
+      "name_en": "Poesia",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Poesia",
+        "《诗歌号》"
+      ],
+      "location": "米兰",
+      "description_zh": "马里内蒂为促进新的自由诗体，于1905年创办的文学杂志，一直在米兰出版至1909年。封面插图由意大利艺术家和插画家阿尔贝托·马提尼绘制。",
+      "body": [
+        {
+          "field": "类型",
+          "value": "文学杂志"
+        },
+        {
+          "field": "创办者",
+          "value": "菲利波·托马索·马里内蒂"
+        },
+        {
+          "field": "出版地",
+          "value": "米兰"
+        },
+        {
+          "field": "年代",
+          "value": "1905—1909"
+        }
+      ],
+      "context": "ch18「意大利未来主义」一节记其为马里内蒂推广自由诗体的刊物，封面由马提尼绘制。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有刊物身份、创办者、出版地与年代的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "创办",
+          "span": "L189",
+          "quote": "为了促进一种新的自由诗或称为“自由诗体”，在1905年他创立了一个文学杂志《诗歌号》（Poesia），并且一直在米兰出版至1909年。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "封面",
+          "span": "L189",
+          "quote": "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/filippo-marinetti",
+          "note": "马里内蒂1905年创办《诗歌号》"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "journal-291",
+      "title_zh": "《291》",
+      "name_en": "291",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "291",
+        "《291》"
+      ],
+      "location": "纽约",
+      "description_zh": "斯蒂格利茨在纽约开始出版的艺术杂志，刊名源自其1905年以来运营的现代艺术画廊地址。代·萨亚斯与皮卡比亚参与其中，刊载以自由文本为基础的“同时诗”，皮卡比亚则为杂志创作“机械化”肖像画。",
+      "body": [
+        {
+          "field": "类型",
+          "value": "艺术杂志"
+        },
+        {
+          "field": "创办者",
+          "value": "阿尔弗雷德·斯蒂格利茨"
+        },
+        {
+          "field": "出版地",
+          "value": "纽约"
+        },
+        {
+          "field": "创刊",
+          "value": "1915"
+        }
+      ],
+      "context": "ch18「纽约的杜尚与皮卡比亚」一节记其与军械库展览后的纽约先锋网络。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有刊物身份、创办者、出版地与内容的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch18",
+          "field": "创办",
+          "span": "L528",
+          "quote": "他抵达纽约的那一年，美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）开始出版一本名为《291》的艺术杂志，命名源自1905年以来一直运营的现代艺术画廊的地址。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "内容",
+          "span": "L528",
+          "quote": "在《291》中，他曾与诗人阿格奈什·埃恩斯特·迈尔（Agnes Ernst Meyer, 1887—1970年）合作了一首“同时诗”，这首诗以迈尔的自由文本为基础。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch18",
+          "field": "内容",
+          "span": "L528",
+          "quote": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "raoul-hausmann",
+      "title_zh": "劳尔·豪斯曼",
+      "name_en": "Raoul Hausmann",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Raoul Hausmann",
+        "劳尔·豪斯曼"
+      ],
+      "location": "柏林",
+      "description_zh": "柏林达达核心成员，在达达俱乐部计划书中用散乱排列的锯齿状文字设计标志。他像鲍尔一样以无意义音节撰写和表演诗歌，1919年设计《达达》，1920年创作《塔特林在家中》蒙太奇。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "艺术家、达达主义者"
+        },
+        {
+          "field": "生卒",
+          "value": "1886—1971"
+        },
+        {
+          "field": "活动地",
+          "value": "柏林"
+        }
+      ],
+      "context": "ch21「前卫艺术：达达主义与构成派」一节记其达达俱乐部设计、语音诗与蒙太奇。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、年代、设计与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "设计",
+          "span": "L37",
+          "quote": "在豪斯曼为一本新期刊所作的计划书中，为了展现出达达派推崇的表现主义具有粗粝的艺术特征，他用散乱排列的锯齿状文字设计了俱乐部的标志（图21.01）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "创作",
+          "span": "L43",
+          "quote": "豪斯曼还像雨果·鲍尔（Hugo Ball）那样使用没有具体含义的音节来撰写和表演诗歌，在排版设计中，他通过混合不同字体和磅数的单词与字母来赋予文本以旋律。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L45",
+          "quote": "这一点也十分明显地表现在了另外的三项刊物设计中，它们分别是：1919年由豪斯曼设计的《达达》（Der Dada）及其设计参考对象——约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco），以及一本未公开出版的达达派文选。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L60",
+          "quote": "1920年，他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "culture/dada",
+          "note": "柏林达达核心成员"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "wieland-herzfelde",
+      "title_zh": "维兰特·赫兹菲尔德",
+      "name_en": "Wieland Herzfelde",
+      "type": "person",
+      "sub_type": "publisher",
+      "aliases": [
+        "Wieland Herzfelde",
+        "维兰特·赫兹菲尔德"
+      ],
+      "location": "柏林",
+      "description_zh": "马利克出版社的出版人，在该社开始发行左翼出版物。出版社公开出版的第一份政治报纸《新青年》在停刊前共出两期；《新青年》与《人人足球》均由哈特菲尔德设计、由赫兹菲尔德的马利克出版社出版。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "出版人"
+        },
+        {
+          "field": "生卒",
+          "value": "1896—1988"
+        },
+        {
+          "field": "活动地",
+          "value": "柏林"
+        }
+      ],
+      "context": "ch21「前卫艺术」与「左翼平面设计」两节记其马利克出版社与左翼报刊。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、年代、出版社与刊物的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "出版活动",
+          "span": "L35",
+          "quote": "维兰特·赫兹菲尔德（Wieland Herzfelde, 1896—1988）在马利克出版社开始了一项与胡尔森贝克无甚关联的商业冒险行为——发行左翼出版物",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "刊物",
+          "span": "L35",
+          "quote": "这家出版社公开出版的第一份政治性报纸名为《新青年》（Neue Jugend）。在被审查停刊之前，这份报纸共出版了两期。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "出版活动",
+          "span": "L453",
+          "quote": "较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，并由维兰特·赫兹菲尔德的马利克出版社出版",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/malik-verlag",
+          "note": "马利克出版社出版人"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "george-grosz",
+      "title_zh": "乔治·格罗兹",
+      "name_en": "George Grosz",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "George Grosz",
+        "乔治·格罗兹"
+      ],
+      "location": "柏林",
+      "description_zh": "柏林达达成员，与哈特菲尔德一起设计《达达派》。他是第一批加入德国共产党的达达主义者之一，聚焦党派政治，并在第一国际达达展后继续以充满嘲讽性的艺术语言绘画。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家、达达主义者"
+        },
+        {
+          "field": "生卒",
+          "value": "1893—1959"
+        },
+        {
+          "field": "活动地",
+          "value": "柏林"
+        }
+      ],
+      "context": "ch21「前卫艺术」与「左翼平面设计」两节记其达达团体、党籍与绘画。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、团体角色与政治活动的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "身份",
+          "span": "L37",
+          "quote": "1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（Hannah Hoch, 1889—1978）、约翰内斯·巴德（Johannes Baader, 1875—1955）、弗兰兹·荣格（Franz Jung, 1888—1961）和乔治·格罗兹（George Grosz, 1893—1959）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "政治活动",
+          "span": "L70",
+          "quote": "其中第一批加入德国共产党的哈特菲尔德和格罗兹聚焦于党派政治",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "创作",
+          "span": "L70",
+          "quote": "乔治·格罗兹继续使用那些充满嘲讽性的艺术语言进行绘画创作",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "culture/dada",
+          "note": "柏林达达成员"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "wilhelm-wagenfeld",
+      "title_zh": "威廉·华根菲尔德",
+      "name_en": "Wilhelm Wagenfeld",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Wilhelm Wagenfeld",
+        "威廉·华根菲尔德"
+      ],
+      "location": "德国",
+      "description_zh": "莫霍利·纳吉金属工作室的学生，与尤克尔合作设计出由环形金属底座、管状灯柱和半球状灯罩组成的台灯。后与马克斯为耶钠玻璃厂设计玻璃咖啡壶，并继续为肖特公司设计玻璃器皿。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "工业设计师"
+        },
+        {
+          "field": "生卒",
+          "value": "1900—1990（来源正文有异文）"
+        }
+      ],
+      "context": "ch21「魏玛时期的包豪斯」「国产货」「其他设计院校」三节记其灯具与玻璃器皿设计。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、师生关系与作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L141",
+          "quote": "他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949，译者注：后文标记他的生卒年为1900—1990应为正确的，此处原文可能是作者的笔误）合作设计出的台灯，运用了莫霍利在茶具或其他金属手工艺品制作中使用的几何设计语言",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L180",
+          "quote": "包豪斯陶器工作室的形式导师格哈德·马克斯（Gerhard Marcks, 1889—1981）与莫霍利·纳吉金属工作室中的学生威廉·华根菲尔德（Wilhelm Wagenfeld, 1900—1990）为耶钠玻璃厂设计了一件玻璃咖啡壶",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L186",
+          "quote": "华根菲尔德继续为肖特公司设计玻璃器皿，其中最具代表性的产品是一件茶具和一件可用以在其他物品中煮鸡蛋的含有三个杯子的线夹。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "work/sintrax-coffee-pot",
+          "note": "与马克斯为耶钠玻璃厂设计辛特拉咖啡壶"
+        },
+        {
+          "predicate": "student_of",
+          "target": "person/laszlo-moholy-nagy",
+          "note": "莫霍利·纳吉金属工作室的学生"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "joost-schmidt",
+      "title_zh": "约斯特·施密特",
+      "name_en": "Joost Schmidt",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Joost Schmidt",
+        "约斯特·施密特"
+      ],
+      "location": "德国",
+      "description_zh": "包豪斯学生，后成为雕塑工作室负责人。他为萨默菲尔德别墅设计雕花外梁及室内门与墙，1923年展览海报体现伊顿的对比关系理论；其部门为容克斯飞机厂设计展览，并承接 I.G.法尔本的报纸广告。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "设计师、包豪斯教师"
+        },
+        {
+          "field": "生卒",
+          "value": "1893—1948"
+        }
+      ],
+      "context": "ch21「魏玛时期的包豪斯」与「迈耶时期」记其家具建筑细部、展览海报与商业项目。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、任教经历与设计作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L148",
+          "quote": "约斯特·施密特（Joost Schmidt, 1893—1948）设计了雕花外梁及室内的门与墙",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L164",
+          "quote": "伊顿的对比关系理论在约斯特·施密特为1923年展览所做的海报中得到了明确的展示",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "职务",
+          "span": "L277",
+          "quote": "在迈耶的管理下，包豪斯曾经的学生约斯特·施密特成为雕塑工作室的负责人",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "商业项目",
+          "span": "L277",
+          "quote": "他的部门不仅为德绍的容克斯飞机厂设计展览，还获得了I.G.法尔本（I.G.Farben）这家大型化学工厂所有报纸广告的订单。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/bauhaus",
+          "note": "包豪斯学生，后任雕塑工作室负责人"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "max-burchartz",
+      "title_zh": "马克斯·布肖茨",
+      "name_en": "Max Burchartz",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Max Burchartz",
+        "马克斯·布肖茨"
+      ],
+      "location": "波鸿／埃森",
+      "description_zh": "深受构成主义与风格派影响的画家，1924年与肯尼斯一起在波鸿创办德国第一个现代图像设计工作室“广告构造”。他们为波鸿矿业和铸铁制造协会设计目录，以摄影表现产品细节并用蒙太奇展示生产过程；1927年布肖茨在福克旺工艺美术学校讲授图像设计与广告设计。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "画家、平面设计师"
+        },
+        {
+          "field": "生卒",
+          "value": "1887—1961"
+        },
+        {
+          "field": "活动地",
+          "value": "波鸿、埃森"
+        }
+      ],
+      "context": "ch21「新版式」一节记其广告构造工作室与教学。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、机构创办与设计方法的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "创办机构",
+          "span": "L430",
+          "quote": "1924年，深受构成主义与风格派影响的画家布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室“广告构造”（WERBEBAU），它坐落于德国鲁尔地区的一座工业小镇波鸿境内",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "设计方法",
+          "span": "L430",
+          "quote": "布肖茨和肯尼斯专门为这位委托人设计了一本目录，在这里，他们运用摄影来表现产品细节并使用蒙太奇技术来展示公司的生产过程。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "教学",
+          "span": "L430",
+          "quote": "1927年，布肖茨前往艾森的福克旺工艺美术学校（Folkwangschule）讲授图像设计、摄影集广告设计课程。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "culture/constructivism",
+          "note": "深受构成主义与风格派影响"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "ferdinand-kramer",
+      "title_zh": "费迪南·克莱默",
+      "name_en": "Ferdinand Kramer",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Ferdinand Kramer",
+        "费迪南·克莱默"
+      ],
+      "location": "法兰克福",
+      "description_zh": "被恩斯特·梅带入法兰克福市政建设部门的建筑师，与舒斯特一起创造廉价标准化座椅、桌子、壁橱等家具，由市营豪斯特批量生产。他还为城市幼儿园设计小尺寸标准化儿童家具，1926年设计“克莱默加热器”廉价铸铁熨斗。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师、家具设计师"
+        },
+        {
+          "field": "生卒",
+          "value": "1898—1985"
+        },
+        {
+          "field": "活动地",
+          "value": "法兰克福"
+        }
+      ],
+      "context": "ch21「建筑与新室内」一节记其新法兰克福标准化家具与儿童家具。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、机构任职与设计作品的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "任职",
+          "span": "L313",
+          "quote": "为了解决这个问题，他将建筑师费迪南·克莱默（Ferdinand Kramer, 1898—1985）带入了市政建设部门。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L313",
+          "quote": "他与克莱默一起创造了廉价的标准化座椅、桌子、壁橱和其他家具产品",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L313",
+          "quote": "克莱默还为城市幼儿园设计了小尺寸的标准化儿童家具，1926年，他还设计了一款名为“克莱默加热器”（Kramer-Ofen）的廉价铸铁熨斗",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/new-frankfurt",
+          "note": "法兰克福市政建设部门建筑师"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "georg-muche",
+      "title_zh": "乔格·穆赫",
+      "name_en": "Georg Muche",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Georg Muche",
+        "乔格·穆赫"
+      ],
+      "location": "魏玛／德绍",
+      "description_zh": "包豪斯编织工作室的形式导师，并曾协助伊顿教授基础课。在格罗皮乌斯的搭档迈耶帮助下，他设计“霍恩街住宅”，采用德国当时最新的材料与厨房设备；德绍时期又协助管理纺织工作室。",
+      "body": [
+        {
+          "field": "身份",
+          "value": "艺术家、设计师、包豪斯教师"
+        },
+        {
+          "field": "生卒",
+          "value": "1895—1987（来源前文有1986异文）"
+        }
+      ],
+      "context": "ch21「魏玛时期的包豪斯」「德绍及柏林时期」记其编织工作室与霍恩街住宅。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有身份、任教与建筑设计的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "职务",
+          "span": "L131",
+          "quote": "穆赫是编织工作室的形式导师，他也曾协助过伊顿教授基础课，这也许就是他的挂毯设计明显受到伊顿影响的原因。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "作品",
+          "span": "L160",
+          "quote": "在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "职务",
+          "span": "L229",
+          "quote": "根塔·斯托尔兹（Gunta Stötzl, 1897—1983）协助乔格·穆赫管理纺织工作室",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "building/haus-am-horn",
+          "note": "在迈耶帮助下设计霍恩街住宅"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/bauhaus",
+          "note": "包豪斯编织工作室形式导师"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "mecano",
+      "title_zh": "《机械》",
+      "name_en": "Mécano",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Mécano",
+        "Mecano",
+        "《机械》"
+      ],
+      "location": "",
+      "description_zh": "凡·杜斯伯格表明其达达主义者身份的杂志，1922至1923年间出版四期。最初三期版面巨大、折叠后16页，页边连续印有风格派标志性的蓝、黄、红三色；杂志混合豪斯曼的图像与雕塑风格，并刊载以达达笔名 I.K.彭思特发表的短篇诗作。",
+      "body": [
+        {
+          "field": "类型",
+          "value": "杂志"
+        },
+        {
+          "field": "主办",
+          "value": "特奥·凡·杜斯伯格"
+        },
+        {
+          "field": "年代",
+          "value": "1922—1923"
+        }
+      ],
+      "context": "ch21「前卫艺术」一节记其版面与风格派色彩。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有刊物身份、主办者、出版期数与版式的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "创办",
+          "span": "L84",
+          "quote": "他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年间出版了四期。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "版式",
+          "span": "L84",
+          "quote": "最初的三期《机械》版面巨大，折叠后共有16页，每一页的边缘上都连续地印有风格派的标志性色彩：蓝色、黄色和红色。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "内容",
+          "span": "L84",
+          "quote": "凡·杜斯伯格混合了劳尔·豪斯曼的图像及雕塑风格，在绘画上学习莫霍利·纳吉，同时还学习特里斯唐·查拉（Tristan Tzara）撰写那些署以达达笔名I.K.彭思特（I.K. Bonset）的短篇诗作。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/theo-van-doesburg",
+          "note": "凡·杜斯伯格主办《机械》"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    },
+    {
+      "slug": "futura",
+      "title_zh": "未来体",
+      "name_en": "Futura",
+      "type": "term",
+      "sub_type": "typeface",
+      "aliases": [
+        "Futura",
+        "未来体",
+        "未来"
+      ],
+      "location": "德国",
+      "description_zh": "保罗·伦纳设计的无衬线字体。1927年鲍尔铸字厂使用该字体后，它很快成为广告设计和现代文学作品中最常用的字体；其强烈几何形式与赫伯特·拜耳的“普遍”字体有一定联系。",
+      "body": [
+        {
+          "field": "类型",
+          "value": "无衬线字体"
+        },
+        {
+          "field": "设计者",
+          "value": "保罗·伦纳"
+        },
+        {
+          "field": "铸字厂",
+          "value": "鲍尔铸字厂"
+        },
+        {
+          "field": "年代",
+          "value": "1927"
+        }
+      ],
+      "context": "ch21「字体设计」一节记其设计者、铸字厂与广泛应用。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有字体身份、设计者、铸字厂与应用的实质陈述，可作为独立知识元。"
+      },
+      "claims": [
+        {
+          "source_id": "ch21",
+          "field": "设计",
+          "span": "L402",
+          "quote": "在他的无衬线“未来体”（Futura）旁构成了有趣的平行线（图21.24）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "应用",
+          "span": "L406",
+          "quote": "1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch21",
+          "field": "风格",
+          "span": "L406",
+          "quote": "这种有着强烈几何形式的字体与赫伯特·拜耳的“普遍”字体有一定的联系",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/paul-renner",
+          "note": "保罗·伦纳设计未来体"
+        }
+      ],
+      "description_en": "",
+      "controversy": ""
+    }
+  ]
+}

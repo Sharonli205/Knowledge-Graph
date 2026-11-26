@@ -1,0 +1,7 @@
+原始文件: /Users/sharon/Desktop/Vkhutemas 2/Teaching Space Experimentation at VKhUTEMAS.pdf
+原文页码范围：p.1–p.18
+题名: Teaching Space: Experimentation at VKhUTEMAS
+语言/参数: en / en / is_ocr=False
+拆分方式: 整篇
+work_id: teaching-space-vkhutemas-2025
+source-id: teaching-space-vkhutemas-2025

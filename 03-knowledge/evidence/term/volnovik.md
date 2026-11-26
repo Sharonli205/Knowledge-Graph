@@ -1,0 +1,11 @@
+# 证据：volnovik
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-volnovik-001 | units/term/volnovik | 驱动原理 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08 | L212 | В основу разработанных им аппаратов, способных перед- вигаться по воздуху, земле и воде, используя волновые колебания, была положена оригинальная концепция принципи- ально нового способа передвижения. | source_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-volnovik-002 | units/term/volnovik | 名称 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08 | L216 | Свои аппараты, передвижение которых основано на колебательно-волновом движении, П.Митурич называл «волновиками». | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-volnovik-003 | units/term/volnovik | 结局 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch08 | L252 | Митурич был убежден в жизненности своей идеи «волнового движения». Но, к сожалению, ему так и не удалось увидеть ни один из своих проектов реально осуществленным. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
+| evd-volnovik-004 | units/term/volnovik | 命名 | lodder-russian-constructivism-1983-ch06 | L226 | Miturich used this principle of volnovoe dvizhenie in his flying apparatus and in a whole series of constructions to each of which he gave the general name of a volnovik (undulating mechanism or undulator). | basic_fact | book_lodder-russian-constructivism-1983 | — |
+| evd-volnovik-005 | units/term/volnovik | 定义 | lodder-russian-constructivism-1983-ch06 | L226 | He defined this mechanism as one 'which moves with the help of a wave-like vibration of its body or surface' | basic_fact | book_lodder-russian-constructivism-1983 | — |
+| evd-volnovik-006 | units/term/volnovik | 专利 | lodder-russian-constructivism-1983-ch06 | L226 | Between 1922 and 1935 he applied for five patents on various forms of volnoviki. | basic_fact | book_lodder-russian-constructivism-1983 | — |
+| evd-volnovik-007 | units/term/volnovik | 最早作品 | lodder-russian-constructivism-1983-ch06 | L226 | The first of these was the Wings (Kryl'ya) of 1921 | basic_fact | book_lodder-russian-constructivism-1983 | — |

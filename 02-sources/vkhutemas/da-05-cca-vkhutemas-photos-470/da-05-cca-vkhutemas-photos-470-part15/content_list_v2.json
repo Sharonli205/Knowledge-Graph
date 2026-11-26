@@ -1,0 +1,3422 @@
+[
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/2a43eb701c3b12f3a768b1a1fa59b854ce8034f223f9c37218374fa7ecd05fef.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    200,
+    108,
+    800,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Constructing a Cubical Form Based on Combination of Mass and Space\" for the \" Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    917,
+    662
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: composition: 6,9 x 5,7 cm secondary support: 12,2 x 14,9 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    336,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349365"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:253"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 253 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "281"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    926,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/2a0310b25ee824e4bdfd3b96e02c479a9f0b55604db9fb307e922c8ad388ae1c.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    194,
+    108,
+    801,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Constructing a Cubical Form Based on Combination of Mass and Space\" for the \" Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    917,
+    662
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: composition: 7 x 5,8 cm secondary support: 12,2 x 14,9 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    322,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349366"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:254"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 254 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "282"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/286d49b8738f9784e0b9b86b4f7a91e22290ee70314751e52a07aa2e0767eefd.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    285,
+    162,
+    707,
+    558
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Finding a Voluminous Form (Cylinder) with Inclusion of Additional Elements in Sp ace\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    921,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 5.9 x 4.5 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349367"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:255"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 255 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "283"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/a99c4f28691cde5466be0cd1b9d2c0aadf79e93f60efff6eb8dd11209938c2b7.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    273,
+    135,
+    714,
+    572
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Finding a Voluminous Form (Cylinder) with Inclusion of Additional Elements in Spa ce\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    924,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 7.6 x 5.5 cm sheet: 7.8 x 5.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    295,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349368"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:256"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 256 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "284"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/028786fe43d3d95451322beeaa2b880150d1fae34a73dcd9b0cb528d705643d0.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    284,
+    153,
+    714,
+    567
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student models on the topic \"Finding a Voluminous Form (Cylinder) with Inclusion of Additional Elements in Spa ce\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 7.8 x 5.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349369"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:257"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 257 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "285"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 258 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/f739aacceca00d929f117b223a96d8c187f182d89162ac3bb9f79be97886a439.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    280,
+    106,
+    719,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Finding a Voluminous Form (Cylinder) with Inclusion of Additional Elements in Spa ce\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    924,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 11.5 x 5.7 cm sheet: 11.7 x 6.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    713,
+    304,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349370"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:258"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "286"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/7ebef6686905f467bcf78bf70892e295ea9f09a53adac55d8653a84d25e945f8.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    228,
+    106,
+    768,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Constructing a Voluminous Form with Finding and Expressing Mass and Weight\" f or the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    922,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.7 x 7.3 cm sheet: 10.8 x 7.9 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    295,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349371"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    457,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:259"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 259 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "287"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/4d2f02d444e30edb7b8438a83939afc73ef679403881f17fb59b60d910aeeef7.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    198,
+    106,
+    800,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Constructing a Voluminous Form with Finding and Expressing Mass and Weight\" f or the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    922,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.2 x 7.3 cm sheet: 9.4 x 7.5 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    295,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349372"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:260"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 260 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "288"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/466d3cb208887adf6f5f1842b7887299c5fe140b88acb50ad1c91858c28485a7.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    216,
+    108,
+    781,
+    617
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Constructing a Voluminous Form with Finding and Expressing Mass and Weight\" f or the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    922,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 9.9 x 7.3 cm sheet: 10.1 x 7.4 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    295,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349373"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:261"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    302,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 261 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "289"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/73c18a681623d3c4a588185acb125b2a52fb31e2f9deeda8ca86ef06158acf67.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    115,
+    138,
+    862,
+    557
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model by M. Turkus on the topic \"Constructing a Voluminous Form with Finding and Expressing Mass and Weight\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    919,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 12.3 x 17.3 cm sheet: 12.8 x 17.9 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    713,
+    312,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349375"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:262"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 262 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "290"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/dc8f67ce4b480d8817749303633b408ab62d1262854e7c14d70afef42695baae.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    139,
+    219,
+    850,
+    505
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 4.6 x 8.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349376"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:263"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 263 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "291"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    926,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/937a4ef11f501114fa930a84ad36ddc6e8b7fc7b5d29f5ba339f2aa73a305288.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    147,
+    190,
+    843,
+    534
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of student models on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 5.7 x 7.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349377"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:264"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 264 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "292"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/22bf1c7e5f3d209918f56561ca29c6b71bd4fbfea7344b3900941d5fd3fc4643.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    89,
+    134,
+    862,
+    593
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model by Komarova on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Squa re, Round)\" for the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 4.8 x 6.8 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349378"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    735,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:265"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 265 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "293"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/05c1fa3ca68c6b8167d1edc36bd09b9abc61ba61ca7eef566795ff9e403142f6.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    142,
+    178,
+    853,
+    538
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 5.6 x 7.9 cm sheet: 5.8 x 8.2 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349379"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:266"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 266 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "294"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 267 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/473e50926df7c0d42959e9607cd6783849e212d523bd70dde679f055f6812273.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    70,
+    131,
+    926,
+    592
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    694,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 7.6 x 9.6 cm sheet: 7.6 x 10.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    297,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349380"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:267"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "295"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/fe9e1fd65309fbdb8522a9d1c9b4163c74e9c4bb4ac0e7ec7f32d87fa3e834d1.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    154,
+    214,
+    818,
+    514
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 7.1 x 11.6 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    305,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349381"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:268"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 268 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "296"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/be5df8aa449631cee47e0b36180596ba9013007b326eb21349d235b67d7cdd02.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    80,
+    118,
+    922,
+    609
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    694,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 10.6 x 14.6 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    312,
+    728
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349382"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:269"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    304,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 269 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "297"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/2541c16a227e4167c833cf87866ac77aa1193090ddf7315d3b321917bb9f77a7.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    136,
+    176,
+    858,
+    545
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    278,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    694,
+    351,
+    707
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 10.3 x 15.0 cm sheet: 10.5 x 15.0 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    312,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349383"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:270"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 270 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "298"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 271 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/c3c7ec7ff5d6d42d466673c10dc2c4be4ebb138cb67241f625738cb4be8c98bb.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    139,
+    140,
+    850,
+    587
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    673,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    352,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 10.5 x 15.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    314,
+    729
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349384"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    736,
+    458,
+    749
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:271"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    302,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "299"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ],
+ [
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "CCA / Vkhutemas collection | 272 / 470"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    78,
+    337,
+    92
+   ]
+  },
+  {
+   "type": "image",
+   "content": {
+    "image_source": {
+     "path": "images/a2254fc5c6dbca22e7f35b7e84420fd9dc3876c8834c2d2c57e166bc693b5f43.jpg"
+    },
+    "image_caption": [],
+    "image_footnote": []
+   },
+   "bbox": [
+    94,
+    160,
+    897,
+    562
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Photograph of a student model on the topic \"Organization of Space over a Horizontal Surface (Rectangular, Square, Round)\" fo r the \"Space\" course at the Vkhutemas (Higher State Artistic Technical Studios), Moscow"
+     }
+    ]
+   },
+   "bbox": [
+    67,
+    633,
+    926,
+    663
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Date: between 1920 and 1926"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    672,
+    280,
+    687
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Technique and media: Gelatin silver print"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    693,
+    351,
+    709
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "Dimensions: comp.: 10.6 x 16.1 cm sheet: 11.2 x 16.7 cm"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    714,
+    312,
+    743
+   ]
+  },
+  {
+   "type": "paragraph",
+   "content": {
+    "paragraph_content": [
+     {
+      "type": "text",
+      "content": "https://www.cca.qc.ca/en/search/details/collection/object/349386"
+     }
+    ]
+   },
+   "bbox": [
+    68,
+    750,
+    458,
+    764
+   ]
+  },
+  {
+   "type": "page_header",
+   "content": {
+    "page_header_content": [
+     {
+      "type": "text",
+      "content": "PH1998:0014:272"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    41,
+    305,
+    61
+   ]
+  },
+  {
+   "type": "page_footer",
+   "content": {
+    "page_footer_content": [
+     {
+      "type": "text",
+      "content": "CCA, Montréal | Gift of Howard Schickler and David Lafaille"
+     }
+    ]
+   },
+   "bbox": [
+    70,
+    937,
+    428,
+    950
+   ]
+  },
+  {
+   "type": "page_number",
+   "content": {
+    "page_number_content": [
+     {
+      "type": "text",
+      "content": "300"
+     }
+    ]
+   },
+   "bbox": [
+    900,
+    957,
+    927,
+    967
+   ]
+  }
+ ]
+]

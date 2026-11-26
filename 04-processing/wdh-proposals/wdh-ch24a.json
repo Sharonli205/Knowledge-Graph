@@ -1,0 +1,2699 @@
+{
+  "chapter": "ch24",
+  "source_id": "ch24",
+  "new_items": [
+    {
+      "slug": "piet-kramer",
+      "title_zh": "皮特·克雷莫",
+      "name_en": "Piet Kramer",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Piet Kramer",
+        "皮特·克雷莫"
+      ],
+      "location": "荷兰",
+      "description_zh": "阿姆斯特丹学派主要建筑师之一，与德·克勒克、凡·德·梅合作设计船屋；为海牙蜂巢百货做室内设计，并为阿姆斯特丹设计四百多座桥梁。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1881—1961"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "代表作",
+          "value": "船屋（1912—1916，合作）、蜂巢百货室内（1924—1926）"
+        }
+      ],
+      "context": "ch24「阿姆斯特丹学派」把克雷莫列为该学派两位主要建筑师之一，并以船屋、蜂巢百货和桥梁工程说明其建筑与装饰实践。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、身份、合作作品与具体工程数量的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒",
+          "span": "L32",
+          "quote": "这一学派主要的建筑师有米歇尔·德·克勒克（Michel de Klerk, 1884—1923）和皮特·克雷莫（Piet Kramer, 1881—1961）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "桥梁设计",
+          "span": "L38",
+          "quote": "市建筑和工程部门还聘请克雷莫为阿姆斯特丹设计了400多座桥梁。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "室内设计",
+          "span": "L40",
+          "quote": "克雷莫为海牙的蜂巢（De Bijenkorf）百货公司所做的室内设计，于1924年至1926年间完成",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/culture/amsterdam-school",
+          "note": "阿姆斯特丹学派主要建筑师"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "units/building/scheepvaarthuis",
+          "note": "1912—1916年与德·克勒克、凡·德·梅合作设计"
+        }
+      ]
+    },
+    {
+      "slug": "jan-van-der-mey",
+      "title_zh": "扬·凡·德·梅",
+      "name_en": "Jan van der Mey",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Jan van der Mey",
+        "扬·凡·德·梅"
+      ],
+      "location": "荷兰",
+      "description_zh": "阿姆斯特丹学派建筑师，1912—1916年与德·克勒克、克雷莫合作设计船屋的建筑与室内，使该楼成为学派首个案例。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "代表作",
+          "value": "船屋（1912—1916，合作）"
+        }
+      ],
+      "context": "ch24「阿姆斯特丹学派」将凡·德·梅与德·克勒克、克雷莫并列为船屋的设计者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出身份、合作年代与具体作品的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "合作设计",
+          "span": "L34",
+          "quote": "1912年至1916年间，德克勒克、克雷莫和扬·凡·德·梅",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "建筑功能",
+          "span": "L34",
+          "quote": "这栋建筑是六家航运公司办公室的所在地。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/culture/amsterdam-school",
+          "note": "阿姆斯特丹学派建筑师"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "units/building/scheepvaarthuis",
+          "note": "1912—1916年参与建筑与室内设计"
+        }
+      ]
+    },
+    {
+      "slug": "vilmos-huszar",
+      "title_zh": "维尔莫什·哈查尔",
+      "name_en": "Vilmos Huszár",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Vilmos Huszár",
+        "维尔莫什·哈查尔"
+      ],
+      "location": "荷兰",
+      "description_zh": "匈牙利移居荷兰的画家、设计师，风格派首批宣言签署人；设计《风格》杂志最初封面，并为 Bruynzeel 设计标志与月历、为布兰奇女士香烟设计广告。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1884—1960"
+        },
+        {
+          "field": "身份",
+          "value": "画家、广告设计师"
+        },
+        {
+          "field": "风格派",
+          "value": "1918年首批宣言签署人"
+        }
+      ],
+      "context": "ch24 在「风格派」与「平面设计」两节中说明哈查尔兼具风格派画家与广告艺术家身份。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、风格派成员身份、封面与广告作品的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒",
+          "span": "L73",
+          "quote": "维尔莫什·哈查尔(Vilmos Huszár, 1884—1960)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "封面设计",
+          "span": "L163",
+          "quote": "哈查尔为《风格》杂志设计了最初的封面",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "商业设计",
+          "span": "L174",
+          "quote": "1917年哈查尔将该公司的标志风格化，1927年他开始生产用于广告目的的月历。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/culture/de-stijl-movement",
+          "note": "1918年签署第一个风格派宣言"
+        }
+      ]
+    },
+    {
+      "slug": "bart-van-der-leck",
+      "title_zh": "巴特·范·德·列克",
+      "name_en": "Bart van der Leck",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Bart van der Leck",
+        "巴特·范·德·列克"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰画家，虽非风格派正式成员，却可能是最早只用原色作画的风格派画家；1920年前后为 Calvé 设计植物油海报，并为梅茨设计几何图案地毯与字体。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1876—1958"
+        },
+        {
+          "field": "身份",
+          "value": "画家、设计师"
+        },
+        {
+          "field": "风格派关系",
+          "value": "非正式成员，但被称为最早仅用原色的风格派画家"
+        }
+      ],
+      "context": "ch24 将范·德·列克放在风格派与荷兰商业设计的交叉处，强调其原色绘画与广告、地毯、字体设计。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、身份、风格派关系及具体设计委托。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与身份",
+          "span": "L75",
+          "quote": "巴特·范·德·列克（Bart van der Leck,1876—1958）虽然不是风格派的正式成员，但他很可能是第一位调色板上仅有原色的风格派画家。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "海报设计",
+          "span": "L172",
+          "quote": "1920年左右，Calvé公司聘请列克为他们公司的一种植物油产品设计海报。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "地毯设计",
+          "span": "L123",
+          "quote": "他也为梅茨设计地毯，浅色底子上布满色彩鲜艳的几何图案",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "units/culture/de-stijl-movement",
+          "note": "虽非正式成员，但以原色与几何形式参与风格派视觉语言"
+        }
+      ]
+    },
+    {
+      "slug": "de-opbouw",
+      "title_zh": "基建（建筑俱乐部）",
+      "name_en": "De Opbouw",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "De Opbouw",
+        "基建",
+        "建筑俱乐部“基建”"
+      ],
+      "location": "荷兰",
+      "description_zh": "1920年成立的荷兰建筑俱乐部，由奥德、凡·德·弗卢赫特、吉斯本与斯坦等成员组成，是荷兰功能主义思想的组织载体。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1920"
+        },
+        {
+          "field": "类型",
+          "value": "建筑俱乐部"
+        },
+        {
+          "field": "成员",
+          "value": "J. J. P. 奥德、L. C. 凡·德·弗卢赫特、W. H. 吉斯本、马特·斯坦"
+        }
+      ],
+      "context": "ch24「荷兰功能主义」称其成立受功能主义观念激发，并列出核心成员。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源有成立年代、组织性质与成员名单。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "成立与成员",
+          "span": "L102",
+          "quote": "功能主义派的想法激发了1920年建筑俱乐部“基建”（De Opbouw）的建立，成员包括J. J. P. 奥德（J. J. P. Oud）、L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）、W. H. 吉斯本（W. H. Gispen, 1890—1981）和马特·斯坦（Mart Stam, 1899—1986）。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/j-j-p-oud",
+          "note": "1920年成立时的成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/w-h-gispen",
+          "note": "1920年成立时的成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/mart-stam",
+          "note": "1920年成立时的成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/l-c-van-der-vlugt",
+          "note": "1920年成立时的成员"
+        }
+      ]
+    },
+    {
+      "slug": "l-c-van-der-vlugt",
+      "title_zh": "L. C. 凡·德·弗卢赫特",
+      "name_en": "L. C. van der Vlugt",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "L. C. van der Vlugt",
+        "L. C. 凡·德·弗卢赫特",
+        "凡·德·瓦特"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰功能主义建筑师，「基建」成员；与布林克曼合作设计范内尔工厂，该钢铁与玻璃厂房成为「新建筑」运动的代表。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1894—1936"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "代表作",
+          "value": "范内尔工厂（与布林克曼合作）"
+        }
+      ],
+      "context": "ch24 在「荷兰功能主义」中把他列为「基建」成员，并在范内尔工厂的委托链中说明其与布林克曼的合作。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、组织成员身份与合作建筑的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与成员",
+          "span": "L102",
+          "quote": "L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "合作建筑",
+          "span": "L111",
+          "quote": "建筑师乔纳斯·布林克曼（Johannes Brinkman, 1902—1949）和 L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）设计的",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/institution/de-opbouw",
+          "note": "1920年「基建」成员"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "units/building/van-nelle-factory",
+          "note": "与布林克曼合作设计"
+        }
+      ]
+    },
+    {
+      "slug": "van-nelle-factory",
+      "title_zh": "范内尔工厂",
+      "name_en": "Van Nelle Factory",
+      "type": "building",
+      "sub_type": "industrial",
+      "aliases": [
+        "Van Nelle Factory",
+        "范内尔工厂",
+        "范内尔新工厂"
+      ],
+      "location": "荷兰",
+      "description_zh": "范内尔烟草、咖啡和茶公司委托布林克曼与凡·德·弗卢赫特设计的钢铁与玻璃厂房，与「新建筑」运动相关，吉斯本为其供应照明和钢管家具。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "钢铁与玻璃厂房"
+        },
+        {
+          "field": "设计者",
+          "value": "乔纳斯·布林克曼、L. C. 凡·德·弗卢赫特"
+        },
+        {
+          "field": "委托方",
+          "value": "范内尔（Van Nelle）公司"
+        }
+      ],
+      "context": "ch24 以范内尔工厂串联荷兰功能主义建筑、吉斯本的照明与钢管家具，以及「新建筑」运动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有委托方、结构材料、设计者与运动归属的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "委托与用途",
+          "span": "L104",
+          "quote": "因为得到范内尔（Van Nelle）烟草、咖啡和茶公司为其新工厂提供照明和钢管家具的委托",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "结构与设计者",
+          "span": "L235",
+          "quote": "里乌夫对现代化公司的综合愿景包括向乔纳斯·布林克曼和L.C.范德瓦特委托设计一座新的钢铁和玻璃厂房。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "运动归属",
+          "span": "L111",
+          "quote": "他们与“新建筑”（Nieuwe Bouwen）运动有所关联。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/l-c-van-der-vlugt",
+          "note": "与布林克曼合作设计"
+        }
+      ]
+    },
+    {
+      "slug": "jac-jongert",
+      "title_zh": "雅各·琼戈特",
+      "name_en": "Jac Jongert",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Jac Jongert",
+        "雅各·琼戈特",
+        "雅克·琼戈特"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰商业广告艺术家，最早与工业紧密合作者之一；1919年起为范内尔公司设计，1923年任广告部负责人，并在鹿特丹学院装饰与工业艺术学院任教。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1883—1942"
+        },
+        {
+          "field": "身份",
+          "value": "商业广告艺术家"
+        },
+        {
+          "field": "职务",
+          "value": "范内尔公司广告部负责人（1923年起）"
+        }
+      ],
+      "context": "ch24「广告和海报设计」以琼戈特为荷兰艺术家与工业结合的早期典型，并说明其为莱尔丹与范内尔设计。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、客户、职务与教学身份。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "身份",
+          "span": "L229",
+          "quote": "第一个与荷兰工业紧密合作的商业广告艺术家是雅各·琼戈特(Jac Jongert)，他曾是罗兰·霍尔斯特的助手。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "范内尔委托",
+          "span": "L235",
+          "quote": "1919年，他作为自由设计师第一次接受了大型咖啡、茶和烟草公司范内尔的委托。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "职务",
+          "span": "L237",
+          "quote": "1923年，他成为该公司广告部的负责人。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "教学",
+          "span": "L237",
+          "quote": "在范内尔任职时，他同时也在鹿特丹学院装饰和工业艺术学院（School of Decorative and Industrial Arts at the Rotterdam Academy）任教",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "sjoerd-hendrik-de-roos",
+      "title_zh": "舒尔德·亨德里克·德·鲁斯",
+      "name_en": "Sjoerd Hendrik de Roos",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Sjoerd Hendrik de Roos",
+        "舒尔德·亨德里克·德·鲁斯"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰书籍与字体设计师，1907年加入阿姆斯特丹字体铸造公司（TFA）并工作至1942年；1912年发布中世纪荷兰体，被视为荷兰20世纪最重要的书籍与印刷设计师。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1877—1962"
+        },
+        {
+          "field": "身份",
+          "value": "书籍与字体设计师"
+        },
+        {
+          "field": "任职",
+          "value": "阿姆斯特丹字体铸造公司（TFA），1907—1942"
+        }
+      ],
+      "context": "ch24「字体和书籍设计」以德·鲁斯与凡·科里本的对立说明荷兰字体设计的两条路线。",
+      "controversy": "来源称凡·科里本批评其字体与书籍过度装饰，德·鲁斯则抱怨对方设计枯燥。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、任职机构、字体作品与历史评价。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与身份",
+          "span": "L159",
+          "quote": "舒尔德·亨德里克·德·鲁斯（Sjoerd Hendrik de Roos, 1877—1962）、扬·凡·科里本（Jan van Krimpen, 1892—1958）和其他专门从事排版印刷和书籍设计的设计师继续借鉴历史先例",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "任职",
+          "span": "L178",
+          "quote": "1907年，德·鲁斯作为第一批设计师加入了阿姆斯特丹字体铸造公司（Type Foundry Amsterdam，简称TFA），并一直工作到1942年。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "字体作品",
+          "span": "L178",
+          "quote": "1912年，TFA公司发布了德·鲁斯自制的字体——中世纪荷兰体（Hollandsche Mediaeval）",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/institution/type-foundry-amsterdam",
+          "note": "1907—1942年在职设计师"
+        }
+      ]
+    },
+    {
+      "slug": "type-foundry-amsterdam",
+      "title_zh": "阿姆斯特丹字体铸造公司",
+      "name_en": "Type Foundry Amsterdam",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Type Foundry Amsterdam",
+        "TFA",
+        "阿姆斯特丹字体铸造公司"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰首屈一指的字体铸造公司，德·鲁斯1907—1942年在此任职；1912年发布中世纪荷兰体，1929年以诺贝尔体回应富图拉。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "字体铸造公司"
+        },
+        {
+          "field": "代表字体",
+          "value": "中世纪荷兰体（1912）、诺贝尔体（1929）"
+        },
+        {
+          "field": "核心设计师",
+          "value": "舒尔德·亨德里克·德·鲁斯"
+        }
+      ],
+      "context": "ch24 以 TFA 说明荷兰字体业从依赖外国进口到自制经典字体的转变。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源有公司地位、设计师任职、字体发布年与作品的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "行业地位",
+          "span": "L178",
+          "quote": "这家公司是荷兰首屈一指的字体公司，但一百多年来，它与其他公司一样都还没有创造出一种新型的荷兰字体。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "字体发布",
+          "span": "L178",
+          "quote": "1912年，TFA公司发布了德·鲁斯自制的字体——中世纪荷兰体（Hollandsche Mediaeval）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "字体回应",
+          "span": "L180",
+          "quote": "诺贝尔体（Nobel），这种无衬线字体出产于 1929 年，是 TFA 对富图拉字体（Futura）的回应",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/sjoerd-hendrik-de-roos",
+          "note": "1907—1942年在职设计师"
+        }
+      ]
+    },
+    {
+      "slug": "hendrik-nicolaas-werkman",
+      "title_zh": "昂德里克·尼古拉斯·沃克曼",
+      "name_en": "Hendrik Nicolaas Werkman",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Hendrik Nicolaas Werkman",
+        "昂德里克·尼古拉斯·沃克曼",
+        "H. N. Werkman"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰印刷工人与艺术家，在格罗宁根经营小印刷公司；1923年起出版小杂志《下一个电话》，以铅字元素创作六百多张「印刷品」（druksels）。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1882—1945"
+        },
+        {
+          "field": "身份",
+          "value": "印刷工人、艺术家"
+        },
+        {
+          "field": "出版物",
+          "value": "《下一个电话》（1923年起）"
+        }
+      ],
+      "context": "ch24「其他荷兰现代主义者」将沃克曼视为难以归入派别、但影响平面设计师的印刷实验者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、职业、出版物与作品数量的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与身份",
+          "span": "L300",
+          "quote": "昂德里克·尼古拉斯·沃克曼（Hendrik Nicolaas Werkman, 1882—1945）——与其说他是一个设计师，不如说他是一个艺术家与印刷工人",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "出版物",
+          "span": "L302",
+          "quote": "因此1923年他开始出版一种小杂志，英文名为《下一个电话》（The Next Call）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "作品数量",
+          "span": "L302",
+          "quote": "在600多张单型印刷品——沃克曼称之为“印刷品”（druksels）",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "willem-sandberg",
+      "title_zh": "威廉·桑德伯格",
+      "name_en": "Willem Sandberg",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Willem Sandberg",
+        "威廉·桑德伯格"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰平面设计师，受沃克曼影响；1928年为阿姆斯特丹市立博物馆设计残疾人就业展览图表，1936年任该馆策展人，战后以展览目录与海报闻名。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1897—1984"
+        },
+        {
+          "field": "身份",
+          "value": "平面设计师、博物馆策展人"
+        },
+        {
+          "field": "任职",
+          "value": "阿姆斯特丹市立博物馆策展人（1936年起）"
+        }
+      ],
+      "context": "ch24 以桑德伯格说明沃克曼式开放设计方法在博物馆展览与出版物中的延续。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、师承、具体展览图表与策展职务。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "师承",
+          "span": "L306",
+          "quote": "沃克曼的影响在威廉·桑德伯格（Willem Sandberg, 1897—1984）的作品中十分明显，桑德伯格认为沃克曼是其良师益友。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "展览图表",
+          "span": "L310",
+          "quote": "1928年，他为阿姆斯特丹市立博物馆（Stedelijk Museum）关于残疾人就业的展览会设计了一张图表",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "职务",
+          "span": "L310",
+          "quote": "1936年，博物馆聘请他担任策展人。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "louis-kalff",
+      "title_zh": "路易斯·卡尔夫",
+      "name_en": "Louis Kalff",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Louis Kalff",
+        "路易斯·卡尔夫"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰建筑师与设计师，1925年加入飞利浦公司，负责广告、产品与建筑的艺术事务；设计灯具和无线阀门包装，其星波状包装演变为公司标志。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1897—1976"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、设计主管"
+        },
+        {
+          "field": "任职",
+          "value": "飞利浦公司（1925年起）"
+        }
+      ],
+      "context": "ch24「飞利浦公司和福克公司」将卡尔夫置于飞利浦设计院与宣传中心的核心。",
+      "controversy": "来源称他虽为许多产品设计负责人，但可能还有其他人参与设计决策。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、受训背景、入职年、职责范围与标志设计。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与职务",
+          "span": "L147",
+          "quote": "建筑师路易斯·卡尔夫（Louis Kalff, 1897—1976）曾在代尔夫特科技大学受训，并于1925年加入飞利浦公司，负责管理公司的广告、产品和建筑的艺术方面。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "包装与标志",
+          "span": "L147",
+          "quote": "他创作了最初的灯具和无线阀门的包装",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/institution/philips",
+          "note": "1925年加入，负责艺术事务"
+        }
+      ]
+    },
+    {
+      "slug": "anton-philips",
+      "title_zh": "安东·飞利浦",
+      "name_en": "Anton Philips",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": [
+        "Anton Philips",
+        "安东·飞利浦"
+      ],
+      "location": "荷兰",
+      "description_zh": "飞利浦公司董事长（1922年起），接替兄长杰拉德，推动公司从重型机器制造转向消费品，并主导碟形扬声器等产品方向。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "企业家"
+        },
+        {
+          "field": "职务",
+          "value": "飞利浦公司董事长（1922年起）"
+        }
+      ],
+      "context": "ch24 以安东·飞利浦的接任说明飞利浦在两次大战之间的产品转向。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有职务、接任年代、经营转向与产品主张。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "职务与经营转向",
+          "span": "L141",
+          "quote": "1922年，安东·飞利浦（Anton Philips）接替了他的哥哥杰拉德（Gerard）成为飞利浦公司的董事长，并推动公司脱离重型机器制造业而转向消费品",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "产品主张",
+          "span": "L143",
+          "quote": "继最初的碟形扬声器后[这种形状（碟形）是安东·飞利浦倡导的]",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "units/institution/philips",
+          "note": "1922年起任董事长"
+        }
+      ]
+    },
+    {
+      "slug": "huib-hoste",
+      "title_zh": "休·何斯德",
+      "name_en": "Huib Hoste",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Huib Hoste",
+        "休·何斯德"
+      ],
+      "location": "比利时",
+      "description_zh": "比利时建筑师兼家具设计师，“7艺术”成员，也是凡·德·威尔德为高等装饰艺术学院组建的师资之一；1925年与塞尔夫朗克、凯塞尔斯为比利时馆创作功能主义室内。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1881—1957"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、家具设计师"
+        },
+        {
+          "field": "所属",
+          "value": "7艺术；高等装饰艺术学院师资"
+        }
+      ],
+      "context": "ch24 在「7艺术」与「亨利·凡·德·威尔德」两节交叉提到何斯德的成员与教职身份。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、双重身份、组织成员与展览室内设计。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "身份",
+          "span": "L334",
+          "quote": "建筑师兼家具设计师休·何斯德",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "教职",
+          "span": "L328",
+          "quote": "凡·德·威尔德组建了一支由比利时优秀艺术机构的领袖艺术家、建筑师和设计师组成的师资团队，其中有建筑师维克多·布尔热瓦（Victor Bourgeois, 1897—1962）和休·何斯德（Huib Hoste, 1881—1957）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "展览室内",
+          "span": "L338",
+          "quote": "在1925年的展览会上，维克多·塞尔夫朗克、休·何斯德以及室内设计师及摄影师威利·凯塞尔斯（Willy Kessels, 1898—1974）为比利时馆创作了一个功能主义风格的室内装饰。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/culture/7-arts",
+          "note": "7艺术成员"
+        },
+        {
+          "predicate": "member_of",
+          "target": "units/institution/institut-superieur-des-arts-decoratifs",
+          "note": "凡·德·威尔德组建的师资之一"
+        }
+      ]
+    },
+    {
+      "slug": "jozef-peeters",
+      "title_zh": "约瑟夫·佩特斯",
+      "name_en": "Jozef Peeters",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Jozef Peeters",
+        "约瑟夫·佩特斯"
+      ],
+      "location": "比利时",
+      "description_zh": "比利时画家兼设计师，“7艺术”成员；活跃于杂志封面与海报设计，与米歇尔·瑟福尔合编佛兰德先锋期刊《综述》（1921—1925）。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1895—1960"
+        },
+        {
+          "field": "身份",
+          "value": "画家、设计师"
+        },
+        {
+          "field": "编辑",
+          "value": "《综述》联合编辑（1921—1925）"
+        }
+      ],
+      "context": "ch24「平面设计」将佩特斯与梅斯并列为「7艺术」中把平面设计当作现代装饰的成员。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、成员身份、编辑职务与设计领域。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与身份",
+          "span": "L334",
+          "quote": "画家兼设计师约瑟夫·佩特斯（Jozef Peeters, 1895—1960）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "设计领域",
+          "span": "L367",
+          "quote": "约瑟夫·佩特斯尤为活跃于杂志封面及海报设计领域",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "编辑",
+          "span": "L367",
+          "quote": "他和米歇尔·瑟福尔（Michel Seuphor，又名“Fernant Berckelaers”）都是佛兰德先锋期刊《综述》（The Overview）的联合编辑",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/culture/7-arts",
+          "note": "7艺术成员"
+        }
+      ]
+    },
+    {
+      "slug": "leo-marfurt",
+      "title_zh": "里奥·马福特",
+      "name_en": "Leo Marfurt",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Leo Marfurt",
+        "里奥·马福特"
+      ],
+      "location": "比利时",
+      "description_zh": "瑞士出身的比利时海报设计师，1921年移居比利时；1923年起与生产 Belga 香烟的范德·埃尔斯特合作逾五十年，创造「贝尔加女士」商标，1927年自创广告公司。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1894—1977"
+        },
+        {
+          "field": "身份",
+          "value": "海报设计师"
+        },
+        {
+          "field": "公司",
+          "value": "广告创作（Les Créations Publicitaires，1927年创立）"
+        }
+      ],
+      "context": "ch24 称马福特为比利时最受认可的现代海报设计师。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、移居年代、长期客户与自创公司。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "身份与移居",
+          "span": "L369",
+          "quote": "瑞士艺术家里奥·马福特（Leo Marfurt, 1894—1977）1921年搬到了比利时并成为比利时最受认可的现代海报设计师。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "客户",
+          "span": "L369",
+          "quote": "他与范德·埃尔斯特（Vander Elst）的合作始于1923年，这是一家生产Belga香烟的烟草公司，两者的合作时间超过50年。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "公司",
+          "span": "L369",
+          "quote": "并于1927年成立了他自己的广告公司，名为“广告创作”（Les Créations Publicitaires）",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "rene-magritte",
+      "title_zh": "勒内·马格利特",
+      "name_en": "René Magritte",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "René Magritte",
+        "Rene Magritte",
+        "勒内·马格利特"
+      ],
+      "location": "比利时",
+      "description_zh": "比利时超现实主义艺术家，也长期从事广告工作；1930年回布鲁塞尔后与兄长经营「东戈」广告工作室（至1935年），其政治海报以镜中希特勒形象反对雷克斯主义。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1896—1967"
+        },
+        {
+          "field": "身份",
+          "value": "超现实主义艺术家"
+        },
+        {
+          "field": "广告工作室",
+          "value": "东戈（Dongo，1930—1935）"
+        }
+      ],
+      "context": "ch24「平面设计」以马格利特说明比利时超现实主义与广告业的交叉。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、艺术身份、广告工作室与具体海报。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与身份",
+          "span": "L384",
+          "quote": "勒内·马格利特（Rene Magritte, 1896—1967），比利时最杰出的超现实主义艺术家，也经常在广告业工作。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "广告工作室",
+          "span": "L384",
+          "quote": "马格利特在巴黎生活了很长一段时间之后，于1930年回到了布鲁塞尔，同年他的哥哥成立了一家广告公司，他们将其工作室命名为“东戈”（Dongo）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "艺术主题",
+          "span": "L384",
+          "quote": "马格利特的画作表达了视觉和文字语言的模糊性",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "otto-baumberger",
+      "title_zh": "奥托·鲍姆贝格尔",
+      "name_en": "Otto Baumberger",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Otto Baumberger",
+        "Otto Baumberge",
+        "奥托·鲍姆贝格尔"
+      ],
+      "location": "瑞士",
+      "description_zh": "瑞士现代海报设计师，1919年为帽商鲍曼设计简洁的高顶礼帽海报，1923年为 PKZ 男装设计外套商标海报，该作被收入奇肖尔德1925年《印刷信息》「基本排版」特刊。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1889—1961"
+        },
+        {
+          "field": "身份",
+          "value": "海报设计师"
+        },
+        {
+          "field": "代表作",
+          "value": "鲍曼帽商海报（1919）、PKZ 海报（1923）"
+        }
+      ],
+      "context": "ch24「从商业艺术到平面设计」以鲍姆贝格尔说明瑞士海报从绘画叙事转向简洁商业图像。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、身份与两件具体海报及国际传播。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒",
+          "span": "L431",
+          "quote": "奥托·鲍姆贝格尔（Otto Baumberge, 1889—1961）、尼克劳斯·施特克林（Niklaus Stoecklin, 1896—1982）和奥托·莫拉克（Otto Morach, 1887—1973）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "海报作品",
+          "span": "L431",
+          "quote": "奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼（Baumann）设计的海报",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "PKZ 海报",
+          "span": "L445",
+          "quote": "鲍姆贝格尔极具意义的1923年的海报描绘了外套的一部分，而外套上缝制有明显的“PKZ”商标标签",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "niklaus-stoecklin",
+      "title_zh": "尼克劳斯·施特克林",
+      "name_en": "Niklaus Stoecklin",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Niklaus Stoecklin",
+        "尼克劳斯·施特克林"
+      ],
+      "location": "瑞士",
+      "description_zh": "瑞士海报设计师，曾在慕尼黑学习应用艺术并师从曼戈尔德；1927年加巴止咳药海报被视为德国「sachplakat」风格在瑞士的最佳作品之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1896—1982"
+        },
+        {
+          "field": "身份",
+          "value": "海报设计师"
+        },
+        {
+          "field": "代表作",
+          "value": "加巴止咳药海报（1927）"
+        }
+      ],
+      "context": "ch24 以施特克林说明瑞士单一图像加制造商名称的现代海报路线。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、师承、代表作与国际风格定位。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒",
+          "span": "L431",
+          "quote": "尼克劳斯·施特克林（Niklaus Stoecklin, 1896—1982）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "师承",
+          "span": "L437",
+          "quote": "尼克劳斯·施特克林曾在慕尼黑学习应用艺术，之后成为巴塞尔伯克哈特·曼戈尔德的一名学生。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "代表作",
+          "span": "L437",
+          "quote": "他于1927年设计的加巴（Gaba）止咳药海报是德国“sachplakat”海报风格在瑞士最好的作品之一",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "sophie-taeuber-arp",
+      "title_zh": "苏菲·陶柏·阿尔普",
+      "name_en": "Sophie Taeuber-Arp",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Sophie Taeuber-Arp",
+        "苏菲·陶柏·阿尔普"
+      ],
+      "location": "瑞士",
+      "description_zh": "瑞士艺术家，1918年即基于几何形状创作抽象绘画，是首批进行此类创作的瑞士艺术家之一；与达达艺术家汉斯·阿尔普结婚。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1889—1943"
+        },
+        {
+          "field": "身份",
+          "value": "艺术家"
+        },
+        {
+          "field": "绘画",
+          "value": "1918年起以几何形状创作抽象绘画"
+        }
+      ],
+      "context": "ch24「欧洲先锋派和新版面运动」将陶柏·阿尔普置于苏黎世达达与瑞士抽象艺术的开端。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、婚姻关系、抽象绘画年代与首创性陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与绘画",
+          "span": "L455",
+          "quote": "苏菲·陶柏·阿尔普（Sophie Taeuber-Arp, 1889—1943）早在1918年就基于几何形状创造出抽象绘画，她也是首批创作出此种绘画的瑞士艺术家之一。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "婚姻关系",
+          "span": "L455",
+          "quote": "嫁给德裔法国达达派艺术家汉斯·阿尔普（Hans Arp）的",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "charles-leplattenier",
+      "title_zh": "查尔斯·拉波拉特尼",
+      "name_en": "Charles L'Eplattenier",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": [
+        "Charles L'Eplattinier",
+        "Charles L'Eplattenier",
+        "查尔斯·拉波拉特尼"
+      ],
+      "location": "瑞士",
+      "description_zh": "瑞士艺术家兼工匠，1903年任拉绍德封应用艺术学校校长，是勒·柯布西耶最著名的老师；主张以艺术性表壳训练学生，并派柯布西耶赴德国研究应用艺术改革。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1874—1946"
+        },
+        {
+          "field": "身份",
+          "value": "艺术家、教育家"
+        },
+        {
+          "field": "职务",
+          "value": "拉绍德封应用艺术学校校长（1903年起）"
+        }
+      ],
+      "context": "ch24「瑞士」以拉波拉特尼说明瑞士制表业中心的应用艺术教育与德国改革考察之间的联系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、职务、师承关系与具体教学行为。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与职务",
+          "span": "L392",
+          "quote": "1903年，艺术家兼工匠查尔斯·拉波拉特尼（Charles L'Eplattinier, 1874—1946）成为拉绍德封（La Chaux-de-Fonds）应用艺术学校的校长",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "师生关系",
+          "span": "L392",
+          "quote": "他最著名的学生是查尔斯·爱德华·让纳雷（Charles Eduard Jeanneret），也就是知名的勒·柯布西耶（Le Corbusier）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "教学举措",
+          "span": "L392",
+          "quote": "但他也担心机器最终会取代这种人工手艺，所以他说服学校资助了一个在德国进行的应用艺术研究项目。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "teacher_of",
+          "target": "units/person/le-corbusier",
+          "note": "勒·柯布西耶是其最著名的学生"
+        }
+      ]
+    },
+    {
+      "slug": "abc-magazine",
+      "title_zh": "《ABC》",
+      "name_en": "ABC",
+      "type": "publication",
+      "sub_type": "journal",
+      "aliases": [
+        "ABC",
+        "《ABC》",
+        "ABC杂志"
+      ],
+      "location": "瑞士",
+      "description_zh": "瑞士功能主义建筑小组及其杂志的名称，意为「为建筑做出贡献」；马特·斯坦为联合创始人，利西茨基设计封面，系列2以大字「ABC」配纯色背景。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "建筑杂志"
+        },
+        {
+          "field": "名称含义",
+          "value": "Beiträge zum Bauen（为建筑做出贡献）"
+        },
+        {
+          "field": "封面设计",
+          "value": "埃尔·利西茨基"
+        }
+      ],
+      "context": "ch24 将 ABC 小组与杂志置于瑞士构成主义版式与功能主义建筑的交汇处。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源有刊物名称、含义、联合创始人与封面设计。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "名称与含义",
+          "span": "L459",
+          "quote": "他们将“ABC”作为其小组的名称以及该杂志的名称。ABC意为“为建筑做出贡献”（Beiträge zum Bauen）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "封面",
+          "span": "L459",
+          "quote": "利西茨基的封面设计经历了几次更迭，其中系列2大胆采用“ABC”三个大字，并配以纯色背景。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "联合创始人",
+          "span": "L113",
+          "quote": "受到左翼思想的影响，斯坦也是瑞士功能主义派建筑杂志ABC的联合创始人之一。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/mart-stam",
+          "note": "马特·斯坦为联合创始人"
+        }
+      ]
+    },
+    {
+      "slug": "hans-finsler",
+      "title_zh": "汉斯·芬斯勒",
+      "name_en": "Hans Finsler",
+      "type": "person",
+      "sub_type": "photographer",
+      "aliases": [
+        "Hans Finsler",
+        "汉斯·芬斯勒"
+      ],
+      "location": "瑞士",
+      "description_zh": "德国出生的摄影师，1932年到苏黎世应用艺术学校执教三十余年，开设该校第一门摄影课；作为新摄影支持者，以物体与材料的精细特写著称。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1891—1972"
+        },
+        {
+          "field": "身份",
+          "value": "摄影师、摄影教师"
+        },
+        {
+          "field": "任职",
+          "value": "苏黎世应用艺术学校（1932年起）"
+        }
+      ],
+      "context": "ch24「其他平面设计取向」以芬斯勒说明摄影课程进入瑞士平面设计教育。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、移居与执教年、课程首创与摄影风格。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与任职",
+          "span": "L544",
+          "quote": "苏黎世应用艺术学校的其他教师包括摄影师汉斯·芬斯勒（Hans Finsler, 1891—1972），他于1932年从德国来到苏黎世，并在此执教长达30多年。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "课程",
+          "span": "L544",
+          "quote": "芬斯勒开设了第一门摄影课",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "摄影风格",
+          "span": "L544",
+          "quote": "作为新摄影的支持者，他的作品特征是对物体及材料的精细特写。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "jan-wils",
+      "title_zh": "扬·维尔斯",
+      "name_en": "Jan Wils",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Jan Wils",
+        "扬·维尔斯",
+        "扬·威尔斯"
+      ],
+      "location": "荷兰",
+      "description_zh": "荷兰建筑师，1918年风格派首批宣言签署人之一；1919—1921年兹瓦特曾在其事务所担任绘图员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1891—1972"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "风格派",
+          "value": "1918年首批宣言签署人"
+        }
+      ],
+      "context": "ch24 在「风格派」签署人名单与兹瓦特早期经历中两处提到扬·维尔斯。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有生卒、风格派签署人身份与兹瓦特任职关系。"
+      },
+      "claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与签署",
+          "span": "L73",
+          "quote": "建筑师罗伯特·范特霍夫（Robert van t'Hoff, 1887—1979）和扬·维尔斯（Jan Wils, 1891—1972）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "兹瓦特任职",
+          "span": "L245",
+          "quote": "1919年至1921年，在其事业早期，他曾为建筑师扬·威尔斯（Jan Wils）做过绘图员",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/culture/de-stijl-movement",
+          "note": "1918年签署第一个风格派宣言"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "target": "units/building/scheepvaarthuis",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "建筑功能",
+          "span": "L34",
+          "quote": "这栋建筑是六家航运公司办公室的所在地。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "设计者",
+          "span": "L34",
+          "quote": "1912年至1916年间，德克勒克、克雷莫和扬·凡·德·梅",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/piet-kramer",
+          "note": "1912—1916年参与建筑与室内设计"
+        },
+        {
+          "predicate": "created_by",
+          "target": "units/person/jan-van-der-mey",
+          "note": "1912—1916年参与建筑与室内设计"
+        }
+      ],
+      "add_note": "ch24 明确其功能为六家航运公司办公，并确认三位建筑师在1912—1916年的合作。"
+    },
+    {
+      "target": "units/building/schroder-house",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "结构",
+          "span": "L94",
+          "quote": "施罗德住宅位于乌德勒支一排传统住宅区的一端，房屋由基本的框架、水平面、垂直面和线性梁柱构成",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "外观色彩",
+          "span": "L94",
+          "quote": "里特维德在建筑外观上加入了红、黄、黑三色。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "室内",
+          "span": "L96",
+          "quote": "特鲁斯·施罗德在二楼引入了可移动板的设计，这样房间的构造就可以改变。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/gerrit-rietveld",
+          "note": "1924—1925年与施罗德夫人共同设计"
+        }
+      ],
+      "add_note": "ch24 补充外观三色、框架式结构以及二楼可移动隔板。"
+    },
+    {
+      "target": "units/work/red-and-blue-chair",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "年代",
+          "span": "L83",
+          "quote": "在他知道风格派之前，他于1918年设计了后来被称作“红蓝椅”（Red and Blue Chair）的扶手椅。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "色彩工艺",
+          "span": "L90",
+          "quote": "这款椅子最初版本的颜色是染上的，而不是涂上的，直到1923年里特维德才创造了原色和黑色的版本",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/gerrit-rietveld",
+          "note": "1918年设计"
+        }
+      ],
+      "add_note": "ch24 补充最初版本以染色而非涂漆处理，1923年才出现原色与黑色版本。"
+    },
+    {
+      "target": "units/work/giso-lamp",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "生产年代",
+          "span": "L104",
+          "quote": "1926年，吉斯本开始生产一系列现代化的吊灯",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "标准化",
+          "span": "L104",
+          "quote": "通过部件标准化，这家公司能够生产大量不同类型的Giso灯。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "海报",
+          "span": "L108",
+          "quote": "图 24.05: W. H. 吉斯本, Giso 灯, 海报, 1928 年。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/w-h-gispen",
+          "note": "吉斯本1926年起生产"
+        }
+      ],
+      "add_note": "ch24 补充部件标准化带来的型号多样性，以及1928年的Giso灯海报。"
+    },
+    {
+      "target": "units/publication/de-stijl",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "宗旨",
+          "span": "L73",
+          "quote": "凡·杜斯伯格创办的期刊《风格》(De Stijl)也传达了他的理念。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "封面",
+          "span": "L163",
+          "quote": "哈查尔为《风格》杂志设计了最初的封面",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "改版",
+          "span": "L170",
+          "quote": "1921年，风格派变得更加国际化，此时居住在德国的凡·杜斯伯又重新设计了《风格》杂志的封面。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "created_by",
+          "target": "units/person/theo-van-doesburg",
+          "note": "1917年创办并长期主编"
+        }
+      ],
+      "add_note": "ch24 补充哈查尔设计创刊封面，以及1921年凡·杜斯伯格在德国时期的封面改版。"
+    },
+    {
+      "target": "units/institution/pander",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "行业地位",
+          "span": "L59",
+          "quote": "回到海牙后，沃达于1917年加入潘德尔（Pander）公司，它是荷兰最大的室内设计公司之一。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "现代设计",
+          "span": "L61",
+          "quote": "1911年开始，潘德尔就成为荷兰第一家聘请现代风格设计师的家具公司",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "企业杂志",
+          "span": "L61",
+          "quote": "并在他们的展厅和企业杂志《居家》（Thuis）上进行展示。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "设计师",
+          "span": "L69",
+          "quote": "1933年，潘德尔公司聘请了比利时设计师塞米（J.F.Semey,1891—1973）",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/henk-wouda",
+          "note": "1917年加入并领导现代室内设计部"
+        }
+      ],
+      "add_note": "ch24 补充其1911年起聘请现代设计师、企业杂志《居家》以及1933年聘用比利时设计师塞米。"
+    },
+    {
+      "target": "units/institution/philips",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "早期产品",
+          "span": "L141",
+          "quote": "飞利浦公司在1914年就已经成为一个大型公司，几乎完全专注于生产电灯泡。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "产品转向",
+          "span": "L141",
+          "quote": "在1918年研发出无线阀门，在1926年开发出扩音器，最后在1927年生产出无线电接收器。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "材料",
+          "span": "L143",
+          "quote": "一开始，公司使用的是木架和酚醛树脂，酚醛树脂是最早用合成材料制成的塑料制品。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "设计机构",
+          "span": "L147",
+          "quote": "1929年左右，飞利浦公司就有了自己的设计院",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "产品",
+          "span": "L145",
+          "quote": "1939年，该公司生产出了第一款电动剃须刀，由工程师亚历山大·霍洛维茨（Alexandre Horowitz, 1904—1982）设计",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/anton-philips",
+          "note": "1922年起任董事长"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/louis-kalff",
+          "note": "1925年加入，负责艺术事务"
+        }
+      ],
+      "add_note": "ch24 给出飞利浦从灯泡转向收音机、酚醛树脂（Philite）、设计院与Philishave的具体年代。"
+    },
+    {
+      "target": "units/institution/fokker",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "创立者与首机",
+          "span": "L151",
+          "quote": "另一家具有较高国际地位的荷兰公司是由安东尼·福克（Anthony Fokker, 1890—1939）创立的，他是一位航空领域的先驱者，于1910年建造了他的第一架飞机。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "机型",
+          "span": "L151",
+          "quote": "并且在美国首次推出F-7型号，这款飞机带有三台发动机，被称为三引擎飞机。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "洲际航线",
+          "span": "L155",
+          "quote": "这是第一架从荷兰飞到荷属东印度首府巴达维亚（Batavia）的洲际航线飞机",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "founded_by",
+          "target": "units/person/anthony-fokker",
+          "note": "1912年在柏林创立，1919年回荷兰设厂"
+        }
+      ],
+      "add_note": "ch24 补充福克首机年代、F-7三引擎机型与Fokker-7B的洲际航线首飞。"
+    },
+    {
+      "target": "units/institution/ptt",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "人事",
+          "span": "L286",
+          "quote": "凡·罗延于1904年作为一名员工加入PTT，到1920年时，他通过自己的努力晋升为PTT董事会秘书长。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "机构",
+          "span": "L290",
+          "quote": "但在1927年，公司建立了一个新的分部PPD——媒体和宣传服务部，从事信息材料生产制作。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "邮票工艺",
+          "span": "L292",
+          "quote": "作为第一批用胶版平印工序制作的邮票，勒博的邮票是第一批荷兰现代邮票，在此后的20年都被奉为PTT的经典。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "摄影邮票",
+          "span": "L294",
+          "quote": "1931年，凡·罗延做出大胆的举动，邀请他设计三种邮票",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "出版物",
+          "span": "L296",
+          "quote": "兹瓦特为这家公司所做的主要项目是《PTT之书》（Het boek van PTT）。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/jean-francois-van-royen",
+          "note": "1904年入职，1920年任董事会秘书长"
+        }
+      ],
+      "add_note": "ch24 补充凡·罗延入职与晋升年代、1927年PPD、勒博的胶版平印邮票与兹瓦特的摄影邮票。"
+    },
+    {
+      "target": "units/institution/leerdam",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "成立",
+          "span": "L117",
+          "quote": "莱尔丹成立于1875年，1919年，受到总经理P.M.库赤斯(P.M.Cochius)思想的启发",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "设计师",
+          "span": "L117",
+          "quote": "公司聘请了一些卓有成就的艺术家，如建筑师K.P.C.德·巴泽尔（K.P.C.deBazel,1869—1923）和图形艺术家雅克·琼戈特（Jac Jongert,1883—1942）为他们进行设计。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "产品",
+          "span": "L117",
+          "quote": "科内利斯·德·罗姆（Cornelis deLorm,1875—1942）在1923年至1926年间完成的标准水晶制品",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/andries-dirk-copier",
+          "note": "1914年加入，监督二三十年代大部分产品"
+        }
+      ],
+      "add_note": "ch24 补充莱尔丹1875年成立、库赤斯的理念以及德·巴泽尔、琼戈特、德·罗姆等人的设计。"
+    },
+    {
+      "target": "units/institution/metz-and-co",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "经营者",
+          "span": "L121",
+          "quote": "1900年成为商店主人的约瑟夫·德·里乌夫（Joseph de Leeuw），在1902年获得了伦敦百货商店利伯提（Liberty's）商品的售卖许可权。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "设计师",
+          "span": "L123",
+          "quote": "布朗伯格的继承者是威廉·皮纳特（Willem Penaat），一名在VANK早期活跃的知名室内建筑师。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "低价家具",
+          "span": "L123",
+          "quote": "1934年里特维德还设计了名为Krat的一系列造价较低的家具。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "材料实验",
+          "span": "L125",
+          "quote": "奥德以钢管材料进行工作，而斯坦则用可塑性材料Triplex试验制作可弯曲的家具。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch24 补充分销利伯提商品、皮纳特接替布朗伯格，以及里特维德Krat系列和奥德、斯坦的材料实验。"
+    },
+    {
+      "target": "units/institution/joh-enschede-en-zonen",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "历史与字体",
+          "span": "L217",
+          "quote": "这家公司创立于18世纪之初，并且一直由同一家族的人员管理。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "爪哇字体",
+          "span": "L217",
+          "quote": "在其20世纪的字体设计中，爪哇（Javanese）字体首屈一指",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "艺术总监",
+          "span": "L221",
+          "quote": "在卢泰西亚体大获成功后，恩斯赫德公司聘请凡·科里本担任第一任全职艺术总监",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/jan-van-krimpen",
+          "note": "1931年起任首任全职艺术总监"
+        }
+      ],
+      "add_note": "ch24 补充公司18世纪初创立、家族管理、爪哇字体及凡·科里本的首任艺术总监身份。"
+    },
+    {
+      "target": "units/institution/wohnbedarf",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "创办",
+          "span": "L400",
+          "quote": "在两个伙伴——建筑师维尔纳·莫泽（Werner Moser, 1896—1970）和实业家鲁道夫·格雷伯（Rudolf Graber，生卒不详）的帮助下，吉迪翁开了一家名为“住宅需求”（wohnbedarf）的公司",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "市场",
+          "span": "L400",
+          "quote": "当这家公司成立时，瑞士的家具市场仍被当时的风格所主导，鲜有公司倡导现代设计。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "供应商",
+          "span": "L400",
+          "quote": "公司主要的供应商是生产大量钢管家具的“十二月工厂”（Embru-Werke）和欧洲最古老的家具公司之一的“豪尔根-格拉鲁斯”（Horgen-Glarus）",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "founded_by",
+          "target": "units/person/sigfried-giedion",
+          "note": "与莫泽、格雷伯合办"
+        }
+      ],
+      "add_note": "ch24 补充两位合办者、1931年瑞士家具市场的保守状况，以及两家主要供应商。"
+    },
+    {
+      "target": "units/institution/institut-superieur-des-arts-decoratifs",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "成立",
+          "span": "L328",
+          "quote": "高等装饰艺术学院（Institut Supérieur des Arts Décoratifs，简称ISAD）于1927年在历史上著名的香格里拉坎布尔修道院（Abbey of La Cambre）敞开了大门。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "师资",
+          "span": "L328",
+          "quote": "凡·德·威尔德组建了一支由比利时优秀艺术机构的领袖艺术家、建筑师和设计师组成的师资团队，其中有建筑师维克多·布尔热瓦（Victor Bourgeois, 1897—1962）和休·何斯德（Huib Hoste, 1881—1957）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "课程",
+          "span": "L330",
+          "quote": "一开始，工作坊课程包括剧院设计、应用艺术装饰和纺织，之后才加上建筑学。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "印刷店",
+          "span": "L355",
+          "quote": "他作为学校领导的第一个举措就是设立印刷店",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "founded_by",
+          "target": "units/person/henry-van-de-velde",
+          "note": "1927年组建并主持"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/huib-hoste",
+          "note": "师资团队成员"
+        }
+      ],
+      "add_note": "ch24 补充1927年拉坎布尔修道院校址、师资名单、课程次第与印刷店的设立。"
+    },
+    {
+      "target": "units/institution/nieuwe-kunst-school",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "创立",
+          "span": "L277",
+          "quote": "这是一所1933年在阿姆斯特丹创立的艺术学院，创立人是包豪斯的毕业生德国人保罗·雪铁龙（Paul Citroen, 1896—1983）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "课程",
+          "span": "L277",
+          "quote": "学校的大部分重点在于应用艺术",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "摄影教师",
+          "span": "L280",
+          "quote": "摄影师汉乔·罗斯（Hajo Rose, 1910—1989）也是一位德国人，教授在德国已有发展的“新版面”设计和新摄影课程。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch24 补充创立者保罗·雪铁龙的包豪斯背景、应用艺术课程重心与汉乔·罗斯的新摄影教学。"
+    },
+    {
+      "target": "units/culture/amsterdam-school",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "命名",
+          "span": "L32",
+          "quote": "建筑师扬·格拉塔（Jan Gratama, 1877—1947）在 1916 年称之为阿姆斯特丹学派的哲学",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "首个案例",
+          "span": "L34",
+          "quote": "这两种原则在阿姆斯特丹学派的建筑与室内设计的首个案例——船屋（Scheepvarthuis）中可见一斑。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "衰落",
+          "span": "L48",
+          "quote": "1923年德·克勒克去世后就很快消失了。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/piet-kramer",
+          "note": "主要建筑师之一"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/jan-van-der-mey",
+          "note": "船屋合作建筑师"
+        }
+      ],
+      "add_note": "ch24 补充格拉塔1916年的命名、船屋作为首个案例，以及德·克勒克1923年去世后学派迅速消退。"
+    },
+    {
+      "target": "units/culture/the-hague-school",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "代表人物",
+          "span": "L59",
+          "quote": "其中一些人，如亨克·沃达（Henk Wouda, 1885—1946），尽管反对老一辈建筑师的古板，却接受了贝尔拉格的训练。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "装饰影响",
+          "span": "L67",
+          "quote": "1925年后，海牙学派的设计师开始像巴黎的设计师一样，在他们设计的家具里添加铬合金条和手柄。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "地区影响",
+          "span": "L67",
+          "quote": "海牙是受法国装饰（Deco）风格影响最大的荷兰地区。",
+          "scope": "source_claim"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/henk-wouda",
+          "note": "海牙学派代表设计师"
+        }
+      ],
+      "add_note": "ch24 补充沃达的贝尔拉格训练背景，以及1925年后海牙学派受法国装饰风格影响的铬合金家具。"
+    },
+    {
+      "target": "units/culture/dutch-functionalism",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "组织",
+          "span": "L102",
+          "quote": "功能主义派的想法激发了1920年建筑俱乐部“基建”（De Opbouw）的建立，成员包括J. J. P. 奥德（J. J. P. Oud）、L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）、W. H. 吉斯本（W. H. Gispen, 1890—1981）和马特·斯坦（Mart Stam, 1899—1986）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "产品",
+          "span": "L104",
+          "quote": "1926年，吉斯本开始生产一系列现代化的吊灯",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "悬臂椅",
+          "span": "L115",
+          "quote": "斯坦也是创造金属悬臂椅的第一人。",
+          "scope": "source_claim"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/j-j-p-oud",
+          "note": "「基建」成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/w-h-gispen",
+          "note": "「基建」成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/mart-stam",
+          "note": "「基建」成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/l-c-van-der-vlugt",
+          "note": "「基建」成员"
+        }
+      ],
+      "add_note": "ch24 补充「基建」的成立年代与成员名单，以及吉斯本吊灯与斯坦悬臂椅作为功能主义产品实践。"
+    },
+    {
+      "target": "units/culture/7-arts",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "年代",
+          "span": "L334",
+          "quote": "活跃于1922年到1929年间前卫的“7艺术”运动。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "成员",
+          "span": "L334",
+          "quote": "其中杰出人物包括设计师兼理论家马塞尔·巴格涅特（Marcel Baugniet, 1896—1995），建筑师维克多·布尔热瓦，他的弟弟诗人皮埃尔·布尔热瓦（Pierre Bourgeois, 1898—1976），建筑师兼家具设计师休·何斯德，画家兼设计师卡尔·梅斯（Karl Maes, 1900—1974），画家兼设计师约瑟夫·佩特斯（Jozef Peeters, 1895—1960），以及艺术家兼设计师维克多·塞尔夫朗克（Victor Servranckx, 1897—1965）。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "风格",
+          "span": "L336",
+          "quote": "不同于未来派、构成主义及风格派等其他先锋运动，“7艺术”没有单一的、在其成员作品中清晰可见的视觉风格。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ch24",
+          "field": "主张",
+          "span": "L336",
+          "quote": "与之相反，他们支持由社会需求决定的标准化和设计。",
+          "scope": "source_claim"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "has_member",
+          "target": "units/person/huib-hoste",
+          "note": "7艺术成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "units/person/jozef-peeters",
+          "note": "7艺术成员"
+        }
+      ],
+      "add_note": "ch24 补充运动起止年、完整成员名单、无统一视觉风格及支持标准化的主张。"
+    },
+    {
+      "target": "units/person/henry-van-de-velde",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "返比",
+          "span": "L320",
+          "quote": "1926年，亨利·凡·德·威尔德在国外多年后回到了比利时。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "魏玛",
+          "span": "L320",
+          "quote": "在德国，凡·德·威尔德是魏玛工艺美术学校的创始人兼院长",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "1937年展馆",
+          "span": "L349",
+          "quote": "1937年巴黎世界展览会设计展馆时，情况发生了变化。凡·德·威尔德被任命为该项目的主要设计师",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "字体",
+          "span": "L357",
+          "quote": "ISAD 印刷店中有一种被称作“Futura”的字体，凡·德·威尔德在其出现之后就掌握了。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "founder_of",
+          "target": "units/institution/institut-superieur-des-arts-decoratifs",
+          "note": "1927年组建并主持"
+        }
+      ],
+      "add_note": "ch24 补充其1926年返比、魏玛工艺美术学校创办者身份、1937年巴黎比利时馆总设计，以及Futura的使用。"
+    },
+    {
+      "target": "units/person/jan-van-krimpen",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与身份",
+          "span": "L159",
+          "quote": "扬·凡·科里本（Jan van Krimpen, 1892—1958）",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "任职",
+          "span": "L217",
+          "quote": "1931年，凡·科里本与哈勒姆（Haarlem）的一家铸字厂荷兰恩斯赫德公司（Joh. Enschedé en Zonen）开始合作。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "字体",
+          "span": "L219",
+          "quote": "1925年巴黎装饰艺术展览会的所有官方荷兰出版物都采用了这种字体",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "字体",
+          "span": "L221",
+          "quote": "他于1931年推出了自己最为成功的字体罗穆卢斯体（Romulus）",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/institution/joh-enschede-en-zonen",
+          "note": "1931年起任首任全职艺术总监"
+        }
+      ],
+      "add_note": "ch24 补充其与恩斯赫德1931年开始合作、卢泰西亚体用于1925年巴黎展览官方荷兰出版物、1931年推出罗穆卢斯体。"
+    },
+    {
+      "target": "units/person/willem-penaat",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒",
+          "span": "L16",
+          "quote": "家具设计师威廉·皮纳特（Willem Penaat, 1875—1957）是VANK的创始人之一，1913年至1922年担任协会主席。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "组织活动",
+          "span": "L18",
+          "quote": "他为荷兰三方同盟（Dutch Triple Alliance）的成立提供了组织支持。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "梅茨",
+          "span": "L123",
+          "quote": "布朗伯格的继承者是威廉·皮纳特（Willem Penaat），一名在VANK早期活跃的知名室内建筑师。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "家具工艺",
+          "span": "L123",
+          "quote": "皮纳特素雅的木质家具令人回想起亨克·沃达的精简设计以及海牙学派的其他设计师，尽管这种家具是由机器制造而非沃达更喜欢的手工制作。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/institution/vereeniging-van-ambachts-en-nijverheidskunst",
+          "note": "创始人之一，1913—1922年任主席"
+        },
+        {
+          "predicate": "member_of",
+          "target": "units/institution/metz-and-co",
+          "note": "接替布朗伯格为梅茨设计家具"
+        }
+      ],
+      "add_note": "ch24 补充其生卒、VANK主席任期、支持荷兰三方同盟，以及为梅茨设计机器制造家具。"
+    },
+    {
+      "target": "units/person/henk-wouda",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与训练",
+          "span": "L59",
+          "quote": "其中一些人，如亨克·沃达（Henk Wouda, 1885—1946），尽管反对老一辈建筑师的古板，却接受了贝尔拉格的训练。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "任职",
+          "span": "L59",
+          "quote": "回到海牙后，沃达于1917年加入潘德尔（Pander）公司，它是荷兰最大的室内设计公司之一。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "风格来源",
+          "span": "L61",
+          "quote": "沃达最初采用的风格主要是基于弗兰克·劳埃德·赖特的简单朴实、未经装饰的家具设计。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "离职",
+          "span": "L69",
+          "quote": "1930年，沃达辞去了潘德尔公司的职位，成为一名自由室内设计师",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "member_of",
+          "target": "units/institution/pander",
+          "note": "1917年加入并领导现代室内设计部"
+        }
+      ],
+      "add_note": "ch24 补充其生卒、贝尔拉格训练、1917年入潘德尔、赖特式风格来源与1930年离职。"
+    },
+    {
+      "target": "units/person/gerrit-rietveld",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "师承",
+          "span": "L81",
+          "quote": "他曾经上过建筑师皮特·克拉哈默尔（Piet Klaarhamer, 1874—1954）的家具设计夜课。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "开业",
+          "span": "L83",
+          "quote": "1917年里特维德在乌德勒支开了自己的家具厂。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "住宅设计",
+          "span": "L94",
+          "quote": "施罗德住宅位于乌德勒支一排传统住宅区的一端，房屋由基本的框架、水平面、垂直面和线性梁柱构成",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "低价家具",
+          "span": "L123",
+          "quote": "1934年里特维德还设计了名为Krat的一系列造价较低的家具。",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "creator_of",
+          "target": "units/work/red-and-blue-chair",
+          "note": "1918年设计"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "units/building/schroder-house",
+          "note": "1924—1925年与施罗德夫人共同设计"
+        }
+      ],
+      "add_note": "ch24 补充其受克拉哈默尔夜课训练、1917年开设家具厂、施罗德住宅结构，以及1934年Krat低价家具系列。"
+    },
+    {
+      "target": "units/person/piet-zwart",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "转行",
+          "span": "L245",
+          "quote": "在1923年转行做平面设计之前，兹瓦特是一名家具和室内设计师。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "早期任职",
+          "span": "L245",
+          "quote": "1919年至1921年，在其事业早期，他曾为建筑师扬·威尔斯（Jan Wils）做过绘图员",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "贝尔拉格",
+          "span": "L245",
+          "quote": "之后，他转向了海牙的贝尔拉格公司建筑部，并一直在那里工作到1927年。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "邮票",
+          "span": "L294",
+          "quote": "兹瓦特将威廉敏娜女王（Queen Wilhelmina）的一张摄影肖像放置于船只、飞机和工业的蒙太奇背景之上。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "厨房",
+          "span": "L131",
+          "quote": "1936年至1938年间，以图形设计师为人所知的皮特·兹瓦特（Piet Zwart, 1885—1997）为Bruynzeel公司设计了一个厨房",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch24 补充其转行前身份、为扬·威尔斯与贝尔拉格工作的经历、1931年PTT摄影邮票，以及1936—1938年Bruynzeel厨房。"
+    },
+    {
+      "target": "units/person/ernst-keller",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒",
+          "span": "L538",
+          "quote": "恩斯特·凯勒（Ernst Keller, 1891—1968）是一位有创造性的教师",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "任教",
+          "span": "L538",
+          "quote": "他是瑞士工业同盟的一员，于1918年开始在苏黎世应用艺术学校执教。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "学生",
+          "span": "L542",
+          "quote": "20 世纪二三十年代，凯勒的许多学生成为著名的平面设计师",
+          "scope": "source_claim"
+        }
+      ],
+      "add_note": "ch24 补充其生卒、1918年起任教与瑞士工业同盟成员身份，并说明其学生群体对瑞士平面设计的影响。"
+    },
+    {
+      "target": "units/person/max-bill",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "包豪斯",
+          "span": "L503",
+          "quote": "1927年和1928年在包豪斯时，比尔曾追随拉兹洛·莫霍伊·纳吉、保罗·克利以及瓦西里·康定斯基研究学习。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "具象艺术",
+          "span": "L514",
+          "quote": "比尔的主张绝对符合更广泛的具象艺术精神——这个术语源自特奥·凡·杜斯伯格",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ch24",
+          "field": "米兰三年展",
+          "span": "L522",
+          "quote": "而最重要的是他在1936年米兰三年展（Milan Triennale）为瑞士馆所做的设计。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "获奖",
+          "span": "L522",
+          "quote": "瑞士馆获得了此次三年展的金奖",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch24 补充其在包豪斯的具体师承、具象艺术术语来源，以及1936年米兰三年展瑞士馆获金奖。"
+    },
+    {
+      "target": "units/person/herbert-matter",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "训练",
+          "span": "L471",
+          "quote": "马特最初在日内瓦学习艺术，后来去巴黎与纯粹主义（Purist）画家费尔南德·莱热（Fernand Léger）和阿梅德·奥占芳（Amédée Ozenfant）一起学习。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "印刷厂",
+          "span": "L467",
+          "quote": "尤其是相比起赫伯特·马特（Herbert Matter, 1907—1984）为TM设计的封面和为“弗雷茨兄弟”印刷厂设计的宣传材料。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "旅游海报",
+          "span": "L471",
+          "quote": "1932年马特回到瑞士后，瑞士国家旅游局聘请他设计了一系列海报",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch24 补充其日内瓦与巴黎的训练、为TM与弗雷茨兄弟做的设计，以及1932年瑞士国家旅游局海报委托。"
+    },
+    {
+      "target": "units/person/jan-tschichold",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "移居",
+          "span": "L524",
+          "quote": "奇肖尔德是“新版面”设计的发起者，于1933年为逃离纳粹迫害来到巴塞尔。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "出版",
+          "span": "L526",
+          "quote": "1935年，奇肖尔德的书《不对称排版》（Typographische Gestaltung，字面意思为“排版构成”，但英文版本翻译为Asymmetric",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "海报",
+          "span": "L530",
+          "quote": "例如他在1937年设计的欧洲构成主义艺术家展览会中巴塞尔艺术馆的海报",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_note": "ch24 补充其1933年移居巴塞尔、1935年《不对称排版》出版，以及1937年巴塞尔艺术馆构成主义展览海报。"
+    },
+    {
+      "target": "units/person/anthony-fokker",
+      "add_claims": [
+        {
+          "source_id": "ch24",
+          "field": "生卒与首机",
+          "span": "L151",
+          "quote": "另一家具有较高国际地位的荷兰公司是由安东尼·福克（Anthony Fokker, 1890—1939）创立的，他是一位航空领域的先驱者，于1910年建造了他的第一架飞机。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "企业创立",
+          "span": "L151",
+          "quote": "两年后，他在柏林创立了福克飞机公司",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ch24",
+          "field": "客户",
+          "span": "L153",
+          "quote": "1919年，荷兰皇家航空公司（KLM）创立后，购买了大量的福克飞机",
+          "scope": "basic_fact"
+        }
+      ],
+      "add_relations": [
+        {
+          "predicate": "founder_of",
+          "target": "units/institution/fokker",
+          "note": "1912年在柏林创立，1919年回荷兰设厂"
+        }
+      ],
+      "add_note": "ch24 记其生卒为1890—1939、1910年造首机、1912年在柏林创公司；旧卡 ch19 的 born 记 1896，两来源存在异文，保留不裁决。"
+    }
+  ],
+  "pending": [
+    {
+      "name": "荷兰三方同盟（Dutch Triple Alliance）",
+      "reason": "ch24 L18 只说皮纳特为其成立提供组织支持、因一战与同行联合失败而延迟，未说明是否正式成立；无法判定应建 institution 还是 event。",
+      "span": "L18"
+    },
+    {
+      "name": "蜂巢百货（De Bijenkorf）室内设计",
+      "reason": "ch24 L40 给出克雷莫1924—1926年的室内设计，但未说明该室内属 building 的内部还是独立 work，且无作品标题。",
+      "span": "L40"
+    },
+    {
+      "name": "“荷兰式”（Holland）厨房",
+      "reason": "ch24 L129 记为荷兰家庭主妇协会1929年委托J.W.扬森设计的厨房，但设计师生卒不详、作品边界不明，暂不建 work。",
+      "span": "L129"
+    },
+    {
+      "name": "《综述》（The Overview）",
+      "reason": "ch24 L367 说明它是1921—1925年佛兰德先锋期刊、佩特斯与瑟福尔合编，但未给出版地/出版者，刊名中文译法亦不唯一。",
+      "span": "L367"
+    },
+    {
+      "name": "PKZ（汉堡-凯尔，Burger-Kehl & Co.）",
+      "reason": "ch24 L445 说明其以PKZ商标推广男装并委托瑞士海报设计师，但公司名与品牌名的关系、机构边界不清，暂不建 institution。",
+      "span": "L445"
+    },
+    {
+      "name": "指南针相机（Compass Camera）",
+      "reason": "ch24 L408 只说明1937年由日内瓦积家公司生产，未给设计者；可建 work/product，但作者与设计归属证据不足。",
+      "span": "L408"
+    },
+    {
+      "name": "《下一个电话》（The Next Call）",
+      "reason": "ch24 L302 说明沃克曼1923年起出版该小杂志，但未给出版周期、期数与出版者，暂附于沃克曼卡而不单独立 publication。",
+      "span": "L302"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# 证据：from-representation-to-construction
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-from-representation-to-construction-001 | units/concept/from-representation-to-construction | 口号 | popova-1990-sarabyanov-part10 | L134 | Late that year this idea found a formula: "from representation to construction." | basic_fact | book_popova-1990-sarabyanov | — |
+| evd-from-representation-to-construction-002 | units/concept/from-representation-to-construction | 出版计划 | popova-1990-sarabyanov-part10 | L134 | Preparations were underway at Inkhuk for a collection of essays and other materials elaborating on this slogan. | basic_fact | book_popova-1990-sarabyanov | — |
+| evd-from-representation-to-construction-003 | units/concept/from-representation-to-construction | 来源 | popova-1990-sarabyanov-part10 | L134 | A famous discussion—"Analiz poniatii konstruktsii i kompozitsii i moment ikh razgranicheniia" (An Analysis of the Concepts of Construction and Composition: Aspects of Their Boundaries)—proved the most important event in Inkhuk's work of 1921. | basic_fact | book_popova-1990-sarabyanov | — |
+| evd-from-representation-to-construction-a01 | units/concept/from-representation-to-construction | proposed_by | popova-1990-sarabyanov-part10 | L134 | Late that year this idea found a formula: "from representation to construction." Preparations were underway at Inkhuk for a collection of essays and other materials elaborating on this slogan | source_claim | book_popova-1990-sarabyanov-part10 | — |

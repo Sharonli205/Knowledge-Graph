@@ -1,0 +1,388 @@
+{
+  "cards": [
+    {
+      "slug": "giza",
+      "title_zh": "吉萨（Giza）",
+      "name_en": "Giza",
+      "type": "place",
+      "sub_type": "site",
+      "citation": "《世界设计史》第 2 章，埃及",
+      "source_location": "埃及",
+      "doc_id": "ch02",
+      "note": "录入金字塔所在与王后家具出土地",
+      "place": "埃及",
+      "desc_zh": "尼罗河西岸的埃及遗址区，大金字塔所在地；王后赫特弗瑞丝的一套家具即发现于金字塔附近。",
+      "desc_en": "An Egyptian site on the west bank of the Nile where the Great Pyramid stands; a set of Queen Hetepheres' furniture was found nearby.",
+      "fields": [
+        ["地名", "吉萨（Giza）"],
+        ["类型", "遗址区"],
+        ["所在", "埃及 [S1，埃及]"],
+        ["关键遗存", "大金字塔；金字塔附近出土王后赫特弗瑞丝的家具碎片 [S1，埃及]"]
+      ],
+      "context": "来源只把吉萨作为大金字塔与王后家具出土地提及，未描述遗址布局、其他金字塔或墓葬群。",
+      "relations": [
+        ["与建筑", "location_of", "出", "吉萨大金字塔", "../building/great-pyramid-of-giza.md", "大金字塔位于吉萨 [S1，埃及]"]
+      ],
+      "evidence": [
+        ["关键遗存", "埃及", "「在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "great-pyramid-of-giza",
+      "title_zh": "吉萨大金字塔（Great Pyramid of Giza）",
+      "name_en": "Great Pyramid of Giza",
+      "type": "building",
+      "sub_type": "religious",
+      "citation": "《世界设计史》第 2 章，埃及",
+      "source_location": "埃及",
+      "doc_id": "ch02",
+      "note": "录入委托者、类型与在来源中的论证位置",
+      "place": "埃及吉萨",
+      "desc_zh": "埃及第四王朝法老胡夫下令建造的巨型陵墓，被来源列为埃及大规模建造活动中「不朽的神庙、金字塔、陵墓和方尖碑」之首。",
+      "desc_en": "The colossal tomb commissioned by the Fourth Dynasty pharaoh Khufu, listed by the source among Egypt's monumental temples, pyramids, tombs and obelisks.",
+      "fields": [
+        ["建筑名", "吉萨大金字塔"],
+        ["类型", "陵墓／金字塔"],
+        ["地点", "吉萨 [S1，埃及]"],
+        ["委托者", "法老胡夫（基奥普斯）[S1，埃及]"],
+        ["建造条件", "依赖大量奴隶完成繁重建筑劳动 [S1，埃及]"],
+        ["对工艺的影响", "建筑完工后为画师、在石上铭刻图像与象形文字的雕刻师等各类工匠创造机会 [S1，埃及]"]
+      ],
+      "context": "来源对金字塔的叙述不在建筑技术，而在两个设计史命题：一是大型工程依赖强制劳动的社会条件，二是纪念性建造反过来催生装饰工匠群体。来源未给出尺寸、材料、施工方法或设计者。",
+      "relations": [
+        ["与人物", "commissioned_by", "出", "胡夫", "../person/khufu.md", "胡夫为金字塔的建造者 [S1，埃及]"],
+        ["与地点", "located_at", "出", "吉萨", "../place/giza.md", "金字塔位于吉萨 [S1，埃及]"]
+      ],
+      "evidence": [
+        ["委托者", "埃及", "「金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）」", "source_claim"],
+        ["建造条件／对工艺的影响", "埃及", "「埃及人进行了大规模的建造活动，其建筑师和工程师设计了不朽的神庙、金字塔、陵墓和方尖碑，许多都有精心绘制的壁画或印刻的铭文。如果没有大量的奴隶完成繁重的建筑劳动，就无法建造出宏伟的建筑。同时，建筑一旦完工就给各式工匠创造了机会」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "hetepheres-furniture",
+      "title_zh": "赫特弗瑞丝家具（Hetepheres furniture）",
+      "name_en": "Hetepheres furniture",
+      "type": "work",
+      "sub_type": "furniture",
+      "citation": "《世界设计史》第 2 章，埃及",
+      "source_location": "埃及",
+      "doc_id": "ch02",
+      "note": "录入器类构成与所反映的等级差异",
+      "desc_zh": "吉萨大金字塔附近出土的埃及王后赫特弗瑞丝的一套家具残件，包括镀金扶手椅、轿椅、木制头靠、床与储物箱，是来源讨论埃及皇室家具的核心实物。",
+      "desc_en": "Furniture fragments from Queen Hetepheres' tomb near the Great Pyramid: a gilded armchair, a carrying chair, a wooden headrest, a bed and chests, the source's core evidence for Egyptian royal furniture.",
+      "fields": [
+        ["作品名", "赫特弗瑞丝家具"],
+        ["器类构成", "镀金扶手椅、轿子（运输用椅）、木制头靠、嵌入踏足板而无床头板的床、放置梳妆用品与珠宝的储物箱 [S1，埃及]"],
+        ["委托人", "王后赫特弗瑞丝 [S1，埃及]"],
+        ["年代", "第四王朝，公元前 2686—前 2613 年 [S1，埃及]"],
+        ["出土地", "吉萨大金字塔附近 [S1，埃及]"],
+        ["设计史意义", "体现只有最富有者能享受的奢侈与舒适；与穷人泥房中固定砖制长凳、挂衣木钉形成对照 [S1，埃及]"]
+      ],
+      "context": "来源以这组残件说明埃及家具已成为「艺术形式」，并据此推断家具业的社会分层：皇室家具需木工、雕刻工、镀金工与画师协作。来源只见到碎片，器物复原形态未在正文中描述。",
+      "relations": [
+        ["与人物", "commissioned_by", "出", "赫特弗瑞丝", "../person/hetepheres.md", "家具属于王后赫特弗瑞丝 [S1，埃及]"],
+        ["与地点", "located_at", "出", "吉萨", "../place/giza.md", "家具发现于吉萨大金字塔附近 [S1，埃及]"]
+      ],
+      "evidence": [
+        ["器类构成", "埃及", "「发现的碎片包括一个镀金扶手椅，一个轿子或运输用的椅子，一个木制头靠，一张嵌入了踏足板但没有床头板的床，以及放置梳妆用品和珠宝的储物箱等。」", "source_claim"],
+        ["设计史意义", "埃及", "「这些碎片体现了只有最富有的埃及人才能享受到的奢侈和舒适。而住在简单泥房中的穷人只拥有很少的家具，可能有固定的砖制长凳或用于挂衣服的木制墙钉。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "erlitou-bronze-workshop",
+      "title_zh": "二里头青铜工坊（Erlitou bronze workshop）",
+      "name_en": "Erlitou bronze workshop",
+      "type": "institution",
+      "sub_type": "workshop",
+      "citation": "《世界设计史》第 2 章，中国",
+      "source_location": "中国",
+      "doc_id": "ch02",
+      "note": "录入现场铸造与范铸法应用",
+      "place": "中国二里头",
+      "desc_zh": "二里头文化遗址内发现的青铜铸造工坊，表明青铜器在当地现场浇铸，极可能采用商朝最先应用的范铸法。",
+      "desc_en": "A bronze-casting workshop found at the Erlitou site, evidence that bronzes were cast on site, most likely by the piece-mould method later associated with the Shang.",
+      "fields": [
+        ["机构性质", "青铜铸造工坊"],
+        ["所在地", "二里头文化遗址 [S1，中国]"],
+        ["年代", "二里头文化，公元前 2000—前 1500 年 [S1，中国]"],
+        ["技术", "现场浇铸；极可能使用「范铸法」[S1，中国]"],
+        ["社会意义", "工艺作坊的出现表明工匠成为一种特定的社会角色 [S1，中国]"]
+      ],
+      "context": "来源用工坊的存在论证两个问题：青铜器是本地生产的，而非外来成品；工匠已成为独立的社会角色。来源对「极有可能」使用范铸法保留了限定语，未给出陶范实物描述。",
+      "relations": [
+        ["与地点", "located_at", "出", "二里头", "../place/erlitou.md", "工坊位于二里头遗址 [S1，中国]"],
+        ["与工序", "uses_procedure", "出", "范铸法", "../procedure/piece-mold-casting.md", "工坊极可能以范铸法生产青铜器 [S1，中国]"]
+      ],
+      "evidence": [
+        ["技术", "中国", "「考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的。他们极有可能利用商朝最先应用的“范铸法”生产铸造青铜器。」", "source_claim"],
+        ["社会意义", "中国", "「与二里头文化的情况相同，工艺作坊的出现表明了工匠成为一种特定的社会角色，这与同时期其他文化是相似的。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "kamares-cave",
+      "title_zh": "卡马瑞斯洞穴（Kamares Cave）",
+      "name_en": "Kamares Cave",
+      "type": "place",
+      "sub_type": "site",
+      "citation": "《世界设计史》第 2 章，爱琴海文明",
+      "source_location": "爱琴海文明",
+      "doc_id": "ch02",
+      "note": "录入洞穴位置与同名陶器发现地",
+      "place": "克里特岛",
+      "desc_zh": "克里特岛上的神圣洞穴，卡马瑞斯陶罐即发现于此并因此得名，洞口可俯瞰斐斯托斯宫殿群。",
+      "desc_en": "A sacred cave on Crete that gave its name to Kamares Ware, found there; its mouth overlooks the palace complex at Phaistos.",
+      "fields": [
+        ["地名", "卡马瑞斯洞穴"],
+        ["类型", "洞穴遗址（神圣洞穴）"],
+        ["所在", "克里特岛 [S1，爱琴海文明]"],
+        ["方位", "洞口可俯瞰斐斯托斯宫殿群 [S1，爱琴海文明]"],
+        ["同名器物", "卡马瑞斯陶罐 [S1，爱琴海文明]"]
+      ],
+      "context": "来源只以洞穴作为陶器命名来源与发现地，兼及它与斐斯托斯宫殿的视线关系；未说明洞穴内的祭祀遗存或使用年代。",
+      "relations": [
+        ["与作品", "location_of", "出", "卡马瑞斯陶罐", "../work/kamares-ware.md", "陶器发现于同名洞穴并因此得名 [S1，爱琴海文明]"]
+      ],
+      "evidence": [
+        ["方位／同名器物", "爱琴海文明", "「克里特人还因一种被称为卡马瑞斯陶罐（Kamares Ware）的新型陶瓷闻名。它被发现于同名的卡马瑞斯神圣洞穴中，洞口可以俯瞰斐斯托斯（Phaistos）宫殿群。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "bronze-gui",
+      "title_zh": "青铜簋（bronze gui）",
+      "name_en": "bronze gui",
+      "type": "work",
+      "sub_type": "metalwork",
+      "citation": "《世界设计史》第 2 章，中国",
+      "source_location": "中国",
+      "doc_id": "ch02",
+      "note": "录入器形、纹饰与功能转变",
+      "desc_zh": "周朝新出现的青铜盛食器，由碗与圆盘组成、各带三足，两簋相叠可合成球体；其器足与纹饰的复杂化伴随青铜器由礼器转为财富与地位象征。",
+      "desc_en": "A Zhou bronze food vessel of bowl and dish with three legs each, two of which stack into a sphere; its increasingly elaborate feet and ornament accompany the shift of bronzes from ritual vessels to markers of wealth and rank.",
+      "fields": [
+        ["作品名", "簋"],
+        ["类型", "青铜盛食器"],
+        ["年代／朝代", "周朝（公元前 1046—前 256 年）[S1，中国]"],
+        ["器形", "由碗和圆盘组成，各带三足；两簋相叠形成球体 [S1，中国]"],
+        ["器足", "部分为抽象足，部分由小动物形铸件组成，兼具装饰与功能 [S1，中国]"],
+        ["纹饰", "龙纹、动物纹与精致的窃曲纹，较前代复杂精巧 [S1，中国]"],
+        ["功能转变", "青铜器由礼器转为财富与地位的象征，被认为是工艺水平提升的主因 [S1，中国]"]
+      ],
+      "context": "来源以簋说明周朝青铜器在器形与纹饰上的新高度，并把这一变化归因于功能转变（礼器→身份象征）。来源未给出具体器物尺寸、出土地或铭文内容。",
+      "relations": [],
+      "evidence": [
+        ["器形／器足", "中国", "「新器型中最著名的是“簋”，即一种由碗和圆盘组成的盛食器，每个都带有三足，当两个“簋”相叠时能够形成一个球体。这些器皿采用了不同的外形。其中一些器足是抽象的，而另外一些器皿的足是由小的动物形铸件组成，既是一种装饰又兼具功能性。」", "source_claim"],
+        ["纹饰／功能转变", "中国", "「纹饰，即龙纹、动物纹和精致的窃曲纹，比之前更为复杂精巧。工艺水平新高度的出现很大程度上是由于青铜器的功能从礼器转变为财富和地位的象征。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "wheel-throwing",
+      "title_zh": "快轮制陶（wheel-throwing）",
+      "name_en": "wheel-throwing",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "citation": "《世界设计史》第 2 章，美索不达米亚",
+      "source_location": "美索不达米亚",
+      "doc_id": "ch02",
+      "note": "录入储能—释放原理与产量后果",
+      "desc_zh": "以蓄能后释放的旋转陶轮快速成形陶器的工序，被来源视为奥贝德与乌鲁克物质文化的分界标志，并使产量与效率的关系第一次被认识。",
+      "desc_en": "A process using a rotating wheel whose stored kinetic energy is released to form pots quickly; the source treats it as the material divide between Ubaid and Uruk and as the first recognition of a link between output and machine efficiency.",
+      "fields": [
+        ["工序名", "快轮制陶"],
+        ["类型", "制造工序"],
+        ["原理", "圆形装置上紧发条以储存旋转动能，由陶艺工人释放 [S1，美索不达米亚]"],
+        ["与前代区别", "奥贝德人用手或脚慢慢转动陶轮、以泥条盘筑制壶；快轮则应用变速轮原理 [S1，美索不达米亚]"],
+        ["产物后果", "在更短时间内制造更多陶器；产量增加导致乌鲁克陶瓷装饰不如之前，出现边缘呈斜面的未加工碗 [S1，美索不达米亚]"],
+        ["机械史意义", "从机械过程产生能量的方法为机器发展贡献良多，是机器与工具的主要区别 [S1，美索不达米亚]"]
+      ],
+      "context": "来源把快轮放在「机器」而非「工具」的范畴里讨论：区别在于能量储存与释放。对斜面碗的用途，来源并列公共救济分发与神庙供奉两说，未裁决。",
+      "evaluation": "**斜面碗用途之争**：一说用于向大量人群分发公共救济食物，一说用于在神庙中供奉神明或大祭司；来源注明「无论其具体用途如何」，它们被大量遗弃 [S1，美索不达米亚]。",
+      "relations": [
+        ["与作品", "procedure_used_by", "入", "陶轮", "../work/potter-wheel.md", "快轮以陶轮装置实现旋转成形 [S1，美索不达米亚]"]
+      ],
+      "evidence": [
+        ["原理", "美索不达米亚", "「奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮。一个圆形装置上紧发条以储存旋转所引发的动能，继而由陶艺工人将其释放出来。」", "source_claim"],
+        ["机械史意义", "美索不达米亚", "「从机械过程中产生能量的方法为机器的发展贡献良多，这也是它和工具之间的主要区别。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "iron-smelting",
+      "title_zh": "冶铁（iron smelting）",
+      "name_en": "iron smelting",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "citation": "《世界设计史》第 2 章，美索不达米亚／中国／非洲",
+      "source_location": "美索不达米亚；中国；其他早期文化",
+      "doc_id": "ch02",
+      "note": "录入加热—成形—冷却工序与三地铁器起源叙述",
+      "place": "西亚、中国、撒哈拉以南非洲",
+      "desc_zh": "把铁矿石加热软化、锻打成形的金属加工工序；铁冷却后硬度提升，使其在武器与农具上取代青铜与石器。",
+      "desc_en": "The process of softening iron by heat and shaping it by hammering, the cooled metal gaining hardness, which let iron displace bronze and stone in weapons and farm tools.",
+      "fields": [
+        ["工序名", "冶铁"],
+        ["类型", "金属加工工序"],
+        ["步骤", "先加热软化，再打造出形状，冷却后材料硬度提升 [S1，美索不达米亚]"],
+        ["中国路线", "自西周晚期开始冶铁，径直发展为铁器铸造，方式与青铜相同——倒入陶范塑形；出现铁器的时间约比欧洲早 2,000 年 [S1，中国]"],
+        ["非洲路线", "学界普遍认为非洲直接从石器时代跨越到铁器时代；尼日尔发现公元前 1500 年的铜、铁制手工艺品，而熔炉仅可追溯到公元前 800 年 [S1，其他早期文化]"],
+        ["社会后果", "铁匠社会地位因地而异：或与人力劳动、巫术相关而较低，或因技术家族相传、材料珍贵而较高 [S1，其他早期文化]"]
+      ],
+      "context": "来源并列三条冶铁路径：西亚的锻打、中国的铸造、非洲的跳跃式发展，并明确指出非洲冶铁起源「还没有形成一致的意见」。铁匠地位一段属比较性的社会学观察。",
+      "evaluation": "**非洲冶铁起源之争**：一说独立发展、未受外部影响；一说技术自外部传入，可能经腓尼基人先至迦太基、再沿海路扩散。来源未裁决，并指出实物与熔炉年代之间存在 700 年落差 [S1，其他早期文化]。",
+      "relations": [],
+      "evidence": [
+        ["步骤", "美索不达米亚", "「铁器时代又出现了一种新型的工匠，他们精于加工铁这种硬金属。这种金属需要先加热软化，然后再打造出形状，冷却之后的材料硬度提升。」", "source_claim"],
+        ["中国路线", "中国", "「中国人自西周晚期就开始冶铁，并径直向铁器铸造发展，铸造方式和青铜一样，是倒入陶范中塑形的。中国出现铁器的时间大约比欧洲早2,000年。」", "source_claim"],
+        ["非洲路线", "其他早期文化", "「虽然对非洲冶铁的起源还没有形成一致的意见，学界普遍认为非洲直接从石器时代跨越到了铁器时代，其间生产了一些铜或青铜手工艺品。」", "interpretive_claim"]
+      ]
+    },
+    {
+      "slug": "hieratic-script",
+      "title_zh": "祭祀体（hieratic script）",
+      "name_en": "hieratic script",
+      "type": "term",
+      "sub_type": "script",
+      "citation": "《世界设计史》第 2 章，埃及",
+      "source_location": "埃及",
+      "doc_id": "ch02",
+      "note": "录入书体性质与使用场景",
+      "desc_zh": "埃及记录员在卷轴上书写的最早流线型象形文字书体，用于日常文本记录，是象形文字的手写简化形态。",
+      "desc_en": "The earliest cursive form of Egyptian hieroglyphs, used by scribes on papyrus rolls for everyday records.",
+      "fields": [
+        ["术语名", "祭祀体（hieratic）"],
+        ["语言", "古埃及语"],
+        ["定义", "流线型的象形文字书写体，用于在卷轴上记录文本 [S1，埃及]"],
+        ["使用场景", "埃及卷轴上的文本记录 [S1，埃及]"],
+        ["后续书体", "更受欢迎且更易驾驭的「世俗体」[S1，埃及]"]
+      ],
+      "context": "来源只在叙述纸莎草纸与卷轴时提到祭祀体，把它作为从象形文字到世俗体的中间环节，未讨论其字形演变或使用年代跨度。",
+      "relations": [],
+      "evidence": [
+        ["定义／使用场景", "埃及", "「其过渡形式是埃及卷轴，记录员在上面用最早被称为“祭祀体”（hieratic）的流线型象形文字来记录文本。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "demotic-script",
+      "title_zh": "世俗体（demotic script）",
+      "name_en": "demotic script",
+      "type": "term",
+      "sub_type": "script",
+      "citation": "《世界设计史》第 2 章，埃及",
+      "source_location": "埃及",
+      "doc_id": "ch02",
+      "note": "录入词源与书体定位",
+      "desc_zh": "希腊人称为「世俗体」的埃及书写形式，比祭祀体更易驾驭、更为流行，其名源于希腊语 demos（平民）。",
+      "desc_en": "An Egyptian script called demotic by the Greeks, more tractable and more widely used than hieratic; the name derives from Greek demos, 'the people'.",
+      "fields": [
+        ["术语名", "世俗体（demotic）"],
+        ["语言", "古埃及语"],
+        ["词源", "希腊语 demos，意为「平民」[S1，埃及]"],
+        ["性质", "比祭祀体更受欢迎且更容易驾驭的书写形式 [S1，埃及]"]
+      ],
+      "context": "来源以词源说明世俗体的«平民»属性，把它放在祭祀体之后作为更普及的书写形式。来源未给出具体文书样例或通行年代。",
+      "relations": [],
+      "evidence": [
+        ["词源／性质", "埃及", "「这使得之后出现的更受欢迎且更容易驾驭的书写形式被希腊人称为“世俗体”（demotic）。“Demotic”来源于希腊词语“demos”，含义是“平民”。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "small-seal-script",
+      "title_zh": "小篆（Small Seal script）",
+      "name_en": "Small Seal script",
+      "type": "term",
+      "sub_type": "script",
+      "citation": "《世界设计史》第 2 章，中国汉字",
+      "source_location": "中国汉字",
+      "doc_id": "ch02",
+      "note": "录入统一文字事件与抽象化程度",
+      "desc_zh": "秦始皇于公元前 2 世纪统一文字后通行的书体，比先前字体更为抽象，是汉字字体演变的关键阶段。",
+      "desc_en": "The script standardised under the First Emperor in the second century BCE, more abstract than earlier forms and a pivotal stage in Chinese type history.",
+      "fields": [
+        ["术语名", "小篆"],
+        ["语言", "汉语"],
+        ["确立", "公元前 2 世纪秦始皇统一文字 [S1，中国汉字]"],
+        ["特征", "比之前的字体更为抽象 [S1，中国汉字]"],
+        ["字体序列中的位置", "位于各地异体之后、「真书／楷书」之前 [S1，中国汉字]"]
+      ],
+      "context": "来源把文字统一与政治统一并置，字体演变被叙述为从地域差异走向规范化的过程。来源未涉及小篆的字形结构或书写工具。",
+      "relations": [],
+      "evidence": [
+        ["确立／特征", "中国汉字", "「中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作“小篆”，比之前的字体更为抽象。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "dawenkou-culture",
+      "title_zh": "大汶口文化（Dawenkou culture）",
+      "name_en": "Dawenkou culture",
+      "type": "term",
+      "sub_type": "period",
+      "citation": "《世界设计史》第 2 章，中国",
+      "source_location": "中国",
+      "doc_id": "ch02",
+      "note": "录入年代、代表陶器与工艺品",
+      "place": "中国黄河流域",
+      "desc_zh": "黄河下游的新石器时代文化，公元前 4100—前 2600 年，以白黏土三足大口陶器与绿松石、玉、象牙工艺品著称。",
+      "desc_en": "A Neolithic culture of the lower Yellow River, 4100–2600 BCE, known for white-clay three-legged vessels and turquoise, jade and ivory objects.",
+      "fields": [
+        ["术语名", "大汶口文化"],
+        ["年代", "公元前 4100—前 2600 年 [S1，中国]"],
+        ["地域", "黄河流域 [S1，中国]"],
+        ["代表陶器", "一种称作「Lou」〔OCR 讹字，通行为「鬶」〕的三足大口陶器，白黏土制成，很可能用于仪式 [S1，中国]"],
+        ["其他工艺品", "绿松石、玉与象牙制品 [S1，中国]"]
+      ],
+      "context": "来源把大汶口作为仰韶之外「陶器更为精致」的黄河文化代表，并以白陶与礼仪器用暗示仪式活动的专门化。来源对器名留有 OCR 讹字，未作考订。",
+      "relations": [],
+      "evidence": [
+        ["年代／代表陶器／其他工艺品", "中国", "「大汶口文化（公元前4100—公元前2600年）独特的陶器是一种称作“ Lou”的三足大口陶器，它们是由白黏土制成的，很可能被用于仪式目的。除了陶器，大汶口遗址还发现了由绿松石、玉和象牙制成的手工艺品。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "battle-of-kadesh",
+      "title_zh": "卡迭石之战（Battle of Kadesh）",
+      "name_en": "Battle of Kadesh",
+      "type": "event",
+      "sub_type": "war",
+      "citation": "《世界设计史》第 2 章，美索不达米亚",
+      "source_location": "美索不达米亚",
+      "doc_id": "ch02",
+      "note": "录入年份、交战方与战车规模",
+      "desc_zh": "公元前 1274 年赫梯对抗埃及的战役，赫梯在此役部署 5,000—6,000 辆战车，被来源用作战车军事化的规模证据。",
+      "desc_en": "A 1274 BCE battle in which the Hittites fielded 5,000–6,000 chariots against Egypt, cited by the source as evidence of the chariot's military scale.",
+      "fields": [
+        ["事件名", "卡迭石之战"],
+        ["时间", "公元前 1274 年 [S1，美索不达米亚]"],
+        ["交战方", "赫梯 对 埃及 [S1，美索不达米亚]"],
+        ["规模", "赫梯部署 5,000—6,000 辆战车用于进攻 [S1，美索不达米亚]"],
+        ["在设计史叙述中的作用", "证明战车已成为可规模化投入战场的军事装备 [S1，美索不达米亚]"]
+      ],
+      "context": "来源只以战车数量提及此役，未叙述战况、结果或地点，也未给出史料来源。",
+      "relations": [],
+      "evidence": [
+        ["时间／交战方／规模", "美索不达米亚", "「赫梯人也是首个在战争中成功运用战车的种族，在公元前1274年对抗埃及人的卡迭石之战中，他们部署了5,000到6,000辆战车用于进攻。」", "source_claim"]
+      ]
+    },
+    {
+      "slug": "tyrian-purple",
+      "title_zh": "叙利亚紫（Tyrian purple）",
+      "name_en": "Tyrian purple",
+      "type": "term",
+      "sub_type": "material_term",
+      "citation": "《世界设计史》第 2 章，腓尼基",
+      "source_location": "腓尼基",
+      "doc_id": "ch02",
+      "note": "录入染料来源与出口地位",
+      "desc_zh": "腓尼基人从海螺中提取的紫色染料，用于印染布匹，是腓尼基的主要出口产品之一。",
+      "desc_en": "A purple dye extracted from sea snails by the Phoenicians and used on cloth, one of their principal exports.",
+      "fields": [
+        ["术语名", "叙利亚紫"],
+        ["类型", "染料／材料"],
+        ["来源", "从海螺中提取 [S1，腓尼基]"],
+        ["用途", "紫色印染布匹 [S1，腓尼基]"],
+        ["经济地位", "与雪松、松木并列为腓尼基出口产品 [S1，腓尼基]"]
+      ],
+      "context": "来源以染料说明腓尼基的工艺专长与贸易结构，未涉及提取工序、色阶或产地分布。",
+      "relations": [],
+      "evidence": [
+        ["来源／用途", "腓尼基", "「他们的出口产品包括雪松、松木以及一种紫色印染布匹；这种独有的染料从海螺中提取而来，被称之为叙利亚紫。」", "source_claim"]
+      ]
+    }
+  ]
+}

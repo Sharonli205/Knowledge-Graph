@@ -1,0 +1,198 @@
+version: 1
+# KDS 受控谓词表（唯一机器事实源）
+# domain/range 可写类型名或 groups 中的组名；脚本必须先解析组再校验。
+groups:
+  all: [person, family, institution, political_entity, civilization, culture, place, building, work, publication, archive, term, concept, event, procedure]
+  agents: [person, family, institution, political_entity]
+  collectives: [family, institution, political_entity, civilization, culture]
+  spatial: [place, building, political_entity, civilization]
+  made: [work, building, publication, archive]
+  texts: [publication, archive]
+  creators: [person, institution]
+  subjects: [term, concept, culture, person, place, event]
+  ideas: [term, concept, culture]
+  procedures: [procedure]
+
+predicates:
+  same_as:
+    domain: all
+    range: all
+    inverse: same_as
+    same_type: true
+    note: 同一对象的身份合并，需证据
+  part_of:
+    domain: [work, building, publication, archive, institution, place, culture, concept]
+    range: [work, building, publication, archive, institution, place, culture, concept]
+    inverse: has_part
+    note: 组成/收录/上级空间/术语层级
+  has_part:
+    domain: [work, building, publication, archive, institution, place, culture, concept]
+    range: [work, building, publication, archive, institution, place, culture, concept]
+    inverse: part_of
+  member_of:
+    domain: [person]
+    range: [family, institution, political_entity, culture]
+    inverse: has_member
+  has_member:
+    domain: [family, institution, political_entity, culture]
+    range: [person]
+    inverse: member_of
+  founder_of:
+    domain: [person]
+    range: [institution, family, political_entity]
+    inverse: founded_by
+  founded_by:
+    domain: [institution, family, political_entity]
+    range: [person]
+    inverse: founder_of
+  leader_of:
+    domain: [person]
+    range: [institution, political_entity, family]
+    inverse: led_by
+  led_by:
+    domain: [institution, political_entity, family]
+    range: [person]
+    inverse: leader_of
+  parent_of:
+    domain: [person]
+    range: [person]
+    inverse: child_of
+  child_of:
+    domain: [person]
+    range: [person]
+    inverse: parent_of
+  spouse_of:
+    domain: [person]
+    range: [person]
+    inverse: spouse_of
+  sibling_of:
+    domain: [person]
+    range: [person]
+    inverse: sibling_of
+  relative_of:
+    domain: [person, family]
+    range: [person, family]
+    inverse: relative_of
+  created_by:
+    domain: [work, building, publication, archive]
+    range: [person, institution]
+    inverse: creator_of
+  creator_of:
+    domain: [person, institution]
+    range: [work, building, publication, archive]
+    inverse: created_by
+  authored_by:
+    domain: [publication, archive]
+    range: [person]
+    inverse: author_of
+  author_of:
+    domain: [person]
+    range: [publication, archive]
+    inverse: authored_by
+  published_by:
+    domain: [publication]
+    range: [institution]
+    inverse: publisher_of
+  publisher_of:
+    domain: [institution]
+    range: [publication]
+    inverse: published_by
+  commissioned_by:
+    domain: [work, building, publication]
+    range: [person, institution]
+    inverse: patron_of
+  patron_of:
+    domain: [person, institution]
+    range: [work, building, publication]
+    inverse: commissioned_by
+  influenced_by:
+    domain: [person, institution, culture, concept, work]
+    range: [person, institution, culture, concept, work]
+    inverse: influenced
+  influenced:
+    domain: [person, institution, culture, concept, work]
+    range: [person, institution, culture, concept, work]
+    inverse: influenced_by
+  teacher_of:
+    domain: [person]
+    range: [person]
+    inverse: student_of
+  student_of:
+    domain: [person]
+    range: [person]
+    inverse: teacher_of
+  located_at:
+    domain: [institution, place, building, work, event, publication, archive]
+    range: [place]
+    inverse: location_of
+  location_of:
+    domain: [place]
+    range: [institution, place, building, work, event, publication, archive]
+    inverse: located_at
+  occurred_at:
+    domain: [event]
+    range: [place]
+    inverse: scene_of
+  scene_of:
+    domain: [place]
+    range: [event]
+    inverse: occurred_at
+  instantiates:
+    domain: [work, building, event, institution]
+    range: [term, concept, culture]
+    inverse: exemplified_by
+  exemplified_by:
+    domain: [term, concept, culture]
+    range: [work, building, event, institution]
+    inverse: instantiates
+  uses_procedure:
+    domain: [work, building, institution, person, publication]
+    range: [procedure]
+    inverse: procedure_used_by
+  procedure_used_by:
+    domain: [procedure]
+    range: [work, building, institution, person, publication]
+    inverse: uses_procedure
+  operationalizes:
+    domain: [procedure]
+    range: [term, concept]
+    inverse: operationalized_by
+  operationalized_by:
+    domain: [term, concept]
+    range: [procedure]
+    inverse: operationalizes
+  has_subject:
+    domain: [work, building, publication, event]
+    range: [term, concept, culture, person, place]
+    inverse: subject_of
+  subject_of:
+    domain: [term, concept, culture, person, place]
+    range: [work, building, publication, event]
+    inverse: has_subject
+  predecessor_of:
+    domain: all
+    range: all
+    inverse: successor_of
+    same_type: true
+    note: 谱系/政权更替，端点必须同类型
+  successor_of:
+    domain: all
+    range: all
+    inverse: predecessor_of
+    same_type: true
+  proposed_by:
+    domain: [term, concept, procedure]
+    range: [person, institution]
+    inverse: proposer_of
+  proposer_of:
+    domain: [person, institution]
+    range: [term, concept, procedure]
+    inverse: proposed_by
+  named_after:
+    domain: [term, concept, culture, place, procedure]
+    range: [place, person, culture]
+    note: 名称 → 命名来源；单向谓词
+  discovered_by:
+    domain: [place, work, building, archive]
+    range: [person, institution]
+    note: 遗址/器物/文献 → 发现者；单向谓词
