@@ -50,3 +50,6 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[拉合尔梅奥艺术学院](../institution/mayo-school-of-art.md)。孙1903—1913年任梅奥艺术学院校长
+
+**与work**
+- `created_by`（入）：[拉姆·辛格木雕屏风](../work/ram-singh-carved-screen.md)。屏风依风格与工艺归于拉姆·辛格

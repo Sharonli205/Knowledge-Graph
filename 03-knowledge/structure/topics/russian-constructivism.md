@@ -87,6 +87,9 @@
 - [《意大利静物》（Italian Still Life）](../../units/work/italian-still-life.md) — 证据（Vkhutemas 第二波）
 - [后非对象再现（Postnonobjective Representation）](../../units/concept/postnonobjective-representation.md) — 证据（Vkhutemas 第二波）
 
+- [娜塔莉亚·丹科（Natalia Danko）](../../units/person/natalia-danko.md) — 证据（苏联瓷器）
+- [《讨论斯大林宪法的乌兹别克人》文具组（Uzbeks Discussing the Stalin Constitution desk set）](../../units/work/uzbeks-discussing-stalin-constitution.md) — 证据（苏联瓷器）
+
 ## 边界
 不含 Vkhutemas 基础课程制度（另属 Vkhutemas Topic）；不含苏联后期社会主义现实主义。
 

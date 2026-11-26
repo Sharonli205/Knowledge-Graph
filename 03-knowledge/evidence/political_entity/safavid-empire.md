@@ -1,0 +1,7 @@
+# 证据：safavid-empire
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-safavid-empire-001 | units/political_entity/safavid-empire | 起源 | hillenbrand-islamic-art-and-architecture-1999 | L1406 | The dynasty that made Iran Shi'ite venerated as its ancestor and took its name from a saintly but not Shi'ite shaikh, Safi al-Din (d. 1334), the head of a sectarian Sufi order based at Ardabil in north-western Iran. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-safavid-empire-002 | units/political_entity/safavid-empire | 建国 | hillenbrand-islamic-art-and-architecture-1999 | L1406 | creating a successful political system which from 1501 was quickly imposed by fiat and terror on the country as a whole. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-safavid-empire-003 | units/political_entity/safavid-empire | 宗教政策 | hillenbrand-islamic-art-and-architecture-1999 | L1408 | By making Shi'ism the official religion the Safavids forged an ideology that not only strengthened the state but also helped to create a new sense of national identity, and so enabled Iran to escape being absorbed into the empires of the neighbouring superpowers – although its borders were frequently contested and the shah had to fight a war on two fronts. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |

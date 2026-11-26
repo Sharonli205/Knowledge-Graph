@@ -1,0 +1,7 @@
+# 证据：tinmal-mosque
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-tinmal-mosque-001 | units/building/tinmal-mosque | 评价 | hillenbrand-islamic-art-and-architecture-1999 | L1125 | But the masterpiece among these Almohad mosques, and indeed of later Maghribi architecture, is the mosque of Tinmal, the Almohad capital near Marrakesh. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-tinmal-mosque-002 | units/building/tinmal-mosque | 结构 | hillenbrand-islamic-art-and-architecture-1999 | L1125 | Among other noteworthy features at Tinmal is the location of the minaret behind the mihrab, strongly salient from the back wall of the mosque (a major innovation, soon to be copied at the mosques of Algiers and Sale), with two sets of three projecting lateral portals and the three domed bays marking the corners and the centre of the qibla wall. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-tinmal-mosque-003 | units/building/tinmal-mosque | 平面 | hillenbrand-islamic-art-and-architecture-1999 | L1125 | This is part of the characteristically Maghribi T-shape, which is created by the junction of the central nave (wider than all the others) with the transverse aisle abutting the qibla wall. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |

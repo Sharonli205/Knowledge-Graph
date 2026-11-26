@@ -14,6 +14,20 @@
 
 - [巴西建筑展（brazil-builds）](../../units/event/brazil-builds.md) — 补充成员
 
+- [希内米希会堂（Hinemihi）](../../units/building/hinemihi.md) — 证据（收藏/展示政治）
+- [马塔阿图阿会堂（Mataatua）](../../units/building/mataatua.md) — 证据（收藏/展示政治）
+- [韦罗·塔罗伊（Wero Taroi）](../../units/person/wero-taroi.md) — 证据（收藏/展示政治）
+- [布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums）](../../units/institution/bradford-art-galleries-and-museums.md) — 证据（收藏/展示政治）
+- [帝国档案（imperial archive）](../../units/concept/imperial-archive.md) — 证据（收藏/展示政治）
+- [内森·邓恩中国收藏展（Nathan Dunn's Chinese Collection）](../../units/event/nathan-dunn-chinese-collection.md) — 证据（收藏/展示政治）
+- [《非洲映像：东北扎伊尔的艺术1909–1915》展（African Reflections: Art of North-Eastern Zaire 1909–1915）](../../units/event/african-reflections-exhibition.md) — 证据（收藏/展示政治）
+- [《深入非洲之心》展（Into the Heart of Africa）](../../units/event/into-the-heart-of-africa.md) — 证据（收藏/展示政治）
+- [赫伯特·朗（Herbert Lang）](../../units/person/herbert-lang.md) — 证据（收藏/展示政治）
+- [《芒贝图部落的“巴黎女郎”》（A 'Parisienne' of the Mangbetu Tribe）](../../units/work/parisienne-of-the-mangbetu-tribe.md) — 证据（收藏/展示政治）
+- [沃尔特·柯里（Walter T. Currie）](../../units/person/walter-currie.md) — 证据（收藏/展示政治）
+- [美国自然历史博物馆（American Museum of Natural History）](../../units/institution/american-museum-of-natural-history.md) — 证据（收藏/展示政治）
+- [桑奇大塔东门石膏模制品（Cast of the Eastern Gateway of the Great Stupa at Sanchi）](../../units/work/sanchi-gateway-cast.md) — 证据（收藏/展示政治）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 

@@ -56,6 +56,8 @@ location: ""
 - `located_at`（入）：[美国设计师画廊](../institution/american-designers-gallery.md)。1928年在纽约举办第一次展览
 - `located_at`（入）：[美术总监俱乐部](../institution/art-directors-club.md)。1920年在纽约发起
 - `located_at`（入）：[联邦艺术项目](../institution/federal-art-project.md)。主工作室在纽约
+- `located_at`（入）：[图钉工作室](../institution/push-pin-studios.md)。1954年成立于纽约
+- `located_at`（入）：[ACT UP](../institution/act-up.md)。1987年成立于纽约
 
 **与work**
 - `located_at`（入）：[“无线城”音乐厅室内](../work/radio-city-music-hall-interior.md)。“无线城”音乐厅位于纽约

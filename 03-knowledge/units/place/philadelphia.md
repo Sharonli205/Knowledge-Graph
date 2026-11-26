@@ -47,3 +47,6 @@ location: ""
 **与institution**
 - `located_at`（入）：[费城印刷厂](../institution/philadelphia-printing-house.md)。他在1729年的费城成立了一家印刷厂
 - `located_at`（入）：[S.S.怀特牙科设备生产制造公司](../institution/ss-white-dental-manufacturing-company.md)。来源称公司厂址在费城。
+
+**与work**
+- `located_at`（入）：[本岑银茶壶](../work/bentzon-teapot.md)。茶壶制作于费城

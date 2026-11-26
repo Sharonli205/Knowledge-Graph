@@ -1,0 +1,8 @@
+# 证据：nathan-dunn-chinese-collection
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-nathan-dunn-chinese-collection-001 | units/event/nathan-dunn-chinese-collection | 经营 | barringer-flynn-colonialism-and-the-object-1998 | L496 | In London, under the direction of the curator and co-proprietor William B. Langdon, the exhibition was kept up for several years. | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-nathan-dunn-chinese-collection-002 | units/event/nathan-dunn-chinese-collection | 性质 | barringer-flynn-colonialism-and-the-object-1998 | L498 | With the opening of the Chinese collection in London, the Orient was presented to the public both as an exotic and different culture, and as one worthy of serious academic study. | source_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-nathan-dunn-chinese-collection-003 | units/event/nathan-dunn-chinese-collection | 规模 | barringer-flynn-colonialism-and-the-object-1998 | L500 | However, the stated purpose of this collection of 1,341 artefacts was to educate. | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-nathan-dunn-chinese-collection-004 | units/event/nathan-dunn-chinese-collection | 图录 | barringer-flynn-colonialism-and-the-object-1998 | L496 | the collection's popularity in England ensured the sale of more than 300,000 copies of the catalogue's London editions. | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |

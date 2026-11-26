@@ -1,0 +1,8 @@
+# 证据：oriental-courts-south-kensington
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-oriental-courts-south-kensington-001 | units/work/oriental-courts-south-kensington | 设置 | barringer-flynn-colonialism-and-the-object-1998 | L299 | One of the cloisters to the sides of the grand central arcades was, from 1863, set aside for the display of the Oriental collections | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-oriental-courts-south-kensington-002 | units/work/oriental-courts-south-kensington | 设计者 | barringer-flynn-colonialism-and-the-object-1998 | L299 | The commission for polychrome wall and ceiling decorations (Fig. 2.2) and tile pavements went to Owen Jones | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-oriental-courts-south-kensington-003 | units/work/oriental-courts-south-kensington | 展示政治 | barringer-flynn-colonialism-and-the-object-1998 | L305 | The Oriental Courts, through their very separateness, served the orientalist function, described by Said, of asserting an absolute difference between the Orient and the Occident, while collapsing differences within the category of 'Oriental' | interpretive_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-oriental-courts-south-kensington-004 | units/work/oriental-courts-south-kensington | 接受 | barringer-flynn-colonialism-and-the-object-1998 | L305 | Visitors frequently complained that the garish decoration reflected in the glass of the cases and obscured the exhibits | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |

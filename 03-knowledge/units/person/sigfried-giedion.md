@@ -47,3 +47,6 @@ location: ""
 
 **与institution**
 - `founder_of`（出）：[住宅需求公司](../institution/wohnbedarf.md)。吉迪翁与莫泽、格雷伯合办 wohnbedarf
+
+**与publication**
+- `authored_by`（入）：[《机械化的命令》（Mechanization Takes Command）](../publication/mechanization-takes-command.md)。来源明确该书为 Sigfried Giedion 1948年著作

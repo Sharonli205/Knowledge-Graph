@@ -1,0 +1,8 @@
+# 证据：imperial-archive
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-imperial-archive-001 | units/concept/imperial-archive | 提出 | barringer-flynn-colonialism-and-the-object-1998 | L274 | Thomas Richards has described the Victorian fixation with the central collection of information, and its ordering and re-ordering, as characteristic of the 'Imperial archive', a fantasy of knowledge made into power (Richards 1993). | source_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-imperial-archive-002 | units/concept/imperial-archive | 定义 | barringer-flynn-colonialism-and-the-object-1998 | L274 | The acquisition of objects from areas of the world in which Britain had colonial or proto-colonial political and military interests, and the ordering and displaying of them by a museum which was a department of the British state, formed, I suggest, a three-dimensional imperial archive. | interpretive_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-imperial-archive-003 | units/concept/imperial-archive | 例证 | barringer-flynn-colonialism-and-the-object-1998 | L331 | The cast courts were a three-dimensional equivalent of Richards's imperial archive. | interpretive_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-imperial-archive-004 | units/concept/imperial-archive | 扩展 | barringer-flynn-colonialism-and-the-object-1998 | L428 | By 1909 the green fields of Brompton, purchased by the free trade reformists of 1851, had been transformed into a matrix of imperial archives | interpretive_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |

@@ -1,0 +1,8 @@
+# 证据：chryselephantine-sculpture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-chryselephantine-sculpture-001 | units/term/chryselephantine-sculpture | 定义 | barringer-flynn-colonialism-and-the-object-1998 | L1885 | one of the hitherto more neglected manifestations of late nineteenth-century ‘chryselephantine’, or ivory-based mixed media sculpture. | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-chryselephantine-sculpture-002 | units/term/chryselephantine-sculpture | 词源 | barringer-flynn-colonialism-and-the-object-1998 | L1966 | the organisers continued to describe the works as 'chryselephantine' sculpture, a term whose etymology properly extends back to the literature surrounding the Athena Parthenos, that most ancient icon of imperialism. | source_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-chryselephantine-sculpture-003 | units/term/chryselephantine-sculpture | 材质特性 | barringer-flynn-colonialism-and-the-object-1998 | L1895 | the material characteristics of ivory, not least its whiteness, its malleability and its tactile qualities, make it peculiarly susceptible to reification as a ‘magical’ commodity | interpretive_claim | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-chryselephantine-sculpture-004 | units/term/chryselephantine-sculpture | 展陈 | barringer-flynn-colonialism-and-the-object-1998 | L1993 | The majority of these exhibits – embracing sculpture, furniture and textiles – incorporated ivory donated by the State for this specific purpose. | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |

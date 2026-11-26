@@ -1,0 +1,7 @@
+# 证据：ardabil-carpet
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ardabil-carpet-001 | units/work/ardabil-carpet | 制作 | hillenbrand-islamic-art-and-architecture-1999 | L1508 | Gigantic carpets were produced; in 1539–40, the Ardabil shrine was graced, at the behest of Shah Tahmasp, with a pair of carpets, the larger and better preserved one comprising some thirty-three million knots and measuring c. 11 × 5.40 m (36 × 18 ft). | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-ardabil-carpet-002 | units/work/ardabil-carpet | 设计 | hillenbrand-islamic-art-and-architecture-1999 | L1514 | The Ardabil carpets are the most distinguished examples of this variety, and display the extra refinement of a mosque lamp hanging from the inner circle of smaller satellite medallions – all silhouetted against a ground of deep indigo which makes the carpet like a window on to the Milky Way. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-ardabil-carpet-003 | units/work/ardabil-carpet | 签名 | hillenbrand-islamic-art-and-architecture-1999 | L1518 | the London Ardabil carpet is signed by one Maqsud Kashani, who styles himself 'servant of the court', and bears the date 1539–40. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |

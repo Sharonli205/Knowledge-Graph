@@ -46,3 +46,7 @@ location: ""
 
 **与political_entity**
 - `located_at`（出）：[比利时](../political_entity/belgium.md)。布鲁塞尔为比利时首都
+
+**与work**
+- `located_at`（入）：[《文明与野蛮》](../work/civilisation-et-barbarie.md)。1897年布鲁塞尔-特尔菲伦博览会刚果宫展出
+- `located_at`（入）：[《天鹅之抚》](../work/la-caresse-du-cygne.md)。1897年布鲁塞尔-特尔菲伦博览会刚果宫展出

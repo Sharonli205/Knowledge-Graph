@@ -54,3 +54,6 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[《装饰法则》](../publication/the-grammar-of-ornament.md)。琼斯1856年出版
+
+**与work**
+- `created_by`（入）：[南肯辛顿博物馆东方展厅](../work/oriental-courts-south-kensington.md)。琼斯负责展厅彩绘与瓷砖设计

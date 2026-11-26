@@ -1,0 +1,7 @@
+# 证据：mamluk-sultanate
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mamluk-sultanate-001 | units/political_entity/mamluk-sultanate | 建立 | hillenbrand-islamic-art-and-architecture-1999 | L880 | In a narrow political sense the Mamluk dynasty began in 1250 as a direct continuation of Ayyubid rule in Egypt and the Levant, with the significant difference that power now passed into the hands of the slave soldiers employed by the Ayyubid sultans | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-mamluk-sultanate-002 | units/political_entity/mamluk-sultanate | 军事成就 | hillenbrand-islamic-art-and-architecture-1999 | L890 | they maintained a steady and successful defence for more than half a century against repeated Mongol incursions in Syria and the Hijaz. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-mamluk-sultanate-003 | units/political_entity/mamluk-sultanate | 终结 | hillenbrand-islamic-art-and-architecture-1999 | L890 | At the same time they flushed out the Crusaders and the Armenians of Cilicia from their remaining strongholds and thereby established a grip on the Levant which was not to be broken until the Ottoman conquest in 1517. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |

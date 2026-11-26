@@ -1,6 +1,11 @@
 {
   "nodes": [
     {
+      "id": "archive/blue-quran.md",
+      "label": "蓝色古兰经（Blue Qur'an）",
+      "type": "archive"
+    },
+    {
       "id": "archive/dokladnaya-zapiska-inkhuka-1923.md",
       "label": "《关于VKhUTEMAS状况的报告》（INKhUK，1923）（Report on the State of VKhUTEMAS (INKhUK, 1923)）",
       "type": "archive"
@@ -111,6 +116,11 @@
       "type": "building"
     },
     {
+      "id": "building/alhambra.md",
+      "label": "阿尔罕布拉宫（Alhambra）",
+      "type": "building"
+    },
+    {
       "id": "building/bata-department-store.md",
       "label": "巴塔百货商店（bata-department-store）",
       "type": "building"
@@ -196,6 +206,11 @@
       "type": "building"
     },
     {
+      "id": "building/dome-of-the-rock.md",
+      "label": "圆顶岩石清真寺（Dome of the Rock）",
+      "type": "building"
+    },
+    {
       "id": "building/dunedin-exhibition-building.md",
       "label": "新西兰和南部海域博览会展览建筑（dunedin-exhibition-building）",
       "type": "building"
@@ -246,6 +261,16 @@
       "type": "building"
     },
     {
+      "id": "building/great-mosque-of-cordoba.md",
+      "label": "科尔多瓦大清真寺（Great Mosque of Cordoba）",
+      "type": "building"
+    },
+    {
+      "id": "building/great-mosque-of-damascus.md",
+      "label": "大马士革大清真寺（Great Mosque of Damascus）",
+      "type": "building"
+    },
+    {
       "id": "building/great-mosque-of-kairouan.md",
       "label": "凯鲁万大清真寺（Great Mosque of Kairouan）",
       "type": "building"
@@ -278,6 +303,11 @@
     {
       "id": "building/hill-house.md",
       "label": "希尔住宅（hill-house）",
+      "type": "building"
+    },
+    {
+      "id": "building/hinemihi.md",
+      "label": "希内米希会堂（Hinemihi）",
       "type": "building"
     },
     {
@@ -321,6 +351,16 @@
       "type": "building"
     },
     {
+      "id": "building/mataatua.md",
+      "label": "马塔阿图阿会堂（Mataatua）",
+      "type": "building"
+    },
+    {
+      "id": "building/mausoleum-of-oljeitu-sultaniya.md",
+      "label": "完者都陵墓（苏丹尼耶）（Mausoleum of Oljeitu, Sultaniya）",
+      "type": "building"
+    },
+    {
       "id": "building/monument-to-the-third-international.md",
       "label": "第三国际纪念塔（monument-to-the-third-international）",
       "type": "building"
@@ -328,6 +368,11 @@
     {
       "id": "building/moscow-metro.md",
       "label": "莫斯科地铁（moscow-metro）",
+      "type": "building"
+    },
+    {
+      "id": "building/mshatta.md",
+      "label": "姆沙塔宫（Mshatta）",
       "type": "building"
     },
     {
@@ -461,6 +506,11 @@
       "type": "building"
     },
     {
+      "id": "building/suleymaniye-mosque.md",
+      "label": "苏莱曼尼耶清真寺（Süleymaniye Mosque）",
+      "type": "building"
+    },
+    {
       "id": "building/sultan-ahmed-mosque.md",
       "label": "苏丹艾哈迈德清真寺（Sultan Ahmed Mosque）",
       "type": "building"
@@ -483,6 +533,11 @@
     {
       "id": "building/thematic-house.md",
       "label": "主题住宅（Thematic House）",
+      "type": "building"
+    },
+    {
+      "id": "building/tinmal-mosque.md",
+      "label": "廷马尔清真寺（Mosque of Tinmal）",
       "type": "building"
     },
     {
@@ -611,6 +666,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/actor-network-theory.md",
+      "label": "行动者网络理论（actor-network theory, ANT）",
+      "type": "concept"
+    },
+    {
       "id": "concept/adhocism.md",
       "label": "即兴拼凑（Adhocism）",
       "type": "concept"
@@ -656,6 +716,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/art-history-of-design.md",
+      "label": "设计的艺术史（art history of design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/art-manufactures.md",
       "label": "艺术制造（art-manufactures）",
       "type": "concept"
@@ -678,6 +743,11 @@
     {
       "id": "concept/autarky.md",
       "label": "自给自足（autarky）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/authenticity.md",
+      "label": "本真性（authenticity）",
       "type": "concept"
     },
     {
@@ -756,6 +826,31 @@
       "type": "concept"
     },
     {
+      "id": "concept/commoditization.md",
+      "label": "商品化（commoditization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/commodity-candidacy.md",
+      "label": "商品候选性（commodity candidacy）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/commodity-ecumene.md",
+      "label": "商品交流圈（commodity ecumene）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/commodity-phase.md",
+      "label": "商品阶段（commodity phase）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/commodity-situation.md",
+      "label": "商品情境（commodity situation）",
+      "type": "concept"
+    },
+    {
       "id": "concept/communist-expression-of-material-structures.md",
       "label": "物质构筑的共产主义表达（communist expression of material structures）",
       "type": "concept"
@@ -783,6 +878,11 @@
     {
       "id": "concept/consumer-engineering.md",
       "label": "消费者工程（consumer-engineering）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/consumption-studies.md",
+      "label": "消费研究（consumption studies）",
       "type": "concept"
     },
     {
@@ -831,6 +931,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/cultural-biography-of-things.md",
+      "label": "物的文化传记（cultural biography of things）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/cultural-history-of-design.md",
+      "label": "设计文化史（cultural history of design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/cultural-modernity.md",
       "label": "文化现代性（cultural-modernity）",
       "type": "concept"
@@ -856,8 +966,38 @@
       "type": "concept"
     },
     {
+      "id": "concept/decommoditization.md",
+      "label": "去商品化（decommoditization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-canon.md",
+      "label": "设计经典（canon）（design canon）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-culture.md",
+      "label": "设计文化（design culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-history.md",
+      "label": "设计史（学科）（design history）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-mediation.md",
+      "label": "设计中介（mediation）（design mediation）",
+      "type": "concept"
+    },
+    {
       "id": "concept/design-policy.md",
       "label": "设计政策（design policy）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-studies.md",
+      "label": "设计研究（design studies）",
       "type": "concept"
     },
     {
@@ -873,6 +1013,11 @@
     {
       "id": "concept/division-of-labour.md",
       "label": "劳动分工（division-of-labour）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/domestication.md",
+      "label": "驯化（domestication）",
       "type": "concept"
     },
     {
@@ -893,6 +1038,11 @@
     {
       "id": "concept/electrified-life.md",
       "label": "电气化生活（electrified life / denka seikatsu）（electrified life (denka seikatsu)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/episteme.md",
+      "label": "认识型（episteme）",
       "type": "concept"
     },
     {
@@ -996,6 +1146,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/gift-commodity-opposition.md",
+      "label": "礼物与商品的对立（gift and commodity opposition）",
+      "type": "concept"
+    },
+    {
       "id": "concept/global-design-history.md",
       "label": "全球设计史（global design history）",
       "type": "concept"
@@ -1043,6 +1198,16 @@
     {
       "id": "concept/heraldry.md",
       "label": "纹章（heraldry）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/heroic-approach.md",
+      "label": "英雄式路径（Heroic Approach）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/imperial-archive.md",
+      "label": "帝国档案（imperial archive）",
       "type": "concept"
     },
     {
@@ -1126,6 +1291,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/luxury-register.md",
+      "label": "奢侈语域（luxury register）",
+      "type": "concept"
+    },
+    {
       "id": "concept/machine-aesthetic.md",
       "label": "机器美学（machine-aesthetic）",
       "type": "concept"
@@ -1143,6 +1313,11 @@
     {
       "id": "concept/mass-production.md",
       "label": "大规模生产（mass-production）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/material-culture-studies.md",
+      "label": "物质文化研究（material culture studies）",
       "type": "concept"
     },
     {
@@ -1271,8 +1446,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/paradigm.md",
+      "label": "范式（paradigm）",
+      "type": "concept"
+    },
+    {
       "id": "concept/pastoral.md",
       "label": "田园牧歌（pastoral）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/paths-and-diversions.md",
+      "label": "路径与转向（paths and diversions）",
       "type": "concept"
     },
     {
@@ -1316,6 +1501,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/prime-value.md",
+      "label": "首要价值（prime value）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/product-script.md",
+      "label": "产品脚本（product script）",
+      "type": "concept"
+    },
+    {
       "id": "concept/production-art.md",
       "label": "生产艺术（production-art）",
       "type": "concept"
@@ -1356,6 +1551,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/public-sphere.md",
+      "label": "公共领域（public sphere）",
+      "type": "concept"
+    },
+    {
       "id": "concept/purposeful-constructivity.md",
       "label": "合目的构成性（целесообразная конструктивность）（purposeful constructivity）",
       "type": "concept"
@@ -1373,6 +1573,11 @@
     {
       "id": "concept/references.md",
       "label": "适宜性（references）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/regimes-of-value.md",
+      "label": "价值政体（regimes of value）",
       "type": "concept"
     },
     {
@@ -1401,6 +1606,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/scot.md",
+      "label": "技术的社会建构（SCOT）（social construction of technology）",
+      "type": "concept"
+    },
+    {
       "id": "concept/service-design.md",
       "label": "服务设计（service-design）",
       "type": "concept"
@@ -1408,6 +1618,11 @@
     {
       "id": "concept/settler-colony.md",
       "label": "开拓型殖民地（settler-colony）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/singularization.md",
+      "label": "单数化（singularization）",
       "type": "concept"
     },
     {
@@ -1443,6 +1658,11 @@
     {
       "id": "concept/spatial-perception.md",
       "label": "空间感知（Spatial Perception）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/spheres-of-exchange.md",
+      "label": "交换领域（spheres of exchange）",
       "type": "concept"
     },
     {
@@ -1511,6 +1731,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/terminal-commodity.md",
+      "label": "终结性商品（terminal commodity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/textualizing.md",
       "label": "文本化（textualizing）",
       "type": "concept"
@@ -1548,6 +1773,11 @@
     {
       "id": "concept/tourist-art.md",
       "label": "旅游艺术（tourist-art）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tournaments-of-value.md",
+      "label": "价值竞技（tournaments of value）",
       "type": "concept"
     },
     {
@@ -1906,6 +2136,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/modernism.md",
+      "label": "现代主义（modernism）",
+      "type": "culture"
+    },
+    {
       "id": "culture/modernisme.md",
       "label": "现代主义（加泰罗尼亚）（modernisme）",
       "type": "culture"
@@ -2153,6 +2388,11 @@
     {
       "id": "event/1905-revolution.md",
       "label": "1905年革命（1905-revolution）",
+      "type": "event"
+    },
+    {
+      "id": "event/african-reflections-exhibition.md",
+      "label": "《非洲映像：东北扎伊尔的艺术1909–1915》展（African Reflections: Art of North-Eastern Zaire 1909–1915）",
       "type": "event"
     },
     {
@@ -2566,6 +2806,11 @@
       "type": "event"
     },
     {
+      "id": "event/into-the-heart-of-africa.md",
+      "label": "《深入非洲之心》展（Into the Heart of Africa）",
+      "type": "event"
+    },
+    {
       "id": "event/istanbul-exposition-1863.md",
       "label": "伊斯坦布尔奥斯曼博览会（istanbul-exposition-1863）",
       "type": "event"
@@ -2603,6 +2848,11 @@
     {
       "id": "event/juegos-bolivarianos-1938.md",
       "label": "第1届玻利瓦尔运动会（juegos-bolivarianos-1938）",
+      "type": "event"
+    },
+    {
+      "id": "event/khudzhum.md",
+      "label": "胡朱姆运动（khudzhum）",
       "type": "event"
     },
     {
@@ -2673,6 +2923,11 @@
     {
       "id": "event/nanjing-nanyang-exhibition-1910.md",
       "label": "南京南洋劝业会（nanjing-nanyang-exhibition-1910）",
+      "type": "event"
+    },
+    {
+      "id": "event/nathan-dunn-chinese-collection.md",
+      "label": "内森·邓恩中国收藏展（Nathan Dunn's Chinese Collection）",
       "type": "event"
     },
     {
@@ -3166,6 +3421,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/act-up.md",
+      "label": "ACT UP",
+      "type": "institution"
+    },
+    {
       "id": "institution/actors-theater.md",
       "label": "演员剧院（Actor's Theater）",
       "type": "institution"
@@ -3248,6 +3508,11 @@
     {
       "id": "institution/american-mission-press.md",
       "label": "美国出版社（american-mission-press）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/american-museum-of-natural-history.md",
+      "label": "美国自然历史博物馆（American Museum of Natural History）",
       "type": "institution"
     },
     {
@@ -3513,6 +3778,11 @@
     {
       "id": "institution/bond-voor-kunst-in-industrie.md",
       "label": "工业艺术协会（bond-voor-kunst-in-industrie）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bradford-art-galleries-and-museums.md",
+      "label": "布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums）",
       "type": "institution"
     },
     {
@@ -4446,6 +4716,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/grapus.md",
+      "label": "格拉皮斯（Grapus）",
+      "type": "institution"
+    },
+    {
       "id": "institution/great-western-railway.md",
       "label": "大西部铁路（great-western-railway）",
       "type": "institution"
@@ -4643,6 +4918,11 @@
     {
       "id": "institution/imperial-college-of-engineering.md",
       "label": "帝国工程学院（imperial-college-of-engineering）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/imperial-institute.md",
+      "label": "帝国研究院（Imperial Institute）",
       "type": "institution"
     },
     {
@@ -5781,6 +6061,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/push-pin-studios.md",
+      "label": "图钉工作室（Push Pin Studios）",
+      "type": "institution"
+    },
+    {
       "id": "institution/putilov-company.md",
       "label": "普梯洛夫公司（putilov-company）",
       "type": "institution"
@@ -6676,6 +6961,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/works-progress-administration.md",
+      "label": "美国公共事业振兴署（Works Project Administration）",
+      "type": "institution"
+    },
+    {
       "id": "institution/yokosuka-naval-air-technical-arsenal.md",
       "label": "横须贺海军航空技术厂（yokosuka-naval-air-technical-arsenal）",
       "type": "institution"
@@ -7196,6 +7486,11 @@
       "type": "person"
     },
     {
+      "id": "person/april-greiman.md",
+      "label": "阿普丽尔·格雷曼（April Greiman）",
+      "type": "person"
+    },
+    {
       "id": "person/archibald-knox.md",
       "label": "阿奇博·克诺斯（archibald-knox）",
       "type": "person"
@@ -7218,6 +7513,11 @@
     {
       "id": "person/aristarkh-lentulov.md",
       "label": "阿里斯塔尔赫·连图洛夫（Aristarkh Lentulov）",
+      "type": "person"
+    },
+    {
+      "id": "person/arjun-appadurai.md",
+      "label": "阿尔君·阿帕杜莱（Arjun Appadurai）",
       "type": "person"
     },
     {
@@ -7458,6 +7758,11 @@
     {
       "id": "person/bruce-talbert.md",
       "label": "布鲁斯·塔伯特（bruce-talbert）",
+      "type": "person"
+    },
+    {
+      "id": "person/bruno-latour.md",
+      "label": "布鲁诺·拉图尔（Bruno Latour）",
       "type": "person"
     },
     {
@@ -7878,6 +8183,11 @@
     {
       "id": "person/darius-wells.md",
       "label": "达利斯·威尔斯（Darius Wells）",
+      "type": "person"
+    },
+    {
+      "id": "person/david-carson.md",
+      "label": "大卫·卡森（David Carson）",
       "type": "person"
     },
     {
@@ -8606,6 +8916,11 @@
       "type": "person"
     },
     {
+      "id": "person/george-lois.md",
+      "label": "乔治·路易斯（George Lois）",
+      "type": "person"
+    },
+    {
       "id": "person/george-parcq.md",
       "label": "乔治·帕尔克（George Parcq）",
       "type": "person"
@@ -9126,6 +9441,11 @@
       "type": "person"
     },
     {
+      "id": "person/herb-lubalin.md",
+      "label": "赫布·卢巴林（Herb Lubalin）",
+      "type": "person"
+    },
+    {
       "id": "person/herbert-baker.md",
       "label": "赫伯特·贝克（Herbert Baker）",
       "type": "person"
@@ -9138,6 +9458,11 @@
     {
       "id": "person/herbert-hoover.md",
       "label": "赫伯特·胡佛（herbert-hoover）",
+      "type": "person"
+    },
+    {
+      "id": "person/herbert-lang.md",
+      "label": "赫伯特·朗（Herbert Lang）",
       "type": "person"
     },
     {
@@ -9288,6 +9613,11 @@
     {
       "id": "person/ignazio-porro.md",
       "label": "伊格纳西奥·保罗（ignazio-porro）",
+      "type": "person"
+    },
+    {
+      "id": "person/igor-kopytoff.md",
+      "label": "伊戈尔·科皮托夫（Igor Kopytoff）",
       "type": "person"
     },
     {
@@ -9798,6 +10128,11 @@
     {
       "id": "person/josef-lobmeyr.md",
       "label": "约瑟夫·罗伯麦（josef-lobmeyr）",
+      "type": "person"
+    },
+    {
+      "id": "person/josef-muller-brockmann.md",
+      "label": "约瑟夫·米勒-布罗克曼（Josef Müller-Brockmann）",
       "type": "person"
     },
     {
@@ -10606,6 +10941,11 @@
       "type": "person"
     },
     {
+      "id": "person/marshall-mcluhan.md",
+      "label": "马歇尔·麦克卢汉（Marshall McLuhan）",
+      "type": "person"
+    },
+    {
       "id": "person/mart-stam.md",
       "label": "马特·斯坦（mart-stam）",
       "type": "person"
@@ -10623,6 +10963,16 @@
     {
       "id": "person/mary-phillips.md",
       "label": "玛丽·菲利普斯（mary-phillips）",
+      "type": "person"
+    },
+    {
+      "id": "person/masaru-katsumi.md",
+      "label": "胜见胜（Masaru Katsumi）",
+      "type": "person"
+    },
+    {
+      "id": "person/massimo-vignelli.md",
+      "label": "马西莫·维涅利（Massimo Vignelli）",
       "type": "person"
     },
     {
@@ -10846,6 +11196,11 @@
       "type": "person"
     },
     {
+      "id": "person/muriel-cooper.md",
+      "label": "穆里尔·库珀（Muriel Cooper）",
+      "type": "person"
+    },
+    {
       "id": "person/mustafa-kemal-ataturk.md",
       "label": "穆斯塔法·凯末尔·阿塔图尔克（mustafa-kemal-ataturk）",
       "type": "person"
@@ -10883,6 +11238,11 @@
     {
       "id": "person/nasser-al-din-shah.md",
       "label": "纳赛尔·阿丁·沙哈（nasser-al-din-shah）",
+      "type": "person"
+    },
+    {
+      "id": "person/natalia-danko.md",
+      "label": "娜塔莉亚·丹科（Natalia Danko）",
       "type": "person"
     },
     {
@@ -11311,6 +11671,11 @@
       "type": "person"
     },
     {
+      "id": "person/peter-bentzon.md",
+      "label": "彼得·本岑（Peter Bentzon）",
+      "type": "person"
+    },
+    {
       "id": "person/peter-bruckmann.md",
       "label": "彼得·布鲁克曼（Peter Bruckmann）",
       "type": "person"
@@ -11358,6 +11723,11 @@
     {
       "id": "person/philippe-grandjean.md",
       "label": "菲利普·格朗让（Philippe Grandjean）",
+      "type": "person"
+    },
+    {
+      "id": "person/philippe-wolfers.md",
+      "label": "菲利普·沃尔弗斯（Philippe Wolfers）",
       "type": "person"
     },
     {
@@ -11801,6 +12171,11 @@
       "type": "person"
     },
     {
+      "id": "person/saul-bass.md",
+      "label": "索尔·巴斯（Saul Bass）",
+      "type": "person"
+    },
+    {
       "id": "person/sedad-eldem.md",
       "label": "萨德·安德姆（sedad-eldem）",
       "type": "person"
@@ -12011,6 +12386,11 @@
       "type": "person"
     },
     {
+      "id": "person/susan-kare.md",
+      "label": "苏珊·凯尔（Susan Kare）",
+      "type": "person"
+    },
+    {
       "id": "person/susanna-heron.md",
       "label": "苏珊娜·赫伦（Susanna Heron）",
       "type": "person"
@@ -12058,6 +12438,11 @@
     {
       "id": "person/tada-hokuu.md",
       "label": "多田北乌（tada-hokuu）",
+      "type": "person"
+    },
+    {
+      "id": "person/tadanori-yokoo.md",
+      "label": "横尾忠则（Tadanori Yokoo）",
       "type": "person"
     },
     {
@@ -12466,6 +12851,11 @@
       "type": "person"
     },
     {
+      "id": "person/walter-currie.md",
+      "label": "沃尔特·柯里（Walter T. Currie）",
+      "type": "person"
+    },
+    {
       "id": "person/walter-dill-scott.md",
       "label": "沃尔特·迪尔·斯科特（walter-dill-scott）",
       "type": "person"
@@ -12523,6 +12913,11 @@
     {
       "id": "person/werner-siemens.md",
       "label": "维纳·西门子（werner-siemens）",
+      "type": "person"
+    },
+    {
+      "id": "person/wero-taroi.md",
+      "label": "韦罗·塔罗伊（Wero Taroi）",
       "type": "person"
     },
     {
@@ -12663,6 +13058,11 @@
     {
       "id": "person/wolfgang-hoffmann.md",
       "label": "沃尔夫冈·霍夫曼（Wolfgang Hoffmann）",
+      "type": "person"
+    },
+    {
+      "id": "person/wolfgang-weingart.md",
+      "label": "沃尔夫冈·魏因加特（Wolfgang Weingart）",
       "type": "person"
     },
     {
@@ -13071,6 +13471,11 @@
       "type": "place"
     },
     {
+      "id": "place/isfahan.md",
+      "label": "伊斯法罕（Isfahan）",
+      "type": "place"
+    },
+    {
       "id": "place/istanbul.md",
       "label": "伊斯坦布尔（istanbul）",
       "type": "place"
@@ -13278,6 +13683,11 @@
     {
       "id": "place/saint-acheul.md",
       "label": "圣阿舍利（saint-acheul）",
+      "type": "place"
+    },
+    {
+      "id": "place/samarra.md",
+      "label": "萨迈拉（Samarra）",
       "type": "place"
     },
     {
@@ -13556,6 +13966,11 @@
       "type": "political_entity"
     },
     {
+      "id": "political_entity/fatimid-caliphate.md",
+      "label": "法蒂玛哈里发国（Fatimid Caliphate）",
+      "type": "political_entity"
+    },
+    {
       "id": "political_entity/finland.md",
       "label": "芬兰（finland）",
       "type": "political_entity"
@@ -13666,6 +14081,11 @@
       "type": "political_entity"
     },
     {
+      "id": "political_entity/mamluk-sultanate.md",
+      "label": "马穆鲁克苏丹国（Mamluk Sultanate）",
+      "type": "political_entity"
+    },
+    {
       "id": "political_entity/manchukuo.md",
       "label": "伪满洲国（manchukuo）",
       "type": "political_entity"
@@ -13761,6 +14181,11 @@
       "type": "political_entity"
     },
     {
+      "id": "political_entity/safavid-empire.md",
+      "label": "萨法维帝国（Safavid Empire）",
+      "type": "political_entity"
+    },
+    {
       "id": "political_entity/seljuk-empire.md",
       "label": "塞尔柱帝国（seljuk-empire）",
       "type": "political_entity"
@@ -13813,6 +14238,11 @@
     {
       "id": "political_entity/switzerland.md",
       "label": "瑞士（switzerland）",
+      "type": "political_entity"
+    },
+    {
+      "id": "political_entity/timurid-empire.md",
+      "label": "帖木儿帝国（Timurid Empire）",
       "type": "political_entity"
     },
     {
@@ -14053,6 +14483,11 @@
     {
       "id": "procedure/copperplate-engraving.md",
       "label": "铜版雕刻（copperplate-engraving）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/corvee.md",
+      "label": "徭役制度（Corvée）",
       "type": "procedure"
     },
     {
@@ -14313,6 +14748,11 @@
     {
       "id": "procedure/lost-wax-casting.md",
       "label": "脱蜡铸造（lost-wax-casting）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/lustre.md",
+      "label": "虹彩釉（Lustre）",
       "type": "procedure"
     },
     {
@@ -15136,6 +15576,16 @@
       "type": "publication"
     },
     {
+      "id": "publication/emigre-magazine.md",
+      "label": "《Emigre》杂志",
+      "type": "publication"
+    },
+    {
+      "id": "publication/encyclopedie.md",
+      "label": "《百科全书》（Encyclopédie）",
+      "type": "publication"
+    },
+    {
       "id": "publication/epistola-de-secretis.md",
       "label": "论艺术和自然界的秘密以及论魔法荒诞的信（epistola-de-secretis）",
       "type": "publication"
@@ -15461,6 +15911,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/learning-from-las-vegas.md",
+      "label": "《向拉斯维加斯学习》（Learning from Las Vegas）",
+      "type": "publication"
+    },
+    {
       "id": "publication/lef.md",
       "label": "左派艺术（lef）",
       "type": "publication"
@@ -15538,6 +15993,11 @@
     {
       "id": "publication/mechanike-syntaxis.md",
       "label": "力学纲要（mechanike-syntaxis）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/mechanization-takes-command.md",
+      "label": "《机械化的命令》（Mechanization Takes Command）",
       "type": "publication"
     },
     {
@@ -15693,6 +16153,11 @@
     {
       "id": "publication/pennsylvania-gazette.md",
       "label": "《宾夕法尼亚公报》（pennsylvania-gazette）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/penny-magazine.md",
+      "label": "《便士杂志》（The Penny Magazine）",
       "type": "publication"
     },
     {
@@ -16001,6 +16466,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/the-social-life-of-things.md",
+      "label": "《物的社会生命：文化视角下的商品》（The Social Life of Things: Commodities in Cultural Perspective）",
+      "type": "publication"
+    },
+    {
       "id": "publication/the-stones-of-venice.md",
       "label": "威尼斯之石（the-stones-of-venice）",
       "type": "publication"
@@ -16141,6 +16611,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/whole-earth-catalog.md",
+      "label": "《全球概览》（Whole Earth Catalog）",
+      "type": "publication"
+    },
+    {
       "id": "publication/wissenschaft-industrie-und-kunst.md",
       "label": "《科学、工业与艺术》（wissenschaft-industrie-und-kunst）",
       "type": "publication"
@@ -16236,6 +16711,11 @@
       "type": "term"
     },
     {
+      "id": "term/arabesque.md",
+      "label": "阿拉伯式花纹（Arabesque）",
+      "type": "term"
+    },
+    {
       "id": "term/arabic-script.md",
       "label": "阿拉伯语书写体系（arabic-script）",
       "type": "term"
@@ -16283,6 +16763,11 @@
     {
       "id": "term/bijin-ga.md",
       "label": "美人画（bijin-ga）",
+      "type": "term"
+    },
+    {
+      "id": "term/blazon.md",
+      "label": "徽章（马穆鲁克）（Blazon）",
       "type": "term"
     },
     {
@@ -16363,6 +16848,11 @@
     {
       "id": "term/chintz.md",
       "label": "印花棉布（chintz）",
+      "type": "term"
+    },
+    {
+      "id": "term/chryselephantine-sculpture.md",
+      "label": "克里斯里凡亭雕塑（chryselephantine sculpture）",
       "type": "term"
     },
     {
@@ -16611,6 +17101,11 @@
       "type": "term"
     },
     {
+      "id": "term/isms.md",
+      "label": "主义（isms）",
+      "type": "term"
+    },
+    {
       "id": "term/italic-type.md",
       "label": "斜体字（italic type）",
       "type": "term"
@@ -16786,6 +17281,11 @@
       "type": "term"
     },
     {
+      "id": "term/muqarnas.md",
+      "label": "穆卡纳斯（Muqarnas）",
+      "type": "term"
+    },
+    {
       "id": "term/murano-glass.md",
       "label": "穆拉诺玻璃（Murano glass）",
       "type": "term"
@@ -16908,6 +17408,11 @@
     {
       "id": "term/phoenician-alphabet.md",
       "label": "腓尼基字母（phoenician-alphabet）",
+      "type": "term"
+    },
+    {
+      "id": "term/pishtaq.md",
+      "label": "皮什塔克（Pishtaq）",
       "type": "term"
     },
     {
@@ -17128,6 +17633,11 @@
     {
       "id": "term/three-age-system.md",
       "label": "三时代体系（three-age-system）",
+      "type": "term"
+    },
+    {
+      "id": "term/tiraz.md",
+      "label": "提拉兹（Tiraz）",
       "type": "term"
     },
     {
@@ -17411,6 +17921,11 @@
       "type": "work"
     },
     {
+      "id": "work/ardabil-carpet.md",
+      "label": "阿尔达比勒地毯（Ardabil Carpet）",
+      "type": "work"
+    },
+    {
       "id": "work/argentina-pavilion-1939.md",
       "label": "1939年纽约世博会阿根廷馆（argentina-pavilion-1939）",
       "type": "work"
@@ -17526,6 +18041,11 @@
       "type": "work"
     },
     {
+      "id": "work/baptistere-de-st-louis.md",
+      "label": "圣路易洗礼盆（Baptistère de St Louis）",
+      "type": "work"
+    },
+    {
       "id": "work/bazooka.md",
       "label": "火箭筒（bazooka）",
       "type": "work"
@@ -17553,6 +18073,11 @@
     {
       "id": "work/belter-laminated-rosewood-sofa.md",
       "label": "贝尔特镂花层叠红木沙发（belter-laminated-rosewood-sofa）",
+      "type": "work"
+    },
+    {
+      "id": "work/bentzon-teapot.md",
+      "label": "本岑银茶壶（Teapot by Peter Bentzon）",
       "type": "work"
     },
     {
@@ -17838,6 +18363,11 @@
     {
       "id": "work/citroen-type-c.md",
       "label": "雪铁龙C型车（citroen-type-c）",
+      "type": "work"
+    },
+    {
+      "id": "work/civilisation-et-barbarie.md",
+      "label": "《文明与野蛮》（Civilisation et Barbarie）",
       "type": "work"
     },
     {
@@ -18371,6 +18901,11 @@
       "type": "work"
     },
     {
+      "id": "work/helvetica.md",
+      "label": "Helvetica",
+      "type": "work"
+    },
+    {
       "id": "work/hemudu-lacquer-bowl.md",
       "label": "河姆渡漆碗（Hemudu lacquer-painted wooden bowl）",
       "type": "work"
@@ -18508,6 +19043,11 @@
     {
       "id": "work/javanese-batik.md",
       "label": "爪哇蜡染（javanese-batik）",
+      "type": "work"
+    },
+    {
+      "id": "work/jerusalem-william-blake.md",
+      "label": "《耶路撒冷》（布莱克）（Jerusalem）",
       "type": "work"
     },
     {
@@ -18688,6 +19228,11 @@
     {
       "id": "work/l-intransigeant-poster.md",
       "label": "《不妥协者》海报（l-intransigeant-poster）",
+      "type": "work"
+    },
+    {
+      "id": "work/la-caresse-du-cygne.md",
+      "label": "《天鹅之抚》（La Caresse du Cygne）",
       "type": "work"
     },
     {
@@ -19101,6 +19646,11 @@
       "type": "work"
     },
     {
+      "id": "work/oriental-courts-south-kensington.md",
+      "label": "南肯辛顿博物馆东方展厅（Oriental Courts, South Kensington Museum）",
+      "type": "work"
+    },
+    {
       "id": "work/ox-wagon.md",
       "label": "牛拉棚车（ox-wagon）",
       "type": "work"
@@ -19138,6 +19688,11 @@
     {
       "id": "work/panjandrum.md",
       "label": "潘扬德朗（Panjandrum）",
+      "type": "work"
+    },
+    {
+      "id": "work/parisienne-of-the-mangbetu-tribe.md",
+      "label": "《芒贝图部落的“巴黎女郎”》（A 'Parisienne' of the Mangbetu Tribe）",
       "type": "work"
     },
     {
@@ -19198,6 +19753,11 @@
     {
       "id": "work/pioneer-oil-mill.md",
       "label": "先锋油磨（pioneer-oil-mill）",
+      "type": "work"
+    },
+    {
+      "id": "work/pisa-griffin.md",
+      "label": "比萨狮鹫（Pisa Griffin）",
       "type": "work"
     },
     {
@@ -19356,6 +19916,11 @@
       "type": "work"
     },
     {
+      "id": "work/ram-singh-carved-screen.md",
+      "label": "拉姆·辛格木雕屏风（Wooden carved screen by Ram Singh）",
+      "type": "work"
+    },
+    {
       "id": "work/rava-knock-down-colonial-furniture.md",
       "label": "拉瓦的可拆装殖民地家具（rava-knock-down-colonial-furniture）",
       "type": "work"
@@ -19468,6 +20033,11 @@
     {
       "id": "work/salome-illustration.md",
       "label": "《莎乐美》插图（salome-illustration）",
+      "type": "work"
+    },
+    {
+      "id": "work/sanchi-gateway-cast.md",
+      "label": "桑奇大塔东门石膏模制品（Cast of the Eastern Gateway of the Great Stupa at Sanchi）",
       "type": "work"
     },
     {
@@ -19953,6 +20523,11 @@
     {
       "id": "work/utility-furniture.md",
       "label": "实用家具（utility-furniture）",
+      "type": "work"
+    },
+    {
+      "id": "work/uzbeks-discussing-stalin-constitution.md",
+      "label": "《讨论斯大林宪法的乌兹别克人》文具组（Uzbeks Discussing the Stalin Constitution desk set）",
       "type": "work"
     },
     {
@@ -27101,7 +27676,417 @@
       "source": "units/person/isamu-noguchi",
       "target": "units/institution/sodeisha",
       "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/design-history",
+      "target": "units/concept/material-culture-studies",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/art-history-of-design",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/cultural-history-of-design",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/cultural-history-of-design",
+      "target": "units/concept/material-culture-studies",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/heroic-approach",
+      "target": "units/concept/art-history-of-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/design-mediation",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/actor-network-theory",
+      "target": "units/person/bruno-latour",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/actor-network-theory",
+      "target": "units/concept/scot",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/product-script",
+      "target": "units/concept/actor-network-theory",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/product-script",
+      "target": "units/concept/design-mediation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/domestication",
+      "target": "units/concept/actor-network-theory",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/modernism",
+      "target": "units/culture/functionalism",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/culture/modernism",
+      "target": "units/culture/streamlining",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/design-canon",
+      "target": "units/concept/art-history-of-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/consumption-studies",
+      "target": "units/concept/material-culture-studies",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/bruno-latour",
+      "target": "units/concept/product-script",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/mechanization-takes-command",
+      "target": "units/person/sigfried-giedion",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/mechanization-takes-command",
+      "target": "units/concept/heroic-approach",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/building/hinemihi",
+      "target": "units/person/wero-taroi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/hinemihi",
+      "target": "units/concept/cross-cultural-object",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/mataatua",
+      "target": "units/concept/cross-cultural-object",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/ram-singh-carved-screen",
+      "target": "units/person/bhai-ram-singh",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/ram-singh-carved-screen",
+      "target": "units/institution/mayo-school-of-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/ram-singh-carved-screen",
+      "target": "units/concept/cross-cultural-object",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/bentzon-teapot",
+      "target": "units/person/peter-bentzon",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/bentzon-teapot",
+      "target": "units/place/philadelphia",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/natalia-danko",
+      "target": "units/institution/lomonosov-porcelain-factory",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/uzbeks-discussing-stalin-constitution",
+      "target": "units/person/natalia-danko",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/uzbeks-discussing-stalin-constitution",
+      "target": "units/institution/lomonosov-porcelain-factory",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/uzbeks-discussing-stalin-constitution",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/bradford-art-galleries-and-museums",
+      "target": "units/concept/cross-cultural-object",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/imperial-archive",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/event/nathan-dunn-chinese-collection",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/institution/imperial-institute",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/sanchi-gateway-cast",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/oriental-courts-south-kensington",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/oriental-courts-south-kensington",
+      "target": "units/person/owen-jones",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/term/chryselephantine-sculpture",
+      "target": "units/event/congo-exhibition-1897",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/civilisation-et-barbarie",
+      "target": "units/person/philippe-wolfers",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/civilisation-et-barbarie",
+      "target": "units/place/brussels",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/la-caresse-du-cygne",
+      "target": "units/person/philippe-wolfers",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/la-caresse-du-cygne",
+      "target": "units/place/brussels",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/american-museum-of-natural-history",
+      "target": "units/person/herbert-lang",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/work/parisienne-of-the-mangbetu-tribe",
+      "target": "units/person/herbert-lang",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/event/african-reflections-exhibition",
+      "target": "units/person/herbert-lang",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/into-the-heart-of-africa",
+      "target": "units/place/toronto",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/into-the-heart-of-africa",
+      "target": "units/person/walter-currie",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/the-social-life-of-things",
+      "target": "units/person/arjun-appadurai",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/the-social-life-of-things",
+      "target": "units/concept/commodity-situation",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/arjun-appadurai",
+      "target": "units/concept/commodity-situation",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/arjun-appadurai",
+      "target": "units/concept/regimes-of-value",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/arjun-appadurai",
+      "target": "units/concept/paths-and-diversions",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/arjun-appadurai",
+      "target": "units/concept/tournaments-of-value",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/arjun-appadurai",
+      "target": "units/concept/commodity-ecumene",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/arjun-appadurai",
+      "target": "units/concept/luxury-register",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/arjun-appadurai",
+      "target": "units/concept/prime-value",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/igor-kopytoff",
+      "target": "units/publication/the-social-life-of-things",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/person/igor-kopytoff",
+      "target": "units/concept/cultural-biography-of-things",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/igor-kopytoff",
+      "target": "units/concept/singularization",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/igor-kopytoff",
+      "target": "units/concept/commodity-phase",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/igor-kopytoff",
+      "target": "units/concept/terminal-commodity",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/igor-kopytoff",
+      "target": "units/concept/decommoditization",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/concept/commodity-situation",
+      "target": "units/concept/commodity-phase",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/commodity-situation",
+      "target": "units/concept/commodity-candidacy",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/commodity-candidacy",
+      "target": "units/person/arjun-appadurai",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/commoditization",
+      "target": "units/person/igor-kopytoff",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/spheres-of-exchange",
+      "target": "units/publication/the-social-life-of-things",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/authenticity",
+      "target": "units/concept/singularization",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/gift-commodity-opposition",
+      "target": "units/publication/the-social-life-of-things",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/work/jerusalem-william-blake",
+      "target": "units/person/william-blake",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/push-pin-studios",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/publication/learning-from-las-vegas",
+      "target": "units/person/muriel-cooper",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/grapus",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/act-up",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/dome-of-the-rock",
+      "target": "units/place/jerusalem",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/great-mosque-of-damascus",
+      "target": "units/procedure/corvee",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/building/great-mosque-of-cordoba",
+      "target": "units/term/arabesque",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/alhambra",
+      "target": "units/term/muqarnas",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/suleymaniye-mosque",
+      "target": "units/place/istanbul",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/baptistere-de-st-louis",
+      "target": "units/procedure/gold-and-silver-inlay",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/political_entity/mamluk-sultanate",
+      "target": "units/political_entity/ottoman-empire",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/political_entity/safavid-empire",
+      "target": "units/political_entity/timurid-empire",
+      "predicate": "successor_of"
     }
   ],
-  "pending_relations": 1421
+  "pending_relations": 1448
 }

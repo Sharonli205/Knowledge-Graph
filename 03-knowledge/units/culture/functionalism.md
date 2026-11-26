@@ -49,3 +49,6 @@ location: ""
 
 **与work**
 - `instantiates`（入）：[塔特拉77](../work/tatra-77.md)。塔特拉77以空气动力学形式体现功能主义设计
+
+**与culture**
+- `has_part`（入）：[现代主义（modernism）](../culture/modernism.md)。来源把中欧功能主义对应到理想主义/激进的现代性类型

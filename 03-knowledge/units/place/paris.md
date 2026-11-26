@@ -96,6 +96,7 @@ location: "法国"
 - `located_at`（入）：[法国艺术品公司](../institution/compagnie-des-arts-francais.md)。公司为巴黎的装饰艺术公司
 - `located_at`（入）：[德贝尔尼和佩尼奥](../institution/deberny-et-peignot.md)。该公司为法国巴黎的造字公司
 - `located_at`（入）：[拉帕莱特画室](../institution/la-palette-academy.md)。画室位于巴黎
+- `located_at`（入）：[格拉皮斯](../institution/grapus.md)。巴黎-based 团体
 
 **与political_entity**
 - `located_at`（出）：[法国](../political_entity/france.md)。巴黎为法国首都
@@ -103,3 +104,4 @@ location: "法国"
 **与work**
 - `located_at`（入）：[《红磨坊》海报](../work/moulin-rouge-poster.md)。红磨坊位于巴黎蒙马特尔
 - `located_at`（入）：[收藏家之家](../work/hotel-du-collectionneur.md)。“收藏家之家”为1925年巴黎博览会的展厅
+- `located_at`（入）：[《讨论斯大林宪法的乌兹别克人》文具组](../work/uzbeks-discussing-stalin-constitution.md)。1937年巴黎国际博览会苏联馆展出

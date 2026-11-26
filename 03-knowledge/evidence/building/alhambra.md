@@ -1,0 +1,8 @@
+# 证据：alhambra
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-alhambra-001 | units/building/alhambra | 性质 | hillenbrand-islamic-art-and-architecture-1999 | L1163 | It is not so much a palace as a fortified royal city set athwart a mountainous outcrop dominating Granada, with the River Darro below and remote vistas of the Sierra Nevada beyond. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-alhambra-002 | units/building/alhambra | 空间 | hillenbrand-islamic-art-and-architecture-1999 | L1163 | The Alhambra studiously manipulates contrasts of light and dark, with bent entrances, shafts of sunlight angled into shadowy interiors, dim passageways suddenly opening into a courtyard open to the blazing sun, and light reflected from placid ponds or walls clad in glistening tiles. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-alhambra-003 | units/building/alhambra | 立面 | hillenbrand-islamic-art-and-architecture-1999 | L1165 | Its entrance façade evokes a vast petrified Nasrid hanging, its staggeringly complex yet still two-dimensional ornament articulated by doors to left and right and multiple windows. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-alhambra-004 | units/building/alhambra | 装饰 | hillenbrand-islamic-art-and-architecture-1999 | L1173 | The masterpiece here is the Dome of the Two Sisters, a muqarnas composition involving over five thousand cells; the structure bears an inscription by the local poet Ibn Zamrak linking it to the constellations. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |

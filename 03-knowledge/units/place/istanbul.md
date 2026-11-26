@@ -66,3 +66,4 @@ location: ""
 - `location_of`（入）：[托普卡皮宫殿（topkapi-palace）](../building/topkapi-palace.md)。位于伊斯坦布尔
 - `located_at`（入）：[伊斯坦布尔希尔顿酒店](../building/istanbul-hilton.md)。酒店位于伊斯坦布尔
 - `located_at`（入）：[亚尔曼住宅（Yalman Evi）](../building/yalman-evi.md)。王子群岛属伊斯坦布尔
+- `located_at`（入）：[苏莱曼尼耶清真寺](../building/suleymaniye-mosque.md)。位于伊斯坦布尔。

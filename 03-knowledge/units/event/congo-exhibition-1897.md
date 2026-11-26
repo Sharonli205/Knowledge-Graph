@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与term**
+- `exemplified_by`（入）：[克里斯里凡亭雕塑](../term/chryselephantine-sculpture.md)。1897年布鲁塞尔-特尔菲伦博览会荣誉沙龙集中展示该类型

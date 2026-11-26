@@ -1,0 +1,730 @@
+{
+  "batch": "hillenbrand-islamic-art-and-architecture-1999-batch1",
+  "source_ids": ["hillenbrand-islamic-art-and-architecture-1999"],
+  "items": [
+    {
+      "slug": "dome-of-the-rock",
+      "title_zh": "圆顶岩石清真寺",
+      "name_en": "Dome of the Rock",
+      "type": "building",
+      "sub_type": "religious",
+      "aliases": ["Dome of the Rock", "Qubbat al-Sakhra", "圆顶岩石寺"],
+      "location": "耶路撒冷",
+      "description_zh": "耶路撒冷圣殿山上的八角形圆顶建筑，691年完工，是现存最早的伊斯兰纪念性建筑之一。其平面为环绕岩石的双重回廊集中式结构，形制借鉴罗马陵墓与基督教殉教者纪念堂。内外以大面积墙面马赛克装饰，并包含伊斯兰建筑中最早的《古兰经》铭文方案。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "圆顶岩石清真寺（Dome of the Rock）"},
+        {"field": "类型", "value": "集中式宗教纪念建筑"},
+        {"field": "地点", "value": "耶路撒冷圣殿山平台"},
+        {"field": "建造时间", "value": "691年完工"},
+        {"field": "形制", "value": "环绕岩石的八角形双层回廊"},
+        {"field": "装饰", "value": "内外墙面马赛克；早期《古兰经》铭文方案"}
+      ],
+      "context": "第一章论伍麦叶王朝建筑，以圆顶岩石清真寺为伊斯兰艺术确立自信的第一个现存纪念碑。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "伊斯兰建筑史上最早的现存纪念碑，书中以整节讨论其形制、选址与铭文。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "形制", "span": "L206", "quote": "In form the building is a domed octagon with a double ambulatory encircling the rock; in essence, then, a centralized structure of a type long familiar in Roman mausolea and Christian martyria.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "装饰", "span": "L206", "quote": "The pervasive motifs of jewelled plants, trees and chalices have been interpreted as references to Muslim victory, Solomon's Temple and Paradise itself, while the earliest epigraphic programme in Islamic architecture comprises lengthy Qur'anic quotations exhorting believers and attacking – as did contemporary coins – such Christian doctrines as the Trinity and the Incarnation.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建筑史地位", "span": "L116", "quote": "Certainly the first major monument to survive, the Dome of the Rock in Jerusalem, radiates assurance.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建造时间", "span": "L161", "quote": "The significant innovations in coinage are almost exactly contemporary with the Dome of the Rock (completed in 691).", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/jerusalem", "note": "位于耶路撒冷圣殿山原所罗门圣殿平台。"}
+      ]
+    },
+    {
+      "slug": "great-mosque-of-damascus",
+      "title_zh": "大马士革大清真寺",
+      "name_en": "Great Mosque of Damascus",
+      "type": "building",
+      "sub_type": "religious",
+      "aliases": ["Umayyad Mosque", "Great Mosque of Damascus", "倭马亚清真寺"],
+      "location": "叙利亚大马士革",
+      "description_zh": "伍麦叶王朝哈里发瓦利德一世于705—715年建造的大清真寺，选址于大马士革朱庇特神庙围墙内的施洗约翰教堂旧址。建筑将基督教巴西利卡改造为带开阔庭院的清真寺，礼拜殿采用三廊道与横向前厅形成的T形平面。墙面马赛克以绿金为主调，描绘河岸、树木与宫殿的连绵风景，人物与动物被排除。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "大马士革大清真寺"},
+        {"field": "类型", "value": "聚礼清真寺"},
+        {"field": "地点", "value": "叙利亚大马士革"},
+        {"field": "建造时间", "value": "705—715年"},
+        {"field": "委托人", "value": "哈里发瓦利德一世（al-Walid I）"},
+        {"field": "结构", "value": "开阔庭院与南侧三廊道礼拜殿；中央穹顶横厅构成T形平面"},
+        {"field": "装饰", "value": "绿金主调墙面马赛克风景；无人物与动物"}
+      ],
+      "context": "第一章将大马士革大清真寺与圆顶岩石清真寺并列为伍麦叶王朝对古典与基督教建筑传统的回应。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "伍麦叶宗教建筑的两大现存杰作之一，书中详述其选址、改造、平面与马赛克。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "年代与性质", "span": "L208", "quote": "The Great Mosque of Damascus (705–15) offers the natural pendant to this great building – again, a royal foundation occupying the most public and hallowed site in its city.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建造", "span": "L208", "quote": "The caliph al-Walid I purchased the entire site, comprising the walled enclosure of the temple of Jupiter Damascenus and the Christian church of St. John the Baptist within it, and forthwith demolished that church and every other structure within the walls.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "结构", "span": "L223", "quote": "The three aisles remained, but the direction of prayer ran at right angles across them and was marked in elevation by a towering domed gable which clove through the pitched roof to form a central transept.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "装饰", "span": "L225", "quote": "Above them unfolded the glory of the mosque: hundreds of square metres of wall mosaic in the predominantly green and gold tonality already encountered in the Dome of the Rock mosaics.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/corvee", "note": "从各省征调工匠与材料；阿弗洛狄托纸草记录为 Damascus 清真寺征役。"}
+      ]
+    },
+    {
+      "slug": "great-mosque-of-cordoba",
+      "title_zh": "科尔多瓦大清真寺",
+      "name_en": "Great Mosque of Cordoba",
+      "type": "building",
+      "sub_type": "religious",
+      "aliases": ["Mezquita", "Great Mosque of Cordoba", "科尔多瓦清真寺"],
+      "location": "西班牙科尔多瓦",
+      "description_zh": "科尔多瓦大清真寺是伍麦叶西班牙政权的核心纪念建筑，传统上建于一座基督教教堂旧址。它在不到三个世纪内经历四次扩建，成为当时最大的清真寺之一。建筑以马蹄形拱和双层拱廊著称，用红白相间的楔石减轻视觉重量；壁龛区以交错多叶拱、阿拉伯式花纹和肋穹顶形成华丽的王室围合。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "科尔多瓦大清真寺"},
+        {"field": "类型", "value": "聚礼清真寺"},
+        {"field": "地点", "value": "西班牙科尔多瓦"},
+        {"field": "结构", "value": "马蹄形拱与双层拱廊；红白相间楔石"},
+        {"field": "装饰", "value": "壁龛区交错多叶拱、阿拉伯式花纹、肋穹顶与拜占庭马赛克"},
+        {"field": "沿革", "value": "不到三个世纪内四次扩建"}
+      ],
+      "context": "第七章论穆斯林西方，以科尔多瓦大清真寺为伍麦叶叙利亚传统在西班牙延续与转化的核心例证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "西部伊斯兰建筑的最高代表，书中详述其扩建、拱廊结构、王室围合与装饰。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "选址", "span": "L1046", "quote": "Tradition asserts that the Great Mosque of Cordoba, like its predecessor in Damascus, was built on the site of a Christian church bought and then demolished by the Muslims.", "scope": "source_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "结构", "span": "L1046", "quote": "The Cordoba mosque used a vocabulary of horseshoe-shaped arches and two-tiered arcades first found at Damascus, and there too Byzantine craftsmen were called in to execute mosaic decoration.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "沿革", "span": "L1052", "quote": "In the course of four expansions in less than three centuries – a vivid illustration of the additive nature of the mosque in general – it grew to become one of the largest mosques of all.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "装饰", "span": "L1052", "quote": "A royal enclosure defined by a network of interlacing multifoil arches with arabesque decoration creates a blooming petrified garden in which honorific and paradisal undertones mingle – and from which the congregation at large was excluded.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "term/arabesque", "note": "壁龛王室围合以交错多叶拱与阿拉伯式花纹构成。"}
+      ]
+    },
+    {
+      "slug": "alhambra",
+      "title_zh": "阿尔罕布拉宫",
+      "name_en": "Alhambra",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Alhambra", "阿尔罕布拉", "红堡"],
+      "location": "西班牙格拉纳达",
+      "description_zh": "格拉纳达的纳斯里德王朝宫殿城市，是现存唯一大规模的中世纪伊斯兰宫殿建筑群。建筑群原含六座宫殿，现存五座，依山临河，借水景、庭院与明暗对比组织空间。科马雷斯宫的王座立面与大使厅、狮庭及双姊妹厅的穆卡纳斯穹顶是其代表。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "阿尔罕布拉宫"},
+        {"field": "类型", "value": " fortified royal city / 宫殿城市"},
+        {"field": "地点", "value": "西班牙格拉纳达"},
+        {"field": "委托人", "value": "纳斯里德王朝"},
+        {"field": "主要部分", "value": "科马雷斯宫、大使厅、桃金娘庭、狮庭"},
+        {"field": "装饰", "value": "穆卡纳斯穹顶、灰泥雕饰、釉面砖与水面倒影"}
+      ],
+      "context": "第七章论穆斯林西方，以阿尔罕布拉宫为纳斯里德时期宫殿艺术与景观设计的顶峰。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "现存唯一大型中世纪伊斯兰宫殿，书中以整节分析其空间、水景与穆卡纳斯装饰。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "性质", "span": "L1163", "quote": "It is not so much a palace as a fortified royal city set athwart a mountainous outcrop dominating Granada, with the River Darro below and remote vistas of the Sierra Nevada beyond.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "空间", "span": "L1163", "quote": "The Alhambra studiously manipulates contrasts of light and dark, with bent entrances, shafts of sunlight angled into shadowy interiors, dim passageways suddenly opening into a courtyard open to the blazing sun, and light reflected from placid ponds or walls clad in glistening tiles.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "立面", "span": "L1165", "quote": "Its entrance façade evokes a vast petrified Nasrid hanging, its staggeringly complex yet still two-dimensional ornament articulated by doors to left and right and multiple windows.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "装饰", "span": "L1173", "quote": "The masterpiece here is the Dome of the Two Sisters, a muqarnas composition involving over five thousand cells; the structure bears an inscription by the local poet Ibn Zamrak linking it to the constellations.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "term/muqarnas", "note": "双姊妹厅穹顶为五千余单元的穆卡纳斯构图。"}
+      ]
+    },
+    {
+      "slug": "mshatta",
+      "title_zh": "姆沙塔宫",
+      "name_en": "Mshatta",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Mshatta", "Qasr Mshatta", "姆沙塔"],
+      "location": "约旦",
+      "description_zh": "约旦的伍麦叶王朝宫殿，每边约144米，是伍麦叶宫殿中规模最大者，但未完工。平面按三条纵向区域逐级缩小，侧翼大体量暗示其可能容纳整个宫廷。其严整方形与军事建筑语言被用来宣示君主绝对权力，外立面雕刻带则兼具装饰与政治宣传功能。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "姆沙塔宫"},
+        {"field": "类型", "value": "伍麦叶宫殿"},
+        {"field": "地点", "value": "约旦"},
+        {"field": "尺寸", "value": "每边144米（472英尺）"},
+        {"field": "平面", "value": "三条纵向区域逐级缩小"},
+        {"field": "现状", "value": "未完工"}
+      ],
+      "context": "第一章论伍麦叶世俗建筑，以姆沙塔宫说明军事建筑语言如何服务于王权宣传。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "伍麦叶最大宫殿，书中详述其尺度、三段式平面与政治性立面。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "尺寸", "span": "L251", "quote": "Its size – 144 m (472 ft) per side – is unprecedented among Umayyad palaces and greatly accentuates its sombre, dominating impact.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "平面", "span": "L261", "quote": "The key to the building, therefore, must lie in the side tracts, which were scarcely begun when work on the whole complex was abruptly stopped.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "政治功能", "span": "L261", "quote": "Its tightly regimented square design is subtly orchestrated to assert the absolute power of the monarch; the language of military architecture is made to serve the ends of political propaganda.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tinmal-mosque",
+      "title_zh": "廷马尔清真寺",
+      "name_en": "Mosque of Tinmal",
+      "type": "building",
+      "sub_type": "religious",
+      "aliases": ["Tinmal Mosque", "Mosque of Tinmal", "廷马尔"],
+      "location": "摩洛哥马拉喀什附近",
+      "description_zh": "摩洛哥马拉喀什附近的阿尔摩哈德王朝首都清真寺，被视为后期马格里布建筑的杰作。其宣礼塔位于米哈拉布之后并突出于后墙，是此后阿尔及尔、萨累等清真寺效仿的重要创新。平面以中央加宽的通廊与紧贴朝拜墙的横向通廊构成马格里布特有的T形。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "廷马尔清真寺"},
+        {"field": "类型", "value": "聚礼清真寺"},
+        {"field": "地点", "value": "摩洛哥马拉喀什附近的廷马尔"},
+        {"field": "委托人", "value": "阿尔摩哈德哈里发阿卜杜勒·穆明"},
+        {"field": "结构", "value": "中央加宽通廊与横向通廊构成T形平面；宣礼塔位于米哈拉布之后"},
+        {"field": "评价", "value": "后期马格里布建筑的杰作"}
+      ],
+      "context": "第七章论穆斯林西方，以廷马尔清真寺为阿尔摩哈德宗教建筑与马格里布T形平面的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中明确称其为阿尔摩哈德清真寺乃至后期马格里布建筑的杰作，并详述其创新。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "评价", "span": "L1125", "quote": "But the masterpiece among these Almohad mosques, and indeed of later Maghribi architecture, is the mosque of Tinmal, the Almohad capital near Marrakesh.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "结构", "span": "L1125", "quote": "Among other noteworthy features at Tinmal is the location of the minaret behind the mihrab, strongly salient from the back wall of the mosque (a major innovation, soon to be copied at the mosques of Algiers and Sale), with two sets of three projecting lateral portals and the three domed bays marking the corners and the centre of the qibla wall.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "平面", "span": "L1125", "quote": "This is part of the characteristically Maghribi T-shape, which is created by the junction of the central nave (wider than all the others) with the transverse aisle abutting the qibla wall.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "mausoleum-of-oljeitu-sultaniya",
+      "title_zh": "完者都陵墓（苏丹尼耶）",
+      "name_en": "Mausoleum of Oljeitu, Sultaniya",
+      "type": "building",
+      "sub_type": "religious",
+      "aliases": ["Mausoleum of Oljeitu", "Sultaniya", "苏丹尼耶陵墓"],
+      "location": "伊朗苏丹尼耶",
+      "description_zh": "伊儿汗国君主完者都（Oljeitu）在新建都城苏丹尼耶建造的陵墓，是伊儿汗时期最具纪念性的建筑之一。巨大的尖顶穹顶似直接从下方八边形厅升起，中间以壮观的拱顶回廊过渡，结构处于当时建筑技术前沿。其形制被认为与佛罗伦萨布鲁内莱斯基穹顶有相似之处，并延续了圆顶岩石清真寺的集中式传统。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "完者都陵墓"},
+        {"field": "类型", "value": "皇家陵墓"},
+        {"field": "地点", "value": "伊朗苏丹尼耶"},
+        {"field": "委托人", "value": "伊儿汗完者都（Oljeitu）"},
+        {"field": "结构", "value": "八边形厅上直接升起巨大尖顶穹顶，间以拱顶回廊"},
+        {"field": "评价", "value": "当时建筑技术前沿；与布鲁内莱斯基穹顶相似"}
+      ],
+      "context": "第八章论伊儿汗与帖木儿时期，以完者都陵墓说明伊儿汗建筑的纪念性尺度与技术雄心。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中称其为亚洲最优秀建筑之一，并详述其结构创新与集中式传统。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "委托人", "span": "L1211", "quote": "His brother and successor, Oljeitu, was an equally lavish patron of architecture", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "结构", "span": "L1211", "quote": "Structurally it was at the forefront of building technology, with its vast pointed dome rising, it seems, directly from the octagonal chamber below but with the intermediary of a spectacular vaulted gallery.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "评价", "span": "L1211", "quote": "Recent research has highlighted its similarity to Brunelleschi's Duomo in Florence.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "suleymaniye-mosque",
+      "title_zh": "苏莱曼尼耶清真寺",
+      "name_en": "Süleymaniye Mosque",
+      "type": "building",
+      "sub_type": "religious",
+      "aliases": ["Suleymaniye", "Süleymaniye", "Suleymaniye Mosque", "苏莱曼清真寺"],
+      "location": "土耳其伊斯坦布尔",
+      "description_zh": "伊斯坦布尔的奥斯曼帝国皇家清真寺建筑群，由首席建筑师锡南设计，属苏莱曼一世时期。清真寺以中央穹顶与独立承重墩柱形成通透明晰的空间，与圣索菲亚大教堂的幽暗神秘形成对比。作为库利耶，它附设收容所、医学院、小学、厨房、旅舍、蓄水池、浴室、两座陵墓和四所伊斯兰学校。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑名", "value": "苏莱曼尼耶清真寺"},
+        {"field": "类型", "value": "皇家清真寺与库利耶"},
+        {"field": "地点", "value": "土耳其伊斯坦布尔"},
+        {"field": "建筑师", "value": "锡南（Sinan）"},
+        {"field": "委托人", "value": "苏莱曼一世"},
+        {"field": "结构", "value": "中央穹顶由独立墩柱承托；空间划分清晰"},
+        {"field": "附属", "value": "收容所、医学院、小学、厨房、旅舍、蓄水池、浴室、两座陵墓、四所伊斯兰学校"}
+      ],
+      "context": "第十章论奥斯曼建筑，以苏莱曼尼耶为例说明锡南式中央穹顶清真寺与库利耶的规模。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "奥斯曼古典建筑的核心代表作，书中多次以其说明锡南的空间与库利耶制度。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "空间", "span": "L1584", "quote": "such mosques as the Şehzade, the Suleymaniye and the Bayezid Cami are flooded with light and glory in their great freestanding piers which carry the central dome; the spatial divisions are muscular and clear-cut.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "库利耶", "span": "L1596", "quote": "Some of these complexes are on a scale without parallel in Islamic architecture, like the Bayezid II complex at Edirne or the Suleymaniye, where the mosque is merely the centrepiece of a congeries of buildings which include an asylum, medical college, boys' school, kitchen, hostel, cistern, hammam, two mausolea and four madrasas.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "接受史", "span": "L1576", "quote": "it is even recorded that a detailed model of the Suleymaniye was on a show in a public procession held in 1582", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/istanbul", "note": "位于伊斯坦布尔。"}
+      ]
+    },
+    {
+      "slug": "baptistere-de-st-louis",
+      "title_zh": "圣路易洗礼盆",
+      "name_en": "Baptistère de St Louis",
+      "type": "work",
+      "sub_type": "metalwork",
+      "aliases": ["Baptistère de St Louis", "Baptistere de Saint Louis", "圣路易洗礼盆"],
+      "location": "巴黎卢浮宫",
+      "description_zh": "一件以黄铜嵌银和金的伊斯兰金属盆，因长期用于法国王室婴儿洗礼而得名。它被归于工匠 Muhammad b. al-Zain 名下的三件杰作之一，器身以流畅而精密的图像构图展示狩猎、宴饮与宫廷场景。其嵌错技法把金属工艺推向极致，被视为伊斯兰金属工艺的巅峰之作。",
+      "description_en": "",
+      "body": [
+        {"field": "作品名", "value": "圣路易洗礼盆"},
+        {"field": "创作者", "value": "Muhammad b. al-Zain（署名六次）"},
+        {"field": "媒介", "value": "黄铜嵌银与金"},
+        {"field": "技法", "value": "金属嵌错"},
+        {"field": "题材", "value": "狩猎、战斗、宴饮与宫廷场景"},
+        {"field": "评价", "value": "伊斯兰金属工艺的巅峰之作之一"}
+      ],
+      "context": "第六章论马穆鲁克金属工艺，以圣路易洗礼盆为 Muhammad b. al-Zain 风格与嵌错技术的最高代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中称其为伊斯兰金属工艺最高杰作之一，并详述其署名、技法与图像。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "归属", "span": "L958", "quote": "Such pieces as the incense-burner of Muhammad b. Qala'un, the pen-box of Mahmud b. Sunqur, the mirror made for Amir Altunbugha, and above all the three works signed by or attributed to the craftsman Muhammad b. al-Zain – notably the Baptistère de St Louis – invite comparison with the very best of Islamic metalwork.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "技法", "span": "L958", "quote": "In the works of Muhammad b. al-Zain, the technique of inlay is pushed further than ever before and placed at the service of a wonderfully fluid and ingenious pictorial composition.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "图像", "span": "L958", "quote": "Preternaturally elongated salukis, leopards and other animals prowl along narrow borders.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/gold-and-silver-inlay", "note": "黄铜器身嵌银与金。"}
+      ]
+    },
+    {
+      "slug": "ardabil-carpet",
+      "title_zh": "阿尔达比勒地毯",
+      "name_en": "Ardabil Carpet",
+      "type": "work",
+      "sub_type": "textile",
+      "aliases": ["Ardabil Carpet", "Ardabil carpets", "阿尔达比勒地毯"],
+      "location": "伦敦",
+      "description_zh": "1539—40年为阿尔达比勒圣陵制作的一对地毯之一，由沙阿塔赫马斯普下令制作。较大者约11×5.40米，含约三千三百万个结，是萨法维宫廷地毯的代表。伦敦藏件有 Maqsud Kashani 签名，自称“宫廷仆人”，纹样以深靛蓝地为底、中央大奖章与悬挂清真寺灯为特征。",
+      "description_en": "",
+      "body": [
+        {"field": "作品名", "value": "阿尔达比勒地毯"},
+        {"field": "创作时间", "value": "1539—40年"},
+        {"field": "委托人", "value": "沙阿塔赫马斯普（Shah Tahmasp）"},
+        {"field": "尺寸", "value": "约11×5.40米"},
+        {"field": "工艺", "value": "约三千三百万个结"},
+        {"field": "签名", "value": "Maqsud Kashani，自称“宫廷仆人”"},
+        {"field": "现藏地", "value": "伦敦藏件"}
+      ],
+      "context": "第九章论萨法维地毯，以阿尔达比勒地毯为宫廷地毯工业与设计体系的顶峰。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "萨法维地毯的旗舰作品，书中给出尺寸、结数、委托人与签名等实质信息。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "制作", "span": "L1508", "quote": "Gigantic carpets were produced; in 1539–40, the Ardabil shrine was graced, at the behest of Shah Tahmasp, with a pair of carpets, the larger and better preserved one comprising some thirty-three million knots and measuring c. 11 × 5.40 m (36 × 18 ft).", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "设计", "span": "L1514", "quote": "The Ardabil carpets are the most distinguished examples of this variety, and display the extra refinement of a mosque lamp hanging from the inner circle of smaller satellite medallions – all silhouetted against a ground of deep indigo which makes the carpet like a window on to the Milky Way.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "签名", "span": "L1518", "quote": "the London Ardabil carpet is signed by one Maqsud Kashani, who styles himself 'servant of the court', and bears the date 1539–40.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "pisa-griffin",
+      "title_zh": "比萨狮鹫",
+      "name_en": "Pisa Griffin",
+      "type": "work",
+      "sub_type": "metalwork",
+      "aliases": ["Pisa Griffin", "比萨格里芬", "比萨狮鹫像"],
+      "location": "意大利比萨",
+      "description_zh": "一件大型伊斯兰青铜狮鹫，长期陈列于比萨主教座堂立面，约在11世纪之交作为战利品流入比萨。高1.07米，是伊斯兰金属工艺中最大的动物雕塑，代表高超铸造技术。其混合形体与反自然主义图案显示伊斯兰艺术家对具象雕塑的保留态度，背部纹样与铭文风格指向西班牙来源。",
+      "description_en": "",
+      "body": [
+        {"field": "作品名", "value": "比萨狮鹫"},
+        {"field": "媒介", "value": "青铜"},
+        {"field": "尺寸", "value": "高1.07米"},
+        {"field": "来源", "value": "可能为西班牙制品"},
+        {"field": "现状", "value": "比萨主教座堂"},
+        {"field": "评价", "value": "伊斯兰金属工艺中最大的动物雕塑"}
+      ],
+      "context": "第七章论穆斯林西方金属工艺，以比萨狮鹫说明伊斯兰动物雕塑的尺度、技术与其在西方的接受。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中给出尺寸、来源、流传与风格判断，是伊斯兰金属动物雕塑的关键实例。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "流传", "span": "L1093", "quote": "The bronze griffin in Pisa, triumphantly displayed for centuries on the façade of the town's cathedral, was probably captured as booty in one of several campaigns against the Muslims around the turn of the eleventh century.", "scope": "source_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "尺寸与地位", "span": "L1093", "quote": "At 1.07 m (3.5 ft) in height, it is the largest piece of animal sculpture in Islamic metalwork, and represents a formidable technical achievement.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "风格", "span": "L1093", "quote": "Yet its hybrid form and overall patterning, both markedly anti-naturalistic, betray the residual unease which Muslim artists felt for representational sculpture.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "blue-quran",
+      "title_zh": "蓝色古兰经",
+      "name_en": "Blue Qur'an",
+      "type": "archive",
+      "sub_type": "manuscript",
+      "aliases": ["Blue Qur'an", "蓝色古兰经抄本"],
+      "location": "",
+      "description_zh": "一部以靛蓝染羊皮纸为底、金色库法体书写的《古兰经》抄本，约1020年可能制作于凯鲁万，科尔多瓦亦被提出。它是已知唯一此类《古兰经》，书体伸缩由近乎音乐性的感觉控制。原书已散佚，今存零叶。",
+      "description_en": "",
+      "body": [
+        {"field": "文献名", "value": "蓝色古兰经"},
+        {"field": "类型", "value": "《古兰经》抄本"},
+        {"field": "年代", "value": "约1020年"},
+        {"field": "地点", "value": "可能为凯鲁万，科尔多瓦亦被提出"},
+        {"field": "文献形态", "value": "靛蓝染羊皮纸，金色库法体"},
+        {"field": "现状", "value": "已散佚，仅存零叶"}
+      ],
+      "context": "第三章论法蒂玛艺术，以蓝色古兰经为法蒂玛时期书籍艺术与书法美学的代表。",
+      "controversy": "制作地点在凯鲁万与科尔多瓦之间尚有争议。",
+      "admission": {"role": "subject", "reason": "书中称其为已知唯一此类《古兰经》，并讨论其材料、书体与美学。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "形制", "span": "L426", "quote": "From much the same time dates the celebrated though now dismembered 'Blue Qur'an', probably made c. 1020 in Qairawan – though Cordoba has also been suggested – whose gold Kufic script unfolds against a background of indigo-dyed vellum.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "唯一性", "span": "L426", "quote": "It is the only such Qur'an known.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "书法", "span": "L426", "quote": "An almost musical sensibility controls the expansions and contractions of the letters, an aesthetic device here carried to its highest point.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tiraz",
+      "title_zh": "提拉兹",
+      "name_en": "Tiraz",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["tiraz", "ṭirāz", "提拉兹织物"],
+      "location": "",
+      "description_zh": "伊斯兰世界宫廷或政府工场制作的带铭文纺织品，也指这类工场本身。织物上织入哈里发或官员的赞颂、祝福铭文，使穿着者成为君主的“行走广告”，被视为伊斯兰式的制服或赐服。提拉兹也是重要的流动财富与外交礼物。",
+      "description_en": "",
+      "body": [
+        {"field": "术语名", "value": "提拉兹（tiraz）"},
+        {"field": "定义", "value": "宫廷或政府工场制作的带铭文纺织品；亦指此类工场"},
+        {"field": "功能", "value": "织入统治者名字与祝福铭文，作为制服、赐服与身份标识"},
+        {"field": "经济角色", "value": "可携带、可变现的流动财富"},
+        {"field": "相关术语", "value": "纺织品、赐服、铭文"}
+      ],
+      "context": "第二章论阿拔斯王朝纺织品，以提拉兹说明文字、权力与纺织生产的关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中给出提拉兹的双重定义、生产组织与政治功能，是伊斯兰物质文化核心术语。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "定义", "span": "L349", "quote": "Palace and other government-run workshops known as tiraz produced textiles (also called tiraz) bearing laudatory or benedictory inscriptions with the name of the ruling caliph, making the courtiers who wore them walking advertisements for their monarch – an Islamic form of livery.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建筑与空间用途", "span": "L347", "quote": "they were used not only as wall decoration which could be regularly changed and so transform the spaces thus hung, but also to partition rooms, to curtain off private spaces, and to bedeck key areas like entrances.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "法蒂玛时期", "span": "L544", "quote": "Most of the surviving pieces are tiraz products whose sole ornament is their epigraphy.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "muqarnas",
+      "title_zh": "穆卡纳斯",
+      "name_en": "Muqarnas",
+      "type": "term",
+      "sub_type": "technique_term",
+      "aliases": ["muqarnas", "mugarnas", "muqarnas vault", "钟乳石拱顶"],
+      "location": "",
+      "description_zh": "伊斯兰建筑中由众多小拱或单元组成的蜂窝状或钟乳石状拱顶。它用于穹顶、门廊、壁龛、米哈拉布和宣礼塔檐口等，既分解曲面又连接不同空间。其单元可预制、重复，适合覆盖从结构到装饰的多种表面。",
+      "description_en": "",
+      "body": [
+        {"field": "术语名", "value": "穆卡纳斯（muqarnas）"},
+        {"field": "定义", "value": "由单个小单元或小拱组成的蜂窝状/钟乳石状拱顶"},
+        {"field": "适用范围", "value": "穹顶、门廊、壁龛、米哈拉布、宣礼塔檐口等"},
+        {"field": "构造特征", "value": "单元化、可重复、便于覆盖曲面与过渡区"},
+        {"field": "相关术语", "value": "钟乳石拱顶、灰泥、砖"}
+      ],
+      "context": "第三章与第六章多次以穆卡纳斯说明法蒂玛与马穆鲁克建筑的空间与表面处理。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "伊斯兰建筑核心术语，书中 glossary 给出定义并在多处分析其功能。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "定义", "span": "L1952", "quote": "honeycomb or stalactite vaulting made up of individual cells or small arches", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "空间效果", "span": "L435", "quote": "The honeycomb vaulting of the ceiling's muqarnas form ensures a constant variation in the size, shape and angle of the painted surface.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "应用范围", "span": "L923", "quote": "This finds expression, for example, in multiple mouldings with intricate and profuse detailing, but most of all in the enthusiastic application of honeycomb muqarnas vaulting to surfaces suitable and not so suitable: portal domes, niche hoods, squinches, mihrabs, and tier upon tier of cornices on minarets.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "building/alhambra", "note": "双姊妹厅穹顶为五千余单元的穆卡纳斯构图。"}
+      ]
+    },
+    {
+      "slug": "arabesque",
+      "title_zh": "阿拉伯式花纹",
+      "name_en": "Arabesque",
+      "type": "term",
+      "sub_type": "technique_term",
+      "aliases": ["arabesque", "阿拉伯纹样", "缠枝纹"],
+      "location": "",
+      "description_zh": "由古典叶饰抽象化而来的几何化植物纹样，是伊斯兰装饰的核心语汇之一。其连续、可无限延展的构图适合墙面、器物与书籍表面。科尔多瓦大清真寺壁龛区的交错多叶拱与阿拉伯式花纹，展示了其在建筑装饰中的成熟运用。",
+      "description_en": "",
+      "body": [
+        {"field": "术语名", "value": "阿拉伯式花纹（arabesque）"},
+        {"field": "定义", "value": "几何化的植物装饰纹样"},
+        {"field": "来源", "value": "古典叶饰的抽象化"},
+        {"field": "特征", "value": "连续、可无限延展、适合覆盖表面"},
+        {"field": "相关术语", "value": "植物纹、几何纹、灰泥雕饰"}
+      ],
+      "context": "第二章论阿拔斯艺术时指出阿拉伯式花纹在古典叶饰抽象化中最终成形，第七章又以其描述科尔多瓦装饰。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中 glossary 有定义，并在阿拔斯与科尔多瓦两处给出实质分析。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "定义", "span": "L1854", "quote": "arabesque geometrictized vegetal ornament", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "起源", "span": "L396", "quote": "Classical ornament of foliate inspiration became ever more abstract and this abstraction – which led, among other motifs, to the arabesque in its final form – became the basis of much later Islamic art.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建筑实例", "span": "L1052", "quote": "A royal enclosure defined by a network of interlacing multifoil arches with arabesque decoration creates a blooming petrified garden in which honorific and paradisal undertones mingle – and from which the congregation at large was excluded.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "building/great-mosque-of-cordoba", "note": "壁龛王室围合的交错多叶拱与阿拉伯式花纹。"}
+      ]
+    },
+    {
+      "slug": "pishtaq",
+      "title_zh": "皮什塔克",
+      "name_en": "Pishtaq",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["pishtaq", "pishṭāq", "纪念性门廊"],
+      "location": "",
+      "description_zh": "框住伊万的高大拱门，因而也指纪念性门廊。它从简单的凸出门廊发展为遮蔽建筑主体的大屏风式立面，常见于塞尔柱与后续伊朗建筑。其典型实例见于 Tus 与 Sarakhs 的陵墓。",
+      "description_en": "",
+      "body": [
+        {"field": "术语名", "value": "皮什塔克（pishtaq）"},
+        {"field": "定义", "value": "框住伊万的高大拱门，即纪念性门廊"},
+        {"field": "发展", "value": "从简单凸出门廊发展为遮蔽建筑主体的大屏风式立面"},
+        {"field": "实例", "value": "Tus 与 Sarakhs 的陵墓"},
+        {"field": "相关术语", "value": "伊万、门廊、立面"}
+      ],
+      "context": "第四章论塞尔柱建筑，以皮什塔克说明伊朗纪念性门廊的形成。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中 glossary 有定义，并在塞尔柱陵墓部分分析其形式演变。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "定义", "span": "L1964", "quote": "lofty arch framing an iwan, hence, monumental portal", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "早期实例", "span": "L637", "quote": "Similarly, such standard features of Saljuq architecture as the trilobed squinch and the pishtaq or monumental portal are already to be encountered in the tenth century, for example in the mausoleum of Arab-ata at Tim.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "形式演变", "span": "L684", "quote": "In mausolea, the pishtaq was developed from a simple salient porch to a great screen which conferred a grandiose façade on the building behind it, as at Tus and Sarakhs.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "blazon",
+      "title_zh": "徽章（马穆鲁克）",
+      "name_en": "Blazon",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["blazon", "rank", "马穆鲁克徽章"],
+      "location": "",
+      "description_zh": "马穆鲁克时期用于标识官职与身份的圆形徽章，通常中央有横带。它像标志一样反复出现在建筑、金属器、玻璃与纺织品上，并常与铭文结合形成“铭文徽章”。其阿拉伯语称 rank，意为“颜色”，被视为马穆鲁克艺术最典型的特征之一。",
+      "description_en": "",
+      "body": [
+        {"field": "术语名", "value": "徽章（blazon / rank）"},
+        {"field": "定义", "value": "圆形或盾形徽章，标识官职与身份"},
+        {"field": "形制", "value": "圆形奖章，中央常有粗横带"},
+        {"field": "功能", "value": "官职标识、所有权标记与装饰"},
+        {"field": "语源", "value": "阿拉伯语 rank，意为“颜色”"},
+        {"field": "评价", "value": "马穆鲁克艺术最典型的特征之一"}
+      ],
+      "context": "第六章论马穆鲁克艺术，以徽章说明其等级社会与视觉标识系统。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中称其为马穆鲁克艺术最典型的特征，并详述其形制、官职含义与传播。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "功能", "span": "L944", "quote": "Like the distinctively-styled official Mamluk epigraphy, the blazon functioned as a logo of possession and identification, and was almost as pervasive.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "评价", "span": "L944", "quote": "Thus was developed the epigraphic blazon, perhaps the single most defining characteristic of Mamluk art.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "官职含义", "span": "L948", "quote": "A high-stemmed cup indicated the butler, a napkin the jamdar or master of the wardrobe, paired polo sticks the polo-master, a bow the bunduqdar or bowman, a sword the silahdar or sword-bearer, a fesse (a plain three-fielded shield) the courier, a crescent or horseshoe the stable-master, a ewer the quartermaster, a round table the royal taster and a pen-box the secretary.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "性质", "span": "L950", "quote": "What is new in these devices is that blazons were used as emblems and identification tags of official rank – the office rather than the man.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "lustre",
+      "title_zh": "虹彩釉",
+      "name_en": "Lustre",
+      "type": "procedure",
+      "sub_type": "finishing_process",
+      "aliases": ["lustre", "luster", "虹彩釉", "金属光泽釉"],
+      "location": "",
+      "description_zh": "一种在已施釉器物表面制造金属光泽的陶瓷与玻璃装饰工艺。将硫、金属氧化物、赭石与醋调成浆料绘于釉面，再在还原焰中低温烧成，使金属氧化物形成虹彩光泽。工艺难度高，器物在二次烧成中易过烧、欠烧或开裂。",
+      "description_en": "",
+      "body": [
+        {"field": "工序名", "value": "虹彩釉（lustre）"},
+        {"field": "类型", "value": "陶瓷/玻璃表面装饰工艺"},
+        {"field": "输入", "value": "硫、金属氧化物、赭石、醋"},
+        {"field": "步骤", "value": "调浆绘于已施釉器物，再于还原焰中低温烧成"},
+        {"field": "产物", "value": "表面金属虹彩光泽"},
+        {"field": "难点", "value": "二次烧成易过烧、欠烧或开裂"}
+      ],
+      "context": "第二章论阿拔斯陶瓷，以虹彩釉为当时最重要的技术突破并详述其化学与烧成过程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中以整段说明其配方、烧成与难度，是伊斯兰陶瓷史的关键工序。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "步骤", "span": "L369", "quote": "In such pottery, sulphur and metallic oxides are combined with ochre and vinegar and the mixture is painted on to an already glazed vessel.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "烧成", "span": "L369", "quote": "It is then lightly fired in a reducing kiln in which the metal oxides diminish to an iridescent metallic sheen on the surface, reminiscent of the splendour of precious metals.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "难度", "span": "L369", "quote": "The lustre process was difficult: the vessels were liable to overfire, underfire, or crack during the second firing.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "corvee",
+      "title_zh": "徭役制度",
+      "name_en": "Corvée",
+      "type": "procedure",
+      "sub_type": "logistics_process",
+      "aliases": ["corvée", "corvee", "leiturgia", "徭役"],
+      "location": "",
+      "description_zh": "伊斯兰国家为大型建筑征调劳力的制度，源自罗马与拜占庭的 liturgia。地方总督按定额输送工匠与材料并负担其生活费用，阿弗洛狄托纸草记录了8世纪初为大马士革清真寺征役的情形。该制度使各省工匠在同一工地交流技艺，成为技术传播的重要渠道。",
+      "description_en": "",
+      "body": [
+        {"field": "工序名", "value": "徭役制度（corvée）"},
+        {"field": "类型", "value": "大型建筑劳力组织"},
+        {"field": "来源", "value": "罗马与拜占庭的 liturgia"},
+        {"field": "执行角色", "value": "地方总督按定额征调工匠并负担生活费用"},
+        {"field": "产物", "value": "大规模建筑；跨地区技术交流"},
+        {"field": "文献证据", "value": "阿弗洛狄托纸草"}
+      ],
+      "context": "第一章论伍麦叶建筑的组织方式，以徭役制度解释跨省工匠与材料的流动。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中以纸草与文学证据详述其运作，并将其视为伊斯兰建筑技术传播的关键机制。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "制度来源", "span": "L124", "quote": "The chance survival of a cache of papyri from Aphrodito in Upper Egypt documents the workings of an Islamic corvée system – essentially the leiturgia practised by Rome and Byzantium – in the early eighth century.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "执行方式", "span": "L124", "quote": "The local governor, one Qurra b. Sharik, was responsible for sending a specified number of men to work on the Damascus mosque, and he had to provide money to cover their living expenses too.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "技术传播", "span": "L318", "quote": "This system had a significant by-product: native craftsmen learnt the traditions of their imported fellow-workmen.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "samarra",
+      "title_zh": "萨迈拉",
+      "name_en": "Samarra",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["Samarra", "Samarra'", "萨迈拉"],
+      "location": "今伊拉克",
+      "description_zh": "底格里斯河畔的阿拔斯王朝都城，836年哈里发因土耳其奴隶军队引发动荡而迁都于此。在这里伊斯兰艺术走向成熟，并由此传播到几乎整个穆斯林世界。其宫殿与民居大量使用彩绘灰泥，形成三种风格；廉价的土坯被灰泥与奢华贴面迅速遮蔽。",
+      "description_en": "",
+      "body": [
+        {"field": "地名", "value": "萨迈拉（Samarra）"},
+        {"field": "类型", "value": "城市"},
+        {"field": "方位", "value": "底格里斯河畔，今伊拉克"},
+        {"field": "行政语境", "value": "836年成为阿拔斯王朝新都"},
+        {"field": "相关", "value": "萨迈拉灰泥风格、宫殿城市"}
+      ],
+      "context": "第二章论阿拔斯艺术，以萨迈拉为伊斯兰艺术成熟与向外传播的中心。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中称伊斯兰艺术在此成熟，并详述其迁都背景、宫殿与三种灰泥风格。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "迁都", "span": "L290", "quote": "in 836 they moved their capital northwards to Samarra, a move which led to their eventual domination by these Praetorian guards.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "艺术史地位", "span": "L308", "quote": "It was at Samarra that Islamic art came of age, and from that centre it spread virtually throughout the entire Muslim world, also influencing local Jewish and Christian art.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "灰泥风格", "span": "L308", "quote": "Three major styles have been isolated: their chronological order is disputed, but their roots in the transformation of classical naturalism and in the two-dimensionality of early Byzantine art is plain.", "scope": "source_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建筑材料", "span": "L303", "quote": "Inferior building materials – principally mud-brick – are disguised by lavish revetments, and less important wall surface were covered at top speed with stucco.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "isfahan",
+      "title_zh": "伊斯法罕",
+      "name_en": "Isfahan",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["Isfahan", "Esfahan", "伊斯法罕"],
+      "location": "今伊朗",
+      "description_zh": "伊朗中部城市，11世纪起成为塞尔柱王朝的重要都城之一，取代了大马士革与巴格达的部分地位。1598年后沙阿阿巴斯一世大规模扩建，形成迈丹广场、四园大道与皇家区、大巴扎组成的全新城市核心。其迈丹约512×159米，可能是世界最大广场。",
+      "description_en": "",
+      "body": [
+        {"field": "地名", "value": "伊斯法罕（Isfahan）"},
+        {"field": "类型", "value": "城市"},
+        {"field": "方位", "value": "今伊朗中部"},
+        {"field": "行政语境", "value": "塞尔柱重要都城；萨法维王朝首都"},
+        {"field": "城市要素", "value": "迈丹广场、四园大道、皇家区、大巴扎"},
+        {"field": "现代地名", "value": "伊朗伊斯法罕"}
+      ],
+      "context": "第四章与第九章分别以伊斯法罕为塞尔柱都城与萨法维都城规划的顶点。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中既将其列为塞尔柱主要都城，又详述阿巴斯一世的城市扩建。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "塞尔柱都城", "span": "L562", "quote": "The traditional centres of Islamic power in the Middle East – Damascus and Baghdad – had now to some extent been supplanted by such Saljuq capitals as Merv, Nishapur, Rayy and Isfahan – every one of them in the Iranian world.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "城市规划", "span": "L1424", "quote": "Pride of place goes to the expansion of Isfahan masterminded by Shah 'Abbas I from 1598 onwards; it is one of the most ambitious and novel schemes of town planning in Islamic history.", "scope": "interpretive_claim"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "城市要素", "span": "L1424", "quote": "This resulted in the famous maidan, which, with its measurements of $512 \\times 159$ m ( $1680 \\times 523$ ft), is perhaps the largest piazza in the world; the Chahar Bagh esplanade and royal quarter linking the maidan with the river (the Zayandarud); and the huge covered bazaar.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "fatimid-caliphate",
+      "title_zh": "法蒂玛哈里发国",
+      "name_en": "Fatimid Caliphate",
+      "type": "political_entity",
+      "sub_type": "empire",
+      "aliases": ["Fatimid Caliphate", "Fatimids", "法蒂玛王朝"],
+      "location": "",
+      "description_zh": "以伊斯玛仪派什叶主义为基础的北非—埃及哈里发政权，10世纪初由乌拜杜拉建立，921年建马赫迪耶，969年征服弗斯塔特并建开罗。它以传教士（da'is）网络在正统伊斯兰世界秘密传教，力图取代巴格达阿拔斯王朝。其艺术在地理与时间上连接东西伊斯兰世界。",
+      "description_en": "",
+      "body": [
+        {"field": "政体类型", "value": "伊斯玛仪派什叶哈里发帝国"},
+        {"field": "存续时间", "value": "10世纪初至1171年"},
+        {"field": "首都", "value": "马赫迪耶；后迁开罗（al-Qahira）"},
+        {"field": "统治结构", "value": "哈里发—伊斯玛仪派传教士（da'is）网络"},
+        {"field": "疆域", "value": "北非、埃及、叙利亚与阿拉伯半岛部分地区"},
+        {"field": "宗教政策", "value": "以伊斯玛仪派什叶主义对抗阿拔斯王朝"}
+      ],
+      "context": "第三章专论法蒂玛王朝，以政治—宗教扩张解释其艺术的地理与时间桥梁作用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中以整章讨论法蒂玛艺术，其政权性质是理解该章的前提。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建城", "span": "L402", "quote": "In 921 he set the seal on his conquests by founding a city on the Tunisian coast which he named al-Mahdiya after himself.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "开罗建都", "span": "L402", "quote": "Eventually they conquered its capital, Fustat, and founded their own capital – al-Qahira, 'the victorious' – nearby, in 969.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "传教网络", "span": "L404", "quote": "Hence their creation of a corps of missionaries (da'is) who were sent throughout the orthodox Islamic world to preach their doctrines in secret.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "mamluk-sultanate",
+      "title_zh": "马穆鲁克苏丹国",
+      "name_en": "Mamluk Sultanate",
+      "type": "political_entity",
+      "sub_type": "kingdom",
+      "aliases": ["Mamluk Sultanate", "Mamluks", "马穆鲁克王朝"],
+      "location": "",
+      "description_zh": "1250年由阿尤布王朝的军事奴隶精英在埃及和黎凡特建立的苏丹政权。马穆鲁克在1260年艾因贾鲁特击败蒙古军队，并最终将十字军与奇里乞亚亚美尼亚人逐出黎凡特。其统治延续至1517年被奥斯曼征服，开罗成为中世纪伊斯兰世界最重要的都会。",
+      "description_en": "",
+      "body": [
+        {"field": "政体类型", "value": "军事奴隶精英苏丹国"},
+        {"field": "存续时间", "value": "1250—1517年"},
+        {"field": "首都", "value": "开罗"},
+        {"field": "统治结构", "value": "军事奴隶（mamluk）精英与苏丹"},
+        {"field": "军事成就", "value": "1260年艾因贾鲁特击败蒙古；驱逐十字军"},
+        {"field": "继承关系", "value": "1517年被奥斯曼帝国征服"}
+      ],
+      "context": "第六章专论马穆鲁克王朝，以军事奴隶制度与开罗的都会地位解释其艺术生产。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中以整章讨论马穆鲁克艺术，其政权与军事制度是理解该章的基础。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建立", "span": "L880", "quote": "In a narrow political sense the Mamluk dynasty began in 1250 as a direct continuation of Ayyubid rule in Egypt and the Levant, with the significant difference that power now passed into the hands of the slave soldiers employed by the Ayyubid sultans", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "军事成就", "span": "L890", "quote": "they maintained a steady and successful defence for more than half a century against repeated Mongol incursions in Syria and the Hijaz.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "终结", "span": "L890", "quote": "At the same time they flushed out the Crusaders and the Armenians of Cilicia from their remaining strongholds and thereby established a grip on the Levant which was not to be broken until the Ottoman conquest in 1517.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "predecessor_of", "target": "political_entity/ottoman-empire", "note": "1517年奥斯曼征服马穆鲁克，结束其在黎凡特的统治。"}
+      ]
+    },
+    {
+      "slug": "safavid-empire",
+      "title_zh": "萨法维帝国",
+      "name_en": "Safavid Empire",
+      "type": "political_entity",
+      "sub_type": "empire",
+      "aliases": ["Safavid Empire", "Safavids", "萨法维王朝"],
+      "location": "",
+      "description_zh": "1501年由萨菲教团在伊朗建立的什叶派帝国，名称来自阿尔达比勒苏菲教团长老萨菲丁。它将十二伊玛目派定为国教，借助土库曼 qizilbash 军事贵族与波斯官僚统治，并塑造了伊朗的民族认同。阿巴斯一世时期建立常备军与中央集权，定都伊斯法罕并大规模营建。",
+      "description_en": "",
+      "body": [
+        {"field": "政体类型", "value": "什叶派帝国"},
+        {"field": "存续时间", "value": "1501年起"},
+        {"field": "首都", "value": "大不里士；后迁加兹温、伊斯法罕"},
+        {"field": "统治结构", "value": "沙阿、土库曼 qizilbash 军事贵族、波斯官僚与 ghulams"},
+        {"field": "国教", "value": "十二伊玛目派什叶主义"},
+        {"field": "代表君主", "value": "伊斯玛仪一世、塔赫马斯普、阿巴斯一世"}
+      ],
+      "context": "第九章专论萨法维王朝，以萨菲教团—土库曼军事贵族—波斯官僚的结合解释其艺术赞助。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中以整章讨论萨法维艺术，其政权性质与宗教政策是理解该章的前提。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "起源", "span": "L1406", "quote": "The dynasty that made Iran Shi'ite venerated as its ancestor and took its name from a saintly but not Shi'ite shaikh, Safi al-Din (d. 1334), the head of a sectarian Sufi order based at Ardabil in north-western Iran.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建国", "span": "L1406", "quote": "creating a successful political system which from 1501 was quickly imposed by fiat and terror on the country as a whole.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "宗教政策", "span": "L1408", "quote": "By making Shi'ism the official religion the Safavids forged an ideology that not only strengthened the state but also helped to create a new sense of national identity, and so enabled Iran to escape being absorbed into the empires of the neighbouring superpowers – although its borders were frequently contested and the shah had to fight a war on two fronts.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "successor_of", "target": "political_entity/timurid-empire", "note": "帖木儿帝国瓦解后，萨法维于1501年在伊朗建立政权。"}
+      ]
+    },
+    {
+      "slug": "timurid-empire",
+      "title_zh": "帖木儿帝国",
+      "name_en": "Timurid Empire",
+      "type": "political_entity",
+      "sub_type": "empire",
+      "aliases": ["Timurid Empire", "Timurids", "帖木儿王朝"],
+      "location": "",
+      "description_zh": "14世纪末由帖木儿建立的图尔科—蒙古帝国，以撒马尔罕和赫拉特为文化中心。帖木儿将各地工匠迁往撒马尔罕，建造宫殿、陵墓与清真寺；其子孙转而赞助波斯文学与细密画。帝国在15世纪逐渐瓦解，巴布尔于1526年在印度建立莫卧儿王朝。",
+      "description_en": "",
+      "body": [
+        {"field": "政体类型", "value": "图尔科—蒙古帝国"},
+        {"field": "存续时间", "value": "14世纪末至16世纪初"},
+        {"field": "首都", "value": "撒马尔罕；赫拉特"},
+        {"field": "统治结构", "value": "帖木儿家族与图尔科—蒙古部落联盟"},
+        {"field": "文化政策", "value": "迁移工匠、赞助波斯文学与细密画"},
+        {"field": "继承关系", "value": "15世纪瓦解；巴布尔1526年建莫卧儿王朝"}
+      ],
+      "context": "第八章论伊儿汗与帖木儿时期，以帖木儿的征服与工匠迁移解释撒马尔罕、赫拉特的艺术繁荣。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书中以整节讨论帖木儿与帖木儿艺术，其政权与赞助模式是理解该时期的前提。"},
+      "claims": [
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "建立者", "span": "L1326", "quote": "was an illiterate tribal chieftain who gradually built up a confederation of Turco-Mongol tribes from Central Asia and beyond, launching them on a series of victorious campaigns that lasted until his death in 1405.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "工匠迁移", "span": "L1326", "quote": "Craftsmen were spared from these massacres and transported to his capital Samarqand, which they beautified with spectacular buildings, including now vanished palaces with wall paintings depicting Timur's victories.", "scope": "basic_fact"},
+        {"source_id": "hillenbrand-islamic-art-and-architecture-1999", "field": "文化赞助", "span": "L1328", "quote": "Shahrukh and his son Baisunqur, ruling at Herat, devoted themselves to literature and painting respectively", "scope": "basic_fact"}
+      ],
+      "relations": []
+    }
+  ]
+}

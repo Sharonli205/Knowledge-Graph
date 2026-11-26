@@ -52,6 +52,8 @@
 
 - [坂田俊雄（Kataoka Toshiro）](../../units/person/kataoka-toshiro.md) — 证据（赤玉波特酒海报）
 
+- [公共领域（public sphere）](../../units/concept/public-sphere.md) — 证据（公共领域/广告）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

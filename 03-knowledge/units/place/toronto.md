@@ -51,3 +51,6 @@ location: "加拿大"
 
 **与political_entity**
 - `located_at`（出）：[加拿大](../political_entity/canada.md)。多伦多属加拿大
+
+**与event**
+- `occurred_at`（入）：[《深入非洲之心》展](../event/into-the-heart-of-africa.md)。在皇家安大略博物馆举行

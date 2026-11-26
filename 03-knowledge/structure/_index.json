@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 24,
+      "count": 26,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -37,6 +37,10 @@
           "title": "荷兰风格派与 De Stijl"
         },
         {
+          "path": "topics/design-history-method.md",
+          "title": "设计史方法"
+        },
+        {
           "path": "topics/design-reform.md",
           "title": "设计改革与装饰理论"
         },
@@ -59,6 +63,10 @@
         {
           "path": "topics/latin-america-design.md",
           "title": "拉丁美洲的设计与国族建构"
+        },
+        {
+          "path": "topics/material-culture-theory.md",
+          "title": "物质文化理论"
         },
         {
           "path": "topics/museum-and-collection.md",
@@ -103,7 +111,7 @@
       ]
     },
     "themes": {
-      "count": 9,
+      "count": 10,
       "nodes": [
         {
           "path": "themes/avant-garde-and-propaganda.md",
@@ -120,6 +128,10 @@
         {
           "path": "themes/design-education.md",
           "title": "设计教育与教学法"
+        },
+        {
+          "path": "themes/design-history-and-method.md",
+          "title": "设计史与史学方法"
         },
         {
           "path": "themes/exhibition-and-museum.md",

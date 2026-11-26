@@ -115,6 +115,9 @@
 - [高田贤三（Takada Kenzō）](../../units/person/takada-kenzo.md) — 证据（日本设计/机构）
 - [神坂雪佳（Kamisaka Sekka）](../../units/person/kamisaka-sekka.md) — 证据（日本设计/机构）
 
+- [横尾忠则（Tadanori Yokoo）](../../units/person/tadanori-yokoo.md) — 证据（日本平面设计）
+- [胜见胜（Masaru Katsumi）](../../units/person/masaru-katsumi.md) — 证据（日本平面设计）
+
 ## 边界
 不含中国/朝鲜工艺；不含日本传统工艺通史。
 

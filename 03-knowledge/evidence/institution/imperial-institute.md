@@ -1,0 +1,8 @@
+# 证据：imperial-institute
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-imperial-institute-001 | units/institution/imperial-institute | 缘起 | barringer-flynn-colonialism-and-the-object-1998 | L410 | the Prince of Wales proposed a permanent building on the site to commemorate the Jubilee of Queen Victoria in 1887 | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-imperial-institute-002 | units/institution/imperial-institute | 建筑 | barringer-flynn-colonialism-and-the-object-1998 | L419 | the new Imperial Institute was erected there, to a grandiose design by T. E. Colcutt | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-imperial-institute-003 | units/institution/imperial-institute | 仪式 | barringer-flynn-colonialism-and-the-object-1998 | L419 | The laying of the foundation stone provided the opportunity for one of the greatest of all imperial ceremonies, attended by 10,000 people on 4 July 1887 | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |
+| evd-imperial-institute-004 | units/institution/imperial-institute | 职能 | barringer-flynn-colonialism-and-the-object-1998 | L419 | The Institute's functions were listed as being: to display Imperial produce; to illustrate the Empire's economic growth; to collect and disseminate commercial and other information; to hold special exhibitions, promote commercial and industrial education in the colonies and 'to advance systematic colonisation'. | basic_fact | book_barringer-flynn-colonialism-and-the-object-1998 | — |

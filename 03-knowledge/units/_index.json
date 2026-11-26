@@ -1,24 +1,33 @@
 {
   "version": 1,
   "counts": {
-    "person": 1222,
+    "person": 1244,
     "family": 2,
-    "institution": 715,
-    "political_entity": 91,
+    "institution": 722,
+    "political_entity": 95,
     "civilization": 15,
-    "culture": 101,
-    "place": 120,
-    "building": 84,
-    "work": 588,
-    "publication": 301,
-    "archive": 20,
-    "term": 213,
-    "concept": 210,
-    "event": 194,
-    "procedure": 163
+    "culture": 102,
+    "place": 122,
+    "building": 94,
+    "work": 601,
+    "publication": 308,
+    "archive": 21,
+    "term": 220,
+    "concept": 245,
+    "event": 198,
+    "procedure": 165
   },
-  "total": 4039,
+  "total": 4154,
   "units": [
+    {
+      "path": "archive/blue-quran.md",
+      "type": "archive",
+      "sub_type": "manuscript",
+      "title": "蓝色古兰经（Blue Qur'an）",
+      "name_en": "Blue Qur'an",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
     {
       "path": "archive/dokladnaya-zapiska-inkhuka-1923.md",
       "type": "archive",
@@ -218,6 +227,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/alhambra.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "阿尔罕布拉宫（Alhambra）",
+      "name_en": "Alhambra",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/bata-department-store.md",
       "type": "building",
       "sub_type": "other",
@@ -371,6 +389,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/dome-of-the-rock.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "圆顶岩石清真寺（Dome of the Rock）",
+      "name_en": "Dome of the Rock",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/dunedin-exhibition-building.md",
       "type": "building",
       "sub_type": "other",
@@ -461,6 +488,24 @@
       "confidence": "medium"
     },
     {
+      "path": "building/great-mosque-of-cordoba.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "科尔多瓦大清真寺（Great Mosque of Cordoba）",
+      "name_en": "Great Mosque of Cordoba",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/great-mosque-of-damascus.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "大马士革大清真寺（Great Mosque of Damascus）",
+      "name_en": "Great Mosque of Damascus",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/great-mosque-of-kairouan.md",
       "type": "building",
       "sub_type": "religious",
@@ -522,6 +567,15 @@
       "name_en": "hill-house",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/hinemihi.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "希内米希会堂（Hinemihi）",
+      "name_en": "Hinemihi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/house-of-tomorrow.md",
@@ -596,6 +650,24 @@
       "confidence": "high"
     },
     {
+      "path": "building/mataatua.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "马塔阿图阿会堂（Mataatua）",
+      "name_en": "Mataatua",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/mausoleum-of-oljeitu-sultaniya.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "完者都陵墓（苏丹尼耶）（Mausoleum of Oljeitu, Sultaniya）",
+      "name_en": "Mausoleum of Oljeitu, Sultaniya",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/monument-to-the-third-international.md",
       "type": "building",
       "sub_type": "other",
@@ -610,6 +682,15 @@
       "sub_type": "transport",
       "title": "莫斯科地铁（moscow-metro）",
       "name_en": "moscow-metro",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/mshatta.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "姆沙塔宫（Mshatta）",
+      "name_en": "Mshatta",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -848,6 +929,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/suleymaniye-mosque.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "苏莱曼尼耶清真寺（Süleymaniye Mosque）",
+      "name_en": "Süleymaniye Mosque",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/sultan-ahmed-mosque.md",
       "type": "building",
       "sub_type": "religious",
@@ -889,6 +979,15 @@
       "sub_type": "domestic",
       "title": "主题住宅（Thematic House）",
       "name_en": "Thematic House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/tinmal-mosque.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "廷马尔清真寺（Mosque of Tinmal）",
+      "name_en": "Mosque of Tinmal",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1118,6 +1217,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/actor-network-theory.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "行动者网络理论（actor-network theory, ANT）",
+      "name_en": "actor-network theory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/adhocism.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1199,6 +1307,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/art-history-of-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计的艺术史（art history of design）",
+      "name_en": "art history of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/art-manufactures.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1240,6 +1357,15 @@
       "sub_type": "concept",
       "title": "自给自足（autarky）",
       "name_en": "autarky",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/authenticity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "本真性（authenticity）",
+      "name_en": "authenticity",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1379,6 +1505,51 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/commoditization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "商品化（commoditization）",
+      "name_en": "commoditization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/commodity-candidacy.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "商品候选性（commodity candidacy）",
+      "name_en": "commodity candidacy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/commodity-ecumene.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "商品交流圈（commodity ecumene）",
+      "name_en": "commodity ecumene",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/commodity-phase.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "商品阶段（commodity phase）",
+      "name_en": "commodity phase",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/commodity-situation.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "商品情境（commodity situation）",
+      "name_en": "commodity situation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/communist-expression-of-material-structures.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1431,6 +1602,15 @@
       "name_en": "consumer-engineering",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/consumption-studies.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "消费研究（consumption studies）",
+      "name_en": "consumption studies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/cool-japan.md",
@@ -1514,6 +1694,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/cultural-biography-of-things.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "物的文化传记（cultural biography of things）",
+      "name_en": "cultural biography of things",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/cultural-history-of-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计文化史（cultural history of design）",
+      "name_en": "cultural history of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cultural-modernity.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1559,11 +1757,65 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/decommoditization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "去商品化（decommoditization）",
+      "name_en": "decommoditization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-canon.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计经典（canon）（design canon）",
+      "name_en": "design canon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-culture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计文化（design culture）",
+      "name_en": "design culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计史（学科）（design history）",
+      "name_en": "design history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-mediation.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计中介（mediation）（design mediation）",
+      "name_en": "design mediation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/design-policy.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "设计政策（design policy）",
       "name_en": "design policy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-studies.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计研究（design studies）",
+      "name_en": "design studies",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1591,6 +1843,15 @@
       "sub_type": "principle",
       "title": "劳动分工（division-of-labour）",
       "name_en": "division-of-labour",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/domestication.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "驯化（domestication）",
+      "name_en": "domestication",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1627,6 +1888,15 @@
       "sub_type": "concept",
       "title": "电气化生活（electrified life / denka seikatsu）（electrified life (denka seikatsu)）",
       "name_en": "electrified life (denka seikatsu)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/episteme.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "认识型（episteme）",
+      "name_en": "episteme",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1811,6 +2081,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/gift-commodity-opposition.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "礼物与商品的对立（gift and commodity opposition）",
+      "name_en": "gift and commodity opposition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/global-design-history.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1897,6 +2176,24 @@
       "sub_type": "concept",
       "title": "纹章（heraldry）",
       "name_en": "heraldry",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/heroic-approach.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "英雄式路径（Heroic Approach）",
+      "name_en": "Heroic Approach",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/imperial-archive.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "帝国档案（imperial archive）",
+      "name_en": "imperial archive",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2045,6 +2342,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/luxury-register.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "奢侈语域（luxury register）",
+      "name_en": "luxury register",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/machine-aesthetic.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2077,6 +2383,15 @@
       "sub_type": "concept",
       "title": "大规模生产（mass-production）",
       "name_en": "mass-production",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/material-culture-studies.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "物质文化研究（material culture studies）",
+      "name_en": "material culture studies",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2306,11 +2621,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/paradigm.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "范式（paradigm）",
+      "name_en": "paradigm",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/pastoral.md",
       "type": "concept",
       "sub_type": "theory",
       "title": "田园牧歌（pastoral）",
       "name_en": "pastoral",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/paths-and-diversions.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "路径与转向（paths and diversions）",
+      "name_en": "paths and diversions",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2387,6 +2720,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/prime-value.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "首要价值（prime value）",
+      "name_en": "prime value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/product-script.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "产品脚本（product script）",
+      "name_en": "product script",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/production-art.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2459,6 +2810,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/public-sphere.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "公共领域（public sphere）",
+      "name_en": "public sphere",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/purposeful-constructivity.md",
       "type": "concept",
       "sub_type": "principle",
@@ -2491,6 +2851,15 @@
       "sub_type": "concept",
       "title": "适宜性（references）",
       "name_en": "references",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/regimes-of-value.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "价值政体（regimes of value）",
+      "name_en": "regimes of value",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2540,6 +2909,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/scot.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "技术的社会建构（SCOT）（social construction of technology）",
+      "name_en": "social construction of technology",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/service-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2554,6 +2932,15 @@
       "sub_type": "concept",
       "title": "开拓型殖民地（settler-colony）",
       "name_en": "settler-colony",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/singularization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "单数化（singularization）",
+      "name_en": "singularization",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2619,6 +3006,15 @@
       "name_en": "Spatial Perception",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/spheres-of-exchange.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "交换领域（spheres of exchange）",
+      "name_en": "spheres of exchange",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/standardization.md",
@@ -2738,6 +3134,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/terminal-commodity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "终结性商品（terminal commodity）",
+      "name_en": "terminal commodity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/textualizing.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2808,6 +3213,15 @@
       "name_en": "tourist-art",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/tournaments-of-value.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "价值竞技（tournaments of value）",
+      "name_en": "tournaments of value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/tradis.md",
@@ -3449,6 +3863,15 @@
       "confidence": "high"
     },
     {
+      "path": "culture/modernism.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "现代主义（modernism）",
+      "name_en": "modernism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/modernisme.md",
       "type": "culture",
       "sub_type": "style",
@@ -3895,6 +4318,15 @@
       "sub_type": "revolution",
       "title": "1905年革命（1905-revolution）",
       "name_en": "1905-revolution",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/african-reflections-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《非洲映像：东北扎伊尔的艺术1909–1915》展（African Reflections: Art of North-Eastern Zaire 1909–1915）",
+      "name_en": "African Reflections: Art of North-Eastern Zaire 1909–1915",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4637,6 +5069,15 @@
       "confidence": "high"
     },
     {
+      "path": "event/into-the-heart-of-africa.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《深入非洲之心》展（Into the Heart of Africa）",
+      "name_en": "Into the Heart of Africa",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/istanbul-exposition-1863.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -4705,6 +5146,15 @@
       "sub_type": "competition",
       "title": "第1届玻利瓦尔运动会（juegos-bolivarianos-1938）",
       "name_en": "juegos-bolivarianos-1938",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/khudzhum.md",
+      "type": "event",
+      "sub_type": "social_movement",
+      "title": "胡朱姆运动（khudzhum）",
+      "name_en": "khudzhum",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4831,6 +5281,15 @@
       "sub_type": "exhibition",
       "title": "南京南洋劝业会（nanjing-nanyang-exhibition-1910）",
       "name_en": "nanjing-nanyang-exhibition-1910",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/nathan-dunn-chinese-collection.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "内森·邓恩中国收藏展（Nathan Dunn's Chinese Collection）",
+      "name_en": "Nathan Dunn's Chinese Collection",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5717,6 +6176,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/act-up.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "ACT UP",
+      "name_en": "ACT UP",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/actors-theater.md",
       "type": "institution",
       "sub_type": "performance_venue",
@@ -5866,6 +6334,15 @@
       "sub_type": "school",
       "title": "美国出版社（american-mission-press）",
       "name_en": "american-mission-press",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/american-museum-of-natural-history.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "美国自然历史博物馆（American Museum of Natural History）",
+      "name_en": "American Museum of Natural History",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6343,6 +6820,15 @@
       "sub_type": "association",
       "title": "工业艺术协会（bond-voor-kunst-in-industrie）",
       "name_en": "bond-voor-kunst-in-industrie",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bradford-art-galleries-and-museums.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums）",
+      "name_en": "Bradford Art Galleries and Museums",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8021,6 +8507,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/grapus.md",
+      "type": "institution",
+      "sub_type": "studio",
+      "title": "格拉皮斯（Grapus）",
+      "name_en": "Grapus",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/great-western-railway.md",
       "type": "institution",
       "sub_type": "company",
@@ -8377,6 +8872,15 @@
       "sub_type": "school",
       "title": "帝国工程学院（imperial-college-of-engineering）",
       "name_en": "imperial-college-of-engineering",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/imperial-institute.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "帝国研究院（Imperial Institute）",
+      "name_en": "Imperial Institute",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10424,6 +10928,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/push-pin-studios.md",
+      "type": "institution",
+      "sub_type": "studio",
+      "title": "图钉工作室（Push Pin Studios）",
+      "name_en": "Push Pin Studios",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/putilov-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -12035,6 +12548,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/works-progress-administration.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "美国公共事业振兴署（Works Project Administration）",
+      "name_en": "Works Project Administration",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/yokosuka-naval-air-technical-arsenal.md",
       "type": "institution",
       "sub_type": "research_institute",
@@ -12971,6 +13493,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/april-greiman.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "阿普丽尔·格雷曼（April Greiman）",
+      "name_en": "April Greiman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/archibald-knox.md",
       "type": "person",
       "sub_type": "designer",
@@ -13012,6 +13543,15 @@
       "sub_type": "artist",
       "title": "阿里斯塔尔赫·连图洛夫（Aristarkh Lentulov）",
       "name_en": "Aristarkh Lentulov",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/arjun-appadurai.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "阿尔君·阿帕杜莱（Arjun Appadurai）",
+      "name_en": "Arjun Appadurai",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -13444,6 +13984,15 @@
       "sub_type": "designer",
       "title": "布鲁斯·塔伯特（bruce-talbert）",
       "name_en": "bruce-talbert",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/bruno-latour.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "布鲁诺·拉图尔（Bruno Latour）",
+      "name_en": "Bruno Latour",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14200,6 +14749,15 @@
       "sub_type": "craftsman",
       "title": "达利斯·威尔斯（Darius Wells）",
       "name_en": "Darius Wells",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/david-carson.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "大卫·卡森（David Carson）",
+      "name_en": "David Carson",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15509,6 +16067,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/george-lois.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "乔治·路易斯（George Lois）",
+      "name_en": "George Lois",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/george-parcq.md",
       "type": "person",
       "sub_type": "architect",
@@ -16445,6 +17012,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/herb-lubalin.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "赫布·卢巴林（Herb Lubalin）",
+      "name_en": "Herb Lubalin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/herbert-baker.md",
       "type": "person",
       "sub_type": "architect",
@@ -16468,6 +17044,15 @@
       "sub_type": "official",
       "title": "赫伯特·胡佛（herbert-hoover）",
       "name_en": "herbert-hoover",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/herbert-lang.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "赫伯特·朗（Herbert Lang）",
+      "name_en": "Herbert Lang",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16738,6 +17323,15 @@
       "sub_type": "engineer",
       "title": "伊格纳西奥·保罗（ignazio-porro）",
       "name_en": "ignazio-porro",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/igor-kopytoff.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "伊戈尔·科皮托夫（Igor Kopytoff）",
+      "name_en": "Igor Kopytoff",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -17658,6 +18252,15 @@
       "name_en": "josef-lobmeyr",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/josef-muller-brockmann.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "约瑟夫·米勒-布罗克曼（Josef Müller-Brockmann）",
+      "name_en": "Josef Müller-Brockmann",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/josef-sudek.md",
@@ -19109,6 +19712,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/marshall-mcluhan.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "马歇尔·麦克卢汉（Marshall McLuhan）",
+      "name_en": "Marshall McLuhan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/mart-stam.md",
       "type": "person",
       "sub_type": "architect",
@@ -19141,6 +19753,24 @@
       "sub_type": "educator",
       "title": "玛丽·菲利普斯（mary-phillips）",
       "name_en": "mary-phillips",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/masaru-katsumi.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "胜见胜（Masaru Katsumi）",
+      "name_en": "Masaru Katsumi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/massimo-vignelli.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "马西莫·维涅利（Massimo Vignelli）",
+      "name_en": "Massimo Vignelli",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -19541,6 +20171,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/muriel-cooper.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "穆里尔·库珀（Muriel Cooper）",
+      "name_en": "Muriel Cooper",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/mustafa-kemal-ataturk.md",
       "type": "person",
       "sub_type": "official",
@@ -19609,6 +20248,15 @@
       "sub_type": "political_leader",
       "title": "纳赛尔·阿丁·沙哈（nasser-al-din-shah）",
       "name_en": "nasser-al-din-shah",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/natalia-danko.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "娜塔莉亚·丹科（Natalia Danko）",
+      "name_en": "Natalia Danko",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20378,6 +21026,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/peter-bentzon.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "彼得·本岑（Peter Bentzon）",
+      "name_en": "Peter Bentzon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/peter-bruckmann.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -20464,6 +21121,15 @@
       "sub_type": "craftsman",
       "title": "菲利普·格朗让（Philippe Grandjean）",
       "name_en": "Philippe Grandjean",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/philippe-wolfers.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "菲利普·沃尔弗斯（Philippe Wolfers）",
+      "name_en": "Philippe Wolfers",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21260,6 +21926,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/saul-bass.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "索尔·巴斯（Saul Bass）",
+      "name_en": "Saul Bass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sedad-eldem.md",
       "type": "person",
       "sub_type": "architect",
@@ -21638,6 +22313,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/susan-kare.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "苏珊·凯尔（Susan Kare）",
+      "name_en": "Susan Kare",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/susanna-heron.md",
       "type": "person",
       "sub_type": "artist",
@@ -21724,6 +22408,15 @@
       "sub_type": "designer",
       "title": "多田北乌（tada-hokuu）",
       "name_en": "tada-hokuu",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/tadanori-yokoo.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "横尾忠则（Tadanori Yokoo）",
+      "name_en": "Tadanori Yokoo",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22457,6 +23150,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/walter-currie.md",
+      "type": "person",
+      "sub_type": "missionary",
+      "title": "沃尔特·柯里（Walter T. Currie）",
+      "name_en": "Walter T. Currie",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/walter-dill-scott.md",
       "type": "person",
       "sub_type": "theorist",
@@ -22561,6 +23263,15 @@
       "sub_type": "engineer",
       "title": "维纳·西门子（werner-siemens）",
       "name_en": "werner-siemens",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/wero-taroi.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "韦罗·塔罗伊（Wero Taroi）",
+      "name_en": "Wero Taroi",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22813,6 +23524,15 @@
       "sub_type": "designer",
       "title": "沃尔夫冈·霍夫曼（Wolfgang Hoffmann）",
       "name_en": "Wolfgang Hoffmann",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/wolfgang-weingart.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "沃尔夫冈·魏因加特（Wolfgang Weingart）",
+      "name_en": "Wolfgang Weingart",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23546,6 +24266,15 @@
       "confidence": "high"
     },
     {
+      "path": "place/isfahan.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "伊斯法罕（Isfahan）",
+      "name_en": "Isfahan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/istanbul.md",
       "type": "place",
       "sub_type": "city",
@@ -23920,6 +24649,15 @@
       "sub_type": "site",
       "title": "圣阿舍利（saint-acheul）",
       "name_en": "saint-acheul",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/samarra.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "萨迈拉（Samarra）",
+      "name_en": "Samarra",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24419,6 +25157,15 @@
       "confidence": "medium"
     },
     {
+      "path": "political_entity/fatimid-caliphate.md",
+      "type": "political_entity",
+      "sub_type": "empire",
+      "title": "法蒂玛哈里发国（Fatimid Caliphate）",
+      "name_en": "Fatimid Caliphate",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "political_entity/finland.md",
       "type": "political_entity",
       "sub_type": "other",
@@ -24617,6 +25364,15 @@
       "confidence": "medium"
     },
     {
+      "path": "political_entity/mamluk-sultanate.md",
+      "type": "political_entity",
+      "sub_type": "kingdom",
+      "title": "马穆鲁克苏丹国（Mamluk Sultanate）",
+      "name_en": "Mamluk Sultanate",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "political_entity/manchukuo.md",
       "type": "political_entity",
       "sub_type": "other",
@@ -24788,6 +25544,15 @@
       "confidence": "medium"
     },
     {
+      "path": "political_entity/safavid-empire.md",
+      "type": "political_entity",
+      "sub_type": "empire",
+      "title": "萨法维帝国（Safavid Empire）",
+      "name_en": "Safavid Empire",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "political_entity/seljuk-empire.md",
       "type": "political_entity",
       "sub_type": "empire",
@@ -24883,6 +25648,15 @@
       "sub_type": "other",
       "title": "瑞士（switzerland）",
       "name_en": "switzerland",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "political_entity/timurid-empire.md",
+      "type": "political_entity",
+      "sub_type": "empire",
+      "title": "帖木儿帝国（Timurid Empire）",
+      "name_en": "Timurid Empire",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25315,6 +26089,15 @@
       "sub_type": "printing_process",
       "title": "铜版雕刻（copperplate-engraving）",
       "name_en": "copperplate-engraving",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/corvee.md",
+      "type": "procedure",
+      "sub_type": "logistics_process",
+      "title": "徭役制度（Corvée）",
+      "name_en": "Corvée",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25783,6 +26566,15 @@
       "sub_type": "craft_technique",
       "title": "脱蜡铸造（lost-wax-casting）",
       "name_en": "lost-wax-casting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/lustre.md",
+      "type": "procedure",
+      "sub_type": "finishing_process",
+      "title": "虹彩釉（Lustre）",
+      "name_en": "Lustre",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27263,6 +28055,24 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/emigre-magazine.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《Emigre》杂志",
+      "name_en": "Emigre",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/encyclopedie.md",
+      "type": "publication",
+      "sub_type": "reference_work",
+      "title": "《百科全书》（Encyclopédie）",
+      "name_en": "Encyclopédie",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/epistola-de-secretis.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -27848,6 +28658,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/learning-from-las-vegas.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《向拉斯维加斯学习》（Learning from Las Vegas）",
+      "name_en": "Learning from Las Vegas",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/lef.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -27988,6 +28807,15 @@
       "sub_type": "monograph",
       "title": "力学纲要（mechanike-syntaxis）",
       "name_en": "mechanike-syntaxis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/mechanization-takes-command.md",
+      "type": "publication",
+      "sub_type": "monograph",
+      "title": "《机械化的命令》（Mechanization Takes Command）",
+      "name_en": "Mechanization Takes Command",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28269,6 +29097,15 @@
       "name_en": "pennsylvania-gazette",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/penny-magazine.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《便士杂志》（The Penny Magazine）",
+      "name_en": "The Penny Magazine",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/philip-leider-summer-vacation.md",
@@ -28820,6 +29657,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/the-social-life-of-things.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《物的社会生命：文化视角下的商品》（The Social Life of Things: Commodities in Cultural Perspective）",
+      "name_en": "The Social Life of Things: Commodities in Cultural Perspective",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/the-stones-of-venice.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -29072,6 +29918,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/whole-earth-catalog.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《全球概览》（Whole Earth Catalog）",
+      "name_en": "Whole Earth Catalog",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/wissenschaft-industrie-und-kunst.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -29243,6 +30098,15 @@
       "confidence": "high"
     },
     {
+      "path": "term/arabesque.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "阿拉伯式花纹（Arabesque）",
+      "name_en": "Arabesque",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/arabic-script.md",
       "type": "term",
       "sub_type": "script",
@@ -29329,6 +30193,15 @@
       "sub_type": "other",
       "title": "美人画（bijin-ga）",
       "name_en": "bijin-ga",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/blazon.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "徽章（马穆鲁克）（Blazon）",
+      "name_en": "Blazon",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29473,6 +30346,15 @@
       "sub_type": "classification",
       "title": "印花棉布（chintz）",
       "name_en": "chintz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/chryselephantine-sculpture.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "克里斯里凡亭雕塑（chryselephantine sculpture）",
+      "name_en": "chryselephantine sculpture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29918,6 +30800,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/isms.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "主义（isms）",
+      "name_en": "isms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/italic-type.md",
       "type": "term",
       "sub_type": "typeface",
@@ -30233,6 +31124,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/muqarnas.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "穆卡纳斯（Muqarnas）",
+      "name_en": "Muqarnas",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/murano-glass.md",
       "type": "term",
       "sub_type": "object_type",
@@ -30454,6 +31354,15 @@
       "sub_type": "script",
       "title": "腓尼基字母（phoenician-alphabet）",
       "name_en": "phoenician-alphabet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/pishtaq.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "皮什塔克（Pishtaq）",
+      "name_en": "Pishtaq",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30852,6 +31761,15 @@
       "name_en": "three-age-system",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "term/tiraz.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "提拉兹（Tiraz）",
+      "name_en": "Tiraz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "term/tolstovka.md",
@@ -31358,6 +32276,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/ardabil-carpet.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "阿尔达比勒地毯（Ardabil Carpet）",
+      "name_en": "Ardabil Carpet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/argentina-pavilion-1939.md",
       "type": "work",
       "sub_type": "exhibition_design",
@@ -31565,6 +32492,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/baptistere-de-st-louis.md",
+      "type": "work",
+      "sub_type": "metalwork",
+      "title": "圣路易洗礼盆（Baptistère de St Louis）",
+      "name_en": "Baptistère de St Louis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bazooka.md",
       "type": "work",
       "sub_type": "weapon",
@@ -31617,6 +32553,15 @@
       "name_en": "belter-laminated-rosewood-sofa",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/bentzon-teapot.md",
+      "type": "work",
+      "sub_type": "metalwork",
+      "title": "本岑银茶壶（Teapot by Peter Bentzon）",
+      "name_en": "Teapot by Peter Bentzon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/berlin-baghdad-railway.md",
@@ -32128,6 +33073,15 @@
       "sub_type": "vehicle",
       "title": "雪铁龙C型车（citroen-type-c）",
       "name_en": "citroen-type-c",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/civilisation-et-barbarie.md",
+      "type": "work",
+      "sub_type": "sculpture",
+      "title": "《文明与野蛮》（Civilisation et Barbarie）",
+      "name_en": "Civilisation et Barbarie",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33086,6 +34040,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/helvetica.md",
+      "type": "work",
+      "sub_type": "typography",
+      "title": "Helvetica",
+      "name_en": "Helvetica",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/hemudu-lacquer-bowl.md",
       "type": "work",
       "sub_type": "artifact",
@@ -33336,6 +34299,15 @@
       "name_en": "javanese-batik",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/jerusalem-william-blake.md",
+      "type": "work",
+      "sub_type": "book_design",
+      "title": "《耶路撒冷》（布莱克）（Jerusalem）",
+      "name_en": "Jerusalem",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/jinrikisha.md",
@@ -33660,6 +34632,15 @@
       "name_en": "l-intransigeant-poster",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/la-caresse-du-cygne.md",
+      "type": "work",
+      "sub_type": "sculpture",
+      "title": "《天鹅之抚》（La Caresse du Cygne）",
+      "name_en": "La Caresse du Cygne",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/la-leyenda-de-los-volcanes.md",
@@ -34400,6 +35381,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/oriental-courts-south-kensington.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "南肯辛顿博物馆东方展厅（Oriental Courts, South Kensington Museum）",
+      "name_en": "Oriental Courts, South Kensington Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/ox-wagon.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -34470,6 +35460,15 @@
       "name_en": "Panjandrum",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/parisienne-of-the-mangbetu-tribe.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "《芒贝图部落的“巴黎女郎”》（A 'Parisienne' of the Mangbetu Tribe）",
+      "name_en": "A 'Parisienne' of the Mangbetu Tribe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/passover-seder-plate.md",
@@ -34576,6 +35575,15 @@
       "sub_type": "machine",
       "title": "先锋油磨（pioneer-oil-mill）",
       "name_en": "pioneer-oil-mill",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/pisa-griffin.md",
+      "type": "work",
+      "sub_type": "metalwork",
+      "title": "比萨狮鹫（Pisa Griffin）",
+      "name_en": "Pisa Griffin",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34859,6 +35867,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/ram-singh-carved-screen.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "拉姆·辛格木雕屏风（Wooden carved screen by Ram Singh）",
+      "name_en": "Wooden carved screen by Ram Singh",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/rava-knock-down-colonial-furniture.md",
       "type": "work",
       "sub_type": "furniture",
@@ -35064,6 +36081,15 @@
       "name_en": "salome-illustration",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/sanchi-gateway-cast.md",
+      "type": "work",
+      "sub_type": "sculpture",
+      "title": "桑奇大塔东门石膏模制品（Cast of the Eastern Gateway of the Great Stupa at Sanchi）",
+      "name_en": "Cast of the Eastern Gateway of the Great Stupa at Sanchi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/sandeman-don.md",
@@ -35937,6 +36963,15 @@
       "name_en": "utility-furniture",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/uzbeks-discussing-stalin-constitution.md",
+      "type": "work",
+      "sub_type": "ceramic",
+      "title": "《讨论斯大林宪法的乌兹别克人》文具组（Uzbeks Discussing the Stalin Constitution desk set）",
+      "name_en": "Uzbeks Discussing the Stalin Constitution desk set",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/v-1-rocket.md",

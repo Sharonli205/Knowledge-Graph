@@ -63,6 +63,32 @@
 - [《爵士乐队》（Jazz-Band (article)）](../../units/publication/jazz-band-article.md) — 证据（Vkhutemas 第二波）
 - [《节奏与句法》（Rhythm and Syntax）](../../units/publication/ritm-i-sintaksis.md) — 证据（Vkhutemas 第二波）
 
+- [公共领域（public sphere）](../../units/concept/public-sphere.md) — 证据（平面设计/印刷）
+- [《百科全书》（Encyclopédie）](../../units/publication/encyclopedie.md) — 证据（平面设计/印刷）
+- [《耶路撒冷》（布莱克）（Jerusalem）](../../units/work/jerusalem-william-blake.md) — 证据（平面设计/印刷）
+- [《便士杂志》（The Penny Magazine）](../../units/publication/penny-magazine.md) — 证据（平面设计/印刷）
+- [美国公共事业振兴署（Works Project Administration）](../../units/institution/works-progress-administration.md) — 证据（平面设计/印刷）
+- [Helvetica](../../units/work/helvetica.md) — 证据（平面设计/印刷）
+- [约瑟夫·米勒-布罗克曼（Josef Müller-Brockmann）](../../units/person/josef-muller-brockmann.md) — 证据（平面设计/印刷）
+- [马西莫·维涅利（Massimo Vignelli）](../../units/person/massimo-vignelli.md) — 证据（平面设计/印刷）
+- [索尔·巴斯（Saul Bass）](../../units/person/saul-bass.md) — 证据（平面设计/印刷）
+- [赫布·卢巴林（Herb Lubalin）](../../units/person/herb-lubalin.md) — 证据（平面设计/印刷）
+- [乔治·路易斯（George Lois）](../../units/person/george-lois.md) — 证据（平面设计/印刷）
+- [图钉工作室（Push Pin Studios）](../../units/institution/push-pin-studios.md) — 证据（平面设计/印刷）
+- [马歇尔·麦克卢汉（Marshall McLuhan）](../../units/person/marshall-mcluhan.md) — 证据（平面设计/印刷）
+- [《全球概览》（Whole Earth Catalog）](../../units/publication/whole-earth-catalog.md) — 证据（平面设计/印刷）
+- [《向拉斯维加斯学习》（Learning from Las Vegas）](../../units/publication/learning-from-las-vegas.md) — 证据（平面设计/印刷）
+- [穆里尔·库珀（Muriel Cooper）](../../units/person/muriel-cooper.md) — 证据（平面设计/印刷）
+- [横尾忠则（Tadanori Yokoo）](../../units/person/tadanori-yokoo.md) — 证据（平面设计/印刷）
+- [胜见胜（Masaru Katsumi）](../../units/person/masaru-katsumi.md) — 证据（平面设计/印刷）
+- [格拉皮斯（Grapus）](../../units/institution/grapus.md) — 证据（平面设计/印刷）
+- [ACT UP](../../units/institution/act-up.md) — 证据（平面设计/印刷）
+- [阿普丽尔·格雷曼（April Greiman）](../../units/person/april-greiman.md) — 证据（平面设计/印刷）
+- [沃尔夫冈·魏因加特（Wolfgang Weingart）](../../units/person/wolfgang-weingart.md) — 证据（平面设计/印刷）
+- [大卫·卡森（David Carson）](../../units/person/david-carson.md) — 证据（平面设计/印刷）
+- [《Emigre》杂志](../../units/publication/emigre-magazine.md) — 证据（平面设计/印刷）
+- [苏珊·凯尔（Susan Kare）](../../units/person/susan-kare.md) — 证据（平面设计/印刷）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

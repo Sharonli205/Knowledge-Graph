@@ -4,6 +4,7 @@
 设计如何把材料、商品与日常经验组织成消费文化？
 
 ## 构成 Topic
+- [物质文化理论](../topics/material-culture-theory.md)
 - [美国工业设计与流线型](../topics/us-industrial-design.md)
 - [消费、广告与电气化生活](../topics/consumer-life.md)
 - [法国装饰艺术与现代主义](../topics/art-deco-france.md)

@@ -37,6 +37,10 @@
 - [马蒂亚斯·威廉·鲍德温（Matthias William Baldwin）](../../units/person/matthias-william-baldwin.md) — 证据（美国设计/产业）
 - [格伦·柯蒂斯（Glenn Curtiss）](../../units/person/glenn-curtiss.md) — 证据（美国设计/产业）
 
+- [彼得·本岑（Peter Bentzon）](../../units/person/peter-bentzon.md) — 证据（美国设计/银器）
+- [本岑银茶壶（Teapot by Peter Bentzon）](../../units/work/bentzon-teapot.md) — 证据（美国设计/银器）
+- [美国公共事业振兴署（Works Project Administration）](../../units/institution/works-progress-administration.md) — 证据（美国设计/银器）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

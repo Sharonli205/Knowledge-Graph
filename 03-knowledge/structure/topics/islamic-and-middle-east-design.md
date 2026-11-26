@@ -30,6 +30,33 @@
 - [东方织毯公司（oriental-carpet-company）](../../units/institution/oriental-carpet-company.md) — 证据（地毯劳动分工）
 - [东方地毯制造有限公司（oriental-carpet-manufacturers）](../../units/institution/oriental-carpet-manufacturers.md) — 证据（殖民地毯工业）
 
+- [胡朱姆运动（khudzhum）](../../units/event/khudzhum.md) — 证据（伊斯兰建筑/工艺）
+- [圆顶岩石清真寺（Dome of the Rock）](../../units/building/dome-of-the-rock.md) — 证据（伊斯兰建筑/工艺）
+- [大马士革大清真寺（Great Mosque of Damascus）](../../units/building/great-mosque-of-damascus.md) — 证据（伊斯兰建筑/工艺）
+- [科尔多瓦大清真寺（Great Mosque of Cordoba）](../../units/building/great-mosque-of-cordoba.md) — 证据（伊斯兰建筑/工艺）
+- [阿尔罕布拉宫（Alhambra）](../../units/building/alhambra.md) — 证据（伊斯兰建筑/工艺）
+- [姆沙塔宫（Mshatta）](../../units/building/mshatta.md) — 证据（伊斯兰建筑/工艺）
+- [廷马尔清真寺（Mosque of Tinmal）](../../units/building/tinmal-mosque.md) — 证据（伊斯兰建筑/工艺）
+- [完者都陵墓（苏丹尼耶）（Mausoleum of Oljeitu, Sultaniya）](../../units/building/mausoleum-of-oljeitu-sultaniya.md) — 证据（伊斯兰建筑/工艺）
+- [苏莱曼尼耶清真寺（Süleymaniye Mosque）](../../units/building/suleymaniye-mosque.md) — 证据（伊斯兰建筑/工艺）
+- [圣路易洗礼盆（Baptistère de St Louis）](../../units/work/baptistere-de-st-louis.md) — 证据（伊斯兰建筑/工艺）
+- [阿尔达比勒地毯（Ardabil Carpet）](../../units/work/ardabil-carpet.md) — 证据（伊斯兰建筑/工艺）
+- [比萨狮鹫（Pisa Griffin）](../../units/work/pisa-griffin.md) — 证据（伊斯兰建筑/工艺）
+- [蓝色古兰经（Blue Qur'an）](../../units/archive/blue-quran.md) — 证据（伊斯兰建筑/工艺）
+- [提拉兹（Tiraz）](../../units/term/tiraz.md) — 证据（伊斯兰建筑/工艺）
+- [穆卡纳斯（Muqarnas）](../../units/term/muqarnas.md) — 证据（伊斯兰建筑/工艺）
+- [阿拉伯式花纹（Arabesque）](../../units/term/arabesque.md) — 证据（伊斯兰建筑/工艺）
+- [皮什塔克（Pishtaq）](../../units/term/pishtaq.md) — 证据（伊斯兰建筑/工艺）
+- [徽章（马穆鲁克）（Blazon）](../../units/term/blazon.md) — 证据（伊斯兰建筑/工艺）
+- [虹彩釉（Lustre）](../../units/procedure/lustre.md) — 证据（伊斯兰建筑/工艺）
+- [徭役制度（Corvée）](../../units/procedure/corvee.md) — 证据（伊斯兰建筑/工艺）
+- [萨迈拉（Samarra）](../../units/place/samarra.md) — 证据（伊斯兰建筑/工艺）
+- [伊斯法罕（Isfahan）](../../units/place/isfahan.md) — 证据（伊斯兰建筑/工艺）
+- [法蒂玛哈里发国（Fatimid Caliphate）](../../units/political_entity/fatimid-caliphate.md) — 证据（伊斯兰建筑/工艺）
+- [马穆鲁克苏丹国（Mamluk Sultanate）](../../units/political_entity/mamluk-sultanate.md) — 证据（伊斯兰建筑/工艺）
+- [萨法维帝国（Safavid Empire）](../../units/political_entity/safavid-empire.md) — 证据（伊斯兰建筑/工艺）
+- [帖木儿帝国（Timurid Empire）](../../units/political_entity/timurid-empire.md) — 证据（伊斯兰建筑/工艺）
+
 ## 边界
 不含欧洲伊斯兰风；不含当代中东政治。
 

@@ -43,4 +43,12 @@ links: []
 
 **与work**
 - `exemplified_by`（出）：[莫利诺执壶](../work/molino-ewer.md)。Molino 水壶被视为跨文化制造网络的产物
+- `instantiates`（入）：[拉姆·辛格木雕屏风](../work/ram-singh-carved-screen.md)。欧洲家具类型与旁遮普木雕工艺结合的混合器物
+
+**与building**
+- `instantiates`（入）：[希内米希会堂](../building/hinemihi.md)。毛利会堂被迁入英国庄园，成为跨文化再语境化的建筑实例
+- `instantiates`（入）：[马塔阿图阿会堂](../building/mataatua.md)。会堂被拆解、跨洋运输并在博物馆中重组，是跨文化物件的建筑案例
+
+**与institution**
+- `instantiates`（入）：[布拉德福德美术馆与博物馆](../institution/bradford-art-galleries-and-museums.md)。以跨文化收藏与并置展陈挑战殖民分类体系
 

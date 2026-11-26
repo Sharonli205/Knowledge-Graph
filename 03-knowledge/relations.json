@@ -9665,5 +9665,579 @@
     "predicate": "influenced",
     "target": "units/institution/sodeisha",
     "evidence": "走泥社成员受野口勇混合材料与抽象语汇的示范影响。"
+  },
+  {
+    "rel_id": "rel-vkh-98b4ad9a7d",
+    "source": "units/concept/design-history",
+    "predicate": "influenced_by",
+    "target": "units/concept/material-culture-studies",
+    "evidence": "来源称物质文化研究是近期设计史最显著的外部影响之一"
+  },
+  {
+    "rel_id": "rel-vkh-0385d8707e",
+    "source": "units/concept/art-history-of-design",
+    "predicate": "influenced",
+    "target": "units/concept/design-history",
+    "evidence": "来源称艺术史（即便新或激进）仍持续影响设计史的发展"
+  },
+  {
+    "rel_id": "rel-vkh-683697e8db",
+    "source": "units/concept/cultural-history-of-design",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "来源将其作为设计史的一种进路/方案"
+  },
+  {
+    "rel_id": "rel-vkh-f990cc6930",
+    "source": "units/concept/cultural-history-of-design",
+    "predicate": "influenced_by",
+    "target": "units/concept/material-culture-studies",
+    "evidence": "来源从物质文化研究转向设计文化史的论述脉络"
+  },
+  {
+    "rel_id": "rel-vkh-7ac6e03e9d",
+    "source": "units/concept/heroic-approach",
+    "predicate": "part_of",
+    "target": "units/concept/art-history-of-design",
+    "evidence": "来源把英雄式路径列为艺术史式设计史的第二条问题倾向"
+  },
+  {
+    "rel_id": "rel-vkh-2229598c5a",
+    "source": "units/concept/design-mediation",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "来源将其列为当前设计史的重点研究焦点之一"
+  },
+  {
+    "rel_id": "rel-vkh-0ca7050b45",
+    "source": "units/concept/actor-network-theory",
+    "predicate": "proposed_by",
+    "target": "units/person/bruno-latour",
+    "evidence": "来源称 ANT 主要由 Latour、Callon 与 Law 在1980年代后半提出"
+  },
+  {
+    "rel_id": "rel-vkh-3bd5cf743b",
+    "source": "units/concept/actor-network-theory",
+    "predicate": "influenced_by",
+    "target": "units/concept/scot",
+    "evidence": "来源称 ANT 是对 SCOT 等社会建构论「片面性」的回应"
+  },
+  {
+    "rel_id": "rel-vkh-63f684e917",
+    "source": "units/concept/product-script",
+    "predicate": "part_of",
+    "target": "units/concept/actor-network-theory",
+    "evidence": "来源称脚本概念是在 ANT 框架内发展出的方法工具"
+  },
+  {
+    "rel_id": "rel-vkh-24eb443c4b",
+    "source": "units/concept/product-script",
+    "predicate": "influenced_by",
+    "target": "units/concept/design-mediation",
+    "evidence": "来源称脚本分析以中介与翻译为核心关切，连接生产与消费"
+  },
+  {
+    "rel_id": "rel-vkh-dd32c4e39d",
+    "source": "units/concept/domestication",
+    "predicate": "influenced_by",
+    "target": "units/concept/actor-network-theory",
+    "evidence": "来源称驯化概念旨在把 ANT 与脚本分析往返于生产/消费之间的目标推进到消费与使用领域"
+  },
+  {
+    "rel_id": "rel-vkh-5504d75c3d",
+    "source": "units/culture/modernism",
+    "predicate": "has_part",
+    "target": "units/culture/functionalism",
+    "evidence": "来源把中欧功能主义对应到理想主义/激进的现代性类型"
+  },
+  {
+    "rel_id": "rel-vkh-6acf41a3be",
+    "source": "units/culture/modernism",
+    "predicate": "has_part",
+    "target": "units/culture/streamlining",
+    "evidence": "来源把北美 styling/streamlining 对应到实用主义/进步取向的现代性类型"
+  },
+  {
+    "rel_id": "rel-vkh-261b68881c",
+    "source": "units/concept/design-canon",
+    "predicate": "part_of",
+    "target": "units/concept/art-history-of-design",
+    "evidence": "经典/杰作路径是艺术史式设计史的核心特征"
+  },
+  {
+    "rel_id": "rel-vkh-eaee9ef319",
+    "source": "units/concept/consumption-studies",
+    "predicate": "influenced_by",
+    "target": "units/concept/material-culture-studies",
+    "evidence": "来源称人类学脉络的物质文化研究推动了设计史中的消费研究"
+  },
+  {
+    "rel_id": "rel-vkh-00c441b06d",
+    "source": "units/person/bruno-latour",
+    "predicate": "influenced",
+    "target": "units/concept/product-script",
+    "evidence": "来源称 Akrich 与 Latour 共同制定脚本分析的词汇表"
+  },
+  {
+    "rel_id": "rel-vkh-3cbd98c379",
+    "source": "units/publication/mechanization-takes-command",
+    "predicate": "authored_by",
+    "target": "units/person/sigfried-giedion",
+    "evidence": "来源明确该书为 Sigfried Giedion 1948年著作"
+  },
+  {
+    "rel_id": "rel-vkh-a661b09634",
+    "source": "units/publication/mechanization-takes-command",
+    "predicate": "has_subject",
+    "target": "units/concept/heroic-approach",
+    "evidence": "来源称该书以「匿名史」挑战伟大设计师/英雄式叙事"
+  },
+  {
+    "rel_id": "rel-vkh-8b615835ae",
+    "source": "units/building/hinemihi",
+    "predicate": "created_by",
+    "target": "units/person/wero-taroi",
+    "evidence": "Wero Taroi为Hinemihi的主要雕刻者"
+  },
+  {
+    "rel_id": "rel-vkh-06f7c664b0",
+    "source": "units/building/hinemihi",
+    "predicate": "instantiates",
+    "target": "units/concept/cross-cultural-object",
+    "evidence": "毛利会堂被迁入英国庄园，成为跨文化再语境化的建筑实例"
+  },
+  {
+    "rel_id": "rel-vkh-7d307f38b0",
+    "source": "units/building/mataatua",
+    "predicate": "instantiates",
+    "target": "units/concept/cross-cultural-object",
+    "evidence": "会堂被拆解、跨洋运输并在博物馆中重组，是跨文化物件的建筑案例"
+  },
+  {
+    "rel_id": "rel-vkh-17c87021ea",
+    "source": "units/work/ram-singh-carved-screen",
+    "predicate": "created_by",
+    "target": "units/person/bhai-ram-singh",
+    "evidence": "屏风依风格与工艺归于拉姆·辛格"
+  },
+  {
+    "rel_id": "rel-vkh-afec1a4186",
+    "source": "units/work/ram-singh-carved-screen",
+    "predicate": "part_of",
+    "target": "units/institution/mayo-school-of-art",
+    "evidence": "屏风藏于梅奥艺术学院（今国家艺术学院）"
+  },
+  {
+    "rel_id": "rel-vkh-b763e1b1fe",
+    "source": "units/work/ram-singh-carved-screen",
+    "predicate": "instantiates",
+    "target": "units/concept/cross-cultural-object",
+    "evidence": "欧洲家具类型与旁遮普木雕工艺结合的混合器物"
+  },
+  {
+    "rel_id": "rel-vkh-efe04441e8",
+    "source": "units/work/bentzon-teapot",
+    "predicate": "created_by",
+    "target": "units/person/peter-bentzon",
+    "evidence": "茶壶为本岑制作"
+  },
+  {
+    "rel_id": "rel-vkh-ff8e261911",
+    "source": "units/work/bentzon-teapot",
+    "predicate": "located_at",
+    "target": "units/place/philadelphia",
+    "evidence": "茶壶制作于费城"
+  },
+  {
+    "rel_id": "rel-vkh-1f336c98c2",
+    "source": "units/person/natalia-danko",
+    "predicate": "member_of",
+    "target": "units/institution/lomonosov-porcelain-factory",
+    "evidence": "丹科任该厂雕塑部门负责人"
+  },
+  {
+    "rel_id": "rel-vkh-573db29918",
+    "source": "units/work/uzbeks-discussing-stalin-constitution",
+    "predicate": "created_by",
+    "target": "units/person/natalia-danko",
+    "evidence": "丹科设计制作"
+  },
+  {
+    "rel_id": "rel-vkh-1b3d277899",
+    "source": "units/work/uzbeks-discussing-stalin-constitution",
+    "predicate": "created_by",
+    "target": "units/institution/lomonosov-porcelain-factory",
+    "evidence": "罗蒙诺索夫瓷器厂生产"
+  },
+  {
+    "rel_id": "rel-vkh-50c75fc689",
+    "source": "units/work/uzbeks-discussing-stalin-constitution",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "1937年巴黎国际博览会苏联馆展出"
+  },
+  {
+    "rel_id": "rel-vkh-a3af0bdd2d",
+    "source": "units/institution/bradford-art-galleries-and-museums",
+    "predicate": "instantiates",
+    "target": "units/concept/cross-cultural-object",
+    "evidence": "以跨文化收藏与并置展陈挑战殖民分类体系"
+  },
+  {
+    "rel_id": "rel-vkh-dc162eda54",
+    "source": "units/concept/imperial-archive",
+    "predicate": "exemplified_by",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "南肯辛顿博物馆对殖民地器物的获取、编目与展示被视为三维帝国档案"
+  },
+  {
+    "rel_id": "rel-vkh-65e0a340c3",
+    "source": "units/event/nathan-dunn-chinese-collection",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "1842年起在伦敦圣乔治广场展出"
+  },
+  {
+    "rel_id": "rel-vkh-55e82fe064",
+    "source": "units/institution/imperial-institute",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "设于伦敦南肯辛顿"
+  },
+  {
+    "rel_id": "rel-vkh-1d774fe9b1",
+    "source": "units/work/sanchi-gateway-cast",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "模制品陈列于南肯辛顿博物馆建筑庭院"
+  },
+  {
+    "rel_id": "rel-vkh-a20a7a8e81",
+    "source": "units/work/oriental-courts-south-kensington",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "东方展厅设于南肯辛顿博物馆内"
+  },
+  {
+    "rel_id": "rel-vkh-b556924949",
+    "source": "units/work/oriental-courts-south-kensington",
+    "predicate": "created_by",
+    "target": "units/person/owen-jones",
+    "evidence": "琼斯负责展厅彩绘与瓷砖设计"
+  },
+  {
+    "rel_id": "rel-vkh-56046ffc0f",
+    "source": "units/term/chryselephantine-sculpture",
+    "predicate": "exemplified_by",
+    "target": "units/event/congo-exhibition-1897",
+    "evidence": "1897年布鲁塞尔-特尔菲伦博览会荣誉沙龙集中展示该类型"
+  },
+  {
+    "rel_id": "rel-vkh-cd3b76f3b9",
+    "source": "units/work/civilisation-et-barbarie",
+    "predicate": "created_by",
+    "target": "units/person/philippe-wolfers",
+    "evidence": "沃尔弗斯创作"
+  },
+  {
+    "rel_id": "rel-vkh-e7ecf735bf",
+    "source": "units/work/civilisation-et-barbarie",
+    "predicate": "located_at",
+    "target": "units/place/brussels",
+    "evidence": "1897年布鲁塞尔-特尔菲伦博览会刚果宫展出"
+  },
+  {
+    "rel_id": "rel-vkh-5d123174ae",
+    "source": "units/work/la-caresse-du-cygne",
+    "predicate": "created_by",
+    "target": "units/person/philippe-wolfers",
+    "evidence": "沃尔弗斯创作"
+  },
+  {
+    "rel_id": "rel-vkh-83c9b3bab1",
+    "source": "units/work/la-caresse-du-cygne",
+    "predicate": "located_at",
+    "target": "units/place/brussels",
+    "evidence": "1897年布鲁塞尔-特尔菲伦博览会刚果宫展出"
+  },
+  {
+    "rel_id": "rel-vkh-5fe986f497",
+    "source": "units/institution/american-museum-of-natural-history",
+    "predicate": "has_member",
+    "target": "units/person/herbert-lang",
+    "evidence": "朗为该馆考察队成员"
+  },
+  {
+    "rel_id": "rel-vkh-fc560dee80",
+    "source": "units/work/parisienne-of-the-mangbetu-tribe",
+    "predicate": "created_by",
+    "target": "units/person/herbert-lang",
+    "evidence": "朗拍摄并撰写图注"
+  },
+  {
+    "rel_id": "rel-vkh-8ed250607f",
+    "source": "units/event/african-reflections-exhibition",
+    "predicate": "has_subject",
+    "target": "units/person/herbert-lang",
+    "evidence": "展览以朗与查平的刚果收藏和摄影为核心"
+  },
+  {
+    "rel_id": "rel-vkh-ad76a5942c",
+    "source": "units/event/into-the-heart-of-africa",
+    "predicate": "occurred_at",
+    "target": "units/place/toronto",
+    "evidence": "在皇家安大略博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-ed255700c3",
+    "source": "units/event/into-the-heart-of-africa",
+    "predicate": "has_subject",
+    "target": "units/person/walter-currie",
+    "evidence": "柯里的传教收藏是展览讨论对象之一"
+  },
+  {
+    "rel_id": "rel-vkh-b9a63bded7",
+    "source": "units/publication/the-social-life-of-things",
+    "predicate": "authored_by",
+    "target": "units/person/arjun-appadurai",
+    "evidence": "Appadurai 任本书主编并撰写导论"
+  },
+  {
+    "rel_id": "rel-vkh-48403c1edf",
+    "source": "units/publication/the-social-life-of-things",
+    "predicate": "has_subject",
+    "target": "units/concept/commodity-situation",
+    "evidence": "导论以商品情境为核心分析单位"
+  },
+  {
+    "rel_id": "rel-vkh-3554ef4f6c",
+    "source": "units/person/arjun-appadurai",
+    "predicate": "proposer_of",
+    "target": "units/concept/commodity-situation",
+    "evidence": "导论提出商品情境及三面向"
+  },
+  {
+    "rel_id": "rel-vkh-f0e3b9dbe2",
+    "source": "units/person/arjun-appadurai",
+    "predicate": "proposer_of",
+    "target": "units/concept/regimes-of-value",
+    "evidence": "导论提出 regimes of value"
+  },
+  {
+    "rel_id": "rel-vkh-79ca375fa2",
+    "source": "units/person/arjun-appadurai",
+    "predicate": "proposer_of",
+    "target": "units/concept/paths-and-diversions",
+    "evidence": "导论提出路径与转向的分析对"
+  },
+  {
+    "rel_id": "rel-vkh-b836f71f01",
+    "source": "units/person/arjun-appadurai",
+    "predicate": "proposer_of",
+    "target": "units/concept/tournaments-of-value",
+    "evidence": "导论提出价值竞技概念"
+  },
+  {
+    "rel_id": "rel-vkh-9307d4778e",
+    "source": "units/person/arjun-appadurai",
+    "predicate": "proposer_of",
+    "target": "units/concept/commodity-ecumene",
+    "evidence": "导论提出商品交流圈概念"
+  },
+  {
+    "rel_id": "rel-vkh-429d68a7b0",
+    "source": "units/person/arjun-appadurai",
+    "predicate": "proposer_of",
+    "target": "units/concept/luxury-register",
+    "evidence": "导论提出奢侈语域"
+  },
+  {
+    "rel_id": "rel-vkh-1ff6352917",
+    "source": "units/person/arjun-appadurai",
+    "predicate": "proposer_of",
+    "target": "units/concept/prime-value",
+    "evidence": "Renfrew 注明 prime value 依 Appadurai 建议"
+  },
+  {
+    "rel_id": "rel-vkh-1e23a2309e",
+    "source": "units/person/igor-kopytoff",
+    "predicate": "author_of",
+    "target": "units/publication/the-social-life-of-things",
+    "evidence": "第二章作者"
+  },
+  {
+    "rel_id": "rel-vkh-867f88e9e3",
+    "source": "units/person/igor-kopytoff",
+    "predicate": "proposer_of",
+    "target": "units/concept/cultural-biography-of-things",
+    "evidence": "提出物的文化传记方法"
+  },
+  {
+    "rel_id": "rel-vkh-7138b95a36",
+    "source": "units/person/igor-kopytoff",
+    "predicate": "proposer_of",
+    "target": "units/concept/singularization",
+    "evidence": "提出 singularization 术语"
+  },
+  {
+    "rel_id": "rel-vkh-abd8bffea4",
+    "source": "units/person/igor-kopytoff",
+    "predicate": "proposer_of",
+    "target": "units/concept/commodity-phase",
+    "evidence": "提出物进出商品状态的阶段观"
+  },
+  {
+    "rel_id": "rel-vkh-014450f79b",
+    "source": "units/person/igor-kopytoff",
+    "predicate": "proposer_of",
+    "target": "units/concept/terminal-commodity",
+    "evidence": "提出终结性商品化"
+  },
+  {
+    "rel_id": "rel-vkh-ea266e2c7d",
+    "source": "units/person/igor-kopytoff",
+    "predicate": "proposer_of",
+    "target": "units/concept/decommoditization",
+    "evidence": "以去商品化描述单数化过程"
+  },
+  {
+    "rel_id": "rel-vkh-51bdcb4384",
+    "source": "units/concept/commodity-situation",
+    "predicate": "has_part",
+    "target": "units/concept/commodity-phase",
+    "evidence": "三面向之一"
+  },
+  {
+    "rel_id": "rel-vkh-f81397b1ef",
+    "source": "units/concept/commodity-situation",
+    "predicate": "has_part",
+    "target": "units/concept/commodity-candidacy",
+    "evidence": "三面向之一"
+  },
+  {
+    "rel_id": "rel-vkh-155927ba7f",
+    "source": "units/concept/commodity-candidacy",
+    "predicate": "proposed_by",
+    "target": "units/person/arjun-appadurai",
+    "evidence": "导论提出"
+  },
+  {
+    "rel_id": "rel-vkh-a2ec4f27c6",
+    "source": "units/concept/commoditization",
+    "predicate": "proposed_by",
+    "target": "units/person/igor-kopytoff",
+    "evidence": "第二章以过程性方式系统论述"
+  },
+  {
+    "rel_id": "rel-vkh-35ac8a5ff1",
+    "source": "units/concept/spheres-of-exchange",
+    "predicate": "subject_of",
+    "target": "units/publication/the-social-life-of-things",
+    "evidence": "Kopytoff 第二章以 Tiv 交换领域为关键例证"
+  },
+  {
+    "rel_id": "rel-vkh-06589bd21e",
+    "source": "units/concept/authenticity",
+    "predicate": "influenced_by",
+    "target": "units/concept/singularization",
+    "evidence": "第七章以 Kopytoff 的 resingularization 讨论地毯本真性的重建"
+  },
+  {
+    "rel_id": "rel-vkh-34f253acae",
+    "source": "units/concept/gift-commodity-opposition",
+    "predicate": "subject_of",
+    "target": "units/publication/the-social-life-of-things",
+    "evidence": "导论“商品的灵”一节集中批评该对立"
+  },
+  {
+    "rel_id": "rel-vkh-230bc9c089",
+    "source": "units/work/jerusalem-william-blake",
+    "predicate": "created_by",
+    "target": "units/person/william-blake",
+    "evidence": "布莱克自写、自画、自印"
+  },
+  {
+    "rel_id": "rel-vkh-0155c8d940",
+    "source": "units/institution/push-pin-studios",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "1954年成立于纽约"
+  },
+  {
+    "rel_id": "rel-vkh-50a7e939f5",
+    "source": "units/publication/learning-from-las-vegas",
+    "predicate": "created_by",
+    "target": "units/person/muriel-cooper",
+    "evidence": "Muriel Cooper负责该书设计"
+  },
+  {
+    "rel_id": "rel-vkh-c1d16dc7b8",
+    "source": "units/institution/grapus",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "巴黎-based 团体"
+  },
+  {
+    "rel_id": "rel-vkh-9c3e5900ad",
+    "source": "units/institution/act-up",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "1987年成立于纽约"
+  },
+  {
+    "rel_id": "rel-vkh-329f27b034",
+    "source": "units/building/dome-of-the-rock",
+    "predicate": "located_at",
+    "target": "units/place/jerusalem",
+    "evidence": "位于耶路撒冷圣殿山原所罗门圣殿平台。"
+  },
+  {
+    "rel_id": "rel-vkh-313165f929",
+    "source": "units/building/great-mosque-of-damascus",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/corvee",
+    "evidence": "从各省征调工匠与材料；阿弗洛狄托纸草记录为 Damascus 清真寺征役。"
+  },
+  {
+    "rel_id": "rel-vkh-5cd41cec3c",
+    "source": "units/building/great-mosque-of-cordoba",
+    "predicate": "instantiates",
+    "target": "units/term/arabesque",
+    "evidence": "壁龛王室围合以交错多叶拱与阿拉伯式花纹构成。"
+  },
+  {
+    "rel_id": "rel-vkh-1008eb590b",
+    "source": "units/building/alhambra",
+    "predicate": "instantiates",
+    "target": "units/term/muqarnas",
+    "evidence": "双姊妹厅穹顶为五千余单元的穆卡纳斯构图。"
+  },
+  {
+    "rel_id": "rel-vkh-68da1f8577",
+    "source": "units/building/suleymaniye-mosque",
+    "predicate": "located_at",
+    "target": "units/place/istanbul",
+    "evidence": "位于伊斯坦布尔。"
+  },
+  {
+    "rel_id": "rel-vkh-0c00040745",
+    "source": "units/work/baptistere-de-st-louis",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/gold-and-silver-inlay",
+    "evidence": "黄铜器身嵌银与金。"
+  },
+  {
+    "rel_id": "rel-vkh-c88413ff3e",
+    "source": "units/political_entity/mamluk-sultanate",
+    "predicate": "predecessor_of",
+    "target": "units/political_entity/ottoman-empire",
+    "evidence": "1517年奥斯曼征服马穆鲁克，结束其在黎凡特的统治。"
+  },
+  {
+    "rel_id": "rel-vkh-a1ea41de77",
+    "source": "units/political_entity/safavid-empire",
+    "predicate": "successor_of",
+    "target": "units/political_entity/timurid-empire",
+    "evidence": "帖木儿帝国瓦解后，萨法维于1501年在伊朗建立政权。"
   }
 ]

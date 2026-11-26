@@ -53,6 +53,10 @@
 - [瓦迪亚有声电影公司（Wadia Movietone）](../../units/institution/wadia-movietone.md) — 证据（南亚设计）
 - [D.G. 普拉丹（D.G. Pradhan）](../../units/person/d-g-pradhan.md) — 证据（南亚设计）
 
+- [拉姆·辛格木雕屏风（Wooden carved screen by Ram Singh）](../../units/work/ram-singh-carved-screen.md) — 证据（南亚殖民工艺）
+- [布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums）](../../units/institution/bradford-art-galleries-and-museums.md) — 证据（南亚殖民工艺）
+- [桑奇大塔东门石膏模制品（Cast of the Eastern Gateway of the Great Stupa at Sanchi）](../../units/work/sanchi-gateway-cast.md) — 证据（南亚殖民工艺）
+
 ## 边界
 不含莫卧儿艺术；不含当代印度设计。
 

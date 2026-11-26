@@ -1,0 +1,47 @@
+---
+title: "现代主义（modernism）"
+name_en: "modernism"
+type: "culture"
+sub_type: "movement"
+sources:
+  - citation: "《Design History: Understanding Theory and Method（Kjetil Fallan，2010）》，L785"
+    location: "L785"
+    doc_id: "fallan-design-history-2010"
+created: 2026-11-26
+updated:
+  - date: 2026-11-26
+    note: "五本新书第一批建卡（fallan-design-history-2010-batch1）"
+aliases: ["modernism", "现代主义", "Modernismus"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+---
+
+# 现代主义（modernism）
+
+## 描述
+
+19世纪末起在文学、音乐、戏剧、绘画等领域展开的国际性倾向；在设计中既指对现代性的持续追求，也因地理、语言与时代而意义多变。Fallan 强调它同时被用作风格/运动标签与世界观/认识型，因而必须区分层次。
+
+**English:** 未核（蒸馏；待翻译）
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| 时间 | 19世纪末起 |
+| 范围 | 文学、音乐、戏剧、绘画等文化领域 |
+| 内在张力 | 风格/运动标签与世界观/认识型两种用法并存 |
+
+## 来源语境
+
+第三章「现代、现代性、现代主义」及「现代诸主义」讨论其术语史与设计中的两种方向。
+
+## 关系
+
+**与culture**
+- `has_part`（出）：[功能主义（functionalism）](../culture/functionalism.md)。来源把中欧功能主义对应到理想主义/激进的现代性类型
+- `has_part`（出）：[流线型（streamlining）](../culture/streamlining.md)。来源把北美 styling/streamlining 对应到实用主义/进步取向的现代性类型
+

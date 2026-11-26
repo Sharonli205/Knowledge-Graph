@@ -43,3 +43,6 @@ ch9 的 Pinney 回应文用布莱克说明印度美学对欧洲浪漫主义与�
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `created_by`（入）：[《耶路撒冷》（布莱克）](../work/jerusalem-william-blake.md)。布莱克自写、自画、自印

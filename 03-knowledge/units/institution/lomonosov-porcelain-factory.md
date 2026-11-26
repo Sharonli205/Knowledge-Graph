@@ -49,6 +49,10 @@ location: ""
 - `member_of`（入）：[塞奇·切霍宁](../person/sergei-chekhonin.md)。切霍宁领导该厂艺术部门
 - `member_of`（入）：[塞奇·切霍宁](../person/sergei-chekhonin.md)。切霍宁在革命后继续主持该厂的艺术部门
 - `member_of`（入）：[伊利亚·恰什尼克](../person/ilya-chashnik.md)。1922年起在国立（前皇家）瓷器厂与苏丁一起工作
+- `member_of`（入）：[娜塔莉亚·丹科](../person/natalia-danko.md)。丹科任该厂雕塑部门负责人
 
 **与place**
 - `located_at`（出）：[彼得格勒／列宁格勒](../place/petrograd-leningrad.md)。工厂位于彼得格勒，后改名列宁格勒
+
+**与work**
+- `created_by`（入）：[《讨论斯大林宪法的乌兹别克人》文具组](../work/uzbeks-discussing-stalin-constitution.md)。罗蒙诺索夫瓷器厂生产

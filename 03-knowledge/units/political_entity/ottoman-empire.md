@@ -61,6 +61,7 @@ location: ""
 
 **与political_entity**
 - `part_of`（入）：[巴勒斯坦（英国托管地）](../political_entity/mandate-palestine.md)。巴勒斯坦原为奥斯曼帝国一部分
+- `predecessor_of`（入）：[马穆鲁克苏丹国](../political_entity/mamluk-sultanate.md)。1517年奥斯曼征服马穆鲁克，结束其在黎凡特的统治。
 
 **与publication**
 - `has_subject`（入）：[政府公报](../publication/al-waqai-al-misriyyah.md)。《政府公报》在奥斯曼治下的埃及发行

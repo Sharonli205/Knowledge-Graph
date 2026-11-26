@@ -2677,3 +2677,58 @@ sources:
     title_zh: "Thinking Through Craft（Glenn Adamson，2007）"
     source_note: "Berg 2007；英文；含 PDF + Markdown + JSON + images；独立学术著作"
     accessed_date: "2026-11-25"
+  fallan-design-history-2010:
+    kind: "text"
+    path: "02-sources/fallan-design-history-2010/full.md"
+    original_path: "02-sources/fallan-design-history-2010/origin.pdf"
+    work_id: "fallan-design-history-2010"
+    independence_group: "book_fallan-design-history-2010"
+    bytes: 513277
+    sha256_16: "d0c8af0bdab17dd4"
+    title_zh: "Design History: Understanding Theory and Method（Kjetil Fallan，2010）"
+    source_note: "Berg 2010；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-26"
+  barringer-flynn-colonialism-and-the-object-1998:
+    kind: "text"
+    path: "02-sources/barringer-flynn-colonialism-and-the-object-1998/full.md"
+    original_path: "02-sources/barringer-flynn-colonialism-and-the-object-1998/origin.pdf"
+    work_id: "barringer-flynn-colonialism-and-the-object-1998"
+    independence_group: "book_barringer-flynn-colonialism-and-the-object-1998"
+    bytes: 603225
+    sha256_16: "7c703d579e1139c2"
+    title_zh: "Colonialism and the Object: Empire, Material Culture and the Museum（Barringer & Flynn 编，1998）"
+    source_note: "Routledge 1998；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-26"
+  appadurai-social-life-of-things-1986:
+    kind: "text"
+    path: "02-sources/appadurai-social-life-of-things-1986/full.md"
+    original_path: "02-sources/appadurai-social-life-of-things-1986/origin.pdf"
+    work_id: "appadurai-social-life-of-things-1986"
+    independence_group: "book_appadurai-social-life-of-things-1986"
+    bytes: 871898
+    sha256_16: "78fb9daade7e6b6d"
+    title_zh: "The Social Life of Things: Commodities in Cultural Perspective（Arjun Appadurai 编，1986）"
+    source_note: "Cambridge UP 1986；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-26"
+  drucker-mcvarish-graphic-design-history-2009:
+    kind: "text"
+    path: "02-sources/drucker-mcvarish-graphic-design-history-2009/full.md"
+    original_path: "02-sources/drucker-mcvarish-graphic-design-history-2009/origin.pdf"
+    work_id: "drucker-mcvarish-graphic-design-history-2009"
+    independence_group: "book_drucker-mcvarish-graphic-design-history-2009"
+    bytes: 1293230
+    sha256_16: "564ee623834c652f"
+    title_zh: "Graphic Design History: A Critical Guide（Drucker & McVarish，2009）"
+    source_note: "Pearson 2009；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-26"
+  hillenbrand-islamic-art-and-architecture-1999:
+    kind: "text"
+    path: "02-sources/hillenbrand-islamic-art-and-architecture-1999/full.md"
+    original_path: "02-sources/hillenbrand-islamic-art-and-architecture-1999/origin.pdf"
+    work_id: "hillenbrand-islamic-art-and-architecture-1999"
+    independence_group: "book_hillenbrand-islamic-art-and-architecture-1999"
+    bytes: 532198
+    sha256_16: "45205555f2c77431"
+    title_zh: "Islamic Art and Architecture（Robert Hillenbrand，1999）"
+    source_note: "Thames & Hudson 1999；英文；含 PDF + Markdown + JSON + images；独立学术著作"
+    accessed_date: "2026-11-26"

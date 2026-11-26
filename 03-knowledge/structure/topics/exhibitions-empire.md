@@ -32,6 +32,13 @@
 
 - [加拿大工业艺术展（Canadian Industrial Arts Exhibition 1938）](../../units/event/canadian-industrial-arts-exhibition-1938.md) — 证据（加拿大工业艺术展）
 
+- [帝国档案（imperial archive）](../../units/concept/imperial-archive.md) — 证据（帝国展示/器物）
+- [内森·邓恩中国收藏展（Nathan Dunn's Chinese Collection）](../../units/event/nathan-dunn-chinese-collection.md) — 证据（帝国展示/器物）
+- [帝国研究院（Imperial Institute）](../../units/institution/imperial-institute.md) — 证据（帝国展示/器物）
+- [桑奇大塔东门石膏模制品（Cast of the Eastern Gateway of the Great Stupa at Sanchi）](../../units/work/sanchi-gateway-cast.md) — 证据（帝国展示/器物）
+- [南肯辛顿博物馆东方展厅（Oriental Courts, South Kensington Museum）](../../units/work/oriental-courts-south-kensington.md) — 证据（帝国展示/器物）
+- [克里斯里凡亭雕塑（chryselephantine sculpture）](../../units/term/chryselephantine-sculpture.md) — 证据（帝国展示/器物）
+
 ## 边界
 不含博物馆藏品著录；不含当代艺术展。
 

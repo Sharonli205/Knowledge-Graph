@@ -59,3 +59,8 @@ location: ""
 
 **与work**
 - `part_of`（入）：[绿色餐厅](../work/green-dining-room.md)。该餐厅位于南肯辛顿博物馆内
+- `part_of`（入）：[桑奇大塔东门石膏模制品](../work/sanchi-gateway-cast.md)。模制品陈列于南肯辛顿博物馆建筑庭院
+- `part_of`（入）：[南肯辛顿博物馆东方展厅](../work/oriental-courts-south-kensington.md)。东方展厅设于南肯辛顿博物馆内
+
+**与concept**
+- `exemplified_by`（入）：[帝国档案](../concept/imperial-archive.md)。南肯辛顿博物馆对殖民地器物的获取、编目与展示被视为三维帝国档案

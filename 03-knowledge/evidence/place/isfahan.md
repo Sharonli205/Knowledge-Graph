@@ -1,0 +1,7 @@
+# 证据：isfahan
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-isfahan-001 | units/place/isfahan | 塞尔柱都城 | hillenbrand-islamic-art-and-architecture-1999 | L562 | The traditional centres of Islamic power in the Middle East – Damascus and Baghdad – had now to some extent been supplanted by such Saljuq capitals as Merv, Nishapur, Rayy and Isfahan – every one of them in the Iranian world. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-isfahan-002 | units/place/isfahan | 城市规划 | hillenbrand-islamic-art-and-architecture-1999 | L1424 | Pride of place goes to the expansion of Isfahan masterminded by Shah 'Abbas I from 1598 onwards; it is one of the most ambitious and novel schemes of town planning in Islamic history. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
+| evd-isfahan-003 | units/place/isfahan | 城市要素 | hillenbrand-islamic-art-and-architecture-1999 | L1424 | This resulted in the famous maidan, which, with its measurements of $512 \times 159$ m ( $1680 \times 523$ ft), is perhaps the largest piazza in the world; the Chahar Bagh esplanade and royal quarter linking the maidan with the river (the Zayandarud); and the huge covered bazaar. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |

@@ -71,6 +71,7 @@ location: ""
 - `occurred_at`（入）：[万国工业博览会](../event/great-exhibition-1851.md)。博览会在伦敦举行
 - `occurred_at`（入）：[多兰大厅英国工业艺术展](../event/dorland-hall-exhibition.md)。展览在伦敦多兰大厅举办
 - `occurred_at`（入）：[“工业中的英国艺术”展](../event/british-art-in-industry-1935.md)。1935年展览在伦敦举行
+- `occurred_at`（入）：[内森·邓恩中国收藏展](../event/nathan-dunn-chinese-collection.md)。1842年起在伦敦圣乔治广场展出
 
 **与institution**
 - `located_at`（入）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。博物馆设于伦敦南肯辛顿
@@ -80,6 +81,7 @@ location: ""
 - `located_at`（入）：[蒙纳公司](../institution/monotype-corporation.md)。蒙纳公司为英国机器活字印刷供应商
 - `located_at`（入）：[英国工艺委员会（British Crafts Council）](../institution/british-crafts-council.md)。来源称其关闭的是伦敦展览空间
 - `located_at`（入）：[伦敦机械学院](../institution/london-mechanics-institute.md)。1823年末伦敦机械学院在伦敦成立
+- `located_at`（入）：[帝国研究院](../institution/imperial-institute.md)。设于伦敦南肯辛顿
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

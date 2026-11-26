@@ -29,6 +29,14 @@
 - [朱塞佩·沃尔皮（Giuseppe Volpi）](../../units/person/giuseppe-volpi.md) — 证据（非洲殖民设计）
 - [莫纳利克二世（Menelik II）](../../units/person/menelik-ii.md) — 证据（非洲殖民设计）
 
+- [《文明与野蛮》（Civilisation et Barbarie）](../../units/work/civilisation-et-barbarie.md) — 证据（非洲殖民器物）
+- [《天鹅之抚》（La Caresse du Cygne）](../../units/work/la-caresse-du-cygne.md) — 证据（非洲殖民器物）
+- [菲利普·沃尔弗斯（Philippe Wolfers）](../../units/person/philippe-wolfers.md) — 证据（非洲殖民器物）
+- [克里斯里凡亭雕塑（chryselephantine sculpture）](../../units/term/chryselephantine-sculpture.md) — 证据（非洲殖民器物）
+- [赫伯特·朗（Herbert Lang）](../../units/person/herbert-lang.md) — 证据（非洲殖民器物）
+- [《芒贝图部落的“巴黎女郎”》（A 'Parisienne' of the Mangbetu Tribe）](../../units/work/parisienne-of-the-mangbetu-tribe.md) — 证据（非洲殖民器物）
+- [美国自然历史博物馆（American Museum of Natural History）](../../units/institution/american-museum-of-natural-history.md) — 证据（非洲殖民器物）
+
 ## 边界
 不含古埃及艺术；不含当代非洲设计。
 

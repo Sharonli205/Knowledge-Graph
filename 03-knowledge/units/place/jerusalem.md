@@ -51,3 +51,6 @@ location: ""
 **与work**
 - `located_at`（入）：[三种语言陶瓷路标](../work/trilingual-ceramic-signs.md)。路标位于耶路撒冷
 - `located_at`（入）：[政府大厦室内装修](../work/government-house-interior.md)。政府大厦为托管期高级专员府邸，在耶路撒冷
+
+**与building**
+- `located_at`（入）：[圆顶岩石清真寺](../building/dome-of-the-rock.md)。位于耶路撒冷圣殿山原所罗门圣殿平台。

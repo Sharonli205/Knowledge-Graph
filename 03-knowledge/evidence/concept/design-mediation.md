@@ -1,0 +1,8 @@
+# 证据：design-mediation
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-design-mediation-001 | units/concept/design-mediation | 研究转向 | fallan-design-history-2010 | L260 | claiming that ‘Currently, design history is becoming increasingly preoccupied with mediation as a point on the continuum providing a focus for studies attentive to both production and consumption’ | source_claim | book_fallan-design-history-2010 | — |
+| evd-design-mediation-002 | units/concept/design-mediation | 定义 | fallan-design-history-2010 | L260 | a perspective built on ‘a focus on the mediation process between production and consumption’, a process they define as one of ‘mutual articulation and alignment of product characteristics and user requirements’. | source_claim | book_fallan-design-history-2010 | — |
+| evd-design-mediation-003 | units/concept/design-mediation | 方法价值 | fallan-design-history-2010 | L260 | Studying such arenas of mediation is a fertile strategy for better understanding the negotiations not only between production and consumption, but also between ideology and pragmatism, between theory and practice. | interpretive_claim | book_fallan-design-history-2010 | — |
+| evd-design-mediation-004 | units/concept/design-mediation | 机制 | fallan-design-history-2010 | L442 | the latter two observe that 'Mediation as a process of mutual articulation and alignment is influenced not only by the work of producers and users but also by the work of mediators and by the existence of institutional loci and arenas for mediation work.' | source_claim | book_fallan-design-history-2010 | — |

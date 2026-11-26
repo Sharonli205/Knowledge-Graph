@@ -1,0 +1,656 @@
+{
+  "batch": "drucker-mcvarish-graphic-design-history-2009-batch1",
+  "source_ids": ["drucker-mcvarish-graphic-design-history-2009"],
+  "items": [
+    {
+      "slug": "public-sphere",
+      "title_zh": "公共领域",
+      "name_en": "public sphere",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["the public sphere", "公共领域"],
+      "location": "",
+      "description_zh": "启蒙时代由印刷品所中介的虚拟话语空间，意见与价值在其中形成；它不同于物理场所，使读者因共同阅读而非地理邻近结成社群。报纸与期刊的设计帮助界定何为“当下”和重要，公共领域因而依赖印刷品的可获得性。来源把它视为社会秩序被公共话语中介的场域。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "虚拟而非物理的话语空间"},
+        {"field": "媒介基础", "value": "印刷品、报纸、期刊"},
+        {"field": "历史语境", "value": "17–18世纪欧洲与北美启蒙时代"}
+      ],
+      "context": "第5章《Modern Typography and the Creation of the Public Sphere》以此概念组织对新闻纸、期刊与印刷公共性的论述。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源用整节文字界定公共领域的性质、媒介基础与文化作用，超出单句提及"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "定义", "span": "L2941", "quote": "A virtual rather than literal or physical space, the public sphere is an arena where opinion and values are created.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "与社会秩序", "span": "L2941", "quote": "The social order—the sense that the structure of society is natural and that individuals should behave according to norms and expectations set by their position and status—is mediated through public discourse.", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "核心命题", "span": "L3038", "quote": "The public sphere is a virtual arena where opinion is created.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "encyclopedie",
+      "title_zh": "《百科全书》",
+      "name_en": "Encyclopédie",
+      "type": "publication",
+      "sub_type": "reference_work",
+      "aliases": ["Encyclopédie", "Encyclopedie", "法国百科全书"],
+      "location": "",
+      "description_zh": "狄德罗与达朗贝尔主编的三十五卷本《百科全书》，1751–1772年出版，旨在以有序、系统的方式盘点全部人类知识。它把书籍视为人类知识的仓库，并以理性秩序组织版面，其版画详细描绘印刷各工序。来源将其视为启蒙运动以出版传播科学知识的典型计划。",
+      "description_en": "",
+      "body": [
+        {"field": "编者", "value": "Denis Diderot、Jean le Rond d'Alembert"},
+        {"field": "规模", "value": "三十五卷，1751–1772"},
+        {"field": "性质", "value": "系统编纂人类知识的启蒙参考出版物"}
+      ],
+      "context": "第5章讨论启蒙时代印刷出版与知识管理时，以《百科全书》为书籍作为知识仓库的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源两处段落论述其编纂者、规模、版面理念与印刷版画，具备书目与思想史实质"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "启蒙性质", "span": "L2976", "quote": "The publication of a work that would inventory all human knowledge in an orderly and systematic way is completely consistent with Enlightenment efforts to banish superstition and replace it with scientific knowledge.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "编者", "span": "L2981", "quote": "An intellectual project of ambitious scope, the French Encyclopédie, was edited by philosophers Denis Diderot and Jean le Rond d'Alembert.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "书籍观念", "span": "L2981", "quote": "This publication realized the eighteenth century idea of the book as a repository of human knowledge—systematically organized in a format well suited to express its philosophical commitment to rational order", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "jerusalem-william-blake",
+      "title_zh": "《耶路撒冷》（布莱克）",
+      "name_en": "Jerusalem",
+      "type": "work",
+      "sub_type": "book_design",
+      "aliases": ["Jerusalem", "耶路撒冷"],
+      "location": "",
+      "description_zh": "威廉·布莱克1804–1820年的预言诗与版画作品，由他自创的浮雕铜版蚀刻法写作、插图并印刷。作品以手工书形式表达其对人性、想象与宗教建制的异端视觉，被视为浪漫精神与“ illuminated poetry”的典型。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "William Blake"},
+        {"field": "年代", "value": "1804–1820"},
+        {"field": "技术", "value": "自创浮雕铜版蚀刻（relief copper plates）"},
+        {"field": "形态", "value": "作者自写、自画、自印的插图诗集"}
+      ],
+      "context": "第6章讨论工业印刷与浪漫主义时，以布莱克的手工书作为对机械化生产的美学反题。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源两条图版说明与正文段落具体论述其制作技术、书籍形态与思想内涵"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "制作技术", "span": "L4042", "quote": "He made relief copper plates through an etching process that he perfected himself.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "作者身份", "span": "L4042", "quote": "Although he made his living as a traditional engraver, he used this technique in the books he wrote, illustrated, and printed on his own.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "思想内涵", "span": "L4048", "quote": "He gave voice to an alternative, visionary sensibility in his handmade books of illuminated poetry.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/william-blake", "note": "布莱克自写、自画、自印"}
+      ]
+    },
+    {
+      "slug": "penny-magazine",
+      "title_zh": "《便士杂志》",
+      "name_en": "The Penny Magazine",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": ["Penny Magazine", "便士杂志"],
+      "location": "",
+      "description_zh": "1832–1845年英国便士周刊，由查尔斯·奈特编辑，隶属“有用知识传播协会”，以低价且大量插图的方式传播自然、外国与古典知识。它确立了插图周刊的商业可行性，据估计每份有四名以上读者。",
+      "description_en": "",
+      "body": [
+        {"field": "编者", "value": "Charles Knight"},
+        {"field": "主办", "value": "Society for the Diffusion of Useful Knowledge"},
+        {"field": "年代", "value": "1832–1845"},
+        {"field": "价格", "value": "每份一便士"}
+      ],
+      "context": "第6章讨论工业化印刷、大众教育与插图报刊时，以《便士杂志》为廉价插图周刊的范例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段文字论述其创办目的、编辑、主办机构、价格与历史意义"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "出版目标", "span": "L3723", "quote": "Organs like The Penny Magazine in England were conceived with the aim of purveying pictorial information in affordable formats.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "编辑与主办", "span": "L3723", "quote": "Editor Charles Knight, taking seriously the mission of his sponsor, the Christian philanthropic Society for the Diffusion of Useful Knowledge, sought to inform his readers about the natural world and foreign lands in a generously illustrated publication that sold for a penny a copy.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "历史意义", "span": "L3723", "quote": "Between 1832 and 1845, The Penny Magazine established the viability of the illustrated weekly.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "works-progress-administration",
+      "title_zh": "美国公共事业振兴署",
+      "name_en": "Works Project Administration",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": ["WPA", "Works Project Administration", "Works Progress Administration", "公共事业振兴署"],
+      "location": "",
+      "description_zh": "罗斯福政府于1936–1943年实施的美国联邦就业与公共艺术计划，雇佣数千名艺术家、设计师、摄影师与作家，并制作逾2,000张海报。其经济目标是提供就业，同时以艺术进入普通美国人日常生活为理念；海报风格兼收美国地域主义与欧洲现代主义。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "美国联邦政府就业与公共艺术机构"},
+        {"field": "年代", "value": "1936–1943"},
+        {"field": "创办者", "value": "Franklin D. Roosevelt"},
+        {"field": "产出", "value": "逾2,000张海报，数千名艺术工作者受雇"}
+      ],
+      "context": "第11章讨论公共利益运动与信息设计时，以WPA海报计划作为政府资助平面设计的最大规模案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源用两段以上文字论述其年代、主办者、雇佣规模、海报数量与设计风格"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "性质", "span": "L6187", "quote": "From 1936 to 1943, an unprecedented program, sponsored by the U.S. government, brought graphic design into a new relation with the public.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "机构与创办者", "span": "L6187", "quote": "The Works Project Administration (WPA) established by President Franklin D. Roosevelt", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "目标", "span": "L6197", "quote": "The economic aim of the WPA was to provide employment, but the program was also premised on the conviction that art should enter the daily lives of all Americans.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "helvetica",
+      "title_zh": "Helvetica",
+      "name_en": "Helvetica",
+      "type": "work",
+      "sub_type": "typography",
+      "aliases": ["Neue Haas Grotesk", "赫尔维蒂卡"],
+      "location": "",
+      "description_zh": "1950年代初由Max Miedinger与Edouard Hoffman为Haas铸字厂设计的无衬线字体，原名Neue Haas Grotesk，源自1896年Berthold铸字厂的Akzidenz Grotesk。其x-height较大、更易读，名称意为“瑞士”，成为国际主义排版风格的标志性字体。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Max Miedinger、Edouard Hoffman"},
+        {"field": "铸字厂", "value": "Haas foundry"},
+        {"field": "原名", "value": "Neue Haas Grotesk"},
+        {"field": "来源字体", "value": "Akzidenz Grotesk（1896，Berthold）"}
+      ],
+      "context": "第12章讨论国际主义风格与字体系统时，把Helvetica作为瑞士风格字体的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其设计者、铸字厂、名称来源、字体来源与形式特征"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "名称与来源", "span": "L6817", "quote": "Helvetica (which means Switzerland in Latin) was originally called Neue Haas Grotesk and was derived from Akzidenz Grotesk, the 1896 Berthold foundry face favored by designers of the International Typographic Style.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计者", "span": "L6817", "quote": "Designed by Max Miedinger and Edouard Hoffman for the Haas foundry in the early 1950s, Helvetica had a larger x-height than its inspiration, making it more legible.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "形式差异", "span": "L6817", "quote": "Differences among sans serif faces are sometimes subtle but often significant.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "josef-muller-brockmann",
+      "title_zh": "约瑟夫·米勒-布罗克曼",
+      "name_en": "Josef Müller-Brockmann",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Müller-Brockmann", "Josef Muller-Brockmann"],
+      "location": "",
+      "description_zh": "瑞士平面设计师与教育家，国际主义排版风格（瑞士风格）的核心人物。其《Grid Systems in Graphic Design》被广泛翻译，成为网格系统的教科书；其海报以摄影与极简排印著称，虽常被描述为纯理性，却具有强烈的情感操控力。",
+      "description_en": "",
+      "body": [
+        {"field": "国籍", "value": "瑞士"},
+        {"field": "身份", "value": "平面设计师、教育家"},
+        {"field": "代表著作", "value": "Grid Systems in Graphic Design"},
+        {"field": "风格", "value": "国际主义排版风格/瑞士风格"}
+      ],
+      "context": "第12章《Corporate Identities and International Style》以米勒-布罗克曼为瑞士风格教学与实践的代表。",
+      "controversy": "来源指出“纯理性”的设计描述与其海报的实际情感效果相矛盾。",
+      "admission": {"role": "subject", "reason": "来源以多条图版说明与正文段落论述其教学、著作、海报形式与风格地位"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "海报特征", "span": "L6685", "quote": "Dramatic use of photography and simple typographic treatment of a text reduced to its essentials make this a classic of Swiss graphic design.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "理性说之反证", "span": "L6685", "quote": "But claims that its design is entirely rational are contradicted by its emotional impact.", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "教学与实践", "span": "L6692", "quote": "In their teaching and their practice, key graphic designers such as Max Bill, Josef Müller-Brockmann, Emil Ruder, and Armin Hofmann stressed a highly logical, grid-based system of layout.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "massimo-vignelli",
+      "title_zh": "马西莫·维涅利",
+      "name_en": "Massimo Vignelli",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Vignelli", "维涅利"],
+      "location": "",
+      "description_zh": "意大利裔美国平面设计师，为美国国家公园管理局提出“unigrid”系统，可适配多种图形情境。该系统作为一套指令与规范发挥“元设计”作用，其方法直接关联1950年代瑞士Neue Grafik风格，依赖标准格式、叠置网格与预定字体尺寸。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "平面设计师"},
+        {"field": "代表项目", "value": "美国国家公园管理局 unigrid 系统"},
+        {"field": "方法来源", "value": "1950年代瑞士Neue Grafik风格"}
+      ],
+      "context": "第12章讨论企业识别与系统设计时，以维涅利的国家公园“unigrid”作为“元设计”案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其项目、方法、系统原则与风格渊源"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "代表项目", "span": "L6675", "quote": "Massimo Vignelli's designs for the National Park Service proposed a \"unigrid\" that could be used in any number of graphic situations.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "元设计性质", "span": "L6675", "quote": "As a set of instructions and specifications, it functioned as a \"meta\" design.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "方法", "span": "L6675", "quote": "His approach depends on standardized formats, overlapping grids, consistent alignments, and predetermined sizes of two specified typefaces.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "saul-bass",
+      "title_zh": "索尔·巴斯",
+      "name_en": "Saul Bass",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Bass", "索尔巴斯"],
+      "location": "",
+      "description_zh": "美国平面设计师，以电影片头设计闻名，把动态排版引入电影宣传，并为电影建立可协调的识别系统。其《桃色血案》海报以平涂手工剪纸形态与马蒂斯拼贴相呼应，代表其1950年代风格。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "平面设计师、电影片头设计师"},
+        {"field": "代表领域", "value": "电影片头与电影海报"},
+        {"field": "代表作品", "value": "Anatomy of a Murder 海报，1959"}
+      ],
+      "context": "第12章讨论企业识别扩展到娱乐产品时，以索尔·巴斯的电影片头与海报为例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其电影片头的历史地位、方法、代表作品与形式来源"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "历史地位", "span": "L6796", "quote": "Saul Bass's film titles set a new standard of creativity in design for this medium and revealed the potential of animated typography.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "识别系统", "span": "L6796", "quote": "By coordinating a film's title sequence and publicity materials, Bass extended the province of graphic identity to entertainment products.", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "形式来源", "span": "L6796", "quote": "The flat, hand-cut forms and letters are inspired by the work of Matisse, whose collages of this period featured similarly striking contrasts and suggestive shapes.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "herb-lubalin",
+      "title_zh": "赫布·卢巴林",
+      "name_en": "Herb Lubalin",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Lubalin", "卢巴林"],
+      "location": "",
+      "description_zh": "美国字体与编辑设计师，1970年与Aaron Burns共同创办国际字体公司（ITC），1973年创办《U&lc》以推广其字体。其《Ebony》广告直面种族刻板印象，《Eros》以露骨图像挑战审查；他尤其擅长把文字变成与语义同构的图标。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "字体设计师、编辑设计师"},
+        {"field": "创办机构", "value": "International Typeface Corporation (ITC), 1970"},
+        {"field": "创办刊物", "value": "U&lc, 1973"},
+        {"field": "代表手法", "value": "文字图像化（type as icon）"}
+      ],
+      "context": "第13章讨论波普与抗议时，以卢巴林的杂志设计与ITC活动说明字体产业与编辑设计的交汇。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以多条图版说明与正文论述其杂志设计、ITC创办与文字图像化手法"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "创办ITC", "span": "L7269", "quote": "In 1970, Herb Lubalin and Aaron Burns cofounded ITC, the International Typeface Corporation, to design and license typefaces.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "编辑设计", "span": "L7095", "quote": "Eros magazine pushed its presentation of explicit sexual imagery past the legal definition for pornography.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "文字图像化", "span": "L7441", "quote": "Herb Lubalin's penchant for turning type into icons is evident in these two designs in which words form images that mirror their meaning.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "george-lois",
+      "title_zh": "乔治·路易斯",
+      "name_en": "George Lois",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Lois", "乔治路易斯"],
+      "location": "",
+      "description_zh": "美国广告与杂志设计师，1960年代为《Esquire》设计封面，以图像化概念不断颠覆建制价值。其作品把复杂观念转化为极清晰的图像，最大化波普图形的视觉力量，并以高制作水准的摄影与排版呈现杂志品牌。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "广告设计师、杂志封面设计师"},
+        {"field": "代表刊物", "value": "Esquire"},
+        {"field": "风格", "value": "波普图像与概念化封面"}
+      ],
+      "context": "第13章讨论波普文化与自我意识的平面设计时，以路易斯的《Esquire》封面为例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两条图版说明与正文段落论述其封面方法、视觉强度与对建制价值的颠覆"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "视觉强度", "span": "L7086", "quote": "Lois's work maximizes the visual strength of pop graphics.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "概念能力", "span": "L7086", "quote": "The conceptual strength of Lois's design lies in his capacity to turn complex ideas into very clear images.", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "封面策略", "span": "L7125", "quote": "Esquire's covers, designed by George Lois, played with an iconographic vocabulary in ways that continually undercut establishment values.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "push-pin-studios",
+      "title_zh": "图钉工作室",
+      "name_en": "Push Pin Studios",
+      "type": "institution",
+      "sub_type": "studio",
+      "aliases": ["Push Pin", "Pushpin Studios", "图钉工作室"],
+      "location": "",
+      "description_zh": "1954年由Milton Glaser与Seymour Chwast在纽约创立的插画与设计工作室。其设计以魅力与游戏性而非严整理性取胜，是波普风格的早期先声，成员后来各自成名。",
+      "description_en": "",
+      "body": [
+        {"field": "创办者", "value": "Milton Glaser、Seymour Chwast"},
+        {"field": "成立", "value": "1954，纽约"},
+        {"field": "性质", "value": "插画与平面设计工作室"}
+      ],
+      "context": "第13章讨论波普风格时，以图钉工作室作为纽约插画与设计交汇的早期波普先声。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其创办者、时间、地点、设计取向与历史位置"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "成立", "span": "L7105", "quote": "Milton Glaser and Seymour Chwast were founding members of the adventurous Push Pin Studios, which was formed in New York in 1954.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计取向", "span": "L7105", "quote": "Their designs appealed through charm and playfulness rather than severe elegance or rational order.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "历史位置", "span": "L7105", "quote": "The studio produced some early harbingers of pop style, and its members went on to achieve individual renown as well.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/new-york", "note": "1954年成立于纽约"}
+      ]
+    },
+    {
+      "slug": "marshall-mcluhan",
+      "title_zh": "马歇尔·麦克卢汉",
+      "name_en": "Marshall McLuhan",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["McLuhan", "麦克卢汉"],
+      "location": "",
+      "body": [
+        {"field": "国籍", "value": "加拿大"},
+        {"field": "身份", "value": "媒介理论家"},
+        {"field": "核心命题", "value": "“媒介即讯息”（the medium is the message）"},
+        {"field": "相关著作", "value": "The Mechanical Bride (1951)"}
+      ],
+      "description_zh": "加拿大媒介理论家，提出“媒介即讯息”，并补充媒介也是“按摩”。来源把他与Debord、Innis并列，视为解释大众文化图像如何塑造行为与想象的关键理论来源；其观点也被用来概括波普时代图像自指、脱离指涉的状态。",
+      "description_en": "",
+      "context": "第13章讨论波普文化与批判词汇时，以麦克卢汉的媒介理论概括图像的自指性与媒介的中介作用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源多处引用并解释其核心命题，且将其置于大众文化理论脉络中，超出单句提及"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "核心命题", "span": "L7101", "quote": "“The medium [was] the message,” as Canadian media-theorist Marshall McLuhan said.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "补充命题", "span": "L7101", "quote": "But as he added, it was also the “massage,” and graphic designers were massaging the media with verve and enthusiasm", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "理论地位", "span": "L7457", "quote": "Debord and Canadian media theorists Marshall McLuhan and Harold Innis provided crucial insights into the way the iconography of mass culture shaped behavior and imagination.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "whole-earth-catalog",
+      "title_zh": "《全球概览》",
+      "name_en": "Whole Earth Catalog",
+      "type": "publication",
+      "sub_type": "catalog",
+      "aliases": ["Whole Earth Catalog", "全球概览"],
+      "location": "",
+      "description_zh": "Stewart Brand创办的1970年代反文化参考手册与商品目录，服务于“回归土地”运动，也吸引寻求另类文化全景的广大读者。其密集拼贴式排版与DIY制作伦理相合，与洁净理性的企业现代主义形成对比。",
+      "description_en": "",
+      "body": [
+        {"field": "创办者", "value": "Stewart Brand"},
+        {"field": "年代", "value": "1970年代"},
+        {"field": "性质", "value": "反文化参考手册与商品目录"},
+        {"field": "设计特征", "value": "密集拼贴、DIY排版"}
+      ],
+      "context": "第13章讨论反文化与另类出版物时，以《全球概览》为“回归土地”运动的定义性参考书。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其创办者、受众、设计特征与运动语境"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "创办者与性质", "span": "L7067", "quote": "The brainchild of Stewart Brand, the Whole Earth Catalog was a definitive reference and sourcebook for the 1970s back-to-the-land movement.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "受众", "span": "L7067", "quote": "But it also found a broad audience among readers eager for a panoramic view of alternative culture in all of its ideals and utopian dreams.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计特征", "span": "L7067", "quote": "The homemade quality of the layout and pasteup were consistent with a do-it-yourself movement that spawned communes and organic farms, revived traditional crafts, and embraced cooking, canning, and the noncommercial production of basic necessities.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "learning-from-las-vegas",
+      "title_zh": "《向拉斯维加斯学习》",
+      "name_en": "Learning from Las Vegas",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Learning from Las Vegas", "向拉斯维加斯学习"],
+      "location": "",
+      "description_zh": "Denise Scott Brown与Robert Venturi1972年出版的建筑与设计理论著作，由Muriel Cooper设计。它把现代主义揭露为一种风格，赋予拉斯维加斯商业标志与乡土建筑以理论价值，推动后现代美学；“模拟”成为关键词，并深刻影响了平面设计对历史与符号的态度。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Denise Scott Brown、Robert Venturi"},
+        {"field": "出版", "value": "1972"},
+        {"field": "设计", "value": "Muriel Cooper"},
+        {"field": "影响", "value": "后现代主义设计理论的关键文本"}
+      ],
+      "context": "第13章结尾与第14章开头，以该书作为从波普/现代转向后现代的转折点。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其作者、设计者、核心论点与后现代影响"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "历史影响", "span": "L7471", "quote": "Learning from Las Vegas helped usher in an era of postmodern aesthetics.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "核心论点", "span": "L7471", "quote": "In a major critical move, Denise Scott Brown and Robert Venturi exposed modernism as a style, debunking its claim of being a universal language of form.", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计者", "span": "L7471", "quote": "Designed by Muriel Cooper, the book's content and format insisted on paying attention to vernacular architecture and signs in a way that moved beyond pop art's interest in mass media.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/muriel-cooper", "note": "Muriel Cooper负责该书设计"}
+      ]
+    },
+    {
+      "slug": "muriel-cooper",
+      "title_zh": "穆里尔·库珀",
+      "name_en": "Muriel Cooper",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Cooper", "穆里尔库珀"],
+      "location": "",
+      "description_zh": "美国平面设计师与教育家，设计了《向拉斯维加斯学习》，该书成为后现代设计理论的关键文本。她与Sumner Stone、Lance Hidy、Matthew Carter同属拥抱计算机能力的成熟设计师，在从印刷向数字设计的过渡中具有代表性。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "平面设计师、设计教育家"},
+        {"field": "代表设计", "value": "Learning from Las Vegas"},
+        {"field": "技术转向", "value": "拥抱计算机与数字字体设计"}
+      ],
+      "context": "第13章与第15章分别以《向拉斯维加斯学习》的设计和数字字体设计师群体提及库珀。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源两处明确论述其书籍设计与对计算机能力的拥抱，具备实质陈述"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "代表设计", "span": "L7471", "quote": "Designed by Muriel Cooper, the book's content and format insisted on paying attention to vernacular architecture and signs in a way that moved beyond pop art's interest in mass media.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "数字转向", "span": "L8063", "quote": "Sumner Stone, Lance Hidy, Muriel Cooper, and Matthew Carter were established designers who embraced the computer's capabilities.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "publication/learning-from-las-vegas", "note": "负责该书设计"}
+      ]
+    },
+    {
+      "slug": "tadanori-yokoo",
+      "title_zh": "横尾忠则",
+      "name_en": "Tadanori Yokoo",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Yokoo", "横尾忠則"],
+      "location": "",
+      "description_zh": "日本平面设计师，把传统日本图像与明亮波普当代风格结合，代表一代将西方商业主义与日本平面艺术综合的设计师。其文化特定图像为日本设计在全球市场争得一席；来源并指出波兰是当时另一主要国际存在。",
+      "description_en": "",
+      "body": [
+        {"field": "国籍", "value": "日本"},
+        {"field": "身份", "value": "平面设计师、海报设计师"},
+        {"field": "风格", "value": "传统日本母题与波普商业风格综合"}
+      ],
+      "context": "第13章讨论波普风格的全球扩散时，以横尾忠则为日本设计进入国际视野的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其风格综合、文化政治意义与国际位置"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "风格综合", "span": "L7447", "quote": "The combination of traditional Japanese treatments and bright pop contemporary style in Yokoo's designs exemplifies a generation whose work synthesized Western commercialism and Japanese graphic art.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "文化政治", "span": "L7447", "quote": "The deliberate use of culturally specific iconography claimed a place for Japanese design in the graphic marketplace, a place comparable to that being assumed by Japanese goods in other sectors.", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "国际格局", "span": "L7447", "quote": "The only other major national presence to take a place in the global arena alongside Western European and American design was Poland.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "masaru-katsumi",
+      "title_zh": "胜见胜",
+      "name_en": "Masaru Katsumi",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": ["Katsumi", "胜见胜"],
+      "location": "",
+      "description_zh": "日本平面设计先驱、编辑与教育者，1950年代为日本现代平面设计职业奠基，推动设计学校与“设计科学学会”。1959年创办《Graphic Design》杂志，1964年任东京奥运会设计总监，其符号系统后来成为1972年慕尼黑奥运象形系统的基础。",
+      "description_en": "",
+      "body": [
+        {"field": "国籍", "value": "日本"},
+        {"field": "身份", "value": "平面设计师、编辑、设计教育家"},
+        {"field": "创办刊物", "value": "Graphic Design（1959）"},
+        {"field": "代表项目", "value": "1964年东京奥运会符号系统"}
+      ],
+      "context": "第12章讨论国际主义风格向日本扩散时，以胜见胜为日本现代平面设计职业化的关键人物。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明与正文两处论述其教育、刊物、奥运项目与国际影响"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "职业奠基", "span": "L6726", "quote": "An enthusiast of European design, Masaru Katsumi laid the groundwork for a modern graphic design profession in Japan in the 1950s.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "教育与机构", "span": "L6726", "quote": "He prompted the establishment of graphic design schools and founded the Society for the Science of Design.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "东京奥运", "span": "L6726", "quote": "In 1964, he was named design director of the Tokyo Olympics and oversaw the creation of its symbol system.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "grapus",
+      "title_zh": "格拉皮斯",
+      "name_en": "Grapus",
+      "type": "institution",
+      "sub_type": "studio",
+      "aliases": ["Grapus group", "格拉皮斯"],
+      "location": "",
+      "description_zh": "1970年成立的巴黎平面设计团体，源于1968年革命语境中形成的合作网络。成员以集体方式工作，拒绝职业等级与签名风格，采取“什么管用就用什么”的折衷方法，并在承接公共项目时坚持其政治信念。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1970，巴黎"},
+        {"field": "性质", "value": "集体制平面设计工作室"},
+        {"field": "方法", "value": "反等级、反签名风格、折衷实用"}
+      ],
+      "context": "第13章讨论抗议文化与1968年遗产时，以Grapus为集体设计实践的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其成立、政治语境、组织方式与设计方法"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "成立", "span": "L7261", "quote": "Founded in 1970, the Paris-based Grapus group was an outgrowth of acquaintances and collaborations struck up in the revolutionary context of 1968.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "集体方式", "span": "L7261", "quote": "These designers worked as a collective, eschewing professional hierarchy and signature styles.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计方法", "span": "L7261", "quote": "They had an eclectic whatever-does-the-job approach rather than a consistent method or look.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/paris", "note": "巴黎-based 团体"}
+      ]
+    },
+    {
+      "slug": "act-up",
+      "title_zh": "ACT UP",
+      "name_en": "ACT UP",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["AIDS Coalition to Unleash Power", "艾滋病解放力量联盟"],
+      "location": "",
+      "description_zh": "1987年成立的艾滋病行动组织AIDS Coalition to Unleash Power，采用纳粹用于标记同性恋者的粉红三角并反转其含义。该组织以专业级制作水准开展高度可见的倡导图形运动，区别于更早期街头行动者的粗糙速成图像。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1987"},
+        {"field": "性质", "value": "艾滋病行动与倡导组织"},
+        {"field": "视觉符号", "value": "反转的粉红三角"},
+        {"field": "设计策略", "value": "专业级制作水准的倡导图形"}
+      ],
+      "context": "第14章讨论后现代主义与行动主义时，以ACT UP为专业设计能力投入社会运动的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其成立、符号、运动目标与设计制作策略"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "符号与成立", "span": "L7776", "quote": "The pink triangle, an inversion of the sign used by the Nazis to mark homosexuals, was adopted by ACT UP (the AIDS Coalition to Unleash Power) in 1987.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "运动目标", "span": "L7776", "quote": "The group developed a highly visible campaign to combat prejudice against AIDS as well as the disease itself.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计策略", "span": "L7776", "quote": "They embraced the high production values of the design profession, turning its tools and skills to advocacy for a cause.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/new-york", "note": "1987年成立于纽约"}
+      ]
+    },
+    {
+      "slug": "april-greiman",
+      "title_zh": "阿普丽尔·格雷曼",
+      "name_en": "April Greiman",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Greiman", "格雷曼"],
+      "location": "",
+      "description_zh": "美国平面设计师，受Basel现代主义方法训练，却成为后现代平面设计兴起的代表人物。其装饰性折衷主义与模块化风格混搭迅速可辨；其案例也打开了仍由男性主导的设计领域，并显示1970年代末作品仍以照相制版而非数字方式完成。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "平面设计师"},
+        {"field": "训练", "value": "Basel现代主义方法"},
+        {"field": "风格", "value": "装饰性折衷主义、模块化拼贴"},
+        {"field": "代表作品", "value": "Vertigo (1979)"}
+      ],
+      "context": "第14章讨论后现代风格的兴起时，以格雷曼为最早也最可辨识的后现代设计师之一。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两条图版说明与正文段落论述其训练、风格、性别意义与制作方式"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "训练", "span": "L7620", "quote": "April Greiman was well trained in modern methods of graphic design.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "风格", "span": "L7620", "quote": "Her decorative eclecticism became an almost instantly recognizable characteristic of the new trend.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "性别与影响", "span": "L7629", "quote": "Not only did the example of April Greiman—and others—open the still male-dominated graphic design field to women, but also the playfulness of her design seemed to open International style to a world of possibilities.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "wolfgang-weingart",
+      "title_zh": "沃尔夫冈·魏因加特",
+      "name_en": "Wolfgang Weingart",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Weingart", "魏因加特"],
+      "location": "",
+      "description_zh": "瑞士平面设计师与教师，后现代主义先驱之一，在Basel随Emil Ruder学习。1970年代起质疑排版与版面惯例（负空间、大小写、字重一致性等），1983年瑞士海报展海报以破格边距、粗糙网点与混杂字体挑战现代主义规则。",
+      "description_en": "",
+      "body": [
+        {"field": "国籍", "value": "瑞士"},
+        {"field": "身份", "value": "平面设计师、教师"},
+        {"field": "训练", "value": "Basel，师从Emil Ruder"},
+        {"field": "地位", "value": "后现代主义先驱"}
+      ],
+      "context": "第14章讨论后现代风格时，以魏因加特为从现代主义内部反叛的典型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两条图版说明与正文段落论述其训练、教学、反叛方法与历史地位"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "训练", "span": "L7658", "quote": "Weingart's training and early career in Basel had instilled in him the basic precepts of modernism.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "师承与地位", "span": "L7664", "quote": "Weingart, one of the pioneers of postmodernism, had studied with Emil Ruder in Basel.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "反叛方法", "span": "L7664", "quote": "In the 1970s, he began to question basic conventions of typography, layout, and design: use of negative space, standards for typesetting and capitalization, consistency of size and weight within words and phrases, and so on.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "david-carson",
+      "title_zh": "大卫·卡森",
+      "name_en": "David Carson",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Carson", "大卫卡森"],
+      "location": "",
+      "description_zh": "美国平面设计师，1990年代以《Beach Culture》与《Ray Gun》的编辑设计震动业界。每期采用激进不同的设计，把“难以阅读”变成方法；其干预刻意无视功能主义规范，成为后现代“理论即实践”的破坏性代表。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "平面设计师、编辑设计师"},
+        {"field": "代表刊物", "value": "Beach Culture、Ray Gun"},
+        {"field": "风格", "value": "激进排版、刻意反可读性"}
+      ],
+      "context": "第14章讨论后现代消费与破坏性设计时，以卡森为反功能主义编辑设计的代表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整条图版说明论述其刊物、方法、设计态度与理论意义"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "历史影响", "span": "L7716", "quote": "David Carson's designs for Beach Culture and Ray Gun shook up established ideas about what editorial graphics could be.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "方法", "span": "L7716", "quote": "Creating a different, radically inventive design for each issue, Carson made a virtue of the intense, attention-deficit-producing illegibility of his method.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计态度", "span": "L7716", "quote": "His interventions at every level of normative, conventional communication were defiant in their disregard for functionality.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "emigre-magazine",
+      "title_zh": "《Emigre》杂志",
+      "name_en": "Emigre",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": ["Emigre magazine", "移民杂志"],
+      "location": "",
+      "description_zh": "1984年由Rudy VanderLans与Zuzana Licko创办的杂志，成为设计讨论的重要平台，也用于推出Licko的新数字字体。每期风格各异，兼具理论与实践，以异端姿态促成设计界的激烈争论。",
+      "description_en": "",
+      "body": [
+        {"field": "创办者", "value": "Rudy VanderLans、Zuzana Licko"},
+        {"field": "创刊", "value": "1984"},
+        {"field": "性质", "value": "设计与数字字体刊物"},
+        {"field": "设计特征", "value": "每期风格不同、理论与实践并重"}
+      ],
+      "context": "第15章讨论数字设计与字体时，以《Emigre》为数字字体与设计批评的核心平台。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两条图版说明与正文段落论述其创办者、年代、字体发布与论坛作用"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "创刊与地位", "span": "L8071", "quote": "First published in 1984, Emigre magazine became a premier site for design discussion.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "创办者与字体", "span": "L8071", "quote": "A collaboration between Rudy VanderLans and Zuzana Licko, Emigre also served to launch their new font designs.", "scope": "basic_fact"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "论坛作用", "span": "L8071", "quote": "Iconoclastic, heterodox, and seemingly insatiable, Emigre established a forum for frequently heated exchanges in the design community.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "susan-kare",
+      "title_zh": "苏珊·凯尔",
+      "name_en": "Susan Kare",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Kare", "苏珊凯尔"],
+      "location": "",
+      "description_zh": "美国界面与图标设计师，1984年为Apple Macintosh在低分辨率显示器上设计图标，并设计首批Mac系统字体。其任务是在技术限制下创造有效、无歧义的象形符号，使MacPaint与MacDraw工具可被理解，这些图标奠定了图形用户界面的视觉惯例。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "界面设计师、图标设计师、字体设计师"},
+        {"field": "代表项目", "value": "Apple Macintosh 图标与系统字体，1984"},
+        {"field": "技术条件", "value": "低分辨率显示器与72-dpi屏幕"}
+      ],
+      "context": "第15章讨论桌面计算与界面时，以凯尔的Macintosh图标与系统字体为图形界面的奠基案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两条图版说明与正文段落论述其图标设计、任务约束与系统字体"},
+      "claims": [
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "设计约束与任务", "span": "L8018", "quote": "Within that constraint, her task was to create icons that would communicate effectively and unambiguously, to make the pictograms and palettes in MacDraw® or MacPaint® function as writing, drawing, painting, or layout tools.", "scope": "source_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "惯例", "span": "L8018", "quote": "Convention plays a large part in legibility.", "scope": "interpretive_claim"},
+        {"source_id": "drucker-mcvarish-graphic-design-history-2009", "field": "系统字体", "span": "L8042", "quote": "The first system fonts for the Mac were designed by Susan Kare, based on a 72-dpi screen resolution.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    }
+  ]
+}

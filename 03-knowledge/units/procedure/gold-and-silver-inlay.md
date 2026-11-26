@@ -43,3 +43,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `uses_procedure`（入）：[圣路易洗礼盆](../work/baptistere-de-st-louis.md)。黄铜器身嵌银与金。

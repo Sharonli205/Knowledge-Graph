@@ -76,3 +76,6 @@ location: ""
 - `instantiates`（入）：[“节能汽车”（Dymaxion Car）](../work/dymaxion-car.md)。节能汽车以泪滴形流线造型著称
 - `instantiates`（入）：[“金刚”公共汽车](../work/king-kong-bus.md)。格拉西引入流线型巴士造型
 - `instantiates`（入）：[“进步之魂”流线型列车](../work/spirit-of-progress.md)。“进步之魂”采用流线型车体设计
+
+**与culture**
+- `has_part`（入）：[现代主义（modernism）](../culture/modernism.md)。来源把北美 styling/streamlining 对应到实用主义/进步取向的现代性类型

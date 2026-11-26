@@ -46,3 +46,6 @@ location: ""
 
 **与political_entity**
 - `located_at`（出）：[印度](../political_entity/india.md)。梅奥艺术学院设于拉合尔
+
+**与work**
+- `part_of`（入）：[拉姆·辛格木雕屏风](../work/ram-singh-carved-screen.md)。屏风藏于梅奥艺术学院（今国家艺术学院）
