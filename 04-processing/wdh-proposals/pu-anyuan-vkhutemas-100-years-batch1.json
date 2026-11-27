@@ -1,0 +1,390 @@
+{
+  "batch": "pu-anyuan-vkhutemas-100-years-batch1",
+  "source_ids": ["pu-anyuan-vkhutemas-100-years"],
+  "items": [
+    {
+      "slug": "rodchenko-collapse-of-vkhutemas-1923",
+      "title_zh": "《呼捷玛斯的崩溃：关于高级艺术和技术工作室情况的报告》",
+      "name_en": "The Collapse of VKhUTEMAS: A Report on the Situation of the Higher Art and Technical Studios",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": ["呼捷玛斯的崩溃", "The Collapse of VKhUTEMAS", "О падении ВХУТЕМАСа"],
+      "location": "苏联",
+      "description_zh": "罗德琴科 1923 年发表于《左派阵线》（ЛЕФ）杂志的报告，题为《呼捷玛斯的崩溃：关于高级艺术和技术工作室情况的报告》。文章指出学校与学生的思想和实践任务脱节，是对学生未能在社会生产中发挥应有作用的回应。浦安原认为这份报告预言了呼捷玛斯的关闭。",
+      "description_en": "A 1923 report by Alexander Rodchenko published in the journal LEF, arguing that the school had become disconnected from the ideological and practical tasks of its students and predicting Vkhutemas's closure.",
+      "body": [
+        {"field": "作者", "value": "亚历山大·罗德琴科"},
+        {"field": "发表年份", "value": "1923"},
+        {"field": "发表刊物", "value": "《左派阵线》（ЛЕФ）"},
+        {"field": "核心论断", "value": "学校与学生的思想和实践任务脱节"}
+      ],
+      "context": "见于第二节论述 20 年代中期苏联政治压力上升、呼捷玛斯被指在社会生产计划中实施不力之处，作者以该文作为学校困境与关闭预兆的证据。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该文的作者、发表时间、刊物、标题与核心论断有连续实质陈述，且知识库无该文献卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "作者与发表信息",
+          "span": "L71",
+          "quote": "1923年，苏联构成主义奠基人、担任呼捷玛斯基础教学任务的亚历山大 · 罗德琴科（Alexander Rodchenko）在《左派阵线》（ЛЕФ）杂志上发表了一份题为《呼捷玛斯的崩溃 ：关于高级艺术和技术工作室情况的报告》",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "核心论断",
+          "span": "L71",
+          "quote": "这篇文章明确指出：学校与学生的思想和实践任务脱节了。<sup>⑨</sup>",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "历史意义",
+          "span": "L71",
+          "quote": "这是对学生未能在社会生产中发挥应有作用的回应，罗德琴科的这份报告预言了呼捷玛斯的关闭。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/alexander-rodchenko", "note": "罗德琴科为该报告作者"},
+        {"predicate": "part_of", "target": "publication/lef", "note": "文章发表于《左派阵线》（ЛЕФ）杂志"}
+      ]
+    },
+    {
+      "slug": "moscow-architectural-institute",
+      "title_zh": "莫斯科建筑学院",
+      "name_en": "Moscow Architectural Institute (MARCHI)",
+      "type": "institution",
+      "sub_type": "university",
+      "aliases": ["МАРХИ", "MARCHI", "Moscow Architectural Institute", "莫斯科建筑学院"],
+      "location": "苏联／俄罗斯",
+      "description_zh": "呼捷玛斯 1930 年关闭后，其建筑系部分与莫斯科高等工业学校的建筑系合并，成立莫斯科高等技术学院建筑系，1933 年更名为莫斯科建筑学院。2020 年呼捷玛斯百年时，该院牵头联合呼捷玛斯改制后的继承者组织了国际科学会议论坛。",
+      "description_en": "Moscow Architectural Institute (MARCHI) grew out of the merger of Vkhutemas's architecture department with that of the Moscow Higher Technical School in 1930 and received its present name in 1933; it led the 2020 Vkhutemas centenary conference.",
+      "body": [
+        {"field": "前身来源", "value": "呼捷玛斯建筑系与莫斯科高等工业学校建筑系合并"},
+        {"field": "更名", "value": "1933 年由莫斯科高等技术学院建筑系更名为莫斯科建筑学院"},
+        {"field": "百年活动角色", "value": "2020 年牵头组织呼捷玛斯百年纪念国际科学会议论坛"}
+      ],
+      "context": "见于第二节末尾叙述呼捷玛斯关闭后师资、学生与遗产分流，以及第三节末尾叙述 2020 年百年纪念活动之处。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该院的形成、更名及其在呼捷玛斯百年纪念中的牵头角色有连续实质陈述，且知识库无该机构卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "形成与更名",
+          "span": "L77",
+          "quote": "其建筑系部分与莫斯科高等工业学校的建筑系合并，成立了莫斯科高等技术学院建筑系，1933 年更名为莫斯科建筑学院",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "百年纪念牵头",
+          "span": "L89",
+          "quote": "2020 年是呼捷玛斯成立一百周年，由俄罗斯莫斯科建筑学院（МАРХИ）牵头，联合呼捷玛斯改制后的继承者们组织举办了《国际科学会议论坛——20至 21世纪世界文化中的呼捷玛斯空间》系列活动。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "successor_of", "target": "institution/vkhutemas", "note": "其建筑系源自呼捷玛斯建筑系与莫斯科高等工业学校建筑系的合并"},
+        {"predicate": "located_at", "target": "place/moscow", "note": "莫斯科建筑学院位于莫斯科"}
+      ]
+    },
+    {
+      "slug": "vkhutemas-centenary-conference-2020",
+      "title_zh": "呼捷玛斯百年纪念国际科学会议论坛",
+      "name_en": "International Scientific Conference Forum: Vkhutemas Space in World Culture of the 20th–21st Centuries",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": ["《国际科学会议论坛——20至21世纪世界文化中的呼捷玛斯空间》", "Vkhutemas centenary conference", "呼捷玛斯百年纪念活动"],
+      "location": "莫斯科",
+      "description_zh": "2020 年呼捷玛斯成立一百周年之际，由莫斯科建筑学院牵头、联合呼捷玛斯改制后的继承者组织的系列活动。参与组织者包括俄罗斯国家设计院、莫斯科理工大学、莫斯科国家艺术剧院等，其中规模最大的组织为俄罗斯艺术研究院、俄罗斯建筑科学研究院、俄罗斯建筑师联盟及莫斯科博物馆。会议以研究世界前卫艺术学校之间的联系及其创新性、理论性教育和方法论遗产为目标。",
+      "description_en": "A series of events held in 2020 for the centenary of Vkhutemas, led by the Moscow Architectural Institute together with the school's successor institutions, aimed at restudying links among the world's avant-garde art schools and their educational and methodological legacies.",
+      "body": [
+        {"field": "时间", "value": "2020 年"},
+        {"field": "牵头机构", "value": "俄罗斯莫斯科建筑学院（МАРХИ）"},
+        {"field": "组织规模最大的机构", "value": "俄罗斯艺术研究院、俄罗斯建筑科学研究院、俄罗斯建筑师联盟、莫斯科博物馆"},
+        {"field": "主题", "value": "20 至 21 世纪世界文化中的呼捷玛斯空间"}
+      ],
+      "context": "见于第三节末尾，作者以此说明俄罗斯正在开启对呼捷玛斯的重新研究，并指出今日高等艺术教育机构仍不同程度复制其教育模式。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该会议的届年、牵头者、参与组织与主题有连续实质陈述，且知识库无该事件卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "举办与牵头",
+          "span": "L89",
+          "quote": "2020 年是呼捷玛斯成立一百周年，由俄罗斯莫斯科建筑学院（МАРХИ）牵头，联合呼捷玛斯改制后的继承者们组织举办了《国际科学会议论坛——20至 21世纪世界文化中的呼捷玛斯空间》系列活动。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "参与组织",
+          "span": "L89",
+          "quote": "参与组织会议论坛的有俄罗斯国家设计院（НАД）、莫斯科理工大学（МПУ）、莫斯科国家艺术剧院等，其中规模最大的组织是俄罗斯艺术研究院（РАХ）、俄罗斯建筑科学研究院（РААСН）、俄罗斯建筑师联盟以及莫斯科博物馆。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "会议目标",
+          "span": "L89",
+          "quote": "俄罗斯上下正在开启一场对呼捷玛斯重新研究的活动，以“研究世界前卫艺术学校之间的联系，研究其创新性，理论性教育和方法论遗产及其在世界文化和现代建筑与艺术过程中的作用。”",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "由位于莫斯科的莫斯科建筑学院牵头举办"}
+      ]
+    },
+    {
+      "slug": "malevich-to-kandinsky-exhibition-2012",
+      "title_zh": "《从马列维奇到康定斯基——欧洲的构成主义》展览",
+      "name_en": "From Malevich to Kandinsky: Constructivism in Europe",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["从马列维奇到康定斯基", "From Malevich to Kandinsky", "欧洲的构成主义展览"],
+      "location": "北京",
+      "description_zh": "2012 年 7 月 5 日在中国美术馆开展的展览，为纪念 1922 年柏林《第一届俄国艺术展》九十周年。浦安原借此指出，20 世纪初俄罗斯构成主义运动不仅创造了形式简洁、线条洗炼的新造型语言，也在一定程度上关系到社会发展并影响了当时的生活方式。",
+      "description_en": "An exhibition opened at the National Art Museum of China on 5 July 2012, commemorating the ninetieth anniversary of the 1922 First Russian Art Exhibition in Berlin.",
+      "body": [
+        {"field": "开展日期", "value": "2012 年 7 月 5 日"},
+        {"field": "地点", "value": "中国美术馆"},
+        {"field": "纪念对象", "value": "1922 年柏林《第一届俄国艺术展》九十周年"}
+      ],
+      "context": "见于第三节，作者在列举呼捷玛斯任教的先锋派代表人物后，以该展览说明俄罗斯构成主义运动的持续影响与纪念谱系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该展览的日期、地点、纪念对象及作者对其意义的评述有连续实质陈述，且知识库无该事件卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "时间地点与纪念对象",
+          "span": "L87",
+          "quote": "2012 年 7 月 5 日，《从马列维奇到康定斯基——欧洲的构成主义》展览在中国美术馆开展，此次展览正是为了纪念 1922 年在柏林举办的《第一届俄国艺术展》九十周年。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "历史意义",
+          "span": "L87",
+          "quote": "从马列维奇到康定斯基，20 世纪初俄罗斯构成主义运动的诞生与发展，其结果不仅是创造了一种形式简洁、线条洗炼的新造型语言，而且在一定程度上关系到社会的发展并切实影响了当时的社会生活方式，对早期现代艺术以及新的绘画理念做出了重要贡献。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/beijing", "note": "展览在中国美术馆（北京）开展"},
+        {"predicate": "has_subject", "target": "culture/constructivism", "note": "展览主题为欧洲的构成主义"},
+        {"predicate": "has_subject", "target": "person/kazimir-malevich", "note": "马列维奇为展览标题所指人物之一"},
+        {"predicate": "has_subject", "target": "person/wassily-kandinsky", "note": "康定斯基为展览标题所指人物之一"}
+      ]
+    },
+    {
+      "slug": "vkhutemas-state-project",
+      "title_zh": "呼捷玛斯的国家意志与政治宿命",
+      "name_en": "Vkhutemas as a State Project and Its Political Fate",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["呼捷玛斯的政治性", "国家意志主导下的呼捷玛斯", "呼捷玛斯政治宿命论"],
+      "location": "苏联",
+      "description_zh": "浦安原的核心解释：呼捷玛斯在国家意志主导下成立，自诞生即带有深刻复杂的政治背景并处于意识形态高度影响之下。作者认为其成立标志着设计艺术与政治功能在社会宏观背景下的相对统一，但这种为意识形态服务的出发点也随意识形态变化反噬自身，被视为其十年后被关闭的伏笔。",
+      "description_en": "Pu Anyuan's interpretation that Vkhutemas was founded under state direction, carried a deeply political background from the outset, and embodied a relative unity of design and political function that also foreshadowed its closure a decade later.",
+      "body": [
+        {"field": "提出者", "value": "浦安原"},
+        {"field": "核心命题", "value": "国家意志主导成立，意识形态服务反噬自身"},
+        {"field": "推论", "value": "为意识形态服务的出发点被视为十年后关闭的伏笔"}
+      ],
+      "context": "见于第二节对呼捷玛斯政治背景的总论，以及第三节对其兴衰的再评估，是全文解释呼捷玛斯命运的核心论点。",
+      "controversy": "属作者的解释性框架，将制度性关闭归因于其诞生时的意识形态服务定位；“伏笔”之说不可作为单一史实独立核验。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该论题有三处连续、可逐字引用的实质陈述，构成作者对呼捷玛斯兴衰的完整解释，且知识库无同名概念卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "国家意志主导",
+          "span": "L69",
+          "quote": "呼捷玛斯是在国家意志的主导下成立的，从诞生之初就带着深刻而复杂的政治背景，并一直处于意识形态的高度影响之下。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "艺术与政治功能的统一",
+          "span": "L69",
+          "quote": "呼捷玛斯的成立标志着现代主义设计诞生的早期在社会宏观背景下已经实现了设计艺术与政治功能的相对统一",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "关闭伏笔",
+          "span": "L69",
+          "quote": "这种为意识形态服务的出发点伴随着意识形态的变化必然会影响到自身，这种受到广泛的“政治话语”的影响也被视为呼捷玛斯在成立的十年后被当局关闭的伏笔。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "institution/vkhutemas", "note": "该论题以呼捷玛斯的成立与运作为例"},
+        {"predicate": "exemplified_by", "target": "event/vkhutemas-closure-1930", "note": "该论题以呼捷玛斯 1930 年关闭为结果例证"}
+      ]
+    },
+    {
+      "slug": "stalinism",
+      "title_zh": "斯大林模式",
+      "name_en": "Stalinism",
+      "type": "concept",
+      "sub_type": "ideology",
+      "aliases": ["Stalinism", "斯大林体制", "斯大林模式"],
+      "location": "苏联",
+      "description_zh": "浦安原用以指苏联逐步走向的高度计划经济体制：国家全面干预和管理国民经济各部门的社会生产活动。作者称该模式下的苏联在 1929—1933 年西方经济危机中不受影响、国民生产生活水平提高；同一时期个人崇拜高涨，社会主义现实主义被广泛推行，与列宁创建呼捷玛斯的初衷背离。",
+      "description_en": "The highly planned economic system attributed to Stalin's USSR, characterized in the source by comprehensive state intervention in production, immunity to the 1929–1933 Western crisis, and the parallel rise of the personality cult and Socialist Realism.",
+      "body": [
+        {"field": "所指", "value": "高度计划经济体制"},
+        {"field": "特征", "value": "国家全面干预和管理国民经济各部门"},
+        {"field": "文化表现", "value": "个人崇拜盛行、社会主义现实主义广泛推行"}
+      ],
+      "context": "见于第二节叙述 1924 年列宁去世后政治氛围变化与苏联经济体制转向之处，作者以该模式解释呼捷玛斯失去制度空间的原因。",
+      "controversy": "“完全不受资本主义经济危机影响”“国民生产生活水平日益提高”为来源中的概括性判断，需与其他经济史材料对读。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该模式的定义、经济表现与文化后果有连续实质陈述，且知识库无该概念卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "定义",
+          "span": "L73",
+          "quote": "苏联逐步开始走向高度计划经济体制，国家全面干预和管理国民经济各个部门进行社会生产活动，也就是后来被称为的“斯大林模式”（Stalinism）。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "经济表现",
+          "span": "L75",
+          "quote": "1929\\~1933 年西方资本主义陷入经济危机，斯大林模式下的苏联完全不受资本主义经济危机的影响，国民生产生活水平日益提高",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "文化后果",
+          "span": "L75",
+          "quote": "在个人崇拜愈发盛行高涨的民族情绪下，“社会主义现实主义”（SocialRealism）作为一种理想的艺术形式广泛地在苏联推行，这与当初列宁创建呼捷玛斯的初衷是完全背离的",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "named_after", "target": "person/joseph-stalin", "note": "该模式以斯大林命名"},
+        {"predicate": "influenced", "target": "culture/socialist-realism", "note": "该模式下社会主义现实主义被广泛推行"},
+        {"predicate": "influenced", "target": "institution/vkhutemas", "note": "该模式改变了呼捷玛斯所处的制度与意识形态环境"}
+      ]
+    },
+    {
+      "slug": "avant-garde-and-revolutionary-state",
+      "title_zh": "先锋艺术与革命政权的张力",
+      "name_en": "The Tension between Avant-Garde Art and the Revolutionary State",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["前卫艺术与革命政权的矛盾", "先锋艺术的乌托邦早夭"],
+      "location": "苏联",
+      "description_zh": "浦安原对先锋艺术命运的解释：起初前卫艺术支持革命，革命者也利用前卫艺术及其反叛、批判与否定的政治攻势作用。但革命后政治气候改变，激进前卫艺术无法与新制度并存——制度需要持久和平与稳定，前卫艺术却需不断刺激思想以激化社会变革，最终受到批判并导致这场“乌托邦”式运动的早夭。",
+      "description_en": "Pu Anyuan's thesis that the avant-garde initially served the revolution but, once the new regime required stability, its need to constantly provoke change made coexistence impossible, leading to its early demise.",
+      "body": [
+        {"field": "提出者", "value": "浦安原"},
+        {"field": "矛盾一方", "value": "制度需要持久的和平、稳定"},
+        {"field": "矛盾另一方", "value": "前卫艺术需不断刺激思想以激化社会变革"},
+        {"field": "结果", "value": "前卫艺术受到批判，“乌托邦”式运动早夭"}
+      ],
+      "context": "见于第一节末尾，作者在叙述呼捷玛斯成立后先锋艺术与革命的关系时提出，作为理解苏联先锋运动短命的解释框架。",
+      "controversy": "属作者的结构性解释，将先锋艺术的受挫归因于艺术逻辑与政权稳定需求的内在冲突，非单一史料可证。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该论题有连续三段式论证（支持革命—无法并存—早夭），可逐字引用，且知识库无同名概念卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "先锋艺术与革命的初期关系",
+          "span": "L41",
+          "quote": "起初，前卫艺术是支持革命的，革命者也利用前卫艺术。<sup>⑤</sup>他们激进和具有前瞻性的政治思想也受到革命者的肯定，革命者也把前卫艺术的反叛、批判和否定作为政治攻势的武器",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "与新制度的不可并存",
+          "span": "L41",
+          "quote": "但在革命之后，政治气候发生了很大的变化，激进的前卫艺术已经不能和新制度并存了，制度需要持久的和平、稳定，而前卫艺术则需要通过不断刺激人们的思想来激化社会的变革。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "运动的早夭",
+          "span": "L41",
+          "quote": "前卫艺术受到了批判，最终导致这一场“乌托邦”式运动的早夭。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "institution/vkhutemas", "note": "该张力被作者用以解释呼捷玛斯所处的政治文化处境"},
+        {"predicate": "exemplified_by", "target": "event/erste-russische-kunstausstellung-1922", "note": "以先锋艺术在柏林展出、后被西方广泛了解的节点为例"}
+      ]
+    },
+    {
+      "slug": "vkhutemas-educational-legacy",
+      "title_zh": "呼捷玛斯的教育遗产",
+      "name_en": "The Educational Legacy of Vkhutemas",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["呼捷玛斯设计教育体系", "现代艺术实验室"],
+      "location": "苏联",
+      "description_zh": "浦安原对呼捷玛斯历史意义的评估：在其存在的十年间，呼捷玛斯成为汇集古典主义、构成主义、精神分析方法乃至未来主义的现代艺术实验室。其设计教育体系突破传统手工艺师徒制，将专门化设计教育与一般性技能培训分离，为机器工业生产输送专门型设计人才；作者并称今日俄罗斯乃至世界高等艺术教育机构或多或少复制了其教育模式。",
+      "description_en": "Pu Anyuan's assessment of Vkhutemas as a laboratory of modern art whose design-education system broke with craft apprenticeship, separated specialized design training from general skills, and supplied designers for machine production.",
+      "body": [
+        {"field": "提出者", "value": "浦安原"},
+        {"field": "历史定位", "value": "现代艺术的实验室"},
+        {"field": "教育创新", "value": "突破师徒制，分离专门化设计教育与一般性技能培训"},
+        {"field": "后续影响", "value": "今日高等艺术教育机构不同程度复制其模式"}
+      ],
+      "context": "见于第三节结论部分，作者在比较呼捷玛斯与包豪斯遗产时提出，用以说明呼捷玛斯超越“苏联的包豪斯”称号的独立教育价值。",
+      "controversy": "“世界高等艺术教育机构或多或少复制其模式”为作者的总体评估，缺乏逐一比对，宜作解释性判断看待。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该论题有关于现代艺术实验室、教育体系突破与当代复制的连续实质陈述，且知识库无同名概念卡。"
+      },
+      "claims": [
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "现代艺术实验室",
+          "span": "L91",
+          "quote": "在其存在的十年间，呼捷玛斯成为现代艺术的实验室，汇集了古典主义、构成主义、精神分析方法甚至未来主义等多种艺术思想和方法。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "教育体系突破",
+          "span": "L91",
+          "quote": "呼捷玛斯设计教育体系的建立，突破了传统手工艺师徒制的陈规，将专门化的设计教育与一般性的技能培训相分离，为机器工业生产输送了专门型的设计人才。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pu-anyuan-vkhutemas-100-years",
+          "field": "当代复制",
+          "span": "L89",
+          "quote": "如今，俄罗斯乃至世界的高等艺术教学教育机构都在其课程中或多或少地复制了呼捷玛斯独特的教育模式。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "institution/vkhutemas", "note": "该论题以呼捷玛斯的十年办学实践为例"},
+        {"predicate": "influenced", "target": "institution/bauhaus", "note": "来源称两校互相借鉴，呼捷玛斯的设计思想影响现代主义设计教育"}
+      ]
+    }
+  ]
+}

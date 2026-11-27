@@ -45,3 +45,6 @@ location: "中国"
 **与work**
 - `located_at`（入）：[北京沙燕风筝](../work/beijing-sand-swallow-kite.md)。来源称其为北京沙燕风筝，北京为风筝制作中心之一
 
+**与event**
+- `occurred_at`（入）：[《从马列维奇到康定斯基——欧洲的构成主义》展览](../event/malevich-to-kandinsky-exhibition-2012.md)。展览在中国美术馆（北京）开展
+

@@ -56,3 +56,6 @@ location: "苏联"
 **与concept**
 - `part_of`（入）：[从再现到构成（from representation to construction）](../concept/from-representation-to-construction.md)。来源称该口号出自构图—构成之辩
 
+**与event**
+- `has_subject`（入）：[INKhUK 四工作组的形成（1921）](../event/inkhuk-four-working-groups-1921.md)。分组发生在构成与构图辩论接近尾声时
+

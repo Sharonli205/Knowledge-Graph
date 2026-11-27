@@ -45,3 +45,9 @@ VKhUTEMAS 第一年的共同艺术训练，被 Lodder 视为该校最重要的�
 **与institution**
 - `procedure_used_by`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）（vkhutemas）](../institution/vkhutemas.md)。来源称基础课程是 VKhUTEMAS 的教学制度与主要成就。
 
+**与concept**
+- `operationalized_by`（入）：[跨学科基础艺术课程](../concept/interdisciplinary-basic-art-course.md)。来源称基础课程体系把跨系、互补的基础艺术训练组织起来
+- `operationalized_by`（入）：[基础课程的双重剥离原则](../concept/dual-abstraction-principle.md)。来源称基础课程创始者以此原则组织共同基础训练
+- `operationalized_by`（入）：[呼捷玛斯基础课程的超时代性](../concept/basic-course-beyond-its-time.md)。来源以基础课程为评价对象，称其系统化课程是苏联艺术教育最重要成就
+- `operationalized_by`（入）：[构成：综合性艺术的本质原则](../concept/construction-as-essential-principle.md)。文章称基础课程把构成确立为各艺术形式的共同本质内涵
+

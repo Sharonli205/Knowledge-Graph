@@ -44,4 +44,5 @@ location: "苏联"
 
 **与procedure**
 - `operationalized_by`（出）：[预科课程体系（VKhUTEMAS Propaedeutic Disciplines）](../procedure/propaedeutic-disciplines.md)。来源称该分层应用于共同艺术与预科课程大纲
+- `operationalizes`（入）：[色彩最低要求课程](../procedure/colour-minimum-requirement-course.md)。来源称波波娃与韦斯宁把色彩课分为最低要求与最高要求两部分
 

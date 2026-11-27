@@ -87,6 +87,7 @@ location: "苏联"
 - `proposed_by`（入）：[空间课程](../procedure/space-course.md)。来源称该课程由拉多夫斯基首创并主导
 - `proposed_by`（入）：[心理分析教学法](../procedure/psychoanalytical-method.md)。来源称由拉多夫斯基、克林斯基、多库恰耶夫共同发展
 - `proposed_by`（入）：[模型化设计法](../procedure/maketnyi-metod-proektirovaniya.md)。来源称该方法为拉多夫斯基在 ОБМАС 引入
+- `proposed_by`（入）：[拉多夫斯基建筑要素练习](../procedure/ladovsky-architectural-elements.md)。来源称该方法为拉多夫斯基用于建筑基础课与普通基础课，并以其命名
 
 **与work**
 - `created_by`（入）：[国际红色体育场](../work/international-red-stadium.md)。来源图注把该方案归于拉多夫斯基

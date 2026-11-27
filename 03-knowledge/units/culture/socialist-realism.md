@@ -52,3 +52,6 @@ location: "苏联"
 
 **与procedure**
 - `operationalizes`（入）：[图式统计（ISOTYPE）](../procedure/isotype.md)。伊索图表用于《建设中的苏联》的统计叙事
+
+**与concept**
+- `influenced`（入）：[斯大林模式](../concept/stalinism.md)。该模式下社会主义现实主义被广泛推行

@@ -68,6 +68,7 @@ location: ""
 - `proposed_by`（入）：[“表演的物质要素”课程](../procedure/material-element-performance-course.md)。来源称该课程由波波娃拟定
 - `proposed_by`（入）：[宣传剧（agit-performance）](../procedure/agit-performance.md)。来源称波波娃在《提纲》中表述该方法
 - `proposed_by`（入）：[基础部绘画学科体系](../procedure/basic-department-painting-disciplines.md)。来源称该课程体系由波波娃拟定
+- `proposed_by`（入）：[色彩最低要求课程](../procedure/colour-minimum-requirement-course.md)。来源称1922年波波娃与韦斯宁拟定该课程划分
 
 **与work**
 - `created_by`（入）：[波波娃的茶杯与茶碟设计](../work/popova-teacup-and-saucer-design.md)。来源称波波娃画了茶杯草图。
@@ -126,6 +127,7 @@ location: ""
 **与concept**
 - `proposed_by`（入）：[合目的性（expediency）](../concept/expediency.md)。来源称波波娃提出并坚持合目的性原则
 - `proposed_by`（入）：[戏剧作为生产（theater as production）](../concept/theater-as-production.md)。来源称波波娃在 GVYTM 时期持此戏剧观
+- `proposed_by`（入）：[色彩本质原则](../concept/colour-essence-principle.md)。来源称1922年波波娃与韦斯宁细化色彩课教学任务
 
 **与person**
 - `teacher_of`（入）：[让·梅青格尔](../person/jean-metzinger.md)。梅青格尔在拉帕莱特画室教波波娃

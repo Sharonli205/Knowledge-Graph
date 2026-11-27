@@ -50,3 +50,6 @@ location: "柏林"
 **与place**
 - `occurred_at`（出）：[柏林（berlin）](../place/berlin.md)。来源称展览在柏林 Van Diemen 画廊开幕。
 
+**与concept**
+- `exemplified_by`（入）：[先锋艺术与革命政权的张力](../concept/avant-garde-and-revolutionary-state.md)。以先锋艺术在柏林展出、后被西方广泛了解的节点为例
+

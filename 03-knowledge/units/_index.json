@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1287,
+    "person": 1288,
     "family": 2,
-    "institution": 745,
+    "institution": 746,
     "political_entity": 96,
     "civilization": 15,
     "culture": 108,
     "place": 128,
     "building": 112,
-    "work": 617,
-    "publication": 324,
-    "archive": 21,
-    "term": 232,
-    "concept": 353,
-    "event": 208,
-    "procedure": 174
+    "work": 619,
+    "publication": 325,
+    "archive": 22,
+    "term": 233,
+    "concept": 369,
+    "event": 213,
+    "procedure": 178
   },
-  "total": 4422,
+  "total": 4454,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -63,6 +63,15 @@
       "name_en": "An Exposition of the Fundamental Elements of the Material Design for La Nuit (Earth on End)",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "archive/general-resolution-on-state-of-vkhutemas-1926.md",
+      "type": "archive",
+      "sub_type": "document",
+      "title": "《关于呼捷玛斯状态的一般决议》（General Resolution on the State of VKhUTEMAS (1926)）",
+      "name_en": "General Resolution on the State of VKhUTEMAS (1926)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "archive/hamzanama.md",
@@ -1532,6 +1541,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/architecture-as-science.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "作为科学工具的建筑（Architecture as a Scientific Tool）",
+      "name_en": "Architecture as a Scientific Tool",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/arrested-class.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1667,6 +1685,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/avant-garde-and-revolutionary-state.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "先锋艺术与革命政权的张力（The Tension between Avant-Garde Art and the Revolutionary State）",
+      "name_en": "The Tension between Avant-Garde Art and the Revolutionary State",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/avant-garde.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1681,6 +1708,15 @@
       "sub_type": "concept",
       "title": "banausoi（banausoi）",
       "name_en": "banausoi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/basic-course-beyond-its-time.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "呼捷玛斯基础课程的超时代性（Basic Curriculum Beyond Its Time）",
+      "name_en": "Basic Curriculum Beyond Its Time",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1847,6 +1883,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/colour-essence-principle.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "色彩本质原则（Colour Essence Principle）",
+      "name_en": "Colour Essence Principle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/colour-painterly-and-optical.md",
       "type": "concept",
       "sub_type": "principle",
@@ -1973,6 +2018,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/construction-as-essential-principle.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "构成：综合性艺术的本质原则（Construction as the Essential Principle of Synthetic Art）",
+      "name_en": "Construction as the Essential Principle of Synthetic Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/construction-composition-distinction.md",
       "type": "concept",
       "sub_type": "theory",
@@ -1980,6 +2034,15 @@
       "name_en": "Construction versus Composition",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/constructivism-two-tracks.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "构成主义的两条轨迹（Two Trajectories of Constructivism）",
+      "name_en": "Two Trajectories of Constructivism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/consumer-engineering.md",
@@ -2369,11 +2432,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/dual-abstraction-principle.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "基础课程的双重剥离原则（Dual Abstraction Principle）",
+      "name_en": "Dual Abstraction Principle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/dynamic-equilibrium.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "动态平衡（dynamic equilibrium）",
       "name_en": "dynamic equilibrium",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/educating-the-masses.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "教育大众（Educating the Masses）",
+      "name_en": "Educating the Masses",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2936,6 +3017,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/interdisciplinary-basic-art-course.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "跨学科基础艺术课程（Interdisciplinary Basic Art Course）",
+      "name_en": "Interdisciplinary Basic Art Course",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/interior-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3359,6 +3449,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/objective-analysis-method.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "客观分析方法（Objective Method (Objektnyi metod)）",
+      "name_en": "Objective Method (Objektnyi metod)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/objective-method.md",
       "type": "concept",
       "sub_type": "principle",
@@ -3528,6 +3627,15 @@
       "name_en": "poetism",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/politicization-of-art.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "艺术政治化（Politicization of Art）",
+      "name_en": "Politicization of Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/politics-of-design.md",
@@ -4034,6 +4142,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/stalinism.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "斯大林模式（Stalinism）",
+      "name_en": "Stalinism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/standardization.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4140,6 +4257,15 @@
       "name_en": "symbolic-handaxe-hypothesis",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/synthetic-art.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "综合性艺术（纪念性艺术）（Synthetic Art (Monumental Art)）",
+      "name_en": "Synthetic Art (Monumental Art)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/system-of-objects.md",
@@ -4421,11 +4547,38 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/vkhutemas-educational-legacy.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "呼捷玛斯的教育遗产（The Educational Legacy of Vkhutemas）",
+      "name_en": "The Educational Legacy of Vkhutemas",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/vkhutemas-historiographic-neglect.md",
       "type": "concept",
       "sub_type": "theory",
       "title": "呼捷玛斯的历史性被漠视（Historiographic Neglect of Vkhutemas）",
       "name_en": "Historiographic Neglect of Vkhutemas",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/vkhutemas-paradox.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "呼捷玛斯悖论（The VKhUTEMAS Paradox）",
+      "name_en": "The VKhUTEMAS Paradox",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/vkhutemas-state-project.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "呼捷玛斯的国家意志与政治宿命（Vkhutemas as a State Project and Its Political Fate）",
+      "name_en": "Vkhutemas as a State Project and Its Political Fate",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6041,6 +6194,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/favorsky-appointed-rector-1923.md",
+      "type": "event",
+      "sub_type": "other",
+      "title": "法沃尔斯基出任呼捷玛斯校长（1923）（Favorsky Appointed Rector of Vkhutemas (1923)）",
+      "name_en": "Favorsky Appointed Rector of Vkhutemas (1923)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/first-academic-conference-dermetfak.md",
       "type": "event",
       "sub_type": "conference",
@@ -6284,6 +6446,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/inkhuk-four-working-groups-1921.md",
+      "type": "event",
+      "sub_type": "other",
+      "title": "INKhUK 四工作组的形成（1921）（Formation of Four INKhUK Working Groups (1921)）",
+      "name_en": "Formation of Four INKhUK Working Groups (1921)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/inkhuk-meeting-24-november-1921.md",
       "type": "event",
       "sub_type": "conference",
@@ -6451,6 +6622,15 @@
       "sub_type": "competition",
       "title": "每日工业设计竞赛（Mainichi Industrial Design Competition）",
       "name_en": "Mainichi Industrial Design Competition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/malevich-to-kandinsky-exhibition-2012.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《从马列维奇到康定斯基——欧洲的构成主义》展览（From Malevich to Kandinsky: Constructivism in Europe）",
+      "name_en": "From Malevich to Kandinsky: Constructivism in Europe",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7247,11 +7427,29 @@
       "confidence": "medium"
     },
     {
+      "path": "event/vkhutemas-centenary-conference-2020.md",
+      "type": "event",
+      "sub_type": "conference",
+      "title": "呼捷玛斯百年纪念国际科学会议论坛（International Scientific Conference Forum: Vkhutemas Space in World Culture of the 20th–21st Centuries）",
+      "name_en": "International Scientific Conference Forum: Vkhutemas Space in World Culture of the 20th–21st Centuries",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/vkhutemas-closure-1930.md",
       "type": "event",
       "sub_type": "closure",
       "title": "1930年呼捷玛斯关闭（Closure of Vkhutemas (1930)）",
       "name_en": "Closure of Vkhutemas (1930)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/vkhutemas-exhibition-1928.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1928年呼捷玛斯展览（VKhUTEMAS Exhibition of 1928）",
+      "name_en": "VKhUTEMAS Exhibition of 1928",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11581,6 +11779,15 @@
       "sub_type": "company",
       "title": "莫里斯-马歇尔-福克纳公司（morris-marshall-faulkner）",
       "name_en": "morris-marshall-faulkner",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/moscow-architectural-institute.md",
+      "type": "institution",
+      "sub_type": "university",
+      "title": "莫斯科建筑学院（Moscow Architectural Institute (MARCHI)）",
+      "name_en": "Moscow Architectural Institute (MARCHI)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21359,6 +21566,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/maria-gough.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "玛利亚·高夫（Maria Gough）",
+      "name_en": "Maria Gough",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/maria-longworth-nichols.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -27803,6 +28019,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/babichev-volume-teaching-method.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "巴比切夫体量教学法（Babichev's Volume Teaching Method）",
+      "name_en": "Babichev's Volume Teaching Method",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/bamboo-carving.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -28026,6 +28251,15 @@
       "name_en": "Colour course",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "procedure/colour-minimum-requirement-course.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "色彩最低要求课程（Minimum Requirement Course in Colour）",
+      "name_en": "Minimum Requirement Course in Colour",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "procedure/colour-science-course.md",
@@ -28420,6 +28654,15 @@
       "sub_type": "craft_technique",
       "title": "漆艺（lacquer-work）",
       "name_en": "lacquer-work",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/ladovsky-architectural-elements.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "拉多夫斯基建筑要素练习（Ladovsky's Architectural Elements Exercises）",
+      "name_en": "Ladovsky's Architectural Elements Exercises",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28879,6 +29122,15 @@
       "sub_type": "craft_technique",
       "title": "木偶制作（puppet making）",
       "name_en": "puppet making",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/rodchenko-line-construction-method.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "罗德琴科线条构成教学法（Rodchenko's Line-Construction Method）",
+      "name_en": "Rodchenko's Line-Construction Method",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31403,6 +31655,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/rodchenko-collapse-of-vkhutemas-1923.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《呼捷玛斯的崩溃：关于高级艺术和技术工作室情况的报告》（The Collapse of VKhUTEMAS: A Report on the Situation of the Higher Art and Technical Studios）",
+      "name_en": "The Collapse of VKhUTEMAS: A Report on the Situation of the Higher Art and Technical Studios",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/rotofoto.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -33199,6 +33460,15 @@
       "sub_type": "object_type",
       "title": "吕宋茶罐（Luzon tea leaf storage jar）",
       "name_en": "Luzon tea leaf storage jar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/masterskie.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "工作室（Мастерские / Masterskie）",
+      "name_en": "Masterskie",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36551,6 +36821,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/ioganson-spatial-construction-1921.md",
+      "type": "work",
+      "sub_type": "sculpture",
+      "title": "约根森的空间构成（1921）（Ioganson's Spatial Construction (1921)）",
+      "name_en": "Ioganson's Spatial Construction (1921)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/isokon-long-chair.md",
       "type": "work",
       "sub_type": "furniture",
@@ -38311,6 +38590,15 @@
       "sub_type": "vehicle",
       "title": "罗德琴科的电影放映车方案（Rodchenko's Cinema-Automobile Projects）",
       "name_en": "Rodchenko's Cinema-Automobile Projects",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/rodchenko-graphics-course-plan.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "罗德琴科图形构成课程教案（Rodchenko's Graphics Course Plan）",
+      "name_en": "Rodchenko's Graphics Course Plan",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

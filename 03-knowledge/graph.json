@@ -26,6 +26,11 @@
       "type": "archive"
     },
     {
+      "id": "archive/general-resolution-on-state-of-vkhutemas-1926.md",
+      "label": "《关于呼捷玛斯状态的一般决议》（General Resolution on the State of VKhUTEMAS (1926)）",
+      "type": "archive"
+    },
+    {
       "id": "archive/hamzanama.md",
       "label": "《艾穆孜纳玛》（hamzanama）",
       "type": "archive"
@@ -841,6 +846,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/architecture-as-science.md",
+      "label": "作为科学工具的建筑（Architecture as a Scientific Tool）",
+      "type": "concept"
+    },
+    {
       "id": "concept/arrested-class.md",
       "label": "停滞类（arrested class）",
       "type": "concept"
@@ -916,6 +926,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/avant-garde-and-revolutionary-state.md",
+      "label": "先锋艺术与革命政权的张力（The Tension between Avant-Garde Art and the Revolutionary State）",
+      "type": "concept"
+    },
+    {
       "id": "concept/avant-garde.md",
       "label": "先锋派（avant-garde）",
       "type": "concept"
@@ -923,6 +938,11 @@
     {
       "id": "concept/banausoi.md",
       "label": "banausoi（banausoi）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/basic-course-beyond-its-time.md",
+      "label": "呼捷玛斯基础课程的超时代性（Basic Curriculum Beyond Its Time）",
       "type": "concept"
     },
     {
@@ -1016,6 +1036,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/colour-essence-principle.md",
+      "label": "色彩本质原则（Colour Essence Principle）",
+      "type": "concept"
+    },
+    {
       "id": "concept/colour-painterly-and-optical.md",
       "label": "色彩的双重性：绘画现象与光学现象（Colour as Painterly and Optical Phenomenon）",
       "type": "concept"
@@ -1086,8 +1111,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/construction-as-essential-principle.md",
+      "label": "构成：综合性艺术的本质原则（Construction as the Essential Principle of Synthetic Art）",
+      "type": "concept"
+    },
+    {
       "id": "concept/construction-composition-distinction.md",
       "label": "构造与构图的区分（Construction versus Composition）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/constructivism-two-tracks.md",
+      "label": "构成主义的两条轨迹（Two Trajectories of Constructivism）",
       "type": "concept"
     },
     {
@@ -1306,8 +1341,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/dual-abstraction-principle.md",
+      "label": "基础课程的双重剥离原则（Dual Abstraction Principle）",
+      "type": "concept"
+    },
+    {
       "id": "concept/dynamic-equilibrium.md",
       "label": "动态平衡（dynamic equilibrium）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/educating-the-masses.md",
+      "label": "教育大众（Educating the Masses）",
       "type": "concept"
     },
     {
@@ -1621,6 +1666,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/interdisciplinary-basic-art-course.md",
+      "label": "跨学科基础艺术课程（Interdisciplinary Basic Art Course）",
+      "type": "concept"
+    },
+    {
       "id": "concept/interior-design.md",
       "label": "室内设计（interior design）",
       "type": "concept"
@@ -1856,6 +1906,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/objective-analysis-method.md",
+      "label": "客观分析方法（Objective Method (Objektnyi metod)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/objective-method.md",
       "label": "客观教学法（Objective Method）",
       "type": "concept"
@@ -1948,6 +2003,11 @@
     {
       "id": "concept/poetism.md",
       "label": "诗学主义（poetism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/politicization-of-art.md",
+      "label": "艺术政治化（Politicization of Art）",
       "type": "concept"
     },
     {
@@ -2231,6 +2291,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/stalinism.md",
+      "label": "斯大林模式（Stalinism）",
+      "type": "concept"
+    },
+    {
       "id": "concept/standardization.md",
       "label": "标准化（standardization）",
       "type": "concept"
@@ -2288,6 +2353,11 @@
     {
       "id": "concept/symbolic-handaxe-hypothesis.md",
       "label": "手斧象征说（symbolic-handaxe-hypothesis）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/synthetic-art.md",
+      "label": "综合性艺术（纪念性艺术）（Synthetic Art (Monumental Art)）",
       "type": "concept"
     },
     {
@@ -2446,8 +2516,23 @@
       "type": "concept"
     },
     {
+      "id": "concept/vkhutemas-educational-legacy.md",
+      "label": "呼捷玛斯的教育遗产（The Educational Legacy of Vkhutemas）",
+      "type": "concept"
+    },
+    {
       "id": "concept/vkhutemas-historiographic-neglect.md",
       "label": "呼捷玛斯的历史性被漠视（Historiographic Neglect of Vkhutemas）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/vkhutemas-paradox.md",
+      "label": "呼捷玛斯悖论（The VKhUTEMAS Paradox）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/vkhutemas-state-project.md",
+      "label": "呼捷玛斯的国家意志与政治宿命（Vkhutemas as a State Project and Its Political Fate）",
       "type": "concept"
     },
     {
@@ -3346,6 +3431,11 @@
       "type": "event"
     },
     {
+      "id": "event/favorsky-appointed-rector-1923.md",
+      "label": "法沃尔斯基出任呼捷玛斯校长（1923）（Favorsky Appointed Rector of Vkhutemas (1923)）",
+      "type": "event"
+    },
+    {
       "id": "event/first-academic-conference-dermetfak.md",
       "label": "木金加工系第一次学术会议（1926年秋）（First academic conference of the Dermetfak (1926)）",
       "type": "event"
@@ -3481,6 +3571,11 @@
       "type": "event"
     },
     {
+      "id": "event/inkhuk-four-working-groups-1921.md",
+      "label": "INKhUK 四工作组的形成（1921）（Formation of Four INKhUK Working Groups (1921)）",
+      "type": "event"
+    },
+    {
       "id": "event/inkhuk-meeting-24-november-1921.md",
       "label": "INKhUK 1921年11月24日会议（INKhUK meeting of 24 November 1921）",
       "type": "event"
@@ -3573,6 +3668,11 @@
     {
       "id": "event/mainichi-industrial-design-competition.md",
       "label": "每日工业设计竞赛（Mainichi Industrial Design Competition）",
+      "type": "event"
+    },
+    {
+      "id": "event/malevich-to-kandinsky-exhibition-2012.md",
+      "label": "《从马列维奇到康定斯基——欧洲的构成主义》展览（From Malevich to Kandinsky: Constructivism in Europe）",
       "type": "event"
     },
     {
@@ -4016,8 +4116,18 @@
       "type": "event"
     },
     {
+      "id": "event/vkhutemas-centenary-conference-2020.md",
+      "label": "呼捷玛斯百年纪念国际科学会议论坛（International Scientific Conference Forum: Vkhutemas Space in World Culture of the 20th–21st Centuries）",
+      "type": "event"
+    },
+    {
       "id": "event/vkhutemas-closure-1930.md",
       "label": "1930年呼捷玛斯关闭（Closure of Vkhutemas (1930)）",
+      "type": "event"
+    },
+    {
+      "id": "event/vkhutemas-exhibition-1928.md",
+      "label": "1928年呼捷玛斯展览（VKhUTEMAS Exhibition of 1928）",
       "type": "event"
     },
     {
@@ -6423,6 +6533,11 @@
     {
       "id": "institution/morris-marshall-faulkner.md",
       "label": "莫里斯-马歇尔-福克纳公司（morris-marshall-faulkner）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/moscow-architectural-institute.md",
+      "label": "莫斯科建筑学院（Moscow Architectural Institute (MARCHI)）",
       "type": "institution"
     },
     {
@@ -11856,6 +11971,11 @@
       "type": "person"
     },
     {
+      "id": "person/maria-gough.md",
+      "label": "玛利亚·高夫（Maria Gough）",
+      "type": "person"
+    },
+    {
       "id": "person/maria-longworth-nichols.md",
       "label": "玛丽亚·朗沃思·尼克尔斯（maria-longworth-nichols）",
       "type": "person"
@@ -15436,6 +15556,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/babichev-volume-teaching-method.md",
+      "label": "巴比切夫体量教学法（Babichev's Volume Teaching Method）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/bamboo-carving.md",
       "label": "竹刻（留青）（bamboo carving）",
       "type": "procedure"
@@ -15558,6 +15683,11 @@
     {
       "id": "procedure/colour-course.md",
       "label": "色彩课程（Colour course）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/colour-minimum-requirement-course.md",
+      "label": "色彩最低要求课程（Minimum Requirement Course in Colour）",
       "type": "procedure"
     },
     {
@@ -15778,6 +15908,11 @@
     {
       "id": "procedure/lacquer-work.md",
       "label": "漆艺（lacquer-work）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/ladovsky-architectural-elements.md",
+      "label": "拉多夫斯基建筑要素练习（Ladovsky's Architectural Elements Exercises）",
       "type": "procedure"
     },
     {
@@ -16033,6 +16168,11 @@
     {
       "id": "procedure/puppet-making.md",
       "label": "木偶制作（puppet making）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/rodchenko-line-construction-method.md",
+      "label": "罗德琴科线条构成教学法（Rodchenko's Line-Construction Method）",
       "type": "procedure"
     },
     {
@@ -17436,6 +17576,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/rodchenko-collapse-of-vkhutemas-1923.md",
+      "label": "《呼捷玛斯的崩溃：关于高级艺术和技术工作室情况的报告》（The Collapse of VKhUTEMAS: A Report on the Situation of the Higher Art and Technical Studios）",
+      "type": "publication"
+    },
+    {
       "id": "publication/rotofoto.md",
       "label": "《罗托图像》（Rotofoto）",
       "type": "publication"
@@ -18433,6 +18578,11 @@
     {
       "id": "term/luzon-tea-jar.md",
       "label": "吕宋茶罐（Luzon tea leaf storage jar）",
+      "type": "term"
+    },
+    {
+      "id": "term/masterskie.md",
+      "label": "工作室（Мастерские / Masterskie）",
       "type": "term"
     },
     {
@@ -20296,6 +20446,11 @@
       "type": "work"
     },
     {
+      "id": "work/ioganson-spatial-construction-1921.md",
+      "label": "约根森的空间构成（1921）（Ioganson's Spatial Construction (1921)）",
+      "type": "work"
+    },
+    {
       "id": "work/isokon-long-chair.md",
       "label": "Isokon斜躺长椅（isokon-long-chair）",
       "type": "work"
@@ -21273,6 +21428,11 @@
     {
       "id": "work/rodchenko-cinema-car.md",
       "label": "罗德琴科的电影放映车方案（Rodchenko's Cinema-Automobile Projects）",
+      "type": "work"
+    },
+    {
+      "id": "work/rodchenko-graphics-course-plan.md",
+      "label": "罗德琴科图形构成课程教案（Rodchenko's Graphics Course Plan）",
       "type": "work"
     },
     {
@@ -31256,7 +31416,297 @@
       "source": "units/event/russian-new-design-exhibition-1923",
       "target": "units/culture/constructivism",
       "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/interdisciplinary-basic-art-course",
+      "target": "units/procedure/basic-course-vkhutemas",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/interdisciplinary-basic-art-course",
+      "target": "units/procedure/propaedeutic-disciplines",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/colour-essence-principle",
+      "target": "units/procedure/colour-course",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/colour-essence-principle",
+      "target": "units/person/liubov-popova",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/colour-essence-principle",
+      "target": "units/person/alexander-vesnin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/colour-minimum-requirement-course",
+      "target": "units/concept/minimum-maximum-programme",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/colour-minimum-requirement-course",
+      "target": "units/concept/colour-essence-principle",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/colour-minimum-requirement-course",
+      "target": "units/person/liubov-popova",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/colour-minimum-requirement-course",
+      "target": "units/person/alexander-vesnin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/rodchenko-line-construction-method",
+      "target": "units/person/alexander-rodchenko",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/babichev-volume-teaching-method",
+      "target": "units/person/alexei-babichev",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/babichev-volume-teaching-method",
+      "target": "units/concept/objective-method",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/ladovsky-architectural-elements",
+      "target": "units/person/nikolai-ladovsky",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/dual-abstraction-principle",
+      "target": "units/procedure/basic-course-vkhutemas",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/basic-course-beyond-its-time",
+      "target": "units/procedure/basic-course-vkhutemas",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/construction-as-essential-principle",
+      "target": "units/procedure/basic-course-vkhutemas",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/construction-as-essential-principle",
+      "target": "units/work/ioganson-spatial-construction-1921",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/constructivism-two-tracks",
+      "target": "units/person/maria-gough",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/constructivism-two-tracks",
+      "target": "units/work/rodchenko-spatial-constructions",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/synthetic-art",
+      "target": "units/person/wassily-kandinsky",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/synthetic-art",
+      "target": "units/concept/construction-as-essential-principle",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/work/ioganson-spatial-construction-1921",
+      "target": "units/person/karl-ioganson",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/ioganson-spatial-construction-1921",
+      "target": "units/term/spatial-cross",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/ioganson-spatial-construction-1921",
+      "target": "units/concept/constructivism-two-tracks",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/rodchenko-graphics-course-plan",
+      "target": "units/person/alexander-rodchenko",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/rodchenko-graphics-course-plan",
+      "target": "units/procedure/graphics-course",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/rodchenko-graphics-course-plan",
+      "target": "units/concept/construction-as-essential-principle",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/favorsky-appointed-rector-1923",
+      "target": "units/person/vladimir-favorsky",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/favorsky-appointed-rector-1923",
+      "target": "units/place/moscow",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/inkhuk-four-working-groups-1921",
+      "target": "units/place/moscow",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/inkhuk-four-working-groups-1921",
+      "target": "units/concept/composition-construction-debate",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/rodchenko-collapse-of-vkhutemas-1923",
+      "target": "units/person/alexander-rodchenko",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/rodchenko-collapse-of-vkhutemas-1923",
+      "target": "units/publication/lef",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/moscow-architectural-institute",
+      "target": "units/institution/vkhutemas",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/institution/moscow-architectural-institute",
+      "target": "units/place/moscow",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/event/vkhutemas-centenary-conference-2020",
+      "target": "units/place/moscow",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/malevich-to-kandinsky-exhibition-2012",
+      "target": "units/place/beijing",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/malevich-to-kandinsky-exhibition-2012",
+      "target": "units/culture/constructivism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/malevich-to-kandinsky-exhibition-2012",
+      "target": "units/person/kazimir-malevich",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/malevich-to-kandinsky-exhibition-2012",
+      "target": "units/person/wassily-kandinsky",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/vkhutemas-state-project",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/vkhutemas-state-project",
+      "target": "units/event/vkhutemas-closure-1930",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/stalinism",
+      "target": "units/person/joseph-stalin",
+      "predicate": "named_after"
+    },
+    {
+      "source": "units/concept/stalinism",
+      "target": "units/culture/socialist-realism",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/stalinism",
+      "target": "units/institution/vkhutemas",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/avant-garde-and-revolutionary-state",
+      "target": "units/institution/vkhutemas",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/avant-garde-and-revolutionary-state",
+      "target": "units/event/erste-russische-kunstausstellung-1922",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/vkhutemas-educational-legacy",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/vkhutemas-educational-legacy",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/vkhutemas-paradox",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/vkhutemas-paradox",
+      "target": "units/concept/politicization-of-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/objective-analysis-method",
+      "target": "units/person/alexander-rodchenko",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/objective-analysis-method",
+      "target": "units/institution/working-group-of-objective-analysis",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/objective-analysis-method",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/architecture-as-science",
+      "target": "units/institution/architecture-faculty-vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/architecture-as-science",
+      "target": "units/concept/production-art",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/archive/general-resolution-on-state-of-vkhutemas-1926",
+      "target": "units/institution/vkhutemas",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/educating-the-masses",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
     }
   ],
-  "pending_relations": 1473
+  "pending_relations": 1475
 }

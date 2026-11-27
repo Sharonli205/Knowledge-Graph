@@ -95,6 +95,15 @@
 - [消费合作社中央联盟大楼（Tsentrosoyuz Building）](../../units/building/tsentrosoyuz-building.md) — 证据（呼捷玛斯中文研究）
 - [《呼捷玛斯建筑学》（Vkhutemas Architecture）](../../units/publication/vkhutemas-architecture-publication.md) — 证据（呼捷玛斯中文研究）
 
+- [构成：综合性艺术的本质原则（Construction as the Essential Principle of Synthetic Art）](../../units/concept/construction-as-essential-principle.md) — 证据（构成主义教学/理论）
+- [构成主义的两条轨迹（Two Trajectories of Constructivism）](../../units/concept/constructivism-two-tracks.md) — 证据（构成主义教学/理论）
+- [综合性艺术（纪念性艺术）（Synthetic Art (Monumental Art)）](../../units/concept/synthetic-art.md) — 证据（构成主义教学/理论）
+- [约根森的空间构成（1921）（Ioganson's Spatial Construction (1921)）](../../units/work/ioganson-spatial-construction-1921.md) — 证据（构成主义教学/理论）
+- [罗德琴科图形构成课程教案（Rodchenko's Graphics Course Plan）](../../units/work/rodchenko-graphics-course-plan.md) — 证据（构成主义教学/理论）
+- [客观分析方法（Objective Method (Objektnyi metod)）](../../units/concept/objective-analysis-method.md) — 证据（构成主义教学/理论）
+- [作为科学工具的建筑（Architecture as a Scientific Tool）](../../units/concept/architecture-as-science.md) — 证据（构成主义教学/理论）
+- [艺术政治化（Politicization of Art）](../../units/concept/politicization-of-art.md) — 证据（构成主义教学/理论）
+
 ## 边界
 不含 Vkhutemas 基础课程制度（另属 Vkhutemas Topic）；不含苏联后期社会主义现实主义。
 

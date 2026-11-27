@@ -50,3 +50,6 @@ location: "莫斯科"
 **与person**
 - `has_member`（出）：[亚历山大·罗德琴科（alexander-rodchenko）](../person/alexander-rodchenko.md)。来源称新方法的支持者围绕罗德琴科联合
 
+**与concept**
+- `proposed_by`（入）：[客观分析方法](../concept/objective-analysis-method.md)。客观分析小组在艺术文化研究所内提出并推行该方法
+

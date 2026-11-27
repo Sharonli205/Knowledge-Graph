@@ -59,6 +59,7 @@ location: "苏联"
 
 **与procedure**
 - `proposed_by`（入）：[“从具体到抽象”教学法](../procedure/metod-ot-konkretnogo-k-abstraktnomu.md)。来源称该方法由巴比切夫在艺术工人系推行
+- `proposed_by`（入）：[巴比切夫体量教学法](../procedure/babichev-volume-teaching-method.md)。来源称巴比切夫为体量课三位授课雕塑家之一，该方法为其教学做法
 
 **与work**
 - `created_by`（入）：[巴比切夫流动宣传剧场](../work/babichev-mobile-theatre.md)。来源明确该方案为巴比切夫设计

@@ -56,3 +56,4 @@ location: ""
 - `influenced`（入）：[合理性美学（合目的性美学）](../concept/estetika-tselesoobraznosti.md)。来源称合理性美学与左翼实验共同形成了生产艺术
 - `part_of`（入）：[“从图像到构成”（阶段与口号）](../concept/from-image-to-construction.md)。来源把该阶段视为生产艺术运动内部的一个阶段
 - `influenced_by`（入）：[戏剧作为生产（theater as production）](../concept/theater-as-production.md)。来源把该戏剧观置于生产艺术的思想脉络中
+- `influenced_by`（入）：[作为科学工具的建筑](../concept/architecture-as-science.md)。文章称苏联构成主义者把自发艺术转换为功能主义艺术

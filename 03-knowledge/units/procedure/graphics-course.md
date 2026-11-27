@@ -49,3 +49,6 @@ VKhUTEMAS 基础部四门课的第一门，由罗德琴科主持；把传统静�
 **与person**
 - `procedure_used_by`（出）：[亚历山大·罗德琴科（alexander-rodchenko）](../person/alexander-rodchenko.md)。来源称罗德琴科为图形课负责人
 
+**与work**
+- `uses_procedure`（入）：[罗德琴科图形构成课程教案](../work/rodchenko-graphics-course-plan.md)。教案属于“图形”课程的初级练习
+

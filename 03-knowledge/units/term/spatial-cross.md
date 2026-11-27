@@ -43,3 +43,6 @@ location: "苏联"
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `instantiates`（入）：[约根森的空间构成（1921）](../work/ioganson-spatial-construction-1921.md)。作品以十字交叉的空间坐标形式为特征

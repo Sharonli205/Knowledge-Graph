@@ -50,3 +50,6 @@ location: "苏联"
 **与place**
 - `occurred_at`（出）：[莫斯科（moscow）](../place/moscow.md)。呼捷玛斯为莫斯科的学校，关闭发生于其所在城市
 
+**与concept**
+- `exemplified_by`（入）：[呼捷玛斯的国家意志与政治宿命](../concept/vkhutemas-state-project.md)。该论题以呼捷玛斯 1930 年关闭为结果例证
+

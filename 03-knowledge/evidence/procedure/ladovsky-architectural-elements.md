@@ -1,0 +1,8 @@
+# 证据：ladovsky-architectural-elements
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ladovsky-architectural-elements-001 | units/procedure/ladovsky-architectural-elements | 使用范围与时间 | jiang-desai-teaching-foundation-vkhutemas | L59 | In 1922-1923, Ladovsky's method was used in basic courses in architecture and general basic courses. | basic_fact | article_jiang-desai-teaching-foundation-vkhutemas | — |
+| evd-ladovsky-architectural-elements-002 | units/procedure/ladovsky-architectural-elements | 重点转向建筑基本要素 | jiang-desai-teaching-foundation-vkhutemas | L59 | The need of reality forced Ladovsky to focus on the construction skills of space composition, not based on the study of classics, but on the mastery of the basic elements of architecture. | basic_fact | article_jiang-desai-teaching-foundation-vkhutemas | — |
+| evd-ladovsky-architectural-elements-003 | units/procedure/ladovsky-architectural-elements | 抽象作业到生产作业 | jiang-desai-teaching-foundation-vkhutemas | L59 | Ladovsky worked with students to practice many "architectural elements", first abstract homework, then concrete homework,which was known as the production homework. | basic_fact | article_jiang-desai-teaching-foundation-vkhutemas | — |
+| evd-ladovsky-architectural-elements-004 | units/procedure/ladovsky-architectural-elements | 对建筑技术发展的作用 | jiang-desai-teaching-foundation-vkhutemas | L59 | Ladovsky's method led to the vigorous development of professional technology and means of new buildings. | source_claim | article_jiang-desai-teaching-foundation-vkhutemas | — |

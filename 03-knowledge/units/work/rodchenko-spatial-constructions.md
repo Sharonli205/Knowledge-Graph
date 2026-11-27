@@ -49,4 +49,5 @@ location: "莫斯科"
 
 **与concept**
 - `instantiates`（出）：[空间构成（空间结构实验）](../concept/spatial-constructions.md)。来源把该系列列为空间构成实验的代表
+- `exemplified_by`（入）：[构成主义的两条轨迹](../concept/constructivism-two-tracks.md)。罗德琴科的空间构成代表面向材料与空间有效利用的另一条轨迹
 

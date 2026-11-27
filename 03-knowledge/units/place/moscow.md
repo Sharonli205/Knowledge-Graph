@@ -56,6 +56,9 @@ location: ""
 - `occurred_at`（入）：[1927年莫斯科首届当代建筑展览](../event/moscow-first-modern-architecture-exhibition-1927.md)。展览在莫斯科呼捷玛斯教学大楼举行
 - `occurred_at`（入）：[第一次积极革命协会讨论展览](../event/first-discussion-exhibition-active-revolutionary-art-1924.md)。在呼捷玛斯的展览空间举行，呼捷玛斯位于莫斯科
 - `occurred_at`（入）：[调查展览：过去十五年俄罗斯绘画的左派趋势](../event/survey-exhibition-left-trends-1925.md)。在呼捷玛斯教学楼举办，呼捷玛斯位于莫斯科
+- `occurred_at`（入）：[法沃尔斯基出任呼捷玛斯校长（1923）](../event/favorsky-appointed-rector-1923.md)。呼捷玛斯位于莫斯科
+- `occurred_at`（入）：[INKhUK 四工作组的形成（1921）](../event/inkhuk-four-working-groups-1921.md)。艺术文化研究所位于莫斯科
+- `occurred_at`（入）：[呼捷玛斯百年纪念国际科学会议论坛](../event/vkhutemas-centenary-conference-2020.md)。由位于莫斯科的莫斯科建筑学院牵头举办
 
 **与institution**
 - `located_at`（入）：[罗斯塔之窗](../institution/rosta-windows.md)。罗斯塔之窗大部分陈列在莫斯科的通讯社办公室橱窗
@@ -69,6 +72,7 @@ location: ""
 - `located_at`（入）：[ISOSTA](../institution/isosta.md)。来源称该协会在莫斯科创办
 - `located_at`（入）：[第12号设计工作室（莫斯科）](../institution/master-workshop-no-12.md)。工作室隶属莫斯科市苏维埃设计处
 - `located_at`（入）：[莫斯科室内剧院](../institution/moscow-chamber-theater.md)。剧院位于莫斯科
+- `located_at`（入）：[莫斯科建筑学院](../institution/moscow-architectural-institute.md)。莫斯科建筑学院位于莫斯科
 
 **与building**
 - `located_at`（入）：[红门地铁站](../building/red-gate-metro-station.md)。站名与正文标明其位于莫斯科

@@ -141,6 +141,7 @@ location: "苏联"
 - `part_of`（入）：[呼捷玛斯纺织系](../institution/textile-faculty-vkhutemas.md)。纺织系是呼捷玛斯五个生产系之一
 - `part_of`（入）：[呼捷玛斯陶瓷系](../institution/ceramic-faculty-vkhutemas.md)。陶瓷系是呼捷玛斯的生产系之一
 - `part_of`（入）：[呼捷玛斯建筑系](../institution/architecture-faculty-vkhutemas.md)。1920年建校法令设立的系之一
+- `successor_of`（入）：[莫斯科建筑学院](../institution/moscow-architectural-institute.md)。其建筑系源自呼捷玛斯建筑系与莫斯科高等工业学校建筑系的合并
 
 **与publication**
 - `published_by`（入）：[《建筑：呼捷玛斯建筑系作品，1920–1927》](../publication/arkhitektura-1927.md)。来源注 43 称由 Izd-vo Vkhutemasa 出版
@@ -148,8 +149,15 @@ location: "苏联"
 
 **与archive**
 - `part_of`（入）：[1922 年基础部生产工作室备忘录](../archive/memorandum-production-studio-1922.md)。来源称该方案提交给 VKhUTEMAS 行政当局
+- `created_by`（入）：[《关于呼捷玛斯状态的一般决议》](../archive/general-resolution-on-state-of-vkhutemas-1926.md)。由呼捷玛斯委员会通过
 
 **与concept**
 - `exemplified_by`（入）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。来源称呼捷玛斯强调生产技术制作与设计造型相结合
 - `exemplified_by`（入）：[艺术为社会大众服务](../concept/art-for-the-masses.md)。来源称呼捷玛斯成立初衷是为新政权和阶级服务
 - `exemplified_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。该论点以呼捷玛斯为比较对象之一
+- `exemplified_by`（入）：[呼捷玛斯的国家意志与政治宿命](../concept/vkhutemas-state-project.md)。该论题以呼捷玛斯的成立与运作为例
+- `influenced`（入）：[斯大林模式](../concept/stalinism.md)。该模式改变了呼捷玛斯所处的制度与意识形态环境
+- `influenced`（入）：[先锋艺术与革命政权的张力](../concept/avant-garde-and-revolutionary-state.md)。该张力被作者用以解释呼捷玛斯所处的政治文化处境
+- `exemplified_by`（入）：[呼捷玛斯的教育遗产](../concept/vkhutemas-educational-legacy.md)。该论题以呼捷玛斯的十年办学实践为例
+- `exemplified_by`（入）：[呼捷玛斯悖论](../concept/vkhutemas-paradox.md)。悖论以呼捷玛斯的教育与制度实践为对象
+- `exemplified_by`（入）：[教育大众](../concept/educating-the-masses.md)。呼捷玛斯被视为履行大众教育使命的制度平台

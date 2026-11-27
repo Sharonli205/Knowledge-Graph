@@ -2908,3 +2908,47 @@ sources:
     title_zh: "包豪斯和呼捷玛斯：相交的平行线（邓璐杰）"
     source_note: "中文论文；含 Markdown + images；两校教学与历史比较"
     accessed_date: "2026-11-27"
+  jiang-desai-teaching-foundation-vkhutemas:
+    kind: "text"
+    path: "02-sources/jiang-desai-teaching-foundation-vkhutemas/full.md"
+    original_path: "02-sources/jiang-desai-teaching-foundation-vkhutemas/origin.pdf"
+    work_id: "jiang-desai-teaching-foundation-vkhutemas"
+    independence_group: "article_jiang-desai-teaching-foundation-vkhutemas"
+    bytes: 14332
+    sha256_16: "6e24154e203eb199"
+    title_zh: "苏联呼捷玛斯的教学基础与艺术基础课程（蒋德赛，The Teaching Foundation and Art Foundation Course of the Soviet Union's Vkhutemas）"
+    source_note: "英文论文；含 Markdown；呼捷玛斯基础部与基础课程"
+    accessed_date: "2026-11-27"
+  wang-jingshan-constructivist-turn-foundation:
+    kind: "text"
+    path: "02-sources/wang-jingshan-constructivist-turn-foundation/full.md"
+    original_path: "02-sources/wang-jingshan-constructivist-turn-foundation/origin.pdf"
+    work_id: "wang-jingshan-constructivist-turn-foundation"
+    independence_group: "article_wang-jingshan-constructivist-turn-foundation"
+    bytes: 20780
+    sha256_16: "d730cc06f570df78"
+    title_zh: "构成主义转向与呼捷玛斯基础学部的发展研究（王景山）"
+    source_note: "中文论文；含 Markdown + images；构成主义转向与基础学部"
+    accessed_date: "2026-11-27"
+  pu-anyuan-vkhutemas-100-years:
+    kind: "text"
+    path: "02-sources/pu-anyuan-vkhutemas-100-years/full.md"
+    original_path: "02-sources/pu-anyuan-vkhutemas-100-years/origin.pdf"
+    work_id: "pu-anyuan-vkhutemas-100-years"
+    independence_group: "article_pu-anyuan-vkhutemas-100-years"
+    bytes: 25844
+    sha256_16: "169c1a245defe816"
+    title_zh: "呼捷玛斯一百年：早期现代主义图景残缺的一角（浦安原）"
+    source_note: "中文论文；含 Markdown + images；呼捷玛斯百年与早期现代主义"
+    accessed_date: "2026-11-27"
+  pu-anyuan-vkhutemas-paradox:
+    kind: "text"
+    path: "02-sources/pu-anyuan-vkhutemas-paradox/full.md"
+    original_path: "02-sources/pu-anyuan-vkhutemas-paradox/origin.pdf"
+    work_id: "pu-anyuan-vkhutemas-paradox"
+    independence_group: "article_pu-anyuan-vkhutemas-paradox"
+    bytes: 44613
+    sha256_16: "82649fdf56336151"
+    title_zh: "呼捷玛斯悖论：构成主义的国家身份和功能再造（浦安原）"
+    source_note: "中文论文；含 Markdown + images；构成主义的国家身份与功能再造"
+    accessed_date: "2026-11-27"

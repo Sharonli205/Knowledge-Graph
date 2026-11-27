@@ -67,3 +67,6 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[至上主义瓷器](../concept/suprematist-porcelain.md)。马列维奇给出至上主义瓷器的总体观念
+
+**与event**
+- `has_subject`（入）：[《从马列维奇到康定斯基——欧洲的构成主义》展览](../event/malevich-to-kandinsky-exhibition-2012.md)。马列维奇为展览标题所指人物之一

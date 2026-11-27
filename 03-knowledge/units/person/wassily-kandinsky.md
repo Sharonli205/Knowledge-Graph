@@ -56,3 +56,9 @@ location: ""
 **与publication**
 - `authored_by`（入）：[《论艺术中的精神》（Concerning the Spiritual in Art）](../publication/concerning-the-spiritual-in-art.md)。来源称该书为康定斯基的第一本著作
 - `authored_by`（入）：[《点、线、面》（Point and Line to Plane）](../publication/point-and-line-to-plane.md)。来源称该书为康定斯基的第二本著作
+
+**与concept**
+- `proposed_by`（入）：[综合性艺术（纪念性艺术）](../concept/synthetic-art.md)。康定斯基在艺术文化研究所提出“纪念性艺术”计划
+
+**与event**
+- `has_subject`（入）：[《从马列维奇到康定斯基——欧洲的构成主义》展览](../event/malevich-to-kandinsky-exhibition-2012.md)。康定斯基为展览标题所指人物之一

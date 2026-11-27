@@ -44,3 +44,6 @@ location: "苏联"
 **与institution**
 - `leader_of`（出）：[人民教育委员会艺术部（IZO）（narkompros-izo）](../institution/narkompros-izo.md)。来源称其领导纳尔科姆普罗斯造型艺术部
 
+**与concept**
+- `proposed_by`（入）：[教育大众](../concept/educating-the-masses.md)。施特伦贝格以“包豪斯培养个人、呼捷玛斯着眼群众”概括这一使命
+

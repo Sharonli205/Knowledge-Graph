@@ -70,6 +70,7 @@ location: ""
 - `instantiates`（入）：[“构成主义者”展览](../event/the-constructivists-exhibition.md)。来源称该展览展示构成主义者的作品。
 - `instantiates`（入）：[5 × 5 = 25 展览](../event/five-by-five-25-exhibition.md)。来源把该展览列为构成主义相关活动。
 - `instantiates`（入）：[1923年俄国新设计展览（柏林）](../event/russian-new-design-exhibition-1923.md)。展览系统展示俄国构成主义的核心思想与设计成果
+- `has_subject`（入）：[《从马列维奇到康定斯基——欧洲的构成主义》展览](../event/malevich-to-kandinsky-exhibition-2012.md)。展览主题为欧洲的构成主义
 
 **与culture**
 - `influenced_by`（入）：[俄国理性主义者](../culture/russian-rationalists.md)。来源称理性主义在吸收构成主义理论的基础上形成
@@ -83,3 +84,4 @@ location: ""
 - `influenced_by`（入）：[要素主义](../concept/elementarism.md)。其要素观念与俄国构成主义/至上主义有关
 - `influenced_by`（入）：[三大构成（形态构成、空间构成、色彩构成）](../concept/three-major-compositions.md)。作者把三大构成置于构成主义教育成就之下
 - `influenced_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。作者将两校相似性归因于构成主义等先锋思潮的广泛传播
+- `influenced_by`（入）：[客观分析方法](../concept/objective-analysis-method.md)。客观分析被视为构成主义转向的方法基础

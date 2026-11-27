@@ -57,6 +57,7 @@ location: "苏联"
 
 **与procedure**
 - `uses_procedure`（出）：[色彩课程](../procedure/colour-course.md)。来源明确列出其为 Colour 课程负责人
+- `proposed_by`（入）：[色彩最低要求课程](../procedure/colour-minimum-requirement-course.md)。来源称1922年波波娃与韦斯宁拟定该课程划分
 
 **与publication**
 - `created_by`（入）：[《建筑》杂志（Архитектура，莫斯科建筑学会机关刊）](../publication/arkhitektura-mao.md)。来源称第一、二期合刊封面由韦斯宁设计
@@ -66,4 +67,7 @@ location: "苏联"
 
 **与work**
 - `created_by`（入）：[《苏维埃的挣扎与胜利》舞台设计](../work/struggle-and-victory-design.md)。来源称该设计由波波娃与韦斯宁合作
+
+**与concept**
+- `proposed_by`（入）：[色彩本质原则](../concept/colour-essence-principle.md)。来源称1922年波波娃与韦斯宁细化色彩课教学任务
 

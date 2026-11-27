@@ -61,3 +61,6 @@ location: ""
 
 **与person**
 - `student_of`（入）：[亚历山大·杰伊涅卡](../person/alexander-deineka.md)。来源称其为法沃尔斯基的学生
+
+**与event**
+- `has_subject`（入）：[法沃尔斯基出任呼捷玛斯校长（1923）](../event/favorsky-appointed-rector-1923.md)。法沃尔斯基是这次校长更替的主体

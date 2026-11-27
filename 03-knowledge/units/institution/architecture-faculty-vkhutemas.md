@@ -52,3 +52,6 @@ location: "莫斯科"
 - `has_member`（出）：[埃尔·利西茨基（el-lissitzky）](../person/el-lissitzky.md)。文章称建筑系在其指导下成为主要创新场所
 - `has_member`（出）：[瓦尔瓦拉·斯捷潘诺娃（varvara-stepanova）](../person/varvara-stepanova.md)。文章称建筑系在其指导下成为主要创新场所
 
+**与concept**
+- `exemplified_by`（入）：[作为科学工具的建筑](../concept/architecture-as-science.md)。以呼捷玛斯建筑系为制度载体
+

@@ -51,4 +51,5 @@ location: "苏联"
 - `operationalizes`（入）：[空间课程](../procedure/space-course.md)。来源把空间课程列为客观方法的预科课程
 - `operationalizes`（入）：[色彩课程](../procedure/colour-course.md)。来源把色彩课程列为客观方法的预科课程
 - `operationalizes`（入）：[体量课程](../procedure/volume-course.md)。来源把体积课程列为客观方法的预科课程
+- `operationalizes`（入）：[巴比切夫体量教学法](../procedure/babichev-volume-teaching-method.md)。来源称巴比切夫以“客观方法”小组身份把客观方法引入教学
 

@@ -88,3 +88,4 @@ location: ""
 - `exemplified_by`（入）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。来源称包豪斯以艺术与技术新的统一为办学理念
 - `exemplified_by`（入）：[艺术为社会大众服务](../concept/art-for-the-masses.md)。来源称艺术工作苏维埃宣言为包豪斯宗旨奠定民主色彩
 - `exemplified_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。该论点以包豪斯为比较对象之一
+- `influenced`（入）：[呼捷玛斯的教育遗产](../concept/vkhutemas-educational-legacy.md)。来源称两校互相借鉴，呼捷玛斯的设计思想影响现代主义设计教育

@@ -72,12 +72,14 @@ location: ""
 - `uses_procedure`（出）：[照片蒙太奇](../procedure/photomontage.md)。罗德琴科在《关于它》中把照片碎片组合成蒙太奇照片
 - `procedure_used_by`（入）：[图形课程](../procedure/graphics-course.md)。来源称罗德琴科为图形课负责人
 - `proposed_by`（入）：[技术素描课程（Технический рисунок）](../procedure/technical-drawing-course.md)。来源称该课程由罗德琴科开设
+- `proposed_by`（入）：[罗德琴科线条构成教学法](../procedure/rodchenko-line-construction-method.md)。来源称罗德琴科在图形课引入线作为建构要素
 
 **与publication**
 - `created_by`（入）：[左派艺术](../publication/lef.md)。罗德琴科1923年任该杂志艺术总监并设计封面
 - `created_by`（入）：[《建设中的苏联》](../publication/ussr-in-construction.md)。罗德钦科设计“白海运河”期封面
 - `created_by`（入）：[《电影—摄影》杂志（Кино-фот）](../publication/kino-fot.md)。来源称罗德琴科制作其中一期封面的照片蒙太奇
 - `authored_by`（入）：[《列夫笔记》](../publication/zapisnaya-knizhka-lefa.md)。专栏由罗德琴科撰写
+- `authored_by`（入）：[《呼捷玛斯的崩溃：关于高级艺术和技术工作室情况的报告》](../publication/rodchenko-collapse-of-vkhutemas-1923.md)。罗德琴科为该报告作者
 
 **与work**
 - `created_by`（入）：[工人俱乐部模型](../work/workers-club-model.md)。罗德琴科为1925年巴黎博览会苏联展馆设计工人俱乐部模型
@@ -86,6 +88,7 @@ location: ""
 - `created_by`（入）：[罗德琴科的空间构成系列](../work/rodchenko-spatial-constructions.md)。来源明确该系列为罗德琴科创作
 - `created_by`（入）：[罗德琴科1919年报刊亭方案](../work/rodchenko-kiosk-1919.md)。来源明确该方案为罗德琴科所作
 - `created_by`（入）：[罗德琴科的电影放映车方案](../work/rodchenko-cinema-car.md)。来源明确该方案为罗德琴科创作
+- `created_by`（入）：[罗德琴科图形构成课程教案](../work/rodchenko-graphics-course-plan.md)。罗德琴科制定该课程教案
 
 **与archive**
 - `authored_by`（入）：[《关于VKhUTEMAS状况的报告》（INKhUK，1923）](../archive/dokladnaya-zapiska-inkhuka-1923.md)。来源称罗琴科参与签署初稿
@@ -97,3 +100,6 @@ location: ""
 - `spouse_of`（出）：[瓦尔瓦拉·斯捷潘诺娃（varvara-stepanova）](../person/varvara-stepanova.md)。来源称他与妻子斯捷潘诺娃一起工作
 - `student_of`（入）：[В. 梅谢林](../person/v-meshcherin.md)。梅谢林是罗琴科的学生
 - `student_of`（入）：[А. 加拉季奥诺夫](../person/a-galaktionov.md)。加拉季奥诺夫在罗琴科工作室学习
+
+**与concept**
+- `proposed_by`（入）：[客观分析方法](../concept/objective-analysis-method.md)。罗德琴科领导的年轻艺术家主张以客观分析取代康定斯基的综合分析

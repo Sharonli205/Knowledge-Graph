@@ -45,3 +45,6 @@ location: "苏联"
 **与institution**
 - `member_of`（出）：[构成主义第一工人小组](../institution/first-working-group-of-constructivists.md)。来源称约甘松在小组正式成立时已加入。
 
+**与work**
+- `created_by`（入）：[约根森的空间构成（1921）](../work/ioganson-spatial-construction-1921.md)。约根森1921年展出这批空间构成
+

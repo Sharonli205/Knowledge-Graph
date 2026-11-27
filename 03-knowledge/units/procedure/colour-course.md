@@ -63,4 +63,5 @@ location: "苏联"
 
 **与concept**
 - `operationalizes`（出）：[客观教学法](../concept/objective-method.md)。来源把色彩课程列为客观方法的预科课程
+- `operationalized_by`（入）：[色彩本质原则](../concept/colour-essence-principle.md)。来源称该原则即呼捷玛斯色彩课的教学本质
 

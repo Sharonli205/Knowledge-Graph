@@ -52,3 +52,4 @@ location: ""
 **与publication**
 - `part_of`（入）：[《提纲》（Tezisy）](../publication/tezisy-lef.md)。来源称该文发表于《LEF》
 - `part_of`（入）：[《新列夫》1927 年第 6 期](../publication/novyi-lef-1927-no6.md)。为《新列夫》（Новый ЛЕФ）杂志的一期
+- `part_of`（入）：[《呼捷玛斯的崩溃：关于高级艺术和技术工作室情况的报告》](../publication/rodchenko-collapse-of-vkhutemas-1923.md)。文章发表于《左派阵线》（ЛЕФ）杂志
