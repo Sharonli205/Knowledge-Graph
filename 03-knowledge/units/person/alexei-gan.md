@@ -64,3 +64,4 @@ location: ""
 
 **与work**
 - `created_by`（入）：[加恩的农村书亭（Rural Kiosk）](../work/gan-rural-kiosk.md)。来源称该书亭由加恩设计。
+- `created_by`（入）：[1927年莫斯科首届现代建筑展海报](../work/first-modern-architecture-exhibition-poster-1927.md)。来源称甘主导设计展览视觉形象并设计海报

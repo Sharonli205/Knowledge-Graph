@@ -56,3 +56,7 @@ location: ""
 
 **与person**
 - `spouse_of`（入）：[安妮·阿尔伯斯（Anni Albers）](../person/anni-albers.md)。来源称 Josef Albers 为其丈夫。
+
+**与procedure**
+- `proposed_by`（入）：[材料研究课程](../procedure/material-study-course.md)。来源称该课程由阿尔伯斯发展并开设
+- `proposed_by`（入）：[阿尔伯斯基础设计教学法（Albers foundation course）](../procedure/josef-albers-foundation-course.md)。来源称阿尔伯斯将基础课程定为绘画、基本设计和色彩

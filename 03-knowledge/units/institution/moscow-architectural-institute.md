@@ -48,3 +48,6 @@ location: "苏联／俄罗斯"
 **与place**
 - `located_at`（出）：[莫斯科（moscow）](../place/moscow.md)。莫斯科建筑学院位于莫斯科
 
+**与procedure**
+- `procedure_used_by`（入）：[莫斯科建筑学院空间构成教学法（MARCHI space-composition method）](../procedure/moscow-architectural-institute-space-composition-method.md)。来源称莫斯科建筑学院承袭并发展呼捷玛斯教学方法
+

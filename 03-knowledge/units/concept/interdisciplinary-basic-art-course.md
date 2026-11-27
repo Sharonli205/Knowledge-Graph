@@ -45,4 +45,5 @@ location: "苏联"
 **与procedure**
 - `operationalized_by`（出）：[基础课程（Basic Course）](../procedure/basic-course-vkhutemas.md)。来源称基础课程体系把跨系、互补的基础艺术训练组织起来
 - `operationalized_by`（出）：[预科课程体系（VKhUTEMAS Propaedeutic Disciplines）](../procedure/propaedeutic-disciplines.md)。来源称色彩、图形、体积、空间四科构成各系共用的预科训练
+- `operationalizes`（入）：[呼捷玛斯建筑系课程表（Vkhutemas architecture curriculum）](../procedure/vkhutemas-architecture-curriculum.md)。来源称课程分初级与职业两段并在工坊中跨学科授课
 

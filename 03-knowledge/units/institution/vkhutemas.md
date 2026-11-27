@@ -105,6 +105,9 @@ location: "苏联"
 - `member_of`（入）：[阿·舍夫琴科](../person/alexander-shevchenko.md)。在绘画和雕塑系建立自己的创作工作室
 - `member_of`（入）：[波·岗恰洛夫斯基](../person/petr-konchalovsky.md)。在绘画和雕塑系建立创作工作室
 - `member_of`（入）：[帕·库兹涅佐夫](../person/pavel-kuznetsov.md)。在绘画和雕塑系建立创作工作室并在校任教
+- `member_of`（入）：[伊万·列奥尼多夫](../person/ivan-leonidov.md)。来源称其为呼捷玛斯建筑系学生
+- `member_of`（入）：[恰伊科夫（И·恰伊科夫）](../person/alexei-chaikov.md)。来源称其1923年起在雕塑系任教并任系主任
+- `member_of`（入）：[维克托·彼得罗夫（Viktor Petrov）](../person/viktor-petrov.md)。来源称其为呼捷玛斯《空间》课程学生
 
 **与place**
 - `located_at`（出）：[莫斯科](../place/moscow.md)。该校为莫斯科的工业艺术设计学校
@@ -123,6 +126,8 @@ location: "苏联"
 - `procedure_used_by`（入）：[“建筑构成”课程（Архитектурное построение）](../procedure/arkhitekturnoe-postroenie.md)。来源称同一套作业先用于 МПИ、后用于 VKhUTEMAS
 - `procedure_used_by`（入）：[基础课程（Basic Course）](../procedure/basic-course-vkhutemas.md)。来源称基础课程是 VKhUTEMAS 的教学制度与主要成就。
 - `procedure_used_by`（入）：[呼捷玛斯工作室—工坊教学制](../procedure/vkhutemas-studio-workshop-system.md)。来源称该工作室与工坊配置及双线教学属于呼捷玛斯
+- `procedure_used_by`（入）：[形体构成课程（建筑系）](../procedure/architecture-form-composition-course.md)。来源将形体构成列为呼捷玛斯建筑系构成教学的一部分
+- `procedure_used_by`（入）：[平面构成分级抽象作业](../procedure/plane-composition-graded-exercises.md)。来源称平面构成是呼捷玛斯入门课程之一
 
 **与work**
 - `part_of`（入）：[可拆解书架](../work/bykov-bookshelf.md)。书架为呼捷玛斯金工系学生贝科夫的设计
@@ -142,6 +147,8 @@ location: "苏联"
 - `part_of`（入）：[呼捷玛斯陶瓷系](../institution/ceramic-faculty-vkhutemas.md)。陶瓷系是呼捷玛斯的生产系之一
 - `part_of`（入）：[呼捷玛斯建筑系](../institution/architecture-faculty-vkhutemas.md)。1920年建校法令设立的系之一
 - `successor_of`（入）：[莫斯科建筑学院](../institution/moscow-architectural-institute.md)。其建筑系源自呼捷玛斯建筑系与莫斯科高等工业学校建筑系的合并
+- `influenced_by`（入）：[包豪斯金属工坊](../institution/bauhaus-metal-workshop.md)。来源称其转向低成本折叠家具受呼捷玛斯“为无产阶级服务”宗旨影响
+- `part_of`（入）：[拉多夫斯基心理技术实验室（Ladovsky psychotechnical laboratory）](../institution/ladovsky-psychotechnical-laboratory.md)。来源称实验室设于呼捷玛斯建筑空间造型教学之中
 
 **与publication**
 - `published_by`（入）：[《建筑：呼捷玛斯建筑系作品，1920–1927》](../publication/arkhitektura-1927.md)。来源注 43 称由 Izd-vo Vkhutemasa 出版
@@ -161,3 +168,8 @@ location: "苏联"
 - `exemplified_by`（入）：[呼捷玛斯的教育遗产](../concept/vkhutemas-educational-legacy.md)。该论题以呼捷玛斯的十年办学实践为例
 - `exemplified_by`（入）：[呼捷玛斯悖论](../concept/vkhutemas-paradox.md)。悖论以呼捷玛斯的教育与制度实践为对象
 - `exemplified_by`（入）：[教育大众](../concept/educating-the-masses.md)。呼捷玛斯被视为履行大众教育使命的制度平台
+- `exemplified_by`（入）：[呼捷玛斯对世界现代主义建筑发展的推动](../concept/vkhutemas-influence-on-modernism.md)。来源称呼捷玛斯是构成主义者营地和苏联前卫建筑运动发源地
+- `exemplified_by`（入）：[造型教育的系统性](../concept/systematicity-of-form-education.md)。来源称呼捷玛斯把造型训练作为系统架构在专业教育中
+- `exemplified_by`（入）：[造型训练应结合生产实践](../concept/form-training-and-production-practice.md)。来源以金属制造系1:1家具制作与巴黎展览为例
+- `exemplified_by`（入）：[造型训练应结合新技术新材料](../concept/form-training-and-new-technology.md)。来源以呼捷玛斯教师带学生下工厂、工地为例
+- `exemplified_by`（入）：[语言与建筑构成规律的类比](../concept/language-architecture-composition-analogy.md)。来源称呼捷玛斯教学从简单到复杂、教材细致入微

@@ -73,19 +73,23 @@ location: ""
 - `uses_procedure`（出）：[照片蒙太奇](../procedure/photomontage.md)。包豪斯丛书封面使用摄影与无相机摄影技术
 - `procedure_used_by`（入）：[包豪斯双轨制教学（形式大师与工艺大师）](../procedure/bauhaus-dual-track-teaching.md)。来源称包豪斯实行形式大师与工艺大师并行的双轨制教学
 - `procedure_used_by`（入）：[包豪斯作坊教学与四年学制](../procedure/bauhaus-workshop-curriculum.md)。来源称基础课程与作坊教学为包豪斯教学两大支柱
+- `procedure_used_by`（入）：[材料研究课程](../procedure/material-study-course.md)。来源称该课程在包豪斯德绍时期被引入预备课程
 
 **与publication**
 - `part_of`（入）：[包豪斯丛书](../publication/bauhausbuecher.md)。丛书由格罗皮乌斯与莫霍利合作编辑，用于介绍包豪斯
 - `part_of`（入）：[《从材料到建筑》](../publication/von-material-zu-architektur.md)。包豪斯丛书之一
+- `published_by`（入）：[《包豪斯》杂志](../publication/bauhaus-journal.md)。来源称《Bauhaus》为包豪斯杂志
 
 **与work**
 - `part_of`（入）：[康登台灯](../work/kandem-lamp.md)。台灯出自包豪斯金属工作室并成为其最成功的产品
 
 **与institution**
 - `successor_of`（入）：[乌尔姆造型学院](../institution/hfg-ulm.md)。来源称乌尔姆造型学院是包豪斯的直接后继者
+- `part_of`（入）：[包豪斯金属工坊](../institution/bauhaus-metal-workshop.md)。金属工坊为包豪斯教学工坊之一
 
 **与concept**
 - `exemplified_by`（入）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。来源称包豪斯以艺术与技术新的统一为办学理念
 - `exemplified_by`（入）：[艺术为社会大众服务](../concept/art-for-the-masses.md)。来源称艺术工作苏维埃宣言为包豪斯宗旨奠定民主色彩
 - `exemplified_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。该论点以包豪斯为比较对象之一
 - `influenced`（入）：[呼捷玛斯的教育遗产](../concept/vkhutemas-educational-legacy.md)。来源称两校互相借鉴，呼捷玛斯的设计思想影响现代主义设计教育
+- `influenced`（入）：[构成主义向包豪斯的迁移](../concept/constructivism-transfer-to-bauhaus.md)。来源称包豪斯在苏联构成主义基础上形成三大构成课程雏形

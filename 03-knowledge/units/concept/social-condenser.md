@@ -46,3 +46,7 @@ location: "苏联"
 **与person**
 - `proposed_by`（出）：[莫伊塞·金兹堡（Moisei Ginzburg）](../person/moisei-ginzburg.md)。来源称金茨堡首次提出该构想
 
+**与building**
+- `instantiates`（入）：[日内瓦国际联盟大厦竞赛方案（迈耶、威特沃，1927）](../building/geneva-league-of-nations-palace.md)。来源称其标准化单元与集体空间布局直接呼应苏联公社大楼的共享理念
+- `instantiates`（入）：[马赛公寓](../building/unite-d-habitation-marseille.md)。来源称其从苏联“社会凝结器”诠释中汲取灵感并融入集体主义精神
+

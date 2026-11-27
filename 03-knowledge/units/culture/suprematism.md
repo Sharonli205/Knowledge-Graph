@@ -43,6 +43,7 @@ location: ""
 **与person**
 - `proposed_by`（出）：[卡齐米尔·马勒维奇](../person/kazimir-malevich.md)。马列维奇1915年发起至上主义运动
 - `influenced_by`（入）：[尼古拉·拉多夫斯基](../person/nikolai-ladovsky.md)。来源称其挪用至上主义的基本形体开展空间训练
+- `influenced_by`（入）：[扎哈·哈迪德（Zaha Hadid）](../person/zaha-hadid.md)。作者称其以对至上主义的理解形成个人风格
 
 **与work**
 - `instantiates`（入）：[黑方块](../work/black-square.md)。黑方块被作者视为“零度作画”，是至上主义的典型范例
@@ -59,3 +60,6 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《关于两个方块》（Про два квадрата）](../publication/pro-dva-kvadrata.md)。来源称其连接利西茨基的至上主义与构成主义阶段
+
+**与building**
+- `instantiates`（入）：[维特拉消防站（Vitra Fire Station）](../building/vitra-fire-station.md)。作者称其把马列维奇/至上主义的平面思想移植到建筑中

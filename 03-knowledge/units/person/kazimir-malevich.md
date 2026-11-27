@@ -70,3 +70,6 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[《从马列维奇到康定斯基——欧洲的构成主义》展览](../event/malevich-to-kandinsky-exhibition-2012.md)。马列维奇为展览标题所指人物之一
+
+**与person**
+- `influenced_by`（入）：[扎哈·哈迪德（Zaha Hadid）](../person/zaha-hadid.md)。作者称其终其一生深受马列维奇影响

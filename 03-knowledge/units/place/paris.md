@@ -77,6 +77,7 @@ location: "法国"
 - `located_at`（入）：[贝郎榭公寓](../building/castel-beranger.md)。公寓位于巴黎
 - `located_at`（入）：[新精神馆](../building/pavillon-de-l-esprit-nouveau.md)。新精神馆建于1925年巴黎博览会场地
 - `located_at`（入）：[拉维莱特中央屠宰场（La Villette）](../building/la-villette-slaughterhouse.md)。屠宰场位于巴黎城墙外围
+- `located_at`（入）：[1925年巴黎博览会苏联馆](../building/soviet-pavilion-paris-1925.md)。展馆位于1925年巴黎博览会
 
 **与event**
 - `occurred_at`（入）：[1855年巴黎世界博览会](../event/paris-exposition-1855.md)。1855年博览会在巴黎举行

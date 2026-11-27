@@ -50,6 +50,8 @@ location: "苏联"
 - `operationalizes`（出）：[客观教学法](../concept/objective-method.md)。来源称预科课程建立在“客观方法”之上
 - `operationalized_by`（入）：[最低—最高大纲（программа-минимум / программа-максимум）](../concept/minimum-maximum-programme.md)。来源称该分层应用于共同艺术与预科课程大纲
 - `operationalized_by`（入）：[跨学科基础艺术课程](../concept/interdisciplinary-basic-art-course.md)。来源称色彩、图形、体积、空间四科构成各系共用的预科训练
+- `operationalized_by`（入）：[预科教学五个训练中心](../concept/five-propaedeutic-training-centres.md)。来源把五个训练中心作为预科教学的组织方式
+- `operationalized_by`（入）：[造型教育的系统性](../concept/systematicity-of-form-education.md)。来源称造型训练贯穿预科与专业教学
 
 **与institution**
 - `uses_procedure`（入）：[基础部](../institution/basic-division.md)。来源称基础部以跨系预科课程为全体学生必修

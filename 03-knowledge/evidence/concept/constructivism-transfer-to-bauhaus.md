@@ -1,0 +1,9 @@
+# 证据：constructivism-transfer-to-bauhaus
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-constructivism-transfer-to-bauhaus-001 | units/concept/constructivism-transfer-to-bauhaus | 联系渠道 | qiu-yan-vkhutemas-composition-and-form | L556 | 呼捷玛斯与包豪斯之间存在着千丝万缕的联系，这种联系主要体现在构成主义风潮的盛行。一批构成主义前卫艺术的探索者为了摆脱苏联的政治干预前往西方。其中包括康定斯基、马列维奇、李西茨基等。 | basic_fact | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-constructivism-transfer-to-bauhaus-002 | units/concept/constructivism-transfer-to-bauhaus | 1922年柏林展览 | qiu-yan-vkhutemas-composition-and-form | L558 | 1922年在柏林举办的第一届苏俄美术展览会，展出了马列维奇和他的乌纳维斯小组成员里西茨基、艾克斯捷尔和构成主义艺术家塔特林、罗德琴科、嘉伯、佩夫斯纳等人的作品。第一次向世界展示了年轻的苏维埃俄国前卫艺术发展的状况，在德国引起轰动，包豪斯的师生几乎全部从魏玛赶到柏林参观。 | basic_fact | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-constructivism-transfer-to-bauhaus-003 | units/concept/constructivism-transfer-to-bauhaus | 纳吉的移植 | qiu-yan-vkhutemas-composition-and-form | L580 | 他担任包豪斯的教师之后，从各方面入手推进苏联构成主义精神，把设计当作一种社会运动、劳动过程，对设计与艺术的社会功能新高度重视，他将呼捷玛斯构成主义的新理念完全地移植到了包豪斯。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-constructivism-transfer-to-bauhaus-004 | units/concept/constructivism-transfer-to-bauhaus | 三大构成课程雏形 | qiu-yan-vkhutemas-composition-and-form | L580 | 包豪斯在苏联构成主义的基础上创造了现代设计教育三大构成基础课程的雏形，从而把对平面和立体结构的研究、材料的研究以独立的而又相互作用的形式建立在科学的基础之上，使设计教育在很大程度上摆脱了教育个人化、自由化、非科学化的主观倾向。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-constructivism-transfer-to-bauhaus-005 | units/concept/constructivism-transfer-to-bauhaus | 对包豪斯原则的影响 | qiu-yan-vkhutemas-composition-and-form | L582 | 包豪斯在实践中探索，吸取早期苏联构成主义的一些先进观点，确立了现代设计的基本观点和教育方向，它所取得的成就肯定了苏联构成主义先驱们的主要设计原则，苏联构成主义者把结构当成是建筑设计的起点，以此作为建筑表现的中心的立场后来发展成为世界现代建筑的基本原则。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |

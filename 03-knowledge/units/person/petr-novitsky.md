@@ -52,3 +52,6 @@ VKhUTEMAS/VKhUTEIN第三任校长（1926—1930）。主张按创建法令培养
 **与concept**
 - `proposed_by`（入）：[“新型艺术家”](../concept/new-type-artist.md)。来源称诺维茨基系统阐述并推行该培养目标
 
+**与procedure**
+- `proposed_by`（入）：[对比陈列法](../procedure/comparative-display-method.md)。来源称诺维茨基采用并设计了这一对比陈列方法
+

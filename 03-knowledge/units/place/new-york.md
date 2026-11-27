@@ -48,6 +48,7 @@ location: ""
 - `occurred_at`（入）：[纽约世界博览会](../event/new-york-worlds-fair.md)。纽约世博会在纽约城外的昆斯举办
 - `occurred_at`（入）：[“家居有机设计展”](../event/organic-design-exhibition.md)。在纽约现代艺术博物馆举办
 - `occurred_at`（入）：[“国际主义风格展”](../event/international-style-exhibition.md)。在纽约现代艺术博物馆举办
+- `occurred_at`（入）：[“Bauhaus1919-1928”展览](../event/moma-bauhaus-1919-1928.md)。展览在纽约现代艺术博物馆举行
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司

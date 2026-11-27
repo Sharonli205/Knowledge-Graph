@@ -50,3 +50,6 @@ location: ""
 
 **与term**
 - `instantiates`（出）：[钢管家具](../term/tubular-steel-furniture.md)。椅子以镀镍钢管制成框架
+
+**与concept**
+- `exemplified_by`（入）：[生产主义](../concept/productivism.md)。来源称瓦西里椅体现资本主义语境下的生产主义实践

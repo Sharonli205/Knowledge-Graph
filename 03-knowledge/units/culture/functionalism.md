@@ -42,6 +42,7 @@ location: ""
 
 **与building**
 - `instantiates`（入）：[巴塔百货商店](../building/bata-department-store.md)。巴塔百货商店以玻璃幕墙体现功能主义建筑观
+- `instantiates`（入）：[德绍包豪斯大师住宅群](../building/masters-houses-dessau.md)。来源称其为功能主义探索现代生活模式的典范
 
 **与procedure**
 - `operationalizes`（入）：[图式统计（ISOTYPE）](../procedure/isotype.md)。图式统计以功能性图像传达社会数据

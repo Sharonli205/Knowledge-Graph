@@ -50,3 +50,6 @@ location: "苏联"
 **与culture**
 - `influenced_by`（出）：[构成主义（constructivism）](../culture/constructivism.md)。作者把三大构成置于构成主义教育成就之下
 
+**与concept**
+- `influenced_by`（入）：[中国当代建筑基础造型教育的五项不足](../concept/five-deficiencies-chinese-basic-form-education.md)。来源按色彩、平面、立体三大构成与中国高校课程对比
+

@@ -55,9 +55,13 @@ location: ""
 **与institution**
 - `member_of`（出）：[包豪斯](../institution/bauhaus.md)。莫霍利1923年加入包豪斯教员团队
 - `founder_of`（出）：[芝加哥设计学校（“新包豪斯”）](../institution/school-of-design-chicago.md)。莫霍利-纳吉1937年领导创办“新包豪斯”
+- `founded_by`（入）：[新包豪斯（New Bauhaus, Chicago）](../institution/new-bauhaus-chicago.md)。来源称莫霍利-纳吉在美创立新包豪斯学校
 
 **与person**
 - `student_of`（入）：[威廉·华根菲尔德](../person/wilhelm-wagenfeld.md)。莫霍利·纳吉金属工作室的学生
 
 **与publication**
 - `authored_by`（入）：[《从材料到建筑》](../publication/von-material-zu-architektur.md)。作者为莫霍利-纳吉
+
+**与concept**
+- `influenced_by`（入）：[构成主义向包豪斯的迁移](../concept/constructivism-transfer-to-bauhaus.md)。来源称纳吉把呼捷玛斯构成主义新理念移植到包豪斯

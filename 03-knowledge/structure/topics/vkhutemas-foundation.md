@@ -104,6 +104,50 @@ Vkhutemas 的基础部如何把空间、体量、色彩拆成可教的预科课�
 - [教育大众（Educating the Masses）](../../units/concept/educating-the-masses.md) — 证据（呼捷玛斯中文文献第二波）
 - [工作室（Мастерские / Masterskie）](../../units/term/masterskie.md) — 证据（呼捷玛斯中文文献第二波）
 
+- [劳动宫（维斯宁兄弟，1923）（Palace of Labour）](../../units/building/palace-of-labour.md) — 证据（呼捷玛斯中文文献第三波）
+- [列宁图书馆研究所方案（列奥尼多夫，1927）（Lenin Library Institute project）](../../units/building/lenin-library-institute.md) — 证据（呼捷玛斯中文文献第三波）
+- [伊万·列奥尼多夫（Ivan Leonidov）](../../units/person/ivan-leonidov.md) — 证据（呼捷玛斯中文文献第三波）
+- [德绍包豪斯大师住宅群（Masters' Houses, Dessau）](../../units/building/masters-houses-dessau.md) — 证据（呼捷玛斯中文文献第三波）
+- [日内瓦国际联盟大厦竞赛方案（迈耶、威特沃，1927）（Palace of the League of Nations, Geneva (1927 competition project)）](../../units/building/geneva-league-of-nations-palace.md) — 证据（呼捷玛斯中文文献第三波）
+- [1927年莫斯科首届现代建筑展海报（Poster for the First Exhibition of Contemporary Architecture in Moscow, 1927）](../../units/work/first-modern-architecture-exhibition-poster-1927.md) — 证据（呼捷玛斯中文文献第三波）
+- [对比陈列法（Comparative display method）](../../units/procedure/comparative-display-method.md) — 证据（呼捷玛斯中文文献第三波）
+- [包豪斯金属工坊（Bauhaus Metal Workshop）](../../units/institution/bauhaus-metal-workshop.md) — 证据（呼捷玛斯中文文献第三波）
+- [汉斯·威特沃（Hans Wittwer）](../../units/person/hans-wittwer.md) — 证据（呼捷玛斯中文文献第三波）
+- [马赛公寓（Unité d'habitation, Marseille）](../../units/building/unite-d-habitation-marseille.md) — 证据（呼捷玛斯中文文献第三波）
+- [《包豪斯》杂志（Bauhaus journal）](../../units/publication/bauhaus-journal.md) — 证据（呼捷玛斯中文文献第三波）
+- [“Bauhaus1919-1928”展览（Bauhaus 1919-1928 exhibition, MoMA 1938）](../../units/event/moma-bauhaus-1919-1928.md) — 证据（呼捷玛斯中文文献第三波）
+- [1925年巴黎博览会苏联馆（Soviet Pavilion, Paris 1925）](../../units/building/soviet-pavilion-paris-1925.md) — 证据（呼捷玛斯中文文献第三波）
+- [材料研究课程（Material Study course）](../../units/procedure/material-study-course.md) — 证据（呼捷玛斯中文文献第三波）
+- [生产主义（Productivism）](../../units/concept/productivism.md) — 证据（呼捷玛斯中文文献第三波）
+- [形体构成课程（建筑系）（Architecture Department Form-Composition Course）](../../units/procedure/architecture-form-composition-course.md) — 证据（呼捷玛斯中文文献第三波）
+- [平面构成分级抽象作业（Graded Abstract Exercises in Plane Composition）](../../units/procedure/plane-composition-graded-exercises.md) — 证据（呼捷玛斯中文文献第三波）
+- [空间构成课的独立地位（The Independent Status of the Space-Composition Course）](../../units/concept/space-composition-independence.md) — 证据（呼捷玛斯中文文献第三波）
+- [预科教学五个训练中心（Five Propaedeutic Training Centres）](../../units/concept/five-propaedeutic-training-centres.md) — 证据（呼捷玛斯中文文献第三波）
+- [构成是建筑基础教学的核心（Composition as the Core of Basic Architectural Teaching）](../../units/concept/composition-core-of-architectural-teaching.md) — 证据（呼捷玛斯中文文献第三波）
+- [构成主义向包豪斯的迁移（Transfer of Constructivism to the Bauhaus）](../../units/concept/constructivism-transfer-to-bauhaus.md) — 证据（呼捷玛斯中文文献第三波）
+- [呼捷玛斯对世界现代主义建筑发展的推动（Vkhutemas's Influence on the Development of Modernist Architecture）](../../units/concept/vkhutemas-influence-on-modernism.md) — 证据（呼捷玛斯中文文献第三波）
+- [呼捷玛斯解体的三重原因（Three Causes of the Dissolution of Vkhutemas）](../../units/concept/vkhutemas-dissolution-causes.md) — 证据（呼捷玛斯中文文献第三波）
+- [恰伊科夫（И·恰伊科夫）（I. Chaikov）](../../units/person/alexei-chaikov.md) — 证据（呼捷玛斯中文文献第三波）
+- [中国当代建筑基础造型教育的五项不足（Five Deficiencies of Basic Form Education in Contemporary Chinese Architecture）](../../units/concept/five-deficiencies-chinese-basic-form-education.md) — 证据（呼捷玛斯中文文献第三波）
+- [造型教育的系统性（The Systematicity of Form Education）](../../units/concept/systematicity-of-form-education.md) — 证据（呼捷玛斯中文文献第三波）
+- [造型训练应结合生产实践（Form Training Should Be Integrated with Production Practice）](../../units/concept/form-training-and-production-practice.md) — 证据（呼捷玛斯中文文献第三波）
+- [造型训练应结合新技术新材料（Form Training Should Engage New Technology and Materials）](../../units/concept/form-training-and-new-technology.md) — 证据（呼捷玛斯中文文献第三波）
+- [语言与建筑构成规律的类比（Analogy between Linguistic and Architectural Composition）](../../units/concept/language-architecture-composition-analogy.md) — 证据（呼捷玛斯中文文献第三波）
+- [雷姆·库哈斯（Rem Koolhaas）](../../units/person/rem-koolhaas.md) — 证据（呼捷玛斯中文文献第三波）
+- [扎哈·哈迪德（Zaha Hadid）](../../units/person/zaha-hadid.md) — 证据（呼捷玛斯中文文献第三波）
+- [维克托·彼得罗夫（Viktor Petrov）](../../units/person/viktor-petrov.md) — 证据（呼捷玛斯中文文献第三波）
+- [布扎体系（Beaux-Arts system）](../../units/concept/beaux-arts-system.md) — 证据（呼捷玛斯中文文献第三波）
+- [中国建筑教育的苏联模式移植（Soviet transplant in Chinese architectural education）](../../units/concept/chinese-architectural-education-soviet-transplant.md) — 证据（呼捷玛斯中文文献第三波）
+- [莫斯科建筑学院空间构成教学法（MARCHI space-composition method）](../../units/procedure/moscow-architectural-institute-space-composition-method.md) — 证据（呼捷玛斯中文文献第三波）
+- [拉多夫斯基心理技术实验室（Ladovsky psychotechnical laboratory）](../../units/institution/ladovsky-psychotechnical-laboratory.md) — 证据（呼捷玛斯中文文献第三波）
+- [阿尔伯斯基础设计教学法（Albers foundation course）](../../units/procedure/josef-albers-foundation-course.md) — 证据（呼捷玛斯中文文献第三波）
+- [新包豪斯（New Bauhaus, Chicago）](../../units/institution/new-bauhaus-chicago.md) — 证据（呼捷玛斯中文文献第三波）
+- [呼捷玛斯建筑系课程表（Vkhutemas architecture curriculum）](../../units/procedure/vkhutemas-architecture-curriculum.md) — 证据（呼捷玛斯中文文献第三波）
+- [色彩训练课程（Kontsontr）（Kontsontr colour training course）](../../units/procedure/kontsontr-colour-training.md) — 证据（呼捷玛斯中文文献第三波）
+- [维特拉消防站（Vitra Fire Station）](../../units/building/vitra-fire-station.md) — 证据（呼捷玛斯中文文献第三波）
+- [呼捷玛斯建筑工地实习（Construction-site internship）（Vkhutemas construction-site internship）](../../units/procedure/vkhutemas-construction-site-internship.md) — 证据（呼捷玛斯中文文献第三波）
+- [呼捷玛斯建筑系毕业设计教学（Graduation design teaching）（Vkhutemas graduation design teaching）](../../units/procedure/vkhutemas-graduation-design-teaching.md) — 证据（呼捷玛斯中文文献第三波）
+
 ## 边界
 不含具体作品风格史；不含 Vkhutein 后期行政与院系合并。
 

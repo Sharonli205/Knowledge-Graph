@@ -49,9 +49,11 @@ location: ""
 **与building**
 - `created_by`（入）：[新精神馆](../building/pavillon-de-l-esprit-nouveau.md)。新精神馆由勒·柯布西耶设计
 - `created_by`（入）：[消费合作社中央联盟大楼（Tsentrosoyuz Building）](../building/tsentrosoyuz-building.md)。来源称柯布西耶与科利合作设计该楼
+- `created_by`（入）：[马赛公寓](../building/unite-d-habitation-marseille.md)。来源称马赛公寓为柯布西耶设计
 
 **与concept**
 - `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。勒·柯布西耶在《走向新建筑》中坚持机器美学的论战
+- `influenced`（入）：[呼捷玛斯对世界现代主义建筑发展的推动](../concept/vkhutemas-influence-on-modernism.md)。来源称柯布西耶的新型城市设想受苏俄前卫建筑启发
 
 **与institution**
 - `member_of`（出）：[现代艺术家联盟（UAM）](../institution/uam.md)。勒·柯布西耶为UAM创始成员之一

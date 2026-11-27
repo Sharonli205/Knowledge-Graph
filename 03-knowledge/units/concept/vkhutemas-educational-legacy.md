@@ -51,3 +51,6 @@ location: "苏联"
 - `exemplified_by`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）（vkhutemas）](../institution/vkhutemas.md)。该论题以呼捷玛斯的十年办学实践为例
 - `influenced`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。来源称两校互相借鉴，呼捷玛斯的设计思想影响现代主义设计教育
 
+**与concept**
+- `influenced_by`（入）：[中国当代建筑基础造型教育的五项不足](../concept/five-deficiencies-chinese-basic-form-education.md)。来源以呼捷玛斯教学体系为对比参照归纳中国教育的不足
+

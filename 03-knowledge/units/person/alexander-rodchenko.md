@@ -73,6 +73,7 @@ location: ""
 - `procedure_used_by`（入）：[图形课程](../procedure/graphics-course.md)。来源称罗德琴科为图形课负责人
 - `proposed_by`（入）：[技术素描课程（Технический рисунок）](../procedure/technical-drawing-course.md)。来源称该课程由罗德琴科开设
 - `proposed_by`（入）：[罗德琴科线条构成教学法](../procedure/rodchenko-line-construction-method.md)。来源称罗德琴科在图形课引入线作为建构要素
+- `proposed_by`（入）：[平面构成分级抽象作业](../procedure/plane-composition-graded-exercises.md)。来源称《平面构成》由罗德琴科1921年提出
 
 **与publication**
 - `created_by`（入）：[左派艺术](../publication/lef.md)。罗德琴科1923年任该杂志艺术总监并设计封面

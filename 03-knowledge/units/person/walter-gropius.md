@@ -51,6 +51,7 @@ location: ""
 - `created_by`（入）：[法古斯工厂](../building/fagus-factory.md)。格罗皮乌斯与迈耶设计
 - `created_by`（入）：[科隆制造联盟展览示范工厂](../building/model-factory-werkbund-cologne-1914.md)。格罗皮乌斯与迈耶设计
 - `created_by`（入）：[科隆制造联盟展馆](../building/werkbund-pavilion-cologne.md)。格罗皮乌斯与迈耶设计
+- `created_by`（入）：[德绍包豪斯大师住宅群](../building/masters-houses-dessau.md)。来源称大师住宅群为格罗皮乌斯设计
 
 **与institution**
 - `member_of`（出）：[德意志制造联盟](../institution/deutscher-werkbund.md)。格罗皮乌斯为德意志制造联盟成员

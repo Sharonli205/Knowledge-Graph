@@ -49,3 +49,6 @@ location: "苏联"
 ## 关系
 
 （暂无已放行关系。）
+
+**与concept**
+- `part_of`（入）：[呼捷玛斯解体的三重原因](../concept/vkhutemas-dissolution-causes.md)。解体与随后被历史淹没的论述相衔接

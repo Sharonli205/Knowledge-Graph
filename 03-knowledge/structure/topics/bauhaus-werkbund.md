@@ -92,6 +92,15 @@
 - [1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927）](../../units/event/moscow-first-modern-architecture-exhibition-1927.md) — 证据（呼捷玛斯—包豪斯中文研究）
 - [1923年俄国新设计展览（柏林）（1923 Exhibition of New Russian Design, Berlin）](../../units/event/russian-new-design-exhibition-1923.md) — 证据（呼捷玛斯—包豪斯中文研究）
 
+- [德绍包豪斯大师住宅群（Masters' Houses, Dessau）](../../units/building/masters-houses-dessau.md) — 证据（呼捷玛斯—包豪斯交流）
+- [包豪斯金属工坊（Bauhaus Metal Workshop）](../../units/institution/bauhaus-metal-workshop.md) — 证据（呼捷玛斯—包豪斯交流）
+- [《包豪斯》杂志（Bauhaus journal）](../../units/publication/bauhaus-journal.md) — 证据（呼捷玛斯—包豪斯交流）
+- [“Bauhaus1919-1928”展览（Bauhaus 1919-1928 exhibition, MoMA 1938）](../../units/event/moma-bauhaus-1919-1928.md) — 证据（呼捷玛斯—包豪斯交流）
+- [材料研究课程（Material Study course）](../../units/procedure/material-study-course.md) — 证据（呼捷玛斯—包豪斯交流）
+- [阿尔伯斯基础设计教学法（Albers foundation course）](../../units/procedure/josef-albers-foundation-course.md) — 证据（呼捷玛斯—包豪斯交流）
+- [新包豪斯（New Bauhaus, Chicago）](../../units/institution/new-bauhaus-chicago.md) — 证据（呼捷玛斯—包豪斯交流）
+- [构成主义向包豪斯的迁移（Transfer of Constructivism to the Bauhaus）](../../units/concept/constructivism-transfer-to-bauhaus.md) — 证据（呼捷玛斯—包豪斯交流）
+
 ## 边界
 不含美国流线型与消费设计；不含战后乌尔姆/系统设计。
 

@@ -65,10 +65,15 @@ VKhUTEMAS 前两年的共同基础部（Osnovnoe otdelenie，Bokov 称 Core divi
 - `procedure_used_by`（入）：[透视理论课程（Теория перспективы）](../procedure/perspective-theory-course.md)。来源称该课程在基础部讲授
 - `procedure_used_by`（入）：[法沃尔斯基理论课程（«Введение в теорию пространственных искусств»、«Теория композиции»）](../procedure/favorsky-theory-courses.md)。来源称课程在基础部开设
 - `procedure_used_by`（入）：[基础部绘画学科体系](../procedure/basic-department-painting-disciplines.md)。来源称该体系用于 VKhUTEMAS 基础部
+- `procedure_used_by`（入）：[平面构成分级抽象作业](../procedure/plane-composition-graded-exercises.md)。来源称平面构成属基础部预科训练内容
+- `procedure_used_by`（入）：[色彩训练课程（Kontsontr）](../procedure/kontsontr-colour-training.md)。来源称该计划由核心基础教学部负责人制定
 
 **与person**
 - `leader_of`（入）：[康斯坦丁·伊斯托明（К. Истомин）](../person/konstantin-istomin.md)。来源称其1923—1926年任基础部主任
 
 **与archive**
 - `part_of`（入）：[基础部色彩学科纲要](../archive/programma-distsipliny-tsveta.md)。来源称该纲要属于 VKhUTEMAS 基础部
+
+**与concept**
+- `exemplified_by`（入）：[预科教学五个训练中心](../concept/five-propaedeutic-training-centres.md)。五个训练中心设于呼捷玛斯基础部
 

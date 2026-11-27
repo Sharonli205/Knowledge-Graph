@@ -48,4 +48,6 @@ location: "莫斯科"
 
 **与concept**
 - `operationalizes`（出）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。专业课程与技术工坊并行落实生产技术制作与设计造型相结合
+- `operationalized_by`（入）：[造型训练应结合生产实践](../concept/form-training-and-production-practice.md)。来源称工作室—工坊制把造型训练与生产技术结合
+- `operationalized_by`（入）：[造型训练应结合新技术新材料](../concept/form-training-and-new-technology.md)。来源称工坊教学带学生到工厂、工地接触材料与建造过程
 

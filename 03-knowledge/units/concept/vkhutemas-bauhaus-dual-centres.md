@@ -48,3 +48,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与concept**
+- `part_of`（入）：[构成主义向包豪斯的迁移](../concept/constructivism-transfer-to-bauhaus.md)。构成主义交流是来源所述两校双中心关系的一部分

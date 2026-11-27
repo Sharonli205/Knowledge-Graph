@@ -45,4 +45,5 @@ location: "苏联"
 
 **与procedure**
 - `operationalized_by`（出）：[色彩学课程（Учение о цвете）](../procedure/colour-science-course.md)。色彩学课程落实“色彩作为光学现象”的分支
+- `operationalizes`（入）：[色彩训练课程（Kontsontr）](../procedure/kontsontr-colour-training.md)。来源称其由传统绘画课程与色彩科学课程两套组成
 

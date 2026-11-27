@@ -75,6 +75,7 @@ location: "苏联"
 - `member_of`（出）：[艺术文化学院（INKhUK）（inkhuk）](../institution/inkhuk.md)。来源称其为INKhUK成员并主持教育组
 - `has_member`（入）：[莫斯科绘画雕塑建筑学校](../institution/moscow-school-of-painting-sculpture-architecture.md)。来源称拉多夫斯基在此接受正规建筑教育
 - `has_member`（入）：[建筑师工人小组](../institution/working-group-of-architects.md)。来源称该组由拉多夫斯基与克林斯基组成。
+- `founded_by`（入）：[拉多夫斯基心理技术实验室（Ladovsky psychotechnical laboratory）](../institution/ladovsky-psychotechnical-laboratory.md)。来源称拉多夫斯基创建该实验室
 
 **与culture**
 - `member_of`（出）：[俄国理性主义者](../culture/russian-rationalists.md)。来源把拉多夫斯基列为理性主义者核心

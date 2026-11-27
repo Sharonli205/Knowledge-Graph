@@ -47,6 +47,7 @@ location: "苏联"
 
 **与institution**
 - `procedure_used_by`（出）：[联合左翼工作室](../institution/obmas.md)。来源称该法在 OBMAS 发展
+- `uses_procedure`（入）：[拉多夫斯基心理技术实验室（Ladovsky psychotechnical laboratory）](../institution/ladovsky-psychotechnical-laboratory.md)。来源称其以心理实验方法研究空间感知并用于教学
 
 **与person**
 - `proposed_by`（出）：[尼古拉·拉多夫斯基](../person/nikolai-ladovsky.md)。来源称由拉多夫斯基、克林斯基、多库恰耶夫共同发展

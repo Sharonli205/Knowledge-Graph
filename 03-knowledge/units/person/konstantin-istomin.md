@@ -48,3 +48,6 @@ location: "苏联"
 - `leader_of`（出）：[基础部（Basic division）](../institution/basic-division.md)。来源称其1923—1926年任基础部主任
 - `has_member`（入）：[四艺术协会](../institution/four-arts-society.md)。文章列为协会成员并在校任教
 
+**与procedure**
+- `proposed_by`（入）：[色彩训练课程（Kontsontr）](../procedure/kontsontr-colour-training.md)。来源称伊斯托明制定该色彩训练课程计划
+

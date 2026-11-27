@@ -52,4 +52,5 @@ location: "苏联"
 
 **与concept**
 - `exemplified_by`（入）：[呼捷玛斯的国家意志与政治宿命](../concept/vkhutemas-state-project.md)。该论题以呼捷玛斯 1930 年关闭为结果例证
+- `subject_of`（入）：[呼捷玛斯解体的三重原因](../concept/vkhutemas-dissolution-causes.md)。来源以政治、意识形态与口号解释1930年呼捷玛斯解体
 

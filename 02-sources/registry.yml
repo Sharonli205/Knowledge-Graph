@@ -2952,3 +2952,36 @@ sources:
     title_zh: "呼捷玛斯悖论：构成主义的国家身份和功能再造（浦安原）"
     source_note: "中文论文；含 Markdown + images；构成主义的国家身份与功能再造"
     accessed_date: "2026-11-27"
+  zhu-qianhe-1927-moscow-exhibition-vkhutemas-bauhaus:
+    kind: "text"
+    path: "02-sources/zhu-qianhe-1927-moscow-exhibition-vkhutemas-bauhaus/full.md"
+    original_path: "02-sources/zhu-qianhe-1927-moscow-exhibition-vkhutemas-bauhaus/origin.pdf"
+    work_id: "zhu-qianhe-1927-moscow-exhibition-vkhutemas-bauhaus"
+    independence_group: "thesis_zhu-qianhe-1927-moscow-exhibition-vkhutemas-bauhaus"
+    bytes: 192196
+    sha256_16: "1a442a901ca3871f"
+    title_zh: "1927 年莫斯科首届现代建筑展对呼捷玛斯与包豪斯的影响及其互动研究（朱倩荷，硕士论文）"
+    source_note: "硕士学位论文；含 Markdown + images；1927 莫斯科展与两校互动"
+    accessed_date: "2026-11-27"
+  qiu-yan-vkhutemas-composition-and-form:
+    kind: "text"
+    path: "02-sources/qiu-yan-vkhutemas-composition-and-form/full.md"
+    original_path: "02-sources/qiu-yan-vkhutemas-composition-and-form/origin.pdf"
+    work_id: "qiu-yan-vkhutemas-composition-and-form"
+    independence_group: "thesis_qiu-yan-vkhutemas-composition-and-form"
+    bytes: 170357
+    sha256_16: "5c7eda6b4e225d24"
+    title_zh: "呼捷玛斯在构成与造型领域的历史价值及其对中国当代建筑造型教育的启示（邱岩，硕士论文）"
+    source_note: "硕士学位论文；含 Markdown + images；构成/造型教学与中国建筑教育"
+    accessed_date: "2026-11-27"
+  zhang-siyu-modern-education-as-method:
+    kind: "text"
+    path: "02-sources/zhang-siyu-modern-education-as-method/full.md"
+    original_path: "02-sources/zhang-siyu-modern-education-as-method/origin.pdf"
+    work_id: "zhang-siyu-modern-education-as-method"
+    independence_group: "thesis_zhang-siyu-modern-education-as-method"
+    bytes: 194848
+    sha256_16: "f9a71b999ea9ff05"
+    title_zh: "将现代教育作为一种创新的方法：呼捷玛斯建筑系教学的创造（张思宇，硕士论文）"
+    source_note: "硕士学位论文；含 Markdown + images；呼捷玛斯建筑系教学"
+    accessed_date: "2026-11-27"

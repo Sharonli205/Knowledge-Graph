@@ -71,3 +71,9 @@ location: "苏联"
 **与concept**
 - `proposed_by`（入）：[色彩本质原则](../concept/colour-essence-principle.md)。来源称1922年波波娃与韦斯宁细化色彩课教学任务
 
+**与building**
+- `created_by`（入）：[劳动宫（维斯宁兄弟，1923）](../building/palace-of-labour.md)。来源称“劳动宫”由维斯宁兄弟设计
+
+**与person**
+- `student_of`（入）：[伊万·列奥尼多夫](../person/ivan-leonidov.md)。来源称其毕业设计由亚·韦斯宁指导
+

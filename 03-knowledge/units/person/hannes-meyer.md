@@ -57,3 +57,6 @@ location: ""
 
 **与person**
 - `influenced_by`（入）：[路德维希·希尔伯塞默](../person/ludwig-hilberseimer.md)。在迈耶支持下建立城市规划系并受其路线影响
+
+**与building**
+- `created_by`（入）：[日内瓦国际联盟大厦竞赛方案（迈耶、威特沃，1927）](../building/geneva-league-of-nations-palace.md)。来源称该方案由迈耶与威特沃一同设计

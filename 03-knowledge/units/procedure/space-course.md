@@ -81,4 +81,10 @@ VKhUTEMAS 基础部四门课的核心与终点，1923 年正式设立，由克�
 - `operationalizes`（出）：[客观教学法](../concept/objective-method.md)。来源把空间课程列为客观方法的预科课程
 - `operationalized_by`（入）：[空间构图的三种类型（正面、体积、深度）](../concept/spatial-composition-types.md)。空间课程按三种空间形式组织作业
 - `operationalized_by`（入）：[质量与重量（масса и вес）](../concept/mass-and-weight.md)。来源称空间课程布置质量与重量的表现力作业
+- `operationalized_by`（入）：[空间构成课的独立地位](../concept/space-composition-independence.md)。来源称空间构成课1923年后成为唯一完全独立的科目
+- `operationalized_by`（入）：[构成是建筑基础教学的核心](../concept/composition-core-of-architectural-teaching.md)。来源称空间构成已成为建筑思维的核心概念
+- `operationalized_by`（入）：[语言与建筑构成规律的类比](../concept/language-architecture-composition-analogy.md)。来源称空间构成已成为建筑思维的核心概念
+
+**与procedure**
+- `successor_of`（入）：[莫斯科建筑学院空间构成教学法（MARCHI space-composition method）](../procedure/moscow-architectural-institute-space-composition-method.md)。来源称其课程安排与拉多夫斯基《空间》课程有密切联系
 

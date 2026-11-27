@@ -49,3 +49,6 @@ location: "苏联"
 **与culture**
 - `influenced_by`（出）：[至上主义（suprematism）](../culture/suprematism.md)。来源称柯林斯基深受至上主义纯粹几何的影响
 
+**与procedure**
+- `operationalizes`（入）：[阿尔伯斯基础设计教学法（Albers foundation course）](../procedure/josef-albers-foundation-course.md)。来源称该方法从抽象形式理论中再发展出训练方法
+

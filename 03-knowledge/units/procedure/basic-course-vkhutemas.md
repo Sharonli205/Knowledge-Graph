@@ -50,4 +50,7 @@ VKhUTEMAS 第一年的共同艺术训练，被 Lodder 视为该校最重要的�
 - `operationalized_by`（入）：[基础课程的双重剥离原则](../concept/dual-abstraction-principle.md)。来源称基础课程创始者以此原则组织共同基础训练
 - `operationalized_by`（入）：[呼捷玛斯基础课程的超时代性](../concept/basic-course-beyond-its-time.md)。来源以基础课程为评价对象，称其系统化课程是苏联艺术教育最重要成就
 - `operationalized_by`（入）：[构成：综合性艺术的本质原则](../concept/construction-as-essential-principle.md)。文章称基础课程把构成确立为各艺术形式的共同本质内涵
+- `operationalized_by`（入）：[预科教学五个训练中心](../concept/five-propaedeutic-training-centres.md)。来源称预科课程几经改革，形成五门基础课程
+- `operationalized_by`（入）：[构成是建筑基础教学的核心](../concept/composition-core-of-architectural-teaching.md)。来源称通过构成训练造型能力成为呼捷玛斯教学主旨
+- `operationalized_by`（入）：[造型教育的系统性](../concept/systematicity-of-form-education.md)。来源称基础课程体现教学组织的完整性与系统性
 

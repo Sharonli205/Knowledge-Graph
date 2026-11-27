@@ -104,6 +104,17 @@
 - [作为科学工具的建筑（Architecture as a Scientific Tool）](../../units/concept/architecture-as-science.md) — 证据（构成主义教学/理论）
 - [艺术政治化（Politicization of Art）](../../units/concept/politicization-of-art.md) — 证据（构成主义教学/理论）
 
+- [劳动宫（维斯宁兄弟，1923）（Palace of Labour）](../../units/building/palace-of-labour.md) — 证据（构成主义/苏联前卫）
+- [列宁图书馆研究所方案（列奥尼多夫，1927）（Lenin Library Institute project）](../../units/building/lenin-library-institute.md) — 证据（构成主义/苏联前卫）
+- [日内瓦国际联盟大厦竞赛方案（迈耶、威特沃，1927）（Palace of the League of Nations, Geneva (1927 competition project)）](../../units/building/geneva-league-of-nations-palace.md) — 证据（构成主义/苏联前卫）
+- [1925年巴黎博览会苏联馆（Soviet Pavilion, Paris 1925）](../../units/building/soviet-pavilion-paris-1925.md) — 证据（构成主义/苏联前卫）
+- [生产主义（Productivism）](../../units/concept/productivism.md) — 证据（构成主义/苏联前卫）
+- [呼捷玛斯对世界现代主义建筑发展的推动（Vkhutemas's Influence on the Development of Modernist Architecture）](../../units/concept/vkhutemas-influence-on-modernism.md) — 证据（构成主义/苏联前卫）
+- [呼捷玛斯解体的三重原因（Three Causes of the Dissolution of Vkhutemas）](../../units/concept/vkhutemas-dissolution-causes.md) — 证据（构成主义/苏联前卫）
+- [伊万·列奥尼多夫（Ivan Leonidov）](../../units/person/ivan-leonidov.md) — 证据（构成主义/苏联前卫）
+- [恰伊科夫（И·恰伊科夫）（I. Chaikov）](../../units/person/alexei-chaikov.md) — 证据（构成主义/苏联前卫）
+- [1927年莫斯科首届现代建筑展海报（Poster for the First Exhibition of Contemporary Architecture in Moscow, 1927）](../../units/work/first-modern-architecture-exhibition-poster-1927.md) — 证据（构成主义/苏联前卫）
+
 ## 边界
 不含 Vkhutemas 基础课程制度（另属 Vkhutemas Topic）；不含苏联后期社会主义现实主义。
 

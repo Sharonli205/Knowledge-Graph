@@ -271,6 +271,11 @@
       "type": "building"
     },
     {
+      "id": "building/geneva-league-of-nations-palace.md",
+      "label": "日内瓦国际联盟大厦竞赛方案（迈耶、威特沃，1927）（Palace of the League of Nations, Geneva (1927 competition project)）",
+      "type": "building"
+    },
+    {
       "id": "building/glasgow-school-of-art-building.md",
       "label": "格拉斯哥艺术学院新楼（glasgow-school-of-art-building）",
       "type": "building"
@@ -376,6 +381,11 @@
       "type": "building"
     },
     {
+      "id": "building/lenin-library-institute.md",
+      "label": "列宁图书馆研究所方案（列奥尼多夫，1927）（Lenin Library Institute project）",
+      "type": "building"
+    },
+    {
       "id": "building/llao-llao-hotel.md",
       "label": "李奥-李奥宾馆（llao-llao-hotel）",
       "type": "building"
@@ -383,6 +393,11 @@
     {
       "id": "building/lock-tower-no8.md",
       "label": "第 8 号闸门管理塔（Lock No. 8 Control Tower）",
+      "type": "building"
+    },
+    {
+      "id": "building/masters-houses-dessau.md",
+      "label": "德绍包豪斯大师住宅群（Masters' Houses, Dessau）",
       "type": "building"
     },
     {
@@ -443,6 +458,11 @@
     {
       "id": "building/paimio-sanatorium.md",
       "label": "拜米欧疗养院（paimio-sanatorium）",
+      "type": "building"
+    },
+    {
+      "id": "building/palace-of-labour.md",
+      "label": "劳动宫（维斯宁兄弟，1923）（Palace of Labour）",
       "type": "building"
     },
     {
@@ -561,6 +581,11 @@
       "type": "building"
     },
     {
+      "id": "building/soviet-pavilion-paris-1925.md",
+      "label": "1925年巴黎博览会苏联馆（Soviet Pavilion, Paris 1925）",
+      "type": "building"
+    },
+    {
       "id": "building/spiral.md",
       "label": "Spiral 文化综合体",
       "type": "building"
@@ -641,6 +666,11 @@
       "type": "building"
     },
     {
+      "id": "building/unite-d-habitation-marseille.md",
+      "label": "马赛公寓（Unité d'habitation, Marseille）",
+      "type": "building"
+    },
+    {
       "id": "building/van-nelle-factory.md",
       "label": "范内尔工厂（Van Nelle Factory）",
       "type": "building"
@@ -648,6 +678,11 @@
     {
       "id": "building/villa-tugendhat.md",
       "label": "图跟哈特别墅（villa-tugendhat）",
+      "type": "building"
+    },
+    {
+      "id": "building/vitra-fire-station.md",
+      "label": "维特拉消防站（Vitra Fire Station）",
       "type": "building"
     },
     {
@@ -951,6 +986,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/beaux-arts-system.md",
+      "label": "布扎体系（Beaux-Arts system）",
+      "type": "concept"
+    },
+    {
       "id": "concept/bijutsu.md",
       "label": "美术（bijutsu）",
       "type": "concept"
@@ -983,6 +1023,11 @@
     {
       "id": "concept/calico-craze.md",
       "label": "印花棉布热（calico craze）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/chinese-architectural-education-soviet-transplant.md",
+      "label": "中国建筑教育的苏联模式移植（Soviet transplant in Chinese architectural education）",
       "type": "concept"
     },
     {
@@ -1091,6 +1136,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/composition-core-of-architectural-teaching.md",
+      "label": "构成是建筑基础教学的核心（Composition as the Core of Basic Architectural Teaching）",
+      "type": "concept"
+    },
+    {
       "id": "concept/conception-of-comfort.md",
       "label": "舒适观的变迁（conception of comfort）",
       "type": "concept"
@@ -1118,6 +1168,11 @@
     {
       "id": "concept/construction-composition-distinction.md",
       "label": "构造与构图的区分（Construction versus Composition）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/constructivism-transfer-to-bauhaus.md",
+      "label": "构成主义向包豪斯的迁移（Transfer of Constructivism to the Bauhaus）",
       "type": "concept"
     },
     {
@@ -1446,6 +1501,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/five-deficiencies-chinese-basic-form-education.md",
+      "label": "中国当代建筑基础造型教育的五项不足（Five Deficiencies of Basic Form Education in Contemporary Chinese Architecture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/five-propaedeutic-training-centres.md",
+      "label": "预科教学五个训练中心（Five Propaedeutic Training Centres）",
+      "type": "concept"
+    },
+    {
       "id": "concept/five-year-plan.md",
       "label": "五年计划（five-year-plan）",
       "type": "concept"
@@ -1468,6 +1533,16 @@
     {
       "id": "concept/foreign-consumer-goods-in-colonial-india.md",
       "label": "外资消费品公司在殖民地印度的扩张（foreign consumer-goods firms in colonial India）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/form-training-and-new-technology.md",
+      "label": "造型训练应结合新技术新材料（Form Training Should Engage New Technology and Materials）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/form-training-and-production-practice.md",
+      "label": "造型训练应结合生产实践（Form Training Should Be Integrated with Production Practice）",
       "type": "concept"
     },
     {
@@ -1698,6 +1773,11 @@
     {
       "id": "concept/kunstgewerbe.md",
       "label": "实用艺术（kunstgewerbe）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/language-architecture-composition-analogy.md",
+      "label": "语言与建筑构成规律的类比（Analogy between Linguistic and Architectural Composition）",
       "type": "concept"
     },
     {
@@ -2071,6 +2151,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/productivism.md",
+      "label": "生产主义（Productivism）",
+      "type": "concept"
+    },
+    {
       "id": "concept/proletarian-art.md",
       "label": "无产阶级艺术（proletarian art）",
       "type": "concept"
@@ -2271,6 +2356,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/space-composition-independence.md",
+      "label": "空间构成课的独立地位（The Independent Status of the Space-Composition Course）",
+      "type": "concept"
+    },
+    {
       "id": "concept/spatial-composition-types.md",
       "label": "空间构图的三种类型（正面、体积、深度）（Three Types of Spatial Composition）",
       "type": "concept"
@@ -2368,6 +2458,11 @@
     {
       "id": "concept/systematic-age.md",
       "label": "系统年代（systematic age）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/systematicity-of-form-education.md",
+      "label": "造型教育的系统性（The Systematicity of Form Education）",
       "type": "concept"
     },
     {
@@ -2516,6 +2611,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/vkhutemas-dissolution-causes.md",
+      "label": "呼捷玛斯解体的三重原因（Three Causes of the Dissolution of Vkhutemas）",
+      "type": "concept"
+    },
+    {
       "id": "concept/vkhutemas-educational-legacy.md",
       "label": "呼捷玛斯的教育遗产（The Educational Legacy of Vkhutemas）",
       "type": "concept"
@@ -2523,6 +2623,11 @@
     {
       "id": "concept/vkhutemas-historiographic-neglect.md",
       "label": "呼捷玛斯的历史性被漠视（Historiographic Neglect of Vkhutemas）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/vkhutemas-influence-on-modernism.md",
+      "label": "呼捷玛斯对世界现代主义建筑发展的推动（Vkhutemas's Influence on the Development of Modernist Architecture）",
       "type": "concept"
     },
     {
@@ -3701,6 +3806,11 @@
       "type": "event"
     },
     {
+      "id": "event/moma-bauhaus-1919-1928.md",
+      "label": "“Bauhaus1919-1928”展览（Bauhaus 1919-1928 exhibition, MoMA 1938）",
+      "type": "event"
+    },
+    {
       "id": "event/moma-latin-american-design-competition.md",
       "label": "1940年拉丁美洲工业设计竞赛（moma-latin-american-design-competition）",
       "type": "event"
@@ -4533,6 +4643,11 @@
     {
       "id": "institution/bata-shoe-works.md",
       "label": "巴塔鞋业（bata-shoe-works）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-metal-workshop.md",
+      "label": "包豪斯金属工坊（Bauhaus Metal Workshop）",
       "type": "institution"
     },
     {
@@ -6221,6 +6336,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/ladovsky-psychotechnical-laboratory.md",
+      "label": "拉多夫斯基心理技术实验室（Ladovsky psychotechnical laboratory）",
+      "type": "institution"
+    },
+    {
       "id": "institution/landsforbundet-norsk-brukskunst.md",
       "label": "挪威工艺和设计协会（landsforbundet-norsk-brukskunst）",
       "type": "institution"
@@ -6663,6 +6783,11 @@
     {
       "id": "institution/nederlandsche-jaarbeurs.md",
       "label": "荷兰工业博览会（nederlandsche-jaarbeurs）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/new-bauhaus-chicago.md",
+      "label": "新包豪斯（New Bauhaus, Chicago）",
       "type": "institution"
     },
     {
@@ -8168,6 +8293,11 @@
     {
       "id": "person/alexei-brodovitch.md",
       "label": "阿列克谢·布罗多维奇（alexei-brodovitch）",
+      "type": "person"
+    },
+    {
+      "id": "person/alexei-chaikov.md",
+      "label": "恰伊科夫（И·恰伊科夫）（I. Chaikov）",
       "type": "person"
     },
     {
@@ -10286,6 +10416,11 @@
       "type": "person"
     },
     {
+      "id": "person/hans-wittwer.md",
+      "label": "汉斯·威特沃（Hans Wittwer）",
+      "type": "person"
+    },
+    {
       "id": "person/hara-hiromu.md",
       "label": "原村弘（Hara Hiromu）",
       "type": "person"
@@ -10708,6 +10843,11 @@
     {
       "id": "person/ivan-lamtsov.md",
       "label": "伊万·拉姆佐夫（Ivan Lamtsov）",
+      "type": "person"
+    },
+    {
+      "id": "person/ivan-leonidov.md",
+      "label": "伊万·列奥尼多夫（Ivan Leonidov）",
       "type": "person"
     },
     {
@@ -13016,6 +13156,11 @@
       "type": "person"
     },
     {
+      "id": "person/rem-koolhaas.md",
+      "label": "雷姆·库哈斯（Rem Koolhaas）",
+      "type": "person"
+    },
+    {
       "id": "person/rene-magritte.md",
       "label": "勒内·马格利特（René Magritte）",
       "type": "person"
@@ -13891,6 +14036,11 @@
       "type": "person"
     },
     {
+      "id": "person/viktor-petrov.md",
+      "label": "维克托·彼得罗夫（Viktor Petrov）",
+      "type": "person"
+    },
+    {
       "id": "person/villard-de-honnecourt.md",
       "label": "维拉尔·德·奥内库尔（villard-de-honnecourt）",
       "type": "person"
@@ -14338,6 +14488,11 @@
     {
       "id": "person/yoshino-shinji.md",
       "label": "吉野信次（yoshino-shinji）",
+      "type": "person"
+    },
+    {
+      "id": "person/zaha-hadid.md",
+      "label": "扎哈·哈迪德（Zaha Hadid）",
       "type": "person"
     },
     {
@@ -15521,6 +15676,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/architecture-form-composition-course.md",
+      "label": "形体构成课程（建筑系）（Architecture Department Form-Composition Course）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/arkhitekturnoe-postroenie.md",
       "label": "“建筑构成”课程（Архитектурное построение）（Architectural Construction course）",
       "type": "procedure"
@@ -15693,6 +15853,11 @@
     {
       "id": "procedure/colour-science-course.md",
       "label": "色彩学课程（Учение о цвете）（Colour Science Course）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/comparative-display-method.md",
+      "label": "对比陈列法（Comparative display method）",
       "type": "procedure"
     },
     {
@@ -15896,6 +16061,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/josef-albers-foundation-course.md",
+      "label": "阿尔伯斯基础设计教学法（Albers foundation course）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/kite-making.md",
       "label": "风筝制作（kite making）",
       "type": "procedure"
@@ -15903,6 +16073,11 @@
     {
       "id": "procedure/koft-gari.md",
       "label": "柯夫塔加莉（koft-gari）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/kontsontr-colour-training.md",
+      "label": "色彩训练课程（Kontsontr）（Kontsontr colour training course）",
       "type": "procedure"
     },
     {
@@ -16011,6 +16186,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/material-study-course.md",
+      "label": "材料研究课程（Material Study course）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/meatpacking-disassembly-line.md",
       "label": "肉类屠宰的分卸线（meatpacking disassembly line）",
       "type": "procedure"
@@ -16043,6 +16223,11 @@
     {
       "id": "procedure/molded-plywood.md",
       "label": "模压胶合板（molded-plywood）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/moscow-architectural-institute-space-composition-method.md",
+      "label": "莫斯科建筑学院空间构成教学法（MARCHI space-composition method）",
       "type": "procedure"
     },
     {
@@ -16143,6 +16328,11 @@
     {
       "id": "procedure/piece-mold-casting.md",
       "label": "范铸法（piece-mold-casting）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/plane-composition-graded-exercises.md",
+      "label": "平面构成分级抽象作业（Graded Abstract Exercises in Plane Composition）",
       "type": "procedure"
     },
     {
@@ -16308,6 +16498,21 @@
     {
       "id": "procedure/verre-double.md",
       "label": "夹层玻璃（verre-double）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/vkhutemas-architecture-curriculum.md",
+      "label": "呼捷玛斯建筑系课程表（Vkhutemas architecture curriculum）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/vkhutemas-construction-site-internship.md",
+      "label": "呼捷玛斯建筑工地实习（Construction-site internship）（Vkhutemas construction-site internship）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/vkhutemas-graduation-design-teaching.md",
+      "label": "呼捷玛斯建筑系毕业设计教学（Graduation design teaching）（Vkhutemas graduation design teaching）",
       "type": "procedure"
     },
     {
@@ -16518,6 +16723,11 @@
     {
       "id": "publication/bauen-in-frankreich.md",
       "label": "《法国建筑：铁与钢筋混凝土》（Bauen in Frankreich: Eisen, Eisenbeton）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/bauhaus-journal.md",
+      "label": "《包豪斯》杂志（Bauhaus journal）",
       "type": "publication"
     },
     {
@@ -20123,6 +20333,11 @@
     {
       "id": "work/fifth-zionist-congress-poster.md",
       "label": "第5届犹太复国主义大会公告（fifth-zionist-congress-poster）",
+      "type": "work"
+    },
+    {
+      "id": "work/first-modern-architecture-exhibition-poster-1927.md",
+      "label": "1927年莫斯科首届现代建筑展海报（Poster for the First Exhibition of Contemporary Architecture in Moscow, 1927）",
       "type": "work"
     },
     {
@@ -31706,7 +31921,462 @@
       "source": "units/concept/educating-the-masses",
       "target": "units/institution/vkhutemas",
       "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/building/palace-of-labour",
+      "target": "units/person/alexander-vesnin",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/palace-of-labour",
+      "target": "units/person/leonid-vesnin",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/palace-of-labour",
+      "target": "units/culture/constructivism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/lenin-library-institute",
+      "target": "units/person/ivan-leonidov",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/lenin-library-institute",
+      "target": "units/culture/constructivism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/ivan-leonidov",
+      "target": "units/institution/vkhutemas",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/ivan-leonidov",
+      "target": "units/person/alexander-vesnin",
+      "predicate": "student_of"
+    },
+    {
+      "source": "units/person/ivan-leonidov",
+      "target": "units/person/rem-koolhaas",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/building/masters-houses-dessau",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/masters-houses-dessau",
+      "target": "units/place/dessau",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/masters-houses-dessau",
+      "target": "units/culture/functionalism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/geneva-league-of-nations-palace",
+      "target": "units/person/hannes-meyer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/geneva-league-of-nations-palace",
+      "target": "units/person/hans-wittwer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/geneva-league-of-nations-palace",
+      "target": "units/concept/social-condenser",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/first-modern-architecture-exhibition-poster-1927",
+      "target": "units/person/alexei-gan",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/first-modern-architecture-exhibition-poster-1927",
+      "target": "units/culture/constructivism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/procedure/comparative-display-method",
+      "target": "units/person/petr-novitsky",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/institution/bauhaus-metal-workshop",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-metal-workshop",
+      "target": "units/person/marianne-brandt",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/bauhaus-metal-workshop",
+      "target": "units/institution/vkhutemas",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/building/unite-d-habitation-marseille",
+      "target": "units/person/le-corbusier",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/unite-d-habitation-marseille",
+      "target": "units/concept/social-condenser",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/bauhaus-journal",
+      "target": "units/institution/bauhaus",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/event/moma-bauhaus-1919-1928",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/moma-bauhaus-1919-1928",
+      "target": "units/event/international-style-exhibition",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/building/soviet-pavilion-paris-1925",
+      "target": "units/person/konstantin-melnikov",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/soviet-pavilion-paris-1925",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/soviet-pavilion-paris-1925",
+      "target": "units/culture/constructivism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/procedure/material-study-course",
+      "target": "units/person/josef-albers",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/material-study-course",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/concept/productivism",
+      "target": "units/work/wassily-chair",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/productivism",
+      "target": "units/building/narkomfin",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/procedure/architecture-form-composition-course",
+      "target": "units/institution/architecture-faculty-vkhutemas",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/architecture-form-composition-course",
+      "target": "units/institution/vkhutemas",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/plane-composition-graded-exercises",
+      "target": "units/institution/basic-division",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/plane-composition-graded-exercises",
+      "target": "units/institution/vkhutemas",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/plane-composition-graded-exercises",
+      "target": "units/person/alexander-rodchenko",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/space-composition-independence",
+      "target": "units/procedure/space-course",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/space-composition-independence",
+      "target": "units/institution/architecture-faculty-vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/five-propaedeutic-training-centres",
+      "target": "units/procedure/propaedeutic-disciplines",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/five-propaedeutic-training-centres",
+      "target": "units/procedure/basic-course-vkhutemas",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/five-propaedeutic-training-centres",
+      "target": "units/institution/basic-division",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/composition-core-of-architectural-teaching",
+      "target": "units/procedure/basic-course-vkhutemas",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/composition-core-of-architectural-teaching",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/composition-core-of-architectural-teaching",
+      "target": "units/procedure/space-course",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/constructivism-transfer-to-bauhaus",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/constructivism-transfer-to-bauhaus",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/constructivism-transfer-to-bauhaus",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/constructivism-transfer-to-bauhaus",
+      "target": "units/concept/vkhutemas-bauhaus-dual-centres",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/vkhutemas-influence-on-modernism",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/vkhutemas-influence-on-modernism",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/vkhutemas-influence-on-modernism",
+      "target": "units/person/le-corbusier",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/vkhutemas-dissolution-causes",
+      "target": "units/event/vkhutemas-closure-1930",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/vkhutemas-dissolution-causes",
+      "target": "units/concept/stalinism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/vkhutemas-dissolution-causes",
+      "target": "units/concept/vkhutemas-historiographic-neglect",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/alexei-chaikov",
+      "target": "units/institution/vkhutemas",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/alexei-chaikov",
+      "target": "units/culture/cubism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/alexei-chaikov",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/systematicity-of-form-education",
+      "target": "units/procedure/basic-course-vkhutemas",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/systematicity-of-form-education",
+      "target": "units/procedure/propaedeutic-disciplines",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/systematicity-of-form-education",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/form-training-and-production-practice",
+      "target": "units/procedure/vkhutemas-studio-workshop-system",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/form-training-and-production-practice",
+      "target": "units/concept/production-art",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/form-training-and-production-practice",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/form-training-and-new-technology",
+      "target": "units/procedure/vkhutemas-studio-workshop-system",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/form-training-and-new-technology",
+      "target": "units/concept/production-art",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/form-training-and-new-technology",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/language-architecture-composition-analogy",
+      "target": "units/procedure/space-course",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/language-architecture-composition-analogy",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/rem-koolhaas",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/zaha-hadid",
+      "target": "units/person/kazimir-malevich",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/zaha-hadid",
+      "target": "units/culture/suprematism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/viktor-petrov",
+      "target": "units/institution/vkhutemas",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/concept/beaux-arts-system",
+      "target": "units/concept/chinese-architectural-education-soviet-transplant",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/procedure/moscow-architectural-institute-space-composition-method",
+      "target": "units/institution/moscow-architectural-institute",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/institution/ladovsky-psychotechnical-laboratory",
+      "target": "units/person/nikolai-ladovsky",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/ladovsky-psychotechnical-laboratory",
+      "target": "units/institution/vkhutemas",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/ladovsky-psychotechnical-laboratory",
+      "target": "units/procedure/psychoanalytical-method",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/procedure/josef-albers-foundation-course",
+      "target": "units/person/josef-albers",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/josef-albers-foundation-course",
+      "target": "units/concept/abstract-form-theory",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/institution/new-bauhaus-chicago",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/new-bauhaus-chicago",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/procedure/vkhutemas-architecture-curriculum",
+      "target": "units/institution/architecture-faculty-vkhutemas",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/vkhutemas-architecture-curriculum",
+      "target": "units/concept/interdisciplinary-basic-art-course",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/kontsontr-colour-training",
+      "target": "units/person/konstantin-istomin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/kontsontr-colour-training",
+      "target": "units/institution/basic-division",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/kontsontr-colour-training",
+      "target": "units/concept/colour-painterly-and-optical",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/building/vitra-fire-station",
+      "target": "units/person/zaha-hadid",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/vitra-fire-station",
+      "target": "units/culture/suprematism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/procedure/vkhutemas-construction-site-internship",
+      "target": "units/institution/architecture-faculty-vkhutemas",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/vkhutemas-graduation-design-teaching",
+      "target": "units/institution/architecture-faculty-vkhutemas",
+      "predicate": "procedure_used_by"
     }
   ],
-  "pending_relations": 1475
+  "pending_relations": 1483
 }

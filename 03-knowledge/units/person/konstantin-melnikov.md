@@ -52,3 +52,6 @@ location: "苏联"
 **与work**
 - `created_by`（入）：[列宁墓石棺](../work/lenin-mausoleum-sarcophagus.md)。由建筑师梅尔尼科夫设计
 
+**与building**
+- `created_by`（入）：[1925年巴黎博览会苏联馆](../building/soviet-pavilion-paris-1925.md)。来源称苏联馆由梅尔尼科夫独立完成
+

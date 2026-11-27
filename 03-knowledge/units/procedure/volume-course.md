@@ -58,6 +58,7 @@ location: "苏联"
 - `proposed_by`（出）：[安东·拉文斯基](../person/anton-lavinsky.md)。来源称其与科罗廖夫开发该课程
 - `uses_procedure`（入）：[罗曼·约德科（Р. Иодко）](../person/roman-iodko.md)。来源称其主持体积—空间圆锥的科目委员会
 - `uses_procedure`（入）：[尼斯-戈尔德曼（Н. Нисс-Гольдман）](../person/n-niss-goldman.md)。来源列其为体积课程授课教师
+- `uses_procedure`（入）：[恰伊科夫（И·恰伊科夫）](../person/alexei-chaikov.md)。来源称1930年恰伊科夫与捷涅达撰文论述《形体》课程应发展新创作思维
 
 **与concept**
 - `operationalizes`（出）：[客观教学法](../concept/objective-method.md)。来源把体积课程列为客观方法的预科课程

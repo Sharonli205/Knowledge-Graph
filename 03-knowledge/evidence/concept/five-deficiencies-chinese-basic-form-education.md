@@ -1,0 +1,10 @@
+# 证据：five-deficiencies-chinese-basic-form-education
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-five-deficiencies-chinese-basic-form-education-001 | units/concept/five-deficiencies-chinese-basic-form-education | 五项不足总述 | qiu-yan-vkhutemas-composition-and-form | L804 | 通过系统梳理呼捷玛斯的基础教学体系，以及同中国建筑基础教育的对比，加之调查问卷和采访所反映的真实情况，发现中国当代建筑学基础教育存在的不足主要有：课题设计的的非系统性、教学内容的片面性、对造型训练的盲目性、与设计实践相脱离以及与新技术新材料相脱离。 | interpretive_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-five-deficiencies-chinese-basic-form-education-002 | units/concept/five-deficiencies-chinese-basic-form-education | 课题设计非系统性 | qiu-yan-vkhutemas-composition-and-form | L808 | 课题设计的非系统性体现在学生面对复杂的点、线、面和几何图形组合，无法看清这些从简单到复杂、从具象到抽象、从平面到空间形式背后的本质意义。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-five-deficiencies-chinese-basic-form-education-003 | units/concept/five-deficiencies-chinese-basic-form-education | 教学内容片面性 | qiu-yan-vkhutemas-composition-and-form | L812 | 教学内容的片面性显示出构成课程的一种弊端，即以课题不变、作业方式不变、表现效果不变、类型不变等诸多不变来应对设计实践所需要的“万变”[23]。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-five-deficiencies-chinese-basic-form-education-004 | units/concept/five-deficiencies-chinese-basic-form-education | 造型训练盲目性 | qiu-yan-vkhutemas-composition-and-form | L816 | 训练目的的不明确使得学生往往停留在经验层面，仅仅从模仿前人已有的相关图形图案中寻找灵感，无法真正调动学生的潜力和创新的意识。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-five-deficiencies-chinese-basic-form-education-005 | units/concept/five-deficiencies-chinese-basic-form-education | 与设计实践脱离 | qiu-yan-vkhutemas-composition-and-form | L820 | 学生在学习了构成课程之后，仍然不知道这些知识如何运用，基础教学呈现出一种与设计实践相脱离的现象。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |
+| evd-five-deficiencies-chinese-basic-form-education-006 | units/concept/five-deficiencies-chinese-basic-form-education | 与新技术新材料脱离 | qiu-yan-vkhutemas-composition-and-form | L824 | 这些保守的做法将学生与时代彻底划分开来，使得建筑基础造型训练与时代脱机，无法与新技术材料的发展保持同步。 | source_claim | thesis_qiu-yan-vkhutemas-composition-and-form | — |

@@ -48,3 +48,6 @@ location: "俄罗斯"
 **与institution**
 - `member_of`（出）：[第一自由国家艺术工作室（First Free State Art Workshops）](../institution/first-gskhm.md)。来源称其为第一ГСХМ建筑工坊导师
 
+**与building**
+- `created_by`（入）：[劳动宫（维斯宁兄弟，1923）](../building/palace-of-labour.md)。来源称“劳动宫”由维斯宁兄弟设计
+

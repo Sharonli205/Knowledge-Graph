@@ -48,3 +48,6 @@ location: "美国"
 **与culture**
 - `has_subject`（出）：[国际主义风格（international-style）](../culture/international-style.md)。展览提出“国际主义风格”
 
+**与event**
+- `successor_of`（入）：[“Bauhaus1919-1928”展览](../event/moma-bauhaus-1919-1928.md)。二者同属MoMA现代建筑系列展览，1932年国际风格展在前
+

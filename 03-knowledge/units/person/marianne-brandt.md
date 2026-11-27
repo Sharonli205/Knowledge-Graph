@@ -48,6 +48,7 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[包豪斯](../institution/bauhaus.md)。布兰德为包豪斯金属工作室学生
+- `has_member`（入）：[包豪斯金属工坊](../institution/bauhaus-metal-workshop.md)。来源称金属工坊在勃兰特等人指导下
 
 **与work**
 - `created_by`（入）：[康登台灯](../work/kandem-lamp.md)。康登台灯为布兰德在金属工作室的设计

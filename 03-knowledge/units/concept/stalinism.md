@@ -55,3 +55,6 @@ location: "苏联"
 **与institution**
 - `influenced`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）（vkhutemas）](../institution/vkhutemas.md)。该模式改变了呼捷玛斯所处的制度与意识形态环境
 
+**与concept**
+- `influenced_by`（入）：[呼捷玛斯解体的三重原因](../concept/vkhutemas-dissolution-causes.md)。来源把斯大林时期意识形态转变列为主要原因
+

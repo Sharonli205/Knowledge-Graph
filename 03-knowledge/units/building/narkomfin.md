@@ -49,3 +49,6 @@ location: "苏联"
 **与culture**
 - `instantiates`（出）：[构成主义（constructivism）](../culture/constructivism.md)。来源称其为功能决定形式的典型
 
+**与concept**
+- `exemplified_by`（入）：[生产主义](../concept/productivism.md)。来源以纳康芬大楼为社会主义语境下公社大楼／生产主义实践的实例
+

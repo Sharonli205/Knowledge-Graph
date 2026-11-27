@@ -52,3 +52,6 @@ location: ""
 
 **与work**
 - `has_subject`（入）：[《亚维农的少女》](../work/les-demoiselles-d-avignon.md)。该画首次为深层次的立体主义技巧提供基础
+
+**与person**
+- `influenced_by`（入）：[恰伊科夫（И·恰伊科夫）](../person/alexei-chaikov.md)。来源称其用立体主义方法组合构成主义元素
