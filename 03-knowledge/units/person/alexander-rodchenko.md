@@ -66,6 +66,7 @@ location: ""
 - `founded_by`（入）：[构成主义第一工人小组](../institution/first-working-group-of-constructivists.md)。来源称小组由甘、斯捷潘诺娃与罗德琴科组织成立。
 - `has_member`（入）：[客观分析工人小组](../institution/working-group-of-objective-analysis.md)。来源称新方法的支持者围绕罗德琴科联合
 - `has_member`（入）：[运输出版社（Транспечать）](../institution/transpechat.md)。来源称罗德琴科在该社设计技术书籍
+- `has_member`（入）：[呼捷玛斯建筑系](../institution/architecture-faculty-vkhutemas.md)。文章称建筑系在其指导下成为主要创新场所
 
 **与procedure**
 - `uses_procedure`（出）：[照片蒙太奇](../procedure/photomontage.md)。罗德琴科在《关于它》中把照片碎片组合成蒙太奇照片

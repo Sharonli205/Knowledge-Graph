@@ -60,3 +60,6 @@ location: "苏联"
 **与work**
 - `created_by`（入）：[F 型标准化居住单元](../work/living-cell-type-f.md)。F 型由吉恩兹堡主持的类型化工作室开发
 
+**与concept**
+- `proposed_by`（入）：[社会凝聚器（The Social Condenser）](../concept/social-condenser.md)。来源称金茨堡首次提出该构想
+

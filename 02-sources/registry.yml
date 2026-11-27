@@ -2875,3 +2875,36 @@ sources:
     title_zh: "Industrial Design（John Heskett，1980）"
     source_note: "Thames & Hudson 1980；英文；含 PDF + Markdown + JSON + images；工业设计史经典通史"
     accessed_date: "2026-11-27"
+  han-linfen-twin-brothers-vkhutemas-bauhaus:
+    kind: "text"
+    path: "02-sources/han-linfen-twin-brothers-vkhutemas-bauhaus/full.md"
+    original_path: "02-sources/han-linfen-twin-brothers-vkhutemas-bauhaus/origin.pdf"
+    work_id: "han-linfen-twin-brothers-vkhutemas-bauhaus"
+    independence_group: "article_han-linfen-twin-brothers-vkhutemas-bauhaus"
+    bytes: 74826
+    sha256_16: "b2ecb3102eab0824"
+    title_zh: "孪生兄弟：呼捷玛斯与包豪斯的互动与不同命运（韩林飞，A Profound Turn of Times II）"
+    source_note: "中文论文；含 Markdown + images；呼捷玛斯—包豪斯比较研究"
+    accessed_date: "2026-11-27"
+  han-linfen-vkhutemas-centenary:
+    kind: "text"
+    path: "02-sources/han-linfen-vkhutemas-centenary/full.md"
+    original_path: "02-sources/han-linfen-vkhutemas-centenary/origin.pdf"
+    work_id: "han-linfen-vkhutemas-centenary"
+    independence_group: "article_han-linfen-vkhutemas-centenary"
+    bytes: 59902
+    sha256_16: "8d31e15aa63aa6de"
+    title_zh: "纪念呼捷玛斯一百年（1920–2020）：呼捷玛斯在苏俄前卫艺术运动中的地位与贡献（韩林飞）"
+    source_note: "中文论文；含 Markdown + images；呼捷玛斯百年纪念与苏俄前卫艺术"
+    accessed_date: "2026-11-27"
+  deng-lujie-bauhaus-vkhutemas-parallel-lines:
+    kind: "text"
+    path: "02-sources/deng-lujie-bauhaus-vkhutemas-parallel-lines/full.md"
+    original_path: "02-sources/deng-lujie-bauhaus-vkhutemas-parallel-lines/origin.pdf"
+    work_id: "deng-lujie-bauhaus-vkhutemas-parallel-lines"
+    independence_group: "article_deng-lujie-bauhaus-vkhutemas-parallel-lines"
+    bytes: 25039
+    sha256_16: "cd936c35c4c29f38"
+    title_zh: "包豪斯和呼捷玛斯：相交的平行线（邓璐杰）"
+    source_note: "中文论文；含 Markdown + images；两校教学与历史比较"
+    accessed_date: "2026-11-27"

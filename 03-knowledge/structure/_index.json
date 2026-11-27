@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 27,
+      "count": 28,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -107,6 +107,10 @@
         {
           "path": "topics/us-industrial-design.md",
           "title": "美国工业设计与流线型"
+        },
+        {
+          "path": "topics/vkhutemas-bauhaus-exchange.md",
+          "title": "呼捷玛斯—包豪斯交流与接受"
         },
         {
           "path": "topics/vkhutemas-foundation.md",

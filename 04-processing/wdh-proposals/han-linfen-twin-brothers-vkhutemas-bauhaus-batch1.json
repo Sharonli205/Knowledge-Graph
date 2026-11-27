@@ -1,0 +1,297 @@
+{
+  "batch": "han-linfen-twin-brothers-vkhutemas-bauhaus-batch1",
+  "source_ids": ["han-linfen-twin-brothers-vkhutemas-bauhaus"],
+  "items": [
+    {
+      "slug": "vkhutemas-closure-1930",
+      "title_zh": "1930年呼捷玛斯关闭",
+      "name_en": "Closure of Vkhutemas (1930)",
+      "type": "event",
+      "sub_type": "closure",
+      "aliases": ["呼捷玛斯关闭", "Vkhutemas closure", "1930年呼捷玛斯被关闭"],
+      "location": "苏联",
+      "description_zh": "1930年春天，作为前卫运动重镇的呼捷玛斯被关闭，并被切割为若干独立的技术教育专科学院。文章记载官方对其的指控包括“不加批判地遵循西方的建筑实践”、“形式主义”和“托洛茨基主义”。作者认为，政治氛围的变化使学校与国外交流的机会完全消失，造成学术创新氛围窒息与艺术人才大量流失。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1930年春天"},
+        {"field": "处置方式", "value": "关闭并划分为独立的不同门类技术教育专科学院"},
+        {"field": "官方指控", "value": "不加批判地遵循西方建筑实践；形式主义；托洛茨基主义"},
+        {"field": "后果", "value": "国际交流中断，教师与学生失去创新发言权，人才流失"}
+      ],
+      "context": "见于第三节“孪生兄弟：呼捷玛斯与包豪斯不同命运的分析”，与1933年包豪斯被纳粹关闭并置叙述。",
+      "controversy": "文章将关闭系于1930年春天；既有呼捷玛斯卡记其1927年改名呼捷因、1930年解散，具体月份与“改名—解散”的分期仍需与俄文文献核对。",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅叙述呼捷玛斯被关闭的时间、处置方式、官方指控与后果，是“两校不同命运”论题的关键事件。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "时间与处置", "span": "L330", "quote": "最终在 1930 年春天这所先锋学校被关闭而遭扼杀,被切割划分为独立的、不同门类技术教育的专科学院", "scope": "basic_fact"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "官方指控", "span": "L330", "quote": "呼捷玛斯则被谴责为“不加批判地遵循西方的建筑实践”", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "官方指控", "span": "L330", "quote": "认为他们“脱离了工人阶级,并且具有社会危害性,扮演着我们的敌人”", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "后果", "span": "L330", "quote": "政治氛围的变化使得呼捷玛斯与国外交流学习的机会完全消失,引发了整体学术创新氛围的窒息和艺术人才大量的流失", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "评价", "span": "L330", "quote": "开明的现代主义教育实验逐渐向着封闭单一的专业方向,权力集中化的影响也扩散到了教育界,教师与学生渐渐失去了自我创新个体的发言权", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "呼捷玛斯为莫斯科的学校，关闭发生于其所在城市"}
+      ]
+    },
+    {
+      "slug": "moscow-first-modern-architecture-exhibition-1927",
+      "title_zh": "1927年莫斯科首届当代建筑展览",
+      "name_en": "First Exhibition of Modern Architecture, Moscow 1927",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["莫斯科首届当代建筑展览", "莫斯科第一届世界现代建筑展览会", "Moscow First Modern Architecture Exhibition"],
+      "location": "莫斯科",
+      "description_zh": "1927年在呼捷玛斯教学大楼内举行的首届当代建筑展览。包豪斯学生应邀参加，两所学校的作品首次集合在同一个屋檐下；展览目录由阿列克谢·甘设计。文章把它视为两校从理念交流走向作品同场展示的关键节点。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1927年"},
+        {"field": "地点", "value": "呼捷玛斯教学大楼"},
+        {"field": "参与方", "value": "呼捷玛斯与应邀参加的包豪斯学生"},
+        {"field": "意义", "value": "两校作品首次同处一个屋檐下"},
+        {"field": "目录设计", "value": "阿列克谢·甘"}
+      ],
+      "context": "见于第一节“更广泛多元的社交网络”，紧接1922年柏林第一届俄国艺术展的叙述，说明两校交流由展览、杂志与人员往来构成网络。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出展览的时间、地点、参与方、同场展示意义与目录设计者，是两校“交流”主题下可独立成卡的展览事件。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "时间与参与方", "span": "L196", "quote": "1927 年,包豪斯学生应邀参加莫斯科首届当代建筑展览", "scope": "basic_fact"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "地点与意义", "span": "L196", "quote": "展览在呼捷玛斯教学大楼内举行,两所学校的作品首次集合在一个共同的屋檐之下", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "展览目录", "span": "L188", "quote": "莫斯科第一届世界现代建筑展览会展览目录,阿列克谢·甘设计,1927年", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "展览在莫斯科呼捷玛斯教学大楼举行"}
+      ]
+    },
+    {
+      "slug": "vkhutemas-historiographic-neglect",
+      "title_zh": "呼捷玛斯的历史性被漠视",
+      "name_en": "Historiographic Neglect of Vkhutemas",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["呼捷玛斯被漠视", "呼捷玛斯被遗忘", "Vkhutemas neglect", "被选择性遗忘的呼捷玛斯"],
+      "location": "苏联",
+      "description_zh": "韩林飞提出的解释性命题：1930年代至1960年代后期，呼捷玛斯的存在历史几乎被完全遗失，而包豪斯遗产却被持续研究、展示并“写回历史”。作者把原因归为三类：斯大林主义复古风潮与档案毁弃、学校自身缺乏核心凝聚力的多中心异质结构，以及冷战下欧美中心论对苏联先锋创造的集体无视。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "韩林飞"},
+        {"field": "时段", "value": "1930年代至1960年代后期"},
+        {"field": "表现", "value": "档案与模型大部分被毁，亲历者长期噤声"},
+        {"field": "原因", "value": "政治意识形态；组织体系；全球政治氛围"},
+        {"field": "转折", "value": "1960年代前卫思想重回现代艺术史书写"}
+      ],
+      "context": "见于第三节“走上与包豪斯不同命运轨迹的呼捷玛斯及其被漠视原因探究”，是全文解释两校命运分叉的核心论证。",
+      "controversy": "三类原因均为作者的解释框架，而非可独立核验的单一史实；其中“多中心集合体”一说与既有呼捷玛斯卡所记的系科结构可相互参照。",
+      "admission": {"role": "subject", "reason": "来源以连续三段分别论证被漠视的表现、政治与组织原因及冷战语境，构成一个可独立指认的解释性概念。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "被漠视的时段", "span": "L336", "quote": "从 20 世纪 30 年代到 60 年代后期,它的存在历史几乎被完全而彻底的遗失", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "档案命运", "span": "L348", "quote": "呼捷玛斯的档案,包括物理模型和设计作品,大部分都被摧毁", "scope": "basic_fact"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "与包豪斯的对照", "span": "L348", "quote": "包豪斯的遗产被不断地研究和展示,而呼捷玛斯却还没有被完全写回历史", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "组织原因", "span": "L350", "quote": "呼捷玛斯缺乏核心凝聚力,并不是一个紧凑的、理念上完全一致的学术机构,而是一个大规模的多中心集合体", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "冷战语境", "span": "L352", "quote": "对苏联的忌惮使得他们认为呼捷玛斯是红色政权宣传工具,乃至刻意集体无视苏联艺术文化先锋创造的存在", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "重回历史", "span": "L352", "quote": "直至 60 年代,其前卫思想才重回现代艺术史的书写中", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "vkhutemas-bauhaus-dual-centres",
+      "title_zh": "呼捷玛斯与包豪斯：现代艺术教育的双中心",
+      "name_en": "Vkhutemas and Bauhaus as Twin Centres of Modern Art Education",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["双中心", "双核心", "孪生兄弟", "相交的平行线", "Vkhutemas-Bauhaus dual centres"],
+      "location": "",
+      "description_zh": "韩林飞的核心论点：呼捷玛斯与包豪斯是现代艺术起源的双中心，犹如“孪生兄弟”。两校彼此独立运作，却在创新意识上交相呼应，构成社会主义苏联与资本主义德国在现代艺术教育领域“相交的平行线”；二者共同以“艺术—工业—技术”的统一为基础，开创了现代艺术“物质民主”的先河。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "韩林飞"},
+        {"field": "核心比喻", "value": "孪生兄弟"},
+        {"field": "结构表述", "value": "社会主义苏联与资本主义德国之间“相交的平行线”"},
+        {"field": "共同基础", "value": "艺术—工业—技术的统一"},
+        {"field": "历史定位", "value": "世界现代艺术起源的双中心／双核心"}
+      ],
+      "context": "见于摘要、结语及全文标题；作者以此统摄两校社会基础、交流网络、教学异同与不同命运四部分论证。",
+      "controversy": "“双中心”是作者对现代艺术教育起源的史学重构，与以欧美为中心的包豪斯单中心叙事相对；属于解释性命题而非既成定论。",
+      "admission": {"role": "subject", "reason": "来源在摘要、正文与结语反复以“双中心”“孪生兄弟”“相交的平行线”界定两校关系，是全文的核心分析概念。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "核心比喻", "span": "L46", "quote": "成为了现代建筑与艺术起源阶段的孪生兄弟", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "双中心命题", "span": "L27", "quote": "呼捷玛斯和包豪斯作为世界现代艺术起源的双中心", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "两校关系", "span": "L23", "quote": "构建了社会主义苏联与资本主义德国在现代艺术教育领域相交的平行线", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "共同遗产", "span": "L364", "quote": "共同开创了人类现代艺术物质民主的先河", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "历史评价", "span": "L382", "quote": "共同竖立起人类现代艺术发展历程中的丰碑", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "three-major-compositions",
+      "title_zh": "三大构成（形态构成、空间构成、色彩构成）",
+      "name_en": "Three Major Compositions (Form, Space, Colour)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["三大构成", "形态构成", "空间构成", "色彩构成", "Three Major Compositions"],
+      "location": "苏联",
+      "description_zh": "文章将呼捷玛斯基础教学中的形态构成、空间构成、色彩构成三类课程合称“三大构成理论课程”，视为其教学成就的集中体现，并称这一时期的构成主义教育作品影响全世界。作者同时注明，这一三分法是后来从现代建筑教育角度对当时课程的划分与总结，当时并未直接如此分类；包豪斯未提出同样的“三大构成”命题。",
+      "description_en": "",
+      "body": [
+        {"field": "三类课程", "value": "形态构成、空间构成、色彩构成"},
+        {"field": "性质", "value": "后人对当时基础课程的划分与总结"},
+        {"field": "影响", "value": "构成主义教育作品影响世界"},
+        {"field": "与包豪斯对照", "value": "包豪斯未直接提出三大构成理论命题"}
+      ],
+      "context": "见于第二节“教学方法的异同比较”，作者以三大构成说明呼捷玛斯基础教学的标准化与系统化，并解释包豪斯课程为何未走向同一命题。",
+      "controversy": "作者自注：呼捷玛斯当年并未把基础课程直接分为形态、空间、色彩三类，三分法是现代建筑教育视角的后设总结，不能当作1920年代课程的原生分类。",
+      "admission": {"role": "subject", "reason": "来源既给出三类课程的合称与影响，又以注释交代其分类性质，并与包豪斯作对照，构成一个可独立成卡的教学概念。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "课程合称", "span": "L258", "quote": "呼捷玛斯的“形态构成”“空间构成”“色彩构成”三大构成理论课程更是成绩斐然", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "世界影响", "span": "L258", "quote": "这一时期的构成主义教育作品极大地影响着全世界", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "分类性质", "span": "L456", "quote": "在当时的年代下,呼捷玛斯并未将其基础课程种类直接分成形态构成、空间构成和色彩构成,这种分类是以现代建筑教育角度对当时课程的一种划分与总结", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "与包豪斯对照", "span": "L266", "quote": "这也可能是包豪斯的教学课程没有直接提出三大构成理论命题的潜在原因", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "culture/constructivism", "note": "作者把三大构成置于构成主义教育成就之下"}
+      ]
+    },
+    {
+      "slug": "social-condenser",
+      "title_zh": "社会凝聚器（The Social Condenser）",
+      "name_en": "Social Condenser",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["社会凝聚器", "The social condenser", "Social Condenser"],
+      "location": "苏联",
+      "description_zh": "1920年代后期由苏联构成主义理论家莫伊西·金茨堡首次提出的建筑社会理想，被文章称为1920年代苏联建筑先锋派首要而广泛的建筑设计社会理想概念。作者用它说明苏联建筑师对社会未来的渴望，与勒·柯布西耶人人平等、机器美学的愿景不谋而合。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "莫伊西·金茨堡（Moisei Ginzburg）"},
+        {"field": "提出时间", "value": "1920年代后期"},
+        {"field": "性质", "value": "苏联建筑先锋派首要、广泛的社会理想概念"},
+        {"field": "在文中的用途", "value": "解释柯布西耶与苏联建筑界的契合"}
+      ],
+      "context": "见于第一节“勒·柯布西耶与两所学校”及注释10，用来说明柯布西耶把苏俄视为实现其城市与建筑理想的舞台。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出概念的提出者、时间、性质及其在柯布西耶与苏联建筑界关系中的解释作用，具备两条以上实质陈述。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "提出者与时间", "span": "L402", "quote": "1920 年代后期,苏联构成主义理论大师莫伊西·金茨堡（Moisei·Ginzburg）首次提出了“社会凝聚器”（The socialcondenser）的构想", "scope": "basic_fact"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "概念地位", "span": "L402", "quote": "这是 20 世纪 20 年代苏联建筑先锋派首要的、最广泛的建筑设计社会理想的概念", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "与柯布西耶的契合", "span": "L91", "quote": "在“社会凝聚器”(The social condenser) 等思想的影响下建筑师们对社会未来的渴望和柯布西耶对人人平等、机器美学的愿景不谋而合", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/moisei-ginzburg", "note": "来源称金茨堡首次提出该构想"}
+      ]
+    },
+    {
+      "slug": "tsentrosoyuz-building",
+      "title_zh": "消费合作社中央联盟大楼（Tsentrosoyuz Building）",
+      "name_en": "Tsentrosoyuz Building",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["Tsentrosoyuz Building", "中央联盟大楼", "Центросоюз"],
+      "location": "莫斯科",
+      "description_zh": "莫斯科的行政办公建筑，1928—1933年建造，由勒·柯布西耶与构成主义建筑师尼古拉·科利合作设计。文章称之为二人合作最好的代表，并认为这座建筑在一个历史转折点上讲述了苏联文化政策的建筑表达与西方建筑师的雄心。",
+      "description_en": "",
+      "body": [
+        {"field": "地点", "value": "莫斯科"},
+        {"field": "年代", "value": "1928—1933"},
+        {"field": "设计者", "value": "勒·柯布西耶、尼古拉·科利"},
+        {"field": "类型", "value": "行政办公建筑"},
+        {"field": "意义", "value": "柯布西耶与苏联构成主义建筑师合作的代表"}
+      ],
+      "context": "见于第一节“勒·柯布西耶与两所学校”，作为柯布西耶与苏联建筑界长期交流的建成成果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出建筑的地点、年代、类型、合作设计者与作者评价，具备两条以上实质陈述。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "地点与类型", "span": "L408", "quote": "消费合作社中央联盟大楼（Tsentrosoyuz Building, 俄语 :Центросоюз,1928-1933) 是俄罗斯莫斯科的一座行政办公建筑", "scope": "basic_fact"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "设计与建成", "span": "L122", "quote": "1933年,他与构成主义建筑师尼古拉·科利 (Nikolai Kolli) 合作设计并建成了消费合作社中央联盟大楼 (Tsentrosoyuz Building,图 11)", "scope": "basic_fact"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "合作意义", "span": "L122", "quote": "这是他们之间合作最好的代表", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "历史评价", "span": "L122", "quote": "这座宏伟的建筑在一个历史转折点上建造、讲述了苏联文化政策的建筑表达和西方建筑师的雄心壮志", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/le-corbusier", "note": "来源称柯布西耶与科利合作设计该楼"},
+        {"predicate": "located_at", "target": "place/moscow", "note": "来源称其为莫斯科的行政办公建筑"}
+      ]
+    },
+    {
+      "slug": "bauhaus-dual-track-teaching",
+      "title_zh": "包豪斯双轨制教学（形式大师与工艺大师）",
+      "name_en": "Bauhaus Dual-Track Teaching (Form Master and Craft Master)",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["双轨制", "双线并行", "形式大师与工艺大师", "Bauhaus dual-track teaching"],
+      "location": "德国",
+      "description_zh": "包豪斯的教学组织方式：每门课程由造型教师与技术（工艺）教师共同教授，并配合实习工厂与教学相结合。文章将其概括为“双线并行”的机制，整合形式大师与工艺大师互动的力量，与呼捷玛斯以工作坊为核心的模式相对照；1927年成立的包豪斯建筑系还参考了呼捷玛斯的教学成果。",
+      "description_en": "",
+      "body": [
+        {"field": "教学结构", "value": "造型教师＋技术（工艺）教师共同授课"},
+        {"field": "配套", "value": "实习工厂与教学相结合"},
+        {"field": "对照", "value": "呼捷玛斯以工作坊模式为核心"},
+        {"field": "跨校参照", "value": "1927年包豪斯建筑系参考呼捷玛斯教学成果"}
+      ],
+      "context": "见于第二节“教学方法的异同比较”与“双方对世界现代教育的贡献”，是作者比较两校教学机制的核心条目。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该教学机制的组织方式、配套制度、跨校参照及其与呼捷玛斯的差异有连续实质陈述，可独立成卡。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "制度内容", "span": "L270", "quote": "实行了“双轨制”教育。每一门课程都由造型教师和技术教师共同教授,并有实习工厂与教学相结合", "scope": "basic_fact"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "机制概括", "span": "L274", "quote": "包豪斯则采取了一种双线并行的教学机制,整合了形式大师与工艺大师互动的力量,两者共同参与到学生的知识传授过程中", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "跨校参照", "span": "L270", "quote": "包豪斯的建筑系在 1927 年成立时,也参考了很多呼捷玛斯的教学成果", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/bauhaus", "note": "来源称包豪斯实行形式大师与工艺大师并行的双轨制教学"}
+      ]
+    },
+    {
+      "slug": "concerning-the-spiritual-in-art",
+      "title_zh": "《论艺术中的精神》（Concerning the Spiritual in Art）",
+      "name_en": "Concerning the Spiritual in Art",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["论艺术中的精神", "Concerning the Spiritual in Art", "艺术中的精神"],
+      "location": "德国",
+      "description_zh": "康定斯基的第一本著作，文章称其流传广泛、被形容为“现代艺术的经典”。书中至上主义与构成主义的先进概念被引进为包豪斯的最初教程，成为包豪斯教程中的精华；文章借此说明康定斯基把呼捷玛斯时期的教学理念带到包豪斯。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "瓦西里·康定斯基"},
+        {"field": "性质", "value": "康定斯基的第一本著作"},
+        {"field": "流传与评价", "value": "流传广泛，被形容为“现代艺术的经典”"},
+        {"field": "对包豪斯的作用", "value": "书中概念被引进为包豪斯最初教程"}
+      ],
+      "context": "见于第一节“瓦西里·康定斯基与两所学校”，与《点、线、面》并列，说明康定斯基在两校之间传递抽象艺术理论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该书的作者、地位、内容来源及其进入包豪斯教程的作用有连续实质陈述，是康定斯基跨校流动的文献载体。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "作者与评价", "span": "L128", "quote": "康定斯基的第一本著作《论艺术中的精神》(Concerning the Spiritual in Art, 图 16) 流 传 广泛 17,被形容为“现代艺术的经典”", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "对包豪斯的影响", "span": "L128", "quote": "书中至上主义和构成主义的先进概念,被引进成为包豪斯的最初教程,成为了包豪斯教程中的精华", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "文献地位", "span": "L416", "quote": "《论艺术中的精神》是现代美术史上最重要的文献之一,是解放艺术与物质现实的传统束缚运动中的先驱作品", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/wassily-kandinsky", "note": "来源称该书为康定斯基的第一本著作"}
+      ]
+    },
+    {
+      "slug": "point-and-line-to-plane",
+      "title_zh": "《点、线、面》（Point and Line to Plane）",
+      "name_en": "Point and Line to Plane",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["点、线、面", "点线面", "Point and Line to Plane"],
+      "location": "德国",
+      "description_zh": "康定斯基的第二本著作，最早作为包豪斯学校的形式课程讲义出版，被视为《论艺术中的精神》的续篇，讨论平面构成的点、线、面三大元素。文章认为它把俄国抽象艺术的革命性影响带入包豪斯，并结合包豪斯艺术教育奠定了现代造型艺术教育理论的基础。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "瓦西里·康定斯基"},
+        {"field": "初版形态", "value": "包豪斯形式课程讲义"},
+        {"field": "内容", "value": "平面构成的点、线、面三大元素"},
+        {"field": "与前作关系", "value": "《论艺术中的精神》的续篇"},
+        {"field": "影响", "value": "现代造型艺术教育理论的基础之一"}
+      ],
+      "context": "见于第一节“瓦西里·康定斯基与两所学校”，注释18补充其作为包豪斯形式课程讲义出版及与前作的续篇关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该书的写作形态、内容、与前作关系及其对包豪斯与现代造型教育的影响有连续实质陈述。"},
+      "claims": [
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "对包豪斯的影响", "span": "L128", "quote": "他的第二本著作《点、线、面》(Point and Line to Plane,图 17) 18,不仅为包豪斯带来了俄国抽象艺术革命性的影响", "scope": "source_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "教育理论意义", "span": "L128", "quote": "结合包豪斯的艺术教育创造出了影响深远的现代造型艺术教育理论的基础", "scope": "interpretive_claim"},
+        {"source_id": "han-linfen-twin-brothers-vkhutemas-bauhaus", "field": "出版形态与内容", "span": "L418", "quote": "最早作为包豪斯学校的形式课程讲义出版,书中内容可以看做是《论艺术中的精神》的续篇,讨论了平面构成的三大元素即点、线、面的形式特点", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/wassily-kandinsky", "note": "来源称该书为康定斯基的第二本著作"}
+      ]
+    }
+  ]
+}

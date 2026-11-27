@@ -46,4 +46,5 @@ location: "苏联"
 **与institution**
 - `member_of`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）（vkhutemas）](../institution/vkhutemas.md)。来源称其为基础部主任与教师
 - `leader_of`（出）：[基础部（Basic division）](../institution/basic-division.md)。来源称其1923—1926年任基础部主任
+- `has_member`（入）：[四艺术协会](../institution/four-arts-society.md)。文章列为协会成员并在校任教
 

@@ -43,4 +43,5 @@ location: "俄罗斯"
 
 **与institution**
 - `member_of`（出）：[第一自由国家艺术工作室（First Free State Art Workshops）](../institution/first-gskhm.md)。来源称其任第一ГСХМ全权代表与绘画工坊导师
+- `has_member`（入）：[布勃诺夫骑士](../institution/jack-of-diamonds.md)。文章称其为原“布勃诺夫骑士”成员
 

@@ -52,6 +52,7 @@ location: ""
 **与institution**
 - `founded_by`（入）：[新莱斯纳工厂生产实验室](../institution/new-lessner-factory-production-laboratory.md)。来源称该生产实验室由阿尔瓦托夫与塔特林设立。
 - `has_member`（入）：[国际局（International Office, IZO）](../institution/international-office.md)。来源称塔特林为国际局指导委员会成员。
+- `has_member`（入）：[呼捷玛斯建筑系](../institution/architecture-faculty-vkhutemas.md)。文章称建筑系在其指导下成为主要创新场所
 
 **与work**
 - `influenced_by`（入）：[《苏维埃的挣扎与胜利》舞台设计](../work/struggle-and-victory-design.md)。来源称该设计处于从塔特林第三国际纪念塔到韦斯宁建筑方案的谱系中

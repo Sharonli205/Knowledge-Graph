@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1283,
+    "person": 1287,
     "family": 2,
-    "institution": 742,
+    "institution": 745,
     "political_entity": 96,
     "civilization": 15,
     "culture": 108,
     "place": 128,
-    "building": 111,
+    "building": 112,
     "work": 617,
-    "publication": 320,
+    "publication": 324,
     "archive": 21,
     "term": 232,
-    "concept": 346,
-    "event": 203,
-    "procedure": 171
+    "concept": 353,
+    "event": 208,
+    "procedure": 174
   },
-  "total": 4395,
+  "total": 4422,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1145,6 +1145,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/tsentrosoyuz-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "消费合作社中央联盟大楼（Tsentrosoyuz Building）",
+      "name_en": "Tsentrosoyuz Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/umaid-bhawan-palace.md",
       "type": "building",
       "sub_type": "other",
@@ -1532,11 +1541,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/art-and-technology-unity.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "艺术与技术的新统一（Art and Technology: A New Unity）",
+      "name_en": "Art and Technology: A New Unity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/art-for-art-sake.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "为艺术而艺术（art-for-art-sake）",
       "name_en": "art-for-art-sake",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/art-for-the-masses.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "艺术为社会大众服务（Art in Service of the Masses）",
+      "name_en": "Art in Service of the Masses",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1654,6 +1681,15 @@
       "sub_type": "concept",
       "title": "banausoi（banausoi）",
       "name_en": "banausoi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/bauhaus-vkhutemas-parallel-lines-thesis.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "包豪斯与呼捷玛斯的“相交平行线”论（The Intersecting Parallels Thesis）",
+      "name_en": "The Intersecting Parallels Thesis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3926,6 +3962,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/social-condenser.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "社会凝聚器（The Social Condenser）",
+      "name_en": "Social Condenser",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/social-technical-monism.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4232,6 +4277,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/three-major-compositions.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "三大构成（形态构成、空间构成、色彩构成）（Three Major Compositions (Form, Space, Colour)）",
+      "name_en": "Three Major Compositions (Form, Space, Colour)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/tourist-art.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4356,6 +4410,24 @@
       "name_en": "Lissitzky's concept of the visual book",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/vkhutemas-bauhaus-dual-centres.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "呼捷玛斯与包豪斯：现代艺术教育的双中心（Vkhutemas and Bauhaus as Twin Centres of Modern Art Education）",
+      "name_en": "Vkhutemas and Bauhaus as Twin Centres of Modern Art Education",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/vkhutemas-historiographic-neglect.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "呼捷玛斯的历史性被漠视（Historiographic Neglect of Vkhutemas）",
+      "name_en": "Historiographic Neglect of Vkhutemas",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/vnevedomstvennost.md",
@@ -5987,6 +6059,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/first-discussion-exhibition-active-revolutionary-art-1924.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "第一次积极革命协会讨论展览（First Discussion Exhibition of Associations of Active Revolutionary Art）",
+      "name_en": "First Discussion Exhibition of Associations of Active Revolutionary Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/first-french-industrial-exposition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -6428,6 +6509,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/moscow-first-modern-architecture-exhibition-1927.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927）",
+      "name_en": "First Exhibition of Modern Architecture, Moscow 1927",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/nanjing-nanyang-exhibition-1910.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -6779,6 +6869,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/russian-new-design-exhibition-1923.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1923年俄国新设计展览（柏林）（1923 Exhibition of New Russian Design, Berlin）",
+      "name_en": "1923 Exhibition of New Russian Design, Berlin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/sakoku-edicts.md",
       "type": "event",
       "sub_type": "political_event",
@@ -6977,6 +7076,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/survey-exhibition-left-trends-1925.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "调查展览：过去十五年俄罗斯绘画的左派趋势（Survey Exhibition: Left Trends in Russian Painting over 15 Years）",
+      "name_en": "Survey Exhibition: Left Trends in Russian Painting over 15 Years",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/sydney-international-exhibition-1879.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -7135,6 +7243,15 @@
       "sub_type": "world_fair",
       "title": "维也纳世界博览会（Vienna World’s Fair, 1873）",
       "name_en": "Vienna World’s Fair, 1873",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/vkhutemas-closure-1930.md",
+      "type": "event",
+      "sub_type": "closure",
+      "title": "1930年呼捷玛斯关闭（Closure of Vkhutemas (1930)）",
+      "name_en": "Closure of Vkhutemas (1930)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7567,6 +7684,15 @@
       "sub_type": "association",
       "title": "艺术委员会（arbeitsrat-fur-kunst）",
       "name_en": "arbeitsrat-fur-kunst",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/architecture-faculty-vkhutemas.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "呼捷玛斯建筑系（Architecture Faculty of Vkhutemas）",
+      "name_en": "Architecture Faculty of Vkhutemas",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9497,6 +9623,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/four-arts-society.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "四艺术协会（Society of Four Arts）",
+      "name_en": "Society of Four Arts",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/free-art-studios.md",
       "type": "institution",
       "sub_type": "school",
@@ -10456,6 +10591,15 @@
       "sub_type": "company",
       "title": "J. & L. 罗伯麦公司（j-l-lobmeyr）",
       "name_en": "j-l-lobmeyr",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/jack-of-diamonds.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "布勃诺夫骑士（Jack of Diamonds）",
+      "name_en": "Jack of Diamonds",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14326,6 +14470,15 @@
       "sub_type": "artist",
       "title": "亚历山大·萨罗汉恩（alexander-saroukhan）",
       "name_en": "alexander-saroukhan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/alexander-shevchenko.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "阿·舍夫琴科（Alexander Shevchenko）",
+      "name_en": "Alexander Shevchenko",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22007,6 +22160,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/nikolai-punin.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "尼·普宁（Nikolai Punin）",
+      "name_en": "Nikolai Punin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/nikolai-sheverdyaev.md",
       "type": "person",
       "sub_type": "artist",
@@ -22493,6 +22655,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/pavel-kuznetsov.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "帕·库兹涅佐夫（Pavel Kuznetsov）",
+      "name_en": "Pavel Kuznetsov",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/pavel-pavlinov.md",
       "type": "person",
       "sub_type": "artist",
@@ -22633,6 +22804,15 @@
       "sub_type": "craftsman",
       "title": "彼得·沃克斯（Peter Voulkos）",
       "name_en": "Peter Voulkos",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/petr-konchalovsky.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "波·岗恰洛夫斯基（Pyotr Konchalovsky）",
+      "name_en": "Pyotr Konchalovsky",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27668,6 +27848,24 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/bauhaus-dual-track-teaching.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "包豪斯双轨制教学（形式大师与工艺大师）（Bauhaus Dual-Track Teaching (Form Master and Craft Master)）",
+      "name_en": "Bauhaus Dual-Track Teaching (Form Master and Craft Master)",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "procedure/bauhaus-workshop-curriculum.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "包豪斯作坊教学与四年学制（Bauhaus Workshop Curriculum and Four-Year System）",
+      "name_en": "Bauhaus Workshop Curriculum and Four-Year System",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/benka.md",
       "type": "procedure",
       "sub_type": "design_method",
@@ -28928,6 +29126,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/vkhutemas-studio-workshop-system.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "呼捷玛斯工作室—工坊教学制（Vkhutemas Studio and Workshop System）",
+      "name_en": "Vkhutemas Studio and Workshop System",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/volume-course.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -29536,6 +29743,15 @@
       "sub_type": "periodical",
       "title": "《商业艺术》（commercial-art）",
       "name_en": "commercial-art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/concerning-the-spiritual-in-art.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《论艺术中的精神》（Concerning the Spiritual in Art）",
+      "name_en": "Concerning the Spiritual in Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31052,6 +31268,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/point-and-line-to-plane.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《点、线、面》（Point and Line to Plane）",
+      "name_en": "Point and Line to Plane",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/political-poster.md",
       "type": "publication",
       "sub_type": "design_manual",
@@ -31363,6 +31588,15 @@
       "sub_type": "journal",
       "title": "《坦克》（tank）",
       "name_en": "tank",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/tarabukin-experience-theory-of-painting.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《绘画创作理论论著》（Опыт теории живописи）（An Attempt at a Theory of Painting）",
+      "name_en": "An Attempt at a Theory of Painting",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31761,6 +31995,15 @@
       "name_en": "Veshch/Gegenstand/Objet",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/vkhutemas-architecture-publication.md",
+      "type": "publication",
+      "sub_type": "journal",
+      "title": "《呼捷玛斯建筑学》（Vkhutemas Architecture）",
+      "name_en": "Vkhutemas Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/von-material-zu-architektur.md",

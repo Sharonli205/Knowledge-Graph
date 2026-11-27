@@ -102,6 +102,9 @@ location: "苏联"
 - `member_of`（入）：[彼得·维克托罗夫](../person/petr-viktorov.md)。来源称其为 VKhutemas 教授。
 - `member_of`（入）：[尼古拉·特洛申](../person/nikolai-troshin.md)。来源称其为呼捷玛斯前学生
 - `member_of`（入）：[亚伯兰·达姆斯基](../person/abram-damski.md)。来源称其为呼捷玛斯受训设计师
+- `member_of`（入）：[阿·舍夫琴科](../person/alexander-shevchenko.md)。在绘画和雕塑系建立自己的创作工作室
+- `member_of`（入）：[波·岗恰洛夫斯基](../person/petr-konchalovsky.md)。在绘画和雕塑系建立创作工作室
+- `member_of`（入）：[帕·库兹涅佐夫](../person/pavel-kuznetsov.md)。在绘画和雕塑系建立创作工作室并在校任教
 
 **与place**
 - `located_at`（出）：[莫斯科](../place/moscow.md)。该校为莫斯科的工业艺术设计学校
@@ -119,6 +122,7 @@ location: "苏联"
 - `procedure_used_by`（入）：[模型化设计法](../procedure/maketnyi-metod-proektirovaniya.md)。来源称该方法转入基础部“空间”课程
 - `procedure_used_by`（入）：[“建筑构成”课程（Архитектурное построение）](../procedure/arkhitekturnoe-postroenie.md)。来源称同一套作业先用于 МПИ、后用于 VKhUTEMAS
 - `procedure_used_by`（入）：[基础课程（Basic Course）](../procedure/basic-course-vkhutemas.md)。来源称基础课程是 VKhUTEMAS 的教学制度与主要成就。
+- `procedure_used_by`（入）：[呼捷玛斯工作室—工坊教学制](../procedure/vkhutemas-studio-workshop-system.md)。来源称该工作室与工坊配置及双线教学属于呼捷玛斯
 
 **与work**
 - `part_of`（入）：[可拆解书架](../work/bykov-bookshelf.md)。书架为呼捷玛斯金工系学生贝科夫的设计
@@ -136,9 +140,16 @@ location: "苏联"
 - `part_of`（入）：[呼捷玛斯—呼捷因印刷（图形）系](../institution/polygraphic-faculty-vkhutemas.md)。来源称其为呼捷玛斯的印刷（图形）系
 - `part_of`（入）：[呼捷玛斯纺织系](../institution/textile-faculty-vkhutemas.md)。纺织系是呼捷玛斯五个生产系之一
 - `part_of`（入）：[呼捷玛斯陶瓷系](../institution/ceramic-faculty-vkhutemas.md)。陶瓷系是呼捷玛斯的生产系之一
+- `part_of`（入）：[呼捷玛斯建筑系](../institution/architecture-faculty-vkhutemas.md)。1920年建校法令设立的系之一
 
 **与publication**
 - `published_by`（入）：[《建筑：呼捷玛斯建筑系作品，1920–1927》](../publication/arkhitektura-1927.md)。来源注 43 称由 Izd-vo Vkhutemasa 出版
+- `created_by`（入）：[《呼捷玛斯建筑学》](../publication/vkhutemas-architecture-publication.md)。来源称该刊为呼捷玛斯出版物，记录学校建筑教学
 
 **与archive**
 - `part_of`（入）：[1922 年基础部生产工作室备忘录](../archive/memorandum-production-studio-1922.md)。来源称该方案提交给 VKhUTEMAS 行政当局
+
+**与concept**
+- `exemplified_by`（入）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。来源称呼捷玛斯强调生产技术制作与设计造型相结合
+- `exemplified_by`（入）：[艺术为社会大众服务](../concept/art-for-the-masses.md)。来源称呼捷玛斯成立初衷是为新政权和阶级服务
+- `exemplified_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。该论点以呼捷玛斯为比较对象之一

@@ -1,0 +1,289 @@
+{
+  "batch": "han-linfen-vkhutemas-centenary-batch1",
+  "source_ids": ["han-linfen-vkhutemas-centenary"],
+  "items": [
+    {
+      "slug": "alexander-shevchenko",
+      "title_zh": "阿·舍夫琴科",
+      "name_en": "Alexander Shevchenko",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["А.Шевченко", "Александр Шевченко", "Alexander Shevchenko"],
+      "location": "苏联",
+      "description_zh": "苏联画家，文章将其列为1910年代先锋派潮流的最杰出代表之一。呼捷玛斯成立后，他在绘画和雕塑系建立自己的创作工作室，文章称其教学影响可见于后来苏联绘画的风格倾向和呼捷玛斯学生作品。他还参加绘画雕塑建筑综合委员会的展览，展出题为“苏联的房子”的纸上建筑设计项目。",
+      "description_en": "Soviet painter listed by Han Linfei among the foremost representatives of the 1910s avant-garde; he established a studio in the painting and sculpture faculty of Vkhutemas and showed 'Soviet House' paper architectural projects with Zhivskulptarkh.",
+      "body": [
+        {"field": "身份", "value": "苏联画家"},
+        {"field": "所属世代", "value": "1910年代先锋派潮流的代表"},
+        {"field": "呼捷玛斯职务", "value": "在绘画和雕塑系建立创作工作室"}
+      ],
+      "context": "文章第一部分把舍夫琴科与康定斯基、岗恰洛夫斯基、库兹涅佐夫、法尔克等并列为呼捷玛斯精英教师，用来说明教授工作室对学生的持续影响，并在绘画雕塑建筑综合委员会的展览中再次提到他。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其先锋派身份、呼捷玛斯工作室与展览参与有实质陈述，且现有知识库无该人物卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "身份与呼捷玛斯工作室", "span": "L99", "quote": "其中一些艺术家——阿 • 舍夫琴科（А.Шевченко）<sup>（12）</sup>、安 • 戈卢布金娜（А.Голубкина）、亚•德列温（А.Древин）、瓦•康定斯基、波•岗恰洛夫斯基（П.Кончаловский）、鲍•科罗廖夫（Б.Королёв）<sup>（13）</sup>、帕•库兹涅佐夫（П.Кузнецов）、阿 • 列杜洛夫（А.Лентулов）、伊•马什科夫（И.Машков）和罗•法尔克（Р.Фальк）等—都在绘画和雕塑系建立了自己的创作工作室。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "教学影响", "span": "L101", "quote": "这些艺术家教师们对学生的影响可以从后来苏联绘画的风格倾向中看出；不同的影响印迹可以追溯到阿 • 舍夫琴科、罗 • 法尔克、帕 • 库兹涅佐夫、康 • 伊斯托明（К.Истомин）等呼捷玛斯的学生作品的表现上。", "scope": "source_claim"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "展览参与", "span": "L180", "quote": "画家亚•罗德钦科（图8-图11）和阿•舍夫琴科、雕塑家鲍•科罗廖夫、建筑师尼拉多夫斯基（Н.Ладовский)<sup>（22）</sup>和弗•科林斯基（В.Кринский)（23） 等人展出了属于同一种非传统风格的作品：题目是“苏联的房子”，他们设计了奇妙的建筑项目，亭、公共住房等。", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "在绘画和雕塑系建立自己的创作工作室"}
+      ]
+    },
+    {
+      "slug": "petr-konchalovsky",
+      "title_zh": "波·岗恰洛夫斯基",
+      "name_en": "Pyotr Konchalovsky",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["П.Кончаловский", "Pyotr Konchalovsky", "Petr Konchalovsky"],
+      "location": "苏联",
+      "description_zh": "苏联画家，原“布勃诺夫骑士”前卫团体成员。1920年代进入呼捷玛斯，在绘画和雕塑系建立创作工作室。文章称他与其同行在教学实践中回归世纪之交巴黎美院的传统学院派模式，但这一温和倾向并未在呼捷玛斯校内引起强烈反应。",
+      "description_en": "Soviet painter and former member of the Jack of Diamonds group; he joined Vkhutemas in the 1920s and established a studio in the painting and sculpture faculty, where Han Linfei says he followed the Paris academic model.",
+      "body": [
+        {"field": "身份", "value": "苏联画家"},
+        {"field": "原属团体", "value": "布勃诺夫骑士（Бубновый валет）"},
+        {"field": "呼捷玛斯职务", "value": "在绘画和雕塑系建立创作工作室"},
+        {"field": "教学倾向", "value": "文章称其倾向巴黎美院式传统学院派模式"}
+      ],
+      "context": "文章先把他列入在绘画和雕塑系建立工作室的先锋派精英，后在讨论呼捷玛斯与先锋实验中心距离拉大时，把他作为原“布勃诺夫骑士”成员进入学校的例子。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其前卫团体出身、呼捷玛斯工作室与教学倾向有实质陈述；现有知识库无该人物卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "身份与呼捷玛斯工作室", "span": "L99", "quote": "其中一些艺术家——阿 • 舍夫琴科（А.Шевченко）<sup>（12）</sup>、安 • 戈卢布金娜（А.Голубкина）、亚•德列温（А.Древин）、瓦•康定斯基、波•岗恰洛夫斯基（П.Кончаловский）、鲍•科罗廖夫（Б.Королёв）<sup>（13）</sup>、帕•库兹涅佐夫（П.Кузнецов）、阿 • 列杜洛夫（А.Лентулов）、伊•马什科夫（И.Машков）和罗•法尔克（Р.Фальк）等—都在绘画和雕塑系建立了自己的创作工作室。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "原属团体", "span": "L235", "quote": "那个时候越来越多曾经属于布勃诺夫骑士（Бубновый валет)<sup>（24）</sup>的前卫主义成员的画家们，包括伊 •马什科夫、阿 • 列杜洛夫和波 • 岗恰洛夫斯基；以及东方主义和原始主义忠诚的艺术家此时开始蜂拥而至。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "教学倾向", "span": "L235", "quote": "因为，他们在教学实践中，努力遵循世纪之交的巴黎美院的传统学院派模式，但这是一个温和的倾向，并没有引起呼捷玛斯校内强烈的反应，主流上呼捷玛斯仍在坚守着创新的研究方向。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "在绘画和雕塑系建立创作工作室"},
+        {"predicate": "member_of", "target": "institution/jack-of-diamonds", "note": "文章称其为原“布勃诺夫骑士”前卫成员"}
+      ]
+    },
+    {
+      "slug": "pavel-kuznetsov",
+      "title_zh": "帕·库兹涅佐夫",
+      "name_en": "Pavel Kuznetsov",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["П.Кузнецов", "Pavel Kuznetsov"],
+      "location": "苏联",
+      "description_zh": "苏联画家，文章将其列为1910年代先锋派潮流的代表之一。他在呼捷玛斯绘画和雕塑系建立创作工作室，文章称其影响可见于呼捷玛斯学生作品。他后来是“四艺术协会”成员，并在呼捷玛斯任教。",
+      "description_en": "Soviet painter among the 1910s avant-garde representatives; he established a Vkhutemas studio in the painting and sculpture faculty and later belonged to the Society of Four Arts while teaching at the school.",
+      "body": [
+        {"field": "身份", "value": "苏联画家"},
+        {"field": "所属世代", "value": "1910年代先锋派潮流的代表"},
+        {"field": "呼捷玛斯职务", "value": "在绘画和雕塑系建立创作工作室"},
+        {"field": "协会", "value": "四艺术协会成员"}
+      ],
+      "context": "文章在列举绘画和雕塑系教授工作室时提到他，在说明教师对学生作品的影响时再次提到他，并在讨论“四艺术协会”时把他列为在校任教的协会成员。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其先锋派身份、呼捷玛斯工作室和四艺术协会成员身份有实质陈述；现有知识库无该人物卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "身份与呼捷玛斯工作室", "span": "L99", "quote": "其中一些艺术家——阿 • 舍夫琴科（А.Шевченко）<sup>（12）</sup>、安 • 戈卢布金娜（А.Голубкина）、亚•德列温（А.Древин）、瓦•康定斯基、波•岗恰洛夫斯基（П.Кончаловский）、鲍•科罗廖夫（Б.Королёв）<sup>（13）</sup>、帕•库兹涅佐夫（П.Кузнецов）、阿 • 列杜洛夫（А.Лентулов）、伊•马什科夫（И.Машков）和罗•法尔克（Р.Фальк）等—都在绘画和雕塑系建立了自己的创作工作室。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "教学影响", "span": "L101", "quote": "这些艺术家教师们对学生的影响可以从后来苏联绘画的风格倾向中看出；不同的影响印迹可以追溯到阿 • 舍夫琴科、罗 • 法尔克、帕 • 库兹涅佐夫、康 • 伊斯托明（К.Истомин）等呼捷玛斯的学生作品的表现上。", "scope": "source_claim"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "四艺术协会成员", "span": "L243", "quote": "以及四艺术协会（Четыре искусства)<sup>（27）</sup>，该协会主要汇集了许多中年艺术家，其中许多人在学校任教，如弗 • 法沃尔斯基、康 •伊斯托明、彼 • 米杜里奇、帕 • 库兹涅佐夫、伊 • 穆欣娜（И.Мухина）、伊 • 若尔托夫斯基（И.Жолтовский）等。", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/vkhutemas", "note": "在绘画和雕塑系建立创作工作室并在校任教"},
+        {"predicate": "member_of", "target": "institution/four-arts-society", "note": "文章列为四艺术协会成员并在校任教"}
+      ]
+    },
+    {
+      "slug": "nikolai-punin",
+      "title_zh": "尼·普宁",
+      "name_en": "Nikolai Punin",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Н.Пунин", "Nikolai Punin", "Nikolay Punin"],
+      "location": "苏联",
+      "description_zh": "苏联艺术评论家、历史学家。文章称他考察现代艺术的发展方向，形成对形式分析艺术理论的变化，并在界定“艺术文化”概念方面发挥关键作用；其理论基础与革命后苏联人民教育委员会美术部制定的研究方法相关。",
+      "description_en": "Soviet art critic and historian whom Han Linfei credits with a shift toward formal-analytic art theory and a key role in defining the concept of 'artistic culture'.",
+      "body": [
+        {"field": "身份", "value": "苏联艺术评论家、历史学家"},
+        {"field": "理论贡献", "value": "形式分析艺术理论；界定“艺术文化”概念"}
+      ],
+      "context": "文章在“呼捷玛斯对苏俄前卫艺术理论的归纳总结与教育应用”一节中，把普宁与塔拉布肯并列为对早期先锋理论进行归纳的理论家。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其理论工作与“艺术文化”概念界定有两条实质陈述；现有知识库无该人物卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "理论贡献", "span": "L130", "quote": "尼•普宁（Н.Пунин)<sup>（20）</sup>对现代艺术发展方向的考察，使他产生了一种对形式分析艺术理论的变化。", "scope": "source_claim"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "艺术文化概念", "span": "L130", "quote": "尼 • 普宁在界定“艺术文化”概念方面也发挥了关键作用，苏联人民教育委员会美术部在革命后不久所制定的研究方法奠定了这个理论的基础。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "four-arts-society",
+      "title_zh": "四艺术协会",
+      "name_en": "Society of Four Arts",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Четыре искусства", "Four Arts", "四艺", "Four Arts Society"],
+      "location": "莫斯科、列宁格勒",
+      "description_zh": "1924—1931年在莫斯科和列宁格勒存在的艺术协会，主要汇集许多中年艺术家，其中多人在呼捷玛斯任教，包括法沃尔斯基、伊斯托明、米杜里奇、库兹涅佐夫、穆希娜和若尔托夫斯基。文章称该协会在思想压力加大时寻求传统艺术文化的保护，其成员虽具创新，但主要在既有艺术演变脉络中看待先锋活动。",
+      "description_en": "An art society existing in Moscow and Leningrad from 1924 to 1931, gathering many middle-aged artists, several of whom taught at Vkhutemas; Han Linfei describes it as seeking to protect traditional artistic culture under ideological pressure.",
+      "body": [
+        {"field": "存在时间", "value": "1924—1931年"},
+        {"field": "活动城市", "value": "莫斯科、列宁格勒"},
+        {"field": "性质", "value": "艺术协会"},
+        {"field": "与呼捷玛斯关系", "value": "多名成员在校任教"}
+      ],
+      "context": "文章在讨论20年代中后期艺术家团体之间的学术激战时，把四艺术协会与革命俄罗斯艺术家协会、画架画家协会并列，作为吸引呼捷玛斯师生的艺术团体之一。",
+      "controversy": "文章认为该协会成员对先锋创新持有限度态度，具有“一定的不坚定性”。",
+      "admission": {"role": "subject", "reason": "来源给出协会存在时间、城市、成员与教学关系及思想取向的实质陈述；现有知识库无该协会卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "存在时间与性质", "span": "L349", "quote": "四艺术协会（Четыре искусства）是 1924-1931 年间在莫斯科和列宁格勒存在的艺术协会。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "成员与任教", "span": "L243", "quote": "以及四艺术协会（Четыре искусства)<sup>（27）</sup>，该协会主要汇集了许多中年艺术家，其中许多人在学校任教，如弗 • 法沃尔斯基、康 •伊斯托明、彼 • 米杜里奇、帕 • 库兹涅佐夫、伊 • 穆欣娜（И.Мухина）、伊 • 若尔托夫斯基（И.Жолтовский）等。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "思想取向", "span": "L245", "quote": "“四艺”是在思想压力不断加大的情况下，寻求传统艺术文化的保护。", "scope": "source_claim"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "评价", "span": "L245", "quote": "然而，虽然四艺术协会这个群体的许多艺术家都有创新，但他们仅仅是在几个世纪以来的艺术演变背景下，看待这些先锋前卫派的创新活动，他们具有一定的不坚定性。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/vladimir-favorsky", "note": "文章列为协会成员并在校任教"},
+        {"predicate": "has_member", "target": "person/konstantin-istomin", "note": "文章列为协会成员并在校任教"},
+        {"predicate": "has_member", "target": "person/petr-miturich", "note": "文章列为协会成员并在校任教"},
+        {"predicate": "has_member", "target": "person/pavel-kuznetsov", "note": "文章列为协会成员并在校任教"},
+        {"predicate": "has_member", "target": "person/vera-mukhina", "note": "文章列为协会成员并在校任教"},
+        {"predicate": "has_member", "target": "person/ivan-zholtovsky", "note": "文章列为协会成员并在校任教"}
+      ]
+    },
+    {
+      "slug": "jack-of-diamonds",
+      "title_zh": "布勃诺夫骑士",
+      "name_en": "Jack of Diamonds",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Бубновый валет", "Jack of Diamonds", "Knave of Diamonds"],
+      "location": "俄罗斯",
+      "description_zh": "1911—1917年存在的俄罗斯早期最大前卫艺术创意协会。1920年代，其部分前卫成员马什科夫、列杜洛夫和岗恰洛夫斯基进入呼捷玛斯；文章称他们的到来使呼捷玛斯逐渐远离先锋实验中心，因为他们倾向巴黎美院的传统学院派教学。",
+      "description_en": "Russia's largest early avant-garde creative association, existing from 1911 to 1917; in the 1920s several former members joined Vkhutemas, which Han Linfei says moved the school away from the avant-garde experimental centre.",
+      "body": [
+        {"field": "存在时间", "value": "1911—1917年"},
+        {"field": "性质", "value": "俄罗斯早期最大的前卫艺术创意协会"},
+        {"field": "后续", "value": "部分成员1920年代进入呼捷玛斯"}
+      ],
+      "context": "文章用“布勃诺夫骑士”成员进入呼捷玛斯一事，说明1920年代中后期呼捷玛斯与前卫实验中心之间的距离如何被拉大。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该协会的存在时间、性质与成员去向，并有前后两处实质陈述；现有知识库无该协会卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "存在时间与性质", "span": "L343", "quote": "布勃诺夫骑士（Бубновый валет）存在于 1911-1917 年间，是俄罗斯早期最大的前卫艺术创意协会。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "成员进入呼捷玛斯", "span": "L235", "quote": "那个时候越来越多曾经属于布勃诺夫骑士（Бубновый валет)<sup>（24）</sup>的前卫主义成员的画家们，包括伊 •马什科夫、阿 • 列杜洛夫和波 • 岗恰洛夫斯基；以及东方主义和原始主义忠诚的艺术家此时开始蜂拥而至。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "对呼捷玛斯的影响", "span": "L235", "quote": "他们的到来使呼捷玛斯越来越远离前卫先锋派艺术的实验中心。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/ivan-mashkov", "note": "文章称其为原“布勃诺夫骑士”成员"},
+        {"predicate": "has_member", "target": "person/aristarkh-lentulov", "note": "文章称其为原“布勃诺夫骑士”成员"},
+        {"predicate": "has_member", "target": "person/petr-konchalovsky", "note": "文章称其为原“布勃诺夫骑士”成员"}
+      ]
+    },
+    {
+      "slug": "tarabukin-experience-theory-of-painting",
+      "title_zh": "《绘画创作理论论著》（Опыт теории живописи）",
+      "name_en": "An Attempt at a Theory of Painting",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Опыт теории живописи", "Опыт теории живописи (1916)", "绘画创作理论论著"],
+      "location": "苏联",
+      "description_zh": "尼·塔拉布肯1916年的绘画理论著作，文中译作“绘画创作理论论著”，原名《Опыт теории живописи》。塔拉布肯当时是艺术文化研究所成员，书中把艺术史研究定义为“对艺术创作要素的分析”。",
+      "description_en": "Nikolai Tarabukin's 1916 book on painting theory, in which he defined art-historical research as 'the analysis of the elements of artistic creation'.",
+      "body": [
+        {"field": "作者", "value": "尼·塔拉布肯"},
+        {"field": "出版年", "value": "1916年"},
+        {"field": "原名", "value": "Опыт теории живописи"},
+        {"field": "性质", "value": "绘画理论论著"}
+      ],
+      "context": "文章在说明呼捷玛斯时期理论家已对先锋理论作出归纳时，举塔拉布肯此书为例，并强调其作者的艺术文化研究所成员身份。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该书的作者、年代、原名与核心定义，具备书目身份和两条实质陈述；现有知识库无该书卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "作者与出版信息", "span": "L130", "quote": "尼•塔拉布肯（Н.Тарабукин)<sup>（19）</sup>，他也是艺术文化研究所的一员，已经将他的绘画实践理论（Опыт теории живописи）编写成了自己的绘画创作理论论著（1916年）", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "核心定义", "span": "L130", "quote": "其中他将艺术史的研究定义为“对艺术创作要素的分析”", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/nikolai-tarabukin", "note": "塔拉布肯1916年写成此书"}
+      ]
+    },
+    {
+      "slug": "architecture-faculty-vkhutemas",
+      "title_zh": "呼捷玛斯建筑系",
+      "name_en": "Architecture Faculty of Vkhutemas",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["建筑系", "Architecture Faculty", "Архитектурный факультет ВХУТЕМАС"],
+      "location": "莫斯科",
+      "description_zh": "呼捷玛斯1920年建校法令设立的系之一，各系均设预备（或基础）教育分部。文章称在罗德钦科、塔特林、里西茨基和斯捷尔潘诺娃等艺术家指导下，建筑系是呼捷玛斯主要的创新场所，并形成构成主义和理性主义两个先锋流派。",
+      "description_en": "One of the faculties established by the 1920 Vkhutemas founding decree, each with a preparatory or basic division; Han Linfei calls it the school's main site of innovation, where Constructivism and Rationalism took shape.",
+      "body": [
+        {"field": "隶属", "value": "呼捷玛斯"},
+        {"field": "设立", "value": "1920年建校法令规定的系之一"},
+        {"field": "先锋流派", "value": "构成主义、理性主义"},
+        {"field": "教学组织", "value": "设预备（或基础）教育分部"}
+      ],
+      "context": "文章先引述1920年法令列出呼捷玛斯的系科结构，后在讨论呼捷玛斯在苏俄前卫艺术运动中的地位时，把建筑系称为主要的创新场所。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对建筑系的设立、教学组织、师资与流派贡献有实质陈述；现有知识库只有其他系卡，无建筑系卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "设立与结构", "span": "L89", "quote": "它将在现有的基础上设立八个系：建筑系、绘画系、雕塑系、平面设计系、图案与纺织系、陶艺系、木工和金属加工系，每个系都设置了一个预备（或基础）教育分部", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "创新地位", "span": "L255", "quote": "在亚 • 罗德钦科、弗 • 塔特林（В.Татлин）、拉 • 里西茨基（Л.Лисицкий)<sup>（29）</sup>和瓦 • 斯捷尔潘诺娃（В.Степанова）等著名艺术家的指导下，呼捷玛斯的建筑系是主要的创新场所。", "scope": "source_claim"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "先锋流派", "span": "L255", "quote": "建筑系形成了两个重要的先锋运动流派：构成主义和理性主义（建筑系的毕业生包括伊•列奥尼多夫等是苏俄构成主义的主要人物）。", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/vkhutemas", "note": "1920年建校法令设立的系之一"},
+        {"predicate": "has_member", "target": "person/alexander-rodchenko", "note": "文章称建筑系在其指导下成为主要创新场所"},
+        {"predicate": "has_member", "target": "person/vladimir-tatlin", "note": "文章称建筑系在其指导下成为主要创新场所"},
+        {"predicate": "has_member", "target": "person/el-lissitzky", "note": "文章称建筑系在其指导下成为主要创新场所"},
+        {"predicate": "has_member", "target": "person/varvara-stepanova", "note": "文章称建筑系在其指导下成为主要创新场所"}
+      ]
+    },
+    {
+      "slug": "first-discussion-exhibition-active-revolutionary-art-1924",
+      "title_zh": "第一次积极革命协会讨论展览",
+      "name_en": "First Discussion Exhibition of Associations of Active Revolutionary Art",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Первая Дискуссионная выставка объединений активного революционного искусства", "第一次积极革命协会讨论展览（1924）"],
+      "location": "莫斯科",
+      "description_zh": "1924年在呼捷玛斯巨大展览空间举行的讨论展览。文章称绝大多数参展者与研讨会与会者都与学校有密切联系，是呼捷玛斯的教师、学生或最近毕业的学生。",
+      "description_en": "A 1924 discussion exhibition held in Vkhutemas's large exhibition space, whose participants and symposium attendees Han Linfei describes as closely tied to the school.",
+      "body": [
+        {"field": "时间", "value": "1924年"},
+        {"field": "地点", "value": "呼捷玛斯的巨大展览空间"},
+        {"field": "性质", "value": "讨论展览"}
+      ],
+      "context": "文章在说明呼捷玛斯如何把先锋派能量转化为艺术活动时，列举1923—1924年的剧院实验和这场1924年的讨论展览。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该展览的时间、地点、参与者与学校关系有两条实质陈述；现有知识库无该事件卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "时间地点", "span": "L291", "quote": "1924 年在呼捷玛斯的一个巨大的展览空间举行了：第一次积极革命协会讨论展览（Первая Дискуссионнаявыставка объединений активного революционногоискусства）", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "参与者", "span": "L291", "quote": "展览的绝大多数参与者与演讨会的与会者，都与学校有密切的联系，他们是呼捷玛斯的教师、学生或最近毕业的学生。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "在呼捷玛斯的展览空间举行，呼捷玛斯位于莫斯科"}
+      ]
+    },
+    {
+      "slug": "survey-exhibition-left-trends-1925",
+      "title_zh": "调查展览：过去十五年俄罗斯绘画的左派趋势",
+      "name_en": "Survey Exhibition: Left Trends in Russian Painting over 15 Years",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["调查展览", "Левые течения в русской живописи за 15 лет", "Survey Exhibition"],
+      "location": "莫斯科",
+      "description_zh": "1925年绘画文化博物馆在呼捷玛斯教学楼举办的展览，副标题为“过去十五年俄罗斯绘画的左派趋势”。文章称该馆的展览与研究活动促进了学生学习，建立了学生与现实创作之间的直接联系。",
+      "description_en": "A 1925 exhibition organized by the Museum of Painterly Culture in the Vkhutemas teaching building, subtitled 'Left Trends in Russian Painting over 15 Years'.",
+      "body": [
+        {"field": "时间", "value": "1925年"},
+        {"field": "主办", "value": "绘画文化博物馆"},
+        {"field": "副标题", "value": "过去十五年俄罗斯绘画的左派趋势"},
+        {"field": "地点", "value": "呼捷玛斯教学楼"}
+      ],
+      "context": "文章在讨论绘画文化博物馆迁入呼捷玛斯教学楼后的作用时，举1925年这场展览说明博物馆的展览与研究如何联系学生与现实创作。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该展览的年代、主办方、副标题与教育作用有两条实质陈述；现有知识库无该事件卡。"},
+      "claims": [
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "时间与主题", "span": "L251", "quote": "在1925 年，博物馆举办了题为：调查展览的展览，展览的副标题是，过去十五年俄罗斯绘画的左派趋势（Левые теченияв русской живописи за 15 лет）。", "scope": "basic_fact"},
+        {"source_id": "han-linfen-vkhutemas-centenary", "field": "教育作用", "span": "L251", "quote": "在呼捷玛斯教学大楼中，绘画文化博物馆的展览与研究活动极大地促进了学生们的学习，建立了学生们与现实创作之间直接的联系，开拓了师生们现实创作实践的视野", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/moscow", "note": "在呼捷玛斯教学楼举办，呼捷玛斯位于莫斯科"}
+      ]
+    }
+  ]
+}

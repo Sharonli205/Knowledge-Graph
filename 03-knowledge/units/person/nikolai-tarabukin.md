@@ -59,6 +59,7 @@ location: "苏联"
 
 **与publication**
 - `author_of`（出）：[《从画架到机器》](../publication/from-the-easel-to-the-machine.md)。来源称《从画架到机器》阐述其论点。
+- `authored_by`（入）：[《绘画创作理论论著》（Опыт теории живописи）](../publication/tarabukin-experience-theory-of-painting.md)。塔拉布肯1916年写成此书
 
 **与concept**
 - `proposed_by`（入）：[生产技艺（production masterstvo）](../concept/production-masterstvo.md)。来源称该概念由塔拉布金提出并定义。

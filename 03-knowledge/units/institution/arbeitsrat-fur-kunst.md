@@ -41,3 +41,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与concept**
+- `proposed_by`（入）：[艺术为社会大众服务](../concept/art-for-the-masses.md)。来源称柏林“艺术工作苏维埃”团体起草并强调艺术与人民大众一致的宣言

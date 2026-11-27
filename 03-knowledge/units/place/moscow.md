@@ -52,6 +52,10 @@ location: ""
 - `occurred_at`（入）：[第三国际第三次代表大会](../event/third-congress-comintern.md)。来源称该大会在莫斯科筹备
 - `occurred_at`（入）：[呼捷因首批持证设计师毕业](../event/first-graduates-dermetfak.md)。呼捷因位于莫斯科，毕业答辩在此举行
 - `occurred_at`（入）：[木金加工系第一次学术会议（1926年秋）](../event/first-academic-conference-dermetfak.md)。会议在莫斯科呼捷玛斯举行
+- `occurred_at`（入）：[1930年呼捷玛斯关闭](../event/vkhutemas-closure-1930.md)。呼捷玛斯为莫斯科的学校，关闭发生于其所在城市
+- `occurred_at`（入）：[1927年莫斯科首届当代建筑展览](../event/moscow-first-modern-architecture-exhibition-1927.md)。展览在莫斯科呼捷玛斯教学大楼举行
+- `occurred_at`（入）：[第一次积极革命协会讨论展览](../event/first-discussion-exhibition-active-revolutionary-art-1924.md)。在呼捷玛斯的展览空间举行，呼捷玛斯位于莫斯科
+- `occurred_at`（入）：[调查展览：过去十五年俄罗斯绘画的左派趋势](../event/survey-exhibition-left-trends-1925.md)。在呼捷玛斯教学楼举办，呼捷玛斯位于莫斯科
 
 **与institution**
 - `located_at`（入）：[罗斯塔之窗](../institution/rosta-windows.md)。罗斯塔之窗大部分陈列在莫斯科的通讯社办公室橱窗
@@ -71,3 +75,4 @@ location: ""
 - `location_of`（入）：[莫斯科地铁（moscow-metro）](../building/moscow-metro.md)。来源称莫斯科第一条地铁线开通
 - `located_at`（入）：[国家保险局住宅楼](../building/gostrakh-apartment-building.md)。位于莫斯科
 - `located_at`（入）：[尼古拉耶夫学生公社宿舍（莫斯科）](../building/nikolaev-student-commune.md)。学生公社宿舍位于莫斯科
+- `located_at`（入）：[消费合作社中央联盟大楼（Tsentrosoyuz Building）](../building/tsentrosoyuz-building.md)。来源称其为莫斯科的行政办公建筑

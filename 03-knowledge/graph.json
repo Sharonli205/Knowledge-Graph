@@ -626,6 +626,11 @@
       "type": "building"
     },
     {
+      "id": "building/tsentrosoyuz-building.md",
+      "label": "消费合作社中央联盟大楼（Tsentrosoyuz Building）",
+      "type": "building"
+    },
+    {
       "id": "building/umaid-bhawan-palace.md",
       "label": "乌美巴哈旺宫（umaid-bhawan-palace）",
       "type": "building"
@@ -841,8 +846,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/art-and-technology-unity.md",
+      "label": "艺术与技术的新统一（Art and Technology: A New Unity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/art-for-art-sake.md",
       "label": "为艺术而艺术（art-for-art-sake）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/art-for-the-masses.md",
+      "label": "艺术为社会大众服务（Art in Service of the Masses）",
       "type": "concept"
     },
     {
@@ -908,6 +923,11 @@
     {
       "id": "concept/banausoi.md",
       "label": "banausoi（banausoi）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/bauhaus-vkhutemas-parallel-lines-thesis.md",
+      "label": "包豪斯与呼捷玛斯的“相交平行线”论（The Intersecting Parallels Thesis）",
       "type": "concept"
     },
     {
@@ -2171,6 +2191,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/social-condenser.md",
+      "label": "社会凝聚器（The Social Condenser）",
+      "type": "concept"
+    },
+    {
       "id": "concept/social-technical-monism.md",
       "label": "社会-技术一元论（social-technical monism）",
       "type": "concept"
@@ -2341,6 +2366,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/three-major-compositions.md",
+      "label": "三大构成（形态构成、空间构成、色彩构成）（Three Major Compositions (Form, Space, Colour)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/tourist-art.md",
       "label": "旅游艺术（tourist-art）",
       "type": "concept"
@@ -2408,6 +2438,16 @@
     {
       "id": "concept/visual-book.md",
       "label": "利西茨基的“视觉书籍”概念（Lissitzky's concept of the visual book）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/vkhutemas-bauhaus-dual-centres.md",
+      "label": "呼捷玛斯与包豪斯：现代艺术教育的双中心（Vkhutemas and Bauhaus as Twin Centres of Modern Art Education）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/vkhutemas-historiographic-neglect.md",
+      "label": "呼捷玛斯的历史性被漠视（Historiographic Neglect of Vkhutemas）",
       "type": "concept"
     },
     {
@@ -3316,6 +3356,11 @@
       "type": "event"
     },
     {
+      "id": "event/first-discussion-exhibition-active-revolutionary-art-1924.md",
+      "label": "第一次积极革命协会讨论展览（First Discussion Exhibition of Associations of Active Revolutionary Art）",
+      "type": "event"
+    },
+    {
       "id": "event/first-french-industrial-exposition.md",
       "label": "法国第一届工业博览会（first-french-industrial-exposition）",
       "type": "event"
@@ -3561,6 +3606,11 @@
       "type": "event"
     },
     {
+      "id": "event/moscow-first-modern-architecture-exhibition-1927.md",
+      "label": "1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927）",
+      "type": "event"
+    },
+    {
       "id": "event/nanjing-nanyang-exhibition-1910.md",
       "label": "南京南洋劝业会（nanjing-nanyang-exhibition-1910）",
       "type": "event"
@@ -3756,6 +3806,11 @@
       "type": "event"
     },
     {
+      "id": "event/russian-new-design-exhibition-1923.md",
+      "label": "1923年俄国新设计展览（柏林）（1923 Exhibition of New Russian Design, Berlin）",
+      "type": "event"
+    },
+    {
       "id": "event/sakoku-edicts.md",
       "label": "1633—1639年锁国令（sakoku-edicts）",
       "type": "event"
@@ -3866,6 +3921,11 @@
       "type": "event"
     },
     {
+      "id": "event/survey-exhibition-left-trends-1925.md",
+      "label": "调查展览：过去十五年俄罗斯绘画的左派趋势（Survey Exhibition: Left Trends in Russian Painting over 15 Years）",
+      "type": "event"
+    },
+    {
       "id": "event/sydney-international-exhibition-1879.md",
       "label": "1879年悉尼国际展览会（sydney-international-exhibition-1879）",
       "type": "event"
@@ -3953,6 +4013,11 @@
     {
       "id": "event/vienna-worlds-fair-1873.md",
       "label": "维也纳世界博览会（Vienna World’s Fair, 1873）",
+      "type": "event"
+    },
+    {
+      "id": "event/vkhutemas-closure-1930.md",
+      "label": "1930年呼捷玛斯关闭（Closure of Vkhutemas (1930)）",
       "type": "event"
     },
     {
@@ -4193,6 +4258,11 @@
     {
       "id": "institution/arbeitsrat-fur-kunst.md",
       "label": "艺术委员会（arbeitsrat-fur-kunst）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/architecture-faculty-vkhutemas.md",
+      "label": "呼捷玛斯建筑系（Architecture Faculty of Vkhutemas）",
       "type": "institution"
     },
     {
@@ -5266,6 +5336,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/four-arts-society.md",
+      "label": "四艺术协会（Society of Four Arts）",
+      "type": "institution"
+    },
+    {
       "id": "institution/free-art-studios.md",
       "label": "国立自由艺术工作室（Free Art Studios）",
       "type": "institution"
@@ -5798,6 +5873,11 @@
     {
       "id": "institution/j-l-lobmeyr.md",
       "label": "J. & L. 罗伯麦公司（j-l-lobmeyr）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/jack-of-diamonds.md",
+      "label": "布勃诺夫骑士（Jack of Diamonds）",
       "type": "institution"
     },
     {
@@ -7948,6 +8028,11 @@
     {
       "id": "person/alexander-saroukhan.md",
       "label": "亚历山大·萨罗汉恩（alexander-saroukhan）",
+      "type": "person"
+    },
+    {
+      "id": "person/alexander-shevchenko.md",
+      "label": "阿·舍夫琴科（Alexander Shevchenko）",
       "type": "person"
     },
     {
@@ -12216,6 +12301,11 @@
       "type": "person"
     },
     {
+      "id": "person/nikolai-punin.md",
+      "label": "尼·普宁（Nikolai Punin）",
+      "type": "person"
+    },
+    {
       "id": "person/nikolai-sheverdyaev.md",
       "label": "尼古拉·舍韦尔佳耶夫（Nikolai Sheverdyaev）",
       "type": "person"
@@ -12486,6 +12576,11 @@
       "type": "person"
     },
     {
+      "id": "person/pavel-kuznetsov.md",
+      "label": "帕·库兹涅佐夫（Pavel Kuznetsov）",
+      "type": "person"
+    },
+    {
       "id": "person/pavel-pavlinov.md",
       "label": "帕夫利诺夫（П. Павлинов）（P. Pavlinov）",
       "type": "person"
@@ -12563,6 +12658,11 @@
     {
       "id": "person/peter-voulkos.md",
       "label": "彼得·沃克斯（Peter Voulkos）",
+      "type": "person"
+    },
+    {
+      "id": "person/petr-konchalovsky.md",
+      "label": "波·岗恰洛夫斯基（Pyotr Konchalovsky）",
       "type": "person"
     },
     {
@@ -15361,6 +15461,16 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/bauhaus-dual-track-teaching.md",
+      "label": "包豪斯双轨制教学（形式大师与工艺大师）（Bauhaus Dual-Track Teaching (Form Master and Craft Master)）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/bauhaus-workshop-curriculum.md",
+      "label": "包豪斯作坊教学与四年学制（Bauhaus Workshop Curriculum and Four-Year System）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/benka.md",
       "label": "便化（benka）",
       "type": "procedure"
@@ -16061,6 +16171,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/vkhutemas-studio-workshop-system.md",
+      "label": "呼捷玛斯工作室—工坊教学制（Vkhutemas Studio and Workshop System）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/volume-course.md",
       "label": "体量课程（Volume course）",
       "type": "procedure"
@@ -16398,6 +16513,11 @@
     {
       "id": "publication/commercial-art.md",
       "label": "《商业艺术》（commercial-art）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/concerning-the-spiritual-in-art.md",
+      "label": "《论艺术中的精神》（Concerning the Spiritual in Art）",
       "type": "publication"
     },
     {
@@ -17241,6 +17361,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/point-and-line-to-plane.md",
+      "label": "《点、线、面》（Point and Line to Plane）",
+      "type": "publication"
+    },
+    {
       "id": "publication/political-poster.md",
       "label": "《政治海报：心理反思》（political-poster）",
       "type": "publication"
@@ -17413,6 +17538,11 @@
     {
       "id": "publication/tank.md",
       "label": "《坦克》（tank）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/tarabukin-experience-theory-of-painting.md",
+      "label": "《绘画创作理论论著》（Опыт теории живописи）（An Attempt at a Theory of Painting）",
       "type": "publication"
     },
     {
@@ -17633,6 +17763,11 @@
     {
       "id": "publication/veshch-gegenstand-objet.md",
       "label": "《物品》（Veshch/Gegenstand/Objet）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/vkhutemas-architecture-publication.md",
+      "label": "《呼捷玛斯建筑学》（Vkhutemas Architecture）",
       "type": "publication"
     },
     {
@@ -30896,7 +31031,232 @@
       "source": "units/institution/doulton",
       "target": "units/concept/mass-production",
       "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/vkhutemas-closure-1930",
+      "target": "units/place/moscow",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/moscow-first-modern-architecture-exhibition-1927",
+      "target": "units/place/moscow",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/concept/three-major-compositions",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/social-condenser",
+      "target": "units/person/moisei-ginzburg",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/building/tsentrosoyuz-building",
+      "target": "units/person/le-corbusier",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/tsentrosoyuz-building",
+      "target": "units/place/moscow",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/procedure/bauhaus-dual-track-teaching",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/bauhaus-dual-track-teaching",
+      "target": "units/concept/art-and-technology-unity",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/publication/concerning-the-spiritual-in-art",
+      "target": "units/person/wassily-kandinsky",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/point-and-line-to-plane",
+      "target": "units/person/wassily-kandinsky",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/person/alexander-shevchenko",
+      "target": "units/institution/vkhutemas",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/petr-konchalovsky",
+      "target": "units/institution/vkhutemas",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/pavel-kuznetsov",
+      "target": "units/institution/vkhutemas",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/four-arts-society",
+      "target": "units/person/vladimir-favorsky",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/four-arts-society",
+      "target": "units/person/konstantin-istomin",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/four-arts-society",
+      "target": "units/person/petr-miturich",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/four-arts-society",
+      "target": "units/person/pavel-kuznetsov",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/four-arts-society",
+      "target": "units/person/vera-mukhina",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/four-arts-society",
+      "target": "units/person/ivan-zholtovsky",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/jack-of-diamonds",
+      "target": "units/person/ivan-mashkov",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/jack-of-diamonds",
+      "target": "units/person/aristarkh-lentulov",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/jack-of-diamonds",
+      "target": "units/person/petr-konchalovsky",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/publication/tarabukin-experience-theory-of-painting",
+      "target": "units/person/nikolai-tarabukin",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/institution/architecture-faculty-vkhutemas",
+      "target": "units/institution/vkhutemas",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/architecture-faculty-vkhutemas",
+      "target": "units/person/alexander-rodchenko",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/architecture-faculty-vkhutemas",
+      "target": "units/person/vladimir-tatlin",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/architecture-faculty-vkhutemas",
+      "target": "units/person/el-lissitzky",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/architecture-faculty-vkhutemas",
+      "target": "units/person/varvara-stepanova",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/event/first-discussion-exhibition-active-revolutionary-art-1924",
+      "target": "units/place/moscow",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/survey-exhibition-left-trends-1925",
+      "target": "units/place/moscow",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/concept/art-and-technology-unity",
+      "target": "units/institution/bauhaus",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-and-technology-unity",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-and-technology-unity",
+      "target": "units/person/walter-gropius",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/art-for-the-masses",
+      "target": "units/institution/bauhaus",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-for-the-masses",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-for-the-masses",
+      "target": "units/institution/arbeitsrat-fur-kunst",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/bauhaus-vkhutemas-parallel-lines-thesis",
+      "target": "units/institution/bauhaus",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/bauhaus-vkhutemas-parallel-lines-thesis",
+      "target": "units/institution/vkhutemas",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/bauhaus-vkhutemas-parallel-lines-thesis",
+      "target": "units/culture/constructivism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/procedure/bauhaus-workshop-curriculum",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/vkhutemas-studio-workshop-system",
+      "target": "units/institution/vkhutemas",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/vkhutemas-studio-workshop-system",
+      "target": "units/concept/art-and-technology-unity",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/publication/vkhutemas-architecture-publication",
+      "target": "units/culture/constructivism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/russian-new-design-exhibition-1923",
+      "target": "units/place/berlin",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/russian-new-design-exhibition-1923",
+      "target": "units/culture/constructivism",
+      "predicate": "instantiates"
     }
   ],
-  "pending_relations": 1469
+  "pending_relations": 1473
 }

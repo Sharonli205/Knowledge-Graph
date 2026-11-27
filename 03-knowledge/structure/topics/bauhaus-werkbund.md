@@ -84,6 +84,14 @@
 - [《从材料到建筑》（Von Material zu Architektur）](../../units/publication/von-material-zu-architektur.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
 - [路德维希·希尔伯塞默（Ludwig Hilberseimer）](../../units/person/ludwig-hilberseimer.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
 
+- [包豪斯双轨制教学（形式大师与工艺大师）（Bauhaus Dual-Track Teaching (Form Master and Craft Master)）](../../units/procedure/bauhaus-dual-track-teaching.md) — 证据（呼捷玛斯—包豪斯中文研究）
+- [包豪斯作坊教学与四年学制（Bauhaus Workshop Curriculum and Four-Year System）](../../units/procedure/bauhaus-workshop-curriculum.md) — 证据（呼捷玛斯—包豪斯中文研究）
+- [艺术与技术的新统一（Art and Technology: A New Unity）](../../units/concept/art-and-technology-unity.md) — 证据（呼捷玛斯—包豪斯中文研究）
+- [艺术为社会大众服务（Art in Service of the Masses）](../../units/concept/art-for-the-masses.md) — 证据（呼捷玛斯—包豪斯中文研究）
+- [包豪斯与呼捷玛斯的“相交平行线”论（The Intersecting Parallels Thesis）](../../units/concept/bauhaus-vkhutemas-parallel-lines-thesis.md) — 证据（呼捷玛斯—包豪斯中文研究）
+- [1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927）](../../units/event/moscow-first-modern-architecture-exhibition-1927.md) — 证据（呼捷玛斯—包豪斯中文研究）
+- [1923年俄国新设计展览（柏林）（1923 Exhibition of New Russian Design, Berlin）](../../units/event/russian-new-design-exhibition-1923.md) — 证据（呼捷玛斯—包豪斯中文研究）
+
 ## 边界
 不含美国流线型与消费设计；不含战后乌尔姆/系统设计。
 

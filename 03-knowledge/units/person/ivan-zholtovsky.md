@@ -44,4 +44,5 @@ location: "苏联"
 
 **与institution**
 - `member_of`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）（vkhutemas）](../institution/vkhutemas.md)。来源称其主持 VKhUTEMAS 的学院工作室
+- `has_member`（入）：[四艺术协会](../institution/four-arts-society.md)。文章列为协会成员并在校任教
 

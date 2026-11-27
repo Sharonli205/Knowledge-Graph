@@ -44,6 +44,7 @@ location: "苏联"
 
 **与institution**
 - `member_of`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）（vkhutemas）](../institution/vkhutemas.md)。来源称其1923年起在VKhUTEMAS任教
+- `has_member`（入）：[四艺术协会](../institution/four-arts-society.md)。文章列为协会成员并在校任教
 
 **与term**
 - `proposed_by`（入）：[波浪飞行器（米图里奇“волновики”）](../term/volnovik.md)。米图里奇提出并制作波浪推进器系列

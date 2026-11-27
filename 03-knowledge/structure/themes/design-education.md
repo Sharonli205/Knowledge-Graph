@@ -4,6 +4,7 @@
 设计如何被学校、课程与教学法组织成一门可教的学科？
 
 ## 构成 Topic
+- [呼捷玛斯—包豪斯交流与接受](../topics/vkhutemas-bauhaus-exchange.md)
 - [Vkhutemas 基础课程与教学法](../topics/vkhutemas-foundation.md)
 - [包豪斯与德意志制造联盟](../topics/bauhaus-werkbund.md)
 - [英国工艺美术运动](../topics/arts-and-crafts.md)

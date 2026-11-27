@@ -61,3 +61,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[阿德勒敞篷车](../work/adler-cabriolet.md)。格罗皮乌斯1930年离开包豪斯后设计
+
+**与concept**
+- `proposed_by`（入）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。来源称格罗佩斯发布《包豪斯宣言》宣布该理念

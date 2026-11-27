@@ -45,3 +45,6 @@ links: []
 **与person**
 - `influenced_by`（出）：[纳德日达·拉玛诺娃（nadezhda-lamanova）](../person/nadezhda-lamanova.md)。与拉马诺娃合作设计1925年士兵呢女大衣与粗麻布男装
 
+**与institution**
+- `has_member`（入）：[四艺术协会](../institution/four-arts-society.md)。文章列为协会成员并在校任教
+

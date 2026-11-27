@@ -52,3 +52,7 @@ location: ""
 
 **与archive**
 - `authored_by`（入）：[康定斯基绘画问卷](../archive/kandinsky-color-questionnaire.md)。来源称该问卷为康定斯基编制
+
+**与publication**
+- `authored_by`（入）：[《论艺术中的精神》（Concerning the Spiritual in Art）](../publication/concerning-the-spiritual-in-art.md)。来源称该书为康定斯基的第一本著作
+- `authored_by`（入）：[《点、线、面》（Point and Line to Plane）](../publication/point-and-line-to-plane.md)。来源称该书为康定斯基的第二本著作

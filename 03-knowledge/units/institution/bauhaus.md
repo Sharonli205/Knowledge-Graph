@@ -71,6 +71,8 @@ location: ""
 **与procedure**
 - `uses_procedure`（出）：[基础课](../procedure/vorkurs.md)。基础课是包豪斯教程中至关重要的环节
 - `uses_procedure`（出）：[照片蒙太奇](../procedure/photomontage.md)。包豪斯丛书封面使用摄影与无相机摄影技术
+- `procedure_used_by`（入）：[包豪斯双轨制教学（形式大师与工艺大师）](../procedure/bauhaus-dual-track-teaching.md)。来源称包豪斯实行形式大师与工艺大师并行的双轨制教学
+- `procedure_used_by`（入）：[包豪斯作坊教学与四年学制](../procedure/bauhaus-workshop-curriculum.md)。来源称基础课程与作坊教学为包豪斯教学两大支柱
 
 **与publication**
 - `part_of`（入）：[包豪斯丛书](../publication/bauhausbuecher.md)。丛书由格罗皮乌斯与莫霍利合作编辑，用于介绍包豪斯
@@ -81,3 +83,8 @@ location: ""
 
 **与institution**
 - `successor_of`（入）：[乌尔姆造型学院](../institution/hfg-ulm.md)。来源称乌尔姆造型学院是包豪斯的直接后继者
+
+**与concept**
+- `exemplified_by`（入）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。来源称包豪斯以艺术与技术新的统一为办学理念
+- `exemplified_by`（入）：[艺术为社会大众服务](../concept/art-for-the-masses.md)。来源称艺术工作苏维埃宣言为包豪斯宗旨奠定民主色彩
+- `exemplified_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。该论点以包豪斯为比较对象之一

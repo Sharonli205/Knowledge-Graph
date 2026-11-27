@@ -54,6 +54,7 @@ location: ""
 - `has_subject`（入）：[《风格与时代》](../publication/style-and-era.md)。该书系统阐述构成主义的功能决定形式理论
 - `has_subject`（入）：[《现代建筑》杂志（Современная архитектура）](../publication/sovremennaya-arkhitektura.md)。来源称该刊是构成主义的实验场与宣传刊物
 - `has_subject`（入）：[《建筑》杂志（Архитектура，莫斯科建筑学会机关刊）](../publication/arkhitektura-mao.md)。来源称该封面是早期构成主义书籍图形的经典
+- `has_subject`（入）：[《呼捷玛斯建筑学》](../publication/vkhutemas-architecture-publication.md)。来源称其版式与字体设计充满构成主义意味
 
 **与work**
 - `instantiates`（入）：[工人俱乐部模型](../work/workers-club-model.md)。原书称该设计集中基本要素并传达共产主义的纪律性
@@ -68,6 +69,7 @@ location: ""
 - `has_subject`（入）：[《构成主义》1922 年出版](../event/publication-of-konstruktivizm-1922.md)。该出版物以构成主义为题并阐述其纲领
 - `instantiates`（入）：[“构成主义者”展览](../event/the-constructivists-exhibition.md)。来源称该展览展示构成主义者的作品。
 - `instantiates`（入）：[5 × 5 = 25 展览](../event/five-by-five-25-exhibition.md)。来源把该展览列为构成主义相关活动。
+- `instantiates`（入）：[1923年俄国新设计展览（柏林）](../event/russian-new-design-exhibition-1923.md)。展览系统展示俄国构成主义的核心思想与设计成果
 
 **与culture**
 - `influenced_by`（入）：[俄国理性主义者](../culture/russian-rationalists.md)。来源称理性主义在吸收构成主义理论的基础上形成
@@ -79,3 +81,5 @@ location: ""
 - `influenced`（入）：[空间构成（空间结构实验）](../concept/spatial-constructions.md)。来源称空间构成实验是早期构成主义风格形成的重要来源
 - `influenced`（入）：[对象主义（objectivism）](../concept/objectivism.md)。来源称对象主义很快并入尚在萌芽中的构成主义
 - `influenced_by`（入）：[要素主义](../concept/elementarism.md)。其要素观念与俄国构成主义/至上主义有关
+- `influenced_by`（入）：[三大构成（形态构成、空间构成、色彩构成）](../concept/three-major-compositions.md)。作者把三大构成置于构成主义教育成就之下
+- `influenced_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。作者将两校相似性归因于构成主义等先锋思潮的广泛传播

@@ -12486,5 +12486,320 @@
     "predicate": "instantiates",
     "target": "units/concept/mass-production",
     "evidence": "1845年起大规模生产石器管与家用卫生陶瓷"
+  },
+  {
+    "rel_id": "rel-vkh-3b9105622a",
+    "source": "units/event/vkhutemas-closure-1930",
+    "predicate": "occurred_at",
+    "target": "units/place/moscow",
+    "evidence": "呼捷玛斯为莫斯科的学校，关闭发生于其所在城市"
+  },
+  {
+    "rel_id": "rel-vkh-e164c83d26",
+    "source": "units/event/moscow-first-modern-architecture-exhibition-1927",
+    "predicate": "occurred_at",
+    "target": "units/place/moscow",
+    "evidence": "展览在莫斯科呼捷玛斯教学大楼举行"
+  },
+  {
+    "rel_id": "rel-vkh-b873a7b531",
+    "source": "units/concept/three-major-compositions",
+    "predicate": "influenced_by",
+    "target": "units/culture/constructivism",
+    "evidence": "作者把三大构成置于构成主义教育成就之下"
+  },
+  {
+    "rel_id": "rel-vkh-b3a06e825a",
+    "source": "units/concept/social-condenser",
+    "predicate": "proposed_by",
+    "target": "units/person/moisei-ginzburg",
+    "evidence": "来源称金茨堡首次提出该构想"
+  },
+  {
+    "rel_id": "rel-vkh-3c5a944e0e",
+    "source": "units/building/tsentrosoyuz-building",
+    "predicate": "created_by",
+    "target": "units/person/le-corbusier",
+    "evidence": "来源称柯布西耶与科利合作设计该楼"
+  },
+  {
+    "rel_id": "rel-vkh-28639a3eba",
+    "source": "units/building/tsentrosoyuz-building",
+    "predicate": "located_at",
+    "target": "units/place/moscow",
+    "evidence": "来源称其为莫斯科的行政办公建筑"
+  },
+  {
+    "rel_id": "rel-vkh-fd593ec5fe",
+    "source": "units/procedure/bauhaus-dual-track-teaching",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "来源称包豪斯实行形式大师与工艺大师并行的双轨制教学"
+  },
+  {
+    "rel_id": "rel-vkh-7757ceb308",
+    "source": "units/procedure/bauhaus-dual-track-teaching",
+    "predicate": "operationalizes",
+    "target": "units/concept/art-and-technology-unity",
+    "evidence": "双轨制以形式导师与技术导师分工落实艺术与技术结合"
+  },
+  {
+    "rel_id": "rel-vkh-e2b3192255",
+    "source": "units/publication/concerning-the-spiritual-in-art",
+    "predicate": "authored_by",
+    "target": "units/person/wassily-kandinsky",
+    "evidence": "来源称该书为康定斯基的第一本著作"
+  },
+  {
+    "rel_id": "rel-vkh-40f1b97180",
+    "source": "units/publication/point-and-line-to-plane",
+    "predicate": "authored_by",
+    "target": "units/person/wassily-kandinsky",
+    "evidence": "来源称该书为康定斯基的第二本著作"
+  },
+  {
+    "rel_id": "rel-vkh-591879e45b",
+    "source": "units/person/alexander-shevchenko",
+    "predicate": "member_of",
+    "target": "units/institution/vkhutemas",
+    "evidence": "在绘画和雕塑系建立自己的创作工作室"
+  },
+  {
+    "rel_id": "rel-vkh-9332bdeaab",
+    "source": "units/person/petr-konchalovsky",
+    "predicate": "member_of",
+    "target": "units/institution/vkhutemas",
+    "evidence": "在绘画和雕塑系建立创作工作室"
+  },
+  {
+    "rel_id": "rel-vkh-b2f7b29c57",
+    "source": "units/person/pavel-kuznetsov",
+    "predicate": "member_of",
+    "target": "units/institution/vkhutemas",
+    "evidence": "在绘画和雕塑系建立创作工作室并在校任教"
+  },
+  {
+    "rel_id": "rel-vkh-886d5125fe",
+    "source": "units/institution/four-arts-society",
+    "predicate": "has_member",
+    "target": "units/person/vladimir-favorsky",
+    "evidence": "文章列为协会成员并在校任教"
+  },
+  {
+    "rel_id": "rel-vkh-5700e63a8c",
+    "source": "units/institution/four-arts-society",
+    "predicate": "has_member",
+    "target": "units/person/konstantin-istomin",
+    "evidence": "文章列为协会成员并在校任教"
+  },
+  {
+    "rel_id": "rel-vkh-bf06f21b29",
+    "source": "units/institution/four-arts-society",
+    "predicate": "has_member",
+    "target": "units/person/petr-miturich",
+    "evidence": "文章列为协会成员并在校任教"
+  },
+  {
+    "rel_id": "rel-vkh-3d162c3288",
+    "source": "units/institution/four-arts-society",
+    "predicate": "has_member",
+    "target": "units/person/pavel-kuznetsov",
+    "evidence": "文章列为协会成员并在校任教"
+  },
+  {
+    "rel_id": "rel-vkh-b0df98af8d",
+    "source": "units/institution/four-arts-society",
+    "predicate": "has_member",
+    "target": "units/person/vera-mukhina",
+    "evidence": "文章列为协会成员并在校任教"
+  },
+  {
+    "rel_id": "rel-vkh-362822b344",
+    "source": "units/institution/four-arts-society",
+    "predicate": "has_member",
+    "target": "units/person/ivan-zholtovsky",
+    "evidence": "文章列为协会成员并在校任教"
+  },
+  {
+    "rel_id": "rel-vkh-1e61080dfd",
+    "source": "units/institution/jack-of-diamonds",
+    "predicate": "has_member",
+    "target": "units/person/ivan-mashkov",
+    "evidence": "文章称其为原“布勃诺夫骑士”成员"
+  },
+  {
+    "rel_id": "rel-vkh-c2c35519f6",
+    "source": "units/institution/jack-of-diamonds",
+    "predicate": "has_member",
+    "target": "units/person/aristarkh-lentulov",
+    "evidence": "文章称其为原“布勃诺夫骑士”成员"
+  },
+  {
+    "rel_id": "rel-vkh-729a607042",
+    "source": "units/institution/jack-of-diamonds",
+    "predicate": "has_member",
+    "target": "units/person/petr-konchalovsky",
+    "evidence": "文章称其为原“布勃诺夫骑士”成员"
+  },
+  {
+    "rel_id": "rel-vkh-873176b953",
+    "source": "units/publication/tarabukin-experience-theory-of-painting",
+    "predicate": "authored_by",
+    "target": "units/person/nikolai-tarabukin",
+    "evidence": "塔拉布肯1916年写成此书"
+  },
+  {
+    "rel_id": "rel-vkh-b6dc08ae0d",
+    "source": "units/institution/architecture-faculty-vkhutemas",
+    "predicate": "part_of",
+    "target": "units/institution/vkhutemas",
+    "evidence": "1920年建校法令设立的系之一"
+  },
+  {
+    "rel_id": "rel-vkh-c4955d72c2",
+    "source": "units/institution/architecture-faculty-vkhutemas",
+    "predicate": "has_member",
+    "target": "units/person/alexander-rodchenko",
+    "evidence": "文章称建筑系在其指导下成为主要创新场所"
+  },
+  {
+    "rel_id": "rel-vkh-6abd25e1e2",
+    "source": "units/institution/architecture-faculty-vkhutemas",
+    "predicate": "has_member",
+    "target": "units/person/vladimir-tatlin",
+    "evidence": "文章称建筑系在其指导下成为主要创新场所"
+  },
+  {
+    "rel_id": "rel-vkh-dd75e8c7a7",
+    "source": "units/institution/architecture-faculty-vkhutemas",
+    "predicate": "has_member",
+    "target": "units/person/el-lissitzky",
+    "evidence": "文章称建筑系在其指导下成为主要创新场所"
+  },
+  {
+    "rel_id": "rel-vkh-cb666211dd",
+    "source": "units/institution/architecture-faculty-vkhutemas",
+    "predicate": "has_member",
+    "target": "units/person/varvara-stepanova",
+    "evidence": "文章称建筑系在其指导下成为主要创新场所"
+  },
+  {
+    "rel_id": "rel-vkh-76b14661e3",
+    "source": "units/event/first-discussion-exhibition-active-revolutionary-art-1924",
+    "predicate": "occurred_at",
+    "target": "units/place/moscow",
+    "evidence": "在呼捷玛斯的展览空间举行，呼捷玛斯位于莫斯科"
+  },
+  {
+    "rel_id": "rel-vkh-63c49c0610",
+    "source": "units/event/survey-exhibition-left-trends-1925",
+    "predicate": "occurred_at",
+    "target": "units/place/moscow",
+    "evidence": "在呼捷玛斯教学楼举办，呼捷玛斯位于莫斯科"
+  },
+  {
+    "rel_id": "rel-vkh-bc4d9b6b6c",
+    "source": "units/concept/art-and-technology-unity",
+    "predicate": "exemplified_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "来源称包豪斯以艺术与技术新的统一为办学理念"
+  },
+  {
+    "rel_id": "rel-vkh-ab4590b96c",
+    "source": "units/concept/art-and-technology-unity",
+    "predicate": "exemplified_by",
+    "target": "units/institution/vkhutemas",
+    "evidence": "来源称呼捷玛斯强调生产技术制作与设计造型相结合"
+  },
+  {
+    "rel_id": "rel-vkh-62db586b55",
+    "source": "units/concept/art-and-technology-unity",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "来源称格罗佩斯发布《包豪斯宣言》宣布该理念"
+  },
+  {
+    "rel_id": "rel-vkh-4f49317319",
+    "source": "units/concept/art-for-the-masses",
+    "predicate": "exemplified_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "来源称艺术工作苏维埃宣言为包豪斯宗旨奠定民主色彩"
+  },
+  {
+    "rel_id": "rel-vkh-3aa8e19ede",
+    "source": "units/concept/art-for-the-masses",
+    "predicate": "exemplified_by",
+    "target": "units/institution/vkhutemas",
+    "evidence": "来源称呼捷玛斯成立初衷是为新政权和阶级服务"
+  },
+  {
+    "rel_id": "rel-vkh-8265e48028",
+    "source": "units/concept/art-for-the-masses",
+    "predicate": "proposed_by",
+    "target": "units/institution/arbeitsrat-fur-kunst",
+    "evidence": "来源称柏林“艺术工作苏维埃”团体起草并强调艺术与人民大众一致的宣言"
+  },
+  {
+    "rel_id": "rel-vkh-63ba9686c5",
+    "source": "units/concept/bauhaus-vkhutemas-parallel-lines-thesis",
+    "predicate": "exemplified_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "该论点以包豪斯为比较对象之一"
+  },
+  {
+    "rel_id": "rel-vkh-3fe2d19478",
+    "source": "units/concept/bauhaus-vkhutemas-parallel-lines-thesis",
+    "predicate": "exemplified_by",
+    "target": "units/institution/vkhutemas",
+    "evidence": "该论点以呼捷玛斯为比较对象之一"
+  },
+  {
+    "rel_id": "rel-vkh-1c1b35a36f",
+    "source": "units/concept/bauhaus-vkhutemas-parallel-lines-thesis",
+    "predicate": "influenced_by",
+    "target": "units/culture/constructivism",
+    "evidence": "作者将两校相似性归因于构成主义等先锋思潮的广泛传播"
+  },
+  {
+    "rel_id": "rel-vkh-0fe927e5bf",
+    "source": "units/procedure/bauhaus-workshop-curriculum",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "来源称基础课程与作坊教学为包豪斯教学两大支柱"
+  },
+  {
+    "rel_id": "rel-vkh-fca07ce4f8",
+    "source": "units/procedure/vkhutemas-studio-workshop-system",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/vkhutemas",
+    "evidence": "来源称该工作室与工坊配置及双线教学属于呼捷玛斯"
+  },
+  {
+    "rel_id": "rel-vkh-936c0b6985",
+    "source": "units/procedure/vkhutemas-studio-workshop-system",
+    "predicate": "operationalizes",
+    "target": "units/concept/art-and-technology-unity",
+    "evidence": "专业课程与技术工坊并行落实生产技术制作与设计造型相结合"
+  },
+  {
+    "rel_id": "rel-vkh-237c2ad688",
+    "source": "units/publication/vkhutemas-architecture-publication",
+    "predicate": "has_subject",
+    "target": "units/culture/constructivism",
+    "evidence": "来源称其版式与字体设计充满构成主义意味"
+  },
+  {
+    "rel_id": "rel-vkh-4bb2638ec7",
+    "source": "units/event/russian-new-design-exhibition-1923",
+    "predicate": "occurred_at",
+    "target": "units/place/berlin",
+    "evidence": "展览在柏林举办"
+  },
+  {
+    "rel_id": "rel-vkh-2538d279e3",
+    "source": "units/event/russian-new-design-exhibition-1923",
+    "predicate": "instantiates",
+    "target": "units/culture/constructivism",
+    "evidence": "展览系统展示俄国构成主义的核心思想与设计成果"
   }
 ]

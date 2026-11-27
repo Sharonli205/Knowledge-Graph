@@ -54,6 +54,23 @@ Vkhutemas 的基础部如何把空间、体量、色彩拆成可教的预科课�
 - [首届俄国艺术展（Erste Russische Kunstausstellung, Berlin 1922）（Erste Russische Kunstausstellung (First Russian Art Exhibition, Berlin 1922)）](../../units/event/erste-russische-kunstausstellung-1922.md) — 证据（Vkhutemas 第二波）
 - [国际局（International Office, IZO）（International Office (Mezhdunarodnoe byuro)）](../../units/institution/international-office.md) — 证据（Vkhutemas 第二波）
 
+- [1930年呼捷玛斯关闭（Closure of Vkhutemas (1930)）](../../units/event/vkhutemas-closure-1930.md) — 证据（呼捷玛斯中文研究）
+- [呼捷玛斯的历史性被漠视（Historiographic Neglect of Vkhutemas）](../../units/concept/vkhutemas-historiographic-neglect.md) — 证据（呼捷玛斯中文研究）
+- [呼捷玛斯与包豪斯：现代艺术教育的双中心（Vkhutemas and Bauhaus as Twin Centres of Modern Art Education）](../../units/concept/vkhutemas-bauhaus-dual-centres.md) — 证据（呼捷玛斯中文研究）
+- [《论艺术中的精神》（Concerning the Spiritual in Art）](../../units/publication/concerning-the-spiritual-in-art.md) — 证据（呼捷玛斯中文研究）
+- [《点、线、面》（Point and Line to Plane）](../../units/publication/point-and-line-to-plane.md) — 证据（呼捷玛斯中文研究）
+- [阿·舍夫琴科（Alexander Shevchenko）](../../units/person/alexander-shevchenko.md) — 证据（呼捷玛斯中文研究）
+- [波·岗恰洛夫斯基（Pyotr Konchalovsky）](../../units/person/petr-konchalovsky.md) — 证据（呼捷玛斯中文研究）
+- [帕·库兹涅佐夫（Pavel Kuznetsov）](../../units/person/pavel-kuznetsov.md) — 证据（呼捷玛斯中文研究）
+- [尼·普宁（Nikolai Punin）](../../units/person/nikolai-punin.md) — 证据（呼捷玛斯中文研究）
+- [四艺术协会（Society of Four Arts）](../../units/institution/four-arts-society.md) — 证据（呼捷玛斯中文研究）
+- [布勃诺夫骑士（Jack of Diamonds）](../../units/institution/jack-of-diamonds.md) — 证据（呼捷玛斯中文研究）
+- [《绘画创作理论论著》（Опыт теории живописи）（An Attempt at a Theory of Painting）](../../units/publication/tarabukin-experience-theory-of-painting.md) — 证据（呼捷玛斯中文研究）
+- [呼捷玛斯建筑系（Architecture Faculty of Vkhutemas）](../../units/institution/architecture-faculty-vkhutemas.md) — 证据（呼捷玛斯中文研究）
+- [第一次积极革命协会讨论展览（First Discussion Exhibition of Associations of Active Revolutionary Art）](../../units/event/first-discussion-exhibition-active-revolutionary-art-1924.md) — 证据（呼捷玛斯中文研究）
+- [调查展览：过去十五年俄罗斯绘画的左派趋势（Survey Exhibition: Left Trends in Russian Painting over 15 Years）](../../units/event/survey-exhibition-left-trends-1925.md) — 证据（呼捷玛斯中文研究）
+- [呼捷玛斯工作室—工坊教学制（Vkhutemas Studio and Workshop System）](../../units/procedure/vkhutemas-studio-workshop-system.md) — 证据（呼捷玛斯中文研究）
+
 ## 边界
 不含具体作品风格史；不含 Vkhutein 后期行政与院系合并。
 

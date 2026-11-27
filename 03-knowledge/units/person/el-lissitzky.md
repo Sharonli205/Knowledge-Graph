@@ -64,6 +64,7 @@ location: ""
 **与institution**
 - `member_of`（出）：[维特伯斯克艺术学院](../institution/vitebsk-art-institute.md)。利西茨基由夏加尔带来领导建筑与视觉艺术工作室
 - `founded_by`（入）：[构成主义国际](../institution/constructivist-international.md)。成立宣言签署者之一
+- `has_member`（入）：[呼捷玛斯建筑系](../institution/architecture-faculty-vkhutemas.md)。文章称建筑系在其指导下成为主要创新场所
 
 **与publication**
 - `created_by`（入）：[《建设中的苏联》](../publication/ussr-in-construction.md)。李茨斯基为《建设中的苏联》设计多期
@@ -71,6 +72,7 @@ location: ""
 - `created_by`（入）：[《物品》（Veshch/Gegenstand/Objet）](../publication/veshch-gegenstand-objet.md)。来源称该期刊由李西茨基在柏林组织。
 - `created_by`（入）：[《关于两个方块》（Про два квадрата）](../publication/pro-dva-kvadrata.md)。来源称该书由利西茨基构思并出版
 - `created_by`（入）：[《为声音而作的马雅可夫斯基》（Маяковский для голоса）](../publication/mayakovsky-dlia-golosa.md)。来源称该书由利西茨基设计
+- `created_by`（入）：[《呼捷玛斯建筑学》](../publication/vkhutemas-architecture-publication.md)。来源称该刊封面由李西茨基设计
 
 **与work**
 - `created_by`（入）：[红色的楔子打击白色](../work/beat-the-whites-with-the-red-wedge.md)。利西茨基1920年海报采用至上主义语言变体

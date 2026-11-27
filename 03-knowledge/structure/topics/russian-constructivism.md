@@ -90,6 +90,11 @@
 - [娜塔莉亚·丹科（Natalia Danko）](../../units/person/natalia-danko.md) — 证据（苏联瓷器）
 - [《讨论斯大林宪法的乌兹别克人》文具组（Uzbeks Discussing the Stalin Constitution desk set）](../../units/work/uzbeks-discussing-stalin-constitution.md) — 证据（苏联瓷器）
 
+- [三大构成（形态构成、空间构成、色彩构成）（Three Major Compositions (Form, Space, Colour)）](../../units/concept/three-major-compositions.md) — 证据（呼捷玛斯中文研究）
+- [社会凝聚器（The Social Condenser）](../../units/concept/social-condenser.md) — 证据（呼捷玛斯中文研究）
+- [消费合作社中央联盟大楼（Tsentrosoyuz Building）](../../units/building/tsentrosoyuz-building.md) — 证据（呼捷玛斯中文研究）
+- [《呼捷玛斯建筑学》（Vkhutemas Architecture）](../../units/publication/vkhutemas-architecture-publication.md) — 证据（呼捷玛斯中文研究）
+
 ## 边界
 不含 Vkhutemas 基础课程制度（另属 Vkhutemas Topic）；不含苏联后期社会主义现实主义。
 

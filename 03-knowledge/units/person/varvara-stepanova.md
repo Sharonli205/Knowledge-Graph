@@ -50,6 +50,7 @@ location: ""
 - `member_of`（出）：[艺术文化学院（INKhUK）](../institution/inkhuk.md)。斯捷潘诺娃为构成主义第一小组最初成员
 - `founded_by`（入）：[构成主义第一工人小组](../institution/first-working-group-of-constructivists.md)。来源称小组由甘、斯捷潘诺娃与罗德琴科组织成立。
 - `has_member`（入）：[运输出版社（Транспечать）](../institution/transpechat.md)。来源称斯捷潘诺娃在该社设计技术书籍
+- `has_member`（入）：[呼捷玛斯建筑系](../institution/architecture-faculty-vkhutemas.md)。文章称建筑系在其指导下成为主要创新场所
 
 **与archive**
 - `authored_by`（入）：[《关于VKhUTEMAS状况的报告》（INKhUK，1923）](../archive/dokladnaya-zapiska-inkhuka-1923.md)。来源称斯捷潘诺娃参与签署初稿

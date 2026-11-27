@@ -44,6 +44,7 @@ location: ""
 - `occurred_at`（入）：[第一国际达达展](../event/first-international-dada-fair.md)。1920年夏第一国际达达展在柏林举办
 - `occurred_at`（入）：[包豪斯关闭](../event/bauhaus-closure.md)。柏林校舍于1933年8月关闭
 - `occurred_at`（入）：[首届俄国艺术展（Erste Russische Kunstausstellung, Berlin 1922）](../event/erste-russische-kunstausstellung-1922.md)。来源称展览在柏林 Van Diemen 画廊开幕。
+- `occurred_at`（入）：[1923年俄国新设计展览（柏林）](../event/russian-new-design-exhibition-1923.md)。展览在柏林举办
 
 **与institution**
 - `located_at`（入）：[包豪斯](../institution/bauhaus.md)。1932年末包豪斯迁至柏林一间空置电话工厂

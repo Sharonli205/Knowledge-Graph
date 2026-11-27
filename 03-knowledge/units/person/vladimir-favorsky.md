@@ -48,6 +48,7 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[莫斯科高等艺术暨技术学院（呼捷玛斯）](../institution/vkhutemas.md)。法沃尔斯基任呼捷玛斯第二任校长
+- `has_member`（入）：[四艺术协会](../institution/four-arts-society.md)。文章列为协会成员并在校任教
 
 **与procedure**
 - `proposed_by`（入）：[法沃尔斯基理论课程（«Введение в теорию пространственных искусств»、«Теория композиции»）](../procedure/favorsky-theory-courses.md)。来源称两门课均由法沃尔斯基讲授
