@@ -47,3 +47,6 @@ location: ""
 
 **与culture**
 - `instantiates`（出）：[美国殖民地风格](../culture/american-colonial-style.md)。这种风格最终也被认定为美国殖民地风格
+
+**与concept**
+- `exemplified_by`（入）：[设计款式的增殖（proliferation of designs）](../concept/proliferation-of-designs.md)。High Wycombe 温莎椅业在手工阶段可提供上百款式，机械化后款式锐减，是款式增殖与生产方式的对照案例

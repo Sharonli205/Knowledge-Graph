@@ -1,0 +1,8 @@
+# 证据：council-of-industrial-design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-council-of-industrial-design-001 | units/institution/council-of-industrial-design | 成立与任务 | sparke-introduction-to-design-and-culture-1986 | L893 | the work of the British Council of Industrial Design, formed by the Board of Trade of the Coalition Government in 1944, focused on the education of consumer taste. | source_claim | book_sparke-introduction-to-design-and-culture-1986 | — |
+| evd-council-of-industrial-design-002 | units/institution/council-of-industrial-design | 媒体策略 | sparke-introduction-to-design-and-culture-1986 | L913 | In Great Britain the Council of Industrial Design involved itself with the mass media in order to promote its message | source_claim | book_sparke-introduction-to-design-and-culture-1986 | — |
+| evd-council-of-industrial-design-003 | units/institution/council-of-industrial-design | 1946 年展览与产业联系 | sparke-introduction-to-design-and-culture-1986 | L1285 | In this context the role of the Design Council was examined in depth, especially in relation to its agency in the 1946 exhibition, its links with industry and its campaign to raise the level of taste at home. | source_claim | book_sparke-introduction-to-design-and-culture-1986 | — |
+| evd-council-of-industrial-design-004 | units/institution/council-of-industrial-design | 家长式角色 | sparke-introduction-to-design-and-culture-1986 | L1285 | The Design Council, it was suggested, played an essentially paternalistic role up until the mid-1960s | interpretive_claim | book_sparke-introduction-to-design-and-culture-1986 | — |

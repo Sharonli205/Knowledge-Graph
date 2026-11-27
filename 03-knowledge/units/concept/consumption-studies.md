@@ -43,4 +43,5 @@ links: []
 
 **与concept**
 - `influenced_by`（出）：[物质文化研究（material culture studies）](../concept/material-culture-studies.md)。来源称人类学脉络的物质文化研究推动了设计史中的消费研究
+- `part_of`（入）：[炫耀性消费](../concept/conspicuous-consumption.md)。来源把炫耀性消费作为解释服饰消费与时尚变迁的经典理论
 

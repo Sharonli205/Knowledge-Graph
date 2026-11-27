@@ -46,3 +46,6 @@ location: ""
 
 **与person**
 - `created_by`（出）：[威尔斯·科茨](../person/wells-coates.md)。AD65圆形外壳由科茨为红犀牛公司设计
+
+**与concept**
+- `exemplified_by`（入）：[拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）](../concept/archaic-suppressive-utopian.md)。Ekco AD65 以圆形机身、镀铬栅格与未来科技形象呈现收音机，属乌托邦路线

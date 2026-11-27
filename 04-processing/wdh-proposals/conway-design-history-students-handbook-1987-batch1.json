@@ -1,0 +1,1243 @@
+{
+  "batch": "conway-design-history-students-handbook-1987-batch1",
+  "source_ids": [
+    "conway-design-history-students-handbook-1987"
+  ],
+  "items": [
+    {
+      "slug": "primary-and-secondary-sources",
+      "title_zh": "原始史料与二手史料",
+      "name_en": "primary and secondary sources",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "primary and secondary sources",
+        "primary sources",
+        "secondary sources",
+        "原始史料",
+        "二手史料",
+        "第一手史料",
+        "第二手史料"
+      ],
+      "location": "",
+      "description_zh": "设计史研究把材料分为原始史料与二手史料：前者与所研究的时期同时，后者是后世史家与写作者的解释。两者的界限不由材料种类决定，而取决于研究语境，因此同一本书在不同课题中可分别为原始或二手史料。本书主张先以二手史料入门，再以原始史料（实物、图纸、模型、照片、当事人与批评者的陈述等）核验，并警惕二手作者的立场与时代偏见。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "分类",
+          "value": "原始史料 / 二手史料"
+        },
+        {
+          "field": "划分依据",
+          "value": "研究语境，而非材料类型"
+        },
+        {
+          "field": "原始史料举例",
+          "value": "实物、图纸、模型、草图、同期绘画、照片、设计师与当代批评者及使用者的陈述"
+        },
+        {
+          "field": "使用顺序",
+          "value": "先二手史料入门，再回到原始史料"
+        }
+      ],
+      "context": "第一章「Design History Basics」在「Sources」一节系统区分原始与二手史料，并说明本书自身在不同研究语境中的归属。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "第一章以整节篇幅界定设计史的两类史料、划分依据与使用原则，是本书方法论的核心内容"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "定义",
+          "span": "L182",
+          "quote": "This material is divided into two main areas: primary sources and secondary sources. In general primary sources are sources contemporary with the period that is being studied, while secondary sources are interpretations of a period by later historians and writers. The deciding factor is the context in which the material is being studied and there are no rigid boundaries between the two.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "使用顺序",
+          "span": "L182",
+          "quote": "The initial way in which to familiarize yourself with a subject is by means of secondary sources.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "二手史料批判",
+          "span": "L186",
+          "quote": "In any study using secondary sources you need to be aware of the stance taken by the authors towards their material, for authors as much as anyone else respond to and reflect the criteria and prejudices of the time they are living in, and this in turn affects their interpretation of the material they are writing about.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "原始史料范围",
+          "span": "L198",
+          "quote": "This primary material includes the artefact itself, plans, drawings, models, sketches, contemporary paintings, photographs, and statements by the designer and by contemporary design critics, theorists and users of that design.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "原始史料价值",
+          "span": "L198",
+          "quote": "Backing up studies based on secondary sources with a study of primary sources is most important, for it is the only way you can really find out what a design was like originally.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "第一手经验",
+          "span": "L200",
+          "quote": "The importance of first-hand experience of the subject you wish to study cannot be over-emphasized, for it will enable you to see how a piece of machinery or a chair was constructed, and you will be able to see for yourself the workmanship, and the colour, form and texture of the materials used.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/design-history",
+          "note": "来源把史料分类与史料批判作为设计史研究的基本方法"
+        }
+      ]
+    },
+    {
+      "slug": "problem-of-survival",
+      "title_zh": "遗存问题（problem of survival）",
+      "name_en": "problem of survival",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "problem of survival",
+        "survival bias",
+        "遗存问题",
+        "幸存者偏差",
+        "史料留存"
+      ],
+      "location": "",
+      "description_zh": "设计史所依据的证据经过「遗存」的筛选：日常用品因磨损、破损而被丢弃，贵重物品与「最好的」衣物反被小心保存和收藏；早期博物馆也以珍稀、异域与昂贵之物为主，没有收集日常物的动力。因此留存下来的材料系统性偏向精英与特殊场合。研究者必须追问「为何有些物存留、有些消失」，并考虑耐久性、价值与情感依附，而不能把藏品等同于过去的日常现实。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "问题类型",
+          "value": "史料留存偏差"
+        },
+        {
+          "field": "偏差机制",
+          "value": "日常物被用坏丢弃，贵重物被保存收藏"
+        },
+        {
+          "field": "博物馆偏向",
+          "value": "早期收藏以珍稀、异域、昂贵物为主"
+        },
+        {
+          "field": "研究要求",
+          "value": "追问留存原因，考虑耐久性、价值与情感依附"
+        }
+      ],
+      "context": "第一章在「The Problem of Survival」一节讨论设计史证据的留存偏差，并以服饰与博物馆收藏为例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该节对设计史证据的留存机制、博物馆偏向与研究要求有连续论述，构成独立的方法论问题"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "核心问题",
+          "span": "L168",
+          "quote": "A variety of objects survive from the past and you need to be cautious in your interpretation of them. You need to ask why some have survived and others have not.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "偏差机制",
+          "span": "L170",
+          "quote": "This was partly a question of what had survived from the past, for the things that were in everyday use got worn out, broken and were thrown away, while the precious and expensive were looked after carefully and survived.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "博物馆收藏偏差",
+          "span": "L170",
+          "quote": "There was no incentive to collect the commonplace.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "服饰史例证",
+          "span": "L304",
+          "quote": "Dresses which have survived have frequently been ‘best’ ones, perhaps worn at court or for special occasions.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/heroic-approach",
+          "note": "来源称留存与收藏偏向珍稀昂贵之物，助长了以重要设计师与重要作品为中心的设计史"
+        }
+      ]
+    },
+    {
+      "slug": "subjective-and-objective-responses",
+      "title_zh": "主观反应与设计史判断",
+      "name_en": "subjective and objective responses",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "subjective and objective responses",
+        "subjective response",
+        "主观反应",
+        "设计鉴赏",
+        "design appreciation"
+      ],
+      "location": "",
+      "description_zh": "设计史区别于设计鉴赏：个人好恶是人人都会经历的主观反应，但不能据此得出历史结论，也不能因为不喜欢某件设计就判定它在历史上不重要。判断任何时期设计的好坏，必须回到当时流行的理论与哲学，理解时人对「正确使用装饰」等标准的看法；以今日标准作主观分析，说明的只是今日的标准，而不是该设计的历史意义。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "对立项",
+          "value": "设计鉴赏 / 设计史研究"
+        },
+        {
+          "field": "主观反应",
+          "value": "个人好恶，不可作为历史结论的依据"
+        },
+        {
+          "field": "判断原则",
+          "value": "回到作品产生时期的理论与哲学"
+        },
+        {
+          "field": "常见错误",
+          "value": "以今日标准评价过去，产生时代错置"
+        }
+      ],
+      "context": "第一章「Subjective and Objective Responses」一节以铸铁座椅与维多利亚装饰为例，说明设计鉴赏与设计史判断的区别。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该节连续界定主观反应、设计鉴赏与历史判断的关系，是设计史方法论的核心命题"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "主观反应",
+          "span": "L157",
+          "quote": "This is a subjective reaction that everyone experiences, but you must be careful not to draw historical conclusions from your own likes and dislikes, or to argue that because you do not like a design it is therefore not important historically.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "与鉴赏之别",
+          "span": "L157",
+          "quote": "there is a great difference between such design appreciation and the study of design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "时代错置",
+          "span": "L159",
+          "quote": "a subjective analysis in terms of today’s criteria, that is, whether you like it or not, would tell you more about today’s criteria than it would about this particular design.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "历史判断原则",
+          "span": "L164",
+          "quote": "Criticism of good and bad design in any period cannot be approached from the basis of your own individual likes and dislikes, but must come from an understanding of the theories and philosophies prevailing at the time.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/design-history",
+          "note": "来源将其列为设计史研究必须处理的方法论问题"
+        }
+      ]
+    },
+    {
+      "slug": "oral-history",
+      "title_zh": "口述史（oral history）",
+      "name_en": "oral history",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": [
+        "oral history",
+        "口述史",
+        "口述历史"
+      ],
+      "location": "",
+      "description_zh": "口述史通过记录亲历者的记忆，抢救未进入文字档案的工厂劳动、设计使用与日常生活经验，尤其适用于近六十年。它受记忆可及年代的限制，研究者须分辨「记得的」与「实际发生的」。在本书中，口述史被用于陶瓷、家具与环境设计研究，并被列为设计过程与概念层面的原始史料。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "方法类型",
+          "value": "访谈与录音记录"
+        },
+        {
+          "field": "适用时段",
+          "value": "约近六十年"
+        },
+        {
+          "field": "主要价值",
+          "value": "抢救「隐藏于历史」的劳动与使用经验"
+        },
+        {
+          "field": "局限",
+          "value": "记忆可及范围有限，记忆与实际事件需分辨"
+        }
+      ],
+      "context": "第一章把口述史列为抢救匿名设计的方法；陶瓷、家具与工业设计三章分别给出工厂劳动、家具从业者与在世设计师的访谈例证。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源在方法论与三个专题章节中反复说明口述史的对象、作用、局限与史料地位"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "定义与作用",
+          "span": "L178",
+          "quote": "For recent periods of the last sixty or so years, the techniques of oral history, recording the memories of those who were there and experienced working in a particular factory, or using a particular design, have made a significant contribution to areas that were previously ‘hidden from history’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "局限",
+          "span": "L178",
+          "quote": "Obviously there are limitations to how far back in time you can reach by this method and there are real challenges in disentangling what is ‘remembered’ and what actually took place.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "家具史应用",
+          "span": "L542",
+          "quote": "interviews with designers, directors, workers, managers and sales representatives as well as consumers have all added to our knowledge of how and why furniture is or was designed and made.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "史料地位",
+          "span": "L1043",
+          "quote": "A further primary source is the memory of living designers, using the techniques of oral history.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalizes",
+          "target": "concept/design-history",
+          "note": "来源把口述史作为设计史获取匿名与近现代经验的研究方法"
+        }
+      ]
+    },
+    {
+      "slug": "attribution",
+      "title_zh": "归属鉴定（attribution）",
+      "name_en": "attribution",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": [
+        "attribution",
+        "归属鉴定",
+        "作者归属",
+        "断代",
+        "attributing"
+      ],
+      "location": "",
+      "description_zh": "归属鉴定是依据文献与物证判定设计者、制作者或年代的研究程序。本书主张没有可靠文献不可轻下归属，并列举签名设计、风格相似、存世账单、家族账簿与日记、厂商标签、同一建筑内其他家具等依据；陶瓷则可借助印记，但印记可能被伪造、改动或沿用，须以风格与技术知识复核。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "目的",
+          "value": "判定设计者、制作者或年代"
+        },
+        {
+          "field": "首要依据",
+          "value": "可靠的文献证据"
+        },
+        {
+          "field": "辅助依据",
+          "value": "签名设计、风格相似、账单、家族记录、厂商标签、建筑语境"
+        },
+        {
+          "field": "风险",
+          "value": "印记与风格可被伪造，误判屡见"
+        }
+      ],
+      "context": "第四章「Furniture History」以家具与陶瓷为例讨论归属的证据与误判；第三章则说明陶瓷印记的用途与局限。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节和实例反复说明归属鉴定的证据类型、操作原则与误判风险"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "原则",
+          "span": "L560",
+          "quote": "There have been too many wrong assumptions in the past about who designed particular pieces of furniture for anyone to feel confident in attributing a piece without sound documentary evidence.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "核查证据",
+          "span": "L565",
+          "quote": "Whenever a piece is attributed to any designer, always check to see exactly what evidence is given.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "依据",
+          "span": "L565",
+          "quote": "Attributions can be based on a multiplicity of factors including signed designs; resemblance to other designs; surviving bills; family records such as account books, diaries or inventories; labels which some firms attached to pieces; or location in a building which has other pieces of furniture by the same designer.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "陶瓷印记",
+          "span": "L431",
+          "quote": "Another means of establishing the artist, manufacturer or date of a piece of ceramics is through the correct identification of the marks made on pieces to indicate their origin, a practice which became widespread in Europe in the eighteenth century.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalizes",
+          "target": "concept/authenticity",
+          "note": "来源把归属鉴定作为判定家具与陶瓷本真性的具体研究程序"
+        }
+      ]
+    },
+    {
+      "slug": "industrial-archaeology",
+      "title_zh": "工业考古学（industrial archaeology）",
+      "name_en": "industrial archaeology",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "industrial archaeology",
+        "工业考古学",
+        "工业考古"
+      ],
+      "location": "",
+      "description_zh": "工业考古学以工业革命以来遗留的实物、厂址与生产遗迹为证据，补充文献之不足，揭示工厂组织、产品类型与工艺。该领域自1950年代起发展；Caughley 瓷厂在厂址于1964年让位于露天黏土开采前经抢救性研究，证明其产品种类远多于旧说，并发现本地生产的镀金瓷。本书把它列为陶瓷史与工业设计史的重要相关学科。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "对象",
+          "value": "工业革命以来的实物、厂址与生产遗迹"
+        },
+        {
+          "field": "兴起",
+          "value": "1950年代起，术语开始使用"
+        },
+        {
+          "field": "作用",
+          "value": "补充文献，揭示生产组织与产品范围"
+        },
+        {
+          "field": "例证",
+          "value": "Caughley 瓷厂1964年前的抢救性发掘"
+        }
+      ],
+      "context": "第三章「Ceramic History」在「Archaeology and Industrial Archaeology」一节说明该领域对陶瓷生产史的证据价值。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节界定工业考古学的对象、兴起时间与证据价值，并给出完整案例"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "作用",
+          "span": "L456",
+          "quote": "In terms of our more recent past, since the days of the early Industrial Revolution, the field of industrial archaeology has provided many insights into ceramic production, processes and factory organization.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "方法与兴起",
+          "span": "L456",
+          "quote": "Through analysis of the surviving physical evidence much can be learnt of the history of the pottery industry, and research, publication and general interest in the field of industrial archaeology has developed considerably since the 1950s when the term began to be used.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "考史例证",
+          "span": "L458",
+          "quote": "Before the site was destroyed new evidence was unearthed which made it clear that a far wider range of types and patterns had been produced at the factory than had previously been supposed.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "价值",
+          "span": "L460",
+          "quote": "It is in projects such as these that industrial archaeology is so helpful in providing a more complete picture of the past.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/design-history",
+          "note": "来源称工业考古学为陶瓷史等设计史分支提供了文献之外的实物证据"
+        }
+      ]
+    },
+    {
+      "slug": "feminist-history",
+      "title_zh": "女性主义史学（feminist history）",
+      "name_en": "feminist history",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "feminist history",
+        "feminist analysis",
+        "女性主义史学",
+        "女性主义分析",
+        "女性史"
+      ],
+      "location": "",
+      "description_zh": "女性主义史学是设计史重要的修正路径，旨在把此前「隐藏于历史」的女性设计师、制作者与消费者重新纳入研究。它不仅清除「女性化／男性化」等性别化术语，更追问女性被排除出家具制造等领域的机制，并重视女性作为消费者与室内创造者的角色。本书把它与口述史并列为抢救隐匿群体的方法。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "目标",
+          "value": "发掘被遮蔽的女性设计师、制作者与消费者"
+        },
+        {
+          "field": "方法",
+          "value": "清理性别化术语，追问排斥机制，重读既有数据"
+        },
+        {
+          "field": "应用领域",
+          "value": "家具史、室内史及设计史其他分支"
+        },
+        {
+          "field": "代表研究",
+          "value": "Parker《The Subversive Stitch》、Matrix《Making Space》等"
+        }
+      ],
+      "context": "第一章把女性主义史学列为「隐藏于历史」的补救方法；第四章则具体讨论女性在家具制造、消费与室内创造中的位置。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源在方法论与家具史章节中多次界定女性主义史学的目标、方法与具体应用"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "作用",
+          "span": "L178",
+          "quote": "Feminist history has also made a significant contribution to rescuing women designers previously ‘hidden from history’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "方法",
+          "span": "L544",
+          "quote": "But a feminist analysis involves more than ridding the subject of sexist terminology and assumptions. Art historians have retrieved many women artists from obscurity and design historians are beginning to do the same for women designers.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "解释排斥",
+          "span": "L546",
+          "quote": "Nevertheless, a feminist analysis is necessary to explain the exclusion of women from furniture making and design at certain times in history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "消费者视角",
+          "span": "L546",
+          "quote": "Furthermore, the role of women as consumers is an important but neglected factor in furniture history, as is the types of interiors created by women.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "室内史",
+          "span": "L803",
+          "quote": "this awaits detailed study, although feminist history has made a promising start",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/design-history",
+          "note": "来源称女性主义史学把此前被遮蔽的女性设计师与消费者带入设计史研究"
+        }
+      ]
+    },
+    {
+      "slug": "vernacular-tradition",
+      "title_zh": "民间传统（vernacular tradition）",
+      "name_en": "vernacular tradition",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "vernacular tradition",
+        "vernacular",
+        "folk tradition",
+        "民间传统",
+        "乡土传统",
+        "类型形",
+        "type-form"
+      ],
+      "location": "",
+      "description_zh": "民间传统指那些经长期使用而确立、在功能上难以根本改进的匿名器物形式，如锹、锄、斧、锯、壶、勺与剪刀。这些形式常被称为「类型形」（type-forms），因其适用性而被工业批量生产广泛采纳。赫斯克特既肯定它承认集体创造、显示形式连续性的价值，也批评将其浪漫化为「时代精神」或「民族灵魂」的做法。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "定义",
+          "value": "长期演化而成、功能上难以根本改进的匿名器物形式"
+        },
+        {
+          "field": "别称",
+          "value": "类型形（type-forms）"
+        },
+        {
+          "field": "例证",
+          "value": "锹、锄、斧、锯、壶、勺、剪刀"
+        },
+        {
+          "field": "评价",
+          "value": "承认集体创造与形式连续性，但不可浪漫化"
+        }
+      ],
+      "context": "第六章「Industrial Design」用民间传统解释工业设计史中匿名形式的连续性，并批评以「时代精神」神秘化这一概念。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以较长篇幅界定民间传统、类型形及其价值与误用，是工业设计史的核心概念"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "定义",
+          "span": "L969",
+          "quote": "Anonymous forms of this type are generally considered to be part of a vernacular or folk tradition. By this is meant those implements and artefacts which, over an extended period of time, have established basic forms appropriate to their function and cannot be fundamentally improved:",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "类型形",
+          "span": "L969",
+          "quote": "The vernacular tradition is thus an important source of design concepts and forms, often known as type-forms, which have become firmly established due to their appropriateness and widely adapted to industrial mass-production.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "批评",
+          "span": "L971",
+          "quote": "The concept of the vernacular tradition can be romanticized in mystical terms as an expression of the soul of an age or people.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "价值",
+          "span": "L973",
+          "quote": "It provides a useful corrective, in its acknowledgment of collective effort, to a one-sided emphasis on individualism and an important means of demonstrating the essential continuity of many design forms through time.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/design-history",
+          "note": "来源把它作为工业设计史解释匿名形式与长期连续性的核心概念"
+        }
+      ]
+    },
+    {
+      "slug": "semiology",
+      "title_zh": "符号学（semiology）",
+      "name_en": "semiology",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "semiology",
+        "semiotics",
+        "符号学",
+        "符号分析"
+      ],
+      "location": "",
+      "description_zh": "符号学（semiology）研究符号如何产生意义，源于索绪尔的语言学，区分「能指」与「所指」；巴特将其扩展至广告等视觉文化。对设计史而言，它把单件图像放回表征系统，关注设计如何被消费与读解；但其共时取向不同于史学对制作条件与历史变迁的追问。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "定义",
+          "value": "研究符号与意义生产的学问，即「符号的科学」"
+        },
+        {
+          "field": "来源",
+          "value": "索绪尔语言学；巴特扩展至视觉文化"
+        },
+        {
+          "field": "核心区分",
+          "value": "能指 / 所指；signifier / signified"
+        },
+        {
+          "field": "对设计史的意义",
+          "value": "把图像放回表征系统，关注消费与读解"
+        },
+        {
+          "field": "局限",
+          "value": "共时分析，不追问历史变迁与制作条件"
+        }
+      ],
+      "context": "第七章「Graphic Design」在「Advertising」一节把符号学列为广告与视觉图像的分析方法，并与历史分析相区分。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以较长篇幅界定符号学的来源、核心概念、巴特的发展及其与历史分析的差异"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "定义",
+          "span": "L1226",
+          "quote": "Such an approach is offered by ‘semiology’. This can be defined as ‘the science of signs’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "能指与所指",
+          "span": "L1226",
+          "quote": "De Saussure suggested that the word ‘cow’ be called a ‘sign’: it is used to label an object. For the purposes of analysis, the sign is broken down to the ‘signified’, which is the meaning of the object, and the ‘signifier’, which is the object itself.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "巴特",
+          "span": "L1228",
+          "quote": "More than anyone else, the French sociologist Roland Barthes extended the application of semiology to visual language.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "与史学之别",
+          "span": "L1239",
+          "quote": "Instead of asking how has this object been made, and considering the range of possible determinants and conditions which surrounded its making, the semiologist asks how this object gives meaning. In this case the consumption of design is the focus.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/design-history",
+          "note": "来源称符号学为平面设计与广告史提供了分析图像意义的工具，但强调其非历史取向"
+        }
+      ]
+    },
+    {
+      "slug": "conspicuous-consumption",
+      "title_zh": "炫耀性消费（conspicuous consumption）",
+      "name_en": "conspicuous consumption",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "conspicuous consumption",
+        "炫耀性消费",
+        "明显消费",
+        "凡勃伦"
+      ],
+      "location": "",
+      "description_zh": "炫耀性消费是凡勃伦解释时尚变迁的理论：人们通过购买昂贵衣物展示财富与权力，服饰成为「有闲」的标志；下层模仿上层，上层为维持地位转而采用更昂贵、不实用的样式。本书在陈述该理论后，并置了另一种解释：人们借衣着表达自我、呈现可接受的社会形象。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "托斯丹·凡勃伦（Thorstein Veblen）"
+        },
+        {
+          "field": "核心机制",
+          "value": "以昂贵、不实用的服饰显示财富与有闲"
+        },
+        {
+          "field": "时尚动力",
+          "value": "下层模仿，上层不断改换样式"
+        },
+        {
+          "field": "替代解释",
+          "value": "衣着作为自我表达与社会形象管理"
+        }
+      ],
+      "context": "第二章「The Study of Dress and Textiles」用凡勃伦的炫耀性消费解释19世纪时尚变迁，并提出自我表达作为替代观点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落陈述该理论的定义、机制、原话与替代解释，构成服饰史的核心概念"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "定义",
+          "span": "L224",
+          "quote": "He put forward an argument based on the notion of conspicuous consumption, whereby people display their wealth and power through the clothes they buy",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "凡勃伦原话",
+          "span": "L224",
+          "quote": "Elegant dress serves its purpose of elegance not only in that it is expensive, but also because it is the insignia of leisure. It not only shows that the wearer is able to consume a relatively large value, but it argues at the same time that he consumes without producing.’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "时尚机制",
+          "span": "L224",
+          "quote": "those people aspiring to power attempt to ‘ape’ their betters, who, feeling their status threatened, consequently adopt fashions that are unfunctional and involve the use of expensive materials and labour.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "替代解释",
+          "span": "L226",
+          "quote": "An alternative view to Veblen’s is that we choose clothes to express ourselves and present an acceptable image to society.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/consumption-studies",
+          "note": "来源把炫耀性消费作为解释服饰消费与时尚变迁的经典理论"
+        }
+      ]
+    },
+    {
+      "slug": "hazel-conway",
+      "title_zh": "黑兹尔·康威（Hazel Conway）",
+      "name_en": "Hazel Conway",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": [
+        "Hazel Conway",
+        "黑兹尔·康威",
+        "康威"
+      ],
+      "location": "",
+      "description_zh": "设计史学者与教育者，本书编者。她由科学与技术背景转入设计史，是 Design History Research Group 的创始成员，该团体促成了 Design History Society 的成立。其研究涵盖工业、家具、室内、景观与环境设计，并以19世纪城市公园的设计与发展研究获博士学位，时任莱斯特理工学院建筑与设计史高级讲师。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "设计史学者、教育者、本书编者"
+        },
+        {
+          "field": "学科组织",
+          "value": "Design History Research Group 创始成员"
+        },
+        {
+          "field": "研究范围",
+          "value": "工业、家具、室内、景观与环境设计"
+        },
+        {
+          "field": "博士研究",
+          "value": "19世纪城市公园的设计与发展"
+        },
+        {
+          "field": "职务",
+          "value": "莱斯特理工学院建筑与设计史高级讲师"
+        }
+      ],
+      "context": "本书「List of Contributors」介绍编者 Hazel Conway 的学术背景、学科组织经历与职务；她同时撰写第一章与第八章。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对康威的学术背景、学科组织角色、研究范围与职务有连续而具体的介绍，且她是本书编者与两章作者"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "身份与学科组织",
+          "span": "L113",
+          "quote": "Hazel Conway came to design history from a background in science and technology and was a founder member of the Design History Research Group, the group which led to the setting up of the Design History Society.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "研究范围",
+          "span": "L113",
+          "quote": "Her research and teaching experience of design history ranges from industrial, furniture and interior design to landscape and environmental design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "博士研究",
+          "span": "L113",
+          "quote": "and she was awarded her PhD for her study of the design and development of the municipal park in the nineteenth century.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "职务",
+          "span": "L113",
+          "quote": "She is at present Principal Lecturer in History of Architecture and Design at Leicester Polytechnic.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/design-history",
+          "note": "来源称她是促成设计史学会成立的 Design History Research Group 创始成员，并以教学与编者身份参与学科建设"
+        }
+      ]
+    },
+    {
+      "slug": "furniture-history-society",
+      "title_zh": "家具史学会（Furniture History Society）",
+      "name_en": "Furniture History Society",
+      "type": "institution",
+      "sub_type": "society",
+      "aliases": [
+        "Furniture History Society",
+        "家具史学会",
+        "The Furniture History Society"
+      ],
+      "location": "",
+      "description_zh": "英国家具史学会，1964年成立，宗旨是为家具史争取建筑史那样的学术地位。其期刊已获国际声誉，使家具史成为「设计史」伞下学术性最强的领域之一。学会还资助青年学者、编纂《Dictionary of English Furniture Makers 1660–1840》，并通过会议、展览与协作教学打破研究者的孤立。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1964年，英格兰"
+        },
+        {
+          "field": "宗旨",
+          "value": "为家具史争取建筑史式的学术地位"
+        },
+        {
+          "field": "刊物",
+          "value": "Furniture History（国际声誉）"
+        },
+        {
+          "field": "学术工作",
+          "value": "资助青年学者、编纂家具制作者辞典、会议与展览"
+        }
+      ],
+      "context": "第四章「Furniture History」以家具史学会的成立说明该领域在1960年代后的学术化，并在结论中评估其共同体作用。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对学会的成立时间、宗旨、期刊地位与学术共同体作用有连续陈述"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "成立",
+          "span": "L517",
+          "quote": "The founding of the Furniture History Society in England in 1964 grew out of a determination to win for furniture history the academic respectability enjoyed by architectural history, which by then had established itself as a serious offshoot of art history.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "期刊",
+          "span": "L517",
+          "quote": "Its journal is now internationally acclaimed and that academic respectability has been won.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "学科地位",
+          "span": "L517",
+          "quote": "furniture history today is one of the most academically strong areas within the umbrella of ‘design history’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "学术共同体",
+          "span": "L642",
+          "quote": "The Furniture History Society has encouraged young scholars and broken down the sense of isolation felt by students of all ages who were formerly working in splendid isolation, be it in Leeds, Liverpool, Budapest or Vienna.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/design-history",
+          "note": "来源称学会推动家具史成为设计史伞下学术性最强的领域之一"
+        }
+      ]
+    },
+    {
+      "slug": "pioneers-of-modern-design",
+      "title_zh": "《现代设计的先驱者》（Pioneers of Modern Design）",
+      "name_en": "Pioneers of Modern Design",
+      "type": "publication",
+      "sub_type": "monograph",
+      "aliases": [
+        "Pioneers of Modern Design",
+        "现代设计的先驱者",
+        "现代设计先驱"
+      ],
+      "location": "",
+      "description_zh": "尼古拉斯·佩夫斯纳的设计史著作，1936年初版，后多次修订（1960年版）。本书把包豪斯叙述为从19世纪英国到1920年代德国的发展顶点，因而既是历史叙述，也是对现代主义设计观念的辩护。康威称它「很可能是有史以来影响最广的设计史著作」。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "尼古拉斯·佩夫斯纳（Nikolaus Pevsner）"
+        },
+        {
+          "field": "初版",
+          "value": "1936年"
+        },
+        {
+          "field": "修订版",
+          "value": "1960年等"
+        },
+        {
+          "field": "核心论点",
+          "value": "包豪斯是英国至德国发展线的顶点"
+        },
+        {
+          "field": "性质",
+          "value": "历史叙述与现代主义辩护合一"
+        }
+      ],
+      "context": "第六章「Industrial Design」在讨论现代主义设计史写作时，把该书视为影响最大的著作并分析其目的论结构。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该书的作者、初版年代、核心论点与史学性质有连续而具体的评述"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "书目与影响",
+          "span": "L1007",
+          "quote": "Nicholas Pevsner, Pioneers of Modern Design, first published in 1936 but subsequently revised, was probably the most widely influential book on design history ever published.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "核心论点",
+          "span": "L1007",
+          "quote": "It postulates the Bauhaus as the apogee of a line of development leading from nineteenth-century Britain to Germany in the 1920s.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "史学性质",
+          "span": "L1007",
+          "quote": "The book goes no further than the Bauhaus, indeed it can hardly do so since it is both a historical justification and assertion of the primacy of the ideas of the Modern Movement.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "版本",
+          "span": "L1051",
+          "quote": "Reference was made earlier to the strand of published work based on the tenets of the Modern Movement and, in particular, Pevsner, Pioneers of Modern Design (1960).",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/nikolaus-pevsner",
+          "note": "来源明确署名 Nicholas Pevsner"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/design-history",
+          "note": "来源称该书把包豪斯置于从英国到德国的发展顶点，为现代主义设计史提供目的论叙事"
+        }
+      ]
+    },
+    {
+      "slug": "boilerhouse-project",
+      "title_zh": "锅炉房项目（Boilerhouse Project）",
+      "name_en": "Boilerhouse Project",
+      "type": "institution",
+      "sub_type": "exhibition_organizer",
+      "aliases": [
+        "Boilerhouse Project",
+        "Boilerhouse",
+        "锅炉房项目"
+      ],
+      "location": "",
+      "description_zh": "由康兰基金会资助的英国设计展览与研究机构，1982年起举办兼具历史与主题性的展览、研讨会，并计划迁往伦敦巴特勒码头，设常设藏品、图书馆与档案研究室。它是1980年代英国工业设计史研究的重要机构，其展览图录《The Car Programme》以福特 Sierra 的设计过程为个案。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "资助方",
+          "value": "康兰基金会（Conran Foundation）"
+        },
+        {
+          "field": "起始",
+          "value": "1982年"
+        },
+        {
+          "field": "活动",
+          "value": "历史与主题展览、研讨会、会议"
+        },
+        {
+          "field": "新址",
+          "value": "伦敦巴特勒码头（Butler’s Wharf）"
+        },
+        {
+          "field": "设施",
+          "value": "常设藏品、临时展览空间、图书馆与档案研究室"
+        }
+      ],
+      "context": "第六章「Industrial Design」在讨论设计史研究机构与档案时介绍该项目，并引用其福特 Sierra 展览图录。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该机构的资助方、起始时间、活动、迁址计划与档案设施有连续陈述"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "成立",
+          "span": "L1045",
+          "quote": "A recent initiative of enormous potential for the study of industrial design is the Boilerhouse Project, funded by the Conran Foundation.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "活动",
+          "span": "L1045",
+          "quote": "Since 1982 it has organized a series of exhibitions, partly historical, partly thematic, sometimes with associated seminars and conferences.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "设施",
+          "span": "L1045",
+          "quote": "It is moving to a new purpose-built site at Butler’s Wharf, near Tower Bridge, and the plan is for a permanent collection of artefacts, with space for temporary exhibitions, and a library and archive with study facilities.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "展览出版物",
+          "span": "L1031",
+          "quote": "A documented example is the catalogue of the Boilerhouse exhibition, The Car Programme, which focused on the planning and design of the Ford Sierra.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "赞助人",
+          "span": "L2784",
+          "quote": "Designer and entrepreneur who has aimed to improve design in Britain through retailing in the Habitat shops and by sponsoring, through the Conran Foundation, the Boilerhouse Project.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "来源称其新址在伦敦塔桥附近的巴特勒码头"
+        },
+        {
+          "predicate": "influenced",
+          "target": "concept/industrial-design-profession",
+          "note": "来源称该项目为工业设计史研究提供展览、图书馆与档案，可能促成新的研究路径"
+        }
+      ]
+    },
+    {
+      "slug": "volkswagen-beetle",
+      "title_zh": "大众甲壳虫（Volkswagen Beetle）",
+      "name_en": "Volkswagen Beetle",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": [
+        "Volkswagen Beetle",
+        "Volkswagen",
+        "Beetle",
+        "大众甲壳虫",
+        "甲壳虫",
+        "People’s Car"
+      ],
+      "location": "",
+      "description_zh": "德国大众汽车公司生产的国民车，累计产量逾2000万辆，是有史以来最畅销的车型。它由费迪南德·保时捷设计，1936年受希特勒委托，以类似福特的大批量方式生产「人民汽车」。二战后它成为美国流行文化中的崇拜对象；其形式与功能基本未变，意义却从第三帝国象征转为1950年代的趣味对象。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "量产汽车"
+        },
+        {
+          "field": "生产者",
+          "value": "大众汽车（Volkswagen）"
+        },
+        {
+          "field": "设计者",
+          "value": "费迪南德·保时捷"
+        },
+        {
+          "field": "产量",
+          "value": "逾2000万辆"
+        },
+        {
+          "field": "起源",
+          "value": "1936年受希特勒委托的「人民汽车」计划"
+        },
+        {
+          "field": "意义变迁",
+          "value": "第三帝国象征 → 1950年代流行文化对象"
+        }
+      ],
+      "context": "第六章「Industrial Design」以甲壳虫为个案，说明同一器物在设计、生产与使用意义之间的分离与变迁。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以较长篇幅连续叙述该车的设计者、委托背景、产量、战时转用与战后意义变迁，是工业设计史的完整个案"
+      },
+      "claims": [
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "身份与产量",
+          "span": "L951",
+          "quote": "An example indicating how these different approaches can combine in the history of industrial design is the German car, the Volkswagen, popularly known as the ‘Beetle’, which became the best-selling vehicle of all time, with over 20 million being produced.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "起源与委托",
+          "span": "L951",
+          "quote": "Attempts to have such a car manufactured commercially failed, but in 1936 he was commissioned by Adolf Hitler to produce an inexpensive ‘People’s Car’ by mass-production methods similar to those earlier used by Henry Ford in the USA.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "流行文化",
+          "span": "L953",
+          "quote": "Even more remarkable was the way it became a cult object, particularly in the USA, where it became the star feature of the ‘Herbie’ series of films produced by the Walt Disney organization.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "意义变迁",
+          "span": "L955",
+          "quote": "It was, in so many ways, an astonishing process: from being the symbol of the Third Reich, known pompously as the ‘Strength-through-Joy’ car, to the fun object of the 1950s.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "conway-design-history-students-handbook-1987",
+          "field": "形式连续",
+          "span": "L955",
+          "quote": "Its form and construction, though modified and improved in detail, remained unaltered, and its functional qualities, though refined, were also unchanged.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/ferdinand-porsche",
+          "note": "来源称其设计者是奥地利工程师费迪南德·保时捷"
+        },
+        {
+          "predicate": "commissioned_by",
+          "target": "person/adolf-hitler",
+          "note": "来源称1936年希特勒委托保时捷以大批量方式生产廉价「人民汽车」"
+        }
+      ]
+    }
+  ]
+}

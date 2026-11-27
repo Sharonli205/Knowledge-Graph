@@ -48,3 +48,7 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[英格兰工业设计探索](../publication/an-enquiry-into-industrial-art-in-england.md)。该书为佩夫斯纳1937年的研究成果
+- `authored_by`（入）：[《现代设计的先驱者》（Pioneers of Modern Design）](../publication/pioneers-of-modern-design.md)。来源明确署名 Nicholas Pevsner
+
+**与concept**
+- `influenced_by`（入）：[设计师全能神话（designer omnipotence myth）](../concept/designer-omnipotence-myth.md)。皮夫斯纳《现代设计的先驱者》以设计师生平与言论解释设计，是这一神话的典型代表

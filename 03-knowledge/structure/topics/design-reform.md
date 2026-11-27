@@ -73,6 +73,48 @@
 - [《从材料到建筑》（Von Material zu Architektur）](../../units/publication/von-material-zu-architektur.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
 - [路德维希·希尔伯塞默（Ludwig Hilberseimer）](../../units/person/ludwig-hilberseimer.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
 
+- [设计作为伪装与转化（design as disguise）](../../units/concept/design-as-disguise.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery）](../../units/concept/archaic-suppressive-utopian.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [设计作为独立生产环节（design as a separate activity）](../../units/concept/design-as-separate-activity.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [机器谬误（machine fallacy）](../../units/concept/machine-fallacy.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [设计的政治（politics of design）](../../units/concept/politics-of-design.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [设计分化与社会再现（differentiation in design）](../../units/concept/differentiation-in-design.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [设计中的性别分化（gender differentiation in design）](../../units/concept/gender-differentiation-in-design.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [被设计的童年（designed childhood）](../../units/concept/designed-childhood.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [主仆关系中的设计分化（master and servant）（master and servant in design）](../../units/concept/master-servant-design.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [设计款式的增殖（proliferation of designs）](../../units/concept/proliferation-of-designs.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [家作为免于工作的避风港（home as haven）](../../units/concept/home-as-haven.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [艺术家具运动（art furnishing）](../../units/culture/art-furnishing.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [设计师全能神话（designer omnipotence myth）](../../units/concept/designer-omnipotence-myth.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [机械仆人的神话（mechanical servant myth）](../../units/concept/mechanical-servant-myth.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [办公室设计作为管理工具（office design as management）](../../units/concept/office-design-as-management.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [清洁美学（aesthetic of cleanliness）](../../units/concept/aesthetic-of-cleanliness.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [电力千年主义（electrical millenarianism）](../../units/concept/electrical-millenarianism.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [威廉·赫斯基思·利弗（William Hesketh Lever）](../../units/person/william-hesketh-lever.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [电气发展协会（Electrical Development Association）](../../units/institution/electrical-development-association.md) — 证据（经典书目：forty-objects-of-desire-1986）
+- [好彩香烟包装（Lucky Strike packet）](../../units/work/lucky-strike-packet.md) — 证据（经典书目：forty-objects-of-desire-1986）
+
+- [托斯丹·凡勃伦（Thorstein Veblen）](../../units/person/thorstein-veblen.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [炫耀性消费（Conspicuous consumption）](../../units/concept/conspicuous-consumption.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [皮埃尔·布迪厄（Pierre Bourdieu）](../../units/person/pierre-bourdieu.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [罗兰·巴特（Roland Barthes）](../../units/person/roland-barthes.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [后现代主义（Postmodernism）](../../units/culture/postmodernism.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [设计师文化（Designer culture）](../../units/concept/designer-culture.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [美国化（Americanisation）](../../units/concept/americanisation.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [全球化（Globalisation）](../../units/concept/globalisation.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [保守的现代性（Conservative modernity）](../../units/concept/conservative-modernity.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [独立小组（Independent Group）](../../units/institution/independent-group.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [波普设计（Pop design）](../../units/culture/pop-design.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [孟菲斯（设计团体）（Memphis）](../../units/institution/memphis.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [埃托雷·索特萨斯（Ettore Sottsass）](../../units/person/ettore-sottsass.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [阿莱西（Alessi）](../../units/institution/alessi.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [罗伯特·文丘里（Robert Venturi）](../../units/person/robert-venturi.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [工业设计委员会（Council of Industrial Design）](../../units/institution/council-of-industrial-design.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [菲利普·斯塔克（Philippe Starck）](../../units/person/philippe-starck.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [伟士牌踏板摩托车（Vespa）](../../units/work/vespa.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [博朗（Braun）](../../units/institution/braun.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+- [可口可乐（Coca-Cola）](../../units/institution/coca-cola.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

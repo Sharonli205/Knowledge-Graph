@@ -53,3 +53,4 @@ location: ""
 - `created_by`（入）：[盖斯特纳复印机](../work/gestetner-duplicator.md)。罗维1929年重设计盖斯特纳复印机
 - `created_by`（入）：[冷点冰箱](../work/coldspot-refrigerator.md)。冷点冰箱由罗维事务所为西尔斯设计
 - `created_by`（入）：[“百老汇特快列车”](../work/broadway-limited.md)。罗维与克瑞特共同设计“百老汇特快列车”内饰
+- `created_by`（入）：[好彩香烟包装（Lucky Strike packet）](../work/lucky-strike-packet.md)。1940 年 Loewy 承接并实施该包装的重新设计

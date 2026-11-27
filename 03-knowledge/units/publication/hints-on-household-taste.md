@@ -47,3 +47,6 @@ location: ""
 
 **与person**
 - `authored_by`（出）：[查尔斯·伊斯特列克](../person/charles-eastlake.md)。伊斯特列克1867年出版
+
+**与concept**
+- `subject_of`（入）：[家作为免于工作的避风港（home as haven）](../concept/home-as-haven.md)。《Hints on Household Taste》等家政读物把家作为非工作圣所的原则具体化为装饰规范

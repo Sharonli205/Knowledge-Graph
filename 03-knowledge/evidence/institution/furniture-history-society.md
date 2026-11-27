@@ -1,0 +1,8 @@
+# 证据：furniture-history-society
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-furniture-history-society-001 | units/institution/furniture-history-society | 成立 | conway-design-history-students-handbook-1987 | L517 | The founding of the Furniture History Society in England in 1964 grew out of a determination to win for furniture history the academic respectability enjoyed by architectural history, which by then had established itself as a serious offshoot of art history. | basic_fact | book_conway-design-history-students-handbook-1987 | — |
+| evd-furniture-history-society-002 | units/institution/furniture-history-society | 期刊 | conway-design-history-students-handbook-1987 | L517 | Its journal is now internationally acclaimed and that academic respectability has been won. | source_claim | book_conway-design-history-students-handbook-1987 | — |
+| evd-furniture-history-society-003 | units/institution/furniture-history-society | 学科地位 | conway-design-history-students-handbook-1987 | L517 | furniture history today is one of the most academically strong areas within the umbrella of ‘design history’. | source_claim | book_conway-design-history-students-handbook-1987 | — |
+| evd-furniture-history-society-004 | units/institution/furniture-history-society | 学术共同体 | conway-design-history-students-handbook-1987 | L642 | The Furniture History Society has encouraged young scholars and broken down the sense of isolation felt by students of all ages who were formerly working in splendid isolation, be it in Leeds, Liverpool, Budapest or Vienna. | source_claim | book_conway-design-history-students-handbook-1987 | — |

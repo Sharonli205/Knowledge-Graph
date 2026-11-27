@@ -52,3 +52,4 @@ location: ""
 
 **与concept**
 - `influenced_by`（入）：[机械化（Giedion 的 mechanization）](../concept/mechanization.md)。吉迪翁称机械化生产即把工作分解为组成操作，源自劳动分工原则
+- `influenced_by`（入）：[设计作为独立生产环节（design as a separate activity）](../concept/design-as-separate-activity.md)。设计成为独立阶段被解释为工厂劳动分工的直接结果

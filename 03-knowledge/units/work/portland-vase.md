@@ -47,3 +47,6 @@ location: ""
 
 **与place**
 - `located_at`（出）：[罗马](../place/rome.md)。波特兰花瓶是罗马人精通玻璃切削的代表例证
+
+**与concept**
+- `exemplified_by`（入）：[设计作为伪装与转化（design as disguise）](../concept/design-as-disguise.md)。韦奇伍德以仿古的波特兰花瓶复制品展示新技术，是设计以古物外观转化新事物的典型

@@ -1,0 +1,8 @@
+# 证据：semiology
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-semiology-001 | units/concept/semiology | 定义 | conway-design-history-students-handbook-1987 | L1226 | Such an approach is offered by ‘semiology’. This can be defined as ‘the science of signs’. | source_claim | book_conway-design-history-students-handbook-1987 | — |
+| evd-semiology-002 | units/concept/semiology | 能指与所指 | conway-design-history-students-handbook-1987 | L1226 | De Saussure suggested that the word ‘cow’ be called a ‘sign’: it is used to label an object. For the purposes of analysis, the sign is broken down to the ‘signified’, which is the meaning of the object, and the ‘signifier’, which is the object itself. | basic_fact | book_conway-design-history-students-handbook-1987 | — |
+| evd-semiology-003 | units/concept/semiology | 巴特 | conway-design-history-students-handbook-1987 | L1228 | More than anyone else, the French sociologist Roland Barthes extended the application of semiology to visual language. | basic_fact | book_conway-design-history-students-handbook-1987 | — |
+| evd-semiology-004 | units/concept/semiology | 与史学之别 | conway-design-history-students-handbook-1987 | L1239 | Instead of asking how has this object been made, and considering the range of possible determinants and conditions which surrounded its making, the semiologist asks how this object gives meaning. In this case the consumption of design is the focus. | interpretive_claim | book_conway-design-history-students-handbook-1987 | — |

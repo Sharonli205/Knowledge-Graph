@@ -2765,3 +2765,36 @@ sources:
     title_zh: "Theory and Design in the First Machine Age（Reyner Banham，1960）"
     source_note: "Architectural Press 1960；英文；含 PDF + Markdown + JSON + images；现代建筑/设计理论经典"
     accessed_date: "2026-11-27"
+  forty-objects-of-desire-1986:
+    kind: "text"
+    path: "02-sources/forty-objects-of-desire-1986/full.md"
+    original_path: "02-sources/forty-objects-of-desire-1986/origin.pdf"
+    work_id: "forty-objects-of-desire-1986"
+    independence_group: "book_forty-objects-of-desire-1986"
+    bytes: 654159
+    sha256_16: "052a03dfc40b5833"
+    title_zh: "Objects of Desire: Design and Society 1750–1980（Adrian Forty，1986）"
+    source_note: "Thames & Hudson 1986；英文；含 PDF + Markdown + JSON + images；设计与社会研究经典"
+    accessed_date: "2026-11-27"
+  sparke-introduction-to-design-and-culture-1986:
+    kind: "text"
+    path: "02-sources/sparke-introduction-to-design-and-culture-1986/full.md"
+    original_path: "02-sources/sparke-introduction-to-design-and-culture-1986/origin.pdf"
+    work_id: "sparke-introduction-to-design-and-culture-1986"
+    independence_group: "book_sparke-introduction-to-design-and-culture-1986"
+    bytes: 674566
+    sha256_16: "0dff9db9671f8c12"
+    title_zh: "An Introduction to Design and Culture: 1900 to the Present（Penny Sparke，1986/2004）"
+    source_note: "Routledge 1986/2004；英文；含 PDF + Markdown + JSON + images；设计文化通论经典"
+    accessed_date: "2026-11-27"
+  conway-design-history-students-handbook-1987:
+    kind: "text"
+    path: "02-sources/conway-design-history-students-handbook-1987/full.md"
+    original_path: "02-sources/conway-design-history-students-handbook-1987/origin.pdf"
+    work_id: "conway-design-history-students-handbook-1987"
+    independence_group: "book_conway-design-history-students-handbook-1987"
+    bytes: 519308
+    sha256_16: "84dad8a4ec1ff1e4"
+    title_zh: "Design History: A Students' Handbook（Hazel Conway 编，1987）"
+    source_note: "Allen & Unwin 1987；英文；含 PDF + Markdown + JSON + images；设计史学科方法教科书"
+    accessed_date: "2026-11-27"

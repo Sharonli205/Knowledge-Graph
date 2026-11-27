@@ -47,4 +47,22 @@ links: []
 - `influenced`（入）：[设计的艺术史（art history of design）](../concept/art-history-of-design.md)。来源称艺术史（即便新或激进）仍持续影响设计史的发展
 - `part_of`（入）：[设计文化史（cultural history of design）](../concept/cultural-history-of-design.md)。来源将其作为设计史的一种进路/方案
 - `part_of`（入）：[设计中介（mediation）](../concept/design-mediation.md)。来源将其列为当前设计史的重点研究焦点之一
+- `part_of`（入）：[原始史料与二手史料](../concept/primary-and-secondary-sources.md)。来源把史料分类与史料批判作为设计史研究的基本方法
+- `part_of`（入）：[主观反应与设计史判断](../concept/subjective-and-objective-responses.md)。来源将其列为设计史研究必须处理的方法论问题
+- `influenced`（入）：[工业考古学（industrial archaeology）](../concept/industrial-archaeology.md)。来源称工业考古学为陶瓷史等设计史分支提供了文献之外的实物证据
+- `influenced`（入）：[女性主义史学（feminist history）](../concept/feminist-history.md)。来源称女性主义史学把此前被遮蔽的女性设计师与消费者带入设计史研究
+- `part_of`（入）：[民间传统（vernacular tradition）](../concept/vernacular-tradition.md)。来源把它作为工业设计史解释匿名形式与长期连续性的核心概念
+- `influenced`（入）：[符号学（semiology）](../concept/semiology.md)。来源称符号学为平面设计与广告史提供了分析图像意义的工具，但强调其非历史取向
+
+**与procedure**
+- `operationalizes`（入）：[口述史（oral history）](../procedure/oral-history.md)。来源把口述史作为设计史获取匿名与近现代经验的研究方法
+
+**与person**
+- `influenced`（入）：[黑兹尔·康威（Hazel Conway）](../person/hazel-conway.md)。来源称她是促成设计史学会成立的 Design History Research Group 创始成员，并以教学与编者身份参与学科建设
+
+**与institution**
+- `influenced`（入）：[家具史学会（Furniture History Society）](../institution/furniture-history-society.md)。来源称学会推动家具史成为设计史伞下学术性最强的领域之一
+
+**与publication**
+- `has_subject`（入）：[《现代设计的先驱者》（Pioneers of Modern Design）](../publication/pioneers-of-modern-design.md)。来源称该书把包豪斯置于从英国到德国的发展顶点，为现代主义设计史提供目的论叙事
 

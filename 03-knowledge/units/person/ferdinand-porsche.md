@@ -59,3 +59,4 @@ location: ""
 - `created_by`（入）：[KdF轿车](../work/kdf-wagen.md)。KdF轿车由保时捷设计
 - `created_by`（入）：[虎王坦克](../work/king-tiger.md)。虎王坦克由赫舍尔与保时捷两方分别设计
 - `created_by`（入）：[酷贝尔瓦根82型](../work/kubelwagen-type-82.md)。酷贝尔瓦根82由保时捷以大众底盘设计
+- `created_by`（入）：[大众甲壳虫（Volkswagen Beetle）](../work/volkswagen-beetle.md)。来源称其设计者是奥地利工程师费迪南德·保时捷

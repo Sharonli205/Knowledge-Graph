@@ -1,25 +1,25 @@
 # 知识元索引
 
-共 4216 条。
+共 4270 条。
 
 | 类型 | 数量 |
 |---|---:|
-| `person` | 1260 |
+| `person` | 1268 |
 | `family` | 2 |
-| `institution` | 725 |
+| `institution` | 734 |
 | `political_entity` | 95 |
 | `civilization` | 15 |
-| `culture` | 102 |
+| `culture` | 105 |
 | `place` | 122 |
 | `building` | 103 |
-| `work` | 604 |
-| `publication` | 318 |
+| `work` | 607 |
+| `publication` | 319 |
 | `archive` | 21 |
 | `term` | 222 |
-| `concept` | 260 |
+| `concept` | 288 |
 | `event` | 199 |
-| `procedure` | 168 |
-| **合计** | **4216** |
+| `procedure` | 170 |
+| **合计** | **4270** |
 
 | 卡片 | 类型 | 子类型 | 标题 | 状态 | 置信 |
 |---|---|---|---|---|---|
@@ -167,14 +167,17 @@
 | [concept/abstract-form-theory.md](concept/abstract-form-theory.md) | `concept` | `theory` | 抽象形式理论（Abstract Form Theory） | `partially_verified` | `high` |
 | [concept/actor-network-theory.md](concept/actor-network-theory.md) | `concept` | `theory` | 行动者网络理论（actor-network theory, ANT） | `source_backed` | `medium` |
 | [concept/adhocism.md](concept/adhocism.md) | `concept` | `concept` | 即兴拼凑（Adhocism） | `source_backed` | `medium` |
+| [concept/aesthetic-of-cleanliness.md](concept/aesthetic-of-cleanliness.md) | `concept` | `concept` | 清洁美学（aesthetic of cleanliness） | `source_backed` | `medium` |
 | [concept/agitation-decorative-textile.md](concept/agitation-decorative-textile.md) | `concept` | `concept` | 宣传装饰织物（Agitation-decorative textile） | `source_backed` | `medium` |
 | [concept/agitprop.md](concept/agitprop.md) | `concept` | `concept` | 鼓动宣传（agitprop） | `source_backed` | `medium` |
 | [concept/air-of-culture.md](concept/air-of-culture.md) | `concept` | `theory` | “文化空气”（Air of Culture） | `source_backed` | `medium` |
 | [concept/alti-ok.md](concept/alti-ok.md) | `concept` | `principle` | 六支箭（alti-ok） | `source_backed` | `medium` |
 | [concept/amateurism.md](concept/amateurism.md) | `concept` | `theory` | 业余性（amateurism） | `source_backed` | `medium` |
 | [concept/american-system-of-manufacture.md](concept/american-system-of-manufacture.md) | `concept` | `principle` | 美国制造体系（american-system-of-manufacture） | `partially_verified` | `high` |
+| [concept/americanisation.md](concept/americanisation.md) | `concept` | `concept` | 美国化（Americanisation） | `source_backed` | `medium` |
 | [concept/anonymous-history.md](concept/anonymous-history.md) | `concept` | `concept` | 匿名史（anonymous history） | `source_backed` | `medium` |
 | [concept/appropriation-of-indigenous-motifs.md](concept/appropriation-of-indigenous-motifs.md) | `concept` | `concept` | 土著母题挪用（appropriation-of-indigenous-motifs） | `partially_verified` | `high` |
+| [concept/archaic-suppressive-utopian.md](concept/archaic-suppressive-utopian.md) | `concept` | `concept` | 拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery） | `source_backed` | `medium` |
 | [concept/art-for-art-sake.md](concept/art-for-art-sake.md) | `concept` | `concept` | 为艺术而艺术（art-for-art-sake） | `source_backed` | `medium` |
 | [concept/art-history-of-design.md](concept/art-history-of-design.md) | `concept` | `concept` | 设计的艺术史（art history of design） | `source_backed` | `medium` |
 | [concept/art-manufactures.md](concept/art-manufactures.md) | `concept` | `concept` | 艺术制造（art-manufactures） | `source_backed` | `medium` |
@@ -208,6 +211,8 @@
 | [concept/complementary-economy.md](concept/complementary-economy.md) | `concept` | `concept` | 互补经济（complementary-economy） | `source_backed` | `medium` |
 | [concept/composition-construction-debate.md](concept/composition-construction-debate.md) | `concept` | `other` | 构图—构成之辩（Composition-Construction Debate） | `partially_verified` | `high` |
 | [concept/conception-of-comfort.md](concept/conception-of-comfort.md) | `concept` | `concept` | 舒适观的变迁（conception of comfort） | `source_backed` | `medium` |
+| [concept/conservative-modernity.md](concept/conservative-modernity.md) | `concept` | `concept` | 保守的现代性（Conservative modernity） | `source_backed` | `medium` |
+| [concept/conspicuous-consumption.md](concept/conspicuous-consumption.md) | `concept` | `concept` | 炫耀性消费（Conspicuous consumption） | `partially_verified` | `high` |
 | [concept/constituent-furniture.md](concept/constituent-furniture.md) | `concept` | `concept` | 构成性家具（constituent furniture） | `source_backed` | `medium` |
 | [concept/construction-composition-distinction.md](concept/construction-composition-distinction.md) | `concept` | `theory` | 构造与构图的区分（Construction versus Composition） | `partially_verified` | `high` |
 | [concept/consumer-engineering.md](concept/consumer-engineering.md) | `concept` | `concept` | 消费者工程（consumer-engineering） | `partially_verified` | `high` |
@@ -230,6 +235,8 @@
 | [concept/daily-life-reform.md](concept/daily-life-reform.md) | `concept` | `ideology` | 日常生活改良（daily life reform） | `source_backed` | `medium` |
 | [concept/de-industrialization.md](concept/de-industrialization.md) | `concept` | `concept` | 去工业化（de-industrialization） | `source_backed` | `medium` |
 | [concept/decommoditization.md](concept/decommoditization.md) | `concept` | `concept` | 去商品化（decommoditization） | `source_backed` | `medium` |
+| [concept/design-as-disguise.md](concept/design-as-disguise.md) | `concept` | `concept` | 设计作为伪装与转化（design as disguise） | `source_backed` | `medium` |
+| [concept/design-as-separate-activity.md](concept/design-as-separate-activity.md) | `concept` | `principle` | 设计作为独立生产环节（design as a separate activity） | `source_backed` | `medium` |
 | [concept/design-canon.md](concept/design-canon.md) | `concept` | `concept` | 设计经典（canon）（design canon） | `source_backed` | `medium` |
 | [concept/design-culture.md](concept/design-culture.md) | `concept` | `concept` | 设计文化（design culture） | `source_backed` | `medium` |
 | [concept/design-history.md](concept/design-history.md) | `concept` | `concept` | 设计史（学科）（design history） | `source_backed` | `medium` |
@@ -237,6 +244,10 @@
 | [concept/design-policy.md](concept/design-policy.md) | `concept` | `concept` | 设计政策（design policy） | `source_backed` | `medium` |
 | [concept/design-studies.md](concept/design-studies.md) | `concept` | `concept` | 设计研究（design studies） | `source_backed` | `medium` |
 | [concept/design.md](concept/design.md) | `concept` | `concept` | 设计（design） | `source_backed` | `medium` |
+| [concept/designed-childhood.md](concept/designed-childhood.md) | `concept` | `concept` | 被设计的童年（designed childhood） | `source_backed` | `medium` |
+| [concept/designer-culture.md](concept/designer-culture.md) | `concept` | `concept` | 设计师文化（Designer culture） | `source_backed` | `medium` |
+| [concept/designer-omnipotence-myth.md](concept/designer-omnipotence-myth.md) | `concept` | `concept` | 设计师全能神话（designer omnipotence myth） | `source_backed` | `medium` |
+| [concept/differentiation-in-design.md](concept/differentiation-in-design.md) | `concept` | `concept` | 设计分化与社会再现（differentiation in design） | `source_backed` | `medium` |
 | [concept/disegno.md](concept/disegno.md) | `concept` | `concept` | 素描（disegno） | `source_backed` | `medium` |
 | [concept/division-of-labour.md](concept/division-of-labour.md) | `concept` | `principle` | 劳动分工（division-of-labour） | `source_backed` | `medium` |
 | [concept/domestication.md](concept/domestication.md) | `concept` | `concept` | 驯化（domestication） | `source_backed` | `medium` |
@@ -244,6 +255,7 @@
 | [concept/double-coding.md](concept/double-coding.md) | `concept` | `concept` | 双重编码（double coding） | `source_backed` | `medium` |
 | [concept/dynamic-equilibrium.md](concept/dynamic-equilibrium.md) | `concept` | `concept` | 动态平衡（dynamic equilibrium） | `source_backed` | `medium` |
 | [concept/effekt-otalkivaniya.md](concept/effekt-otalkivaniya.md) | `concept` | `theory` | “排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)） | `source_backed` | `medium` |
+| [concept/electrical-millenarianism.md](concept/electrical-millenarianism.md) | `concept` | `ideology` | 电力千年主义（electrical millenarianism） | `source_backed` | `medium` |
 | [concept/electrified-life.md](concept/electrified-life.md) | `concept` | `concept` | 电气化生活（electrified life / denka seikatsu）（electrified life (denka seikatsu)） | `source_backed` | `medium` |
 | [concept/elementarism.md](concept/elementarism.md) | `concept` | `theory` | 要素主义（Elementarism） | `source_backed` | `medium` |
 | [concept/elementary-composition.md](concept/elementary-composition.md) | `concept` | `theory` | 要素组合（Elementary Composition） | `source_backed` | `medium` |
@@ -258,6 +270,7 @@
 | [concept/fascist-corporatist-model.md](concept/fascist-corporatist-model.md) | `concept` | `concept` | 法西斯社团主义模式（fascist-corporatist-model） | `source_backed` | `medium` |
 | [concept/fashion-city.md](concept/fashion-city.md) | `concept` | `concept` | 时尚城市（fashion city） | `source_backed` | `medium` |
 | [concept/favorsky-book-space-time-organism.md](concept/favorsky-book-space-time-organism.md) | `concept` | `theory` | 法沃尔斯基的书籍空间—时间有机体论（Favorsky's concept of the book as a spatial-temporal organism） | `partially_verified` | `high` |
+| [concept/feminist-history.md](concept/feminist-history.md) | `concept` | `concept` | 女性主义史学（feminist history） | `source_backed` | `medium` |
 | [concept/fitness-for-purpose.md](concept/fitness-for-purpose.md) | `concept` | `principle` | 适用性（fitness-for-purpose） | `source_backed` | `medium` |
 | [concept/five-year-plan.md](concept/five-year-plan.md) | `concept` | `concept` | 五年计划（five-year-plan） | `source_backed` | `medium` |
 | [concept/flexible-manufacturing.md](concept/flexible-manufacturing.md) | `concept` | `concept` | 灵活制造（flexible manufacturing） | `source_backed` | `medium` |
@@ -267,11 +280,13 @@
 | [concept/from-image-to-construction.md](concept/from-image-to-construction.md) | `concept` | `principle` | “从图像到构成”（阶段与口号）（From Image to Construction） | `partially_verified` | `high` |
 | [concept/from-representation-to-construction.md](concept/from-representation-to-construction.md) | `concept` | `concept` | 从再现到构成（from representation to construction） | `partially_verified` | `high` |
 | [concept/functional-visualization.md](concept/functional-visualization.md) | `concept` | `concept` | 功能可视化（Functional Visualization） | `partially_verified` | `high` |
+| [concept/gender-differentiation-in-design.md](concept/gender-differentiation-in-design.md) | `concept` | `concept` | 设计中的性别分化（gender differentiation in design） | `source_backed` | `medium` |
 | [concept/general-art-disciplines.md](concept/general-art-disciplines.md) | `concept` | `concept` | 共同艺术课程（Общехудожественные дисциплины）（General Art Disciplines） | `source_backed` | `medium` |
 | [concept/gesamtkunstwerk.md](concept/gesamtkunstwerk.md) | `concept` | `concept` | 整体艺术（gesamtkunstwerk） | `source_backed` | `medium` |
 | [concept/gift-commodity-opposition.md](concept/gift-commodity-opposition.md) | `concept` | `concept` | 礼物与商品的对立（gift and commodity opposition） | `source_backed` | `medium` |
 | [concept/global-design-history.md](concept/global-design-history.md) | `concept` | `concept` | 全球设计史（global design history） | `source_backed` | `medium` |
 | [concept/global-renaissance.md](concept/global-renaissance.md) | `concept` | `concept` | 全球文艺复兴（Global Renaissance） | `source_backed` | `medium` |
+| [concept/globalisation.md](concept/globalisation.md) | `concept` | `concept` | 全球化（Globalisation） | `source_backed` | `medium` |
 | [concept/good-design.md](concept/good-design.md) | `concept` | `concept` | 优秀设计（good-design） | `source_backed` | `medium` |
 | [concept/good-neighbor-policy.md](concept/good-neighbor-policy.md) | `concept` | `concept` | 睦邻政策（good-neighbor-policy） | `source_backed` | `medium` |
 | [concept/grammar-of-ornament.md](concept/grammar-of-ornament.md) | `concept` | `concept` | 装饰规则（grammar-of-ornament） | `partially_verified` | `high` |
@@ -281,9 +296,11 @@
 | [concept/handmade-modernism.md](concept/handmade-modernism.md) | `concept` | `concept` | 手工现代主义（handmade modernism） | `source_backed` | `medium` |
 | [concept/heraldry.md](concept/heraldry.md) | `concept` | `concept` | 纹章（heraldry） | `source_backed` | `medium` |
 | [concept/heroic-approach.md](concept/heroic-approach.md) | `concept` | `concept` | 英雄式路径（Heroic Approach） | `source_backed` | `medium` |
+| [concept/home-as-haven.md](concept/home-as-haven.md) | `concept` | `concept` | 家作为免于工作的避风港（home as haven） | `source_backed` | `medium` |
 | [concept/imperial-archive.md](concept/imperial-archive.md) | `concept` | `theory` | 帝国档案（imperial archive） | `source_backed` | `medium` |
 | [concept/import-substitution.md](concept/import-substitution.md) | `concept` | `concept` | 进口替代（import-substitution） | `partially_verified` | `high` |
 | [concept/indian-lettering-and-type-design.md](concept/indian-lettering-and-type-design.md) | `concept` | `concept` | 印度字体与字形设计（Indian lettering and type design） | `source_backed` | `medium` |
+| [concept/industrial-archaeology.md](concept/industrial-archaeology.md) | `concept` | `concept` | 工业考古学（industrial archaeology） | `source_backed` | `medium` |
 | [concept/industrial-arts.md](concept/industrial-arts.md) | `concept` | `concept` | 工业艺术（industrial-arts） | `partially_verified` | `high` |
 | [concept/industrial-collectivism.md](concept/industrial-collectivism.md) | `concept` | `concept` | 工业集体主义（industrial collectivism） | `partially_verified` | `high` |
 | [concept/industrial-core-of-design.md](concept/industrial-core-of-design.md) | `concept` | `concept` | 设计的“工业核心”（Industrial Core of Design） | `source_backed` | `medium` |
@@ -300,13 +317,16 @@
 | [concept/localization.md](concept/localization.md) | `concept` | `concept` | 地方化（localization） | `source_backed` | `medium` |
 | [concept/luxury-register.md](concept/luxury-register.md) | `concept` | `concept` | 奢侈语域（luxury register） | `source_backed` | `medium` |
 | [concept/machine-aesthetic.md](concept/machine-aesthetic.md) | `concept` | `concept` | 机器美学（machine-aesthetic） | `partially_verified` | `high` |
+| [concept/machine-fallacy.md](concept/machine-fallacy.md) | `concept` | `concept` | 机器谬误（machine fallacy） | `source_backed` | `medium` |
 | [concept/mass-action.md](concept/mass-action.md) | `concept` | `concept` | 群众行动（массовое действо）（mass action） | `partially_verified` | `high` |
 | [concept/mass-and-weight.md](concept/mass-and-weight.md) | `concept` | `concept` | 质量与重量（масса и вес）（Mass and Weight） | `partially_verified` | `high` |
 | [concept/mass-production.md](concept/mass-production.md) | `concept` | `concept` | 大规模生产（mass-production） | `source_backed` | `medium` |
+| [concept/master-servant-design.md](concept/master-servant-design.md) | `concept` | `concept` | 主仆关系中的设计分化（master and servant）（master and servant in design） | `source_backed` | `medium` |
 | [concept/material-culture-studies.md](concept/material-culture-studies.md) | `concept` | `concept` | 物质文化研究（material culture studies） | `source_backed` | `medium` |
 | [concept/material-setup.md](concept/material-setup.md) | `concept` | `theory` | 物质装置（库什纳）（Material setup (Kushner)） | `source_backed` | `medium` |
 | [concept/materiality-of-craft.md](concept/materiality-of-craft.md) | `concept` | `theory` | 工艺的物质性（materiality of craft） | `source_backed` | `medium` |
 | [concept/mechanical-core.md](concept/mechanical-core.md) | `concept` | `concept` | 机械核心（mechanical core） | `source_backed` | `medium` |
+| [concept/mechanical-servant-myth.md](concept/mechanical-servant-myth.md) | `concept` | `concept` | 机械仆人的神话（mechanical servant myth） | `source_backed` | `medium` |
 | [concept/mechanization-and-taste.md](concept/mechanization-and-taste.md) | `concept` | `concept` | 机械化与趣味的重塑（mechanization and taste） | `source_backed` | `medium` |
 | [concept/mechanization-encounters-the-organic.md](concept/mechanization-encounters-the-organic.md) | `concept` | `concept` | 机械化遭遇有机物（mechanization encounters the organic） | `source_backed` | `medium` |
 | [concept/mechanization.md](concept/mechanization.md) | `concept` | `concept` | 机械化（Giedion 的 mechanization） | `source_backed` | `medium` |
@@ -326,6 +346,7 @@
 | [concept/new-typography.md](concept/new-typography.md) | `concept` | `concept` | 新版式（new-typography） | `partially_verified` | `high` |
 | [concept/objective-method.md](concept/objective-method.md) | `concept` | `principle` | 客观教学法（Objective Method） | `source_backed` | `medium` |
 | [concept/objectivism.md](concept/objectivism.md) | `concept` | `concept` | 对象主义（objectivism） | `source_backed` | `medium` |
+| [concept/office-design-as-management.md](concept/office-design-as-management.md) | `concept` | `concept` | 办公室设计作为管理工具（office design as management） | `source_backed` | `medium` |
 | [concept/operations-research.md](concept/operations-research.md) | `concept` | `theory` | 运筹学（operations-research） | `source_backed` | `medium` |
 | [concept/organic-constructivism.md](concept/organic-constructivism.md) | `concept` | `theory` | 有机构成（Organic Constructivism） | `source_backed` | `medium` |
 | [concept/organic-design.md](concept/organic-design.md) | `concept` | `concept` | 有机设计（organic-design） | `partially_verified` | `high` |
@@ -341,15 +362,19 @@
 | [concept/peripheral-capitalism.md](concept/peripheral-capitalism.md) | `concept` | `theory` | 外围资本主义（peripheral-capitalism） | `partially_verified` | `high` |
 | [concept/planned-obsolescence.md](concept/planned-obsolescence.md) | `concept` | `concept` | 有计划废止制（planned-obsolescence） | `partially_verified` | `high` |
 | [concept/poetism.md](concept/poetism.md) | `concept` | `theory` | 诗学主义（poetism） | `partially_verified` | `high` |
+| [concept/politics-of-design.md](concept/politics-of-design.md) | `concept` | `concept` | 设计的政治（politics of design） | `source_backed` | `medium` |
 | [concept/postnonobjective-representation.md](concept/postnonobjective-representation.md) | `concept` | `concept` | 后非对象再现（Postnonobjective Representation） | `source_backed` | `medium` |
 | [concept/postwar-deimperialization-of-design-history.md](concept/postwar-deimperialization-of-design-history.md) | `concept` | `theory` | 战后设计史的去帝国化（postwar de-imperialization of design history） | `source_backed` | `medium` |
 | [concept/practical-use.md](concept/practical-use.md) | `concept` | `principle` | 致用利人（practical use and benefit to man） | `source_backed` | `medium` |
+| [concept/primary-and-secondary-sources.md](concept/primary-and-secondary-sources.md) | `concept` | `concept` | 原始史料与二手史料（primary and secondary sources） | `source_backed` | `medium` |
 | [concept/prime-value.md](concept/prime-value.md) | `concept` | `concept` | 首要价值（prime value） | `source_backed` | `medium` |
+| [concept/problem-of-survival.md](concept/problem-of-survival.md) | `concept` | `concept` | 遗存问题（problem of survival） | `source_backed` | `medium` |
 | [concept/product-script.md](concept/product-script.md) | `concept` | `concept` | 产品脚本（product script） | `source_backed` | `medium` |
 | [concept/production-art.md](concept/production-art.md) | `concept` | `concept` | 生产艺术（production-art） | `partially_verified` | `high` |
 | [concept/production-masterstvo.md](concept/production-masterstvo.md) | `concept` | `concept` | 生产技艺（production masterstvo） | `partially_verified` | `high` |
 | [concept/proletarian-art.md](concept/proletarian-art.md) | `concept` | `ideology` | 无产阶级艺术（proletarian art） | `partially_verified` | `high` |
 | [concept/proletarian-culture.md](concept/proletarian-culture.md) | `concept` | `ideology` | 无产阶级文化（proletarian culture） | `source_backed` | `medium` |
+| [concept/proliferation-of-designs.md](concept/proliferation-of-designs.md) | `concept` | `principle` | 设计款式的增殖（proliferation of designs） | `source_backed` | `medium` |
 | [concept/propaganda.md](concept/propaganda.md) | `concept` | `concept` | 宣传（propaganda） | `source_backed` | `medium` |
 | [concept/proto-industrialization.md](concept/proto-industrialization.md) | `concept` | `concept` | 原工业化（proto-industrialization） | `source_backed` | `medium` |
 | [concept/proto-writing.md](concept/proto-writing.md) | `concept` | `concept` | 类文字（proto-writing） | `source_backed` | `medium` |
@@ -368,6 +393,7 @@
 | [concept/sachplakat.md](concept/sachplakat.md) | `concept` | `concept` | 实情招贴（sachplakat） | `partially_verified` | `high` |
 | [concept/scientific-management.md](concept/scientific-management.md) | `concept` | `theory` | 科学管理（scientific-management） | `partially_verified` | `high` |
 | [concept/scot.md](concept/scot.md) | `concept` | `theory` | 技术的社会建构（SCOT）（social construction of technology） | `source_backed` | `medium` |
+| [concept/semiology.md](concept/semiology.md) | `concept` | `concept` | 符号学（semiology） | `source_backed` | `medium` |
 | [concept/service-design.md](concept/service-design.md) | `concept` | `concept` | 服务设计（service-design） | `source_backed` | `medium` |
 | [concept/settler-colony.md](concept/settler-colony.md) | `concept` | `concept` | 开拓型殖民地（settler-colony） | `source_backed` | `medium` |
 | [concept/shelved-inventions.md](concept/shelved-inventions.md) | `concept` | `concept` | 搁置的发明（shelved inventions） | `source_backed` | `medium` |
@@ -382,6 +408,7 @@
 | [concept/spheres-of-exchange.md](concept/spheres-of-exchange.md) | `concept` | `concept` | 交换领域（spheres of exchange） | `source_backed` | `medium` |
 | [concept/standardization.md](concept/standardization.md) | `concept` | `concept` | 标准化（standardization） | `source_backed` | `medium` |
 | [concept/style-module-of-suprematism.md](concept/style-module-of-suprematism.md) | `concept` | `concept` | 至上主义的风格模数（Style Module of Suprematism） | `source_backed` | `medium` |
+| [concept/subjective-and-objective-responses.md](concept/subjective-and-objective-responses.md) | `concept` | `concept` | 主观反应与设计史判断（subjective and objective responses） | `source_backed` | `medium` |
 | [concept/supergraphics.md](concept/supergraphics.md) | `concept` | `concept` | 超级图形（суперграфика）（Supergraphics (Supergrafika)） | `partially_verified` | `high` |
 | [concept/supplement.md](concept/supplement.md) | `concept` | `theory` | 补充（supplement）（the supplement） | `source_backed` | `medium` |
 | [concept/supplementation-of-reality.md](concept/supplementation-of-reality.md) | `concept` | `theory` | 对现实的补充（восполнение действительности）（supplementation of reality） | `partially_verified` | `high` |
@@ -409,6 +436,7 @@
 | [concept/typisierung.md](concept/typisierung.md) | `concept` | `principle` | 类型化（typisierung） | `partially_verified` | `high` |
 | [concept/utility-clothing-scheme.md](concept/utility-clothing-scheme.md) | `concept` | `concept` | 经济服装方案（utility-clothing-scheme） | `source_backed` | `medium` |
 | [concept/utility-furniture-scheme.md](concept/utility-furniture-scheme.md) | `concept` | `concept` | 实用家具计划（utility-furniture-scheme） | `source_backed` | `medium` |
+| [concept/vernacular-tradition.md](concept/vernacular-tradition.md) | `concept` | `concept` | 民间传统（vernacular tradition） | `source_backed` | `medium` |
 | [concept/vertical-integration.md](concept/vertical-integration.md) | `concept` | `principle` | 垂直一体化（vertical-integration） | `partially_verified` | `high` |
 | [concept/visual-book.md](concept/visual-book.md) | `concept` | `theory` | 利西茨基的“视觉书籍”概念（Lissitzky's concept of the visual book） | `partially_verified` | `high` |
 | [concept/vnevedomstvennost.md](concept/vnevedomstvennost.md) | `concept` | `theory` | “无部门性”（Vnevedomstvennost (Non-departmental Character)） | `source_backed` | `medium` |
@@ -430,6 +458,7 @@
 | [culture/anglo-japanese.md](culture/anglo-japanese.md) | `culture` | `style` | 盎格鲁-日本风格（anglo-japanese） | `source_backed` | `medium` |
 | [culture/art-deco-in-india.md](culture/art-deco-in-india.md) | `culture` | `style` | 印度装饰艺术风格（Art Deco in India） | `source_backed` | `medium` |
 | [culture/art-deco.md](culture/art-deco.md) | `culture` | `style` | 装饰艺术（art-deco） | `source_backed` | `medium` |
+| [culture/art-furnishing.md](culture/art-furnishing.md) | `culture` | `movement` | 艺术家具运动（art furnishing） | `source_backed` | `medium` |
 | [culture/art-moderne.md](culture/art-moderne.md) | `culture` | `style` | 法国现代艺术风格（art-moderne） | `partially_verified` | `high` |
 | [culture/art-nouveau.md](culture/art-nouveau.md) | `culture` | `movement` | 新艺术（art-nouveau） | `partially_verified` | `high` |
 | [culture/arts-and-crafts-movement.md](culture/arts-and-crafts-movement.md) | `culture` | `movement` | 艺术与手工艺运动（arts-and-crafts-movement） | `source_backed` | `medium` |
@@ -495,6 +524,8 @@
 | [culture/plains-indians.md](culture/plains-indians.md) | `culture` | `tradition` | 平原印第安文化（Plains Indians） | `source_backed` | `medium` |
 | [culture/planismo.md](culture/planismo.md) | `culture` | `movement` | 普兰西莫（planismo） | `source_backed` | `medium` |
 | [culture/polygraphic-constructivism.md](culture/polygraphic-constructivism.md) | `culture` | `style` | 印刷构成主义（Polygraphic constructivism） | `source_backed` | `medium` |
+| [culture/pop-design.md](culture/pop-design.md) | `culture` | `movement` | 波普设计（Pop design） | `source_backed` | `medium` |
+| [culture/postmodernism.md](culture/postmodernism.md) | `culture` | `movement` | 后现代主义（Postmodernism） | `source_backed` | `medium` |
 | [culture/pre-raphaelite-brotherhood.md](culture/pre-raphaelite-brotherhood.md) | `culture` | `movement` | 拉斐尔前派兄弟会（pre-raphaelite-brotherhood） | `source_backed` | `medium` |
 | [culture/process-art.md](culture/process-art.md) | `culture` | `movement` | 过程艺术（Process Art） | `source_backed` | `medium` |
 | [culture/proletarian-art-movement.md](culture/proletarian-art-movement.md) | `culture` | `movement` | 无产阶级美术运动（proletarian-art-movement） | `source_backed` | `medium` |
@@ -741,6 +772,7 @@
 | [institution/akbar-kitabkhana.md](institution/akbar-kitabkhana.md) | `institution` | `workshop` | 阿克巴宫廷画室（akbar-kitabkhana） | `partially_verified` | `high` |
 | [institution/akhrr.md](institution/akhrr.md) | `institution` | `association` | 俄国革命艺术家协会（AKhRR）（Association of Artists of Revolutionary Russia (AKhRR)） | `source_backed` | `medium` |
 | [institution/aldine-press.md](institution/aldine-press.md) | `institution` | `publisher` | 阿尔丁出版社（aldine-press） | `source_backed` | `medium` |
+| [institution/alessi.md](institution/alessi.md) | `institution` | `company` | 阿莱西（Alessi） | `source_backed` | `medium` |
 | [institution/all-india-spinners-association.md](institution/all-india-spinners-association.md) | `institution` | `association` | 全印度纺织者协会（all-india-spinners-association） | `partially_verified` | `high` |
 | [institution/allanstand-cottage-industries.md](institution/allanstand-cottage-industries.md) | `institution` | `company` | 阿兰斯坦农舍工业（Allanstand Cottage Industries） | `source_backed` | `medium` |
 | [institution/alliance-israelite-universelle.md](institution/alliance-israelite-universelle.md) | `institution` | `school` | 全球犹太教联盟（Alliance Israélite Universelle） | `source_backed` | `medium` |
@@ -802,9 +834,11 @@
 | [institution/biltmore-estate-industries.md](institution/biltmore-estate-industries.md) | `institution` | `workshop` | 比尔特莫庄园工业（Biltmore Estate Industries） | `source_backed` | `medium` |
 | [institution/black-mountain-college.md](institution/black-mountain-college.md) | `institution` | `school` | 黑山学院（Black Mountain College） | `source_backed` | `medium` |
 | [institution/bo-living.md](institution/bo-living.md) | `institution` | `company` | BO（生活）（bo-living） | `source_backed` | `medium` |
+| [institution/boilerhouse-project.md](institution/boilerhouse-project.md) | `institution` | `exhibition_organizer` | 锅炉房项目（Boilerhouse Project） | `source_backed` | `medium` |
 | [institution/bon-marche.md](institution/bon-marche.md) | `institution` | `company` | 蓬马歇百货（bon-marche） | `partially_verified` | `high` |
 | [institution/bond-voor-kunst-in-industrie.md](institution/bond-voor-kunst-in-industrie.md) | `institution` | `association` | 工业艺术协会（bond-voor-kunst-in-industrie） | `source_backed` | `medium` |
 | [institution/bradford-art-galleries-and-museums.md](institution/bradford-art-galleries-and-museums.md) | `institution` | `museum` | 布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums） | `source_backed` | `medium` |
+| [institution/braun.md](institution/braun.md) | `institution` | `company` | 博朗（Braun） | `source_backed` | `medium` |
 | [institution/brigdens-ltd.md](institution/brigdens-ltd.md) | `institution` | `company` | 布里格登有限公司（Brigdens Ltd） | `source_backed` | `medium` |
 | [institution/british-crafts-council.md](institution/british-crafts-council.md) | `institution` | `association` | 英国工艺委员会（British Crafts Council） | `source_backed` | `medium` |
 | [institution/budapest-museum-of-applied-art.md](institution/budapest-museum-of-applied-art.md) | `institution` | `museum` | 布达佩斯应用艺术博物馆（budapest-museum-of-applied-art） | `source_backed` | `medium` |
@@ -853,6 +887,7 @@
 | [institution/cnna.md](institution/cnna.md) | `institution` | `company` | 国家航空航天公司（cnna） | `source_backed` | `medium` |
 | [institution/cobb-and-co.md](institution/cobb-and-co.md) | `institution` | `company` | 柯布有限公司（cobb-and-co） | `source_backed` | `medium` |
 | [institution/cobourg-car-works.md](institution/cobourg-car-works.md) | `institution` | `company` | 科堡车辆厂（cobourg-car-works） | `source_backed` | `medium` |
+| [institution/coca-cola.md](institution/coca-cola.md) | `institution` | `company` | 可口可乐（Coca-Cola） | `source_backed` | `medium` |
 | [institution/collier-and-beale.md](institution/collier-and-beale.md) | `institution` | `company` | 科利尔和比尔（collier-and-beale） | `source_backed` | `medium` |
 | [institution/coltabaco.md](institution/coltabaco.md) | `institution` | `company` | 柯塔巴科（coltabaco） | `source_backed` | `medium` |
 | [institution/commercial-press.md](institution/commercial-press.md) | `institution` | `publisher` | 商务印书馆（commercial-press） | `source_backed` | `medium` |
@@ -866,6 +901,7 @@
 | [institution/constructivist-international.md](institution/constructivist-international.md) | `institution` | `international_organization` | 构成主义国际（Constructivist International） | `source_backed` | `medium` |
 | [institution/corfo.md](institution/corfo.md) | `institution` | `government_agency` | 智利经济发展局（corfo） | `source_backed` | `medium` |
 | [institution/council-for-art-and-industry.md](institution/council-for-art-and-industry.md) | `institution` | `government_agency` | 艺术与工业委员会（council-for-art-and-industry） | `source_backed` | `medium` |
+| [institution/council-of-industrial-design.md](institution/council-of-industrial-design.md) | `institution` | `government_agency` | 工业设计委员会（Council of Industrial Design） | `source_backed` | `medium` |
 | [institution/craft-guild.md](institution/craft-guild.md) | `institution` | `guild` | 手工业行会（craft-guild） | `partially_verified` | `high` |
 | [institution/craft-school-zagreb.md](institution/craft-school-zagreb.md) | `institution` | `school` | 萨格勒布工艺学院（craft-school-zagreb） | `source_backed` | `medium` |
 | [institution/craftsman-workshops.md](institution/craftsman-workshops.md) | `institution` | `company` | 手艺人工坊（craftsman-workshops） | `partially_verified` | `high` |
@@ -933,6 +969,7 @@
 | [institution/ehl-i-hiref.md](institution/ehl-i-hiref.md) | `institution` | `guild` | 才艺人协会（Ehl-i-Hiref） | `source_backed` | `medium` |
 | [institution/eishinsha.md](institution/eishinsha.md) | `institution` | `workshop` | Eishinsha 陶瓷窑（Eishinsha kiln） | `source_backed` | `medium` |
 | [institution/el-encanto.md](institution/el-encanto.md) | `institution` | `company` | 埃尔恩坎托公司（el-encanto） | `source_backed` | `medium` |
+| [institution/electrical-development-association.md](institution/electrical-development-association.md) | `institution` | `association` | 电气发展协会（Electrical Development Association） | `source_backed` | `medium` |
 | [institution/elektrit.md](institution/elektrit.md) | `institution` | `company` | 电力公司（Elektrit） | `source_backed` | `medium` |
 | [institution/elektrolux.md](institution/elektrolux.md) | `institution` | `company` | 伊莱克斯（elektrolux） | `source_backed` | `medium` |
 | [institution/empire-marketing-board.md](institution/empire-marketing-board.md) | `institution` | `government_agency` | 帝国营销管理局（empire-marketing-board） | `source_backed` | `medium` |
@@ -964,6 +1001,7 @@
 | [institution/ford-motor-company-of-canada.md](institution/ford-motor-company-of-canada.md) | `institution` | `company` | 加拿大福特公司（ford-motor-company-of-canada） | `source_backed` | `medium` |
 | [institution/forges-st-maurice.md](institution/forges-st-maurice.md) | `institution` | `company` | 福尔日·圣-莫里斯铁厂（forges-st-maurice） | `source_backed` | `medium` |
 | [institution/free-art-studios.md](institution/free-art-studios.md) | `institution` | `school` | 国立自由艺术工作室（Free Art Studios） | `source_backed` | `medium` |
+| [institution/furniture-history-society.md](institution/furniture-history-society.md) | `institution` | `society` | 家具史学会（Furniture History Society） | `source_backed` | `medium` |
 | [institution/fuzhou-naval-school.md](institution/fuzhou-naval-school.md) | `institution` | `school` | 福州船政学堂（fuzhou-naval-school） | `source_backed` | `medium` |
 | [institution/gallery-291.md](institution/gallery-291.md) | `institution` | `museum` | 291画廊（gallery-291） | `source_backed` | `medium` |
 | [institution/gallery-ma.md](institution/gallery-ma.md) | `institution` | `gallery` | 画廊 MA（Gallery ma） | `source_backed` | `medium` |
@@ -1040,6 +1078,7 @@
 | [institution/imprensa-nacional.md](institution/imprensa-nacional.md) | `institution` | `government_agency` | 皇家印刷所（imprensa-nacional） | `source_backed` | `medium` |
 | [institution/imprimerie-catholique.md](institution/imprimerie-catholique.md) | `institution` | `publisher` | 天主教出版社（imprimerie-catholique） | `source_backed` | `medium` |
 | [institution/ina-seito.md](institution/ina-seito.md) | `institution` | `company` | 伊奈制陶（Ina Seitō） | `source_backed` | `medium` |
+| [institution/independent-group.md](institution/independent-group.md) | `institution` | `research_group` | 独立小组（Independent Group） | `source_backed` | `medium` |
 | [institution/indian-aluminum-company.md](institution/indian-aluminum-company.md) | `institution` | `company` | 印度铝业公司（Indian Aluminum Company） | `source_backed` | `medium` |
 | [institution/indian-industrial-commission.md](institution/indian-industrial-commission.md) | `institution` | `government_agency` | 印度工业委员会（indian-industrial-commission） | `source_backed` | `medium` |
 | [institution/indian-industrial-conference.md](institution/indian-industrial-conference.md) | `institution` | `association` | 印度工业会议（indian-industrial-conference） | `source_backed` | `medium` |
@@ -1149,6 +1188,7 @@
 | [institution/max-dalang.md](institution/max-dalang.md) | `institution` | `company` | 达兰广告公司（max-dalang） | `source_backed` | `medium` |
 | [institution/mayo-school-of-art.md](institution/mayo-school-of-art.md) | `institution` | `school` | 拉合尔梅奥艺术学院（mayo-school-of-art） | `source_backed` | `medium` |
 | [institution/medici-press.md](institution/medici-press.md) | `institution` | `publisher` | 梅蒂奇出版社（Medici Press） | `source_backed` | `medium` |
+| [institution/memphis.md](institution/memphis.md) | `institution` | `design_team` | 孟菲斯（设计团体）（Memphis） | `source_backed` | `medium` |
 | [institution/merrymount-press.md](institution/merrymount-press.md) | `institution` | `publisher` | 乐山印刷所（merrymount-press） | `source_backed` | `medium` |
 | [institution/messerschmitt-ag.md](institution/messerschmitt-ag.md) | `institution` | `company` | 梅塞施密特公司（messerschmitt-ag） | `source_backed` | `medium` |
 | [institution/metalsmiths-co-ltd.md](institution/metalsmiths-co-ltd.md) | `institution` | `company` | 金工有限公司（metalsmiths-co-ltd） | `source_backed` | `medium` |
@@ -1761,6 +1801,7 @@
 | [person/esther-yoel-berlin.md](person/esther-yoel-berlin.md) | `person` | `designer` | 埃丝特·约尔-柏林（Esther Yoel-Berlin） | `source_backed` | `medium` |
 | [person/estrid-ericson.md](person/estrid-ericson.md) | `person` | `entrepreneur` | 艾斯特里德·埃里克森（estrid-ericson） | `source_backed` | `medium` |
 | [person/ettore-bugatti.md](person/ettore-bugatti.md) | `person` | `designer` | 埃托雷·布加蒂（Ettore Bugatti） | `partially_verified` | `high` |
+| [person/ettore-sottsass.md](person/ettore-sottsass.md) | `person` | `designer` | 埃托雷·索特萨斯（Ettore Sottsass） | `source_backed` | `medium` |
 | [person/eugene-grasset.md](person/eugene-grasset.md) | `person` | `designer` | 尤金·格拉谢特（eugene-grasset） | `source_backed` | `medium` |
 | [person/eva-hesse.md](person/eva-hesse.md) | `person` | `artist` | 伊娃·黑塞（Eva Hesse） | `source_backed` | `medium` |
 | [person/evgeny-ravdel.md](person/evgeny-ravdel.md) | `person` | `official` | 叶夫根尼·拉夫德尔（Evgeny Ravdel） | `source_backed` | `medium` |
@@ -1923,6 +1964,7 @@
 | [person/hashimoto-sadahide.md](person/hashimoto-sadahide.md) | `person` | `artist` | 桥本桢彦（hashimoto-sadahide） | `source_backed` | `medium` |
 | [person/hassan-fathy.md](person/hassan-fathy.md) | `person` | `architect` | 哈桑·法赛（Hassan Fathy） | `source_backed` | `medium` |
 | [person/hayakawa-tokuji.md](person/hayakawa-tokuji.md) | `person` | `entrepreneur` | 早川德次（hayakawa-tokuji） | `source_backed` | `medium` |
+| [person/hazel-conway.md](person/hazel-conway.md) | `person` | `educator` | 黑兹尔·康威（Hazel Conway） | `source_backed` | `medium` |
 | [person/headlie-shipard-taylor.md](person/headlie-shipard-taylor.md) | `person` | `engineer` | 海德利·史派勒·泰勒（headlie-shipard-taylor） | `source_backed` | `medium` |
 | [person/hector-guimard.md](person/hector-guimard.md) | `person` | `architect` | 赫克托·吉玛德（hector-guimard） | `source_backed` | `medium` |
 | [person/helen-dryden.md](person/helen-dryden.md) | `person` | `designer` | 海伦·屈莱登（Helen Dryden） | `source_backed` | `medium` |
@@ -2408,8 +2450,10 @@
 | [person/philip-armour.md](person/philip-armour.md) | `person` | `entrepreneur` | 菲利普·阿穆尔（Philip D. Armour） | `source_backed` | `medium` |
 | [person/philip-webb.md](person/philip-webb.md) | `person` | `architect` | 菲利普·韦伯（philip-webb） | `partially_verified` | `high` |
 | [person/philippe-grandjean.md](person/philippe-grandjean.md) | `person` | `craftsman` | 菲利普·格朗让（Philippe Grandjean） | `source_backed` | `medium` |
+| [person/philippe-starck.md](person/philippe-starck.md) | `person` | `designer` | 菲利普·斯塔克（Philippe Starck） | `source_backed` | `medium` |
 | [person/philippe-wolfers.md](person/philippe-wolfers.md) | `person` | `artist` | 菲利普·沃尔弗斯（Philippe Wolfers） | `source_backed` | `medium` |
 | [person/philon-of-byzantium.md](person/philon-of-byzantium.md) | `person` | `engineer` | 拜占庭的菲隆（philon-of-byzantium） | `source_backed` | `medium` |
+| [person/pierre-bourdieu.md](person/pierre-bourdieu.md) | `person` | `theorist` | 皮埃尔·布迪厄（Pierre Bourdieu） | `source_backed` | `medium` |
 | [person/pierre-lardet.md](person/pierre-lardet.md) | `person` | `designer` | 皮耶尔·拉德特（pierre-lardet） | `source_backed` | `medium` |
 | [person/pierre-patout.md](person/pierre-patout.md) | `person` | `architect` | 皮埃尔·帕图（pierre-patout） | `source_backed` | `medium` |
 | [person/pierre-simon-fournier-le-jeune.md](person/pierre-simon-fournier-le-jeune.md) | `person` | `craftsman` | 皮埃尔·西蒙·富尼尔·勒·热纳（pierre-simon-fournier-le-jeune） | `source_backed` | `medium` |
@@ -2470,11 +2514,13 @@
 | [person/robert-morris.md](person/robert-morris.md) | `person` | `artist` | 罗伯特·莫里斯（Robert Morris） | `source_backed` | `medium` |
 | [person/robert-smithson.md](person/robert-smithson.md) | `person` | `artist` | 罗伯特·史密森（Robert Smithson） | `source_backed` | `medium` |
 | [person/robert-thorne.md](person/robert-thorne.md) | `person` | `craftsman` | 罗伯特·索恩（robert-thorne） | `source_backed` | `medium` |
+| [person/robert-venturi.md](person/robert-venturi.md) | `person` | `architect` | 罗伯特·文丘里（Robert Venturi） | `source_backed` | `medium` |
 | [person/robert-watson-watt.md](person/robert-watson-watt.md) | `person` | `engineer` | 罗伯特·沃森-瓦特（robert-watson-watt） | `source_backed` | `medium` |
 | [person/roberto-montenegro.md](person/roberto-montenegro.md) | `person` | `artist` | 罗伯托·蒙特内格罗（roberto-montenegro） | `source_backed` | `medium` |
 | [person/roger-bacon.md](person/roger-bacon.md) | `person` | `theorist` | 罗吉尔·培根（roger-bacon） | `partially_verified` | `high` |
 | [person/roger-broders.md](person/roger-broders.md) | `person` | `designer` | 罗杰·布罗代尔（roger-broders） | `source_backed` | `medium` |
 | [person/roger-couillard.md](person/roger-couillard.md) | `person` | `designer` | 罗杰·库勒德（roger-couillard） | `source_backed` | `medium` |
+| [person/roland-barthes.md](person/roland-barthes.md) | `person` | `theorist` | 罗兰·巴特（Roland Barthes） | `source_backed` | `medium` |
 | [person/roman-iodko.md](person/roman-iodko.md) | `person` | `artist` | 罗曼·约德科（Р. Иодко）（R. Iodko） | `partially_verified` | `high` |
 | [person/ronald-storrs.md](person/ronald-storrs.md) | `person` | `official` | 罗纳德·斯托尔斯（ronald-storrs） | `source_backed` | `medium` |
 | [person/rosalind-krauss.md](person/rosalind-krauss.md) | `person` | `theorist` | 罗莎琳德·克劳斯（Rosalind Krauss） | `source_backed` | `medium` |
@@ -2581,6 +2627,7 @@
 | [person/thomas-nast.md](person/thomas-nast.md) | `person` | `artist` | 托马斯·纳斯特（thomas-nast） | `source_backed` | `medium` |
 | [person/thomas-newcomen.md](person/thomas-newcomen.md) | `person` | `engineer` | 托马斯·纽克曼（thomas-newcomen） | `partially_verified` | `high` |
 | [person/thoreau-macdonald.md](person/thoreau-macdonald.md) | `person` | `designer` | 梭罗·麦克唐纳（thoreau-macdonald） | `source_backed` | `medium` |
+| [person/thorstein-veblen.md](person/thorstein-veblen.md) | `person` | `theorist` | 托斯丹·凡勃伦（Thorstein Veblen） | `source_backed` | `medium` |
 | [person/tolbert-lanston.md](person/tolbert-lanston.md) | `person` | `inventor` | 托尔伯·蓝斯顿（Tolbert Lanston） | `source_backed` | `medium` |
 | [person/tom-carroll.md](person/tom-carroll.md) | `person` | `engineer` | 汤姆·卡罗尔（tom-carroll） | `partially_verified` | `high` |
 | [person/tom-purvis.md](person/tom-purvis.md) | `person` | `designer` | 汤姆·珀维斯（tom-purvis） | `source_backed` | `medium` |
@@ -2667,6 +2714,7 @@
 | [person/william-cornelius-van-horne.md](person/william-cornelius-van-horne.md) | `person` | `entrepreneur` | 威廉·科尼利厄斯·范·霍恩（william-cornelius-van-horne） | `source_backed` | `medium` |
 | [person/william-crawford.md](person/william-crawford.md) | `person` | `entrepreneur` | 威廉·克洛福德（william-crawford） | `source_backed` | `medium` |
 | [person/william-dyce.md](person/william-dyce.md) | `person` | `artist` | 威廉·戴斯（william-dyce） | `partially_verified` | `high` |
+| [person/william-hesketh-lever.md](person/william-hesketh-lever.md) | `person` | `entrepreneur` | 威廉·赫斯基思·利弗（William Hesketh Lever） | `source_backed` | `medium` |
 | [person/william-hogarth.md](person/william-hogarth.md) | `person` | `artist` | 威廉·荷加斯（William Hogarth） | `source_backed` | `medium` |
 | [person/william-leggo.md](person/william-leggo.md) | `person` | `engineer` | 威廉·莱戈（william-leggo） | `source_backed` | `medium` |
 | [person/william-morris.md](person/william-morris.md) | `person` | `designer` | 威廉·莫里斯（william-morris） | `partially_verified` | `high` |
@@ -2938,6 +2986,7 @@
 | [procedure/assembly-line-production.md](procedure/assembly-line-production.md) | `procedure` | `manufacturing_process` | 流水线装配（assembly-line-production） | `source_backed` | `medium` |
 | [procedure/assembly-line-shipbuilding.md](procedure/assembly-line-shipbuilding.md) | `procedure` | `manufacturing_process` | 流水线造船（assembly-line-shipbuilding） | `partially_verified` | `high` |
 | [procedure/assembly-line.md](procedure/assembly-line.md) | `procedure` | `manufacturing_process` | 流水线装配（assembly-line） | `source_backed` | `medium` |
+| [procedure/attribution.md](procedure/attribution.md) | `procedure` | `research_method` | 归属鉴定（attribution） | `source_backed` | `medium` |
 | [procedure/bamboo-carving.md](procedure/bamboo-carving.md) | `procedure` | `craft_technique` | 竹刻（留青）（bamboo carving） | `source_backed` | `medium` |
 | [procedure/basic-course-vkhutemas.md](procedure/basic-course-vkhutemas.md) | `procedure` | `teaching_method` | 基础课程（Basic Course） | `source_backed` | `medium` |
 | [procedure/basic-department-painting-disciplines.md](procedure/basic-department-painting-disciplines.md) | `procedure` | `teaching_method` | 基础部绘画学科体系（Basic Department Painting Disciplines） | `source_backed` | `medium` |
@@ -3037,6 +3086,7 @@
 | [procedure/niello.md](procedure/niello.md) | `procedure` | `craft_technique` | 乌银镶嵌（niello） | `source_backed` | `medium` |
 | [procedure/offset-lithography.md](procedure/offset-lithography.md) | `procedure` | `printing_process` | 胶版平印（offset-lithography） | `source_backed` | `medium` |
 | [procedure/oil-color-lithography.md](procedure/oil-color-lithography.md) | `procedure` | `printing_process` | 油画式石版画（oil-color-lithography） | `partially_verified` | `high` |
+| [procedure/oral-history.md](procedure/oral-history.md) | `procedure` | `research_method` | 口述史（oral history） | `source_backed` | `medium` |
 | [procedure/ormolu.md](procedure/ormolu.md) | `procedure` | `craft_technique` | 仿金镀金（ormolu） | `source_backed` | `medium` |
 | [procedure/overglaze-decoration.md](procedure/overglaze-decoration.md) | `procedure` | `craft_technique` | 釉上彩（overglaze decoration） | `source_backed` | `medium` |
 | [procedure/packaging.md](procedure/packaging.md) | `procedure` | `manufacturing_process` | 包装（packaging） | `source_backed` | `medium` |
@@ -3312,6 +3362,7 @@
 | [publication/philip-leider-summer-vacation.md](publication/philip-leider-summer-vacation.md) | `publication` | `article` | 《我如何度过暑假……》（Philip Leider）（How I Spent My Summer Vacation... Or, Art and Politics in Nevada, Berkeley, San Francisco and Utah） | `source_backed` | `medium` |
 | [publication/picture-post.md](publication/picture-post.md) | `publication` | `periodical` | 《图片邮报》（picture-post） | `source_backed` | `medium` |
 | [publication/picturesque-canada.md](publication/picturesque-canada.md) | `publication` | `periodical` | 风景如画的加拿大（picturesque-canada） | `source_backed` | `medium` |
+| [publication/pioneers-of-modern-design.md](publication/pioneers-of-modern-design.md) | `publication` | `monograph` | 《现代设计的先驱者》（Pioneers of Modern Design） | `source_backed` | `medium` |
 | [publication/plans-elevations-sections-and-details-of-the-alhambra.md](publication/plans-elevations-sections-and-details-of-the-alhambra.md) | `publication` | `monograph` | 阿尔汉布拉宫的平面、立面、截面与细节（plans-elevations-sections-and-details-of-the-alhambra） | `source_backed` | `medium` |
 | [publication/pneumatics.md](publication/pneumatics.md) | `publication` | `book` | 《气体力学》（Pneumatics） | `source_backed` | `medium` |
 | [publication/poesia.md](publication/poesia.md) | `publication` | `periodical` | 《诗歌号》（Poesia） | `source_backed` | `medium` |
@@ -3957,6 +4008,7 @@
 | [work/london-underground-roundel.md](work/london-underground-roundel.md) | `work` | `graphic` | 伦敦地铁圆形站标（london-underground-roundel） | `partially_verified` | `high` |
 | [work/long-max.md](work/long-max.md) | `work` | `weapon` | 长马克斯（long-max） | `partially_verified` | `high` |
 | [work/lotus-and-crane-square-pot.md](work/lotus-and-crane-square-pot.md) | `work` | `metalwork` | 莲鹤方壶（Lotus-and-crane square pot） | `source_backed` | `medium` |
+| [work/lucky-strike-packet.md](work/lucky-strike-packet.md) | `work` | `graphic` | 好彩香烟包装（Lucky Strike packet） | `source_backed` | `medium` |
 | [work/luminator.md](work/luminator.md) | `work` | `product` | “发光体”落地灯（Luminator） | `source_backed` | `medium` |
 | [work/lusitania.md](work/lusitania.md) | `work` | `vehicle` | 卢西塔尼亚号（lusitania） | `source_backed` | `medium` |
 | [work/luxo-l1.md](work/luxo-l1.md) | `work` | `product` | Luxo L-1台灯（luxo-l1） | `partially_verified` | `high` |
@@ -4197,9 +4249,11 @@
 | [work/venezuela-pavilion-1939.md](work/venezuela-pavilion-1939.md) | `work` | `exhibition_design` | 1939年纽约世博会委内瑞拉馆（venezuela-pavilion-1939） | `source_backed` | `medium` |
 | [work/verbovka-embroidery-designs.md](work/verbovka-embroidery-designs.md) | `work` | `textile` | Verbovka 刺绣设计（Verbovka Embroidery Designs） | `source_backed` | `medium` |
 | [work/verrocchio-candlestick.md](work/verrocchio-candlestick.md) | `work` | `metalwork` | 韦罗基奥青铜灯台（verrocchio-candlestick） | `partially_verified` | `high` |
+| [work/vespa.md](work/vespa.md) | `work` | `vehicle` | 伟士牌踏板摩托车（Vespa） | `source_backed` | `medium` |
 | [work/vickers-machine-gun.md](work/vickers-machine-gun.md) | `work` | `weapon` | 维克斯机枪（vickers-machine-gun） | `source_backed` | `medium` |
 | [work/victory-ware.md](work/victory-ware.md) | `work` | `ceramic` | 胜利之皿（Victory Ware） | `source_backed` | `medium` |
 | [work/volksempfanger.md](work/volksempfanger.md) | `work` | `product` | 国民收音机（volksempfanger） | `source_backed` | `medium` |
+| [work/volkswagen-beetle.md](work/volkswagen-beetle.md) | `work` | `vehicle` | 大众甲壳虫（Volkswagen Beetle） | `source_backed` | `medium` |
 | [work/volvo-ov4.md](work/volvo-ov4.md) | `work` | `vehicle` | 沃尔沃 ÖV4（volvo-ov4） | `partially_verified` | `high` |
 | [work/wang-zhen-revolving-typecase.md](work/wang-zhen-revolving-typecase.md) | `work` | `machine` | 王祯转轮排字盘（wang-zhen-revolving-typecase） | `partially_verified` | `high` |
 | [work/wassily-chair.md](work/wassily-chair.md) | `work` | `furniture` | 瓦西里椅（wassily-chair） | `partially_verified` | `high` |

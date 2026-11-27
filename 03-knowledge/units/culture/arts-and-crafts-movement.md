@@ -69,3 +69,6 @@ location: ""
 
 **与institution**
 - `influenced_by`（入）：[德意志手工艺工场](../institution/deutsche-werkstaetten-fuer-handwerkskunst.md)。施密特早年受英国艺术与手工艺运动影响
+
+**与culture**
+- `influenced_by`（入）：[艺术家具运动（art furnishing）](../culture/art-furnishing.md)。艺术家具的诚实构造与反浮饰原则承接艺术与手工艺运动

@@ -46,3 +46,6 @@ location: ""
 
 **与political_entity**
 - `has_subject`（出）：[南非联邦](../political_entity/union-of-south-africa.md)。广告以非洲洗衣妇为描绘对象
+
+**与concept**
+- `exemplified_by`（入）：[设计分化与社会再现（differentiation in design）](../concept/differentiation-in-design.md)。Sunlight 以品牌与包装针对工人阶级市场，是设计按阶级分化市场的实例

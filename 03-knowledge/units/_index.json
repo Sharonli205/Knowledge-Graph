@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1260,
+    "person": 1268,
     "family": 2,
-    "institution": 725,
+    "institution": 734,
     "political_entity": 95,
     "civilization": 15,
-    "culture": 102,
+    "culture": 105,
     "place": 122,
     "building": 103,
-    "work": 604,
-    "publication": 318,
+    "work": 607,
+    "publication": 319,
     "archive": 21,
     "term": 222,
-    "concept": 260,
+    "concept": 288,
     "event": 199,
-    "procedure": 168
+    "procedure": 170
   },
-  "total": 4216,
+  "total": 4270,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1316,6 +1316,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/aesthetic-of-cleanliness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "清洁美学（aesthetic of cleanliness）",
+      "name_en": "aesthetic of cleanliness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/agitation-decorative-textile.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1370,6 +1379,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/americanisation.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "美国化（Americanisation）",
+      "name_en": "Americanisation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/anonymous-history.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1386,6 +1404,15 @@
       "name_en": "appropriation-of-indigenous-motifs",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/archaic-suppressive-utopian.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery）",
+      "name_en": "archaic, suppressive and Utopian imagery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/art-for-art-sake.md",
@@ -1685,6 +1712,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/conservative-modernity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "保守的现代性（Conservative modernity）",
+      "name_en": "Conservative modernity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/conspicuous-consumption.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "炫耀性消费（Conspicuous consumption）",
+      "name_en": "Conspicuous consumption",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "concept/constituent-furniture.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1883,6 +1928,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/design-as-disguise.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计作为伪装与转化（design as disguise）",
+      "name_en": "design as disguise",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-as-separate-activity.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "设计作为独立生产环节（design as a separate activity）",
+      "name_en": "design as a separate activity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/design-canon.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1946,6 +2009,42 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/designed-childhood.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "被设计的童年（designed childhood）",
+      "name_en": "designed childhood",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/designer-culture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计师文化（Designer culture）",
+      "name_en": "Designer culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/designer-omnipotence-myth.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计师全能神话（designer omnipotence myth）",
+      "name_en": "designer omnipotence myth",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/differentiation-in-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计分化与社会再现（differentiation in design）",
+      "name_en": "differentiation in design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/disegno.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2005,6 +2104,15 @@
       "sub_type": "theory",
       "title": "“排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)）",
       "name_en": "Effect of Repulsion (Effekt Otalkivaniya)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/electrical-millenarianism.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "电力千年主义（electrical millenarianism）",
+      "name_en": "electrical millenarianism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2135,6 +2243,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/feminist-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "女性主义史学（feminist history）",
+      "name_en": "feminist history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/fitness-for-purpose.md",
       "type": "concept",
       "sub_type": "principle",
@@ -2216,6 +2333,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/gender-differentiation-in-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计中的性别分化（gender differentiation in design）",
+      "name_en": "gender differentiation in design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/general-art-disciplines.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2257,6 +2383,15 @@
       "sub_type": "concept",
       "title": "全球文艺复兴（Global Renaissance）",
       "name_en": "Global Renaissance",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/globalisation.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "全球化（Globalisation）",
+      "name_en": "Globalisation",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2342,6 +2477,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/home-as-haven.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "家作为免于工作的避风港（home as haven）",
+      "name_en": "home as haven",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/imperial-archive.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2365,6 +2509,15 @@
       "sub_type": "concept",
       "title": "印度字体与字形设计（Indian lettering and type design）",
       "name_en": "Indian lettering and type design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/industrial-archaeology.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "工业考古学（industrial archaeology）",
+      "name_en": "industrial archaeology",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2513,6 +2666,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/machine-fallacy.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机器谬误（machine fallacy）",
+      "name_en": "machine fallacy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/mass-action.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2536,6 +2698,15 @@
       "sub_type": "concept",
       "title": "大规模生产（mass-production）",
       "name_en": "mass-production",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/master-servant-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "主仆关系中的设计分化（master and servant）（master and servant in design）",
+      "name_en": "master and servant in design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2572,6 +2743,15 @@
       "sub_type": "concept",
       "title": "机械核心（mechanical core）",
       "name_en": "mechanical core",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/mechanical-servant-myth.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机械仆人的神话（mechanical servant myth）",
+      "name_en": "mechanical servant myth",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2747,6 +2927,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/office-design-as-management.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "办公室设计作为管理工具（office design as management）",
+      "name_en": "office design as management",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/operations-research.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2882,6 +3071,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/politics-of-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计的政治（politics of design）",
+      "name_en": "politics of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/postnonobjective-representation.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2909,11 +3107,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/primary-and-secondary-sources.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "原始史料与二手史料（primary and secondary sources）",
+      "name_en": "primary and secondary sources",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/prime-value.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "首要价值（prime value）",
       "name_en": "prime value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/problem-of-survival.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "遗存问题（problem of survival）",
+      "name_en": "problem of survival",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2959,6 +3175,15 @@
       "sub_type": "ideology",
       "title": "无产阶级文化（proletarian culture）",
       "name_en": "proletarian culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/proliferation-of-designs.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "设计款式的增殖（proliferation of designs）",
+      "name_en": "proliferation of designs",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3125,6 +3350,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/semiology.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "符号学（semiology）",
+      "name_en": "semiology",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/service-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3247,6 +3481,15 @@
       "sub_type": "concept",
       "title": "至上主义的风格模数（Style Module of Suprematism）",
       "name_en": "Style Module of Suprematism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/subjective-and-objective-responses.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "主观反应与设计史判断（subjective and objective responses）",
+      "name_en": "subjective and objective responses",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3494,6 +3737,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/vernacular-tradition.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "民间传统（vernacular tradition）",
+      "name_en": "vernacular tradition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/vertical-integration.md",
       "type": "concept",
       "sub_type": "principle",
@@ -3679,6 +3931,15 @@
       "sub_type": "style",
       "title": "装饰艺术（art-deco）",
       "name_en": "art-deco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/art-furnishing.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "艺术家具运动（art furnishing）",
+      "name_en": "art furnishing",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4264,6 +4525,24 @@
       "sub_type": "style",
       "title": "印刷构成主义（Polygraphic constructivism）",
       "name_en": "Polygraphic constructivism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/pop-design.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "波普设计（Pop design）",
+      "name_en": "Pop design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/postmodernism.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "后现代主义（Postmodernism）",
+      "name_en": "Postmodernism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6482,6 +6761,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/alessi.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "阿莱西（Alessi）",
+      "name_en": "Alessi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/all-india-spinners-association.md",
       "type": "institution",
       "sub_type": "association",
@@ -7031,6 +7319,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/boilerhouse-project.md",
+      "type": "institution",
+      "sub_type": "exhibition_organizer",
+      "title": "锅炉房项目（Boilerhouse Project）",
+      "name_en": "Boilerhouse Project",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/bon-marche.md",
       "type": "institution",
       "sub_type": "company",
@@ -7054,6 +7351,15 @@
       "sub_type": "museum",
       "title": "布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums）",
       "name_en": "Bradford Art Galleries and Museums",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/braun.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "博朗（Braun）",
+      "name_en": "Braun",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7490,6 +7796,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/coca-cola.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "可口可乐（Coca-Cola）",
+      "name_en": "Coca-Cola",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/collier-and-beale.md",
       "type": "institution",
       "sub_type": "company",
@@ -7603,6 +7918,15 @@
       "sub_type": "government_agency",
       "title": "艺术与工业委员会（council-for-art-and-industry）",
       "name_en": "council-for-art-and-industry",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/council-of-industrial-design.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "工业设计委员会（Council of Industrial Design）",
+      "name_en": "Council of Industrial Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8210,6 +8534,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/electrical-development-association.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "电气发展协会（Electrical Development Association）",
+      "name_en": "Electrical Development Association",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/elektrit.md",
       "type": "institution",
       "sub_type": "company",
@@ -8485,6 +8818,15 @@
       "sub_type": "school",
       "title": "国立自由艺术工作室（Free Art Studios）",
       "name_en": "Free Art Studios",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/furniture-history-society.md",
+      "type": "institution",
+      "sub_type": "society",
+      "title": "家具史学会（Furniture History Society）",
+      "name_en": "Furniture History Society",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9169,6 +9511,15 @@
       "sub_type": "company",
       "title": "伊奈制陶（Ina Seitō）",
       "name_en": "Ina Seitō",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/independent-group.md",
+      "type": "institution",
+      "sub_type": "research_group",
+      "title": "独立小组（Independent Group）",
+      "name_en": "Independent Group",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10150,6 +10501,15 @@
       "sub_type": "publisher",
       "title": "梅蒂奇出版社（Medici Press）",
       "name_en": "Medici Press",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/memphis.md",
+      "type": "institution",
+      "sub_type": "design_team",
+      "title": "孟菲斯（设计团体）（Memphis）",
+      "name_en": "Memphis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15662,6 +16022,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/ettore-sottsass.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "埃托雷·索特萨斯（Ettore Sottsass）",
+      "name_en": "Ettore Sottsass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/eugene-grasset.md",
       "type": "person",
       "sub_type": "designer",
@@ -17116,6 +17485,15 @@
       "sub_type": "entrepreneur",
       "title": "早川德次（hayakawa-tokuji）",
       "name_en": "hayakawa-tokuji",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/hazel-conway.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "黑兹尔·康威（Hazel Conway）",
+      "name_en": "Hazel Conway",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21485,6 +21863,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/philippe-starck.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "菲利普·斯塔克（Philippe Starck）",
+      "name_en": "Philippe Starck",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/philippe-wolfers.md",
       "type": "person",
       "sub_type": "artist",
@@ -21499,6 +21886,15 @@
       "sub_type": "engineer",
       "title": "拜占庭的菲隆（philon-of-byzantium）",
       "name_en": "philon-of-byzantium",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/pierre-bourdieu.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "皮埃尔·布迪厄（Pierre Bourdieu）",
+      "name_en": "Pierre Bourdieu",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22043,6 +22439,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/robert-venturi.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "罗伯特·文丘里（Robert Venturi）",
+      "name_en": "Robert Venturi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/robert-watson-watt.md",
       "type": "person",
       "sub_type": "engineer",
@@ -22084,6 +22489,15 @@
       "sub_type": "designer",
       "title": "罗杰·库勒德（roger-couillard）",
       "name_en": "roger-couillard",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/roland-barthes.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "罗兰·巴特（Roland Barthes）",
+      "name_en": "Roland Barthes",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23042,6 +23456,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/thorstein-veblen.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "托斯丹·凡勃伦（Thorstein Veblen）",
+      "name_en": "Thorstein Veblen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/tolbert-lanston.md",
       "type": "person",
       "sub_type": "inventor",
@@ -23814,6 +24237,15 @@
       "name_en": "william-dyce",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/william-hesketh-lever.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "威廉·赫斯基思·利弗（William Hesketh Lever）",
+      "name_en": "William Hesketh Lever",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/william-hogarth.md",
@@ -26255,6 +26687,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/attribution.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "归属鉴定（attribution）",
+      "name_en": "attribution",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/bamboo-carving.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -27144,6 +27585,15 @@
       "name_en": "oil-color-lithography",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "procedure/oral-history.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "口述史（oral history）",
+      "name_en": "oral history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "procedure/ormolu.md",
@@ -29617,6 +30067,15 @@
       "sub_type": "periodical",
       "title": "风景如画的加拿大（picturesque-canada）",
       "name_en": "picturesque-canada",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/pioneers-of-modern-design.md",
+      "type": "publication",
+      "sub_type": "monograph",
+      "title": "《现代设计的先驱者》（Pioneers of Modern Design）",
+      "name_en": "Pioneers of Modern Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35426,6 +35885,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/lucky-strike-packet.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "好彩香烟包装（Lucky Strike packet）",
+      "name_en": "Lucky Strike packet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/luminator.md",
       "type": "work",
       "sub_type": "product",
@@ -37586,6 +38054,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/vespa.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "伟士牌踏板摩托车（Vespa）",
+      "name_en": "Vespa",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/vickers-machine-gun.md",
       "type": "work",
       "sub_type": "weapon",
@@ -37609,6 +38086,15 @@
       "sub_type": "product",
       "title": "国民收音机（volksempfanger）",
       "name_en": "volksempfanger",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/volkswagen-beetle.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "大众甲壳虫（Volkswagen Beetle）",
+      "name_en": "Volkswagen Beetle",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

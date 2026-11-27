@@ -50,6 +50,7 @@ location: "斯塔福德郡"
 
 **与concept**
 - `instantiates`（出）：[工厂体系](../concept/factory-system.md)。伊特鲁里亚工厂以分工与机械组织生产，体现工厂体系
+- `exemplified_by`（入）：[设计作为独立生产环节（design as a separate activity）](../concept/design-as-separate-activity.md)。韦奇伍德的 Etruria 制陶厂以模塑师和分工作业体现设计阶段的独立化
 
 **与person**
 - `founder_of`（入）：[约书亚·威治伍德](../person/josiah-wedgwood.md)。威治伍德在斯塔福德郡建立伊特鲁里亚工厂

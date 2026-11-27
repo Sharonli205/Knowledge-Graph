@@ -48,4 +48,5 @@ links: []
 
 **与concept**
 - `instantiates`（出）：[搁置的发明（shelved inventions）](../concept/shelved-inventions.md)。吸尘器的抽吸原理早在 1859 年提出，待电动机成熟才普及
+- `exemplified_by`（入）：[机械仆人的神话（mechanical servant myth）](../concept/mechanical-servant-myth.md)。吸尘器广告以卫生与省力为卖点，是机械仆人神话的典型载体
 

@@ -1,0 +1,8 @@
+# 证据：pierre-bourdieu
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pierre-bourdieu-001 | units/person/pierre-bourdieu | 代表作与定位 | sparke-introduction-to-design-and-culture-1986 | L298 | The second text – Pierre Bourdieu’s Distinction: A Social Critique of the Judgement of Taste, written first in the 1970s but translated into English in the mid-1980s – also provided an important framework for this study of design and culture. | bibliographic_fact | book_sparke-introduction-to-design-and-culture-1986 | — |
+| evd-pierre-bourdieu-002 | units/person/pierre-bourdieu | 核心命题 | sparke-introduction-to-design-and-culture-1986 | L300 | his proposition that the exercising of taste underpins both the shape and the dynamic of modern society and culture is one which has still not been fully acknowledged | source_claim | book_sparke-introduction-to-design-and-culture-1986 | — |
+| evd-pierre-bourdieu-003 | units/person/pierre-bourdieu | 文化资本与设计 | sparke-introduction-to-design-and-culture-1986 | L623 | What the French social scientist Pierre Bourdieu has described as ‘cultural capital’ could be consumed, in the 1930s, through a material artefact, the visual appearance of which could be attributed to an industrial designer of note. | source_claim | book_sparke-introduction-to-design-and-culture-1986 | — |
+| evd-pierre-bourdieu-004 | units/person/pierre-bourdieu | 区分的机制 | sparke-introduction-to-design-and-culture-1986 | L1165 | Most importantly, in Pierre Bourdieu's term, it 'distinguished' those consumers who possessed that knowledge from those who didn't. | source_claim | book_sparke-introduction-to-design-and-culture-1986 | — |

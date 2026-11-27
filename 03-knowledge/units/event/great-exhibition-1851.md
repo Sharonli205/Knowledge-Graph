@@ -51,3 +51,6 @@ location: ""
 
 **与place**
 - `occurred_at`（出）：[伦敦](../place/london.md)。博览会在伦敦举行
+
+**与concept**
+- `subject_of`（入）：[设计的政治（politics of design）](../concept/politics-of-design.md)。1851 年万国工业博览会是这场设计改革政治的高潮与展示场

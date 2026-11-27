@@ -59,3 +59,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[《杰弗雷·乔叟作品集》](../work/kelmscott-chaucer.md)。莫里斯设计字体、框边与首字母
+
+**与culture**
+- `influenced_by`（入）：[艺术家具运动（art furnishing）](../culture/art-furnishing.md)。莫里斯的壁纸、地毯与家具实践是艺术家具运动的重要参照

@@ -52,3 +52,6 @@ location: ""
 **与person**
 - `created_by`（出）：[雷蒙德·罗维](../person/raymond-loewy.md)。冷点冰箱由罗维事务所为西尔斯设计
 - `creator_of`（入）：[克莱尔·霍奇曼](../person/clare-hodgman.md)。1935年冷点冰箱项目实际主设计师
+
+**与concept**
+- `exemplified_by`（入）：[清洁美学（aesthetic of cleanliness）](../concept/aesthetic-of-cleanliness.md)。Coldspot 的无缝白壳与圆角是清洁美学的标准范例

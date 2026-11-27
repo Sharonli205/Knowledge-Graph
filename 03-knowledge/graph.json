@@ -721,6 +721,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/aesthetic-of-cleanliness.md",
+      "label": "清洁美学（aesthetic of cleanliness）",
+      "type": "concept"
+    },
+    {
       "id": "concept/agitation-decorative-textile.md",
       "label": "宣传装饰织物（Agitation-decorative textile）",
       "type": "concept"
@@ -751,6 +756,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/americanisation.md",
+      "label": "美国化（Americanisation）",
+      "type": "concept"
+    },
+    {
       "id": "concept/anonymous-history.md",
       "label": "匿名史（anonymous history）",
       "type": "concept"
@@ -758,6 +768,11 @@
     {
       "id": "concept/appropriation-of-indigenous-motifs.md",
       "label": "土著母题挪用（appropriation-of-indigenous-motifs）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/archaic-suppressive-utopian.md",
+      "label": "拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery）",
       "type": "concept"
     },
     {
@@ -926,6 +941,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/conservative-modernity.md",
+      "label": "保守的现代性（Conservative modernity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/conspicuous-consumption.md",
+      "label": "炫耀性消费（Conspicuous consumption）",
+      "type": "concept"
+    },
+    {
       "id": "concept/constituent-furniture.md",
       "label": "构成性家具（constituent furniture）",
       "type": "concept"
@@ -1036,6 +1061,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/design-as-disguise.md",
+      "label": "设计作为伪装与转化（design as disguise）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-as-separate-activity.md",
+      "label": "设计作为独立生产环节（design as a separate activity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/design-canon.md",
       "label": "设计经典（canon）（design canon）",
       "type": "concept"
@@ -1071,6 +1106,26 @@
       "type": "concept"
     },
     {
+      "id": "concept/designed-childhood.md",
+      "label": "被设计的童年（designed childhood）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/designer-culture.md",
+      "label": "设计师文化（Designer culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/designer-omnipotence-myth.md",
+      "label": "设计师全能神话（designer omnipotence myth）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/differentiation-in-design.md",
+      "label": "设计分化与社会再现（differentiation in design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/disegno.md",
       "label": "素描（disegno）",
       "type": "concept"
@@ -1103,6 +1158,11 @@
     {
       "id": "concept/effekt-otalkivaniya.md",
       "label": "“排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/electrical-millenarianism.md",
+      "label": "电力千年主义（electrical millenarianism）",
       "type": "concept"
     },
     {
@@ -1176,6 +1236,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/feminist-history.md",
+      "label": "女性主义史学（feminist history）",
+      "type": "concept"
+    },
+    {
       "id": "concept/fitness-for-purpose.md",
       "label": "适用性（fitness-for-purpose）",
       "type": "concept"
@@ -1221,6 +1286,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/gender-differentiation-in-design.md",
+      "label": "设计中的性别分化（gender differentiation in design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/general-art-disciplines.md",
       "label": "共同艺术课程（Общехудожественные дисциплины）（General Art Disciplines）",
       "type": "concept"
@@ -1243,6 +1313,11 @@
     {
       "id": "concept/global-renaissance.md",
       "label": "全球文艺复兴（Global Renaissance）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/globalisation.md",
+      "label": "全球化（Globalisation）",
       "type": "concept"
     },
     {
@@ -1291,6 +1366,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/home-as-haven.md",
+      "label": "家作为免于工作的避风港（home as haven）",
+      "type": "concept"
+    },
+    {
       "id": "concept/imperial-archive.md",
       "label": "帝国档案（imperial archive）",
       "type": "concept"
@@ -1303,6 +1383,11 @@
     {
       "id": "concept/indian-lettering-and-type-design.md",
       "label": "印度字体与字形设计（Indian lettering and type design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/industrial-archaeology.md",
+      "label": "工业考古学（industrial archaeology）",
       "type": "concept"
     },
     {
@@ -1386,6 +1471,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/machine-fallacy.md",
+      "label": "机器谬误（machine fallacy）",
+      "type": "concept"
+    },
+    {
       "id": "concept/mass-action.md",
       "label": "群众行动（массовое действо）（mass action）",
       "type": "concept"
@@ -1398,6 +1488,11 @@
     {
       "id": "concept/mass-production.md",
       "label": "大规模生产（mass-production）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/master-servant-design.md",
+      "label": "主仆关系中的设计分化（master and servant）（master and servant in design）",
       "type": "concept"
     },
     {
@@ -1418,6 +1513,11 @@
     {
       "id": "concept/mechanical-core.md",
       "label": "机械核心（mechanical core）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mechanical-servant-myth.md",
+      "label": "机械仆人的神话（mechanical servant myth）",
       "type": "concept"
     },
     {
@@ -1516,6 +1616,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/office-design-as-management.md",
+      "label": "办公室设计作为管理工具（office design as management）",
+      "type": "concept"
+    },
+    {
       "id": "concept/operations-research.md",
       "label": "运筹学（operations-research）",
       "type": "concept"
@@ -1591,6 +1696,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/politics-of-design.md",
+      "label": "设计的政治（politics of design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/postnonobjective-representation.md",
       "label": "后非对象再现（Postnonobjective Representation）",
       "type": "concept"
@@ -1606,8 +1716,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/primary-and-secondary-sources.md",
+      "label": "原始史料与二手史料（primary and secondary sources）",
+      "type": "concept"
+    },
+    {
       "id": "concept/prime-value.md",
       "label": "首要价值（prime value）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/problem-of-survival.md",
+      "label": "遗存问题（problem of survival）",
       "type": "concept"
     },
     {
@@ -1633,6 +1753,11 @@
     {
       "id": "concept/proletarian-culture.md",
       "label": "无产阶级文化（proletarian culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/proliferation-of-designs.md",
+      "label": "设计款式的增殖（proliferation of designs）",
       "type": "concept"
     },
     {
@@ -1726,6 +1851,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/semiology.md",
+      "label": "符号学（semiology）",
+      "type": "concept"
+    },
+    {
       "id": "concept/service-design.md",
       "label": "服务设计（service-design）",
       "type": "concept"
@@ -1793,6 +1923,11 @@
     {
       "id": "concept/style-module-of-suprematism.md",
       "label": "至上主义的风格模数（Style Module of Suprematism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/subjective-and-objective-responses.md",
+      "label": "主观反应与设计史判断（subjective and objective responses）",
       "type": "concept"
     },
     {
@@ -1931,6 +2066,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/vernacular-tradition.md",
+      "label": "民间传统（vernacular tradition）",
+      "type": "concept"
+    },
+    {
       "id": "concept/vertical-integration.md",
       "label": "垂直一体化（vertical-integration）",
       "type": "concept"
@@ -2033,6 +2173,11 @@
     {
       "id": "culture/art-deco.md",
       "label": "装饰艺术（art-deco）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/art-furnishing.md",
+      "label": "艺术家具运动（art furnishing）",
       "type": "culture"
     },
     {
@@ -2358,6 +2503,16 @@
     {
       "id": "culture/polygraphic-constructivism.md",
       "label": "印刷构成主义（Polygraphic constructivism）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/pop-design.md",
+      "label": "波普设计（Pop design）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/postmodernism.md",
+      "label": "后现代主义（Postmodernism）",
       "type": "culture"
     },
     {
@@ -3591,6 +3746,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/alessi.md",
+      "label": "阿莱西（Alessi）",
+      "type": "institution"
+    },
+    {
       "id": "institution/all-india-spinners-association.md",
       "label": "全印度纺织者协会（all-india-spinners-association）",
       "type": "institution"
@@ -3896,6 +4056,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/boilerhouse-project.md",
+      "label": "锅炉房项目（Boilerhouse Project）",
+      "type": "institution"
+    },
+    {
       "id": "institution/bon-marche.md",
       "label": "蓬马歇百货（bon-marche）",
       "type": "institution"
@@ -3908,6 +4073,11 @@
     {
       "id": "institution/bradford-art-galleries-and-museums.md",
       "label": "布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/braun.md",
+      "label": "博朗（Braun）",
       "type": "institution"
     },
     {
@@ -4151,6 +4321,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/coca-cola.md",
+      "label": "可口可乐（Coca-Cola）",
+      "type": "institution"
+    },
+    {
       "id": "institution/collier-and-beale.md",
       "label": "科利尔和比尔（collier-and-beale）",
       "type": "institution"
@@ -4213,6 +4388,11 @@
     {
       "id": "institution/council-for-art-and-industry.md",
       "label": "艺术与工业委员会（council-for-art-and-industry）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/council-of-industrial-design.md",
+      "label": "工业设计委员会（Council of Industrial Design）",
       "type": "institution"
     },
     {
@@ -4551,6 +4731,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/electrical-development-association.md",
+      "label": "电气发展协会（Electrical Development Association）",
+      "type": "institution"
+    },
+    {
       "id": "institution/elektrit.md",
       "label": "电力公司（Elektrit）",
       "type": "institution"
@@ -4703,6 +4888,11 @@
     {
       "id": "institution/free-art-studios.md",
       "label": "国立自由艺术工作室（Free Art Studios）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/furniture-history-society.md",
+      "label": "家具史学会（Furniture History Society）",
       "type": "institution"
     },
     {
@@ -5083,6 +5273,11 @@
     {
       "id": "institution/ina-seito.md",
       "label": "伊奈制陶（Ina Seitō）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/independent-group.md",
+      "label": "独立小组（Independent Group）",
       "type": "institution"
     },
     {
@@ -5628,6 +5823,11 @@
     {
       "id": "institution/medici-press.md",
       "label": "梅蒂奇出版社（Medici Press）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/memphis.md",
+      "label": "孟菲斯（设计团体）（Memphis）",
       "type": "institution"
     },
     {
@@ -8691,6 +8891,11 @@
       "type": "person"
     },
     {
+      "id": "person/ettore-sottsass.md",
+      "label": "埃托雷·索特萨斯（Ettore Sottsass）",
+      "type": "person"
+    },
+    {
       "id": "person/eugene-grasset.md",
       "label": "尤金·格拉谢特（eugene-grasset）",
       "type": "person"
@@ -9498,6 +9703,11 @@
     {
       "id": "person/hayakawa-tokuji.md",
       "label": "早川德次（hayakawa-tokuji）",
+      "type": "person"
+    },
+    {
+      "id": "person/hazel-conway.md",
+      "label": "黑兹尔·康威（Hazel Conway）",
       "type": "person"
     },
     {
@@ -11926,6 +12136,11 @@
       "type": "person"
     },
     {
+      "id": "person/philippe-starck.md",
+      "label": "菲利普·斯塔克（Philippe Starck）",
+      "type": "person"
+    },
+    {
       "id": "person/philippe-wolfers.md",
       "label": "菲利普·沃尔弗斯（Philippe Wolfers）",
       "type": "person"
@@ -11933,6 +12148,11 @@
     {
       "id": "person/philon-of-byzantium.md",
       "label": "拜占庭的菲隆（philon-of-byzantium）",
+      "type": "person"
+    },
+    {
+      "id": "person/pierre-bourdieu.md",
+      "label": "皮埃尔·布迪厄（Pierre Bourdieu）",
       "type": "person"
     },
     {
@@ -12236,6 +12456,11 @@
       "type": "person"
     },
     {
+      "id": "person/robert-venturi.md",
+      "label": "罗伯特·文丘里（Robert Venturi）",
+      "type": "person"
+    },
+    {
       "id": "person/robert-watson-watt.md",
       "label": "罗伯特·沃森-瓦特（robert-watson-watt）",
       "type": "person"
@@ -12258,6 +12483,11 @@
     {
       "id": "person/roger-couillard.md",
       "label": "罗杰·库勒德（roger-couillard）",
+      "type": "person"
+    },
+    {
+      "id": "person/roland-barthes.md",
+      "label": "罗兰·巴特（Roland Barthes）",
       "type": "person"
     },
     {
@@ -12791,6 +13021,11 @@
       "type": "person"
     },
     {
+      "id": "person/thorstein-veblen.md",
+      "label": "托斯丹·凡勃伦（Thorstein Veblen）",
+      "type": "person"
+    },
+    {
       "id": "person/tolbert-lanston.md",
       "label": "托尔伯·蓝斯顿（Tolbert Lanston）",
       "type": "person"
@@ -13218,6 +13453,11 @@
     {
       "id": "person/william-dyce.md",
       "label": "威廉·戴斯（william-dyce）",
+      "type": "person"
+    },
+    {
+      "id": "person/william-hesketh-lever.md",
+      "label": "威廉·赫斯基思·利弗（William Hesketh Lever）",
       "type": "person"
     },
     {
@@ -14576,6 +14816,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/attribution.md",
+      "label": "归属鉴定（attribution）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/bamboo-carving.md",
       "label": "竹刻（留青）（bamboo carving）",
       "type": "procedure"
@@ -15068,6 +15313,11 @@
     {
       "id": "procedure/oil-color-lithography.md",
       "label": "油画式石版画（oil-color-lithography）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/oral-history.md",
+      "label": "口述史（oral history）",
       "type": "procedure"
     },
     {
@@ -16443,6 +16693,11 @@
     {
       "id": "publication/picturesque-canada.md",
       "label": "风景如画的加拿大（picturesque-canada）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/pioneers-of-modern-design.md",
+      "label": "《现代设计的先驱者》（Pioneers of Modern Design）",
       "type": "publication"
     },
     {
@@ -19671,6 +19926,11 @@
       "type": "work"
     },
     {
+      "id": "work/lucky-strike-packet.md",
+      "label": "好彩香烟包装（Lucky Strike packet）",
+      "type": "work"
+    },
+    {
       "id": "work/luminator.md",
       "label": "“发光体”落地灯（Luminator）",
       "type": "work"
@@ -20871,6 +21131,11 @@
       "type": "work"
     },
     {
+      "id": "work/vespa.md",
+      "label": "伟士牌踏板摩托车（Vespa）",
+      "type": "work"
+    },
+    {
       "id": "work/vickers-machine-gun.md",
       "label": "维克斯机枪（vickers-machine-gun）",
       "type": "work"
@@ -20883,6 +21148,11 @@
     {
       "id": "work/volksempfanger.md",
       "label": "国民收音机（volksempfanger）",
+      "type": "work"
+    },
+    {
+      "id": "work/volkswagen-beetle.md",
+      "label": "大众甲壳虫（Volkswagen Beetle）",
       "type": "work"
     },
     {
@@ -28961,7 +29231,262 @@
       "source": "units/person/ludwig-hilberseimer",
       "target": "units/person/hannes-meyer",
       "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/design-as-disguise",
+      "target": "units/work/portland-vase",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/archaic-suppressive-utopian",
+      "target": "units/work/ad65-radio",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/design-as-separate-activity",
+      "target": "units/concept/division-of-labour",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/design-as-separate-activity",
+      "target": "units/institution/etruria",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/machine-fallacy",
+      "target": "units/publication/journal-of-design-and-manufactures",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/politics-of-design",
+      "target": "units/event/great-exhibition-1851",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/differentiation-in-design",
+      "target": "units/work/sunlight-soap-advertisement",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/gender-differentiation-in-design",
+      "target": "units/concept/differentiation-in-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/designed-childhood",
+      "target": "units/concept/differentiation-in-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/master-servant-design",
+      "target": "units/concept/differentiation-in-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/proliferation-of-designs",
+      "target": "units/work/windsor-chair",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/home-as-haven",
+      "target": "units/publication/hints-on-household-taste",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/culture/art-furnishing",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/art-furnishing",
+      "target": "units/person/william-morris",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/mechanical-servant-myth",
+      "target": "units/work/vacuum-cleaner",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/office-design-as-management",
+      "target": "units/concept/scientific-management",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/aesthetic-of-cleanliness",
+      "target": "units/work/coldspot-refrigerator",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/william-hesketh-lever",
+      "target": "units/concept/differentiation-in-design",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/electrical-development-association",
+      "target": "units/concept/electrical-millenarianism",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/work/lucky-strike-packet",
+      "target": "units/person/raymond-loewy",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/lucky-strike-packet",
+      "target": "units/concept/aesthetic-of-cleanliness",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/conspicuous-consumption",
+      "target": "units/person/thorstein-veblen",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/conspicuous-consumption",
+      "target": "units/concept/consumption-studies",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/culture/postmodernism",
+      "target": "units/person/robert-venturi",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/postmodernism",
+      "target": "units/person/pierre-bourdieu",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/independent-group",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/independent-group",
+      "target": "units/culture/postmodernism",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/culture/pop-design",
+      "target": "units/culture/postmodernism",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/institution/memphis",
+      "target": "units/person/ettore-sottsass",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/memphis",
+      "target": "units/culture/postmodernism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/alessi",
+      "target": "units/culture/postmodernism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/alessi",
+      "target": "units/concept/designer-culture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/council-of-industrial-design",
+      "target": "units/concept/good-design",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/coca-cola",
+      "target": "units/concept/globalisation",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/coca-cola",
+      "target": "units/concept/americanisation",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/primary-and-secondary-sources",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/problem-of-survival",
+      "target": "units/concept/heroic-approach",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/subjective-and-objective-responses",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/oral-history",
+      "target": "units/concept/design-history",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/attribution",
+      "target": "units/concept/authenticity",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/concept/industrial-archaeology",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/feminist-history",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/vernacular-tradition",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/semiology",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/hazel-conway",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/institution/furniture-history-society",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/pioneers-of-modern-design",
+      "target": "units/person/nikolaus-pevsner",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/pioneers-of-modern-design",
+      "target": "units/concept/design-history",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/boilerhouse-project",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/volkswagen-beetle",
+      "target": "units/person/ferdinand-porsche",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/volkswagen-beetle",
+      "target": "units/person/adolf-hitler",
+      "predicate": "commissioned_by"
     }
   ],
-  "pending_relations": 1455
+  "pending_relations": 1458
 }

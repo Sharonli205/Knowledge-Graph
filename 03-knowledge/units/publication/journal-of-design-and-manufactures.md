@@ -50,3 +50,6 @@ location: ""
 
 **与term**
 - `has_subject`（出）：[装饰品艺术](../term/ornamental-art.md)。杂志核心关注装饰品问题
+
+**与concept**
+- `subject_of`（入）：[机器谬误（machine fallacy）](../concept/machine-fallacy.md)。《Journal of Design》所代表的改革话语是机器谬误传播的重要载体

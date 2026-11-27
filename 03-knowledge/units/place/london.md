@@ -82,6 +82,8 @@ location: ""
 - `located_at`（入）：[英国工艺委员会（British Crafts Council）](../institution/british-crafts-council.md)。来源称其关闭的是伦敦展览空间
 - `located_at`（入）：[伦敦机械学院](../institution/london-mechanics-institute.md)。1823年末伦敦机械学院在伦敦成立
 - `located_at`（入）：[帝国研究院](../institution/imperial-institute.md)。设于伦敦南肯辛顿
+- `located_at`（入）：[独立小组](../institution/independent-group.md)。来源称该小组在伦敦当代艺术学院聚会
+- `located_at`（入）：[锅炉房项目（Boilerhouse Project）](../institution/boilerhouse-project.md)。来源称其新址在伦敦塔桥附近的巴特勒码头
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

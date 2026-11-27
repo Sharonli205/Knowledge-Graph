@@ -56,3 +56,4 @@ location: ""
 
 **与concept**
 - `influenced_by`（入）：[工厂作为有机体（factory as organism）](../concept/factory-as-organism.md)。科学管理以工厂内部组织为研究对象
+- `influenced_by`（入）：[办公室设计作为管理工具（office design as management）](../concept/office-design-as-management.md)。科学管理对动作、监督与效率的要求直接塑造了办公室家具与设备的设计

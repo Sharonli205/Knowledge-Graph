@@ -11030,5 +11030,362 @@
     "predicate": "influenced_by",
     "target": "units/person/hannes-meyer",
     "evidence": "在迈耶支持下建立城市规划系并受其路线影响"
+  },
+  {
+    "rel_id": "rel-vkh-3d76fc4a8b",
+    "source": "units/concept/design-as-disguise",
+    "predicate": "exemplified_by",
+    "target": "units/work/portland-vase",
+    "evidence": "韦奇伍德以仿古的波特兰花瓶复制品展示新技术，是设计以古物外观转化新事物的典型"
+  },
+  {
+    "rel_id": "rel-vkh-2870d17a1f",
+    "source": "units/concept/archaic-suppressive-utopian",
+    "predicate": "exemplified_by",
+    "target": "units/work/ad65-radio",
+    "evidence": "Ekco AD65 以圆形机身、镀铬栅格与未来科技形象呈现收音机，属乌托邦路线"
+  },
+  {
+    "rel_id": "rel-vkh-3eb0131b76",
+    "source": "units/concept/design-as-separate-activity",
+    "predicate": "influenced_by",
+    "target": "units/concept/division-of-labour",
+    "evidence": "设计成为独立阶段被解释为工厂劳动分工的直接结果"
+  },
+  {
+    "rel_id": "rel-vkh-384660afa5",
+    "source": "units/concept/design-as-separate-activity",
+    "predicate": "exemplified_by",
+    "target": "units/institution/etruria",
+    "evidence": "韦奇伍德的 Etruria 制陶厂以模塑师和分工作业体现设计阶段的独立化"
+  },
+  {
+    "rel_id": "rel-vkh-91f3690a5f",
+    "source": "units/concept/machine-fallacy",
+    "predicate": "subject_of",
+    "target": "units/publication/journal-of-design-and-manufactures",
+    "evidence": "《Journal of Design》所代表的改革话语是机器谬误传播的重要载体"
+  },
+  {
+    "rel_id": "rel-vkh-6e9ed0b56e",
+    "source": "units/concept/politics-of-design",
+    "predicate": "subject_of",
+    "target": "units/event/great-exhibition-1851",
+    "evidence": "1851 年万国工业博览会是这场设计改革政治的高潮与展示场"
+  },
+  {
+    "rel_id": "rel-vkh-592cade8b9",
+    "source": "units/concept/differentiation-in-design",
+    "predicate": "exemplified_by",
+    "target": "units/work/sunlight-soap-advertisement",
+    "evidence": "Sunlight 以品牌与包装针对工人阶级市场，是设计按阶级分化市场的实例"
+  },
+  {
+    "rel_id": "rel-vkh-4cd2724ccb",
+    "source": "units/concept/gender-differentiation-in-design",
+    "predicate": "part_of",
+    "target": "units/concept/differentiation-in-design",
+    "evidence": "性别分化是设计按社会范畴分化商品的一个面向"
+  },
+  {
+    "rel_id": "rel-vkh-667bb3cb14",
+    "source": "units/concept/designed-childhood",
+    "predicate": "part_of",
+    "target": "units/concept/differentiation-in-design",
+    "evidence": "儿童与成人物品的区分是设计分化社会范畴的一环"
+  },
+  {
+    "rel_id": "rel-vkh-e7bb8faae5",
+    "source": "units/concept/master-servant-design",
+    "predicate": "part_of",
+    "target": "units/concept/differentiation-in-design",
+    "evidence": "主仆用品差异是设计再现并强化社会等级的核心案例"
+  },
+  {
+    "rel_id": "rel-vkh-cee73124cb",
+    "source": "units/concept/proliferation-of-designs",
+    "predicate": "exemplified_by",
+    "target": "units/work/windsor-chair",
+    "evidence": "High Wycombe 温莎椅业在手工阶段可提供上百款式，机械化后款式锐减，是款式增殖与生产方式的对照案例"
+  },
+  {
+    "rel_id": "rel-vkh-f534e8918d",
+    "source": "units/concept/home-as-haven",
+    "predicate": "subject_of",
+    "target": "units/publication/hints-on-household-taste",
+    "evidence": "《Hints on Household Taste》等家政读物把家作为非工作圣所的原则具体化为装饰规范"
+  },
+  {
+    "rel_id": "rel-vkh-8fe729b3e8",
+    "source": "units/culture/art-furnishing",
+    "predicate": "influenced_by",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "艺术家具的诚实构造与反浮饰原则承接艺术与手工艺运动"
+  },
+  {
+    "rel_id": "rel-vkh-79af333149",
+    "source": "units/culture/art-furnishing",
+    "predicate": "influenced_by",
+    "target": "units/person/william-morris",
+    "evidence": "莫里斯的壁纸、地毯与家具实践是艺术家具运动的重要参照"
+  },
+  {
+    "rel_id": "rel-vkh-001f975e04",
+    "source": "units/concept/mechanical-servant-myth",
+    "predicate": "exemplified_by",
+    "target": "units/work/vacuum-cleaner",
+    "evidence": "吸尘器广告以卫生与省力为卖点，是机械仆人神话的典型载体"
+  },
+  {
+    "rel_id": "rel-vkh-1067da6299",
+    "source": "units/concept/office-design-as-management",
+    "predicate": "influenced_by",
+    "target": "units/concept/scientific-management",
+    "evidence": "科学管理对动作、监督与效率的要求直接塑造了办公室家具与设备的设计"
+  },
+  {
+    "rel_id": "rel-vkh-25211890b4",
+    "source": "units/concept/aesthetic-of-cleanliness",
+    "predicate": "exemplified_by",
+    "target": "units/work/coldspot-refrigerator",
+    "evidence": "Coldspot 的无缝白壳与圆角是清洁美学的标准范例"
+  },
+  {
+    "rel_id": "rel-vkh-ed74af1167",
+    "source": "units/person/william-hesketh-lever",
+    "predicate": "influenced_by",
+    "target": "units/concept/differentiation-in-design",
+    "evidence": "利弗以阶级市场定位、品牌与包装区分产品，其策略受当时按社会范畴分化商品的逻辑影响"
+  },
+  {
+    "rel_id": "rel-vkh-6df7dbb4b9",
+    "source": "units/institution/electrical-development-association",
+    "predicate": "influenced",
+    "target": "units/concept/electrical-millenarianism",
+    "evidence": "EDA 的宣传机器是电力千年主义话语的主要生产者与传播者"
+  },
+  {
+    "rel_id": "rel-vkh-f8b0db46e1",
+    "source": "units/work/lucky-strike-packet",
+    "predicate": "created_by",
+    "target": "units/person/raymond-loewy",
+    "evidence": "1940 年 Loewy 承接并实施该包装的重新设计"
+  },
+  {
+    "rel_id": "rel-vkh-3b8cfb7baf",
+    "source": "units/work/lucky-strike-packet",
+    "predicate": "instantiates",
+    "target": "units/concept/aesthetic-of-cleanliness",
+    "evidence": "以纯白、无缝的视觉印象传达清洁，是清洁美学的商品化实例"
+  },
+  {
+    "rel_id": "rel-vkh-d984b18029",
+    "source": "units/concept/conspicuous-consumption",
+    "predicate": "proposed_by",
+    "target": "units/person/thorstein-veblen",
+    "evidence": "来源将炫耀性消费与向上效仿明确归为凡勃伦的论述"
+  },
+  {
+    "rel_id": "rel-vkh-9ede297e28",
+    "source": "units/concept/conspicuous-consumption",
+    "predicate": "part_of",
+    "target": "units/concept/consumption-studies",
+    "evidence": "来源把炫耀性消费作为解释服饰消费与时尚变迁的经典理论"
+  },
+  {
+    "rel_id": "rel-vkh-fecafad8f9",
+    "source": "units/culture/postmodernism",
+    "predicate": "influenced_by",
+    "target": "units/person/robert-venturi",
+    "evidence": "来源称 Venturi 为后现代主义最早的倡导者之一，并以“二者皆可”概括其立场"
+  },
+  {
+    "rel_id": "rel-vkh-d27b84e0bf",
+    "source": "units/culture/postmodernism",
+    "predicate": "influenced_by",
+    "target": "units/person/pierre-bourdieu",
+    "evidence": "来源称布迪厄《区分》围绕趣味开启了后现代语境中的新讨论"
+  },
+  {
+    "rel_id": "rel-vkh-698b038139",
+    "source": "units/institution/independent-group",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "来源称该小组在伦敦当代艺术学院聚会"
+  },
+  {
+    "rel_id": "rel-vkh-f6b80c0443",
+    "source": "units/institution/independent-group",
+    "predicate": "influenced",
+    "target": "units/culture/postmodernism",
+    "evidence": "来源称该小组把设计引向超越现代主义的“后现代”感受力"
+  },
+  {
+    "rel_id": "rel-vkh-ea423dd12a",
+    "source": "units/culture/pop-design",
+    "predicate": "influenced",
+    "target": "units/culture/postmodernism",
+    "evidence": "来源称波普设计成为后来所谓后现代设计的模型"
+  },
+  {
+    "rel_id": "rel-vkh-993cc2c65b",
+    "source": "units/institution/memphis",
+    "predicate": "led_by",
+    "target": "units/person/ettore-sottsass",
+    "evidence": "来源称 Memphis 实验由 Sottsass 在意大利领导"
+  },
+  {
+    "rel_id": "rel-vkh-fe4efd1932",
+    "source": "units/institution/memphis",
+    "predicate": "instantiates",
+    "target": "units/culture/postmodernism",
+    "evidence": "来源把 Memphis 视为拒绝现代主义、进入市场的后现代设计实例"
+  },
+  {
+    "rel_id": "rel-vkh-edb7a59b94",
+    "source": "units/institution/alessi",
+    "predicate": "instantiates",
+    "target": "units/culture/postmodernism",
+    "evidence": "来源称后现代设计在 Alessi 1980 年代的设计中体现得最充分"
+  },
+  {
+    "rel_id": "rel-vkh-94dfb40f77",
+    "source": "units/institution/alessi",
+    "predicate": "instantiates",
+    "target": "units/concept/designer-culture",
+    "evidence": "来源称 Alessi 自觉靠拢“设计师文化”的商业面相"
+  },
+  {
+    "rel_id": "rel-vkh-57496d101e",
+    "source": "units/institution/council-of-industrial-design",
+    "predicate": "instantiates",
+    "target": "units/concept/good-design",
+    "evidence": "来源称该机构以推广“良好设计”、提升国内趣味为核心任务"
+  },
+  {
+    "rel_id": "rel-vkh-2fac7ec846",
+    "source": "units/institution/coca-cola",
+    "predicate": "instantiates",
+    "target": "units/concept/globalisation",
+    "evidence": "来源以可口可乐为跨国品牌输出美国文化、进入世界市场的代表"
+  },
+  {
+    "rel_id": "rel-vkh-f278aaee2c",
+    "source": "units/institution/coca-cola",
+    "predicate": "instantiates",
+    "target": "units/concept/americanisation",
+    "evidence": "来源以“cocacolonisation”描述可口可乐所代表的美国文化影响"
+  },
+  {
+    "rel_id": "rel-vkh-760ab0fe1b",
+    "source": "units/concept/primary-and-secondary-sources",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "来源把史料分类与史料批判作为设计史研究的基本方法"
+  },
+  {
+    "rel_id": "rel-vkh-b5f262bdbb",
+    "source": "units/concept/problem-of-survival",
+    "predicate": "influenced",
+    "target": "units/concept/heroic-approach",
+    "evidence": "来源称留存与收藏偏向珍稀昂贵之物，助长了以重要设计师与重要作品为中心的设计史"
+  },
+  {
+    "rel_id": "rel-vkh-f13883b30e",
+    "source": "units/concept/subjective-and-objective-responses",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "来源将其列为设计史研究必须处理的方法论问题"
+  },
+  {
+    "rel_id": "rel-vkh-407bfdc5da",
+    "source": "units/procedure/oral-history",
+    "predicate": "operationalizes",
+    "target": "units/concept/design-history",
+    "evidence": "来源把口述史作为设计史获取匿名与近现代经验的研究方法"
+  },
+  {
+    "rel_id": "rel-vkh-927a1e6dde",
+    "source": "units/procedure/attribution",
+    "predicate": "operationalizes",
+    "target": "units/concept/authenticity",
+    "evidence": "来源把归属鉴定作为判定家具与陶瓷本真性的具体研究程序"
+  },
+  {
+    "rel_id": "rel-vkh-13d36b4c22",
+    "source": "units/concept/industrial-archaeology",
+    "predicate": "influenced",
+    "target": "units/concept/design-history",
+    "evidence": "来源称工业考古学为陶瓷史等设计史分支提供了文献之外的实物证据"
+  },
+  {
+    "rel_id": "rel-vkh-7971b6262d",
+    "source": "units/concept/feminist-history",
+    "predicate": "influenced",
+    "target": "units/concept/design-history",
+    "evidence": "来源称女性主义史学把此前被遮蔽的女性设计师与消费者带入设计史研究"
+  },
+  {
+    "rel_id": "rel-vkh-3d99ab506f",
+    "source": "units/concept/vernacular-tradition",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "来源把它作为工业设计史解释匿名形式与长期连续性的核心概念"
+  },
+  {
+    "rel_id": "rel-vkh-bd330c83a4",
+    "source": "units/concept/semiology",
+    "predicate": "influenced",
+    "target": "units/concept/design-history",
+    "evidence": "来源称符号学为平面设计与广告史提供了分析图像意义的工具，但强调其非历史取向"
+  },
+  {
+    "rel_id": "rel-vkh-247d6864ae",
+    "source": "units/person/hazel-conway",
+    "predicate": "influenced",
+    "target": "units/concept/design-history",
+    "evidence": "来源称她是促成设计史学会成立的 Design History Research Group 创始成员，并以教学与编者身份参与学科建设"
+  },
+  {
+    "rel_id": "rel-vkh-7042d17503",
+    "source": "units/institution/furniture-history-society",
+    "predicate": "influenced",
+    "target": "units/concept/design-history",
+    "evidence": "来源称学会推动家具史成为设计史伞下学术性最强的领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-073fc4dc0b",
+    "source": "units/publication/pioneers-of-modern-design",
+    "predicate": "authored_by",
+    "target": "units/person/nikolaus-pevsner",
+    "evidence": "来源明确署名 Nicholas Pevsner"
+  },
+  {
+    "rel_id": "rel-vkh-c380173e3f",
+    "source": "units/publication/pioneers-of-modern-design",
+    "predicate": "has_subject",
+    "target": "units/concept/design-history",
+    "evidence": "来源称该书把包豪斯置于从英国到德国的发展顶点，为现代主义设计史提供目的论叙事"
+  },
+  {
+    "rel_id": "rel-vkh-7f5dfb2e6d",
+    "source": "units/institution/boilerhouse-project",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "来源称其新址在伦敦塔桥附近的巴特勒码头"
+  },
+  {
+    "rel_id": "rel-vkh-6f56dfc176",
+    "source": "units/work/volkswagen-beetle",
+    "predicate": "created_by",
+    "target": "units/person/ferdinand-porsche",
+    "evidence": "来源称其设计者是奥地利工程师费迪南德·保时捷"
+  },
+  {
+    "rel_id": "rel-vkh-2c72d1b51d",
+    "source": "units/work/volkswagen-beetle",
+    "predicate": "commissioned_by",
+    "target": "units/person/adolf-hitler",
+    "evidence": "来源称1936年希特勒委托保时捷以大批量方式生产廉价「人民汽车」"
   }
 ]

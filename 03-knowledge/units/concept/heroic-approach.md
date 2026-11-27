@@ -43,6 +43,7 @@ Hazel Conway 对以伟大设计师、经典作品与杰出机构为中心的设�
 
 **与concept**
 - `part_of`（出）：[设计的艺术史（art history of design）](../concept/art-history-of-design.md)。来源把英雄式路径列为艺术史式设计史的第二条问题倾向
+- `influenced`（入）：[遗存问题（problem of survival）](../concept/problem-of-survival.md)。来源称留存与收藏偏向珍稀昂贵之物，助长了以重要设计师与重要作品为中心的设计史
 
 **与publication**
 - `has_subject`（入）：[《机械化的命令》（Mechanization Takes Command）](../publication/mechanization-takes-command.md)。来源称该书以「匿名史」挑战伟大设计师/英雄式叙事

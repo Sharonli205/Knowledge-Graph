@@ -42,3 +42,6 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[戈雷尔报告](../event/gorrell-report.md)。报告力推并鼓励优秀设计
+
+**与institution**
+- `instantiates`（入）：[工业设计委员会](../institution/council-of-industrial-design.md)。来源称该机构以推广“良好设计”、提升国内趣味为核心任务

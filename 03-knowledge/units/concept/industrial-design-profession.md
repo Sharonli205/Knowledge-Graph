@@ -49,3 +49,6 @@ location: ""
 
 **与person**
 - `proposer_of`（入）：[约瑟夫·西奈尔](../person/joseph-sinel.md)。来源称他可能是第一位以“工业设计”定义自身服务者
+
+**与institution**
+- `influenced`（入）：[锅炉房项目（Boilerhouse Project）](../institution/boilerhouse-project.md)。来源称该项目为工业设计史研究提供展览、图书馆与档案，可能促成新的研究路径

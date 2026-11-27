@@ -46,3 +46,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与work**
+- `commissioned_by`（入）：[大众甲壳虫（Volkswagen Beetle）](../work/volkswagen-beetle.md)。来源称1936年希特勒委托保时捷以大批量方式生产廉价「人民汽车」
