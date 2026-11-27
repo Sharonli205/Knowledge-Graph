@@ -50,3 +50,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与concept**
+- `influenced_by`（入）：[理性家务（rational household）](../concept/rational-household.md)。弗雷德里克把科学管理引入家庭，著《家务工程》

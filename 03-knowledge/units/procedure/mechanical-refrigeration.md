@@ -41,3 +41,7 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与person**
+- `uses_procedure`（入）：[古斯塔夫斯·斯威夫特（Gustavus Swift）](../person/gustavus-swift.md)。冷藏车是其打开远距离市场的关键手段
+- `uses_procedure`（入）：[菲利普·阿穆尔（Philip D. Armour）](../person/philip-armour.md)。他在冷藏车成功後大举投资冷藏运输

@@ -72,3 +72,6 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[1914 年制造联盟论战](../event/werkbund-debate-1914.md)。论战一方的主将
+
+**与term**
+- `proposed_by`（入）：[客观性（Sachlichkeit）](../term/sachlichkeit.md)。穆特修斯成为这一倾向的公认领袖并推广sachlich一词

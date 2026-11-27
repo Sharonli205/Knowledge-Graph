@@ -45,3 +45,9 @@ links: []
 - `has_part`（出）：[功能主义（functionalism）](../culture/functionalism.md)。来源把中欧功能主义对应到理想主义/激进的现代性类型
 - `has_part`（出）：[流线型（streamlining）](../culture/streamlining.md)。来源把北美 styling/streamlining 对应到实用主义/进步取向的现代性类型
 
+**与building**
+- `instantiates`（入）：[法古斯工厂](../building/fagus-factory.md)。常被视为现代运动开端的建筑
+
+**与event**
+- `has_subject`（入）：[杜塞尔多夫进步艺术家大会](../event/dusseldorf-congress-progressive-artists.md)。跨国进步艺术家与抽象建筑运动的会议
+

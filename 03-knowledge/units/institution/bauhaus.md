@@ -61,6 +61,7 @@ location: ""
 - `member_of`（入）：[玛格丽特·弗里德兰德·维尔登海恩](../person/marguerite-friedlander-wildenhain.md)。弗里德兰德·维尔登海恩为包豪斯陶器工作室学生
 - `member_of`（入）：[约斯特·施密特](../person/joost-schmidt.md)。包豪斯学生，后任雕塑工作室负责人
 - `member_of`（入）：[乔格·穆赫](../person/georg-muche.md)。包豪斯编织工作室形式导师
+- `member_of`（入）：[路德维希·希尔伯塞默](../person/ludwig-hilberseimer.md)。在包豪斯创立城市规划系
 
 **与place**
 - `located_at`（出）：[魏玛](../place/weimar.md)。包豪斯1919年在魏玛建校
@@ -73,6 +74,7 @@ location: ""
 
 **与publication**
 - `part_of`（入）：[包豪斯丛书](../publication/bauhausbuecher.md)。丛书由格罗皮乌斯与莫霍利合作编辑，用于介绍包豪斯
+- `part_of`（入）：[《从材料到建筑》](../publication/von-material-zu-architektur.md)。包豪斯丛书之一
 
 **与work**
 - `part_of`（入）：[康登台灯](../work/kandem-lamp.md)。台灯出自包豪斯金属工作室并成为其最成功的产品

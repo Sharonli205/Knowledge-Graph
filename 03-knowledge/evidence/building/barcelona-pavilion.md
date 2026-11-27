@@ -1,0 +1,7 @@
+# 证据：barcelona-pavilion
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-barcelona-pavilion-001 | units/building/barcelona-pavilion | 象征性 | banham-theory-and-design-first-machine-age-1960 | L4254 | One of them is the German Pavilion at the Barcelona Exhibition of 1929, a work of Mies van der Rohe, so purely symbolic in intention that the concept of Functionalism would need to be stretched to the point of unrecognisability before it could be made to fit it | interpretive_claim | book_banham-theory-and-design-first-machine-age-1960 | — |
+| evd-barcelona-pavilion-002 | units/building/barcelona-pavilion | 空间模式 | banham-theory-and-design-first-machine-age-1960 | L4264 | All three of these echoes are, in practice, summed up in a mode of occupying space which is strictly Elementarist. | source_claim | book_banham-theory-and-design-first-machine-age-1960 | — |
+| evd-barcelona-pavilion-003 | units/building/barcelona-pavilion | 玻璃与连续空间 | banham-theory-and-design-first-machine-age-1960 | L4268 | The continuity of the space is further demonstrated by the transparency of the glass walls that occur in various parts of the scheme, so that a visitor's eye might pass from space to space even where his foot could not. | source_claim | book_banham-theory-and-design-first-machine-age-1960 | — |

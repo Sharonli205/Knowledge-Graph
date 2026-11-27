@@ -121,6 +121,11 @@
       "type": "building"
     },
     {
+      "id": "building/barcelona-pavilion.md",
+      "label": "巴塞罗那德国馆（Barcelona Pavilion）",
+      "type": "building"
+    },
+    {
       "id": "building/bata-department-store.md",
       "label": "巴塔百货商店（bata-department-store）",
       "type": "building"
@@ -148,6 +153,11 @@
     {
       "id": "building/bunkamura.md",
       "label": "Bunkamura 文化村",
+      "type": "building"
+    },
+    {
+      "id": "building/carson-pirie-scott-store.md",
+      "label": "卡森·皮里·斯科特百货店（Carson Pirie Scott Store）",
       "type": "building"
     },
     {
@@ -233,6 +243,11 @@
     {
       "id": "building/eiffel-tower.md",
       "label": "埃菲尔铁塔（eiffel-tower）",
+      "type": "building"
+    },
+    {
+      "id": "building/fagus-factory.md",
+      "label": "法古斯工厂（Fagus Factory）",
       "type": "building"
     },
     {
@@ -336,6 +351,11 @@
       "type": "building"
     },
     {
+      "id": "building/la-villette-slaughterhouse.md",
+      "label": "拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette）",
+      "type": "building"
+    },
+    {
       "id": "building/lawn-road-flats.md",
       "label": "朗街公寓（lawn-road-flats）",
       "type": "building"
@@ -358,6 +378,11 @@
     {
       "id": "building/mausoleum-of-oljeitu-sultaniya.md",
       "label": "完者都陵墓（苏丹尼耶）（Mausoleum of Oljeitu, Sultaniya）",
+      "type": "building"
+    },
+    {
+      "id": "building/model-factory-werkbund-cologne-1914.md",
+      "label": "科隆制造联盟展览示范工厂（Model Factory, Werkbund Exhibition, Cologne 1914）",
       "type": "building"
     },
     {
@@ -436,6 +461,11 @@
       "type": "building"
     },
     {
+      "id": "building/post-office-savings-bank-vienna.md",
+      "label": "维也纳邮政储蓄银行（Post Office Savings Bank, Vienna）",
+      "type": "building"
+    },
+    {
       "id": "building/prague-castle.md",
       "label": "布拉格城堡（prague-castle）",
       "type": "building"
@@ -501,6 +531,11 @@
       "type": "building"
     },
     {
+      "id": "building/steiner-house.md",
+      "label": "施泰纳住宅（Steiner House）",
+      "type": "building"
+    },
+    {
       "id": "building/stoclet-palace.md",
       "label": "斯托克雷特宫（stoclet-palace）",
       "type": "building"
@@ -563,6 +598,16 @@
     {
       "id": "building/villa-tugendhat.md",
       "label": "图跟哈特别墅（villa-tugendhat）",
+      "type": "building"
+    },
+    {
+      "id": "building/wainwright-building.md",
+      "label": "温赖特大厦（Wainwright Building）",
+      "type": "building"
+    },
+    {
+      "id": "building/werkbund-pavilion-cologne.md",
+      "label": "科隆制造联盟展馆（Werkbund Pavilion, Cologne）",
       "type": "building"
     },
     {
@@ -703,6 +748,11 @@
     {
       "id": "concept/american-system-of-manufacture.md",
       "label": "美国制造体系（american-system-of-manufacture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/anonymous-history.md",
+      "label": "匿名史（anonymous history）",
       "type": "concept"
     },
     {
@@ -871,6 +921,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/conception-of-comfort.md",
+      "label": "舒适观的变迁（conception of comfort）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/constituent-furniture.md",
+      "label": "构成性家具（constituent furniture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/construction-composition-distinction.md",
       "label": "构造与构图的区分（Construction versus Composition）",
       "type": "concept"
@@ -913,6 +973,11 @@
     {
       "id": "concept/craft-romanticism.md",
       "label": "手工浪漫主义（craft-romanticism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/creed-of-progress.md",
+      "label": "进步信条（creed of progress）",
       "type": "concept"
     },
     {
@@ -1031,6 +1096,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/dynamic-equilibrium.md",
+      "label": "动态平衡（dynamic equilibrium）",
+      "type": "concept"
+    },
+    {
       "id": "concept/effekt-otalkivaniya.md",
       "label": "“排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)）",
       "type": "concept"
@@ -1038,6 +1108,16 @@
     {
       "id": "concept/electrified-life.md",
       "label": "电气化生活（electrified life / denka seikatsu）（electrified life (denka seikatsu)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/elementarism.md",
+      "label": "要素主义（Elementarism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/elementary-composition.md",
+      "label": "要素组合（Elementary Composition）",
       "type": "concept"
     },
     {
@@ -1063,6 +1143,11 @@
     {
       "id": "concept/expediency.md",
       "label": "合目的性（expediency）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/factory-as-organism.md",
+      "label": "工厂作为有机体（factory as organism）",
       "type": "concept"
     },
     {
@@ -1331,6 +1416,26 @@
       "type": "concept"
     },
     {
+      "id": "concept/mechanical-core.md",
+      "label": "机械核心（mechanical core）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mechanization-and-taste.md",
+      "label": "机械化与趣味的重塑（mechanization and taste）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mechanization-encounters-the-organic.md",
+      "label": "机械化遭遇有机物（mechanization encounters the organic）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mechanization.md",
+      "label": "机械化（Giedion 的 mechanization）",
+      "type": "concept"
+    },
+    {
       "id": "concept/mechanized-warfare.md",
       "label": "机械化战争（mechanized-warfare）",
       "type": "concept"
@@ -1566,6 +1671,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/rational-household.md",
+      "label": "理性家务（rational household）",
+      "type": "concept"
+    },
+    {
       "id": "concept/rationalization.md",
       "label": "合理化（rationalization）",
       "type": "concept"
@@ -1573,6 +1683,11 @@
     {
       "id": "concept/references.md",
       "label": "适宜性（references）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/regeneration-bath.md",
+      "label": "再生浴（total regeneration）",
       "type": "concept"
     },
     {
@@ -1618,6 +1733,11 @@
     {
       "id": "concept/settler-colony.md",
       "label": "开拓型殖民地（settler-colony）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/shelved-inventions.md",
+      "label": "搁置的发明（shelved inventions）",
       "type": "concept"
     },
     {
@@ -2603,6 +2723,11 @@
     {
       "id": "event/dunedin-frozen-meat-shipment-1882.md",
       "label": "达尼丁号冻肉首航（dunedin-frozen-meat-shipment-1882）",
+      "type": "event"
+    },
+    {
+      "id": "event/dusseldorf-congress-progressive-artists.md",
+      "label": "杜塞尔多夫进步艺术家大会（Düsseldorf Congress of Progressive Artists）",
       "type": "event"
     },
     {
@@ -4076,6 +4201,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/constructivist-international.md",
+      "label": "构成主义国际（Constructivist International）",
+      "type": "institution"
+    },
+    {
       "id": "institution/corfo.md",
       "label": "智利经济发展局（corfo）",
       "type": "institution"
@@ -4218,6 +4348,11 @@
     {
       "id": "institution/design-research-unit.md",
       "label": "设计研究院（design-research-unit）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/deutsche-werkstaetten-fuer-handwerkskunst.md",
+      "label": "德意志手工艺工场（Deutsche Werkstätten für Handwerkskunst）",
       "type": "institution"
     },
     {
@@ -6781,6 +6916,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/union-stock-yards.md",
+      "label": "联合牲畜围场（Union Stock Yards）",
+      "type": "institution"
+    },
+    {
       "id": "institution/united-africa-company.md",
       "label": "非洲联合公司（united-africa-company）",
       "type": "institution"
@@ -7583,6 +7723,21 @@
     {
       "id": "person/august-borsig.md",
       "label": "奥古斯都·博西格（august-borsig）",
+      "type": "person"
+    },
+    {
+      "id": "person/august-endell.md",
+      "label": "奥古斯特·恩德尔（August Endell）",
+      "type": "person"
+    },
+    {
+      "id": "person/auguste-choisy.md",
+      "label": "奥古斯特·绍瓦西（Auguste Choisy）",
+      "type": "person"
+    },
+    {
+      "id": "person/auguste-perret.md",
+      "label": "奥古斯特·佩雷（Auguste Perret）",
       "type": "person"
     },
     {
@@ -9191,6 +9346,11 @@
       "type": "person"
     },
     {
+      "id": "person/gustavus-swift.md",
+      "label": "古斯塔夫斯·斯威夫特（Gustavus Swift）",
+      "type": "person"
+    },
+    {
       "id": "person/h-j-r-malling-hansen.md",
       "label": "马林-汉森（h-j-r-malling-hansen）",
       "type": "person"
@@ -9423,6 +9583,11 @@
     {
       "id": "person/henry-ford.md",
       "label": "亨利·福特（henry-ford）",
+      "type": "person"
+    },
+    {
+      "id": "person/henry-hobson-richardson.md",
+      "label": "亨利·霍布森·理查森（Henry Hobson Richardson）",
       "type": "person"
     },
     {
@@ -10266,6 +10431,11 @@
       "type": "person"
     },
     {
+      "id": "person/julien-guadet.md",
+      "label": "朱利安·瓜代（Julien Guadet）",
+      "type": "person"
+    },
+    {
       "id": "person/julio-ruelas.md",
       "label": "胡里奥·鲁拉斯（julio-ruelas）",
       "type": "person"
@@ -10686,6 +10856,11 @@
       "type": "person"
     },
     {
+      "id": "person/linus-yale.md",
+      "label": "小莱纳斯·耶鲁（Linus Yale, Jr.）",
+      "type": "person"
+    },
+    {
       "id": "person/liu-haisu.md",
       "label": "刘海粟（liu-haisu）",
       "type": "person"
@@ -10756,6 +10931,11 @@
       "type": "person"
     },
     {
+      "id": "person/louis-sullivan.md",
+      "label": "路易斯·沙利文（Louis Sullivan）",
+      "type": "person"
+    },
+    {
       "id": "person/louis-xiv.md",
       "label": "路易十四（Louis XIV）",
       "type": "person"
@@ -10788,6 +10968,11 @@
     {
       "id": "person/lucy-lippard.md",
       "label": "露西·利帕德（Lucy Lippard）",
+      "type": "person"
+    },
+    {
+      "id": "person/ludwig-hilberseimer.md",
+      "label": "路德维希·希尔伯塞默（Ludwig Hilberseimer）",
       "type": "person"
     },
     {
@@ -11431,6 +11616,11 @@
       "type": "person"
     },
     {
+      "id": "person/oliver-evans.md",
+      "label": "奥利弗·埃文斯（Oliver Evans）",
+      "type": "person"
+    },
+    {
       "id": "person/onchi-koshiro.md",
       "label": "恩地孝四郎（onchi-koshiro）",
       "type": "person"
@@ -11498,6 +11688,11 @@
     {
       "id": "person/otto-baumberger.md",
       "label": "奥托·鲍姆贝格尔（Otto Baumberger）",
+      "type": "person"
+    },
+    {
+      "id": "person/otto-eckmann.md",
+      "label": "奥托·埃克曼（Otto Eckmann）",
       "type": "person"
     },
     {
@@ -11713,6 +11908,11 @@
     {
       "id": "person/phidias.md",
       "label": "菲狄亚斯（Phidias）",
+      "type": "person"
+    },
+    {
+      "id": "person/philip-armour.md",
+      "label": "菲利普·阿穆尔（Philip D. Armour）",
       "type": "person"
     },
     {
@@ -11943,6 +12143,11 @@
     {
       "id": "person/richard-john-seddon.md",
       "label": "理查德·约翰·塞登（Richard John Seddon）",
+      "type": "person"
+    },
+    {
+      "id": "person/richard-norman-shaw.md",
+      "label": "理查德·诺曼·肖（Richard Norman Shaw）",
       "type": "person"
     },
     {
@@ -12421,6 +12626,11 @@
       "type": "person"
     },
     {
+      "id": "person/sylvester-graham.md",
+      "label": "西尔维斯特·格雷厄姆（Sylvester Graham）",
+      "type": "person"
+    },
+    {
       "id": "person/szymon-syrkus.md",
       "label": "希蒙·西库斯（Szymon Syrkus）",
       "type": "person"
@@ -12503,6 +12713,11 @@
     {
       "id": "person/theo-van-doesburg.md",
       "label": "特奥·凡·杜斯伯格（theo-van-doesburg）",
+      "type": "person"
+    },
+    {
+      "id": "person/theodor-fischer.md",
+      "label": "特奥多尔·菲舍尔（Theodor Fischer）",
       "type": "person"
     },
     {
@@ -12608,6 +12823,11 @@
     {
       "id": "person/tommy-flowers.md",
       "label": "汤米·弗劳斯（tommy-flowers）",
+      "type": "person"
+    },
+    {
+      "id": "person/tony-garnier.md",
+      "label": "托尼·加尼耶（Tony Garnier）",
       "type": "person"
     },
     {
@@ -14781,8 +15001,23 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/meatpacking-disassembly-line.md",
+      "label": "肉类屠宰的分卸线（meatpacking disassembly line）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/mechanical-refrigeration.md",
       "label": "机械制冷（mechanical-refrigeration）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/mechanized-bread-production.md",
+      "label": "面包的机械化生产（mechanized bread production）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/mechanized-laundering.md",
+      "label": "洗衣的机械化（mechanized laundering）",
       "type": "procedure"
     },
     {
@@ -15256,6 +15491,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/bauen-in-frankreich.md",
+      "label": "《法国建筑：铁与钢筋混凝土》（Bauen in Frankreich: Eisen, Eisenbeton）",
+      "type": "publication"
+    },
+    {
       "id": "publication/bauhaus-manifesto.md",
       "label": "包豪斯宣言（bauhaus-manifesto）",
       "type": "publication"
@@ -15691,6 +15931,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/histoire-de-l-architecture.md",
+      "label": "《建筑史》（Histoire de l'Architecture）",
+      "type": "publication"
+    },
+    {
       "id": "publication/historia-general-de-las-cosas-de-nueva-espana.md",
       "label": "《新西班牙风物通志》（historia-general-de-las-cosas-de-nueva-espana）",
       "type": "publication"
@@ -15886,6 +16131,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/la-cite-industrielle.md",
+      "label": "《工业城》（Une Cité Industrielle）",
+      "type": "publication"
+    },
+    {
       "id": "publication/la-libya.md",
       "label": "《利比亚》（la-libya）",
       "type": "publication"
@@ -15908,6 +16158,11 @@
     {
       "id": "publication/le-coeur-a-barbe.md",
       "label": "带刺的心灵（le-coeur-a-barbe）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/le-futurisme.md",
+      "label": "《未来主义》（Le Futurisme）",
       "type": "publication"
     },
     {
@@ -15966,6 +16221,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/manifesto-of-futurist-architecture.md",
+      "label": "《未来主义建筑宣言》（Manifesto of Futurist Architecture）",
+      "type": "publication"
+    },
+    {
       "id": "publication/manual-de-adultos.md",
       "label": "《成人手艺指南》（manual-de-adultos）",
       "type": "publication"
@@ -16018,6 +16278,11 @@
     {
       "id": "publication/mengxi-bitan.md",
       "label": "《梦溪笔谈》（mengxi-bitan）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/messaggio.md",
+      "label": "《宣言》（圣埃利亚）（Messaggio）",
       "type": "publication"
     },
     {
@@ -16128,6 +16393,11 @@
     {
       "id": "publication/onchi-zuroku.md",
       "label": "《Onchi zuroku》产品设计图集",
+      "type": "publication"
+    },
+    {
+      "id": "publication/ornament-in-architecture.md",
+      "label": "《建筑中的装饰》（Ornament in Architecture）",
       "type": "publication"
     },
     {
@@ -16286,6 +16556,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/seven-lamps-of-architecture.md",
+      "label": "《建筑七灯》（The Seven Lamps of Architecture）",
+      "type": "publication"
+    },
+    {
       "id": "publication/shanghai-manhua.md",
       "label": "《上海漫画》（shanghai-manhua）",
       "type": "publication"
@@ -16398,6 +16673,11 @@
     {
       "id": "publication/the-american-womans-home.md",
       "label": "美国妇女的家（the-american-womans-home）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/the-art-and-craft-of-the-machine.md",
+      "label": "《机器的艺术与工艺》（The Art and Craft of the Machine）",
       "type": "publication"
     },
     {
@@ -16573,6 +16853,11 @@
     {
       "id": "publication/veshch-gegenstand-objet.md",
       "label": "《物品》（Veshch/Gegenstand/Objet）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/von-material-zu-architektur.md",
+      "label": "《从材料到建筑》（Von Material zu Architektur）",
       "type": "publication"
     },
     {
@@ -16943,6 +17228,11 @@
     {
       "id": "term/fangsong-type.md",
       "label": "仿宋体（fangsong-type）",
+      "type": "term"
+    },
+    {
+      "id": "term/first-machine-age.md",
+      "label": "第一机器时代（The First Machine Age）",
       "type": "term"
     },
     {
@@ -17488,6 +17778,11 @@
     {
       "id": "term/romain-du-roi.md",
       "label": "皇家罗马字体（romain-du-roi）",
+      "type": "term"
+    },
+    {
+      "id": "term/sachlichkeit.md",
+      "label": "客观性（Sachlichkeit）",
       "type": "term"
     },
     {
@@ -18363,6 +18658,11 @@
     {
       "id": "work/citroen-type-c.md",
       "label": "雪铁龙C型车（citroen-type-c）",
+      "type": "work"
+    },
+    {
+      "id": "work/citta-nuova.md",
+      "label": "新城市（Città Nuova）",
       "type": "work"
     },
     {
@@ -20541,6 +20841,11 @@
       "type": "work"
     },
     {
+      "id": "work/vacuum-cleaner.md",
+      "label": "吸尘器（vacuum cleaner）",
+      "type": "work"
+    },
+    {
       "id": "work/vargueno.md",
       "label": "西班牙雕花立橱（vargueno）",
       "type": "work"
@@ -20703,6 +21008,11 @@
     {
       "id": "work/xie-zhiguang-my-dear-cigarettes-ad.md",
       "label": "谢之光“美丽牌香烟”广告（xie-zhiguang-my-dear-cigarettes-ad）",
+      "type": "work"
+    },
+    {
+      "id": "work/yale-cylinder-lock.md",
+      "label": "耶鲁圆柱锁（Yale cylinder lock）",
       "type": "work"
     },
     {
@@ -28086,7 +28396,572 @@
       "source": "units/political_entity/safavid-empire",
       "target": "units/political_entity/timurid-empire",
       "predicate": "successor_of"
+    },
+    {
+      "source": "units/person/louis-sullivan",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/henry-hobson-richardson",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/august-endell",
+      "target": "units/person/hermann-obrist",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/otto-eckmann",
+      "target": "units/person/aubrey-beardsley",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/otto-eckmann",
+      "target": "units/publication/pan",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/tony-garnier",
+      "target": "units/publication/la-cite-industrielle",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/auguste-perret",
+      "target": "units/person/le-corbusier",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/building/fagus-factory",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/fagus-factory",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/fagus-factory",
+      "target": "units/building/aeg-turbine-factory",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/building/fagus-factory",
+      "target": "units/culture/modernism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/model-factory-werkbund-cologne-1914",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/model-factory-werkbund-cologne-1914",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/model-factory-werkbund-cologne-1914",
+      "target": "units/building/aeg-turbine-factory",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/building/wainwright-building",
+      "target": "units/person/louis-sullivan",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/wainwright-building",
+      "target": "units/concept/standardization",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/wainwright-building",
+      "target": "units/building/carson-pirie-scott-store",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/building/carson-pirie-scott-store",
+      "target": "units/person/louis-sullivan",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/steiner-house",
+      "target": "units/person/adolf-loos",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/steiner-house",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/post-office-savings-bank-vienna",
+      "target": "units/person/otto-wagner",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/post-office-savings-bank-vienna",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/ornament-in-architecture",
+      "target": "units/person/louis-sullivan",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/ornament-in-architecture",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/ornament-in-architecture",
+      "target": "units/publication/the-art-and-craft-of-the-machine",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/publication/the-art-and-craft-of-the-machine",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/the-art-and-craft-of-the-machine",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/messaggio",
+      "target": "units/person/antonio-sant-elia",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/messaggio",
+      "target": "units/culture/futurism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/seven-lamps-of-architecture",
+      "target": "units/person/john-ruskin",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/seven-lamps-of-architecture",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/publication/seven-lamps-of-architecture",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/deutsche-werkstaetten-fuer-handwerkskunst",
+      "target": "units/person/karl-schmidt",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/deutsche-werkstaetten-fuer-handwerkskunst",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/deutsche-werkstaetten-fuer-handwerkskunst",
+      "target": "units/concept/standardization",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/term/sachlichkeit",
+      "target": "units/person/hermann-muthesius",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/term/sachlichkeit",
+      "target": "units/building/fagus-factory",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/anonymous-history",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/mechanization",
+      "target": "units/procedure/assembly-line-production",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/mechanization",
+      "target": "units/concept/division-of-labour",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/creed-of-progress",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/creed-of-progress",
+      "target": "units/concept/mechanization",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/factory-as-organism",
+      "target": "units/person/frederick-winslow-taylor",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/factory-as-organism",
+      "target": "units/procedure/assembly-line-production",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/factory-as-organism",
+      "target": "units/concept/scientific-management",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/mechanization-encounters-the-organic",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/mechanization-encounters-the-organic",
+      "target": "units/concept/mechanization",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/mechanization-and-taste",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/mechanization-and-taste",
+      "target": "units/concept/mechanization",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/conception-of-comfort",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/conception-of-comfort",
+      "target": "units/concept/mechanization",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/rational-household",
+      "target": "units/person/catharine-beecher",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/rational-household",
+      "target": "units/person/christine-frederick",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/rational-household",
+      "target": "units/publication/the-american-womans-home",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/constituent-furniture",
+      "target": "units/work/mr10-cantilever-chair",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/constituent-furniture",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/mechanical-core",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/regeneration-bath",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/dynamic-equilibrium",
+      "target": "units/person/sigfried-giedion",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/dynamic-equilibrium",
+      "target": "units/publication/mechanization-takes-command",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/shelved-inventions",
+      "target": "units/person/sigfried-giedion",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/shelved-inventions",
+      "target": "units/work/vacuum-cleaner",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/oliver-evans",
+      "target": "units/concept/mechanization",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/linus-yale",
+      "target": "units/work/yale-cylinder-lock",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/linus-yale",
+      "target": "units/concept/standardization",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/sylvester-graham",
+      "target": "units/concept/mechanization-and-taste",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/sylvester-graham",
+      "target": "units/concept/mechanization-encounters-the-organic",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/gustavus-swift",
+      "target": "units/procedure/meatpacking-disassembly-line",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/gustavus-swift",
+      "target": "units/procedure/mechanical-refrigeration",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/philip-armour",
+      "target": "units/procedure/meatpacking-disassembly-line",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/philip-armour",
+      "target": "units/procedure/mechanical-refrigeration",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/procedure/mechanized-bread-production",
+      "target": "units/concept/mechanization-encounters-the-organic",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/mechanized-bread-production",
+      "target": "units/concept/mechanization",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/meatpacking-disassembly-line",
+      "target": "units/concept/mechanization-encounters-the-organic",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/meatpacking-disassembly-line",
+      "target": "units/concept/mechanization",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/mechanized-laundering",
+      "target": "units/concept/rational-household",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/mechanized-laundering",
+      "target": "units/concept/shelved-inventions",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/work/yale-cylinder-lock",
+      "target": "units/concept/standardization",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/la-villette-slaughterhouse",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/union-stock-yards",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/union-stock-yards",
+      "target": "units/procedure/meatpacking-disassembly-line",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/auguste-choisy",
+      "target": "units/person/le-corbusier",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/auguste-choisy",
+      "target": "units/person/auguste-perret",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/histoire-de-l-architecture",
+      "target": "units/person/auguste-choisy",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/histoire-de-l-architecture",
+      "target": "units/culture/rationalism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/julien-guadet",
+      "target": "units/person/auguste-perret",
+      "predicate": "teacher_of"
+    },
+    {
+      "source": "units/person/julien-guadet",
+      "target": "units/person/tony-garnier",
+      "predicate": "teacher_of"
+    },
+    {
+      "source": "units/concept/elementary-composition",
+      "target": "units/person/julien-guadet",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/publication/la-cite-industrielle",
+      "target": "units/concept/elementary-composition",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/building/werkbund-pavilion-cologne",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/werkbund-pavilion-cologne",
+      "target": "units/concept/elementary-composition",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/manifesto-of-futurist-architecture",
+      "target": "units/culture/futurism",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/citta-nuova",
+      "target": "units/person/antonio-sant-elia",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/citta-nuova",
+      "target": "units/culture/futurism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/le-futurisme",
+      "target": "units/person/filippo-marinetti",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/le-futurisme",
+      "target": "units/culture/futurism",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/le-futurisme",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/elementarism",
+      "target": "units/person/theo-van-doesburg",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/elementarism",
+      "target": "units/culture/de-stijl-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/constructivist-international",
+      "target": "units/person/theo-van-doesburg",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/constructivist-international",
+      "target": "units/person/el-lissitzky",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/constructivist-international",
+      "target": "units/culture/constructivism",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/dusseldorf-congress-progressive-artists",
+      "target": "units/culture/modernism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/building/barcelona-pavilion",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/barcelona-pavilion",
+      "target": "units/place/barcelona",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/barcelona-pavilion",
+      "target": "units/concept/elementarism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/bauen-in-frankreich",
+      "target": "units/person/sigfried-giedion",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/bauen-in-frankreich",
+      "target": "units/culture/rationalism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/von-material-zu-architektur",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/von-material-zu-architektur",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/von-material-zu-architektur",
+      "target": "units/concept/space-as-building-material",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/ludwig-hilberseimer",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/ludwig-hilberseimer",
+      "target": "units/person/hannes-meyer",
+      "predicate": "influenced_by"
     }
   ],
-  "pending_relations": 1448
+  "pending_relations": 1455
 }

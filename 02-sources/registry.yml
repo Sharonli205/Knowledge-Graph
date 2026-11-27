@@ -2732,3 +2732,36 @@ sources:
     title_zh: "Islamic Art and Architecture（Robert Hillenbrand，1999）"
     source_note: "Thames & Hudson 1999；英文；含 PDF + Markdown + JSON + images；独立学术著作"
     accessed_date: "2026-11-26"
+  pevsner-pioneers-of-modern-design-1936:
+    kind: "text"
+    path: "02-sources/pevsner-pioneers-of-modern-design-1936/full.md"
+    original_path: "02-sources/pevsner-pioneers-of-modern-design-1936/origin.pdf"
+    work_id: "pevsner-pioneers-of-modern-design-1936"
+    independence_group: "book_pevsner-pioneers-of-modern-design-1936"
+    bytes: 408385
+    sha256_16: "5148f2dfc65d4def"
+    title_zh: "Pioneers of Modern Design: From William Morris to Walter Gropius（Nikolaus Pevsner，1936/1949）"
+    source_note: "Thames & Hudson / Pelican；英文；含 PDF + Markdown + JSON + images；设计史学科奠基文本"
+    accessed_date: "2026-11-27"
+  giedion-mechanization-takes-command-1948:
+    kind: "text"
+    path: "02-sources/giedion-mechanization-takes-command-1948/full.md"
+    original_path: "02-sources/giedion-mechanization-takes-command-1948/origin.pdf"
+    work_id: "giedion-mechanization-takes-command-1948"
+    independence_group: "book_giedion-mechanization-takes-command-1948"
+    bytes: 1440156
+    sha256_16: "1180cf467933777c"
+    title_zh: "Mechanization Takes Command: A Contribution to Anonymous History（Sigfried Giedion，1948）"
+    source_note: "Oxford UP 1948；英文；含 PDF + Markdown + JSON + images；机械化与日常物研究经典"
+    accessed_date: "2026-11-27"
+  banham-theory-and-design-first-machine-age-1960:
+    kind: "text"
+    path: "02-sources/banham-theory-and-design-first-machine-age-1960/full.md"
+    original_path: "02-sources/banham-theory-and-design-first-machine-age-1960/origin.pdf"
+    work_id: "banham-theory-and-design-first-machine-age-1960"
+    independence_group: "book_banham-theory-and-design-first-machine-age-1960"
+    bytes: 770323
+    sha256_16: "21597246a40cbccc"
+    title_zh: "Theory and Design in the First Machine Age（Reyner Banham，1960）"
+    source_note: "Architectural Press 1960；英文；含 PDF + Markdown + JSON + images；现代建筑/设计理论经典"
+    accessed_date: "2026-11-27"

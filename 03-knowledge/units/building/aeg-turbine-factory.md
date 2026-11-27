@@ -51,3 +51,7 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[网格设计法](../procedure/laueriks-grid.md)。这种做法贯彻着劳依里克斯的网格设计理念
+
+**与building**
+- `successor_of`（入）：[法古斯工厂](../building/fagus-factory.md)。在贝伦斯的AEG透平工厂之后建成，并把工业建筑的玻璃立面推进得更彻底
+- `successor_of`（入）：[科隆制造联盟展览示范工厂](../building/model-factory-werkbund-cologne-1914.md)。北面直接回应贝伦斯五年前的AEG透平工厂

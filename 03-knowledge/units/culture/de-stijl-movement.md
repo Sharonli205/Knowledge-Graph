@@ -50,3 +50,6 @@ location: ""
 - `member_of`（入）：[维尔莫什·哈查尔](../person/vilmos-huszar.md)。1918年签署第一个风格派宣言
 - `influenced_by`（入）：[巴特·范·德·列克](../person/bart-van-der-leck.md)。虽非正式成员，但以原色与几何形式参与风格派视觉语言
 - `member_of`（入）：[扬·维尔斯](../person/jan-wils.md)。1918年签署第一个风格派宣言
+
+**与concept**
+- `part_of`（入）：[要素主义](../concept/elementarism.md)。风格派国际阶段的理论术语

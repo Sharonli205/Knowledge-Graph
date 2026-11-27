@@ -49,3 +49,6 @@ location: ""
 **与institution**
 - `member_of`（出）：[伦敦工人学院](../institution/working-mens-college.md)。拉斯金1854年在此教授制图与设计
 - `founder_of`（出）：[圣乔治公会](../institution/guild-of-st-george.md)。拉斯金1871年成立圣乔治公会
+
+**与publication**
+- `authored_by`（入）：[《建筑七灯》](../publication/seven-lamps-of-architecture.md)。罗斯金撰写

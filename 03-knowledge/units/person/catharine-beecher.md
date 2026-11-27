@@ -49,3 +49,6 @@ location: ""
 **与publication**
 - `created_by`（入）：[美国妇女的家](../publication/the-american-womans-home.md)。比切与斯托合写《美国妇女的家》
 - `authored_by`（入）：[美国妇女的家](../publication/the-american-womans-home.md)。该书由比切与妹妹斯托合写
+
+**与concept**
+- `influenced_by`（入）：[理性家务（rational household）](../concept/rational-household.md)。比彻的《家政论》与《美国妇女之家》勾画家务合理化的早期纲领

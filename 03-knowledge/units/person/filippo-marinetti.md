@@ -53,3 +53,4 @@ location: ""
 
 **与publication**
 - `created_by`（入）：[《诗歌号》](../publication/poesia.md)。马里内蒂1905年创办《诗歌号》
+- `authored_by`（入）：[《未来主义》](../publication/le-futurisme.md)。作者为马里内蒂

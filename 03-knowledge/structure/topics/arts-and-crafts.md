@@ -27,6 +27,27 @@
 - [约瑟夫·米查姆（Joseph Meacham）](../../units/person/joseph-meacham.md) — 证据（美国工艺分支）
 - [达得·亨特（Dard Hunter）](../../units/person/dard-hunter.md) — 证据（美国工艺分支）
 
+- [路易斯·沙利文（Louis Sullivan）](../../units/person/louis-sullivan.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [亨利·霍布森·理查森（Henry Hobson Richardson）](../../units/person/henry-hobson-richardson.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [理查德·诺曼·肖（Richard Norman Shaw）](../../units/person/richard-norman-shaw.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [奥古斯特·恩德尔（August Endell）](../../units/person/august-endell.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [奥托·埃克曼（Otto Eckmann）](../../units/person/otto-eckmann.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [托尼·加尼耶（Tony Garnier）](../../units/person/tony-garnier.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [奥古斯特·佩雷（Auguste Perret）](../../units/person/auguste-perret.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [特奥多尔·菲舍尔（Theodor Fischer）](../../units/person/theodor-fischer.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [法古斯工厂（Fagus Factory）](../../units/building/fagus-factory.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [科隆制造联盟展览示范工厂（Model Factory, Werkbund Exhibition, Cologne 1914）](../../units/building/model-factory-werkbund-cologne-1914.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [温赖特大厦（Wainwright Building）](../../units/building/wainwright-building.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [卡森·皮里·斯科特百货店（Carson Pirie Scott Store）](../../units/building/carson-pirie-scott-store.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [施泰纳住宅（Steiner House）](../../units/building/steiner-house.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [维也纳邮政储蓄银行（Post Office Savings Bank, Vienna）](../../units/building/post-office-savings-bank-vienna.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [《建筑中的装饰》（Ornament in Architecture）](../../units/publication/ornament-in-architecture.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [《机器的艺术与工艺》（The Art and Craft of the Machine）](../../units/publication/the-art-and-craft-of-the-machine.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [《宣言》（圣埃利亚）（Messaggio）](../../units/publication/messaggio.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [《建筑七灯》（The Seven Lamps of Architecture）](../../units/publication/seven-lamps-of-architecture.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [德意志手工艺工场（Deutsche Werkstätten für Handwerkskunst）](../../units/institution/deutsche-werkstaetten-fuer-handwerkskunst.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+- [客观性（Sachlichkeit）](../../units/term/sachlichkeit.md) — 证据（经典书目：pevsner-pioneers-of-modern-design-1936）
+
 ## 边界
 英国本土运动为主；美国、匈牙利等区域成员作为多父例外保留（详见 `regional-craft-revivals`）；`brussels-exhibition-1891` 为海外展证据，不视为英国本土分支。不含新艺术运动。
 

@@ -55,3 +55,9 @@ location: ""
 **与publication**
 - `created_by`（入）：[《风格》](../publication/de-stijl.md)。《风格》由凡·杜斯伯格创办
 - `created_by`（入）：[《机械》](../publication/mecano.md)。凡·杜斯伯格主办《机械》
+
+**与concept**
+- `proposed_by`（入）：[要素主义](../concept/elementarism.md)。凡·杜斯伯格提出或借用了该词
+
+**与institution**
+- `founded_by`（入）：[构成主义国际](../institution/constructivist-international.md)。成立宣言签署者之一

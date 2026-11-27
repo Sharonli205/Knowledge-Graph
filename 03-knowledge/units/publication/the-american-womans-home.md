@@ -47,3 +47,6 @@ location: ""
 **与person**
 - `created_by`（出）：[凯瑟琳·比切](../person/catharine-beecher.md)。比切与斯托合写《美国妇女的家》
 - `authored_by`（出）：[凯瑟琳·比切](../person/catharine-beecher.md)。该书由比切与妹妹斯托合写
+
+**与concept**
+- `subject_of`（入）：[理性家务（rational household）](../concept/rational-household.md)。比彻与斯托的该书系统阐述理性家务的厨房布局

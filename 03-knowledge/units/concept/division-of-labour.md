@@ -49,3 +49,6 @@ location: ""
 
 **与procedure**
 - `operationalizes`（入）：[流水线造船](../procedure/assembly-line-shipbuilding.md)。把船体建造拆成顺序工序，并将部件标准化储存，以劳动分工实现快速组装
+
+**与concept**
+- `influenced_by`（入）：[机械化（Giedion 的 mechanization）](../concept/mechanization.md)。吉迪翁称机械化生产即把工作分解为组成操作，源自劳动分工原则

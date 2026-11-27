@@ -79,6 +79,7 @@ location: ""
 - `has_member`（出）：[密斯·凡·德·罗（mies-van-der-rohe）](../person/mies-van-der-rohe.md)。密斯1909年前后加入联盟
 - `leader_of`（入）：[恩斯特·耶克（Ernst Jäckh）](../person/ernst-jaeckh.md)。来源称其 1912 年 4 月起任制造联盟常务董事
 - `leader_of`（入）：[彼得·布鲁克曼（Peter Bruckmann）](../person/peter-bruckmann.md)。来源称其自 1909 年起任制造联盟主席
+- `member_of`（入）：[特奥多尔·菲舍尔](../person/theodor-fischer.md)。在制造联盟第一届年会发表开幕演说，阐述联盟的机器观
 
 **与political_entity**
 - `located_at`（出）：[德意志帝国](../political_entity/germany.md)。1907年10月制造联盟在慕尼黑成立，为德国组织

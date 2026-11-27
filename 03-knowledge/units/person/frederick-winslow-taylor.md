@@ -51,3 +51,4 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[科学管理](../concept/scientific-management.md)。泰勒提出科学管理，1911年出版《科学管理的原则》
+- `influenced_by`（入）：[工厂作为有机体（factory as organism）](../concept/factory-as-organism.md)。泰勒把工厂当作自足的封闭有机体来研究

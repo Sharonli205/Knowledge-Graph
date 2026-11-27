@@ -53,3 +53,6 @@ location: ""
 **与procedure**
 - `operationalizes`（入）：[动作研究](../procedure/motion-study.md)。动作研究与时间研究共同构成科学管理的分析工具
 - `operationalizes`（入）：[流水线装配](../procedure/assembly-line.md)。福特通过对时间和动作的研究将工人操作流程化以配合机器效率
+
+**与concept**
+- `influenced_by`（入）：[工厂作为有机体（factory as organism）](../concept/factory-as-organism.md)。科学管理以工厂内部组织为研究对象

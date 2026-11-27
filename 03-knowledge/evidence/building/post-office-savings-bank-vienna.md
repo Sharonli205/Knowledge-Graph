@@ -1,0 +1,7 @@
+# 证据：post-office-savings-bank-vienna
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-post-office-savings-bank-vienna-001 | units/building/post-office-savings-bank-vienna | 历史评价 | pevsner-pioneers-of-modern-design-1936 | L1365 | That Otto Wagner, although over sixty years old, was freshly stimulated by these young pupils or followers of his, seems almost certain in his Post Office Savings Bank in Vienna (Pl. 130), the most surprising building of his. | interpretive_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
+| evd-post-office-savings-bank-vienna-002 | units/building/post-office-savings-bank-vienna | 建造与空间 | pevsner-pioneers-of-modern-design-1936 | L1365 | It dates from 1905, and its crisp, glass-vaulted banking hall is the first full realization of his own preaching of ten years earlier. | basic_fact | book_pevsner-pioneers-of-modern-design-1936 | — |
+| evd-post-office-savings-bank-vienna-003 | units/building/post-office-savings-bank-vienna | 历史定位 | pevsner-pioneers-of-modern-design-1936 | L1370 | Historically speaking, it is as free of period inspiration on the one hand and of Art Nouveau on the other as any contemporary buildings of Hoffmann and Loos in Austria, of Wright in America, and of Garnier and Perret in France. | interpretive_claim | book_pevsner-pioneers-of-modern-design-1936 | — |

@@ -47,3 +47,9 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与publication**
+- `authored_by`（入）：[《宣言》（圣埃利亚）](../publication/messaggio.md)。圣埃利亚撰写
+
+**与work**
+- `created_by`（入）：[新城市（Città Nuova）](../work/citta-nuova.md)。圣埃利亚绘制

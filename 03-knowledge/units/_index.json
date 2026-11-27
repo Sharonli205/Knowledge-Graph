@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1244,
+    "person": 1260,
     "family": 2,
-    "institution": 722,
+    "institution": 725,
     "political_entity": 95,
     "civilization": 15,
     "culture": 102,
     "place": 122,
-    "building": 94,
-    "work": 601,
-    "publication": 308,
+    "building": 103,
+    "work": 604,
+    "publication": 318,
     "archive": 21,
-    "term": 220,
-    "concept": 245,
-    "event": 198,
-    "procedure": 165
+    "term": 222,
+    "concept": 260,
+    "event": 199,
+    "procedure": 168
   },
-  "total": 4154,
+  "total": 4216,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -236,6 +236,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/barcelona-pavilion.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "巴塞罗那德国馆（Barcelona Pavilion）",
+      "name_en": "Barcelona Pavilion",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/bata-department-store.md",
       "type": "building",
       "sub_type": "other",
@@ -286,6 +295,15 @@
       "sub_type": "commercial",
       "title": "Bunkamura 文化村",
       "name_en": "Bunkamura",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/carson-pirie-scott-store.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "卡森·皮里·斯科特百货店（Carson Pirie Scott Store）",
+      "name_en": "Carson Pirie Scott Store",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -439,6 +457,15 @@
       "sub_type": "other",
       "title": "埃菲尔铁塔（eiffel-tower）",
       "name_en": "eiffel-tower",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "building/fagus-factory.md",
+      "type": "building",
+      "sub_type": "industrial",
+      "title": "法古斯工厂（Fagus Factory）",
+      "name_en": "Fagus Factory",
       "evidence_status": "partially_verified",
       "confidence": "high"
     },
@@ -623,6 +650,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/la-villette-slaughterhouse.md",
+      "type": "building",
+      "sub_type": "industrial",
+      "title": "拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette）",
+      "name_en": "Central Slaughterhouse of La Villette",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/lawn-road-flats.md",
       "type": "building",
       "sub_type": "other",
@@ -664,6 +700,15 @@
       "sub_type": "religious",
       "title": "完者都陵墓（苏丹尼耶）（Mausoleum of Oljeitu, Sultaniya）",
       "name_en": "Mausoleum of Oljeitu, Sultaniya",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/model-factory-werkbund-cologne-1914.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "科隆制造联盟展览示范工厂（Model Factory, Werkbund Exhibition, Cologne 1914）",
+      "name_en": "Model Factory, Werkbund Exhibition, Cologne 1914",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -803,6 +848,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/post-office-savings-bank-vienna.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "维也纳邮政储蓄银行（Post Office Savings Bank, Vienna）",
+      "name_en": "Post Office Savings Bank, Vienna",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/prague-castle.md",
       "type": "building",
       "sub_type": "civic",
@@ -920,6 +974,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/steiner-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "施泰纳住宅（Steiner House）",
+      "name_en": "Steiner House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/stoclet-palace.md",
       "type": "building",
       "sub_type": "other",
@@ -1033,6 +1096,24 @@
       "sub_type": "domestic",
       "title": "图跟哈特别墅（villa-tugendhat）",
       "name_en": "villa-tugendhat",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/wainwright-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "温赖特大厦（Wainwright Building）",
+      "name_en": "Wainwright Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/werkbund-pavilion-cologne.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "科隆制造联盟展馆（Werkbund Pavilion, Cologne）",
+      "name_en": "Werkbund Pavilion, Cologne",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1287,6 +1368,15 @@
       "name_en": "american-system-of-manufacture",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/anonymous-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "匿名史（anonymous history）",
+      "name_en": "anonymous history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/appropriation-of-indigenous-motifs.md",
@@ -1586,6 +1676,24 @@
       "confidence": "high"
     },
     {
+      "path": "concept/conception-of-comfort.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "舒适观的变迁（conception of comfort）",
+      "name_en": "conception of comfort",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/constituent-furniture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "构成性家具（constituent furniture）",
+      "name_en": "constituent furniture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/construction-composition-distinction.md",
       "type": "concept",
       "sub_type": "theory",
@@ -1663,6 +1771,15 @@
       "sub_type": "concept",
       "title": "手工浪漫主义（craft-romanticism）",
       "name_en": "craft-romanticism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/creed-of-progress.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "进步信条（creed of progress）",
+      "name_en": "creed of progress",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1874,6 +1991,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/dynamic-equilibrium.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "动态平衡（dynamic equilibrium）",
+      "name_en": "dynamic equilibrium",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/effekt-otalkivaniya.md",
       "type": "concept",
       "sub_type": "theory",
@@ -1888,6 +2014,24 @@
       "sub_type": "concept",
       "title": "电气化生活（electrified life / denka seikatsu）（electrified life (denka seikatsu)）",
       "name_en": "electrified life (denka seikatsu)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/elementarism.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "要素主义（Elementarism）",
+      "name_en": "Elementarism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/elementary-composition.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "要素组合（Elementary Composition）",
+      "name_en": "Elementary Composition",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1933,6 +2077,15 @@
       "sub_type": "principle",
       "title": "合目的性（expediency）",
       "name_en": "Expediency",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/factory-as-organism.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "工厂作为有机体（factory as organism）",
+      "name_en": "factory as organism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2414,6 +2567,42 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/mechanical-core.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机械核心（mechanical core）",
+      "name_en": "mechanical core",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/mechanization-and-taste.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机械化与趣味的重塑（mechanization and taste）",
+      "name_en": "mechanization and taste",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/mechanization-encounters-the-organic.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机械化遭遇有机物（mechanization encounters the organic）",
+      "name_en": "mechanization encounters the organic",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/mechanization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机械化（Giedion 的 mechanization）",
+      "name_en": "mechanization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/mechanized-warfare.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2837,6 +3026,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/rational-household.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "理性家务（rational household）",
+      "name_en": "rational household",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/rationalization.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2851,6 +3049,15 @@
       "sub_type": "concept",
       "title": "适宜性（references）",
       "name_en": "references",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/regeneration-bath.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "再生浴（total regeneration）",
+      "name_en": "total regeneration",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2932,6 +3139,15 @@
       "sub_type": "concept",
       "title": "开拓型殖民地（settler-colony）",
       "name_en": "settler-colony",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/shelved-inventions.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "搁置的发明（shelved inventions）",
+      "name_en": "shelved inventions",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4705,6 +4921,15 @@
       "sub_type": "technological_event",
       "title": "达尼丁号冻肉首航（dunedin-frozen-meat-shipment-1882）",
       "name_en": "dunedin-frozen-meat-shipment-1882",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/dusseldorf-congress-progressive-artists.md",
+      "type": "event",
+      "sub_type": "conference",
+      "title": "杜塞尔多夫进步艺术家大会（Düsseldorf Congress of Progressive Artists）",
+      "name_en": "Düsseldorf Congress of Progressive Artists",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7355,6 +7580,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/constructivist-international.md",
+      "type": "institution",
+      "sub_type": "international_organization",
+      "title": "构成主义国际（Constructivist International）",
+      "name_en": "Constructivist International",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/corfo.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -7612,6 +7846,15 @@
       "sub_type": "design_team",
       "title": "设计研究院（design-research-unit）",
       "name_en": "design-research-unit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/deutsche-werkstaetten-fuer-handwerkskunst.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "德意志手工艺工场（Deutsche Werkstätten für Handwerkskunst）",
+      "name_en": "Deutsche Werkstätten für Handwerkskunst",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12224,6 +12467,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/union-stock-yards.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "联合牲畜围场（Union Stock Yards）",
+      "name_en": "Union Stock Yards",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/united-africa-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -13671,6 +13923,33 @@
       "name_en": "august-borsig",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "person/august-endell.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "奥古斯特·恩德尔（August Endell）",
+      "name_en": "August Endell",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/auguste-choisy.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "奥古斯特·绍瓦西（Auguste Choisy）",
+      "name_en": "Auguste Choisy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/auguste-perret.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "奥古斯特·佩雷（Auguste Perret）",
+      "name_en": "Auguste Perret",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "person/augustus-welby-northmore-pugin.md",
@@ -16562,6 +16841,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/gustavus-swift.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "古斯塔夫斯·斯威夫特（Gustavus Swift）",
+      "name_en": "Gustavus Swift",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/h-j-r-malling-hansen.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -16983,6 +17271,15 @@
       "name_en": "henry-ford",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/henry-hobson-richardson.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "亨利·霍布森·理查森（Henry Hobson Richardson）",
+      "name_en": "Henry Hobson Richardson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/henry-luce.md",
@@ -18497,6 +18794,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/julien-guadet.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "朱利安·瓜代（Julien Guadet）",
+      "name_en": "Julien Guadet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/julio-ruelas.md",
       "type": "person",
       "sub_type": "artist",
@@ -19253,6 +19559,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/linus-yale.md",
+      "type": "person",
+      "sub_type": "inventor",
+      "title": "小莱纳斯·耶鲁（Linus Yale, Jr.）",
+      "name_en": "Linus Yale, Jr.",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/liu-haisu.md",
       "type": "person",
       "sub_type": "educator",
@@ -19379,6 +19694,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/louis-sullivan.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "路易斯·沙利文（Louis Sullivan）",
+      "name_en": "Louis Sullivan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/louis-xiv.md",
       "type": "person",
       "sub_type": "patron",
@@ -19438,6 +19762,15 @@
       "sub_type": "writer",
       "title": "露西·利帕德（Lucy Lippard）",
       "name_en": "Lucy Lippard",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ludwig-hilberseimer.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "路德维希·希尔伯塞默（Ludwig Hilberseimer）",
+      "name_en": "Ludwig Hilberseimer",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20594,6 +20927,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/oliver-evans.md",
+      "type": "person",
+      "sub_type": "inventor",
+      "title": "奥利弗·埃文斯（Oliver Evans）",
+      "name_en": "Oliver Evans",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/onchi-koshiro.md",
       "type": "person",
       "sub_type": "designer",
@@ -20716,6 +21058,15 @@
       "sub_type": "designer",
       "title": "奥托·鲍姆贝格尔（Otto Baumberger）",
       "name_en": "Otto Baumberger",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/otto-eckmann.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "奥托·埃克曼（Otto Eckmann）",
+      "name_en": "Otto Eckmann",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21103,6 +21454,15 @@
       "sub_type": "artist",
       "title": "菲狄亚斯（Phidias）",
       "name_en": "Phidias",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/philip-armour.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "菲利普·阿穆尔（Philip D. Armour）",
+      "name_en": "Philip D. Armour",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21517,6 +21877,15 @@
       "sub_type": "political_leader",
       "title": "理查德·约翰·塞登（Richard John Seddon）",
       "name_en": "Richard John Seddon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/richard-norman-shaw.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "理查德·诺曼·肖（Richard Norman Shaw）",
+      "name_en": "Richard Norman Shaw",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22376,6 +22745,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/sylvester-graham.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "西尔维斯特·格雷厄姆（Sylvester Graham）",
+      "name_en": "Sylvester Graham",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/szymon-syrkus.md",
       "type": "person",
       "sub_type": "architect",
@@ -22525,6 +22903,15 @@
       "sub_type": "designer",
       "title": "特奥·凡·杜斯伯格（theo-van-doesburg）",
       "name_en": "theo-van-doesburg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/theodor-fischer.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "特奥多尔·菲舍尔（Theodor Fischer）",
+      "name_en": "Theodor Fischer",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22716,6 +23103,15 @@
       "name_en": "tommy-flowers",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "person/tony-garnier.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "托尼·加尼耶（Tony Garnier）",
+      "name_en": "Tony Garnier",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "person/torvald-bindesboll.md",
@@ -26624,11 +27020,38 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/meatpacking-disassembly-line.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "肉类屠宰的分卸线（meatpacking disassembly line）",
+      "name_en": "meatpacking disassembly line",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/mechanical-refrigeration.md",
       "type": "procedure",
       "sub_type": "mechanical_process",
       "title": "机械制冷（mechanical-refrigeration）",
       "name_en": "mechanical-refrigeration",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/mechanized-bread-production.md",
+      "type": "procedure",
+      "sub_type": "food_process",
+      "title": "面包的机械化生产（mechanized bread production）",
+      "name_en": "mechanized bread production",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/mechanized-laundering.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "洗衣的机械化（mechanized laundering）",
+      "name_en": "mechanized laundering",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27479,6 +27902,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/bauen-in-frankreich.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《法国建筑：铁与钢筋混凝土》（Bauen in Frankreich: Eisen, Eisenbeton）",
+      "name_en": "Bauen in Frankreich: Eisen, Eisenbeton",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/bauhaus-manifesto.md",
       "type": "publication",
       "sub_type": "manifesto",
@@ -28262,6 +28694,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/histoire-de-l-architecture.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《建筑史》（Histoire de l'Architecture）",
+      "name_en": "Histoire de l'Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/historia-general-de-las-cosas-de-nueva-espana.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -28613,6 +29054,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/la-cite-industrielle.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《工业城》（Une Cité Industrielle）",
+      "name_en": "Une Cité Industrielle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/la-libya.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -28654,6 +29104,15 @@
       "sub_type": "periodical",
       "title": "带刺的心灵（le-coeur-a-barbe）",
       "name_en": "le-coeur-a-barbe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/le-futurisme.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《未来主义》（Le Futurisme）",
+      "name_en": "Le Futurisme",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28757,6 +29216,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/manifesto-of-futurist-architecture.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "《未来主义建筑宣言》（Manifesto of Futurist Architecture）",
+      "name_en": "Manifesto of Futurist Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/manual-de-adultos.md",
       "type": "publication",
       "sub_type": "religious_text",
@@ -28852,6 +29320,15 @@
       "sub_type": "monograph",
       "title": "《梦溪笔谈》（mengxi-bitan）",
       "name_en": "mengxi-bitan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/messaggio.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "《宣言》（圣埃利亚）（Messaggio）",
+      "name_en": "Messaggio",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29050,6 +29527,15 @@
       "sub_type": "design_manual",
       "title": "《Onchi zuroku》产品设计图集",
       "name_en": "Onchi zuroku",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/ornament-in-architecture.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《建筑中的装饰》（Ornament in Architecture）",
+      "name_en": "Ornament in Architecture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29333,6 +29819,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/seven-lamps-of-architecture.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《建筑七灯》（The Seven Lamps of Architecture）",
+      "name_en": "The Seven Lamps of Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/shanghai-manhua.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -29538,6 +30033,15 @@
       "name_en": "the-american-womans-home",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/the-art-and-craft-of-the-machine.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "《机器的艺术与工艺》（The Art and Craft of the Machine）",
+      "name_en": "The Art and Craft of the Machine",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/the-art-of-decoration.md",
@@ -29853,6 +30357,15 @@
       "name_en": "Veshch/Gegenstand/Objet",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/von-material-zu-architektur.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《从材料到建筑》（Von Material zu Architektur）",
+      "name_en": "Von Material zu Architektur",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/vu.md",
@@ -30517,6 +31030,15 @@
       "sub_type": "typeface",
       "title": "仿宋体（fangsong-type）",
       "name_en": "fangsong-type",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/first-machine-age.md",
+      "type": "term",
+      "sub_type": "period",
+      "title": "第一机器时代（The First Machine Age）",
+      "name_en": "The First Machine Age",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31498,6 +32020,15 @@
       "sub_type": "typeface",
       "title": "皇家罗马字体（romain-du-roi）",
       "name_en": "romain-du-roi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/sachlichkeit.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "客观性（Sachlichkeit）",
+      "name_en": "Sachlichkeit",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33073,6 +33604,15 @@
       "sub_type": "vehicle",
       "title": "雪铁龙C型车（citroen-type-c）",
       "name_en": "citroen-type-c",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/citta-nuova.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "新城市（Città Nuova）",
+      "name_en": "Città Nuova",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36992,6 +37532,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/vacuum-cleaner.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "吸尘器（vacuum cleaner）",
+      "name_en": "vacuum cleaner",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/vargueno.md",
       "type": "work",
       "sub_type": "furniture",
@@ -37285,6 +37834,15 @@
       "sub_type": "poster",
       "title": "谢之光“美丽牌香烟”广告（xie-zhiguang-my-dear-cigarettes-ad）",
       "name_en": "xie-zhiguang-my-dear-cigarettes-ad",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/yale-cylinder-lock.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "耶鲁圆柱锁（Yale cylinder lock）",
+      "name_en": "Yale cylinder lock",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

@@ -61,3 +61,5 @@ location: ""
 
 **与person**
 - `teacher_of`（入）：[查尔斯·拉波拉特尼](../person/charles-leplattenier.md)。勒·柯布西耶是其最著名的学生
+- `influenced`（入）：[奥古斯特·佩雷](../person/auguste-perret.md)。勒·柯布西耶曾在其事务所工作并受其混凝土美学影响
+- `influenced`（入）：[奥古斯特·绍瓦西](../person/auguste-choisy.md)。其《建筑史》与图解被勒·柯布西耶采用，并影响后者的建筑观

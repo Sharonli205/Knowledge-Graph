@@ -57,3 +57,10 @@ location: ""
 
 **与work**
 - `created_by`（入）：[约翰逊石蜡公司办公大楼室内](../work/johnson-wax-headquarters-interior.md)。赖特为约翰逊石蜡公司设计办公空间与家具
+
+**与person**
+- `influenced`（入）：[路易斯·沙利文](../person/louis-sullivan.md)。赖特是沙利文的学生与追随者，其早期住宅与高层设计均受沙利文影响
+- `influenced`（入）：[亨利·霍布森·理查森](../person/henry-hobson-richardson.md)。佩夫斯纳指出赖特的住宅灵感来自理查森的住宅
+
+**与publication**
+- `authored_by`（入）：[《机器的艺术与工艺》](../publication/the-art-and-craft-of-the-machine.md)。赖特撰写并宣读

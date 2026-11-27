@@ -49,3 +49,4 @@ location: ""
 **与institution**
 - `member_of`（出）：[德意志制造联盟](../institution/deutscher-werkbund.md)。卡尔·施密特与瑙曼一起完善了联盟的组织蓝图
 - `founded_by`（入）：[德累斯顿工作室](../institution/dresdner-werkstaetten.md)。施密特创立该工作室
+- `founded_by`（入）：[德意志手工艺工场](../institution/deutsche-werkstaetten-fuer-handwerkskunst.md)。施密特1898年在德累斯顿创办

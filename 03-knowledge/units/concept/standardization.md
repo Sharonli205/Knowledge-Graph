@@ -48,3 +48,15 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与building**
+- `instantiates`（入）：[温赖特大厦](../building/wainwright-building.md)。以钢网格的重复单元统一立面开间
+
+**与institution**
+- `instantiates`（入）：[德意志手工艺工场](../institution/deutsche-werkstaetten-fuer-handwerkskunst.md)。1910年展出Typenmöbel标准件家具，推动部件标准化
+
+**与person**
+- `influenced`（入）：[小莱纳斯·耶鲁（Linus Yale, Jr.）](../person/linus-yale.md)。耶鲁锁使门锁与钥匙得以标准化并互换
+
+**与work**
+- `instantiates`（入）：[耶鲁圆柱锁（Yale cylinder lock）](../work/yale-cylinder-lock.md)。该锁实现锁与钥匙的标准化和互换

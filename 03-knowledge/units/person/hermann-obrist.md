@@ -49,4 +49,5 @@ location: "德国慕尼黑"
 
 **与person**
 - `influenced_by`（出）：[艾米勒·葛莱（emile-galle）](../person/emile-galle.md)。来源将其研究自然的方式与盖勒相类比。
+- `influenced_by`（入）：[奥古斯特·恩德尔](../person/august-endell.md)。佩夫斯纳认为奥布里斯特的刺绣很可能为恩德尔提供了更直接的灵感
 

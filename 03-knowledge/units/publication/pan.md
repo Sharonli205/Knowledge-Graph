@@ -45,3 +45,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与person**
+- `creator_of`（入）：[奥托·埃克曼](../person/otto-eckmann.md)。1895年为《潘》杂志设计数页装饰

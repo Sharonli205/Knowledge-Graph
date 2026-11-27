@@ -62,6 +62,7 @@ location: ""
 
 **与institution**
 - `instantiates`（入）：[构成主义第一工人小组](../institution/first-working-group-of-constructivists.md)。该小组以构成主义名义发布宣言与口号
+- `part_of`（入）：[构成主义国际](../institution/constructivist-international.md)。构成主义运动的国际组织
 
 **与event**
 - `has_subject`（入）：[《构成主义》1922 年出版](../event/publication-of-konstruktivizm-1922.md)。该出版物以构成主义为题并阐述其纲领
@@ -77,3 +78,4 @@ location: ""
 - `influenced`（入）：[构图—构成之辩](../concept/composition-construction-debate.md)。来源称构成主义美学正是在 INKhUK 的这场辩论与理论发展中形成。
 - `influenced`（入）：[空间构成（空间结构实验）](../concept/spatial-constructions.md)。来源称空间构成实验是早期构成主义风格形成的重要来源
 - `influenced`（入）：[对象主义（objectivism）](../concept/objectivism.md)。来源称对象主义很快并入尚在萌芽中的构成主义
+- `influenced_by`（入）：[要素主义](../concept/elementarism.md)。其要素观念与俄国构成主义/至上主义有关

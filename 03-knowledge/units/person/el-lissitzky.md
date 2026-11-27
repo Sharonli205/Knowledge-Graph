@@ -63,6 +63,7 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[维特伯斯克艺术学院](../institution/vitebsk-art-institute.md)。利西茨基由夏加尔带来领导建筑与视觉艺术工作室
+- `founded_by`（入）：[构成主义国际](../institution/constructivist-international.md)。成立宣言签署者之一
 
 **与publication**
 - `created_by`（入）：[《建设中的苏联》](../publication/ussr-in-construction.md)。李茨斯基为《建设中的苏联》设计多期

@@ -52,3 +52,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[MR10型悬臂椅](../work/mr10-cantilever-chair.md)。MR10由米斯在魏森霍夫展期间设计
+
+**与building**
+- `created_by`（入）：[巴塞罗那德国馆](../building/barcelona-pavilion.md)。密斯设计

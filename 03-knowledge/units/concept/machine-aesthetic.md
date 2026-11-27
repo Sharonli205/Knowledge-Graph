@@ -57,3 +57,14 @@ location: ""
 
 **与person**
 - `proposed_by`（出）：[勒·柯布西耶](../person/le-corbusier.md)。勒·柯布西耶在《走向新建筑》中坚持机器美学的论战
+
+**与building**
+- `instantiates`（入）：[法古斯工厂](../building/fagus-factory.md)。以玻璃幕墙、无角柱转角和平屋顶体现机器时代的新建筑美学
+- `instantiates`（入）：[科隆制造联盟展览示范工厂](../building/model-factory-werkbund-cologne-1914.md)。以最少母题、玻璃转角与透明楼梯体现机器时代的建筑表达
+- `instantiates`（入）：[施泰纳住宅](../building/steiner-house.md)。以无装饰块体、连续屋面和水平大窗体现机器时代的简洁
+- `instantiates`（入）：[维也纳邮政储蓄银行](../building/post-office-savings-bank-vienna.md)。以玻璃拱顶、清晰结构和大面积采光实现机器时代的公共建筑
+
+**与publication**
+- `has_subject`（入）：[《建筑中的装饰》](../publication/ornament-in-architecture.md)。以去除附加装饰、强调建筑本体回应机器时代的美学
+- `has_subject`（入）：[《机器的艺术与工艺》](../publication/the-art-and-craft-of-the-machine.md)。以机器时代为新艺术的出发点
+- `has_subject`（入）：[《未来主义》](../publication/le-futurisme.md)。把机器与发电站确立为新的审美对象

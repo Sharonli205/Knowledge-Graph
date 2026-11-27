@@ -50,3 +50,6 @@ location: ""
 
 **与term**
 - `instantiates`（出）：[钢管家具](../term/tubular-steel-furniture.md)。椅子为镀铬钢管悬臂结构
+
+**与concept**
+- `exemplified_by`（入）：[构成性家具（constituent furniture）](../concept/constituent-furniture.md)。二十世纪钢管悬臂椅延续了通过机械适应姿态的构成性路线

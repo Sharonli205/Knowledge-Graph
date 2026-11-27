@@ -54,3 +54,6 @@ location: "苏联"
 **与culture**
 - `influenced_by`（出）：[至上主义（suprematism）](../culture/suprematism.md)。来源称其将至上主义的非客体化原则植入建筑设计
 
+**与publication**
+- `has_subject`（入）：[《从材料到建筑》](../publication/von-material-zu-architektur.md)。以空间经验与空间组织为建筑理论核心
+

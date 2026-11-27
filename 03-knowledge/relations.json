@@ -10239,5 +10239,796 @@
     "predicate": "successor_of",
     "target": "units/political_entity/timurid-empire",
     "evidence": "帖木儿帝国瓦解后，萨法维于1501年在伊朗建立政权。"
+  },
+  {
+    "rel_id": "rel-vkh-dca456e23f",
+    "source": "units/person/louis-sullivan",
+    "predicate": "influenced",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "赖特是沙利文的学生与追随者，其早期住宅与高层设计均受沙利文影响"
+  },
+  {
+    "rel_id": "rel-vkh-827330c17e",
+    "source": "units/person/henry-hobson-richardson",
+    "predicate": "influenced",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "佩夫斯纳指出赖特的住宅灵感来自理查森的住宅"
+  },
+  {
+    "rel_id": "rel-vkh-130b2be536",
+    "source": "units/person/august-endell",
+    "predicate": "influenced_by",
+    "target": "units/person/hermann-obrist",
+    "evidence": "佩夫斯纳认为奥布里斯特的刺绣很可能为恩德尔提供了更直接的灵感"
+  },
+  {
+    "rel_id": "rel-vkh-c1a3b5d3ea",
+    "source": "units/person/otto-eckmann",
+    "predicate": "influenced_by",
+    "target": "units/person/aubrey-beardsley",
+    "evidence": "佩夫斯纳推断埃克曼开始设计时必定知道里克茨与比尔兹利的英国书籍艺术"
+  },
+  {
+    "rel_id": "rel-vkh-881bfb3038",
+    "source": "units/person/otto-eckmann",
+    "predicate": "creator_of",
+    "target": "units/publication/pan",
+    "evidence": "1895年为《潘》杂志设计数页装饰"
+  },
+  {
+    "rel_id": "rel-vkh-54765b3a29",
+    "source": "units/person/tony-garnier",
+    "predicate": "creator_of",
+    "target": "units/publication/la-cite-industrielle",
+    "evidence": "《工业城》的作者"
+  },
+  {
+    "rel_id": "rel-vkh-19098840a3",
+    "source": "units/person/auguste-perret",
+    "predicate": "influenced",
+    "target": "units/person/le-corbusier",
+    "evidence": "勒·柯布西耶曾在其事务所工作并受其混凝土美学影响"
+  },
+  {
+    "rel_id": "rel-vkh-7125f59fdb",
+    "source": "units/building/fagus-factory",
+    "predicate": "created_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯与迈耶设计"
+  },
+  {
+    "rel_id": "rel-vkh-12e4cdb40a",
+    "source": "units/building/fagus-factory",
+    "predicate": "instantiates",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "以玻璃幕墙、无角柱转角和平屋顶体现机器时代的新建筑美学"
+  },
+  {
+    "rel_id": "rel-vkh-c1aedfd2b7",
+    "source": "units/building/fagus-factory",
+    "predicate": "successor_of",
+    "target": "units/building/aeg-turbine-factory",
+    "evidence": "在贝伦斯的AEG透平工厂之后建成，并把工业建筑的玻璃立面推进得更彻底"
+  },
+  {
+    "rel_id": "rel-vkh-bf4fc2b0c6",
+    "source": "units/building/fagus-factory",
+    "predicate": "instantiates",
+    "target": "units/culture/modernism",
+    "evidence": "常被视为现代运动开端的建筑"
+  },
+  {
+    "rel_id": "rel-vkh-c768e08d0e",
+    "source": "units/building/model-factory-werkbund-cologne-1914",
+    "predicate": "created_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯与迈耶设计"
+  },
+  {
+    "rel_id": "rel-vkh-1d76cd4415",
+    "source": "units/building/model-factory-werkbund-cologne-1914",
+    "predicate": "instantiates",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "以最少母题、玻璃转角与透明楼梯体现机器时代的建筑表达"
+  },
+  {
+    "rel_id": "rel-vkh-157000880e",
+    "source": "units/building/model-factory-werkbund-cologne-1914",
+    "predicate": "successor_of",
+    "target": "units/building/aeg-turbine-factory",
+    "evidence": "北面直接回应贝伦斯五年前的AEG透平工厂"
+  },
+  {
+    "rel_id": "rel-vkh-e6f82356e5",
+    "source": "units/building/wainwright-building",
+    "predicate": "created_by",
+    "target": "units/person/louis-sullivan",
+    "evidence": "沙利文设计"
+  },
+  {
+    "rel_id": "rel-vkh-044f3d6389",
+    "source": "units/building/wainwright-building",
+    "predicate": "instantiates",
+    "target": "units/concept/standardization",
+    "evidence": "以钢网格的重复单元统一立面开间"
+  },
+  {
+    "rel_id": "rel-vkh-a1bf080d63",
+    "source": "units/building/wainwright-building",
+    "predicate": "predecessor_of",
+    "target": "units/building/carson-pirie-scott-store",
+    "evidence": "同一建筑师随后在卡森·皮里·斯科特百货店进一步发展网格立面"
+  },
+  {
+    "rel_id": "rel-vkh-617fe94fd2",
+    "source": "units/building/carson-pirie-scott-store",
+    "predicate": "created_by",
+    "target": "units/person/louis-sullivan",
+    "evidence": "沙利文设计"
+  },
+  {
+    "rel_id": "rel-vkh-cd06dd5331",
+    "source": "units/building/steiner-house",
+    "predicate": "created_by",
+    "target": "units/person/adolf-loos",
+    "evidence": "卢斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-64836da419",
+    "source": "units/building/steiner-house",
+    "predicate": "instantiates",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "以无装饰块体、连续屋面和水平大窗体现机器时代的简洁"
+  },
+  {
+    "rel_id": "rel-vkh-ad605139be",
+    "source": "units/building/post-office-savings-bank-vienna",
+    "predicate": "created_by",
+    "target": "units/person/otto-wagner",
+    "evidence": "瓦格纳设计"
+  },
+  {
+    "rel_id": "rel-vkh-ae849e2e09",
+    "source": "units/building/post-office-savings-bank-vienna",
+    "predicate": "instantiates",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "以玻璃拱顶、清晰结构和大面积采光实现机器时代的公共建筑"
+  },
+  {
+    "rel_id": "rel-vkh-dba286d764",
+    "source": "units/publication/ornament-in-architecture",
+    "predicate": "authored_by",
+    "target": "units/person/louis-sullivan",
+    "evidence": "沙利文撰写"
+  },
+  {
+    "rel_id": "rel-vkh-404f5c2a2d",
+    "source": "units/publication/ornament-in-architecture",
+    "predicate": "has_subject",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "以去除附加装饰、强调建筑本体回应机器时代的美学"
+  },
+  {
+    "rel_id": "rel-vkh-b849cf6f40",
+    "source": "units/publication/ornament-in-architecture",
+    "predicate": "predecessor_of",
+    "target": "units/publication/the-art-and-craft-of-the-machine",
+    "evidence": "佩夫斯纳把1892年此文视为赖特1901年机器宣言之前的早期新风格宣言"
+  },
+  {
+    "rel_id": "rel-vkh-047ecfac3c",
+    "source": "units/publication/the-art-and-craft-of-the-machine",
+    "predicate": "authored_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "赖特撰写并宣读"
+  },
+  {
+    "rel_id": "rel-vkh-193f79dcec",
+    "source": "units/publication/the-art-and-craft-of-the-machine",
+    "predicate": "has_subject",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "以机器时代为新艺术的出发点"
+  },
+  {
+    "rel_id": "rel-vkh-7c5afafd78",
+    "source": "units/publication/messaggio",
+    "predicate": "authored_by",
+    "target": "units/person/antonio-sant-elia",
+    "evidence": "圣埃利亚撰写"
+  },
+  {
+    "rel_id": "rel-vkh-945a609436",
+    "source": "units/publication/messaggio",
+    "predicate": "has_subject",
+    "target": "units/culture/futurism",
+    "evidence": "把未来主义的机器崇拜转译为建筑与城市纲领"
+  },
+  {
+    "rel_id": "rel-vkh-dc6dfc4ff7",
+    "source": "units/publication/seven-lamps-of-architecture",
+    "predicate": "authored_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金撰写"
+  },
+  {
+    "rel_id": "rel-vkh-7d1d470fee",
+    "source": "units/publication/seven-lamps-of-architecture",
+    "predicate": "successor_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "佩夫斯纳指出罗斯金承接了普金关于设计诚实与真理的论点"
+  },
+  {
+    "rel_id": "rel-vkh-8fc2cab5f3",
+    "source": "units/publication/seven-lamps-of-architecture",
+    "predicate": "has_subject",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "其手工制作与制作之喜悦的教义成为艺术与手工艺运动的理论源头"
+  },
+  {
+    "rel_id": "rel-vkh-1e6cf314e8",
+    "source": "units/institution/deutsche-werkstaetten-fuer-handwerkskunst",
+    "predicate": "founded_by",
+    "target": "units/person/karl-schmidt",
+    "evidence": "施密特1898年在德累斯顿创办"
+  },
+  {
+    "rel_id": "rel-vkh-36401dddd4",
+    "source": "units/institution/deutsche-werkstaetten-fuer-handwerkskunst",
+    "predicate": "influenced_by",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "施密特早年受英国艺术与手工艺运动影响"
+  },
+  {
+    "rel_id": "rel-vkh-8bdf9631b5",
+    "source": "units/institution/deutsche-werkstaetten-fuer-handwerkskunst",
+    "predicate": "instantiates",
+    "target": "units/concept/standardization",
+    "evidence": "1910年展出Typenmöbel标准件家具，推动部件标准化"
+  },
+  {
+    "rel_id": "rel-vkh-38b1cd28ce",
+    "source": "units/term/sachlichkeit",
+    "predicate": "proposed_by",
+    "target": "units/person/hermann-muthesius",
+    "evidence": "穆特修斯成为这一倾向的公认领袖并推广sachlich一词"
+  },
+  {
+    "rel_id": "rel-vkh-c370c0dfc1",
+    "source": "units/term/sachlichkeit",
+    "predicate": "exemplified_by",
+    "target": "units/building/fagus-factory",
+    "evidence": "法古斯工厂以无装饰的玻璃立面与清晰结构体现Sachlichkeit"
+  },
+  {
+    "rel_id": "rel-vkh-d813c69e27",
+    "source": "units/concept/anonymous-history",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书副标题即「匿名史的一项贡献」，全书的纲领性主题"
+  },
+  {
+    "rel_id": "rel-vkh-4bca808625",
+    "source": "units/concept/mechanization",
+    "predicate": "operationalized_by",
+    "target": "units/procedure/assembly-line-production",
+    "evidence": "装配线是机械化最具代表性的实现方式"
+  },
+  {
+    "rel_id": "rel-vkh-213be80455",
+    "source": "units/concept/mechanization",
+    "predicate": "influenced_by",
+    "target": "units/concept/division-of-labour",
+    "evidence": "吉迪翁称机械化生产即把工作分解为组成操作，源自劳动分工原则"
+  },
+  {
+    "rel_id": "rel-vkh-e439ba57a6",
+    "source": "units/concept/creed-of-progress",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书以进步信条的兴衰为一条主线"
+  },
+  {
+    "rel_id": "rel-vkh-774d32b69d",
+    "source": "units/concept/creed-of-progress",
+    "predicate": "influenced_by",
+    "target": "units/concept/mechanization",
+    "evidence": "十九世纪的进步信仰以机械化为其经验基础"
+  },
+  {
+    "rel_id": "rel-vkh-dd3c522d6d",
+    "source": "units/concept/factory-as-organism",
+    "predicate": "influenced_by",
+    "target": "units/person/frederick-winslow-taylor",
+    "evidence": "泰勒把工厂当作自足的封闭有机体来研究"
+  },
+  {
+    "rel_id": "rel-vkh-1e4f38077d",
+    "source": "units/concept/factory-as-organism",
+    "predicate": "operationalized_by",
+    "target": "units/procedure/assembly-line-production",
+    "evidence": "装配线把工厂整合为同步运转的单一单元"
+  },
+  {
+    "rel_id": "rel-vkh-6f0441fc76",
+    "source": "units/concept/factory-as-organism",
+    "predicate": "influenced_by",
+    "target": "units/concept/scientific-management",
+    "evidence": "科学管理以工厂内部组织为研究对象"
+  },
+  {
+    "rel_id": "rel-vkh-b2ca60c318",
+    "source": "units/concept/mechanization-encounters-the-organic",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书第四部分即以此命题为标题与主题"
+  },
+  {
+    "rel_id": "rel-vkh-feb02a3c26",
+    "source": "units/concept/mechanization-encounters-the-organic",
+    "predicate": "influenced_by",
+    "target": "units/concept/mechanization",
+    "evidence": "该命题考察机械化在有机领域的限度"
+  },
+  {
+    "rel_id": "rel-vkh-0769fbfaa7",
+    "source": "units/concept/mechanization-and-taste",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书以专节讨论机械化对公众趣味的重塑"
+  },
+  {
+    "rel_id": "rel-vkh-37ab5608cc",
+    "source": "units/concept/mechanization-and-taste",
+    "predicate": "influenced_by",
+    "target": "units/concept/mechanization",
+    "evidence": "趣味变化被归因于全面机械化"
+  },
+  {
+    "rel_id": "rel-vkh-af7a3eb7fe",
+    "source": "units/concept/conception-of-comfort",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书第五部分以舒适观变迁为线索考察家具与室内"
+  },
+  {
+    "rel_id": "rel-vkh-0796ebfcb8",
+    "source": "units/concept/conception-of-comfort",
+    "predicate": "influenced_by",
+    "target": "units/concept/mechanization",
+    "evidence": "十九世纪的可动家具被视为机械化进入舒适领域的表现"
+  },
+  {
+    "rel_id": "rel-vkh-0696e90c4a",
+    "source": "units/concept/rational-household",
+    "predicate": "influenced_by",
+    "target": "units/person/catharine-beecher",
+    "evidence": "比彻的《家政论》与《美国妇女之家》勾画家务合理化的早期纲领"
+  },
+  {
+    "rel_id": "rel-vkh-8b9eba0ea4",
+    "source": "units/concept/rational-household",
+    "predicate": "influenced_by",
+    "target": "units/person/christine-frederick",
+    "evidence": "弗雷德里克把科学管理引入家庭，著《家务工程》"
+  },
+  {
+    "rel_id": "rel-vkh-f5e387c837",
+    "source": "units/concept/rational-household",
+    "predicate": "subject_of",
+    "target": "units/publication/the-american-womans-home",
+    "evidence": "比彻与斯托的该书系统阐述理性家务的厨房布局"
+  },
+  {
+    "rel_id": "rel-vkh-753d2de2c3",
+    "source": "units/concept/constituent-furniture",
+    "predicate": "exemplified_by",
+    "target": "units/work/mr10-cantilever-chair",
+    "evidence": "二十世纪钢管悬臂椅延续了通过机械适应姿态的构成性路线"
+  },
+  {
+    "rel_id": "rel-vkh-5f60753776",
+    "source": "units/concept/constituent-furniture",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书的十九世纪家具章节以构成性家具为核心概念"
+  },
+  {
+    "rel_id": "rel-vkh-0e17777a97",
+    "source": "units/concept/mechanical-core",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书第六部分末节以机械核心讨论住宅的未来组织"
+  },
+  {
+    "rel_id": "rel-vkh-0806c4592b",
+    "source": "units/concept/regeneration-bath",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书第七部分以再生浴的类型史为中心"
+  },
+  {
+    "rel_id": "rel-vkh-d50d3972d5",
+    "source": "units/concept/dynamic-equilibrium",
+    "predicate": "proposed_by",
+    "target": "units/person/sigfried-giedion",
+    "evidence": "吉迪翁在结论中提出「平衡中的人」与动态平衡"
+  },
+  {
+    "rel_id": "rel-vkh-c6af981f29",
+    "source": "units/concept/dynamic-equilibrium",
+    "predicate": "subject_of",
+    "target": "units/publication/mechanization-takes-command",
+    "evidence": "该书结论以此观念收束全书"
+  },
+  {
+    "rel_id": "rel-vkh-b2ab082aca",
+    "source": "units/concept/shelved-inventions",
+    "predicate": "proposed_by",
+    "target": "units/person/sigfried-giedion",
+    "evidence": "吉迪翁以该概念解释技术史的断裂与延迟采用"
+  },
+  {
+    "rel_id": "rel-vkh-55dce85392",
+    "source": "units/concept/shelved-inventions",
+    "predicate": "exemplified_by",
+    "target": "units/work/vacuum-cleaner",
+    "evidence": "吸尘器是书中搁置发明的典型例子"
+  },
+  {
+    "rel_id": "rel-vkh-bd8ee8cfec",
+    "source": "units/person/oliver-evans",
+    "predicate": "influenced",
+    "target": "units/concept/mechanization",
+    "evidence": "吉迪翁以埃文斯说明机械化生产的关键转向"
+  },
+  {
+    "rel_id": "rel-vkh-b50f44c232",
+    "source": "units/person/linus-yale",
+    "predicate": "creator_of",
+    "target": "units/work/yale-cylinder-lock",
+    "evidence": "小耶鲁发明并定型弹子锁芯圆柱锁"
+  },
+  {
+    "rel_id": "rel-vkh-59a460b82a",
+    "source": "units/person/linus-yale",
+    "predicate": "influenced",
+    "target": "units/concept/standardization",
+    "evidence": "耶鲁锁使门锁与钥匙得以标准化并互换"
+  },
+  {
+    "rel_id": "rel-vkh-43acf9b53a",
+    "source": "units/person/sylvester-graham",
+    "predicate": "influenced",
+    "target": "units/concept/mechanization-and-taste",
+    "evidence": "格雷厄姆的批判揭示了机械化如何重塑面包与公众口味"
+  },
+  {
+    "rel_id": "rel-vkh-36ff27f920",
+    "source": "units/person/sylvester-graham",
+    "predicate": "influenced",
+    "target": "units/concept/mechanization-encounters-the-organic",
+    "evidence": "他以营养为媒介主张恢复人与有机自然的联系"
+  },
+  {
+    "rel_id": "rel-vkh-ee92c96fa0",
+    "source": "units/person/gustavus-swift",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/meatpacking-disassembly-line",
+    "evidence": "斯威夫特的包装厂依托芝加哥屠宰与胴体分送体系"
+  },
+  {
+    "rel_id": "rel-vkh-2403407776",
+    "source": "units/person/gustavus-swift",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/mechanical-refrigeration",
+    "evidence": "冷藏车是其打开远距离市场的关键手段"
+  },
+  {
+    "rel_id": "rel-vkh-8e7cd22340",
+    "source": "units/person/philip-armour",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/meatpacking-disassembly-line",
+    "evidence": "阿穆尔的包装业依托芝加哥的机械化屠宰与分送体系"
+  },
+  {
+    "rel_id": "rel-vkh-52881dd832",
+    "source": "units/person/philip-armour",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/mechanical-refrigeration",
+    "evidence": "他在冷藏车成功後大举投资冷藏运输"
+  },
+  {
+    "rel_id": "rel-vkh-3cd3e9c118",
+    "source": "units/procedure/mechanized-bread-production",
+    "predicate": "operationalizes",
+    "target": "units/concept/mechanization-encounters-the-organic",
+    "evidence": "面包生产是机械化遭遇有机物并以有机物法则为限的典型"
+  },
+  {
+    "rel_id": "rel-vkh-a8556591ee",
+    "source": "units/procedure/mechanized-bread-production",
+    "predicate": "operationalizes",
+    "target": "units/concept/mechanization",
+    "evidence": "连续面包生产线体现机械化的分解与再装配原则"
+  },
+  {
+    "rel_id": "rel-vkh-0ac8b095c8",
+    "source": "units/procedure/meatpacking-disassembly-line",
+    "predicate": "operationalizes",
+    "target": "units/concept/mechanization-encounters-the-organic",
+    "evidence": "肉类加工展示机械化处理有机物的限度与妥协"
+  },
+  {
+    "rel_id": "rel-vkh-16458e07ab",
+    "source": "units/procedure/meatpacking-disassembly-line",
+    "predicate": "operationalizes",
+    "target": "units/concept/mechanization",
+    "evidence": "分卸线是机械化分解与再装配原则在屠宰业的实现"
+  },
+  {
+    "rel_id": "rel-vkh-444165f0ff",
+    "source": "units/procedure/mechanized-laundering",
+    "predicate": "operationalizes",
+    "target": "units/concept/rational-household",
+    "evidence": "洗衣机械化是理性家务减轻清洁劳动的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-a89d6b0d91",
+    "source": "units/procedure/mechanized-laundering",
+    "predicate": "operationalizes",
+    "target": "units/concept/shelved-inventions",
+    "evidence": "洗衣机原理早熟，直到小型电动机出现才普及"
+  },
+  {
+    "rel_id": "rel-vkh-15a5826924",
+    "source": "units/work/yale-cylinder-lock",
+    "predicate": "instantiates",
+    "target": "units/concept/standardization",
+    "evidence": "该锁实现锁与钥匙的标准化和互换"
+  },
+  {
+    "rel_id": "rel-vkh-40e99de83e",
+    "source": "units/building/la-villette-slaughterhouse",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "屠宰场位于巴黎城墙外围"
+  },
+  {
+    "rel_id": "rel-vkh-d1be31d725",
+    "source": "units/institution/union-stock-yards",
+    "predicate": "located_at",
+    "target": "units/place/chicago",
+    "evidence": "围场位于芝加哥，连接各铁路与包装厂"
+  },
+  {
+    "rel_id": "rel-vkh-7f198a40ac",
+    "source": "units/institution/union-stock-yards",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/meatpacking-disassembly-line",
+    "evidence": "围场为芝加哥包装厂的屠宰分卸线提供牲畜流通"
+  },
+  {
+    "rel_id": "rel-vkh-5a6cedd824",
+    "source": "units/person/auguste-choisy",
+    "predicate": "influenced",
+    "target": "units/person/le-corbusier",
+    "evidence": "其《建筑史》与图解被勒·柯布西耶采用，并影响后者的建筑观"
+  },
+  {
+    "rel_id": "rel-vkh-76c006ac69",
+    "source": "units/person/auguste-choisy",
+    "predicate": "influenced",
+    "target": "units/person/auguste-perret",
+    "evidence": "佩雷从绍瓦西处继承了承重框架与轻质填充的观念"
+  },
+  {
+    "rel_id": "rel-vkh-04e8801025",
+    "source": "units/publication/histoire-de-l-architecture",
+    "predicate": "created_by",
+    "target": "units/person/auguste-choisy",
+    "evidence": "作者为绍瓦西"
+  },
+  {
+    "rel_id": "rel-vkh-bfcbb1d034",
+    "source": "units/publication/histoire-de-l-architecture",
+    "predicate": "has_subject",
+    "target": "units/culture/rationalism",
+    "evidence": "以技术决定形式的理性主义建筑史"
+  },
+  {
+    "rel_id": "rel-vkh-93f5be788f",
+    "source": "units/person/julien-guadet",
+    "predicate": "teacher_of",
+    "target": "units/person/auguste-perret",
+    "evidence": "佩雷是瓜代的学生"
+  },
+  {
+    "rel_id": "rel-vkh-5950defbc0",
+    "source": "units/person/julien-guadet",
+    "predicate": "teacher_of",
+    "target": "units/person/tony-garnier",
+    "evidence": "加尼耶是瓜代的学生"
+  },
+  {
+    "rel_id": "rel-vkh-7f51d33b2e",
+    "source": "units/concept/elementary-composition",
+    "predicate": "proposed_by",
+    "target": "units/person/julien-guadet",
+    "evidence": "瓜代在《建筑要素与理论》中系统阐述"
+  },
+  {
+    "rel_id": "rel-vkh-fdcf33270d",
+    "source": "units/publication/la-cite-industrielle",
+    "predicate": "has_subject",
+    "target": "units/concept/elementary-composition",
+    "evidence": "城市分区被处理为瓜代式的“要素”"
+  },
+  {
+    "rel_id": "rel-vkh-a95d2cb264",
+    "source": "units/building/werkbund-pavilion-cologne",
+    "predicate": "created_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯与迈耶设计"
+  },
+  {
+    "rel_id": "rel-vkh-6ee3b9941f",
+    "source": "units/building/werkbund-pavilion-cologne",
+    "predicate": "instantiates",
+    "target": "units/concept/elementary-composition",
+    "evidence": "平面按学院派要素组合规则布置"
+  },
+  {
+    "rel_id": "rel-vkh-c144ded4e1",
+    "source": "units/publication/manifesto-of-futurist-architecture",
+    "predicate": "part_of",
+    "target": "units/culture/futurism",
+    "evidence": "未来主义建筑的纲领性文本"
+  },
+  {
+    "rel_id": "rel-vkh-bff3b22fee",
+    "source": "units/work/citta-nuova",
+    "predicate": "created_by",
+    "target": "units/person/antonio-sant-elia",
+    "evidence": "圣埃利亚绘制"
+  },
+  {
+    "rel_id": "rel-vkh-5b0949cfca",
+    "source": "units/work/citta-nuova",
+    "predicate": "instantiates",
+    "target": "units/culture/futurism",
+    "evidence": "未来主义城市想象的代表性方案"
+  },
+  {
+    "rel_id": "rel-vkh-da4a437e63",
+    "source": "units/publication/le-futurisme",
+    "predicate": "authored_by",
+    "target": "units/person/filippo-marinetti",
+    "evidence": "作者为马里内蒂"
+  },
+  {
+    "rel_id": "rel-vkh-0931c694f0",
+    "source": "units/publication/le-futurisme",
+    "predicate": "part_of",
+    "target": "units/culture/futurism",
+    "evidence": "未来主义理论著作"
+  },
+  {
+    "rel_id": "rel-vkh-46cbc26d8a",
+    "source": "units/publication/le-futurisme",
+    "predicate": "has_subject",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "把机器与发电站确立为新的审美对象"
+  },
+  {
+    "rel_id": "rel-vkh-2efbf72139",
+    "source": "units/concept/elementarism",
+    "predicate": "proposed_by",
+    "target": "units/person/theo-van-doesburg",
+    "evidence": "凡·杜斯伯格提出或借用了该词"
+  },
+  {
+    "rel_id": "rel-vkh-18fa7d03ab",
+    "source": "units/concept/elementarism",
+    "predicate": "part_of",
+    "target": "units/culture/de-stijl-movement",
+    "evidence": "风格派国际阶段的理论术语"
+  },
+  {
+    "rel_id": "rel-vkh-80dd919ccf",
+    "source": "units/institution/constructivist-international",
+    "predicate": "founded_by",
+    "target": "units/person/theo-van-doesburg",
+    "evidence": "成立宣言签署者之一"
+  },
+  {
+    "rel_id": "rel-vkh-092096f1c9",
+    "source": "units/institution/constructivist-international",
+    "predicate": "founded_by",
+    "target": "units/person/el-lissitzky",
+    "evidence": "成立宣言签署者之一"
+  },
+  {
+    "rel_id": "rel-vkh-974485ab57",
+    "source": "units/institution/constructivist-international",
+    "predicate": "part_of",
+    "target": "units/culture/constructivism",
+    "evidence": "构成主义运动的国际组织"
+  },
+  {
+    "rel_id": "rel-vkh-9689aa9bf4",
+    "source": "units/event/dusseldorf-congress-progressive-artists",
+    "predicate": "has_subject",
+    "target": "units/culture/modernism",
+    "evidence": "跨国进步艺术家与抽象建筑运动的会议"
+  },
+  {
+    "rel_id": "rel-vkh-6420eba235",
+    "source": "units/building/barcelona-pavilion",
+    "predicate": "created_by",
+    "target": "units/person/mies-van-der-rohe",
+    "evidence": "密斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-bf1427821c",
+    "source": "units/building/barcelona-pavilion",
+    "predicate": "located_at",
+    "target": "units/place/barcelona",
+    "evidence": "1929年巴塞罗那国际博览会的德国馆，位于巴塞罗那"
+  },
+  {
+    "rel_id": "rel-vkh-348d9a99a3",
+    "source": "units/building/barcelona-pavilion",
+    "predicate": "instantiates",
+    "target": "units/concept/elementarism",
+    "evidence": "空间组织被班厄姆判为严格的要素主义"
+  },
+  {
+    "rel_id": "rel-vkh-76e16c7632",
+    "source": "units/publication/bauen-in-frankreich",
+    "predicate": "authored_by",
+    "target": "units/person/sigfried-giedion",
+    "evidence": "作者为吉迪翁"
+  },
+  {
+    "rel_id": "rel-vkh-85398bfb03",
+    "source": "units/publication/bauen-in-frankreich",
+    "predicate": "has_subject",
+    "target": "units/culture/rationalism",
+    "evidence": "以理性主义工程传统解释现代建筑"
+  },
+  {
+    "rel_id": "rel-vkh-6a275dc814",
+    "source": "units/publication/von-material-zu-architektur",
+    "predicate": "authored_by",
+    "target": "units/person/laszlo-moholy-nagy",
+    "evidence": "作者为莫霍利-纳吉"
+  },
+  {
+    "rel_id": "rel-vkh-95dc1d2c46",
+    "source": "units/publication/von-material-zu-architektur",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯丛书之一"
+  },
+  {
+    "rel_id": "rel-vkh-5f1507f43b",
+    "source": "units/publication/von-material-zu-architektur",
+    "predicate": "has_subject",
+    "target": "units/concept/space-as-building-material",
+    "evidence": "以空间经验与空间组织为建筑理论核心"
+  },
+  {
+    "rel_id": "rel-vkh-d147c383e7",
+    "source": "units/person/ludwig-hilberseimer",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "在包豪斯创立城市规划系"
+  },
+  {
+    "rel_id": "rel-vkh-a1a1fe9389",
+    "source": "units/person/ludwig-hilberseimer",
+    "predicate": "influenced_by",
+    "target": "units/person/hannes-meyer",
+    "evidence": "在迈耶支持下建立城市规划系并受其路线影响"
   }
 ]

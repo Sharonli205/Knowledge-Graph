@@ -47,4 +47,13 @@ Sigfried Giedion 1948年出版的著作，副标题「匿名史的一项贡献�
 
 **与concept**
 - `has_subject`（出）：[英雄式路径（Heroic Approach）](../concept/heroic-approach.md)。来源称该书以「匿名史」挑战伟大设计师/英雄式叙事
+- `subject_of`（入）：[匿名史（anonymous history）](../concept/anonymous-history.md)。该书副标题即「匿名史的一项贡献」，全书的纲领性主题
+- `subject_of`（入）：[进步信条（creed of progress）](../concept/creed-of-progress.md)。该书以进步信条的兴衰为一条主线
+- `subject_of`（入）：[机械化遭遇有机物（mechanization encounters the organic）](../concept/mechanization-encounters-the-organic.md)。该书第四部分即以此命题为标题与主题
+- `subject_of`（入）：[机械化与趣味的重塑（mechanization and taste）](../concept/mechanization-and-taste.md)。该书以专节讨论机械化对公众趣味的重塑
+- `subject_of`（入）：[舒适观的变迁（conception of comfort）](../concept/conception-of-comfort.md)。该书第五部分以舒适观变迁为线索考察家具与室内
+- `subject_of`（入）：[构成性家具（constituent furniture）](../concept/constituent-furniture.md)。该书的十九世纪家具章节以构成性家具为核心概念
+- `subject_of`（入）：[机械核心（mechanical core）](../concept/mechanical-core.md)。该书第六部分末节以机械核心讨论住宅的未来组织
+- `subject_of`（入）：[再生浴（total regeneration）](../concept/regeneration-bath.md)。该书第七部分以再生浴的类型史为中心
+- `subject_of`（入）：[动态平衡（dynamic equilibrium）](../concept/dynamic-equilibrium.md)。该书结论以此观念收束全书
 

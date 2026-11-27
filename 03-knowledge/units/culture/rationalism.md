@@ -61,3 +61,7 @@ location: "意大利"
 **与person**
 - `has_member`（出）：[朱赛普·特拉尼（giuseppe-terragni）](../person/giuseppe-terragni.md)。特拉尼为理性主义七人组成员
 - `has_member`（入）：[朱赛佩·帕加诺（giuseppe-pagano）](../person/giuseppe-pagano.md)。帕加诺组织理性主义导向的第6届三年展
+
+**与publication**
+- `has_subject`（入）：[《建筑史》](../publication/histoire-de-l-architecture.md)。以技术决定形式的理性主义建筑史
+- `has_subject`（入）：[《法国建筑：铁与钢筋混凝土》](../publication/bauen-in-frankreich.md)。以理性主义工程传统解释现代建筑

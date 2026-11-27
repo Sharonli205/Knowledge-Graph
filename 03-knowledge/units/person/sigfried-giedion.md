@@ -50,3 +50,8 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[《机械化的命令》（Mechanization Takes Command）](../publication/mechanization-takes-command.md)。来源明确该书为 Sigfried Giedion 1948年著作
+- `authored_by`（入）：[《法国建筑：铁与钢筋混凝土》](../publication/bauen-in-frankreich.md)。作者为吉迪翁
+
+**与concept**
+- `proposed_by`（入）：[动态平衡（dynamic equilibrium）](../concept/dynamic-equilibrium.md)。吉迪翁在结论中提出「平衡中的人」与动态平衡
+- `proposed_by`（入）：[搁置的发明（shelved inventions）](../concept/shelved-inventions.md)。吉迪翁以该概念解释技术史的断裂与延迟采用

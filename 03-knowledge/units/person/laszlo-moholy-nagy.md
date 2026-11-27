@@ -58,3 +58,6 @@ location: ""
 
 **与person**
 - `student_of`（入）：[威廉·华根菲尔德](../person/wilhelm-wagenfeld.md)。莫霍利·纳吉金属工作室的学生
+
+**与publication**
+- `authored_by`（入）：[《从材料到建筑》](../publication/von-material-zu-architektur.md)。作者为莫霍利-纳吉

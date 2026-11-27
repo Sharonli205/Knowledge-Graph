@@ -62,6 +62,10 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《工作室》](../publication/the-studio.md)。该刊推动艺术与手工艺运动的传播
+- `has_subject`（入）：[《建筑七灯》](../publication/seven-lamps-of-architecture.md)。其手工制作与制作之喜悦的教义成为艺术与手工艺运动的理论源头
 
 **与work**
 - `instantiates`（入）：[萨塞克斯椅](../work/sussex-chair.md)。以通用部件实现小批量生产
+
+**与institution**
+- `influenced_by`（入）：[德意志手工艺工场](../institution/deutsche-werkstaetten-fuer-handwerkskunst.md)。施密特早年受英国艺术与手工艺运动影响

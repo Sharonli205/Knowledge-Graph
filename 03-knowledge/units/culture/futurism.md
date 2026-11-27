@@ -73,3 +73,9 @@ location: "意大利"
 
 **与publication**
 - `has_subject`（入）：[《拉谢巴》](../publication/lacerba.md)。《拉谢巴》刊发马里内蒂的未来主义宣言与自由诗
+- `has_subject`（入）：[《宣言》（圣埃利亚）](../publication/messaggio.md)。把未来主义的机器崇拜转译为建筑与城市纲领
+- `part_of`（入）：[《未来主义建筑宣言》](../publication/manifesto-of-futurist-architecture.md)。未来主义建筑的纲领性文本
+- `part_of`（入）：[《未来主义》](../publication/le-futurisme.md)。未来主义理论著作
+
+**与work**
+- `instantiates`（入）：[新城市（Città Nuova）](../work/citta-nuova.md)。未来主义城市想象的代表性方案

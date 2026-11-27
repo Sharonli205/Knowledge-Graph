@@ -54,6 +54,32 @@
 
 - [公共领域（public sphere）](../../units/concept/public-sphere.md) — 证据（公共领域/广告）
 
+- [匿名史（anonymous history）](../../units/concept/anonymous-history.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [机械化（Giedion 的 mechanization）](../../units/concept/mechanization.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [进步信条（creed of progress）](../../units/concept/creed-of-progress.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [工厂作为有机体（factory as organism）](../../units/concept/factory-as-organism.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [机械化遭遇有机物（mechanization encounters the organic）](../../units/concept/mechanization-encounters-the-organic.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [机械化与趣味的重塑（mechanization and taste）](../../units/concept/mechanization-and-taste.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [舒适观的变迁（conception of comfort）](../../units/concept/conception-of-comfort.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [理性家务（rational household）](../../units/concept/rational-household.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [构成性家具（constituent furniture）](../../units/concept/constituent-furniture.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [机械核心（mechanical core）](../../units/concept/mechanical-core.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [再生浴（total regeneration）](../../units/concept/regeneration-bath.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [动态平衡（dynamic equilibrium）](../../units/concept/dynamic-equilibrium.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [搁置的发明（shelved inventions）](../../units/concept/shelved-inventions.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [奥利弗·埃文斯（Oliver Evans）](../../units/person/oliver-evans.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [小莱纳斯·耶鲁（Linus Yale, Jr.）](../../units/person/linus-yale.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [西尔维斯特·格雷厄姆（Sylvester Graham）](../../units/person/sylvester-graham.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [古斯塔夫斯·斯威夫特（Gustavus Swift）](../../units/person/gustavus-swift.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [菲利普·阿穆尔（Philip D. Armour）](../../units/person/philip-armour.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [面包的机械化生产（mechanized bread production）](../../units/procedure/mechanized-bread-production.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [肉类屠宰的分卸线（meatpacking disassembly line）](../../units/procedure/meatpacking-disassembly-line.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [洗衣的机械化（mechanized laundering）](../../units/procedure/mechanized-laundering.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [耶鲁圆柱锁（Yale cylinder lock）](../../units/work/yale-cylinder-lock.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [吸尘器（vacuum cleaner）](../../units/work/vacuum-cleaner.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette）](../../units/building/la-villette-slaughterhouse.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+- [联合牲畜围场（Union Stock Yards）](../../units/institution/union-stock-yards.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

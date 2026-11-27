@@ -47,3 +47,6 @@ location: ""
 
 **与person**
 - `authored_by`（出）：[奥古斯塔斯·威尔比·诺斯摩尔·普金](../person/augustus-welby-northmore-pugin.md)。普金1841年出版
+
+**与publication**
+- `successor_of`（入）：[《建筑七灯》](../publication/seven-lamps-of-architecture.md)。佩夫斯纳指出罗斯金承接了普金关于设计诚实与真理的论点

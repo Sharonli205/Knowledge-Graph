@@ -1,0 +1,1601 @@
+{
+  "batch": "pevsner-pioneers-of-modern-design-1936-batch1",
+  "source_ids": [
+    "pevsner-pioneers-of-modern-design-1936"
+  ],
+  "items": [
+    {
+      "slug": "louis-sullivan",
+      "title_zh": "路易斯·沙利文",
+      "name_en": "Louis Sullivan",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "louis-sullivan",
+        "Louis H. Sullivan",
+        "路易斯·沙利文"
+      ],
+      "location": "Chicago, United States",
+      "description_zh": "芝加哥建筑师，佩夫斯纳将他列为最早赞赏机器、并以新装饰语言和钢框架高层建筑推动现代运动的先驱之一。1892年《建筑中的装饰》主张装饰在精神上是奢侈、应当先行清除；与此同时，他的有机装饰与严格功能主义并行不悖。1890年代的温赖特大厦与卡森·皮里·斯科特百货店把钢网格转化为重复单元的立面节奏。",
+      "description_en": "Chicago architect whom Pevsner counts among the first to welcome the machine; author of Ornament in Architecture (1892) and designer of the Wainwright Building and Carson Pirie Scott Store.",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1856–1924"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "活动地",
+          "value": "芝加哥"
+        },
+        {
+          "field": "代表建筑",
+          "value": "温赖特大厦、卡森·皮里·斯科特百货店"
+        },
+        {
+          "field": "理论著作",
+          "value": "《建筑中的装饰》（1892）、《幼儿园谈话》（1901–2）"
+        }
+      ],
+      "context": "第一章「从莫里斯到格罗皮乌斯的艺术理论」把他列为机器美学的早期倡导者；第五章讨论钢框架高层；第七章称其为赖特的老师与先驱。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其机器观、装饰理论、温赖特大厦与百货店立面和赖特师承均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "先驱地位",
+          "span": "L461",
+          "quote": "The first architects to admire the machine and to understand its essential character and its consequences in the relation of architecture and design to ornamentation were two Austrians, two Americans, and a Belgian: Otto Wagner (1841-1918), Adolf Loos (1870-1933), Louis Sullivan (1856-1924), Frank Lloyd Wright (1869-1959), and Henri van de Velde (1863-1957).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "理论独立性",
+          "span": "L467",
+          "quote": "Only Louis Sullivan, whose Ornament in Architecture is the earliest of these manifestoes of a new style, seems to have been independent of England.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "装饰主张",
+          "span": "L467",
+          "quote": "In Ornament in Architecture Sullivan stated already in 1892 that ‘ornament is mentally a luxury, not a necessary’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "钢框架高层",
+          "span": "L1035",
+          "quote": "It was left to Sullivan to pay attention to the voice of steel. The result is the Wainwright Building in St Louis (Pl. 75), a milestone in the evolution of the Modern Movement.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "person/frank-lloyd-wright",
+          "note": "赖特是沙利文的学生与追随者，其早期住宅与高层设计均受沙利文影响"
+        }
+      ]
+    },
+    {
+      "slug": "henry-hobson-richardson",
+      "title_zh": "亨利·霍布森·理查森",
+      "name_en": "Henry Hobson Richardson",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "henry-hobson-richardson",
+        "H. H. Richardson",
+        "亨利·霍布森·理查森"
+      ],
+      "location": "United States",
+      "description_zh": "美国建筑师，佩夫斯纳称他是十九世纪晚期美国第一个从地方性进入建筑先锋行列的建筑师。他的木瓦、粗石与如画不对称的住宅比同期肖的住宅更少因袭；1885年的马歇尔·菲尔德批发大楼以整体块量成为商业与工业的纪念碑，并深刻影响沙利文与伯纳姆—鲁特。",
+      "description_en": "American architect described by Pevsner as the first to move from provincialism into the architectural vanguard; designer of the Stoughton House and the Marshall Field Wholesale Building.",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1838–86"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "代表建筑",
+          "value": "斯托顿住宅、马歇尔·菲尔德批发大楼"
+        }
+      ],
+      "context": "第二章讨论英美住宅革命时提出；第五章分析芝加哥商业建筑时再次强调其整体块量的影响。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其先锋地位、住宅风格与商业建筑影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "先锋地位",
+          "span": "L640",
+          "quote": "The earliest architect to advance from provincialism to a place in the vanguard was Henry Hobson Richardson (1838–86).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "住宅风格",
+          "span": "L640",
+          "quote": "His F. L. Ames gate lodge in North Easton, Mass., 1880–81, and his Stoughton house in Cambridge, Mass., of 1882–3 (Pl. 19) are even less derivative than Shaw's contemporary houses.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "商业建筑",
+          "span": "L1042",
+          "quote": "It appeared in Richardson when he was faced with the job of designing the Marshall Field Wholesale Building in 1885, a massive block, not a skyscraper at all, but a monument to commerce and industry erected regardless of all the paraphernalia traditionally connected with monumentality.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "person/frank-lloyd-wright",
+          "note": "佩夫斯纳指出赖特的住宅灵感来自理查森的住宅"
+        }
+      ]
+    },
+    {
+      "slug": "richard-norman-shaw",
+      "title_zh": "理查德·诺曼·肖",
+      "name_en": "Richard Norman Shaw",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "richard-norman-shaw",
+        "Norman Shaw",
+        "理查德·诺曼·肖"
+      ],
+      "location": "London, United Kingdom",
+      "description_zh": "英国建筑师，佩夫斯纳视为「乡土复兴」中最富才华、最多产的代表。他的乡宅始于模仿都铎，1870年代转向十七世纪民居，在新西兰钱伯斯与埃勒代尔路自宅中组合荷兰山墙与安妮女王式窗；1888年的皇后门170号已接近新世纪精神。他设计的贝德福德公园被视为最早的半独立砖砌花园郊区。",
+      "description_en": "English architect of the Domestic Revival, known for the New Zealand Chambers, his own house in Ellerdale Road, No. 170 Queen's Gate, and the Bedford Park estate.",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1831–1912"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "代表建筑",
+          "value": "新西兰钱伯斯、埃勒代尔路自宅、皇后门170号"
+        },
+        {
+          "field": "规划",
+          "value": "贝德福德公园（1875年起）"
+        }
+      ],
+      "context": "第二章「1851年至莫里斯与艺术与手工艺」中与韦布并论；第六章讨论英国1900年前后的建筑与城镇规划。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其建筑阶段、代表作品与贝德福德公园规划有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "早期乡宅",
+          "span": "L625",
+          "quote": "Shaw's large country houses (or rather the country houses of the Shaw-Eden Nesfield partnership) start in a theatrical, undisciplined, flamboyant imitation-Tudor, still entirely pre-Morris in spirit.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "新西兰钱伯斯",
+          "span": "L625",
+          "quote": "Then, immediately after Grims Dyke, Shaw changed to something much more original. The seventeenth century caught his fancy, and in his first city building, the New Zealand Chambers in Leadenhall Street, London (Pl. 14), now unfortunately destroyed, he dared to combine bay-windows of a lively English provincial appearance on the second and third floors with a ground floor exhibiting hardly anything but two large office windows of many panes separated by wooden glazing bars.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "皇后门170号",
+          "span": "L627",
+          "quote": "This house, exceptional in Shaw's œuvre, started a fashion which reached its climax only in the twentieth century.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "贝德福德公园",
+          "span": "L1212",
+          "quote": "The earliest estate of friendly, semi-detached brick houses embedded in trees was erected at Bedford Park near London to Norman Shaw's designs from 1875 onwards.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "august-endell",
+      "title_zh": "奥古斯特·恩德尔",
+      "name_en": "August Endell",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "august-endell",
+        "August Endell",
+        "奥古斯特·恩德尔"
+      ],
+      "location": "Munich, Germany",
+      "description_zh": "德国建筑师与装饰设计师，1897–8年为摄影师建造的慕尼黑埃尔维拉工作室是其最著名作品；立面上一层楼高的贝壳状/龙状母题被视为日耳曼移民时期纹样狂放的再度爆发。同年他发表关于建筑基本比例之情感意义的研究，把建筑当作抽象艺术，其平屋顶与窗形几乎会被误认为一战后建筑。",
+      "description_en": "German architect and ornament designer; his Elvira Studio in Munich and his study of the emotional meaning of basic proportions are discussed by Pevsner as key German Art Nouveau works pointing forward.",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1871–1925"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师、装饰设计师"
+        },
+        {
+          "field": "代表建筑",
+          "value": "埃尔维拉工作室（慕尼黑，1897–8）"
+        },
+        {
+          "field": "理论",
+          "value": "《建筑基本比例的情感意义》（1898）"
+        }
+      ],
+      "context": "第四章「新艺术」讨论德国分支；第七章「1914年前的现代运动」把他列为德国与麦金托什平行的三位艺术家之一。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其工作室立面、装饰来源与比例研究有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "代表作品",
+          "span": "L1327",
+          "quote": "August Endell's (1871–1925) most popular work was the Elvira Studio in Munich, built for a photographer in 1897–8 (Pl. 122).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "装饰来源",
+          "span": "L1327",
+          "quote": "In this frantic outbreak of ornamental fury, the unbounded exuberance of Germanic patterns of the migration period re-emerged.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "比例研究",
+          "span": "L1329",
+          "quote": "In the same year, when the front of the studio building was revealed, Endell published a study on the emotional meaning of certain basic proportions in building, which is equally original and inspiring.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "person/hermann-obrist",
+          "note": "佩夫斯纳认为奥布里斯特的刺绣很可能为恩德尔提供了更直接的灵感"
+        }
+      ]
+    },
+    {
+      "slug": "otto-eckmann",
+      "title_zh": "奥托·埃克曼",
+      "name_en": "Otto Eckmann",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "otto-eckmann",
+        "Otto Eckmann",
+        "奥托·埃克曼"
+      ],
+      "location": "Germany",
+      "description_zh": "德国画家出身的设计师，1895年为迈尔-格雷费创办的《潘》杂志设计页面装饰，是1895至1898年间与奥布里斯特并列的最有趣人物。他的装饰以平面长曲线缠绕，但在自然观上站在加莱一边、以植物茎叶为依据，与凡·德·威尔德以抽象形式作装饰相对。佩夫斯纳后来以他与贝伦斯1900年前后的字体对比说明新简洁的转向。",
+      "description_en": "German designer, formerly a painter, who decorated pages of Pan in 1895 and was, with Obrist, among the most interesting German Art Nouveau personalities of 1895–8.",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1865–1902"
+        },
+        {
+          "field": "身份",
+          "value": "设计师、画家"
+        },
+        {
+          "field": "代表工作",
+          "value": "《潘》杂志页面装饰（1895）"
+        },
+        {
+          "field": "风格",
+          "value": "德国青年风格，以自然植物为依据"
+        }
+      ],
+      "context": "第四章「新艺术」论德国分支；第七章以贝伦斯字体与埃克曼字体的对比说明新简洁。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其转向设计、潘杂志装饰、自然观与字体影响有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "历史地位",
+          "span": "L861",
+          "quote": "Otto Eckmann and Hermann Obrist are the two most interesting personalities during the years 1895 to 1898.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "转向设计",
+          "span": "L861",
+          "quote": "(1865–1902) had been a painter until 1894. Now he became converted, just like Morris and van de Velde. He burnt all his pictures and started as a designer.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "自然观",
+          "span": "L870",
+          "quote": "But Eckmann stood on the side of Gallé and against van de Velde in his faith in nature. He does with leaves and stalks what van de Velde did by means of abstract form.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "字体史",
+          "span": "L1372",
+          "quote": "A comparison between Behrens's first type face and Eckmann's (1900) is historically very instructive.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "person/aubrey-beardsley",
+          "note": "佩夫斯纳推断埃克曼开始设计时必定知道里克茨与比尔兹利的英国书籍艺术"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "publication/pan",
+          "note": "1895年为《潘》杂志设计数页装饰"
+        }
+      ]
+    },
+    {
+      "slug": "tony-garnier",
+      "title_zh": "托尼·加尼耶",
+      "name_en": "Tony Garnier",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "tony-garnier",
+        "Tony Garnier",
+        "托尼·加尼耶"
+      ],
+      "location": "France",
+      "description_zh": "法国建筑师，佩夫斯纳称战前法国对现代运动的贡献完全体现在他与佩雷两位建筑师身上。1901年完成、1904年展出的「工业城市」方案以线性而非同心规划组织工业、行政与住宅，并大量采用平屋顶、钢筋混凝土与悬挑雨篷；其中若干建筑首次出现可被误断为20世纪的形态。",
+      "description_en": "French architect whose Industrial City project (1901, exhibited 1904) is, with Perret's work, Pevsner's entire account of France's pre-war contribution to the Modern Movement.",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1869–1948"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "代表方案",
+          "value": "工业城市（1901–4）"
+        },
+        {
+          "field": "规划原则",
+          "value": "线性平面、功能分区、开放空间"
+        }
+      ],
+      "context": "第七章「1914年前的现代运动」开篇，与佩雷并列为法国代表。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其工业城市方案、规划原则、混凝土与悬挑运用有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "法国代表",
+          "span": "L1231",
+          "quote": "The contribution of France to the Modern Movement before the war consists exclusively in the work of two architects: Auguste Perret and Tony Garnier.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "混凝土运用",
+          "span": "L1231",
+          "quote": "Their foremost distinction is that they were the first to use concrete outside and inside their buildings without concealing the material and its particular character and without adapting it to the spirit of past styles.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "工业城市",
+          "span": "L1245",
+          "quote": "Equally revolutionary is the style of Tony Garnier's plans for an Industrial City made in 1901 and exhibited in 1904.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "规划原则",
+          "span": "L1245",
+          "quote": "he pleaded for a linear as against a concentric plan for his town, for a sensible grouping of industry, administration, and housing, and for sufficient open spaces",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "auguste-perret",
+      "title_zh": "奥古斯特·佩雷",
+      "name_en": "Auguste Perret",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "auguste-perret",
+        "Auguste Perret",
+        "奥古斯特·佩雷"
+      ],
+      "location": "Paris, France",
+      "description_zh": "法国建筑师，与加尼耶同为佩夫斯纳笔下战前法国现代运动的两位代表。他们最早在建筑内外坦率使用混凝土，不掩饰材料特性，也不把它套进历史风格。1902–3年的富兰克林街25号公寓以混凝土框架、退台与凹凸立面展示结构，佩夫斯纳称其空间想象力只有麦金托什可比。",
+      "description_en": "French architect who, with Garnier, first used concrete frankly inside and outside buildings; designer of the block of flats at 25 bis rue Franklin (1902–3).",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1874年生"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "代表建筑",
+          "value": "富兰克林街25号公寓（1902–3）"
+        },
+        {
+          "field": "材料",
+          "value": "混凝土框架"
+        }
+      ],
+      "context": "第七章「1914年前的现代运动」开篇，与加尼耶并论。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其混凝土观、富兰克林街公寓与空间效果有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "混凝土运用",
+          "span": "L1231",
+          "quote": "Their foremost distinction is that they were the first to use concrete outside and inside their buildings without concealing the material and its particular character and without adapting it to the spirit of past styles.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "代表建筑",
+          "span": "L1231",
+          "quote": "The block of flats at No. 25 bis rue Franklin, which he built in 1902–3, and in which he lived himself, is equally uncompromising in ground plan and façade (Pl. 104).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "结构表现",
+          "span": "L1237",
+          "quote": "The façade exhibits the structure to a degree unprecedented in domestic architecture. Though the infilling panels are of ceramic ware with foliage decoration in relief, the eye is not detained by them, but follows the vertical and horizontal girders and beams all along the front.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "空间评价",
+          "span": "L1237",
+          "quote": "Mackintosh alone of all European architects had a spatial imagination of comparable brilliance.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "theodor-fischer",
+      "title_zh": "特奥多尔·菲舍尔",
+      "name_en": "Theodor Fischer",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "theodor-fischer",
+        "Theodor Fischer",
+        "特奥多尔·菲舍尔"
+      ],
+      "location": "Munich, Germany",
+      "description_zh": "德国建筑师与城市规划者。在德意志制造联盟第一届年会的开幕演说中，他主张工具与机器之间没有固定界线，只要人驾驭机器、把它变成工具，用工具或用机器都能做出高水平作品；问题不在机器或分工本身，而在工业遗忘质量目标、自视为时代统治者。1890年代他当选慕尼黑城市建筑师，是德国城市规划的重要推动者。",
+      "description_en": "German architect and town planner; his inaugural address at the first Deutscher Werkbund annual meeting argued that there is no fixed boundary between tool and machine.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师、城市规划者"
+        },
+        {
+          "field": "任职",
+          "value": "1890年代慕尼黑城市建筑师"
+        },
+        {
+          "field": "言论",
+          "value": "德意志制造联盟第一届年会开幕演说"
+        }
+      ],
+      "context": "第一章论制造联盟的宗旨与机器观；第六章论德国城市规划的兴起。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其制造联盟演说与慕尼黑城市规划职务有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "机器观",
+          "span": "L495",
+          "quote": "In the Inaugural Address at the first Annual Meeting, the architect Theodor Fischer said: 'There is no fixed boundary line between tool and machine. Work of a high standard can be created with tools or with machines as soon as man has mastered the machine and made it a tool.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "机器观",
+          "span": "L495",
+          "quote": "It is not the machines in themselves that make work inferior, but our inability to use them properly.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "城市规划",
+          "span": "L1223",
+          "quote": "Theodor Fischer, one of the most energetic young architects, was elected city architect for Munich in the nineties",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/deutscher-werkbund",
+          "note": "在制造联盟第一届年会发表开幕演说，阐述联盟的机器观"
+        }
+      ]
+    },
+    {
+      "slug": "fagus-factory",
+      "title_zh": "法古斯工厂",
+      "name_en": "Fagus Factory",
+      "type": "building",
+      "sub_type": "industrial",
+      "aliases": [
+        "fagus-factory",
+        "Fagus-Fabrik",
+        "法古斯工厂"
+      ],
+      "location": "Alfeld an der Leine, Germany",
+      "description_zh": "格罗皮乌斯与迈耶1911年在莱讷河畔阿尔费尔德建造的工厂。佩夫斯纳视其为第一座完整以玻璃构想立面的建筑：承重窗间墙缩为砖砌细竖梃，转角不设支撑，平屋顶明确表达块体；大面积清玻璃消解了室内外的硬性分隔。",
+      "description_en": "Factory at Alfeld an der Leine built by Gropius and Meyer in 1911; Pevsner calls it the first building with a complete façade conceived in glass.",
+      "body": [
+        {
+          "field": "建筑师",
+          "value": "瓦尔特·格罗皮乌斯与阿道夫·迈耶"
+        },
+        {
+          "field": "建造时间",
+          "value": "1911"
+        },
+        {
+          "field": "地点",
+          "value": "德国莱讷河畔阿尔费尔德"
+        },
+        {
+          "field": "类型",
+          "value": "工业建筑（工厂）"
+        },
+        {
+          "field": "结构",
+          "value": "砖砌细竖梃与大面积玻璃幕墙"
+        }
+      ],
+      "context": "第七章「1914年前的现代运动」末尾，作为格罗皮乌斯离开贝伦斯事务所后的第一件独立作品。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其建造时间、玻璃立面、无角柱转角与室内外连续有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "建造信息",
+          "span": "L1433",
+          "quote": "Almost immediately after he had left Behrens's office, in 1911, he was commissioned to build a factory at Alfeld on the Leine (Fagus-Fabrik, Pl. 145).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "玻璃立面",
+          "span": "L1433",
+          "quote": "For the first time a complete façade is conceived in glass.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "结构处理",
+          "span": "L1433",
+          "quote": "The supporting piers are reduced to narrow mullions of brick. The corners are left without any support, a treatment which has since been imitated over and over again.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "空间效果",
+          "span": "L1433",
+          "quote": "Light and air can pass freely through the walls so that the closed-in space is no longer different in essence from the great universe of space outside.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/walter-gropius",
+          "note": "格罗皮乌斯与迈耶设计"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/machine-aesthetic",
+          "note": "以玻璃幕墙、无角柱转角和平屋顶体现机器时代的新建筑美学"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "building/aeg-turbine-factory",
+          "note": "在贝伦斯的AEG透平工厂之后建成，并把工业建筑的玻璃立面推进得更彻底"
+        }
+      ]
+    },
+    {
+      "slug": "model-factory-werkbund-cologne-1914",
+      "title_zh": "科隆制造联盟展览示范工厂",
+      "name_en": "Model Factory, Werkbund Exhibition, Cologne 1914",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": [
+        "model-factory-werkbund-cologne-1914",
+        "Model Factory Cologne 1914",
+        "科隆示范工厂"
+      ],
+      "location": "Cologne, Germany",
+      "description_zh": "格罗皮乌斯与迈耶为1914年科隆德意志制造联盟展览建造的小型示范工厂。北面是对贝伦斯五年前透平工厂的回应，母题被减到最少；南面以赖特式砖砌中心与完全玻璃化的转角形成强烈对比，转角处不设可见支撑，只用玻璃包覆两部螺旋楼梯。",
+      "description_en": "Small model factory built by Gropius for the 1914 Werkbund Exhibition in Cologne; its glazed corner staircases became a widely imitated motif.",
+      "body": [
+        {
+          "field": "建筑师",
+          "value": "瓦尔特·格罗皮乌斯与阿道夫·迈耶"
+        },
+        {
+          "field": "建造时间",
+          "value": "1914"
+        },
+        {
+          "field": "地点",
+          "value": "德国科隆"
+        },
+        {
+          "field": "场合",
+          "value": "德意志制造联盟展览"
+        },
+        {
+          "field": "类型",
+          "value": "示范工厂/展览建筑"
+        }
+      ],
+      "context": "第七章末尾，佩夫斯纳以它与法古斯工厂并列为1914年已完成的现代风格。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其北面、南面、玻璃转角与螺旋楼梯有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "建造信息",
+          "span": "L1446",
+          "quote": "For the Werkbund Exhibition of 1914, Gropius built a small model factory.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "北面",
+          "span": "L1446",
+          "quote": "The north side (Pl.146) is his comment on his master's turbine factory of five years before.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "南面",
+          "span": "L1446",
+          "quote": "Bolder still is the south front (Pl.147) with the superb contrast between the decidedly Wrightian brick centre and the completely glazed corners.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "玻璃转角",
+          "span": "L1446",
+          "quote": "at the corner, where according to all standards of the past, a sufficient-looking supporting force should show itself, there is nothing but glass encasing transparently two spiral staircases.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/walter-gropius",
+          "note": "格罗皮乌斯与迈耶设计"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/machine-aesthetic",
+          "note": "以最少母题、玻璃转角与透明楼梯体现机器时代的建筑表达"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "building/aeg-turbine-factory",
+          "note": "北面直接回应贝伦斯五年前的AEG透平工厂"
+        }
+      ]
+    },
+    {
+      "slug": "wainwright-building",
+      "title_zh": "温赖特大厦",
+      "name_en": "Wainwright Building",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": [
+        "wainwright-building",
+        "Wainwright Building",
+        "温赖特大厦"
+      ],
+      "location": "St Louis, United States",
+      "description_zh": "沙利文1890年设计的圣路易斯办公楼，佩夫斯纳称之为现代运动演进中的里程碑。沙利文认识到钢网格要求立面以同一单元重复，从而形成整齐的窗—墩—窗节奏；尽管转角石带、顶层牛眼窗与华丽挑檐仍带石材传统，其简洁节奏与直接效果已属新纪元。",
+      "description_en": "Office building in St Louis designed by Sullivan in 1890; Pevsner calls it a milestone because Sullivan understood that the steel grid demands a façade based on one repeated unit.",
+      "body": [
+        {
+          "field": "建筑师",
+          "value": "路易斯·沙利文"
+        },
+        {
+          "field": "设计时间",
+          "value": "1890"
+        },
+        {
+          "field": "地点",
+          "value": "美国圣路易斯"
+        },
+        {
+          "field": "类型",
+          "value": "商业办公建筑"
+        },
+        {
+          "field": "结构",
+          "value": "钢框架"
+        }
+      ],
+      "context": "第五章「十九世纪的工程与建筑」论芝加哥高层建筑时提出。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其设计时间、钢网格立面逻辑与仍存石材传统有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "历史地位",
+          "span": "L1035",
+          "quote": "The result is the Wainwright Building in St Louis (Pl. 75), a milestone in the evolution of the Modern Movement.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "立面与结构",
+          "span": "L1040",
+          "quote": "Mr Morrison has pointed out rightly that its façades do not by any means show its construction in its entirety.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "钢网格逻辑",
+          "span": "L1040",
+          "quote": "Yet Sullivan had understood that the grid of steel calls for an exterior essentially based on one and the same unit",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "立面效果",
+          "span": "L1040",
+          "quote": "Hence the splendid simplicity of rhythm and the unfaltering directness of effect.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/louis-sullivan",
+          "note": "沙利文设计"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/standardization",
+          "note": "以钢网格的重复单元统一立面开间"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "building/carson-pirie-scott-store",
+          "note": "同一建筑师随后在卡森·皮里·斯科特百货店进一步发展网格立面"
+        }
+      ]
+    },
+    {
+      "slug": "carson-pirie-scott-store",
+      "title_zh": "卡森·皮里·斯科特百货店",
+      "name_en": "Carson Pirie Scott Store",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": [
+        "carson-pirie-scott-store",
+        "Schlesinger & Mayer Store",
+        "Carson Pirie Scott Store",
+        "卡森·皮里·斯科特百货店"
+      ],
+      "location": "Chicago, United States",
+      "description_zh": "沙利文在芝加哥设计的百货店，1899年沿麦迪逊街动工，1903–4年以更高的转角楼沿州街扩建。底层与二层的装饰是沙利文最奇幻的语汇，上部楼层则以水平窗带呈现20世纪的节奏，佩夫斯纳称其比此前讨论的任何建筑都更不妥协。",
+      "description_en": "Chicago department store by Sullivan, begun 1899 and enlarged 1903–4; its upper storeys, Pevsner says, express the rhythm of the twentieth century more uncompromisingly than any building discussed so far.",
+      "body": [
+        {
+          "field": "建筑师",
+          "value": "路易斯·沙利文"
+        },
+        {
+          "field": "建造时间",
+          "value": "1899年动工；1903–4年扩建"
+        },
+        {
+          "field": "地点",
+          "value": "美国芝加哥"
+        },
+        {
+          "field": "类型",
+          "value": "商业百货建筑"
+        },
+        {
+          "field": "原名",
+          "value": "Schlesinger & Mayer Store"
+        }
+      ],
+      "context": "第四章提及其装饰；第七章称其为沙利文最惊人的美学成就。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其建造阶段、装饰分布、上部水平窗带与历史评价有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "历史评价",
+          "span": "L1257",
+          "quote": "His most astonishing aesthetic achievement, however, is the Schlesinger & Mayer, now Carson Pirie Scott, Store, in Chicago (Pl. 113).",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "建造阶段",
+          "span": "L1257",
+          "quote": "This was begun in 1899 in Madison Street and enlarged by a taller block round the corner into State Street in 1903-4.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "装饰与上部立面",
+          "span": "L1257",
+          "quote": "The ornament on the ground floor and second floor is Sullivan at his most fanciful, but the upper storeys exhibit the rhythm of the twentieth century more uncompromisingly than any building we have met so far in these pages.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "装饰语汇",
+          "span": "L821",
+          "quote": "at its wildest in the Carson Pirie Scott Store of 1903–4, of which, for very different reasons, more will be said later.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/louis-sullivan",
+          "note": "沙利文设计"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "building/wainwright-building",
+          "note": "同一建筑师在此把钢网格立面的水平节奏推进得更彻底"
+        }
+      ]
+    },
+    {
+      "slug": "steiner-house",
+      "title_zh": "施泰纳住宅",
+      "name_en": "Steiner House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": [
+        "steiner-house",
+        "Steiner House",
+        "Haus Steiner",
+        "施泰纳住宅"
+      ],
+      "location": "Vienna, Austria",
+      "description_zh": "卢斯1910年在维也纳完成的住宅，佩夫斯纳称其已完全达到1930年的风格而不受任何限制：退进中央与突出两翼的强烈对比、连续不断的屋面线、阁楼小窗与带大面积无分隔玻璃的水平窗，足以让不知情者误断年代。卢斯的影响却长期有限，其他先驱更广为人知和模仿。",
+      "description_en": "Vienna house by Adolf Loos (1910); Pevsner says it achieved the style of 1930 completely, with recessed centre, projecting wings, unbroken roofline and large undivided horizontal windows.",
+      "body": [
+        {
+          "field": "建筑师",
+          "value": "阿道夫·卢斯"
+        },
+        {
+          "field": "建造时间",
+          "value": "1910"
+        },
+        {
+          "field": "地点",
+          "value": "奥地利维也纳"
+        },
+        {
+          "field": "类型",
+          "value": "住宅"
+        },
+        {
+          "field": "特征",
+          "value": "退进中央、突出两翼、连续屋面、水平大窗"
+        }
+      ],
+      "context": "第七章论奥地利建筑，与霍夫曼、瓦格纳并列。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、立面构成与“1930年风格”的评价有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "历史评价",
+          "span": "L1360",
+          "quote": "Six years later, in a house on the Lake of Geneva, Loos reached the same delicately proportioned simplicity in an exterior, and six years after that, in the Steiner House in Vienna (Pl. 129), he achieved the style of 1930 completely and without any limitation.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "立面特征",
+          "span": "L1360",
+          "quote": "The unmitigated contrast of receding centre and projecting wings, the unbroken line of the roofs, the small openings in the attic, the horizontal windows with their large undivided panes: who, without being informed, would not misdate these features?",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "影响",
+          "span": "L1360",
+          "quote": "Loos's influence, in spite of such wholly uncompromising designs, remained negligible for a long time.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/adolf-loos",
+          "note": "卢斯设计"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/machine-aesthetic",
+          "note": "以无装饰块体、连续屋面和水平大窗体现机器时代的简洁"
+        }
+      ]
+    },
+    {
+      "slug": "post-office-savings-bank-vienna",
+      "title_zh": "维也纳邮政储蓄银行",
+      "name_en": "Post Office Savings Bank, Vienna",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": [
+        "post-office-savings-bank-vienna",
+        "Post Office Savings Bank Vienna",
+        "维也纳邮政储蓄银行"
+      ],
+      "location": "Vienna, Austria",
+      "description_zh": "奥托·瓦格纳1905年在维也纳建成的邮政储蓄银行，佩夫斯纳称其为瓦格纳最令人惊讶的建筑。清彻的玻璃拱顶营业厅是瓦格纳十年前理论的首次完整实现；在摆脱历史风格与新艺术两方面，它与霍夫曼、卢斯、赖特、加尼耶、佩雷的同期作品同样彻底。",
+      "description_en": "Vienna bank by Otto Wagner (1905); its glass-vaulted banking hall is, for Pevsner, the first full realization of Wagner's programme of ten years earlier.",
+      "body": [
+        {
+          "field": "建筑师",
+          "value": "奥托·瓦格纳"
+        },
+        {
+          "field": "建造时间",
+          "value": "1905"
+        },
+        {
+          "field": "地点",
+          "value": "奥地利维也纳"
+        },
+        {
+          "field": "类型",
+          "value": "银行/商业建筑"
+        },
+        {
+          "field": "特征",
+          "value": "玻璃拱顶营业厅"
+        }
+      ],
+      "context": "第七章论奥地利建筑，说明瓦格纳在六十岁后仍受年轻弟子刺激而更新。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、玻璃拱顶营业厅与历史定位有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "历史评价",
+          "span": "L1365",
+          "quote": "That Otto Wagner, although over sixty years old, was freshly stimulated by these young pupils or followers of his, seems almost certain in his Post Office Savings Bank in Vienna (Pl. 130), the most surprising building of his.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "建造与空间",
+          "span": "L1365",
+          "quote": "It dates from 1905, and its crisp, glass-vaulted banking hall is the first full realization of his own preaching of ten years earlier.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "历史定位",
+          "span": "L1370",
+          "quote": "Historically speaking, it is as free of period inspiration on the one hand and of Art Nouveau on the other as any contemporary buildings of Hoffmann and Loos in Austria, of Wright in America, and of Garnier and Perret in France.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/otto-wagner",
+          "note": "瓦格纳设计"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/machine-aesthetic",
+          "note": "以玻璃拱顶、清晰结构和大面积采光实现机器时代的公共建筑"
+        }
+      ]
+    },
+    {
+      "slug": "ornament-in-architecture",
+      "title_zh": "《建筑中的装饰》",
+      "name_en": "Ornament in Architecture",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": [
+        "ornament-in-architecture",
+        "Ornament in Architecture",
+        "建筑中的装饰"
+      ],
+      "location": "",
+      "description_zh": "沙利文1892年发表的论文，佩夫斯纳称为新风格最早的宣言之一。文中主张装饰在精神上是奢侈而非必需，建议在一段时期内完全不用装饰，以便集中思考形体良好、裸而优美的建筑；但沙利文同时认为「有机装饰」应在此番清除之后到来。",
+      "description_en": "Sullivan's 1892 paper, called by Pevsner the earliest manifesto of the new style; it argues that ornament is a mental luxury and proposes a period of building without it.",
+      "body": [
+        {
+          "field": "作者",
+          "value": "路易斯·沙利文"
+        },
+        {
+          "field": "发表时间",
+          "value": "1892"
+        },
+        {
+          "field": "类型",
+          "value": "论文/宣言"
+        },
+        {
+          "field": "核心主张",
+          "value": "装饰是精神奢侈；先清除装饰，再谈有机装饰"
+        }
+      ],
+      "context": "第一章「从莫里斯到格罗皮乌斯的艺术理论」论机器美学与新风格宣言。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其作者、年代、去装饰主张与有机装饰阶段有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "宣言地位",
+          "span": "L467",
+          "quote": "Only Louis Sullivan, whose Ornament in Architecture is the earliest of these manifestoes of a new style, seems to have been independent of England.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "去装饰主张",
+          "span": "L467",
+          "quote": "In Ornament in Architecture Sullivan stated already in 1892 that ‘ornament is mentally a luxury, not a necessary’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "有机装饰",
+          "span": "L471",
+          "quote": "In his same paper of 1892, he stated that 'organic ornament' should be the stage to follow the purge of all ornament which had to come first.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/louis-sullivan",
+          "note": "沙利文撰写"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/machine-aesthetic",
+          "note": "以去除附加装饰、强调建筑本体回应机器时代的美学"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "publication/the-art-and-craft-of-the-machine",
+          "note": "佩夫斯纳把1892年此文视为赖特1901年机器宣言之前的早期新风格宣言"
+        }
+      ]
+    },
+    {
+      "slug": "the-art-and-craft-of-the-machine",
+      "title_zh": "《机器的艺术与工艺》",
+      "name_en": "The Art and Craft of the Machine",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "the-art-and-craft-of-the-machine",
+        "The Art and Craft of the Machine",
+        "机器的艺术与工艺"
+      ],
+      "location": "",
+      "description_zh": "赖特1901年宣读的宣言，佩夫斯纳称为对「钢与蒸汽时代」即机器时代的颂词。赖特认为机器本身具有高贵可能，败坏它的是艺术家与设计师；机器是不可阻挡的力量，将淘汰手工匠人与寄生艺术家。佩夫斯纳评价，赖特1901年的立场已与当时最先进的艺术与建筑思想几乎一致。",
+      "description_en": "Wright's 1901 manifesto, described by Pevsner as a panegyric on the Machine Age; Wright blames designers, not the machine, for its degradation.",
+      "body": [
+        {
+          "field": "作者",
+          "value": "弗兰克·劳埃德·赖特"
+        },
+        {
+          "field": "宣读时间",
+          "value": "1901"
+        },
+        {
+          "field": "类型",
+          "value": "宣言/演讲"
+        },
+        {
+          "field": "核心主张",
+          "value": "机器有高贵可能，败坏它的是艺术家；机器不可阻挡"
+        }
+      ],
+      "context": "第一章论机器美学的理论谱系，紧接沙利文与凡·德·威尔德之后。",
+      "controversy": "佩夫斯纳指出赖特此文与莫里斯「机器生产是恶」的立场正面冲突。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其宣读年代、机器观、对艺术家的指责与历史评价有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "宣言信息",
+          "span": "L479",
+          "quote": "Only a few years later similar views were expressed with equally strong conviction, though in a more comprehensive and sweeping style, by Sullivan's greatest pupil, Frank Lloyd Wright, who in 1901 read a manifesto on The Art and Craft of the Machine.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "机器观",
+          "span": "L481",
+          "quote": "The machine is a ‘relentless force’ bound to discomfit the ‘handicraftsmen and parasitic artists’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "历史评价",
+          "span": "L483",
+          "quote": "So Wright's position in 1901 was almost identical with that of the most advanced thinkers on the future of art and architecture today.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/frank-lloyd-wright",
+          "note": "赖特撰写并宣读"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/machine-aesthetic",
+          "note": "以机器时代为新艺术的出发点"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "publication/ornament-in-architecture",
+          "note": "在沙利文1892年论文之后，把机器美学从去装饰推进为正面颂扬"
+        }
+      ]
+    },
+    {
+      "slug": "messaggio",
+      "title_zh": "《宣言》（圣埃利亚）",
+      "name_en": "Messaggio",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "messaggio",
+        "Messaggio",
+        "圣埃利亚宣言"
+      ],
+      "location": "Milan, Italy",
+      "description_zh": "圣埃利亚1914年为米兰「新倾向」展览目录撰写的未来建筑宣言，描绘「新住宅」与以混凝土、玻璃、铁建造的现代城市。文中主张今日的任务不是建大教堂，而是旅馆、车站、干道、市场大厅与按网格规划取代贫民窟的高塔；城市应当「从新」建造。",
+      "description_en": "Sant'Elia's 1914 manifesto for the Nuove Tendenze exhibition, envisioning the modern city built of concrete, glass and iron, with hotels, stations, arterial roads and grid-planned towers instead of cathedrals.",
+      "body": [
+        {
+          "field": "作者",
+          "value": "安东尼奥·圣埃利亚"
+        },
+        {
+          "field": "发表时间",
+          "value": "1914年5月"
+        },
+        {
+          "field": "发表场合",
+          "value": "米兰「新倾向」（Nuove Tendenze）展览目录"
+        },
+        {
+          "field": "类型",
+          "value": "建筑宣言"
+        },
+        {
+          "field": "核心主张",
+          "value": "以混凝土、玻璃、铁建造机器般的现代城市"
+        }
+      ],
+      "context": "第一章末尾论意大利未来主义与圣埃利亚；第七章再次讨论其城市愿景。",
+      "controversy": "佩夫斯纳指出马里内蒂随后把它纳入1914年7月的《现代建筑宣言》，并加入圣埃利亚不同意的段落。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其发表场合、新住宅愿景、城市类型清单与马里内蒂改写有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "新住宅愿景",
+          "span": "L503",
+          "quote": "Sant'Elia's Messaggio is a vision of the casa nuova, 'constructed with loving care for all the resources of science and technics and determined in its new forms, new lines, its new raison d'être, solely by the special conditions of modern life",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "城市类型",
+          "span": "L503",
+          "quote": "The job of today is not to build cathedrals but big hotels, railway stations, arterial roads, market halls, towers on grid plans in replacement of slums.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "城市主张",
+          "span": "L503",
+          "quote": "'We must build the modern city ex novo'",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "发表场合",
+          "span": "L505",
+          "quote": "This message appeared in the catalogue of an exhibition called Nuove Tendenze in Milan in May 1914.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/antonio-sant-elia",
+          "note": "圣埃利亚撰写"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "culture/futurism",
+          "note": "把未来主义的机器崇拜转译为建筑与城市纲领"
+        }
+      ]
+    },
+    {
+      "slug": "seven-lamps-of-architecture",
+      "title_zh": "《建筑七灯》",
+      "name_en": "The Seven Lamps of Architecture",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "seven-lamps-of-architecture",
+        "The Seven Lamps of Architecture",
+        "建筑七灯"
+      ],
+      "location": "",
+      "description_zh": "罗斯金1849年出版的建筑论著，佩夫斯纳用以说明莫里斯的思想来源。书中第一盏灯是牺牲之灯，即把手艺献给上帝；第二盏是真理之灯。罗斯金认为制作中的真理就是手工制作，而手工制作就是带着喜悦制作。佩夫斯纳还引其卷首定义，说明罗斯金如何把建筑与黄蜂窝、鼠洞或火车站区分开。",
+      "description_en": "Ruskin's 1849 book, whose lamps of sacrifice and truth Pevsner uses to explain the moral basis of Morris's and the Arts and Crafts' doctrine of handwork.",
+      "body": [
+        {
+          "field": "作者",
+          "value": "约翰·罗斯金"
+        },
+        {
+          "field": "出版时间",
+          "value": "1849"
+        },
+        {
+          "field": "类型",
+          "value": "建筑论著"
+        },
+        {
+          "field": "核心概念",
+          "value": "牺牲之灯、真理之灯；手工制作即带着喜悦制作"
+        }
+      ],
+      "context": "第一章论莫里斯与罗斯金的理论渊源；第五章论罗斯金对铁路站与水晶宫的敌意。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、两盏灯的含义、手工制作观与卷首定义有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "两盏灯",
+          "span": "L445",
+          "quote": "Among the Seven Lamps of Architecture, his book of 1849, the first is the lamp of sacrifice, that is the dedication of a man's craft to God, and the second the lamp of truth.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "手工与真理",
+          "span": "L445",
+          "quote": "Truth in making is to Ruskin making by hand, and making by hand is making with joy.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "建筑定义",
+          "span": "L1005",
+          "quote": "In fact he had already in 1849 placed at the very start of his Seven Lamps of Architecture a definition which 'separates architecture from a wasp's nest, 'a rat hole, or a railway station'.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/john-ruskin",
+          "note": "罗斯金撰写"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "publication/the-true-principles-of-pointed-or-christian-architecture",
+          "note": "佩夫斯纳指出罗斯金承接了普金关于设计诚实与真理的论点"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "culture/arts-and-crafts-movement",
+          "note": "其手工制作与制作之喜悦的教义成为艺术与手工艺运动的理论源头"
+        }
+      ]
+    },
+    {
+      "slug": "deutsche-werkstaetten-fuer-handwerkskunst",
+      "title_zh": "德意志手工艺工场",
+      "name_en": "Deutsche Werkstätten für Handwerkskunst",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "deutsche-werkstaetten-fuer-handwerkskunst",
+        "Deutsche Werkstätten",
+        "Deutsche Werkstaetten",
+        "德意志工场"
+      ],
+      "location": "Dresden, Germany",
+      "description_zh": "卡尔·施密特1898年在德累斯顿创办的家具工场，从一开始就聘用现代建筑师与艺术家担任设计，重心很快转向廉价与机器生产。1899–1900年展出仅40英镑的整套公寓，1905–6年由里默施密德设计首批机器制造家具，目录宣称「从机器精神发展家具风格」；1910年展出标准件家具（Typenmöbel）。1909年它推动德国第一个独立花园城市海勒劳。",
+      "description_en": "Dresden furniture workshops founded by Karl Schmidt in 1898; pioneer of machine-made furniture, unit furniture (Typenmöbel, 1910) and the Hellerau garden city.",
+      "body": [
+        {
+          "field": "创办人",
+          "value": "卡尔·施密特"
+        },
+        {
+          "field": "成立时间",
+          "value": "1898"
+        },
+        {
+          "field": "所在地",
+          "value": "德国德累斯顿"
+        },
+        {
+          "field": "性质",
+          "value": "家具工场/制造企业"
+        },
+        {
+          "field": "代表产品",
+          "value": "机器制造家具（1905–6）、Typenmöbel标准件家具（1910）"
+        },
+        {
+          "field": "规划项目",
+          "value": "海勒劳花园城市（1909年起）"
+        }
+      ],
+      "context": "第一章论德国机器家具与标准化；第六章论海勒劳花园城市。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创办、机器家具、Typenmöbel与海勒劳项目有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "创办",
+          "span": "L493",
+          "quote": "Naumann was a personal friend of Karl Schmidt (1873–1948) who, as a trained cabinetmaker, had started a furniture workshop at Dresden in 1898.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "早期成套住宅",
+          "span": "L493",
+          "quote": "As early as 1899–1900 the Deutsche Werkstätten, in an exhibition of industrial art in Dresden, showed an apartment of two living-rooms, bedroom, and kitchen for a mere £40.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "首批机器家具",
+          "span": "L493",
+          "quote": "And in 1905–6, for another exhibition, again in Dresden, they produced their first machine-made furniture, designed by Richard Riemerschmid (1868–1957), Schmidt's brother-in-law.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "机器美学",
+          "span": "L493",
+          "quote": "In their catalogue of the same year they prided themselves on 'developing the style of furniture from the spirit of the machine'.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "海勒劳",
+          "span": "L1216",
+          "quote": "The first independent garden city in Germany, Hellerau, near Dresden, was begun in 1909, on the initiative of the Deutsche Werkstätten.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/karl-schmidt",
+          "note": "施密特1898年在德累斯顿创办"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "culture/arts-and-crafts-movement",
+          "note": "施密特早年受英国艺术与手工艺运动影响"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/standardization",
+          "note": "1910年展出Typenmöbel标准件家具，推动部件标准化"
+        }
+      ]
+    },
+    {
+      "slug": "sachlichkeit",
+      "title_zh": "客观性（Sachlichkeit）",
+      "name_en": "Sachlichkeit",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "sachlichkeit",
+        "Sachlichkeit",
+        "sachlich",
+        "客观性"
+      ],
+      "location": "Germany",
+      "description_zh": "佩夫斯纳用以概括1900年前后德国现代运动核心价值的德语词；sachlich 同时意为贴切、务实与客观。穆特修斯从英国归来后成为这一倾向的公认领袖，Sachlichkeit 成为成长中的现代运动的流行口号；利希特瓦克更早倡导，制造联盟则以 sachlich 界定其质量理想。佩夫斯纳指出，一旦对 Sachlichkeit 的渴望扩散，英国建筑师在器物造型上的先驱工作才重新受到注意。",
+      "description_en": "German term for the matter-of-fact, objective quality that Pevsner identifies as the catchword of the German Modern Movement around 1900.",
+      "body": [
+        {
+          "field": "原文",
+          "value": "sachlich / Sachlichkeit"
+        },
+        {
+          "field": "语言",
+          "value": "德语"
+        },
+        {
+          "field": "含义",
+          "value": "贴切、务实、客观"
+        },
+        {
+          "field": "相关人物",
+          "value": "赫尔曼·穆特修斯、阿尔弗雷德·利希特瓦克"
+        },
+        {
+          "field": "相关机构",
+          "value": "德意志制造联盟"
+        }
+      ],
+      "context": "第一章论穆特修斯、利希特瓦克与制造联盟；第六章指出Sachlichkeit的扩散使英国器物造型先驱重新受到注意。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其不可译含义、穆特修斯与利希特瓦克的倡导、制造联盟的质量定义有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "穆特修斯与Sachlichkeit",
+          "span": "L489",
+          "quote": "Soon he became the acknowledged leader of a new tendency towards Sachlichkeit, which followed the short blossom-time of Art Nouveau in Germany.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "词义与地位",
+          "span": "L489",
+          "quote": "The untranslatable word sachlich, meaning at the same time pertinent, matter-of-fact, and objective, became the catchword of the growing Modern Movement.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "利希特瓦克",
+          "span": "L491",
+          "quote": "His campaign in favour of Sachlichkeit started even earlier than Muthesius's.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pevsner-pioneers-of-modern-design-1936",
+          "field": "影响",
+          "span": "L1092",
+          "quote": "As soon as the new desire for Sachlichkeit spread, all the pioneer work done by the English architects and artists in the shaping (not the decoration) of objects became topical.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/hermann-muthesius",
+          "note": "穆特修斯成为这一倾向的公认领袖并推广sachlich一词"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "building/fagus-factory",
+          "note": "法古斯工厂以无装饰的玻璃立面与清晰结构体现Sachlichkeit"
+        }
+      ]
+    }
+  ]
+}

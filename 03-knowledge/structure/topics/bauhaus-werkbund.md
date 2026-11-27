@@ -63,6 +63,27 @@
 - [乔格·穆赫（Georg Muche）](../../units/person/georg-muche.md) — 证据（包豪斯/魏玛）
 - [山胁岩（Yamawaki Iwao）](../../units/person/yamawaki-iwao.md) — 证据（包豪斯/魏玛）
 
+- [第一机器时代（The First Machine Age）](../../units/term/first-machine-age.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [奥古斯特·绍瓦西（Auguste Choisy）](../../units/person/auguste-choisy.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [《建筑史》（Histoire de l'Architecture）](../../units/publication/histoire-de-l-architecture.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [朱利安·瓜代（Julien Guadet）](../../units/person/julien-guadet.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [要素组合（Elementary Composition）](../../units/concept/elementary-composition.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [托尼·加尼耶（Tony Garnier）](../../units/person/tony-garnier.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [《工业城》（Une Cité Industrielle）](../../units/publication/la-cite-industrielle.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [奥古斯特·佩雷（Auguste Perret）](../../units/person/auguste-perret.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [法古斯工厂（Fagus Factory）](../../units/building/fagus-factory.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [科隆制造联盟展馆（Werkbund Pavilion, Cologne）](../../units/building/werkbund-pavilion-cologne.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [《未来主义建筑宣言》（Manifesto of Futurist Architecture）](../../units/publication/manifesto-of-futurist-architecture.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [新城市（Città Nuova）](../../units/work/citta-nuova.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [《未来主义》（Le Futurisme）](../../units/publication/le-futurisme.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [要素主义（Elementarism）](../../units/concept/elementarism.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [构成主义国际（Constructivist International）](../../units/institution/constructivist-international.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [杜塞尔多夫进步艺术家大会（Düsseldorf Congress of Progressive Artists）](../../units/event/dusseldorf-congress-progressive-artists.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [巴塞罗那德国馆（Barcelona Pavilion）](../../units/building/barcelona-pavilion.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [《法国建筑：铁与钢筋混凝土》（Bauen in Frankreich: Eisen, Eisenbeton）](../../units/publication/bauen-in-frankreich.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [《从材料到建筑》（Von Material zu Architektur）](../../units/publication/von-material-zu-architektur.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+- [路德维希·希尔伯塞默（Ludwig Hilberseimer）](../../units/person/ludwig-hilberseimer.md) — 证据（经典书目：banham-theory-and-design-first-machine-age-1960）
+
 ## 边界
 不含美国流线型与消费设计；不含战后乌尔姆/系统设计。
 

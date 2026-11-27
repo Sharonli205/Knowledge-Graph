@@ -47,3 +47,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与building**
+- `created_by`（入）：[维也纳邮政储蓄银行](../building/post-office-savings-bank-vienna.md)。瓦格纳设计

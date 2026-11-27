@@ -47,3 +47,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与building**
+- `created_by`（入）：[施泰纳住宅](../building/steiner-house.md)。卢斯设计

@@ -43,6 +43,7 @@ location: ""
 **与building**
 - `located_at`（入）：[卡萨·巴特罗](../building/casa-batllo.md)。住宅位于巴塞罗那
 - `located_at`（入）：[戈埃尔公园](../building/parc-guell.md)。公园位于巴塞罗那
+- `located_at`（入）：[巴塞罗那德国馆](../building/barcelona-pavilion.md)。1929年巴塞罗那国际博览会的德国馆，位于巴塞罗那
 
 **与civilization**
 - `located_at`（出）：[加泰罗尼亚](../place/catalonia.md)。巴塞罗那是加泰罗尼亚复兴的中心

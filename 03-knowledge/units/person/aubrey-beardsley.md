@@ -51,3 +51,4 @@ location: ""
 
 **与person**
 - `influenced_by`（入）：[乔治·德·弗赫](../person/georges-de-feure.md)。来源称德·弗赫受比亚兹莱作品影响。
+- `influenced_by`（入）：[奥托·埃克曼](../person/otto-eckmann.md)。佩夫斯纳推断埃克曼开始设计时必定知道里克茨与比尔兹利的英国书籍艺术
