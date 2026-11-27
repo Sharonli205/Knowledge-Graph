@@ -45,3 +45,6 @@ location: "今伊拉克"
 ## 关系
 
 （暂无已放行关系。）
+
+**与building**
+- `located_at`（入）：[萨迈拉大清真寺](../building/great-mosque-of-samarra.md)。位于萨迈拉。

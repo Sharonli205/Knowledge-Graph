@@ -47,3 +47,6 @@ location: ""
 
 **与civilization**
 - `located_at`（出）：[玛雅文化区](../civilization/maya-region.md)。在美洲土著部落中，玛雅人第一次创造了带插画的折叠书来记录他们的社会
+
+**与term**
+- `exemplified_by`（入）：[经折装书（screenfold）](../term/screenfold-codex.md)。玛雅古抄本同为经折装树皮纸书。

@@ -47,3 +47,6 @@ location: ""
 
 **与work**
 - `located_at`（入）：[特奥蒂瓦坎陶土模具](../work/teotihuacan-pottery-moulds.md)。陶器生产作坊超过150个并遍布城市……15,000多个用来制造碗的基本形状的陶土模具
+
+**与building**
+- `located_at`（入）：[特奥蒂瓦坎太阳金字塔](../building/sun-pyramid-teotihuacan.md)。位于特奥蒂瓦坎遗址东侧。

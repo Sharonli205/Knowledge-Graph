@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1269,
+    "person": 1277,
     "family": 2,
-    "institution": 734,
-    "political_entity": 95,
+    "institution": 736,
+    "political_entity": 96,
     "civilization": 15,
-    "culture": 105,
-    "place": 122,
-    "building": 103,
-    "work": 607,
+    "culture": 108,
+    "place": 128,
+    "building": 111,
+    "work": 612,
     "publication": 319,
     "archive": 21,
-    "term": 223,
-    "concept": 331,
-    "event": 199,
-    "procedure": 170
+    "term": 232,
+    "concept": 346,
+    "event": 201,
+    "procedure": 171
   },
-  "total": 4315,
+  "total": 4375,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -542,6 +542,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/great-mosque-of-samarra.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "萨迈拉大清真寺（Great Mosque of Samarra）",
+      "name_en": "Great Mosque of Samarra",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/great-pyramid-of-giza.md",
       "type": "building",
       "sub_type": "religious",
@@ -650,6 +659,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/khirbat-al-mafjar.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "希尔巴特马夫贾尔（Khirbat al-Mafjar）",
+      "name_en": "Khirbat al-Mafjar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/la-villette-slaughterhouse.md",
       "type": "building",
       "sub_type": "industrial",
@@ -747,6 +765,15 @@
       "name_en": "Narkomfin Building",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/nazca-lines.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "纳斯卡线条（Nazca Lines）",
+      "name_en": "Nazca Lines",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/nikolaev-student-commune.md",
@@ -875,6 +902,24 @@
       "confidence": "high"
     },
     {
+      "path": "building/pyramid-of-sun-moche.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "莫切太阳金字塔（Pyramid of the Sun, Moche）",
+      "name_en": "Pyramid of the Sun, Moche",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/qusayr-amrah.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "库赛尔阿姆拉（Qusayr Amrah）",
+      "name_en": "Qusayr Amrah",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/red-gate-metro-station.md",
       "type": "building",
       "sub_type": "transport",
@@ -909,6 +954,15 @@
       "name_en": "rouen-cathedral",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/sacsahuaman.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "萨克塞瓦曼要塞（Sacsahuamán）",
+      "name_en": "Sacsahuamán",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/sagrada-familia.md",
@@ -1010,6 +1064,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/sun-pyramid-teotihuacan.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "特奥蒂瓦坎太阳金字塔（Pyramid of the Sun, Teotihuacan）",
+      "name_en": "Pyramid of the Sun, Teotihuacan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/sun-sun-department-store.md",
       "type": "building",
       "sub_type": "other",
@@ -1035,6 +1098,15 @@
       "name_en": "tassel-house",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/templo-mayor-tenochtitlan.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "特诺奇提特兰大神庙（Templo Mayor, Tenochtitlan）",
+      "name_en": "Templo Mayor, Tenochtitlan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/thematic-house.md",
@@ -1316,6 +1388,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/adding-value-vs-creating-value.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "增值与创造价值（adding value vs creating value）",
+      "name_en": "adding value vs creating value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/adhocism.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1474,6 +1555,15 @@
       "sub_type": "concept",
       "title": "艺术制造（art-manufactures）",
       "name_en": "art-manufactures",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/art-of-the-city.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "城市艺术（市民赞助）（Art of the City）",
+      "name_en": "Art of the City",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1654,6 +1744,15 @@
       "sub_type": "concept",
       "title": "经典阶段（classic stage）",
       "name_en": "classic stage",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/classical-moment-in-islamic-art.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "伊斯兰艺术的古典时刻（Classical Moment in Islamic Art）",
+      "name_en": "Classical Moment in Islamic Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1933,6 +2032,15 @@
       "sub_type": "concept",
       "title": "手工浪漫主义（craft-romanticism）",
       "name_en": "craft-romanticism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/creative-destruction.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "创造性破坏（creative destruction）",
+      "name_en": "creative destruction",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2630,6 +2738,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/high-level-design-practice.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "高层次设计实践（high-level design practice）",
+      "name_en": "high-level design practice",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/history-of-things.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2644,6 +2761,15 @@
       "sub_type": "concept",
       "title": "家作为免于工作的避风港（home as haven）",
       "name_en": "home as haven",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/human-sacrifice-aztec.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "阿兹特克人祭（Aztec human sacrifice）",
+      "name_en": "Aztec human sacrifice",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2788,6 +2914,24 @@
       "sub_type": "concept",
       "title": "内在的他者性（internal otherness）",
       "name_en": "internal otherness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/islamic-art.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "伊斯兰艺术（概念问题）（Islamic Art）",
+      "name_en": "Islamic Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/islamic-attitudes-toward-images.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "早期伊斯兰的图像态度（Early Islamic Attitudes toward Images）",
+      "name_en": "Early Islamic Attitudes toward Images",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3152,6 +3296,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/non-excludability-of-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计的非排他性（non-excludability of design）",
+      "name_en": "non-excludability of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/objectification-as-rupture.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3400,6 +3553,15 @@
       "sub_type": "concept",
       "title": "首要价值（prime value）",
       "name_en": "prime value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/princely-art-in-early-islam.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "早期伊斯兰王公艺术（Princely Art in Early Islam）",
+      "name_en": "Princely Art in Early Islam",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3917,6 +4079,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/symbolic-appropriation-of-the-land.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "土地的象征性占有（Symbolic Appropriation of the Land）",
+      "name_en": "Symbolic Appropriation of the Land",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/symbolic-handaxe-hypothesis.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3940,6 +4111,15 @@
       "sub_type": "concept",
       "title": "系统年代（systematic age）",
       "name_en": "systematic age",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tacit-knowledge.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "默会知识（tacit knowledge）",
+      "name_en": "tacit knowledge",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4106,6 +4286,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/user-centred-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "以用户为中心的设计（user-centred design）",
+      "name_en": "user-centred design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/utility-clothing-scheme.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4120,6 +4309,24 @@
       "sub_type": "concept",
       "title": "实用家具计划（utility-furniture-scheme）",
       "name_en": "utility-furniture-scheme",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/value-and-values.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "价值与价值观念（value and values）",
+      "name_en": "value and values",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/value-creation-by-design.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "设计价值创造论（value creation by design）",
+      "name_en": "value creation by design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4408,6 +4615,15 @@
       "sub_type": "style",
       "title": "开普荷兰式风格（Cape Dutch style）",
       "name_en": "Cape Dutch style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/chavin-culture.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "查文文化（Chavín）（Chavín culture）",
+      "name_en": "Chavín culture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4727,6 +4943,15 @@
       "confidence": "high"
     },
     {
+      "path": "culture/mochica-culture.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "莫奇卡文化（Mochica）（Mochica culture）",
+      "name_en": "Mochica culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/modernism.md",
       "type": "culture",
       "sub_type": "movement",
@@ -4970,6 +5195,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/puuc-style.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "普克风格（Puuc）（Puuc style）",
+      "name_en": "Puuc style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/rationalism.md",
       "type": "culture",
       "sub_type": "movement",
@@ -5200,6 +5434,15 @@
       "sub_type": "revolution",
       "title": "1905年革命（1905-revolution）",
       "name_en": "1905-revolution",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/abd-al-malik-coinage-reform.md",
+      "type": "event",
+      "sub_type": "economic_event",
+      "title": "阿卜杜勒·马利克货币改革（Coinage Reform of Abd al-Malik）",
+      "name_en": "Coinage Reform of Abd al-Malik",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5785,6 +6028,15 @@
       "sub_type": "exhibition",
       "title": "无装饰的形式展（form-ohne-ornament）",
       "name_en": "form-ohne-ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/foundation-of-baghdad.md",
+      "type": "event",
+      "sub_type": "founding",
+      "title": "巴格达建城（762）（Foundation of Baghdad）",
+      "name_en": "Foundation of Baghdad",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8552,6 +8804,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/design-management-institute.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "设计管理学会（波士顿）（Design Management Institute）",
+      "name_en": "Design Management Institute",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/design-research-unit.md",
       "type": "institution",
       "sub_type": "design_team",
@@ -10015,6 +10276,15 @@
       "sub_type": "school",
       "title": "高等装饰艺术学院（institut-superieur-des-arts-decoratifs）",
       "name_en": "institut-superieur-des-arts-decoratifs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/institute-of-design-iit.md",
+      "type": "institution",
+      "sub_type": "university",
+      "title": "伊利诺伊理工学院设计学院（Institute of Design, Illinois Institute of Technology）",
+      "name_en": "Institute of Design, Illinois Institute of Technology",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15176,6 +15446,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/carl-menger.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "卡尔·门格尔（Carl Menger）",
+      "name_en": "Carl Menger",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/carlo-enrico-rava.md",
       "type": "person",
       "sub_type": "architect",
@@ -16328,6 +16607,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/ernst-herzfeld.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "恩斯特·赫茨菲尔德（Ernst Herzfeld）",
+      "name_en": "Ernst Herzfeld",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ernst-jaeckh.md",
       "type": "person",
       "sub_type": "official",
@@ -16882,6 +17170,15 @@
       "sub_type": "inventor",
       "title": "弗雷德里希·康尼格（Friedrich Koenig）",
       "name_en": "Friedrich Koenig",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/friedrich-list.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "弗里德里希·李斯特（Friedrich List）",
+      "name_en": "Friedrich List",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18146,6 +18443,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/herbert-simon.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "赫伯特·西蒙（Herbert Simon）",
+      "name_en": "Herbert Simon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/herman-hollerith.md",
       "type": "person",
       "sub_type": "engineer",
@@ -18938,6 +19244,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/jean-sauvaget.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "让·索瓦热（Jean Sauvaget）",
+      "name_en": "Jean Sauvaget",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jean-talon.md",
       "type": "person",
       "sub_type": "official",
@@ -19123,6 +19438,15 @@
       "sub_type": "craftsman",
       "title": "约翰·亨利·贝尔特（john-henry-belter）",
       "name_en": "john-henry-belter",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/john-heskett.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "约翰·赫斯克特（John Heskett）",
+      "name_en": "John Heskett",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -19420,6 +19744,15 @@
       "sub_type": "scholar",
       "title": "约瑟夫·普利斯特里（joseph-priestley）",
       "name_en": "joseph-priestley",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/joseph-schumpeter.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "约瑟夫·熊彼特（Joseph Schumpeter）",
+      "name_en": "Joseph Schumpeter",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21688,6 +22021,15 @@
       "sub_type": "designer",
       "title": "奥尔德里奇·门哈特（oldrich-menhart）",
       "name_en": "oldrich-menhart",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/oleg-grabar.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "奥列格·格拉巴尔（Oleg Grabar）",
+      "name_en": "Oleg Grabar",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25256,6 +25598,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/chichen-itza.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "奇琴伊察（Chichén Itza）",
+      "name_en": "Chichén Itza",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/chipping-campden.md",
       "type": "place",
       "sub_type": "site",
@@ -25288,6 +25639,15 @@
       "sub_type": "city",
       "title": "考文垂（coventry）",
       "name_en": "coventry",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/cuzco.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "库斯科（Cuzco）",
+      "name_en": "Cuzco",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26003,6 +26363,24 @@
       "confidence": "medium"
     },
     {
+      "path": "place/tiahuanaco.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "蒂瓦纳科（Tiahuanaco）",
+      "name_en": "Tiahuanaco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/tikal.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "蒂卡尔（Tikal）",
+      "name_en": "Tikal",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/tokyo.md",
       "type": "place",
       "sub_type": "city",
@@ -26026,6 +26404,15 @@
       "sub_type": "region",
       "title": "燕金属产区（Tsubame metalworking district）",
       "name_en": "Tsubame metalworking district",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/tula.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "图拉（托尔特克都城）（Tula）",
+      "name_en": "Tula",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26080,6 +26467,15 @@
       "sub_type": "city",
       "title": "魏玛（weimar）",
       "name_en": "weimar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/xochicalco.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "霍奇卡尔科（Xochicalco）",
+      "name_en": "Xochicalco",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26503,6 +26899,15 @@
       "sub_type": "other",
       "title": "日本（imperial-japan）",
       "name_en": "imperial-japan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "political_entity/inca-empire.md",
+      "type": "political_entity",
+      "sub_type": "empire",
+      "title": "印加帝国（Inca Empire）",
+      "name_en": "Inca Empire",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27583,6 +27988,15 @@
       "sub_type": "craft_technique",
       "title": "徽州木雕（Huizhou woodcarving）",
       "name_en": "Huizhou woodcarving",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/inca-masonry.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "印加砌石术（Inca masonry）",
+      "name_en": "Inca masonry",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32150,6 +32564,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/hypostyle-mosque.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "柱厅式清真寺（Hypostyle Mosque）",
+      "name_en": "Hypostyle Mosque",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/ido-ware.md",
       "type": "term",
       "sub_type": "object_type",
@@ -32402,11 +32825,29 @@
       "confidence": "medium"
     },
     {
+      "path": "term/maya-corbel-vault.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "玛雅叠涩拱（Maya corbel vault）",
+      "name_en": "Maya corbel vault",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/maya-script.md",
       "type": "term",
       "sub_type": "script",
       "title": "玛雅文字（Maya script）",
       "name_en": "Maya script",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/maya-stela.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "玛雅石碑（stela）（Maya stela）",
+      "name_en": "Maya stela",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32443,6 +32884,24 @@
       "sub_type": "object_type",
       "title": "细石器（microlith）",
       "name_en": "microlith",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/mihrab.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "米哈拉布（凹壁）（Mihrab）",
+      "name_en": "Mihrab",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/minaret.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "宣礼塔（Minaret）",
+      "name_en": "Minaret",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32924,6 +33383,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/screenfold-codex.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "经折装书（screenfold）",
+      "name_en": "screenfold",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/seasonal-toys.md",
       "type": "term",
       "sub_type": "classification",
@@ -33050,11 +33518,29 @@
       "confidence": "high"
     },
     {
+      "path": "term/stirrup-spout.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "马镫形壶嘴（stirrup spout）",
+      "name_en": "stirrup spout",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/stone-tool-modes.md",
       "type": "term",
       "sub_type": "classification",
       "title": "石器技术模式分类（Mode 1–5）",
       "name_en": "stone tool mode classification",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/stucco.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "灰泥装饰（Stucco）",
+      "name_en": "Stucco",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33100,6 +33586,15 @@
       "sub_type": "other",
       "title": "多品种化（tahinshuka）（tahinshuka (product proliferation)）",
       "name_en": "tahinshuka (product proliferation)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/talud-tablero.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "斜面—嵌板（talud-tablero）",
+      "name_en": "talud-tablero",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34416,6 +34911,15 @@
       "name_en": "chariot-cabinet",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/chavin-lanzon.md",
+      "type": "work",
+      "sub_type": "sculpture",
+      "title": "查文朗松石（Lanzón, Chavín de Huántar）",
+      "name_en": "Lanzón, Chavín de Huántar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/chile-pavilion-1939.md",
@@ -36677,6 +37181,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/mshatta-facade.md",
+      "type": "work",
+      "sub_type": "sculpture",
+      "title": "姆沙塔立面（Mshatta Facade）",
+      "name_en": "Mshatta Facade",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/namiki-maki-e-pen.md",
       "type": "work",
       "sub_type": "product",
@@ -36873,6 +37386,15 @@
       "name_en": "Panjandrum",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/paracas-mantle.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "帕拉卡斯刺绣披风（Paracas embroidered mantle）",
+      "name_en": "Paracas embroidered mantle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/parisienne-of-the-mangbetu-tribe.md",
@@ -37694,6 +38216,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/six-kings-fresco.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "六王图（Six Kings Fresco）",
+      "name_en": "Six Kings Fresco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/skegness-poster.md",
       "type": "work",
       "sub_type": "poster",
@@ -37935,6 +38466,15 @@
       "name_en": "summerly-tea-service",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/sun-gate.md",
+      "type": "work",
+      "sub_type": "monument",
+      "title": "蒂瓦纳科太阳门（Gate of the Sun, Tiahuanaco）",
+      "name_en": "Gate of the Sun, Tiahuanaco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/sunlight-soap-advertisement.md",

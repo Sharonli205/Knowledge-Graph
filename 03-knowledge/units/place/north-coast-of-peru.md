@@ -47,3 +47,6 @@ location: ""
 
 **与work**
 - `located_at`（入）：[莫希肖像容器](../work/moche-portrait-vessel.md)。大约在公元200到700年之间，莫希文化主导着秘鲁北海岸
+
+**与building**
+- `located_at`（入）：[莫切太阳金字塔](../building/pyramid-of-sun-moche.md)。位于秘鲁北海岸莫切河谷。

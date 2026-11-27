@@ -154,6 +154,22 @@
 - [拼装（bricolage）](../../units/concept/bricolage.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
 - [购物（shopping）](../../units/concept/shopping.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
 
+- [约翰·赫斯克特（John Heskett）](../../units/person/john-heskett.md) — 证据（设计价值/消费）
+- [卡尔·门格尔（Carl Menger）](../../units/person/carl-menger.md) — 证据（设计价值/消费）
+- [约瑟夫·熊彼特（Joseph Schumpeter）](../../units/person/joseph-schumpeter.md) — 证据（设计价值/消费）
+- [弗里德里希·李斯特（Friedrich List）](../../units/person/friedrich-list.md) — 证据（设计价值/消费）
+- [赫伯特·西蒙（Herbert Simon）](../../units/person/herbert-simon.md) — 证据（设计价值/消费）
+- [价值与价值观念（value and values）](../../units/concept/value-and-values.md) — 证据（设计价值/消费）
+- [增值与创造价值（adding value vs creating value）](../../units/concept/adding-value-vs-creating-value.md) — 证据（设计价值/消费）
+- [高层次设计实践（high-level design practice）](../../units/concept/high-level-design-practice.md) — 证据（设计价值/消费）
+- [以用户为中心的设计（user-centred design）](../../units/concept/user-centred-design.md) — 证据（设计价值/消费）
+- [默会知识（tacit knowledge）](../../units/concept/tacit-knowledge.md) — 证据（设计价值/消费）
+- [设计的非排他性（non-excludability of design）](../../units/concept/non-excludability-of-design.md) — 证据（设计价值/消费）
+- [创造性破坏（creative destruction）](../../units/concept/creative-destruction.md) — 证据（设计价值/消费）
+- [设计价值创造论（value creation by design）](../../units/concept/value-creation-by-design.md) — 证据（设计价值/消费）
+- [伊利诺伊理工学院设计学院（Institute of Design, Illinois Institute of Technology）](../../units/institution/institute-of-design-iit.md) — 证据（设计价值/消费）
+- [设计管理学会（波士顿）（Design Management Institute）](../../units/institution/design-management-institute.md) — 证据（设计价值/消费）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

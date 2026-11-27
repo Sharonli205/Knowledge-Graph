@@ -67,3 +67,4 @@ location: ""
 - `located_at`（入）：[豪威尔公司](../institution/howell-company.md)。豪威尔公司为芝加哥的金属家具制造商
 - `located_at`（入）：[芝加哥设计学校（“新包豪斯”）](../institution/school-of-design-chicago.md)。芝加哥设计学校设于芝加哥
 - `located_at`（入）：[联合牲畜围场（Union Stock Yards）](../institution/union-stock-yards.md)。围场位于芝加哥，连接各铁路与包装厂
+- `located_at`（入）：[伊利诺伊理工学院设计学院](../institution/institute-of-design-iit.md)。学院位于芝加哥

@@ -51,3 +51,9 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[模具制陶](../procedure/mould-made-pottery.md)。莫希文化……同样使用陶瓷模具进行批量生产
+
+**与culture**
+- `exemplified_by`（入）：[莫奇卡文化（Mochica）](../culture/mochica-culture.md)。莫奇卡肖像容器是其特征性陶器。
+
+**与term**
+- `exemplified_by`（入）：[马镫形壶嘴](../term/stirrup-spout.md)。莫奇卡肖像容器即采用马镫形壶嘴。

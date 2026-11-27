@@ -47,4 +47,8 @@ location: "西班牙科尔多瓦"
 
 **与term**
 - `instantiates`（出）：[阿拉伯式花纹](../term/arabesque.md)。壁龛王室围合以交错多叶拱与阿拉伯式花纹构成。
+- `exemplified_by`（入）：[米哈拉布（凹壁）](../term/mihrab.md)。科尔多瓦的凹壁形成一整间房，前有马克苏拉与穹顶。
+
+**与concept**
+- `exemplified_by`（入）：[伊斯兰艺术的古典时刻](../concept/classical-moment-in-islamic-art.md)。第 8 章列为体现形式清晰与语汇掌握的代表。
 

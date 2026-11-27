@@ -55,3 +55,6 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[中欧（Mitteleuropa）](../concept/mitteleuropa.md)。来源以瑙曼 1915 年同名著作代表这一构想
+
+**与person**
+- `influenced`（入）：[弗里德里希·李斯特](../person/friedrich-list.md)。瑙曼是阐述李斯特观念的重要人物，并以质量竞争回应国际竞争

@@ -49,3 +49,10 @@ location: "叙利亚大马士革"
 **与procedure**
 - `uses_procedure`（出）：[徭役制度](../procedure/corvee.md)。从各省征调工匠与材料；阿弗洛狄托纸草记录为 Damascus 清真寺征役。
 
+**与concept**
+- `exemplified_by`（入）：[早期伊斯兰的图像态度](../concept/islamic-attitudes-toward-images.md)。宗教建筑装饰回避人物与动物。
+
+**与term**
+- `exemplified_by`（入）：[米哈拉布（凹壁）](../term/mihrab.md)。大马士革清真寺轴向中殿尽端的凹壁。
+- `exemplified_by`（入）：[宣礼塔](../term/minaret.md)。最早用于宣礼的罗马圣所角楼。
+

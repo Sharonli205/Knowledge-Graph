@@ -50,3 +50,6 @@ location: ""
 **与work**
 - `located_at`（入）：[阿兹特克太阳石](../work/aztec-sun-stone.md)。太阳石刻成于1479年，并在特诺奇提特兰向公众展示
 - `has_subject`（入）：[阿兹特克太阳石](../work/aztec-sun-stone.md)。一些考古学家认为，这是为了将特诺奇提特兰确立为世界的中心
+
+**与building**
+- `located_at`（入）：[特诺奇提特兰大神庙](../building/templo-mayor-tenochtitlan.md)。位于特诺奇提特兰岛城中心。

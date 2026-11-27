@@ -75,3 +75,6 @@ location: ""
 
 **与term**
 - `proposed_by`（入）：[客观性（Sachlichkeit）](../term/sachlichkeit.md)。穆特修斯成为这一倾向的公认领袖并推广sachlich一词
+
+**与person**
+- `influenced`（入）：[弗里德里希·李斯特](../person/friedrich-list.md)。穆特修斯把文化、社会与经济关切相联结的论调与李斯特十分接近

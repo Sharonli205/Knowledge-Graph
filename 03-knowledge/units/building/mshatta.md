@@ -46,3 +46,9 @@ location: "约旦"
 ## 关系
 
 （暂无已放行关系。）
+
+**与term**
+- `exemplified_by`（入）：[灰泥装饰](../term/stucco.md)。立面石雕与灰泥装饰的对比案例。
+
+**与work**
+- `part_of`（入）：[姆沙塔立面](../work/mshatta-facade.md)。姆沙塔宫正立面装饰带。

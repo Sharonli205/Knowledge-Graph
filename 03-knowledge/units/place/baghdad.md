@@ -49,3 +49,6 @@ location: "今伊拉克"
 
 **与work**
 - `located_at`（入）：[柏林—巴格达铁路](../work/berlin-baghdad-railway.md)。线路以其终点巴格达命名
+
+**与event**
+- `occurred_at`（入）：[巴格达建城（762）](../event/foundation-of-baghdad.md)。建城事件发生于巴格达。

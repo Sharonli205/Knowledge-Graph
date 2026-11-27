@@ -48,3 +48,6 @@ location: "耶路撒冷"
 **与place**
 - `located_at`（出）：[耶路撒冷（jerusalem）](../place/jerusalem.md)。位于耶路撒冷圣殿山原所罗门圣殿平台。
 
+**与concept**
+- `exemplified_by`（入）：[土地的象征性占有](../concept/symbolic-appropriation-of-the-land.md)。以铭文、王冠宝石与摩利亚山旧址宣示新信仰的胜利。
+

@@ -1,0 +1,8 @@
+# 证据：pyramid-of-sun-moche
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pyramid-of-sun-moche-001 | units/building/pyramid-of-sun-moche | 位置 | kubler-art-and-architecture-of-ancient-america-1962 | L3457 | The Pyramid of the Sun at Moche [331, 332] stands at the river's edge some 550 yards west of the Pyramid of the Moon (both names are modern). | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
+| evd-pyramid-of-sun-moche-002 | units/building/pyramid-of-sun-moche | 规模 | kubler-art-and-architecture-of-ancient-america-1962 | L3457 | The river has carried away nearly half of the vast adobe brick construction, but even today in its diminished state it is the largest ancient construction of its type in South America, rising 41 m. (135 feet) above the valley floor. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
+| evd-pyramid-of-sun-moche-003 | units/building/pyramid-of-sun-moche | 尺寸 | kubler-art-and-architecture-of-ancient-america-1962 | L3459 | The overall dimensions including the ramp are 136 by 228 m. (440 by 250 feet) [333]. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
+| evd-pyramid-of-sun-moche-004 | units/building/pyramid-of-sun-moche | 功能 | kubler-art-and-architecture-of-ancient-america-1962 | L3459 | The Moon Pyramid was probably a palace-platform, and the Sun Pyramid was a temple. | interpretive_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |

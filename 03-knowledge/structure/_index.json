@@ -2,11 +2,15 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 26,
+      "count": 27,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
           "title": "非洲的殖民设计与去殖民"
+        },
+        {
+          "path": "topics/ancient-americas.md",
+          "title": "古代美洲"
         },
         {
           "path": "topics/art-deco-france.md",

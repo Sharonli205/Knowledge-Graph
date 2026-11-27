@@ -4,6 +4,7 @@
 器物、材料与图像如何跨地域流动，并在流动中被重新定义？
 
 ## 构成 Topic
+- [古代美洲](../topics/ancient-americas.md)
 - [全球瓷器贸易与跨文化器物](../topics/global-porcelain.md)
 - [博览会与帝国展示](../topics/exhibitions-empire.md)
 - [日本设计政策与百货公司](../topics/japan-design-policy.md)

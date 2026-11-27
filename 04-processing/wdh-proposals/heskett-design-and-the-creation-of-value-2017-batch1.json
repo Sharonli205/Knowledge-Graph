@@ -1,0 +1,432 @@
+{
+  "batch": "heskett-design-and-the-creation-of-value-2017-batch1",
+  "source_ids": ["heskett-design-and-the-creation-of-value-2017"],
+  "items": [
+    {
+      "slug": "john-heskett",
+      "title_zh": "约翰·赫斯克特",
+      "name_en": "John Heskett",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["John Heskett", "约翰·赫斯克特", "赫斯克特"],
+      "location": "英国/美国/香港",
+      "description_zh": "英国设计史家与设计政策研究者，1937 年生于考文垂，曾在伦敦政治经济学院学习经济学、政治与历史。1970 年代末成为英国最早一批严肃的设计史家之一，后在谢菲尔德理工学院主持设计史教学。1989 年赴美，为波士顿设计管理学会的 Triad 项目工作，并在芝加哥伊利诺伊理工学院设计学院任教；2004 年赴香港理工大学设计学院，本书所据研讨课即在此定型。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计史家、设计政策研究者、设计教育者"},
+        {"field": "生卒", "value": "1937—2014"},
+        {"field": "代表工作", "value": "在芝加哥与香港讲授并以本书形式整理“Design and the Creation of Value”研讨课"}
+      ],
+      "context": "本书导读由 Clive Dilnot 撰写，第一、二节叙述赫斯克特生平及其从设计史转向设计政策、设计与商业、设计与经济学的过程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书作者与核心研讨课的讲授者，其生平与学术转向构成全书语境；来源有连续多段实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "生卒", "span": "L137", "quote": "Heskett was born in 1937 in Coventry, England.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "学术地位", "span": "L137", "quote": "By the late 1970s, Heskett was one of the first serious historians of design in Britain, a point confirmed by his move at the end of that decade to Sheffield Polytechnic to take up a leadership role in teaching and developing the field.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "任教经历", "span": "L145", "quote": "By the time Heskett moved to Hong Kong in 2004 (to teach in the School of Design at Hong Kong Polytechnic University), the seminar had more or less acquired its final form.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "方法", "span": "L143", "quote": "But Heskett did not think of this relationship abstractly; nor did he see economics in quantitative terms.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/institute-of-design-iit", "note": "赫斯克特 1989 年后在芝加哥伊利诺伊理工学院设计学院任教"},
+        {"predicate": "influenced_by", "target": "person/herbert-simon", "note": "赫斯克特多次援引西蒙的设计定义来论证设计是面向政策与组织的专业能力"}
+      ]
+    },
+    {
+      "slug": "carl-menger",
+      "title_zh": "卡尔·门格尔",
+      "name_en": "Carl Menger",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Carl Menger", "卡尔·门格尔", "门格尔"],
+      "location": "奥地利",
+      "description_zh": "奥地利学派创始人，1840—1921 年，1871 年出版《国民经济学原理》。他把价值归因于个人对满足自身需要所需之物的判断，主张价值并非物固有的属性，而是存在于人的意识之中。赫斯克特认为这一主观价值论对理解设计与商业中的价值具有核心意义。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "经济学家，奥地利学派创始人"},
+        {"field": "生卒", "value": "1840—1921"},
+        {"field": "代表作", "value": "《国民经济学原理》（Grundsätze der Volkswirtschaftlehre，1871）"}
+      ],
+      "context": "第三章“奥地利理论”以门格尔的价值学说为起点，说明价值由使用者主观判断决定，并由此连接设计、商业与经济学。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书用整节篇幅阐述其价值理论，且其主观价值论是全书连接设计与经济学的关键理论资源。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "身份", "span": "L834", "quote": "The concern for how value is attributed to products was a major emphasis in the work of the founder of the Austrian School, Carl Menger (1840– 1921).", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "价值定义", "span": "L873", "quote": "Value is thus the importance that individual goods or quantities of goods attain for us because we are conscious of being dependent on command of them for the satisfaction of our needs.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "主观价值论", "span": "L877", "quote": "Value is thus nothing inherent in goods, no property of them, nor an independent thing existing by itself. It is a judgement economizing men make about the importance of the goods at their disposal for the maintenance of their lives and well-being. Hence value does not exist outside the consciousness of men.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "使用价值与交换价值", "span": "L893", "quote": "Use value, therefore, is the importance that goods acquire for us because they directly assure us the satisfaction of needs that would not be provided for if we did not have the goods at our command. Exchange value is the importance that goods acquire for us because their possession assures the same result indirectly.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/user-centred-design", "note": "门格尔关于消费者满足是经济活动首要功能的论点，被视为用户中心设计的重要经济学依据"}
+      ]
+    },
+    {
+      "slug": "joseph-schumpeter",
+      "title_zh": "约瑟夫·熊彼特",
+      "name_en": "Joseph Schumpeter",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Joseph Schumpeter", "约瑟夫·熊彼特", "熊彼特"],
+      "location": "奥地利/美国",
+      "description_zh": "奥地利出生的经济学家，曾受奥地利学派训练但后来在重要方面与之分歧，其理论后来在美国产生重大影响。他把资本主义增长理解为技术创新与企业竞争互动的结果，并以约五十年的长波和“创造性破坏”描述技术革命对旧产业的淘汰。赫斯克特认为其动态竞争观比新古典静态模型更接近设计的实际作用。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "经济学家，创新与增长理论家"},
+        {"field": "学术渊源", "value": "生于奥地利，受奥地利学派训练，后与其分歧"},
+        {"field": "核心概念", "value": "长波、创造性破坏、创新作为增长主要动力"}
+      ],
+      "context": "第五章“新增长理论”以熊彼特为最重要的先驱之一，随后讨论罗默、罗森伯格、戴维与阿瑟对知识、技术与增长的分析。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书以专门段落叙述其生平、理论贡献与“创造性破坏”概念，是设计价值讨论的重要经济学背景。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "身份", "span": "L1154", "quote": "who was born in Austria, studied under adherents of the Austrian School, but later came to differ from them in important respects.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "长波与创造性破坏", "span": "L1170", "quote": "Historically, he discerned capitalism moving in ‘discrete rushes’ or long waves: every fifty years or so, technological revolutions would sweep old industries away and replace them by new ones in a process of ‘creative destruction’ (perhaps Schumpeter’s most famous phrase).", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "竞争观", "span": "L1178", "quote": "Economists are at long last emerging from the stage in which price competition was all they saw. As soon as quality competition and sales effort are admitted into the sacred precincts of theory, the price variable is ousted from its dominant position.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "concept/creative-destruction", "note": "创造性破坏是熊彼特最著名的术语"}
+      ]
+    },
+    {
+      "slug": "friedrich-list",
+      "title_zh": "弗里德里希·李斯特",
+      "name_en": "Friedrich List",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Friedrich List", "弗里德里希·李斯特", "李斯特"],
+      "location": "德国/美国",
+      "description_zh": "德国经济学家（1789—1846），曾任符腾堡邦公务员，因改革主张与专制政府冲突而于 1825 年流亡美国，1834 年返德，1846 年自杀。其《政治经济学的国民体系》分阶段出版于 1841—1844 年，主张以“生产力”而非仅以交换价值衡量国家经济，并认为国家应积极扶持制造业。赫斯克特强调，李斯特明确把“设计艺术”列为提升制造业的因素之一。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "德国经济学家，国民体系理论提出者"},
+        {"field": "生卒", "value": "1789—1846"},
+        {"field": "代表作", "value": "《政治经济学的国民体系》（1841—1844）"},
+        {"field": "核心概念", "value": "生产力、精神资本、国家干预"}
+      ],
+      "context": "第六章“国民体系”叙述李斯特生平、对亚当·斯密的批评、生产力概念，以及其思想在德国、日本和东亚的政策影响。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书以整章讨论李斯特，且其国家生产力论直接涉及设计政策与制造业竞争力，来源有连续多段实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "身份与代表作", "span": "L1427", "quote": "Almost seventy years after Adam Smith published The Wealth of Nations, a German economist, Friedrich List, (1789–1846), completed his own major work, The National System of Political Economy, which was published in stages between 1841 and 1844.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "生平", "span": "L1429", "quote": "List’s early career was as a civil servant in the independent German state of Würtemburg, but his advocacy of reforms brought him into conflict with what was an authoritarian royal government and led to his exile in the United States in 1825.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "生产力概念", "span": "L1445", "quote": "Instead of the division of labour, he proposed the concept of ‘productive power’, an umbrella term for the ‘deeper lying causes’ that explain how a nation sustains its ability to produce, in the context of a broader social concept of how economic wealth was created.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计与生产力", "span": "L1487", "quote": "As the quote above indicates, List’s concepts of the role of state policy in promoting productive powers specifically acknowledges ‘the art of design’ as one of the factors capable of profound influence in improving manufacturing industry.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "person/hermann-muthesius", "note": "穆特修斯把文化、社会与经济关切相联结的论调与李斯特十分接近"},
+        {"predicate": "influenced", "target": "person/friedrich-naumann", "note": "瑙曼是阐述李斯特观念的重要人物，并以质量竞争回应国际竞争"},
+        {"predicate": "influenced", "target": "concept/design-policy", "note": "李斯特的国家生产力论为德、日等国以国家政策扶持设计的做法提供理论依据"}
+      ]
+    },
+    {
+      "slug": "herbert-simon",
+      "title_zh": "赫伯特·西蒙",
+      "name_en": "Herbert Simon",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Herbert Simon", "赫伯特·西蒙", "西蒙"],
+      "location": "美国",
+      "description_zh": "美国学者，1978 年获诺贝尔经济学奖。赫斯克特援引他关于设计的著名定义：凡是为改变现有处境而设计行动方案的人都在设计；设计由此被视为一切专业训练的核心，是专业区别于科学的标志。这一定义把设计从物质造物扩展到政策制定与组织行动。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "经济学家、管理学家与认知科学家"},
+        {"field": "荣誉", "value": "1978 年诺贝尔经济学奖"},
+        {"field": "设计定义", "value": "设计是把现有处境改变为更可取处境的行动方案之拟定"}
+      ],
+      "context": "前言与第一章引用西蒙的设计定义，以论证设计可上升为政策与组织层面的普遍专业能力；第九章再次引用其“设计如科学，是理解与行动的工具”一说。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书多次引用其设计定义，并以此支撑设计作为战略与政策能力的论点。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "身份", "span": "L517", "quote": "Support for such a role can be found in the work of Herbert Simon, Nobel Laureate in Economics in 1978, who argues that design is not an activity restricted to making material artefacts, but a fundamental professional competence extending to policymaking at governmental levels.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计定义", "span": "L519", "quote": "Everyone designs who devises courses of action aimed at changing existing situations into preferred ones.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计与专业", "span": "L519", "quote": "Design, so construed, is the core of all professional training; it is the principal mark that distinguishes the professions from the sciences.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计作为工具", "span": "L1868", "quote": "‘Design,’ says Herbert Simon, ‘like science is a tool for understanding as well as for acting.’", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "person/john-heskett", "note": "赫斯克特借用西蒙的设计定义论证设计是面向政策与组织的普遍专业能力"},
+        {"predicate": "influenced", "target": "concept/high-level-design-practice", "note": "西蒙把设计视为专业训练核心，为赫斯克特的高层次设计实践提供理论支点"}
+      ]
+    },
+    {
+      "slug": "value-and-values",
+      "title_zh": "价值与价值观念",
+      "name_en": "value and values",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["value and values", "价值与价值观念", "价值与价值观"],
+      "location": "",
+      "description_zh": "赫斯克特用以区分经济价值（value，主要以货币、成本、利润衡量）与使用者所体验的价值观念（values，以满意、意义等定性方式表达）的分析框架。他指出二者的混淆是企业失败的重要来源，而把价值与价值观念结合起来，反而可以增强持续竞争力。这一区分也是全书把设计、经济学与伦理问题连接起来的中介。",
+      "description_en": "",
+      "body": [
+        {"field": "核心区分", "value": "value＝可量化的经济价值；values＝使用者体验与伦理性的价值观念"},
+        {"field": "理论作用", "value": "连接设计、经济学与伦理，解释企业失败与竞争力"},
+        {"field": "提出者", "value": "John Heskett"}
+      ],
+      "context": "第八章第三节讨论“value”问题，附录二《Value and Values in Design》系统展开该区分，第九章结尾再次强调二者不可偏废。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书核心分析概念，横跨第八章、第九章与附录二，来源有多处实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "核心主张", "span": "L2142", "quote": "There is a widespread belief among designers, a cornerstone of their practice, that not only can design, add or create economic value through products and processes, but it can go further by also enhancing individual, social and cultural life in beneficial ways.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "价值与价值观念", "span": "L2164", "quote": "Clearly, if the two standpoints are to be an opportunity for fruitful cooperation rather than antagonistic division, a reconciliation needs to be outlined between the twin poles of value, defined in terms of the economic needs of producers, and values, defined in terms of what users derive from any product.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "企业失败", "span": "L1714", "quote": "This distinction between value and values and their relative importance is the cause of enormous confusion in businesses and can frequently be a source of failure.", "scope": "interpretive_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "竞争力", "span": "L2071", "quote": "A central proposition of this course is that concern for both value and values can be combined in ways capable of powerfully enhancing sustained competitiveness.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/john-heskett", "note": "赫斯克特在本书中系统提出并反复阐述这一区分"}
+      ]
+    },
+    {
+      "slug": "adding-value-vs-creating-value",
+      "title_zh": "增值与创造价值",
+      "name_en": "adding value vs creating value",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["adding value vs creating value", "增值与创造价值", "增值/创造价值"],
+      "location": "",
+      "description_zh": "赫斯克特对设计经济作用的两分：增值是为既有产品、既有市场做改良，对应执行者角色，与新古典静态思维相近；创造价值则是把创意转化为可用的设计，开出新市场或重新定义既有市场，对应战略角色。他强调设计不止于增值，创新的关键在于把观念变成用户可理解、可使用、可负担的形式。",
+      "description_en": "",
+      "body": [
+        {"field": "核心区分", "value": "增值＝改良既有产品与市场；创造价值＝以设计实现创新、开创新市场"},
+        {"field": "角色对应", "value": "增值对应执行者；创造价值对应战略决策参与者"},
+        {"field": "提出者", "value": "John Heskett"}
+      ],
+      "context": "第九章开篇区分“adding value”与“creating value”，并以市场创造、创新矩阵、四种设计重点等展开；第七章也强调设计应创造新价值而非仅增值。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书的核心论点之一，贯穿第七、九章，来源有连续多段实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "增值", "span": "L1752", "quote": "In practice, this is often summarized as adding value to a company’s activities. If this is the case, it simply means adding value to products that already exist or to decisions that have already been taken by people elsewhere in the company. This role does indeed constitute a substantial part of designers’ work in many contexts, but the emphasis is on a part and not the whole.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "创造价值", "span": "L1771", "quote": "If human creativity offers a bottomless well of potential new ideas, it must, nevertheless, be emphasized, that an idea is not an innovation, as is frequently assumed. Only when an idea is embodied in a design – encapsulated into forms that are relevant, comprehensible, useful, accessible, affordable or pleasurable in the lives of users – can we truly speak of innovation, of creating new value.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计角色", "span": "L2061", "quote": "In terms of its role, design is not just about adding value. In the context of innovative possibilities, it can deliver to users, and much more powerfully, what they never knew they wanted or realized they could have.", "scope": "interpretive_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "创新", "span": "L1591", "quote": "More important in the context of innovation and growth is the role of designers as creators, or contributors to the creation, of totally new products that are capable of significantly changing existing markets, or even of creating new ones, and therefore of generating totally new economic value.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/john-heskett", "note": "赫斯克特在本书中提出并展开这一区分"},
+        {"predicate": "part_of", "target": "concept/value-creation-by-design", "note": "增值与创造价值的区分是赫斯克特设计价值创造论的一部分"}
+      ]
+    },
+    {
+      "slug": "high-level-design-practice",
+      "title_zh": "高层次设计实践",
+      "name_en": "high-level design practice",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["high-level design practice", "高层次设计实践", "高层次设计"],
+      "location": "",
+      "description_zh": "赫斯克特用以指称设计在组织中承担战略与规划职能的概念：设计不再只是执行既有决定，而是为组织设想未来情景并规划其实现。要进入这一层次，设计师必须能用商业语境中可理解的经济论证说明设计的价值。赫斯克特同时指出，这种实践尚未普及，绝大多数设计师仍处在执行层面。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "设计应作为组织战略与规划的职能，而非仅执行视觉方案"},
+        {"field": "能力要求", "value": "设计师须能提出商业语境中可信的经济论证"},
+        {"field": "提出者", "value": "John Heskett"}
+      ],
+      "context": "第一章“Hierarchies and the positioning of design”提出该术语，前言亦以“developing new concepts of high-level design practice”概括全书任务。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "赫斯克特用于概括设计职业升级的核心术语，来源有定义、障碍与任务三方面陈述。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "定义", "span": "L623", "quote": "The term ‘high-level design practice’ needs some explanation. A significant development in design in recent decades has been the growth of its strategic function in some businesses. Basically, this involves using design as a means of envisaging future scenarios for organizations and planning for their implementation.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "能力要求", "span": "L623", "quote": "Specifically, any designer aspiring to a strategic role needs to understand and frame economic arguments for the value of design that makes sense in a business context.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "障碍", "span": "L625", "quote": "An obstacle to its wider acceptance is a widespread perception of design as a range of specific visual skills, functioning at the executant rather than the executive level.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "理论任务", "span": "L531", "quote": "This latter question is important if design is to be more than a borrowing discipline, dependent on drawing ideas from other activities, capable of articulating and convincingly arguing the contribution of its own specific insights and skills. This is one of the major challenges in developing new concepts of high-level design practice.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/john-heskett", "note": "赫斯克特在本书中提出并界定该术语"},
+        {"predicate": "influenced_by", "target": "person/herbert-simon", "note": "西蒙把设计视为专业训练核心，支撑设计进入战略与政策层面"},
+        {"predicate": "influenced", "target": "concept/industrial-design-profession", "note": "该概念要求工业设计职业从执行性外观设计转向战略规划"}
+      ]
+    },
+    {
+      "slug": "user-centred-design",
+      "title_zh": "以用户为中心的设计",
+      "name_en": "user-centred design",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["user-centred design", "user-centered design", "以用户为中心的设计", "用户中心设计"],
+      "location": "",
+      "description_zh": "赫斯克特把设计实践概括为把技术机会转化为可理解、可使用、可负担的实物或信息，以满足用户需要；围绕这一任务形成了“以用户为中心的设计”的方法与路径。他强调用户中心设计仍须扎根于生产者的现实约束，但必须进一步考虑变革对用户生活与价值观念的影响，因而也是把价值观念引入技术评估的关键操作概念。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "设计应把技术机会转化为满足用户需要、可理解可使用的形式"},
+        {"field": "理论意义", "value": "把使用者知识纳入价值创造，并把价值观念引入技术评估"},
+        {"field": "局限", "value": "仍须扎根生产者语境，不能只停留在生产者问题"}
+      ],
+      "context": "第八章第二节“The question of users”系统讨论用户中心设计，并批评经济学只关注生产者与消费，不关注使用过程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书用整节讨论用户中心设计，并将其作为设计补充经济学的关键概念。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "定义", "span": "L1651", "quote": "A crucial feature of design practice, however, is shaping technological opportunity into tangible artefacts or information in the form of coded procedures, that is intended to better satisfy user needs, which has led to the evolution of specific methods and approaches under the general rubric of ‘user-centred’ design.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "生产者语境", "span": "L1681", "quote": "User-centred design is a concept that must, as with any other design procedure, by its nature be grounded in the realities of the producer context in which it is practised. To be effective, however, it needs to reach much further and be clear about the value of change for those who have to live with the consequences of it.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "价值观念", "span": "L1683", "quote": "User-centred design is therefore a key operational concept in introducing values, in the broad sense, to ensure that any technology is appropriate for any targeted group of users and, as far as possible, based upon an assessment of a wider pattern of repercussions in social, cultural and environmental conditions.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/carl-menger", "note": "门格尔关于消费者满足是经济活动首要功能的论点，被视为用户中心设计的重要依据"},
+        {"predicate": "influenced_by", "target": "concept/value-and-values", "note": "用户中心设计被界定为把价值观念引入技术评估的操作概念"}
+      ]
+    },
+    {
+      "slug": "tacit-knowledge",
+      "title_zh": "默会知识",
+      "name_en": "tacit knowledge",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["tacit knowledge", "默会知识", "隐性知识"],
+      "location": "",
+      "description_zh": "赫斯克特用以解释设计能力性质的概念：设计胜任力来自反复试验与经验积累，内化于实践者而难以完全言说或量化。默会知识使设计在只重数字与财务的管理体系中显得“不专业”，但正因其难以模仿，它也成为企业创新的竞争优势。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "设计能力主要来自试验与经验积累，难以言说和量化"},
+        {"field": "管理含义", "value": "只重数字的管理会误判设计能力；默会知识却是难以模仿的竞争优势"},
+        {"field": "来源语境", "value": "第八章以福特与日产对比说明数字管理对设计知识的压制"}
+      ],
+      "context": "第七章“Re: Technology”首次以默会知识解释设计难以量化；第八章以 Halberstam《The Reckoning》的福特案例展开；第九章将其列为竞争优势。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书反复用默会知识解释设计的经济价值与职业处境，来源有定义、管理后果与竞争优势三方面陈述。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "定义", "span": "L1581", "quote": "To a large extent, it is because tacit knowledge is such an important element in design practice. Competence in the skills of design, as in many other practical disciplines, grows from constant experiment on the basis of trial and error, from which cumulative experience becomes inbuilt and not easily rationalized.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "量化困难", "span": "L1633", "quote": "Tacit knowledge can neither be explained in terms of rational decisionmaking, nor be summarized easily in quantitative terms.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "竞争优势", "span": "L2067", "quote": "Although tacit knowledge is not easily built into formal models, it should be re-emphasized that it is an invaluable element in innovative conceptualization and practice and thus a form of competitive advantage.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/high-level-design-practice", "note": "默会知识是设计胜任力的核心，也是设计师进入战略层面必须被管理层理解的能力"},
+        {"predicate": "influenced", "target": "concept/non-excludability-of-design", "note": "默会知识使设计难以被完全模仿，在一定程度上抵消设计的非排他性"}
+      ]
+    },
+    {
+      "slug": "non-excludability-of-design",
+      "title_zh": "设计的非排他性",
+      "name_en": "non-excludability of design",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["non-excludability of design", "设计的非排他性", "设计的不可排他性"],
+      "location": "",
+      "description_zh": "赫斯克特借新古典经济学的排他性/竞争性框架解释设计为何被低估：设计成果容易被观察、模仿和快速跟进，难以像专利产品那样排除他人使用，因而被视为接近阳光、公共道路一类的非排他物品。这一分析说明，为什么部分美国经济学家认为政府支持设计没有经济价值，并把设计放逐到“经济边缘”。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "设计成果易被模仿、难以排他，故在新古典框架中被视为低经济价值"},
+        {"field": "政策含义", "value": "解释了部分经济学家反对政府扶持设计的理由"},
+        {"field": "理论来源", "value": "新古典经济学的排他性与竞争性概念"}
+      ],
+      "context": "第二章讨论新古典理论的排他性/竞争性矩阵，并据此解释设计在主流经济学中的边缘位置。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书用连续段落提出并展开这一分析，是解释设计经济处境的原创概念。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "核心论证", "span": "L778", "quote": "For this reason, design can be considered, along with sunshine and public roads, as something virtually impossible to exclude, something that can be easily acquired at almost no cost. This in large measure explains why some economists in the United States regard a policy of public support for design in business as of no potential value.", "scope": "interpretive_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "经济边缘", "span": "L798", "quote": "Rivalous/excludable goods are most valued in neoclassical theory – for they are seen as wealth-creating. The view of design as something that in economic terms is an antithesis, non-excludable and non-rivalous, something that can be copied at will and difficult to convert into a proprietary good, consigns it to an economic limbo.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "微观后果", "span": "L780", "quote": "At the micro-economic level (the operational sphere of business practice), the influence of neoclassical ideas can also lead to design not being considered a serious contribution to competitiveness, since it cannot quantify its contribution; neither is it easy to measure public taste and preferences.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/john-heskett", "note": "赫斯克特在本书中提出这一分析"},
+        {"predicate": "influenced", "target": "concept/design-policy", "note": "该分析解释了为何部分经济学家反对政府以政策扶持设计"}
+      ]
+    },
+    {
+      "slug": "creative-destruction",
+      "title_zh": "创造性破坏",
+      "name_en": "creative destruction",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["creative destruction", "创造性破坏"],
+      "location": "",
+      "description_zh": "熊彼特用以描述资本主义动态的术语：技术革命以约五十年的长波淘汰旧产业、催生新产业，创新不断从内部摧毁既有结构。赫斯克特用它概括企业面对的机会与威胁，并以此批评只对既有产品做表面改良、不创造新价值的竞争策略。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Joseph Schumpeter"},
+        {"field": "核心含义", "value": "创新以技术长波淘汰旧产业、创造新产业"},
+        {"field": "设计含义", "value": "企业若只做表面差异化，将无法应对创造性破坏"}
+      ],
+      "context": "第五章介绍熊彼特的长波与创造性破坏；第九章结尾用它概括当代企业面临的竞争形势。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书在理论章与实践章两次使用该概念，且有明确定义与设计含义。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "定义", "span": "L1170", "quote": "Historically, he discerned capitalism moving in ‘discrete rushes’ or long waves: every fifty years or so, technological revolutions would sweep old industries away and replace them by new ones in a process of ‘creative destruction’ (perhaps Schumpeter’s most famous phrase).", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "动态竞争", "span": "L1174", "quote": "The problem that is usually being visualized is how capitalism administers existing structures, whereas the relevant problem is how it creates and destroys them.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计含义", "span": "L2059", "quote": "In a changing world, Joseph Schumpeter’s term ‘creative destruction’ appropriately summarizes the blend of opportunity and threat such companies face.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/joseph-schumpeter", "note": "熊彼特提出“创造性破坏”这一术语"}
+      ]
+    },
+    {
+      "slug": "value-creation-by-design",
+      "title_zh": "设计价值创造论",
+      "name_en": "value creation by design",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["value creation by design", "设计价值创造论", "价值创造理论", "value creation theory"],
+      "location": "",
+      "description_zh": "赫斯克特通过依次比较新古典、奥地利、制度与新增长理论，构造出一个逐步深化的价值创造模型；在这一模型中，设计不再被视为外生的低层变量，而是与技术和用户知识并列的结构性生产要素。该理论把关于用户的知识与关于技术的知识共同置于企业流程的早期，并把使用者置于生产、交付与购买全过程的终点。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "设计是价值创造的结构性生产要素，而非外生低层变量"},
+        {"field": "理论路径", "value": "从新古典到奥地利、制度、新增长理论的递进综合"},
+        {"field": "提出者", "value": "John Heskett"}
+      ],
+      "context": "导读第四节称其为赫斯克特“最主要的单一大智力贡献”；第九章图 9.11 以“Value creation theory with design understood as a structural factor of production”总结全书。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "全书的理论综合与核心贡献，来源有明确定义、构成要素与理论定位。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "理论命名", "span": "L193", "quote": "Heskett shows that these models do not only articulate different ‘schools’ of economic thought; rather, they build upon each other in ways that allow for the development of a more adequate model of how value is created, what he calls ‘value creation theory’.", "scope": "interpretive_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计作为生产要素", "span": "L193", "quote": "This in turn finally allows, as was said already above, for the structural placing of design within that model and allows us to see design as itself a factor of production.", "scope": "interpretive_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "构成要素", "span": "L2069", "quote": "It does so by proposing that knowledge of and ideas for users be considered alongside knowledge and ideas about technology as a fundamental factor of production, thus positioning this concern at the early stages of any process of how a company functions.", "scope": "source_claim"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "理论定位", "span": "L1601", "quote": "It is possible, in terms of New Growth theory, to conceive of design, in economic terms, as not just another exogenous variable, and a low-level one at that, but as an activity that is integral to converting technological opportunity into innovative reality.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/john-heskett", "note": "赫斯克特在本书中综合并提出该理论模型"}
+      ]
+    },
+    {
+      "slug": "institute-of-design-iit",
+      "title_zh": "伊利诺伊理工学院设计学院",
+      "name_en": "Institute of Design, Illinois Institute of Technology",
+      "type": "institution",
+      "sub_type": "university",
+      "aliases": ["Institute of Design", "IIT Institute of Design", "伊利诺伊理工学院设计学院", "IIT 设计学院"],
+      "location": "美国芝加哥",
+      "description_zh": "芝加哥伊利诺伊理工学院下属的设计学院，1990 年代在 Patrick Whitney 与 Charles Owen 领导下处于设计加商业研究生教育的前沿。赫斯克特 1989 年赴美后在此任教，本书所据研讨课最初即在芝加哥开设，后随其赴香港而扩展。",
+      "description_en": "",
+      "body": [
+        {"field": "所在地", "value": "美国芝加哥"},
+        {"field": "隶属", "value": "伊利诺伊理工学院（IIT）"},
+        {"field": "领导（1990 年代）", "value": "Patrick Whitney、Charles Owen"},
+        {"field": "与本书关系", "value": "赫斯克特在此开始讲授“Design and the Creation of Value”研讨课"}
+      ],
+      "context": "导读与编者说明多次提到该院是赫斯克特研讨课的起点，也是其设计政策与设计商业研究的制度环境。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书研讨课的发源机构，来源有成立背景、学术定位与赫斯克特任教三方面陈述。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "任教", "span": "L141", "quote": "and then to take up a position in the Institute of Design at Illinois Institute of Technology in Chicago – where the question of the economic value of design was then being given a new primacy – gave him opportunities to begin a more serious engagement with design policy and issues in design and business.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "研讨课起源", "span": "L421", "quote": "The seminar emerged over many years of Heskett’s teaching, first in the Institute of Design at Illinois Institute of Technology (IIT) in Chicago and then in Hong Kong, in the School of Design at Hong Kong Polytechnic University.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "学术定位", "span": "L2352", "quote": "Under the leadership of Patrick Whitney and Charles Owen, the Institute of Design at IIT in Chicago (Illinois Institute of Technology) was then at the forefront of graduate-level education in design + business.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/chicago", "note": "学院位于芝加哥"}
+      ]
+    },
+    {
+      "slug": "design-management-institute",
+      "title_zh": "设计管理学会（波士顿）",
+      "name_en": "Design Management Institute",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "aliases": ["Design Management Institute", "DMI", "设计管理学会", "波士顿设计管理学会"],
+      "location": "美国波士顿",
+      "description_zh": "1975 年成立于波士顿的设计管理研究与推广机构。它资助了以设计成功案例为对象的 Triad 项目，赫斯克特 1989 年赴美后即参与其中；2013 年又资助研究并发布 Design Value Score Card，用以衡量设计对企业的经济价值。该机构是设计管理研究与设计价值量化的重要制度载体。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1975 年"},
+        {"field": "所在地", "value": "美国波士顿"},
+        {"field": "代表项目", "value": "Triad 设计成功案例研究；Design Value Score Card"},
+        {"field": "与赫斯克特关系", "value": "赫斯克特 1989 年参与其 Triad 项目"}
+      ],
+      "context": "导读叙述赫斯克特 1989 年赴美时提到该机构；Junginger 的导论以其 2013 年 Design Value Score Card 研究说明设计价值的量化努力；尾注补充其成立年份与 Triad 项目。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本书屡次提及该机构及其设计价值研究项目，是设计管理领域的重要制度节点。"},
+      "claims": [
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "成立", "span": "L2326", "quote": "The Design Management Institute (Boston) was formed in 1975.", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "设计价值研究", "span": "L369", "quote": "A 2013 study sponsored by the Design Management Institute in Boston produced the Design Value Score Card, while projects funded by the EU and the OECD sought to develop a greater understanding of the value creation by design by ‘analyzing and measuring design as a user-centered innovation tool and as an economic factor of production’", "scope": "basic_fact"},
+        {"source_id": "heskett-design-and-the-creation-of-value-2017", "field": "Triad 项目", "span": "L2426", "quote": "the second, mentioned in passing above, was the Design Management Institute’s ‘Triad’ project on case studies of design success, which was shown in Carpenter Center for the Visual Arts at Harvard University in 1990.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "person/john-heskett", "note": "赫斯克特 1989 年参与该机构的 Triad 项目，由此扩展设计政策与设计商业研究"}
+      ]
+    }
+  ]
+}

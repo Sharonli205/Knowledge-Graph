@@ -47,4 +47,8 @@ location: "日本"
 
 **与concept**
 - `part_of`（入）：[酷日本（Cool Japan）](../concept/cool-japan.md)。酷日本是国家以设计/文化促进出口与经济振兴的政策倡议
+- `influenced`（入）：[设计的非排他性](../concept/non-excludability-of-design.md)。该分析解释了为何部分经济学家反对政府以政策扶持设计
+
+**与person**
+- `influenced`（入）：[弗里德里希·李斯特](../person/friedrich-list.md)。李斯特的国家生产力论为德、日等国以国家政策扶持设计的做法提供理论依据
 

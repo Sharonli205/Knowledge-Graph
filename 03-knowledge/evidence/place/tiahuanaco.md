@@ -1,0 +1,8 @@
+# 证据：tiahuanaco
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-tiahuanaco-001 | units/place/tiahuanaco | 构成 | kubler-art-and-architecture-of-ancient-america-1962 | L4016 | The archaeological zone called Tiahuanaco $^{13}$ or Taypicala includes several platforms, enclosures, and buildings, thinly spread over an area of about 1500 by 1300 yards and built of earth revetted with large fitted stones. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
+| evd-tiahuanaco-002 | units/place/tiahuanaco | 环境 | kubler-art-and-architecture-of-ancient-america-1962 | L4026 | The ancient site stands at an altitude of 3825 m. (12,520 feet), south of the river, in a wide valley of well-watered pastures which today support some 20,000 inhabitants on a cultivable area of about 600 km. (232 miles). | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
+| evd-tiahuanaco-003 | units/place/tiahuanaco | 年代 | kubler-art-and-architecture-of-ancient-america-1962 | L4024 | The sculpture and the pottery for which Tiahuanaco is celebrated were produced during a period of which the ‘Classic’ phase can be given a radiocarbon date after A.D. 300. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
+| evd-tiahuanaco-004 | units/place/tiahuanaco | 金属结构 | kubler-art-and-architecture-of-ancient-america-1962 | L4039 | This is the earliest American use of metal for structural purposes. | source_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |

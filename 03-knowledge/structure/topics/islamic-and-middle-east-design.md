@@ -57,6 +57,27 @@
 - [萨法维帝国（Safavid Empire）](../../units/political_entity/safavid-empire.md) — 证据（伊斯兰建筑/工艺）
 - [帖木儿帝国（Timurid Empire）](../../units/political_entity/timurid-empire.md) — 证据（伊斯兰建筑/工艺）
 
+- [伊斯兰艺术（概念问题）（Islamic Art）](../../units/concept/islamic-art.md) — 证据（伊斯兰艺术形成）
+- [土地的象征性占有（Symbolic Appropriation of the Land）](../../units/concept/symbolic-appropriation-of-the-land.md) — 证据（伊斯兰艺术形成）
+- [早期伊斯兰的图像态度（Early Islamic Attitudes toward Images）](../../units/concept/islamic-attitudes-toward-images.md) — 证据（伊斯兰艺术形成）
+- [伊斯兰艺术的古典时刻（Classical Moment in Islamic Art）](../../units/concept/classical-moment-in-islamic-art.md) — 证据（伊斯兰艺术形成）
+- [城市艺术（市民赞助）（Art of the City）](../../units/concept/art-of-the-city.md) — 证据（伊斯兰艺术形成）
+- [早期伊斯兰王公艺术（Princely Art in Early Islam）](../../units/concept/princely-art-in-early-islam.md) — 证据（伊斯兰艺术形成）
+- [柱厅式清真寺（Hypostyle Mosque）](../../units/term/hypostyle-mosque.md) — 证据（伊斯兰艺术形成）
+- [米哈拉布（凹壁）（Mihrab）](../../units/term/mihrab.md) — 证据（伊斯兰艺术形成）
+- [宣礼塔（Minaret）](../../units/term/minaret.md) — 证据（伊斯兰艺术形成）
+- [灰泥装饰（Stucco）](../../units/term/stucco.md) — 证据（伊斯兰艺术形成）
+- [库赛尔阿姆拉（Qusayr Amrah）](../../units/building/qusayr-amrah.md) — 证据（伊斯兰艺术形成）
+- [希尔巴特马夫贾尔（Khirbat al-Mafjar）](../../units/building/khirbat-al-mafjar.md) — 证据（伊斯兰艺术形成）
+- [萨迈拉大清真寺（Great Mosque of Samarra）](../../units/building/great-mosque-of-samarra.md) — 证据（伊斯兰艺术形成）
+- [六王图（Six Kings Fresco）](../../units/work/six-kings-fresco.md) — 证据（伊斯兰艺术形成）
+- [姆沙塔立面（Mshatta Facade）](../../units/work/mshatta-facade.md) — 证据（伊斯兰艺术形成）
+- [阿卜杜勒·马利克货币改革（Coinage Reform of Abd al-Malik）](../../units/event/abd-al-malik-coinage-reform.md) — 证据（伊斯兰艺术形成）
+- [巴格达建城（762）（Foundation of Baghdad）](../../units/event/foundation-of-baghdad.md) — 证据（伊斯兰艺术形成）
+- [恩斯特·赫茨菲尔德（Ernst Herzfeld）](../../units/person/ernst-herzfeld.md) — 证据（伊斯兰艺术形成）
+- [让·索瓦热（Jean Sauvaget）](../../units/person/jean-sauvaget.md) — 证据（伊斯兰艺术形成）
+- [奥列格·格拉巴尔（Oleg Grabar）](../../units/person/oleg-grabar.md) — 证据（伊斯兰艺术形成）
+
 ## 边界
 不含欧洲伊斯兰风；不含当代中东政治。
 

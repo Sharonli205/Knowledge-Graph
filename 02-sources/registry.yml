@@ -2831,3 +2831,36 @@ sources:
     title_zh: "The Shape of Time: Remarks on the History of Things（George Kubler，1962）"
     source_note: "Yale UP 1962；英文；含 PDF + Markdown + JSON + images；艺术史/物史时间方法经典"
     accessed_date: "2026-11-27"
+  kubler-art-and-architecture-of-ancient-america-1962:
+    kind: "text"
+    path: "02-sources/kubler-art-and-architecture-of-ancient-america-1962/full.md"
+    original_path: "02-sources/kubler-art-and-architecture-of-ancient-america-1962/origin.pdf"
+    work_id: "kubler-art-and-architecture-of-ancient-america-1962"
+    independence_group: "book_kubler-art-and-architecture-of-ancient-america-1962"
+    bytes: 1390820
+    sha256_16: "6f332bac83f29252"
+    title_zh: "The Art and Architecture of Ancient America: The Mexican, Maya, and Andean Peoples（George Kubler，1962/1984）"
+    source_note: "Yale UP / Pelican History of Art；英文；含 PDF + Markdown + JSON + images；古代美洲艺术与建筑经典通史"
+    accessed_date: "2026-11-27"
+  grabar-formation-of-islamic-art-1973:
+    kind: "text"
+    path: "02-sources/grabar-formation-of-islamic-art-1973/full.md"
+    original_path: "02-sources/grabar-formation-of-islamic-art-1973/origin.pdf"
+    work_id: "grabar-formation-of-islamic-art-1973"
+    independence_group: "book_grabar-formation-of-islamic-art-1973"
+    bytes: 622576
+    sha256_16: "37eca4f8938dbdbf"
+    title_zh: "The Formation of Islamic Art（Oleg Grabar，1973）"
+    source_note: "Yale UP 1973；英文；含 PDF + Markdown + JSON + images；伊斯兰艺术形成经典"
+    accessed_date: "2026-11-27"
+  heskett-design-and-the-creation-of-value-2017:
+    kind: "text"
+    path: "02-sources/heskett-design-and-the-creation-of-value-2017/full.md"
+    original_path: "02-sources/heskett-design-and-the-creation-of-value-2017/origin.pdf"
+    work_id: "heskett-design-and-the-creation-of-value-2017"
+    independence_group: "book_heskett-design-and-the-creation-of-value-2017"
+    bytes: 561802
+    sha256_16: "1f5ba76fef253220"
+    title_zh: "Design and the Creation of Value（John Heskett，2017）"
+    source_note: "Bloomsbury 2017；英文；含 PDF + Markdown + JSON + images；设计价值/商业与设计史方法"
+    accessed_date: "2026-11-27"

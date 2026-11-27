@@ -1,0 +1,7 @@
+# 证据：joseph-schumpeter
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-joseph-schumpeter-001 | units/person/joseph-schumpeter | 身份 | heskett-design-and-the-creation-of-value-2017 | L1154 | who was born in Austria, studied under adherents of the Austrian School, but later came to differ from them in important respects. | basic_fact | book_heskett-design-and-the-creation-of-value-2017 | — |
+| evd-joseph-schumpeter-002 | units/person/joseph-schumpeter | 长波与创造性破坏 | heskett-design-and-the-creation-of-value-2017 | L1170 | Historically, he discerned capitalism moving in ‘discrete rushes’ or long waves: every fifty years or so, technological revolutions would sweep old industries away and replace them by new ones in a process of ‘creative destruction’ (perhaps Schumpeter’s most famous phrase). | source_claim | book_heskett-design-and-the-creation-of-value-2017 | — |
+| evd-joseph-schumpeter-003 | units/person/joseph-schumpeter | 竞争观 | heskett-design-and-the-creation-of-value-2017 | L1178 | Economists are at long last emerging from the stage in which price competition was all they saw. As soon as quality competition and sales effort are admitted into the sacred precincts of theory, the price variable is ousted from its dominant position. | source_claim | book_heskett-design-and-the-creation-of-value-2017 | — |

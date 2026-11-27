@@ -50,3 +50,6 @@ location: ""
 **与place**
 - `located_at`（出）：[特诺奇提特兰](../place/tenochtitlan.md)。太阳石刻成于1479年，并在特诺奇提特兰向公众展示
 - `has_subject`（出）：[特诺奇提特兰](../place/tenochtitlan.md)。一些考古学家认为，这是为了将特诺奇提特兰确立为世界的中心
+
+**与concept**
+- `subject_of`（入）：[阿兹特克人祭](../concept/human-sacrifice-aztec.md)。太阳石以五个宇宙时代的符号表达牺牲创世与维系太阳的主题。

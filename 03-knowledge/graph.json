@@ -291,6 +291,11 @@
       "type": "building"
     },
     {
+      "id": "building/great-mosque-of-samarra.md",
+      "label": "萨迈拉大清真寺（Great Mosque of Samarra）",
+      "type": "building"
+    },
+    {
       "id": "building/great-pyramid-of-giza.md",
       "label": "吉萨大金字塔（Great Pyramid of Giza）",
       "type": "building"
@@ -351,6 +356,11 @@
       "type": "building"
     },
     {
+      "id": "building/khirbat-al-mafjar.md",
+      "label": "希尔巴特马夫贾尔（Khirbat al-Mafjar）",
+      "type": "building"
+    },
+    {
       "id": "building/la-villette-slaughterhouse.md",
       "label": "拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette）",
       "type": "building"
@@ -403,6 +413,11 @@
     {
       "id": "building/narkomfin.md",
       "label": "纳康芬公寓（Narkomfin Building）",
+      "type": "building"
+    },
+    {
+      "id": "building/nazca-lines.md",
+      "label": "纳斯卡线条（Nazca Lines）",
       "type": "building"
     },
     {
@@ -476,6 +491,16 @@
       "type": "building"
     },
     {
+      "id": "building/pyramid-of-sun-moche.md",
+      "label": "莫切太阳金字塔（Pyramid of the Sun, Moche）",
+      "type": "building"
+    },
+    {
+      "id": "building/qusayr-amrah.md",
+      "label": "库赛尔阿姆拉（Qusayr Amrah）",
+      "type": "building"
+    },
+    {
       "id": "building/red-gate-metro-station.md",
       "label": "红门地铁站（Red Gate Metro Station）",
       "type": "building"
@@ -493,6 +518,11 @@
     {
       "id": "building/rouen-cathedral.md",
       "label": "鲁昂大教堂（rouen-cathedral）",
+      "type": "building"
+    },
+    {
+      "id": "building/sacsahuaman.md",
+      "label": "萨克塞瓦曼要塞（Sacsahuamán）",
       "type": "building"
     },
     {
@@ -551,6 +581,11 @@
       "type": "building"
     },
     {
+      "id": "building/sun-pyramid-teotihuacan.md",
+      "label": "特奥蒂瓦坎太阳金字塔（Pyramid of the Sun, Teotihuacan）",
+      "type": "building"
+    },
+    {
       "id": "building/sun-sun-department-store.md",
       "label": "新新百货大楼（sun-sun-department-store）",
       "type": "building"
@@ -563,6 +598,11 @@
     {
       "id": "building/tassel-house.md",
       "label": "塔赛尔公馆（tassel-house）",
+      "type": "building"
+    },
+    {
+      "id": "building/templo-mayor-tenochtitlan.md",
+      "label": "特诺奇提特兰大神庙（Templo Mayor, Tenochtitlan）",
       "type": "building"
     },
     {
@@ -721,6 +761,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/adding-value-vs-creating-value.md",
+      "label": "增值与创造价值（adding value vs creating value）",
+      "type": "concept"
+    },
+    {
       "id": "concept/adhocism.md",
       "label": "即兴拼凑（Adhocism）",
       "type": "concept"
@@ -808,6 +853,11 @@
     {
       "id": "concept/art-manufactures.md",
       "label": "艺术制造（art-manufactures）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/art-of-the-city.md",
+      "label": "城市艺术（市民赞助）（Art of the City）",
       "type": "concept"
     },
     {
@@ -908,6 +958,11 @@
     {
       "id": "concept/classic-stage.md",
       "label": "经典阶段（classic stage）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/classical-moment-in-islamic-art.md",
+      "label": "伊斯兰艺术的古典时刻（Classical Moment in Islamic Art）",
       "type": "concept"
     },
     {
@@ -1063,6 +1118,11 @@
     {
       "id": "concept/craft-romanticism.md",
       "label": "手工浪漫主义（craft-romanticism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/creative-destruction.md",
+      "label": "创造性破坏（creative destruction）",
       "type": "concept"
     },
     {
@@ -1451,6 +1511,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/high-level-design-practice.md",
+      "label": "高层次设计实践（high-level design practice）",
+      "type": "concept"
+    },
+    {
       "id": "concept/history-of-things.md",
       "label": "物的历史（history of things）",
       "type": "concept"
@@ -1458,6 +1523,11 @@
     {
       "id": "concept/home-as-haven.md",
       "label": "家作为免于工作的避风港（home as haven）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/human-sacrifice-aztec.md",
+      "label": "阿兹特克人祭（Aztec human sacrifice）",
       "type": "concept"
     },
     {
@@ -1538,6 +1608,16 @@
     {
       "id": "concept/internal-otherness.md",
       "label": "内在的他者性（internal otherness）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/islamic-art.md",
+      "label": "伊斯兰艺术（概念问题）（Islamic Art）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/islamic-attitudes-toward-images.md",
+      "label": "早期伊斯兰的图像态度（Early Islamic Attitudes toward Images）",
       "type": "concept"
     },
     {
@@ -1741,6 +1821,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/non-excludability-of-design.md",
+      "label": "设计的非排他性（non-excludability of design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/objectification-as-rupture.md",
       "label": "对象化即断裂（objectification as rupture）",
       "type": "concept"
@@ -1878,6 +1963,11 @@
     {
       "id": "concept/prime-value.md",
       "label": "首要价值（prime value）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/princely-art-in-early-islam.md",
+      "label": "早期伊斯兰王公艺术（Princely Art in Early Islam）",
       "type": "concept"
     },
     {
@@ -2166,6 +2256,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/symbolic-appropriation-of-the-land.md",
+      "label": "土地的象征性占有（Symbolic Appropriation of the Land）",
+      "type": "concept"
+    },
+    {
       "id": "concept/symbolic-handaxe-hypothesis.md",
       "label": "手斧象征说（symbolic-handaxe-hypothesis）",
       "type": "concept"
@@ -2178,6 +2273,11 @@
     {
       "id": "concept/systematic-age.md",
       "label": "系统年代（systematic age）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tacit-knowledge.md",
+      "label": "默会知识（tacit knowledge）",
       "type": "concept"
     },
     {
@@ -2271,6 +2371,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/user-centred-design.md",
+      "label": "以用户为中心的设计（user-centred design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/utility-clothing-scheme.md",
       "label": "经济服装方案（utility-clothing-scheme）",
       "type": "concept"
@@ -2278,6 +2383,16 @@
     {
       "id": "concept/utility-furniture-scheme.md",
       "label": "实用家具计划（utility-furniture-scheme）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/value-and-values.md",
+      "label": "价值与价值观念（value and values）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/value-creation-by-design.md",
+      "label": "设计价值创造论（value creation by design）",
       "type": "concept"
     },
     {
@@ -2438,6 +2553,11 @@
     {
       "id": "culture/cape-dutch-style.md",
       "label": "开普荷兰式风格（Cape Dutch style）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/chavin-culture.md",
+      "label": "查文文化（Chavín）（Chavín culture）",
       "type": "culture"
     },
     {
@@ -2616,6 +2736,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/mochica-culture.md",
+      "label": "莫奇卡文化（Mochica）（Mochica culture）",
+      "type": "culture"
+    },
+    {
       "id": "culture/modernism.md",
       "label": "现代主义（modernism）",
       "type": "culture"
@@ -2751,6 +2876,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/puuc-style.md",
+      "label": "普克风格（Puuc）（Puuc style）",
+      "type": "culture"
+    },
+    {
       "id": "culture/rationalism.md",
       "label": "理性主义（rationalism）",
       "type": "culture"
@@ -2878,6 +3008,11 @@
     {
       "id": "event/1905-revolution.md",
       "label": "1905年革命（1905-revolution）",
+      "type": "event"
+    },
+    {
+      "id": "event/abd-al-malik-coinage-reform.md",
+      "label": "阿卜杜勒·马利克货币改革（Coinage Reform of Abd al-Malik）",
       "type": "event"
     },
     {
@@ -3203,6 +3338,11 @@
     {
       "id": "event/form-ohne-ornament.md",
       "label": "无装饰的形式展（form-ohne-ornament）",
+      "type": "event"
+    },
+    {
+      "id": "event/foundation-of-baghdad.md",
+      "label": "巴格达建城（762）（Foundation of Baghdad）",
       "type": "event"
     },
     {
@@ -4741,6 +4881,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/design-management-institute.md",
+      "label": "设计管理学会（波士顿）（Design Management Institute）",
+      "type": "institution"
+    },
+    {
       "id": "institution/design-research-unit.md",
       "label": "设计研究院（design-research-unit）",
       "type": "institution"
@@ -5553,6 +5698,11 @@
     {
       "id": "institution/institut-superieur-des-arts-decoratifs.md",
       "label": "高等装饰艺术学院（institut-superieur-des-arts-decoratifs）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/institute-of-design-iit.md",
+      "label": "伊利诺伊理工学院设计学院（Institute of Design, Illinois Institute of Technology）",
       "type": "institution"
     },
     {
@@ -8421,6 +8571,11 @@
       "type": "person"
     },
     {
+      "id": "person/carl-menger.md",
+      "label": "卡尔·门格尔（Carl Menger）",
+      "type": "person"
+    },
+    {
       "id": "person/carlo-enrico-rava.md",
       "label": "卡洛·恩里科·拉瓦（carlo-enrico-rava）",
       "type": "person"
@@ -9061,6 +9216,11 @@
       "type": "person"
     },
     {
+      "id": "person/ernst-herzfeld.md",
+      "label": "恩斯特·赫茨菲尔德（Ernst Herzfeld）",
+      "type": "person"
+    },
+    {
       "id": "person/ernst-jaeckh.md",
       "label": "恩斯特·耶克（Ernst Jäckh）",
       "type": "person"
@@ -9368,6 +9528,11 @@
     {
       "id": "person/friedrich-koenig.md",
       "label": "弗雷德里希·康尼格（Friedrich Koenig）",
+      "type": "person"
+    },
+    {
+      "id": "person/friedrich-list.md",
+      "label": "弗里德里希·李斯特（Friedrich List）",
       "type": "person"
     },
     {
@@ -10071,6 +10236,11 @@
       "type": "person"
     },
     {
+      "id": "person/herbert-simon.md",
+      "label": "赫伯特·西蒙（Herbert Simon）",
+      "type": "person"
+    },
+    {
       "id": "person/herman-hollerith.md",
       "label": "赫尔曼·霍尔瑞斯（Herman Hollerith）",
       "type": "person"
@@ -10511,6 +10681,11 @@
       "type": "person"
     },
     {
+      "id": "person/jean-sauvaget.md",
+      "label": "让·索瓦热（Jean Sauvaget）",
+      "type": "person"
+    },
+    {
       "id": "person/jean-talon.md",
       "label": "让·泰龙（jean-talon）",
       "type": "person"
@@ -10613,6 +10788,11 @@
     {
       "id": "person/john-henry-belter.md",
       "label": "约翰·亨利·贝尔特（john-henry-belter）",
+      "type": "person"
+    },
+    {
+      "id": "person/john-heskett.md",
+      "label": "约翰·赫斯克特（John Heskett）",
       "type": "person"
     },
     {
@@ -10778,6 +10958,11 @@
     {
       "id": "person/joseph-priestley.md",
       "label": "约瑟夫·普利斯特里（joseph-priestley）",
+      "type": "person"
+    },
+    {
+      "id": "person/joseph-schumpeter.md",
+      "label": "约瑟夫·熊彼特（Joseph Schumpeter）",
       "type": "person"
     },
     {
@@ -12038,6 +12223,11 @@
     {
       "id": "person/oldrich-menhart.md",
       "label": "奥尔德里奇·门哈特（oldrich-menhart）",
+      "type": "person"
+    },
+    {
+      "id": "person/oleg-grabar.md",
+      "label": "奥列格·格拉巴尔（Oleg Grabar）",
       "type": "person"
     },
     {
@@ -14021,6 +14211,11 @@
       "type": "place"
     },
     {
+      "id": "place/chichen-itza.md",
+      "label": "奇琴伊察（Chichén Itza）",
+      "type": "place"
+    },
+    {
       "id": "place/chipping-campden.md",
       "label": "奇平·坎普登（chipping-campden）",
       "type": "place"
@@ -14038,6 +14233,11 @@
     {
       "id": "place/coventry.md",
       "label": "考文垂（coventry）",
+      "type": "place"
+    },
+    {
+      "id": "place/cuzco.md",
+      "label": "库斯科（Cuzco）",
       "type": "place"
     },
     {
@@ -14436,6 +14636,16 @@
       "type": "place"
     },
     {
+      "id": "place/tiahuanaco.md",
+      "label": "蒂瓦纳科（Tiahuanaco）",
+      "type": "place"
+    },
+    {
+      "id": "place/tikal.md",
+      "label": "蒂卡尔（Tikal）",
+      "type": "place"
+    },
+    {
       "id": "place/tokyo.md",
       "label": "东京（tokyo）",
       "type": "place"
@@ -14448,6 +14658,11 @@
     {
       "id": "place/tsubame-metalworking-district.md",
       "label": "燕金属产区（Tsubame metalworking district）",
+      "type": "place"
+    },
+    {
+      "id": "place/tula.md",
+      "label": "图拉（托尔特克都城）（Tula）",
       "type": "place"
     },
     {
@@ -14478,6 +14693,11 @@
     {
       "id": "place/weimar.md",
       "label": "魏玛（weimar）",
+      "type": "place"
+    },
+    {
+      "id": "place/xochicalco.md",
+      "label": "霍奇卡尔科（Xochicalco）",
       "type": "place"
     },
     {
@@ -14713,6 +14933,11 @@
     {
       "id": "political_entity/imperial-japan.md",
       "label": "日本（imperial-japan）",
+      "type": "political_entity"
+    },
+    {
+      "id": "political_entity/inca-empire.md",
+      "label": "印加帝国（Inca Empire）",
       "type": "political_entity"
     },
     {
@@ -15313,6 +15538,11 @@
     {
       "id": "procedure/huizhou-woodcarving.md",
       "label": "徽州木雕（Huizhou woodcarving）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/inca-masonry.md",
+      "label": "印加砌石术（Inca masonry）",
       "type": "procedure"
     },
     {
@@ -17851,6 +18081,11 @@
       "type": "term"
     },
     {
+      "id": "term/hypostyle-mosque.md",
+      "label": "柱厅式清真寺（Hypostyle Mosque）",
+      "type": "term"
+    },
+    {
       "id": "term/ido-ware.md",
       "label": "井户茶碗（Ido ware）",
       "type": "term"
@@ -17991,8 +18226,18 @@
       "type": "term"
     },
     {
+      "id": "term/maya-corbel-vault.md",
+      "label": "玛雅叠涩拱（Maya corbel vault）",
+      "type": "term"
+    },
+    {
       "id": "term/maya-script.md",
       "label": "玛雅文字（Maya script）",
+      "type": "term"
+    },
+    {
+      "id": "term/maya-stela.md",
+      "label": "玛雅石碑（stela）（Maya stela）",
       "type": "term"
     },
     {
@@ -18013,6 +18258,16 @@
     {
       "id": "term/microlith.md",
       "label": "细石器（microlith）",
+      "type": "term"
+    },
+    {
+      "id": "term/mihrab.md",
+      "label": "米哈拉布（凹壁）（Mihrab）",
+      "type": "term"
+    },
+    {
+      "id": "term/minaret.md",
+      "label": "宣礼塔（Minaret）",
       "type": "term"
     },
     {
@@ -18281,6 +18536,11 @@
       "type": "term"
     },
     {
+      "id": "term/screenfold-codex.md",
+      "label": "经折装书（screenfold）",
+      "type": "term"
+    },
+    {
       "id": "term/seasonal-toys.md",
       "label": "节令玩具（seasonal toys）",
       "type": "term"
@@ -18351,8 +18611,18 @@
       "type": "term"
     },
     {
+      "id": "term/stirrup-spout.md",
+      "label": "马镫形壶嘴（stirrup spout）",
+      "type": "term"
+    },
+    {
       "id": "term/stone-tool-modes.md",
       "label": "石器技术模式分类（Mode 1–5）",
+      "type": "term"
+    },
+    {
+      "id": "term/stucco.md",
+      "label": "灰泥装饰（Stucco）",
       "type": "term"
     },
     {
@@ -18378,6 +18648,11 @@
     {
       "id": "term/tahinshuka.md",
       "label": "多品种化（tahinshuka）（tahinshuka (product proliferation)）",
+      "type": "term"
+    },
+    {
+      "id": "term/talud-tablero.md",
+      "label": "斜面—嵌板（talud-tablero）",
       "type": "term"
     },
     {
@@ -19108,6 +19383,11 @@
     {
       "id": "work/chariot-cabinet.md",
       "label": "战车橱柜（chariot-cabinet）",
+      "type": "work"
+    },
+    {
+      "id": "work/chavin-lanzon.md",
+      "label": "查文朗松石（Lanzón, Chavín de Huántar）",
       "type": "work"
     },
     {
@@ -20366,6 +20646,11 @@
       "type": "work"
     },
     {
+      "id": "work/mshatta-facade.md",
+      "label": "姆沙塔立面（Mshatta Facade）",
+      "type": "work"
+    },
+    {
       "id": "work/namiki-maki-e-pen.md",
       "label": "并木莳绘钢笔（namiki-maki-e-pen）",
       "type": "work"
@@ -20473,6 +20758,11 @@
     {
       "id": "work/panjandrum.md",
       "label": "潘扬德朗（Panjandrum）",
+      "type": "work"
+    },
+    {
+      "id": "work/paracas-mantle.md",
+      "label": "帕拉卡斯刺绣披风（Paracas embroidered mantle）",
       "type": "work"
     },
     {
@@ -20931,6 +21221,11 @@
       "type": "work"
     },
     {
+      "id": "work/six-kings-fresco.md",
+      "label": "六王图（Six Kings Fresco）",
+      "type": "work"
+    },
+    {
       "id": "work/skegness-poster.md",
       "label": "斯凯格内斯海报（Skegness Poster）",
       "type": "work"
@@ -21063,6 +21358,11 @@
     {
       "id": "work/summerly-tea-service.md",
       "label": "萨默利茶具（summerly-tea-service）",
+      "type": "work"
+    },
+    {
+      "id": "work/sun-gate.md",
+      "label": "蒂瓦纳科太阳门（Gate of the Sun, Tiahuanaco）",
       "type": "work"
     },
     {
@@ -30021,7 +30321,342 @@
       "source": "units/concept/arrested-class",
       "target": "units/concept/formal-sequence",
       "predicate": "part_of"
+    },
+    {
+      "source": "units/building/sun-pyramid-teotihuacan",
+      "target": "units/place/teotihuacan",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/sacsahuaman",
+      "target": "units/place/cuzco",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/sacsahuaman",
+      "target": "units/procedure/inca-masonry",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/concept/human-sacrifice-aztec",
+      "target": "units/work/aztec-sun-stone",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/building/templo-mayor-tenochtitlan",
+      "target": "units/place/tenochtitlan",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/term/screenfold-codex",
+      "target": "units/work/maya-codex",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/chavin-lanzon",
+      "target": "units/culture/chavin-culture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/place/tiahuanaco",
+      "target": "units/work/sun-gate",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/culture/mochica-culture",
+      "target": "units/work/moche-portrait-vessel",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/culture/mochica-culture",
+      "target": "units/building/pyramid-of-sun-moche",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/stirrup-spout",
+      "target": "units/work/moche-portrait-vessel",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/building/pyramid-of-sun-moche",
+      "target": "units/place/north-coast-of-peru",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/nazca-lines",
+      "target": "units/place/andean-region",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/paracas-mantle",
+      "target": "units/place/andean-region",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/concept/islamic-art",
+      "target": "units/person/oleg-grabar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/symbolic-appropriation-of-the-land",
+      "target": "units/person/oleg-grabar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/symbolic-appropriation-of-the-land",
+      "target": "units/building/dome-of-the-rock",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/symbolic-appropriation-of-the-land",
+      "target": "units/work/six-kings-fresco",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/symbolic-appropriation-of-the-land",
+      "target": "units/event/foundation-of-baghdad",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/islamic-attitudes-toward-images",
+      "target": "units/person/oleg-grabar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/islamic-attitudes-toward-images",
+      "target": "units/event/abd-al-malik-coinage-reform",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/islamic-attitudes-toward-images",
+      "target": "units/building/great-mosque-of-damascus",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/classical-moment-in-islamic-art",
+      "target": "units/person/oleg-grabar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/classical-moment-in-islamic-art",
+      "target": "units/building/great-mosque-of-cordoba",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-of-the-city",
+      "target": "units/concept/islamic-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/art-of-the-city",
+      "target": "units/person/oleg-grabar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/princely-art-in-early-islam",
+      "target": "units/concept/islamic-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/princely-art-in-early-islam",
+      "target": "units/person/oleg-grabar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/princely-art-in-early-islam",
+      "target": "units/building/khirbat-al-mafjar",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/mihrab",
+      "target": "units/building/great-mosque-of-cordoba",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/mihrab",
+      "target": "units/building/great-mosque-of-damascus",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/minaret",
+      "target": "units/building/great-mosque-of-samarra",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/minaret",
+      "target": "units/building/great-mosque-of-damascus",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/stucco",
+      "target": "units/building/khirbat-al-mafjar",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/stucco",
+      "target": "units/building/mshatta",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/building/qusayr-amrah",
+      "target": "units/work/six-kings-fresco",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/building/khirbat-al-mafjar",
+      "target": "units/concept/princely-art-in-early-islam",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/great-mosque-of-samarra",
+      "target": "units/place/samarra",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/great-mosque-of-samarra",
+      "target": "units/term/hypostyle-mosque",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/six-kings-fresco",
+      "target": "units/concept/symbolic-appropriation-of-the-land",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/mshatta-facade",
+      "target": "units/building/mshatta",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/mshatta-facade",
+      "target": "units/concept/islamic-attitudes-toward-images",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/abd-al-malik-coinage-reform",
+      "target": "units/concept/islamic-attitudes-toward-images",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/foundation-of-baghdad",
+      "target": "units/place/baghdad",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/foundation-of-baghdad",
+      "target": "units/concept/symbolic-appropriation-of-the-land",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/oleg-grabar",
+      "target": "units/person/ernst-herzfeld",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/oleg-grabar",
+      "target": "units/person/jean-sauvaget",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/john-heskett",
+      "target": "units/institution/institute-of-design-iit",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/carl-menger",
+      "target": "units/concept/user-centred-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/joseph-schumpeter",
+      "target": "units/concept/creative-destruction",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/friedrich-list",
+      "target": "units/person/friedrich-naumann",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/friedrich-list",
+      "target": "units/concept/design-policy",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/herbert-simon",
+      "target": "units/person/john-heskett",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/herbert-simon",
+      "target": "units/concept/high-level-design-practice",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/value-and-values",
+      "target": "units/person/john-heskett",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/adding-value-vs-creating-value",
+      "target": "units/person/john-heskett",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/adding-value-vs-creating-value",
+      "target": "units/concept/value-creation-by-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/high-level-design-practice",
+      "target": "units/person/john-heskett",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/high-level-design-practice",
+      "target": "units/concept/industrial-design-profession",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/user-centred-design",
+      "target": "units/concept/value-and-values",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/tacit-knowledge",
+      "target": "units/concept/high-level-design-practice",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/tacit-knowledge",
+      "target": "units/concept/non-excludability-of-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/non-excludability-of-design",
+      "target": "units/person/john-heskett",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/non-excludability-of-design",
+      "target": "units/concept/design-policy",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/value-creation-by-design",
+      "target": "units/person/john-heskett",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/institution/institute-of-design-iit",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/design-management-institute",
+      "target": "units/person/john-heskett",
+      "predicate": "influenced"
     }
   ],
-  "pending_relations": 1459
+  "pending_relations": 1467
 }

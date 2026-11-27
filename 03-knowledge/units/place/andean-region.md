@@ -47,3 +47,7 @@ location: ""
 
 **与work**
 - `located_at`（入）：[印加结绳记事](../work/quipu.md)。印加文明中最独特的工具……一种叫作Quipu的结绳记事的记录工具
+- `located_at`（入）：[帕拉卡斯刺绣披风](../work/paracas-mantle.md)。出土于秘鲁南部海岸帕拉卡斯半岛。
+
+**与building**
+- `located_at`（入）：[纳斯卡线条](../building/nazca-lines.md)。位于安第斯南部海岸高原。

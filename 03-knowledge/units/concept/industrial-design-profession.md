@@ -52,3 +52,6 @@ location: ""
 
 **与institution**
 - `influenced`（入）：[锅炉房项目（Boilerhouse Project）](../institution/boilerhouse-project.md)。来源称该项目为工业设计史研究提供展览、图书馆与档案，可能促成新的研究路径
+
+**与concept**
+- `influenced`（入）：[高层次设计实践](../concept/high-level-design-practice.md)。该概念要求工业设计职业从执行性外观设计转向战略规划
