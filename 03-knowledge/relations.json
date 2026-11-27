@@ -12290,5 +12290,201 @@
     "predicate": "influenced",
     "target": "units/person/john-heskett",
     "evidence": "赫斯克特 1989 年参与该机构的 Triad 项目，由此扩展设计政策与设计商业研究"
+  },
+  {
+    "rel_id": "rel-vkh-aa1a085ab0",
+    "source": "units/institution/soho-manufactory",
+    "predicate": "founded_by",
+    "target": "units/person/matthew-boulton",
+    "evidence": "博尔顿1761年购地建厂，1766年建成索霍铸造厂"
+  },
+  {
+    "rel_id": "rel-vkh-db22688f5b",
+    "source": "units/institution/soho-manufactory",
+    "predicate": "located_at",
+    "target": "units/place/birmingham",
+    "evidence": "索霍位于伯明翰附近"
+  },
+  {
+    "rel_id": "rel-vkh-aebc746a4b",
+    "source": "units/institution/soho-manufactory",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/division-of-labour",
+    "evidence": "以劳动分工组织六百余名工人进行批量生产"
+  },
+  {
+    "rel_id": "rel-vkh-2042681906",
+    "source": "units/publication/deutsche-warenkunde",
+    "predicate": "published_by",
+    "target": "units/institution/deutscher-werkbund",
+    "evidence": "1916年由德意志制造联盟与Dürerbund合作出版"
+  },
+  {
+    "rel_id": "rel-vkh-4fedfdd6d8",
+    "source": "units/publication/deutsche-warenkunde",
+    "predicate": "has_subject",
+    "target": "units/concept/good-design",
+    "evidence": "试图界定并传播日用品设计标准"
+  },
+  {
+    "rel_id": "rel-vkh-ed9024f62c",
+    "source": "units/event/britain-can-make-it",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "1946年在伦敦举办"
+  },
+  {
+    "rel_id": "rel-vkh-f1da3f4950",
+    "source": "units/event/britain-can-make-it",
+    "predicate": "has_subject",
+    "target": "units/concept/design-policy",
+    "evidence": "政府以展览宣传设计在战后民用生产中的作用"
+  },
+  {
+    "rel_id": "rel-vkh-8e3af6093f",
+    "source": "units/event/schneider-trophy",
+    "predicate": "has_subject",
+    "target": "units/concept/politics-of-design",
+    "evidence": "赛事成为国家声望与政府资助技术发展的工具"
+  },
+  {
+    "rel_id": "rel-vkh-9360e4e836",
+    "source": "units/work/liberty-ship",
+    "predicate": "instantiates",
+    "target": "units/concept/mass-production",
+    "evidence": "以预制分段和焊接实现货轮的批量生产"
+  },
+  {
+    "rel_id": "rel-vkh-13036356cc",
+    "source": "units/work/liberty-ship",
+    "predicate": "instantiates",
+    "target": "units/concept/american-system-of-manufacture",
+    "evidence": "把汽车工业的标准化生产方法移用于造船"
+  },
+  {
+    "rel_id": "rel-vkh-5ef2b27bc3",
+    "source": "units/work/flying-hamburger",
+    "predicate": "instantiates",
+    "target": "units/culture/streamlining",
+    "evidence": "以圆整流线型车身塑造速度与现代形象"
+  },
+  {
+    "rel_id": "rel-vkh-7d10909d51",
+    "source": "units/work/adler-cabriolet",
+    "predicate": "created_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯1930年离开包豪斯后设计"
+  },
+  {
+    "rel_id": "rel-vkh-345fe3e706",
+    "source": "units/work/adler-cabriolet",
+    "predicate": "instantiates",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "以严谨几何体量处理汽车形式"
+  },
+  {
+    "rel_id": "rel-vkh-9983e62053",
+    "source": "units/institution/ibm",
+    "predicate": "instantiates",
+    "target": "units/concept/corporate-identity",
+    "evidence": "以统一标准与形象建立企业设计识别"
+  },
+  {
+    "rel_id": "rel-vkh-703c0aae7b",
+    "source": "units/institution/ibm",
+    "predicate": "influenced_by",
+    "target": "units/institution/olivetti",
+    "evidence": "Noyes仿照奥利维蒂的企业设计纲领向IBM提案"
+  },
+  {
+    "rel_id": "rel-vkh-9be2b2bbee",
+    "source": "units/institution/reichskuratorium-fuer-wirtschaftlichkeit",
+    "predicate": "instantiates",
+    "target": "units/concept/standardization",
+    "evidence": "推动DIN A格式、家具与床具等标准规格"
+  },
+  {
+    "rel_id": "rel-vkh-27f132b34e",
+    "source": "units/institution/reichskuratorium-fuer-wirtschaftlichkeit",
+    "predicate": "instantiates",
+    "target": "units/concept/rationalization",
+    "evidence": "以效率研究协调生产工序与家务劳动"
+  },
+  {
+    "rel_id": "rel-vkh-20903bffc1",
+    "source": "units/institution/corning-glass",
+    "predicate": "instantiates",
+    "target": "units/concept/mass-production",
+    "evidence": "以Pyrex等产品把研发材料转化为批量生产的日用品"
+  },
+  {
+    "rel_id": "rel-vkh-7df847a33f",
+    "source": "units/person/george-nelson",
+    "predicate": "successor_of",
+    "target": "units/person/gilbert-rohde",
+    "evidence": "1944年Rohde去世后接任Herman Miller设计工作"
+  },
+  {
+    "rel_id": "rel-vkh-4542db9974",
+    "source": "units/person/sixten-sason",
+    "predicate": "influenced_by",
+    "target": "units/culture/streamlining",
+    "evidence": "SAAB 92的空气动力线条体现流线型设计传统"
+  },
+  {
+    "rel_id": "rel-vkh-0cf2bd4a81",
+    "source": "units/person/victor-papanek",
+    "predicate": "influenced_by",
+    "target": "units/person/r-buckminster-fuller",
+    "evidence": "其设计社会责任的立场受富勒影响"
+  },
+  {
+    "rel_id": "rel-vkh-856f30cf14",
+    "source": "units/person/gui-bonsieppe",
+    "predicate": "member_of",
+    "target": "units/institution/hfg-ulm",
+    "evidence": "曾任乌尔姆设计学院教师"
+  },
+  {
+    "rel_id": "rel-vkh-bdd3287ad3",
+    "source": "units/person/hans-gugelot",
+    "predicate": "member_of",
+    "target": "units/institution/braun",
+    "evidence": "与Eichler、Rams共同确立布劳恩设计的形式特征"
+  },
+  {
+    "rel_id": "rel-vkh-437fdb0397",
+    "source": "units/work/tupperware",
+    "predicate": "instantiates",
+    "target": "units/concept/mass-consumption",
+    "evidence": "以廉价耐用的塑料容器进入大众家庭消费"
+  },
+  {
+    "rel_id": "rel-vkh-ab1bd94246",
+    "source": "units/work/bruynzeel-kitchen",
+    "predicate": "created_by",
+    "target": "units/person/piet-zwart",
+    "evidence": "Piet Zwart与公司技术人员合作设计，1938年投产"
+  },
+  {
+    "rel_id": "rel-vkh-d9671b3eb1",
+    "source": "units/work/bruynzeel-kitchen",
+    "predicate": "instantiates",
+    "target": "units/concept/standardization",
+    "evidence": "以标准模块单元适配不同面积的厨房"
+  },
+  {
+    "rel_id": "rel-vkh-08719002e4",
+    "source": "units/institution/doulton",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "Lambeth Studio位于伦敦"
+  },
+  {
+    "rel_id": "rel-vkh-ac927f991d",
+    "source": "units/institution/doulton",
+    "predicate": "instantiates",
+    "target": "units/concept/mass-production",
+    "evidence": "1845年起大规模生产石器管与家用卫生陶瓷"
   }
 ]

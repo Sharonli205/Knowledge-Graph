@@ -170,6 +170,10 @@
 - [伊利诺伊理工学院设计学院（Institute of Design, Illinois Institute of Technology）](../../units/institution/institute-of-design-iit.md) — 证据（设计价值/消费）
 - [设计管理学会（波士顿）（Design Management Institute）](../../units/institution/design-management-institute.md) — 证据（设计价值/消费）
 
+- [特百惠（Tupperware）](../../units/work/tupperware.md) — 证据（消费品）
+- [康宁玻璃公司（Corning Glass Works）](../../units/institution/corning-glass.md) — 证据（消费品）
+- [布劳恩泽尔厨房（Bruynzeel Kitchen）](../../units/work/bruynzeel-kitchen.md) — 证据（消费品）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

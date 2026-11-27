@@ -3131,6 +3131,11 @@
       "type": "event"
     },
     {
+      "id": "event/britain-can-make-it.md",
+      "label": "“英国制造”展览（Britain Can Make It）",
+      "type": "event"
+    },
+    {
       "id": "event/british-art-in-industry-1935.md",
       "label": "“工业中的英国艺术”展（british-art-in-industry-1935）",
       "type": "event"
@@ -3758,6 +3763,11 @@
     {
       "id": "event/san-remo-conference.md",
       "label": "圣雷莫会议（san-remo-conference）",
+      "type": "event"
+    },
+    {
+      "id": "event/schneider-trophy.md",
+      "label": "施耐德杯飞行竞赛（Schneider Trophy）",
       "type": "event"
     },
     {
@@ -4741,6 +4751,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/corning-glass.md",
+      "label": "康宁玻璃公司（Corning Glass Works）",
+      "type": "institution"
+    },
+    {
       "id": "institution/council-for-art-and-industry.md",
       "label": "艺术与工业委员会（council-for-art-and-industry）",
       "type": "institution"
@@ -4953,6 +4968,11 @@
     {
       "id": "institution/douglas-aircraft-company.md",
       "label": "道格拉斯飞机公司（douglas-aircraft-company）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/doulton.md",
+      "label": "道尔顿公司（Doulton）",
       "type": "institution"
     },
     {
@@ -5596,6 +5616,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/ibm.md",
+      "label": "国际商业机器公司（International Business Machines）",
+      "type": "institution"
+    },
+    {
       "id": "institution/imperial-airways.md",
       "label": "帝国航空（imperial-airways）",
       "type": "institution"
@@ -6188,6 +6213,11 @@
     {
       "id": "institution/medici-press.md",
       "label": "梅蒂奇出版社（Medici Press）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/meissen-manufactory.md",
+      "label": "迈森瓷厂（Meissen Manufactory）",
       "type": "institution"
     },
     {
@@ -6806,6 +6836,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/reichskuratorium-fuer-wirtschaftlichkeit.md",
+      "label": "帝国经济效率委员会（Reichskuratorium für Wirtschaftlichkeit）",
+      "type": "institution"
+    },
+    {
       "id": "institution/revolutionary-peoples-party.md",
       "label": "革命人民党（revolutionary-peoples-party）",
       "type": "institution"
@@ -7143,6 +7178,11 @@
     {
       "id": "institution/soe.md",
       "label": "特别行动处（soe）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/soho-manufactory.md",
+      "label": "索霍工厂（Soho Manufactory）",
       "type": "institution"
     },
     {
@@ -9666,6 +9706,11 @@
       "type": "person"
     },
     {
+      "id": "person/george-nelson.md",
+      "label": "乔治·纳尔逊（George Nelson）",
+      "type": "person"
+    },
+    {
       "id": "person/george-parcq.md",
       "label": "乔治·帕尔克（George Parcq）",
       "type": "person"
@@ -9871,6 +9916,11 @@
       "type": "person"
     },
     {
+      "id": "person/gui-bonsieppe.md",
+      "label": "圭·邦西佩（Gui Bonsieppe）",
+      "type": "person"
+    },
+    {
       "id": "person/guido-marangoni.md",
       "label": "吉都·马瑞高尼（Guido Marangoni）",
       "type": "person"
@@ -9993,6 +10043,11 @@
     {
       "id": "person/hans-finsler.md",
       "label": "汉斯·芬斯勒（Hans Finsler）",
+      "type": "person"
+    },
+    {
+      "id": "person/hans-gugelot.md",
+      "label": "汉斯·古格洛特（Hans Gugelot）",
       "type": "person"
     },
     {
@@ -13136,6 +13191,11 @@
       "type": "person"
     },
     {
+      "id": "person/sixten-sason.md",
+      "label": "西克斯滕·萨松（Sixten Sason）",
+      "type": "person"
+    },
+    {
       "id": "person/sjoerd-hendrik-de-roos.md",
       "label": "舒尔德·亨德里克·德·鲁斯（Sjoerd Hendrik de Roos）",
       "type": "person"
@@ -13596,6 +13656,11 @@
       "type": "person"
     },
     {
+      "id": "person/victor-papanek.md",
+      "label": "维克多·帕帕奈克（Victor Papanek）",
+      "type": "person"
+    },
+    {
       "id": "person/viktor-balikhin.md",
       "label": "维克托·巴利欣（Viktor Balikhin）",
       "type": "person"
@@ -13733,6 +13798,11 @@
     {
       "id": "person/walter-gropius.md",
       "label": "沃尔特·格罗皮乌斯（walter-gropius）",
+      "type": "person"
+    },
+    {
+      "id": "person/walter-maria-kersting.md",
+      "label": "瓦尔特·玛丽亚·克斯廷（Walter Maria Kersting）",
       "type": "person"
     },
     {
@@ -16431,6 +16501,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/deutsche-warenkunde.md",
+      "label": "《德意志货品学》（Deutsche Warenkunde）",
+      "type": "publication"
+    },
+    {
       "id": "publication/deutschland-im-orient-nach-dem-balkankrieg.md",
       "label": "《巴尔干战争后德国在东方的地位》（1913）（Deutschland im Orient nach dem Balkankrieg）",
       "type": "publication"
@@ -18851,6 +18926,11 @@
       "type": "work"
     },
     {
+      "id": "work/adler-cabriolet.md",
+      "label": "阿德勒敞篷车（Adler Cabriolet）",
+      "type": "work"
+    },
+    {
       "id": "work/aeg-electric-kettle.md",
       "label": "AEG电水壶（aeg-electric-kettle）",
       "type": "work"
@@ -19258,6 +19338,11 @@
     {
       "id": "work/brownie-camera.md",
       "label": "布朗尼相机（brownie-camera）",
+      "type": "work"
+    },
+    {
+      "id": "work/bruynzeel-kitchen.md",
+      "label": "布劳恩泽尔厨房（Bruynzeel Kitchen）",
       "type": "work"
     },
     {
@@ -19768,6 +19853,11 @@
     {
       "id": "work/fluitschip.md",
       "label": "快速平底船（fluitschip）",
+      "type": "work"
+    },
+    {
+      "id": "work/flying-hamburger.md",
+      "label": "“飞行汉堡号”（Flying Hamburger）",
       "type": "work"
     },
     {
@@ -20368,6 +20458,11 @@
     {
       "id": "work/libelli.md",
       "label": "罗马海报（libelli）",
+      "type": "work"
+    },
+    {
+      "id": "work/liberty-ship.md",
+      "label": "自由轮（Liberty Ship）",
       "type": "work"
     },
     {
@@ -21568,6 +21663,11 @@
     {
       "id": "work/tughra-of-suleiman.md",
       "label": "苏莱曼大帝图格拉（tughra-of-suleiman）",
+      "type": "work"
+    },
+    {
+      "id": "work/tupperware.md",
+      "label": "特百惠（Tupperware）",
       "type": "work"
     },
     {
@@ -30656,7 +30756,147 @@
       "source": "units/institution/design-management-institute",
       "target": "units/person/john-heskett",
       "predicate": "influenced"
+    },
+    {
+      "source": "units/institution/soho-manufactory",
+      "target": "units/person/matthew-boulton",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/soho-manufactory",
+      "target": "units/place/birmingham",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/soho-manufactory",
+      "target": "units/procedure/division-of-labour",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/deutsche-warenkunde",
+      "target": "units/institution/deutscher-werkbund",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/deutsche-warenkunde",
+      "target": "units/concept/good-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/britain-can-make-it",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/britain-can-make-it",
+      "target": "units/concept/design-policy",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/schneider-trophy",
+      "target": "units/concept/politics-of-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/liberty-ship",
+      "target": "units/concept/mass-production",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/liberty-ship",
+      "target": "units/concept/american-system-of-manufacture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/flying-hamburger",
+      "target": "units/culture/streamlining",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/adler-cabriolet",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/adler-cabriolet",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/ibm",
+      "target": "units/concept/corporate-identity",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/ibm",
+      "target": "units/institution/olivetti",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/reichskuratorium-fuer-wirtschaftlichkeit",
+      "target": "units/concept/standardization",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/reichskuratorium-fuer-wirtschaftlichkeit",
+      "target": "units/concept/rationalization",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/corning-glass",
+      "target": "units/concept/mass-production",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/george-nelson",
+      "target": "units/person/gilbert-rohde",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/person/sixten-sason",
+      "target": "units/culture/streamlining",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/victor-papanek",
+      "target": "units/person/r-buckminster-fuller",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/gui-bonsieppe",
+      "target": "units/institution/hfg-ulm",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/hans-gugelot",
+      "target": "units/institution/braun",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/tupperware",
+      "target": "units/concept/mass-consumption",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/bruynzeel-kitchen",
+      "target": "units/person/piet-zwart",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/bruynzeel-kitchen",
+      "target": "units/concept/standardization",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/doulton",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/doulton",
+      "target": "units/concept/mass-production",
+      "predicate": "instantiates"
     }
   ],
-  "pending_relations": 1467
+  "pending_relations": 1469
 }

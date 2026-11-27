@@ -49,3 +49,6 @@ location: ""
 **与procedure**
 - `uses_procedure`（出）：[仿金镀金](../procedure/ormolu.md)。博尔顿为英国大规模应用仿金镀金的第一人
 - `uses_procedure`（出）：[劳动分工](../procedure/division-of-labour.md)。博尔顿1766年以劳动分工组织600多名工人
+
+**与institution**
+- `founded_by`（入）：[索霍工厂](../institution/soho-manufactory.md)。博尔顿1761年购地建厂，1766年建成索霍铸造厂

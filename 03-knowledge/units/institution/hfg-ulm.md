@@ -48,4 +48,5 @@ location: "德国"
 
 **与person**
 - `leader_of`（入）：[托马斯·马尔多纳多](../person/tomas-maldonado.md)。来源称马尔多纳多是乌尔姆造型学院基础课程负责人
+- `member_of`（入）：[圭·邦西佩](../person/gui-bonsieppe.md)。曾任乌尔姆设计学院教师
 

@@ -179,6 +179,27 @@
 - [伊利诺伊理工学院设计学院（Institute of Design, Illinois Institute of Technology）](../../units/institution/institute-of-design-iit.md) — 证据（设计价值/方法）
 - [设计管理学会（波士顿）（Design Management Institute）](../../units/institution/design-management-institute.md) — 证据（设计价值/方法）
 
+- [迈森瓷厂（Meissen Manufactory）](../../units/institution/meissen-manufactory.md) — 证据（Heskett 1980 工业设计史）
+- [索霍工厂（Soho Manufactory）](../../units/institution/soho-manufactory.md) — 证据（Heskett 1980 工业设计史）
+- [《德意志货品学》（Deutsche Warenkunde）](../../units/publication/deutsche-warenkunde.md) — 证据（Heskett 1980 工业设计史）
+- [“英国制造”展览（Britain Can Make It）](../../units/event/britain-can-make-it.md) — 证据（Heskett 1980 工业设计史）
+- [施耐德杯飞行竞赛（Schneider Trophy）](../../units/event/schneider-trophy.md) — 证据（Heskett 1980 工业设计史）
+- [自由轮（Liberty Ship）](../../units/work/liberty-ship.md) — 证据（Heskett 1980 工业设计史）
+- [“飞行汉堡号”（Flying Hamburger）](../../units/work/flying-hamburger.md) — 证据（Heskett 1980 工业设计史）
+- [阿德勒敞篷车（Adler Cabriolet）](../../units/work/adler-cabriolet.md) — 证据（Heskett 1980 工业设计史）
+- [国际商业机器公司（International Business Machines）](../../units/institution/ibm.md) — 证据（Heskett 1980 工业设计史）
+- [帝国经济效率委员会（Reichskuratorium für Wirtschaftlichkeit）](../../units/institution/reichskuratorium-fuer-wirtschaftlichkeit.md) — 证据（Heskett 1980 工业设计史）
+- [康宁玻璃公司（Corning Glass Works）](../../units/institution/corning-glass.md) — 证据（Heskett 1980 工业设计史）
+- [乔治·纳尔逊（George Nelson）](../../units/person/george-nelson.md) — 证据（Heskett 1980 工业设计史）
+- [西克斯滕·萨松（Sixten Sason）](../../units/person/sixten-sason.md) — 证据（Heskett 1980 工业设计史）
+- [瓦尔特·玛丽亚·克斯廷（Walter Maria Kersting）](../../units/person/walter-maria-kersting.md) — 证据（Heskett 1980 工业设计史）
+- [维克多·帕帕奈克（Victor Papanek）](../../units/person/victor-papanek.md) — 证据（Heskett 1980 工业设计史）
+- [圭·邦西佩（Gui Bonsieppe）](../../units/person/gui-bonsieppe.md) — 证据（Heskett 1980 工业设计史）
+- [汉斯·古格洛特（Hans Gugelot）](../../units/person/hans-gugelot.md) — 证据（Heskett 1980 工业设计史）
+- [特百惠（Tupperware）](../../units/work/tupperware.md) — 证据（Heskett 1980 工业设计史）
+- [布劳恩泽尔厨房（Bruynzeel Kitchen）](../../units/work/bruynzeel-kitchen.md) — 证据（Heskett 1980 工业设计史）
+- [道尔顿公司（Doulton）](../../units/institution/doulton.md) — 证据（Heskett 1980 工业设计史）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

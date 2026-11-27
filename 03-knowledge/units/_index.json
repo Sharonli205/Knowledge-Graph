@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1277,
+    "person": 1283,
     "family": 2,
-    "institution": 736,
+    "institution": 742,
     "political_entity": 96,
     "civilization": 15,
     "culture": 108,
     "place": 128,
     "building": 111,
-    "work": 612,
-    "publication": 319,
+    "work": 617,
+    "publication": 320,
     "archive": 21,
     "term": 232,
     "concept": 346,
-    "event": 201,
+    "event": 203,
     "procedure": 171
   },
-  "total": 4375,
+  "total": 4395,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -5654,6 +5654,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/britain-can-make-it.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“英国制造”展览（Britain Can Make It）",
+      "name_en": "Britain Can Make It",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/british-art-in-industry-1935.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -6784,6 +6793,15 @@
       "sub_type": "conference",
       "title": "圣雷莫会议（san-remo-conference）",
       "name_en": "san-remo-conference",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/schneider-trophy.md",
+      "type": "event",
+      "sub_type": "competition",
+      "title": "施耐德杯飞行竞赛（Schneider Trophy）",
+      "name_en": "Schneider Trophy",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8552,6 +8570,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/corning-glass.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "康宁玻璃公司（Corning Glass Works）",
+      "name_en": "Corning Glass Works",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/council-for-art-and-industry.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -8935,6 +8962,15 @@
       "sub_type": "company",
       "title": "道格拉斯飞机公司（douglas-aircraft-company）",
       "name_en": "douglas-aircraft-company",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/doulton.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "道尔顿公司（Doulton）",
+      "name_en": "Doulton",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10091,6 +10127,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/ibm.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "国际商业机器公司（International Business Machines）",
+      "name_en": "International Business Machines",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/imperial-airways.md",
       "type": "institution",
       "sub_type": "company",
@@ -11158,6 +11203,15 @@
       "sub_type": "publisher",
       "title": "梅蒂奇出版社（Medici Press）",
       "name_en": "Medici Press",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/meissen-manufactory.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "迈森瓷厂（Meissen Manufactory）",
+      "name_en": "Meissen Manufactory",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12269,6 +12323,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/reichskuratorium-fuer-wirtschaftlichkeit.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "帝国经济效率委员会（Reichskuratorium für Wirtschaftlichkeit）",
+      "name_en": "Reichskuratorium für Wirtschaftlichkeit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/revolutionary-peoples-party.md",
       "type": "institution",
       "sub_type": "political_party",
@@ -12877,6 +12940,15 @@
       "sub_type": "government_agency",
       "title": "特别行动处（soe）",
       "name_en": "soe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/soho-manufactory.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "索霍工厂（Soho Manufactory）",
+      "name_en": "Soho Manufactory",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -17417,6 +17489,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/george-nelson.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "乔治·纳尔逊（George Nelson）",
+      "name_en": "George Nelson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/george-parcq.md",
       "type": "person",
       "sub_type": "architect",
@@ -17786,6 +17867,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/gui-bonsieppe.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "圭·邦西佩（Gui Bonsieppe）",
+      "name_en": "Gui Bonsieppe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/guido-marangoni.md",
       "type": "person",
       "sub_type": "publisher",
@@ -18007,6 +18097,15 @@
       "sub_type": "photographer",
       "title": "汉斯·芬斯勒（Hans Finsler）",
       "name_en": "Hans Finsler",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/hans-gugelot.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "汉斯·古格洛特（Hans Gugelot）",
+      "name_en": "Hans Gugelot",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23663,6 +23762,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/sixten-sason.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "西克斯滕·萨松（Sixten Sason）",
+      "name_en": "Sixten Sason",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sjoerd-hendrik-de-roos.md",
       "type": "person",
       "sub_type": "designer",
@@ -24491,6 +24599,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/victor-papanek.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "维克多·帕帕奈克（Victor Papanek）",
+      "name_en": "Victor Papanek",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/viktor-balikhin.md",
       "type": "person",
       "sub_type": "educator",
@@ -24741,6 +24858,15 @@
       "name_en": "walter-gropius",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/walter-maria-kersting.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "瓦尔特·玛丽亚·克斯廷（Walter Maria Kersting）",
+      "name_en": "Walter Maria Kersting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/walter-smith.md",
@@ -29594,6 +29720,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/deutsche-warenkunde.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《德意志货品学》（Deutsche Warenkunde）",
+      "name_en": "Deutsche Warenkunde",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/deutschland-im-orient-nach-dem-balkankrieg.md",
       "type": "publication",
       "sub_type": "book",
@@ -33950,6 +34085,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/adler-cabriolet.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "阿德勒敞篷车（Adler Cabriolet）",
+      "name_en": "Adler Cabriolet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/aeg-electric-kettle.md",
       "type": "work",
       "sub_type": "product",
@@ -34686,6 +34830,15 @@
       "name_en": "brownie-camera",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/bruynzeel-kitchen.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "布劳恩泽尔厨房（Bruynzeel Kitchen）",
+      "name_en": "Bruynzeel Kitchen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/buick-y-job.md",
@@ -35604,6 +35757,15 @@
       "name_en": "fluitschip",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/flying-hamburger.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "“飞行汉堡号”（Flying Hamburger）",
+      "name_en": "Flying Hamburger",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/fokker-e1.md",
@@ -36684,6 +36846,15 @@
       "name_en": "libelli",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/liberty-ship.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "自由轮（Liberty Ship）",
+      "name_en": "Liberty Ship",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/life-magazine-first-cover.md",
@@ -38842,6 +39013,15 @@
       "sub_type": "graphic",
       "title": "苏莱曼大帝图格拉（tughra-of-suleiman）",
       "name_en": "tughra-of-suleiman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/tupperware.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "特百惠（Tupperware）",
+      "name_en": "Tupperware",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

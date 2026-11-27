@@ -47,6 +47,7 @@ location: "日本"
 
 **与institution**
 - `instantiates`（入）：[西武／Saison 集团（Seibu / Saison Group）](../institution/seibu-saison-group.md)。西武在 1970–80 年代把 CI 与艺术指导作为经营战略，被作者视为日本企业识别实践的早期代表（L1861、L1931）
+- `instantiates`（入）：[国际商业机器公司](../institution/ibm.md)。以统一标准与形象建立企业设计识别
 
 **与concept**
 - `successor_of`（入）：[企业演出术（corporaturgy）](../concept/corporaturgy.md)。中西元男把企业形象战略描述为从 CI 到文化战略、再到企业演出术的递进（L1939）

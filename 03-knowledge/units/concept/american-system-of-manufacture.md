@@ -47,3 +47,4 @@ location: ""
 - `instantiates`（入）：[辛格缝纫机](../work/singer-sewing-machine.md)。辛格缝纫机以标准化部件批量生产
 - `instantiates`（入）：[麦考密克收割机](../work/mccormick-reaper.md)。收割机是美国制造体系与省工机械的产物
 - `instantiates`（入）：[雷明顿2号打字机](../work/remington-no-2-typewriter.md)。雷明顿以来复枪的可替换零件经验生产打字机
+- `instantiates`（入）：[自由轮](../work/liberty-ship.md)。把汽车工业的标准化生产方法移用于造船

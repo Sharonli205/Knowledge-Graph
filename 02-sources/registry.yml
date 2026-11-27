@@ -2864,3 +2864,14 @@ sources:
     title_zh: "Design and the Creation of Value（John Heskett，2017）"
     source_note: "Bloomsbury 2017；英文；含 PDF + Markdown + JSON + images；设计价值/商业与设计史方法"
     accessed_date: "2026-11-27"
+  heskett-industrial-design-1980:
+    kind: "text"
+    path: "02-sources/heskett-industrial-design-1980/full.md"
+    original_path: "02-sources/heskett-industrial-design-1980/origin.pdf"
+    work_id: "heskett-industrial-design-1980"
+    independence_group: "book_heskett-industrial-design-1980"
+    bytes: 439736
+    sha256_16: "058b5e4c9f91fa73"
+    title_zh: "Industrial Design（John Heskett，1980）"
+    source_note: "Thames & Hudson 1980；英文；含 PDF + Markdown + JSON + images；工业设计史经典通史"
+    accessed_date: "2026-11-27"

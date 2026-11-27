@@ -44,4 +44,5 @@ links: []
 
 **与event**
 - `subject_of`（出）：[万国工业博览会（great-exhibition-1851）](../event/great-exhibition-1851.md)。1851 年万国工业博览会是这场设计改革政治的高潮与展示场
+- `has_subject`（入）：[施耐德杯飞行竞赛](../event/schneider-trophy.md)。赛事成为国家声望与政府资助技术发展的工具
 

@@ -52,3 +52,6 @@ location: "日本"
 **与person**
 - `influenced`（入）：[弗里德里希·李斯特](../person/friedrich-list.md)。李斯特的国家生产力论为德、日等国以国家政策扶持设计的做法提供理论依据
 
+**与event**
+- `has_subject`（入）：[“英国制造”展览](../event/britain-can-make-it.md)。政府以展览宣传设计在战后民用生产中的作用
+

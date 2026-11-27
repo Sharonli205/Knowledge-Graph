@@ -48,3 +48,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[喷火战斗机](../work/supermarine-spitfire.md)。“喷火”由R.J.米切尔设计
+
+**与event**
+- `has_subject`（入）：[施耐德杯飞行竞赛](../event/schneider-trophy.md)。其设计的Supermarine S6B于1931年为英国永久赢得奖杯

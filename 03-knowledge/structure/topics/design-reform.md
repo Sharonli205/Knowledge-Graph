@@ -115,6 +115,18 @@
 - [博朗（Braun）](../../units/institution/braun.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
 - [可口可乐（Coca-Cola）](../../units/institution/coca-cola.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
 
+- [迈森瓷厂（Meissen Manufactory）](../../units/institution/meissen-manufactory.md) — 证据（工业设计改革）
+- [索霍工厂（Soho Manufactory）](../../units/institution/soho-manufactory.md) — 证据（工业设计改革）
+- [《德意志货品学》（Deutsche Warenkunde）](../../units/publication/deutsche-warenkunde.md) — 证据（工业设计改革）
+- [“英国制造”展览（Britain Can Make It）](../../units/event/britain-can-make-it.md) — 证据（工业设计改革）
+- [帝国经济效率委员会（Reichskuratorium für Wirtschaftlichkeit）](../../units/institution/reichskuratorium-fuer-wirtschaftlichkeit.md) — 证据（工业设计改革）
+- [道尔顿公司（Doulton）](../../units/institution/doulton.md) — 证据（工业设计改革）
+- [布劳恩泽尔厨房（Bruynzeel Kitchen）](../../units/work/bruynzeel-kitchen.md) — 证据（工业设计改革）
+- [“飞行汉堡号”（Flying Hamburger）](../../units/work/flying-hamburger.md) — 证据（工业设计改革）
+- [阿德勒敞篷车（Adler Cabriolet）](../../units/work/adler-cabriolet.md) — 证据（工业设计改革）
+- [施耐德杯飞行竞赛（Schneider Trophy）](../../units/event/schneider-trophy.md) — 证据（工业设计改革）
+- [维克多·帕帕奈克（Victor Papanek）](../../units/person/victor-papanek.md) — 证据（工业设计改革）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

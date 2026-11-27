@@ -45,3 +45,6 @@ location: "英国"
 ## 关系
 
 （迁移时暂无关系）
+
+**与institution**
+- `located_at`（入）：[索霍工厂](../institution/soho-manufactory.md)。索霍位于伯明翰附近

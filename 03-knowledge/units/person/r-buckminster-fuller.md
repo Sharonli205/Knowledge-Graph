@@ -51,3 +51,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[“节能汽车”（Dymaxion Car）](../work/dymaxion-car.md)。节能汽车为富勒1933年的设计
+
+**与person**
+- `influenced_by`（入）：[维克多·帕帕奈克](../person/victor-papanek.md)。其设计社会责任的立场受富勒影响

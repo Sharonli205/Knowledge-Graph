@@ -65,6 +65,7 @@ location: ""
 
 **与person**
 - `proposed_by`（出）：[诺曼·贝尔·盖迪斯](../person/norman-bel-geddes.md)。贝尔·盖迪斯1932年在《地平线》中提出流线型概念
+- `influenced_by`（入）：[西克斯滕·萨松](../person/sixten-sason.md)。SAAB 92的空气动力线条体现流线型设计传统
 
 **与work**
 - `instantiates`（入）：[A4流线型机车](../work/a4-locomotive.md)。A4采用受空气动力学启发的流线型设计
@@ -76,6 +77,7 @@ location: ""
 - `instantiates`（入）：[“节能汽车”（Dymaxion Car）](../work/dymaxion-car.md)。节能汽车以泪滴形流线造型著称
 - `instantiates`（入）：[“金刚”公共汽车](../work/king-kong-bus.md)。格拉西引入流线型巴士造型
 - `instantiates`（入）：[“进步之魂”流线型列车](../work/spirit-of-progress.md)。“进步之魂”采用流线型车体设计
+- `instantiates`（入）：[“飞行汉堡号”](../work/flying-hamburger.md)。以圆整流线型车身塑造速度与现代形象
 
 **与culture**
 - `has_part`（入）：[现代主义（modernism）](../culture/modernism.md)。来源把北美 styling/streamlining 对应到实用主义/进步取向的现代性类型

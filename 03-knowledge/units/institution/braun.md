@@ -43,3 +43,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与person**
+- `member_of`（入）：[汉斯·古格洛特](../person/hans-gugelot.md)。与Eichler、Rams共同确立布劳恩设计的形式特征

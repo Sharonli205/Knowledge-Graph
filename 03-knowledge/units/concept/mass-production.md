@@ -49,3 +49,10 @@ location: ""
 
 **与procedure**
 - `operationalizes`（入）：[流水线装配](../procedure/assembly-line.md)。流水线是大规模生产的核心手段，使汽车产量超过任何欧洲公司
+
+**与work**
+- `instantiates`（入）：[自由轮](../work/liberty-ship.md)。以预制分段和焊接实现货轮的批量生产
+
+**与institution**
+- `instantiates`（入）：[康宁玻璃公司](../institution/corning-glass.md)。以Pyrex等产品把研发材料转化为批量生产的日用品
+- `instantiates`（入）：[道尔顿公司](../institution/doulton.md)。1845年起大规模生产石器管与家用卫生陶瓷

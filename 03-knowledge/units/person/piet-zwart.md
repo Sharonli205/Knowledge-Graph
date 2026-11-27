@@ -50,3 +50,6 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[部件标准化](../procedure/standardised-components.md)。兹瓦特为 Bruynzeel 设计的厨房由标准化组件组成
+
+**与work**
+- `created_by`（入）：[布劳恩泽尔厨房](../work/bruynzeel-kitchen.md)。Piet Zwart与公司技术人员合作设计，1938年投产

@@ -68,3 +68,6 @@ location: ""
 - `has_subject`（入）：[《建筑中的装饰》](../publication/ornament-in-architecture.md)。以去除附加装饰、强调建筑本体回应机器时代的美学
 - `has_subject`（入）：[《机器的艺术与工艺》](../publication/the-art-and-craft-of-the-machine.md)。以机器时代为新艺术的出发点
 - `has_subject`（入）：[《未来主义》](../publication/le-futurisme.md)。把机器与发电站确立为新的审美对象
+
+**与work**
+- `instantiates`（入）：[阿德勒敞篷车](../work/adler-cabriolet.md)。以严谨几何体量处理汽车形式

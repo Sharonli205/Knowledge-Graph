@@ -47,3 +47,4 @@ location: "密歇根"
 
 **与person**
 - `member_of`（入）：[吉尔伯特·罗德](../person/gilbert-rohde.md)。罗德任赫尔曼·米勒公司设计总监至1941年去世
+- `member_of`（入）：[乔治·纳尔逊](../person/george-nelson.md)。为Herman Miller设计Storagewall及模块化系统

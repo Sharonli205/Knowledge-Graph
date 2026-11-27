@@ -1,25 +1,25 @@
 # 知识元索引
 
-共 4375 条。
+共 4395 条。
 
 | 类型 | 数量 |
 |---|---:|
-| `person` | 1277 |
+| `person` | 1283 |
 | `family` | 2 |
-| `institution` | 736 |
+| `institution` | 742 |
 | `political_entity` | 96 |
 | `civilization` | 15 |
 | `culture` | 108 |
 | `place` | 128 |
 | `building` | 111 |
-| `work` | 612 |
-| `publication` | 319 |
+| `work` | 617 |
+| `publication` | 320 |
 | `archive` | 21 |
 | `term` | 232 |
 | `concept` | 346 |
-| `event` | 201 |
+| `event` | 203 |
 | `procedure` | 171 |
-| **合计** | **4375** |
+| **合计** | **4395** |
 
 | 卡片 | 类型 | 子类型 | 标题 | 状态 | 置信 |
 |---|---|---|---|---|---|
@@ -649,6 +649,7 @@
 | [event/birth-of-dada.md](event/birth-of-dada.md) | `event` | `founding` | 达达主义在苏黎世的诞生（birth-of-dada） | `partially_verified` | `high` |
 | [event/bombay-ideal-home-exhibition.md](event/bombay-ideal-home-exhibition.md) | `event` | `exhibition` | 孟买梦想家居展览会（bombay-ideal-home-exhibition） | `source_backed` | `medium` |
 | [event/brazil-builds.md](event/brazil-builds.md) | `event` | `exhibition` | 巴西建筑展（brazil-builds） | `source_backed` | `medium` |
+| [event/britain-can-make-it.md](event/britain-can-make-it.md) | `event` | `exhibition` | “英国制造”展览（Britain Can Make It） | `source_backed` | `medium` |
 | [event/british-art-in-industry-1935.md](event/british-art-in-industry-1935.md) | `event` | `exhibition` | “工业中的英国艺术”展（british-art-in-industry-1935） | `source_backed` | `medium` |
 | [event/british-empire-exhibition-wembley-1924.md](event/british-empire-exhibition-wembley-1924.md) | `event` | `exhibition` | 1924年温布利大英帝国展览（british-empire-exhibition-wembley-1924） | `partially_verified` | `high` |
 | [event/british-empire-exhibition-wembley.md](event/british-empire-exhibition-wembley.md) | `event` | `exhibition` | 1924年温布利大英帝国展览会（british-empire-exhibition-wembley） | `source_backed` | `medium` |
@@ -775,6 +776,7 @@
 | [event/reformation.md](event/reformation.md) | `event` | `social_movement` | 宗教改革（Reformation） | `source_backed` | `medium` |
 | [event/sakoku-edicts.md](event/sakoku-edicts.md) | `event` | `political_event` | 1633—1639年锁国令（sakoku-edicts） | `partially_verified` | `high` |
 | [event/san-remo-conference.md](event/san-remo-conference.md) | `event` | `conference` | 圣雷莫会议（san-remo-conference） | `source_backed` | `medium` |
+| [event/schneider-trophy.md](event/schneider-trophy.md) | `event` | `competition` | 施耐德杯飞行竞赛（Schneider Trophy） | `source_backed` | `medium` |
 | [event/schweizerische-landesausstellung-1939.md](event/schweizerische-landesausstellung-1939.md) | `event` | `exhibition` | 1939年瑞士国家展览会（schweizerische-landesausstellung-1939） | `source_backed` | `medium` |
 | [event/secession-founding-1897.md](event/secession-founding-1897.md) | `event` | `founding` | 维也纳分离派成立（secession-founding-1897） | `partially_verified` | `high` |
 | [event/self-strengthening-movement.md](event/self-strengthening-movement.md) | `event` | `social_movement` | 洋务运动（self-strengthening-movement） | `source_backed` | `medium` |
@@ -971,6 +973,7 @@
 | [institution/companhia-mogiana.md](institution/companhia-mogiana.md) | `institution` | `company` | 莫吉亚铁路公司（companhia-mogiana） | `source_backed` | `medium` |
 | [institution/constructivist-international.md](institution/constructivist-international.md) | `institution` | `international_organization` | 构成主义国际（Constructivist International） | `source_backed` | `medium` |
 | [institution/corfo.md](institution/corfo.md) | `institution` | `government_agency` | 智利经济发展局（corfo） | `source_backed` | `medium` |
+| [institution/corning-glass.md](institution/corning-glass.md) | `institution` | `company` | 康宁玻璃公司（Corning Glass Works） | `source_backed` | `medium` |
 | [institution/council-for-art-and-industry.md](institution/council-for-art-and-industry.md) | `institution` | `government_agency` | 艺术与工业委员会（council-for-art-and-industry） | `source_backed` | `medium` |
 | [institution/council-of-industrial-design.md](institution/council-of-industrial-design.md) | `institution` | `government_agency` | 工业设计委员会（Council of Industrial Design） | `source_backed` | `medium` |
 | [institution/craft-guild.md](institution/craft-guild.md) | `institution` | `guild` | 手工业行会（craft-guild） | `partially_verified` | `high` |
@@ -1014,6 +1017,7 @@
 | [institution/dome-of-the-rock-potteries.md](institution/dome-of-the-rock-potteries.md) | `institution` | `workshop` | 圆顶清真寺陶瓷（Dome of the Rock Potteries） | `partially_verified` | `high` |
 | [institution/dominique.md](institution/dominique.md) | `institution` | `workshop` | 多米尼克工作室（dominique） | `source_backed` | `medium` |
 | [institution/douglas-aircraft-company.md](institution/douglas-aircraft-company.md) | `institution` | `company` | 道格拉斯飞机公司（douglas-aircraft-company） | `source_backed` | `medium` |
+| [institution/doulton.md](institution/doulton.md) | `institution` | `company` | 道尔顿公司（Doulton） | `source_backed` | `medium` |
 | [institution/doves-press.md](institution/doves-press.md) | `institution` | `publisher` | 丹弗印刷厂（doves-press） | `source_backed` | `medium` |
 | [institution/dresdner-werkstaetten.md](institution/dresdner-werkstaetten.md) | `institution` | `workshop` | 德累斯顿工作室（Dresdner Werkstätten） | `source_backed` | `medium` |
 | [institution/droog-design.md](institution/droog-design.md) | `institution` | `design_team` | 荷兰 Droog Design 设计合集 | `source_backed` | `medium` |
@@ -1142,6 +1146,7 @@
 | [institution/hungarian-werkbund.md](institution/hungarian-werkbund.md) | `institution` | `association` | 匈牙利制造联盟（hungarian-werkbund） | `source_backed` | `medium` |
 | [institution/husqvarna.md](institution/husqvarna.md) | `institution` | `company` | 富世华（husqvarna） | `source_backed` | `medium` |
 | [institution/hyochien.md](institution/hyochien.md) | `institution` | `workshop` | Hyōchien 彩绘作坊（Hyōchien workshop） | `source_backed` | `medium` |
+| [institution/ibm.md](institution/ibm.md) | `institution` | `company` | 国际商业机器公司（International Business Machines） | `source_backed` | `medium` |
 | [institution/imperial-airways.md](institution/imperial-airways.md) | `institution` | `company` | 帝国航空（imperial-airways） | `source_backed` | `medium` |
 | [institution/imperial-college-of-engineering.md](institution/imperial-college-of-engineering.md) | `institution` | `school` | 帝国工程学院（imperial-college-of-engineering） | `source_backed` | `medium` |
 | [institution/imperial-institute.md](institution/imperial-institute.md) | `institution` | `research_institute` | 帝国研究院（Imperial Institute） | `source_backed` | `medium` |
@@ -1261,6 +1266,7 @@
 | [institution/max-dalang.md](institution/max-dalang.md) | `institution` | `company` | 达兰广告公司（max-dalang） | `source_backed` | `medium` |
 | [institution/mayo-school-of-art.md](institution/mayo-school-of-art.md) | `institution` | `school` | 拉合尔梅奥艺术学院（mayo-school-of-art） | `source_backed` | `medium` |
 | [institution/medici-press.md](institution/medici-press.md) | `institution` | `publisher` | 梅蒂奇出版社（Medici Press） | `source_backed` | `medium` |
+| [institution/meissen-manufactory.md](institution/meissen-manufactory.md) | `institution` | `company` | 迈森瓷厂（Meissen Manufactory） | `source_backed` | `medium` |
 | [institution/memphis.md](institution/memphis.md) | `institution` | `design_team` | 孟菲斯（设计团体）（Memphis） | `source_backed` | `medium` |
 | [institution/merrymount-press.md](institution/merrymount-press.md) | `institution` | `publisher` | 乐山印刷所（merrymount-press） | `source_backed` | `medium` |
 | [institution/messerschmitt-ag.md](institution/messerschmitt-ag.md) | `institution` | `company` | 梅塞施密特公司（messerschmitt-ag） | `source_backed` | `medium` |
@@ -1384,6 +1390,7 @@
 | [institution/rat-fuer-formgebung.md](institution/rat-fuer-formgebung.md) | `institution` | `government_agency` | 德国设计理事会（Rat für Formgebung） | `source_backed` | `medium` |
 | [institution/ravi-varma-press.md](institution/ravi-varma-press.md) | `institution` | `company` | Ravi Varma 出版社（ravi-varma-press） | `partially_verified` | `high` |
 | [institution/reich-ministry-of-public-enlightenment-and-propaganda.md](institution/reich-ministry-of-public-enlightenment-and-propaganda.md) | `institution` | `government_agency` | 人民教育与宣传部（reich-ministry-of-public-enlightenment-and-propaganda） | `source_backed` | `medium` |
+| [institution/reichskuratorium-fuer-wirtschaftlichkeit.md](institution/reichskuratorium-fuer-wirtschaftlichkeit.md) | `institution` | `government_agency` | 帝国经济效率委员会（Reichskuratorium für Wirtschaftlichkeit） | `source_backed` | `medium` |
 | [institution/revolutionary-peoples-party.md](institution/revolutionary-peoples-party.md) | `institution` | `political_party` | 革命人民党（revolutionary-peoples-party） | `source_backed` | `medium` |
 | [institution/richard-ginori.md](institution/richard-ginori.md) | `institution` | `company` | 理查德-吉诺里（richard-ginori） | `source_backed` | `medium` |
 | [institution/riverside-press.md](institution/riverside-press.md) | `institution` | `publisher` | 河畔印刷所（riverside-press） | `source_backed` | `medium` |
@@ -1452,6 +1459,7 @@
 | [institution/society-of-jesus.md](institution/society-of-jesus.md) | `institution` | `religious_community` | 耶稣会（society-of-jesus） | `source_backed` | `medium` |
 | [institution/sodeisha.md](institution/sodeisha.md) | `institution` | `association` | 走泥社（Sodeisha） | `source_backed` | `medium` |
 | [institution/soe.md](institution/soe.md) | `institution` | `government_agency` | 特别行动处（soe） | `source_backed` | `medium` |
+| [institution/soho-manufactory.md](institution/soho-manufactory.md) | `institution` | `company` | 索霍工厂（Soho Manufactory） | `source_backed` | `medium` |
 | [institution/sotpe.md](institution/sotpe.md) | `institution` | `association` | 技工、画家及雕塑家联盟（sotpe） | `source_backed` | `medium` |
 | [institution/south-kensington-museum.md](institution/south-kensington-museum.md) | `institution` | `museum` | 南肯辛顿博物馆（south-kensington-museum） | `partially_verified` | `high` |
 | [institution/south-manchuria-railway-company.md](institution/south-manchuria-railway-company.md) | `institution` | `company` | 南满洲铁道株式会社（South Manchuria Railway Company）（South Manchuria Railway Company (Mantetsu)） | `source_backed` | `medium` |
@@ -1956,6 +1964,7 @@
 | [person/george-fred-keck.md](person/george-fred-keck.md) | `person` | `architect` | 乔治·弗瑞德·凯克（George Fred Keck） | `source_backed` | `medium` |
 | [person/george-grosz.md](person/george-grosz.md) | `person` | `artist` | 乔治·格罗兹（George Grosz） | `source_backed` | `medium` |
 | [person/george-lois.md](person/george-lois.md) | `person` | `designer` | 乔治·路易斯（George Lois） | `source_backed` | `medium` |
+| [person/george-nelson.md](person/george-nelson.md) | `person` | `designer` | 乔治·纳尔逊（George Nelson） | `source_backed` | `medium` |
 | [person/george-parcq.md](person/george-parcq.md) | `person` | `architect` | 乔治·帕尔克（George Parcq） | `partially_verified` | `high` |
 | [person/george-pullman.md](person/george-pullman.md) | `person` | `entrepreneur` | 乔治·铂尔曼（george-pullman） | `partially_verified` | `high` |
 | [person/george-stephenson.md](person/george-stephenson.md) | `person` | `engineer` | 乔治·史蒂芬孙（george-stephenson） | `partially_verified` | `high` |
@@ -1997,6 +2006,7 @@
 | [person/grete-schutte-lihotzky.md](person/grete-schutte-lihotzky.md) | `person` | `architect` | 格蕾特·许特·利霍茨基（grete-schutte-lihotzky） | `source_backed` | `medium` |
 | [person/guan-weinong.md](person/guan-weinong.md) | `person` | `designer` | 关伟农（guan-weinong） | `source_backed` | `medium` |
 | [person/guedes-muniz.md](person/guedes-muniz.md) | `person` | `engineer` | 安东尼奥·盖德斯·穆尼斯（guedes-muniz） | `source_backed` | `medium` |
+| [person/gui-bonsieppe.md](person/gui-bonsieppe.md) | `person` | `designer` | 圭·邦西佩（Gui Bonsieppe） | `source_backed` | `medium` |
 | [person/guido-marangoni.md](person/guido-marangoni.md) | `person` | `publisher` | 吉都·马瑞高尼（Guido Marangoni） | `source_backed` | `medium` |
 | [person/guillaume-apollinaire.md](person/guillaume-apollinaire.md) | `person` | `theorist` | 纪尧姆·阿波利奈尔（guillaume-apollinaire） | `partially_verified` | `high` |
 | [person/guillermo-laborde.md](person/guillermo-laborde.md) | `person` | `designer` | 吉列尔莫·拉博德（guillermo-laborde） | `partially_verified` | `high` |
@@ -2022,6 +2032,7 @@
 | [person/hans-arp.md](person/hans-arp.md) | `person` | `artist` | 汉斯·阿尔普（Hans Arp） | `source_backed` | `medium` |
 | [person/hans-coray.md](person/hans-coray.md) | `person` | `designer` | 汉斯·科雷（hans-coray） | `source_backed` | `medium` |
 | [person/hans-finsler.md](person/hans-finsler.md) | `person` | `photographer` | 汉斯·芬斯勒（Hans Finsler） | `source_backed` | `medium` |
+| [person/hans-gugelot.md](person/hans-gugelot.md) | `person` | `designer` | 汉斯·古格洛特（Hans Gugelot） | `source_backed` | `medium` |
 | [person/hans-holbein.md](person/hans-holbein.md) | `person` | `artist` | 汉斯·霍尔拜因（Hans Holbein the Younger） | `source_backed` | `medium` |
 | [person/hans-ledwinka.md](person/hans-ledwinka.md) | `person` | `engineer` | 汉斯·路德维卡（hans-ledwinka） | `source_backed` | `medium` |
 | [person/hans-mardersteig.md](person/hans-mardersteig.md) | `person` | `designer` | 汉斯·芒德斯提格（Hans Mardersteig） | `source_backed` | `medium` |
@@ -2650,6 +2661,7 @@
 | [person/sigfried-giedion.md](person/sigfried-giedion.md) | `person` | `theorist` | 西格弗里德·吉迪翁（sigfried-giedion） | `source_backed` | `medium` |
 | [person/simon-gate.md](person/simon-gate.md) | `person` | `designer` | 西蒙·戈特（simon-gate） | `source_backed` | `medium` |
 | [person/simon-starling.md](person/simon-starling.md) | `person` | `artist` | 西蒙·斯塔林（Simon Starling） | `source_backed` | `medium` |
+| [person/sixten-sason.md](person/sixten-sason.md) | `person` | `designer` | 西克斯滕·萨松（Sixten Sason） | `source_backed` | `medium` |
 | [person/sjoerd-hendrik-de-roos.md](person/sjoerd-hendrik-de-roos.md) | `person` | `designer` | 舒尔德·亨德里克·德·鲁斯（Sjoerd Hendrik de Roos） | `source_backed` | `medium` |
 | [person/solomon-plaatje.md](person/solomon-plaatje.md) | `person` | `publisher` | 所罗门·普拉特耶（solomon-plaatje） | `source_backed` | `medium` |
 | [person/solomon-telingater.md](person/solomon-telingater.md) | `person` | `artist` | 所罗门·捷林加特尔（Solomon Telingater） | `source_backed` | `medium` |
@@ -2742,6 +2754,7 @@
 | [person/vera-mukhina.md](person/vera-mukhina.md) | `person` | `designer` | 薇拉·穆希娜（Vera Mukhina） | `source_backed` | `medium` |
 | [person/victor-burgin.md](person/victor-burgin.md) | `person` | `theorist` | 维克多·伯金（Victor Burgin） | `source_backed` | `medium` |
 | [person/victor-horta.md](person/victor-horta.md) | `person` | `architect` | 维克多·霍塔（victor-horta） | `source_backed` | `medium` |
+| [person/victor-papanek.md](person/victor-papanek.md) | `person` | `theorist` | 维克多·帕帕奈克（Victor Papanek） | `source_backed` | `medium` |
 | [person/viktor-balikhin.md](person/viktor-balikhin.md) | `person` | `educator` | 维克托·巴利欣（Viktor Balikhin） | `partially_verified` | `high` |
 | [person/viktor-deni.md](person/viktor-deni.md) | `person` | `artist` | 维克多·戴尼（viktor-deni） | `source_backed` | `medium` |
 | [person/villard-de-honnecourt.md](person/villard-de-honnecourt.md) | `person` | `artist` | 维拉尔·德·奥内库尔（villard-de-honnecourt） | `partially_verified` | `high` |
@@ -2770,6 +2783,7 @@
 | [person/walter-dill-scott.md](person/walter-dill-scott.md) | `person` | `theorist` | 沃尔特·迪尔·斯科特（walter-dill-scott） | `source_backed` | `medium` |
 | [person/walter-dorwin-teague.md](person/walter-dorwin-teague.md) | `person` | `designer` | 沃尔特·多温·蒂格（walter-dorwin-teague） | `source_backed` | `medium` |
 | [person/walter-gropius.md](person/walter-gropius.md) | `person` | `architect` | 沃尔特·格罗皮乌斯（walter-gropius） | `partially_verified` | `high` |
+| [person/walter-maria-kersting.md](person/walter-maria-kersting.md) | `person` | `designer` | 瓦尔特·玛丽亚·克斯廷（Walter Maria Kersting） | `source_backed` | `medium` |
 | [person/walter-smith.md](person/walter-smith.md) | `person` | `educator` | 沃尔特·史密斯（walter-smith） | `source_backed` | `medium` |
 | [person/walter-tiemann.md](person/walter-tiemann.md) | `person` | `designer` | 瓦尔特·蒂曼（Walter Tiemann） | `source_backed` | `medium` |
 | [person/walter-von-nessen.md](person/walter-von-nessen.md) | `person` | `designer` | 瓦尔特·冯·内森（Walter Von Nessen） | `source_backed` | `medium` |
@@ -3309,6 +3323,7 @@
 | [publication/description-de-legypte.md](publication/description-de-legypte.md) | `publication` | `book` | 描述埃及（description-de-legypte） | `source_backed` | `medium` |
 | [publication/deutsche-gewerbekunst.md](publication/deutsche-gewerbekunst.md) | `publication` | `pamphlet` | 《德国实用艺术》（Deutsche Gewerbekunst） | `source_backed` | `medium` |
 | [publication/deutsche-kunst-und-dekoration.md](publication/deutsche-kunst-und-dekoration.md) | `publication` | `periodical` | 《德国艺术与装饰》（deutsche-kunst-und-dekoration） | `source_backed` | `medium` |
+| [publication/deutsche-warenkunde.md](publication/deutsche-warenkunde.md) | `publication` | `design_manual` | 《德意志货品学》（Deutsche Warenkunde） | `source_backed` | `medium` |
 | [publication/deutschland-im-orient-nach-dem-balkankrieg.md](publication/deutschland-im-orient-nach-dem-balkankrieg.md) | `publication` | `book` | 《巴尔干战争后德国在东方的地位》（1913）（Deutschland im Orient nach dem Balkankrieg） | `source_backed` | `medium` |
 | [publication/dezain-no-hakken.md](publication/dezain-no-hakken.md) | `publication` | `manifesto` | 《设计的发现》（Dezain no hakken）（Dezain no hakken (Discovery of Design)） | `source_backed` | `medium` |
 | [publication/diamond-sutra.md](publication/diamond-sutra.md) | `publication` | `religious_text` | 《金刚经》（diamond-sutra） | `source_backed` | `medium` |
@@ -3793,6 +3808,7 @@
 | [work/acheulean-hand-axe.md](work/acheulean-hand-axe.md) | `work` | `artifact` | 阿舍利手斧（acheulean-hand-axe） | `source_backed` | `medium` |
 | [work/ad65-radio.md](work/ad65-radio.md) | `work` | `product` | AD65收音机（ad65-radio） | `partially_verified` | `high` |
 | [work/addendum-1967.md](work/addendum-1967.md) | `work` | `sculpture` | 《附录》（1967）（Addendum (1967)） | `source_backed` | `medium` |
+| [work/adler-cabriolet.md](work/adler-cabriolet.md) | `work` | `vehicle` | 阿德勒敞篷车（Adler Cabriolet） | `source_backed` | `medium` |
 | [work/aeg-electric-kettle.md](work/aeg-electric-kettle.md) | `work` | `product` | AEG电水壶（aeg-electric-kettle） | `partially_verified` | `high` |
 | [work/aeg-logo.md](work/aeg-logo.md) | `work` | `graphic` | AEG标识（AEG Logo） | `source_backed` | `medium` |
 | [work/aeolipile.md](work/aeolipile.md) | `work` | `product` | 汽转球（aeolipile） | `partially_verified` | `high` |
@@ -3875,6 +3891,7 @@
 | [work/bronze-ding.md](work/bronze-ding.md) | `work` | `metalwork` | 青铜鼎（bronze-ding） | `source_backed` | `medium` |
 | [work/bronze-gui.md](work/bronze-gui.md) | `work` | `metalwork` | 青铜簋（bronze gui） | `source_backed` | `medium` |
 | [work/brownie-camera.md](work/brownie-camera.md) | `work` | `product` | 布朗尼相机（brownie-camera） | `partially_verified` | `high` |
+| [work/bruynzeel-kitchen.md](work/bruynzeel-kitchen.md) | `work` | `system` | 布劳恩泽尔厨房（Bruynzeel Kitchen） | `source_backed` | `medium` |
 | [work/buick-y-job.md](work/buick-y-job.md) | `work` | `vehicle` | 别克 Y-Job 概念车（buick-y-job） | `partially_verified` | `high` |
 | [work/burlington-zephyr.md](work/burlington-zephyr.md) | `work` | `vehicle` | “伯灵顿和风”号列车（burlington-zephyr） | `partially_verified` | `high` |
 | [work/bykov-bookshelf.md](work/bykov-bookshelf.md) | `work` | `furniture` | 可拆解书架（bykov-bookshelf） | `source_backed` | `medium` |
@@ -3977,6 +3994,7 @@
 | [work/five-by-five-catalog-cover.md](work/five-by-five-catalog-cover.md) | `work` | `graphic` | “5 × 5 = 25”展览目录封面草图（Cover Sketch for the 5 × 5 = 25 Catalogue） | `source_backed` | `medium` |
 | [work/flint-sickle.md](work/flint-sickle.md) | `work` | `artifact` | 火石镰刀（flint-sickle） | `source_backed` | `medium` |
 | [work/fluitschip.md](work/fluitschip.md) | `work` | `vehicle` | 快速平底船（fluitschip） | `partially_verified` | `high` |
+| [work/flying-hamburger.md](work/flying-hamburger.md) | `work` | `vehicle` | “飞行汉堡号”（Flying Hamburger） | `source_backed` | `medium` |
 | [work/fokker-e1.md](work/fokker-e1.md) | `work` | `vehicle` | 福克E1型飞机（fokker-e1） | `source_backed` | `medium` |
 | [work/folding-chair.md](work/folding-chair.md) | `work` | `furniture` | 折叠椅（folding-chair） | `source_backed` | `medium` |
 | [work/ford-coupe-utility.md](work/ford-coupe-utility.md) | `work` | `vehicle` | 福特库普轻型皮卡（ford-coupe-utility） | `source_backed` | `medium` |
@@ -4097,6 +4115,7 @@
 | [work/letatlin.md](work/letatlin.md) | `work` | `vehicle` | 列塔特林（Letatlin） | `partially_verified` | `high` |
 | [work/levi-strauss-trademark.md](work/levi-strauss-trademark.md) | `work` | `graphic` | 李维·斯特劳斯牛仔裤商标（levi-strauss-trademark） | `source_backed` | `medium` |
 | [work/libelli.md](work/libelli.md) | `work` | `poster` | 罗马海报（libelli） | `partially_verified` | `high` |
+| [work/liberty-ship.md](work/liberty-ship.md) | `work` | `vehicle` | 自由轮（Liberty Ship） | `source_backed` | `medium` |
 | [work/life-magazine-first-cover.md](work/life-magazine-first-cover.md) | `work` | `graphic` | 《生活》创刊号封面（佩克堡大坝）（life-magazine-first-cover） | `partially_verified` | `high` |
 | [work/lincoln-continental.md](work/lincoln-continental.md) | `work` | `vehicle` | 林肯“大陆”汽车（lincoln-continental） | `partially_verified` | `high` |
 | [work/lincoln-zephyr.md](work/lincoln-zephyr.md) | `work` | `vehicle` | 林肯“和风”汽车（lincoln-zephyr） | `partially_verified` | `high` |
@@ -4337,6 +4356,7 @@
 | [work/trireme.md](work/trireme.md) | `work` | `vehicle` | 三排桨座战船（trireme） | `source_backed` | `medium` |
 | [work/tudric-tray.md](work/tudric-tray.md) | `work` | `metalwork` | Tudric托盘与茶具（tudric-tray） | `partially_verified` | `high` |
 | [work/tughra-of-suleiman.md](work/tughra-of-suleiman.md) | `work` | `graphic` | 苏莱曼大帝图格拉（tughra-of-suleiman） | `source_backed` | `medium` |
+| [work/tupperware.md](work/tupperware.md) | `work` | `product` | 特百惠（Tupperware） | `source_backed` | `medium` |
 | [work/turkish-carpet.md](work/turkish-carpet.md) | `work` | `textile` | 土耳其织毯（turkish-carpet） | `source_backed` | `medium` |
 | [work/tutankhamun-throne.md](work/tutankhamun-throne.md) | `work` | `furniture` | 图坦卡蒙王座（tutankhamun-throne） | `source_backed` | `medium` |
 | [work/ubaid-bowl.md](work/ubaid-bowl.md) | `work` | `ceramic` | 奥贝德彩陶碗（ubaid-bowl） | `source_backed` | `medium` |

@@ -49,3 +49,6 @@ links: []
 - `part_of`（入）：[不可让渡性（inalienability）](../concept/inalienability.md)。不可让渡文化是大众消费的潜在产物
 - `part_of`（入）：[购物（shopping）](../concept/shopping.md)。购物是大众消费中商品取得的具体环节
 
+**与work**
+- `instantiates`（入）：[特百惠](../work/tupperware.md)。以廉价耐用的塑料容器进入大众家庭消费
+

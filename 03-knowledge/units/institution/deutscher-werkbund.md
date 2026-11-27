@@ -89,3 +89,4 @@ location: ""
 
 **与publication**
 - `part_of`（入）：[《商品图录》（Warenbuch）](../publication/warenbuch.md)。作为制造联盟国家—设计融合纲领的产物
+- `published_by`（入）：[《德意志货品学》](../publication/deutsche-warenkunde.md)。1916年由德意志制造联盟与Dürerbund合作出版

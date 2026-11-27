@@ -72,6 +72,7 @@ location: ""
 - `occurred_at`（入）：[多兰大厅英国工业艺术展](../event/dorland-hall-exhibition.md)。展览在伦敦多兰大厅举办
 - `occurred_at`（入）：[“工业中的英国艺术”展](../event/british-art-in-industry-1935.md)。1935年展览在伦敦举行
 - `occurred_at`（入）：[内森·邓恩中国收藏展](../event/nathan-dunn-chinese-collection.md)。1842年起在伦敦圣乔治广场展出
+- `occurred_at`（入）：[“英国制造”展览](../event/britain-can-make-it.md)。1946年在伦敦举办
 
 **与institution**
 - `located_at`（入）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。博物馆设于伦敦南肯辛顿
@@ -84,6 +85,7 @@ location: ""
 - `located_at`（入）：[帝国研究院](../institution/imperial-institute.md)。设于伦敦南肯辛顿
 - `located_at`（入）：[独立小组](../institution/independent-group.md)。来源称该小组在伦敦当代艺术学院聚会
 - `located_at`（入）：[锅炉房项目（Boilerhouse Project）](../institution/boilerhouse-project.md)。来源称其新址在伦敦塔桥附近的巴特勒码头
+- `located_at`（入）：[道尔顿公司](../institution/doulton.md)。Lambeth Studio位于伦敦
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

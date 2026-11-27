@@ -54,3 +54,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[“经理办公室组合家具”（EOG）](../work/executive-office-group.md)。罗德为赫尔曼·米勒设计“经理办公室组合家具”
+
+**与person**
+- `successor_of`（入）：[乔治·纳尔逊](../person/george-nelson.md)。1944年Rohde去世后接任Herman Miller设计工作

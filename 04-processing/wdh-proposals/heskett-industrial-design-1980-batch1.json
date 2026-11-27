@@ -1,0 +1,580 @@
+{
+  "batch": "heskett-industrial-design-1980-batch1",
+  "source_ids": ["heskett-industrial-design-1980"],
+  "items": [
+    {
+      "slug": "meissen-manufactory",
+      "title_zh": "迈森瓷厂",
+      "name_en": "Meissen Manufactory",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Meissen", "Meissen manufactory", "迈森"],
+      "location": "Meissen",
+      "description_zh": "萨克森大公于1709年在迈森建立的瓷厂，欧洲率先破解中国硬质瓷的烧制秘密。其设计来源多元：宫廷艺术家与金匠（如 Johann Jakob Irminger）、学院雕塑家，以及大量图案书。18世纪中叶后为摊薄成本转向商业市场，设计从艺术独占性转向商业可接受性。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "王室瓷厂"},
+        {"field": "成立", "value": "1709"},
+        {"field": "地点", "value": "迈森（萨克森）"},
+        {"field": "产品", "value": "瓷器、人偶、装饰纹样"}
+      ],
+      "context": "第1章《从传统工艺到工业艺术》以迈森为例，说明王室工场如何把艺术赞助与商业生产连接起来。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅讨论其成立、设计来源与经营转向，满足两条以上实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "成立", "span": "L103", "quote": "The delicate porcelain imported from China in the seventeenth century was superior in structure to any ceramic product in Europe, and had such appeal in court circles that it stimulated a wave of research to discover the secrets of its production, the key breakthrough being achieved in 1709 at the Meissen manufactory established by the Grand Duke of Saxony.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计来源", "span": "L103", "quote": "Initially, the readily available skills of court artists and craftsmen, such as the goldsmith Johann Jakob Irminger, were extended to designs for vessels, figures and decorative motifs; and by the mid-1720s, academically trained sculptors were also employed to model the figurines for which Meissen became famous.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "经营转向", "span": "L105", "quote": "by the mid-eighteenth century new commercial markets were being broached to offset some of the operating costs.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "soho-manufactory",
+      "title_zh": "索霍工厂",
+      "name_en": "Soho Manufactory",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Soho Manufactory", "Soho Foundry", "索霍铸造厂"],
+      "location": "Soho, near Birmingham",
+      "description_zh": "马修·博尔顿1761年在伯明翰附近索霍购置厂址、1766年建成索霍铸造厂的大型制造基地。以水力机械、劳动分工和六百余名工人组织批量生产，同时保留高技能工匠完成精品。设计多由厂内绘图员借用外部收集的模型与图案书完成。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "制造厂"},
+        {"field": "创立者", "value": "马修·博尔顿"},
+        {"field": "成立", "value": "1761年购地，1766年索霍铸造厂建成"},
+        {"field": "地点", "value": "索霍（伯明翰附近）"},
+        {"field": "规模", "value": "1766年逾六百人"}
+      ],
+      "context": "第1章以博尔顿的索霍工厂说明商业化批量生产与传统工艺技能如何在同一个生产组织内结合。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其厂址、规模、工匠政策与标准化部件均有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "成立", "span": "L111", "quote": "A site was therefore purchased for a factory at Soho in 1761, suitable for the erection of large workshops and adjacent to a stream for water-powered machinery.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "规模", "span": "L111", "quote": "Production was expanded, and by the time the Soho Foundry was completed in 1766, more than six hundred men were employed.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "生产组织", "span": "L126", "quote": "His policy was to build up a staff of highly skilled craftsmen who could maintain standards in the mass-production sector and also apply their talents to the more demanding but irregular production of quality wares.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "标准化部件", "span": "L126", "quote": "Basic designs and components could be applied across the range, the moulds and dies being adaptable to different metals.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/matthew-boulton", "note": "博尔顿1761年购地建厂，1766年建成索霍铸造厂"},
+        {"predicate": "located_at", "target": "place/birmingham", "note": "索霍位于伯明翰附近"},
+        {"predicate": "uses_procedure", "target": "procedure/division-of-labour", "note": "以劳动分工组织六百余名工人进行批量生产"}
+      ]
+    },
+    {
+      "slug": "deutsche-warenkunde",
+      "title_zh": "《德意志货品学》",
+      "name_en": "Deutsche Warenkunde",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": ["Deutsche Warenkunde", "德国货品学"],
+      "location": "",
+      "description_zh": "1916年德意志制造联盟与Dürerbund合作出版的《德意志货品学》，收录茶具、玻璃器、厨房用具等日用品的推荐设计。其设计强调克制的装饰、功能与效率，并以大众可负担的价格为目标。它是此后一系列试图界定与传播设计标准的出版物之首。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "设计样本册"},
+        {"field": "出版", "value": "1916"},
+        {"field": "出版者", "value": "德意志制造联盟与Dürerbund"},
+        {"field": "内容", "value": "日用品推荐设计"}
+      ],
+      "context": "第5章《20世纪初的艺术与工业》讨论制造联盟如何以出版物推行标准化与品味教育。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其出版者、内容、设计取向与历史地位有连续三条实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "出版", "span": "L858", "quote": "In 1916 the Werkbund in co-operation with the Dürerbund, a cultural organization linked to Ferdinand Avenarius' journal Kunstwart, published the Deutsche Warenkunde, a booklet containing recommended designs for domestic items such as tea and coffee sets, glassware and kitchen equipment.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计取向", "span": "L858", "quote": "These were generally characterized by restrained decoration, functionality and efficiency, and prices that made them accessible to a wide section of the population.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "历史地位", "span": "L858", "quote": "The Deutsche Warenkunde was the first of many such publications to attempt to define and publicize standards of design.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "published_by", "target": "institution/deutscher-werkbund", "note": "1916年由德意志制造联盟与Dürerbund合作出版"},
+        {"predicate": "has_subject", "target": "concept/good-design", "note": "试图界定并传播日用品设计标准"}
+      ]
+    },
+    {
+      "slug": "britain-can-make-it",
+      "title_zh": "“英国制造”展览",
+      "name_en": "Britain Can Make It",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Britain Can Make It", "Britain Can't Have It"],
+      "location": "London",
+      "description_zh": "1946年伦敦举办的政府展览，由 James Gardner 设计，主题为“铸剑为犁”，展示战时工业转为民用。展览突出设计在塑造未来愿景中的作用。但展品多为仅供出口或尚在原型阶段，公众无法购买，因而被讥为“Britain Can't Have It”。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "政府展览"},
+        {"field": "时间", "value": "1946"},
+        {"field": "地点", "value": "伦敦"},
+        {"field": "设计", "value": "James Gardner"},
+        {"field": "主题", "value": "swords into ploughshares"}
+      ],
+      "context": "第12章《设计与政治》讨论政府如何用展览进行对内宣传与政治教育。",
+      "controversy": "展览宣传的未来愿景超出实际供给，导致公众讥讽。",
+      "admission": {"role": "subject", "reason": "来源对其时间、设计者、主题与公众反应均有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "时间地点", "span": "L1632", "quote": "A major exhibition took place in London in 1946 under the title ‘Britain Can Make It’, designed by James Gardner.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "主题", "span": "L1632", "quote": "The overall theme was ‘swords into ploughshares’, showing how war industries could be turned to peaceful uses.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "公众反应", "span": "L1632", "quote": "This obvious disparity led to the exhibition being dubbed, ‘Britain Can’t Have It’, an example of propagandistic intent rebounding on a government when it aroused expectations it could not satisfy.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/london", "note": "1946年在伦敦举办"},
+        {"predicate": "has_subject", "target": "concept/design-policy", "note": "政府以展览宣传设计在战后民用生产中的作用"}
+      ]
+    },
+    {
+      "slug": "schneider-trophy",
+      "title_zh": "施耐德杯飞行竞赛",
+      "name_en": "Schneider Trophy",
+      "type": "event",
+      "sub_type": "competition",
+      "aliases": ["Schneider Trophy", "施耐德杯"],
+      "location": "",
+      "description_zh": "1919至1931年间的水上飞机竞速赛事，是两次大战之间最受瞩目的航空竞赛之一。1926年马基M39以干净的气动外形夺冠，参赛队均获政府补贴、飞行员均为军人。1931年英国凭 R.J. Mitchell 设计的 Supermarine S6B 永久赢得奖杯，该经验后来影响英国战斗机设计。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "航空竞赛"},
+        {"field": "时间", "value": "1919–1931"},
+        {"field": "关键机型", "value": "Macchi M39、Supermarine S6B"},
+        {"field": "设计者", "value": "R.J. Mitchell"}
+      ],
+      "context": "第12章以施耐德杯说明国家声望、政府资助与技术竞赛如何共同推动设计发展。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其赛期、参赛性质、关键机型与政治背景均有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "赛期", "span": "L1634", "quote": "The Schneider Trophy races for float-planes between 1919 and 1931 were one of the most notable air competitions of the period, arousing tremendous public interest.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "参赛性质", "span": "L1634", "quote": "In 1926 the Macchi M39, a low-wing monoplane with very clean aerodynamic lines, was victorious in a race notable for the fact that all the competing teams were government-subsidized, and all the pilots military.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "结果", "span": "L1634", "quote": "In 1931 the trophy was finally won outright for Britain by the Supermarine S6B designed by R.J. Mitchell, who later emerged as a decisive figure in the development of British fighter-aircraft in the inter-war years.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/r-j-mitchell", "note": "其设计的Supermarine S6B于1931年为英国永久赢得奖杯"},
+        {"predicate": "has_subject", "target": "concept/politics-of-design", "note": "赛事成为国家声望与政府资助技术发展的工具"}
+      ]
+    },
+    {
+      "slug": "liberty-ship",
+      "title_zh": "自由轮",
+      "name_en": "Liberty Ship",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": ["Liberty ship", "自由轮"],
+      "location": "",
+      "description_zh": "二战期间美国以汽车工业方法建造的标准货轮，船型沿用英国不定期货船的成熟形式。全船六成以上预制，生活舱等整段吊装焊接。建造周期由预计四个半月压缩到“Robert E. Peary”号的四天半，体现批量生产的极端效率。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "标准货轮"},
+        {"field": "时期", "value": "第二次世界大战"},
+        {"field": "建造方式", "value": "预制分段、焊接"},
+        {"field": "建造记录", "value": "Robert E. Peary 号（1942）"}
+      ],
+      "context": "第12章讨论美国参战后把汽车工业的批量生产方法用于军工，自由轮是其中最极端的案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其船型来源、预制比例与建造纪录有连续三条实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "船型来源", "span": "L1713", "quote": "One of the most dramatic areas was shipbuilding, in which automobile construction methods were applied to 'Liberty' ships, standardized cargo vessels based on the time-proven form of the British tramp-steamer.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "建造方式", "span": "L1713", "quote": "Over sixty per cent of the vessel was prefabricated, entire sections such as living quarters complete with all fittings, bunks, washbasins and heating, simply being swung into place and welded on.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "建造纪录", "span": "L1713", "quote": "The original estimated construction time was four and a half months, but this was drastically cut, the vessel Robert E. Peary being completed in November 1942 in just over four and a half days, and going into service three days later.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "concept/mass-production", "note": "以预制分段和焊接实现货轮的批量生产"},
+        {"predicate": "instantiates", "target": "concept/american-system-of-manufacture", "note": "把汽车工业的标准化生产方法移用于造船"}
+      ]
+    },
+    {
+      "slug": "flying-hamburger",
+      "title_zh": "“飞行汉堡号”",
+      "name_en": "Flying Hamburger",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": ["Flying Hamburger", "Fliegender Hamburger"],
+      "location": "Germany",
+      "description_zh": "德国国营铁路1933年投入运营的柴油-电力双联快车，首列车“飞行汉堡号”连接柏林与汉堡约180英里，用时两个半小时。车身前后圆整、底盘封闭、表面洁净，以紫色与奶油色横带涂装。它是铁路流线化与轻量化车身技术的代表。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "柴油动车组"},
+        {"field": "运营", "value": "1933"},
+        {"field": "线路", "value": "柏林—汉堡"},
+        {"field": "特征", "value": "流线型、紫/奶油横带"}
+      ],
+      "context": "第8章《企业设计与产品识别》以铁路公司塑造速度与现代形象为例，讨论流线型在铁路上的应用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其运营时间、线路、速度与形式有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "运营", "span": "L1168", "quote": "These lessons were embodied in the diesel-electric railcars introduced in 1933 by German State Railways: fast twin-units, the first of which, The Flying Hamburger, linked Berlin and Hamburg, some 180 miles, in two and a half hours.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "形式", "span": "L1168", "quote": "The design was well integrated and balanced, with front and rear evenly rounded, an enclosed chassis and clean surfaces, the body painted in horizontal bands of purple and cream.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "culture/streamlining", "note": "以圆整流线型车身塑造速度与现代形象"}
+      ]
+    },
+    {
+      "slug": "adler-cabriolet",
+      "title_zh": "阿德勒敞篷车",
+      "name_en": "Adler Cabriolet",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": ["Adler Cabriolet", "Adler convertible"],
+      "location": "Germany",
+      "description_zh": "格罗皮乌斯1930年离开包豪斯后设计的阿德勒敞篷车，体现他把几何原则用于汽车的努力。该车由车身作坊以工艺方式小批量制造，价格昂贵。其严谨的几何体量被圆润的车身边缘缓和，但车尾处理欠佳，储物“行李箱”只是搁在突出车架上的大盒子。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "汽车"},
+        {"field": "设计者", "value": "瓦尔特·格罗皮乌斯"},
+        {"field": "时间", "value": "1930"},
+        {"field": "生产方式", "value": "手工艺小批量"}
+      ],
+      "context": "第5章在评估包豪斯的实际工业产品时，以此车说明格罗皮乌斯的设计方法及其局限。",
+      "controversy": "车尾处理被作者评为笨拙，储物箱只是外挂的大盒子。",
+      "admission": {"role": "subject", "reason": "来源对其设计者、时间、生产方式、形式与缺陷均有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "设计者", "span": "L976", "quote": "The Adler Cabriolet designed by Gropius appeared in 1930, after he had resigned from the Bauhaus, but it illustrates his approach to design.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "生产方式", "span": "L978", "quote": "limited quantities by coachbuilders using craft methods.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "形式", "span": "L978", "quote": "Its severe geometric emphasis was modified by the rounded edges of the bodywork.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "缺陷", "span": "L978", "quote": "Though it was large and stately, the rear end was poorly handled, with, literally, a trunk for storage: a large box resting on a protruding frame.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/walter-gropius", "note": "格罗皮乌斯1930年离开包豪斯后设计"},
+        {"predicate": "instantiates", "target": "concept/machine-aesthetic", "note": "以严谨几何体量处理汽车形式"}
+      ]
+    },
+    {
+      "slug": "ibm",
+      "title_zh": "国际商业机器公司",
+      "name_en": "International Business Machines",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["IBM", "International Business Machines"],
+      "location": "United States",
+      "description_zh": "IBM于1943年设立设计部门，同时继续使用外部顾问，包括 Norman Bel Geddes。1956年 Eliot Noyes 提出仿效奥利维蒂的企业设计纲领，随后被任命为设计顾问总监，权力很大。Noyes 拒绝年度换型与迎合市场，称其为“all that witchcraft”，并建立统一的产品标准。1961年 Selectric、1964年 System/360 体现其技术效率形象。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "公司"},
+        {"field": "设计部门", "value": "1943"},
+        {"field": "关键人物", "value": "Eliot Noyes"},
+        {"field": "产品", "value": "Selectric、System 360"}
+      ],
+      "context": "第8章《企业设计与产品识别》把IBM与奥利维蒂并置，比较两种企业设计政策。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其设计部门、关键人物、设计政策与代表产品有连续实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "设计部门", "span": "L1280", "quote": "IBM established a design department in 1943, though consultants were still used, including Norman Bel Geddes, who was retained to design a typewriter, the 1947 'Model A'.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "关键人物", "span": "L1280", "quote": "After Noyes had proposed a corporate programme on the lines of Olivetti's to meet the needs of the expanding company in 1956, he was appointed Consultant Director of Design with very wide powers.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计政策", "span": "L1280", "quote": "He rejected annual model changes and concessions to marketing, scornfully dismissing them as 'all that witchcraft'.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "代表产品", "span": "L1287", "quote": "Three years later, IBM introduced a new generation of computers, the 'System 360', which used micro-transistors, and was small, compact and very versatile.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "concept/corporate-identity", "note": "以统一标准与形象建立企业设计识别"},
+        {"predicate": "influenced_by", "target": "institution/olivetti", "note": "Noyes仿照奥利维蒂的企业设计纲领向IBM提案"}
+      ]
+    },
+    {
+      "slug": "reichskuratorium-fuer-wirtschaftlichkeit",
+      "title_zh": "帝国经济效率委员会",
+      "name_en": "Reichskuratorium für Wirtschaftlichkeit",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": ["RKW", "Reichskuratorium für Wirtschaftlichkeit", "State Efficiency Board"],
+      "location": "Germany",
+      "description_zh": "1921年德国政府设立的国家经济效率委员会（RKW），负责研究与传播更高效的生产与流程方法。它研究照明、工作姿势与工序协调，并推动基于DIN A格式的簿记与文件标准化。RKW也大量研究家务合理化，制定家具、床具与厨具的规格。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "政府机构"},
+        {"field": "成立", "value": "1921"},
+        {"field": "国别", "value": "德国"},
+        {"field": "领域", "value": "生产合理化、家务合理化、标准化"}
+      ],
+      "context": "第4章《标准化与合理化》讨论合理化运动如何从工厂生产扩展到家庭与办公。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其成立、研究范围与标准化工作有连续三条实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "成立", "span": "L786", "quote": "In 1921 the German government founded the Reichskuratorium für Wirtschaftlichkeit (State Efficiency Board) to investigate and publicize more efficient means of production and procedure.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "研究范围", "span": "L786", "quote": "It investigated such matters as lighting, working positions and the co-ordination of work-processes – proposing, for example, a uniform method of book-keeping adapted to all sizes of business concerns, so that books and documents could be manufactured more cheaply on the basis of the DIN A-format, with corresponding standardization of document storage and filing.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "家务合理化", "span": "L799", "quote": "specifications for household furniture and implements to facilitate easier cleaning, washing and cooking, proposing standard sizes for beds and bedding, and defining the most safe and efficient handles for cooking utensils.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "concept/standardization", "note": "推动DIN A格式、家具与床具等标准规格"},
+        {"predicate": "instantiates", "target": "concept/rationalization", "note": "以效率研究协调生产工序与家务劳动"}
+      ]
+    },
+    {
+      "slug": "corning-glass",
+      "title_zh": "康宁玻璃公司",
+      "name_en": "Corning Glass Works",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Corning Glass", "Corning Glass Works", "康宁"],
+      "location": "Corning, New York",
+      "description_zh": "美国康宁玻璃公司以1913年推出的 Pyrex 耐热玻璃烤皿闻名。战后专利到期、竞争加剧，公司设立设计部门；其负责人 Arthur A. Houghton 提出产品兼具科学技术产生的“utility value”与艺术设计产生的“satisfaction value”。1953年研发 Pyroceram，1958年以 Corning Ware 品牌推出耐急冷急热的炉-to-table产品。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "玻璃制造公司"},
+        {"field": "产品", "value": "Pyrex、Pyroceram、Corning Ware"},
+        {"field": "设计部门", "value": "第二次世界大战后设立"}
+      ],
+      "context": "第8章讨论企业如何把研发部门的技术成果转化为公众可接受的产品形式。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产品、设计部门理念与材料研发有连续实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "产品", "span": "L1296", "quote": "An example of this pattern applied to mass-production was provided by the American firm Corning Glass, one of whose best-known products was 'Pyrex' glass ovenware, first introduced in 1913.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计理念", "span": "L1296", "quote": "Their director, Arthur A. Houghton, believed a product had two qualities: 'utility value' produced by science and technology, and 'satisfaction value' created by art and design.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "材料研发", "span": "L1296", "quote": "In 1953 Corning's research department developed a ceramic-like glass material called Pyroceram that was gleaming white, of fine texture, and capable of withstanding enormous variations of temperature, and in 1958 a range of hugely successful oven-to-table products in this material was marketed under the name Corning Ware", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "concept/mass-production", "note": "以Pyrex等产品把研发材料转化为批量生产的日用品"}
+      ]
+    },
+    {
+      "slug": "george-nelson",
+      "title_zh": "乔治·纳尔逊",
+      "name_en": "George Nelson",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["George Nelson", "乔治·纳尔逊"],
+      "location": "United States",
+      "description_zh": "乔治·纳尔逊原学建筑，后以家具设计成名。1944年 Gilbert Rohde 去世后，他被选为 Herman Miller 的设计继任者。1945年的“Storagewall”是为《Time/Life》专题制作的中空模块化内墙，兼具隔断与储物功能，后来发展为 Miller 的模块化储物、座椅与办公景观系统。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计师"},
+        {"field": "任职", "value": "Herman Miller"},
+        {"field": "代表作", "value": "Storagewall（1945）"}
+      ],
+      "context": "第8章以Herman Miller说明企业如何依靠个体设计人才建立品质形象。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其继任关系、代表作与后续系统开发有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "继任", "span": "L1246", "quote": "On the death of Rohde in 1944, George Nelson, trained as an architect, but establishing a reputation as a furniture designer, was chosen as his successor.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "代表作", "span": "L1246", "quote": "His 'Storagewall' of 1945, produced for a feature in a Time/Life publication, attracted great attention.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计", "span": "L1246", "quote": "It was a hollow, modular interior wall with flexible shelving, designed as both partition and storage unit, an idea later developed further for Miller in a series of modular storage units and seating, and integrated systems of great flexibility for office landscape-planning.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "successor_of", "target": "person/gilbert-rohde", "note": "1944年Rohde去世后接任Herman Miller设计工作"},
+        {"predicate": "member_of", "target": "institution/herman-miller-furniture-company", "note": "为Herman Miller设计Storagewall及模块化系统"}
+      ]
+    },
+    {
+      "slug": "sixten-sason",
+      "title_zh": "西克斯滕·萨松",
+      "name_en": "Sixten Sason",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Sixten Sason", "西克斯滕·萨松"],
+      "location": "Sweden",
+      "description_zh": "西克斯滕·萨松先在巴黎学艺术，后转学工程，这种背景使他能把美学与技术因素结合。他为 Husqvarna 设计家用设备与电动工具，为 Electrolux 设计吸尘器，并担任 Hasselblad 相机模块系统的顾问。他与 SAAB 关系密切，负责从1950年“92”型起各款汽车的外形与内饰，其空气动力线条反映公司航空出身；1969年去世后不久投产的“99”型轿车兼具匀称车身与高效舒适的内饰。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计师"},
+        {"field": "教育", "value": "巴黎艺术、工程"},
+        {"field": "合作企业", "value": "Husqvarna、Electrolux、Hasselblad、SAAB"},
+        {"field": "代表作", "value": "SAAB 92、SAAB 99"}
+      ],
+      "context": "第6章《职业工业设计的出现》讨论斯堪的纳维亚身兼艺术与技术能力的设计师。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以其教育背景、跨企业设计范围与SAAB车型为一段完整论述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "教育", "span": "L1106", "quote": "Sixten Sason trained originally as an artist in Paris, then as an engineer, a background that admirably equipped him to combine the treatment of aesthetic and technical factors.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计范围", "span": "L1106", "quote": "His designs included domestic equipment and power tools for Husquarna and vacuum cleaners for Electrolux, and he was consultant on the modular system for Hasselblad camera apparatus.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "SAAB 92", "span": "L1106", "quote": "Sason also developed a close working relationship with the SAAB company and was responsible for the external and interior designs of their cars from the first model, the '92' of 1950, with its aerodynamic lines revealing the influence of the company's origins in aircraft production.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "SAAB 99", "span": "L1106", "quote": "Finally, he conceived the outstanding '99' saloon, produced shortly after his death in 1969, that combined a finely proportioned body with an interior that was both efficient and comfortable.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "culture/streamlining", "note": "SAAB 92的空气动力线条体现流线型设计传统"}
+      ]
+    },
+    {
+      "slug": "walter-maria-kersting",
+      "title_zh": "瓦尔特·玛丽亚·克斯廷",
+      "name_en": "Walter Maria Kersting",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Walter Maria Kersting", "克斯廷"],
+      "location": "Germany",
+      "description_zh": "克斯廷是德国工业设计的重要先驱，在设计与管理中力图把美学形式与商业、技术因素结合。1932年《The Living Form》中，他把设计师的任务界定为创造“simple and inexpensive objects”，不应显得比实际更贵重。1928年的塑料模压收音机外壳把部件整合为一体，控制清晰简单。其设计后被纳粹政权用作“Volksempfänger”人民收音机的基础。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计师、设计教育家"},
+        {"field": "著作", "value": "The Living Form（1932）"},
+        {"field": "代表作", "value": "1928年塑料收音机外壳"},
+        {"field": "影响", "value": "Volksempfänger 人民收音机"}
+      ],
+      "context": "第6章在Wagenfeld之后介绍这位较少人知但重要的德国工业设计先驱。",
+      "controversy": "因反对纳粹政权，其才能长期未获充分承认。",
+      "admission": {"role": "subject", "reason": "来源对其设计观念、收音机设计与政治处境有连续实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "身份", "span": "L1076", "quote": "Less well known than Wagenfeld, but an important pioneer of industrial design in Germany, was Walter Maria Kersting, who, in his designs and teaching, sought to integrate considerations of aesthetic form with commercial and technical factors.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计观念", "span": "L1076", "quote": "In a book, The Living Form, published in 1932, he described the role of designers as the creation of 'simple and inexpensive objects, that should not appear more than what they are.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "收音机设计", "span": "L1076", "quote": "This approach was manifested in his design for a radio-cabinet of 1928, that in concept, form and materials was remarkably innovative.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "政治处境", "span": "L1076", "quote": "Kersting's opposition to the Nazi regime prevented adequate recognition of his abilities until after the Second World War, though it did not prevent the government from using his radio design as the basis for the 'Volksempfanger' (Peoples' Radio), an inexpensive standardized radio produced with government sponsorship as a propaganda instrument.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "victor-papanek",
+      "title_zh": "维克多·帕帕奈克",
+      "name_en": "Victor Papanek",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Victor Papanek", "维克多·帕帕奈克"],
+      "location": "",
+      "description_zh": "帕帕奈克在1971年《Design for the Real World》中猛烈批评美国工业设计界“elected to serve as pimp for big-business interests”。他谴责为过时而设计，认为其更关心制造短暂欲望而非满足持久需要。其立场最终发展为对资本主义经济制度及设计在其中的角色的全面否定。他受巴克敏斯特·富勒影响。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计理论家"},
+        {"field": "著作", "value": "Design for the Real World（1971）"},
+        {"field": "立场", "value": "反对planned obsolescence与资本主义设计体制"}
+      ],
+      "context": "结论章讨论设计师的社会责任，并以帕帕奈克为对工业设计职业最激烈的批判者。",
+      "controversy": "其立场被作者评为尖锐而准确，但走向对资本主义的全面否定。",
+      "admission": {"role": "subject", "reason": "来源对其著作、批判论点、思想来源与立场局限均有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "著作", "span": "L1771", "quote": "At the extreme, Victor Papanek in his book Design for the Real World, 1971, castigated the industrial design profession in America for having ‘elected to serve as pimp for big-business interests’.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "批判论点", "span": "L1771", "quote": "His condemnation of design for obsolescence as concerned more with inducing transient wants than fulfilling permanent needs, was at times barbed and accurate; but his stance became a total rejection of the capitalist economic system and the role of design within it, denying any virtue or beneficial effect whatsoever to either.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "思想来源", "span": "L1773", "quote": "Papanek was influenced by the American architect and designer Buckminster Fuller, whose ideas on the social role of design have a comprehensiveness that is remarkable and rare.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/r-buckminster-fuller", "note": "其设计社会责任的立场受富勒影响"}
+      ]
+    },
+    {
+      "slug": "gui-bonsieppe",
+      "title_zh": "圭·邦西佩",
+      "name_en": "Gui Bonsieppe",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Gui Bonsieppe", "圭·邦西佩"],
+      "location": "",
+      "description_zh": "邦西佩曾任乌尔姆设计学院教师，后到智利与巴西工作。他在1976年伦敦皇家艺术学院“Design for Need”研讨会上提出“依附国家”的工业设计问题。他强调这些国家多数人口缺乏有效经济需求，需要“make survival possible, to provide a life-support structure”。结论是需要的不是为依附国家设计，而是在依附国家之内、由它们自己、基于社会需要来设计。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计师、设计教育家"},
+        {"field": "任职", "value": "乌尔姆设计学院"},
+        {"field": "工作地", "value": "智利、巴西"},
+        {"field": "论文", "value": "“Design for Need”（1976）"}
+      ],
+      "context": "结论章讨论设计在欠发达国家的角色，以及“依附”与本土社会需要之间的关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其经历、论文场合与核心论点有连续三条实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "经历", "span": "L1759", "quote": "Gui Bonsieppe, a former teacher at Ulm who subsequently worked in Chile and Brazil, highlighted the problems of industrial design in relation to ‘dependent countries’ in a paper to an international symposium", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "核心论点", "span": "L1769", "quote": "He emphasized the lack of effective economic demand of the mass of population in these countries, and the need to 'make survival possible, to provide a life-support structure'.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计主张", "span": "L1769", "quote": "What was needed was not design for dependent countries, argued Bonsieppe, but design in and by dependent countries, on the basis of social need.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/hfg-ulm", "note": "曾任乌尔姆设计学院教师"}
+      ]
+    },
+    {
+      "slug": "hans-gugelot",
+      "title_zh": "汉斯·古格洛特",
+      "name_en": "Hans Gugelot",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Hans Gugelot", "汉斯·古格洛特"],
+      "location": "Germany",
+      "description_zh": "汉斯·古格洛特是德国设计师，1955年前后与 Fritz Eichler、Dieter Rams 共同确立布劳恩设计的形式特征。他也设计了1961年问世的柯达 Carousel 幻灯机：以几何元素的相互作用为基础，用顶部封闭圆盘作垂直换片，而非侧向开放托盘，矩形机身提供稳定底座。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计师"},
+        {"field": "合作企业", "value": "Braun、Kodak"},
+        {"field": "代表作", "value": "Kodak Carousel（1961）"}
+      ],
+      "context": "第6章与第10章分别提到他在布劳恩设计形式形成与柯达Carousel幻灯机中的角色。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在布劳恩与柯达两处对其设计贡献有实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "布劳恩", "span": "L1294", "quote": "In 1955 Dieter Rams joined the staff, and was largely responsible, with Eichler and Hans Gugelot, for establishing the formal characteristics of Braun design.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "柯达Carousel", "span": "L1439", "quote": "The projection of visual material has also been stimulated by efficient automatic slide-projectors, such as the Kodak Carousel, designed in Germany by Hans Gugelot and first introduced in 1961.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计原则", "span": "L1439", "quote": "The basis of his design was the interaction of geometric elements.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "换片机构", "span": "L1439", "quote": "Instead of a lateral slide-change from an open tray, he employed a vertical change from an enclosed circular tray positioned on top of a rectangular projector which provided a stable base.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/braun", "note": "与Eichler、Rams共同确立布劳恩设计的形式特征"}
+      ]
+    },
+    {
+      "slug": "tupperware",
+      "title_zh": "特百惠",
+      "name_en": "Tupperware",
+      "type": "work",
+      "sub_type": "product",
+      "aliases": ["Tupperware", "特百惠"],
+      "location": "United States",
+      "description_zh": "二战期间聚乙烯（1942年首次生产）的耐用与柔韧特性，被塑料成型商 Earl C. Tupper 用于开发多用途厨房储物容器。产品带巧妙的气密盖，形式与半透明颜色多样。1947年《House Beautiful》以“Fine Art for 39 cents”为题予以介绍。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "厨房储物容器"},
+        {"field": "材料", "value": "聚乙烯"},
+        {"field": "设计者", "value": "Earl C. Tupper"},
+        {"field": "时间", "value": "1940年代"}
+      ],
+      "context": "第9章《技术创新与家居设计》讨论新材料与成型技术如何塑造战后消费品。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其材料、设计者、功能特征与媒体评价有连续实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "材料", "span": "L1408", "quote": "An example of the potential of new materials was provided by polyethylene, first produced in 1942.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计者", "span": "L1408", "quote": "It was flexible but very durable, and was used by a plastics-moulder, Earl C. Tupper, to develop a range of multipurpose kitchen storage-containers.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "功能特征", "span": "L1408", "quote": "These were very functional, with a clever airtight lid, and were produced in a variety of forms and translucent colours.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "媒体评价", "span": "L1408", "quote": "In 1947 they were featured in an article by the American magazine House Beautiful under the title 'Fine Art for 39 cents'.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "concept/mass-consumption", "note": "以廉价耐用的塑料容器进入大众家庭消费"}
+      ]
+    },
+    {
+      "slug": "bruynzeel-kitchen",
+      "title_zh": "布劳恩泽尔厨房",
+      "name_en": "Bruynzeel Kitchen",
+      "type": "work",
+      "sub_type": "system",
+      "aliases": ["Bruynzeel kitchen", "Bruynzeel Kitchen"],
+      "location": "Netherlands",
+      "description_zh": "荷兰 Bruynzeel 公司的整体厨房系统，由 Piet Zwart 设计。1935年 Zwart 深入研究厨房工作，与公司技术人员合作，1938年投产。系统极为灵活，可在任何面积内组成含用餐区的完整厨房；连当时通常留空的炉灶与冰箱也做成模块化单元，因而无论厨房大小都能完整整合。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "模块化厨房系统"},
+        {"field": "设计者", "value": "Piet Zwart"},
+        {"field": "公司", "value": "Bruynzeel"},
+        {"field": "投产", "value": "1938"}
+      ],
+      "context": "第4章《标准化与合理化》以之为1930年代欧洲模块化厨房的先进案例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其设计者、研究过程、投产时间与模块化特征有连续实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "设计者", "span": "L739", "quote": "In the Netherlands a full kitchen system was designed for the Bruynzeel company by Piet Zwart.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "投产", "span": "L739", "quote": "In 1935 Zwart embarked on an intensive study of work in the kitchen and, together with the firm's technicians, produced designs for the 'Bruynzeel kitchen' that went into production in 1938.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "灵活性", "span": "L739", "quote": "It was designed to be so flexible that for any surface area, a satisfactory kitchen including a dining area could be built up.", "scope": "source_claim"},
+        {"source_id": "heskett-industrial-design-1980", "field": "模块整合", "span": "L739", "quote": "Most systems of the time left a gap for free-standing stoves and refrigerators, but in the Bruynzeel range these, too, were designed as modular units, so that no matter how small or large a kitchen might be, they could be fully integrated.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/piet-zwart", "note": "Piet Zwart与公司技术人员合作设计，1938年投产"},
+        {"predicate": "instantiates", "target": "concept/standardization", "note": "以标准模块单元适配不同面积的厨房"}
+      ]
+    },
+    {
+      "slug": "doulton",
+      "title_zh": "道尔顿公司",
+      "name_en": "Doulton",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Doulton", "Doulton and Co.", "道尔顿"],
+      "location": "London",
+      "description_zh": "道尔顿是英国陶瓷企业。1845年起大规模生产下水道与输水用石器管，随后扩展到家用卫生陶瓷，这两类产品使公司成为重要制造商。Henry Doulton 还建立 Lambeth Studio，雇用了两百多名学生型设计人员，成为其他公司设计工作室的样板。其产品设计跨度极大，从兵营、监狱等机构用到各社会阶层的家用，同一模具可借釉色与印花转移适应不同品味。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "陶瓷公司"},
+        {"field": "关键人物", "value": "Henry Doulton"},
+        {"field": "产品", "value": "卫生陶瓷、石器管"},
+        {"field": "设计机构", "value": "Lambeth Studio"}
+      ],
+      "context": "第1、2章分别讨论道尔顿的Lambeth设计工作室，以及其以实用卫生陶瓷建立规模、再以设计适应不同市场的路径。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其产品转向、生产规模、Lambeth Studio与设计多样性有连续实质陈述。"},
+      "claims": [
+        {"source_id": "heskett-industrial-design-1980", "field": "设计机构", "span": "L181", "quote": "Henry Doulton, after employing some students in his pottery firm on an experimental basis, established the Lambeth Studio that grew to employ over two hundred, serving as a model for other companies' design studios.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "产品转向", "span": "L340", "quote": "The squalor and disease of rapidly growing cities had required urgent measures, and in 1845 Doulton was persuaded to begin large-scale production of stoneware pipes for sewers and water conduits.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "规模", "span": "L340", "quote": "It was a highly successful venture, followed by the production of a large range of domestic sanitary ware, and these two areas of production firmly established Doulton as a major manufacturer.", "scope": "basic_fact"},
+        {"source_id": "heskett-industrial-design-1980", "field": "设计多样性", "span": "L340", "quote": "The range and variety of designs for these products were enormous, catering for large institutions such as barracks and prisons as well as for domestic use across the social scale.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/london", "note": "Lambeth Studio位于伦敦"},
+        {"predicate": "instantiates", "target": "concept/mass-production", "note": "1845年起大规模生产石器管与家用卫生陶瓷"}
+      ]
+    }
+  ]
+}

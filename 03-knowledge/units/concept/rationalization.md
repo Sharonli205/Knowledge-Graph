@@ -46,3 +46,6 @@ location: ""
 **与work**
 - `instantiates`（入）：[法兰克福厨房](../work/frankfurt-kitchen.md)。厨房按效率与科学管理原则组织功能与设备
 - `instantiates`（入）：[树蛙](../work/opel-tree-frog.md)。树蛙为德国第一款流水线生产、面向大众的汽车
+
+**与institution**
+- `instantiates`（入）：[帝国经济效率委员会](../institution/reichskuratorium-fuer-wirtschaftlichkeit.md)。以效率研究协调生产工序与家务劳动

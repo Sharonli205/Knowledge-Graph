@@ -49,6 +49,7 @@ location: ""
 
 **与institution**
 - `uses_procedure`（入）：[伊特鲁里亚工厂](../institution/etruria.md)。伊特鲁里亚工厂沿袭并细化劳动分工
+- `uses_procedure`（入）：[索霍工厂](../institution/soho-manufactory.md)。以劳动分工组织六百余名工人进行批量生产
 
 **与person**
 - `uses_procedure`（入）：[约书亚·威治伍德](../person/josiah-wedgwood.md)。威治伍德为工人制定严格职责分工并细化生产流程

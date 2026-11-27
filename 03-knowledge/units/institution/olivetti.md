@@ -66,3 +66,6 @@ location: "意大利"
 
 **与political_entity**
 - `located_at`（出）：[意大利](../political_entity/italy.md)。奥利维蒂位于意大利伊夫雷亚
+
+**与institution**
+- `influenced_by`（入）：[国际商业机器公司](../institution/ibm.md)。Noyes仿照奥利维蒂的企业设计纲领向IBM提案

@@ -45,3 +45,6 @@ location: ""
 
 **与institution**
 - `instantiates`（入）：[工业设计委员会](../institution/council-of-industrial-design.md)。来源称该机构以推广“良好设计”、提升国内趣味为核心任务
+
+**与publication**
+- `has_subject`（入）：[《德意志货品学》](../publication/deutsche-warenkunde.md)。试图界定并传播日用品设计标准

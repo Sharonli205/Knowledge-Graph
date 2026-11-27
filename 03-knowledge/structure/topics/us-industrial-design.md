@@ -67,6 +67,12 @@
 - [拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette）](../../units/building/la-villette-slaughterhouse.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
 - [联合牲畜围场（Union Stock Yards）](../../units/institution/union-stock-yards.md) — 证据（经典书目：giedion-mechanization-takes-command-1948）
 
+- [自由轮（Liberty Ship）](../../units/work/liberty-ship.md) — 证据（美国工业设计）
+- [国际商业机器公司（International Business Machines）](../../units/institution/ibm.md) — 证据（美国工业设计）
+- [康宁玻璃公司（Corning Glass Works）](../../units/institution/corning-glass.md) — 证据（美国工业设计）
+- [乔治·纳尔逊（George Nelson）](../../units/person/george-nelson.md) — 证据（美国工业设计）
+- [特百惠（Tupperware）](../../units/work/tupperware.md) — 证据（美国工业设计）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

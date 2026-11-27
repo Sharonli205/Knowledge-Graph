@@ -58,3 +58,6 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[包豪斯宣言](../publication/bauhaus-manifesto.md)。包豪斯成立宣言由格罗皮乌斯撰写
+
+**与work**
+- `created_by`（入）：[阿德勒敞篷车](../work/adler-cabriolet.md)。格罗皮乌斯1930年离开包豪斯后设计
