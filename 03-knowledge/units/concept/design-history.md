@@ -53,6 +53,7 @@ links: []
 - `influenced`（入）：[女性主义史学（feminist history）](../concept/feminist-history.md)。来源称女性主义史学把此前被遮蔽的女性设计师与消费者带入设计史研究
 - `part_of`（入）：[民间传统（vernacular tradition）](../concept/vernacular-tradition.md)。来源把它作为工业设计史解释匿名形式与长期连续性的核心概念
 - `influenced`（入）：[符号学（semiology）](../concept/semiology.md)。来源称符号学为平面设计与广告史提供了分析图像意义的工具，但强调其非历史取向
+- `influenced`（入）：[物的历史（history of things）](../concept/history-of-things.md)。把艺术史扩展为一切人造物的历史，为设计史的对象范围提供理论资源
 
 **与procedure**
 - `operationalizes`（入）：[口述史（oral history）](../procedure/oral-history.md)。来源把口述史作为设计史获取匿名与近现代经验的研究方法

@@ -1,0 +1,7 @@
+# 证据：consumption-as-work
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-consumption-as-work-001 | units/concept/consumption-as-work | 定义 | miller-material-culture-and-mass-consumption-1987 | L1217 | Thus, consumption as work may be defined as that which translates the object from an alienable to an inalienable condition; that is, from being a symbol of estrangement and price value to being an artefact invested with particular inseparable connotations. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-consumption-as-work-002 | units/concept/consumption-as-work | 工作范围 | miller-material-culture-and-mass-consumption-1987 | L1219 | Clearly, such work is not to be understood in the narrow sense of that which happens to a particular object after it is obtained, but has to include the more general construction of cultural milieux which give such objects their social meaning and provide the instrument employed in any such individual transformations. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-consumption-as-work-003 | units/concept/consumption-as-work | 理论位置 | miller-material-culture-and-mass-consumption-1987 | L1221 | In short, the modern process of consumption is a much neglected part of the great process of sublation by which society attempts to create itself through negation. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |

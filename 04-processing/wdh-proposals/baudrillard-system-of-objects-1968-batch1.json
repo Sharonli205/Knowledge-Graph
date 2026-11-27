@@ -1,0 +1,453 @@
+{
+  "batch": "baudrillard-system-of-objects-1968-batch1",
+  "source_ids": ["baudrillard-system-of-objects-1968"],
+  "items": [
+    {
+      "slug": "system-of-objects",
+      "title_zh": "物体系（system of objects）",
+      "name_en": "system of objects",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["system of objects", "物体系", "物的系统", "Le système des objets"],
+      "location": "",
+      "description_zh": "Baudrillard 把现代日常物视为一个「被言说」的意义系统：物不仅按功能被定义，更通过人与物的关系、行为与关系系统获得意义。这一意义系统须与更严格的技术层面相区分，后者虽抽象却真实地支配着环境的根本变迁。对物体系的描述因此不能脱离对其「实践意识形态」的批判。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "对象", "value": "现代日常消费物"},
+        {"field": "核心区分", "value": "技术层面 vs. 被言说的意义系统"},
+        {"field": "方法", "value": "符号学分析与意识形态批判"}
+      ],
+      "context": "导论以「我们能否像分类动植物那样分类物」开篇，指出日常物缺乏命名与分类词汇，并划定全书对象为物所建立的意义系统而非技术模型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "导论以整节篇幅界定「物体系」为全书对象，并说明其与技术层面、实践意识形态的关系。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L188", "quote": "The study of this 'spoken' system of objects – that is, the study of the more or less consistent system of meanings that objects institute – always presupposes a plane distinct from this 'spoken' system, a more strictly structured plane, a structural plane transcending even the functional account of objects.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "研究对象", "span": "L186", "quote": "We shall not, therefore, be concerning ourselves with objects as defined by their functions or by the categories into which they might be subdivided for analytic purposes, but instead with the processes whereby people relate to them and with the systems of human behaviour and relationships that result therefrom.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "批判纲领", "span": "L210", "quote": "In sum, the description of the system of objects cannot be divorced from a critique of that system's practical ideology.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_part", "target": "concept/model-and-series", "note": "模型/系列是物体系在社会意识形态层面的核心区分"},
+        {"predicate": "has_part", "target": "concept/sign-value", "note": "物成为符号是消费与物体系运作的前提"},
+        {"predicate": "has_part", "target": "concept/atmosphere", "note": "气氛是物在文化意涵层面的系统化"},
+        {"predicate": "influenced_by", "target": "concept/semiology", "note": "导论与脚注以巴特式符号学类比界定物的意义系统"}
+      ]
+    },
+    {
+      "slug": "consumer-society",
+      "title_zh": "消费社会（consumer society）",
+      "name_en": "consumer society",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["consumer society", "消费社会", "消费", "consumption"],
+      "location": "",
+      "description_zh": "Baudrillard 反对把消费理解为满足需要的被动吸收过程，主张消费是一种主动的、系统性的关系模式，涵盖物、社会与世界。消费不由所消费的物或需要的满足来定义，而由把所有物与讯息组织成一套意指织体来定义，即对符号的系统操纵。因此消费没有界限，其动力来自一种根本的匮乏。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "定义", "value": "对符号的系统操纵，一种主动关系模式"},
+        {"field": "对象", "value": "物、讯息、社会关系与世界"},
+        {"field": "特征", "value": "无界限、基于匮乏、非满足需要"}
+      ],
+      "context": "全书结论「朝向消费的定义」一节系统清算把消费等同于吸收、丰裕或需要满足的常识，并提出消费作为符号系统活动的定义。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "结论以数页篇幅反复界定消费，并明确其与需要、物、符号的关系。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L1141", "quote": "It has to be made clear from the outset that consumption is an active form of relationship (not only to objects, but also to society and to the world), a mode of systematic activity and global response which founds our entire cultural system.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L1145", "quote": "It is defined, rather, by the organization of all these things into a signifying fabric: consumption is the virtual totality of all objects and messages ready-constituted as a more or less coherent discourse.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "否定界定", "span": "L1143", "quote": "It has to be made clear that objects and material goods are not in fact the object of consumption – they are the object merely of needs and of the satisfaction of needs.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "无界限", "span": "L1175", "quote": "This explains why THERE ARE NO LIMITS TO CONSUMPTION.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/system-of-objects", "note": "消费社会是物体系第四部分「社会意识形态系统」的主题"},
+        {"predicate": "has_part", "target": "concept/advertising", "note": "广告是消费社会自我认可与整合的核心机制"},
+        {"predicate": "has_part", "target": "concept/credit", "note": "信贷是消费社会中物之呈现的基本维度"}
+      ]
+    },
+    {
+      "slug": "sign-value",
+      "title_zh": "符号价值（sign value）",
+      "name_en": "sign value",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["sign value", "sign-value", "符号价值", "符号", "sign-object"],
+      "location": "",
+      "description_zh": "在 Baudrillard 的物体系中，物要成为消费对象必须先成为符号，即从它所指涉的关系中外化出来，并只在与其他符号物的抽象系统关系中获得一致性与意义。消费所消费的从来不是物本身，而是被意指却缺席的关系；真正被消费的是关系的观念。符号价值因此是消费社会的核心机制。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "前提", "value": "物先成为符号才能被消费"},
+        {"field": "意义来源", "value": "与其他符号物的抽象差异系统"},
+        {"field": "消费对象", "value": "关系而非物的物质性"}
+      ],
+      "context": "结论把传统象征物与消费物对举：前者是真实关系的媒介，后者必须先变成外在于该关系的符号，才能进入系列与个性化。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "结论以整段界定物向符号的转化，并说明符号价值如何界定消费。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "转化条件", "span": "L1147", "quote": "To become an object of consumption, an object must first become a sign. That is to say: it must become external, in a sense, to a relationship that it now merely signifies.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "意义来源", "span": "L1147", "quote": "it derives its consistency, and hence its meaning, from an abstract and systematic relationship to all other sign-objects.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "消费对象", "span": "L1153", "quote": "So what is consummated and consumed is never the object but the relationship itself, signified yet absent, simultaneously included and excluded; it is the idea of the relationship that is consumed in the series of objects that displays it.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "消费定义", "span": "L1145", "quote": "consumption means an activity consisting of the systematic manipulation of signs.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/consumer-society", "note": "符号操纵构成 Baudrillard 所定义的消费"},
+        {"predicate": "influenced_by", "target": "concept/semiology", "note": "符号价值借索绪尔—巴特式符号差异系统来界定"}
+      ]
+    },
+    {
+      "slug": "model-and-series",
+      "title_zh": "模型与系列（model and series）",
+      "name_en": "model and series",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["model and series", "model/series", "模型与系列", "模型/系列", "模型", "系列"],
+      "location": "",
+      "description_zh": "Baudrillard 用模型/系列区分描述现代物的地位：少数模型作为理想项，被系列在大众消费中不断趋近却又永远无法企及。模型并非先于系列而存在的本质，而是内在于系列、由无数相对差异构成的「模型的观念」。模型与系列的循环构成消费社会的意识形态。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "两极", "value": "模型（model）/ 系列（series）"},
+        {"field": "动力", "value": "边缘差异与个性化"},
+        {"field": "机制", "value": "系列不断趋近模型，模型不断扩散入系列"}
+      ],
+      "context": "第四部分第一章「模型与系列」以服装、汽车、家具为例，说明现代物的地位由模型/系列区分支配，并指出这一区分如何生产阶级差异与时间经验。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅界定模型/系列区分、其运作机制与意识形态效果。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "核心区分", "span": "L825", "quote": "The status of the modern object is dominated by the MODEL/SERIES distinction.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "动态", "span": "L831", "quote": "The socially immanent tendency whereby the series hews ever more narrowly to the model, while the model is continually being diffused into the series, has set up a perpetual dynamic which is in fact the very ideology of our society.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "模型的内在于系列", "span": "L861", "quote": "The fact is that the model is everywhere discernible in the series.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "模型的观念性", "span": "L861", "quote": "it is essential that the model be no more than the idea of the model.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_part", "target": "concept/marginal-difference", "note": "边缘差异是系列趋近模型的发动机"},
+        {"predicate": "has_part", "target": "concept/personalization", "note": "个性化在模型/系列的次级功能层面运作"}
+      ]
+    },
+    {
+      "slug": "marginal-difference",
+      "title_zh": "边缘差异（marginal difference）",
+      "name_en": "marginal difference",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["marginal difference", "边缘差异", "非本质差异", "inessential difference", "marginal differences"],
+      "location": "",
+      "description_zh": "Riesman 所称的边缘差异（Baudrillard 更愿称为非本质差异）是工业物在技术一致性层面唯一能被「个性化」的地方：颜色、配件、细节。它们常掩盖技术缺陷，却被体验为区分与价值的标志。边缘差异是系列的发动机，也是时尚与消费整合的机制。",
+      "description_en": "",
+      "body": [
+        {"field": "术语来源", "value": "David Riesman；Baudrillard 改用「非本质差异」"},
+        {"field": "位置", "value": "工业物的非本质层面"},
+        {"field": "功能", "value": "驱动系列、构成时尚、支撑个性化"},
+        {"field": "效果", "value": "掩盖技术缺陷，被体验为区分"}
+      ],
+      "context": "「边缘差异」一节紧接「选择」，说明每个物都以某个区分性细节标榜自身，而这些差异只能落在非本质层面。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专节界定边缘/非本质差异，并反复以汽车、冰箱、垃圾桶等例证说明。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L849", "quote": "These are what David Riesman calls marginal differences; perhaps it would be more exact to call them inessential differences. The fact is that at the level of the industrial object and its technological coherence the demand for personalization can be met only in inessentials.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "发生层面", "span": "L849", "quote": "A car cannot be personalized in its essence as a technical object, but only in its inessential aspects.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "与时尚", "span": "L853", "quote": "And this secondary seriality is what constitutes fashion.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "普遍化", "span": "L853", "quote": "Ultimately, therefore, every object is a model, yet at the same time there are no more models.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/personalization", "note": "个性化只能通过边缘差异实现"}
+      ]
+    },
+    {
+      "slug": "personalization",
+      "title_zh": "个性化（personalization）",
+      "name_en": "personalization",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["personalization", "个性化", "personalized object", "个人化"],
+      "location": "",
+      "description_zh": "个性化是消费社会的核心意识形态概念：物被提供为可选择的系列，使购买者得以超越单纯效用而「个人地」投入。但个性化只能发生在非本质差异上，其实质是把人更有效地整合进社会。Baudrillard 强调个性化远非广告噱头，而是社会整合的基本意识形态。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "基础", "value": "选择与系列"},
+        {"field": "发生层面", "value": "物的非本质差异"},
+        {"field": "功能", "value": "社会整合的意识形态"}
+      ],
+      "context": "「选择」与「边缘差异」两节说明，工业社会以「选择」赠予消费者形式自由，而个性化正是这一自由的意识形态表述。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节界定个性化，并明确其作为社会整合基本意识形态的地位。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "基础", "span": "L843", "quote": "only if the buyer is offered a whole range of choices can he transcend the strict necessity of his purchase and commit himself personally to something beyond it.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "意识形态性质", "span": "L843", "quote": "Clearly 'personalization', far from being a mere advertising ploy, is actually a basic ideological concept of a society which 'personalizes' objects and beliefs solely in order to integrate persons more effectively.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "发生层面", "span": "L837", "quote": "The psycho-sociological dynamic of model and series does not, therefore, operate at the level of the object's primary function, but merely at the level of a secondary function, at the level of the 'personalized' object.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "被体验为自由", "span": "L915", "quote": "the system of manipulated personalization is experienced by the vast majority of consumers as freedom.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/advertising", "note": "广告是个性化话语的主要载体"}
+      ]
+    },
+    {
+      "slug": "interior-design",
+      "title_zh": "室内设计（interior design）",
+      "name_en": "interior design",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["interior design", "室内设计", "室内环境", "modern interior"],
+      "location": "",
+      "description_zh": "Baudrillard 用「室内设计」概括现代居所的组织面向，但它不足以涵盖整个现代生活空间系统，后者建立在设计与气氛的对位之上。传统家具布置是家族与社会结构的忠实形象；现代室内则以组件、可移动性与空间计算取代旧有的道德整体。「室内设计师」成为控制空间与物之间关系的人。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "对象", "value": "现代居所的空间组织"},
+        {"field": "关键词", "value": "设计 / 气氛（design / atmosphere）"},
+        {"field": "转变", "value": "传统环境 → 功能化、可计算的现代室内"}
+      ],
+      "context": "第一部分第一章「室内设计结构」从传统资产阶级室内讲起，经功能物、模型室内、组件、墙面与光，最后落到「作为室内设计师的人」。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅分析室内设计系统及其从传统到现代的转变。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L316", "quote": "sums up the organizational aspect of the domestic environment, but it does not cover the entire system of the modern living space, which is based on a counterpoint between DESIGN and ATMOSPHERE.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "主体", "span": "L302", "quote": "'man the interior designer' is neither an owner nor a mere user – rather, he is an active engineer of atmosphere.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "物的关系", "span": "L288", "quote": "today objects do not respond to one another, they communicate – they have no individual presence but merely, at best, an overall coherence attained by virtue of their simplification as components of a code and the way their relationships are calculated.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "传统对照", "span": "L226", "quote": "The arrangement of furniture offers a faithful image of the familial and social structures of a period.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/system-of-objects", "note": "室内设计是物体系「功能系统」的第一部分"},
+        {"predicate": "has_part", "target": "concept/atmosphere", "note": "气氛与设计构成现代生活空间的对位"}
+      ]
+    },
+    {
+      "slug": "atmosphere",
+      "title_zh": "气氛（atmosphere）",
+      "name_en": "atmosphere",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["atmosphere", "气氛", "氛围", "atmospheric values"],
+      "location": "",
+      "description_zh": "气氛是 Baudrillard 用来指称物层面系统化文化意涵的概念：现代环境被移置到符号系统层面，不再由单个要素的处理或美丑决定。色彩、材料、形式被组织为冷/暖、亲密/距离的抽象组合。系统化的技术性召唤系统化的文化意涵，这就是气氛。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "构成", "value": "色彩、材料、形式、空间"},
+        {"field": "核心对立", "value": "暖/冷、亲密/距离"},
+        {"field": "性质", "value": "系统化的文化意涵"}
+      ],
+      "context": "第一部分的第二章「气氛结构」依次讨论色彩、材料与姿态—形式系统，最后把气氛界定为物层面的系统化文化意涵。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅分析色彩、材料与形式如何构成气氛，并给出明确定义。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L400", "quote": "Systematic technicity calls forth systematic cultural connotation. And this systematic cultural connotation at the level of objects is what I am calling ATMOSPHERE.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "符号系统", "span": "L368", "quote": "The entire modern environment is thus transposed onto the level of a sign system, namely ATMOSPHERE, which is no longer produced by the way any particular element is handled, nor by the beauty or ugliness of that element.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "核心对立", "span": "L384", "quote": "The systematic alternation between hot and cold is fundamentally a defining trait of the concept of ‘atmosphere’ itself, for atmosphere is always both warmth and distance.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/sign-value", "note": "现代环境被移置到符号系统层面才成为气氛"}
+      ]
+    },
+    {
+      "slug": "automatism",
+      "title_zh": "自动主义（automatism）",
+      "name_en": "automatism",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["automatism", "自动主义", "自动化", "automatic"],
+      "location": "",
+      "description_zh": "自动主义是现代物机械凯旋主义的核心概念：物在其特定功能上获得绝对性的意涵。Baudrillard 指出自动化其实牺牲了大量潜在功能性，使物封闭、脆弱并把人贬为旁观者。自动主义是「以物为词梦想的个性化」。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "定义", "value": "物在特定功能上获得绝对意涵"},
+        {"field": "后果", "value": "功能封闭、物更脆弱、人成为旁观者"},
+        {"field": "性质", "value": "技术意涵与神话"}
+      ],
+      "context": "第三部分「元功能与失功能系统：小工具与机器人」以「技术意涵：自动主义」开篇，指出自动化是物的机械凯旋主义的理想。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专节界定自动主义，并以汽车启动摇柄等例证说明其技术代价。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L712", "quote": "technical connotation is epitomized by the notion of AUTOMATISM, which is the major concept of the modern object's mechanistic triumphalism, the ideal of its mythology. What automatism means is that the object, in its particular function, takes on the connotation of an absolute.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "后果", "span": "L718", "quote": "Automatism amounts to a closing-off, to a sort of functional self-sufficiency which exiles man to the irresponsibility of a mere spectator.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "技术评价", "span": "L718", "quote": "The degree to which a machine approaches perfection is thus everywhere presented as proportional to its degree of automatism.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "与个性化", "span": "L728", "quote": "Automatism is simply personalization dreamt in terms of the object.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/system-of-objects", "note": "自动主义属于物体系的元功能层面"},
+        {"predicate": "influenced_by", "target": "concept/personalization", "note": "Baudrillard 称自动主义是以物为词梦想的个性化"}
+      ]
+    },
+    {
+      "slug": "gadget",
+      "title_zh": "小工具／玩意儿（gadget）",
+      "name_en": "gadget",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["gadget", "gizmo", "小工具", "玩意儿", "东西"],
+      "location": "",
+      "description_zh": "Baudrillard 用 gadget/gizmo 指称伪功能物：它有操作价值，却是不确定、无法命名之物，暗示一种模糊而无限制的功能性。机器与玩意儿分属真实与想象两个领域；玩意儿的真正所指不是具体用途，而是按技术原则重新发明的整个自然。它是功能迷信与拜物幻想的载体。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "别名", "value": "gizmo（玩意儿、叫不出名字的东西）"},
+        {"field": "特征", "value": "伪功能、不可命名、无限制功能性"},
+        {"field": "所指", "value": "想象性的总体功能与自动化自然"}
+      ],
+      "context": "「伪功能性：玩意儿」一节以 gizmo 一词概括那种有操作价值却无确定用途的物，并把它与真正的机器相对。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节界定 gadget/gizmo，并给出机器与玩意儿的类型区分。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L740", "quote": "This empty functionalism is well summed up by the word 'gizmo'.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "类型区分", "span": "L746", "quote": "The machine and the gizmo are mutually exclusive. It is not that the machine is a perfected form, nor that the gizmo is a degraded one: rather, the two are different in kind, the first operating in the real, the second in the imaginary realm.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "真正所指", "span": "L746", "quote": "The real referent of the gizmo is not a plum stone or the narrow space under the sideboard, but nature in its entirety reinvented in accordance with the technical reality principle: a total simulacrum of an automated nature.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "命名危机", "span": "L744", "quote": "Our civilization has more and more objects and fewer and fewer names for them.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/system-of-objects", "note": "玩意儿是物体系元功能/失功能层面的典型对象"},
+        {"predicate": "influenced_by", "target": "concept/automatism", "note": "自动主义开启伪功能物的整个领域"}
+      ]
+    },
+    {
+      "slug": "robot",
+      "title_zh": "机器人（robot）",
+      "name_en": "robot",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["robot", "机器人", "superobject", "超级物"],
+      "location": "",
+      "description_zh": "机器人是科幻想象中唯一的「超级物」，综合了绝对功能性与绝对拟人性，是人与世界的符号微观宇宙。它是一切人类主权品质的化身，唯独没有性；因此它既是全能的奴隶，也潜藏反抗。机器人神话凝聚了物之无意识系统的终极幻想。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "来源", "value": "科幻文学与想象"},
+        {"field": "特征", "value": "绝对功能性 + 绝对拟人性、无性"},
+        {"field": "象征", "value": "被奴役的阳具、反抗与自我毁灭"}
+      ],
+      "context": "「元功能性：机器人」一节把科幻视为物之无意识系统的宝库，并称机器人是该类型唯一发明出的超级物。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅分析机器人的象征结构、无性特征与反抗主题。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "地位", "span": "L760", "quote": "When it comes down to it, the genre has only ever invented one superobject: the ROBOT.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L760", "quote": "The robot is a symbolic microcosm of both man and the world, which is to say that it simultaneously replaces both man and the world, synthesizing absolute functionality and absolute anthropomorphism.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "无性", "span": "L762", "quote": "In the last analysis, robots are always slaves. They may be endowed with any of the qualities that define human sovereignty except one, and that is sex.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "普遍化", "span": "L764", "quote": "It is thus not hard to understand the urge that exists to have all objects accede to the status of robots.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/system-of-objects", "note": "机器人是物之元功能系统的神话终点"},
+        {"predicate": "influenced_by", "target": "concept/automatism", "note": "机器人是自动主义想象的终极化身"}
+      ]
+    },
+    {
+      "slug": "credit",
+      "title_zh": "信贷（credit）",
+      "name_en": "credit",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["credit", "信贷", "消费信贷", "hire purchase"],
+      "location": "",
+      "description_zh": "Baudrillard 把信贷视为消费社会的核心维度而非单纯金融安排：物在差异与选择之符号下出现，也在信贷之符号下出现。信贷使消费先于生产、使物在被付清之前就已在消耗，并把主体未来的劳动抵押给社会。它因此是一种伦理，也是一种政治。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "性质", "value": "伦理与政治，而非单纯金融安排"},
+        {"field": "机制", "value": "消费先于生产、未来劳动抵押"},
+        {"field": "效果", "value": "社会整合与物的加速消耗"}
+      ],
+      "context": "第四部分第二章「信贷」从消费者公民的权利与义务讲起，说明信贷如何成为消费社会的新伦理与政治。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅分析信贷的经济、心理与意识形态功能。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "呈现", "span": "L931", "quote": "objects appear under the sign of differentiation and choice – but they also appear (or at least, all key objects do) under the sign of credit.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "性质", "span": "L939", "quote": "credit must be viewed as far more than a financial arrangement, for it is nothing less than a fundamental dimension of our society and in effect a new ethical system.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "政治", "span": "L957", "quote": "Credit is an ethic, but it is also a politics.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "机制", "span": "L953", "quote": "Buying on credit amounts to the total appropriation of an object for a fraction of its real value.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/model-and-series", "note": "信贷对物的提前享受与模型/系列的提前预期同构"}
+      ]
+    },
+    {
+      "slug": "advertising",
+      "title_zh": "广告（advertising）",
+      "name_en": "advertising",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["advertising", "广告", "广告话语", "promotional messages"],
+      "location": "",
+      "description_zh": "广告不是物体系的附属，而是不可剥离的组成部分：它整体构成一个无用而多余、纯然意涵的宇宙，并自身成为可消费的文化物。广告的效力不在命题证明，而在「圣诞老人逻辑」——我们并不相信广告，却依附于它所许诺的关怀与满足。它最终是大众消费社会自我认可的全民公投。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "性质", "value": "纯意涵、无用而多余、自身可消费"},
+        {"field": "逻辑", "value": "信仰与退行（圣诞老人逻辑）"},
+        {"field": "功能", "value": "社会整合、集体性推定、自我认可"}
+      ],
+      "context": "第四部分第三章「广告」依次分析广告的陈述式/命令式、圣诞老人逻辑、 maternal agency、购买力节庆与地位代码。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅分析广告的符号性质、信仰逻辑与社会整合功能。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "不可分离", "span": "L965", "quote": "advertising is not simply an adjunct to the system of objects; it cannot be detached therefrom, nor can it be restricted to its ‘proper’ function (there is no such thing as advertising strictly confined to the supplying of information).", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "性质", "span": "L965", "quote": "Advertising in its entirety constitutes a useless and unnecessary universe. It is pure connotation.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "自我认可", "span": "L1049", "quote": "Advertising is a plebiscite whereby mass consumer society wages a perpetual campaign of self-endorsement.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "可消费性", "span": "L1015", "quote": "advertising is itself less a determinant of consumption than an object of consumption.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/sign-value", "note": "广告是纯意涵与符号操作的典型系统"}
+      ]
+    },
+    {
+      "slug": "collecting",
+      "title_zh": "收藏（collecting）",
+      "name_en": "collecting",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["collecting", "收藏", "收藏系统", "collection"],
+      "location": "",
+      "description_zh": "收藏是占有激情的典型组织：物被从功能中抽象出来，只作为主体自我的镜像而彼此关联。收藏在本质上是定性的、在实践上是定量的；它把时间化解为可往返操控的系统维度。「你真正收藏的始终是你自己」。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "定义", "value": "占有激情的组织，物从功能中抽象"},
+        {"field": "对象", "value": "作为主体镜像的物之系列"},
+        {"field": "时间", "value": "受控循环，化真实时间为系统维度"},
+        {"field": "主体", "value": "收藏者最终收藏的是自己"}
+      ],
+      "context": "第二部分第二章「边缘系统：收藏」先区分使用与占有，再论收藏作为占有激情的组织、其与性/退行的关系及时间循环。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅分析收藏的定义、心理机制与时间结构。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "定义", "span": "L592", "quote": "Collecting is precisely that kind of organization. Our ordinary environment is always ambiguous: functionality is forever collapsing into subjectivity, and possession is continually getting entangled with utility, as part of the ever-disappointed effort to achieve a total integration.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "物的双功能", "span": "L590", "quote": "Every object thus has two functions – to be put to use and to be possessed.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "主体", "span": "L608", "quote": "For what you really collect is always yourself.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "时间", "span": "L636", "quote": "fundamental function: the resolving of real time into a systematic dimension.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/system-of-objects", "note": "收藏是物体系「非功能系统」的边缘系统"},
+        {"predicate": "influenced_by", "target": "concept/sign-value", "note": "收藏把物从功能中抽象为符号性对象"}
+      ]
+    },
+    {
+      "slug": "antique-object",
+      "title_zh": "古物／神话物（antique object）",
+      "name_en": "antique object",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["antique object", "antique", "古物", "古董", "神话物", "mythological object"],
+      "location": "",
+      "description_zh": "古物（神话物）在物体系中并非例外：其功能恰是指涉时间，是「历史性」的意涵。它回应的是对确定、完满存在的需求，其时态是完成时——曾在过去发生，因而自我奠基、「本真」。古物因此成为起源的神话，并以本真性崇拜支撑价值。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Jean Baudrillard"},
+        {"field": "功能", "value": "指涉时间、历史性意涵"},
+        {"field": "时态", "value": "完成时（曾在过去发生）"},
+        {"field": "心理", "value": "起源神话、本真性崇拜"}
+      ],
+      "context": "第二部分第一章「边缘物：古物」先论古物的历史性气氛，再论其象征价值、本真性与修复症候。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅分析古物作为神话物的时间结构与本真性价值。"},
+      "claims": [
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "需求", "span": "L534", "quote": "The demand to which antiques respond is the demand for definitive or fully realized being.", "scope": "source_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "时态", "span": "L534", "quote": "The tense of the mythological object is the perfect: it is that which occurs in the present as having occurred in a former time, hence that which is founded upon itself, that which is 'authentic'.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "起源神话", "span": "L534", "quote": "The antique object thus presents itself as a myth of origins.", "scope": "interpretive_claim"},
+        {"source_id": "baudrillard-system-of-objects-1968", "field": "功能", "span": "L550", "quote": "Man is not ‘at home’ amid pure functionality – he requires something like that lustre of the wood of the True Cross which could make a church truly holy, some kind of talisman – a shard of absolute reality ensconced, enshrined at the heart of ordinary reality in order to justify it.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/system-of-objects", "note": "古物是物体系「非功能系统」中的边缘物"},
+        {"predicate": "influenced_by", "target": "concept/authenticity", "note": "古物的价值围绕本真性与起源建立"}
+      ]
+    }
+  ]
+}

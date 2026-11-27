@@ -1,7 +1,7 @@
 {
   "version": 1,
   "counts": {
-    "person": 1268,
+    "person": 1269,
     "family": 2,
     "institution": 734,
     "political_entity": 95,
@@ -12,12 +12,12 @@
     "work": 607,
     "publication": 319,
     "archive": 21,
-    "term": 222,
-    "concept": 288,
+    "term": 223,
+    "concept": 331,
     "event": 199,
     "procedure": 170
   },
-  "total": 4270,
+  "total": 4315,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1307,11 +1307,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/actuality.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "现时性（actuality）",
+      "name_en": "actuality",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/adhocism.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "即兴拼凑（Adhocism）",
       "name_en": "Adhocism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/advertising.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "广告（advertising）",
+      "name_en": "advertising",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1397,6 +1415,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/antique-object.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "古物／神话物（antique object）",
+      "name_en": "antique object",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/appropriation-of-indigenous-motifs.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1411,6 +1438,15 @@
       "sub_type": "concept",
       "title": "拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery）",
       "name_en": "archaic, suppressive and Utopian imagery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/arrested-class.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "停滞类（arrested class）",
+      "name_en": "arrested class",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1451,6 +1487,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/artistic-entrance.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "入场（entrance）",
+      "name_en": "entrance",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/artistic-labour.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1469,6 +1514,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/atmosphere.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "气氛（atmosphere）",
+      "name_en": "atmosphere",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/autarky.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1483,6 +1537,15 @@
       "sub_type": "concept",
       "title": "本真性（authenticity）",
       "name_en": "authenticity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/automatism.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "自动主义（automatism）",
+      "name_en": "automatism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1514,6 +1577,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/biological-and-physical-metaphors.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "生物与物理隐喻（biological and physical metaphors）",
+      "name_en": "biological and physical metaphors",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/black-propaganda.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1528,6 +1600,15 @@
       "sub_type": "concept",
       "title": "闪电战（blitzkrieg）",
       "name_en": "blitzkrieg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/bricolage.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "拼装（bricolage）",
+      "name_en": "bricolage",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1568,6 +1649,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/classic-stage.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "经典阶段（classic stage）",
+      "name_en": "classic stage",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cleanlining.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1602,6 +1692,15 @@
       "name_en": "collaboration in art",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/collecting.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "收藏（collecting）",
+      "name_en": "collecting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/colonial-modernity.md",
@@ -1757,6 +1856,24 @@
       "confidence": "high"
     },
     {
+      "path": "concept/consumer-society.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "消费社会（consumer society）",
+      "name_en": "consumer society",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/consumption-as-work.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "消费作为工作（consumption as work）",
+      "name_en": "consumption as work",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/consumption-studies.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1816,6 +1933,15 @@
       "sub_type": "concept",
       "title": "手工浪漫主义（craft-romanticism）",
       "name_en": "craft-romanticism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/credit.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "信贷（credit）",
+      "name_en": "credit",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1924,6 +2050,15 @@
       "sub_type": "concept",
       "title": "去商品化（decommoditization）",
       "name_en": "decommoditization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/deficiencies-of-style.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "风格的缺陷（deficiencies of style）",
+      "name_en": "deficiencies of style",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2306,6 +2441,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/formal-sequence.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "形式序列（formal sequence）",
+      "name_en": "formal sequence",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/from-image-to-construction.md",
       "type": "concept",
       "sub_type": "principle",
@@ -2331,6 +2475,15 @@
       "name_en": "Functional Visualization",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/gadget.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "小工具／玩意儿（gadget）",
+      "name_en": "gadget",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/gender-differentiation-in-design.md",
@@ -2477,11 +2630,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/history-of-things.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "物的历史（history of things）",
+      "name_en": "history of things",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/home-as-haven.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "家作为免于工作的避风港（home as haven）",
       "name_en": "home as haven",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/humility-of-objects.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "物的谦逊（the humility of objects）",
+      "name_en": "the humility of objects",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2502,6 +2673,15 @@
       "name_en": "import-substitution",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/inalienability.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "不可让渡性（inalienability）",
+      "name_en": "inalienability",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/indian-lettering-and-type-design.md",
@@ -2594,6 +2774,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/interior-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "室内设计（interior design）",
+      "name_en": "interior design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/internal-otherness.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2675,6 +2864,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/marginal-difference.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "边缘差异（marginal difference）",
+      "name_en": "marginal difference",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/mass-action.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2691,6 +2889,24 @@
       "name_en": "Mass and Weight",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/mass-consumption.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "大众消费（mass consumption）",
+      "name_en": "mass consumption",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/mass-culture-critique.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "大众文化批判（mass culture critique）",
+      "name_en": "mass culture critique",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/mass-production.md",
@@ -2716,6 +2932,24 @@
       "sub_type": "concept",
       "title": "物质文化研究（material culture studies）",
       "name_en": "material culture studies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/material-culture.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "物质文化（作为文化形式）（material culture）",
+      "name_en": "material culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/material-ideology.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "物质意识形态（material ideology）",
+      "name_en": "material ideology",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2828,6 +3062,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/model-and-series.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "模型与系列（model and series）",
+      "name_en": "model and series",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/modular-production.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2907,6 +3150,24 @@
       "name_en": "new-typography",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/objectification-as-rupture.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "对象化即断裂（objectification as rupture）",
+      "name_en": "objectification as rupture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/objectification.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "对象化（objectification）",
+      "name_en": "objectification",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/objective-method.md",
@@ -3053,6 +3314,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/personalization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "个性化（personalization）",
+      "name_en": "personalization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/planned-obsolescence.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3112,6 +3382,15 @@
       "sub_type": "concept",
       "title": "原始史料与二手史料（primary and secondary sources）",
       "name_en": "primary and secondary sources",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/prime-object.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "原生对象（prime object）",
+      "name_en": "prime object",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3184,6 +3463,15 @@
       "sub_type": "principle",
       "title": "设计款式的增殖（proliferation of designs）",
       "name_en": "proliferation of designs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/promorph-and-neomorph.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "原形与新形（promorph / neomorph）（promorph and neomorph）",
+      "name_en": "promorph and neomorph",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3269,6 +3557,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/recontextualization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "再语境化（recontextualization）",
+      "name_en": "recontextualization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/references.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3305,6 +3602,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/replica-mass.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "复制群（replica-mass）",
+      "name_en": "replica-mass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/return-to-order.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3314,11 +3620,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/robot.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机器人（robot）",
+      "name_en": "robot",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/roman-law.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "罗马法（Roman law）",
       "name_en": "Roman law",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/rule-of-series.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "系列规则（rule of series）",
+      "name_en": "rule of series",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3350,6 +3674,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/self-signal-and-adherent-signal.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "自体信号与依附信号（self-signal / adherent signal）（self-signal and adherent signal）",
+      "name_en": "self-signal and adherent signal",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/semiology.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3377,11 +3710,38 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/shape-of-time.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "时间的形状（shape of time）",
+      "name_en": "shape of time",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/shelved-inventions.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "搁置的发明（shelved inventions）",
       "name_en": "shelved inventions",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/shopping.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "购物（shopping）",
+      "name_en": "shopping",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/sign-value.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "符号价值（sign value）",
+      "name_en": "sign value",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3494,6 +3854,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/sublation.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "扬弃（sublation / Aufhebung）",
+      "name_en": "sublation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/supergraphics.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3555,6 +3924,24 @@
       "name_en": "symbolic-handaxe-hypothesis",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/system-of-objects.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "物体系（system of objects）",
+      "name_en": "system of objects",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/systematic-age.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "系统年代（systematic age）",
+      "name_en": "systematic age",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/tectonics-architecture.md",
@@ -15334,6 +15721,15 @@
       "sub_type": "publisher",
       "title": "丹尼尔·鲍姆博格（Daniel Bomberg）",
       "name_en": "Daniel Bomberg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/daniel-miller.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "丹尼尔·米勒（Daniel Miller）",
+      "name_en": "Daniel Miller",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31102,6 +31498,15 @@
       "sub_type": "role",
       "title": "艺术总监（art-director）",
       "name_en": "art-director",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/artefact.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "器物（artefact）",
+      "name_en": "artefact",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

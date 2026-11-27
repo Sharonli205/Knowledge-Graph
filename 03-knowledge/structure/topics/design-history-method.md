@@ -147,6 +147,22 @@
 - [锅炉房项目（Boilerhouse Project）](../../units/institution/boilerhouse-project.md) — 证据（经典书目：conway-design-history-students-handbook-1987）
 - [大众甲壳虫（Volkswagen Beetle）](../../units/work/volkswagen-beetle.md) — 证据（经典书目：conway-design-history-students-handbook-1987）
 
+- [物的历史（history of things）](../../units/concept/history-of-things.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [原生对象（prime object）](../../units/concept/prime-object.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [复制群（replica-mass）](../../units/concept/replica-mass.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [形式序列（formal sequence）](../../units/concept/formal-sequence.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [系统年代（systematic age）](../../units/concept/systematic-age.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [原形与新形（promorph / neomorph）（promorph and neomorph）](../../units/concept/promorph-and-neomorph.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [时间的形状（shape of time）](../../units/concept/shape-of-time.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [现时性（actuality）](../../units/concept/actuality.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [自体信号与依附信号（self-signal / adherent signal）（self-signal and adherent signal）](../../units/concept/self-signal-and-adherent-signal.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [系列规则（rule of series）](../../units/concept/rule-of-series.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [入场（entrance）](../../units/concept/artistic-entrance.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [生物与物理隐喻（biological and physical metaphors）](../../units/concept/biological-and-physical-metaphors.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [风格的缺陷（deficiencies of style）](../../units/concept/deficiencies-of-style.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [经典阶段（classic stage）](../../units/concept/classic-stage.md) — 证据（经典书目：kubler-shape-of-time-1962）
+- [停滞类（arrested class）](../../units/concept/arrested-class.md) — 证据（经典书目：kubler-shape-of-time-1962）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

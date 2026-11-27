@@ -1,0 +1,428 @@
+{
+  "batch": "miller-material-culture-and-mass-consumption-1987-batch1",
+  "source_ids": ["miller-material-culture-and-mass-consumption-1987"],
+  "items": [
+    {
+      "slug": "daniel-miller",
+      "title_zh": "丹尼尔·米勒",
+      "name_en": "Daniel Miller",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Daniel Miller", "Daniel Miller (anthropologist)", "丹尼尔·米勒"],
+      "location": "",
+      "description_zh": "英国社会人类学家（1954– ），《物质文化与大众消费》的作者。他在“物质文化研究”框架内授课，并在伦敦议会住宅区开展田野，主张从人与物的关系而非仅从生产出发理解工业社会。本书把黑格尔的对象化概念改造为物质文化理论，并据此论证大众消费的积极潜能。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "英国社会人类学家"},
+        {"field": "生年", "value": "1954"},
+        {"field": "代表作", "value": "Material Culture and Mass Consumption（1987）"},
+        {"field": "田野", "value": "伦敦议会住宅区；此前曾在南亚村落与南太平洋从事民族志研究"}
+      ],
+      "context": "前言自述写作缘起与“物质文化研究”框架；导论说明伦敦住宅区田野与本书的问题意识。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源明确记载作者身份、生年、著作与田野经历"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "生年", "span": "L67", "quote": "Miller, Daniel, 1954–", "scope": "basic_fact"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "著作权", "span": "L41", "quote": "# Copyright © Daniel Miller 1987", "scope": "bibliographic_fact"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "学术框架", "span": "L129", "quote": "First, my perspective evolved during the course of lecturing within the framework of 'Material Culture Studies'.", "scope": "basic_fact"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "田野经历", "span": "L167", "quote": "At the time of writing I am undertaking fieldwork in London which differs from my previous experience in ethnographic research in a South Asian village or the South Pacific in that most of the discussions and observations have to take place outside the public domain, in the context of people's homes.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/pierre-bourdieu", "note": "本书大量借用 habitus 概念，同时批评《区分》把消费化约为社会区分"},
+        {"predicate": "influenced_by", "target": "concept/material-culture-studies", "note": "作者自述其视角在物质文化研究框架内形成"}
+      ]
+    },
+    {
+      "slug": "objectification",
+      "title_zh": "对象化（objectification）",
+      "name_en": "objectification",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["objectification", "对象化", "客体化"],
+      "location": "",
+      "description_zh": "米勒从黑格尔《精神现象学》中抽象出的核心概念：主体通过外化（自我疏离）创造特定形式，再经扬弃把这一外化重新纳入自身，从而发展自身。它既非主体也非客体在先，而是二者相互构成的过程；过程本身是动态、积极且非还原的。米勒用它说明文化乃至物质文化如何构成社会主体。",
+      "description_en": "",
+      "body": [
+        {"field": "概念来源", "value": "黑格尔《精神现象学》中译为 alienation 的 Entäußerung"},
+        {"field": "结构", "value": "外化（自我疏离）＋扬弃（重新占有）"},
+        {"field": "性质", "value": "动态、积极、非还原的过程"},
+        {"field": "关键命题", "value": "不存在先于过程的主体或客体"}
+      ],
+      "context": "第一编第二至五章依次从黑格尔、马克思、Munn 与 Simmel 抽取并比较这一概念。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "全书核心概念，来源以多章篇幅给出定义、结构与理论后果"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "定义", "span": "L197", "quote": "The key term in the first section is ‘objectification’, which will be developed as an initial model to which a series of analyses will be compared.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "过程结构", "span": "L287", "quote": "In this volume, the term objectification will be used to describe a dual process by means of which a subject externalizes itself in a creative act of differentiation, and in turn reappropriates this externalization through an act which Hegel terms sublation (aufhebung).", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "性质", "span": "L301", "quote": "If the term objectification is used to describe this relationship within which the subject and object are created, it establishes first that this relationship is always a process, and secondly that the process is always progressive.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "理论主张", "span": "L325", "quote": "Objectification is therefore an assertion of the non-reductionist nature of culture as process.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/daniel-miller", "note": "本书将黑格尔的概念抽象并改造为物质文化理论的核心"}
+      ]
+    },
+    {
+      "slug": "objectification-as-rupture",
+      "title_zh": "对象化即断裂（objectification as rupture）",
+      "name_en": "objectification as rupture",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["objectification as rupture", "对象化即断裂", "对象化作为断裂"],
+      "location": "",
+      "description_zh": "马克思及其后继者对对象化的改写：把外化与扬弃拆开，使对象化只意味着产品与生产者相异化、对象形式反过来阻碍主体发展。米勒认为这一读法把黑格尔那里积极与消极不可分的环节割裂为纯粹的否定，从而将对象化等同于资本主义条件下的断裂。",
+      "description_en": "",
+      "body": [
+        {"field": "来源", "value": "马克思《1844年经济学哲学手稿》及其后续马克思主义传统"},
+        {"field": "机制", "value": "外化与扬弃被分离"},
+        {"field": "后果", "value": "对象化被等同于异化与物化"},
+        {"field": "米勒评价", "value": "丢失了黑格尔关于矛盾统一性的洞见"}
+      ],
+      "context": "第三章讨论马克思如何把黑格尔的对象化转变为断裂理论，并牵连异化、拜物教与物化。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章篇幅界定这一转变及其理论后果"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "机制", "span": "L377", "quote": "In these quotations, Marx has separated off the moments of externalization from the promise of sublation, such that objectification tends to obstruct, rather than to promote, the subjects development.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "定义", "span": "L379", "quote": "Objectification is turned to as a more literal, in some ways less profound, rendering, in which the implied connotation of giving concrete form to something, of creating an object, is seen as preventing rather than enabling the development of human social and material relations; it has now been transformed into a theory of rupture.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "与黑格尔之别", "span": "L381", "quote": "The essential difference between the two writers is that Hegel demands the unity of all processes of objectification, incorporating realization and alienation; he denies that they can be separated into positive and negative connotations.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/objectification", "note": "从对象化概念中分离出的否定性读法"}
+      ]
+    },
+    {
+      "slug": "sublation",
+      "title_zh": "扬弃（sublation / Aufhebung）",
+      "name_en": "sublation",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["sublation", "Aufhebung", "aufhebung", "扬弃"],
+      "location": "",
+      "description_zh": "黑格尔术语，指主体重新占有其外化产物：取消主体与创造物之间的分离，但不取消创造物本身，而是用它丰富和发展主体。米勒把消费比作扬弃，认为消费是把商品从抽象、异己的制度中收回并重铸为不可让渡文化的过程。",
+      "description_en": "",
+      "body": [
+        {"field": "原文", "value": "aufhebung（英译 sublation）"},
+        {"field": "所属", "value": "黑格尔辩证法"},
+        {"field": "功能", "value": "外化之后的重新占有"},
+        {"field": "米勒的类比", "value": "消费即社会对自身外部形式的扬弃"}
+      ],
+      "context": "第二章定义对象化时引入，第十章以之界定消费过程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源反复以该术语界定对象化与消费，给出明确释义"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "释义", "span": "L287", "quote": "This act eliminates the separation of the subject from its creation but does not eliminate this creation itself; instead, the creation is used to enrich and develop the subject, which then transcends its earlier state.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "与消费的关系", "span": "L221", "quote": "It is argued that this process of consumption is equivalent to the Hegelian concept of sublation as the movement by which society reappropriates its own external form – that is, assimilates its own culture and uses it to develop itself as a social subject.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/objectification", "note": "对象化被界定为“外化＋扬弃”的双重过程"}
+      ]
+    },
+    {
+      "slug": "material-culture",
+      "title_zh": "物质文化（作为文化形式）",
+      "name_en": "material culture",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["material culture", "物质文化（文化形式）", "物质文化"],
+      "location": "",
+      "description_zh": "米勒主张当代文化日益成为以物为形式的物质文化；物之所以难以理解，正因其物理的直接可感性掩盖了它作为文化表达的性质。物质文化不是对象本身，而是社会通过物外化并重新占有自身的过程；大众商品因而可以就是“我们自己的文化”。此条与作为学科的“物质文化研究”相区别。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "以物为形式的文化"},
+        {"field": "核心难题", "value": "物的物理性使其显得直接可感，反而难以被理解"},
+        {"field": "与对象化的关系", "value": "物质文化是对象化的一种媒介"},
+        {"field": "政治意涵", "value": "大众商品即工业社会的文化"}
+      ],
+      "context": "导论提出全书问题；第七章结论与第十章总结反复回到“文化即物质文化”的命题。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "全书标题概念之一，来源在导论与结论给出明确定义与理论后果"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "时代判断", "span": "L147", "quote": "In short, our culture has become to an increasing degree a material culture based on an object form.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "核心难题", "span": "L147", "quote": "It will be suggested in the course of this volume that the very physicality of the object which makes it appear so immediate, sensual and assimilable belies its actual nature, and that material culture is one of the most resistant forms of cultural expression in terms of our attempts to comprehend it.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "文化观", "span": "L189", "quote": "Culture, as this book will attempt to demonstrate, is always a process and is never reducible to either its object or its subject form.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "结论", "span": "L1337", "quote": "Mass goods represent culture, not because they are merely there as the environment within which we operate, but because they are an integral part of that process of objectification by which we create ourselves as an industrial society: our identities, our social affiliations, our lived everyday practices.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/objectification", "note": "物质文化被理解为对象化过程的一种形式"}
+      ]
+    },
+    {
+      "slug": "artefact",
+      "title_zh": "器物（artefact）",
+      "name_en": "artefact",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["artefact", "artifact", "器物", "人工物"],
+      "location": "",
+      "description_zh": "米勒对“器物本身”的界定：它是独立于任何个人心理意象而存在的物理具体形式，且是人类劳动的产物，因而区别于自然物。器物的物理性使它成为意识与无意识、主体与客体之间的桥梁，也使它比语言更难从社会语境中抽离。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "人类劳动创造的物理具体形式"},
+        {"field": "与自然物之别", "value": "器物内在地包含分类与意图"},
+        {"field": "特性", "value": "介于意识与无意识之间的中介"},
+        {"field": "研究困难", "value": "物理可见性掩盖其社会属性"}
+      ],
+      "context": "第二部分第六章讨论器物本身的物理性，第七章将其放回语境。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两章篇幅界定器物作为分析对象，给出定义与特性"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "定义", "span": "L717", "quote": "An analysis of the artefact must begin with its most obvious characteristic, which is that it exists as a physically concrete form independent of any individual's mental image of it.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "与自然物之别", "span": "L789", "quote": "The factor which distinguishes the artefact from the natural object is that it is the product of human labour.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "认知功能", "span": "L763", "quote": "The artefact may be used to promote fine distinctions through its relation to extremely sophisticated mechanisms of perceptual discrimination which tend to remain outside of consciousness.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "humility-of-objects",
+      "title_zh": "物的谦逊（the humility of objects）",
+      "name_en": "the humility of objects",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["humility of objects", "the humility of objects", "物的谦逊"],
+      "location": "",
+      "description_zh": "米勒用以说明日常物如何以不引人注目的方式组织知觉与社会秩序：画框本身应被立即吸收、把注意力引向画作；家具与室内陈设同样作为背景发挥作用，只有在“不对劲”时才被注意。物的极端可见与极端不可见并存，正是物质文化的重要性难以被察觉的原因。",
+      "description_en": "",
+      "body": [
+        {"field": "典型例证", "value": "画框、家具、墙纸与室内陈设"},
+        {"field": "机制", "value": "物作为框架调节意识，而不成为注意对象"},
+        {"field": "后果", "value": "物的重要性因其谦逊而被忽视"}
+      ],
+      "context": "第六章“The Humility of Objects”以画框与室内陈设说明物的框架作用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅展开这一命题并给出例证"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "画框例证", "span": "L729", "quote": "By contrast, the definition of a good frame is almost exactly the opposite; it should be immediatley absorbed without any period of consideration and, rather than being the focus of attention in itself, should direct our attention to the object within it.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "家居例证", "span": "L733", "quote": "The humility of the common object is especially clear in an area of mass material culture such as furnishing.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "理论后果", "span": "L765", "quote": "Finally, these two characteristics of the artefact – its extreme visibility and its extreme invisibility – may also, through their relationship, in large measure account for our difficulty in appreciating the importance of material culture for social relations.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/material-culture", "note": "解释物质文化为何难以被察觉的一个命题"}
+      ]
+    },
+    {
+      "slug": "material-ideology",
+      "title_zh": "物质意识形态（material ideology）",
+      "name_en": "material ideology",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["material ideology", "物质意识形态"],
+      "location": "",
+      "description_zh": "米勒提出，物（如住宅风格）可以充当“物质意识形态”：某群体以其视角生产出的形式，成为其他群体不得不生活于其中的环境，并显得像是被支配者自身的形象。由于不同群体在不同物域中的控制力不均，意识形态不能化约为单一统治阶级或连贯的社会总体。",
+      "description_en": "",
+      "body": [
+        {"field": "例证", "value": "半独立住宅、平房与议会现代主义住宅"},
+        {"field": "机制", "value": "支配群体控制形式生产，被支配群体在其中外化自身"},
+        {"field": "限定", "value": "不同物域的控制不均，意识形态并不连贯"}
+      ],
+      "context": "第九章以英国住宅风格为例，讨论物作为意识形态与利益表征。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以第九章核心篇幅提出并限定这一概念"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "定义", "span": "L1059", "quote": "In such cases, the object, in this case building form, may act as a kind of material ‘ideology’, but the meaning of this term is open to considerable dispute.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "机制", "span": "L1067", "quote": "If two groups have different perspectives, then, in so far as they are able to create the world, they naturally attempt to do so in accordance with their own perspective, or 'habitus'.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "不连贯性", "span": "L1069", "quote": "Following this expressivist logic, if a group is unable to objectify its interests in certain domains it may attempt to create its own cultural forms in some other field, although some groups without any resources are bereft of both power and prospects in virtually all spheres.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/objectification", "note": "以对象化理论重新界定意识形态中的文化形式控制"},
+        {"predicate": "influenced_by", "target": "person/pierre-bourdieu", "note": "借 perspective 与 habitus 说明不同群体对形式的支配"}
+      ]
+    },
+    {
+      "slug": "mass-consumption",
+      "title_zh": "大众消费（mass consumption）",
+      "name_en": "mass consumption",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["mass consumption", "大众消费"],
+      "location": "",
+      "description_zh": "米勒把大众消费视为现代工业社会人与物关系的主导场域，而非生产的附庸。它潜在上是生产所生成的社会关系的否定：通过消费，抽象制度产出的商品被距离化并重铸为不可让渡的文化。大众消费并不专属于资本主义，英国、苏联与日本都可称为大众消费社会。",
+      "description_en": "",
+      "body": [
+        {"field": "地位", "value": "现代人与物关系的主导场域"},
+        {"field": "与生产的关系", "value": "潜在上是对生产所生成关系的否定/扬弃"},
+        {"field": "适用范围", "value": "不限于资本主义社会"},
+        {"field": "历史条件", "value": "劳动时间减少、消费时间增加"}
+      ],
+      "context": "第三编第八至十章从历史、物域与理论三方面建立大众消费理论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "全书第三编的核心对象，来源给出定义、历史条件与适用范围"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "与生产的关系", "span": "L221", "quote": "So, far from being merely an extension of those social conditions and relations generated by the organization of production, consumption is, at least potentially, their negation.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "历史条件", "span": "L1211", "quote": "This alternative perspective is only possible because of the changing historical conditions in the period since Marx wrote, during which the mass of the population have reduced their time spent in labour and enormously increased their time spent in consumption.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "适用范围", "span": "L1243", "quote": "This is despite the equal suitability of the label ‘mass consumption’ to societies as diverse as Britain, the Soviet Union and Japan.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/consumption-studies", "note": "消费研究以大众消费为核心对象之一"},
+        {"predicate": "influenced_by", "target": "concept/objectification", "note": "以对象化—扬弃模型解释消费"}
+      ]
+    },
+    {
+      "slug": "consumption-as-work",
+      "title_zh": "消费作为工作（consumption as work）",
+      "name_en": "consumption as work",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["consumption as work", "消费作为工作", "消费工作"],
+      "location": "",
+      "description_zh": "米勒对消费的重新定义：消费是把物从可让渡的商品状态转化为具有不可分离意涵的器物的“工作”。这种工作不必是物理劳动，而包括占有时间、呈现语境、赠礼或纪念，以及把单件物品纳入风格阵列等文化实践；它属于社会通过否定而自我创造的大过程。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "把物从可让渡状态转化为不可让渡状态"},
+        {"field": "工作形式", "value": "占有时间、仪式性呈现、纳入风格阵列、建构文化 milieu"},
+        {"field": "理论位置", "value": "社会自我创造的扬弃过程"}
+      ],
+      "context": "第十章“Modern Consumption”以“消费作为工作”界定购买之后的再语境化过程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以明确句式给出定义，并展开其形式与理论位置"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "定义", "span": "L1217", "quote": "Thus, consumption as work may be defined as that which translates the object from an alienable to an inalienable condition; that is, from being a symbol of estrangement and price value to being an artefact invested with particular inseparable connotations.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "工作范围", "span": "L1219", "quote": "Clearly, such work is not to be understood in the narrow sense of that which happens to a particular object after it is obtained, but has to include the more general construction of cultural milieux which give such objects their social meaning and provide the instrument employed in any such individual transformations.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "理论位置", "span": "L1221", "quote": "In short, the modern process of consumption is a much neglected part of the great process of sublation by which society attempts to create itself through negation.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/mass-consumption", "note": "构成大众消费理论的核心机制"}
+      ]
+    },
+    {
+      "slug": "recontextualization",
+      "title_zh": "再语境化（recontextualization）",
+      "name_en": "recontextualization",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["recontextualization", "recontextualisation", "再语境化"],
+      "location": "",
+      "description_zh": "米勒借文本阅读的类比说明消费者如何重新语境化工业商品：物从资本主义或国家生产中产生，并不必然直接代表资本或国家的利益；其意义可在使用中被重新解读和再造。再语境化既非纯粹的抵抗，也非被动的接受，而是消费者与生产者在具体历史条件下的互动。",
+      "description_en": "",
+      "body": [
+        {"field": "类比", "value": "文本的多重阅读与“作者之死”"},
+        {"field": "机制", "value": "商品脱离生产语境后被重新赋义"},
+        {"field": "限制", "value": "受历史语境与个体社会处境制约"},
+        {"field": "评价", "value": "既非纯抵抗也非纯被动"}
+      ],
+      "context": "第九章结论以再语境化总结消费者对商品的能动使用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在第九章结论集中界定并讨论这一概念"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "可变性", "span": "L1135", "quote": "The possibilities of recontextualization may vary for any given object according to its historical context, or for one particular individual according to his or her changing social environment.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "文本类比", "span": "L1137", "quote": "The term recontextualization implies the concept of text which is itself open to many readings, and several parallels may be drawn with discussions concerning the death of the author (here perhaps the death of the producer), in the sociology of art (Wolff 1981: 117–37).", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "理论意涵", "span": "L1141", "quote": "In contrast to this nihilistic conclusion, the material presented here suggests that the notion of recontextualization permits a more positive reading of the possibilities for the receptor of the commodity.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/consumption-as-work", "note": "再语境化是消费工作的核心机制"}
+      ]
+    },
+    {
+      "slug": "inalienability",
+      "title_zh": "不可让渡性（inalienability）",
+      "name_en": "inalienability",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["inalienability", "inalienable culture", "不可让渡性", "不可让渡的文化"],
+      "location": "",
+      "description_zh": "米勒用“不可让渡的文化”描述消费的产物：物品经由消费工作与特定个人、群体或关系紧密结合，成为不可随意分离、交换或剥夺的一部分。与私有产权造成的人物分离相反，个人财产因其相对不可让渡性更接近共同体或亲属持有的财产。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "物与特定主体或关系不可分离的状态"},
+        {"field": "形成", "value": "通过消费工作获得"},
+        {"field": "与私有产权对比", "value": "私有产权制造抽象、可让渡的关系"},
+        {"field": "政治意涵", "value": "个人财产更接近共同体或亲属持有的财产"}
+      ],
+      "context": "第七章讨论财产与器物，第十章以“不可让渡的文化”总结消费。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在财产讨论与结论中反复界定这一概念"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "财产论述", "span": "L837", "quote": "Personal property is best linked with communal rather than private property, such as state or kin-held property, since it is a statement of relative inalienability, such that the social subject, individual or collective, associated with the object retains control over the conditions under which it may be alienated.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "消费产物", "span": "L1337", "quote": "This appropriation consists of the transmutation of goods, through consumption activities, into potentially inalienable culture.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "本真性", "span": "L1337", "quote": "The authenticity of artefacts as culture derives, not from their relationship to some historical style or manufacturing process – in others words, there is no truth or falsity immanent in them – but rather from their active participation in a process of social self-creation in which they are directly constitutive of our understanding of ourselves and others.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/mass-consumption", "note": "不可让渡文化是大众消费的潜在产物"},
+        {"predicate": "influenced_by", "target": "concept/consumption-as-work", "note": "消费工作把可让渡商品转为不可让渡文化"}
+      ]
+    },
+    {
+      "slug": "mass-culture-critique",
+      "title_zh": "大众文化批判（mass culture critique）",
+      "name_en": "mass culture critique",
+      "type": "concept",
+      "sub_type": "ideology",
+      "aliases": ["mass culture critique", "mass-culture critique", "大众文化批判"],
+      "location": "",
+      "description_zh": "米勒概括的一种跨左右政治谱系的立场：把大众消费的对象视为浅薄、虚假、无深度，并由此隐晦地贬低生活在其中的大众。它常以本真性为尺度，将现代多样性判定为堕落；米勒认为这种批判既导致虚无主义，也遮蔽了大众消费中的积极实践。",
+      "description_en": "",
+      "body": [
+        {"field": "政治分布", "value": "左翼与右翼皆可能出现"},
+        {"field": "核心操作", "value": "以本真性尺度贬低大众物与大众"},
+        {"field": "后果", "value": "虚无主义与精英主义"},
+        {"field": "米勒的对立立场", "value": "从具体物域而非总体判断出发"}
+      ],
+      "context": "导论批评对现代多样性的谴责；第九章将其追溯为 mass culture critique 并分析其政治后果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在导论与第九章反复界定并批评这一立场"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "对多样性的态度", "span": "L185", "quote": "Academic approaches to modern diversity are almost always condemnatory. Diversity is taken to represent a new superficiality and an alienated form of existence, lacking both authenticity and depth.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "定义", "span": "L1087", "quote": "They act to reproduce what has been called the mass culture critique (which may come equally from the political right or left, see Hebdige 1981a), in which the objects of mass consumption today are treated as so tainted, superficial and trite that they could not possibly be worth investigating.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "对大众的贬低", "span": "L1087", "quote": "There may also be the tacit and covert implication that those people who have to live in and through such an object world are equally superficial and deluded, and are unable to comprehend their position.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "culture/postmodernism", "note": "post-modernism 被视为大众文化批判的当代版本"}
+      ]
+    },
+    {
+      "slug": "bricolage",
+      "title_zh": "拼装（bricolage）",
+      "name_en": "bricolage",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["bricolage", "拼装", "拼贴"],
+      "location": "",
+      "description_zh": "米勒借列维-斯特劳斯的 bricolage 描述伦敦议会住宅居民如何把统一提供的住房设施与市场购得之物拼装成表达性的家居环境。拼装也出现在街头文化与消费社群中：群体通过重新组合既有物品与形式来界定自身，而非从既有神话或传统中获得固定秩序。",
+      "description_en": "",
+      "body": [
+        {"field": "来源", "value": "列维-斯特劳斯的 bricolage 概念"},
+        {"field": "场域", "value": "家居陈设、街头文化、消费社群"},
+        {"field": "特征", "value": "重新组合既有物以创造表达性秩序"},
+        {"field": "与传统之别", "value": "缺少结构化神话的支撑"}
+      ],
+      "context": "导论以伦敦住宅区说明家居拼装；第十章以 bricolage 描述消费社群的形成。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在导论与第十章用该概念分析家居与消费实践"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "家居拼装", "span": "L171", "quote": "This contradiction is most evident in the radical difference between the modernist façade of the high-rise flats, with doors painted identical colours by the council, and what lies behind, where each householder has played bricoleur with the facilities provided, supplemented by goods purchased on the market.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "街头文化", "span": "L177", "quote": "The bricolage of the streets is no longer aided by the structured conventions of a mythology; as amongst the classic 'peoples' of social anthropology, its foundations are comparatively weak in this respect.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "消费社群", "span": "L1309", "quote": "The sheer profusion encouraged by the transience of fashion was expected to overwhelm us in its very diversity, but in practice there is the building up through bricolage of specific and particular social groups which define themselves as much through the rejection of all those cultural forms they are not as from the assertion of their particular style.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/consumption-as-work", "note": "拼装是消费者重新组合商品、建构文化 milieu 的方式"}
+      ]
+    },
+    {
+      "slug": "shopping",
+      "title_zh": "购物（shopping）",
+      "name_en": "shopping",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["shopping", "购物"],
+      "location": "",
+      "description_zh": "米勒把购物视为大众消费中人与抽象制度正面相遇的时刻：购物者必须进入一个与生产世界完全隔绝的商品世界，此时物只是资本或国家的财产。购买之后，物的高度具体性才取代商品的庞杂可替换性，消费工作由此开始。",
+      "description_en": "",
+      "body": [
+        {"field": "时刻", "value": "获得商品的瞬间"},
+        {"field": "体验", "value": "进入与生产隔绝的异化商品世界"},
+        {"field": "与消费工作的关系", "value": "购得之后才进入再语境化"},
+        {"field": "学术状况", "value": "长期缺乏研究"}
+      ],
+      "context": "导论指出购物研究匮乏；第十章以购物说明商品取得时刻与消费工作的分界。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在导论与第十章对购物给出明确分析，非单句提及"},
+      "claims": [
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "研究状况", "span": "L169", "quote": "There is, as yet, however, no comparable concern with similarly important domains, such as home furnishing and supermarket shopping.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "异化体验", "span": "L1213", "quote": "In the process of shopping, we have to immerse ourselves in this vast alienated world of products completely distanced from the world of production.", "scope": "source_claim"},
+        {"source_id": "miller-material-culture-and-mass-consumption-1987", "field": "购买时刻", "span": "L1213", "quote": "At the moment of purchase, or allocation, the object is merely the property of capital or of the state from which we receive it.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/mass-consumption", "note": "购物是大众消费中商品取得的具体环节"},
+        {"predicate": "predecessor_of", "target": "concept/consumption-as-work", "note": "购物取得商品之后，消费工作才开始"}
+      ]
+    }
+  ]
+}

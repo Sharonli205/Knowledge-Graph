@@ -46,3 +46,6 @@ links: []
 - `influenced_by`（入）：[设计文化史（cultural history of design）](../concept/cultural-history-of-design.md)。来源从物质文化研究转向设计文化史的论述脉络
 - `influenced_by`（入）：[消费研究（consumption studies）](../concept/consumption-studies.md)。来源称人类学脉络的物质文化研究推动了设计史中的消费研究
 
+**与person**
+- `influenced_by`（入）：[丹尼尔·米勒](../person/daniel-miller.md)。作者自述其视角在物质文化研究框架内形成
+

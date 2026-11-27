@@ -122,6 +122,38 @@
 - [博朗（Braun）](../../units/institution/braun.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
 - [可口可乐（Coca-Cola）](../../units/institution/coca-cola.md) — 证据（经典书目：sparke-introduction-to-design-and-culture-1986）
 
+- [物体系（system of objects）](../../units/concept/system-of-objects.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [消费社会（consumer society）](../../units/concept/consumer-society.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [符号价值（sign value）](../../units/concept/sign-value.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [模型与系列（model and series）](../../units/concept/model-and-series.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [边缘差异（marginal difference）](../../units/concept/marginal-difference.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [个性化（personalization）](../../units/concept/personalization.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [室内设计（interior design）](../../units/concept/interior-design.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [气氛（atmosphere）](../../units/concept/atmosphere.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [自动主义（automatism）](../../units/concept/automatism.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [小工具／玩意儿（gadget）](../../units/concept/gadget.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [机器人（robot）](../../units/concept/robot.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [信贷（credit）](../../units/concept/credit.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [广告（advertising）](../../units/concept/advertising.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [收藏（collecting）](../../units/concept/collecting.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+- [古物／神话物（antique object）](../../units/concept/antique-object.md) — 证据（经典书目：baudrillard-system-of-objects-1968）
+
+- [丹尼尔·米勒（Daniel Miller）](../../units/person/daniel-miller.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [对象化（objectification）](../../units/concept/objectification.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [对象化即断裂（objectification as rupture）](../../units/concept/objectification-as-rupture.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [扬弃（sublation / Aufhebung）](../../units/concept/sublation.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [物质文化（作为文化形式）（material culture）](../../units/concept/material-culture.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [器物（artefact）](../../units/term/artefact.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [物的谦逊（the humility of objects）](../../units/concept/humility-of-objects.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [物质意识形态（material ideology）](../../units/concept/material-ideology.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [大众消费（mass consumption）](../../units/concept/mass-consumption.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [消费作为工作（consumption as work）](../../units/concept/consumption-as-work.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [再语境化（recontextualization）](../../units/concept/recontextualization.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [不可让渡性（inalienability）](../../units/concept/inalienability.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [大众文化批判（mass culture critique）](../../units/concept/mass-culture-critique.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [拼装（bricolage）](../../units/concept/bricolage.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+- [购物（shopping）](../../units/concept/shopping.md) — 证据（经典书目：miller-material-culture-and-mass-consumption-1987）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

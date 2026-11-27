@@ -54,3 +54,6 @@ Sparke 用以统称 1960 年代之后多元、包容、以消费为中心的文�
 **与culture**
 - `influenced`（入）：[波普设计](../culture/pop-design.md)。来源称波普设计成为后来所谓后现代设计的模型
 
+**与concept**
+- `part_of`（入）：[大众文化批判（mass culture critique）](../concept/mass-culture-critique.md)。post-modernism 被视为大众文化批判的当代版本
+

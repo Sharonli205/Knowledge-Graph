@@ -716,8 +716,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/actuality.md",
+      "label": "现时性（actuality）",
+      "type": "concept"
+    },
+    {
       "id": "concept/adhocism.md",
       "label": "即兴拼凑（Adhocism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/advertising.md",
+      "label": "广告（advertising）",
       "type": "concept"
     },
     {
@@ -766,6 +776,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/antique-object.md",
+      "label": "古物／神话物（antique object）",
+      "type": "concept"
+    },
+    {
       "id": "concept/appropriation-of-indigenous-motifs.md",
       "label": "土著母题挪用（appropriation-of-indigenous-motifs）",
       "type": "concept"
@@ -773,6 +788,11 @@
     {
       "id": "concept/archaic-suppressive-utopian.md",
       "label": "拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/arrested-class.md",
+      "label": "停滞类（arrested class）",
       "type": "concept"
     },
     {
@@ -796,6 +816,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/artistic-entrance.md",
+      "label": "入场（entrance）",
+      "type": "concept"
+    },
+    {
       "id": "concept/artistic-labour.md",
       "label": "艺术劳动（художественный труд）（artistic labour）",
       "type": "concept"
@@ -806,6 +831,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/atmosphere.md",
+      "label": "气氛（atmosphere）",
+      "type": "concept"
+    },
+    {
       "id": "concept/autarky.md",
       "label": "自给自足（autarky）",
       "type": "concept"
@@ -813,6 +843,11 @@
     {
       "id": "concept/authenticity.md",
       "label": "本真性（authenticity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/automatism.md",
+      "label": "自动主义（automatism）",
       "type": "concept"
     },
     {
@@ -831,6 +866,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/biological-and-physical-metaphors.md",
+      "label": "生物与物理隐喻（biological and physical metaphors）",
+      "type": "concept"
+    },
+    {
       "id": "concept/black-propaganda.md",
       "label": "黑色宣传（black-propaganda）",
       "type": "concept"
@@ -838,6 +878,11 @@
     {
       "id": "concept/blitzkrieg.md",
       "label": "闪电战（blitzkrieg）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/bricolage.md",
+      "label": "拼装（bricolage）",
       "type": "concept"
     },
     {
@@ -861,6 +906,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/classic-stage.md",
+      "label": "经典阶段（classic stage）",
+      "type": "concept"
+    },
+    {
       "id": "concept/cleanlining.md",
       "label": "“清爽风”（cleanlining）",
       "type": "concept"
@@ -878,6 +928,11 @@
     {
       "id": "concept/collaboration-in-art.md",
       "label": "艺术中的合作（сотрудничество в искусстве）（collaboration in art）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/collecting.md",
+      "label": "收藏（collecting）",
       "type": "concept"
     },
     {
@@ -966,6 +1021,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/consumer-society.md",
+      "label": "消费社会（consumer society）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/consumption-as-work.md",
+      "label": "消费作为工作（consumption as work）",
+      "type": "concept"
+    },
+    {
       "id": "concept/consumption-studies.md",
       "label": "消费研究（consumption studies）",
       "type": "concept"
@@ -998,6 +1063,11 @@
     {
       "id": "concept/craft-romanticism.md",
       "label": "手工浪漫主义（craft-romanticism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/credit.md",
+      "label": "信贷（credit）",
       "type": "concept"
     },
     {
@@ -1058,6 +1128,11 @@
     {
       "id": "concept/decommoditization.md",
       "label": "去商品化（decommoditization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/deficiencies-of-style.md",
+      "label": "风格的缺陷（deficiencies of style）",
       "type": "concept"
     },
     {
@@ -1271,6 +1346,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/formal-sequence.md",
+      "label": "形式序列（formal sequence）",
+      "type": "concept"
+    },
+    {
       "id": "concept/from-image-to-construction.md",
       "label": "“从图像到构成”（阶段与口号）（From Image to Construction）",
       "type": "concept"
@@ -1283,6 +1363,11 @@
     {
       "id": "concept/functional-visualization.md",
       "label": "功能可视化（Functional Visualization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/gadget.md",
+      "label": "小工具／玩意儿（gadget）",
       "type": "concept"
     },
     {
@@ -1366,8 +1451,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/history-of-things.md",
+      "label": "物的历史（history of things）",
+      "type": "concept"
+    },
+    {
       "id": "concept/home-as-haven.md",
       "label": "家作为免于工作的避风港（home as haven）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/humility-of-objects.md",
+      "label": "物的谦逊（the humility of objects）",
       "type": "concept"
     },
     {
@@ -1378,6 +1473,11 @@
     {
       "id": "concept/import-substitution.md",
       "label": "进口替代（import-substitution）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/inalienability.md",
+      "label": "不可让渡性（inalienability）",
       "type": "concept"
     },
     {
@@ -1431,6 +1531,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/interior-design.md",
+      "label": "室内设计（interior design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/internal-otherness.md",
       "label": "内在的他者性（internal otherness）",
       "type": "concept"
@@ -1476,6 +1581,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/marginal-difference.md",
+      "label": "边缘差异（marginal difference）",
+      "type": "concept"
+    },
+    {
       "id": "concept/mass-action.md",
       "label": "群众行动（массовое действо）（mass action）",
       "type": "concept"
@@ -1483,6 +1593,16 @@
     {
       "id": "concept/mass-and-weight.md",
       "label": "质量与重量（масса и вес）（Mass and Weight）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mass-consumption.md",
+      "label": "大众消费（mass consumption）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mass-culture-critique.md",
+      "label": "大众文化批判（mass culture critique）",
       "type": "concept"
     },
     {
@@ -1498,6 +1618,16 @@
     {
       "id": "concept/material-culture-studies.md",
       "label": "物质文化研究（material culture studies）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/material-culture.md",
+      "label": "物质文化（作为文化形式）（material culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/material-ideology.md",
+      "label": "物质意识形态（material ideology）",
       "type": "concept"
     },
     {
@@ -1561,6 +1691,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/model-and-series.md",
+      "label": "模型与系列（model and series）",
+      "type": "concept"
+    },
+    {
       "id": "concept/modular-production.md",
       "label": "模块化生产（modular-production）",
       "type": "concept"
@@ -1603,6 +1738,16 @@
     {
       "id": "concept/new-typography.md",
       "label": "新版式（new-typography）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/objectification-as-rupture.md",
+      "label": "对象化即断裂（objectification as rupture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/objectification.md",
+      "label": "对象化（objectification）",
       "type": "concept"
     },
     {
@@ -1686,6 +1831,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/personalization.md",
+      "label": "个性化（personalization）",
+      "type": "concept"
+    },
+    {
       "id": "concept/planned-obsolescence.md",
       "label": "有计划废止制（planned-obsolescence）",
       "type": "concept"
@@ -1718,6 +1868,11 @@
     {
       "id": "concept/primary-and-secondary-sources.md",
       "label": "原始史料与二手史料（primary and secondary sources）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/prime-object.md",
+      "label": "原生对象（prime object）",
       "type": "concept"
     },
     {
@@ -1758,6 +1913,11 @@
     {
       "id": "concept/proliferation-of-designs.md",
       "label": "设计款式的增殖（proliferation of designs）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/promorph-and-neomorph.md",
+      "label": "原形与新形（promorph / neomorph）（promorph and neomorph）",
       "type": "concept"
     },
     {
@@ -1806,6 +1966,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/recontextualization.md",
+      "label": "再语境化（recontextualization）",
+      "type": "concept"
+    },
+    {
       "id": "concept/references.md",
       "label": "适宜性（references）",
       "type": "concept"
@@ -1826,13 +1991,28 @@
       "type": "concept"
     },
     {
+      "id": "concept/replica-mass.md",
+      "label": "复制群（replica-mass）",
+      "type": "concept"
+    },
+    {
       "id": "concept/return-to-order.md",
       "label": "回归秩序（return-to-order）",
       "type": "concept"
     },
     {
+      "id": "concept/robot.md",
+      "label": "机器人（robot）",
+      "type": "concept"
+    },
+    {
       "id": "concept/roman-law.md",
       "label": "罗马法（Roman law）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/rule-of-series.md",
+      "label": "系列规则（rule of series）",
       "type": "concept"
     },
     {
@@ -1851,6 +2031,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/self-signal-and-adherent-signal.md",
+      "label": "自体信号与依附信号（self-signal / adherent signal）（self-signal and adherent signal）",
+      "type": "concept"
+    },
+    {
       "id": "concept/semiology.md",
       "label": "符号学（semiology）",
       "type": "concept"
@@ -1866,8 +2051,23 @@
       "type": "concept"
     },
     {
+      "id": "concept/shape-of-time.md",
+      "label": "时间的形状（shape of time）",
+      "type": "concept"
+    },
+    {
       "id": "concept/shelved-inventions.md",
       "label": "搁置的发明（shelved inventions）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/shopping.md",
+      "label": "购物（shopping）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/sign-value.md",
+      "label": "符号价值（sign value）",
       "type": "concept"
     },
     {
@@ -1931,6 +2131,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/sublation.md",
+      "label": "扬弃（sublation / Aufhebung）",
+      "type": "concept"
+    },
+    {
       "id": "concept/supergraphics.md",
       "label": "超级图形（суперграфика）（Supergraphics (Supergrafika)）",
       "type": "concept"
@@ -1963,6 +2168,16 @@
     {
       "id": "concept/symbolic-handaxe-hypothesis.md",
       "label": "手斧象征说（symbolic-handaxe-hypothesis）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/system-of-objects.md",
+      "label": "物体系（system of objects）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/systematic-age.md",
+      "label": "系统年代（systematic age）",
       "type": "concept"
     },
     {
@@ -8508,6 +8723,11 @@
     {
       "id": "person/daniel-bomberg.md",
       "label": "丹尼尔·鲍姆博格（Daniel Bomberg）",
+      "type": "person"
+    },
+    {
+      "id": "person/daniel-miller.md",
+      "label": "丹尼尔·米勒（Daniel Miller）",
       "type": "person"
     },
     {
@@ -17268,6 +17488,11 @@
     {
       "id": "term/art-director.md",
       "label": "艺术总监（art-director）",
+      "type": "term"
+    },
+    {
+      "id": "term/artefact.md",
+      "label": "器物（artefact）",
       "type": "term"
     },
     {
@@ -29486,7 +29711,317 @@
       "source": "units/work/volkswagen-beetle",
       "target": "units/person/adolf-hitler",
       "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/concept/system-of-objects",
+      "target": "units/concept/model-and-series",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/system-of-objects",
+      "target": "units/concept/sign-value",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/system-of-objects",
+      "target": "units/concept/atmosphere",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/system-of-objects",
+      "target": "units/concept/semiology",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/consumer-society",
+      "target": "units/concept/system-of-objects",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/consumer-society",
+      "target": "units/concept/advertising",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/consumer-society",
+      "target": "units/concept/credit",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/sign-value",
+      "target": "units/concept/consumer-society",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/sign-value",
+      "target": "units/concept/semiology",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/model-and-series",
+      "target": "units/concept/marginal-difference",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/model-and-series",
+      "target": "units/concept/personalization",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/marginal-difference",
+      "target": "units/concept/personalization",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/personalization",
+      "target": "units/concept/advertising",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/interior-design",
+      "target": "units/concept/system-of-objects",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/interior-design",
+      "target": "units/concept/atmosphere",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/atmosphere",
+      "target": "units/concept/sign-value",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/automatism",
+      "target": "units/concept/system-of-objects",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/automatism",
+      "target": "units/concept/personalization",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/gadget",
+      "target": "units/concept/system-of-objects",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/gadget",
+      "target": "units/concept/automatism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/robot",
+      "target": "units/concept/system-of-objects",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/robot",
+      "target": "units/concept/automatism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/credit",
+      "target": "units/concept/model-and-series",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/advertising",
+      "target": "units/concept/sign-value",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/collecting",
+      "target": "units/concept/system-of-objects",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/collecting",
+      "target": "units/concept/sign-value",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/antique-object",
+      "target": "units/concept/system-of-objects",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/antique-object",
+      "target": "units/concept/authenticity",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/daniel-miller",
+      "target": "units/person/pierre-bourdieu",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/daniel-miller",
+      "target": "units/concept/material-culture-studies",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/objectification",
+      "target": "units/person/daniel-miller",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/objectification-as-rupture",
+      "target": "units/concept/objectification",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/sublation",
+      "target": "units/concept/objectification",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/material-culture",
+      "target": "units/concept/objectification",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/humility-of-objects",
+      "target": "units/concept/material-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/material-ideology",
+      "target": "units/concept/objectification",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/material-ideology",
+      "target": "units/person/pierre-bourdieu",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/mass-consumption",
+      "target": "units/concept/consumption-studies",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/mass-consumption",
+      "target": "units/concept/objectification",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/consumption-as-work",
+      "target": "units/concept/mass-consumption",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/recontextualization",
+      "target": "units/concept/consumption-as-work",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/inalienability",
+      "target": "units/concept/mass-consumption",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/inalienability",
+      "target": "units/concept/consumption-as-work",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/bricolage",
+      "target": "units/concept/consumption-as-work",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/shopping",
+      "target": "units/concept/mass-consumption",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/shopping",
+      "target": "units/concept/consumption-as-work",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/history-of-things",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/prime-object",
+      "target": "units/concept/formal-sequence",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/replica-mass",
+      "target": "units/concept/formal-sequence",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/replica-mass",
+      "target": "units/concept/prime-object",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/formal-sequence",
+      "target": "units/concept/history-of-things",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/systematic-age",
+      "target": "units/concept/formal-sequence",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/promorph-and-neomorph",
+      "target": "units/concept/systematic-age",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/shape-of-time",
+      "target": "units/concept/history-of-things",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/actuality",
+      "target": "units/concept/shape-of-time",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/self-signal-and-adherent-signal",
+      "target": "units/concept/history-of-things",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/rule-of-series",
+      "target": "units/concept/formal-sequence",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/artistic-entrance",
+      "target": "units/concept/formal-sequence",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/biological-and-physical-metaphors",
+      "target": "units/concept/formal-sequence",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/deficiencies-of-style",
+      "target": "units/concept/formal-sequence",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/classic-stage",
+      "target": "units/concept/shape-of-time",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/arrested-class",
+      "target": "units/concept/formal-sequence",
+      "predicate": "part_of"
     }
   ],
-  "pending_relations": 1458
+  "pending_relations": 1459
 }

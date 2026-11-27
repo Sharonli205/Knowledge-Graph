@@ -45,4 +45,6 @@ links: []
 
 **与concept**
 - `influenced`（出）：[设计史（学科）（design history）](../concept/design-history.md)。来源称符号学为平面设计与广告史提供了分析图像意义的工具，但强调其非历史取向
+- `influenced_by`（入）：[物体系（system of objects）](../concept/system-of-objects.md)。导论与脚注以巴特式符号学类比界定物的意义系统
+- `influenced_by`（入）：[符号价值（sign value）](../concept/sign-value.md)。符号价值借索绪尔—巴特式符号差异系统来界定
 

@@ -1,0 +1,7 @@
+# 证据：recontextualization
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-recontextualization-001 | units/concept/recontextualization | 可变性 | miller-material-culture-and-mass-consumption-1987 | L1135 | The possibilities of recontextualization may vary for any given object according to its historical context, or for one particular individual according to his or her changing social environment. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-recontextualization-002 | units/concept/recontextualization | 文本类比 | miller-material-culture-and-mass-consumption-1987 | L1137 | The term recontextualization implies the concept of text which is itself open to many readings, and several parallels may be drawn with discussions concerning the death of the author (here perhaps the death of the producer), in the sociology of art (Wolff 1981: 117–37). | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-recontextualization-003 | units/concept/recontextualization | 理论意涵 | miller-material-culture-and-mass-consumption-1987 | L1141 | In contrast to this nihilistic conclusion, the material presented here suggests that the notion of recontextualization permits a more positive reading of the possibilities for the receptor of the commodity. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |

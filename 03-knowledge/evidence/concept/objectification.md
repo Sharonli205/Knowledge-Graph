@@ -1,0 +1,8 @@
+# 证据：objectification
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-objectification-001 | units/concept/objectification | 定义 | miller-material-culture-and-mass-consumption-1987 | L197 | The key term in the first section is ‘objectification’, which will be developed as an initial model to which a series of analyses will be compared. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-objectification-002 | units/concept/objectification | 过程结构 | miller-material-culture-and-mass-consumption-1987 | L287 | In this volume, the term objectification will be used to describe a dual process by means of which a subject externalizes itself in a creative act of differentiation, and in turn reappropriates this externalization through an act which Hegel terms sublation (aufhebung). | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-objectification-003 | units/concept/objectification | 性质 | miller-material-culture-and-mass-consumption-1987 | L301 | If the term objectification is used to describe this relationship within which the subject and object are created, it establishes first that this relationship is always a process, and secondly that the process is always progressive. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-objectification-004 | units/concept/objectification | 理论主张 | miller-material-culture-and-mass-consumption-1987 | L325 | Objectification is therefore an assertion of the non-reductionist nature of culture as process. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |

@@ -11387,5 +11387,439 @@
     "predicate": "commissioned_by",
     "target": "units/person/adolf-hitler",
     "evidence": "来源称1936年希特勒委托保时捷以大批量方式生产廉价「人民汽车」"
+  },
+  {
+    "rel_id": "rel-vkh-90120ea4d3",
+    "source": "units/concept/system-of-objects",
+    "predicate": "has_part",
+    "target": "units/concept/model-and-series",
+    "evidence": "模型/系列是物体系在社会意识形态层面的核心区分"
+  },
+  {
+    "rel_id": "rel-vkh-03041e8868",
+    "source": "units/concept/system-of-objects",
+    "predicate": "has_part",
+    "target": "units/concept/sign-value",
+    "evidence": "物成为符号是消费与物体系运作的前提"
+  },
+  {
+    "rel_id": "rel-vkh-970ca4508b",
+    "source": "units/concept/system-of-objects",
+    "predicate": "has_part",
+    "target": "units/concept/atmosphere",
+    "evidence": "气氛是物在文化意涵层面的系统化"
+  },
+  {
+    "rel_id": "rel-vkh-dc62163096",
+    "source": "units/concept/system-of-objects",
+    "predicate": "influenced_by",
+    "target": "units/concept/semiology",
+    "evidence": "导论与脚注以巴特式符号学类比界定物的意义系统"
+  },
+  {
+    "rel_id": "rel-vkh-0e47b04c01",
+    "source": "units/concept/consumer-society",
+    "predicate": "part_of",
+    "target": "units/concept/system-of-objects",
+    "evidence": "消费社会是物体系第四部分「社会意识形态系统」的主题"
+  },
+  {
+    "rel_id": "rel-vkh-949953cb09",
+    "source": "units/concept/consumer-society",
+    "predicate": "has_part",
+    "target": "units/concept/advertising",
+    "evidence": "广告是消费社会自我认可与整合的核心机制"
+  },
+  {
+    "rel_id": "rel-vkh-aeda4f7a8a",
+    "source": "units/concept/consumer-society",
+    "predicate": "has_part",
+    "target": "units/concept/credit",
+    "evidence": "信贷是消费社会中物之呈现的基本维度"
+  },
+  {
+    "rel_id": "rel-vkh-ecdd96cdd4",
+    "source": "units/concept/sign-value",
+    "predicate": "part_of",
+    "target": "units/concept/consumer-society",
+    "evidence": "符号操纵构成 Baudrillard 所定义的消费"
+  },
+  {
+    "rel_id": "rel-vkh-8caf38f8ba",
+    "source": "units/concept/sign-value",
+    "predicate": "influenced_by",
+    "target": "units/concept/semiology",
+    "evidence": "符号价值借索绪尔—巴特式符号差异系统来界定"
+  },
+  {
+    "rel_id": "rel-vkh-0729074946",
+    "source": "units/concept/model-and-series",
+    "predicate": "has_part",
+    "target": "units/concept/marginal-difference",
+    "evidence": "边缘差异是系列趋近模型的发动机"
+  },
+  {
+    "rel_id": "rel-vkh-ebe92b250e",
+    "source": "units/concept/model-and-series",
+    "predicate": "has_part",
+    "target": "units/concept/personalization",
+    "evidence": "个性化在模型/系列的次级功能层面运作"
+  },
+  {
+    "rel_id": "rel-vkh-3d3e18dacc",
+    "source": "units/concept/marginal-difference",
+    "predicate": "part_of",
+    "target": "units/concept/personalization",
+    "evidence": "个性化只能通过边缘差异实现"
+  },
+  {
+    "rel_id": "rel-vkh-18658c4411",
+    "source": "units/concept/personalization",
+    "predicate": "part_of",
+    "target": "units/concept/advertising",
+    "evidence": "广告是个性化话语的主要载体"
+  },
+  {
+    "rel_id": "rel-vkh-83e7b53904",
+    "source": "units/concept/interior-design",
+    "predicate": "part_of",
+    "target": "units/concept/system-of-objects",
+    "evidence": "室内设计是物体系「功能系统」的第一部分"
+  },
+  {
+    "rel_id": "rel-vkh-3cbd4ef5c7",
+    "source": "units/concept/interior-design",
+    "predicate": "has_part",
+    "target": "units/concept/atmosphere",
+    "evidence": "气氛与设计构成现代生活空间的对位"
+  },
+  {
+    "rel_id": "rel-vkh-cbae2ca34e",
+    "source": "units/concept/atmosphere",
+    "predicate": "influenced_by",
+    "target": "units/concept/sign-value",
+    "evidence": "现代环境被移置到符号系统层面才成为气氛"
+  },
+  {
+    "rel_id": "rel-vkh-997d06cc9c",
+    "source": "units/concept/automatism",
+    "predicate": "part_of",
+    "target": "units/concept/system-of-objects",
+    "evidence": "自动主义属于物体系的元功能层面"
+  },
+  {
+    "rel_id": "rel-vkh-e8bcd2ecd9",
+    "source": "units/concept/automatism",
+    "predicate": "influenced_by",
+    "target": "units/concept/personalization",
+    "evidence": "Baudrillard 称自动主义是以物为词梦想的个性化"
+  },
+  {
+    "rel_id": "rel-vkh-c6f61d9ae8",
+    "source": "units/concept/gadget",
+    "predicate": "part_of",
+    "target": "units/concept/system-of-objects",
+    "evidence": "玩意儿是物体系元功能/失功能层面的典型对象"
+  },
+  {
+    "rel_id": "rel-vkh-562b5d6e75",
+    "source": "units/concept/gadget",
+    "predicate": "influenced_by",
+    "target": "units/concept/automatism",
+    "evidence": "自动主义开启伪功能物的整个领域"
+  },
+  {
+    "rel_id": "rel-vkh-aa43c553fa",
+    "source": "units/concept/robot",
+    "predicate": "part_of",
+    "target": "units/concept/system-of-objects",
+    "evidence": "机器人是物之元功能系统的神话终点"
+  },
+  {
+    "rel_id": "rel-vkh-109353ae36",
+    "source": "units/concept/robot",
+    "predicate": "influenced_by",
+    "target": "units/concept/automatism",
+    "evidence": "机器人是自动主义想象的终极化身"
+  },
+  {
+    "rel_id": "rel-vkh-8f29bd1a63",
+    "source": "units/concept/credit",
+    "predicate": "influenced_by",
+    "target": "units/concept/model-and-series",
+    "evidence": "信贷对物的提前享受与模型/系列的提前预期同构"
+  },
+  {
+    "rel_id": "rel-vkh-6629554d63",
+    "source": "units/concept/advertising",
+    "predicate": "influenced_by",
+    "target": "units/concept/sign-value",
+    "evidence": "广告是纯意涵与符号操作的典型系统"
+  },
+  {
+    "rel_id": "rel-vkh-0c41b96efa",
+    "source": "units/concept/collecting",
+    "predicate": "part_of",
+    "target": "units/concept/system-of-objects",
+    "evidence": "收藏是物体系「非功能系统」的边缘系统"
+  },
+  {
+    "rel_id": "rel-vkh-e93f7ab98a",
+    "source": "units/concept/collecting",
+    "predicate": "influenced_by",
+    "target": "units/concept/sign-value",
+    "evidence": "收藏把物从功能中抽象为符号性对象"
+  },
+  {
+    "rel_id": "rel-vkh-4fcd27608a",
+    "source": "units/concept/antique-object",
+    "predicate": "part_of",
+    "target": "units/concept/system-of-objects",
+    "evidence": "古物是物体系「非功能系统」中的边缘物"
+  },
+  {
+    "rel_id": "rel-vkh-30aca4ff9c",
+    "source": "units/concept/antique-object",
+    "predicate": "influenced_by",
+    "target": "units/concept/authenticity",
+    "evidence": "古物的价值围绕本真性与起源建立"
+  },
+  {
+    "rel_id": "rel-vkh-2e2c068f2c",
+    "source": "units/person/daniel-miller",
+    "predicate": "influenced_by",
+    "target": "units/person/pierre-bourdieu",
+    "evidence": "本书大量借用 habitus 概念，同时批评《区分》把消费化约为社会区分"
+  },
+  {
+    "rel_id": "rel-vkh-e51046ee1a",
+    "source": "units/person/daniel-miller",
+    "predicate": "influenced_by",
+    "target": "units/concept/material-culture-studies",
+    "evidence": "作者自述其视角在物质文化研究框架内形成"
+  },
+  {
+    "rel_id": "rel-vkh-9753e41bc8",
+    "source": "units/concept/objectification",
+    "predicate": "proposed_by",
+    "target": "units/person/daniel-miller",
+    "evidence": "本书将黑格尔的概念抽象并改造为物质文化理论的核心"
+  },
+  {
+    "rel_id": "rel-vkh-3d65bed168",
+    "source": "units/concept/objectification-as-rupture",
+    "predicate": "influenced_by",
+    "target": "units/concept/objectification",
+    "evidence": "从对象化概念中分离出的否定性读法"
+  },
+  {
+    "rel_id": "rel-vkh-a37f177e64",
+    "source": "units/concept/sublation",
+    "predicate": "part_of",
+    "target": "units/concept/objectification",
+    "evidence": "对象化被界定为“外化＋扬弃”的双重过程"
+  },
+  {
+    "rel_id": "rel-vkh-0887506252",
+    "source": "units/concept/material-culture",
+    "predicate": "influenced_by",
+    "target": "units/concept/objectification",
+    "evidence": "物质文化被理解为对象化过程的一种形式"
+  },
+  {
+    "rel_id": "rel-vkh-586076f39d",
+    "source": "units/concept/humility-of-objects",
+    "predicate": "part_of",
+    "target": "units/concept/material-culture",
+    "evidence": "解释物质文化为何难以被察觉的一个命题"
+  },
+  {
+    "rel_id": "rel-vkh-4cfd440aa0",
+    "source": "units/concept/material-ideology",
+    "predicate": "part_of",
+    "target": "units/concept/objectification",
+    "evidence": "以对象化理论重新界定意识形态中的文化形式控制"
+  },
+  {
+    "rel_id": "rel-vkh-393a982ca9",
+    "source": "units/concept/material-ideology",
+    "predicate": "influenced_by",
+    "target": "units/person/pierre-bourdieu",
+    "evidence": "借 perspective 与 habitus 说明不同群体对形式的支配"
+  },
+  {
+    "rel_id": "rel-vkh-392ce95276",
+    "source": "units/concept/mass-consumption",
+    "predicate": "part_of",
+    "target": "units/concept/consumption-studies",
+    "evidence": "消费研究以大众消费为核心对象之一"
+  },
+  {
+    "rel_id": "rel-vkh-792cb21a7c",
+    "source": "units/concept/mass-consumption",
+    "predicate": "influenced_by",
+    "target": "units/concept/objectification",
+    "evidence": "以对象化—扬弃模型解释消费"
+  },
+  {
+    "rel_id": "rel-vkh-40afa705e1",
+    "source": "units/concept/consumption-as-work",
+    "predicate": "part_of",
+    "target": "units/concept/mass-consumption",
+    "evidence": "构成大众消费理论的核心机制"
+  },
+  {
+    "rel_id": "rel-vkh-6f5961680c",
+    "source": "units/concept/recontextualization",
+    "predicate": "part_of",
+    "target": "units/concept/consumption-as-work",
+    "evidence": "再语境化是消费工作的核心机制"
+  },
+  {
+    "rel_id": "rel-vkh-cc4443806e",
+    "source": "units/concept/inalienability",
+    "predicate": "part_of",
+    "target": "units/concept/mass-consumption",
+    "evidence": "不可让渡文化是大众消费的潜在产物"
+  },
+  {
+    "rel_id": "rel-vkh-8dd95aa988",
+    "source": "units/concept/inalienability",
+    "predicate": "influenced_by",
+    "target": "units/concept/consumption-as-work",
+    "evidence": "消费工作把可让渡商品转为不可让渡文化"
+  },
+  {
+    "rel_id": "rel-vkh-bb01efe05e",
+    "source": "units/concept/bricolage",
+    "predicate": "part_of",
+    "target": "units/concept/consumption-as-work",
+    "evidence": "拼装是消费者重新组合商品、建构文化 milieu 的方式"
+  },
+  {
+    "rel_id": "rel-vkh-274865e455",
+    "source": "units/concept/shopping",
+    "predicate": "part_of",
+    "target": "units/concept/mass-consumption",
+    "evidence": "购物是大众消费中商品取得的具体环节"
+  },
+  {
+    "rel_id": "rel-vkh-05dd19bcf6",
+    "source": "units/concept/shopping",
+    "predicate": "predecessor_of",
+    "target": "units/concept/consumption-as-work",
+    "evidence": "购物取得商品之后，消费工作才开始"
+  },
+  {
+    "rel_id": "rel-vkh-7af9588b87",
+    "source": "units/concept/history-of-things",
+    "predicate": "influenced",
+    "target": "units/concept/design-history",
+    "evidence": "把艺术史扩展为一切人造物的历史，为设计史的对象范围提供理论资源"
+  },
+  {
+    "rel_id": "rel-vkh-6b9c4b8d32",
+    "source": "units/concept/prime-object",
+    "predicate": "part_of",
+    "target": "units/concept/formal-sequence",
+    "evidence": "原生对象是形式序列中开启或推进序列的生成性节点"
+  },
+  {
+    "rel_id": "rel-vkh-bc3f6172f3",
+    "source": "units/concept/replica-mass",
+    "predicate": "part_of",
+    "target": "units/concept/formal-sequence",
+    "evidence": "复制群是形式序列中环绕原生对象的衍生部分"
+  },
+  {
+    "rel_id": "rel-vkh-bffdd03dee",
+    "source": "units/concept/replica-mass",
+    "predicate": "influenced_by",
+    "target": "units/concept/prime-object",
+    "evidence": "复制群由原生对象衍生并以其为原型"
+  },
+  {
+    "rel_id": "rel-vkh-69e5aa9ba6",
+    "source": "units/concept/formal-sequence",
+    "predicate": "part_of",
+    "target": "units/concept/history-of-things",
+    "evidence": "形式序列是「物的历史」借以组织人造物的核心分析单位"
+  },
+  {
+    "rel_id": "rel-vkh-6f33d914f1",
+    "source": "units/concept/systematic-age",
+    "predicate": "part_of",
+    "target": "units/concept/formal-sequence",
+    "evidence": "系统年代是形式序列内部位置的度量"
+  },
+  {
+    "rel_id": "rel-vkh-aa8aa31407",
+    "source": "units/concept/promorph-and-neomorph",
+    "predicate": "part_of",
+    "target": "units/concept/systematic-age",
+    "evidence": "原形与新形是判定系统年代早晚的一对描述性术语"
+  },
+  {
+    "rel_id": "rel-vkh-e5ea772696",
+    "source": "units/concept/shape-of-time",
+    "predicate": "part_of",
+    "target": "units/concept/history-of-things",
+    "evidence": "时间形状是「物的历史」所要呈现的最终对象"
+  },
+  {
+    "rel_id": "rel-vkh-5d41030f08",
+    "source": "units/concept/actuality",
+    "predicate": "part_of",
+    "target": "units/concept/shape-of-time",
+    "evidence": "现时性是库布勒时间理论中事件之间的间隙，与持续形状相对"
+  },
+  {
+    "rel_id": "rel-vkh-fca5c41194",
+    "source": "units/concept/self-signal-and-adherent-signal",
+    "predicate": "part_of",
+    "target": "units/concept/history-of-things",
+    "evidence": "信号理论是「物的历史」据以解读物证的证据学基础"
+  },
+  {
+    "rel_id": "rel-vkh-f6b58eae2b",
+    "source": "units/concept/rule-of-series",
+    "predicate": "part_of",
+    "target": "units/concept/formal-sequence",
+    "evidence": "系列规则描述形式序列内部位置更替的约束机制"
+  },
+  {
+    "rel_id": "rel-vkh-f155e270c2",
+    "source": "units/concept/artistic-entrance",
+    "predicate": "part_of",
+    "target": "units/concept/formal-sequence",
+    "evidence": "入场是个人在形式序列中所占位置的时刻维度"
+  },
+  {
+    "rel_id": "rel-vkh-6610c89859",
+    "source": "units/concept/biological-and-physical-metaphors",
+    "predicate": "influenced",
+    "target": "units/concept/formal-sequence",
+    "evidence": "以序列与能量传递模型取代生物生命周期模型，为形式序列提供方法论前提"
+  },
+  {
+    "rel_id": "rel-vkh-6e365587a5",
+    "source": "units/concept/deficiencies-of-style",
+    "predicate": "influenced",
+    "target": "units/concept/formal-sequence",
+    "evidence": "对风格概念的否定直接引出以原生作品与复制品构成连带序列的方案"
+  },
+  {
+    "rel_id": "rel-vkh-f963f3c2b6",
+    "source": "units/concept/classic-stage",
+    "predicate": "part_of",
+    "target": "units/concept/shape-of-time",
+    "evidence": "经典阶段是一种可测量的持续时间形态"
+  },
+  {
+    "rel_id": "rel-vkh-9f0fc74b08",
+    "source": "units/concept/arrested-class",
+    "predicate": "part_of",
+    "target": "units/concept/formal-sequence",
+    "evidence": "停滞类是形式序列的一种历时状态，与开放序列相对"
   }
 ]

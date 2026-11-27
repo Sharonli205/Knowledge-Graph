@@ -43,6 +43,7 @@ Spooner 以东方地毯为例指出，本真性不能仅由物的客观属性决
 
 **与concept**
 - `influenced_by`（出）：[单数化](../concept/singularization.md)。第七章以 Kopytoff 的 resingularization 讨论地毯本真性的重建
+- `influenced_by`（入）：[古物／神话物（antique object）](../concept/antique-object.md)。古物的价值围绕本真性与起源建立
 
 **与procedure**
 - `operationalizes`（入）：[归属鉴定（attribution）](../procedure/attribution.md)。来源把归属鉴定作为判定家具与陶瓷本真性的具体研究程序

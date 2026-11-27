@@ -45,3 +45,9 @@ links: []
 **与culture**
 - `influenced_by`（入）：[后现代主义](../culture/postmodernism.md)。来源称布迪厄《区分》围绕趣味开启了后现代语境中的新讨论
 
+**与person**
+- `influenced_by`（入）：[丹尼尔·米勒](../person/daniel-miller.md)。本书大量借用 habitus 概念，同时批评《区分》把消费化约为社会区分
+
+**与concept**
+- `influenced_by`（入）：[物质意识形态（material ideology）](../concept/material-ideology.md)。借 perspective 与 habitus 说明不同群体对形式的支配
+

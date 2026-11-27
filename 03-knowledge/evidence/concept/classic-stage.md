@@ -1,0 +1,8 @@
+# 证据：classic-stage
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-classic-stage-001 | units/concept/classic-stage | 定义 | kubler-shape-of-time-1962 | L787 | Th e duration embraces only the generations of the invention and mise au point, until the time when the system at ained general currency in a much larger region, as a completed entity suitable for indefi nite repetition. Th is time corresponds to what has oft en been called the “classic” stage: the age of Phidias, the great cathedrals c. 1200 in northern France, or the High Renaissance c. 1500 in Italy. | source_claim | book_kubler-shape-of-time-1962 | — |
+| evd-classic-stage-002 | units/concept/classic-stage | 经验性质 | kubler-shape-of-time-1962 | L785 | Th is suggestion of doubled 60-year durations for certain important sequences in the history of art is an empirical one. | source_claim | book_kubler-shape-of-time-1962 | — |
+| evd-classic-stage-003 | units/concept/classic-stage | 待验证 | kubler-shape-of-time-1962 | L789 | Th e general validity of the doubled 60-year duration of about 120 years, in two stages of tentative formulation and rapid exploration requires much more verifi cation and many more examples before we can know whether or not it depends upon a specifi c kind of cultural organization. | source_claim | book_kubler-shape-of-time-1962 | — |
+| evd-classic-stage-004 | units/concept/classic-stage | 与生命跨度 | kubler-shape-of-time-1962 | L793 | Sixty years is also the length of the single complete productive life. | source_claim | book_kubler-shape-of-time-1962 | — |

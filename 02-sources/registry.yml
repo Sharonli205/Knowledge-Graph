@@ -2798,3 +2798,36 @@ sources:
     title_zh: "Design History: A Students' Handbook（Hazel Conway 编，1987）"
     source_note: "Allen & Unwin 1987；英文；含 PDF + Markdown + JSON + images；设计史学科方法教科书"
     accessed_date: "2026-11-27"
+  baudrillard-system-of-objects-1968:
+    kind: "text"
+    path: "02-sources/baudrillard-system-of-objects-1968/full.md"
+    original_path: "02-sources/baudrillard-system-of-objects-1968/origin.pdf"
+    work_id: "baudrillard-system-of-objects-1968"
+    independence_group: "book_baudrillard-system-of-objects-1968"
+    bytes: 405753
+    sha256_16: "86fe527b79ffbfe3"
+    title_zh: "The System of Objects（Jean Baudrillard，1968；英译 1996）"
+    source_note: "Verso 1996 英译；英文；含 PDF + Markdown + JSON + images；消费社会与物体系经典"
+    accessed_date: "2026-11-27"
+  miller-material-culture-and-mass-consumption-1987:
+    kind: "text"
+    path: "02-sources/miller-material-culture-and-mass-consumption-1987/full.md"
+    original_path: "02-sources/miller-material-culture-and-mass-consumption-1987/origin.pdf"
+    work_id: "miller-material-culture-and-mass-consumption-1987"
+    independence_group: "book_miller-material-culture-and-mass-consumption-1987"
+    bytes: 628989
+    sha256_16: "61a4f6416432382c"
+    title_zh: "Material Culture and Mass Consumption（Daniel Miller，1987）"
+    source_note: "Blackwell 1987；英文；含 PDF + Markdown + JSON + images；物质文化与消费研究经典"
+    accessed_date: "2026-11-27"
+  kubler-shape-of-time-1962:
+    kind: "text"
+    path: "02-sources/kubler-shape-of-time-1962/full.md"
+    original_path: "02-sources/kubler-shape-of-time-1962/origin.pdf"
+    work_id: "kubler-shape-of-time-1962"
+    independence_group: "book_kubler-shape-of-time-1962"
+    bytes: 297844
+    sha256_16: "977f90b311c2d06a"
+    title_zh: "The Shape of Time: Remarks on the History of Things（George Kubler，1962）"
+    source_note: "Yale UP 1962；英文；含 PDF + Markdown + JSON + images；艺术史/物史时间方法经典"
+    accessed_date: "2026-11-27"

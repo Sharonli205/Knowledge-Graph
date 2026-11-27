@@ -1,0 +1,7 @@
+# 证据：material-ideology
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-material-ideology-001 | units/concept/material-ideology | 定义 | miller-material-culture-and-mass-consumption-1987 | L1059 | In such cases, the object, in this case building form, may act as a kind of material ‘ideology’, but the meaning of this term is open to considerable dispute. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-material-ideology-002 | units/concept/material-ideology | 机制 | miller-material-culture-and-mass-consumption-1987 | L1067 | If two groups have different perspectives, then, in so far as they are able to create the world, they naturally attempt to do so in accordance with their own perspective, or 'habitus'. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
+| evd-material-ideology-003 | units/concept/material-ideology | 不连贯性 | miller-material-culture-and-mass-consumption-1987 | L1069 | Following this expressivist logic, if a group is unable to objectify its interests in certain domains it may attempt to create its own cultural forms in some other field, although some groups without any resources are bereft of both power and prospects in virtually all spheres. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
