@@ -1925,7 +1925,7 @@
 | [person/byzas.md](person/byzas.md) | `person` | `official` | 拜占斯（byzas） | `source_backed` | `medium` |
 | [person/c-d-howe.md](person/c-d-howe.md) | `person` | `engineer` | C.D.豪（c-d-howe） | `source_backed` | `medium` |
 | [person/c-f-a-voysey.md](person/c-f-a-voysey.md) | `person` | `architect` | 查尔斯·安尼斯雷·沃塞（c-f-a-voysey） | `source_backed` | `medium` |
-| [person/c-r-ashbee.md](person/c-r-ashbee.md) | `person` | `architect` | 查尔斯·罗伯特·阿什比（c-r-ashbee） | `source_backed` | `medium` |
+| [person/c-r-ashbee.md](person/c-r-ashbee.md) | `person` | `architect` | 查尔斯·罗伯特·阿什比（Charles Robert Ashbee） | `partially_verified` | `high` |
 | [person/cai-lun.md](person/cai-lun.md) | `person` | `official` | 蔡伦（cai-lun） | `source_backed` | `medium` |
 | [person/cai-yuanpei.md](person/cai-yuanpei.md) | `person` | `educator` | 蔡元培（cai-yuanpei） | `source_backed` | `medium` |
 | [person/camillo-olivetti.md](person/camillo-olivetti.md) | `person` | `entrepreneur` | 卡米约·奥利维蒂（Camillo Olivetti） | `partially_verified` | `high` |

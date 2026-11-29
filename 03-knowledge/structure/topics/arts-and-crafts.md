@@ -85,6 +85,8 @@
 - [玛丽·朗兹（Mary Lowndes）](../../units/person/mary-lowndes.md) — 证据（跨域文献：英国工艺美术/工业化）
 - [波莫纳玩具（Pomona Toys）](../../units/institution/pomona-toys.md) — 证据（跨域文献：英国工艺美术/工业化）
 
+- [查尔斯·罗伯特·阿什比（Charles Robert Ashbee）](../../units/person/c-r-ashbee.md) — 核心人物/工艺美术运动
+
 ## 边界
 英国本土运动为主；美国、匈牙利等区域成员作为多父例外保留（详见 `regional-craft-revivals`）；`brussels-exhibition-1891` 为海外展证据，不视为英国本土分支。不含新艺术运动。
 

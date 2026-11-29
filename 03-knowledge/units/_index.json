@@ -17141,10 +17141,10 @@
       "path": "person/c-r-ashbee.md",
       "type": "person",
       "sub_type": "architect",
-      "title": "查尔斯·罗伯特·阿什比（c-r-ashbee）",
-      "name_en": "c-r-ashbee",
-      "evidence_status": "source_backed",
-      "confidence": "medium"
+      "title": "查尔斯·罗伯特·阿什比（Charles Robert Ashbee）",
+      "name_en": "Charles Robert Ashbee",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "person/cai-lun.md",

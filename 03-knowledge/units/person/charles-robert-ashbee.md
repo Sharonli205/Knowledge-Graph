@@ -14,8 +14,8 @@ updated:
   - date: 2026-11-19
     note: "ch32 深蒸馏：补逐字证据与关系"
 aliases: ["charles-robert-ashbee", "查尔斯·罗伯特·阿什比"]
-status: active
-conflicts: []
+status: dormant
+conflicts: ["已并入 person/c-r-ashbee（同一人物，ch10/ch32 分头建卡）"]
 evidence_status: "partially_verified"
 confidence: "high"
 links: []
@@ -23,6 +23,8 @@ location: ""
 ---
 
 # 查尔斯·罗伯特·阿什比
+
+> 已并入 `person/c-r-ashbee`；本卡保留为历史记录，不再作为活跃知识元。
 
 ## 描述
 

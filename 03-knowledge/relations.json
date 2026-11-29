@@ -3314,7 +3314,7 @@
     "rel_id": "ch32-rel-007",
     "source": "units/work/government-house-interior",
     "predicate": "created_by",
-    "target": "units/person/charles-robert-ashbee",
+    "target": "units/person/c-r-ashbee",
     "evidence": "1920年，他指导了对政府大厦（Government House）的重新装修……阿什比对四间房屋进行了内部设计"
   },
   {
@@ -3445,7 +3445,7 @@
   },
   {
     "rel_id": "ch32-rel-048",
-    "source": "units/person/charles-robert-ashbee",
+    "source": "units/person/c-r-ashbee",
     "predicate": "member_of",
     "target": "units/institution/pro-jerusalem-society",
     "evidence": "他建立了耶路撒冷支持社团，并任命阿什比为秘书长"
@@ -6765,7 +6765,7 @@
     "rel_id": "rel-vkh-03d01ee733",
     "source": "units/institution/dome-of-the-rock-potteries",
     "predicate": "founded_by",
-    "target": "units/person/charles-robert-ashbee",
+    "target": "units/person/c-r-ashbee",
     "evidence": "阿什比……复兴传统手工艺最雄心勃勃的行为，是创建圆顶清真寺陶瓷（Dome of the Rock Potteries）"
   },
   {

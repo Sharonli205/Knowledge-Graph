@@ -9512,7 +9512,7 @@
     },
     {
       "id": "person/c-r-ashbee.md",
-      "label": "查尔斯·罗伯特·阿什比（c-r-ashbee）",
+      "label": "查尔斯·罗伯特·阿什比（Charles Robert Ashbee）",
       "type": "person"
     },
     {
@@ -26029,7 +26029,7 @@
     },
     {
       "source": "units/work/government-house-interior",
-      "target": "units/person/charles-robert-ashbee",
+      "target": "units/person/c-r-ashbee",
       "predicate": "created_by"
     },
     {
@@ -26123,7 +26123,7 @@
       "predicate": "founder_of"
     },
     {
-      "source": "units/person/charles-robert-ashbee",
+      "source": "units/person/c-r-ashbee",
       "target": "units/institution/pro-jerusalem-society",
       "predicate": "member_of"
     },
@@ -28494,7 +28494,7 @@
     },
     {
       "source": "units/institution/dome-of-the-rock-potteries",
-      "target": "units/person/charles-robert-ashbee",
+      "target": "units/person/c-r-ashbee",
       "predicate": "founded_by"
     },
     {

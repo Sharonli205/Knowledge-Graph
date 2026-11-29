@@ -101,6 +101,8 @@
 - [乌塔里特·伊兹吉（Utarit İzgi）](../../units/person/utarit-izgi.md) — 证据（跨域文献：中东现代设计）
 - [恩德尔·屈丘克曼（Önder Küçükerman）](../../units/person/onder-kucukerman.md) — 证据（跨域文献：中东现代设计）
 
+- [查尔斯·罗伯特·阿什比（Charles Robert Ashbee）](../../units/person/c-r-ashbee.md) — 证据（1918–1922 耶路撒冷工艺管理）
+
 ## 边界
 不含欧洲伊斯兰风；不含当代中东政治。
 
