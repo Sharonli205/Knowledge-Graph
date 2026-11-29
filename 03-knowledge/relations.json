@@ -15566,5 +15566,313 @@
     "predicate": "influenced_by",
     "target": "units/person/sedad-eldem",
     "evidence": "毕业后即任 Sedad Hakkı Eldem 的助手"
+  },
+  {
+    "rel_id": "rel-vkh-093ffec183",
+    "source": "units/work/butaque-chair",
+    "predicate": "created_by",
+    "target": "units/person/clara-porset",
+    "evidence": "波塞特在职业生涯中反复改造和精炼布塔克椅，视其为标志性作品"
+  },
+  {
+    "rel_id": "rel-vkh-0fc8eda298",
+    "source": "units/work/sillon-totonaca",
+    "predicate": "created_by",
+    "target": "units/person/clara-porset",
+    "evidence": "波塞特设计该椅，并请格雷罗以其原住民主义审美参与"
+  },
+  {
+    "rel_id": "rel-vkh-d88b352721",
+    "source": "units/work/sillon-totonaca",
+    "predicate": "created_by",
+    "target": "units/person/xavier-guerrero",
+    "evidence": "格雷罗为该椅设计贡献艺术感觉与原住民主义审美"
+  },
+  {
+    "rel_id": "rel-vkh-4b965f3ab9",
+    "source": "units/event/el-arte-en-la-vida-diaria",
+    "predicate": "has_subject",
+    "target": "units/person/clara-porset",
+    "evidence": "展览由波塞特为INBA策划，集中表达其好设计理念"
+  },
+  {
+    "rel_id": "rel-vkh-b6af5a8a2d",
+    "source": "units/building/cupa",
+    "predicate": "created_by",
+    "target": "units/person/mario-pani",
+    "evidence": "CUPA由建筑师马里奥·帕尼设计"
+  },
+  {
+    "rel_id": "rel-vkh-b570552452",
+    "source": "units/institution/cidi",
+    "predicate": "has_member",
+    "target": "units/person/clara-porset",
+    "evidence": "波塞特自CIDI 1969年创建起在该校教授工业设计直至去世前不久"
+  },
+  {
+    "rel_id": "rel-vkh-251fdb5ad4",
+    "source": "units/event/premio-clara-porset",
+    "predicate": "has_subject",
+    "target": "units/person/clara-porset",
+    "evidence": "奖项以波塞特命名，并以其次遗产拨款设立"
+  },
+  {
+    "rel_id": "rel-vkh-a1c43ed52b",
+    "source": "units/institution/escuela-nacional-artes-plasticas",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/linoleum-cut",
+    "evidence": "1968年学生图形以亚麻油毡版为主，ENAP是主要生产地"
+  },
+  {
+    "rel_id": "rel-vkh-b1bff37f10",
+    "source": "units/institution/graphic-arts-workshop",
+    "predicate": "influenced_by",
+    "target": "units/institution/taller-grafica-popular",
+    "evidence": "来源明确称该工坊在墨西哥TGP影响下创建"
+  },
+  {
+    "rel_id": "rel-vkh-73f9b86d1c",
+    "source": "units/person/malaquias-montoya",
+    "predicate": "influenced_by",
+    "target": "units/institution/taller-grafica-popular",
+    "evidence": "奇卡诺艺术运动以TGP出版物图像为封面来源，蒙托亚为其主要海报作者之一"
+  },
+  {
+    "rel_id": "rel-vkh-a1657ec6c9",
+    "source": "units/work/mexico-68-identidad-grafica",
+    "predicate": "created_by",
+    "target": "units/person/lance-wyman",
+    "evidence": "来源称Wyman受雇设计奥运会官方标志与全部符号"
+  },
+  {
+    "rel_id": "rel-vkh-987283c006",
+    "source": "units/work/hecho-para-mexico",
+    "predicate": "instantiates",
+    "target": "units/concept/deconstruccion",
+    "evidence": "海报从官方商业标记内部改写其文字与图形，是广告解构的典型案例"
+  },
+  {
+    "rel_id": "rel-vkh-3b04fdb4d2",
+    "source": "units/work/paloma-ensangrentada",
+    "predicate": "influenced_by",
+    "target": "units/person/john-heartfield",
+    "evidence": "来源称该图像可追溯至Heartfield 1932年的摄影蒙太奇"
+  },
+  {
+    "rel_id": "rel-vkh-88fd2e8f3e",
+    "source": "units/publication/the-india-report",
+    "predicate": "authored_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯为报告主要作者与考察者"
+  },
+  {
+    "rel_id": "rel-vkh-66d1ed4d06",
+    "source": "units/publication/the-india-report",
+    "predicate": "authored_by",
+    "target": "units/person/ray-eames",
+    "evidence": "雷·伊姆斯为共同作者与考察者"
+  },
+  {
+    "rel_id": "rel-vkh-581c65254e",
+    "source": "units/publication/the-india-report",
+    "predicate": "published_by",
+    "target": "units/institution/national-institute-of-design",
+    "evidence": "1997年重印本由NID设计与印制（L15、L19）"
+  },
+  {
+    "rel_id": "rel-vkh-162d020b75",
+    "source": "units/publication/the-india-report",
+    "predicate": "has_subject",
+    "target": "units/concept/creative-destruction",
+    "evidence": "报告称印度传统与哲学熟悉“创造性破坏”的含义（L69）"
+  },
+  {
+    "rel_id": "rel-vkh-260d9602de",
+    "source": "units/publication/the-india-report",
+    "predicate": "has_subject",
+    "target": "units/concept/change-in-kind-not-degree",
+    "evidence": "报告以“种类的变化而非程度的变化”判断印度所处的传播革命"
+  },
+  {
+    "rel_id": "rel-vkh-95c02e6b98",
+    "source": "units/publication/the-india-report",
+    "predicate": "has_subject",
+    "target": "units/concept/standard-of-living",
+    "evidence": "报告建议首先审视构成“生活标准”的要素"
+  },
+  {
+    "rel_id": "rel-vkh-7e2689b0c5",
+    "source": "units/publication/the-india-report",
+    "predicate": "has_subject",
+    "target": "units/concept/education-not-training",
+    "evidence": "报告主张面向未解决之问题的准备是教育而非训练"
+  },
+  {
+    "rel_id": "rel-vkh-d3e6ec2884",
+    "source": "units/publication/the-india-report",
+    "predicate": "has_subject",
+    "target": "units/concept/institutional-autonomy",
+    "evidence": "报告反复强调拟建学院须保有自主性"
+  },
+  {
+    "rel_id": "rel-vkh-620f85fe6a",
+    "source": "units/person/ray-eames",
+    "predicate": "spouse_of",
+    "target": "units/person/charles-eames",
+    "evidence": "查尔斯·伊姆斯的妻子与设计同事"
+  },
+  {
+    "rel_id": "rel-vkh-971af5b2d6",
+    "source": "units/concept/change-in-kind-not-degree",
+    "predicate": "proposed_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯在报告中提出这一判断"
+  },
+  {
+    "rel_id": "rel-vkh-c429062c5b",
+    "source": "units/concept/standard-of-living",
+    "predicate": "proposed_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯建议把生活标准作为首要调查对象"
+  },
+  {
+    "rel_id": "rel-vkh-b39fe85c4d",
+    "source": "units/concept/education-not-training",
+    "predicate": "proposed_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯在报告中提出这一教育原则"
+  },
+  {
+    "rel_id": "rel-vkh-40a35a1d2f",
+    "source": "units/concept/education-not-training",
+    "predicate": "influenced",
+    "target": "units/institution/national-institute-of-design",
+    "evidence": "报告建议拟建学院以教育而非训练为培养目标（L171）"
+  },
+  {
+    "rel_id": "rel-vkh-9475475eb0",
+    "source": "units/concept/institutional-autonomy",
+    "predicate": "proposed_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯把自主性列为拟建学院的组织前提"
+  },
+  {
+    "rel_id": "rel-vkh-55499c0456",
+    "source": "units/concept/institutional-autonomy",
+    "predicate": "influenced",
+    "target": "units/institution/national-institute-of-design",
+    "evidence": "报告主张拟建学院须保有免受官僚侵蚀的自主性"
+  },
+  {
+    "rel_id": "rel-vkh-d116f5b2b0",
+    "source": "units/procedure/exhaustive-analysis-and-specific-statement",
+    "predicate": "proposed_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯在报告中提出这一项目方法"
+  },
+  {
+    "rel_id": "rel-vkh-c43dc39487",
+    "source": "units/procedure/exhaustive-analysis-and-specific-statement",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/national-institute-of-design",
+    "evidence": "报告建议拟建学院以穷尽分析与具体陈述组织项目（L305）"
+  },
+  {
+    "rel_id": "rel-vkh-fa7910b2f6",
+    "source": "units/procedure/exhaustive-analysis-and-specific-statement",
+    "predicate": "procedure_used_by",
+    "target": "units/publication/the-india-report",
+    "evidence": "报告本身以该方法分析Lota与照明问题"
+  },
+  {
+    "rel_id": "rel-vkh-e82d1fda0d",
+    "source": "units/event/buildings-for-business-and-government-1957",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "展览在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-ad35697c9f",
+    "source": "units/event/buildings-for-business-and-government-1957",
+    "predicate": "has_subject",
+    "target": "units/concept/corporate-patronage-of-modern-architecture",
+    "evidence": "展览以企业与政府的建筑赞助为主题"
+  },
+  {
+    "rel_id": "rel-vkh-82d0707937",
+    "source": "units/building/seagram-building",
+    "predicate": "created_by",
+    "target": "units/person/mies-van-der-rohe",
+    "evidence": "密斯与菲利普·约翰逊为建筑师"
+  },
+  {
+    "rel_id": "rel-vkh-a97c234166",
+    "source": "units/building/seagram-building",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "位于纽约公园大道375号"
+  },
+  {
+    "rel_id": "rel-vkh-b6362408c1",
+    "source": "units/building/seagram-building",
+    "predicate": "instantiates",
+    "target": "units/concept/corporate-patronage-of-modern-architecture",
+    "evidence": "企业委托的精细材料与广场让渡体现客户作为赞助人"
+  },
+  {
+    "rel_id": "rel-vkh-ca3238e696",
+    "source": "units/building/chase-manhattan-bank-building",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "位于纽约华尔街"
+  },
+  {
+    "rel_id": "rel-vkh-9b64fe497b",
+    "source": "units/building/united-states-air-force-academy",
+    "predicate": "instantiates",
+    "target": "units/concept/corporate-patronage-of-modern-architecture",
+    "evidence": "联邦政府委托的现代建筑，体现政府作为赞助人"
+  },
+  {
+    "rel_id": "rel-vkh-cb3ece168c",
+    "source": "units/building/general-motors-technical-center",
+    "predicate": "created_by",
+    "target": "units/person/eero-saarinen",
+    "evidence": "Eero Saarinen & Associates 为建筑师"
+  },
+  {
+    "rel_id": "rel-vkh-180a4ee85f",
+    "source": "units/building/general-motors-technical-center",
+    "predicate": "commissioned_by",
+    "target": "units/institution/general-motors",
+    "evidence": "通用汽车公司委托并出资建设"
+  },
+  {
+    "rel_id": "rel-vkh-260831c73e",
+    "source": "units/building/general-motors-technical-center",
+    "predicate": "instantiates",
+    "target": "units/concept/corporate-patronage-of-modern-architecture",
+    "evidence": "企业以超出功利限度的高造价建筑体现赞助"
+  },
+  {
+    "rel_id": "rel-vkh-f9520de24f",
+    "source": "units/building/lambert-field-terminal",
+    "predicate": "instantiates",
+    "target": "units/concept/corporate-patronage-of-modern-architecture",
+    "evidence": "市政当局委托的高质量公共建筑，体现政府作为赞助人"
+  },
+  {
+    "rel_id": "rel-vkh-5f0d08b1fa",
+    "source": "units/building/united-states-embassy-new-delhi",
+    "predicate": "instantiates",
+    "target": "units/concept/corporate-patronage-of-modern-architecture",
+    "evidence": "国务院海外建筑计划以现代建筑承担国家代表功能"
+  },
+  {
+    "rel_id": "rel-vkh-6cb1c33d4c",
+    "source": "units/concept/corporate-patronage-of-modern-architecture",
+    "predicate": "proposed_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "命题由MoMA 1957年展览图录导言提出"
   }
 ]

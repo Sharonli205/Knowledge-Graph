@@ -264,6 +264,17 @@
 - [乌塔里特·伊兹吉（Utarit İzgi）](../../units/person/utarit-izgi.md) — 证据（土耳其家具/消费）
 - [恩德尔·屈丘克曼（Önder Küçükerman）](../../units/person/onder-kucukerman.md) — 证据（土耳其家具/消费）
 
+- [布塔克椅（butaque chair）](../../units/work/butaque-chair.md) — 证据（Porset 家具/日常生活）
+- [托托纳克雕塑椅（escultórico / sillón totanaca）](../../units/work/sillon-totonaca.md) — 证据（Porset 家具/日常生活）
+- [《日常生活中的艺术》展（El Arte en la Vida Diaria）](../../units/event/el-arte-en-la-vida-diaria.md) — 证据（Porset 家具/日常生活）
+- [总统阿莱曼城市中心（Centro Urbano Presidente Alemán）](../../units/building/cupa.md) — 证据（Porset 家具/日常生活）
+- [佩德雷加尔花园（Jardines del Pedregal）](../../units/place/jardines-del-pedregal.md) — 证据（Porset 家具/日常生活）
+- [马里奥·帕尼（Mario Pani）](../../units/person/mario-pani.md) — 证据（Porset 家具/日常生活）
+- [路易斯·巴拉甘（Luis Barragán）](../../units/person/luis-barragan.md) — 证据（Porset 家具/日常生活）
+- [工业设计研究中心（Centro de Investigaciones de Diseño Industrial）](../../units/institution/cidi.md) — 证据（Porset 家具/日常生活）
+- [克拉拉·波塞特设计奖（Premio de Diseño Clara Porset）](../../units/event/premio-clara-porset.md) — 证据（Porset 家具/日常生活）
+- [棕色亚特兰蒂斯（Brown Atlantis）](../../units/concept/brown-atlantis.md) — 证据（Porset 家具/日常生活）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

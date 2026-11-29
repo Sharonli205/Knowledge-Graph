@@ -60,3 +60,18 @@ location: ""
 
 **与work**
 - `created_by`（入）：[鳗鱼夹板](../work/eames-splint.md)。“鳗鱼”夹板由查尔斯与雷·伊姆斯为海军生产
+
+**与publication**
+- `authored_by`（入）：[《印度报告》（The India Report）](../publication/the-india-report.md)。伊姆斯为报告主要作者与考察者
+
+**与person**
+- `spouse_of`（入）：[雷·伊姆斯（Ray Eames）](../person/ray-eames.md)。查尔斯·伊姆斯的妻子与设计同事
+
+**与concept**
+- `proposed_by`（入）：[种类的变化而非程度的变化（change in kind not a change of degree）](../concept/change-in-kind-not-degree.md)。伊姆斯在报告中提出这一判断
+- `proposed_by`（入）：[生活标准（Standard of Living）](../concept/standard-of-living.md)。伊姆斯建议把生活标准作为首要调查对象
+- `proposed_by`（入）：[教育而非训练（education, not training）](../concept/education-not-training.md)。伊姆斯在报告中提出这一教育原则
+- `proposed_by`（入）：[设计机构的自主性（institutional autonomy）](../concept/institutional-autonomy.md)。伊姆斯把自主性列为拟建学院的组织前提
+
+**与procedure**
+- `proposed_by`（入）：[穷尽分析与具体陈述（exhaustive analysis and specific statement）](../procedure/exhaustive-analysis-and-specific-statement.md)。伊姆斯在报告中提出这一项目方法

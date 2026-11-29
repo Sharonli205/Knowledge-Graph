@@ -1,0 +1,8 @@
+# 证据：chase-manhattan-bank-building
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-chase-manhattan-bank-building-001 | units/building/chase-manhattan-bank-building | 形制 | moma-buildings-for-business-and-government-1957 | L258 | Commissioned by the Chase Manhattan Bank, the building is a narrow 60 story tower adroitly slipped into the crowded Wall Street area. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-chase-manhattan-bank-building-002 | units/building/chase-manhattan-bank-building | 城市协议 | moma-buildings-for-business-and-government-1957 | L258 | This was made possible by an agreement with the city, whereby the owners relinquished seven to 15 feet on all sides of the site to widen the sidewalks, in return for the right to incorporate Cedar Street in the area given over to the plaza. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-chase-manhattan-bank-building-003 | units/building/chase-manhattan-bank-building | 广场 | moma-buildings-for-business-and-government-1957 | L258 | The result is a free-standing tower and a bright paved space decorated with trees and sculpture. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-chase-manhattan-bank-building-004 | units/building/chase-manhattan-bank-building | 结构 | moma-buildings-for-business-and-government-1957 | L260 | On the building's perimeter columns measuring 3'x5' are placed outside the wall, an arrangement which releases floor space within. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |

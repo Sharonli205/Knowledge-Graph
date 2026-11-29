@@ -1,25 +1,25 @@
 # 知识元索引
 
-共 4694 条。
+共 4732 条。
 
 | 类型 | 数量 |
 |---|---:|
-| `person` | 1334 |
+| `person` | 1339 |
 | `family` | 2 |
-| `institution` | 788 |
+| `institution` | 792 |
 | `political_entity` | 96 |
 | `civilization` | 15 |
 | `culture` | 115 |
-| `place` | 128 |
-| `building` | 126 |
-| `work` | 643 |
-| `publication` | 349 |
+| `place` | 129 |
+| `building` | 133 |
+| `work` | 650 |
+| `publication` | 350 |
 | `archive` | 22 |
 | `term` | 239 |
-| `concept` | 414 |
-| `event` | 228 |
-| `procedure` | 195 |
-| **合计** | **4694** |
+| `concept` | 421 |
+| `event` | 233 |
+| `procedure` | 196 |
+| **合计** | **4732** |
 
 | 卡片 | 类型 | 子类型 | 标题 | 状态 | 置信 |
 |---|---|---|---|---|---|
@@ -62,10 +62,12 @@
 | [building/casa-modernista.md](building/casa-modernista.md) | `building` | `other` | 现代主义房屋（casa-modernista） | `partially_verified` | `high` |
 | [building/castel-beranger.md](building/castel-beranger.md) | `building` | `other` | 贝郎榭公寓（castel-beranger） | `partially_verified` | `high` |
 | [building/chartres-cathedral.md](building/chartres-cathedral.md) | `building` | `other` | 沙特尔大教堂（chartres-cathedral） | `partially_verified` | `high` |
+| [building/chase-manhattan-bank-building.md](building/chase-manhattan-bank-building.md) | `building` | `commercial` | 大通曼哈顿银行大楼（Chase Manhattan Bank Building） | `source_backed` | `medium` |
 | [building/chochol-apartment-building.md](building/chochol-apartment-building.md) | `building` | `other` | 乔乔升公寓楼（chochol-apartment-building） | `source_backed` | `medium` |
 | [building/chrysler-building.md](building/chrysler-building.md) | `building` | `commercial` | 克莱斯勒大厦（chrysler-building） | `source_backed` | `medium` |
 | [building/clifton-suspension-bridge.md](building/clifton-suspension-bridge.md) | `building` | `other` | 克里夫顿吊桥（clifton-suspension-bridge） | `partially_verified` | `high` |
 | [building/crystal-palace.md](building/crystal-palace.md) | `building` | `other` | 水晶宫（crystal-palace） | `partially_verified` | `high` |
+| [building/cupa.md](building/cupa.md) | `building` | `domestic` | 总统阿莱曼城市中心（Centro Urbano Presidente Alemán） | `source_backed` | `medium` |
 | [building/dojunkai-jingu-apartments.md](building/dojunkai-jingu-apartments.md) | `building` | `domestic` | 同润会神宫公寓（Dōjunkai Jingū Apartments） | `source_backed` | `medium` |
 | [building/dolmabahce-palace.md](building/dolmabahce-palace.md) | `building` | `domestic` | 多尔玛巴赫切宫（Dolmabahçe Palace） | `source_backed` | `medium` |
 | [building/dome-of-the-rock.md](building/dome-of-the-rock.md) | `building` | `religious` | 圆顶岩石清真寺（Dome of the Rock） | `source_backed` | `medium` |
@@ -80,6 +82,7 @@
 | [building/galerie-des-machines.md](building/galerie-des-machines.md) | `building` | `other` | 机械馆（galerie-des-machines） | `partially_verified` | `high` |
 | [building/garden-palace.md](building/garden-palace.md) | `building` | `other` | 花园宫（garden-palace） | `source_backed` | `medium` |
 | [building/geller-house.md](building/geller-house.md) | `building` | `domestic` | 盖勒住宅（Geller House） | `source_backed` | `medium` |
+| [building/general-motors-technical-center.md](building/general-motors-technical-center.md) | `building` | `industrial` | 通用汽车技术中心（General Motors Technical Center） | `source_backed` | `medium` |
 | [building/geneva-league-of-nations-palace.md](building/geneva-league-of-nations-palace.md) | `building` | `civic` | 日内瓦国际联盟大厦竞赛方案（迈耶、威特沃，1927）（Palace of the League of Nations, Geneva (1927 competition project)） | `source_backed` | `medium` |
 | [building/glasgow-school-of-art-building.md](building/glasgow-school-of-art-building.md) | `building` | `other` | 格拉斯哥艺术学院新楼（glasgow-school-of-art-building） | `partially_verified` | `high` |
 | [building/gostrakh-apartment-building.md](building/gostrakh-apartment-building.md) | `building` | `domestic` | 国家保险局住宅楼（Gostrakh apartment building） | `source_backed` | `medium` |
@@ -101,6 +104,7 @@
 | [building/karl-marx-hof.md](building/karl-marx-hof.md) | `building` | `civic` | 卡尔·马克思大院（karl-marx-hof） | `source_backed` | `medium` |
 | [building/khirbat-al-mafjar.md](building/khirbat-al-mafjar.md) | `building` | `domestic` | 希尔巴特马夫贾尔（Khirbat al-Mafjar） | `source_backed` | `medium` |
 | [building/la-villette-slaughterhouse.md](building/la-villette-slaughterhouse.md) | `building` | `industrial` | 拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette） | `source_backed` | `medium` |
+| [building/lambert-field-terminal.md](building/lambert-field-terminal.md) | `building` | `transport` | 兰伯特机场航站楼（Lambert Field Terminal Building） | `source_backed` | `medium` |
 | [building/lawn-road-flats.md](building/lawn-road-flats.md) | `building` | `other` | 朗街公寓（lawn-road-flats） | `source_backed` | `medium` |
 | [building/lenin-library-institute.md](building/lenin-library-institute.md) | `building` | `civic` | 列宁图书馆研究所方案（列奥尼多夫，1927）（Lenin Library Institute project） | `source_backed` | `medium` |
 | [building/llao-llao-hotel.md](building/llao-llao-hotel.md) | `building` | `other` | 李奥-李奥宾馆（llao-llao-hotel） | `partially_verified` | `high` |
@@ -140,6 +144,7 @@
 | [building/sagrada-familia.md](building/sagrada-familia.md) | `building` | `religious` | 圣家族大教堂（sagrada-familia） | `source_backed` | `medium` |
 | [building/scheepvaarthuis.md](building/scheepvaarthuis.md) | `building` | `commercial` | 船屋（航运大楼）（scheepvaarthuis） | `source_backed` | `medium` |
 | [building/schroder-house.md](building/schroder-house.md) | `building` | `other` | 施罗德住宅（schroder-house） | `partially_verified` | `high` |
+| [building/seagram-building.md](building/seagram-building.md) | `building` | `commercial` | 西格拉姆大厦（Seagram Building） | `source_backed` | `medium` |
 | [building/secession-building.md](building/secession-building.md) | `building` | `other` | 分离派展馆（secession-building） | `partially_verified` | `high` |
 | [building/sednaoui-department-store.md](building/sednaoui-department-store.md) | `building` | `commercial` | 瑟德纳欧百货公司（Sednaoui Department Store） | `source_backed` | `medium` |
 | [building/sen-no-rikyu-tea-house.md](building/sen-no-rikyu-tea-house.md) | `building` | `other` | 千利休茶室（sen-no-rikyu-tea-house） | `partially_verified` | `high` |
@@ -163,6 +168,8 @@
 | [building/tsentrosoyuz-building.md](building/tsentrosoyuz-building.md) | `building` | `commercial` | 消费合作社中央联盟大楼（Tsentrosoyuz Building） | `source_backed` | `medium` |
 | [building/umaid-bhawan-palace.md](building/umaid-bhawan-palace.md) | `building` | `other` | 乌美巴哈旺宫（umaid-bhawan-palace） | `source_backed` | `medium` |
 | [building/unite-d-habitation-marseille.md](building/unite-d-habitation-marseille.md) | `building` | `domestic` | 马赛公寓（Unité d'habitation, Marseille） | `source_backed` | `medium` |
+| [building/united-states-air-force-academy.md](building/united-states-air-force-academy.md) | `building` | `educational` | 美国空军学院（United States Air Force Academy） | `source_backed` | `medium` |
+| [building/united-states-embassy-new-delhi.md](building/united-states-embassy-new-delhi.md) | `building` | `civic` | 美国驻新德里大使馆（United States Embassy for New Delhi） | `source_backed` | `medium` |
 | [building/van-nelle-factory.md](building/van-nelle-factory.md) | `building` | `industrial` | 范内尔工厂（Van Nelle Factory） | `partially_verified` | `high` |
 | [building/villa-tugendhat.md](building/villa-tugendhat.md) | `building` | `domestic` | 图跟哈特别墅（villa-tugendhat） | `source_backed` | `medium` |
 | [building/vitra-fire-station.md](building/vitra-fire-station.md) | `building` | `civic` | 维特拉消防站（Vitra Fire Station） | `source_backed` | `medium` |
@@ -236,8 +243,10 @@
 | [concept/blitzkrieg.md](concept/blitzkrieg.md) | `concept` | `concept` | 闪电战（blitzkrieg） | `source_backed` | `medium` |
 | [concept/bricolage.md](concept/bricolage.md) | `concept` | `concept` | 拼装（bricolage） | `source_backed` | `medium` |
 | [concept/british-eclecticism.md](concept/british-eclecticism.md) | `concept` | `concept` | 英国式折中主义（british-eclecticism） | `source_backed` | `medium` |
+| [concept/brown-atlantis.md](concept/brown-atlantis.md) | `concept` | `theory` | 棕色亚特兰蒂斯（Brown Atlantis） | `source_backed` | `medium` |
 | [concept/bunka-jyutaku.md](concept/bunka-jyutaku.md) | `concept` | `concept` | 文化住宅（Bunka jyutaku (culture house)） | `source_backed` | `medium` |
 | [concept/calico-craze.md](concept/calico-craze.md) | `concept` | `concept` | 印花棉布热（calico craze） | `source_backed` | `medium` |
+| [concept/change-in-kind-not-degree.md](concept/change-in-kind-not-degree.md) | `concept` | `concept` | 种类的变化而非程度的变化（change in kind not a change of degree）（Change in Kind, Not a Change of Degree） | `source_backed` | `medium` |
 | [concept/chinese-architectural-education-soviet-transplant.md](concept/chinese-architectural-education-soviet-transplant.md) | `concept` | `concept` | 中国建筑教育的苏联模式移植（Soviet transplant in Chinese architectural education） | `source_backed` | `medium` |
 | [concept/chromo-civilization.md](concept/chromo-civilization.md) | `concept` | `concept` | 多彩文明（chromo-civilization） | `source_backed` | `medium` |
 | [concept/civilization.md](concept/civilization.md) | `concept` | `concept` | 文明（civilization） | `source_backed` | `medium` |
@@ -276,6 +285,7 @@
 | [concept/control-of-the-machine.md](concept/control-of-the-machine.md) | `concept` | `principle` | 机械的统制（Control of the Machine） | `source_backed` | `medium` |
 | [concept/cool-japan.md](concept/cool-japan.md) | `concept` | `concept` | 酷日本（Cool Japan） | `source_backed` | `medium` |
 | [concept/corporate-identity.md](concept/corporate-identity.md) | `concept` | `concept` | 企业识别（corporate identity / CI）（corporate identity (CI)） | `source_backed` | `medium` |
+| [concept/corporate-patronage-of-modern-architecture.md](concept/corporate-patronage-of-modern-architecture.md) | `concept` | `concept` | 「客户成为赞助人」：企业与政府的现代建筑赞助（Clients Becoming Patrons） | `source_backed` | `medium` |
 | [concept/corporaturgy.md](concept/corporaturgy.md) | `concept` | `theory` | 企业演出术（corporaturgy） | `source_backed` | `medium` |
 | [concept/craft-as-horizon.md](concept/craft-as-horizon.md) | `concept` | `theory` | 工艺作为视野界限（craft as a horizon） | `source_backed` | `medium` |
 | [concept/craft-as-process.md](concept/craft-as-process.md) | `concept` | `theory` | 工艺作为过程（craft as process） | `source_backed` | `medium` |
@@ -296,6 +306,7 @@
 | [concept/daily-life-reform.md](concept/daily-life-reform.md) | `concept` | `ideology` | 日常生活改良（daily life reform） | `source_backed` | `medium` |
 | [concept/de-industrialization.md](concept/de-industrialization.md) | `concept` | `concept` | 去工业化（de-industrialization） | `source_backed` | `medium` |
 | [concept/decommoditization.md](concept/decommoditization.md) | `concept` | `concept` | 去商品化（decommoditization） | `source_backed` | `medium` |
+| [concept/deconstruccion.md](concept/deconstruccion.md) | `concept` | `theory` | 解构（Deconstruction） | `source_backed` | `medium` |
 | [concept/deficiencies-of-style.md](concept/deficiencies-of-style.md) | `concept` | `concept` | 风格的缺陷（deficiencies of style） | `source_backed` | `medium` |
 | [concept/design-as-disguise.md](concept/design-as-disguise.md) | `concept` | `concept` | 设计作为伪装与转化（design as disguise） | `source_backed` | `medium` |
 | [concept/design-as-separate-activity.md](concept/design-as-separate-activity.md) | `concept` | `principle` | 设计作为独立生产环节（design as a separate activity） | `source_backed` | `medium` |
@@ -320,6 +331,7 @@
 | [concept/dual-abstraction-principle.md](concept/dual-abstraction-principle.md) | `concept` | `principle` | 基础课程的双重剥离原则（Dual Abstraction Principle） | `source_backed` | `medium` |
 | [concept/dynamic-equilibrium.md](concept/dynamic-equilibrium.md) | `concept` | `concept` | 动态平衡（dynamic equilibrium） | `source_backed` | `medium` |
 | [concept/educating-the-masses.md](concept/educating-the-masses.md) | `concept` | `ideology` | 教育大众（Educating the Masses） | `source_backed` | `medium` |
+| [concept/education-not-training.md](concept/education-not-training.md) | `concept` | `concept` | 教育而非训练（education, not training） | `source_backed` | `medium` |
 | [concept/effekt-otalkivaniya.md](concept/effekt-otalkivaniya.md) | `concept` | `theory` | “排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)） | `source_backed` | `medium` |
 | [concept/electrical-millenarianism.md](concept/electrical-millenarianism.md) | `concept` | `ideology` | 电力千年主义（electrical millenarianism） | `source_backed` | `medium` |
 | [concept/electrified-life.md](concept/electrified-life.md) | `concept` | `concept` | 电气化生活（electrified life / denka seikatsu）（electrified life (denka seikatsu)） | `source_backed` | `medium` |
@@ -389,6 +401,7 @@
 | [concept/industrial-rationalization.md](concept/industrial-rationalization.md) | `concept` | `concept` | 工业合理化（industrial-rationalization） | `source_backed` | `medium` |
 | [concept/industrial-revolution.md](concept/industrial-revolution.md) | `concept` | `concept` | 工业革命（industrial-revolution） | `partially_verified` | `high` |
 | [concept/information-industries.md](concept/information-industries.md) | `concept` | `concept` | 信息产业转向（information industries） | `source_backed` | `medium` |
+| [concept/institutional-autonomy.md](concept/institutional-autonomy.md) | `concept` | `concept` | 设计机构的自主性（institutional autonomy） | `source_backed` | `medium` |
 | [concept/intellectual-material-production.md](concept/intellectual-material-production.md) | `concept` | `concept` | 智识-物质生产（intellectual-material production） | `source_backed` | `medium` |
 | [concept/interdisciplinary-basic-art-course.md](concept/interdisciplinary-basic-art-course.md) | `concept` | `principle` | 跨学科基础艺术课程（Interdisciplinary Basic Art Course） | `source_backed` | `medium` |
 | [concept/interior-design.md](concept/interior-design.md) | `concept` | `concept` | 室内设计（interior design） | `source_backed` | `medium` |
@@ -534,6 +547,7 @@
 | [concept/spheres-of-exchange.md](concept/spheres-of-exchange.md) | `concept` | `concept` | 交换领域（spheres of exchange） | `source_backed` | `medium` |
 | [concept/stalinism.md](concept/stalinism.md) | `concept` | `ideology` | 斯大林模式（Stalinism） | `source_backed` | `medium` |
 | [concept/standard-of-design-quality.md](concept/standard-of-design-quality.md) | `concept` | `concept` | 设计的「标准」（Standard of Design Quality） | `source_backed` | `medium` |
+| [concept/standard-of-living.md](concept/standard-of-living.md) | `concept` | `concept` | 生活标准（Standard of Living） | `source_backed` | `medium` |
 | [concept/standardization.md](concept/standardization.md) | `concept` | `concept` | 标准化（standardization） | `source_backed` | `medium` |
 | [concept/style-module-of-suprematism.md](concept/style-module-of-suprematism.md) | `concept` | `concept` | 至上主义的风格模数（Style Module of Suprematism） | `source_backed` | `medium` |
 | [concept/subjective-and-objective-responses.md](concept/subjective-and-objective-responses.md) | `concept` | `concept` | 主观反应与设计史判断（subjective and objective responses） | `source_backed` | `medium` |
@@ -749,6 +763,7 @@
 | [event/british-empire-exhibition-wembley.md](event/british-empire-exhibition-wembley.md) | `event` | `exhibition` | 1924年温布利大英帝国展览会（british-empire-exhibition-wembley） | `source_backed` | `medium` |
 | [event/brussels-exhibition-1891.md](event/brussels-exhibition-1891.md) | `event` | `exhibition` | 布鲁塞尔艺术与手工艺展（brussels-exhibition-1891） | `source_backed` | `medium` |
 | [event/bubble-collapse-1991.md](event/bubble-collapse-1991.md) | `event` | `economic_event` | 1991 年泡沫经济崩溃（Collapse of the Japanese asset price bubble, 1991） | `source_backed` | `medium` |
+| [event/buildings-for-business-and-government-1957.md](event/buildings-for-business-and-government-1957.md) | `event` | `exhibition` | 「商业与政府建筑」展览（1957，MoMA）（Buildings for Business and Government） | `source_backed` | `medium` |
 | [event/canadian-industrial-arts-exhibition-1938.md](event/canadian-industrial-arts-exhibition-1938.md) | `event` | `exhibition` | 加拿大工业艺术展（Canadian Industrial Arts Exhibition 1938） | `source_backed` | `medium` |
 | [event/casablanca-exposition-1915.md](event/casablanca-exposition-1915.md) | `event` | `exhibition` | 卡萨布兰卡法国-摩洛哥展览会（casablanca-exposition-1915） | `partially_verified` | `high` |
 | [event/centennial-exhibition-1876.md](event/centennial-exhibition-1876.md) | `event` | `exhibition` | 费城百年博览会（centennial-exhibition-1876） | `partially_verified` | `high` |
@@ -766,6 +781,7 @@
 | [event/dunedin-exhibition-1865.md](event/dunedin-exhibition-1865.md) | `event` | `exhibition` | 达尼丁新西兰博览会（dunedin-exhibition-1865） | `source_backed` | `medium` |
 | [event/dunedin-frozen-meat-shipment-1882.md](event/dunedin-frozen-meat-shipment-1882.md) | `event` | `technological_event` | 达尼丁号冻肉首航（dunedin-frozen-meat-shipment-1882） | `source_backed` | `medium` |
 | [event/dusseldorf-congress-progressive-artists.md](event/dusseldorf-congress-progressive-artists.md) | `event` | `conference` | 杜塞尔多夫进步艺术家大会（Düsseldorf Congress of Progressive Artists） | `source_backed` | `medium` |
+| [event/el-arte-en-la-vida-diaria.md](event/el-arte-en-la-vida-diaria.md) | `event` | `exhibition` | 《日常生活中的艺术》展（El Arte en la Vida Diaria） | `source_backed` | `medium` |
 | [event/erste-russische-kunstausstellung-1922.md](event/erste-russische-kunstausstellung-1922.md) | `event` | `exhibition` | 首届俄国艺术展（Erste Russische Kunstausstellung, Berlin 1922）（Erste Russische Kunstausstellung (First Russian Art Exhibition, Berlin 1922)） | `source_backed` | `medium` |
 | [event/exhibition-of-new-style-1902.md](event/exhibition-of-new-style-1902.md) | `event` | `exhibition` | “新风格”建筑与艺术工业展览（1902—1903）（Exhibition of Architecture and Art Industry of the 'New Style' (1902-1903)） | `source_backed` | `medium` |
 | [event/exposicao-do-estado-novo.md](event/exposicao-do-estado-novo.md) | `event` | `exhibition` | 新国家展览（exposicao-do-estado-novo） | `source_backed` | `medium` |
@@ -832,6 +848,7 @@
 | [event/malevich-to-kandinsky-exhibition-2012.md](event/malevich-to-kandinsky-exhibition-2012.md) | `event` | `exhibition` | 《从马列维奇到康定斯基——欧洲的构成主义》展览（From Malevich to Kandinsky: Constructivism in Europe） | `source_backed` | `medium` |
 | [event/manchester-mechanics-institution-exhibition-1837.md](event/manchester-mechanics-institution-exhibition-1837.md) | `event` | `exhibition` | 1837年曼彻斯特机械学院展览（Manchester Mechanics' Institution Exhibition 1837） | `source_backed` | `medium` |
 | [event/manhattan-project.md](event/manhattan-project.md) | `event` | `scientific_project` | 曼哈顿计划（manhattan-project） | `source_backed` | `medium` |
+| [event/masacre-de-tlatelolco.md](event/masacre-de-tlatelolco.md) | `event` | `political_event` | 特拉特洛尔科惨案（Tlatelolco Massacre） | `source_backed` | `medium` |
 | [event/may-fourth-movement.md](event/may-fourth-movement.md) | `event` | `social_movement` | 五四运动（may-fourth-movement） | `source_backed` | `medium` |
 | [event/meiji-restoration.md](event/meiji-restoration.md) | `event` | `revolution` | 明治维新（meiji-restoration） | `source_backed` | `medium` |
 | [event/melbourne-centennial-exhibition-1888.md](event/melbourne-centennial-exhibition-1888.md) | `event` | `exhibition` | 墨尔本百年国际展会（melbourne-centennial-exhibition-1888） | `source_backed` | `medium` |
@@ -842,6 +859,7 @@
 | [event/moma-bauhaus-1919-1928.md](event/moma-bauhaus-1919-1928.md) | `event` | `exhibition` | “Bauhaus1919-1928”展览（Bauhaus 1919-1928 exhibition, MoMA 1938） | `source_backed` | `medium` |
 | [event/moma-latin-american-design-competition.md](event/moma-latin-american-design-competition.md) | `event` | `competition` | 1940年拉丁美洲工业设计竞赛（moma-latin-american-design-competition） | `source_backed` | `medium` |
 | [event/moscow-first-modern-architecture-exhibition-1927.md](event/moscow-first-modern-architecture-exhibition-1927.md) | `event` | `exhibition` | 1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927） | `source_backed` | `medium` |
+| [event/movimiento-estudiantil-1968-mexico.md](event/movimiento-estudiantil-1968-mexico.md) | `event` | `social_movement` | 1968年墨西哥学生运动（Mexican Student Movement of 1968） | `source_backed` | `medium` |
 | [event/nanjing-nanyang-exhibition-1910.md](event/nanjing-nanyang-exhibition-1910.md) | `event` | `exhibition` | 南京南洋劝业会（nanjing-nanyang-exhibition-1910） | `source_backed` | `medium` |
 | [event/nathan-dunn-chinese-collection.md](event/nathan-dunn-chinese-collection.md) | `event` | `exhibition` | 内森·邓恩中国收藏展（Nathan Dunn's Chinese Collection） | `source_backed` | `medium` |
 | [event/national-economy-exposition-1933.md](event/national-economy-exposition-1933.md) | `event` | `exhibition` | 1933年国民经济博览会（national-economy-exposition-1933） | `source_backed` | `medium` |
@@ -877,6 +895,7 @@
 | [event/philadelphia-centennial-exposition-1876.md](event/philadelphia-centennial-exposition-1876.md) | `event` | `world_fair` | 费城百年博览会（Centennial Exposition, Philadelphia, 1876） | `source_backed` | `medium` |
 | [event/popova-posthumous-exhibition-1924.md](event/popova-posthumous-exhibition-1924.md) | `event` | `exhibition` | 波波娃遗作展（1924）（Popova Posthumous Exhibition (1924)） | `source_backed` | `medium` |
 | [event/portugal-worlds-fair-1940.md](event/portugal-worlds-fair-1940.md) | `event` | `world_fair` | 1940年葡萄牙世界博览会（portugal-worlds-fair-1940） | `partially_verified` | `high` |
+| [event/premio-clara-porset.md](event/premio-clara-porset.md) | `event` | `competition` | 克拉拉·波塞特设计奖（Premio de Diseño Clara Porset） | `source_backed` | `medium` |
 | [event/pressa-1928.md](event/pressa-1928.md) | `event` | `exhibition` | 1928年科隆国际新闻展览（Pressa）（International Press Exhibition, Pressa (Cologne 1928)） | `source_backed` | `medium` |
 | [event/print-works-act-1845.md](event/print-works-act-1845.md) | `event` | `political_event` | 1845年印花厂劳动法（Print Works Act 1845） | `source_backed` | `medium` |
 | [event/prussian-design-school-reform-1903-1907.md](event/prussian-design-school-reform-1903-1907.md) | `event` | `other` | 普鲁士工艺学校改革（1903–1907）（Prussian Kunstgewerbe- und Handwerkerschulen reform, 1903–1907） | `source_backed` | `medium` |
@@ -1081,6 +1100,7 @@
 | [institution/chiswick-press.md](institution/chiswick-press.md) | `institution` | `publisher` | 奇西威克印刷厂（chiswick-press） | `source_backed` | `medium` |
 | [institution/christian-church.md](institution/christian-church.md) | `institution` | `religious_community` | 天主教会（christian-church） | `source_backed` | `medium` |
 | [institution/chrysler-corporation.md](institution/chrysler-corporation.md) | `institution` | `company` | 克莱斯勒公司（chrysler-corporation） | `partially_verified` | `high` |
+| [institution/cidi.md](institution/cidi.md) | `institution` | `research_institute` | 工业设计研究中心（Centro de Investigaciones de Diseño Industrial） | `source_backed` | `medium` |
 | [institution/circulo-bellas-artes.md](institution/circulo-bellas-artes.md) | `institution` | `school` | 乌拉圭美术圈（circulo-bellas-artes） | `source_backed` | `medium` |
 | [institution/cistercian-order.md](institution/cistercian-order.md) | `institution` | `religious_community` | 西多会（cistercian-order） | `source_backed` | `medium` |
 | [institution/city-tobacco-company-bangalore.md](institution/city-tobacco-company-bangalore.md) | `institution` | `company` | 班加罗尔城市烟草公司（City Tobacco Company of Bangalore） | `source_backed` | `medium` |
@@ -1091,6 +1111,7 @@
 | [institution/coca-cola.md](institution/coca-cola.md) | `institution` | `company` | 可口可乐（Coca-Cola） | `source_backed` | `medium` |
 | [institution/collier-and-beale.md](institution/collier-and-beale.md) | `institution` | `company` | 科利尔和比尔（collier-and-beale） | `source_backed` | `medium` |
 | [institution/coltabaco.md](institution/coltabaco.md) | `institution` | `company` | 柯塔巴科（coltabaco） | `source_backed` | `medium` |
+| [institution/comite-nacional-de-huelga.md](institution/comite-nacional-de-huelga.md) | `institution` | `association` | 全国罢工委员会（Comité Nacional de Huelga） | `source_backed` | `medium` |
 | [institution/commercial-press.md](institution/commercial-press.md) | `institution` | `publisher` | 商务印书馆（commercial-press） | `source_backed` | `medium` |
 | [institution/committee-on-public-information.md](institution/committee-on-public-information.md) | `institution` | `government_agency` | 公共信息委员会（committee-on-public-information） | `source_backed` | `medium` |
 | [institution/commonwealth-aircraft-corporation.md](institution/commonwealth-aircraft-corporation.md) | `institution` | `company` | 联邦飞机公司（commonwealth-aircraft-corporation） | `source_backed` | `medium` |
@@ -1187,6 +1208,7 @@
 | [institution/escuela-artes-plasticas-caracas.md](institution/escuela-artes-plasticas-caracas.md) | `institution` | `school` | 加拉加斯造型艺术与应用艺术学院（escuela-artes-plasticas-caracas） | `source_backed` | `medium` |
 | [institution/escuela-mexicana-artes-del-libro.md](institution/escuela-mexicana-artes-del-libro.md) | `institution` | `school` | 墨西哥书籍艺术学院（escuela-mexicana-artes-del-libro） | `source_backed` | `medium` |
 | [institution/escuela-nacional-artes-oficios-uy.md](institution/escuela-nacional-artes-oficios-uy.md) | `institution` | `school` | 国立工艺美术学院（escuela-nacional-artes-oficios-uy） | `source_backed` | `medium` |
+| [institution/escuela-nacional-artes-plasticas.md](institution/escuela-nacional-artes-plasticas.md) | `institution` | `academy` | 国立造型艺术学院（圣卡洛斯学院）（Escuela Nacional de Artes Plásticas） | `source_backed` | `medium` |
 | [institution/essex-house-press.md](institution/essex-house-press.md) | `institution` | `publisher` | 艾塞克斯府印刷厂（essex-house-press） | `source_backed` | `medium` |
 | [institution/etibank.md](institution/etibank.md) | `institution` | `company` | 赫梯银行（etibank） | `partially_verified` | `high` |
 | [institution/etp.md](institution/etp.md) | `institution` | `company` | ETP 技术广告代理公司（etp） | `source_backed` | `medium` |
@@ -1238,6 +1260,7 @@
 | [institution/government-school-of-design.md](institution/government-school-of-design.md) | `institution` | `school` | 政府设计学校（government-school-of-design） | `source_backed` | `medium` |
 | [institution/grand-ducal-saxon-school-of-arts-and-crafts.md](institution/grand-ducal-saxon-school-of-arts-and-crafts.md) | `institution` | `school` | 大公萨克森工艺美术学校（Grand Ducal Saxon School of Arts and Crafts） | `source_backed` | `medium` |
 | [institution/grand-rapids-chair-company.md](institution/grand-rapids-chair-company.md) | `institution` | `company` | 大急流城座椅公司（Grand Rapids Chair Company） | `source_backed` | `medium` |
+| [institution/graphic-arts-workshop.md](institution/graphic-arts-workshop.md) | `institution` | `workshop` | 平面艺术工坊（洛杉矶）（Graphic Arts Workshop） | `source_backed` | `medium` |
 | [institution/graphics-concentr.md](institution/graphics-concentr.md) | `institution` | `other` | 图形圆锥（Графический концентр）（Graphics Concentr） | `partially_verified` | `high` |
 | [institution/grapus.md](institution/grapus.md) | `institution` | `studio` | 格拉皮斯（Grapus） | `source_backed` | `medium` |
 | [institution/great-western-railway.md](institution/great-western-railway.md) | `institution` | `company` | 大西部铁路（great-western-railway） | `source_backed` | `medium` |
@@ -2482,6 +2505,7 @@
 | [person/ladislav-zak.md](person/ladislav-zak.md) | `person` | `designer` | 拉迪斯拉夫·扎克（Ladislav Žák） | `source_backed` | `medium` |
 | [person/lajos-kassak.md](person/lajos-kassak.md) | `person` | `theorist` | 拉霍斯·卡萨克（lajos-kassak） | `source_backed` | `medium` |
 | [person/lajos-kozma.md](person/lajos-kozma.md) | `person` | `designer` | 拉齐斯·克兹玛（lajos-kozma） | `source_backed` | `medium` |
+| [person/lance-wyman.md](person/lance-wyman.md) | `person` | `designer` | 兰斯·怀曼（Lance Wyman） | `source_backed` | `medium` |
 | [person/lars-magnus-ericsson.md](person/lars-magnus-ericsson.md) | `person` | `engineer` | 拉斯·马格纳斯·爱立信（lars-magnus-ericsson） | `source_backed` | `medium` |
 | [person/lasar-segall.md](person/lasar-segall.md) | `person` | `artist` | 拉萨尔·塞加尔（lasar-segall） | `source_backed` | `medium` |
 | [person/laszlo-moholy-nagy.md](person/laszlo-moholy-nagy.md) | `person` | `designer` | 拉兹洛·莫霍利·纳吉（laszlo-moholy-nagy） | `source_backed` | `medium` |
@@ -2537,10 +2561,12 @@
 | [person/lucy-lippard.md](person/lucy-lippard.md) | `person` | `writer` | 露西·利帕德（Lucy Lippard） | `source_backed` | `medium` |
 | [person/ludwig-hilberseimer.md](person/ludwig-hilberseimer.md) | `person` | `architect` | 路德维希·希尔伯塞默（Ludwig Hilberseimer） | `source_backed` | `medium` |
 | [person/ludwig-hohlwein.md](person/ludwig-hohlwein.md) | `person` | `designer` | 路德维希·霍尔维恩（ludwig-hohlwein） | `source_backed` | `medium` |
+| [person/luis-barragan.md](person/luis-barragan.md) | `person` | `architect` | 路易斯·巴拉甘（Luis Barragán） | `source_backed` | `medium` |
 | [person/m-f-agha.md](person/m-f-agha.md) | `person` | `designer` | 迈黑姆·费米·阿加（m-f-agha） | `source_backed` | `medium` |
 | [person/m-v-dhurandhar.md](person/m-v-dhurandhar.md) | `person` | `artist` | 莫哈带·维什瓦纳特·杜兰代（m-v-dhurandhar） | `partially_verified` | `high` |
 | [person/mahadev-govind-ranade.md](person/mahadev-govind-ranade.md) | `person` | `theorist` | 加斯提斯·买哈德·歌韦德·拉内德（mahadev-govind-ranade） | `source_backed` | `medium` |
 | [person/maharaja-sawai-madho-singh-ii.md](person/maharaja-sawai-madho-singh-ii.md) | `person` | `patron` | 沙哇依·玛德侯·辛格二世（maharaja-sawai-madho-singh-ii） | `source_backed` | `medium` |
+| [person/malaquias-montoya.md](person/malaquias-montoya.md) | `person` | `artist` | 马拉基亚斯·蒙托亚（Malaquías Montoya） | `source_backed` | `medium` |
 | [person/mano-zenichi.md](person/mano-zenichi.md) | `person` | `designer` | 真野善一（Mano Zenichi） | `source_backed` | `medium` |
 | [person/manuel-maples-arce.md](person/manuel-maples-arce.md) | `person` | `theorist` | 曼努埃尔·梅普尔斯·阿瑟斯（manuel-maples-arce） | `source_backed` | `medium` |
 | [person/marc-seguin.md](person/marc-seguin.md) | `person` | `engineer` | 马克·赛甘（Marc Seguin） | `source_backed` | `medium` |
@@ -2568,6 +2594,7 @@
 | [person/marianne-strengell.md](person/marianne-strengell.md) | `person` | `designer` | 玛丽安·斯特伦格尔（Marianne Strengell） | `source_backed` | `medium` |
 | [person/marilyn-levine.md](person/marilyn-levine.md) | `person` | `artist` | 玛丽莲·莱文（Marilyn Levine） | `source_backed` | `medium` |
 | [person/mario-de-andrade.md](person/mario-de-andrade.md) | `person` | `theorist` | 马里奥·德·安德拉德（mario-de-andrade） | `source_backed` | `medium` |
+| [person/mario-pani.md](person/mario-pani.md) | `person` | `architect` | 马里奥·帕尼（Mario Pani） | `source_backed` | `medium` |
 | [person/marshall-mcluhan.md](person/marshall-mcluhan.md) | `person` | `theorist` | 马歇尔·麦克卢汉（Marshall McLuhan） | `source_backed` | `medium` |
 | [person/mart-stam.md](person/mart-stam.md) | `person` | `architect` | 马特·斯坦（mart-stam） | `source_backed` | `medium` |
 | [person/martha-coston.md](person/martha-coston.md) | `person` | `entrepreneur` | 玛莎·科斯顿（martha-coston） | `partially_verified` | `high` |
@@ -2780,6 +2807,7 @@
 | [person/raoul-hausmann.md](person/raoul-hausmann.md) | `person` | `artist` | 劳尔·豪斯曼（Raoul Hausmann） | `source_backed` | `medium` |
 | [person/raphael-frank.md](person/raphael-frank.md) | `person` | `designer` | 拉斐尔·弗兰克（raphael-frank） | `source_backed` | `medium` |
 | [person/raul-de-caldevilla.md](person/raul-de-caldevilla.md) | `person` | `entrepreneur` | 劳尔·德·卡德维拉（raul-de-caldevilla） | `source_backed` | `medium` |
+| [person/ray-eames.md](person/ray-eames.md) | `person` | `designer` | 雷·伊姆斯（Ray Eames） | `source_backed` | `medium` |
 | [person/raymond-loewy.md](person/raymond-loewy.md) | `person` | `designer` | 雷蒙德·罗维（raymond-loewy） | `source_backed` | `medium` |
 | [person/raymond-williams.md](person/raymond-williams.md) | `person` | `theorist` | 雷蒙·威廉斯（Raymond Williams） | `source_backed` | `medium` |
 | [person/rem-koolhaas.md](person/rem-koolhaas.md) | `person` | `architect` | 雷姆·库哈斯（Rem Koolhaas） | `source_backed` | `medium` |
@@ -3124,6 +3152,7 @@
 | [place/istanbul.md](place/istanbul.md) | `place` | `city` | 伊斯坦布尔（istanbul） | `source_backed` | `medium` |
 | [place/iznik.md](place/iznik.md) | `place` | `city` | 伊兹尼克（iznik） | `source_backed` | `medium` |
 | [place/jaipur.md](place/jaipur.md) | `place` | `city` | 斋浦尔（jaipur） | `source_backed` | `medium` |
+| [place/jardines-del-pedregal.md](place/jardines-del-pedregal.md) | `place` | `site` | 佩德雷加尔花园（Jardines del Pedregal） | `source_backed` | `medium` |
 | [place/jerusalem.md](place/jerusalem.md) | `place` | `city` | 耶路撒冷（jerusalem） | `source_backed` | `medium` |
 | [place/jingdezhen.md](place/jingdezhen.md) | `place` | `city` | 景德镇（jingdezhen） | `partially_verified` | `high` |
 | [place/johannesburg.md](place/johannesburg.md) | `place` | `city` | 约翰内斯堡（johannesburg） | `source_backed` | `medium` |
@@ -3351,6 +3380,7 @@
 | [procedure/draw-loom-weaving.md](procedure/draw-loom-weaving.md) | `procedure` | `manufacturing_process` | 拉花机织造（draw-loom weaving） | `source_backed` | `medium` |
 | [procedure/electroplating.md](procedure/electroplating.md) | `procedure` | `manufacturing_process` | 电镀（electroplating） | `source_backed` | `medium` |
 | [procedure/electrotype.md](procedure/electrotype.md) | `procedure` | `printing_process` | 电铸版印刷（electrotype） | `source_backed` | `medium` |
+| [procedure/exhaustive-analysis-and-specific-statement.md](procedure/exhaustive-analysis-and-specific-statement.md) | `procedure` | `design_method` | 穷尽分析与具体陈述（exhaustive analysis and specific statement） | `source_backed` | `medium` |
 | [procedure/experimental-typography.md](procedure/experimental-typography.md) | `procedure` | `design_method` | 实验性排版（experimental-typography） | `source_backed` | `medium` |
 | [procedure/favorsky-theory-courses.md](procedure/favorsky-theory-courses.md) | `procedure` | `teaching_method` | 法沃尔斯基理论课程（«Введение в теорию пространственных искусств»、«Теория композиции»）（Favorsky Theory Courses） | `partially_verified` | `high` |
 | [procedure/film-booklet-advertising.md](procedure/film-booklet-advertising.md) | `procedure` | `other` | 电影说明书广告（film booklet）（film booklet advertising） | `source_backed` | `medium` |
@@ -3785,6 +3815,7 @@
 | [publication/the-home.md](publication/the-home.md) | `publication` | `periodical` | 《家》（the-home） | `source_backed` | `medium` |
 | [publication/the-house-interior.md](publication/the-house-interior.md) | `publication` | `article` | 《室内》（The House Interior） | `source_backed` | `medium` |
 | [publication/the-illustrated-london-news.md](publication/the-illustrated-london-news.md) | `publication` | `periodical` | 《伦敦新闻画报》（the-illustrated-london-news） | `source_backed` | `medium` |
+| [publication/the-india-report.md](publication/the-india-report.md) | `publication` | `other` | 《印度报告》（The India Report） | `source_backed` | `medium` |
 | [publication/the-indian-craftsman.md](publication/the-indian-craftsman.md) | `publication` | `book` | 《印度工匠》（1909）（The Indian Craftsman） | `source_backed` | `medium` |
 | [publication/the-industrial-art-of-the-nineteenth-century.md](publication/the-industrial-art-of-the-nineteenth-century.md) | `publication` | `monograph` | 《十九世纪工业艺术》（the-industrial-art-of-the-nineteenth-century） | `partially_verified` | `high` |
 | [publication/the-language-of-post-modern-architecture.md](publication/the-language-of-post-modern-architecture.md) | `publication` | `book` | 《后现代建筑语言》（The Language of Post-Modern Architecture） | `source_backed` | `medium` |
@@ -4173,6 +4204,7 @@
 | [work/bruynzeel-kitchen.md](work/bruynzeel-kitchen.md) | `work` | `system` | 布劳恩泽尔厨房（Bruynzeel Kitchen） | `source_backed` | `medium` |
 | [work/buick-y-job.md](work/buick-y-job.md) | `work` | `vehicle` | 别克 Y-Job 概念车（buick-y-job） | `partially_verified` | `high` |
 | [work/burlington-zephyr.md](work/burlington-zephyr.md) | `work` | `vehicle` | “伯灵顿和风”号列车（burlington-zephyr） | `partially_verified` | `high` |
+| [work/butaque-chair.md](work/butaque-chair.md) | `work` | `furniture` | 布塔克椅（butaque chair） | `source_backed` | `medium` |
 | [work/bykov-bookshelf.md](work/bykov-bookshelf.md) | `work` | `furniture` | 可拆解书架（bykov-bookshelf） | `source_backed` | `medium` |
 | [work/caique.md](work/caique.md) | `work` | `vehicle` | 地中海轻帆船（caique） | `source_backed` | `medium` |
 | [work/calendar-poster.md](work/calendar-poster.md) | `work` | `poster` | 月份牌（calendar-poster） | `partially_verified` | `high` |
@@ -4259,6 +4291,7 @@
 | [work/eniac.md](work/eniac.md) | `work` | `machine` | 电子数字积分计算机（ENIAC）（eniac） | `source_backed` | `medium` |
 | [work/ericsson-dhb-1001.md](work/ericsson-dhb-1001.md) | `work` | `product` | 爱立信 DHB 1001 电话（ericsson-dhb-1001） | `source_backed` | `medium` |
 | [work/ericsson-telephone.md](work/ericsson-telephone.md) | `work` | `product` | 爱立信电话机（ericsson-telephone） | `partially_verified` | `high` |
+| [work/este-dialogo-no-lo-entendemos.md](work/este-dialogo-no-lo-entendemos.md) | `work` | `poster` | 《这个对话我们听不懂》（Este diálogo no lo entendemos） | `source_backed` | `medium` |
 | [work/etoile-du-nord-poster.md](work/etoile-du-nord-poster.md) | `work` | `poster` | 《北部之星》海报（etoile-du-nord-poster） | `partially_verified` | `high` |
 | [work/eva-chair.md](work/eva-chair.md) | `work` | `furniture` | Eva椅（eva-chair） | `partially_verified` | `high` |
 | [work/everyone-i-have-ever-slept-with.md](work/everyone-i-have-ever-slept-with.md) | `work` | `textile` | 《我曾睡过的每一个人》（Everyone I Have Ever Slept With, 1963–1995） | `source_backed` | `medium` |
@@ -4316,6 +4349,7 @@
 | [work/have-you-enrolled-as-a-volunteer.md](work/have-you-enrolled-as-a-volunteer.md) | `work` | `poster` | 你参加志愿军了吗？（have-you-enrolled-as-a-volunteer） | `partially_verified` | `high` |
 | [work/hawker-hurricane.md](work/hawker-hurricane.md) | `work` | `vehicle` | 飓风战斗机（Hawker Hurricane） | `partially_verified` | `high` |
 | [work/heavy-plough.md](work/heavy-plough.md) | `work` | `other` | 重轮犁（heavy-plough） | `source_backed` | `medium` |
+| [work/hecho-para-mexico.md](work/hecho-para-mexico.md) | `work` | `poster` | 《为墨西哥而造》（Hecho para México） | `source_backed` | `medium` |
 | [work/hecla-electric-heater.md](work/hecla-electric-heater.md) | `work` | `product` | 赫克拉电加热器（hecla-electric-heater） | `partially_verified` | `high` |
 | [work/helvetica.md](work/helvetica.md) | `work` | `typography` | Helvetica | `source_backed` | `medium` |
 | [work/hemudu-lacquer-bowl.md](work/hemudu-lacquer-bowl.md) | `work` | `artifact` | 河姆渡漆碗（Hemudu lacquer-painted wooden bowl） | `source_backed` | `medium` |
@@ -4414,6 +4448,7 @@
 | [work/london-tube-map.md](work/london-tube-map.md) | `work` | `graphic` | 伦敦地铁示意图（london-tube-map） | `partially_verified` | `high` |
 | [work/london-underground-roundel.md](work/london-underground-roundel.md) | `work` | `graphic` | 伦敦地铁圆形站标（london-underground-roundel） | `partially_verified` | `high` |
 | [work/long-max.md](work/long-max.md) | `work` | `weapon` | 长马克斯（long-max） | `partially_verified` | `high` |
+| [work/lota.md](work/lota.md) | `work` | `metalwork` | Lota（印度黄铜水罐） | `source_backed` | `medium` |
 | [work/lotus-and-crane-square-pot.md](work/lotus-and-crane-square-pot.md) | `work` | `metalwork` | 莲鹤方壶（Lotus-and-crane square pot） | `source_backed` | `medium` |
 | [work/lucky-strike-packet.md](work/lucky-strike-packet.md) | `work` | `graphic` | 好彩香烟包装（Lucky Strike packet） | `source_backed` | `medium` |
 | [work/luminator.md](work/luminator.md) | `work` | `product` | “发光体”落地灯（Luminator） | `source_backed` | `medium` |
@@ -4443,6 +4478,7 @@
 | [work/menstruation-bathroom.md](work/menstruation-bathroom.md) | `work` | `other` | 《月经浴室》（Menstruation Bathroom） | `source_backed` | `medium` |
 | [work/merlin-baby-food-poster.md](work/merlin-baby-food-poster.md) | `work` | `poster` | 梅林牌婴儿食品海报（merlin-baby-food-poster） | `partially_verified` | `high` |
 | [work/messerschmitt-me-262.md](work/messerschmitt-me-262.md) | `work` | `vehicle` | Me-262战斗机（messerschmitt-me-262） | `source_backed` | `medium` |
+| [work/mexico-68-identidad-grafica.md](work/mexico-68-identidad-grafica.md) | `work` | `graphic` | 墨西哥68奥运会视觉识别系统（Mexico 68 Olympic Graphic Identity） | `source_backed` | `medium` |
 | [work/michelin-man.md](work/michelin-man.md) | `work` | `graphic` | 米其林橡胶人（michelin-man） | `source_backed` | `medium` |
 | [work/mikado-locomotive.md](work/mikado-locomotive.md) | `work` | `vehicle` | 米卡多蒸汽机车（mikado-locomotive） | `source_backed` | `medium` |
 | [work/mingei-pavilion.md](work/mingei-pavilion.md) | `work` | `exhibition_design` | 帝国博览会民艺馆（mingei-pavilion） | `source_backed` | `medium` |
@@ -4486,6 +4522,7 @@
 | [work/pal-bell-bronze-ware.md](work/pal-bell-bronze-ware.md) | `work` | `metalwork` | 帕尔-贝尔青铜与黄铜器物（pal-bell-bronze-ware） | `partially_verified` | `high` |
 | [work/palestine-pavilion-new-york-1939.md](work/palestine-pavilion-new-york-1939.md) | `work` | `exhibition_design` | 1939年纽约世界博览会巴勒斯坦馆（palestine-pavilion-new-york-1939） | `partially_verified` | `high` |
 | [work/palmer-artificial-leg.md](work/palmer-artificial-leg.md) | `work` | `product` | 帕尔默假腿（palmer-artificial-leg） | `partially_verified` | `high` |
+| [work/paloma-ensangrentada.md](work/paloma-ensangrentada.md) | `work` | `graphic` | 浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet） | `source_backed` | `medium` |
 | [work/panjandrum.md](work/panjandrum.md) | `work` | `weapon` | 潘扬德朗（Panjandrum） | `partially_verified` | `high` |
 | [work/paracas-mantle.md](work/paracas-mantle.md) | `work` | `textile` | 帕拉卡斯刺绣披风（Paracas embroidered mantle） | `source_backed` | `medium` |
 | [work/parisienne-of-the-mangbetu-tribe.md](work/parisienne-of-the-mangbetu-tribe.md) | `work` | `other` | 《芒贝图部落的“巴黎女郎”》（A 'Parisienne' of the Mangbetu Tribe） | `source_backed` | `medium` |
@@ -4575,6 +4612,7 @@
 | [work/shedboatshed.md](work/shedboatshed.md) | `work` | `sculpture` | 《棚屋船棚屋》（Shedboatshed） | `source_backed` | `medium` |
 | [work/shigaraki-tea-leaf-jar.md](work/shigaraki-tea-leaf-jar.md) | `work` | `ceramic` | 信乐茶叶罐（Shigaraki tea leaf storage jar） | `source_backed` | `medium` |
 | [work/shiseido-logo.md](work/shiseido-logo.md) | `work` | `graphic` | 资生堂标志（shiseido-logo） | `source_backed` | `medium` |
+| [work/sillon-totonaca.md](work/sillon-totonaca.md) | `work` | `furniture` | 托托纳克雕塑椅（escultórico / sillón totanaca） | `source_backed` | `medium` |
 | [work/silver-chuwang-yi.md](work/silver-chuwang-yi.md) | `work` | `metalwork` | 楚王银匜（Silver chuwang yi） | `source_backed` | `medium` |
 | [work/silver-dart.md](work/silver-dart.md) | `work` | `vehicle` | “银箭”飞机（silver-dart） | `source_backed` | `medium` |
 | [work/simuwu-dafangding.md](work/simuwu-dafangding.md) | `work` | `metalwork` | 司母戊大方鼎（Simuwu Dafangding (Grand Simuwu Quadripod)） | `source_backed` | `medium` |

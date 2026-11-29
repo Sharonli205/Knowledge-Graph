@@ -239,6 +239,15 @@
 - [《工艺新闻》（Kōgei News）](../../units/publication/kogei-news.md) — 证据（战后公共设计/匿名性）
 - [公共设计中的匿名性（Anonymity in public design）](../../units/concept/public-design-anonymity.md) — 证据（战后公共设计/匿名性）
 
+- [《印度报告》（The India Report）](../../units/publication/the-india-report.md) — 证据（设计教育方法）
+- [雷·伊姆斯（Ray Eames）](../../units/person/ray-eames.md) — 证据（设计教育方法）
+- [Lota（印度黄铜水罐）](../../units/work/lota.md) — 证据（设计教育方法）
+- [种类的变化而非程度的变化（change in kind not a change of degree）（Change in Kind, Not a Change of Degree）](../../units/concept/change-in-kind-not-degree.md) — 证据（设计教育方法）
+- [生活标准（Standard of Living）](../../units/concept/standard-of-living.md) — 证据（设计教育方法）
+- [教育而非训练（education, not training）](../../units/concept/education-not-training.md) — 证据（设计教育方法）
+- [设计机构的自主性（institutional autonomy）](../../units/concept/institutional-autonomy.md) — 证据（设计教育方法）
+- [穷尽分析与具体陈述（exhaustive analysis and specific statement）](../../units/procedure/exhaustive-analysis-and-specific-statement.md) — 证据（设计教育方法）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

@@ -79,6 +79,15 @@
 - [1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）](../../units/event/moma-1948-low-cost-furniture-competition.md) — 证据（Breuer 美国阶段）
 - [胶合板切割家具原则（Cutout-Plywood Furniture）](../../units/concept/cutout-plywood-furniture.md) — 证据（Breuer 美国阶段）
 
+- [「商业与政府建筑」展览（1957，MoMA）（Buildings for Business and Government）](../../units/event/buildings-for-business-and-government-1957.md) — 证据（美国企业/政府建筑）
+- [西格拉姆大厦（Seagram Building）](../../units/building/seagram-building.md) — 证据（美国企业/政府建筑）
+- [大通曼哈顿银行大楼（Chase Manhattan Bank Building）](../../units/building/chase-manhattan-bank-building.md) — 证据（美国企业/政府建筑）
+- [美国空军学院（United States Air Force Academy）](../../units/building/united-states-air-force-academy.md) — 证据（美国企业/政府建筑）
+- [通用汽车技术中心（General Motors Technical Center）](../../units/building/general-motors-technical-center.md) — 证据（美国企业/政府建筑）
+- [兰伯特机场航站楼（Lambert Field Terminal Building）](../../units/building/lambert-field-terminal.md) — 证据（美国企业/政府建筑）
+- [美国驻新德里大使馆（United States Embassy for New Delhi）](../../units/building/united-states-embassy-new-delhi.md) — 证据（美国企业/政府建筑）
+- [「客户成为赞助人」：企业与政府的现代建筑赞助（Clients Becoming Patrons）](../../units/concept/corporate-patronage-of-modern-architecture.md) — 证据（美国企业/政府建筑）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

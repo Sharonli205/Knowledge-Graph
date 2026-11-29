@@ -1,0 +1,7 @@
+# 证据：malaquias-montoya
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-malaquias-montoya-001 | units/person/malaquias-montoya | 工坊 | unam-political-poster-1968-mexico | L441 | El movimiento chicano tuvo sus primeros impulsos a la par del movimiento de Libertad de Expresión, fundando sus talleres autónomos de producción de cartel en la Universidad de California en Berkeley y en la Universidad Estatal de San Francisco, talleres dirigidos por Malaquías Montoya y Rupert García respectivamente. | basic_fact | book_unam-political-poster-1968-mexico | — |
+| evd-malaquias-montoya-002 | units/person/malaquias-montoya | 代表作 | unam-political-poster-1968-mexico | L441 | Un excelente ejemplo del cartel de solidaridad con los vietnamitas es Viet Nam Aztlan, de Malaquías Montoya (fig. 13). | basic_fact | book_unam-political-poster-1968-mexico | — |
+| evd-malaquias-montoya-003 | units/person/malaquias-montoya | 与TGP的联系 | unam-political-poster-1968-mexico | L441 | Su publicación chicana, El malcriado, frecuentemente tenía como portada imágenes de las publicaciones del Taller de Gráfica Popular, constatando el conocimiento e influencia de esta fuente fundamental de plástica y gráfica mexicana en la producción de arte chicano. | source_claim | book_unam-political-poster-1968-mexico | — |

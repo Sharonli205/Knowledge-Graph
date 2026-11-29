@@ -140,6 +140,19 @@
 - [跨国美容图像（Transnational Beauty Imagery）](../../units/concept/transnational-beauty-imagery.md) — 证据（日本广告/印刷/刊物）
 - [镜中凝视（Mirroring the Gaze）](../../units/concept/mirroring-the-gaze.md) — 证据（日本广告/印刷/刊物）
 
+- [1968年墨西哥学生运动（Mexican Student Movement of 1968）](../../units/event/movimiento-estudiantil-1968-mexico.md) — 证据（政治海报/丝网/胶印）
+- [特拉特洛尔科惨案（Tlatelolco Massacre）](../../units/event/masacre-de-tlatelolco.md) — 证据（政治海报/丝网/胶印）
+- [全国罢工委员会（Comité Nacional de Huelga）](../../units/institution/comite-nacional-de-huelga.md) — 证据（政治海报/丝网/胶印）
+- [国立造型艺术学院（圣卡洛斯学院）（Escuela Nacional de Artes Plásticas）](../../units/institution/escuela-nacional-artes-plasticas.md) — 证据（政治海报/丝网/胶印）
+- [平面艺术工坊（洛杉矶）（Graphic Arts Workshop）](../../units/institution/graphic-arts-workshop.md) — 证据（政治海报/丝网/胶印）
+- [兰斯·怀曼（Lance Wyman）](../../units/person/lance-wyman.md) — 证据（政治海报/丝网/胶印）
+- [马拉基亚斯·蒙托亚（Malaquías Montoya）](../../units/person/malaquias-montoya.md) — 证据（政治海报/丝网/胶印）
+- [墨西哥68奥运会视觉识别系统（Mexico 68 Olympic Graphic Identity）](../../units/work/mexico-68-identidad-grafica.md) — 证据（政治海报/丝网/胶印）
+- [《这个对话我们听不懂》（Este diálogo no lo entendemos）](../../units/work/este-dialogo-no-lo-entendemos.md) — 证据（政治海报/丝网/胶印）
+- [《为墨西哥而造》（Hecho para México）](../../units/work/hecho-para-mexico.md) — 证据（政治海报/丝网/胶印）
+- [浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）](../../units/work/paloma-ensangrentada.md) — 证据（政治海报/丝网/胶印）
+- [解构（Deconstruction）](../../units/concept/deconstruccion.md) — 证据（政治海报/丝网/胶印）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

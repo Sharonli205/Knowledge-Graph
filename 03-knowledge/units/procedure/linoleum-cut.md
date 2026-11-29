@@ -42,3 +42,4 @@ location: ""
 
 **与institution**
 - `uses_procedure`（入）：[大众图形工作室](../institution/taller-grafica-popular.md)。TGP传单多以亚麻油毡浮雕版制作插画
+- `uses_procedure`（入）：[国立造型艺术学院（圣卡洛斯学院）](../institution/escuela-nacional-artes-plasticas.md)。1968年学生图形以亚麻油毡版为主，ENAP是主要生产地

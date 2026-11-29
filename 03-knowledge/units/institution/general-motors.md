@@ -66,3 +66,6 @@ ch17以通用汽车说明美国汽车工业的集中化与零部件供应体系�
 **与person**
 - `led_by`（入）：[阿尔弗雷德·斯隆（alfred-sloan）](../person/alfred-sloan.md)。1923年出任通用汽车总裁
 
+**与building**
+- `commissioned_by`（入）：[通用汽车技术中心](../building/general-motors-technical-center.md)。通用汽车公司委托并出资建设
+

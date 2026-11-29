@@ -1,0 +1,8 @@
+# 证据：united-states-embassy-new-delhi
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-united-states-embassy-new-delhi-001 | units/building/united-states-embassy-new-delhi | 委托背景 | moma-buildings-for-business-and-government-1957 | L94 | This building is one of a series commissioned during the last ten years by the Foreign Buildings Operations of the Department of State. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-united-states-embassy-new-delhi-002 | units/building/united-states-embassy-new-delhi | 形制 | moma-buildings-for-business-and-government-1957 | L94 | Standing on a platform 80'x380', the two main floors, largely glass walled, are protected from India's sun by a continuous grille of pierced terra cotta tile. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-united-states-embassy-new-delhi-003 | units/building/united-states-embassy-new-delhi | 遮阳构造 | moma-buildings-for-business-and-government-1957 | L94 | This grille will reduce the heat load on air-conditioning, as will the overhanging extra roof serving as a parasol three feet above the building proper. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-united-states-embassy-new-delhi-004 | units/building/united-states-embassy-new-delhi | 设计评价 | moma-buildings-for-business-and-government-1957 | L96 | The choice of materials and colors, and the architect's intelligent adaptation of such locally traditional amenities as pools and pierced tile walls, give it an atmosphere appropriate to its purpose. | interpretive_claim | book_moma-buildings-for-business-and-government-1957 | — |

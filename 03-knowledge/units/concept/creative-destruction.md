@@ -44,3 +44,6 @@ links: []
 **与person**
 - `proposed_by`（出）：[约瑟夫·熊彼特](../person/joseph-schumpeter.md)。熊彼特提出“创造性破坏”这一术语
 
+**与publication**
+- `has_subject`（入）：[《印度报告》（The India Report）](../publication/the-india-report.md)。报告称印度传统与哲学熟悉“创造性破坏”的含义（L69）
+

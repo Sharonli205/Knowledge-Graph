@@ -1,0 +1,9 @@
+# 证据：lambert-field-terminal
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-lambert-field-terminal-001 | units/building/lambert-field-terminal | 结构 | moma-buildings-for-business-and-government-1957 | L288 | In its present state the building consists of three pairs of intersecting barrel vaults made of concrete, four inches thick and sheathed with copper. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-lambert-field-terminal-002 | units/building/lambert-field-terminal | 尺度 | moma-buildings-for-business-and-government-1957 | L288 | These vaults spring directly from the floor of the main room, attaining a maximum height of 32 feet. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-lambert-field-terminal-003 | units/building/lambert-field-terminal | 主厅 | moma-buildings-for-business-and-government-1957 | L288 | Together the three pairs of vaults enclose a room 412 feet long. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-lambert-field-terminal-004 | units/building/lambert-field-terminal | 扩建要求 | moma-buildings-for-business-and-government-1957 | L288 | Perhaps the most difficult requirement, however, was that the building be conceived as an unfinished composition: its design had to allow for additions that would clarify and enhance the architects' conception rather than destroy it. | source_claim | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-lambert-field-terminal-005 | units/building/lambert-field-terminal | 评价 | moma-buildings-for-business-and-government-1957 | L292 | Lambert Field's terminal building is a work of architecture clearly organized and impressively beautiful, and it is a credit to the city of St. Louis. | interpretive_claim | book_moma-buildings-for-business-and-government-1957 | — |

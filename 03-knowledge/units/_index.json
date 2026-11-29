@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1334,
+    "person": 1339,
     "family": 2,
-    "institution": 788,
+    "institution": 792,
     "political_entity": 96,
     "civilization": 15,
     "culture": 115,
-    "place": 128,
-    "building": 126,
-    "work": 643,
-    "publication": 349,
+    "place": 129,
+    "building": 133,
+    "work": 650,
+    "publication": 350,
     "archive": 22,
     "term": 239,
-    "concept": 414,
-    "event": 228,
-    "procedure": 195
+    "concept": 421,
+    "event": 233,
+    "procedure": 196
   },
-  "total": 4694,
+  "total": 4732,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -371,6 +371,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/chase-manhattan-bank-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "大通曼哈顿银行大楼（Chase Manhattan Bank Building）",
+      "name_en": "Chase Manhattan Bank Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/chochol-apartment-building.md",
       "type": "building",
       "sub_type": "other",
@@ -405,6 +414,15 @@
       "name_en": "crystal-palace",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/cupa.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "总统阿莱曼城市中心（Centro Urbano Presidente Alemán）",
+      "name_en": "Centro Urbano Presidente Alemán",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/dojunkai-jingu-apartments.md",
@@ -529,6 +547,15 @@
       "sub_type": "domestic",
       "title": "盖勒住宅（Geller House）",
       "name_en": "Geller House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/general-motors-technical-center.md",
+      "type": "building",
+      "sub_type": "industrial",
+      "title": "通用汽车技术中心（General Motors Technical Center）",
+      "name_en": "General Motors Technical Center",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -718,6 +745,15 @@
       "sub_type": "industrial",
       "title": "拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette）",
       "name_en": "Central Slaughterhouse of La Villette",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/lambert-field-terminal.md",
+      "type": "building",
+      "sub_type": "transport",
+      "title": "兰伯特机场航站楼（Lambert Field Terminal Building）",
+      "name_en": "Lambert Field Terminal Building",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1073,6 +1109,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/seagram-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "西格拉姆大厦（Seagram Building）",
+      "name_en": "Seagram Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/secession-building.md",
       "type": "building",
       "sub_type": "other",
@@ -1276,6 +1321,24 @@
       "sub_type": "domestic",
       "title": "马赛公寓（Unité d'habitation, Marseille）",
       "name_en": "Unité d'habitation, Marseille",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/united-states-air-force-academy.md",
+      "type": "building",
+      "sub_type": "educational",
+      "title": "美国空军学院（United States Air Force Academy）",
+      "name_en": "United States Air Force Academy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/united-states-embassy-new-delhi.md",
+      "type": "building",
+      "sub_type": "civic",
+      "title": "美国驻新德里大使馆（United States Embassy for New Delhi）",
+      "name_en": "United States Embassy for New Delhi",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1937,6 +2000,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/brown-atlantis.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "棕色亚特兰蒂斯（Brown Atlantis）",
+      "name_en": "Brown Atlantis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/bunka-jyutaku.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1951,6 +2023,15 @@
       "sub_type": "concept",
       "title": "印花棉布热（calico craze）",
       "name_en": "calico craze",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/change-in-kind-not-degree.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "种类的变化而非程度的变化（change in kind not a change of degree）（Change in Kind, Not a Change of Degree）",
+      "name_en": "Change in Kind, Not a Change of Degree",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2297,6 +2378,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/corporate-patronage-of-modern-architecture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "「客户成为赞助人」：企业与政府的现代建筑赞助（Clients Becoming Patrons）",
+      "name_en": "Clients Becoming Patrons",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/corporaturgy.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2473,6 +2563,15 @@
       "sub_type": "concept",
       "title": "去商品化（decommoditization）",
       "name_en": "decommoditization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/deconstruccion.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "解构（Deconstruction）",
+      "name_en": "Deconstruction",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2689,6 +2788,15 @@
       "sub_type": "ideology",
       "title": "教育大众（Educating the Masses）",
       "name_en": "Educating the Masses",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/education-not-training.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "教育而非训练（education, not training）",
+      "name_en": "Education, Not Training",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3310,6 +3418,15 @@
       "sub_type": "concept",
       "title": "信息产业转向（information industries）",
       "name_en": "information industries",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/institutional-autonomy.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计机构的自主性（institutional autonomy）",
+      "name_en": "Institutional Autonomy",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4615,6 +4732,15 @@
       "sub_type": "concept",
       "title": "设计的「标准」（Standard of Design Quality）",
       "name_en": "Standard of Design Quality",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/standard-of-living.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "生活标准（Standard of Living）",
+      "name_en": "Standard of Living",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6554,6 +6680,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/buildings-for-business-and-government-1957.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "「商业与政府建筑」展览（1957，MoMA）（Buildings for Business and Government）",
+      "name_en": "Buildings for Business and Government",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/canadian-industrial-arts-exhibition-1938.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -6703,6 +6838,15 @@
       "sub_type": "conference",
       "title": "杜塞尔多夫进步艺术家大会（Düsseldorf Congress of Progressive Artists）",
       "name_en": "Düsseldorf Congress of Progressive Artists",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/el-arte-en-la-vida-diaria.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《日常生活中的艺术》展（El Arte en la Vida Diaria）",
+      "name_en": "El Arte en la Vida Diaria",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7301,6 +7445,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/masacre-de-tlatelolco.md",
+      "type": "event",
+      "sub_type": "political_event",
+      "title": "特拉特洛尔科惨案（Tlatelolco Massacre）",
+      "name_en": "Tlatelolco Massacre",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/may-fourth-movement.md",
       "type": "event",
       "sub_type": "social_movement",
@@ -7387,6 +7540,15 @@
       "sub_type": "exhibition",
       "title": "1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927）",
       "name_en": "First Exhibition of Modern Architecture, Moscow 1927",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/movimiento-estudiantil-1968-mexico.md",
+      "type": "event",
+      "sub_type": "social_movement",
+      "title": "1968年墨西哥学生运动（Mexican Student Movement of 1968）",
+      "name_en": "Mexican Student Movement of 1968",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7704,6 +7866,15 @@
       "name_en": "portugal-worlds-fair-1940",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "event/premio-clara-porset.md",
+      "type": "event",
+      "sub_type": "competition",
+      "title": "克拉拉·波塞特设计奖（Premio de Diseño Clara Porset）",
+      "name_en": "Premio de Diseño Clara Porset",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "event/pressa-1928.md",
@@ -9542,6 +9713,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/cidi.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "工业设计研究中心（Centro de Investigaciones de Diseño Industrial）",
+      "name_en": "Centro de Investigaciones de Diseño Industrial",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/circulo-bellas-artes.md",
       "type": "institution",
       "sub_type": "school",
@@ -9628,6 +9808,15 @@
       "sub_type": "company",
       "title": "柯塔巴科（coltabaco）",
       "name_en": "coltabaco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/comite-nacional-de-huelga.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "全国罢工委员会（Comité Nacional de Huelga）",
+      "name_en": "Comité Nacional de Huelga",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10496,6 +10685,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/escuela-nacional-artes-plasticas.md",
+      "type": "institution",
+      "sub_type": "academy",
+      "title": "国立造型艺术学院（圣卡洛斯学院）（Escuela Nacional de Artes Plásticas）",
+      "name_en": "Escuela Nacional de Artes Plásticas",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/essex-house-press.md",
       "type": "institution",
       "sub_type": "publisher",
@@ -10951,6 +11149,15 @@
       "sub_type": "company",
       "title": "大急流城座椅公司（Grand Rapids Chair Company）",
       "name_en": "Grand Rapids Chair Company",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/graphic-arts-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "平面艺术工坊（洛杉矶）（Graphic Arts Workshop）",
+      "name_en": "Graphic Arts Workshop",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22151,6 +22358,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/lance-wyman.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "兰斯·怀曼（Lance Wyman）",
+      "name_en": "Lance Wyman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/lars-magnus-ericsson.md",
       "type": "person",
       "sub_type": "engineer",
@@ -22646,6 +22862,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/luis-barragan.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "路易斯·巴拉甘（Luis Barragán）",
+      "name_en": "Luis Barragán",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/m-f-agha.md",
       "type": "person",
       "sub_type": "designer",
@@ -22678,6 +22903,15 @@
       "sub_type": "patron",
       "title": "沙哇依·玛德侯·辛格二世（maharaja-sawai-madho-singh-ii）",
       "name_en": "maharaja-sawai-madho-singh-ii",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/malaquias-montoya.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "马拉基亚斯·蒙托亚（Malaquías Montoya）",
+      "name_en": "Malaquías Montoya",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22921,6 +23155,15 @@
       "sub_type": "theorist",
       "title": "马里奥·德·安德拉德（mario-de-andrade）",
       "name_en": "mario-de-andrade",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/mario-pani.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "马里奥·帕尼（Mario Pani）",
+      "name_en": "Mario Pani",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24829,6 +25072,15 @@
       "sub_type": "entrepreneur",
       "title": "劳尔·德·卡德维拉（raul-de-caldevilla）",
       "name_en": "raul-de-caldevilla",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ray-eames.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "雷·伊姆斯（Ray Eames）",
+      "name_en": "Ray Eames",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27929,6 +28181,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/jardines-del-pedregal.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "佩德雷加尔花园（Jardines del Pedregal）",
+      "name_en": "Jardines del Pedregal",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/jerusalem.md",
       "type": "place",
       "sub_type": "city",
@@ -29968,6 +30229,15 @@
       "sub_type": "printing_process",
       "title": "电铸版印刷（electrotype）",
       "name_en": "electrotype",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/exhaustive-analysis-and-specific-statement.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "穷尽分析与具体陈述（exhaustive analysis and specific statement）",
+      "name_en": "Exhaustive Analysis and Specific Statement",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33878,6 +34148,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/the-india-report.md",
+      "type": "publication",
+      "sub_type": "other",
+      "title": "《印度报告》（The India Report）",
+      "name_en": "The India Report",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/the-indian-craftsman.md",
       "type": "publication",
       "sub_type": "book",
@@ -37370,6 +37649,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/butaque-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "布塔克椅（butaque chair）",
+      "name_en": "butaque chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bykov-bookshelf.md",
       "type": "work",
       "sub_type": "furniture",
@@ -38144,6 +38432,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/este-dialogo-no-lo-entendemos.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《这个对话我们听不懂》（Este diálogo no lo entendemos）",
+      "name_en": "Este diálogo no lo entendemos",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/etoile-du-nord-poster.md",
       "type": "work",
       "sub_type": "poster",
@@ -38653,6 +38950,15 @@
       "sub_type": "other",
       "title": "重轮犁（heavy-plough）",
       "name_en": "heavy-plough",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/hecho-para-mexico.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《为墨西哥而造》（Hecho para México）",
+      "name_en": "Hecho para México",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39539,6 +39845,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/lota.md",
+      "type": "work",
+      "sub_type": "metalwork",
+      "title": "Lota（印度黄铜水罐）",
+      "name_en": "Lota",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/lotus-and-crane-square-pot.md",
       "type": "work",
       "sub_type": "metalwork",
@@ -39796,6 +40111,15 @@
       "sub_type": "vehicle",
       "title": "Me-262战斗机（messerschmitt-me-262）",
       "name_en": "messerschmitt-me-262",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/mexico-68-identidad-grafica.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "墨西哥68奥运会视觉识别系统（Mexico 68 Olympic Graphic Identity）",
+      "name_en": "Mexico 68 Olympic Graphic Identity",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40185,6 +40509,15 @@
       "name_en": "palmer-artificial-leg",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/paloma-ensangrentada.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）",
+      "name_en": "Blood-stained Dove Pierced by a Bayonet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/panjandrum.md",
@@ -40984,6 +41317,15 @@
       "sub_type": "graphic",
       "title": "资生堂标志（shiseido-logo）",
       "name_en": "shiseido-logo",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/sillon-totonaca.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "托托纳克雕塑椅（escultórico / sillón totanaca）",
+      "name_en": "escultórico / sillón totanaca",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

@@ -47,3 +47,16 @@ Moving Away 章的印度案例，讨论包豪斯设计教育在后殖民国家�
 - `influenced_by`（出）：[乌尔姆造型学院（Hochschule für Gestaltung Ulm）](../institution/hfg-ulm.md)。1960年代与乌尔姆 HfG 建立紧密课程联系
 - `influenced_by`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。基础课程承袭包豪斯式初步课程，并加入印度环境研究
 
+**与publication**
+- `published_by`（入）：[《印度报告》（The India Report）](../publication/the-india-report.md)。1997年重印本由NID设计与印制（L15、L19）
+
+**与work**
+- `influenced`（入）：[Lota（印度黄铜水罐）](../work/lota.md)。报告以Lota为拟建学院所追求的器物品质范式（L127）
+
+**与concept**
+- `influenced`（入）：[教育而非训练（education, not training）](../concept/education-not-training.md)。报告建议拟建学院以教育而非训练为培养目标（L171）
+- `influenced`（入）：[设计机构的自主性（institutional autonomy）](../concept/institutional-autonomy.md)。报告主张拟建学院须保有免受官僚侵蚀的自主性
+
+**与procedure**
+- `procedure_used_by`（入）：[穷尽分析与具体陈述（exhaustive analysis and specific statement）](../procedure/exhaustive-analysis-and-specific-statement.md)。报告建议拟建学院以穷尽分析与具体陈述组织项目（L305）
+

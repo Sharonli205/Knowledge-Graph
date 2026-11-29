@@ -1,0 +1,7 @@
+# 证据：luis-barragan
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-luis-barragan-001 | units/person/luis-barragan | 主持项目 | sheppard-clara-porset-mexico-2018 | L193 | The Jardines was overseen by Luis Barragán in collaboration with architect and artist Max Cetto and carved into the lava fields to the south of Mexico City starting in the late 1940s. | basic_fact | article_sheppard-clara-porset-mexico-2018 | — |
+| evd-luis-barragan-002 | units/person/luis-barragan | 营销操作 | sheppard-clara-porset-mexico-2018 | L207 | In 1949, the architect offered financial incentives to entice prominent attorney Eduardo Prieto López to move his family to the Pedregal and used the Casa Prieto that Barragán designed with Cetto as a demonstration and lure for the relatively rich, successful, sophisticated, prominent, and respectable residents he hoped to attract. | source_claim | article_sheppard-clara-porset-mexico-2018 | — |
+| evd-luis-barragan-003 | units/person/luis-barragan | 与波塞特合作 | sheppard-clara-porset-mexico-2018 | L207 | As Porset had largely failed to do with residents of the CUPA, Barragán also convinced Prieto López to dispose of his old furniture and furnish the house with new, specially designed pieces inspired by traditional Mexican furniture designs and on which Barragán and Porset collaborated. | basic_fact | article_sheppard-clara-porset-mexico-2018 | — |

@@ -50,3 +50,4 @@ location: ""
 
 **与work**
 - `created_by`（入）：[龙舌兰纤维家具组](../work/porset-guerrero-ixtle-furniture.md)。格雷罗与波塞特共同设计
+- `created_by`（入）：[托托纳克雕塑椅](../work/sillon-totonaca.md)。格雷罗为该椅设计贡献艺术感觉与原住民主义审美

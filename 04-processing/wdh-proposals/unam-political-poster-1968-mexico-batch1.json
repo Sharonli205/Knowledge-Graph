@@ -1,0 +1,851 @@
+{
+ "batch": "unam-political-poster-1968-mexico-batch1",
+ "source_ids": [
+  "unam-political-poster-1968-mexico"
+ ],
+ "items": [
+  {
+   "slug": "movimiento-estudiantil-1968-mexico",
+   "title_zh": "1968年墨西哥学生运动",
+   "name_en": "Mexican Student Movement of 1968",
+   "type": "event",
+   "sub_type": "social_movement",
+   "aliases": [
+    "Movimiento estudiantil de 1968",
+    "Movimiento del 68",
+    "1968年墨西哥学生运动"
+   ],
+   "location": "墨西哥城",
+   "description_zh": "1968年7月起在墨西哥城爆发的学生抗议运动。警察以平息校际冲突为名占领国立理工学院（IPN）第3、5职业学校，随后UNAM多所预科被军队进入，多校罢课并成立全国罢工委员会（CNH），提出七点诉求。9月13日约50万人沿改革大道沉默游行至宪法广场；10月2日特拉特洛尔科集会后遭军队开枪镇压。运动期间形成以亚麻油毡版为主、丝网印刷与胶印为辅的海报生产技术。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "时间",
+     "value": "1968年7–10月"
+    },
+    {
+     "field": "地点",
+     "value": "墨西哥城"
+    },
+    {
+     "field": "核心机构",
+     "value": "全国罢工委员会（CNH）"
+    },
+    {
+     "field": "导火索",
+     "value": "IPN职业学校与UNAM预科遭军警占领"
+    },
+    {
+     "field": "关键行动",
+     "value": "9月13日沉默游行；10月2日特拉特洛尔科集会"
+    },
+    {
+     "field": "印制技术",
+     "value": "亚麻油毡版为主，丝网印刷与胶印为辅"
+    }
+   ],
+   "context": "论文第一章1.3.2节叙述1968年墨西哥历史语境，第三章以此为背景讨论学生运动图形的产生。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出运动的时间、地点、起因、组织与关键行动，并有多处实质陈述"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "起因",
+     "span": "L314",
+     "quote": "A mediados de 1968, en la ciudad de México, las escuelas vocacionales 3 y 5 del Instituto Politécnico Nacional (IPN) fueron ocupadas por granaderos con el pretexto de sofocar una confrontación entre estudiantes de las vocacionales y de la preparatoria particular Isaac Ochoterena.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "组织与诉求",
+     "span": "L316",
+     "quote": "Ante la protesta del rector de la UNAM Javier Barros Sierra, quien declaraba en luto a la universidad, el Politécnico, la UNAM, y varias otras universidades del país se declararon en huelga, formándose el Comité Nacional de Huelga (CNH) y presentando un pliego petitorio de demandas a negociar con el gobierno.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "沉默游行",
+     "span": "L327",
+     "quote": "El 13 de septiembre se realizó una marcha multitudinaria de aproximadamente 500,000 personas sobre el Paseo de la Reforma hasta el Zócalo en completo silencio, La Marcha del Silencio.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "运动特征",
+     "span": "L470",
+     "quote": "El movimiento demostraba su capacidad de organización espontánea, su compromiso al trabajo voluntario y a la disciplina sin coacción, su rechazo a la corrupción, su sensibilidad a las injusticias -propias de las anormales condiciones de vida imperantes-, su voluntad de obtener libertad de expresión y su rechazo al sectarismo y a posiciones dogmáticas.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "印制技术",
+     "span": "L582",
+     "quote": "En el aspecto técnico, tres tipos principales de impresión fueron los recurrentes: el linóleo, la serigrafía y el offset.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "技术选择",
+     "span": "L582",
+     "quote": "El linóleo fue el medio predilecto, ya que ofrece resultados inmediatos de reproducibilidad, es de factura sencilla y puede sacar grandes tiradas a bajo costo.",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "masacre-de-tlatelolco",
+   "title_zh": "特拉特洛尔科惨案",
+   "name_en": "Tlatelolco Massacre",
+   "type": "event",
+   "sub_type": "political_event",
+   "aliases": [
+    "Matanza de Tlatelolco",
+    "2 de octubre de 1968",
+    "Tlatelolco massacre"
+   ],
+   "location": "墨西哥城特拉特洛尔科",
+   "description_zh": "1968年10月2日，约1万人在特拉特洛尔科参加集会；集会结束时响起枪声，广场被军队包围并遭无差别射击。死伤人数无法确算，较新的估计认为约300至600人被杀，而政府发言人仅正式承认20人死亡。作者认为这场屠杀瓦解了学生运动，同时成为墨西哥历史的转折点。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "时间",
+     "value": "1968年10月2日"
+    },
+    {
+     "field": "地点",
+     "value": "墨西哥城特拉特洛尔科"
+    },
+    {
+     "field": "规模",
+     "value": "约10,000人"
+    },
+    {
+     "field": "死亡估计",
+     "value": "约300–600人（官方承认20人）"
+    },
+    {
+     "field": "后续",
+     "value": "奥运会仍按计划于10月12日开幕"
+    }
+   ],
+   "context": "论文第一章1.3.2节末尾叙述该事件，第三章及第四章讨论其如何进入1968年学生海报的图像与口号。",
+   "controversy": "死亡人数存在巨大争议：来源称较新估计为300–600人，官方仅承认20人。",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出集会时间、地点、参与规模、镇压经过与死亡人数争议"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "集会",
+     "span": "L329",
+     "quote": "Fue en este contexto que se dio el mitin en Tlatelolco el 2 de octubre de 1968, con la concurrencia de aproximadamente 10,000 personas.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "死亡人数",
+     "span": "L329",
+     "quote": "las cifras más recientes indican que probablemente se asesinaron entre 300 y 600 personas",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "历史评价",
+     "span": "L337",
+     "quote": "La matanza de Tlatelolco fracturó el movimiento, pero también fue un parteaguas en la historia de México.",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "comite-nacional-de-huelga",
+   "title_zh": "全国罢工委员会",
+   "name_en": "Comité Nacional de Huelga",
+   "type": "institution",
+   "sub_type": "association",
+   "aliases": [
+    "CNH",
+    "National Strike Council",
+    "全国罢工委员会"
+   ],
+   "location": "墨西哥城",
+   "description_zh": "1968年墨西哥学生运动中由UNAM、IPN等多校代表组成的跨校协调机构，代表运动向政府提出七点诉求并进行谈判。其成员来自共产党人、人文学科学生、大学左翼政治派别以及师范学校、查平戈自治大学等，构成高度异质的群体。各美术学校为其制作宣传品，CNH对国立造型艺术学院的宣传需求极大。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "成立",
+     "value": "1968年"
+    },
+    {
+     "field": "性质",
+     "value": "跨校学生协调机构"
+    },
+    {
+     "field": "诉求",
+     "value": "七点诉求书（pliego petitorio）"
+    },
+    {
+     "field": "宣传",
+     "value": "由各美术学校制作横幅、标语、海报与版画"
+    }
+   ],
+   "context": "论文第一章与第三章多次提到CNH：它既是运动的谈判代表，也是学生图形生产的委托方。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明其成立、诉求、成员构成与对美术学校的宣传需求"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "成立",
+     "span": "L316",
+     "quote": "Ante la protesta del rector de la UNAM Javier Barros Sierra, quien declaraba en luto a la universidad, el Politécnico, la UNAM, y varias otras universidades del país se declararon en huelga, formándose el Comité Nacional de Huelga (CNH) y presentando un pliego petitorio de demandas a negociar con el gobierno.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "成员构成",
+     "span": "L325",
+     "quote": "Los integrantes del CNH venían de varios sectores sociales, y constitúan en conjunto un grupo muy heterogéneo.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "宣传需求",
+     "span": "L508",
+     "quote": "Sin embargo, era enorme la demanda de propaganda que hacía el CNH a la ENAP.",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "escuela-nacional-artes-plasticas",
+   "title_zh": "国立造型艺术学院（圣卡洛斯学院）",
+   "name_en": "Escuela Nacional de Artes Plásticas",
+   "type": "institution",
+   "sub_type": "academy",
+   "aliases": [
+    "ENAP",
+    "Academia de San Carlos",
+    "圣卡洛斯学院"
+   ],
+   "location": "墨西哥城",
+   "description_zh": "UNAM下属美术学校，前身为圣卡洛斯学院，长期以制作社会与政治运动宣传品著称。1968年运动中，其学生组成内部斗争委员会与面向民众的信息大队，并率先组织版画生产队；沉默游行筹备期间，旧圣卡洛斯校舍变成大型工坊，师生、IPN/UNAM/师范/查平戈的活动者与印刷工人共同制作横幅、标语、海报与版画。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "隶属",
+     "value": "墨西哥国立自治大学（UNAM）"
+    },
+    {
+     "field": "前身",
+     "value": "圣卡洛斯学院（Academia de San Carlos）"
+    },
+    {
+     "field": "1968年角色",
+     "value": "学生运动宣传与版画生产中心"
+    },
+    {
+     "field": "主要技法",
+     "value": "亚麻油毡版（linóleo）等"
+    }
+   ],
+   "context": "论文第三章2.2节以ENAP为个案说明学生运动图形的生产组织；第四章讨论其形式特征。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明其历史、1968年的宣传角色、生产组织与工坊规模"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "宣传传统",
+     "span": "L508",
+     "quote": "La Escuela Nacional de Artes Plásticas (Academia de San Carlos), siempre se había distinguido por su participación como productor de propaganda para movimientos sociales y políticos.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "版画队",
+     "span": "L508",
+     "quote": "Fue aquí donde prácticamente inició el trabajo de las brigadas de producción gráfica.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "大型工坊",
+     "span": "L518",
+     "quote": "Fue durante esta preparación en la que el edificio de la vieja Academia de San Carlos se convirtió en un gran taller en el que los alumnos; profesores; activistas del IPN, UNAM, Normal, Chapingo y otras escuelas; trabajadores de imprenta, manuales y administrativos, trabajaron sin cesar, con el objetivo de organizar y producir el material suficiente: cientos de mantas, miles de pancartas, carteles y grabados.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "艺术学校地位",
+     "span": "L500",
+     "quote": "En 1968 el ambiente plástico se encontraba en efervescencia, la escuela mexicana de pintura, desplazada como corriente oficial y golpeada por sectores vanguardistas, aún permanecía oculta en las dos escuelas más importantes de arte: la Escuela Nacional de Artes Plásticas y la Escuela Nacional de Pintura y Escultura, La Esmeralda.",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "uses_procedure",
+     "target": "procedure/linoleum-cut",
+     "note": "1968年学生图形以亚麻油毡版为主，ENAP是主要生产地"
+    }
+   ]
+  },
+  {
+   "slug": "graphic-arts-workshop",
+   "title_zh": "平面艺术工坊（洛杉矶）",
+   "name_en": "Graphic Arts Workshop",
+   "type": "institution",
+   "sub_type": "workshop",
+   "aliases": [
+    "Graphic Arts Workshop of Los Angeles",
+    "Taller de Artes Gráficas",
+    "平面艺术工坊"
+   ],
+   "location": "洛杉矶 / 旧金山",
+   "description_zh": "美国加州的政治艺术工坊，由曾在墨西哥大众图形工作室（TGP）工作的Gloria与Jules Heller在洛杉矶创立，明确受TGP影响。它为工会、和平运动与民权运动制作图像，是六十年代美国抗议海报的参照点；但工坊持续时间短，对六十年代运动的直接影响有限。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "创立者",
+     "value": "Gloria y Jules Heller"
+    },
+    {
+     "field": "地点",
+     "value": "洛杉矶 / 旧金山"
+    },
+    {
+     "field": "渊源",
+     "value": "受墨西哥大众图形工作室（TGP）影响"
+    },
+    {
+     "field": "服务对象",
+     "value": "工会、和平运动、民权运动"
+    }
+   ],
+   "context": "论文第二章2.2节把它列为美国政治艺术的地方焦点，第四章4.7节以Heller夫妇的经历说明墨美图形的反向影响。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出创立者、地点、TGP渊源、服务对象与历史作用"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "TGP渊源",
+     "span": "L375",
+     "quote": "era el Graphic Arts Workshop (Taller de Artes Gráficas) en Los Angeles y San Francisco -taller creado bajo influencia del Taller de Gráfica Popular mexicano",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "创立",
+     "span": "L928",
+     "quote": "Después de su estancia en el TGP, Gloria y Jules Heller retornaron a Los Angeles y fundaron el Graphic Arts Workshop of Los Angeles.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "历史作用",
+     "span": "L377",
+     "quote": "Sin embargo, este taller tuvo poca duración e influencia directa en el movimiento de los sesenta; más bien sirvió como punto de referencia de la elaboración de imágenes de protesta.",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "influenced_by",
+     "target": "institution/taller-grafica-popular",
+     "note": "来源明确称该工坊在墨西哥TGP影响下创建"
+    }
+   ]
+  },
+  {
+   "slug": "lance-wyman",
+   "title_zh": "兰斯·怀曼",
+   "name_en": "Lance Wyman",
+   "type": "person",
+   "sub_type": "designer",
+   "aliases": [
+    "Lance Wyman",
+    "兰斯·怀曼"
+   ],
+   "location": "美国",
+   "description_zh": "美国平面设计师，受雇为1968年墨西哥城奥运会设计官方标志及整套符号系统。作者认为，其奥运会标识与标识符号结合了当时美国流行的风格与新图像综合法，成为可跨越语言障碍的象形符号；这套系统后来被学生运动反向挪用为抗议符号。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "国籍",
+     "value": "美国"
+    },
+    {
+     "field": "角色",
+     "value": "1968年墨西哥城奥运会官方图形系统设计负责人"
+    },
+    {
+     "field": "贡献",
+     "value": "官方标志、标识符号（logosímbolos）、运动项目象形符号"
+    }
+   ],
+   "context": "论文导论以Wyman团队的到来标志墨西哥平面设计职业化的开端；第三章讨论其奥运符号如何被学生反转。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明其国籍、受雇身份、设计任务与符号系统特征"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "受雇",
+     "span": "L160",
+     "quote": "Previo a los Juegos Olímpicos, había llegado el equipo de diseño encabezado por Lance Wyman, estadounidense contratado para elaborar el logotipo oficial de las Olimpiadas, así como todos los símbolos que se emplearían a lo largo de su desarrollo.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "符号特征",
+     "span": "L555",
+     "quote": "Los logotipos y logosímbolos elaborados para las Olimpiadas por Lance Wyman incorporaban las novedades estilísticas de moda en los Estados Unidos junto con la síntesis de la imagen, de tal manera que los logosímbolos elaborados para los Juegos Olímpicos funcionaban como signos pictográficos que atravesaban las barreras de idiomas",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "malaquias-montoya",
+   "title_zh": "马拉基亚斯·蒙托亚",
+   "name_en": "Malaquías Montoya",
+   "type": "person",
+   "sub_type": "artist",
+   "aliases": [
+    "Malaquías Montoya",
+    "马拉基亚斯·蒙托亚"
+   ],
+   "location": "美国加州",
+   "description_zh": "奇卡诺运动海报艺术家，与Rupert García分别在加州大学伯克利分校和旧金山州立大学主持自治的海报生产工坊。其《Viet Nam Aztlan》是奇卡诺声援越南的海报范例；奇卡诺刊物《El malcriado》常以TGP出版物的图像作封面，显示墨西哥图形传统对奇卡诺艺术的影响。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "身份",
+     "value": "奇卡诺运动海报艺术家"
+    },
+    {
+     "field": "工坊",
+     "value": "加州大学伯克利分校自治海报工坊"
+    },
+    {
+     "field": "代表作",
+     "value": "《Viet Nam Aztlan》"
+    }
+   ],
+   "context": "论文第二章2.3节在“国际团结海报”类别下讨论奇卡诺运动与蒙托亚的工坊。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明其工坊主持者身份、代表作与奇卡诺艺术和TGP的联系"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "工坊",
+     "span": "L441",
+     "quote": "El movimiento chicano tuvo sus primeros impulsos a la par del movimiento de Libertad de Expresión, fundando sus talleres autónomos de producción de cartel en la Universidad de California en Berkeley y en la Universidad Estatal de San Francisco, talleres dirigidos por Malaquías Montoya y Rupert García respectivamente.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "代表作",
+     "span": "L441",
+     "quote": "Un excelente ejemplo del cartel de solidaridad con los vietnamitas es Viet Nam Aztlan, de Malaquías Montoya (fig. 13).",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "与TGP的联系",
+     "span": "L441",
+     "quote": "Su publicación chicana, El malcriado, frecuentemente tenía como portada imágenes de las publicaciones del Taller de Gráfica Popular, constatando el conocimiento e influencia de esta fuente fundamental de plástica y gráfica mexicana en la producción de arte chicano.",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "influenced_by",
+     "target": "institution/taller-grafica-popular",
+     "note": "奇卡诺艺术运动以TGP出版物图像为封面来源，蒙托亚为其主要海报作者之一"
+    }
+   ]
+  },
+  {
+   "slug": "mexico-68-identidad-grafica",
+   "title_zh": "墨西哥68奥运会视觉识别系统",
+   "name_en": "Mexico 68 Olympic Graphic Identity",
+   "type": "work",
+   "sub_type": "graphic",
+   "aliases": [
+    "logosímbolos olímpicos",
+    "México 68 identity",
+    "1968年奥运会标识系统"
+   ],
+   "location": "墨西哥城",
+   "description_zh": "由Lance Wyman团队为1968年墨西哥城奥运会设计的官方标志与符号系统，包括代表各运动项目的象形符号。其设计目标是以高度综合的图像跨越语言障碍；学生运动随后挪用并反转这些符号，用以揭露镇压。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "年代",
+     "value": "1968"
+    },
+    {
+     "field": "设计负责人",
+     "value": "Lance Wyman"
+    },
+    {
+     "field": "组成",
+     "value": "官方标志、运动项目符号、奥运邮戳等"
+    },
+    {
+     "field": "特征",
+     "value": "图像高度综合、象形、跨语言"
+    }
+   ],
+   "context": "论文导论与第三章2.3节均以该识别系统为关键参照：它既是墨西哥平面设计职业化的标志，也是学生反宣传的挪用对象。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明其设计者、组成、设计目标与象征功能"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "官方系统",
+     "span": "L160",
+     "quote": "Previo a los Juegos Olímpicos, había llegado el equipo de diseño encabezado por Lance Wyman, estadounidense contratado para elaborar el logotipo oficial de las Olimpiadas, así como todos los símbolos que se emplearían a lo largo de su desarrollo.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "象形功能",
+     "span": "L555",
+     "quote": "Los logotipos y logosímbolos elaborados para las Olimpiadas por Lance Wyman incorporaban las novedades estilísticas de moda en los Estados Unidos junto con la síntesis de la imagen, de tal manera que los logosímbolos elaborados para los Juegos Olímpicos funcionaban como signos pictográficos que atravesaban las barreras de idiomas",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "设计目标",
+     "span": "L894",
+     "quote": "Uno de los objetivos principales en la elaboración de estos logosímbolos era lograr la síntesis de la imagen a tal grado que traspasara la barrera de los idiomas.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "运动项目符号",
+     "span": "L567",
+     "quote": "El grupo de diseño olímpico había creado una serie de símbolos para representar cada evento deportivo.",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "created_by",
+     "target": "person/lance-wyman",
+     "note": "来源称Wyman受雇设计奥运会官方标志与全部符号"
+    }
+   ]
+  },
+  {
+   "slug": "este-dialogo-no-lo-entendemos",
+   "title_zh": "《这个对话我们听不懂》",
+   "name_en": "Este diálogo no lo entendemos",
+   "type": "work",
+   "sub_type": "poster",
+   "aliases": [
+    "Este diálogo... no lo entendemos",
+    "This dialogue we don't understand",
+    "《这个对话我们听不懂》"
+   ],
+   "location": "墨西哥城",
+   "description_zh": "1968年墨西哥学生运动为8月27日游行制作的小幅海报，画面正面描绘一辆坦克，配文“Este diálogo... no lo entendemos”。作者与Roque认为，指示词“este”把坦克变成“对话”的所指，以矛盾修辞揭露国家以武力代替对话；坦克居前且高于视平线的位置强化了国家挑衅的意味。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "年代",
+     "value": "1968"
+    },
+    {
+     "field": "用途",
+     "value": "8月27日游行"
+    },
+    {
+     "field": "形式",
+     "value": "小幅海报"
+    },
+    {
+     "field": "图像",
+     "value": "正面坦克"
+    },
+    {
+     "field": "文字",
+     "value": "Este diálogo... no lo entendemos"
+    }
+   ],
+   "context": "论文第三章2.3节“镇压图像”部分将其列为运动中最成功的海报之一，并引Roque的符号学分析。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明其尺寸、用途、图像、文字，并给出专门的符号学分析"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "图像与文字",
+     "span": "L542",
+     "quote": "y representa un tanque visto de frente, con la consigna \"Este diálogo... no lo entendemos\"",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "指示词分析",
+     "span": "L542",
+     "quote": "el adjetivo demostrativo 'este' remite directamente a la imagen, lo que confiere a esta última el papel de referente del texto.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "构图分析",
+     "span": "L544",
+     "quote": "el posicionamiento del tanque, al estar colocado de frente y en un plano superior al nivel de vista, deja sin lugar a dudas la confrontación provocada por parte del Estado.",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "slug": "hecho-para-mexico",
+   "title_zh": "《为墨西哥而造》",
+   "name_en": "Hecho para México",
+   "type": "work",
+   "sub_type": "poster",
+   "aliases": [
+    "Hecho para México",
+    "Made for Mexico",
+    "《为墨西哥而造》"
+   ],
+   "location": "墨西哥城",
+   "description_zh": "学生运动对“Hecho en México”商业标记的戏仿海报：保留盾形标记，把文字改为“Hecho para México”，并在盾上加一根警棍与一柄刺刀作支柱。作者认为它把国家的商业利益与镇压姿态联系起来，并批判物质主义文化带来的负面社会后果。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "年代",
+     "value": "1968"
+    },
+    {
+     "field": "原型",
+     "value": "“Hecho en México”商业标记"
+    },
+    {
+     "field": "改动",
+     "value": "文字改为“Hecho para México”，加警棍与刺刀"
+    }
+   ],
+   "context": "论文第三章2.3节与第四章4.4节“广告解构”部分均以该海报为例，并与美国海报《It's the Real Thing for S.E. Asia》比较。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明其原型、具体改动与作者对其意义的分析"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "解构手法",
+     "span": "L553",
+     "quote": "Los grafistas retomaron este símbolo y lo deconstruyeron, cambiando el texto a \"Hecho para México\", y agregando una macana y una punta de bayoneta como dos pilares del sello.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "意义关联",
+     "span": "L553",
+     "quote": "Con esta imagen se hace una asociación entre los intereses comerciales del Estado y sus actitudes represivas, además de que denuncia a la cultura materialista por los resultados sociales negativos que trae consigo.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "讽刺",
+     "span": "L841",
+     "quote": "Se utiliza el sarcasmo para hablar del desacuerdo con los valores imperantes en la sociedad mexicana, asociando -de manera parecida al cartel estadounidense- la violencia con la conservación de una serie de valores materialistas y comercialistas.",
+     "scope": "source_claim"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "instantiates",
+     "target": "concept/deconstruccion",
+     "note": "海报从官方商业标记内部改写其文字与图形，是广告解构的典型案例"
+    }
+   ]
+  },
+  {
+   "slug": "paloma-ensangrentada",
+   "title_zh": "浴血和平鸽（被刺刀刺穿的鸽子）",
+   "name_en": "Blood-stained Dove Pierced by a Bayonet",
+   "type": "work",
+   "sub_type": "graphic",
+   "aliases": [
+    "paloma ensangrentada",
+    "paloma atravesada por una bayoneta",
+    "浴血和平鸽"
+   ],
+   "location": "墨西哥城",
+   "description_zh": "1968年墨西哥学生运动最重要的符号之一：一只被刺刀刺穿的浴血和平鸽。它源自奥运会为象征“和平中的传播与广告”而设计的飞鸽符号，学生反转其含义，宣告墨西哥既无和平也无沟通，只有暴力与死亡。该图像有更早谱系：John Heartfield 1932年的摄影蒙太奇，以及1930年代LEAR刊物《Frente a frente》的封面。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "年代",
+     "value": "1968"
+    },
+    {
+     "field": "来源",
+     "value": "奥运会“和平传播”鸽符号"
+    },
+    {
+     "field": "反转含义",
+     "value": "暴力与死亡"
+    },
+    {
+     "field": "前例",
+     "value": "John Heartfield 1932年摄影蒙太奇；LEAR《Frente a frente》封面"
+    }
+   ],
+   "context": "论文第三章2.3节与第四章4.4节反复以该符号说明学生对奥运官方符号的挪用与反转。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源说明符号形态、奥运来源、反转含义与图像谱系"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "符号",
+     "span": "L567",
+     "quote": "Uno de los símbolos más importantes del movimiento fue la paloma ensangrentada atravesada por una bayoneta (fig. 18).",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "奥运来源",
+     "span": "L567",
+     "quote": "Originó de otro símbolo creado especialmente para las Olimpiadas, para simbolizar comunicación y publicidad en paz (fig. 19).",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "反转",
+     "span": "L567",
+     "quote": "Éste fue retomado por el movimiento, pero con significado opuesto, declarando que no existía ni paz ni comunicación en México, sino violencia y muerte.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "谱系",
+     "span": "L567",
+     "quote": "Existen antecedentes iconográficos de la paloma ensangrentada atravesada por una bayoneta desde la Segunda Guerra Mundial, cuando la imagen fue elaborada por John Heartfield, en un fotomontaje de 1932.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "LEAR使用",
+     "span": "L567",
+     "quote": "Asimismo, la imagen fue usada por la LEAR en portada de su revista Frente a frente en los años treinta.",
+     "scope": "basic_fact"
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "influenced_by",
+     "target": "person/john-heartfield",
+     "note": "来源称该图像可追溯至Heartfield 1932年的摄影蒙太奇"
+    }
+   ]
+  },
+  {
+   "slug": "deconstruccion",
+   "title_zh": "解构",
+   "name_en": "Deconstruction",
+   "type": "concept",
+   "sub_type": "theory",
+   "aliases": [
+    "deconstrucción",
+    "deconstruction",
+    "解构"
+   ],
+   "location": "",
+   "description_zh": "源自Jacques Derrida 1967年一系列文本的阅读与分析策略：进入某一系统内部，以其自身原则使其松动，并颠倒其内部等级。作者用它概括六十年代美墨政治海报的共同手法——从广告内部颠覆广告，使观者把商业讯息与其批判联系起来。",
+   "description_en": "",
+   "body": [
+    {
+     "field": "提出者",
+     "value": "Jacques Derrida"
+    },
+    {
+     "field": "提出时间",
+     "value": "1967"
+    },
+    {
+     "field": "机制",
+     "value": "进入系统内部、以其原则松动并颠倒等级"
+    },
+    {
+     "field": "在海报中",
+     "value": "挪用并反转商业或官方图像"
+    }
+   ],
+   "context": "论文第四章4.4节以该概念分析美墨两国政治海报，认为它是六十年代政治海报最强的手法之一。",
+   "controversy": "",
+   "admission": {
+    "role": "subject",
+    "reason": "来源给出术语来源、定义、在海报分析中的用法与评价"
+   },
+   "claims": [
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "来源",
+     "span": "L801",
+     "quote": "El término \"deconstrucción\" nace de una serie de textos escritos por Jacques Derrida en 1967.",
+     "scope": "basic_fact"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "定义",
+     "span": "L807",
+     "quote": "La deconstrucción es una corriente de estudio postestructuralista cuyo procedimiento de análisis consiste en introducirse en un sistema cualquiera para resquebrajarlo, operando con los propios principios del sistema, mediante la inversión de las jerarquías que se establecen en su interior.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "两国共用",
+     "span": "L809",
+     "quote": "Este recurso conceptual fue fundamental en la transmisión de mensajes durante el desarrollo del movimiento del 68 en México y del movimiento anti-guerra en Estados Unidos.",
+     "scope": "source_claim"
+    },
+    {
+     "source_id": "unam-political-poster-1968-mexico",
+     "field": "评价",
+     "span": "L809",
+     "quote": "Esta subversión de los elementos visuales publicitarios desde su interior -es decir, a partir de sus propias reglas conceptuales y formales- es, quizá, uno de los puntos más fuertes de la producción de cartel político en los sesenta y setenta.",
+     "scope": "interpretive_claim"
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

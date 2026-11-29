@@ -196,6 +196,11 @@
       "type": "building"
     },
     {
+      "id": "building/chase-manhattan-bank-building.md",
+      "label": "大通曼哈顿银行大楼（Chase Manhattan Bank Building）",
+      "type": "building"
+    },
+    {
       "id": "building/chochol-apartment-building.md",
       "label": "乔乔升公寓楼（chochol-apartment-building）",
       "type": "building"
@@ -213,6 +218,11 @@
     {
       "id": "building/crystal-palace.md",
       "label": "水晶宫（crystal-palace）",
+      "type": "building"
+    },
+    {
+      "id": "building/cupa.md",
+      "label": "总统阿莱曼城市中心（Centro Urbano Presidente Alemán）",
       "type": "building"
     },
     {
@@ -283,6 +293,11 @@
     {
       "id": "building/geller-house.md",
       "label": "盖勒住宅（Geller House）",
+      "type": "building"
+    },
+    {
+      "id": "building/general-motors-technical-center.md",
+      "label": "通用汽车技术中心（General Motors Technical Center）",
       "type": "building"
     },
     {
@@ -388,6 +403,11 @@
     {
       "id": "building/la-villette-slaughterhouse.md",
       "label": "拉维莱特中央屠宰场（La Villette）（Central Slaughterhouse of La Villette）",
+      "type": "building"
+    },
+    {
+      "id": "building/lambert-field-terminal.md",
+      "label": "兰伯特机场航站楼（Lambert Field Terminal Building）",
       "type": "building"
     },
     {
@@ -586,6 +606,11 @@
       "type": "building"
     },
     {
+      "id": "building/seagram-building.md",
+      "label": "西格拉姆大厦（Seagram Building）",
+      "type": "building"
+    },
+    {
       "id": "building/secession-building.md",
       "label": "分离派展馆（secession-building）",
       "type": "building"
@@ -698,6 +723,16 @@
     {
       "id": "building/unite-d-habitation-marseille.md",
       "label": "马赛公寓（Unité d'habitation, Marseille）",
+      "type": "building"
+    },
+    {
+      "id": "building/united-states-air-force-academy.md",
+      "label": "美国空军学院（United States Air Force Academy）",
+      "type": "building"
+    },
+    {
+      "id": "building/united-states-embassy-new-delhi.md",
+      "label": "美国驻新德里大使馆（United States Embassy for New Delhi）",
       "type": "building"
     },
     {
@@ -1066,6 +1101,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/brown-atlantis.md",
+      "label": "棕色亚特兰蒂斯（Brown Atlantis）",
+      "type": "concept"
+    },
+    {
       "id": "concept/bunka-jyutaku.md",
       "label": "文化住宅（Bunka jyutaku (culture house)）",
       "type": "concept"
@@ -1073,6 +1113,11 @@
     {
       "id": "concept/calico-craze.md",
       "label": "印花棉布热（calico craze）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/change-in-kind-not-degree.md",
+      "label": "种类的变化而非程度的变化（change in kind not a change of degree）（Change in Kind, Not a Change of Degree）",
       "type": "concept"
     },
     {
@@ -1266,6 +1311,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/corporate-patronage-of-modern-architecture.md",
+      "label": "「客户成为赞助人」：企业与政府的现代建筑赞助（Clients Becoming Patrons）",
+      "type": "concept"
+    },
+    {
       "id": "concept/corporaturgy.md",
       "label": "企业演出术（corporaturgy）",
       "type": "concept"
@@ -1363,6 +1413,11 @@
     {
       "id": "concept/decommoditization.md",
       "label": "去商品化（decommoditization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/deconstruccion.md",
+      "label": "解构（Deconstruction）",
       "type": "concept"
     },
     {
@@ -1483,6 +1538,11 @@
     {
       "id": "concept/educating-the-masses.md",
       "label": "教育大众（Educating the Masses）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/education-not-training.md",
+      "label": "教育而非训练（education, not training）",
       "type": "concept"
     },
     {
@@ -1828,6 +1888,11 @@
     {
       "id": "concept/information-industries.md",
       "label": "信息产业转向（information industries）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/institutional-autonomy.md",
+      "label": "设计机构的自主性（institutional autonomy）",
       "type": "concept"
     },
     {
@@ -2553,6 +2618,11 @@
     {
       "id": "concept/standard-of-design-quality.md",
       "label": "设计的「标准」（Standard of Design Quality）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/standard-of-living.md",
+      "label": "生活标准（Standard of Living）",
       "type": "concept"
     },
     {
@@ -3631,6 +3701,11 @@
       "type": "event"
     },
     {
+      "id": "event/buildings-for-business-and-government-1957.md",
+      "label": "「商业与政府建筑」展览（1957，MoMA）（Buildings for Business and Government）",
+      "type": "event"
+    },
+    {
       "id": "event/canadian-industrial-arts-exhibition-1938.md",
       "label": "加拿大工业艺术展（Canadian Industrial Arts Exhibition 1938）",
       "type": "event"
@@ -3713,6 +3788,11 @@
     {
       "id": "event/dusseldorf-congress-progressive-artists.md",
       "label": "杜塞尔多夫进步艺术家大会（Düsseldorf Congress of Progressive Artists）",
+      "type": "event"
+    },
+    {
+      "id": "event/el-arte-en-la-vida-diaria.md",
+      "label": "《日常生活中的艺术》展（El Arte en la Vida Diaria）",
       "type": "event"
     },
     {
@@ -4046,6 +4126,11 @@
       "type": "event"
     },
     {
+      "id": "event/masacre-de-tlatelolco.md",
+      "label": "特拉特洛尔科惨案（Tlatelolco Massacre）",
+      "type": "event"
+    },
+    {
       "id": "event/may-fourth-movement.md",
       "label": "五四运动（may-fourth-movement）",
       "type": "event"
@@ -4093,6 +4178,11 @@
     {
       "id": "event/moscow-first-modern-architecture-exhibition-1927.md",
       "label": "1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927）",
+      "type": "event"
+    },
+    {
+      "id": "event/movimiento-estudiantil-1968-mexico.md",
+      "label": "1968年墨西哥学生运动（Mexican Student Movement of 1968）",
       "type": "event"
     },
     {
@@ -4268,6 +4358,11 @@
     {
       "id": "event/portugal-worlds-fair-1940.md",
       "label": "1940年葡萄牙世界博览会（portugal-worlds-fair-1940）",
+      "type": "event"
+    },
+    {
+      "id": "event/premio-clara-porset.md",
+      "label": "克拉拉·波塞特设计奖（Premio de Diseño Clara Porset）",
       "type": "event"
     },
     {
@@ -5291,6 +5386,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/cidi.md",
+      "label": "工业设计研究中心（Centro de Investigaciones de Diseño Industrial）",
+      "type": "institution"
+    },
+    {
       "id": "institution/circulo-bellas-artes.md",
       "label": "乌拉圭美术圈（circulo-bellas-artes）",
       "type": "institution"
@@ -5338,6 +5438,11 @@
     {
       "id": "institution/coltabaco.md",
       "label": "柯塔巴科（coltabaco）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/comite-nacional-de-huelga.md",
+      "label": "全国罢工委员会（Comité Nacional de Huelga）",
       "type": "institution"
     },
     {
@@ -5821,6 +5926,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/escuela-nacional-artes-plasticas.md",
+      "label": "国立造型艺术学院（圣卡洛斯学院）（Escuela Nacional de Artes Plásticas）",
+      "type": "institution"
+    },
+    {
       "id": "institution/essex-house-press.md",
       "label": "艾塞克斯府印刷厂（essex-house-press）",
       "type": "institution"
@@ -6073,6 +6183,11 @@
     {
       "id": "institution/grand-rapids-chair-company.md",
       "label": "大急流城座椅公司（Grand Rapids Chair Company）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/graphic-arts-workshop.md",
+      "label": "平面艺术工坊（洛杉矶）（Graphic Arts Workshop）",
       "type": "institution"
     },
     {
@@ -12296,6 +12411,11 @@
       "type": "person"
     },
     {
+      "id": "person/lance-wyman.md",
+      "label": "兰斯·怀曼（Lance Wyman）",
+      "type": "person"
+    },
+    {
       "id": "person/lars-magnus-ericsson.md",
       "label": "拉斯·马格纳斯·爱立信（lars-magnus-ericsson）",
       "type": "person"
@@ -12571,6 +12691,11 @@
       "type": "person"
     },
     {
+      "id": "person/luis-barragan.md",
+      "label": "路易斯·巴拉甘（Luis Barragán）",
+      "type": "person"
+    },
+    {
       "id": "person/m-f-agha.md",
       "label": "迈黑姆·费米·阿加（m-f-agha）",
       "type": "person"
@@ -12588,6 +12713,11 @@
     {
       "id": "person/maharaja-sawai-madho-singh-ii.md",
       "label": "沙哇依·玛德侯·辛格二世（maharaja-sawai-madho-singh-ii）",
+      "type": "person"
+    },
+    {
+      "id": "person/malaquias-montoya.md",
+      "label": "马拉基亚斯·蒙托亚（Malaquías Montoya）",
       "type": "person"
     },
     {
@@ -12723,6 +12853,11 @@
     {
       "id": "person/mario-de-andrade.md",
       "label": "马里奥·德·安德拉德（mario-de-andrade）",
+      "type": "person"
+    },
+    {
+      "id": "person/mario-pani.md",
+      "label": "马里奥·帕尼（Mario Pani）",
       "type": "person"
     },
     {
@@ -13783,6 +13918,11 @@
     {
       "id": "person/raul-de-caldevilla.md",
       "label": "劳尔·德·卡德维拉（raul-de-caldevilla）",
+      "type": "person"
+    },
+    {
+      "id": "person/ray-eames.md",
+      "label": "雷·伊姆斯（Ray Eames）",
       "type": "person"
     },
     {
@@ -15506,6 +15646,11 @@
       "type": "place"
     },
     {
+      "id": "place/jardines-del-pedregal.md",
+      "label": "佩德雷加尔花园（Jardines del Pedregal）",
+      "type": "place"
+    },
+    {
       "id": "place/jerusalem.md",
       "label": "耶路撒冷（jerusalem）",
       "type": "place"
@@ -16638,6 +16783,11 @@
     {
       "id": "procedure/electrotype.md",
       "label": "电铸版印刷（electrotype）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/exhaustive-analysis-and-specific-statement.md",
+      "label": "穷尽分析与具体陈述（exhaustive analysis and specific statement）",
       "type": "procedure"
     },
     {
@@ -18811,6 +18961,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/the-india-report.md",
+      "label": "《印度报告》（The India Report）",
+      "type": "publication"
+    },
+    {
       "id": "publication/the-indian-craftsman.md",
       "label": "《印度工匠》（1909）（The Indian Craftsman）",
       "type": "publication"
@@ -20751,6 +20906,11 @@
       "type": "work"
     },
     {
+      "id": "work/butaque-chair.md",
+      "label": "布塔克椅（butaque chair）",
+      "type": "work"
+    },
+    {
       "id": "work/bykov-bookshelf.md",
       "label": "可拆解书架（bykov-bookshelf）",
       "type": "work"
@@ -21181,6 +21341,11 @@
       "type": "work"
     },
     {
+      "id": "work/este-dialogo-no-lo-entendemos.md",
+      "label": "《这个对话我们听不懂》（Este diálogo no lo entendemos）",
+      "type": "work"
+    },
+    {
       "id": "work/etoile-du-nord-poster.md",
       "label": "《北部之星》海报（etoile-du-nord-poster）",
       "type": "work"
@@ -21463,6 +21628,11 @@
     {
       "id": "work/heavy-plough.md",
       "label": "重轮犁（heavy-plough）",
+      "type": "work"
+    },
+    {
+      "id": "work/hecho-para-mexico.md",
+      "label": "《为墨西哥而造》（Hecho para México）",
       "type": "work"
     },
     {
@@ -21956,6 +22126,11 @@
       "type": "work"
     },
     {
+      "id": "work/lota.md",
+      "label": "Lota（印度黄铜水罐）",
+      "type": "work"
+    },
+    {
       "id": "work/lotus-and-crane-square-pot.md",
       "label": "莲鹤方壶（Lotus-and-crane square pot）",
       "type": "work"
@@ -22098,6 +22273,11 @@
     {
       "id": "work/messerschmitt-me-262.md",
       "label": "Me-262战斗机（messerschmitt-me-262）",
+      "type": "work"
+    },
+    {
+      "id": "work/mexico-68-identidad-grafica.md",
+      "label": "墨西哥68奥运会视觉识别系统（Mexico 68 Olympic Graphic Identity）",
       "type": "work"
     },
     {
@@ -22313,6 +22493,11 @@
     {
       "id": "work/palmer-artificial-leg.md",
       "label": "帕尔默假腿（palmer-artificial-leg）",
+      "type": "work"
+    },
+    {
+      "id": "work/paloma-ensangrentada.md",
+      "label": "浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）",
       "type": "work"
     },
     {
@@ -22758,6 +22943,11 @@
     {
       "id": "work/shiseido-logo.md",
       "label": "资生堂标志（shiseido-logo）",
+      "type": "work"
+    },
+    {
+      "id": "work/sillon-totonaca.md",
+      "label": "托托纳克雕塑椅（escultórico / sillón totanaca）",
       "type": "work"
     },
     {
@@ -34591,7 +34781,227 @@
       "source": "units/person/utarit-izgi",
       "target": "units/person/sedad-eldem",
       "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/butaque-chair",
+      "target": "units/person/clara-porset",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/sillon-totonaca",
+      "target": "units/person/clara-porset",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/sillon-totonaca",
+      "target": "units/person/xavier-guerrero",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/event/el-arte-en-la-vida-diaria",
+      "target": "units/person/clara-porset",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/building/cupa",
+      "target": "units/person/mario-pani",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/cidi",
+      "target": "units/person/clara-porset",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/event/premio-clara-porset",
+      "target": "units/person/clara-porset",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/escuela-nacional-artes-plasticas",
+      "target": "units/procedure/linoleum-cut",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/institution/graphic-arts-workshop",
+      "target": "units/institution/taller-grafica-popular",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/malaquias-montoya",
+      "target": "units/institution/taller-grafica-popular",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/mexico-68-identidad-grafica",
+      "target": "units/person/lance-wyman",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/hecho-para-mexico",
+      "target": "units/concept/deconstruccion",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/paloma-ensangrentada",
+      "target": "units/person/john-heartfield",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/person/charles-eames",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/person/ray-eames",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/institution/national-institute-of-design",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/concept/creative-destruction",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/concept/change-in-kind-not-degree",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/concept/standard-of-living",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/concept/education-not-training",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/the-india-report",
+      "target": "units/concept/institutional-autonomy",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/ray-eames",
+      "target": "units/person/charles-eames",
+      "predicate": "spouse_of"
+    },
+    {
+      "source": "units/concept/change-in-kind-not-degree",
+      "target": "units/person/charles-eames",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/standard-of-living",
+      "target": "units/person/charles-eames",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/education-not-training",
+      "target": "units/person/charles-eames",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/education-not-training",
+      "target": "units/institution/national-institute-of-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/institutional-autonomy",
+      "target": "units/person/charles-eames",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/institutional-autonomy",
+      "target": "units/institution/national-institute-of-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/procedure/exhaustive-analysis-and-specific-statement",
+      "target": "units/person/charles-eames",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/exhaustive-analysis-and-specific-statement",
+      "target": "units/institution/national-institute-of-design",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/exhaustive-analysis-and-specific-statement",
+      "target": "units/publication/the-india-report",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/event/buildings-for-business-and-government-1957",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/buildings-for-business-and-government-1957",
+      "target": "units/concept/corporate-patronage-of-modern-architecture",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/building/seagram-building",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/seagram-building",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/seagram-building",
+      "target": "units/concept/corporate-patronage-of-modern-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/chase-manhattan-bank-building",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/united-states-air-force-academy",
+      "target": "units/concept/corporate-patronage-of-modern-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/general-motors-technical-center",
+      "target": "units/person/eero-saarinen",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/general-motors-technical-center",
+      "target": "units/institution/general-motors",
+      "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/building/general-motors-technical-center",
+      "target": "units/concept/corporate-patronage-of-modern-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/lambert-field-terminal",
+      "target": "units/concept/corporate-patronage-of-modern-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/united-states-embassy-new-delhi",
+      "target": "units/concept/corporate-patronage-of-modern-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/corporate-patronage-of-modern-architecture",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "proposed_by"
     }
   ],
-  "pending_relations": 1502
+  "pending_relations": 1504
 }

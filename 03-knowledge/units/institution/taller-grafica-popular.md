@@ -47,6 +47,10 @@ location: ""
 **与person**
 - `founder_of`（入）：[莱奥波多·门德斯](../person/leopoldo-mendez.md)。门德斯提出创办工作室的想法
 - `member_of`（入）：[莱娜·贝格纳](../person/lena-bergner.md)。与迈耶同为 TGP 成员和编辑
+- `influenced_by`（入）：[马拉基亚斯·蒙托亚](../person/malaquias-montoya.md)。奇卡诺艺术运动以TGP出版物图像为封面来源，蒙托亚为其主要海报作者之一
 
 **与procedure**
 - `uses_procedure`（出）：[亚麻油毡浮雕版](../procedure/linoleum-cut.md)。TGP传单多以亚麻油毡浮雕版制作插画
+
+**与institution**
+- `influenced_by`（入）：[平面艺术工坊（洛杉矶）](../institution/graphic-arts-workshop.md)。来源明确称该工坊在墨西哥TGP影响下创建

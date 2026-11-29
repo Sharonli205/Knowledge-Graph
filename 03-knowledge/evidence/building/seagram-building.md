@@ -1,0 +1,9 @@
+# 证据：seagram-building
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-seagram-building-001 | units/building/seagram-building | 首作 | moma-buildings-for-business-and-government-1957 | L162 | Now under construction, this is the first building in New York by Ludwig Mies van der Rohe. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-seagram-building-002 | units/building/seagram-building | 材料 | moma-buildings-for-business-and-government-1957 | L162 | It is also the first opportunity Mies has had in the United States to execute a large building with the fine materials characteristic of his European work. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-seagram-building-003 | units/building/seagram-building | 形制 | moma-buildings-for-business-and-government-1957 | L162 | Commissioned by Joseph E. Seagram & Sons, the building is a 38 story tower five bays wide and three deep, sheathed with gray-pink glass and hand-rubbed bronze mullions and spandrels. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-seagram-building-004 | units/building/seagram-building | 广场 | moma-buildings-for-business-and-government-1957 | L162 | The long dimension of the tower parallels Park Avenue, facing a plaza approximately 100 by 200 feet, paved with pink granite. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
+| evd-seagram-building-005 | units/building/seagram-building | 建筑史评价 | moma-buildings-for-business-and-government-1957 | L166 | The Seagram building is Mies' most powerful expression of a theme first stated in his twin glass and steel apartment towers in Chicago, in 1951. | interpretive_claim | book_moma-buildings-for-business-and-government-1957 | — |

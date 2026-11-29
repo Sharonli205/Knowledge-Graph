@@ -48,3 +48,6 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[克兰布鲁克艺术学院](../institution/cranbrook-academy-of-art.md)。埃罗·沙里宁为克兰布鲁克学生并留校任教
+
+**与building**
+- `created_by`（入）：[通用汽车技术中心](../building/general-motors-technical-center.md)。Eero Saarinen & Associates 为建筑师

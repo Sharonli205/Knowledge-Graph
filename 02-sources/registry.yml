@@ -3172,3 +3172,47 @@ sources:
     title_zh: "The Furniture Design History of Turkey, 1800–2000（Can-Gürpınar，2021）"
     source_note: "英文/土耳其文论文；含 Markdown + images；土耳其家具设计史"
     accessed_date: "2026-11-29"
+  sheppard-clara-porset-mexico-2018:
+    kind: "text"
+    path: "02-sources/sheppard-clara-porset-mexico-2018/full.md"
+    original_path: "02-sources/sheppard-clara-porset-mexico-2018/origin.pdf"
+    work_id: "sheppard-clara-porset-mexico-2018"
+    independence_group: "article_sheppard-clara-porset-mexico-2018"
+    bytes: 99311
+    sha256_16: "04f8105150b5f607"
+    title_zh: "Clara Porset and the Circum-Caribbean Pathway to Mexico（Randal Sheppard，2018）"
+    source_note: "英文论文；含 Markdown；Clara Porset 与墨西哥现代设计"
+    accessed_date: "2026-11-29"
+  unam-political-poster-1968-mexico:
+    kind: "text"
+    path: "02-sources/unam-political-poster-1968-mexico/full.md"
+    original_path: "02-sources/unam-political-poster-1968-mexico/origin.pdf"
+    work_id: "unam-political-poster-1968-mexico"
+    independence_group: "book_unam-political-poster-1968-mexico"
+    bytes: 218761
+    sha256_16: "5d3a39da18bacce7"
+    title_zh: "El cartel político en México 1968（UNAM）"
+    source_note: "西班牙文图录/研究；含 Markdown + images；1968 墨西哥政治海报"
+    accessed_date: "2026-11-29"
+  eames-india-report-1958:
+    kind: "text"
+    path: "02-sources/eames-india-report-1958/full.md"
+    original_path: "02-sources/eames-india-report-1958/origin.pdf"
+    work_id: "eames-india-report-1958"
+    independence_group: "book_eames-india-report-1958"
+    bytes: 35069
+    sha256_16: "507d572fe79f0790"
+    title_zh: "The India Report（Charles & Ray Eames，1958）"
+    source_note: "英文报告；含 Markdown + images；Eames 印度设计教育报告"
+    accessed_date: "2026-11-29"
+  moma-buildings-for-business-and-government-1957:
+    kind: "text"
+    path: "02-sources/moma-buildings-for-business-and-government-1957/full.md"
+    original_path: "02-sources/moma-buildings-for-business-and-government-1957/origin.pdf"
+    work_id: "moma-buildings-for-business-and-government-1957"
+    independence_group: "book_moma-buildings-for-business-and-government-1957"
+    bytes: 31839
+    sha256_16: "e3a52702b82cd3ea"
+    title_zh: "Buildings for Business and Government（MoMA，1957）"
+    source_note: "英文展览图录；含 Markdown + images；1957 MoMA 商业与政府建筑展"
+    accessed_date: "2026-11-29"

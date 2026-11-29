@@ -50,6 +50,7 @@ location: ""
 - `occurred_at`（入）：[“国际主义风格展”](../event/international-style-exhibition.md)。在纽约现代艺术博物馆举办
 - `occurred_at`（入）：[“Bauhaus1919-1928”展览](../event/moma-bauhaus-1919-1928.md)。展览在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）](../event/moma-1948-low-cost-furniture-competition.md)。竞赛由纽约现代艺术博物馆举办
+- `occurred_at`（入）：[「商业与政府建筑」展览（1957，MoMA）](../event/buildings-for-business-and-government-1957.md)。展览在纽约现代艺术博物馆举行
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司
@@ -63,3 +64,7 @@ location: ""
 
 **与work**
 - `located_at`（入）：[“无线城”音乐厅室内](../work/radio-city-music-hall-interior.md)。“无线城”音乐厅位于纽约
+
+**与building**
+- `located_at`（入）：[西格拉姆大厦](../building/seagram-building.md)。位于纽约公园大道375号
+- `located_at`（入）：[大通曼哈顿银行大楼](../building/chase-manhattan-bank-building.md)。位于纽约华尔街

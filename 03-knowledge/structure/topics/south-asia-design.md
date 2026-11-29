@@ -57,6 +57,15 @@
 - [布拉德福德美术馆与博物馆（Bradford Art Galleries and Museums）](../../units/institution/bradford-art-galleries-and-museums.md) — 证据（南亚殖民工艺）
 - [桑奇大塔东门石膏模制品（Cast of the Eastern Gateway of the Great Stupa at Sanchi）](../../units/work/sanchi-gateway-cast.md) — 证据（南亚殖民工艺）
 
+- [《印度报告》（The India Report）](../../units/publication/the-india-report.md) — 证据（Eames 印度报告/NID）
+- [雷·伊姆斯（Ray Eames）](../../units/person/ray-eames.md) — 证据（Eames 印度报告/NID）
+- [Lota（印度黄铜水罐）](../../units/work/lota.md) — 证据（Eames 印度报告/NID）
+- [种类的变化而非程度的变化（change in kind not a change of degree）（Change in Kind, Not a Change of Degree）](../../units/concept/change-in-kind-not-degree.md) — 证据（Eames 印度报告/NID）
+- [生活标准（Standard of Living）](../../units/concept/standard-of-living.md) — 证据（Eames 印度报告/NID）
+- [教育而非训练（education, not training）](../../units/concept/education-not-training.md) — 证据（Eames 印度报告/NID）
+- [设计机构的自主性（institutional autonomy）](../../units/concept/institutional-autonomy.md) — 证据（Eames 印度报告/NID）
+- [穷尽分析与具体陈述（exhaustive analysis and specific statement）](../../units/procedure/exhaustive-analysis-and-specific-statement.md) — 证据（Eames 印度报告/NID）
+
 ## 边界
 不含莫卧儿艺术；不含当代印度设计。
 

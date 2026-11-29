@@ -48,3 +48,6 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[马利克出版社](../institution/malik-verlag.md)。哈特菲尔德任马利克出版社艺术总监
+
+**与work**
+- `influenced_by`（入）：[浴血和平鸽（被刺刀刺穿的鸽子）](../work/paloma-ensangrentada.md)。来源称该图像可追溯至Heartfield 1932年的摄影蒙太奇

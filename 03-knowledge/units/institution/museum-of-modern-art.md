@@ -60,6 +60,7 @@ location: "纽约"
 - `instantiates`（出）：[有机设计](../concept/organic-design.md)。现代艺术博物馆1941年举办“家居有机设计展”
 - `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。机器美学由现代艺术博物馆1934年展览及其目录提倡
 - `proposed_by`（入）：[有机设计](../concept/organic-design.md)。有机设计的定义出自现代艺术博物馆1941年展览
+- `proposed_by`（入）：[「客户成为赞助人」：企业与政府的现代建筑赞助](../concept/corporate-patronage-of-modern-architecture.md)。命题由MoMA 1957年展览图录导言提出
 
 **与culture**
 - `instantiates`（出）：[国际主义风格](../culture/international-style.md)。现代艺术博物馆1932年举办“国际主义风格展”

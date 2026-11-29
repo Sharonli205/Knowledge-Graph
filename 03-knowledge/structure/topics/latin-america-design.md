@@ -64,6 +64,30 @@
 - [库斯科（Cuzco）](../../units/place/cuzco.md) — 证据（古代美洲）
 - [印加帝国（Inca Empire）](../../units/political_entity/inca-empire.md) — 证据（古代美洲）
 
+- [布塔克椅（butaque chair）](../../units/work/butaque-chair.md) — 证据（Clara Porset/墨西哥现代设计）
+- [托托纳克雕塑椅（escultórico / sillón totanaca）](../../units/work/sillon-totonaca.md) — 证据（Clara Porset/墨西哥现代设计）
+- [《日常生活中的艺术》展（El Arte en la Vida Diaria）](../../units/event/el-arte-en-la-vida-diaria.md) — 证据（Clara Porset/墨西哥现代设计）
+- [总统阿莱曼城市中心（Centro Urbano Presidente Alemán）](../../units/building/cupa.md) — 证据（Clara Porset/墨西哥现代设计）
+- [佩德雷加尔花园（Jardines del Pedregal）](../../units/place/jardines-del-pedregal.md) — 证据（Clara Porset/墨西哥现代设计）
+- [马里奥·帕尼（Mario Pani）](../../units/person/mario-pani.md) — 证据（Clara Porset/墨西哥现代设计）
+- [路易斯·巴拉甘（Luis Barragán）](../../units/person/luis-barragan.md) — 证据（Clara Porset/墨西哥现代设计）
+- [工业设计研究中心（Centro de Investigaciones de Diseño Industrial）](../../units/institution/cidi.md) — 证据（Clara Porset/墨西哥现代设计）
+- [克拉拉·波塞特设计奖（Premio de Diseño Clara Porset）](../../units/event/premio-clara-porset.md) — 证据（Clara Porset/墨西哥现代设计）
+- [棕色亚特兰蒂斯（Brown Atlantis）](../../units/concept/brown-atlantis.md) — 证据（Clara Porset/墨西哥现代设计）
+
+- [1968年墨西哥学生运动（Mexican Student Movement of 1968）](../../units/event/movimiento-estudiantil-1968-mexico.md) — 证据（1968 墨西哥政治海报）
+- [特拉特洛尔科惨案（Tlatelolco Massacre）](../../units/event/masacre-de-tlatelolco.md) — 证据（1968 墨西哥政治海报）
+- [全国罢工委员会（Comité Nacional de Huelga）](../../units/institution/comite-nacional-de-huelga.md) — 证据（1968 墨西哥政治海报）
+- [国立造型艺术学院（圣卡洛斯学院）（Escuela Nacional de Artes Plásticas）](../../units/institution/escuela-nacional-artes-plasticas.md) — 证据（1968 墨西哥政治海报）
+- [平面艺术工坊（洛杉矶）（Graphic Arts Workshop）](../../units/institution/graphic-arts-workshop.md) — 证据（1968 墨西哥政治海报）
+- [兰斯·怀曼（Lance Wyman）](../../units/person/lance-wyman.md) — 证据（1968 墨西哥政治海报）
+- [马拉基亚斯·蒙托亚（Malaquías Montoya）](../../units/person/malaquias-montoya.md) — 证据（1968 墨西哥政治海报）
+- [墨西哥68奥运会视觉识别系统（Mexico 68 Olympic Graphic Identity）](../../units/work/mexico-68-identidad-grafica.md) — 证据（1968 墨西哥政治海报）
+- [《这个对话我们听不懂》（Este diálogo no lo entendemos）](../../units/work/este-dialogo-no-lo-entendemos.md) — 证据（1968 墨西哥政治海报）
+- [《为墨西哥而造》（Hecho para México）](../../units/work/hecho-para-mexico.md) — 证据（1968 墨西哥政治海报）
+- [浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）](../../units/work/paloma-ensangrentada.md) — 证据（1968 墨西哥政治海报）
+- [解构（Deconstruction）](../../units/concept/deconstruccion.md) — 证据（1968 墨西哥政治海报）
+
 ## 边界
 不含前哥伦布考古；不含当代拉美设计。
 

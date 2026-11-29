@@ -55,3 +55,4 @@ location: ""
 
 **与building**
 - `created_by`（入）：[巴塞罗那德国馆](../building/barcelona-pavilion.md)。密斯设计
+- `created_by`（入）：[西格拉姆大厦](../building/seagram-building.md)。密斯与菲利普·约翰逊为建筑师
