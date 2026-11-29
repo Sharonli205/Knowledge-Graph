@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1307,
+    "person": 1320,
     "family": 2,
-    "institution": 761,
+    "institution": 776,
     "political_entity": 96,
     "civilization": 15,
     "culture": 113,
     "place": 128,
-    "building": 122,
-    "work": 631,
-    "publication": 338,
+    "building": 124,
+    "work": 638,
+    "publication": 346,
     "archive": 22,
-    "term": 233,
-    "concept": 393,
-    "event": 219,
-    "procedure": 189
+    "term": 238,
+    "concept": 401,
+    "event": 224,
+    "procedure": 193
   },
-  "total": 4569,
+  "total": 4636,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -776,6 +776,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/mitsukoshi-nihonbashi-store.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "三越日本桥本店（Mitsukoshi Nihonbashi Store）",
+      "name_en": "Mitsukoshi Nihonbashi Store",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "building/model-factory-werkbund-cologne-1914.md",
       "type": "building",
       "sub_type": "exhibition",
@@ -1170,6 +1179,15 @@
       "name_en": "taj-mahal",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/takashimaya-osaka-store.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "高岛屋大阪店（Takashimaya Osaka Store）",
+      "name_en": "Takashimaya Osaka Store",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/tassel-house.md",
@@ -1888,6 +1906,15 @@
       "sub_type": "concept",
       "title": "英国式折中主义（british-eclecticism）",
       "name_en": "british-eclecticism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/bunka-jyutaku.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "文化住宅（Bunka jyutaku (culture house)）",
+      "name_en": "Bunka jyutaku (culture house)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3548,6 +3575,24 @@
       "confidence": "high"
     },
     {
+      "path": "concept/mirroring-the-gaze.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "镜中凝视（Mirroring the Gaze）",
+      "name_en": "Mirroring the Gaze",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/mitsukoshi-taste.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "三越趣味（Mitsukoshi taste (Mitsukoshi gonomi)）",
+      "name_en": "Mitsukoshi taste (Mitsukoshi gonomi)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/mitteleuropa.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -3562,6 +3607,15 @@
       "sub_type": "concept",
       "title": "模型与系列（model and series）",
       "name_en": "model and series",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/modern-girl.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "现代女孩（modern girl／moga）（Modern girl (moga)）",
+      "name_en": "Modern girl (moga)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3654,6 +3708,15 @@
       "name_en": "new-typography",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/nihon-shumi.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "日本趣味（Nihon shumi）（Nihon shumi (Japanese taste)）",
+      "name_en": "Nihon shumi (Japanese taste)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/non-excludability-of-design.md",
@@ -4066,6 +4129,15 @@
       "sub_type": "concept",
       "title": "前设计（протодизайн）（Protodizain (Proto-design)）",
       "name_en": "Protodizain (Proto-design)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/public-design-anonymity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "公共设计中的匿名性（Anonymity in public design）",
+      "name_en": "Anonymity in public design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4714,6 +4786,24 @@
       "sub_type": "concept",
       "title": "传统主义（tradis）",
       "name_en": "tradis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/transnational-beauty-imagery.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "跨国美容图像（Transnational Beauty Imagery）",
+      "name_en": "Transnational Beauty Imagery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/transwar-design.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "跨战设计（Transwar Design）",
+      "name_en": "Transwar design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6023,6 +6113,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/advertising-festival-parade-1930.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "1930 年东京广告节游行（Tokyo advertising festival parade, 1930）",
+      "name_en": "Tokyo advertising festival parade, 1930",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/african-reflections-exhibition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -6689,6 +6788,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/ginza-parasol-parade.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "银座阳伞女郎游行（Ginza Parasol Girls Parade）",
+      "name_en": "Ginza Parasol Girls Parade",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/glavsilikat-china-design-contest-1922.md",
       "type": "event",
       "sub_type": "competition",
@@ -7054,6 +7162,24 @@
       "sub_type": "revolution",
       "title": "墨西哥革命（mexican-revolution）",
       "name_en": "mexican-revolution",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/mitsukoshi-department-store-declaration.md",
+      "type": "event",
+      "sub_type": "other",
+      "title": "三越百货店宣言（Mitsukoshi Department Store Declaration）",
+      "name_en": "Mitsukoshi Department Store Declaration",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/mitsukoshi-kitchen-design-contest-1925.md",
+      "type": "event",
+      "sub_type": "competition",
+      "title": "1925 年三越厨房设计竞赛（Mitsukoshi kitchen design contest (1925)）",
+      "name_en": "Mitsukoshi kitchen design contest (1925)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7715,6 +7841,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/thought-war-exhibition-1938.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "思想战展览会（1938）（Thought War Exhibition (Shisōsen Tenrankai), 1938）",
+      "name_en": "Thought War Exhibition (Shisōsen Tenrankai), 1938",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/tokyo-1964-olympic-games.md",
       "type": "event",
       "sub_type": "cultural_event",
@@ -8125,6 +8260,15 @@
       "sub_type": "association",
       "title": "俄国革命艺术家协会（AKhRR）（Association of Artists of Revolutionary Russia (AKhRR)）",
       "name_en": "Association of Artists of Revolutionary Russia (AKhRR)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/akita-mokko.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "秋田木工株式会社（Akita Mokko Co., Ltd.）",
+      "name_en": "Akita Mokko Co., Ltd.",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8903,6 +9047,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/cabinet-information-bureau.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "内阁情报部／内阁情报局（Cabinet Information Bureau）（Cabinet Information Bureau (CIB)）",
+      "name_en": "Cabinet Information Bureau (CIB)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/cadillac.md",
       "type": "institution",
       "sub_type": "company",
@@ -8946,6 +9099,15 @@
       "name_en": "calkins-and-holden",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/calpis-lacto.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "可尔必思／Lacto 公司（Calpis）（Calpis (Lacto Company Ltd.)）",
+      "name_en": "Calpis (Lacto Company Ltd.)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/canada-car-and-foundry.md",
@@ -10289,6 +10451,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/forest-experiment-station-japan.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "林业试验场（Forest Experiment Station）",
+      "name_en": "Forest Experiment Station",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/forges-st-maurice.md",
       "type": "institution",
       "sub_type": "company",
@@ -10748,6 +10919,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/hanatsubaki-kai.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "花椿会（Hanatsubaki-kai (The Camellia Club)）",
+      "name_en": "Hanatsubaki-kai (The Camellia Club)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/hankyu-department-store.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "阪急百货（Hankyu Department Store）",
+      "name_en": "Hankyu Department Store",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/harper-and-brothers.md",
       "type": "institution",
       "sub_type": "publisher",
@@ -10870,6 +11059,15 @@
       "sub_type": "association",
       "title": "工人住房合作社（hogar-obrero）",
       "name_en": "hogar-obrero",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/hoken.md",
+      "type": "institution",
+      "sub_type": "research_group",
+      "title": "报道技术研究会（Hōken）（Society for the Study of News Techniques (Hōken)）",
+      "name_en": "Society for the Study of News Techniques (Hōken)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11270,6 +11468,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/izumi-bentwood-factory.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "泉曲木工场（Izumi Bentwood Factory）",
+      "name_en": "Izumi Bentwood Factory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/j-l-lobmeyr.md",
       "type": "institution",
       "sub_type": "company",
@@ -11365,6 +11572,15 @@
       "sub_type": "association",
       "title": "日本工业设计师协会（JIDA）（Japan Industrial Design Association (JIDA)）",
       "name_en": "Japan Industrial Design Association (JIDA)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/japan-tourist-bureau.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)）",
+      "name_en": "Japan Tourist Bureau (JTB)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12017,6 +12233,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/matsuzakaya.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "松坂屋（Matsuzakaya）",
+      "name_en": "Matsuzakaya",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/mavo.md",
       "type": "institution",
       "sub_type": "association",
@@ -12130,6 +12355,15 @@
       "sub_type": "government_agency",
       "title": "流行文化部（minculpop）",
       "name_en": "minculpop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/ministry-of-agriculture-and-commerce.md",
+      "type": "institution",
+      "sub_type": "ministry",
+      "title": "农商务省（Ministry of Agriculture and Commerce）",
+      "name_en": "Ministry of Agriculture and Commerce",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12274,6 +12508,15 @@
       "sub_type": "publisher",
       "title": "莫里亚印刷厂（morija-press）",
       "name_en": "morija-press",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/morinaga-and-company.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "森永制果（Morinaga and Company）（Morinaga and Company, Ltd.）",
+      "name_en": "Morinaga and Company, Ltd.",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -13322,6 +13565,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/ryukokai.md",
+      "type": "institution",
+      "sub_type": "research_group",
+      "title": "三越流行会（Ryukokai）",
+      "name_en": "Ryukokai",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/s-s-brijbasi.md",
       "type": "institution",
       "sub_type": "publisher",
@@ -13624,6 +13876,15 @@
       "sub_type": "school",
       "title": "新建筑工业艺术大学（shin-kenchiku-kogei-gakuin）",
       "name_en": "shin-kenchiku-kogei-gakuin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/shiseido-design-division.md",
+      "type": "institution",
+      "sub_type": "design_team",
+      "title": "资生堂意匠部（Shiseido Design Division (ishōbu)）",
+      "name_en": "Shiseido Design Division (ishōbu)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14254,6 +14515,15 @@
       "sub_type": "company",
       "title": "东方社（Tōhōsha）（Tōhōsha (Eastern Way Company)）",
       "name_en": "Tōhōsha (Eastern Way Company)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/tokyo-bentwood-factory.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "东京曲木工场（Tokyo Bentwood Factory）",
+      "name_en": "Tokyo Bentwood Factory",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -19217,6 +19487,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/hayashi-kohei.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "林浩平（Hayashi Kohei）",
+      "name_en": "Hayashi Kohei",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/hazel-conway.md",
       "type": "person",
       "sub_type": "educator",
@@ -21062,6 +21341,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/kanamaru-shigene.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "金丸重岭（Kanamaru Shigene）",
+      "name_en": "Kanamaru Shigene",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/kang-youwei.md",
       "type": "person",
       "sub_type": "political_leader",
@@ -21321,6 +21609,15 @@
       "name_en": "kogure-joichi",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/koike-iwataro.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "小池岩太郎（Koike Iwatarō）",
+      "name_en": "Koike Iwatarō",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/koloman-moser.md",
@@ -22610,11 +22907,29 @@
       "confidence": "medium"
     },
     {
+      "path": "person/mishima-kaiun.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "三岛海云（Mishima Kaiun）",
+      "name_en": "Mishima Kaiun",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/miyake-issey.md",
       "type": "person",
       "sub_type": "designer",
       "title": "三宅一生（Miyake Issey）",
       "name_en": "Miyake Issey",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/miyashita-takao.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "宫下孝雄（Miyashita Takao）",
+      "name_en": "Miyashita Takao",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22660,6 +22975,15 @@
       "sub_type": "educator",
       "title": "森本厚吉（Morimoto Kōkichi）",
       "name_en": "Morimoto Kōkichi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/morinaga-taichiro.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "森永太一郎（Morinaga Taichirō）",
+      "name_en": "Morinaga Taichirō",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22723,6 +23047,15 @@
       "sub_type": "designer",
       "title": "穆里尔·库珀（Muriel Cooper）",
       "name_en": "Muriel Cooper",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/murota-kurazo.md",
+      "type": "person",
+      "sub_type": "publisher",
+      "title": "室田库造（Murota Kurazō）",
+      "name_en": "Murota Kurazō",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23272,6 +23605,15 @@
       "sub_type": "theorist",
       "title": "奥斯瓦尔德·德·安德拉德（oswald-de-andrade）",
       "name_en": "oswald-de-andrade",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ota-hideshige.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "太田英茂（Ōta Hideshige）",
+      "name_en": "Ōta Hideshige",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24140,6 +24482,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/ri-koran.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "李香兰（Ri Kōran／山口淑子）（Ri Kōran (Yamaguchi Yoshiko)）",
+      "name_en": "Ri Kōran (Yamaguchi Yoshiko)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ricardo-rendon.md",
       "type": "person",
       "sub_type": "artist",
@@ -24617,6 +24968,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/sato-tokujiro.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "佐藤德次郎（Satō Tokujirō）",
+      "name_en": "Satō Tokujirō",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/saul-bass.md",
       "type": "person",
       "sub_type": "designer",
@@ -24784,6 +25144,15 @@
       "sub_type": "craftsman",
       "title": "柴田是真（Shibata Zeshin）",
       "name_en": "Shibata Zeshin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/shibuya-kodo.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "涩谷幸道（Shibuya Kōdō）",
+      "name_en": "Shibuya Kōdō",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25054,6 +25423,15 @@
       "sub_type": "craftsman",
       "title": "铃木长吉（Suzuki Chōkichi）",
       "name_en": "Suzuki Chōkichi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/suzuki-kiyohide.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "铃木清秀（Suzuki Kiyohide）",
+      "name_en": "Suzuki Kiyohide",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26377,6 +26755,15 @@
       "sub_type": "designer",
       "title": "斯塔科（Ya'akov Stark）",
       "name_en": "Ya'akov Stark",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/yabe-sue.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "矢部季（Yabe Sue）",
+      "name_en": "Yabe Sue",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29081,6 +29468,24 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/department-store-display.md",
+      "type": "procedure",
+      "sub_type": "retail_method",
+      "title": "百货公司商品陈列（Department store merchandise display）",
+      "name_en": "Department store merchandise display",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/department-store-merchandise-diversification.md",
+      "type": "procedure",
+      "sub_type": "retail_method",
+      "title": "百货公司商品多元化（Department store merchandise diversification）",
+      "name_en": "Department store merchandise diversification",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/derfak-four-concentrations.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -29999,6 +30404,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/shiseido-show-window-display.md",
+      "type": "procedure",
+      "sub_type": "retail_method",
+      "title": "资生堂橱窗陈列（Shiseido Show Window Display (chinretsu mado)）",
+      "name_en": "Shiseido Show Window Display (chinretsu mado)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/shotwelding.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -30112,6 +30526,15 @@
       "sub_type": "craft_technique",
       "title": "榫卯（tenon and mortise）",
       "name_en": "tenon and mortise",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/thonet-method.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "托内特法（Thonet method）",
+      "name_en": "Thonet method",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30346,6 +30769,24 @@
       "sub_type": "journal",
       "title": "《ABC》",
       "name_en": "ABC",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/advertising-world.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《广告界》（Advertising World／Kōkokukai）（Advertising World (Kōkokukai)）",
+      "name_en": "Advertising World (Kōkokukai)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/afiches.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《阿菲什》（Afiches）",
+      "name_en": "Afiches",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30620,6 +31061,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/biyo-yomihon.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《美容读本》（Biyō Yomihon (Beauty Manual)）",
+      "name_en": "Biyō Yomihon (Beauty Manual)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/blast.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -30764,6 +31214,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/chainstore-magazine.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《连锁店》（Chainstore / The Chainstore Research）",
+      "name_en": "Chainstore / The Chainstore Research",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/champ-fleury.md",
       "type": "publication",
       "sub_type": "design_manual",
@@ -30814,6 +31273,15 @@
       "sub_type": "periodical",
       "title": "《商业艺术》（commercial-art）",
       "name_en": "commercial-art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/complete-commercial-artist.md",
+      "type": "publication",
+      "sub_type": "series",
+      "title": "《现代商业美术全集》（The Complete Commercial Artist）（The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)）",
+      "name_en": "The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31687,6 +32155,15 @@
       "sub_type": "periodical",
       "title": "《古贺》（Koga）",
       "name_en": "Koga",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/kogei-news.md",
+      "type": "publication",
+      "sub_type": "journal",
+      "title": "《工艺新闻》（Kōgei News）",
+      "name_en": "Kōgei News",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32641,6 +33118,24 @@
       "sub_type": "periodical",
       "title": "《白桦》（shirakaba）",
       "name_en": "shirakaba",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/shiseido-geppo.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《资生堂月刊》（Shiseido Monthly (Shiseido Geppō)）",
+      "name_en": "Shiseido Monthly (Shiseido Geppō)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/shiseido-graph.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《Shiseido Graph》",
+      "name_en": "Shiseido Graph",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33950,6 +34445,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/gofukuten.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "吴服店（Gofukuten (dry goods store)）",
+      "name_en": "Gofukuten (dry goods store)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/gold-and-silver-ware.md",
       "type": "term",
       "sub_type": "object_type",
@@ -34036,6 +34540,15 @@
       "sub_type": "script",
       "title": "笈多文（gupta-script）",
       "name_en": "gupta-script",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/hakurai.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "舶来（Hakurai）",
+      "name_en": "Hakurai",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34517,6 +35030,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/miss-shiseido.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "资生堂小姐（Miss Shiseido）",
+      "name_en": "Miss Shiseido",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/mon.md",
       "type": "term",
       "sub_type": "other",
@@ -34922,6 +35444,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/rubi.md",
+      "type": "term",
+      "sub_type": "typographic_term",
+      "title": "注音假名（rubi／furigana）（Rubi (furigana)）",
+      "name_en": "Rubi (furigana)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/sachlichkeit.md",
       "type": "term",
       "sub_type": "other",
@@ -34981,6 +35512,15 @@
       "sub_type": "object_type",
       "title": "皮影戏（Shadow play）",
       "name_en": "Shadow play",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/shogyo-bijutsu.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）",
+      "name_en": "Shōgyō bijutsu (commercial art)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36371,6 +36911,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/calpis-poster-1924.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "1924 年可尔必思国际海报竞赛获奖设计（Dünkelsbühler）（Calpis poster by Otto Dünkelsbühler, 1924）",
+      "name_en": "Calpis poster by Otto Dünkelsbühler, 1924",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/canada-pavilion-new-york-1939.md",
       "type": "work",
       "sub_type": "exhibition_design",
@@ -37523,6 +38072,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/hanatsubaki-hair-oil.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "花椿发油（Hanatsubaki Hair Oil）",
+      "name_en": "Hanatsubaki Hair Oil",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/hang-zhiying-great-eastern-dispensary-poster.md",
       "type": "work",
       "sub_type": "poster",
@@ -38621,6 +39179,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/marunouchi-line-300-series.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "丸之内线 300 型电车（Marunouchi Line 300 Series）",
+      "name_en": "Marunouchi Line 300 Series",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/massey-harris-no-20-self-propelled-combine.md",
       "type": "work",
       "sub_type": "product",
@@ -38765,6 +39332,24 @@
       "confidence": "medium"
     },
     {
+      "path": "work/mitsukoshi-model-rooms.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "三越模型房间（Mitsukoshi model rooms）",
+      "name_en": "Mitsukoshi model rooms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/mitsukoshi-western-furniture-set.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "三越西式家具套装（Mitsukoshi western furniture set）",
+      "name_en": "Mitsukoshi western furniture set",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/moche-portrait-vessel.md",
       "type": "work",
       "sub_type": "ceramic",
@@ -38815,6 +39400,15 @@
       "sub_type": "sculpture",
       "title": "《多到永远无法偿还的爱之工时》（More Love Hours Than Can Ever Be Repaid）",
       "name_en": "More Love Hours Than Can Ever Be Repaid",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/morinaga-angel-logo.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "森永天使商标（Morinaga angel logo）",
+      "name_en": "Morinaga angel logo",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40428,6 +41022,15 @@
       "name_en": "times-new-roman",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/tokyo-station-plaza-plan-1952.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "东京站前广场计划（1952）（Tokyo Station Plaza Plan (1952)）",
+      "name_en": "Tokyo Station Plaza Plan (1952)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/toperator-washing-machine.md",

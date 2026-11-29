@@ -48,3 +48,5 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[资生堂](../institution/shiseido.md)。山明清贵1929年起任职资生堂
+- `has_member`（入）：[报道技术研究会（Hōken）](../institution/hoken.md)。山名文夫（Yamana Ayao）任会长；现有卡 slug 为 yamana-akiyoshi
+- `has_member`（入）：[资生堂意匠部](../institution/shiseido-design-division.md)。山名文夫（Yamana Ayao）1929年起任职资生堂，为意匠部体系内最重要的广告设计师之一

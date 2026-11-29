@@ -43,3 +43,6 @@ ch36“广告和出版物中的摄影”一节，记原村弘对日本现代摄�
 ## 关系
 
 （暂无已放行关系。）
+
+**与person**
+- `teacher_of`（入）：[宫下孝雄（Miyashita Takao）](../person/miyashita-takao.md)。原弘在东京都立工艺学校师从宫下

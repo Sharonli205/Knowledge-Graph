@@ -48,3 +48,7 @@ location: ""
 
 **与publication**
 - `created_by`（入）：[《商业艺术》](../publication/commercial-art.md)。《商业艺术》由滨田益二的商业艺术家协会创办
+- `created_by`（入）：[《现代商业美术全集》（The Complete Commercial Artist）](../publication/complete-commercial-artist.md)。实际主导者，后九卷主编
+
+**与term**
+- `proposed_by`（入）：[商业美术（shōgyō bijutsu）](../term/shogyo-bijutsu.md)。约 1926 年创译并系统阐述

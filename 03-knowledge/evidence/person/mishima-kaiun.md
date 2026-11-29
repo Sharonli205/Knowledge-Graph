@@ -1,0 +1,8 @@
+# 证据：mishima-kaiun
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mishima-kaiun-001 | units/person/mishima-kaiun | 经历 | weisenfeld-fine-art-of-persuasion-2025 | L1569 | According to company lore, while visiting Inner Mongolia in 1904, Calpis founder Mishima Kaiun discovered people drinking cultured “sour milk” (sannyū) fermented with lactobacilli. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-mishima-kaiun-002 | units/person/mishima-kaiun | 创业 | weisenfeld-fine-art-of-persuasion-2025 | L1569 | After returning to Japan, he cofounded the company Lacto Company Ltd. in 1917, committed to developing a cultured milk product with lactobacilli that would be similarly tasty and healthy. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-mishima-kaiun-003 | units/person/mishima-kaiun | 命名 | weisenfeld-fine-art-of-persuasion-2025 | L1571 | The name Calpis is a portmanteau made up of cal and pis. Cal is derived from the chemical element calcium, known to be good for health (and a main nutrient in milk). And pis comes from a Sanskrit Buddhist sutra in which fermented milk beverages were often drunk as a panacea for illness. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-mishima-kaiun-004 | units/person/mishima-kaiun | 广告观念 | weisenfeld-fine-art-of-persuasion-2025 | L1668 | “Therefore,” he wrote, “I decided to render the company, instead of the product itself, a primary [focus] in our advertisements.” | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |

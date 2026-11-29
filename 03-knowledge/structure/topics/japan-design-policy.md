@@ -118,6 +118,74 @@
 - [横尾忠则（Tadanori Yokoo）](../../units/person/tadanori-yokoo.md) — 证据（日本平面设计）
 - [胜见胜（Masaru Katsumi）](../../units/person/masaru-katsumi.md) — 证据（日本平面设计）
 
+- [室田库造（Murota Kurazō）](../../units/person/murota-kurazo.md) — 证据（跨域文献：日本设计/消费）
+- [金丸重岭（Kanamaru Shigene）](../../units/person/kanamaru-shigene.md) — 证据（跨域文献：日本设计/消费）
+- [太田英茂（Ōta Hideshige）](../../units/person/ota-hideshige.md) — 证据（跨域文献：日本设计/消费）
+- [三岛海云（Mishima Kaiun）](../../units/person/mishima-kaiun.md) — 证据（跨域文献：日本设计/消费）
+- [森永太一郎（Morinaga Taichirō）](../../units/person/morinaga-taichiro.md) — 证据（跨域文献：日本设计/消费）
+- [矢部季（Yabe Sue）](../../units/person/yabe-sue.md) — 证据（跨域文献：日本设计/消费）
+- [宫下孝雄（Miyashita Takao）](../../units/person/miyashita-takao.md) — 证据（跨域文献：日本设计/消费）
+- [李香兰（Ri Kōran／山口淑子）（Ri Kōran (Yamaguchi Yoshiko)）](../../units/person/ri-koran.md) — 证据（跨域文献：日本设计/消费）
+- [森永制果（Morinaga and Company）（Morinaga and Company, Ltd.）](../../units/institution/morinaga-and-company.md) — 证据（跨域文献：日本设计/消费）
+- [可尔必思／Lacto 公司（Calpis）（Calpis (Lacto Company Ltd.)）](../../units/institution/calpis-lacto.md) — 证据（跨域文献：日本设计/消费）
+- [日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)）](../../units/institution/japan-tourist-bureau.md) — 证据（跨域文献：日本设计/消费）
+- [内阁情报部／内阁情报局（Cabinet Information Bureau）（Cabinet Information Bureau (CIB)）](../../units/institution/cabinet-information-bureau.md) — 证据（跨域文献：日本设计/消费）
+- [报道技术研究会（Hōken）（Society for the Study of News Techniques (Hōken)）](../../units/institution/hoken.md) — 证据（跨域文献：日本设计/消费）
+- [《广告界》（Advertising World／Kōkokukai）（Advertising World (Kōkokukai)）](../../units/publication/advertising-world.md) — 证据（跨域文献：日本设计/消费）
+- [《阿菲什》（Afiches）](../../units/publication/afiches.md) — 证据（跨域文献：日本设计/消费）
+- [《现代商业美术全集》（The Complete Commercial Artist）（The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)）](../../units/publication/complete-commercial-artist.md) — 证据（跨域文献：日本设计/消费）
+- [1924 年可尔必思国际海报竞赛获奖设计（Dünkelsbühler）（Calpis poster by Otto Dünkelsbühler, 1924）](../../units/work/calpis-poster-1924.md) — 证据（跨域文献：日本设计/消费）
+- [森永天使商标（Morinaga angel logo）](../../units/work/morinaga-angel-logo.md) — 证据（跨域文献：日本设计/消费）
+- [跨战设计（Transwar Design）](../../units/concept/transwar-design.md) — 证据（跨域文献：日本设计/消费）
+- [商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）](../../units/term/shogyo-bijutsu.md) — 证据（跨域文献：日本设计/消费）
+- [日本趣味（Nihon shumi）（Nihon shumi (Japanese taste)）](../../units/concept/nihon-shumi.md) — 证据（跨域文献：日本设计/消费）
+- [现代女孩（modern girl／moga）（Modern girl (moga)）](../../units/concept/modern-girl.md) — 证据（跨域文献：日本设计/消费）
+- [注音假名（rubi／furigana）（Rubi (furigana)）](../../units/term/rubi.md) — 证据（跨域文献：日本设计/消费）
+- [1930 年东京广告节游行（Tokyo advertising festival parade, 1930）](../../units/event/advertising-festival-parade-1930.md) — 证据（跨域文献：日本设计/消费）
+- [思想战展览会（1938）（Thought War Exhibition (Shisōsen Tenrankai), 1938）](../../units/event/thought-war-exhibition-1938.md) — 证据（跨域文献：日本设计/消费）
+- [资生堂意匠部（Shiseido Design Division (ishōbu)）](../../units/institution/shiseido-design-division.md) — 证据（跨域文献：日本设计/消费）
+- [《资生堂月刊》（Shiseido Monthly (Shiseido Geppō)）](../../units/publication/shiseido-geppo.md) — 证据（跨域文献：日本设计/消费）
+- [《Shiseido Graph》](../../units/publication/shiseido-graph.md) — 证据（跨域文献：日本设计/消费）
+- [《连锁店》（Chainstore / The Chainstore Research）](../../units/publication/chainstore-magazine.md) — 证据（跨域文献：日本设计/消费）
+- [花椿会（Hanatsubaki-kai (The Camellia Club)）](../../units/institution/hanatsubaki-kai.md) — 证据（跨域文献：日本设计/消费）
+- [《美容读本》（Biyō Yomihon (Beauty Manual)）](../../units/publication/biyo-yomihon.md) — 证据（跨域文献：日本设计/消费）
+- [资生堂小姐（Miss Shiseido）](../../units/term/miss-shiseido.md) — 证据（跨域文献：日本设计/消费）
+- [银座阳伞女郎游行（Ginza Parasol Girls Parade）](../../units/event/ginza-parasol-parade.md) — 证据（跨域文献：日本设计/消费）
+- [资生堂橱窗陈列（Shiseido Show Window Display (chinretsu mado)）](../../units/procedure/shiseido-show-window-display.md) — 证据（跨域文献：日本设计/消费）
+- [花椿发油（Hanatsubaki Hair Oil）](../../units/work/hanatsubaki-hair-oil.md) — 证据（跨域文献：日本设计/消费）
+- [跨国美容图像（Transnational Beauty Imagery）](../../units/concept/transnational-beauty-imagery.md) — 证据（跨域文献：日本设计/消费）
+- [镜中凝视（Mirroring the Gaze）](../../units/concept/mirroring-the-gaze.md) — 证据（跨域文献：日本设计/消费）
+- [松坂屋（Matsuzakaya）](../../units/institution/matsuzakaya.md) — 证据（跨域文献：日本设计/消费）
+- [阪急百货（Hankyu Department Store）](../../units/institution/hankyu-department-store.md) — 证据（跨域文献：日本设计/消费）
+- [三越日本桥本店（Mitsukoshi Nihonbashi Store）](../../units/building/mitsukoshi-nihonbashi-store.md) — 证据（跨域文献：日本设计/消费）
+- [高岛屋大阪店（Takashimaya Osaka Store）](../../units/building/takashimaya-osaka-store.md) — 证据（跨域文献：日本设计/消费）
+- [吴服店（Gofukuten (dry goods store)）](../../units/term/gofukuten.md) — 证据（跨域文献：日本设计/消费）
+- [三越百货店宣言（Mitsukoshi Department Store Declaration）](../../units/event/mitsukoshi-department-store-declaration.md) — 证据（跨域文献：日本设计/消费）
+- [百货公司商品陈列（Department store merchandise display）](../../units/procedure/department-store-display.md) — 证据（跨域文献：日本设计/消费）
+- [百货公司商品多元化（Department store merchandise diversification）](../../units/procedure/department-store-merchandise-diversification.md) — 证据（跨域文献：日本设计/消费）
+- [林浩平（Hayashi Kohei）](../../units/person/hayashi-kohei.md) — 证据（跨域文献：日本设计/消费）
+- [三越流行会（Ryukokai）](../../units/institution/ryukokai.md) — 证据（跨域文献：日本设计/消费）
+- [三越趣味（Mitsukoshi taste (Mitsukoshi gonomi)）](../../units/concept/mitsukoshi-taste.md) — 证据（跨域文献：日本设计/消费）
+- [三越模型房间（Mitsukoshi model rooms）](../../units/work/mitsukoshi-model-rooms.md) — 证据（跨域文献：日本设计/消费）
+- [三越西式家具套装（Mitsukoshi western furniture set）](../../units/work/mitsukoshi-western-furniture-set.md) — 证据（跨域文献：日本设计/消费）
+- [文化住宅（Bunka jyutaku (culture house)）](../../units/concept/bunka-jyutaku.md) — 证据（跨域文献：日本设计/消费）
+- [1925 年三越厨房设计竞赛（Mitsukoshi kitchen design contest (1925)）](../../units/event/mitsukoshi-kitchen-design-contest-1925.md) — 证据（跨域文献：日本设计/消费）
+- [舶来（Hakurai）](../../units/term/hakurai.md) — 证据（跨域文献：日本设计/消费）
+- [托内特法（Thonet method）](../../units/procedure/thonet-method.md) — 证据（跨域文献：日本设计/消费）
+- [农商务省（Ministry of Agriculture and Commerce）](../../units/institution/ministry-of-agriculture-and-commerce.md) — 证据（跨域文献：日本设计/消费）
+- [林业试验场（Forest Experiment Station）](../../units/institution/forest-experiment-station-japan.md) — 证据（跨域文献：日本设计/消费）
+- [东京曲木工场（Tokyo Bentwood Factory）](../../units/institution/tokyo-bentwood-factory.md) — 证据（跨域文献：日本设计/消费）
+- [秋田木工株式会社（Akita Mokko Co., Ltd.）](../../units/institution/akita-mokko.md) — 证据（跨域文献：日本设计/消费）
+- [泉曲木工场（Izumi Bentwood Factory）](../../units/institution/izumi-bentwood-factory.md) — 证据（跨域文献：日本设计/消费）
+- [佐藤德次郎（Satō Tokujirō）](../../units/person/sato-tokujiro.md) — 证据（跨域文献：日本设计/消费）
+- [涩谷幸道（Shibuya Kōdō）](../../units/person/shibuya-kodo.md) — 证据（跨域文献：日本设计/消费）
+- [东京站前广场计划（1952）（Tokyo Station Plaza Plan (1952)）](../../units/work/tokyo-station-plaza-plan-1952.md) — 证据（跨域文献：日本设计/消费）
+- [小池岩太郎（Koike Iwatarō）](../../units/person/koike-iwataro.md) — 证据（跨域文献：日本设计/消费）
+- [丸之内线 300 型电车（Marunouchi Line 300 Series）](../../units/work/marunouchi-line-300-series.md) — 证据（跨域文献：日本设计/消费）
+- [铃木清秀（Suzuki Kiyohide）](../../units/person/suzuki-kiyohide.md) — 证据（跨域文献：日本设计/消费）
+- [《工艺新闻》（Kōgei News）](../../units/publication/kogei-news.md) — 证据（跨域文献：日本设计/消费）
+- [公共设计中的匿名性（Anonymity in public design）](../../units/concept/public-design-anonymity.md) — 证据（跨域文献：日本设计/消费）
+
 ## 边界
 不含中国/朝鲜工艺；不含日本传统工艺通史。
 

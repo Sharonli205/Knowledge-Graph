@@ -63,6 +63,8 @@ location: ""
 - `located_at`（入）：[画廊 MA](../institution/gallery-ma.md)。画廊位于东京
 - `located_at`（入）：[d&department](../institution/d-department.md)。长冈贤明为东京设计师，d&department 以其为基地
 - `located_at`（入）：[形而工坊](../institution/keiji-kobo.md)。工坊由东京艺术与技术高校教授创立，活动于东京
+- `located_at`（入）：[森永制果（Morinaga and Company）](../institution/morinaga-and-company.md)。创业于东京
+- `located_at`（入）：[东京曲木工场（Tokyo Bentwood Factory）](../institution/tokyo-bentwood-factory.md)。来源称工场位于东京府下日暮里
 
 **与publication**
 - `located_at`（入）：[《日本》](../publication/nippon-magazine.md)。《日本》由东京的日本工作室编辑出版
@@ -74,8 +76,14 @@ location: ""
 - `occurred_at`（入）：[1918 年家政展览会](../event/domestic-science-exhibition-1918.md)。展览在东京教育博物馆举行
 - `occurred_at`（入）：[1960 年世界设计会议](../event/wodeco-1960.md)。会议在东京举行
 - `occurred_at`（入）：[平面 55 展](../event/graphic-55.md)。展览在东京高岛屋举行
+- `occurred_at`（入）：[1930 年东京广告节游行](../event/advertising-festival-parade-1930.md)。银座与东京市中心
+- `occurred_at`（入）：[思想战展览会（1938）](../event/thought-war-exhibition-1938.md)。日本桥高岛屋
+- `occurred_at`（入）：[银座阳伞女郎游行](../event/ginza-parasol-parade.md)。游行发生于东京银座街道，终点为资生堂店铺
+- `occurred_at`（入）：[三越百货店宣言](../event/mitsukoshi-department-store-declaration.md)。宣言由东京日本桥的三越发布
+- `occurred_at`（入）：[1925 年三越厨房设计竞赛](../event/mitsukoshi-kitchen-design-contest-1925.md)。由东京三越举办
 
 **与building**
 - `located_at`（入）：[21_21 DESIGN SIGHT 设计展馆](../building/21-21-design-sight.md)。来源称其位于东京中城，即东京中心的前防卫省用地
 - `located_at`（入）：[Spiral 文化综合体](../building/spiral.md)。位于东京青山与神宫前交界处
 - `located_at`（入）：[Bunkamura 文化村](../building/bunkamura.md)。位于东京涩谷地区
+- `located_at`（入）：[三越日本桥本店](../building/mitsukoshi-nihonbashi-store.md)。位于东京日本桥

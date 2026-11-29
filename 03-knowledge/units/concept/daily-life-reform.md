@@ -50,6 +50,10 @@ location: "日本"
 
 **与event**
 - `has_subject`（入）：[1919 年生活改善展览会](../event/daily-life-improvement-exhibition-1919.md)。展览以日常生活改良为展示主题
+- `has_subject`（入）：[1925 年三越厨房设计竞赛](../event/mitsukoshi-kitchen-design-contest-1925.md)。竞赛以厨房效率与卫生回应日常生活改良的理性化主张（L59）
 
 **与person**
 - `influenced_by`（入）：[今和次郎](../person/kon-wajiro.md)。其改良住宅方案纳入生活改善同盟会此前建议的家事合理化
+
+**与concept**
+- `influenced_by`（入）：[文化住宅](../concept/bunka-jyutaku.md)。文化住宅是日常生活改良与住宅改良政策的具体化（L63）

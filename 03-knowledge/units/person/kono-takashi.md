@@ -47,3 +47,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与institution**
+- `has_member`（入）：[报道技术研究会（Hōken）](../institution/hoken.md)。河野鹰思为成员

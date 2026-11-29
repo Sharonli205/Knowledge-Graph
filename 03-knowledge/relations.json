@@ -14551,5 +14551,572 @@
     "predicate": "proposed_by",
     "target": "units/person/marcel-breuer",
     "evidence": "该原则由布劳耶提出并实践"
+  },
+  {
+    "rel_id": "rel-vkh-37b1894c05",
+    "source": "units/person/murota-kurazo",
+    "predicate": "author_of",
+    "target": "units/publication/advertising-world",
+    "evidence": "1926 年创刊至 1935 年 4 月任主编"
+  },
+  {
+    "rel_id": "rel-vkh-4603b8e073",
+    "source": "units/person/kanamaru-shigene",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/photomontage",
+    "evidence": "大学眼药水广告以摄影蒙太奇构成无身眼睛"
+  },
+  {
+    "rel_id": "rel-vkh-aa848db163",
+    "source": "units/person/ota-hideshige",
+    "predicate": "member_of",
+    "target": "units/institution/kao-soap",
+    "evidence": "1931 年起任花王广告部艺术指导"
+  },
+  {
+    "rel_id": "rel-vkh-a5a7c4f7dd",
+    "source": "units/person/ota-hideshige",
+    "predicate": "teacher_of",
+    "target": "units/person/kamekura-yusaku",
+    "evidence": "龟仓雄策曾在其广告事务所工作，视其为师辈"
+  },
+  {
+    "rel_id": "rel-vkh-cfa32e457a",
+    "source": "units/person/yabe-sue",
+    "predicate": "member_of",
+    "target": "units/institution/shiseido",
+    "evidence": "资生堂设计部设计师"
+  },
+  {
+    "rel_id": "rel-vkh-84fb67d6dd",
+    "source": "units/person/miyashita-takao",
+    "predicate": "teacher_of",
+    "target": "units/person/hara-hiromu",
+    "evidence": "原弘在东京都立工艺学校师从宫下"
+  },
+  {
+    "rel_id": "rel-vkh-a6465c7b0f",
+    "source": "units/institution/morinaga-and-company",
+    "predicate": "founded_by",
+    "target": "units/person/morinaga-taichiro",
+    "evidence": "1899 年创办，1912 年法人化"
+  },
+  {
+    "rel_id": "rel-vkh-a8ecf28c57",
+    "source": "units/institution/morinaga-and-company",
+    "predicate": "located_at",
+    "target": "units/place/tokyo",
+    "evidence": "创业于东京"
+  },
+  {
+    "rel_id": "rel-vkh-121ba5ac39",
+    "source": "units/institution/calpis-lacto",
+    "predicate": "founded_by",
+    "target": "units/person/mishima-kaiun",
+    "evidence": "1917 年共同创办"
+  },
+  {
+    "rel_id": "rel-vkh-2e0c3765c6",
+    "source": "units/institution/cabinet-information-bureau",
+    "predicate": "publisher_of",
+    "target": "units/publication/shashin-shuho",
+    "evidence": "1938 年创办《写真周报》"
+  },
+  {
+    "rel_id": "rel-vkh-7bb4015e0e",
+    "source": "units/institution/hoken",
+    "predicate": "has_member",
+    "target": "units/person/yamana-akiyoshi",
+    "evidence": "山名文夫（Yamana Ayao）任会长；现有卡 slug 为 yamana-akiyoshi"
+  },
+  {
+    "rel_id": "rel-vkh-9e6547db8a",
+    "source": "units/institution/hoken",
+    "predicate": "has_member",
+    "target": "units/person/kamekura-yusaku",
+    "evidence": "龟仓雄策为成员"
+  },
+  {
+    "rel_id": "rel-vkh-096884dbc0",
+    "source": "units/institution/hoken",
+    "predicate": "has_member",
+    "target": "units/person/kono-takashi",
+    "evidence": "河野鹰思为成员"
+  },
+  {
+    "rel_id": "rel-vkh-e652bc3ac0",
+    "source": "units/institution/hoken",
+    "predicate": "has_member",
+    "target": "units/person/kanamaru-shigene",
+    "evidence": "金丸重岭为成员"
+  },
+  {
+    "rel_id": "rel-vkh-cd20050940",
+    "source": "units/publication/advertising-world",
+    "predicate": "created_by",
+    "target": "units/person/murota-kurazo",
+    "evidence": "创刊主编至 1935 年 4 月"
+  },
+  {
+    "rel_id": "rel-vkh-67c758f530",
+    "source": "units/publication/afiches",
+    "predicate": "created_by",
+    "target": "units/institution/shichininsha",
+    "evidence": "七人社机关刊物"
+  },
+  {
+    "rel_id": "rel-vkh-5998ec88cd",
+    "source": "units/publication/afiches",
+    "predicate": "created_by",
+    "target": "units/person/sugiura-hisui",
+    "evidence": "主编并设计封面"
+  },
+  {
+    "rel_id": "rel-vkh-f230dfe07b",
+    "source": "units/publication/complete-commercial-artist",
+    "predicate": "created_by",
+    "target": "units/person/hamada-masuji",
+    "evidence": "实际主导者，后九卷主编"
+  },
+  {
+    "rel_id": "rel-vkh-829b953a70",
+    "source": "units/publication/complete-commercial-artist",
+    "predicate": "authored_by",
+    "target": "units/person/miyashita-takao",
+    "evidence": "前十五卷编辑委员，撰十篇"
+  },
+  {
+    "rel_id": "rel-vkh-10c543af3e",
+    "source": "units/work/calpis-poster-1924",
+    "predicate": "commissioned_by",
+    "target": "units/institution/calpis-lacto",
+    "evidence": "1924 年竞赛委托，最终采用该设计"
+  },
+  {
+    "rel_id": "rel-vkh-73719aa657",
+    "source": "units/work/morinaga-angel-logo",
+    "predicate": "created_by",
+    "target": "units/institution/morinaga-and-company",
+    "evidence": "公司商标"
+  },
+  {
+    "rel_id": "rel-vkh-c10f47b922",
+    "source": "units/work/morinaga-angel-logo",
+    "predicate": "commissioned_by",
+    "target": "units/person/morinaga-taichiro",
+    "evidence": "创始人亲自选定"
+  },
+  {
+    "rel_id": "rel-vkh-00a8f20079",
+    "source": "units/term/shogyo-bijutsu",
+    "predicate": "proposed_by",
+    "target": "units/person/hamada-masuji",
+    "evidence": "约 1926 年创译并系统阐述"
+  },
+  {
+    "rel_id": "rel-vkh-39fa904d2a",
+    "source": "units/concept/nihon-shumi",
+    "predicate": "exemplified_by",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "三越“元禄风”时尚运动"
+  },
+  {
+    "rel_id": "rel-vkh-9a2d827c0b",
+    "source": "units/concept/modern-girl",
+    "predicate": "exemplified_by",
+    "target": "units/institution/shiseido",
+    "evidence": "资生堂广告以现代女孩为主要女性形象"
+  },
+  {
+    "rel_id": "rel-vkh-d0ec353695",
+    "source": "units/event/advertising-festival-parade-1930",
+    "predicate": "occurred_at",
+    "target": "units/place/tokyo",
+    "evidence": "银座与东京市中心"
+  },
+  {
+    "rel_id": "rel-vkh-cc32aff281",
+    "source": "units/event/thought-war-exhibition-1938",
+    "predicate": "occurred_at",
+    "target": "units/place/tokyo",
+    "evidence": "日本桥高岛屋"
+  },
+  {
+    "rel_id": "rel-vkh-ba4cfde6b4",
+    "source": "units/institution/shiseido-design-division",
+    "predicate": "part_of",
+    "target": "units/institution/shiseido",
+    "evidence": "意匠部为资生堂1916年设立、统管产品与广告设计的内部部门"
+  },
+  {
+    "rel_id": "rel-vkh-3038b0da29",
+    "source": "units/institution/shiseido-design-division",
+    "predicate": "has_member",
+    "target": "units/person/yamana-akiyoshi",
+    "evidence": "山名文夫（Yamana Ayao）1929年起任职资生堂，为意匠部体系内最重要的广告设计师之一"
+  },
+  {
+    "rel_id": "rel-vkh-ce9d5c6ccd",
+    "source": "units/publication/shiseido-geppo",
+    "predicate": "published_by",
+    "target": "units/institution/shiseido",
+    "evidence": "《资生堂月刊》为资生堂创办并免费赠阅顾客的公关刊物"
+  },
+  {
+    "rel_id": "rel-vkh-9b4481980e",
+    "source": "units/publication/shiseido-geppo",
+    "predicate": "predecessor_of",
+    "target": "units/publication/shiseido-graph",
+    "evidence": "1924年创刊的《资生堂月刊》于1933年改刊为《Shiseido Graph》"
+  },
+  {
+    "rel_id": "rel-vkh-a8ac78ddec",
+    "source": "units/publication/shiseido-graph",
+    "predicate": "published_by",
+    "target": "units/institution/shiseido",
+    "evidence": "《Shiseido Graph》为资生堂发行的摄影画报"
+  },
+  {
+    "rel_id": "rel-vkh-a33627cfe2",
+    "source": "units/publication/chainstore-magazine",
+    "predicate": "published_by",
+    "target": "units/institution/shiseido",
+    "evidence": "《连锁店》为资生堂面向加盟商的内部刊物"
+  },
+  {
+    "rel_id": "rel-vkh-a8b9cff8b0",
+    "source": "units/institution/hanatsubaki-kai",
+    "predicate": "part_of",
+    "target": "units/institution/shiseido",
+    "evidence": "花椿会为资生堂1937年设立的消费者俱乐部"
+  },
+  {
+    "rel_id": "rel-vkh-434b9c9ef2",
+    "source": "units/publication/biyo-yomihon",
+    "predicate": "published_by",
+    "target": "units/institution/shiseido",
+    "evidence": "《美容读本》为资生堂发行、赠予花椿会会员的美容手册"
+  },
+  {
+    "rel_id": "rel-vkh-97baa33189",
+    "source": "units/term/miss-shiseido",
+    "predicate": "proposed_by",
+    "target": "units/institution/shiseido",
+    "evidence": "“资生堂小姐”为资生堂1934年组织全国巡回美容示范时所设的销售员角色"
+  },
+  {
+    "rel_id": "rel-vkh-8e97155679",
+    "source": "units/event/ginza-parasol-parade",
+    "predicate": "occurred_at",
+    "target": "units/place/tokyo",
+    "evidence": "游行发生于东京银座街道，终点为资生堂店铺"
+  },
+  {
+    "rel_id": "rel-vkh-f262a4b6d2",
+    "source": "units/event/ginza-parasol-parade",
+    "predicate": "has_subject",
+    "target": "units/term/miss-shiseido",
+    "evidence": "游行中的阳伞女郎与“资生堂小姐”同属资生堂的表演性女性销售形象"
+  },
+  {
+    "rel_id": "rel-vkh-605a771a91",
+    "source": "units/procedure/shiseido-show-window-display",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/shiseido",
+    "evidence": "资生堂在橱窗与连锁店零售环境中定期实施陈列设计，并以刊物图解向加盟店推广"
+  },
+  {
+    "rel_id": "rel-vkh-6250f22335",
+    "source": "units/work/hanatsubaki-hair-oil",
+    "predicate": "created_by",
+    "target": "units/institution/shiseido",
+    "evidence": "花椿发油为资生堂生产的香氛发油产品"
+  },
+  {
+    "rel_id": "rel-vkh-574fff30d5",
+    "source": "units/concept/transnational-beauty-imagery",
+    "predicate": "subject_of",
+    "target": "units/publication/shiseido-graph",
+    "evidence": "《Shiseido Graph》封面以跨国现代女性与休闲场景呈现这一美容理想"
+  },
+  {
+    "rel_id": "rel-vkh-3ed30eb132",
+    "source": "units/concept/mirroring-the-gaze",
+    "predicate": "subject_of",
+    "target": "units/publication/chainstore-magazine",
+    "evidence": "《连锁店》封面反复出现女子对镜自视的图像，是这一凝视修辞的载体"
+  },
+  {
+    "rel_id": "rel-vkh-2c35a6c6e2",
+    "source": "units/institution/matsuzakaya",
+    "predicate": "influenced_by",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "来源称松坂屋等老牌吴服店为与三越竞争、追随三越的成功模式而现代化（L29）"
+  },
+  {
+    "rel_id": "rel-vkh-359f1f669b",
+    "source": "units/institution/hankyu-department-store",
+    "predicate": "influenced",
+    "target": "units/institution/takashimaya",
+    "evidence": "来源称其他百货公司为利用阪急发现的车站市场，相继在终点站开店，高岛屋 1930 年大阪店即为一例（L83）"
+  },
+  {
+    "rel_id": "rel-vkh-a65d7e01c7",
+    "source": "units/building/mitsukoshi-nihonbashi-store",
+    "predicate": "part_of",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "该建筑是三越的日本桥旗舰店/总店"
+  },
+  {
+    "rel_id": "rel-vkh-a8b882f76c",
+    "source": "units/building/mitsukoshi-nihonbashi-store",
+    "predicate": "located_at",
+    "target": "units/place/tokyo",
+    "evidence": "位于东京日本桥"
+  },
+  {
+    "rel_id": "rel-vkh-7339372afd",
+    "source": "units/building/takashimaya-osaka-store",
+    "predicate": "part_of",
+    "target": "units/institution/takashimaya",
+    "evidence": "该建筑是高岛屋的大阪旗舰店"
+  },
+  {
+    "rel_id": "rel-vkh-204079145a",
+    "source": "units/term/gofukuten",
+    "predicate": "exemplified_by",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "三越 1673 年以吴服店起家，是该业态的典型实例（L21）"
+  },
+  {
+    "rel_id": "rel-vkh-f6136b6b51",
+    "source": "units/event/mitsukoshi-department-store-declaration",
+    "predicate": "occurred_at",
+    "target": "units/place/tokyo",
+    "evidence": "宣言由东京日本桥的三越发布"
+  },
+  {
+    "rel_id": "rel-vkh-cb79e4d18e",
+    "source": "units/procedure/department-store-display",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "三越日本桥店 1895/1900 年率先采用展示柜陈列"
+  },
+  {
+    "rel_id": "rel-vkh-6851a9b885",
+    "source": "units/procedure/department-store-display",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/takashimaya",
+    "evidence": "高岛屋大阪店 1907 年引入受万国博览会启发的西式商品陈列（L31）"
+  },
+  {
+    "rel_id": "rel-vkh-ba7da29ba4",
+    "source": "units/procedure/department-store-merchandise-diversification",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/takashimaya",
+    "evidence": "高岛屋 1907 年起扩展化妆品、进口服装与家庭用品，1931 年新品类占销售 32%"
+  },
+  {
+    "rel_id": "rel-vkh-0d19b2f5ac",
+    "source": "units/procedure/department-store-merchandise-diversification",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "三越 1906 年聘用西式服装制作人员，自建改良版型的生产体系"
+  },
+  {
+    "rel_id": "rel-vkh-6dc3ea9455",
+    "source": "units/person/hayashi-kohei",
+    "predicate": "member_of",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "三越首任首席室内设计师"
+  },
+  {
+    "rel_id": "rel-vkh-23bbd966d5",
+    "source": "units/institution/ryukokai",
+    "predicate": "part_of",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "流行会由三越设立，服务于全店经营文化政策"
+  },
+  {
+    "rel_id": "rel-vkh-c71cf353cb",
+    "source": "units/institution/ryukokai",
+    "predicate": "influenced",
+    "target": "units/concept/mitsukoshi-taste",
+    "evidence": "流行会试图结合日本设计与西方风格，促成“三越趣味”（L103）"
+  },
+  {
+    "rel_id": "rel-vkh-d91e11a3f9",
+    "source": "units/concept/mitsukoshi-taste",
+    "predicate": "proposed_by",
+    "target": "units/institution/ryukokai",
+    "evidence": "流行会试图结合日本设计与西方风格，形成“三越趣味”（L103）"
+  },
+  {
+    "rel_id": "rel-vkh-6c7bd2d9e3",
+    "source": "units/work/mitsukoshi-model-rooms",
+    "predicate": "created_by",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "三越制作并使用模型房间展示家具与生活方式"
+  },
+  {
+    "rel_id": "rel-vkh-5689a9c320",
+    "source": "units/work/mitsukoshi-model-rooms",
+    "predicate": "instantiates",
+    "target": "units/concept/bunka-jyutaku",
+    "evidence": "模型房间把文化住宅的理想室内风格具象化"
+  },
+  {
+    "rel_id": "rel-vkh-8595e2b13d",
+    "source": "units/work/mitsukoshi-western-furniture-set",
+    "predicate": "created_by",
+    "target": "units/institution/mitsukoshi",
+    "evidence": "三越 1926 年推出并销售该家具套装"
+  },
+  {
+    "rel_id": "rel-vkh-074dcc8117",
+    "source": "units/concept/bunka-jyutaku",
+    "predicate": "influenced_by",
+    "target": "units/concept/daily-life-reform",
+    "evidence": "文化住宅是日常生活改良与住宅改良政策的具体化（L63）"
+  },
+  {
+    "rel_id": "rel-vkh-1c7a5c690f",
+    "source": "units/event/mitsukoshi-kitchen-design-contest-1925",
+    "predicate": "occurred_at",
+    "target": "units/place/tokyo",
+    "evidence": "由东京三越举办"
+  },
+  {
+    "rel_id": "rel-vkh-ab7c7d8fae",
+    "source": "units/event/mitsukoshi-kitchen-design-contest-1925",
+    "predicate": "has_subject",
+    "target": "units/concept/daily-life-reform",
+    "evidence": "竞赛以厨房效率与卫生回应日常生活改良的理性化主张（L59）"
+  },
+  {
+    "rel_id": "rel-vkh-142db143a7",
+    "source": "units/procedure/thonet-method",
+    "predicate": "proposed_by",
+    "target": "units/person/michael-thonet",
+    "evidence": "来源称托内特于1856年取得该弯曲椅腿方法的专利并以此确立托内特法"
+  },
+  {
+    "rel_id": "rel-vkh-42f0d86d71",
+    "source": "units/procedure/thonet-method",
+    "predicate": "procedure_used_by",
+    "target": "units/work/thonet-no-14-chair",
+    "evidence": "来源称试验所用曲木模具与托内特No.14型号同类，No.14为其代表产品"
+  },
+  {
+    "rel_id": "rel-vkh-51ce293b54",
+    "source": "units/procedure/thonet-method",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/gebrueder-thonet",
+    "evidence": "来源称托内特公司以该法生产并向世界输出曲木椅"
+  },
+  {
+    "rel_id": "rel-vkh-8bfed7bcf7",
+    "source": "units/institution/forest-experiment-station-japan",
+    "predicate": "part_of",
+    "target": "units/institution/ministry-of-agriculture-and-commerce",
+    "evidence": "来源称其为农商务省山林局林業試験場"
+  },
+  {
+    "rel_id": "rel-vkh-a1491ccf2f",
+    "source": "units/institution/tokyo-bentwood-factory",
+    "predicate": "located_at",
+    "target": "units/place/tokyo",
+    "evidence": "来源称工场位于东京府下日暮里"
+  },
+  {
+    "rel_id": "rel-vkh-4e3114ce14",
+    "source": "units/institution/tokyo-bentwood-factory",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/thonet-method",
+    "evidence": "来源称该场以托内特系曲木技术制造曲木椅"
+  },
+  {
+    "rel_id": "rel-vkh-00003a3536",
+    "source": "units/institution/akita-mokko",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/thonet-method",
+    "evidence": "来源称其以曲木技术生产曲木椅，技术骨干来自东京曲木工场"
+  },
+  {
+    "rel_id": "rel-vkh-a137ac34cf",
+    "source": "units/institution/akita-mokko",
+    "predicate": "influenced_by",
+    "target": "units/institution/tokyo-bentwood-factory",
+    "evidence": "佐藤德次郎自东京曲木工场转赴秋田，并带去该场职工组成制造部门"
+  },
+  {
+    "rel_id": "rel-vkh-22e9c60d2c",
+    "source": "units/institution/izumi-bentwood-factory",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/bentwood",
+    "evidence": "来源称其以进口蒸煮窑等设备生产曲木椅"
+  },
+  {
+    "rel_id": "rel-vkh-aeb352215f",
+    "source": "units/person/sato-tokujiro",
+    "predicate": "member_of",
+    "target": "units/institution/tokyo-bentwood-factory",
+    "evidence": "来源称其任东京曲木工场技术主任"
+  },
+  {
+    "rel_id": "rel-vkh-af856940ef",
+    "source": "units/person/sato-tokujiro",
+    "predicate": "member_of",
+    "target": "units/institution/akita-mokko",
+    "evidence": "1910年夏赴秋田参与设立曲木工场并承担制造部门"
+  },
+  {
+    "rel_id": "rel-vkh-1dc48b9dd0",
+    "source": "units/person/shibuya-kodo",
+    "predicate": "leader_of",
+    "target": "units/institution/tokyo-bentwood-factory",
+    "evidence": "1912年3月再兴东京曲木工场并主持经营"
+  },
+  {
+    "rel_id": "rel-vkh-2c7d4b281c",
+    "source": "units/work/tokyo-station-plaza-plan-1952",
+    "predicate": "created_by",
+    "target": "units/person/koike-iwataro",
+    "evidence": "来源称该计划由千代田区区长委托小池岩太郎，由其组织门生与建筑师团队完成"
+  },
+  {
+    "rel_id": "rel-vkh-f13244e206",
+    "source": "units/work/tokyo-station-plaza-plan-1952",
+    "predicate": "influenced",
+    "target": "units/institution/gk-design",
+    "evidence": "来源称该计划是 GK 设计集团结成的契机"
+  },
+  {
+    "rel_id": "rel-vkh-fd45f76cca",
+    "source": "units/person/koike-iwataro",
+    "predicate": "founder_of",
+    "target": "units/institution/gk-design",
+    "evidence": "来源称其深度参与 GK 工业设计研究所的设立；既有 GK 卡记 1954 年由小池与七名学生组成团队"
+  },
+  {
+    "rel_id": "rel-vkh-78cb362eae",
+    "source": "units/person/suzuki-kiyohide",
+    "predicate": "influenced",
+    "target": "units/work/marunouchi-line-300-series",
+    "evidence": "来源称 300 型红底银波外观的构想来自铃木清秀在伦敦与阿姆斯特丹的见闻"
+  },
+  {
+    "rel_id": "rel-vkh-c2e476529d",
+    "source": "units/concept/public-design-anonymity",
+    "predicate": "exemplified_by",
+    "target": "units/work/marunouchi-line-300-series",
+    "evidence": "来源以 300 型外观设计者姓名在官方资料中不明为例说明公共设计中的匿名"
+  },
+  {
+    "rel_id": "rel-vkh-528957db52",
+    "source": "units/concept/public-design-anonymity",
+    "predicate": "exemplified_by",
+    "target": "units/work/tokyo-station-plaza-plan-1952",
+    "evidence": "来源以东京站前广场计划的设计者参与未被正式记录为例说明公共设计中的匿名"
   }
 ]

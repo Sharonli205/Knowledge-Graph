@@ -1,0 +1,1916 @@
+{
+  "batch": "cross-domain-waveB-b1",
+  "source_ids": [
+    "weisenfeld-fine-art-of-persuasion-2025"
+  ],
+  "items": [
+    {
+      "slug": "murota-kurazo",
+      "title_zh": "室田库造（Murota Kurazō）",
+      "name_en": "Murota Kurazō",
+      "type": "person",
+      "sub_type": "publisher",
+      "aliases": [
+        "Murota Kurazō",
+        "室田库造",
+        "Murota Kurazo"
+      ],
+      "location": "日本",
+      "description_zh": "日本广告编辑、作者与设计师，《广告界》（Kōkokukai）1926 年创刊至 1935 年 4 月的主编。他编过多部广告辞典，也为森永与大阪崇光百货咖啡厅设计海报。其策划的〈一百则小广告〉系统列举了可承载广告的日常物品。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "广告编辑、作者、设计师"
+        },
+        {
+          "field": "主编",
+          "value": "《广告界》1926–1935.4"
+        },
+        {
+          "field": "著作",
+          "value": "多部广告辞典"
+        },
+        {
+          "field": "代表策划",
+          "value": "〈一百则小广告〉"
+        }
+      ],
+      "context": "第 1 章讨论商业美术的职业化与行业刊物，室田被视为连接广告实务、编辑与设计的关键中介。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其主编任期、著作、设计实践与具体策划有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "主编任期",
+          "span": "L432",
+          "quote": "From its inaugural issue through April 1935, the journal’s chief editor was Murota Kurazō.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "身份",
+          "span": "L432",
+          "quote": "Murota was not only a prominent editor, a prolific author, and the editor of several advertising dictionaries that codified professional terminology but also an active designer, particularly known for his poster designs for Morinaga and the Osaka Sogo (Sogō) department store café.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "行业地位",
+          "span": "L434",
+          "quote": "For Japanese professionals in the commercial design field, Advertising World was “a bible,” notes media sociologist Namba Kōji.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "代表策划",
+          "span": "L455",
+          "quote": "In his essay “One Hundred Small Advertisements,” Murota wrote at length about the new forms of print culture and objects of daily life through which advertising could costefectively infiltrate the private or public spheres of consumers.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "author_of",
+          "target": "publication/advertising-world",
+          "note": "1926 年创刊至 1935 年 4 月任主编"
+        }
+      ]
+    },
+    {
+      "slug": "kanamaru-shigene",
+      "title_zh": "金丸重岭（Kanamaru Shigene）",
+      "name_en": "Kanamaru Shigene",
+      "type": "person",
+      "sub_type": "photographer",
+      "aliases": [
+        "Kanamaru Shigene",
+        "金丸重岭",
+        "Kanamaru Shigene"
+      ],
+      "location": "日本东京",
+      "description_zh": "日本商业摄影家、评论家与教育者，长期在日本大学讲授摄影。1926 年与铃木八郎创办商业摄影工作室 Kinreisha。他为参天堂（Santendo）大学眼药水制作的蒙太奇广告把无身的眼睛置于林荫道上，将莫霍利-纳吉式“新视觉”用于广告。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "摄影家、评论家、教育者"
+        },
+        {
+          "field": "任教",
+          "value": "日本大学"
+        },
+        {
+          "field": "工作室",
+          "value": "Kinreisha（1926，与铃木八郎）"
+        },
+        {
+          "field": "代表作品",
+          "value": "大学眼药水摄影蒙太奇广告（约 1931）"
+        }
+      ],
+      "context": "第 1 章以金丸说明商业美术、现代主义与摄影三者的汇合，并把他视为将国际现代摄影技术引入日本广告的关键人物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其职业身份、任教、工作室、著作与具体广告作品均有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "历史角色",
+          "span": "L350",
+          "quote": "Kanamaru Shigene (1900–1977), a leading figure in the modern photography field, was instrumental in bringing together the spheres of commercial art, modernism, and photography (and later propaganda) for Japanese audiences.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "身份",
+          "span": "L352",
+          "quote": "A practitioner, critic, and educator, Kanamaru taught photography at Nihon University for almost his entire professional career and was one of the most prominent names in photography criticism during this time.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "工作室",
+          "span": "L352",
+          "quote": "Together with Suzuki, he also established his own commercial photography studio, called Kinreisha, in 1926.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "代表作品",
+          "span": "L354",
+          "quote": "For Daigaku, Kanamaru created a photomontage advertisement featuring a surrealistic pair of disembodied eyes, one translucently masked, hovering in the middle of a tree-lined university road, imparting added metaphorical promotional layers to Bauhausler László Moholy-Nagy’s photographic “new vision” of daily life (figure 1.7).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/photomontage",
+          "note": "大学眼药水广告以摄影蒙太奇构成无身眼睛"
+        }
+      ]
+    },
+    {
+      "slug": "ota-hideshige",
+      "title_zh": "太田英茂（Ōta Hideshige）",
+      "name_en": "Ōta Hideshige",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Ōta Hideshige",
+        "太田英茂",
+        "Ota Hideshige"
+      ],
+      "location": "日本",
+      "description_zh": "日本广告艺术指导，1931 年受聘于花王，主导“新花王”广告运动，被视为日本最早的专业艺术指导之一。他出身基督教社会主义圈子，曾任《新人》主编。1941 年他在《广告界》撰文，号召广告人转为国家宣传者。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "广告艺术指导"
+        },
+        {
+          "field": "任职",
+          "value": "花王（1931 起）"
+        },
+        {
+          "field": "代表运动",
+          "value": "New and Improved Kao（1931）"
+        },
+        {
+          "field": "后期",
+          "value": "东宝社（1943）"
+        }
+      ],
+      "context": "第 3 章以太田说明花王广告的现代化；第 6 章以他 1941 年的文章说明广告与战时宣传的合流。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其受聘、艺术指导角色、政治背景与宣传主张有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "任职与地位",
+          "span": "L904",
+          "quote": "In 1931 the company mounted a massive new advertising campaign for this even higher quality and lower-priced commodity, called New and Improved Kao (Shinsō Kaō), which was overseen by the newly hired Ōta Hideshige (1892– 1982), considered one of the first professional art directors in Japan.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "政治背景",
+          "span": "L908",
+          "quote": "He was a protégé of the well-known Christian leader Ebina Danjō, who published the magazine New Man (Shinjin), an influential forum for the discussion of socialist humanism in a Christian faith context.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "宣传主张",
+          "span": "L2329",
+          "quote": "Advertisers! You are now propagandists! Recently you guys seem confused. What is the matter with you?",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "战时角色",
+          "span": "L2323",
+          "quote": "Former Kao soap art director Ōta Hideshige, who later joined the wartime publisher Tōhōsha in 1943, wrote in Advertising World in March 1941 on the current state of propaganda production, carefully distinguishing between industrial publicity and national propaganda.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/kao-soap",
+          "note": "1931 年起任花王广告部艺术指导"
+        },
+        {
+          "predicate": "teacher_of",
+          "target": "person/kamekura-yusaku",
+          "note": "龟仓雄策曾在其广告事务所工作，视其为师辈"
+        }
+      ]
+    },
+    {
+      "slug": "mishima-kaiun",
+      "title_zh": "三岛海云（Mishima Kaiun）",
+      "name_en": "Mishima Kaiun",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": [
+        "Mishima Kaiun",
+        "三岛海云",
+        "Mishima Kaiun"
+      ],
+      "location": "日本大阪",
+      "description_zh": "可尔必思（Calpis）创始人。1904 年赴内蒙古时接触发酵乳饮，1917 年与人共同创办 Lacto 公司，1919 年推出可尔必思。品牌名由“钙”（cal）与梵语“salpis”（ rejuvenation，返老还童）拼合。他主张广告应塑造公司形象而非只推销单品。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "企业家、宗教人士"
+        },
+        {
+          "field": "创立",
+          "value": "Lacto 公司（1917）"
+        },
+        {
+          "field": "产品",
+          "value": "可尔必思（1919）"
+        },
+        {
+          "field": "命名",
+          "value": "cal（钙）+ salpis（梵语“返老还童”）"
+        }
+      ],
+      "context": "第 4 章讨论食品饮料广告，三岛被视为把健康、宗教与国家话语结合进品牌营销的企业家。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其经历、创业、命名与广告观念有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "经历",
+          "span": "L1569",
+          "quote": "According to company lore, while visiting Inner Mongolia in 1904, Calpis founder Mishima Kaiun discovered people drinking cultured “sour milk” (sannyū) fermented with lactobacilli.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "创业",
+          "span": "L1569",
+          "quote": "After returning to Japan, he cofounded the company Lacto Company Ltd. in 1917, committed to developing a cultured milk product with lactobacilli that would be similarly tasty and healthy.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "命名",
+          "span": "L1571",
+          "quote": "The name Calpis is a portmanteau made up of cal and pis. Cal is derived from the chemical element calcium, known to be good for health (and a main nutrient in milk). And pis comes from a Sanskrit Buddhist sutra in which fermented milk beverages were often drunk as a panacea for illness.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "广告观念",
+          "span": "L1668",
+          "quote": "“Therefore,” he wrote, “I decided to render the company, instead of the product itself, a primary [focus] in our advertisements.”",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/calpis-lacto",
+          "note": "1917 年共同创办 Lacto 公司"
+        }
+      ]
+    },
+    {
+      "slug": "morinaga-taichiro",
+      "title_zh": "森永太一郎（Morinaga Taichirō）",
+      "name_en": "Morinaga Taichirō",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": [
+        "Morinaga Taichirō",
+        "森永太一郎",
+        "Morinaga Taichiro"
+      ],
+      "location": "日本东京",
+      "description_zh": "森永制果创始人。1899 年在东京开设森永西洋糕点店，1912 年改组为森永制果株式会社；此前在美国学习糕点制作十余年。他亲自选定倒置天使抓着姓名缩写 TM 的商标，该商标 1905 年注册。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "企业家"
+        },
+        {
+          "field": "创业",
+          "value": "森永西洋糕点店（1899）"
+        },
+        {
+          "field": "法人化",
+          "value": "森永制果株式会社（1912）"
+        },
+        {
+          "field": "商标",
+          "value": "倒置天使 TM（1905 注册）"
+        }
+      ],
+      "context": "第 4 章以森永太一郎的创业与商标选择说明森永广告体系的起点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创业时间、法人化、留美经历与商标选择有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "创业",
+          "span": "L1297",
+          "quote": "It was not until Morinaga Taichirō (1865–1937) established the Morinaga Western Confectionery Shop (Morinaga Seiyōgashi Seizōsho) in Tokyo in 1899 (incorporated as Morinaga and Company Ltd. [Morinaga Seika Kabushiki Kaisha] in 1912) and produced “creamy chocolate,” after spending over a decade in the United States learning about confectionery production, that chocolate became a popular domestic product.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "商标",
+          "span": "L1322",
+          "quote": "He personally selected the company’s well-known angel logo trademark, which pictured a naked winged angel upside down grasping his initials, TM, which was registered in 1905.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "信念",
+          "span": "L1322",
+          "quote": "Taichirō’s own personal Christian beliefs added other moral subtexts.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/morinaga-and-company",
+          "note": "1899 年创业，1912 年改组为株式会社"
+        },
+        {
+          "predicate": "patron_of",
+          "target": "work/morinaga-angel-logo",
+          "note": "亲自选定天使商标"
+        }
+      ]
+    },
+    {
+      "slug": "yabe-sue",
+      "title_zh": "矢部季（Yabe Sue）",
+      "name_en": "Yabe Sue",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Yabe Sue",
+        "矢部季"
+      ],
+      "location": "日本东京",
+      "description_zh": "资生堂设计部核心设计师之一。他依据福原信三的原案完成山茶花标志，简化叶片并减为七片。1925 年他设计的 Eudermine 海报以高瘦的红色瓶身对照矮而曲线丰满的白色面霜罐。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "平面设计师"
+        },
+        {
+          "field": "任职",
+          "value": "资生堂设计部"
+        },
+        {
+          "field": "贡献",
+          "value": "山茶花标志定稿（七片叶）"
+        },
+        {
+          "field": "代表作品",
+          "value": "Eudermine 海报（1925）"
+        }
+      ],
+      "context": "第 3 章“Designing Shiseido”讨论资生堂设计团队与山茶花视觉系统，矢部季负责标志的形式定稿。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其在资生堂设计团队中的位置、标志定稿与具体海报有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "团队身份",
+          "span": "L1132",
+          "quote": "Shiseido’s in-house design team included now-legendary designers Yamana Ayao, Yabe Sue (1893–1978), Sawa Reika (1896–1970), and Maeda Mitsugu (1903–1967), who together have secured the company a distinguished place in world design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "标志贡献",
+          "span": "L1193",
+          "quote": "Yabe Sue oversaw the development of the camellia logo based on Fukuhara’s original design. He simplified the shape of the leaves and reduced their number to seven, giving the overall formal design an organicism and lyricism in the curvy outer boundary lines of the logo.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "代表作品",
+          "span": "L1177",
+          "quote": "The color of Eudermine was graphically accentuated in a striking 1925 poster designed by Yabe Sue that juxtaposed its tall, slender red profile with the shorter, more curvaceous lily-white container of peroxide vanishing cream.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/shiseido",
+          "note": "资生堂设计部设计师"
+        }
+      ]
+    },
+    {
+      "slug": "miyashita-takao",
+      "title_zh": "宫下孝雄（Miyashita Takao）",
+      "name_en": "Miyashita Takao",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": [
+        "Miyashita Takao",
+        "宫下孝雄",
+        "Miyashita Takao"
+      ],
+      "location": "日本东京",
+      "description_zh": "日本设计教育者，东京高等工艺学校工艺美术教授。他在《广告界》撰文介绍德国广告与设计，并连载讨论印刷媒介与现代广告的关系。他是《现代商业美术全集》前十五卷的编辑委员，也是原弘在东京都立工艺学校的老师。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "设计教育者、工艺美术教授"
+        },
+        {
+          "field": "任教",
+          "value": "东京高等工艺学校"
+        },
+        {
+          "field": "论题",
+          "value": "印刷、木刻与现代广告"
+        },
+        {
+          "field": "参与",
+          "value": "《现代商业美术全集》编辑委员"
+        }
+      ],
+      "context": "第 1 章把他列为商业美术界的核心中介之一；第 2 章详述其印刷与字体论述。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其教职、刊物文章、编辑参与及师生关系有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "德国设计论",
+          "span": "L250",
+          "quote": "Design professor Miyashita Takao (1890–1972), writing in Advertising World in 1929, noted German design’s far-reaching impact on the global design world with Japan among the nations that had been most influenced.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "印刷论",
+          "span": "L517",
+          "quote": "He wrote a series on the relationship between print media and modern advertising, praising the merits of this long-standing visual tradition in Japan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "艺术观",
+          "span": "L519",
+          "quote": "For him, they treated art with conscience and fought for its value. Their work was a new kind of public art, characterized by functionality and amenability to the rhythm of the times.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "师生关系",
+          "span": "L943",
+          "quote": "The company had actually invited Hara’s teacher Miyashita Takao to submit to the competition, but he was unavailable and recommended that his student, who had graduated in 1921 and was now heading the printing program at the Tokyo Metropolitan School of Industrial Arts, take his place.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "teacher_of",
+          "target": "person/hara-hiromu",
+          "note": "原弘在东京都立工艺学校师从宫下"
+        },
+        {
+          "predicate": "author_of",
+          "target": "publication/complete-commercial-artist",
+          "note": "前十五卷编辑委员，撰十篇论文"
+        }
+      ]
+    },
+    {
+      "slug": "ri-koran",
+      "title_zh": "李香兰（Ri Kōran／山口淑子）",
+      "name_en": "Ri Kōran (Yamaguchi Yoshiko)",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Ri Kōran",
+        "Li Xianglan",
+        "李香兰",
+        "Yamaguchi Yoshiko",
+        "山口淑子"
+      ],
+      "location": "满洲／日本",
+      "description_zh": "生于满洲的日本女演员山口淑子，以“李香兰”之名伪装成中国演员走红。1940 年主演《支那之夜》，成为日本对大陆欲望的象征。她为可尔必思、National 电灯泡与资生堂等广告出镜，被作者称为“消费帝国”的代言人。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "演员、歌手"
+        },
+        {
+          "field": "本名",
+          "value": "山口淑子（1920 生于满洲）"
+        },
+        {
+          "field": "艺名",
+          "value": "李香兰／Li Xianglan"
+        },
+        {
+          "field": "代表电影",
+          "value": "《支那之夜》（1940）"
+        },
+        {
+          "field": "广告",
+          "value": "可尔必思、National 电灯泡、资生堂"
+        }
+      ],
+      "context": "第 4 章“Racialized Design”以李香兰说明日本广告如何把大陆的他者性与商品消费捆绑。",
+      "controversy": "其“中国人”身份为宣传性伪装，战后披露；来源对此有明确说明。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其出身、艺名伪装、代表作与广告出镜有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "出身与艺名",
+          "span": "L1641",
+          "quote": "Born as Yamaguchi Yoshiko in 1920 to a Japanese expatriate family in Manchuria, where her father worked for the South Manchurian Railways, the actress later performed under the name Li Xianglan to masquerade as Chinese and was widely considered to be from North China among audiences across the empire.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "电影",
+          "span": "L1641",
+          "quote": "Starring in the wildly popular film China Nights (Shina no Yoru) in 1940, Ri Kōran was a symbol of exotic otherness and the Japanese desire to possess and consume the continent.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "广告出镜",
+          "span": "L1641",
+          "quote": "She appeared in advertising for a wide range of products, including National light bulbs and Shiseido cosmetics, promoting an enticing “empire of consumption.”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "National 海报",
+          "span": "L1942",
+          "quote": "Held by the sexy, exotic continental imperial screen siren Ri Kōran in a poster issued in Chinese with the copy “durable, bright light, and power saving” (nai yong, guang liang, sheng dian) and in Japanese with the copy “Brightness! For the construction of the continent!”",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "morinaga-and-company",
+      "title_zh": "森永制果（Morinaga and Company）",
+      "name_en": "Morinaga and Company, Ltd.",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Morinaga",
+        "Morinaga Seika",
+        "森永制果",
+        "Morinaga and Company"
+      ],
+      "location": "日本东京",
+      "description_zh": "日本糕点与糖果制造商，1899 年由森永太一郎创办，1912 年法人化。1920 年代起以牛奶焦糖、牛奶巧克力与饼干建立全国品牌，1930 年代末拥有近四千家“贝尔特莱恩”（Beltline）连锁店。公司还运营 mb Club 订阅服务，被视为日本早期关系营销的范例。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "行业",
+          "value": "糖果、糕点、乳制品"
+        },
+        {
+          "field": "创立",
+          "value": "1899（1912 法人化）"
+        },
+        {
+          "field": "连锁网络",
+          "value": "Morinaga Beltline，近 4000 家（1930 年代末）"
+        },
+        {
+          "field": "会员服务",
+          "value": "mb Club（每月两次配送）"
+        }
+      ],
+      "context": "第 4 章以森永为食品广告与关系营销的核心案例，讨论其产品、包装、连锁店与促销活动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创立、法人化、出口、连锁规模与会员制有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "创立",
+          "span": "L1297",
+          "quote": "It was not until Morinaga Taichirō (1865–1937) established the Morinaga Western Confectionery Shop (Morinaga Seiyōgashi Seizōsho) in Tokyo in 1899 (incorporated as Morinaga and Company Ltd. [Morinaga Seika Kabushiki Kaisha] in 1912)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "海外销售",
+          "span": "L1318",
+          "quote": "By the 1930s Morinaga was a large national company that was exporting to the United States and to Japan’s colonies.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "连锁规模",
+          "span": "L1492",
+          "quote": "By the late 1930s, the company had nearly four thousand chain stores, which were collectively known as the Morinaga Beltline.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "会员制",
+          "span": "L1496",
+          "quote": "The network formed a monthly subscription service called the mb Club (mb Kurabu) that sent members special confectioneries twice a month and invited them to exclusive events.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/morinaga-taichiro",
+          "note": "1899 年创办，1912 年法人化"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/tokyo",
+          "note": "创业于东京"
+        }
+      ]
+    },
+    {
+      "slug": "calpis-lacto",
+      "title_zh": "可尔必思／Lacto 公司（Calpis）",
+      "name_en": "Calpis (Lacto Company Ltd.)",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Calpis",
+        "Karupisu",
+        "Lacto Company",
+        "可尔必思",
+        "カルピス"
+      ],
+      "location": "日本大阪",
+      "description_zh": "日本乳酸菌饮料制造商，1917 年由三岛海云等创办为 Lacto 公司，1919 年推出可尔必思。1923 年因该产品占公司销售额 99% 而改名为可尔必思制造公司。公司以波点包装、1924 年国际海报竞赛与鸽子赛等事件营销著称。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "行业",
+          "value": "乳酸菌饮料"
+        },
+        {
+          "field": "创立",
+          "value": "Lacto 公司（1917）"
+        },
+        {
+          "field": "代表产品",
+          "value": "可尔必思（1919.7）"
+        },
+        {
+          "field": "改名",
+          "value": "Calpis Manufacturing Company（1923）"
+        }
+      ],
+      "context": "第 4 章以可尔必思说明饮料广告如何结合健康话语、波点视觉与跨国竞赛。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创立、产品上市、改名与营销活动有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "创立",
+          "span": "L1569",
+          "quote": "After returning to Japan, he cofounded the company Lacto Company Ltd. in 1917, committed to developing a cultured milk product with lactobacilli that would be similarly tasty and healthy.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "产品上市",
+          "span": "L1569",
+          "quote": "With a milky white color reminiscent of its dairy origins, the sweet and tangy Calpis beverage was first sold in July 1919.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "改名",
+          "span": "L1575",
+          "quote": "The product, distributed nationally and throughout China and Manchuria, was so popular that it represented 99 percent of Lacto’s total sales, prompting Mishima to change the company’s name to Calpis Manufacturing Company Ltd. in 1923.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "事件营销",
+          "span": "L1670",
+          "quote": "One such event involved the cosponsorship with an animal welfare organization of a homing pigeon race in 1922.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/mishima-kaiun",
+          "note": "1917 年共同创办"
+        },
+        {
+          "predicate": "patron_of",
+          "target": "work/calpis-poster-1924",
+          "note": "1924 年国际海报竞赛的委托方"
+        }
+      ]
+    },
+    {
+      "slug": "japan-tourist-bureau",
+      "title_zh": "日本旅行局（Japan Tourist Bureau, JTB）",
+      "name_en": "Japan Tourist Bureau (JTB)",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "JTB",
+        "Japan Tourist Bureau",
+        "日本游客局",
+        "ジャパン・ツーリスト・ビューロー"
+      ],
+      "location": "日本东京",
+      "description_zh": "1912 年由日本国有铁道官员与私营铁道、轮船公司、旅馆业者共同创办的旅游推广机构，主要面向欧美游客宣传日本。1913 年创办双月刊《Tourist》，由杉浦非水设计封面。到 1915 年已在神户、长崎、大连、首尔、台北、纽约、柏林等地设办事处。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "旅游推广机构"
+        },
+        {
+          "field": "创立",
+          "value": "1912"
+        },
+        {
+          "field": "刊物",
+          "value": "Tourist（1913 起）"
+        },
+        {
+          "field": "网络",
+          "value": "1915 年起在国内外设办事处"
+        }
+      ],
+      "context": "第 6 章讨论国家与帝国的旅游营销，JTB 是把交通、住宿与多语种宣传整合起来的机构。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创立者、成立时间、刊物、设计与海外网络有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "创立",
+          "span": "L2054",
+          "quote": "After the nationalization of the Japanese railways in 1906 (consolidated in 1920 into the Tetsudōshō, or Ministry of Railways; in English, Japanese Government Railways), the head of sales (Kinoshita Yoshio) and others at the railways’ transportation department cofounded the Japan Tourist Bureau in 1912 together with other service providers in the tourism industry (private railways, steamship companies, and hotel owners) as part of its mission to promote tourism to Japan among Europeans and Americans.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "刊物与设计",
+          "span": "L2054",
+          "quote": "From the start, the jtb invested in multilingual promotion, launching the bimonthly magazine Tourist in June 1913, designed by Sugiura Hisui with elegant multicolor art nouveau–style covers stylishly picturing the traditional Japanese motifs of Mount Fuji, temple pagodas, Shinto torii gates, landscapes, and flowers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "海外网络",
+          "span": "L2056",
+          "quote": "By 1915 the bureau had set up inquiry ofices in major port cities like Kobe, Shimonoseki, Nagasaki, and Yokohama; on the continent in Dalian, Seoul, and Taipei; and abroad in New York and Berlin.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "cabinet-information-bureau",
+      "title_zh": "内阁情报部／内阁情报局（Cabinet Information Bureau）",
+      "name_en": "Cabinet Information Bureau (CIB)",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "CIB",
+        "Naikaku Jōhōbu",
+        "Naikaku Jōhō Kyoku",
+        "内阁情报部",
+        "内阁情报局"
+      ],
+      "location": "日本东京",
+      "description_zh": "日本政府宣传机构，1936 年由内务省设立为内阁情报部，1940 年升格为内阁情报局。它统筹国家宣传，1938 年在日本桥高岛屋举办“思想战展览会”，并创办《写真周报》。来源指出其控制力不及纳粹宣传部。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "政府宣传机构"
+        },
+        {
+          "field": "设立",
+          "value": "1936 内阁情报部；1940 升格情报局"
+        },
+        {
+          "field": "活动",
+          "value": "思想战展览会（1938）、《写真周报》（1938）"
+        }
+      ],
+      "context": "第 6 章讨论总体战中的宣传体制，CIB 是连接广告设计师与国家宣传的核心机构。",
+      "controversy": "来源强调其权力远小于纳粹宣传机器。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其设立、升格、展览与刊物有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "设立与升格",
+          "span": "L2040",
+          "quote": "Soon after, in 1936, the Japanese Home Ministry created the Cabinet Information Board or cib (Naikaku Jōhōbu); the board was elevated to a bureau (Naikaku Jōhō Kyoku) in 1940, as a central hub for producing national propaganda, although this agency never had the extensive control that the Nazis did.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "展览",
+          "span": "L2303",
+          "quote": "On February 9–26, 1938, the cib sponsored the Thought War exhibition (Shisōsen Tenrankai), held at Takashimaya department store in Nihonbashi, Tokyo.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "展览规模",
+          "span": "L2303",
+          "quote": "Over 70,000 people per day attended, with a total attendance of 1,330,000.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "刊物",
+          "span": "L2305",
+          "quote": "The cib also launched the national policy publication Photographic Weekly Report (Shashin shūhō) in 1938 under the editorship of Hayashi Kenichi (later a member of the Hōken); it was published weekly until 1944",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "publisher_of",
+          "target": "publication/shashin-shuho",
+          "note": "1938 年创办《写真周报》"
+        }
+      ]
+    },
+    {
+      "slug": "hoken",
+      "title_zh": "报道技术研究会（Hōken）",
+      "name_en": "Society for the Study of News Techniques (Hōken)",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": [
+        "Hōken",
+        "Hōdō Gijutsu Kenkyūkai",
+        "报道技术研究会",
+        "報道技術研究会"
+      ],
+      "location": "日本东京",
+      "description_zh": "1940–45 年间由商业美术家组成的准官方宣传研究团体，山名文夫任会长。成员近五十人，汇集新井静一郎、今泉武治、龟仓雄策、河野鹰思、金丸重岭等广告与设计界人物。该会与内阁情报局的“启蒙宣传”部门密切协作。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "准官方宣传研究团体"
+        },
+        {
+          "field": "存续",
+          "value": "1940–1945"
+        },
+        {
+          "field": "会长",
+          "value": "山名文夫"
+        },
+        {
+          "field": "规模",
+          "value": "近 50 人"
+        },
+        {
+          "field": "目标",
+          "value": "“统一国家与国民”"
+        }
+      ],
+      "context": "第 6 章讨论广告人转为宣传者的组织化过程，Hōken 是其中最集中的职业网络。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其存续、会长、成员构成、目标与政府协作有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "成立与会长",
+          "span": "L2299",
+          "quote": "By 1941 Japan’s merging of commercial publicity with political propaganda was complete. Just prior, late in the previous year, Yamana was appointed chairman of the Society for the Study of News Techniques (Hōdō Gijutsu Kenkyūkai, 1940–45), or Hōken for short.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "规模与目标",
+          "span": "L2299",
+          "quote": "The Hōken society reached close to fifty members at its height and touted the goal of “unifying the country and the people,” producing a range of propaganda projects while promoting research on propaganda at home and abroad.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "成员构成",
+          "span": "L2301",
+          "quote": "The Hōken membership read like a who’s who of corporate advertising and design during the period.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "政府协作",
+          "span": "L2301",
+          "quote": "With Arai as their liaison, the Hōken coordinated closely with the Cabinet Information Bureau’s (cib) division for “enlightenment propaganda” (keihatsu senden) under supervisor Komatsu Takaaki.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "person/yamana-akiyoshi",
+          "note": "山名文夫（Yamana Ayao）任会长；现有卡 slug 为 yamana-akiyoshi"
+        },
+        {
+          "predicate": "has_member",
+          "target": "person/kamekura-yusaku",
+          "note": "龟仓雄策为成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "person/kono-takashi",
+          "note": "河野鹰思为成员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "person/kanamaru-shigene",
+          "note": "金丸重岭为成员"
+        }
+      ]
+    },
+    {
+      "slug": "advertising-world",
+      "title_zh": "《广告界》（Advertising World／Kōkokukai）",
+      "name_en": "Advertising World (Kōkokukai)",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Advertising World",
+        "Kōkokukai",
+        "广告界",
+        "廣告界"
+      ],
+      "location": "日本东京",
+      "description_zh": "日本商业美术与广告业的主要行业刊物，1926 年 3 月由诚文堂（Seibundō）创刊，1941 年 12 月停刊。室田库造任主编至 1935 年 4 月。它大量译介欧美广告与设计信息，被从业者视为“圣经”；1937 年后明显从“宣传”（publicity）转向“宣传/煽动”（propaganda）。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "广告与商业美术行业刊物"
+        },
+        {
+          "field": "创刊",
+          "value": "1926.3（文昌堂）"
+        },
+        {
+          "field": "停刊",
+          "value": "1941.12"
+        },
+        {
+          "field": "主编",
+          "value": "室田库造（至 1935.4）"
+        },
+        {
+          "field": "转向",
+          "value": "1937 年后由 publicity 转向 propaganda"
+        }
+      ],
+      "context": "第 1 章把《广告界》与《Afiches》《现代商业美术全集》并列为商业美术职业化的三大媒介枢纽。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其创刊、出版者、停刊、主编与内容转向有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "创刊",
+          "span": "L432",
+          "quote": "Right at the time the Commercial Artists Association was forming, the major trade journal Advertising World began publication in March 1926.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "出版与停刊",
+          "span": "L432",
+          "quote": "Published by Seibundō until it ceased in December 1941, it was one of the first professional trade journals devoted to commercial art in the context of the advertising world, providing extensive information on corporate sponsorship and advertising campaigns month by month.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "行业地位",
+          "span": "L434",
+          "quote": "For Japanese professionals in the commercial design field, Advertising World was “a bible,” notes media sociologist Namba Kōji.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "内容转向",
+          "span": "L547",
+          "quote": "With the times, Advertising World markedly shifted its focus from publicity to propaganda (figure 1.16), reflecting the new demands for promoting nation and empire in a war theater where countries were vying for global dominance.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/murota-kurazo",
+          "note": "创刊主编至 1935 年 4 月"
+        }
+      ]
+    },
+    {
+      "slug": "afiches",
+      "title_zh": "《阿菲什》（Afiches）",
+      "name_en": "Afiches",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Afiches",
+        "Afisshu",
+        "阿菲什",
+        "アフィッシュ"
+      ],
+      "location": "日本东京",
+      "description_zh": "七人社出版的日本第一本平面设计杂志，1927 年 7 月由 Bungadō 创刊，1929–30 年复刊。杉浦非水任主编，岸秀夫实际主持编辑。杂志以彩色海报插图为特色，并附可收集的邮票式广告画，每期定价 1 日元，属奢侈刊物。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "平面设计杂志"
+        },
+        {
+          "field": "创刊",
+          "value": "1927.7（文库堂）"
+        },
+        {
+          "field": "刊期",
+          "value": "1927、1929–30"
+        },
+        {
+          "field": "主编",
+          "value": "杉浦非水（岸秀夫实际编辑）"
+        },
+        {
+          "field": "价格",
+          "value": "每期 1 日元"
+        }
+      ],
+      "context": "第 1 章以《Afiches》说明七人社如何把“创作海报”确立为现代艺术，并连接企业赞助与设计教育。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其首创地位、创刊、出版者、价格与附赠品有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "首创地位",
+          "span": "L296",
+          "quote": "Soon after, the Group of Seven began publishing its own journal, Japan’s first graphic design magazine, Afiches (1927, 1929–30) (figure 1.4).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "价格",
+          "span": "L296",
+          "quote": "At the relatively high price point of ¥1 per issue, it was a luxury publication.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "附赠品",
+          "span": "L303",
+          "quote": "Some issues of the magazine also included perforated postage-size stamps (known in German as Reklamemarken) of the group’s various poster designs so that readers could collect sample works and the journal’s covers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "复刊",
+          "span": "L336",
+          "quote": "From October 1929, after a hiatus of more than a year due to economic dificulties, the magazine restarted with a reduced paper size and lower price of ¥0.50 per issue.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/shichininsha",
+          "note": "七人社机关刊物"
+        },
+        {
+          "predicate": "created_by",
+          "target": "person/sugiura-hisui",
+          "note": "主编并设计封面"
+        }
+      ]
+    },
+    {
+      "slug": "complete-commercial-artist",
+      "title_zh": "《现代商业美术全集》（The Complete Commercial Artist）",
+      "name_en": "The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)",
+      "type": "publication",
+      "sub_type": "series",
+      "aliases": [
+        "The Complete Commercial Artist",
+        "Gendai shōgyō bijutsu zenshū",
+        "现代商业美术全集",
+        "現代商業美術全集"
+      ],
+      "location": "日本东京",
+      "description_zh": "1928–30 年由 Ars 出版的二十四卷商业设计图录，滨田益二是实际主导者，最后九卷升任主编。全书三分之二以上为图版，撰稿人达七十一位，滨田本人撰写三十二篇。它既是设计样本书，也是面向地方零售商与印刷厂的行业教材。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "商业设计图录／教材"
+        },
+        {
+          "field": "卷数",
+          "value": "24 卷"
+        },
+        {
+          "field": "出版",
+          "value": "Ars，1928–1930"
+        },
+        {
+          "field": "主编",
+          "value": "滨田益二（后九卷）"
+        },
+        {
+          "field": "撰稿人",
+          "value": "71 位；滨田撰 32 篇"
+        }
+      ],
+      "context": "第 1 章以该书说明商业美术知识的系统化与国际化，并把它视为滨田理论的集大成。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其卷数、出版者、年代、图版比例、撰稿人与主编安排有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "出版信息",
+          "span": "L370",
+          "quote": "Nevertheless, his advocacy work was vital to the establishment of the field and widely respected, as indicated by both the scope of his activities and his major projects, principally The Complete Commercial Artist, the twenty-four-volume illustrated compendium of commercial design with annotation and theoretical analysis, published by Ars from 1928 to 1930.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "图版比例",
+          "span": "L370",
+          "quote": "With over two-thirds of each volume comprising illustrations, this landmark compendium served as a rich pattern book of design ideas—all at one’s fingertips—for easy reference or adaptation.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "主编",
+          "span": "L372",
+          "quote": "It is clear, however, that Hamada was the driving force behind the series from its inception, and for the final nine volumes, he was elevated to chief editor.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "撰稿",
+          "span": "L372",
+          "quote": "All the editors contributed at least one essay to the total 158 in the compendium, but Hamada dominated the list, authoring thirty-two, with the next highest being Miyashita at ten.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/hamada-masuji",
+          "note": "实际主导者，后九卷主编"
+        },
+        {
+          "predicate": "authored_by",
+          "target": "person/miyashita-takao",
+          "note": "前十五卷编辑委员，撰十篇"
+        }
+      ]
+    },
+    {
+      "slug": "calpis-poster-1924",
+      "title_zh": "1924 年可尔必思国际海报竞赛获奖设计（Dünkelsbühler）",
+      "name_en": "Calpis poster by Otto Dünkelsbühler, 1924",
+      "type": "work",
+      "sub_type": "poster",
+      "aliases": [
+        "Calpis poster 1924",
+        "Dünkelsbühler Calpis poster",
+        "可尔必思黑人形象海报"
+      ],
+      "location": "日本",
+      "description_zh": "1924 年可尔必思国际海报竞赛的入选设计，由德国设计师 Otto Dünkelsbühler 创作。画面是一个咧嘴大笑、眼部呈月牙形、五官高度夸张化的黑人形象，用吸管吸饮可尔必思。该设计原列第三名，公司最终采用，使用至 1987 年。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "广告海报"
+        },
+        {
+          "field": "作者",
+          "value": "Otto Dünkelsbühler（慕尼黑）"
+        },
+        {
+          "field": "竞赛",
+          "value": "1924 年可尔必思国际海报竞赛"
+        },
+        {
+          "field": "采用",
+          "value": "1924–1987"
+        }
+      ],
+      "context": "第 4 章“Racialized Design”以该海报讨论日本广告中的黑人形象、种族化视觉与跨国设计流通。",
+      "controversy": "图像具有明显的种族主义刻板化特征，作者对此有明确批评。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其竞赛、作者、图像内容与长期使用有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "竞赛规模",
+          "span": "L1579",
+          "quote": "Over 1,400 designs were submitted for the three prizes",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "作者与图像",
+          "span": "L1581",
+          "quote": "First prize went to Arno Jähne (Dresden), second to Max Bittorf (Frankfurt), and third to Otto Dünkelsbühler (Munich, 1898–1977), but Calpis ultimately chose to use Dünkelsbühler’s design, which featured the now-famous image of a Black figure with grinning crescent-moon-shaped eyes and highly exaggerated racialized features drinking the beverage through a straw, producing a whimsical slurpy spiral at the bottom of the glass (figure 4.30).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "使用年限",
+          "span": "L1590",
+          "quote": "The company used Dünkelsbühler’s design until 1987.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "立体化",
+          "span": "L1590",
+          "quote": "The Black figure was even reproduced in three dimensions on large parade floats, visible from rooftops as it extended boldly into the air.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "commissioned_by",
+          "target": "institution/calpis-lacto",
+          "note": "1924 年竞赛委托，最终采用该设计"
+        }
+      ]
+    },
+    {
+      "slug": "morinaga-angel-logo",
+      "title_zh": "森永天使商标（Morinaga angel logo）",
+      "name_en": "Morinaga angel logo",
+      "type": "work",
+      "sub_type": "graphic",
+      "aliases": [
+        "Morinaga angel mark",
+        "森永天使商标",
+        "エンゼルマーク"
+      ],
+      "location": "日本",
+      "description_zh": "森永制果的注册商标，1905 年注册，图像为倒置的裸身带翅天使，双手抓着创始人姓名缩写 TM。灵感来自公司最早的棉花糖产品（被称为“天使的食物”）。该标志在 1915、1920、1927、1933、1951 年多次修改，1986 年被彻底更换。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "商标／图形标志"
+        },
+        {
+          "field": "注册",
+          "value": "1905"
+        },
+        {
+          "field": "图像",
+          "value": "倒置天使抓 TM"
+        },
+        {
+          "field": "修订",
+          "value": "1915、1920、1927、1933、1951；1986 更换"
+        }
+      ],
+      "context": "第 4 章讨论森永的品牌视觉与包装，天使商标被视为质量与国产的保证。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其注册、图像、灵感与历次修订有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "注册与图像",
+          "span": "L1322",
+          "quote": "He personally selected the company’s well-known angel logo trademark, which pictured a naked winged angel upside down grasping his initials, TM, which was registered in 1905.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "灵感",
+          "span": "L1322",
+          "quote": "The inspiration for the angel mark was the company’s first product, marshmallows, because it was referred to as angel food.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "修订",
+          "span": "L1322",
+          "quote": "Designers gradually updated the logo in 1915, 1920, 1927, 1933, and 1951, making the angel more cherubic and stylized, and the TM alternately black with white outlining, white with black outlining, sometimes white against a dark background, and then finally entirely black in the postwar period (the logo was changed completely in 1986) (figure 4.3).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/morinaga-and-company",
+          "note": "公司商标"
+        },
+        {
+          "predicate": "commissioned_by",
+          "target": "person/morinaga-taichiro",
+          "note": "创始人亲自选定"
+        }
+      ]
+    },
+    {
+      "slug": "transwar-design",
+      "title_zh": "跨战设计（Transwar Design）",
+      "name_en": "Transwar design",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "transwar design",
+        "跨战设计",
+        "transwar"
+      ],
+      "location": "",
+      "description_zh": "Weisenfeld 提出的分析框架，主张日本现代设计在战前、战时与战后之间存在连续的人物、技艺、网络与意识形态，而非 1945 年的断裂。该框架批评战后“白纸重来”叙事抹去设计师的战时经历，并把国家赞助视为设计职业化的重要资源。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Gennifer Weisenfeld"
+        },
+        {
+          "field": "核心主张",
+          "value": "战前—战时—战后设计实践连续"
+        },
+        {
+          "field": "批评对象",
+          "value": "战后 tabula rasa（白纸重来）叙事"
+        }
+      ],
+      "context": "全书导论与第 7 章反复陈述的方法论框架，用于解释日本战后设计“奇迹”的 wartime 基础。",
+      "controversy": "与多数主张 1945 年断裂的日本设计史叙事相左。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节篇幅定义并论证该框架，具备多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "核心主张",
+          "span": "L134",
+          "quote": "Even with radical changes in the Japanese sociopolitical landscape, the continuous activities of several key designers (and corporate sponsors) served as a bridge across the war, forming the basis of contemporary design practice.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "核心主张",
+          "span": "L136",
+          "quote": "Designers transformed practices forged in the distinct sociopolitical climates of the prewar and wartime eras to suit postwar needs.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "批评对象",
+          "span": "L136",
+          "quote": "This argument goes against the grain of most standard design histories, which usually maintain a decisive break between the pre- and postwar periods, often strategically erasing the genealogies and continuities of Japanese design through the century.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "shogyo-bijutsu",
+      "title_zh": "商业美术（shōgyō bijutsu）",
+      "name_en": "Shōgyō bijutsu (commercial art)",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "shōgyō bijutsu",
+        "shogyo bijutsu",
+        "商业美术",
+        "商業美術"
+      ],
+      "location": "",
+      "description_zh": "滨田益二约 1926 年从英语 commercial art 直译创造的日语术语，意为“一切实用艺术的总称”。到 1932 年已进入标准工具书并通用。滨田把它界定为“有目的的艺术”，与为审美欣赏而作的“纯艺术”相对。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "滨田益二"
+        },
+        {
+          "field": "时间",
+          "value": "约 1926"
+        },
+        {
+          "field": "字面义",
+          "value": "一切实用艺术的总称"
+        },
+        {
+          "field": "对立概念",
+          "value": "纯艺术（junsui geijutsu）"
+        }
+      ],
+      "context": "第 1 章“Defining Commercial Art”一节系统梳理该术语的提出、流通与理论内涵。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该术语的提出者、时间、定义与理论对立有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "提出",
+          "span": "L178",
+          "quote": "Hamada Masuji coined the Japanese term for commercial art, shōgyō bijutsu, around 1926 as a direct translation from the English to serve as a “general term for all practical art” (jissai geijutsu).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "流通",
+          "span": "L178",
+          "quote": "By 1932 it was listed in standard reference publications and was in common use. It was, in Hamada’s words, a form of “artistic industry” (bijutsuteki sangyō).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "定义",
+          "span": "L384",
+          "quote": "Hamada called commercial art “art with a purpose” (mokuteki no bijutsu), distinct from pure art or art for art’s sake, which was produced entirely for aesthetic appreciation and individual expression.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/hamada-masuji",
+          "note": "约 1926 年创译并系统阐述"
+        }
+      ]
+    },
+    {
+      "slug": "nihon-shumi",
+      "title_zh": "日本趣味（Nihon shumi）",
+      "name_en": "Nihon shumi (Japanese taste)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Nihon shumi",
+        "Japanese taste",
+        "日本趣味"
+      ],
+      "location": "",
+      "description_zh": "1920–30 年代日本消费市场中与西式商品并行的一套营销取向，以和服、传统饮食、点心等“和风”商品为载体，诉诸对日本传统美学的怀旧与品味。三越的“元禄风”时尚运动是其典型，Ars 系列还专门出版一卷讨论“日本趣味”广告。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "营销与文化品味取向"
+        },
+        {
+          "field": "时段",
+          "value": "1920–30 年代"
+        },
+        {
+          "field": "典型",
+          "value": "三越“元禄风”时尚运动"
+        },
+        {
+          "field": "出版物",
+          "value": "Ars 系列“日本趣味”专卷"
+        }
+      ],
+      "context": "第 2 章“Tradition, Japanese Taste, and Corporate Logos”一节讨论传统脚本、商标与和风消费的交汇。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该取向的市场形成、典型运动与出版专卷有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "市场形成",
+          "span": "L660",
+          "quote": "Alongside the burgeoning demand for Western-style (yōfū) goods, the continued appeal of Japanese-style (wafū) goods, such as kimonos and traditional drinks and food, especially sweets, inaugurated a distinct strand in marketing catering to what became known as Nihon shumi, or “Japanese taste.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "出版专卷",
+          "span": "L660",
+          "quote": "The Ars series dedicated an entire volume to advertising invoking “Japanese taste,” deploying aesthetic references to earlier domestic aesthetic forms.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "三越案例",
+          "span": "L660",
+          "quote": "Mitsukoshi launched an enormously profitable Edo-period “Genroku” (1688–1703) style fashion campaign that developed into a widespread “Genroku boom” during the period immediately after Japan’s victory in the Russo-Japanese War (1904–5).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "institution/mitsukoshi",
+          "note": "三越“元禄风”时尚运动"
+        }
+      ]
+    },
+    {
+      "slug": "modern-girl",
+      "title_zh": "现代女孩（modern girl／moga）",
+      "name_en": "Modern girl (moga)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "modern girl",
+        "moga",
+        "モダンガール",
+        "现代女孩",
+        "摩登女郎"
+      ],
+      "location": "",
+      "description_zh": "1920 年代起跨国流通的女性形象：短发、直筒连衣裙、明妆、公开吸烟，常出没于咖啡馆与都市娱乐场所。她具有跨文化、多族裔的可变特征，既被广告商塑造成时尚偶像，也被视为对父权秩序的威胁。日本广告常把她与现代男孩（mobo）并置。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "跨国女性形象／消费主体"
+        },
+        {
+          "field": "特征",
+          "value": "短发、直筒裙、明妆、公开吸烟"
+        },
+        {
+          "field": "男性对应",
+          "value": "modern boy（mobo）"
+        },
+        {
+          "field": "矛盾",
+          "value": "时尚偶像 vs. 父权威胁"
+        }
+      ],
+      "context": "第 3 章讨论资生堂女性图像，第 4 章讨论森永的 mobo/moga 广告；作者强调其跨国性与争议性。",
+      "controversy": "当时即被民族主义者视为社会威胁；作者反对把她仅读作白人化。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对现代女孩的视觉特征、跨国流通、性别政治与广告运用有多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "视觉特征",
+          "span": "L1163",
+          "quote": "From the 1920s, the rebellious, sensual modern girl with her short, sleek hairstyle; elegant shift dresses; visible makeup; and public cigarette smoking became a prominent stylistic inspiration for Shiseido imagery and women’s fashion around the world.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "跨国性",
+          "span": "L1163",
+          "quote": "She was not the sole preserve of any one country or region, and she had transcultural and multiracial characteristics inflected by a wide range of locales.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "性别政治",
+          "span": "L1163",
+          "quote": "Scholars have amply demonstrated that as much as she was a fashion icon, the Japanese modern girl was also perceived by many as a threat to the national patriarchy.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "广告运用",
+          "span": "L1400",
+          "quote": "A host of advertisements spotlighted such modern cosmopolitan couples; for example, one that ran on the back of concert programs and in newspapers showed a stylized abstract drawing of a modern boy (mobo) with a mustache and a sporty boater hat and a modern girl (moga) with a flapper-style bob (figure 4.15).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "institution/shiseido",
+          "note": "资生堂广告以现代女孩为主要女性形象"
+        }
+      ]
+    },
+    {
+      "slug": "rubi",
+      "title_zh": "注音假名（rubi／furigana）",
+      "name_en": "Rubi (furigana)",
+      "type": "term",
+      "sub_type": "typographic_term",
+      "aliases": [
+        "rubi",
+        "furigana",
+        "ルビ",
+        "振り仮名",
+        "注音假名"
+      ],
+      "location": "",
+      "description_zh": "印在汉字上方或旁边、以较小字号标注读音的假名。其使用可追溯至八世纪《日本书纪》《古事记》，九世纪假名成立后通行。1930 年代围绕 rubi 发生语言改革争论，1938 年内务省发出避免在报刊与教科书使用 rubi 的通告，但设计师仍把它当作排版手段。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "汉字注音标记"
+        },
+        {
+          "field": "起源",
+          "value": "八世纪文本"
+        },
+        {
+          "field": "1938 通告",
+          "value": "内务省建议报刊、教科书避免使用"
+        },
+        {
+          "field": "广告用法",
+          "value": "片假名 rubi 制造外来／现代联想"
+        }
+      ],
+      "context": "第 2 章以花王 1932 年日历说明 rubi 如何在字体层面制造多重语义。",
+      "controversy": "1930 年代语言改革者视其为文化拐杖，支持者视其为识字工具。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其历史、争议、政策通告与广告用法有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "历史",
+          "span": "L671",
+          "quote": "Historians date the application of rubi back to the earliest Japanese texts, for instance, the eighth-century Chronicles of Japan (Nihon shoki) and Records of Ancient Matters (Kojiki), but those rubi simply provided alternative kanji readings.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "1938 通告",
+          "span": "L673",
+          "quote": "While abolitionists succeeded in persuading the Japanese Home Ministry in 1938 to issue an oficial advisory to avoid the use of rubi in mass media journals and newspapers as well as in textbooks, rubi still visibly persisted in the public sphere on a reduced scale and as a strategic weapon in the arsenal of graphic designers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "广告用法",
+          "span": "L675",
+          "quote": "The katakana rubi gloss on the name associated the product with something foreign, as foreign loanwords (gairaigo) were often transliterated in katakana rather than hiragana.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "advertising-festival-parade-1930",
+      "title_zh": "1930 年东京广告节游行",
+      "name_en": "Tokyo advertising festival parade, 1930",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "aliases": [
+        "1930 advertising festival parade",
+        "广告节游行",
+        "広告祭パレード"
+      ],
+      "location": "日本东京银座",
+      "description_zh": "1930 年 3 月 26 日下午 2 至 8 时由广告公司 Shōjikisha 组织的日本首次全国广告节游行，两百多家公司沿银座与东京市中心行进逾半英里。报纸称其“让三百万东京人疯狂”。活动与关东大地震后首都复兴庆典同步，被视为消费广告与城市重生的共同庆典。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1930.3.26，14–20 时"
+        },
+        {
+          "field": "组织者",
+          "value": "Shōjikisha"
+        },
+        {
+          "field": "规模",
+          "value": "200 多家公司，行进逾半英里"
+        },
+        {
+          "field": "地点",
+          "value": "东京银座与市中心"
+        }
+      ],
+      "context": "导论“Parading Publicity”一节以该游行说明户外广告、城市空间与消费动员的结合。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、组织者、路线、规模与媒体反应有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "首创",
+          "span": "L198",
+          "quote": "In 1930 the first Japanese national advertising festival parade took this to a new scale (figure I.5).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "时间与规模",
+          "span": "L203",
+          "quote": "Organized by the advertising firm Shōjikisha and held on March 26, 1930, from 2 to 8 p.m., the festival included over two hundred participating companies marching more than half a mile through Ginza and downtown Tokyo.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "媒体反应",
+          "span": "L198",
+          "quote": "Enthusiastically covered in the press, the event was declared in Advertising World as “the parade that drove three million Tokyo residents crazy.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "游行规模",
+          "span": "L218",
+          "quote": "Warmly surrounded by the enthusiasm and applause of our citizens, more than 130 parade cars and over 1,000 life-size models ambled through the city center.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/tokyo",
+          "note": "银座与东京市中心"
+        }
+      ]
+    },
+    {
+      "slug": "thought-war-exhibition-1938",
+      "title_zh": "思想战展览会（1938）",
+      "name_en": "Thought War Exhibition (Shisōsen Tenrankai), 1938",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Shisōsen Tenrankai",
+        "Thought War Exhibition",
+        "思想战展览会",
+        "思想戦展覧会"
+      ],
+      "location": "日本东京日本桥",
+      "description_zh": "1938 年 2 月 9–26 日由内阁情报部在东京日本桥高岛屋举办的宣传展览，分三部分说明日本的思想战与宣传状况、世界宣传史以及中国抗日宣传的现状。每天约七万人参观，总计一百三十三万人次，随后在各地报纸赞助下巡展至首尔。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1938.2.9–26"
+        },
+        {
+          "field": "地点",
+          "value": "东京日本桥高岛屋"
+        },
+        {
+          "field": "主办",
+          "value": "内阁情报部（CIB）"
+        },
+        {
+          "field": "参观",
+          "value": "日均约 7 万，总计 133 万"
+        },
+        {
+          "field": "巡展",
+          "value": "各地报纸赞助，至首尔"
+        }
+      ],
+      "context": "第 6 章讨论总体战宣传体制，该展览是 CIB 把“思想战”概念公开化、大众化的关键活动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、地点、主办、分区、参观人数与巡展有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "时间地点",
+          "span": "L2303",
+          "quote": "On February 9–26, 1938, the cib sponsored the Thought War exhibition (Shisōsen Tenrankai), held at Takashimaya department store in Nihonbashi, Tokyo.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "展览内容",
+          "span": "L2303",
+          "quote": "Divided into three sections, the exhibition was dedicated to explaining the status of intellectual warfare and propaganda in Japan, the world history of propaganda, and the current state of Chinese anti-Japanese propaganda.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "参观人数",
+          "span": "L2303",
+          "quote": "Over 70,000 people per day attended, with a total attendance of 1,330,000.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "weisenfeld-fine-art-of-persuasion-2025",
+          "field": "巡展",
+          "span": "L2303",
+          "quote": "The exhibition then traveled throughout the country with the sponsorship of various local newspapers, making its way to Seoul.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/tokyo",
+          "note": "日本桥高岛屋"
+        }
+      ]
+    }
+  ]
+}

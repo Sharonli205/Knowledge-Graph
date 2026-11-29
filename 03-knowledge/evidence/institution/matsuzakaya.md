@@ -1,0 +1,9 @@
+# 证据：matsuzakaya
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-matsuzakaya-001 | units/institution/matsuzakaya | 1909 年 | fujioka-department-stores-japan-2014 | L31 | Matsuzakaya dispatched one of its founding family members (who later became the managing director of its first department store) to the United States in 1909 in order to expand his own store’s merchandise to include household goods, haberdashery, and cosmetics in addition to silk draperies. | basic_fact | article_fujioka-department-stores-japan-2014 | — |
+| evd-matsuzakaya-002 | units/institution/matsuzakaya | 1916 年 | fujioka-department-stores-japan-2014 | L65 | when Matsuzakaya renovated its branch in Ueno, Tokyo, into a Western-style building in 1916, the number of employees increased rapidly to 1,764 employees by 1922. | basic_fact | article_fujioka-department-stores-japan-2014 | — |
+| evd-matsuzakaya-003 | units/institution/matsuzakaya | 销售 | fujioka-department-stores-japan-2014 | L65 | Its sales also increased by a factor of 1,419 between 1914 and 1922. | basic_fact | article_fujioka-department-stores-japan-2014 | — |
+| evd-matsuzakaya-004 | units/institution/matsuzakaya | 1924 年 | fujioka-department-stores-japan-2014 | L81 | In 1924, Matsuzakaya opened a new store in Ginza, Tokyo, which was a symbol of recovery from the earthquake for the people of Tokyo and which also introduced a new entrance policy. | source_claim | article_fujioka-department-stores-japan-2014 | — |
+| evd-matsuzakaya-005 | units/institution/matsuzakaya | 入场政策 | fujioka-department-stores-japan-2014 | L81 | However, Matsuzakaya decided to allow its customers to enter in their own shoes in order to avoid inconveniencing shoppers at the door and thereby draw more people in. | basic_fact | article_fujioka-department-stores-japan-2014 | — |

@@ -1,0 +1,7 @@
+# 证据：mitsukoshi-western-furniture-set
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mitsukoshi-western-furniture-set-001 | units/work/mitsukoshi-western-furniture-set | 销售手法 | tamari-department-store-japan-mitsukoshi | L73 | Also of great interest is the idea of ‘a complete set’, (there were sets of not only tableware, but ready-made furniture), which was one of Mitsukoshi’s new merchandising ploys. | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |
+| evd-mitsukoshi-western-furniture-set-002 | units/work/mitsukoshi-western-furniture-set | 推出 | tamari-department-store-japan-mitsukoshi | L73 | Jinno (1999: 171-172) remarks that Mitsukoshi started to offer a ‘Mitsukoshi western furniture set’ (1926) for customers who were not yet familiar with the western style of furniture and its aesthetic. | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |
+| evd-mitsukoshi-western-furniture-set-003 | units/work/mitsukoshi-western-furniture-set | 内容 | tamari-department-store-japan-mitsukoshi | L73 | The set included not just the table and chairs, but a whole readymade set of items for the western-style room, including carpet, curtains, lighting apparatus, table centrepieces etc. | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |

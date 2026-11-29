@@ -1,0 +1,8 @@
+# 证据：morinaga-and-company
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-morinaga-and-company-001 | units/institution/morinaga-and-company | 创立 | weisenfeld-fine-art-of-persuasion-2025 | L1297 | It was not until Morinaga Taichirō (1865–1937) established the Morinaga Western Confectionery Shop (Morinaga Seiyōgashi Seizōsho) in Tokyo in 1899 (incorporated as Morinaga and Company Ltd. [Morinaga Seika Kabushiki Kaisha] in 1912) | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-morinaga-and-company-002 | units/institution/morinaga-and-company | 海外销售 | weisenfeld-fine-art-of-persuasion-2025 | L1318 | By the 1930s Morinaga was a large national company that was exporting to the United States and to Japan’s colonies. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-morinaga-and-company-003 | units/institution/morinaga-and-company | 连锁规模 | weisenfeld-fine-art-of-persuasion-2025 | L1492 | By the late 1930s, the company had nearly four thousand chain stores, which were collectively known as the Morinaga Beltline. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-morinaga-and-company-004 | units/institution/morinaga-and-company | 会员制 | weisenfeld-fine-art-of-persuasion-2025 | L1496 | The network formed a monthly subscription service called the mb Club (mb Kurabu) that sent members special confectioneries twice a month and invited them to exclusive events. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

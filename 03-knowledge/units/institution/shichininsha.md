@@ -52,4 +52,5 @@ location: "日本东京"
 
 **与publication**
 - `publisher_of`（出）：[《海报》（poster-magazine）](../publication/poster-magazine.md)。来源称该团体 1927 年起出版《Afiches》，《海报》即该刊
+- `created_by`（入）：[《阿菲什》（Afiches）](../publication/afiches.md)。七人社机关刊物
 

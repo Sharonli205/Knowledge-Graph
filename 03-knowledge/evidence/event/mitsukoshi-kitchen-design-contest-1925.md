@@ -1,0 +1,8 @@
+# 证据：mitsukoshi-kitchen-design-contest-1925
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mitsukoshi-kitchen-design-contest-1925-001 | units/event/mitsukoshi-kitchen-design-contest-1925 | 时间 | tamari-department-store-japan-mitsukoshi | L59 | A good example is the prize contests Mitsukoshi held for new kitchen designs in 1925. | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |
+| evd-mitsukoshi-kitchen-design-contest-1925-002 | units/event/mitsukoshi-kitchen-design-contest-1925 | 目标 | tamari-department-store-japan-mitsukoshi | L59 | The aim was to make cooking ergonomically more efficient as well as creating a more hygienic environment. | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |
+| evd-mitsukoshi-kitchen-design-contest-1925-003 | units/event/mitsukoshi-kitchen-design-contest-1925 | 结果 | tamari-department-store-japan-mitsukoshi | L59 | The two winning designs were both from women (selected from over 600 entries; The Record of Mitsukoshi, 1990:93). | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |
+| evd-mitsukoshi-kitchen-design-contest-1925-004 | units/event/mitsukoshi-kitchen-design-contest-1925 | 意义 | tamari-department-store-japan-mitsukoshi | L59 | The contest provided a good opportunity for women to become not just active consumers, but skilled designers as well, concerned to produce a more efficient domestic life. | interpretive_claim | article_tamari-department-store-japan-mitsukoshi | — |

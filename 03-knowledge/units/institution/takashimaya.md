@@ -42,4 +42,12 @@ links: []
 
 **与institution**
 - `influenced_by`（出）：[三越百货（mitsukoshi）](../institution/mitsukoshi.md)。1913 年效仿三越设立设计部。
+- `influenced`（入）：[阪急百货](../institution/hankyu-department-store.md)。来源称其他百货公司为利用阪急发现的车站市场，相继在终点站开店，高岛屋 1930 年大阪店即为一例（L83）
+
+**与building**
+- `part_of`（入）：[高岛屋大阪店](../building/takashimaya-osaka-store.md)。该建筑是高岛屋的大阪旗舰店
+
+**与procedure**
+- `procedure_used_by`（入）：[百货公司商品陈列](../procedure/department-store-display.md)。高岛屋大阪店 1907 年引入受万国博览会启发的西式商品陈列（L31）
+- `procedure_used_by`（入）：[百货公司商品多元化](../procedure/department-store-merchandise-diversification.md)。高岛屋 1907 年起扩展化妆品、进口服装与家庭用品，1931 年新品类占销售 32%
 

@@ -1,0 +1,8 @@
+# 证据：murota-kurazo
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-murota-kurazo-001 | units/person/murota-kurazo | 主编任期 | weisenfeld-fine-art-of-persuasion-2025 | L432 | From its inaugural issue through April 1935, the journal’s chief editor was Murota Kurazō. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-murota-kurazo-002 | units/person/murota-kurazo | 身份 | weisenfeld-fine-art-of-persuasion-2025 | L432 | Murota was not only a prominent editor, a prolific author, and the editor of several advertising dictionaries that codified professional terminology but also an active designer, particularly known for his poster designs for Morinaga and the Osaka Sogo (Sogō) department store café. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-murota-kurazo-003 | units/person/murota-kurazo | 行业地位 | weisenfeld-fine-art-of-persuasion-2025 | L434 | For Japanese professionals in the commercial design field, Advertising World was “a bible,” notes media sociologist Namba Kōji. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-murota-kurazo-004 | units/person/murota-kurazo | 代表策划 | weisenfeld-fine-art-of-persuasion-2025 | L455 | In his essay “One Hundred Small Advertisements,” Murota wrote at length about the new forms of print culture and objects of daily life through which advertising could costefectively infiltrate the private or public spheres of consumers. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |

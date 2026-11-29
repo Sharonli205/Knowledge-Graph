@@ -190,6 +190,60 @@
 - [《室内》（The House Interior）](../../units/publication/the-house-interior.md) — 证据（Breuer 家具与室内）
 - [胶合板切割家具原则（Cutout-Plywood Furniture）](../../units/concept/cutout-plywood-furniture.md) — 证据（Breuer 家具与室内）
 
+- [室田库造（Murota Kurazō）](../../units/person/murota-kurazo.md) — 证据（日本消费/广告）
+- [金丸重岭（Kanamaru Shigene）](../../units/person/kanamaru-shigene.md) — 证据（日本消费/广告）
+- [太田英茂（Ōta Hideshige）](../../units/person/ota-hideshige.md) — 证据（日本消费/广告）
+- [三岛海云（Mishima Kaiun）](../../units/person/mishima-kaiun.md) — 证据（日本消费/广告）
+- [森永太一郎（Morinaga Taichirō）](../../units/person/morinaga-taichiro.md) — 证据（日本消费/广告）
+- [矢部季（Yabe Sue）](../../units/person/yabe-sue.md) — 证据（日本消费/广告）
+- [宫下孝雄（Miyashita Takao）](../../units/person/miyashita-takao.md) — 证据（日本消费/广告）
+- [李香兰（Ri Kōran／山口淑子）（Ri Kōran (Yamaguchi Yoshiko)）](../../units/person/ri-koran.md) — 证据（日本消费/广告）
+- [森永制果（Morinaga and Company）（Morinaga and Company, Ltd.）](../../units/institution/morinaga-and-company.md) — 证据（日本消费/广告）
+- [可尔必思／Lacto 公司（Calpis）（Calpis (Lacto Company Ltd.)）](../../units/institution/calpis-lacto.md) — 证据（日本消费/广告）
+- [日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)）](../../units/institution/japan-tourist-bureau.md) — 证据（日本消费/广告）
+- [内阁情报部／内阁情报局（Cabinet Information Bureau）（Cabinet Information Bureau (CIB)）](../../units/institution/cabinet-information-bureau.md) — 证据（日本消费/广告）
+- [报道技术研究会（Hōken）（Society for the Study of News Techniques (Hōken)）](../../units/institution/hoken.md) — 证据（日本消费/广告）
+- [《广告界》（Advertising World／Kōkokukai）（Advertising World (Kōkokukai)）](../../units/publication/advertising-world.md) — 证据（日本消费/广告）
+- [《阿菲什》（Afiches）](../../units/publication/afiches.md) — 证据（日本消费/广告）
+- [《现代商业美术全集》（The Complete Commercial Artist）（The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)）](../../units/publication/complete-commercial-artist.md) — 证据（日本消费/广告）
+- [1924 年可尔必思国际海报竞赛获奖设计（Dünkelsbühler）（Calpis poster by Otto Dünkelsbühler, 1924）](../../units/work/calpis-poster-1924.md) — 证据（日本消费/广告）
+- [森永天使商标（Morinaga angel logo）](../../units/work/morinaga-angel-logo.md) — 证据（日本消费/广告）
+- [跨战设计（Transwar Design）](../../units/concept/transwar-design.md) — 证据（日本消费/广告）
+- [商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）](../../units/term/shogyo-bijutsu.md) — 证据（日本消费/广告）
+- [日本趣味（Nihon shumi）（Nihon shumi (Japanese taste)）](../../units/concept/nihon-shumi.md) — 证据（日本消费/广告）
+- [现代女孩（modern girl／moga）（Modern girl (moga)）](../../units/concept/modern-girl.md) — 证据（日本消费/广告）
+- [注音假名（rubi／furigana）（Rubi (furigana)）](../../units/term/rubi.md) — 证据（日本消费/广告）
+- [1930 年东京广告节游行（Tokyo advertising festival parade, 1930）](../../units/event/advertising-festival-parade-1930.md) — 证据（日本消费/广告）
+- [思想战展览会（1938）（Thought War Exhibition (Shisōsen Tenrankai), 1938）](../../units/event/thought-war-exhibition-1938.md) — 证据（日本消费/广告）
+- [资生堂意匠部（Shiseido Design Division (ishōbu)）](../../units/institution/shiseido-design-division.md) — 证据（日本消费/广告）
+- [《资生堂月刊》（Shiseido Monthly (Shiseido Geppō)）](../../units/publication/shiseido-geppo.md) — 证据（日本消费/广告）
+- [《Shiseido Graph》](../../units/publication/shiseido-graph.md) — 证据（日本消费/广告）
+- [《连锁店》（Chainstore / The Chainstore Research）](../../units/publication/chainstore-magazine.md) — 证据（日本消费/广告）
+- [花椿会（Hanatsubaki-kai (The Camellia Club)）](../../units/institution/hanatsubaki-kai.md) — 证据（日本消费/广告）
+- [《美容读本》（Biyō Yomihon (Beauty Manual)）](../../units/publication/biyo-yomihon.md) — 证据（日本消费/广告）
+- [资生堂小姐（Miss Shiseido）](../../units/term/miss-shiseido.md) — 证据（日本消费/广告）
+- [银座阳伞女郎游行（Ginza Parasol Girls Parade）](../../units/event/ginza-parasol-parade.md) — 证据（日本消费/广告）
+- [资生堂橱窗陈列（Shiseido Show Window Display (chinretsu mado)）](../../units/procedure/shiseido-show-window-display.md) — 证据（日本消费/广告）
+- [花椿发油（Hanatsubaki Hair Oil）](../../units/work/hanatsubaki-hair-oil.md) — 证据（日本消费/广告）
+- [跨国美容图像（Transnational Beauty Imagery）](../../units/concept/transnational-beauty-imagery.md) — 证据（日本消费/广告）
+- [镜中凝视（Mirroring the Gaze）](../../units/concept/mirroring-the-gaze.md) — 证据（日本消费/广告）
+- [松坂屋（Matsuzakaya）](../../units/institution/matsuzakaya.md) — 证据（日本消费/广告）
+- [阪急百货（Hankyu Department Store）](../../units/institution/hankyu-department-store.md) — 证据（日本消费/广告）
+- [三越日本桥本店（Mitsukoshi Nihonbashi Store）](../../units/building/mitsukoshi-nihonbashi-store.md) — 证据（日本消费/广告）
+- [高岛屋大阪店（Takashimaya Osaka Store）](../../units/building/takashimaya-osaka-store.md) — 证据（日本消费/广告）
+- [吴服店（Gofukuten (dry goods store)）](../../units/term/gofukuten.md) — 证据（日本消费/广告）
+- [三越百货店宣言（Mitsukoshi Department Store Declaration）](../../units/event/mitsukoshi-department-store-declaration.md) — 证据（日本消费/广告）
+- [百货公司商品陈列（Department store merchandise display）](../../units/procedure/department-store-display.md) — 证据（日本消费/广告）
+- [百货公司商品多元化（Department store merchandise diversification）](../../units/procedure/department-store-merchandise-diversification.md) — 证据（日本消费/广告）
+- [林浩平（Hayashi Kohei）](../../units/person/hayashi-kohei.md) — 证据（日本消费/广告）
+- [三越流行会（Ryukokai）](../../units/institution/ryukokai.md) — 证据（日本消费/广告）
+- [三越趣味（Mitsukoshi taste (Mitsukoshi gonomi)）](../../units/concept/mitsukoshi-taste.md) — 证据（日本消费/广告）
+- [三越模型房间（Mitsukoshi model rooms）](../../units/work/mitsukoshi-model-rooms.md) — 证据（日本消费/广告）
+- [三越西式家具套装（Mitsukoshi western furniture set）](../../units/work/mitsukoshi-western-furniture-set.md) — 证据（日本消费/广告）
+- [文化住宅（Bunka jyutaku (culture house)）](../../units/concept/bunka-jyutaku.md) — 证据（日本消费/广告）
+- [1925 年三越厨房设计竞赛（Mitsukoshi kitchen design contest (1925)）](../../units/event/mitsukoshi-kitchen-design-contest-1925.md) — 证据（日本消费/广告）
+- [舶来（Hakurai）](../../units/term/hakurai.md) — 证据（日本消费/广告）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

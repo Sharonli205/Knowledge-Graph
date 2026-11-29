@@ -44,3 +44,9 @@ location: "日本东京"
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `influenced`（入）：[东京站前广场计划（1952）](../work/tokyo-station-plaza-plan-1952.md)。来源称该计划是 GK 设计集团结成的契机
+
+**与person**
+- `founder_of`（入）：[小池岩太郎](../person/koike-iwataro.md)。来源称其深度参与 GK 工业设计研究所的设立；既有 GK 卡记 1954 年由小池与七名学生组成团队

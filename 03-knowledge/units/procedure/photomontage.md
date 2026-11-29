@@ -80,6 +80,7 @@ location: ""
 
 **与person**
 - `uses_procedure`（入）：[亚历山大·罗德琴科](../person/alexander-rodchenko.md)。罗德琴科在《关于它》中把照片碎片组合成蒙太奇照片
+- `uses_procedure`（入）：[金丸重岭（Kanamaru Shigene）](../person/kanamaru-shigene.md)。大学眼药水广告以摄影蒙太奇构成无身眼睛
 
 **与publication**
 - `uses_procedure`（入）：[《日本》](../publication/nippon-magazine.md)。《日本》广泛运用蒙太奇摄影与新颖排版

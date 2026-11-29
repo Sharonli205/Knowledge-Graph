@@ -102,6 +102,44 @@
 - [色彩同时性（Simultanism）](../../units/concept/simultanism.md) — 证据（运动词典/出版物）
 - [奥兰德·罗德里格（Olinde Rodrigues）](../../units/person/olinde-rodrigues.md) — 证据（运动词典/出版物）
 
+- [室田库造（Murota Kurazō）](../../units/person/murota-kurazo.md) — 证据（日本广告/印刷/刊物）
+- [金丸重岭（Kanamaru Shigene）](../../units/person/kanamaru-shigene.md) — 证据（日本广告/印刷/刊物）
+- [太田英茂（Ōta Hideshige）](../../units/person/ota-hideshige.md) — 证据（日本广告/印刷/刊物）
+- [三岛海云（Mishima Kaiun）](../../units/person/mishima-kaiun.md) — 证据（日本广告/印刷/刊物）
+- [森永太一郎（Morinaga Taichirō）](../../units/person/morinaga-taichiro.md) — 证据（日本广告/印刷/刊物）
+- [矢部季（Yabe Sue）](../../units/person/yabe-sue.md) — 证据（日本广告/印刷/刊物）
+- [宫下孝雄（Miyashita Takao）](../../units/person/miyashita-takao.md) — 证据（日本广告/印刷/刊物）
+- [李香兰（Ri Kōran／山口淑子）（Ri Kōran (Yamaguchi Yoshiko)）](../../units/person/ri-koran.md) — 证据（日本广告/印刷/刊物）
+- [森永制果（Morinaga and Company）（Morinaga and Company, Ltd.）](../../units/institution/morinaga-and-company.md) — 证据（日本广告/印刷/刊物）
+- [可尔必思／Lacto 公司（Calpis）（Calpis (Lacto Company Ltd.)）](../../units/institution/calpis-lacto.md) — 证据（日本广告/印刷/刊物）
+- [日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)）](../../units/institution/japan-tourist-bureau.md) — 证据（日本广告/印刷/刊物）
+- [内阁情报部／内阁情报局（Cabinet Information Bureau）（Cabinet Information Bureau (CIB)）](../../units/institution/cabinet-information-bureau.md) — 证据（日本广告/印刷/刊物）
+- [报道技术研究会（Hōken）（Society for the Study of News Techniques (Hōken)）](../../units/institution/hoken.md) — 证据（日本广告/印刷/刊物）
+- [《广告界》（Advertising World／Kōkokukai）（Advertising World (Kōkokukai)）](../../units/publication/advertising-world.md) — 证据（日本广告/印刷/刊物）
+- [《阿菲什》（Afiches）](../../units/publication/afiches.md) — 证据（日本广告/印刷/刊物）
+- [《现代商业美术全集》（The Complete Commercial Artist）（The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)）](../../units/publication/complete-commercial-artist.md) — 证据（日本广告/印刷/刊物）
+- [1924 年可尔必思国际海报竞赛获奖设计（Dünkelsbühler）（Calpis poster by Otto Dünkelsbühler, 1924）](../../units/work/calpis-poster-1924.md) — 证据（日本广告/印刷/刊物）
+- [森永天使商标（Morinaga angel logo）](../../units/work/morinaga-angel-logo.md) — 证据（日本广告/印刷/刊物）
+- [跨战设计（Transwar Design）](../../units/concept/transwar-design.md) — 证据（日本广告/印刷/刊物）
+- [商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）](../../units/term/shogyo-bijutsu.md) — 证据（日本广告/印刷/刊物）
+- [日本趣味（Nihon shumi）（Nihon shumi (Japanese taste)）](../../units/concept/nihon-shumi.md) — 证据（日本广告/印刷/刊物）
+- [现代女孩（modern girl／moga）（Modern girl (moga)）](../../units/concept/modern-girl.md) — 证据（日本广告/印刷/刊物）
+- [注音假名（rubi／furigana）（Rubi (furigana)）](../../units/term/rubi.md) — 证据（日本广告/印刷/刊物）
+- [1930 年东京广告节游行（Tokyo advertising festival parade, 1930）](../../units/event/advertising-festival-parade-1930.md) — 证据（日本广告/印刷/刊物）
+- [思想战展览会（1938）（Thought War Exhibition (Shisōsen Tenrankai), 1938）](../../units/event/thought-war-exhibition-1938.md) — 证据（日本广告/印刷/刊物）
+- [资生堂意匠部（Shiseido Design Division (ishōbu)）](../../units/institution/shiseido-design-division.md) — 证据（日本广告/印刷/刊物）
+- [《资生堂月刊》（Shiseido Monthly (Shiseido Geppō)）](../../units/publication/shiseido-geppo.md) — 证据（日本广告/印刷/刊物）
+- [《Shiseido Graph》](../../units/publication/shiseido-graph.md) — 证据（日本广告/印刷/刊物）
+- [《连锁店》（Chainstore / The Chainstore Research）](../../units/publication/chainstore-magazine.md) — 证据（日本广告/印刷/刊物）
+- [花椿会（Hanatsubaki-kai (The Camellia Club)）](../../units/institution/hanatsubaki-kai.md) — 证据（日本广告/印刷/刊物）
+- [《美容读本》（Biyō Yomihon (Beauty Manual)）](../../units/publication/biyo-yomihon.md) — 证据（日本广告/印刷/刊物）
+- [资生堂小姐（Miss Shiseido）](../../units/term/miss-shiseido.md) — 证据（日本广告/印刷/刊物）
+- [银座阳伞女郎游行（Ginza Parasol Girls Parade）](../../units/event/ginza-parasol-parade.md) — 证据（日本广告/印刷/刊物）
+- [资生堂橱窗陈列（Shiseido Show Window Display (chinretsu mado)）](../../units/procedure/shiseido-show-window-display.md) — 证据（日本广告/印刷/刊物）
+- [花椿发油（Hanatsubaki Hair Oil）](../../units/work/hanatsubaki-hair-oil.md) — 证据（日本广告/印刷/刊物）
+- [跨国美容图像（Transnational Beauty Imagery）](../../units/concept/transnational-beauty-imagery.md) — 证据（日本广告/印刷/刊物）
+- [镜中凝视（Mirroring the Gaze）](../../units/concept/mirroring-the-gaze.md) — 证据（日本广告/印刷/刊物）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

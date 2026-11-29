@@ -1,0 +1,7 @@
+# 证据：bunka-jyutaku
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bunka-jyutaku-001 | units/concept/bunka-jyutaku | 展示 | tamari-department-store-japan-mitsukoshi | L63 | The various images of new lifestyles and the designs for modern houses materialized in 1922 at the Peace Memorial Exposition (Heiwa kinen hakurankai) in a group of fourteen model houses, the so-called ‘culture houses’ (bunka jyutaku) in a ‘Cultural Village’. | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |
+| evd-bunka-jyutaku-002 | units/concept/bunka-jyutaku | 空间特征 | tamari-department-store-japan-mitsukoshi | L63 | The culture houses offered: ‘the use of chairs over the traditional practice of floor-sitting (on tatami mats) and the removal of the long surrounding corridors (engawa) and sliding doors characteristic of detached houses in Japan at the time, in favour of fixed walls and windows’ (Sand 2000:100). | basic_fact | article_tamari-department-store-japan-mitsukoshi | — |
+| evd-bunka-jyutaku-003 | units/concept/bunka-jyutaku | 布局 | tamari-department-store-japan-mitsukoshi | L63 | The cultural house also promoted an idea of a familyoriented room layout which was designed to give more importance to family activities as opposed to rooms for entertaining guests (Sand, 1998: 202). | source_claim | article_tamari-department-store-japan-mitsukoshi | — |

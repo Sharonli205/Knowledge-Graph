@@ -1,0 +1,8 @@
+# 证据：cabinet-information-bureau
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-cabinet-information-bureau-001 | units/institution/cabinet-information-bureau | 设立与升格 | weisenfeld-fine-art-of-persuasion-2025 | L2040 | Soon after, in 1936, the Japanese Home Ministry created the Cabinet Information Board or cib (Naikaku Jōhōbu); the board was elevated to a bureau (Naikaku Jōhō Kyoku) in 1940, as a central hub for producing national propaganda, although this agency never had the extensive control that the Nazis did. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-cabinet-information-bureau-002 | units/institution/cabinet-information-bureau | 展览 | weisenfeld-fine-art-of-persuasion-2025 | L2303 | On February 9–26, 1938, the cib sponsored the Thought War exhibition (Shisōsen Tenrankai), held at Takashimaya department store in Nihonbashi, Tokyo. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-cabinet-information-bureau-003 | units/institution/cabinet-information-bureau | 展览规模 | weisenfeld-fine-art-of-persuasion-2025 | L2303 | Over 70,000 people per day attended, with a total attendance of 1,330,000. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-cabinet-information-bureau-004 | units/institution/cabinet-information-bureau | 刊物 | weisenfeld-fine-art-of-persuasion-2025 | L2305 | The cib also launched the national policy publication Photographic Weekly Report (Shashin shūhō) in 1938 under the editorship of Hayashi Kenichi (later a member of the Hōken); it was published weekly until 1944 | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

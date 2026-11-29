@@ -53,3 +53,7 @@ location: ""
 - `member_of`（出）：[新建筑工业艺术大学](../institution/shin-kenchiku-kogei-gakuin.md)。龟仓雄策曾在新建筑工业艺术大学学习
 - `has_member`（入）：[日本广告美术会（JAAC / Nissenbi）](../institution/japan-advertising-artists-club.md)。来源称 Kamekura 等人在战时合作后于 1951 年共同创立该组织
 - `has_member`（入）：[日本设计中心（Nippon Design Center）](../institution/nippon-design-center.md)。来源称 NDC 由 Kamekura 等知名平面设计师运营
+- `has_member`（入）：[报道技术研究会（Hōken）](../institution/hoken.md)。龟仓雄策为成员
+
+**与person**
+- `teacher_of`（入）：[太田英茂（Ōta Hideshige）](../person/ota-hideshige.md)。龟仓雄策曾在其广告事务所工作，视其为师辈

@@ -44,3 +44,6 @@ ch37「宣传·日本」一节把《图画周刊》与《前线》并列为日�
 ## 关系
 
 （暂无已放行关系。）
+
+**与institution**
+- `publisher_of`（入）：[内阁情报部／内阁情报局（Cabinet Information Bureau）](../institution/cabinet-information-bureau.md)。1938 年创办《写真周报》

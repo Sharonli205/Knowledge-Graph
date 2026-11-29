@@ -1,0 +1,8 @@
+# 证据：miyashita-takao
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-miyashita-takao-001 | units/person/miyashita-takao | 德国设计论 | weisenfeld-fine-art-of-persuasion-2025 | L250 | Design professor Miyashita Takao (1890–1972), writing in Advertising World in 1929, noted German design’s far-reaching impact on the global design world with Japan among the nations that had been most influenced. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-miyashita-takao-002 | units/person/miyashita-takao | 印刷论 | weisenfeld-fine-art-of-persuasion-2025 | L517 | He wrote a series on the relationship between print media and modern advertising, praising the merits of this long-standing visual tradition in Japan. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-miyashita-takao-003 | units/person/miyashita-takao | 艺术观 | weisenfeld-fine-art-of-persuasion-2025 | L519 | For him, they treated art with conscience and fought for its value. Their work was a new kind of public art, characterized by functionality and amenability to the rhythm of the times. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-miyashita-takao-004 | units/person/miyashita-takao | 师生关系 | weisenfeld-fine-art-of-persuasion-2025 | L943 | The company had actually invited Hara’s teacher Miyashita Takao to submit to the competition, but he was unavailable and recommended that his student, who had graduated in 1921 and was now heading the printing program at the Tokyo Metropolitan School of Industrial Arts, take his place. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

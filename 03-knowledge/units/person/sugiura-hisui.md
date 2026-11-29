@@ -55,3 +55,4 @@ location: ""
 
 **与publication**
 - `created_by`（入）：[《海报》](../publication/poster-magazine.md)。七人帮由杉浦非水成立并发行《海报》
+- `created_by`（入）：[《阿菲什》（Afiches）](../publication/afiches.md)。主编并设计封面

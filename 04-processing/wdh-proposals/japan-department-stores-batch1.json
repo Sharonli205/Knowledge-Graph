@@ -1,0 +1,489 @@
+{
+  "batch": "japan-department-stores-batch1",
+  "source_ids": [
+    "fujioka-department-stores-japan-2014",
+    "tamari-department-store-japan-mitsukoshi"
+  ],
+  "items": [
+    {
+      "slug": "matsuzakaya",
+      "title_zh": "松坂屋",
+      "name_en": "Matsuzakaya",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Matsuzakaya Department Store", "松坂屋百货"],
+      "location": "日本名古屋、东京、大阪",
+      "description_zh": "日本老牌吴服店，与三越、高岛屋并列为 1900–1930 年代主要百货公司。1909 年派创始家族成员赴美，把商品线从绸缎扩展到家庭用品、服饰杂货与化妆品，次年建成首家百货店。1916 年上野店改建为西式建筑后，员工由 1900 年的 147 人增至 1922 年的 1,764 人，1914–1922 年销售额增长 1,419 倍。1924 年在东京银座开设新店，率先允许顾客穿鞋入内，以招徕大众客群。",
+      "description_en": "",
+      "body": [
+        {"field": "业态", "value": "吴服店转型的百货公司"},
+        {"field": "1909 年", "value": "派创始家族成员赴美扩展商品线"},
+        {"field": "1916 年", "value": "上野店改建为西式建筑"},
+        {"field": "1922 年", "value": "员工 1,764 人；1914–1922 年销售额增至 1,419 倍"},
+        {"field": "1924 年", "value": "东京银座新店，允许穿鞋入店"}
+      ],
+      "context": "Fujioka 以三越、松坂屋、高岛屋三家主要百货公司为例，说明日本零售现代化的不同路径；松坂屋代表自行派员赴美学、逐步改造的老牌吴服店。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对松坂屋的赴美考察、上野店扩建、销售增长与银座入场政策有连续实质陈述。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "1909 年", "span": "L31", "quote": "Matsuzakaya dispatched one of its founding family members (who later became the managing director of its first department store) to the United States in 1909 in order to expand his own store’s merchandise to include household goods, haberdashery, and cosmetics in addition to silk draperies.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "1916 年", "span": "L65", "quote": "when Matsuzakaya renovated its branch in Ueno, Tokyo, into a Western-style building in 1916, the number of employees increased rapidly to 1,764 employees by 1922.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "销售", "span": "L65", "quote": "Its sales also increased by a factor of 1,419 between 1914 and 1922.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "1924 年", "span": "L81", "quote": "In 1924, Matsuzakaya opened a new store in Ginza, Tokyo, which was a symbol of recovery from the earthquake for the people of Tokyo and which also introduced a new entrance policy.", "scope": "source_claim"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "入场政策", "span": "L81", "quote": "However, Matsuzakaya decided to allow its customers to enter in their own shoes in order to avoid inconveniencing shoppers at the door and thereby draw more people in.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "institution/mitsukoshi", "note": "来源称松坂屋等老牌吴服店为与三越竞争、追随三越的成功模式而现代化（L29）"}
+      ]
+    },
+    {
+      "slug": "hankyu-department-store",
+      "title_zh": "阪急百货",
+      "name_en": "Hankyu Department Store",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Hankyu Hyakkaten", "阪急百貨店"],
+      "location": "日本大阪及铁路终点站",
+      "description_zh": "日本独特的车站型百货公司，1925 年在大阪试办，1929 年正式成立。它主要销售食品、玩具、书籍、生活用品等，价格略低于三越、松坂屋、高岛屋的时尚商品。其特点是把店址设在铁路终点站，锁定往返市中心的通勤者，创始人认为这样几乎无需广告。此后高岛屋大阪店（1930）、东横涩谷店（1934）、岩田屋福冈店（1936）相继在车站开店。",
+      "description_en": "",
+      "body": [
+        {"field": "试办", "value": "1925 年，大阪"},
+        {"field": "正式成立", "value": "1929 年"},
+        {"field": "商品", "value": "食品、玩具、书籍、生活用品、化妆品等，价格较实用"},
+        {"field": "选址", "value": "铁路终点站，面向通勤者"},
+        {"field": "后继者", "value": "高岛屋大阪店 1930、东横涩谷店 1934、岩田屋福冈店 1936"}
+      ],
+      "context": "Fujioka 以阪急说明不同于吴服店转型路径的日本本土百货类型：以铁路客流与低价实用商品打开大众市场。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对阪急的成立时间、商品结构、车站选址逻辑及同业的跟进有连续实质陈述。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "成立", "span": "L83", "quote": "After an initial trial in Osaka in 1925, the Hankyu department store was firmly established in 1929.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "商品", "span": "L83", "quote": "It mainly sold food, toys, books, household goods, cosmetics, stationery, shoes, and silk draperies, all of which were slightly cheaper and more practical than the more fashionable products sold at Mitsukoshi, Matsuzakaya, and Takashimaya.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "选址", "span": "L83", "quote": "The real uniqueness of the Hankyu department store approach, however, was in its location: while other department stores were located on main streets in city centers, Hankyu department stores were located at major train station terminals.", "scope": "source_claim"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "广告", "span": "L83", "quote": "The founder of Hankyu had shrewdly anticipated that locating stores at train terminals would eliminate the need for advertisement of any kind, since the potential customers were already there", "scope": "source_claim"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "同业跟进", "span": "L83", "quote": "Takashimaya launched its new store in Osaka in 1930, Toyoko opened its first store in Shibuya in 1934, and Iwataya established its store in Fukuoka in 1936.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "institution/takashimaya", "note": "来源称其他百货公司为利用阪急发现的车站市场，相继在终点站开店，高岛屋 1930 年大阪店即为一例（L83）"}
+      ]
+    },
+    {
+      "slug": "mitsukoshi-nihonbashi-store",
+      "title_zh": "三越日本桥本店",
+      "name_en": "Mitsukoshi Nihonbashi Store",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["Mitsukoshi Nihonbashi headquarters", "三越日本橋本店"],
+      "location": "日本东京日本桥",
+      "description_zh": "三越位于东京日本桥的总店，1913 年建成（Tamari 记为 1914 年），为六层文艺复兴风格建筑（含地下一层），营业面积 13,210 平方米。店内配置电梯、暖气、通风、消防喷淋与日本最早的手扶电梯，另有屋顶花园与茶室。Tamari 强调其中央楼梯与彩绘玻璃屋顶营造的剧场性室内，使百货店成为“梦幻世界”式的消费空间。",
+      "description_en": "",
+      "body": [
+        {"field": "落成", "value": "Fujioka 记 1913 年；Tamari 记 1914 年"},
+        {"field": "风格", "value": "文艺复兴式，白色砖"},
+        {"field": "规模", "value": "六层（Fujioka）/ 五层（Tamari），含地下一层，13,210 平方米"},
+        {"field": "设备", "value": "电梯、暖气、通风、消防喷淋、日本最早的手扶电梯"},
+        {"field": "室内", "value": "五层挑高中庭、屋顶花园、茶室、彩绘玻璃屋顶"}
+      ],
+      "context": "Fujioka 把它视为日本现代零售起点的西式旗舰店；Tamari 则从建筑与室内 theatricality 分析其消费空间效果。",
+      "controversy": "Fujioka 记该店 1913 年落成、为六层建筑；Tamari 记 1914 年、地上五层。二者对年份与层数的表述不一致，待核。",
+      "admission": {"role": "subject", "reason": "两篇来源均对该建筑的年代、风格、技术设备与室内效果有实质描述。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "落成", "span": "L37", "quote": "as its anchor store in Nihonbashi, Tokyo, in 1913.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "设备", "span": "L37", "quote": "The store was a showcase of the latest Western technology, boasting everything from elevators, heating, and ventilation to a sprinkler system in case of fire and Japan’s very first escalators.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "室内", "span": "L37", "quote": "In addition to its grand main entrance and impressive fivestory-high central hall, the Mitsukoshi store also had a roof garden and tea ceremony room.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "建筑", "span": "L35", "quote": "The building was designed in Renaissance style with the use of white brick and the format of the building comprised of an underground floor and five stories with a total area of 13,210 square metres.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "设施", "span": "L35", "quote": "There were also an elegant western style dining room and an elaborately outfitted common-room for both staff and customers.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "室内", "span": "L43", "quote": "The huge stained-glass roof reminiscent of the 1851 Crystal Palace International Exhibition, had also been taken up in what is generally described as the world’s first department store, Bon Marché in Paris", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/mitsukoshi", "note": "该建筑是三越的日本桥旗舰店/总店"},
+        {"predicate": "located_at", "target": "place/tokyo", "note": "位于东京日本桥"}
+      ]
+    },
+    {
+      "slug": "takashimaya-osaka-store",
+      "title_zh": "高岛屋大阪店",
+      "name_en": "Takashimaya Osaka Store",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["Osaka Takashimaya", "高島屋大阪店"],
+      "location": "日本大阪长堀",
+      "description_zh": "高岛屋位于大阪的旗舰店。1907 年高岛屋将大阪店改造为现代风格，开始经营化妆品、进口服装与家庭用品，并引入受 1880–1890 年代万国博览会启发的西式商品陈列。1922 年在长堀建成八层哥特式新馆（含地下一层），与三越日本桥店同为日本现代零售的开端。",
+      "description_en": "",
+      "body": [
+        {"field": "1907 年", "value": "改造为现代风格，扩展商品线并引入西式陈列"},
+        {"field": "1922 年", "value": "长堀八层哥特式新馆（含地下一层）"},
+        {"field": "商品", "value": "化妆品、进口服装、家庭用品、配饰"},
+        {"field": "进口渠道", "value": "经高岛屋自营贸易公司从 Britannia plc 进口"}
+      ],
+      "context": "Fujioka 把高岛屋大阪店与三越日本桥店并列为 1900–1930 年代日本百货公司现代化的两大样本。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该店的改造年份、商品扩展、陈列方式与新馆规模有连续实质陈述。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "1907 年", "span": "L49", "quote": "When Takashimaya renovated its Osaka branch in 1907 into a modern style, for example, the store commenced dealing in cosmetics, imported clothes, and a wide variety of household goods in addition to silk draperies.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "陈列", "span": "L31", "quote": "In 1907, the Takashimaya Osaka branch went on to introduce a modern Western-style sales display that was inspired by the Universal Expositions in the 1880s and 1890s.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "1922 年", "span": "L37", "quote": "Takashimaya similarly became a limited company in 1919 and built a new eight-story Gothic-style anchor store in 1922 (also including one subterranean level) in Nagahori, Osaka", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "进口渠道", "span": "L49", "quote": "The store imported all of its European products, including bags, blankets, cameras, shirts, shoes, and socks, from Britannia plc (a British trading company) through Takashimaya’s own trading company and thereby attracted upper-middle-class customers.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/takashimaya", "note": "该建筑是高岛屋的大阪旗舰店"}
+      ]
+    },
+    {
+      "slug": "gofukuten",
+      "title_zh": "吴服店",
+      "name_en": "Gofukuten (dry goods store)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["dry goods store", "gofukuten", "呉服店"],
+      "location": "日本",
+      "description_zh": "日本百货公司的前身，指以绸缎为主营的传统吴服店。它只服务上层与富裕顾客，早期主要顾客为男性，店内不设橱窗，商品藏在后房，由店员凭专业知识代为选取。三越 1673 年即以此业态起家，却已实行现金交易与定价政策，早于西方同类做法。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "百货公司的前身业态"},
+        {"field": "主营", "value": "绸缎（silk draperies）"},
+        {"field": "顾客", "value": "上层与富裕阶层，主要为男性"},
+        {"field": "售卖方式", "value": "商品不陈列，置于后房，由店员代取"},
+        {"field": "起源", "value": "三越 1673 年"}
+      ],
+      "context": "Fujioka 用吴服店说明日本百货公司转型前的零售形态，以及 1900 年前后陈列式卖场带来的断裂。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对吴服店的顾客、空间、售卖方式与三越起源有整段实质说明。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "性质", "span": "L21", "quote": "The dry goods store, the predecessor of the department store in Japan, was a fashionable and prestigious store that dealt in silk draperies.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "顾客", "span": "L21", "quote": "It catered exclusively for the upper classes and wealthy people, who were able to buy the expensive silk draperies; these were the only people permitted to enter the store, and it was mainly men, rather than women or children, who did so.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "起源", "span": "L21", "quote": "Originated by Mitsukoshi in 1673, these traditional Japanese dry goods stores nevertheless introduced some innovative sales techniques, such as cash payments and fixed-price policies.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "售卖方式", "span": "L23", "quote": "In fact, it was difficult to know exactly what kinds of products were for sale and how many were available, as the goods were not displayed at all, but remained out of sight in a back room.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "店员", "span": "L23", "quote": "Once inside, customers would inform the clerk of their requirements, and the clerk would use his own knowledge and expertise to select and fetch items that satisfied the customer’s needs.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "institution/mitsukoshi", "note": "三越 1673 年以吴服店起家，是该业态的典型实例（L21）"}
+      ]
+    },
+    {
+      "slug": "mitsukoshi-department-store-declaration",
+      "title_zh": "三越百货店宣言",
+      "name_en": "Mitsukoshi Department Store Declaration",
+      "type": "event",
+      "sub_type": "other",
+      "aliases": ["Mitsukoshi’s department store declaration", "三越百貨店宣言"],
+      "location": "日本东京",
+      "description_zh": "三越于 1904 年决定全面转型为西式百货公司，1905 年在报纸上公布这一决定，史称“三越百货店宣言”。这一宣言标志三越从吴服店向现代百货公司的正式转型；此前三越因明治维新后武士阶层没落而利润锐减，遂自三井银行引入受过美式商科训练的管理者。",
+      "description_en": "",
+      "body": [
+        {"field": "决定", "value": "1904 年"},
+        {"field": "公布", "value": "1905 年，报纸"},
+        {"field": "内容", "value": "全面转型为西式百货公司"},
+        {"field": "背景", "value": "武士阶层没落导致三越主要客源消失、利润锐减"}
+      ],
+      "context": "Fujioka 把该宣言视为三越正式脱离吴服店业态、转向西式百货公司的制度节点。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对宣言的决定年份、公布方式、内容与背景有连续陈述。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "决定", "span": "L27", "quote": "Then, in 1904 Mitsukoshi decided to transform itself completely into a Western-style department store, which it had seen examples of in the West.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "公布", "span": "L27", "quote": "This decision became a formal declaration of its intention to make this transformation, and was announced in newspapers in 1905", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "背景", "span": "L27", "quote": "During this time Japan became more outward-looking, and this led to the demise of the Samurai Class, who were Mitsukoshi’s greatest patrons.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/tokyo", "note": "宣言由东京日本桥的三越发布"}
+      ]
+    },
+    {
+      "slug": "department-store-display",
+      "title_zh": "百货公司商品陈列",
+      "name_en": "Department store merchandise display",
+      "type": "procedure",
+      "sub_type": "retail_method",
+      "aliases": ["sales display", "商品陳列", "showcase display"],
+      "location": "日本",
+      "description_zh": "日本百货公司以商品陈列取代传统吴服店的闭架售卖。三越日本桥店 1895 年改装、1900 年改为带展示柜的卖场，定期更换绸缎样品以吸引顾客入店，顾客（包括女性和儿童）首次可自由观看商品。商家并以店内广告与橱窗展示刺激需求，购物由此成为愉悦体验，女性与年轻顾客逐渐超过男性。",
+      "description_en": "",
+      "body": [
+        {"field": "起点", "value": "三越日本桥店 1895 年改装、1900 年设展示柜"},
+        {"field": "手段", "value": "展示柜、定期更换样品、橱窗、店内广告"},
+        {"field": "效果", "value": "顾客可自由浏览，无需店员陪同"},
+        {"field": "客群变化", "value": "女性与年轻顾客逐渐超过男性"}
+      ],
+      "context": "Fujioka 把陈列视为日本零售现代化的核心技术：它把原本排斥浏览的吴服店变成可自由观看、诱发欲望的消费空间。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对陈列的引入时间、具体做法、营销配套与客群效果有整段说明。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "起点", "span": "L25", "quote": "This prohibitive form of shopping was forever transformed when Mitsukoshi’s Nihonbashi branch was refurbished in 1895 and completely converted into a sales area with display cases in 1900.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "手段", "span": "L25", "quote": "Sample patterns for new silk draperies were displayed in showcases and rotated regularly to attract customers and encourage them to enter the store.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "效果", "span": "L25", "quote": "For the first time in Japan, customers were able to view products freely.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "营销", "span": "L25", "quote": "Retailers had the opportunity to increase customer demand through marketing techniques such as pointof-sale advertisements and shop window displays.", "scope": "source_claim"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "客群变化", "span": "L33", "quote": "Customers gradually realized the pleasure of shopping, and in this new modern era women and younger customers eventually outnumbered male customers, signifying changing roles within the family and in the social division of labor in Japan.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/mitsukoshi", "note": "三越日本桥店 1895/1900 年率先采用展示柜陈列"},
+        {"predicate": "procedure_used_by", "target": "institution/takashimaya", "note": "高岛屋大阪店 1907 年引入受万国博览会启发的西式商品陈列（L31）"}
+      ]
+    },
+    {
+      "slug": "department-store-merchandise-diversification",
+      "title_zh": "百货公司商品多元化",
+      "name_en": "Department store merchandise diversification",
+      "type": "procedure",
+      "sub_type": "retail_method",
+      "aliases": ["merchandise diversification", "商品多角化", "商品多元化"],
+      "location": "日本",
+      "description_zh": "日本百货公司在引入陈列格式后扩展商品线，但西方商品常因体型与生活方式差异难以直接移植。高岛屋 1907 年起经营化妆品、进口服装与家庭用品；到 1931 年，其配件、箱包、化妆品、鞋与家庭用品等新品类销售已占 32%，绸缎占 42.3%。由于进口成衣积压，三越等转而自建生产体系，如 1906 年聘用西式服装制作人员，为日本顾客改良版型。",
+      "description_en": "",
+      "body": [
+        {"field": "动因", "value": "填充扩大的卖场，满足新中产对西方商品的需求"},
+        {"field": "高岛屋", "value": "1907 年起增加化妆品、进口服装、家庭用品"},
+        {"field": "1931 年销售结构", "value": "新品类 32%，绸缎 42.3%"},
+        {"field": "瓶颈", "value": "日西体型差异导致进口成衣积压"},
+        {"field": "应对", "value": "自建生产体系，改良西式商品"}
+      ],
+      "context": "Fujioka 用商品多元化说明日本百货公司必须同时“西化顾客生活方式”并“自建生产体系”，这是与西方百货公司最大的差异。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对多元化的动因、商品类别、销售比例与本土化生产有连续实质陈述。"},
+      "claims": [
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "动因", "span": "L51", "quote": "At first, expanding their lines of products was difficult, as they needed to expand their merchandise to include Western products in order to meet the new demand from the uppermiddle classes.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "瓶颈", "span": "L51", "quote": "However, when Japanese retailers started importing these Western products, staff soon began to notice an overflow of clothing stock, due to a lack of consideration about the differences between Japanese and Western body sizes.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "应对", "span": "L51", "quote": "Japanese retailers therefore ended up having to create Western-style merchandise themselves.", "scope": "source_claim"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "生产", "span": "L53", "quote": "To establish its own production systems, Mitsukoshi hired Western clothing manufacturing staff in 1906 to create clothing that would better fit Japanese customers.", "scope": "basic_fact"},
+        {"source_id": "fujioka-department-stores-japan-2014", "field": "1931 年销售结构", "span": "L59", "quote": "By 1931, however, Takashimaya’s sales in new lines such as accessories, bags, cosmetics, shoes, and household goods had grown to 32 percent compared with the sales of silk draperies, which stood at 42.3 percent.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/takashimaya", "note": "高岛屋 1907 年起扩展化妆品、进口服装与家庭用品，1931 年新品类占销售 32%"},
+        {"predicate": "procedure_used_by", "target": "institution/mitsukoshi", "note": "三越 1906 年聘用西式服装制作人员，自建改良版型的生产体系"}
+      ]
+    },
+    {
+      "slug": "hayashi-kohei",
+      "title_zh": "林浩平",
+      "name_en": "Hayashi Kohei",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["林浩平", "Hayashi Kōhei"],
+      "location": "日本、美国、英国",
+      "description_zh": "三越首任首席室内设计师，据称是日本第一位职业室内设计师。1904 年奉派赴美学习橱窗展示，随后在伦敦一流室内设计公司 Maples 工作一年。他把舞台布景式的灯光、色彩协调与“整体协调”手法引入三越卖场，以营造奢华而梦幻的感官体验。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "三越首任首席室内设计师"},
+        {"field": "称号", "value": "据称日本第一位职业室内设计师"},
+        {"field": "1904 年", "value": "赴美学习橱窗展示"},
+        {"field": "伦敦", "value": "在 Maples 室内设计公司工作一年"},
+        {"field": "手法", "value": "舞台式灯光、色彩协调、零售空间整体协调"}
+      ],
+      "context": "Tamari 以林浩平说明三越如何把剧场性与室内设计专业化结合，将商品陈列转化为感官体验。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其职位、赴美赴英经历与设计手法有连续实质陈述。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "身份", "span": "L47", "quote": "Hayashi Kohei, Mitsukoshi’s first chief interior designer who allegedly became the first professional interior designer in Japan, was sent to the United States in 1904 to study window display and subsequently gained a job in the first class interior design shop, Maples in London for a year.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "手法", "span": "L47", "quote": "Utilizing atmospheric lighting and colour coordination, commodities were carefully placed in a themed setting designed to invoke a dream-like theatricality that created visual and sensory pleasures.", "scope": "source_claim"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "理念", "span": "L49", "quote": "He was fully aware of the importance of the ‘total coordination’ of retail spaces in order to enhance both dreaming imaginaries and potential realities of luxury experiences.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/mitsukoshi", "note": "三越首任首席室内设计师"}
+      ]
+    },
+    {
+      "slug": "ryukokai",
+      "title_zh": "三越流行会",
+      "name_en": "Ryukokai",
+      "type": "institution",
+      "sub_type": "research_group",
+      "aliases": ["Ryūkōkai", "流行会", "三越流行会（趋势分析研究组）"],
+      "location": "日本东京",
+      "description_zh": "三越 1905 年设立的流行会（Ryukokai），实为趋势分析与文化中介型智库。成员包括记者、小说家、艺术家、知识分子、艺伎与政治家，职责是讨论并制定“现代时尚”与“现代生活方式”，将其纳入全店经营文化政策。流行会试图把日本设计形式与西方风格结合，促成后来所称的“三越趣味”。",
+      "description_en": "",
+      "body": [
+        {"field": "设立", "value": "1905 年"},
+        {"field": "性质", "value": "趋势分析研究组 / 智库"},
+        {"field": "成员", "value": "记者、小说家、艺术家、知识分子、艺伎、政治家"},
+        {"field": "职能", "value": "讨论现代时尚与生活方式，形成全店文化政策"},
+        {"field": "产出", "value": "“三越趣味”与三越品牌形象"}
+      ],
+      "context": "Tamari 把流行会视为三越的文化中介机制：它把外部文化专家引入经营，生产“三越趣味”这一混合审美。",
+      "controversy": "既有“三越图案部”卡把 Ryūkōkai（流行会）列为该设计部门的前身/别名；Tamari 则将其描述为独立的趋势分析智库。二者关系与机构边界待核。",
+      "admission": {"role": "subject", "reason": "来源对流行会的设立年份、性质、成员构成与职能有整段实质说明。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "设立", "span": "L103", "quote": "One response of Mitsukoshi to the need for cultural intermediation and to the reform of everyday life was to establish in 1905 the Ryukokai (trend analysis research group), which was in effect a think tank.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "成员", "span": "L103", "quote": "The Ryukokai was comprised of journalists, novelists, artists, intellectuals, geisha, and politicians who were highly valued for their cultural intermediary capacities.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "职能", "span": "L103", "quote": "Its remit was to discuss how to develop appropriate ‘modern fashions’ and ‘modern lifestyles’ and integrate these into a viable business cultural policy for the whole store.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "趣味", "span": "L103", "quote": "They sought to develop a new Japanese taste which was based on a careful combination of Japanese form of design with western style.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/mitsukoshi", "note": "流行会由三越设立，服务于全店经营文化政策"},
+        {"predicate": "influenced", "target": "concept/mitsukoshi-taste", "note": "流行会试图结合日本设计与西方风格，促成“三越趣味”（L103）"}
+      ]
+    },
+    {
+      "slug": "mitsukoshi-taste",
+      "title_zh": "三越趣味",
+      "name_en": "Mitsukoshi taste (Mitsukoshi gonomi)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["Mitsukoshi gonomi", "三越趣味", "三越品味"],
+      "location": "日本",
+      "description_zh": "三越在流行会等文化中介推动下形成的混合趣味，以日本设计形式结合西方风格。它被用作品牌塑造工具，创造了“三越品牌”形象，并与奢华、排他性相联系，使三越成为标志性奢侈品牌。Tamari 认为这种趣味产生“涓滴效应”，推动了奢侈的民主化。",
+      "description_en": "",
+      "body": [
+        {"field": "构成", "value": "日本设计形式与西方风格的审慎混合"},
+        {"field": "形成", "value": "由流行会等文化中介推动"},
+        {"field": "功能", "value": "塑造“三越品牌”形象"},
+        {"field": "联想", "value": "奢华、排他性、标志性奢侈品牌"},
+        {"field": "社会效果", "value": "涓滴效应与奢侈的民主化"}
+      ],
+      "context": "Tamari 用“三越趣味”概括三越如何把文化中介的审美判断转化为品牌资产与消费欲望。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对三越趣味的构成、形成机制、品牌功能与社会效果有连续论述。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "构成", "span": "L103", "quote": "Hence a new syncretic or hybrid taste, ‘a new Japanese taste’ became the established practice and it is interesting to note that it became known as ‘Mitsukoshi taste’ (Mitsukoshi gonomi).", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "功能", "span": "L103", "quote": "Given this significant role as a tastemaker, it can be said that Mitsukoshi taste created the ‘Mitsukoshi brand’ image.", "scope": "source_claim"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "联想", "span": "L103", "quote": "This was the brand image which often overlapped with images of luxuriousness and exclusivity.", "scope": "source_claim"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "社会效果", "span": "L107", "quote": "Mitsukoshi taste in common with that of other department stores can be seen to have encouraged a ‘trickle-down effect’ by which higher cultural tastes gave way to a greater 'democratization of luxury'", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "institution/ryukokai", "note": "流行会试图结合日本设计与西方风格，形成“三越趣味”（L103）"}
+      ]
+    },
+    {
+      "slug": "mitsukoshi-model-rooms",
+      "title_zh": "三越模型房间",
+      "name_en": "Mitsukoshi model rooms",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": ["model rooms", "模型房间", "model house"],
+      "location": "日本东京",
+      "description_zh": "三越用以展示自有品牌家具与整体生活方式的模型房间。Sand 指出，模型房间与特别展提供按国别与时代分类的室内风格通识教育，早期模型房间如同博物馆陈列，展品并不出售。1919 年三越在“和平纪念家庭博览会”上以身穿和服、梳日本发型的日本女性人体模型布置西式房间，把现代奢华意象编入日常叙事。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "家具与生活方式的整体展示空间"},
+        {"field": "教育功能", "value": "按国别与时代分类的室内风格通识"},
+        {"field": "早期特征", "value": "如博物馆陈列，展品不出售"},
+        {"field": "1919 年", "value": "以日本女性人体模型布置西式房间"},
+        {"field": "效果", "value": "改变中产居住空间的意义"}
+      ],
+      "context": "Tamari 借 Sand 的研究说明三越模型房间如何把百货公司的展示技术转化为家庭室内审美的教育装置。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对模型房间的教育功能、博物馆性质、1919 年展示与空间效果有连续实质陈述。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "展示", "span": "L65", "quote": "Mitsukoshi often used their ‘model house’ to carefully display their own brand of furniture alongside other commodities which had to be coordinated to harmonize in the aestheticized everyday context and also create a new sense of modern house lifestyle.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "教育功能", "span": "L69", "quote": "Model rooms and special exhibits at Mitsukoshi department store provided a general education in interior style classified by nation and period.", "scope": "source_claim"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "早期特征", "span": "L69", "quote": "Mitsukoshi’s early model rooms were literally museum display, whose objects were not intended for sale.", "scope": "source_claim"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "1919 年", "span": "L71", "quote": "Following this logic, Mitsukoshi started to use model rooms and displayed a western style room with Japanese women ‘mannequins’, which had traditional clothes (kimono) and hairstyle (nihon-gami) at the Exhibition of Memorial Peace of the Family (Heiwa kinen katei hakurankai), 1919", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "效果", "span": "L73", "quote": "The living space was no longer just a practical space, but can be viewed as a space that offered to create a new kind of sensory pleasure.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/mitsukoshi", "note": "三越制作并使用模型房间展示家具与生活方式"},
+        {"predicate": "instantiates", "target": "concept/bunka-jyutaku", "note": "模型房间把文化住宅的理想室内风格具象化"}
+      ]
+    },
+    {
+      "slug": "mitsukoshi-western-furniture-set",
+      "title_zh": "三越西式家具套装",
+      "name_en": "Mitsukoshi western furniture set",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Mitsukoshi western furniture set", "三越西式家具セット"],
+      "location": "日本东京",
+      "description_zh": "三越 1926 年推出的“三越西式家具套装”，面向尚不熟悉西式家具及其审美的顾客。套装不仅含桌椅，还包括地毯、窗帘、灯具、桌面摆件等整套西式房间用品，是三越的新式推销手法。它把“完整一套”作为卖点，帮助顾客整体布置西式生活空间。",
+      "description_en": "",
+      "body": [
+        {"field": "推出", "value": "1926 年"},
+        {"field": "对象", "value": "不熟悉西式家具及其审美的顾客"},
+        {"field": "内容", "value": "桌椅、地毯、窗帘、灯具、桌面摆件等整套用品"},
+        {"field": "销售手法", "value": "以“完整一套”为卖点"}
+      ],
+      "context": "Tamari 引 Jinno 的研究，把家具套装视为三越把西式室内审美打包出售、降低顾客学习成本的 merchandising 手法。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该套装的推出年份、目标顾客、包含项目与销售逻辑有连续陈述。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "销售手法", "span": "L73", "quote": "Also of great interest is the idea of ‘a complete set’, (there were sets of not only tableware, but ready-made furniture), which was one of Mitsukoshi’s new merchandising ploys.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "推出", "span": "L73", "quote": "Jinno (1999: 171-172) remarks that Mitsukoshi started to offer a ‘Mitsukoshi western furniture set’ (1926) for customers who were not yet familiar with the western style of furniture and its aesthetic.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "内容", "span": "L73", "quote": "The set included not just the table and chairs, but a whole readymade set of items for the western-style room, including carpet, curtains, lighting apparatus, table centrepieces etc.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/mitsukoshi", "note": "三越 1926 年推出并销售该家具套装"}
+      ]
+    },
+    {
+      "slug": "bunka-jyutaku",
+      "title_zh": "文化住宅",
+      "name_en": "Bunka jyutaku (culture house)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["culture house", "bunka jyutaku", "文化住宅", "文化村"],
+      "location": "日本",
+      "description_zh": "1922 年和平纪念博览会上，十四栋样板住宅组成“文化村”，被称为“文化住宅”（bunka jyutaku）。文化住宅以椅子取代榻榻米上的席地而坐，取消传统住宅周边的走廊（engawa）与推拉门，改用固定墙壁与窗户。其房间布局以家庭活动为中心，减少待客空间，体现新中产家庭生活的理想。",
+      "description_en": "",
+      "body": [
+        {"field": "展示", "value": "1922 年和平纪念博览会“文化村”十四栋样板住宅"},
+        {"field": "空间特征", "value": "椅子取代席地而坐，固定墙壁与窗户取代 engawa 与推拉门"},
+        {"field": "布局", "value": "以家庭活动为中心，减少待客空间"},
+        {"field": "社会语境", "value": "日常生活改良与住宅改良政策"}
+      ],
+      "context": "Tamari 以文化住宅说明政府主导的日常生活改良如何为百货公司的模型房间与西式家具销售提供理想生活图景。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对文化住宅的展示场合、数量、空间特征与家庭布局有连续实质陈述。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "展示", "span": "L63", "quote": "The various images of new lifestyles and the designs for modern houses materialized in 1922 at the Peace Memorial Exposition (Heiwa kinen hakurankai) in a group of fourteen model houses, the so-called ‘culture houses’ (bunka jyutaku) in a ‘Cultural Village’.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "空间特征", "span": "L63", "quote": "The culture houses offered: ‘the use of chairs over the traditional practice of floor-sitting (on tatami mats) and the removal of the long surrounding corridors (engawa) and sliding doors characteristic of detached houses in Japan at the time, in favour of fixed walls and windows’ (Sand 2000:100).", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "布局", "span": "L63", "quote": "The cultural house also promoted an idea of a familyoriented room layout which was designed to give more importance to family activities as opposed to rooms for entertaining guests (Sand, 1998: 202).", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/daily-life-reform", "note": "文化住宅是日常生活改良与住宅改良政策的具体化（L63）"}
+      ]
+    },
+    {
+      "slug": "mitsukoshi-kitchen-design-contest-1925",
+      "title_zh": "1925 年三越厨房设计竞赛",
+      "name_en": "Mitsukoshi kitchen design contest (1925)",
+      "type": "event",
+      "sub_type": "competition",
+      "aliases": ["Mitsukoshi kitchen design prize contest", "三越厨房设计竞赛"],
+      "location": "日本东京",
+      "description_zh": "三越 1925 年举办的新厨房设计竞赛。竞赛目标是让烹饪更符合人体工学、更高效，并创造更卫生的环境；两项获胜设计均出自女性，评选自 600 多件投稿。Tamari 认为该竞赛让女性不仅是消费者，也成为改善日常生活的设计者。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1925 年"},
+        {"field": "主办", "value": "三越"},
+        {"field": "目标", "value": "人体工学效率与卫生环境"},
+        {"field": "结果", "value": "两项获胜设计均出自女性，共 600 多件投稿"}
+      ],
+      "context": "Tamari 把厨房设计竞赛视为日常生活改良与消费文化结合的例证：百货公司把理性化家务转化为面向女性的设计参与。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对竞赛年份、主办者、目标、投稿规模与获奖者有连续陈述。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "时间", "span": "L59", "quote": "A good example is the prize contests Mitsukoshi held for new kitchen designs in 1925.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "目标", "span": "L59", "quote": "The aim was to make cooking ergonomically more efficient as well as creating a more hygienic environment.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "结果", "span": "L59", "quote": "The two winning designs were both from women (selected from over 600 entries; The Record of Mitsukoshi, 1990:93).", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "意义", "span": "L59", "quote": "The contest provided a good opportunity for women to become not just active consumers, but skilled designers as well, concerned to produce a more efficient domestic life.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/tokyo", "note": "由东京三越举办"},
+        {"predicate": "has_subject", "target": "concept/daily-life-reform", "note": "竞赛以厨房效率与卫生回应日常生活改良的理性化主张（L59）"}
+      ]
+    },
+    {
+      "slug": "hakurai",
+      "title_zh": "舶来",
+      "name_en": "Hakurai",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["hakurai", "舶来", "舶来品"],
+      "location": "日本",
+      "description_zh": "日语“舶来”一词，字面意为“随船从外国来”。明治初期以后，它不只指“从西方进口的东西”，还带有“新颖、重要、精致”的感受。Tamari 用它说明日本现代化中进口物与“成为现代”的欲望、声望和奢华感如何交织。",
+      "description_en": "",
+      "body": [
+        {"field": "字面义", "value": "随船从外国来"},
+        {"field": "明治以后", "value": "指从西方进口，并含新颖、重要、精致之意"},
+        {"field": "情感色彩", "value": "现代、精致、有声望、奢华"},
+        {"field": "词源", "value": "与 import 同源，拉丁语 importare"}
+      ],
+      "context": "Tamari 在讨论日本“成为现代”的欲望时，用“舶来”说明进口商品如何承载超越使用价值的现代性与声望。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该词的字面义、明治以后的语义扩展与情感色彩有连续界定。"},
+      "claims": [
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "字面义", "span": "L27", "quote": "Interestingly, the meaning of ‘imported’ in Japanese is often expressed by the word, ‘hakurai (舶来),’ which literary means that ‘something comes from abroad by a ship’.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "明治以后", "span": "L27", "quote": "Since the early Meiji period, hakurai, however, means not only ‘something imported from the West’, but also carried the feeling of ‘something novel, important and refined’.", "scope": "basic_fact"},
+        {"source_id": "tamari-department-store-japan-mitsukoshi", "field": "情感色彩", "span": "L27", "quote": "Hence, the term, ‘hakurai’ still today to some extent carries the sense of becoming modern along with a feeling of something sophisticated, prestigious, and luxurious.", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

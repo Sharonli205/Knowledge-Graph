@@ -421,6 +421,11 @@
       "type": "building"
     },
     {
+      "id": "building/mitsukoshi-nihonbashi-store.md",
+      "label": "三越日本桥本店（Mitsukoshi Nihonbashi Store）",
+      "type": "building"
+    },
+    {
       "id": "building/model-factory-werkbund-cologne-1914.md",
       "label": "科隆制造联盟展览示范工厂（Model Factory, Werkbund Exhibition, Cologne 1914）",
       "type": "building"
@@ -638,6 +643,11 @@
     {
       "id": "building/taj-mahal.md",
       "label": "泰姬陵（taj-mahal）",
+      "type": "building"
+    },
+    {
+      "id": "building/takashimaya-osaka-store.md",
+      "label": "高岛屋大阪店（Takashimaya Osaka Store）",
       "type": "building"
     },
     {
@@ -1038,6 +1048,11 @@
     {
       "id": "concept/british-eclecticism.md",
       "label": "英国式折中主义（british-eclecticism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/bunka-jyutaku.md",
+      "label": "文化住宅（Bunka jyutaku (culture house)）",
       "type": "concept"
     },
     {
@@ -1961,6 +1976,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/mirroring-the-gaze.md",
+      "label": "镜中凝视（Mirroring the Gaze）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mitsukoshi-taste.md",
+      "label": "三越趣味（Mitsukoshi taste (Mitsukoshi gonomi)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/mitteleuropa.md",
       "label": "中欧（Mitteleuropa）",
       "type": "concept"
@@ -1968,6 +1993,11 @@
     {
       "id": "concept/model-and-series.md",
       "label": "模型与系列（model and series）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/modern-girl.md",
+      "label": "现代女孩（modern girl／moga）（Modern girl (moga)）",
       "type": "concept"
     },
     {
@@ -2018,6 +2048,11 @@
     {
       "id": "concept/new-typography.md",
       "label": "新版式（new-typography）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/nihon-shumi.md",
+      "label": "日本趣味（Nihon shumi）（Nihon shumi (Japanese taste)）",
       "type": "concept"
     },
     {
@@ -2248,6 +2283,11 @@
     {
       "id": "concept/protodizain.md",
       "label": "前设计（протодизайн）（Protodizain (Proto-design)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/public-design-anonymity.md",
+      "label": "公共设计中的匿名性（Anonymity in public design）",
       "type": "concept"
     },
     {
@@ -2608,6 +2648,16 @@
     {
       "id": "concept/tradis.md",
       "label": "传统主义（tradis）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/transnational-beauty-imagery.md",
+      "label": "跨国美容图像（Transnational Beauty Imagery）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/transwar-design.md",
+      "label": "跨战设计（Transwar Design）",
       "type": "concept"
     },
     {
@@ -3336,6 +3386,11 @@
       "type": "event"
     },
     {
+      "id": "event/advertising-festival-parade-1930.md",
+      "label": "1930 年东京广告节游行（Tokyo advertising festival parade, 1930）",
+      "type": "event"
+    },
+    {
       "id": "event/african-reflections-exhibition.md",
       "label": "《非洲映像：东北扎伊尔的艺术1909–1915》展（African Reflections: Art of North-Eastern Zaire 1909–1915）",
       "type": "event"
@@ -3706,6 +3761,11 @@
       "type": "event"
     },
     {
+      "id": "event/ginza-parasol-parade.md",
+      "label": "银座阳伞女郎游行（Ginza Parasol Girls Parade）",
+      "type": "event"
+    },
+    {
       "id": "event/glavsilikat-china-design-contest-1922.md",
       "label": "1922 年 Glavsilikat 瓷器设计竞赛（Glavsilikat China Design Contest (1922)）",
       "type": "event"
@@ -3908,6 +3968,16 @@
     {
       "id": "event/mexican-revolution.md",
       "label": "墨西哥革命（mexican-revolution）",
+      "type": "event"
+    },
+    {
+      "id": "event/mitsukoshi-department-store-declaration.md",
+      "label": "三越百货店宣言（Mitsukoshi Department Store Declaration）",
+      "type": "event"
+    },
+    {
+      "id": "event/mitsukoshi-kitchen-design-contest-1925.md",
+      "label": "1925 年三越厨房设计竞赛（Mitsukoshi kitchen design contest (1925)）",
       "type": "event"
     },
     {
@@ -4276,6 +4346,11 @@
       "type": "event"
     },
     {
+      "id": "event/thought-war-exhibition-1938.md",
+      "label": "思想战展览会（1938）（Thought War Exhibition (Shisōsen Tenrankai), 1938）",
+      "type": "event"
+    },
+    {
       "id": "event/tokyo-1964-olympic-games.md",
       "label": "1964 年东京奥运会设计（Tokyo 1964）（Tokyo 1964 Olympic Games design）",
       "type": "event"
@@ -4503,6 +4578,11 @@
     {
       "id": "institution/akhrr.md",
       "label": "俄国革命艺术家协会（AKhRR）（Association of Artists of Revolutionary Russia (AKhRR)）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/akita-mokko.md",
+      "label": "秋田木工株式会社（Akita Mokko Co., Ltd.）",
       "type": "institution"
     },
     {
@@ -4936,6 +5016,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/cabinet-information-bureau.md",
+      "label": "内阁情报部／内阁情报局（Cabinet Information Bureau）（Cabinet Information Bureau (CIB)）",
+      "type": "institution"
+    },
+    {
       "id": "institution/cadillac.md",
       "label": "凯迪拉克汽车公司（Cadillac Automobile Company）",
       "type": "institution"
@@ -4958,6 +5043,11 @@
     {
       "id": "institution/calkins-and-holden.md",
       "label": "卡尔金斯 & 霍尔登广告公司（calkins-and-holden）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/calpis-lacto.md",
+      "label": "可尔必思／Lacto 公司（Calpis）（Calpis (Lacto Company Ltd.)）",
       "type": "institution"
     },
     {
@@ -5706,6 +5796,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/forest-experiment-station-japan.md",
+      "label": "林业试验场（Forest Experiment Station）",
+      "type": "institution"
+    },
+    {
       "id": "institution/forges-st-maurice.md",
       "label": "福尔日·圣-莫里斯铁厂（forges-st-maurice）",
       "type": "institution"
@@ -5961,6 +6056,16 @@
       "type": "institution"
     },
     {
+      "id": "institution/hanatsubaki-kai.md",
+      "label": "花椿会（Hanatsubaki-kai (The Camellia Club)）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/hankyu-department-store.md",
+      "label": "阪急百货（Hankyu Department Store）",
+      "type": "institution"
+    },
+    {
       "id": "institution/harper-and-brothers.md",
       "label": "哈珀兄弟公司（harper-and-brothers）",
       "type": "institution"
@@ -6028,6 +6133,11 @@
     {
       "id": "institution/hogar-obrero.md",
       "label": "工人住房合作社（hogar-obrero）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/hoken.md",
+      "label": "报道技术研究会（Hōken）（Society for the Study of News Techniques (Hōken)）",
       "type": "institution"
     },
     {
@@ -6251,6 +6361,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/izumi-bentwood-factory.md",
+      "label": "泉曲木工场（Izumi Bentwood Factory）",
+      "type": "institution"
+    },
+    {
       "id": "institution/j-l-lobmeyr.md",
       "label": "J. & L. 罗伯麦公司（j-l-lobmeyr）",
       "type": "institution"
@@ -6303,6 +6418,11 @@
     {
       "id": "institution/japan-industrial-design-association.md",
       "label": "日本工业设计师协会（JIDA）（Japan Industrial Design Association (JIDA)）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/japan-tourist-bureau.md",
+      "label": "日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)）",
       "type": "institution"
     },
     {
@@ -6666,6 +6786,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/matsuzakaya.md",
+      "label": "松坂屋（Matsuzakaya）",
+      "type": "institution"
+    },
+    {
       "id": "institution/mavo.md",
       "label": "马沃（mavo）",
       "type": "institution"
@@ -6728,6 +6853,11 @@
     {
       "id": "institution/minculpop.md",
       "label": "流行文化部（minculpop）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/ministry-of-agriculture-and-commerce.md",
+      "label": "农商务省（Ministry of Agriculture and Commerce）",
       "type": "institution"
     },
     {
@@ -6808,6 +6938,11 @@
     {
       "id": "institution/morija-press.md",
       "label": "莫里亚印刷厂（morija-press）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/morinaga-and-company.md",
+      "label": "森永制果（Morinaga and Company）（Morinaga and Company, Ltd.）",
       "type": "institution"
     },
     {
@@ -7391,6 +7526,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/ryukokai.md",
+      "label": "三越流行会（Ryukokai）",
+      "type": "institution"
+    },
+    {
       "id": "institution/s-s-brijbasi.md",
       "label": "S. S. 布里杰巴西（印刷出版商）（S. S. Brijbasi）",
       "type": "institution"
@@ -7558,6 +7698,11 @@
     {
       "id": "institution/shin-kenchiku-kogei-gakuin.md",
       "label": "新建筑工业艺术大学（shin-kenchiku-kogei-gakuin）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/shiseido-design-division.md",
+      "label": "资生堂意匠部（Shiseido Design Division (ishōbu)）",
       "type": "institution"
     },
     {
@@ -7908,6 +8053,11 @@
     {
       "id": "institution/tohosa.md",
       "label": "东方社（Tōhōsha）（Tōhōsha (Eastern Way Company)）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/tokyo-bentwood-factory.md",
+      "label": "东京曲木工场（Tokyo Bentwood Factory）",
       "type": "institution"
     },
     {
@@ -10666,6 +10816,11 @@
       "type": "person"
     },
     {
+      "id": "person/hayashi-kohei.md",
+      "label": "林浩平（Hayashi Kohei）",
+      "type": "person"
+    },
+    {
       "id": "person/hazel-conway.md",
       "label": "黑兹尔·康威（Hazel Conway）",
       "type": "person"
@@ -11691,6 +11846,11 @@
       "type": "person"
     },
     {
+      "id": "person/kanamaru-shigene.md",
+      "label": "金丸重岭（Kanamaru Shigene）",
+      "type": "person"
+    },
+    {
       "id": "person/kang-youwei.md",
       "label": "康有为（kang-youwei）",
       "type": "person"
@@ -11833,6 +11993,11 @@
     {
       "id": "person/kogure-joichi.md",
       "label": "小暮穰一（kogure-joichi）",
+      "type": "person"
+    },
+    {
+      "id": "person/koike-iwataro.md",
+      "label": "小池岩太郎（Koike Iwatarō）",
       "type": "person"
     },
     {
@@ -12551,8 +12716,18 @@
       "type": "person"
     },
     {
+      "id": "person/mishima-kaiun.md",
+      "label": "三岛海云（Mishima Kaiun）",
+      "type": "person"
+    },
+    {
       "id": "person/miyake-issey.md",
       "label": "三宅一生（Miyake Issey）",
+      "type": "person"
+    },
+    {
+      "id": "person/miyashita-takao.md",
+      "label": "宫下孝雄（Miyashita Takao）",
       "type": "person"
     },
     {
@@ -12578,6 +12753,11 @@
     {
       "id": "person/morimoto-kokichi.md",
       "label": "森本厚吉（Morimoto Kōkichi）",
+      "type": "person"
+    },
+    {
+      "id": "person/morinaga-taichiro.md",
+      "label": "森永太一郎（Morinaga Taichirō）",
       "type": "person"
     },
     {
@@ -12613,6 +12793,11 @@
     {
       "id": "person/muriel-cooper.md",
       "label": "穆里尔·库珀（Muriel Cooper）",
+      "type": "person"
+    },
+    {
+      "id": "person/murota-kurazo.md",
+      "label": "室田库造（Murota Kurazō）",
       "type": "person"
     },
     {
@@ -12918,6 +13103,11 @@
     {
       "id": "person/oswald-de-andrade.md",
       "label": "奥斯瓦尔德·德·安德拉德（oswald-de-andrade）",
+      "type": "person"
+    },
+    {
+      "id": "person/ota-hideshige.md",
+      "label": "太田英茂（Ōta Hideshige）",
       "type": "person"
     },
     {
@@ -13401,6 +13591,11 @@
       "type": "person"
     },
     {
+      "id": "person/ri-koran.md",
+      "label": "李香兰（Ri Kōran／山口淑子）（Ri Kōran (Yamaguchi Yoshiko)）",
+      "type": "person"
+    },
+    {
       "id": "person/ricardo-rendon.md",
       "label": "里卡多·伦多（ricardo-rendon）",
       "type": "person"
@@ -13666,6 +13861,11 @@
       "type": "person"
     },
     {
+      "id": "person/sato-tokujiro.md",
+      "label": "佐藤德次郎（Satō Tokujirō）",
+      "type": "person"
+    },
+    {
       "id": "person/saul-bass.md",
       "label": "索尔·巴斯（Saul Bass）",
       "type": "person"
@@ -13758,6 +13958,11 @@
     {
       "id": "person/shibata-zeshin.md",
       "label": "柴田是真（Shibata Zeshin）",
+      "type": "person"
+    },
+    {
+      "id": "person/shibuya-kodo.md",
+      "label": "涩谷幸道（Shibuya Kōdō）",
       "type": "person"
     },
     {
@@ -13908,6 +14113,11 @@
     {
       "id": "person/suzuki-chokichi.md",
       "label": "铃木长吉（Suzuki Chōkichi）",
+      "type": "person"
+    },
+    {
+      "id": "person/suzuki-kiyohide.md",
+      "label": "铃木清秀（Suzuki Kiyohide）",
       "type": "person"
     },
     {
@@ -14643,6 +14853,11 @@
     {
       "id": "person/yaakov-stark.md",
       "label": "斯塔科（Ya'akov Stark）",
+      "type": "person"
+    },
+    {
+      "id": "person/yabe-sue.md",
+      "label": "矢部季（Yabe Sue）",
       "type": "person"
     },
     {
@@ -16146,6 +16361,16 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/department-store-display.md",
+      "label": "百货公司商品陈列（Department store merchandise display）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/department-store-merchandise-diversification.md",
+      "label": "百货公司商品多元化（Department store merchandise diversification）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/derfak-four-concentrations.md",
       "label": "木工系四组课程方案（1922）（Derfak four-concentration curriculum）",
       "type": "procedure"
@@ -16656,6 +16881,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/shiseido-show-window-display.md",
+      "label": "资生堂橱窗陈列（Shiseido Show Window Display (chinretsu mado)）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/shotwelding.md",
       "label": "脉冲焊接（shotwelding）",
       "type": "procedure"
@@ -16718,6 +16948,11 @@
     {
       "id": "procedure/tenon-and-mortise.md",
       "label": "榫卯（tenon and mortise）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/thonet-method.md",
+      "label": "托内特法（Thonet method）",
       "type": "procedure"
     },
     {
@@ -16848,6 +17083,16 @@
     {
       "id": "publication/abc-magazine.md",
       "label": "《ABC》",
+      "type": "publication"
+    },
+    {
+      "id": "publication/advertising-world.md",
+      "label": "《广告界》（Advertising World／Kōkokukai）（Advertising World (Kōkokukai)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/afiches.md",
+      "label": "《阿菲什》（Afiches）",
       "type": "publication"
     },
     {
@@ -17001,6 +17246,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/biyo-yomihon.md",
+      "label": "《美容读本》（Biyō Yomihon (Beauty Manual)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/blast.md",
       "label": "《爆炸》（blast）",
       "type": "publication"
@@ -17081,6 +17331,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/chainstore-magazine.md",
+      "label": "《连锁店》（Chainstore / The Chainstore Research）",
+      "type": "publication"
+    },
+    {
       "id": "publication/champ-fleury.md",
       "label": "《鲜花遍野》（champ-fleury）",
       "type": "publication"
@@ -17108,6 +17363,11 @@
     {
       "id": "publication/commercial-art.md",
       "label": "《商业艺术》（commercial-art）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/complete-commercial-artist.md",
+      "label": "《现代商业美术全集》（The Complete Commercial Artist）（The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)）",
       "type": "publication"
     },
     {
@@ -17593,6 +17853,11 @@
     {
       "id": "publication/koga.md",
       "label": "《古贺》（Koga）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/kogei-news.md",
+      "label": "《工艺新闻》（Kōgei News）",
       "type": "publication"
     },
     {
@@ -18123,6 +18388,16 @@
     {
       "id": "publication/shirakaba.md",
       "label": "《白桦》（shirakaba）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/shiseido-geppo.md",
+      "label": "《资生堂月刊》（Shiseido Monthly (Shiseido Geppō)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/shiseido-graph.md",
+      "label": "《Shiseido Graph》",
       "type": "publication"
     },
     {
@@ -18851,6 +19126,11 @@
       "type": "term"
     },
     {
+      "id": "term/gofukuten.md",
+      "label": "吴服店（Gofukuten (dry goods store)）",
+      "type": "term"
+    },
+    {
       "id": "term/gold-and-silver-ware.md",
       "label": "金银器（gold and silver ware）",
       "type": "term"
@@ -18898,6 +19178,11 @@
     {
       "id": "term/gupta-script.md",
       "label": "笈多文（gupta-script）",
+      "type": "term"
+    },
+    {
+      "id": "term/hakurai.md",
+      "label": "舶来（Hakurai）",
       "type": "term"
     },
     {
@@ -19166,6 +19451,11 @@
       "type": "term"
     },
     {
+      "id": "term/miss-shiseido.md",
+      "label": "资生堂小姐（Miss Shiseido）",
+      "type": "term"
+    },
+    {
       "id": "term/mon.md",
       "label": "家纹（mon）",
       "type": "term"
@@ -19391,6 +19681,11 @@
       "type": "term"
     },
     {
+      "id": "term/rubi.md",
+      "label": "注音假名（rubi／furigana）（Rubi (furigana)）",
+      "type": "term"
+    },
+    {
       "id": "term/sachlichkeit.md",
       "label": "客观性（Sachlichkeit）",
       "type": "term"
@@ -19423,6 +19718,11 @@
     {
       "id": "term/shadow-play.md",
       "label": "皮影戏（Shadow play）",
+      "type": "term"
+    },
+    {
+      "id": "term/shogyo-bijutsu.md",
+      "label": "商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）",
       "type": "term"
     },
     {
@@ -20196,6 +20496,11 @@
       "type": "work"
     },
     {
+      "id": "work/calpis-poster-1924.md",
+      "label": "1924 年可尔必思国际海报竞赛获奖设计（Dünkelsbühler）（Calpis poster by Otto Dünkelsbühler, 1924）",
+      "type": "work"
+    },
+    {
       "id": "work/canada-pavilion-new-york-1939.md",
       "label": "1939年纽约世界博览会加拿大馆（canada-pavilion-new-york-1939）",
       "type": "work"
@@ -20836,6 +21141,11 @@
       "type": "work"
     },
     {
+      "id": "work/hanatsubaki-hair-oil.md",
+      "label": "花椿发油（Hanatsubaki Hair Oil）",
+      "type": "work"
+    },
+    {
       "id": "work/hang-zhiying-great-eastern-dispensary-poster.md",
       "label": "杭穉英工作室中法大药房月份牌（hang-zhiying-great-eastern-dispensary-poster）",
       "type": "work"
@@ -21446,6 +21756,11 @@
       "type": "work"
     },
     {
+      "id": "work/marunouchi-line-300-series.md",
+      "label": "丸之内线 300 型电车（Marunouchi Line 300 Series）",
+      "type": "work"
+    },
+    {
       "id": "work/massey-harris-no-20-self-propelled-combine.md",
       "label": "马西-哈里斯第20号自走式联合收割机（massey-harris-no-20-self-propelled-combine）",
       "type": "work"
@@ -21526,6 +21841,16 @@
       "type": "work"
     },
     {
+      "id": "work/mitsukoshi-model-rooms.md",
+      "label": "三越模型房间（Mitsukoshi model rooms）",
+      "type": "work"
+    },
+    {
+      "id": "work/mitsukoshi-western-furniture-set.md",
+      "label": "三越西式家具套装（Mitsukoshi western furniture set）",
+      "type": "work"
+    },
+    {
       "id": "work/moche-portrait-vessel.md",
       "label": "莫希肖像容器（moche-portrait-vessel）",
       "type": "work"
@@ -21553,6 +21878,11 @@
     {
       "id": "work/more-love-hours-than-can-ever-be-repaid.md",
       "label": "《多到永远无法偿还的爱之工时》（More Love Hours Than Can Ever Be Repaid）",
+      "type": "work"
+    },
+    {
+      "id": "work/morinaga-angel-logo.md",
+      "label": "森永天使商标（Morinaga angel logo）",
       "type": "work"
     },
     {
@@ -22448,6 +22778,11 @@
     {
       "id": "work/times-new-roman.md",
       "label": "新罗马字体（times-new-roman）",
+      "type": "work"
+    },
+    {
+      "id": "work/tokyo-station-plaza-plan-1952.md",
+      "label": "东京站前广场计划（1952）（Tokyo Station Plaza Plan (1952)）",
       "type": "work"
     },
     {
@@ -33241,7 +33576,412 @@
       "source": "units/concept/cutout-plywood-furniture",
       "target": "units/person/marcel-breuer",
       "predicate": "proposed_by"
+    },
+    {
+      "source": "units/person/murota-kurazo",
+      "target": "units/publication/advertising-world",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/person/kanamaru-shigene",
+      "target": "units/procedure/photomontage",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/ota-hideshige",
+      "target": "units/institution/kao-soap",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/ota-hideshige",
+      "target": "units/person/kamekura-yusaku",
+      "predicate": "teacher_of"
+    },
+    {
+      "source": "units/person/yabe-sue",
+      "target": "units/institution/shiseido",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/miyashita-takao",
+      "target": "units/person/hara-hiromu",
+      "predicate": "teacher_of"
+    },
+    {
+      "source": "units/institution/morinaga-and-company",
+      "target": "units/person/morinaga-taichiro",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/morinaga-and-company",
+      "target": "units/place/tokyo",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/calpis-lacto",
+      "target": "units/person/mishima-kaiun",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/cabinet-information-bureau",
+      "target": "units/publication/shashin-shuho",
+      "predicate": "publisher_of"
+    },
+    {
+      "source": "units/institution/hoken",
+      "target": "units/person/yamana-akiyoshi",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/hoken",
+      "target": "units/person/kamekura-yusaku",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/hoken",
+      "target": "units/person/kono-takashi",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/hoken",
+      "target": "units/person/kanamaru-shigene",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/publication/advertising-world",
+      "target": "units/person/murota-kurazo",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/afiches",
+      "target": "units/institution/shichininsha",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/afiches",
+      "target": "units/person/sugiura-hisui",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/complete-commercial-artist",
+      "target": "units/person/hamada-masuji",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/complete-commercial-artist",
+      "target": "units/person/miyashita-takao",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/work/calpis-poster-1924",
+      "target": "units/institution/calpis-lacto",
+      "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/work/morinaga-angel-logo",
+      "target": "units/institution/morinaga-and-company",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/morinaga-angel-logo",
+      "target": "units/person/morinaga-taichiro",
+      "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/term/shogyo-bijutsu",
+      "target": "units/person/hamada-masuji",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/nihon-shumi",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/modern-girl",
+      "target": "units/institution/shiseido",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/event/advertising-festival-parade-1930",
+      "target": "units/place/tokyo",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/thought-war-exhibition-1938",
+      "target": "units/place/tokyo",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/institution/shiseido-design-division",
+      "target": "units/institution/shiseido",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/shiseido-design-division",
+      "target": "units/person/yamana-akiyoshi",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/publication/shiseido-geppo",
+      "target": "units/institution/shiseido",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/shiseido-geppo",
+      "target": "units/publication/shiseido-graph",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/publication/shiseido-graph",
+      "target": "units/institution/shiseido",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/chainstore-magazine",
+      "target": "units/institution/shiseido",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/institution/hanatsubaki-kai",
+      "target": "units/institution/shiseido",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/biyo-yomihon",
+      "target": "units/institution/shiseido",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/term/miss-shiseido",
+      "target": "units/institution/shiseido",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/event/ginza-parasol-parade",
+      "target": "units/place/tokyo",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/ginza-parasol-parade",
+      "target": "units/term/miss-shiseido",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/procedure/shiseido-show-window-display",
+      "target": "units/institution/shiseido",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/work/hanatsubaki-hair-oil",
+      "target": "units/institution/shiseido",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/transnational-beauty-imagery",
+      "target": "units/publication/shiseido-graph",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/mirroring-the-gaze",
+      "target": "units/publication/chainstore-magazine",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/institution/matsuzakaya",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/hankyu-department-store",
+      "target": "units/institution/takashimaya",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/building/mitsukoshi-nihonbashi-store",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/mitsukoshi-nihonbashi-store",
+      "target": "units/place/tokyo",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/takashimaya-osaka-store",
+      "target": "units/institution/takashimaya",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/term/gofukuten",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/event/mitsukoshi-department-store-declaration",
+      "target": "units/place/tokyo",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/procedure/department-store-display",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/department-store-display",
+      "target": "units/institution/takashimaya",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/department-store-merchandise-diversification",
+      "target": "units/institution/takashimaya",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/department-store-merchandise-diversification",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/person/hayashi-kohei",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/ryukokai",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/ryukokai",
+      "target": "units/concept/mitsukoshi-taste",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/mitsukoshi-taste",
+      "target": "units/institution/ryukokai",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/work/mitsukoshi-model-rooms",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/mitsukoshi-model-rooms",
+      "target": "units/concept/bunka-jyutaku",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/mitsukoshi-western-furniture-set",
+      "target": "units/institution/mitsukoshi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/bunka-jyutaku",
+      "target": "units/concept/daily-life-reform",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/event/mitsukoshi-kitchen-design-contest-1925",
+      "target": "units/place/tokyo",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/mitsukoshi-kitchen-design-contest-1925",
+      "target": "units/concept/daily-life-reform",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/procedure/thonet-method",
+      "target": "units/person/michael-thonet",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/thonet-method",
+      "target": "units/work/thonet-no-14-chair",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/thonet-method",
+      "target": "units/institution/gebrueder-thonet",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/institution/forest-experiment-station-japan",
+      "target": "units/institution/ministry-of-agriculture-and-commerce",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/tokyo-bentwood-factory",
+      "target": "units/place/tokyo",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/tokyo-bentwood-factory",
+      "target": "units/procedure/thonet-method",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/institution/akita-mokko",
+      "target": "units/procedure/thonet-method",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/institution/akita-mokko",
+      "target": "units/institution/tokyo-bentwood-factory",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/izumi-bentwood-factory",
+      "target": "units/procedure/bentwood",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/sato-tokujiro",
+      "target": "units/institution/tokyo-bentwood-factory",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/sato-tokujiro",
+      "target": "units/institution/akita-mokko",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/shibuya-kodo",
+      "target": "units/institution/tokyo-bentwood-factory",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/work/tokyo-station-plaza-plan-1952",
+      "target": "units/person/koike-iwataro",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tokyo-station-plaza-plan-1952",
+      "target": "units/institution/gk-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/koike-iwataro",
+      "target": "units/institution/gk-design",
+      "predicate": "founder_of"
+    },
+    {
+      "source": "units/person/suzuki-kiyohide",
+      "target": "units/work/marunouchi-line-300-series",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/public-design-anonymity",
+      "target": "units/work/marunouchi-line-300-series",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/public-design-anonymity",
+      "target": "units/work/tokyo-station-plaza-plan-1952",
+      "predicate": "exemplified_by"
     }
   ],
-  "pending_relations": 1489
+  "pending_relations": 1496
 }

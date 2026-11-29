@@ -51,3 +51,4 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[曲木工艺](../procedure/bentwood.md)。索耐特1830年起弯木制作家具
+- `proposed_by`（入）：[托内特法（Thonet method）](../procedure/thonet-method.md)。来源称托内特于1856年取得该弯曲椅腿方法的专利并以此确立托内特法

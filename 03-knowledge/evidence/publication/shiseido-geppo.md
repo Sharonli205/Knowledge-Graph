@@ -1,0 +1,7 @@
+# 证据：shiseido-geppo
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-shiseido-geppo-001 | units/publication/shiseido-geppo | 创刊与性质 | weisenfeld-selling-shiseido-essay-03 | L33 | And like Morinaga, Shiseido cemented its chain store network's shared corporate identity and values through the circulation of engaging public relations publications such as Shiseido Monthly (Shiseido Geppō) launched in 1924 (later renamed Shiseido Graph [1933 to 1937] and then Hanatsubaki), which was a free giveaway geared toward customers | basic_fact | book_selling-shiseido-excerpts | — |
+| evd-shiseido-geppo-002 | units/publication/shiseido-geppo | 内容 | weisenfeld-selling-shiseido-essay-02 | L59 | Illustrated instructions on how to do such contemporary "all back" hairstyles that tied into advertising imagery were featured regularly in Shiseido's free, consumer directed public relations publication Shiseido Monthly (Shiseido Geppō) from its inception in 1924 along with articles on current fashions for the body and the home reinforced the company's constructed image of a particular beauty ideal. | basic_fact | book_selling-shiseido-excerpts | — |
+| evd-shiseido-geppo-003 | units/publication/shiseido-geppo | 改刊 | weisenfeld-selling-shiseido-essay-03 | L259 | When Shiseido Geppo became Shiseido Graph in 1933, the magazine shifted to a photographic pictorial format. | basic_fact | book_selling-shiseido-excerpts | — |

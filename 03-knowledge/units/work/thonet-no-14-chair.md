@@ -51,3 +51,4 @@ location: ""
 **与procedure**
 - `uses_procedure`（出）：[曲木工艺](../procedure/bentwood.md)。椅子以弯曲木板制成
 - `uses_procedure`（出）：[可互换构件生产](../procedure/interchangeable-parts.md)。以少量标准构件组合生产
+- `procedure_used_by`（入）：[托内特法（Thonet method）](../procedure/thonet-method.md)。来源称试验所用曲木模具与托内特No.14型号同类，No.14为其代表产品

@@ -52,6 +52,7 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[曲木工艺](../procedure/bentwood.md)。公司以曲木工艺量产家具
+- `procedure_used_by`（入）：[托内特法（Thonet method）](../procedure/thonet-method.md)。来源称托内特公司以该法生产并向世界输出曲木椅
 
 **与publication**
 - `published_by`（入）：[索耐特产品目录](../publication/thonet-catalogue.md)。目录为公司1859年商品目录

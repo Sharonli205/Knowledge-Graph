@@ -49,6 +49,7 @@ location: ""
 **与institution**
 - `uses_procedure`（入）：[格布鲁德·索耐特公司](../institution/gebrueder-thonet.md)。公司以曲木工艺量产家具
 - `uses_procedure`（入）：[圣保罗艺术与贸易学院](../institution/liceu-artes-oficios-sp.md)。该校工作坊训练木工与家具制造并销售家具
+- `uses_procedure`（入）：[泉曲木工场（Izumi Bentwood Factory）](../institution/izumi-bentwood-factory.md)。来源称其以进口蒸煮窑等设备生产曲木椅
 
 **与person**
 - `uses_procedure`（入）：[迈克尔·索耐特](../person/michael-thonet.md)。索耐特1830年起弯木制作家具

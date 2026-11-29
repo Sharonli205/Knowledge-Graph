@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与person**
+- `member_of`（入）：[太田英茂（Ōta Hideshige）](../person/ota-hideshige.md)。1931 年起任花王广告部艺术指导

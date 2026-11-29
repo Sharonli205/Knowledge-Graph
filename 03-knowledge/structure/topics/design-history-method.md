@@ -232,6 +232,13 @@
 - [有机建筑（Organic Architecture）](../../units/concept/organic-architecture.md) — 证据（1900s 宣言/纲领）
 - [第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）](../../units/event/third-german-exhibition-of-applied-art-1906.md) — 证据（1900s 宣言/纲领）
 
+- [东京站前广场计划（1952）（Tokyo Station Plaza Plan (1952)）](../../units/work/tokyo-station-plaza-plan-1952.md) — 证据（战后公共设计/匿名性）
+- [小池岩太郎（Koike Iwatarō）](../../units/person/koike-iwataro.md) — 证据（战后公共设计/匿名性）
+- [丸之内线 300 型电车（Marunouchi Line 300 Series）](../../units/work/marunouchi-line-300-series.md) — 证据（战后公共设计/匿名性）
+- [铃木清秀（Suzuki Kiyohide）](../../units/person/suzuki-kiyohide.md) — 证据（战后公共设计/匿名性）
+- [《工艺新闻》（Kōgei News）](../../units/publication/kogei-news.md) — 证据（战后公共设计/匿名性）
+- [公共设计中的匿名性（Anonymity in public design）](../../units/concept/public-design-anonymity.md) — 证据（战后公共设计/匿名性）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

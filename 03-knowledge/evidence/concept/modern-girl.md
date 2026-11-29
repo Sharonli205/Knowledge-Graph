@@ -1,0 +1,8 @@
+# 证据：modern-girl
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-modern-girl-001 | units/concept/modern-girl | 视觉特征 | weisenfeld-fine-art-of-persuasion-2025 | L1163 | From the 1920s, the rebellious, sensual modern girl with her short, sleek hairstyle; elegant shift dresses; visible makeup; and public cigarette smoking became a prominent stylistic inspiration for Shiseido imagery and women’s fashion around the world. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-modern-girl-002 | units/concept/modern-girl | 跨国性 | weisenfeld-fine-art-of-persuasion-2025 | L1163 | She was not the sole preserve of any one country or region, and she had transcultural and multiracial characteristics inflected by a wide range of locales. | interpretive_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-modern-girl-003 | units/concept/modern-girl | 性别政治 | weisenfeld-fine-art-of-persuasion-2025 | L1163 | Scholars have amply demonstrated that as much as she was a fashion icon, the Japanese modern girl was also perceived by many as a threat to the national patriarchy. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-modern-girl-004 | units/concept/modern-girl | 广告运用 | weisenfeld-fine-art-of-persuasion-2025 | L1400 | A host of advertisements spotlighted such modern cosmopolitan couples; for example, one that ran on the back of concert programs and in newspapers showed a stylized abstract drawing of a modern boy (mobo) with a mustache and a sporty boater hat and a modern girl (moga) with a flapper-style bob (figure 4.15). | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

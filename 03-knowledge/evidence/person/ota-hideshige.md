@@ -1,0 +1,8 @@
+# 证据：ota-hideshige
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ota-hideshige-001 | units/person/ota-hideshige | 任职与地位 | weisenfeld-fine-art-of-persuasion-2025 | L904 | In 1931 the company mounted a massive new advertising campaign for this even higher quality and lower-priced commodity, called New and Improved Kao (Shinsō Kaō), which was overseen by the newly hired Ōta Hideshige (1892– 1982), considered one of the first professional art directors in Japan. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-ota-hideshige-002 | units/person/ota-hideshige | 政治背景 | weisenfeld-fine-art-of-persuasion-2025 | L908 | He was a protégé of the well-known Christian leader Ebina Danjō, who published the magazine New Man (Shinjin), an influential forum for the discussion of socialist humanism in a Christian faith context. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-ota-hideshige-003 | units/person/ota-hideshige | 宣传主张 | weisenfeld-fine-art-of-persuasion-2025 | L2329 | Advertisers! You are now propagandists! Recently you guys seem confused. What is the matter with you? | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
+| evd-ota-hideshige-004 | units/person/ota-hideshige | 战时角色 | weisenfeld-fine-art-of-persuasion-2025 | L2323 | Former Kao soap art director Ōta Hideshige, who later joined the wartime publisher Tōhōsha in 1943, wrote in Advertising World in March 1941 on the current state of propaganda production, carefully distinguishing between industrial publicity and national propaganda. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
