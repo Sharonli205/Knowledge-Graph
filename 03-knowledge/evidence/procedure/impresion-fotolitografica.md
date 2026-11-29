@@ -1,0 +1,8 @@
+# 证据：impresion-fotolitografica
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-impresion-fotolitografica-001 | units/procedure/impresion-fotolitografica | 引入古巴 | rubira-usos-comerciales-caricatura-cuba | L145 | Asimismo, debemos a Massaguer el haber introducido la impresión fotolitográfica en Cuba sobre el año 1916 con la fundación en la isla de la única imprenta de ese tipo en Latinoamérica. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |
+| evd-impresion-fotolitografica-002 | units/procedure/impresion-fotolitografica | 区域首创 | rubira-usos-comerciales-caricatura-cuba | L177 | En consecuencia, fueron los primero en introducir en América Latina la impresión fotolitográfica. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |
+| evd-impresion-fotolitografica-003 | units/procedure/impresion-fotolitografica | 印刷规格 | rubira-usos-comerciales-caricatura-cuba | L147 | La publicación, con carácter mensual, apareció ese mismo año de 1916 con 72 páginas fotolitografiadas a dos tintas y en magnífico papel. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |
+| evd-impresion-fotolitografica-004 | units/procedure/impresion-fotolitografica | 技术前史 | rubira-usos-comerciales-caricatura-cuba | L149 | Antes de Social y por espacio de tres años Massaguer imprimió Gráficos, un antecedente de lo que pensaba realizar más adelante al introducir la imprenta fotolitográfica en el país. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |

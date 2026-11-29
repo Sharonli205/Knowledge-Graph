@@ -50,4 +50,5 @@ links: []
 
 **与concept**
 - `influenced_by`（入）：[物质意识形态（material ideology）](../concept/material-ideology.md)。借 perspective 与 habitus 说明不同群体对形式的支配
+- `proposed_by`（入）：[文化中介者（cultural intermediaries）](../concept/cultural-intermediaries.md)。Bourdieu 在《区分》中提出并论述该概念
 

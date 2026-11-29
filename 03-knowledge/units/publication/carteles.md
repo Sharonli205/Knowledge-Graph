@@ -46,3 +46,6 @@ location: ""
 
 **与person**
 - `created_by`（出）：[康纳德·马萨格尔](../person/conrado-massaguer.md)。《海报》由马萨格尔兄弟合办
+
+**与institution**
+- `publisher_of`（入）：[哈瓦那平面艺术研究所](../institution/instituto-artes-graficas-la-habana.md)。《海报》在该厂印刷出版

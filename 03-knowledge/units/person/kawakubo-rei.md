@@ -42,3 +42,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与institution**
+- `founded_by`（入）：[Comme des Garçons](../institution/comme-des-garcons.md)。既有川久保玲卡记载其为品牌创始人；本文称其为“Rei Kawakubo 的时装系列”

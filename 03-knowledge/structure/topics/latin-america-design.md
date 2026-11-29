@@ -88,6 +88,15 @@
 - [浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）](../../units/work/paloma-ensangrentada.md) — 证据（1968 墨西哥政治海报）
 - [解构（Deconstruction）](../../units/concept/deconstruccion.md) — 证据（1968 墨西哥政治海报）
 
+- [《电影国》（Cinelandia）](../../units/publication/cinelandia.md) — 证据（古巴漫画/《Cinelandia》）
+- [哈瓦那平面艺术研究所（Instituto de Artes Gráficas de La Habana）](../../units/institution/instituto-artes-graficas-la-habana.md) — 证据（古巴漫画/《Cinelandia》）
+- [好莱坞明星制（Hollywood star system）](../../units/concept/star-system-hollywoodense.md) — 证据（古巴漫画/《Cinelandia》）
+- [古巴漫画传统（Cuban caricature）](../../units/culture/caricatura-cubana.md) — 证据（古巴漫画/《Cinelandia》）
+- [拉斐尔·布兰科（Rafael Blanco）](../../units/person/rafael-blanco.md) — 证据（古巴漫画/《Cinelandia》）
+- [《星期》（La Semana）](../../units/publication/la-semana.md) — 证据（古巴漫画/《Cinelandia》）
+- [傻瓜（El Bobo）](../../units/work/el-bobo.md) — 证据（古巴漫画/《Cinelandia》）
+- [照相石版印刷（Photolithography）](../../units/procedure/impresion-fotolitografica.md) — 证据（古巴漫画/《Cinelandia》）
+
 ## 边界
 不含前哥伦布考古；不含当代拉美设计。
 

@@ -1,0 +1,13 @@
+# 证据：tokyo-1964-olympic-poster-no-2
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-tokyo-1964-olympic-poster-no-2-001 | units/work/tokyo-1964-olympic-poster-no-2 | 发布时间 | pongvarut-olympic-poster-tokyo-1964 | L154 | โปสเตอร์แผ่นที่ 2 จัดพิมพ์เผยแพร่ในปีถัดมา (25 พฤษภาคม ค.ศ. 1962) | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-002 | units/work/tokyo-1964-olympic-poster-no-2 | 摄影概念 | pongvarut-olympic-poster-tokyo-1964 | L157-158 | แนวคิดคือการแข่งขันวิ่ง ซึ่งเป็นกีฬาต้นกำหนดของโอลิมปิก | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-003 | units/work/tokyo-1964-olympic-poster-no-2 | 摄影指导 | pongvarut-olympic-poster-tokyo-1964 | L158-159 | มุระโคษิ ใจ (Murakoshi Jō 村越襄, Photo Director) เป็นผู้ graftับภาพถ่าย ในตอนนั้นถือว่าเป็นผู้ graftับภาพถ่ายคนแรกของญี่ปุ่น | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-004 | units/work/tokyo-1964-olympic-poster-no-2 | 首创性 | pongvarut-olympic-poster-tokyo-1964 | L163-164 | ที่สำคัญคืนนี้เป็นครั้งแรกของโปสเตอร์สำหรับการแข่งขันโอลิมปิก ที่มีการนำภาพถ่ายมาใช้ | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-005 | units/work/tokyo-1964-olympic-poster-no-2 | 拍摄日期 | pongvarut-olympic-poster-tokyo-1964 | L168 | วันถ่ายภาพคือ 31 มีนาคม ค.ศ. 1962 | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-006 | units/work/tokyo-1964-olympic-poster-no-2 | 重拍 | pongvarut-olympic-poster-tokyo-1964 | L168 | นักกีฬาต้องทำการออกจากจุดสตาร์ทและถ่ายใหม่รวมทั้งสิ้น 30 กว่าครั้ง | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-007 | units/work/tokyo-1964-olympic-poster-no-2 | 印量 | pongvarut-olympic-poster-tokyo-1964 | L130 | โปสเตอร์แผ่นที่2 (ภาพที่3) พิมพ์จำนวน 90,000 ใบ | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-008 | units/work/tokyo-1964-olympic-poster-no-2 | 印刷技术 | pongvarut-olympic-poster-tokyo-1964 | L180 | ในตอนนั้นเป็นครั้งแรกที่ญี่ปุ่นได้นำเทคโนโลยีการพิมพ์นี้ ลงบนกระดาษขนาดใหญ่ B1 | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-2-009 | units/work/tokyo-1964-olympic-poster-no-2 | 获奖评价 | pongvarut-olympic-poster-tokyo-1964 | L182 | รางวัล เหรียญทองของปืนี้เป็นโปสเตอร์โตเกี่ยวโอลิมปิกอีกครั้ง ซึ่งได้รับคะแนนจากคณะกรรมการเป็นเอกฉันท์ | source_claim | article_pongvarut-olympic-poster-tokyo-1964 | — |

@@ -43,3 +43,9 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与publication**
+- `created_by`（入）：[东京 1964 奥运设计指南（Design Guide Sheets）](../publication/tokyo-1964-design-guide-sheets.md)。来源称胜见胜推动并组织编制该设计指南
+
+**与concept**
+- `proposed_by`（入）：[东京 1964 奥运图形设计三项方针](../concept/tokyo-1964-design-policy.md)。来源称胜见胜主持 1960 年会议并主导会徽与设计方针

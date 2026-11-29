@@ -42,3 +42,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与concept**
+- `influenced_by`（入）：[设计中的民族身份](../concept/national-identity-in-design.md)。地方设计文化的集中被视为地方性物件类型产生的条件

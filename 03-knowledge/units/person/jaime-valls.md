@@ -47,3 +47,6 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[少数民族集团](../institution/grupo-minorista.md)。瓦尔斯为少数民族集团成员
+
+**与culture**
+- `has_member`（入）：[古巴漫画传统](../culture/caricatura-cubana.md)。20世纪古巴漫画三大代表之一

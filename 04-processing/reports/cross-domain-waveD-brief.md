@@ -1,6 +1,6 @@
-# 跨域文献第四波：贝扎莱尔工艺学校 + 土耳其家具设计史
+# 跨域文献第四波：设计史方法 + 东京 1964 + 古巴漫画
 
-> 2 个 agent，目标 22 张。沿用 `new-cards-pilot-brief.md` 的 schema。
+> 4 个 agent，目标 30 张。沿用 `new-cards-pilot-brief.md` 的 schema。
 > 只写 proposal JSON；不建卡、不改 registry、不改现有卡。
 
 ## 通用规则
@@ -12,17 +12,29 @@
 5. **claim scope**：`basic_fact` 只给可核历史事实；作者解释/评价用 `source_claim` 或 `interpretive_claim`。
 6. proposal 结构与 `new-cards-pilot-brief.md` 相同；跑 `python3 -m json.tool` 与 `build_from_proposals.py --dry-run`。
 
-## D1. Bentley《The Bezalel School of Arts and Crafts, 1906–1929》（12 张）
+## D1. Julier《Beyond Borders》（6 张）
 
-- 源文：`02-sources/bentley-bezalel-school-1906-1929/full.md`，source_id `bentley-bezalel-school-1906-1929`。
-- 重点：贝扎莱尔工艺学校、Boris Schatz、耶路撒冷、工艺教育、展览与市场、巴勒斯坦/伊舒夫设计、犹太民族风格。
-- 输出：`04-processing/wdh-proposals/bentley-bezalel-school-1906-1929-batch1.json`。
+- 源文：`02-sources/julier-beyond-borders-design-history/full.md`，source_id `julier-beyond-borders-design-history`。
+- 重点：设计史跨国/全球转向、国族身份、全球化、核心—边缘。
+- 输出：`04-processing/wdh-proposals/julier-beyond-borders-design-history-batch1.json`。
 
-## D2. Can-Gürpınar《The Furniture Design History of Turkey, 1800–2000》（10 张）
+## D2. Lees-Maffei《The Production-Consumption-Mediation Paradigm》（8 张）
 
-- 源文：`02-sources/can-gurpinar-furniture-design-history-turkey-2021/full.md`，source_id `can-gurpinar-furniture-design-history-turkey-2021`。
-- 重点：晚期奥斯曼家具、早期共和建筑师、战后工业化、教授与专业人士、土耳其现代家具设计。
-- 输出：`04-processing/wdh-proposals/can-gurpinar-furniture-design-history-turkey-2021-batch1.json`。
+- 源文：`02-sources/lees-maffei-production-consumption-mediation/full.md`，source_id `lees-maffei-production-consumption-mediation`。
+- 重点：生产—消费—中介范式、设计史学科状态、跨大西洋论争、中介渠道与证据。
+- 输出：`04-processing/wdh-proposals/lees-maffei-production-consumption-mediation-batch1.json`。
+
+## D3. Pongvarut 1964 东京奥运图形设计（8 张）
+
+- 源文：`02-sources/pongvarut-olympic-poster-tokyo-1964/full.md`，source_id `pongvarut-olympic-poster-tokyo-1964`。
+- 重点：东京 1964 奥运视觉系统、海报、符号、日本设计、国际接受。
+- 输出：`04-processing/wdh-proposals/pongvarut-olympic-poster-tokyo-1964-batch1.json`。
+
+## D4. Rubira 古巴漫画与《Cinelandia》（8 张）
+
+- 源文：`02-sources/rubira-usos-comerciales-caricatura-cuba/full.md`，source_id `rubira-usos-comerciales-caricatura-cuba`。
+- 重点：Conrado Walter Massaguer、古巴漫画、《Cinelandia》、好莱坞明星制、商业视觉文化。
+- 输出：`04-processing/wdh-proposals/rubira-usos-comerciales-caricatura-cuba-batch1.json`。
 
 ## 返回
 

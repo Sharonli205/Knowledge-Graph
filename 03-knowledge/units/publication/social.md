@@ -46,3 +46,9 @@ location: ""
 
 **与person**
 - `created_by`（出）：[康纳德·马萨格尔](../person/conrado-massaguer.md)。《社交》由马萨格尔创刊并绘制多数封面
+
+**与institution**
+- `publisher_of`（入）：[哈瓦那平面艺术研究所](../institution/instituto-artes-graficas-la-habana.md)。《社交》在该厂印刷出版
+
+**与procedure**
+- `procedure_used_by`（入）：[照相石版印刷](../procedure/impresion-fotolitografica.md)。《社交》创刊即以72页双色照相石版印刷

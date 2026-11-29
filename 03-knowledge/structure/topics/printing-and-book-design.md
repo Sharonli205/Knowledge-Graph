@@ -243,6 +243,24 @@
 - [特罗蓬海报与企业视觉体系（Tropon）](../../units/work/tropon.md) — 证据（图录/海报/出版物）
 - [凯绥·柯勒惠支（Käthe Kollwitz）](../../units/person/kathe-kollwitz.md) — 证据（图录/海报/出版物）
 
+- [1964 东京奥运海报第 1 号（龟仓雄策）（Tokyo 1964 Olympic Games Poster No. 1）](../../units/work/tokyo-1964-olympic-poster-no-1.md) — 证据（奥运海报/设计指南）
+- [1964 东京奥运海报第 2 号《短跑选手起跑》（Tokyo 1964 Olympic Games Poster No. 2, The Start of Sprinters Dash）](../../units/work/tokyo-1964-olympic-poster-no-2.md) — 证据（奥运海报/设计指南）
+- [1964 东京奥运海报第 3 号《蝶泳运动员》（Tokyo 1964 Olympic Games Poster No. 3, A Butterfly-Swimmer）](../../units/work/tokyo-1964-olympic-poster-no-3.md) — 证据（奥运海报/设计指南）
+- [1964 东京奥运海报第 4 号《火炬手》（Tokyo 1964 Olympic Games Poster No. 4, An Olympic Torch Runner）](../../units/work/tokyo-1964-olympic-poster-no-4.md) — 证据（奥运海报/设计指南）
+- [东京 1964 奥运设计指南（Design Guide Sheets）（Design Guide Sheets, Tokyo 1964）](../../units/publication/tokyo-1964-design-guide-sheets.md) — 证据（奥运海报/设计指南）
+- [东京 1964 奥运象形符号系统（Tokyo 1964 Olympic pictogram system）](../../units/work/tokyo-1964-pictogram-system.md) — 证据（奥运海报/设计指南）
+- [东京 1964 奥运图形设计三项方针（Tokyo 1964 Olympic graphic design policy）](../../units/concept/tokyo-1964-design-policy.md) — 证据（奥运海报/设计指南）
+- [山下芳郎（Yamashita Yoshirō）](../../units/person/yamashita-yoshiro.md) — 证据（奥运海报/设计指南）
+
+- [《电影国》（Cinelandia）](../../units/publication/cinelandia.md) — 证据（照相石版/漫画刊物）
+- [哈瓦那平面艺术研究所（Instituto de Artes Gráficas de La Habana）](../../units/institution/instituto-artes-graficas-la-habana.md) — 证据（照相石版/漫画刊物）
+- [好莱坞明星制（Hollywood star system）](../../units/concept/star-system-hollywoodense.md) — 证据（照相石版/漫画刊物）
+- [古巴漫画传统（Cuban caricature）](../../units/culture/caricatura-cubana.md) — 证据（照相石版/漫画刊物）
+- [拉斐尔·布兰科（Rafael Blanco）](../../units/person/rafael-blanco.md) — 证据（照相石版/漫画刊物）
+- [《星期》（La Semana）](../../units/publication/la-semana.md) — 证据（照相石版/漫画刊物）
+- [傻瓜（El Bobo）](../../units/work/el-bobo.md) — 证据（照相石版/漫画刊物）
+- [照相石版印刷（Photolithography）](../../units/procedure/impresion-fotolitografica.md) — 证据（照相石版/漫画刊物）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

@@ -54,16 +54,25 @@ links: []
 - `part_of`（入）：[民间传统（vernacular tradition）](../concept/vernacular-tradition.md)。来源把它作为工业设计史解释匿名形式与长期连续性的核心概念
 - `influenced`（入）：[符号学（semiology）](../concept/semiology.md)。来源称符号学为平面设计与广告史提供了分析图像意义的工具，但强调其非历史取向
 - `influenced`（入）：[物的历史（history of things）](../concept/history-of-things.md)。把艺术史扩展为一切人造物的历史，为设计史的对象范围提供理论资源
+- `influenced`（入）：[跨国化](../concept/transnationalisation.md)。跨国化视角要求设计史超越国族边界、以关系性方式书写
+- `influenced`（入）：[能动边缘](../concept/active-periphery.md)。能动边缘视角有助于打开多元设计史与地方叙事
+- `influenced`（入）：[文化中介者（cultural intermediaries）](../concept/cultural-intermediaries.md)。文章主张设计史可补充文化中介者研究的人工物与渠道分析
 
 **与procedure**
 - `operationalizes`（入）：[口述史（oral history）](../procedure/oral-history.md)。来源把口述史作为设计史获取匿名与近现代经验的研究方法
 
 **与person**
 - `influenced`（入）：[黑兹尔·康威（Hazel Conway）](../person/hazel-conway.md)。来源称她是促成设计史学会成立的 Design History Research Group 创始成员，并以教学与编者身份参与学科建设
+- `influenced`（入）：[约翰·A. 沃克（John A. Walker）](../person/john-a-walker.md)。其方法论回顾为学生与学科提供了系统化的研究路径
+- `influenced`（入）：[托尼·弗莱（Tony Fry）](../person/tony-fry.md)。其话语与中介主张被认为预示了设计史此后的发展
+- `influenced`（入）：[克莱夫·迪尔诺特（Clive Dilnot）](../person/clive-dilnot.md)。其 1984 年批评推动了对设计史学科对象与方法论的反思
 
 **与institution**
 - `influenced`（入）：[家具史学会（Furniture History Society）](../institution/furniture-history-society.md)。来源称学会推动家具史成为设计史伞下学术性最强的领域之一
+- `influenced`（入）：[设计史学会（Design History Society）](../institution/design-history-society.md)。学会成立被描述为英国设计史正式建制化的时刻
 
 **与publication**
 - `has_subject`（入）：[《现代设计的先驱者》（Pioneers of Modern Design）](../publication/pioneers-of-modern-design.md)。来源称该书把包豪斯置于从英国到德国的发展顶点，为现代主义设计史提供目的论叙事
+- `has_subject`（入）：[《设计史杂志》（Journal of Design History）](../publication/journal-of-design-history.md)。该刊以设计史研究为发表对象
+- `has_subject`（入）：[《欲望之物：1750年以来的设计与社会》（Objects of Desire）](../publication/objects-of-desire.md)。该书被视为语境化设计史的代表作
 

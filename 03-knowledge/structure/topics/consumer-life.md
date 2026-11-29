@@ -362,6 +362,15 @@
 - [塔尔博特（Talbot Lago）](../../units/work/talbot-lago.md) — 证据（MoMA 消费/家居设计）
 - [MG TC（1948）](../../units/work/mg-tc.md) — 证据（MoMA 消费/家居设计）
 
+- [《电影国》（Cinelandia）](../../units/publication/cinelandia.md) — 证据（好莱坞明星制/商业视觉文化）
+- [哈瓦那平面艺术研究所（Instituto de Artes Gráficas de La Habana）](../../units/institution/instituto-artes-graficas-la-habana.md) — 证据（好莱坞明星制/商业视觉文化）
+- [好莱坞明星制（Hollywood star system）](../../units/concept/star-system-hollywoodense.md) — 证据（好莱坞明星制/商业视觉文化）
+- [古巴漫画传统（Cuban caricature）](../../units/culture/caricatura-cubana.md) — 证据（好莱坞明星制/商业视觉文化）
+- [拉斐尔·布兰科（Rafael Blanco）](../../units/person/rafael-blanco.md) — 证据（好莱坞明星制/商业视觉文化）
+- [《星期》（La Semana）](../../units/publication/la-semana.md) — 证据（好莱坞明星制/商业视觉文化）
+- [傻瓜（El Bobo）](../../units/work/el-bobo.md) — 证据（好莱坞明星制/商业视觉文化）
+- [照相石版印刷（Photolithography）](../../units/procedure/impresion-fotolitografica.md) — 证据（好莱坞明星制/商业视觉文化）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

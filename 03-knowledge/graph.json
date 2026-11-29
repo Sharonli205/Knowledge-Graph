@@ -876,6 +876,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/active-periphery.md",
+      "label": "能动边缘（Active Periphery）",
+      "type": "concept"
+    },
+    {
       "id": "concept/actor-network-theory.md",
       "label": "行动者网络理论（actor-network theory, ANT）",
       "type": "concept"
@@ -1083,6 +1088,11 @@
     {
       "id": "concept/avant-garde.md",
       "label": "先锋派（avant-garde）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/banal-nationalism.md",
+      "label": "平庸民族主义（Banal Nationalism）",
       "type": "concept"
     },
     {
@@ -1463,6 +1473,11 @@
     {
       "id": "concept/cultural-history-of-design.md",
       "label": "设计文化史（cultural history of design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/cultural-intermediaries.md",
+      "label": "文化中介者（cultural intermediaries）",
       "type": "concept"
     },
     {
@@ -2326,6 +2341,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/national-identity-in-design.md",
+      "label": "设计中的民族身份（National Identity in Design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/national-policy.md",
       "label": "发展方案（national-policy）",
       "type": "concept"
@@ -2568,6 +2588,11 @@
     {
       "id": "concept/production-art.md",
       "label": "生产艺术（production-art）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/production-consumption-mediation-paradigm.md",
+      "label": "生产—消费—中介范式（PCM paradigm）（production-consumption-mediation paradigm）",
       "type": "concept"
     },
     {
@@ -2886,6 +2911,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/star-system-hollywoodense.md",
+      "label": "好莱坞明星制（Hollywood star system）",
+      "type": "concept"
+    },
+    {
       "id": "concept/style-module-of-suprematism.md",
       "label": "至上主义的风格模数（Style Module of Suprematism）",
       "type": "concept"
@@ -3066,6 +3096,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/tokyo-1964-design-policy.md",
+      "label": "东京 1964 奥运图形设计三项方针（Tokyo 1964 Olympic graphic design policy）",
+      "type": "concept"
+    },
+    {
       "id": "concept/tourist-art.md",
       "label": "旅游艺术（tourist-art）",
       "type": "concept"
@@ -3083,6 +3118,11 @@
     {
       "id": "concept/transnational-beauty-imagery.md",
       "label": "跨国美容图像（Transnational Beauty Imagery）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/transnationalisation.md",
+      "label": "跨国化（Transnationalisation）",
       "type": "concept"
     },
     {
@@ -3373,6 +3413,11 @@
     {
       "id": "culture/cape-dutch-style.md",
       "label": "开普荷兰式风格（Cape Dutch style）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/caricatura-cubana.md",
+      "label": "古巴漫画传统（Cuban caricature）",
       "type": "culture"
     },
     {
@@ -5876,6 +5921,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/comme-des-garcons.md",
+      "label": "Comme des Garçons",
+      "type": "institution"
+    },
+    {
       "id": "institution/commercial-press.md",
       "label": "商务印书馆（commercial-press）",
       "type": "institution"
@@ -6068,6 +6118,11 @@
     {
       "id": "institution/design-centre.md",
       "label": "设计中心（design-centre）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/design-history-society.md",
+      "label": "设计史学会（Design History Society）",
       "type": "institution"
     },
     {
@@ -6973,6 +7028,11 @@
     {
       "id": "institution/institute-of-design-iit.md",
       "label": "伊利诺伊理工学院设计学院（Institute of Design, Illinois Institute of Technology）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/instituto-artes-graficas-la-habana.md",
+      "label": "哈瓦那平面艺术研究所（Instituto de Artes Gráficas de La Habana）",
       "type": "institution"
     },
     {
@@ -10286,6 +10346,11 @@
       "type": "person"
     },
     {
+      "id": "person/clive-dilnot.md",
+      "label": "克莱夫·迪尔诺特（Clive Dilnot）",
+      "type": "person"
+    },
+    {
       "id": "person/conrado-massaguer.md",
       "label": "康纳德·马萨格尔（conrado-massaguer）",
       "type": "person"
@@ -12333,6 +12398,11 @@
     {
       "id": "person/johannes-itten.md",
       "label": "约翰内斯·伊顿（johannes-itten）",
+      "type": "person"
+    },
+    {
+      "id": "person/john-a-walker.md",
+      "label": "约翰·A. 沃克（John A. Walker）",
       "type": "person"
     },
     {
@@ -14456,6 +14526,11 @@
       "type": "person"
     },
     {
+      "id": "person/rafael-blanco.md",
+      "label": "拉斐尔·布兰科（Rafael Blanco）",
+      "type": "person"
+    },
+    {
       "id": "person/rafael-rivero-oramas.md",
       "label": "拉斐尔·里奥罗·奥拉马斯（rafael-rivero-oramas）",
       "type": "person"
@@ -15316,6 +15391,11 @@
       "type": "person"
     },
     {
+      "id": "person/tony-fry.md",
+      "label": "托尼·弗莱（Tony Fry）",
+      "type": "person"
+    },
+    {
       "id": "person/tony-garnier.md",
       "label": "托尼·加尼耶（Tony Garnier）",
       "type": "person"
@@ -15863,6 +15943,11 @@
     {
       "id": "person/yamana-akiyoshi.md",
       "label": "山明清贵（yamana-akiyoshi）",
+      "type": "person"
+    },
+    {
+      "id": "person/yamashita-yoshiro.md",
+      "label": "山下芳郎（Yamashita Yoshirō）",
       "type": "person"
     },
     {
@@ -17511,6 +17596,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/impresion-fotolitografica.md",
+      "label": "照相石版印刷（Photolithography）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/inca-masonry.md",
       "label": "印加砌石术（Inca masonry）",
       "type": "procedure"
@@ -18396,6 +18486,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/cinelandia.md",
+      "label": "《电影国》（Cinelandia）",
+      "type": "publication"
+    },
+    {
       "id": "publication/claridad.md",
       "label": "《明晰》（claridad）",
       "type": "publication"
@@ -18881,6 +18976,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/journal-of-design-history.md",
+      "label": "《设计史杂志》（Journal of Design History）",
+      "type": "publication"
+    },
+    {
       "id": "publication/journal-of-indian-art-and-industry.md",
       "label": "印度艺术与工业周刊（journal-of-indian-art-and-industry）",
       "type": "publication"
@@ -18978,6 +19078,11 @@
     {
       "id": "publication/la-libya.md",
       "label": "《利比亚》（la-libya）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/la-semana.md",
+      "label": "《星期》（La Semana）",
       "type": "publication"
     },
     {
@@ -19243,6 +19348,11 @@
     {
       "id": "publication/o-cruzeiro.md",
       "label": "《十字架》（o-cruzeiro）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/objects-of-desire.md",
+      "label": "《欲望之物：1750年以来的设计与社会》（Objects of Desire）（Objects of Desire: Design and Society since 1750）",
       "type": "publication"
     },
     {
@@ -19728,6 +19838,11 @@
     {
       "id": "publication/tiangong-kaiwu.md",
       "label": "天工开物（Tiangong Kaiwu (Exploitation of the Works of Nature)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/tokyo-1964-design-guide-sheets.md",
+      "label": "东京 1964 奥运设计指南（Design Guide Sheets）（Design Guide Sheets, Tokyo 1964）",
       "type": "publication"
     },
     {
@@ -22101,6 +22216,11 @@
       "type": "work"
     },
     {
+      "id": "work/el-bobo.md",
+      "label": "傻瓜（El Bobo）",
+      "type": "work"
+    },
+    {
       "id": "work/elephant-chair.md",
       "label": "大象椅（elephant-chair）",
       "type": "work"
@@ -22548,6 +22668,11 @@
     {
       "id": "work/ioganson-spatial-construction-1921.md",
       "label": "约根森的空间构成（1921）（Ioganson's Spatial Construction (1921)）",
+      "type": "work"
+    },
+    {
+      "id": "work/ipod.md",
+      "label": "iPod 播放器",
       "type": "work"
     },
     {
@@ -24123,6 +24248,31 @@
     {
       "id": "work/times-new-roman.md",
       "label": "新罗马字体（times-new-roman）",
+      "type": "work"
+    },
+    {
+      "id": "work/tokyo-1964-olympic-poster-no-1.md",
+      "label": "1964 东京奥运海报第 1 号（龟仓雄策）（Tokyo 1964 Olympic Games Poster No. 1）",
+      "type": "work"
+    },
+    {
+      "id": "work/tokyo-1964-olympic-poster-no-2.md",
+      "label": "1964 东京奥运海报第 2 号《短跑选手起跑》（Tokyo 1964 Olympic Games Poster No. 2, The Start of Sprinters Dash）",
+      "type": "work"
+    },
+    {
+      "id": "work/tokyo-1964-olympic-poster-no-3.md",
+      "label": "1964 东京奥运海报第 3 号《蝶泳运动员》（Tokyo 1964 Olympic Games Poster No. 3, A Butterfly-Swimmer）",
+      "type": "work"
+    },
+    {
+      "id": "work/tokyo-1964-olympic-poster-no-4.md",
+      "label": "1964 东京奥运海报第 4 号《火炬手》（Tokyo 1964 Olympic Games Poster No. 4, An Olympic Torch Runner）",
+      "type": "work"
+    },
+    {
+      "id": "work/tokyo-1964-pictogram-system.md",
+      "label": "东京 1964 奥运象形符号系统（Tokyo 1964 Olympic pictogram system）",
       "type": "work"
     },
     {
@@ -37331,7 +37481,292 @@
       "source": "units/work/mg-tc",
       "target": "units/concept/automobile-as-hollow-rolling-sculpture",
       "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/national-identity-in-design",
+      "target": "units/concept/globalisation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/national-identity-in-design",
+      "target": "units/concept/design-culture",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/banal-nationalism",
+      "target": "units/concept/national-identity-in-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/transnationalisation",
+      "target": "units/concept/national-identity-in-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/transnationalisation",
+      "target": "units/concept/globalisation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/transnationalisation",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/active-periphery",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/active-periphery",
+      "target": "units/concept/globalisation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/ipod",
+      "target": "units/concept/banal-nationalism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/ipod",
+      "target": "units/concept/globalisation",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/ipod",
+      "target": "units/concept/transnationalisation",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/comme-des-garcons",
+      "target": "units/person/kawakubo-rei",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/comme-des-garcons",
+      "target": "units/concept/banal-nationalism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/comme-des-garcons",
+      "target": "units/concept/national-identity-in-design",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/production-consumption-mediation-paradigm",
+      "target": "units/concept/design-mediation",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/production-consumption-mediation-paradigm",
+      "target": "units/concept/consumption-studies",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/person/john-a-walker",
+      "target": "units/concept/production-consumption-mediation-paradigm",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/john-a-walker",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/tony-fry",
+      "target": "units/concept/production-consumption-mediation-paradigm",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/tony-fry",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/clive-dilnot",
+      "target": "units/concept/production-consumption-mediation-paradigm",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/clive-dilnot",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/institution/design-history-society",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/journal-of-design-history",
+      "target": "units/concept/design-history",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/objects-of-desire",
+      "target": "units/concept/consumption-studies",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/objects-of-desire",
+      "target": "units/concept/design-history",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/cultural-intermediaries",
+      "target": "units/person/pierre-bourdieu",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/cultural-intermediaries",
+      "target": "units/concept/design-mediation",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/cultural-intermediaries",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-1",
+      "target": "units/person/kamekura-yusaku",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-1",
+      "target": "units/procedure/rotogravure",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-2",
+      "target": "units/person/kamekura-yusaku",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-2",
+      "target": "units/procedure/rotogravure",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-3",
+      "target": "units/person/kamekura-yusaku",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-3",
+      "target": "units/procedure/rotogravure",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-4",
+      "target": "units/person/kamekura-yusaku",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tokyo-1964-olympic-poster-no-4",
+      "target": "units/procedure/rotogravure",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/tokyo-1964-design-guide-sheets",
+      "target": "units/person/masaru-katsumi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tokyo-1964-pictogram-system",
+      "target": "units/person/ikko-tanaka",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/tokyo-1964-design-policy",
+      "target": "units/person/masaru-katsumi",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/person/yamashita-yoshiro",
+      "target": "units/work/tokyo-1964-pictogram-system",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/publication/cinelandia",
+      "target": "units/person/conrado-massaguer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/cinelandia",
+      "target": "units/institution/instituto-artes-graficas-la-habana",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/cinelandia",
+      "target": "units/procedure/impresion-fotolitografica",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/cinelandia",
+      "target": "units/concept/star-system-hollywoodense",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/instituto-artes-graficas-la-habana",
+      "target": "units/person/conrado-massaguer",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/instituto-artes-graficas-la-habana",
+      "target": "units/publication/social",
+      "predicate": "publisher_of"
+    },
+    {
+      "source": "units/institution/instituto-artes-graficas-la-habana",
+      "target": "units/publication/carteles",
+      "predicate": "publisher_of"
+    },
+    {
+      "source": "units/culture/caricatura-cubana",
+      "target": "units/person/conrado-massaguer",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/culture/caricatura-cubana",
+      "target": "units/person/rafael-blanco",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/culture/caricatura-cubana",
+      "target": "units/person/jaime-valls",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/culture/caricatura-cubana",
+      "target": "units/work/el-bobo",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/publication/la-semana",
+      "target": "units/culture/caricatura-cubana",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/el-bobo",
+      "target": "units/person/eduardo-abela",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/el-bobo",
+      "target": "units/publication/la-semana",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/impresion-fotolitografica",
+      "target": "units/publication/social",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/impresion-fotolitografica",
+      "target": "units/institution/instituto-artes-graficas-la-habana",
+      "predicate": "procedure_used_by"
     }
   ],
-  "pending_relations": 1526
+  "pending_relations": 1531
 }

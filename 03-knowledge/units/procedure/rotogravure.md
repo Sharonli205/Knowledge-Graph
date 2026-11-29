@@ -42,3 +42,7 @@ location: ""
 
 **与work**
 - `uses_procedure`（入）：[赤玉波特酒海报](../work/akadama-port-wine-poster.md)。赤玉波特酒海报为日本首张凹版印刷海报
+- `uses_procedure`（入）：[1964 东京奥运海报第 1 号（龟仓雄策）](../work/tokyo-1964-olympic-poster-no-1.md)。来源称四张海报均以照相凹版印刷
+- `uses_procedure`（入）：[1964 东京奥运海报第 2 号《短跑选手起跑》](../work/tokyo-1964-olympic-poster-no-2.md)。来源称海报以照相凹版印刷
+- `uses_procedure`（入）：[1964 东京奥运海报第 3 号《蝶泳运动员》](../work/tokyo-1964-olympic-poster-no-3.md)。来源称海报以照相凹版印刷
+- `uses_procedure`（入）：[1964 东京奥运海报第 4 号《火炬手》](../work/tokyo-1964-olympic-poster-no-4.md)。来源称海报以照相凹版印刷

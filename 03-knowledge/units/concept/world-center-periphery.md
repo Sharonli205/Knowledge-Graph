@@ -41,3 +41,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与concept**
+- `influenced_by`（入）：[能动边缘](../concept/active-periphery.md)。针对既有中心—边缘框架提出的反向叙事

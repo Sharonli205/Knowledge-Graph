@@ -3370,3 +3370,47 @@ sources:
     title_zh: "8 Automobiles（MoMA，1951）"
     source_note: "MoMA 1951；英文；含 Markdown + images；汽车设计美学展"
     accessed_date: "2026-11-29"
+  julier-beyond-borders-design-history:
+    kind: "text"
+    path: "02-sources/julier-beyond-borders-design-history/full.md"
+    original_path: "02-sources/julier-beyond-borders-design-history/origin.pdf"
+    work_id: "julier-beyond-borders-design-history"
+    independence_group: "article_julier-beyond-borders-design-history"
+    bytes: 24966
+    sha256_16: "7a92932e4ee78c2f"
+    title_zh: "Beyond Borders: Design History, Transnationalisation and Globalisation（Guy Julier）"
+    source_note: "英文论文；含 Markdown；跨国/全球设计史方法"
+    accessed_date: "2026-11-29"
+  lees-maffei-production-consumption-mediation:
+    kind: "text"
+    path: "02-sources/lees-maffei-production-consumption-mediation/full.md"
+    original_path: "02-sources/lees-maffei-production-consumption-mediation/origin.pdf"
+    work_id: "lees-maffei-production-consumption-mediation"
+    independence_group: "article_lees-maffei-production-consumption-mediation"
+    bytes: 93621
+    sha256_16: "2284b41a5c599e43"
+    title_zh: "The Production-Consumption-Mediation Paradigm（Grace Lees-Maffei）"
+    source_note: "英文论文；含 Markdown；设计史生产—消费—中介范式"
+    accessed_date: "2026-11-29"
+  pongvarut-olympic-poster-tokyo-1964:
+    kind: "text"
+    path: "02-sources/pongvarut-olympic-poster-tokyo-1964/full.md"
+    original_path: "02-sources/pongvarut-olympic-poster-tokyo-1964/origin.pdf"
+    work_id: "pongvarut-olympic-poster-tokyo-1964"
+    independence_group: "article_pongvarut-olympic-poster-tokyo-1964"
+    bytes: 107189
+    sha256_16: "a0e308e8fa3819b9"
+    title_zh: "1964 东京奥运图形设计（Pongvarut）"
+    source_note: "泰文论文；含 Markdown + images；东京 1964 奥运视觉系统"
+    accessed_date: "2026-11-29"
+  rubira-usos-comerciales-caricatura-cuba:
+    kind: "text"
+    path: "02-sources/rubira-usos-comerciales-caricatura-cuba/full.md"
+    original_path: "02-sources/rubira-usos-comerciales-caricatura-cuba/origin.pdf"
+    work_id: "rubira-usos-comerciales-caricatura-cuba"
+    independence_group: "article_rubira-usos-comerciales-caricatura-cuba"
+    bytes: 68039
+    sha256_16: "d9f98ec70bcae547"
+    title_zh: "Usos comerciales de la caricatura en Cuba: Conrado Walter Massaguer y la revista Cinelandia（Rubira）"
+    source_note: "西班牙文论文；含 Markdown + images；古巴漫画/《Cinelandia》/好莱坞明星制"
+    accessed_date: "2026-11-29"

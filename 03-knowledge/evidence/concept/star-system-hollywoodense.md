@@ -1,0 +1,8 @@
+# 证据：star-system-hollywoodense
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-star-system-hollywoodense-001 | units/concept/star-system-hollywoodense | 宣传机制 | rubira-usos-comerciales-caricatura-cuba | L223 | se promocionan no tanto los artistas como las empresas cinematográficas de la época, mediante un tipo de publicidad indirecta que buscaba, a través del establecimiento del starsystem, consolidar la hegemonía de los consorcios hollywoodenses. | interpretive_claim | article_rubira-usos-comerciales-caricatura-cuba | — |
+| evd-star-system-hollywoodense-002 | units/concept/star-system-hollywoodense | 商业功能 | rubira-usos-comerciales-caricatura-cuba | L223 | A medida que salen más números de la publicación se hace evidente la función comercial de la caricatura como género en este caso. | source_claim | article_rubira-usos-comerciales-caricatura-cuba | — |
+| evd-star-system-hollywoodense-003 | units/concept/star-system-hollywoodense | 竞争语境 | rubira-usos-comerciales-caricatura-cuba | L173 | conseguir la hegemonía de Hollywood, entonces no tan clara frente al cine argentino o mexicano. | source_claim | article_rubira-usos-comerciales-caricatura-cuba | — |
+| evd-star-system-hollywoodense-004 | units/concept/star-system-hollywoodense | 刊物偏向 | rubira-usos-comerciales-caricatura-cuba | L183 | hay un desbalance que favorece por amplio margen a las estrellas de los Estados Unidos. Entre enero y junio de 1921, en el conjunto de revistas estudiadas, sólo se publica una foto a página completa de una actriz alemana. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |

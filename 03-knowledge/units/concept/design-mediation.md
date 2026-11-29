@@ -44,4 +44,6 @@ links: []
 **与concept**
 - `part_of`（出）：[设计史（学科）](../concept/design-history.md)。来源将其列为当前设计史的重点研究焦点之一
 - `influenced_by`（入）：[产品脚本（product script）](../concept/product-script.md)。来源称脚本分析以中介与翻译为核心关切，连接生产与消费
+- `has_part`（入）：[生产—消费—中介范式（PCM paradigm）](../concept/production-consumption-mediation-paradigm.md)。中介是该范式三支之一；一般性设计中介概念另见该卡
+- `influenced`（入）：[文化中介者（cultural intermediaries）](../concept/cultural-intermediaries.md)。文化中介者研究为设计史的中介转向提供理论资源
 

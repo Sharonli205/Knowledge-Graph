@@ -186,6 +186,15 @@
 - [《工艺新闻》（Kōgei News）](../../units/publication/kogei-news.md) — 证据（跨域文献：日本设计/消费）
 - [公共设计中的匿名性（Anonymity in public design）](../../units/concept/public-design-anonymity.md) — 证据（跨域文献：日本设计/消费）
 
+- [1964 东京奥运海报第 1 号（龟仓雄策）（Tokyo 1964 Olympic Games Poster No. 1）](../../units/work/tokyo-1964-olympic-poster-no-1.md) — 证据（1964 东京奥运视觉系统）
+- [1964 东京奥运海报第 2 号《短跑选手起跑》（Tokyo 1964 Olympic Games Poster No. 2, The Start of Sprinters Dash）](../../units/work/tokyo-1964-olympic-poster-no-2.md) — 证据（1964 东京奥运视觉系统）
+- [1964 东京奥运海报第 3 号《蝶泳运动员》（Tokyo 1964 Olympic Games Poster No. 3, A Butterfly-Swimmer）](../../units/work/tokyo-1964-olympic-poster-no-3.md) — 证据（1964 东京奥运视觉系统）
+- [1964 东京奥运海报第 4 号《火炬手》（Tokyo 1964 Olympic Games Poster No. 4, An Olympic Torch Runner）](../../units/work/tokyo-1964-olympic-poster-no-4.md) — 证据（1964 东京奥运视觉系统）
+- [东京 1964 奥运设计指南（Design Guide Sheets）（Design Guide Sheets, Tokyo 1964）](../../units/publication/tokyo-1964-design-guide-sheets.md) — 证据（1964 东京奥运视觉系统）
+- [东京 1964 奥运象形符号系统（Tokyo 1964 Olympic pictogram system）](../../units/work/tokyo-1964-pictogram-system.md) — 证据（1964 东京奥运视觉系统）
+- [东京 1964 奥运图形设计三项方针（Tokyo 1964 Olympic graphic design policy）](../../units/concept/tokyo-1964-design-policy.md) — 证据（1964 东京奥运视觉系统）
+- [山下芳郎（Yamashita Yoshirō）](../../units/person/yamashita-yoshiro.md) — 证据（1964 东京奥运视觉系统）
+
 ## 边界
 不含中国/朝鲜工艺；不含日本传统工艺通史。
 

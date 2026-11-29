@@ -45,4 +45,8 @@ links: []
 - `influenced_by`（出）：[物质文化研究（material culture studies）](../concept/material-culture-studies.md)。来源称人类学脉络的物质文化研究推动了设计史中的消费研究
 - `part_of`（入）：[炫耀性消费](../concept/conspicuous-consumption.md)。来源把炫耀性消费作为解释服饰消费与时尚变迁的经典理论
 - `part_of`（入）：[大众消费（mass consumption）](../concept/mass-consumption.md)。消费研究以大众消费为核心对象之一
+- `has_part`（入）：[生产—消费—中介范式（PCM paradigm）](../concept/production-consumption-mediation-paradigm.md)。消费转向构成范式中「消费」这一核心议题
+
+**与publication**
+- `has_subject`（入）：[《欲望之物：1750年以来的设计与社会》（Objects of Desire）](../publication/objects-of-desire.md)。该书以消费者对设计与制造的影响为核心议题
 

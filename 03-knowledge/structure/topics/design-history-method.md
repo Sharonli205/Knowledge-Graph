@@ -248,6 +248,21 @@
 - [设计机构的自主性（institutional autonomy）](../../units/concept/institutional-autonomy.md) — 证据（设计教育方法）
 - [穷尽分析与具体陈述（exhaustive analysis and specific statement）](../../units/procedure/exhaustive-analysis-and-specific-statement.md) — 证据（设计教育方法）
 
+- [设计中的民族身份（National Identity in Design）](../../units/concept/national-identity-in-design.md) — 证据（跨国/中介设计史方法）
+- [平庸民族主义（Banal Nationalism）](../../units/concept/banal-nationalism.md) — 证据（跨国/中介设计史方法）
+- [跨国化（Transnationalisation）](../../units/concept/transnationalisation.md) — 证据（跨国/中介设计史方法）
+- [能动边缘（Active Periphery）](../../units/concept/active-periphery.md) — 证据（跨国/中介设计史方法）
+- [iPod 播放器](../../units/work/ipod.md) — 证据（跨国/中介设计史方法）
+- [Comme des Garçons](../../units/institution/comme-des-garcons.md) — 证据（跨国/中介设计史方法）
+- [生产—消费—中介范式（PCM paradigm）（production-consumption-mediation paradigm）](../../units/concept/production-consumption-mediation-paradigm.md) — 证据（跨国/中介设计史方法）
+- [约翰·A. 沃克（John A. Walker）](../../units/person/john-a-walker.md) — 证据（跨国/中介设计史方法）
+- [托尼·弗莱（Tony Fry）](../../units/person/tony-fry.md) — 证据（跨国/中介设计史方法）
+- [克莱夫·迪尔诺特（Clive Dilnot）](../../units/person/clive-dilnot.md) — 证据（跨国/中介设计史方法）
+- [设计史学会（Design History Society）](../../units/institution/design-history-society.md) — 证据（跨国/中介设计史方法）
+- [《设计史杂志》（Journal of Design History）](../../units/publication/journal-of-design-history.md) — 证据（跨国/中介设计史方法）
+- [《欲望之物：1750年以来的设计与社会》（Objects of Desire）（Objects of Desire: Design and Society since 1750）](../../units/publication/objects-of-desire.md) — 证据（跨国/中介设计史方法）
+- [文化中介者（cultural intermediaries）](../../units/concept/cultural-intermediaries.md) — 证据（跨国/中介设计史方法）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

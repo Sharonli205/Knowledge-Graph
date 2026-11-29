@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1367,
+    "person": 1372,
     "family": 2,
-    "institution": 810,
+    "institution": 813,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 121,
+    "culture": 122,
     "place": 129,
     "building": 135,
-    "work": 682,
-    "publication": 362,
+    "work": 689,
+    "publication": 367,
     "archive": 22,
     "term": 242,
-    "concept": 483,
+    "concept": 491,
     "event": 240,
-    "procedure": 201
+    "procedure": 202
   },
-  "total": 4907,
+  "total": 4937,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1595,6 +1595,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/active-periphery.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "能动边缘（Active Periphery）",
+      "name_en": "Active Periphery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/actor-network-theory.md",
       "type": "concept",
       "sub_type": "theory",
@@ -1969,6 +1978,15 @@
       "sub_type": "concept",
       "title": "先锋派（avant-garde）",
       "name_en": "avant-garde",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/banal-nationalism.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "平庸民族主义（Banal Nationalism）",
+      "name_en": "Banal Nationalism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2653,6 +2671,15 @@
       "sub_type": "concept",
       "title": "设计文化史（cultural history of design）",
       "name_en": "cultural history of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/cultural-intermediaries.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "文化中介者（cultural intermediaries）",
+      "name_en": "cultural intermediaries",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4205,6 +4232,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/national-identity-in-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计中的民族身份（National Identity in Design）",
+      "name_en": "National Identity in Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/national-policy.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4644,6 +4680,15 @@
       "name_en": "production-art",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/production-consumption-mediation-paradigm.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "生产—消费—中介范式（PCM paradigm）（production-consumption-mediation paradigm）",
+      "name_en": "production-consumption-mediation paradigm",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/production-masterstvo.md",
@@ -5213,6 +5258,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/star-system-hollywoodense.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "好莱坞明星制（Hollywood star system）",
+      "name_en": "Hollywood star system",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/style-module-of-suprematism.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5537,6 +5591,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/tokyo-1964-design-policy.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "东京 1964 奥运图形设计三项方针（Tokyo 1964 Olympic graphic design policy）",
+      "name_en": "Tokyo 1964 Olympic graphic design policy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/tourist-art.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5569,6 +5632,15 @@
       "sub_type": "concept",
       "title": "跨国美容图像（Transnational Beauty Imagery）",
       "name_en": "Transnational Beauty Imagery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/transnationalisation.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "跨国化（Transnationalisation）",
+      "name_en": "Transnationalisation",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6091,6 +6163,15 @@
       "sub_type": "style",
       "title": "开普荷兰式风格（Cape Dutch style）",
       "name_en": "Cape Dutch style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/caricatura-cubana.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "古巴漫画传统（Cuban caricature）",
+      "name_en": "Cuban caricature",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10595,6 +10676,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/comme-des-garcons.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "Comme des Garçons",
+      "name_en": "Comme des Garçons",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/commercial-press.md",
       "type": "institution",
       "sub_type": "publisher",
@@ -10942,6 +11032,15 @@
       "sub_type": "company",
       "title": "设计中心（design-centre）",
       "name_en": "design-centre",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/design-history-society.md",
+      "type": "institution",
+      "sub_type": "society",
+      "title": "设计史学会（Design History Society）",
+      "name_en": "Design History Society",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12571,6 +12670,15 @@
       "sub_type": "university",
       "title": "伊利诺伊理工学院设计学院（Institute of Design, Illinois Institute of Technology）",
       "name_en": "Institute of Design, Illinois Institute of Technology",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/instituto-artes-graficas-la-habana.md",
+      "type": "institution",
+      "sub_type": "publisher",
+      "title": "哈瓦那平面艺术研究所（Instituto de Artes Gráficas de La Habana）",
+      "name_en": "Instituto de Artes Gráficas de La Habana",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18533,6 +18641,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/clive-dilnot.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "克莱夫·迪尔诺特（Clive Dilnot）",
+      "name_en": "Clive Dilnot",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/conrado-massaguer.md",
       "type": "person",
       "sub_type": "designer",
@@ -22219,6 +22336,15 @@
       "sub_type": "educator",
       "title": "约翰内斯·伊顿（johannes-itten）",
       "name_en": "johannes-itten",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/john-a-walker.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "约翰·A. 沃克（John A. Walker）",
+      "name_en": "John A. Walker",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26039,6 +26165,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/rafael-blanco.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "拉斐尔·布兰科（Rafael Blanco）",
+      "name_en": "Rafael Blanco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/rafael-rivero-oramas.md",
       "type": "person",
       "sub_type": "designer",
@@ -27587,6 +27722,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/tony-fry.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "托尼·弗莱（Tony Fry）",
+      "name_en": "Tony Fry",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/tony-garnier.md",
       "type": "person",
       "sub_type": "architect",
@@ -28573,6 +28717,15 @@
       "sub_type": "designer",
       "title": "山明清贵（yamana-akiyoshi）",
       "name_en": "yamana-akiyoshi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/yamashita-yoshiro.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "山下芳郎（Yamashita Yoshirō）",
+      "name_en": "Yamashita Yoshirō",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31538,6 +31691,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/impresion-fotolitografica.md",
+      "type": "procedure",
+      "sub_type": "printing_process",
+      "title": "照相石版印刷（Photolithography）",
+      "name_en": "Photolithography",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/inca-masonry.md",
       "type": "procedure",
       "sub_type": "construction_method",
@@ -33131,6 +33293,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/cinelandia.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《电影国》（Cinelandia）",
+      "name_en": "Cinelandia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/claridad.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -34004,6 +34175,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/journal-of-design-history.md",
+      "type": "publication",
+      "sub_type": "journal",
+      "title": "《设计史杂志》（Journal of Design History）",
+      "name_en": "Journal of Design History",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/journal-of-indian-art-and-industry.md",
       "type": "publication",
       "sub_type": "journal",
@@ -34182,6 +34362,15 @@
       "name_en": "la-libya",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/la-semana.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《星期》（La Semana）",
+      "name_en": "La Semana",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/la-turquie-kamaliste.md",
@@ -34657,6 +34846,15 @@
       "sub_type": "periodical",
       "title": "《十字架》（o-cruzeiro）",
       "name_en": "o-cruzeiro",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/objects-of-desire.md",
+      "type": "publication",
+      "sub_type": "monograph",
+      "title": "《欲望之物：1750年以来的设计与社会》（Objects of Desire）（Objects of Desire: Design and Society since 1750）",
+      "name_en": "Objects of Desire: Design and Society since 1750",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35530,6 +35728,15 @@
       "sub_type": "reference_work",
       "title": "天工开物（Tiangong Kaiwu (Exploitation of the Works of Nature)）",
       "name_en": "Tiangong Kaiwu (Exploitation of the Works of Nature)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/tokyo-1964-design-guide-sheets.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "东京 1964 奥运设计指南（Design Guide Sheets）（Design Guide Sheets, Tokyo 1964）",
+      "name_en": "Design Guide Sheets, Tokyo 1964",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39800,6 +40007,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/el-bobo.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "傻瓜（El Bobo）",
+      "name_en": "El Bobo",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/elephant-chair.md",
       "type": "work",
       "sub_type": "furniture",
@@ -40606,6 +40822,15 @@
       "sub_type": "sculpture",
       "title": "约根森的空间构成（1921）（Ioganson's Spatial Construction (1921)）",
       "name_en": "Ioganson's Spatial Construction (1921)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/ipod.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "iPod 播放器",
+      "name_en": "iPod",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43443,6 +43668,51 @@
       "name_en": "times-new-roman",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/tokyo-1964-olympic-poster-no-1.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "1964 东京奥运海报第 1 号（龟仓雄策）（Tokyo 1964 Olympic Games Poster No. 1）",
+      "name_en": "Tokyo 1964 Olympic Games Poster No. 1",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/tokyo-1964-olympic-poster-no-2.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "1964 东京奥运海报第 2 号《短跑选手起跑》（Tokyo 1964 Olympic Games Poster No. 2, The Start of Sprinters Dash）",
+      "name_en": "Tokyo 1964 Olympic Games Poster No. 2, The Start of Sprinters Dash",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/tokyo-1964-olympic-poster-no-3.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "1964 东京奥运海报第 3 号《蝶泳运动员》（Tokyo 1964 Olympic Games Poster No. 3, A Butterfly-Swimmer）",
+      "name_en": "Tokyo 1964 Olympic Games Poster No. 3, A Butterfly-Swimmer",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/tokyo-1964-olympic-poster-no-4.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "1964 东京奥运海报第 4 号《火炬手》（Tokyo 1964 Olympic Games Poster No. 4, An Olympic Torch Runner）",
+      "name_en": "Tokyo 1964 Olympic Games Poster No. 4, An Olympic Torch Runner",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/tokyo-1964-pictogram-system.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "东京 1964 奥运象形符号系统（Tokyo 1964 Olympic pictogram system）",
+      "name_en": "Tokyo 1964 Olympic pictogram system",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/tokyo-station-plaza-plan-1952.md",

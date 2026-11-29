@@ -1,0 +1,8 @@
+# 证据：active-periphery
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-active-periphery-001 | units/concept/active-periphery | 针对对象 | julier-beyond-borders-design-history | L61 | Theirs are limited to the places where modern industrialisation appeared most evident – Western Europe and the USA. | source_claim | article_julier-beyond-borders-design-history | — |
+| evd-active-periphery-002 | units/concept/active-periphery | 核心主张 | julier-beyond-borders-design-history | L61 | A counter-narrative to this might establish the notion of an active periphery that interacts with or resists this Western core. | interpretive_claim | article_julier-beyond-borders-design-history | — |
+| evd-active-periphery-003 | units/concept/active-periphery | 方法风险 | julier-beyond-borders-design-history | L61 | This approach may capitulate to a viewpoint that places Western, neoliberal, market-driven economics at the centre, assuming that contexts outside these are none the less held in a necessary relationship to these. | interpretive_claim | article_julier-beyond-borders-design-history | — |
+| evd-active-periphery-004 | units/concept/active-periphery | 学术任务 | julier-beyond-borders-design-history | L61 | A big challenge for design historians of the twenty-first century is to recuperate local histories, particularly those that lie outside the western core, while acknowledging the vectors of power and influence that exist through the processes of globalisation. | interpretive_claim | article_julier-beyond-borders-design-history | — |

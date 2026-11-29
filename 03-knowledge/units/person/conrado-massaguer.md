@@ -47,8 +47,13 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[少数民族集团](../institution/grupo-minorista.md)。马萨格尔为集团创始成员之一
+- `founded_by`（入）：[哈瓦那平面艺术研究所](../institution/instituto-artes-graficas-la-habana.md)。1916年创建并采用当时最先进的印刷技术
 
 **与publication**
 - `created_by`（入）：[《社交》](../publication/social.md)。《社交》由马萨格尔创刊并绘制多数封面
 - `created_by`（入）：[《波希米亚》](../publication/bohemia.md)。马萨格尔为《波希米亚》设计过装饰艺术风格封面
 - `created_by`（入）：[《海报》](../publication/carteles.md)。《海报》由马萨格尔兄弟合办
+- `created_by`（入）：[《电影国》](../publication/cinelandia.md)。任艺术总监，负责图片选择、版面与整体视觉设计
+
+**与culture**
+- `has_member`（入）：[古巴漫画传统](../culture/caricatura-cubana.md)。20世纪古巴漫画三大代表之一

@@ -1,0 +1,7 @@
+# 证据：objects-of-desire
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-objects-of-desire-001 | units/publication/objects-of-desire | 出版与研究对象 | lees-maffei-production-consumption-mediation | L87 | Following the publication of Forty‟s 1986 Objects of Desire, which examined the impact of consumers on design and manufacture as part of its attempt to place design within social and economic context, | bibliographic_fact | article_lees-maffei-production-consumption-mediation | — |
+| evd-objects-of-desire-002 | units/publication/objects-of-desire | 方法论评价 | lees-maffei-production-consumption-mediation | L79 | Indeed, Forty‟s own Objects of Desire: Design and Society since 1750 exemplifies the contextualised approach, if not the methodological self-reflexivity, which Margolin regarded as lacking, even while Margolin and Forty cannot be regarded as agreeing about what the nature of the design historical project. | interpretive_claim | article_lees-maffei-production-consumption-mediation | — |
+| evd-objects-of-desire-003 | units/publication/objects-of-desire | 设计的神话能力 | lees-maffei-production-consumption-mediation | L103 | „Unlike the more or less ephemeral media, design has the capacity to cast myths into an enduring solid and tangible form, so that they seem to be reality itself.‟ | source_claim | article_lees-maffei-production-consumption-mediation | — |

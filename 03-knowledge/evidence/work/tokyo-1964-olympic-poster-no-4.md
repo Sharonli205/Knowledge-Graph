@@ -1,0 +1,10 @@
+# 证据：tokyo-1964-olympic-poster-no-4
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-tokyo-1964-olympic-poster-no-4-001 | units/work/tokyo-1964-olympic-poster-no-4 | 发行与印量 | pongvarut-olympic-poster-tokyo-1964 | L201-202 | โปสเตอร์แผ่นที่ 4 (ภาพที่ 8) เป็นโปสเตอร์แผ่นสุดท้ายจัดพิมพ์ออกมาในวันที่ 10 เมษายน ค.ศ. 1964 จำนวน 50,000 ใบเป็นภาพนักกีฟ้าวิ่งคบเพลง (聖火ランナー) | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-4-002 | units/work/tokyo-1964-olympic-poster-no-4 | 拍摄日期 | pongvarut-olympic-poster-tokyo-1964 | L205 | การภาพถ่ายเกิดขึ้นยามเย็นของวันที่ 11 มีนาคม ค.ศ. 1964 | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-4-003 | units/work/tokyo-1964-olympic-poster-no-4 | 拍摄地点与人物 | pongvarut-olympic-poster-tokyo-1964 | L208-210 | สถานที่ถ่ายつなครั้งนี้คือเนินดินิมแม่น้ำอะระคะวะ (Arakawa River) โดยมีทะนะกะ โยะซิอะคิ (Tanaka Yoshiaki 田中良明) วิ่งถือคบเพลิง | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-4-004 | units/work/tokyo-1964-olympic-poster-no-4 | 拍摄耗时 | pongvarut-olympic-poster-tokyo-1964 | L206 | จากโจทย์ ที่ยากกับปัญหาเชิงเทคนิคทำให้ต้องใช้วลาถ่ายท่าถึงสามวัน | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-4-005 | units/work/tokyo-1964-olympic-poster-no-4 | 版式沿用 | pongvarut-olympic-poster-tokyo-1964 | L214 | การวางเลย์เอาท์เดี่ยวกันนี้  ก็นำไปใช้กับโปสเตอร์โอลิมปิกฤตูหนาวซับโปโร (Sapporo Olympic Winter Games 1972 ภาพที่ 9-10) ด้วย | basic_fact | article_pongvarut-olympic-poster-tokyo-1964 | — |
+| evd-tokyo-1964-olympic-poster-no-4-006 | units/work/tokyo-1964-olympic-poster-no-4 | 作者评价 | pongvarut-olympic-poster-tokyo-1964 | L210-212 | นักวิ่งที่ค่อนข้างสงบในภาพนี้กับรรยาศาสโดยรวมให้ ความสบายตาในการชมอย่างมาก | interpretive_claim | article_pongvarut-olympic-poster-tokyo-1964 | — |

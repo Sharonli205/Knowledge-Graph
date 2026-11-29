@@ -57,3 +57,9 @@ location: ""
 
 **与person**
 - `teacher_of`（入）：[太田英茂（Ōta Hideshige）](../person/ota-hideshige.md)。龟仓雄策曾在其广告事务所工作，视其为师辈
+
+**与work**
+- `created_by`（入）：[1964 东京奥运海报第 1 号（龟仓雄策）](../work/tokyo-1964-olympic-poster-no-1.md)。来源称首张海报由龟仓雄策设计
+- `created_by`（入）：[1964 东京奥运海报第 2 号《短跑选手起跑》](../work/tokyo-1964-olympic-poster-no-2.md)。来源称海报由龟仓雄策设计
+- `created_by`（入）：[1964 东京奥运海报第 3 号《蝶泳运动员》](../work/tokyo-1964-olympic-poster-no-3.md)。来源称海报由龟仓雄策设计
+- `created_by`（入）：[1964 东京奥运海报第 4 号《火炬手》](../work/tokyo-1964-olympic-poster-no-4.md)。来源称海报由龟仓雄策设计

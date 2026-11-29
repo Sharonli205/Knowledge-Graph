@@ -44,3 +44,6 @@ location: "日本"
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `created_by`（入）：[东京 1964 奥运象形符号系统](../work/tokyo-1964-pictogram-system.md)。来源称田中一光担任设施象形符号团队负责人

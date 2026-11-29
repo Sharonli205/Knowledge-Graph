@@ -1,0 +1,415 @@
+{
+  "batch": "lees-maffei-production-consumption-mediation-batch1",
+  "source_ids": ["lees-maffei-production-consumption-mediation"],
+  "items": [
+    {
+      "slug": "production-consumption-mediation-paradigm",
+      "title_zh": "生产—消费—中介范式（PCM paradigm）",
+      "name_en": "production-consumption-mediation paradigm",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["PCM paradigm", "Production-Consumption-Mediation paradigm", "PCM 范式", "生产—消费—中介范式"],
+      "location": "",
+      "description_zh": "Lees-Maffei 提出的设计史解释框架，把生产、消费与中介视为三个核心议题。三者并非线性相继的阶段，而是在设计史不同时期取得突出地位、至今并存的取径。中介被界定为继生产、消费之后的第三股潮流，包含中介渠道、被设计的中介渠道，以及作为中介物的设计物三个相互构成的方面。该范式主要反映英国设计史的发展。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Lees-Maffei"},
+        {"field": "构成", "value": "生产、消费、中介三个核心议题"},
+        {"field": "性质", "value": "对三十余年设计史文献的系统化解释框架"},
+        {"field": "中介的三支", "value": "中介渠道；被设计的中介渠道；作为中介物的设计物"},
+        {"field": "适用范围", "value": "主要反映英国设计史的发展"}
+      ],
+      "context": "文章开篇以 Walker 1989 年的「生产—消费模型」为对照，提出以「范式」取代「模型」，并在正文第三部分展开中介的三重含义。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "全文以提出并论证该范式为核心任务，摘要、导论与结论均反复界定其三重要素与适用范围。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "范式定义",
+          "span": "L17",
+          "quote": "The Production-Consumption-Mediation paradigm (PCM paradigm) is a new contribution, based upon the findings of a review of more than three decades of the literature of design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "非阶段论",
+          "span": "L25",
+          "quote": "It is crucial to recognise that no single issue has, or should have, the ability to dominate a discipline to the exclusion of all others, and the PCM paradigm is not intended to imply a linear model of three successive stages in the development of design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "自我定位",
+          "span": "L31",
+          "quote": "This article makes no claims to paradigm-shifting; it simply proposes a paradigmatic understanding of design history as focussed upon three emphases, as one interpretation among several.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "中介的第一支",
+          "span": "L5",
+          "quote": "the mediation emphasis continues the consumption turn within design history by exploring the role of channels such as television, magazines, corporate literature, advice literature and so on in mediating between producers and consumers and forming consumption practices and ideas about design",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "has_part", "target": "concept/design-mediation", "note": "中介是该范式三支之一；一般性设计中介概念另见该卡"},
+        {"predicate": "has_part", "target": "concept/consumption-studies", "note": "消费转向构成范式中「消费」这一核心议题"}
+      ]
+    },
+    {
+      "slug": "john-a-walker",
+      "title_zh": "约翰·A. 沃克（John A. Walker）",
+      "name_en": "John A. Walker",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["John A. Walker", "John Walker", "约翰·A. 沃克"],
+      "location": "",
+      "description_zh": "英国设计史学者，1989年出版《设计史与设计的历史》，对设计史学科作方法论回顾，并为学生概述多种研究路径。书中提出并图解「生产—消费模型」，把设计的生产、分配与消费置于一个总体模型中。Walker 同时承认，生产与消费在实践中相互依存，线性图示只是为阐述而作的人为处理。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计史学者"},
+        {"field": "代表作", "value": "《设计史与设计的历史》（Design History and the History of Design，1989）"},
+        {"field": "核心模型", "value": "生产—消费模型（Production-consumption model）"},
+        {"field": "模型特征", "value": "线性图示，但承认生产与消费在实践中相互依存"}
+      ],
+      "context": "文章以 Walker 1989 年的方法论著作作为二十年前的对照点，说明设计史此前的系统化尝试及其对消费与中介渠道的处理。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段篇幅介绍其 1989 年著作、生产—消费模型及其对中介渠道的先行承认。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "学术身份与著作",
+          "span": "L15",
+          "quote": "An earlier attempt to systematize understanding of the workings of design history occurred exactly twenty years ago when John A. Walker published Design History and the History of Design, a methodological review of the discipline, outlining a range of approaches to design historical work for the benefit of students.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "生产—消费模型",
+          "span": "L15",
+          "quote": "While various chapters of Walker‟s book examine work on detached parts of the lifecycle of designed objects, including „Designers and Design Goods: the Proper Objects of Study?‟ and „Consumption, Reception, Taste‟, a central chapter outlines Walker‟s „Production-consumption model‟",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "对中介渠道的承认",
+          "span": "L21",
+          "quote": "Walker did acknowledge what we can now term „mediating channels‟: a quarter of his linear diagram is give over to „distribution‟ which includes marketing, advertising, exhibitions and retail; museums and consumer associations appear in „consumption‟ and his separate discussion of „Discourse and Meta-Language‟ serves as a prediction of the emphasis on mediation.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/production-consumption-mediation-paradigm", "note": "其生产—消费模型是 PCM 范式直接对照与修正的对象"},
+        {"predicate": "influenced", "target": "concept/design-history", "note": "其方法论回顾为学生与学科提供了系统化的研究路径"}
+      ]
+    },
+    {
+      "slug": "tony-fry",
+      "title_zh": "托尼·弗莱（Tony Fry）",
+      "name_en": "Tony Fry",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Tony Fry", "托尼·弗莱"],
+      "location": "",
+      "description_zh": "设计史学者，1988年出版《澳大利亚设计史》（Design History Australia）。他较早论证中介对设计史的重要性，认为产品如何被书写、拍摄、展示与广告，本身嵌入意义的形成。他主张设计史应是形成与过程的历史，而不只是物与形式的历史。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计史学者"},
+        {"field": "代表作", "value": "《澳大利亚设计史》（Design History Australia，1988）"},
+        {"field": "核心主张", "value": "设计史应是形成与过程的历史"},
+        {"field": "对中介的贡献", "value": "早期论证产品的中介史嵌入意义形成"}
+      ],
+      "context": "文章在讨论生产范式的批判、消费转向与中介转向时多次引用 Fry，并把其 1988 年著作视为预见了此后数十年的设计史研究。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次直接讨论其著作与论点，并称其最早清晰表达中介对设计史的重要性。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "代表作与学术判断",
+          "span": "L61",
+          "quote": "In his 1988 book Design History Australia, Tony Fry singled out Bayley‟s In Good Shape as exemplifying connoisseurship in design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "对中介的预见",
+          "span": "L69",
+          "quote": "In according such importance to discourse and mediation, Fry anticipated a growing tendency within design history.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "设计史定义",
+          "span": "L175",
+          "quote": "He concludes that „A history of design should, therefore, be a history of formations and processes, as well as objects and form.‟",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "中介的重要性",
+          "span": "L171",
+          "quote": "Fry made a very early articulation of the significance of mediation as a focus for design history;",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/production-consumption-mediation-paradigm", "note": "其对中介的早期论证被纳入 PCM 范式的谱系"},
+        {"predicate": "influenced", "target": "concept/design-history", "note": "其话语与中介主张被认为预示了设计史此后的发展"}
+      ]
+    },
+    {
+      "slug": "clive-dilnot",
+      "title_zh": "克莱夫·迪尔诺特（Clive Dilnot）",
+      "name_en": "Clive Dilnot",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Clive Dilnot", "克莱夫·迪尔诺特"],
+      "location": "",
+      "description_zh": "设计史学者，1984年撰文断言设计史作为一个单一、有组织、具有明确目标与对象的学科并不存在。他批评当时设计史以个别设计师为中心，并呼吁加强社会—历史理解。文章把这一批评视为对学科的早期警示，并认为其后的语境化研究回应了这一呼吁。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计史学者"},
+        {"field": "关键文本", "value": "1984年关于设计史学科状态的文章"},
+        {"field": "核心判断", "value": "设计史作为单一、有组织的学科并不存在"},
+        {"field": "主张", "value": "加强社会—历史理解"}
+      ],
+      "context": "文章在「跨大西洋论争」一节回顾 1984 年以来关于设计史学科性质、内容与边界的争论，Dilnot 的断言被列为争论的早期警示。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源直接引用其 1984 年关于学科不存在的断言与主张，并在结论中回顾其影响。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "学科判断",
+          "span": "L73",
+          "quote": "Writing in 1984, Clive Dilnot asserted that „design history, in the sense of a single, organized discipline with defined aims and objects, does not exist‟.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "主张",
+          "span": "L73",
+          "quote": "Dilnot called for increased „socio-historical understanding‟ to improve the situation.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "后世评价",
+          "span": "L259",
+          "quote": "A generation after Dilnot‟s 1984 call for „socio-historical understanding‟, we can see his plea prefigured a swathe of contextualised design history which followed.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/production-consumption-mediation-paradigm", "note": "其社会—历史理解呼吁被视为范式所描述的语境化设计史的先声"},
+        {"predicate": "influenced", "target": "concept/design-history", "note": "其 1984 年批评推动了对设计史学科对象与方法论的反思"}
+      ]
+    },
+    {
+      "slug": "design-history-society",
+      "title_zh": "设计史学会（Design History Society）",
+      "name_en": "Design History Society",
+      "type": "institution",
+      "sub_type": "society",
+      "aliases": ["Design History Society", "DHS", "设计史学会"],
+      "location": "",
+      "description_zh": "1977年由出席艺术史家学会会议的代表们成立的学会，宗旨是把设计史巩固为一个独立的研究领域。文章把它视为英国设计史建制化的标志，并提到此后独立的英国设计史会议成为年度惯例。设计史学会成立十余年后，《设计史杂志》创刊。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1977年"},
+        {"field": "成立场合", "value": "艺术史家学会（Association of Art Historians）会议"},
+        {"field": "宗旨", "value": "把设计史巩固为一个独立的研究领域"},
+        {"field": "后续", "value": "独立的英国设计史会议成为年度惯例"}
+      ],
+      "context": "文章在追溯英国设计史的建制基础时，把学会成立与 1960、1970 年两份政府报告、艺术与设计教育需求联系起来。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确记载其 1977 年成立、宗旨与后续会议制度，并将其作为英国设计史建制化的标志。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "成立",
+          "span": "L43",
+          "quote": "British design history was formalised when some delegates at an Association of Art Historians conference in 1977 set up the Design History Society to „consolidate design history as a distinct field of study‟ and a separate UK conference of Design Historians became an annual fixture.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "与期刊的时间关系",
+          "span": "L99",
+          "quote": "When The Journal of Design History appeared in 1988, just over a decade after the inception of the Design History Society, the opening editorial recognised that the „design historian is accustomed to the contingency of many disciplines, and the Journal must reflect that.‟",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/design-history", "note": "学会成立被描述为英国设计史正式建制化的时刻"}
+      ]
+    },
+    {
+      "slug": "journal-of-design-history",
+      "title_zh": "《设计史杂志》（Journal of Design History）",
+      "name_en": "Journal of Design History",
+      "type": "publication",
+      "sub_type": "journal",
+      "aliases": ["Journal of Design History", "JDH", "《设计史杂志》"],
+      "location": "",
+      "description_zh": "1988年创刊的设计史学术期刊，创刊时间在设计史学会成立十余年之后。其创刊社论承认设计史家习惯于多学科的偶然性，并主张期刊必须反映这一点。文章还以该刊发表的研究为例，说明设计史议题从 Wedgwood 奴隶徽章延伸到第一次世界大战后的假肢。",
+      "description_en": "",
+      "body": [
+        {"field": "创刊", "value": "1988年"},
+        {"field": "与学会关系", "value": "设计史学会成立十余年后创刊"},
+        {"field": "创刊社论", "value": "设计史家习惯于多学科的偶然性，期刊须反映这一点"},
+        {"field": "发表范围", "value": "涵盖从 Wedgwood 奴隶徽章到第一次世界大战后假肢等议题"}
+      ],
+      "context": "文章在讨论消费转向与跨学科性时，以该刊创刊社论说明设计史对多学科方法的自觉接纳，并以其发表内容举例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确记载其 1988 年创刊、创刊社论内容，并以其发表论文说明学科议题范围。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "创刊与社论",
+          "span": "L99",
+          "quote": "When The Journal of Design History appeared in 1988, just over a decade after the inception of the Design History Society, the opening editorial recognised that the „design historian is accustomed to the contingency of many disciplines, and the Journal must reflect that.‟",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "发表范围",
+          "span": "L81",
+          "quote": "For example, Mary Guyatt‟s writing for this journal has ranged from Wedgwood‟s Slave Medallion to artificial limbs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "跨学科取向",
+          "span": "L99",
+          "quote": "part of this shift related to recognition of the benefits of interdisciplinary approaches to the understanding of design history.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/design-history", "note": "该刊以设计史研究为发表对象"}
+      ]
+    },
+    {
+      "slug": "objects-of-desire",
+      "title_zh": "《欲望之物：1750年以来的设计与社会》（Objects of Desire）",
+      "name_en": "Objects of Desire: Design and Society since 1750",
+      "type": "publication",
+      "sub_type": "monograph",
+      "aliases": ["Objects of Desire", "Objects of Desire: Design and Society since 1750", "《欲望之物》"],
+      "location": "",
+      "description_zh": "Adrian Forty 于1986年出版的著作，考察消费者对设计与制造的影响，并试图把设计置于社会与经济语境之中。文章称该书示范了语境化的研究路径，尽管在方法论自反性上仍受 Margolin 质疑。书中还提出，设计能把神话铸成持久而有形的形式，使其看似现实本身。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Adrian Forty"},
+        {"field": "出版", "value": "1986年"},
+        {"field": "研究对象", "value": "消费者对设计与制造的影响"},
+        {"field": "方法", "value": "把设计置于社会与经济语境"},
+        {"field": "关键论点", "value": "设计能把神话铸成持久而有形的形式"}
+      ],
+      "context": "文章在回顾消费转向时，把该书列为先于 Walker 1989 年呼吁、并示范语境化设计史的重要著作，同时引其关于设计之神话能力的论述。",
+      "controversy": "文章指出，该书在方法论自反性上仍受 Margolin 质疑，且 Fry 批评其把设计呈现为仅受抽象历史力量影响。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次讨论该书的出版、研究对象、方法论定位与核心论点，并直接引用其原文。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "出版与研究对象",
+          "span": "L87",
+          "quote": "Following the publication of Forty‟s 1986 Objects of Desire, which examined the impact of consumers on design and manufacture as part of its attempt to place design within social and economic context,",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "方法论评价",
+          "span": "L79",
+          "quote": "Indeed, Forty‟s own Objects of Desire: Design and Society since 1750 exemplifies the contextualised approach, if not the methodological self-reflexivity, which Margolin regarded as lacking, even while Margolin and Forty cannot be regarded as agreeing about what the nature of the design historical project.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "设计的神话能力",
+          "span": "L103",
+          "quote": "„Unlike the more or less ephemeral media, design has the capacity to cast myths into an enduring solid and tangible form, so that they seem to be reality itself.‟",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/consumption-studies", "note": "该书以消费者对设计与制造的影响为核心议题"},
+        {"predicate": "has_subject", "target": "concept/design-history", "note": "该书被视为语境化设计史的代表作"}
+      ]
+    },
+    {
+      "slug": "cultural-intermediaries",
+      "title_zh": "文化中介者（cultural intermediaries）",
+      "name_en": "cultural intermediaries",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["cultural intermediaries", "cultural intermediary", "文化中介者", "文化中间人"],
+      "location": "",
+      "description_zh": "Bourdieu 在《区分》中论述的文化中介者概念，涵盖销售、营销、广告、公关、时尚、装饰等从事呈现与再现的职业，以及媒体生产者与手工艺者。Nixon 与 Du Gay 认为，聚焦文化中介者可以打开文化流通领域，连接生产与消费两个环节。文章主张设计史能以其对人工物与中介渠道的分析补充这一视角。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Pierre Bourdieu"},
+        {"field": "出处", "value": "《区分》（Distinction，1979）"},
+        {"field": "涵盖职业", "value": "销售、营销、广告、公关、时尚、装饰、媒体生产者、手工艺者等"},
+        {"field": "设计史相关性", "value": "连接生产与消费、打开文化流通领域"},
+        {"field": "后续讨论", "value": "Nixon 与 Du Gay（2002）"}
+      ],
+      "context": "文章在讨论中介的理论资源时，先述 Bourdieu 对文化中介者的宽泛界定，再引 Nixon 与 Du Gay 对文化中介者研究之益处的总结，并主张设计史可贡献人工物分析。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以数段篇幅界定该概念、追溯其 Bourdieu 来源，并讨论其对设计史中介研究的适用性。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "概念提出",
+          "span": "L205",
+          "quote": "Bourdieu, particularly, is noted for articulating the work of cultural intermediaries.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "对设计史的应用",
+          "span": "L207",
+          "quote": "Their summary of the benefits of an emphasis on cultural intermediaries for cultural studies may be applied to design history and the gains for the discipline of a focus on mediation:",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-production-consumption-mediation",
+          "field": "设计史的补充",
+          "span": "L211",
+          "quote": "While Nixon and Du Gay wish to promote examination of the practice of cultural imtermediary professionals, design history can contribute analyses of artefacts as cultural intermediates and mediating channels.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/pierre-bourdieu", "note": "Bourdieu 在《区分》中提出并论述该概念"},
+        {"predicate": "influenced", "target": "concept/design-mediation", "note": "文化中介者研究为设计史的中介转向提供理论资源"},
+        {"predicate": "influenced", "target": "concept/design-history", "note": "文章主张设计史可补充文化中介者研究的人工物与渠道分析"}
+      ]
+    }
+  ]
+}
