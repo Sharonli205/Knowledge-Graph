@@ -966,8 +966,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/art-and-equality.md",
+      "label": "艺术、平等与社会改造（Art, Equality and Social Reform）",
+      "type": "concept"
+    },
+    {
       "id": "concept/art-and-technology-unity.md",
       "label": "艺术与技术的新统一（Art and Technology: A New Unity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/art-as-pleasure-in-labour.md",
+      "label": "艺术作为劳动愉悦的表达（Art as the Expression of Pleasure in Labour）",
       "type": "concept"
     },
     {
@@ -983,6 +993,11 @@
     {
       "id": "concept/art-history-of-design.md",
       "label": "设计的艺术史（art history of design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/art-knowledge.md",
+      "label": "艺术知识（art-knowledge）",
       "type": "concept"
     },
     {
@@ -1018,6 +1033,11 @@
     {
       "id": "concept/atmosphere.md",
       "label": "气氛（atmosphere）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/attractiveness-of-labour.md",
+      "label": "劳动的魅力化（attractiveness of labour）",
       "type": "concept"
     },
     {
@@ -1063,6 +1083,11 @@
     {
       "id": "concept/bauhaus-vkhutemas-parallel-lines-thesis.md",
       "label": "包豪斯与呼捷玛斯的“相交平行线”论（The Intersecting Parallels Thesis）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/beauty-of-life.md",
+      "label": "生活的美（The Beauty of Life）",
       "type": "concept"
     },
     {
@@ -1121,8 +1146,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/changefulness.md",
+      "label": "变化性（changefulness）",
+      "type": "concept"
+    },
+    {
       "id": "concept/chinese-architectural-education-soviet-transplant.md",
       "label": "中国建筑教育的苏联模式移植（Soviet transplant in Chinese architectural education）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/chromatic-equivalents.md",
+      "label": "色彩当量（chromatic equivalents）",
       "type": "concept"
     },
     {
@@ -1133,6 +1168,11 @@
     {
       "id": "concept/civilization.md",
       "label": "文明（civilization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/class-robbery.md",
+      "label": "阶级掠夺（class robbery）",
       "type": "concept"
     },
     {
@@ -1178,6 +1218,11 @@
     {
       "id": "concept/colour-essence-principle.md",
       "label": "色彩本质原则（Colour Essence Principle）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/colour-harmony.md",
+      "label": "色彩和谐（德雷瑟体系）（colour harmony）",
       "type": "concept"
     },
     {
@@ -1301,6 +1346,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/conventional-representation.md",
+      "label": "程式化表现（conventional representation）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/conventional-treatment-of-plant-forms.md",
+      "label": "植物纹样的程式化处理（conventional treatment of plant forms）",
+      "type": "concept"
+    },
+    {
       "id": "concept/cool-japan.md",
       "label": "酷日本（Cool Japan）",
       "type": "concept"
@@ -1411,6 +1466,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/decline-of-indian-arts.md",
+      "label": "印度工艺在殖民商业下的衰亡（The Decline of Indian Arts under Colonial Commerce）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/decline-through-naturalism.md",
+      "label": "自然主义与风格衰落（decline through naturalism）",
+      "type": "concept"
+    },
+    {
       "id": "concept/decommoditization.md",
       "label": "去商品化（decommoditization）",
       "type": "concept"
@@ -1423,6 +1488,11 @@
     {
       "id": "concept/deficiencies-of-style.md",
       "label": "风格的缺陷（deficiencies of style）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/democracy-of-art.md",
+      "label": "艺术的民主（人民的艺术）（Democracy of Art）",
       "type": "concept"
     },
     {
@@ -1476,6 +1546,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/design-versus-ornament.md",
+      "label": "设计与装饰之分（design versus ornament）",
+      "type": "concept"
+    },
+    {
       "id": "concept/design.md",
       "label": "设计（design）",
       "type": "concept"
@@ -1483,6 +1558,11 @@
     {
       "id": "concept/designed-childhood.md",
       "label": "被设计的童年（designed childhood）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/designer-as-artist-scientist.md",
+      "label": "设计师作为艺术家—科学家（designer as artist-scientist）",
       "type": "concept"
     },
     {
@@ -1726,6 +1806,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/geometrical-construction.md",
+      "label": "几何建构（geometrical construction）",
+      "type": "concept"
+    },
+    {
       "id": "concept/gesamtkunstwerk.md",
       "label": "整体艺术（gesamtkunstwerk）",
       "type": "concept"
@@ -1761,6 +1846,21 @@
       "type": "concept"
     },
     {
+      "id": "concept/gothic-form.md",
+      "label": "哥特形式定义（尖拱、山墙与叶饰）（Gothic Form: Pointed Arch, Gable and Foliation）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/gothic-naturalism.md",
+      "label": "哥特的自然主义（gothic naturalism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/gothicness.md",
+      "label": "哥特性（Gothicness）",
+      "type": "concept"
+    },
+    {
       "id": "concept/grammar-of-ornament.md",
       "label": "装饰规则（grammar-of-ornament）",
       "type": "concept"
@@ -1771,6 +1871,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/grotesque-in-ornament.md",
+      "label": "装饰中的怪诞（the grotesque in ornament）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/grotesqueness.md",
+      "label": "怪诞（grotesqueness）",
+      "type": "concept"
+    },
+    {
       "id": "concept/gruenderzeit.md",
       "label": "创建期（gruenderzeit）",
       "type": "concept"
@@ -1778,6 +1888,11 @@
     {
       "id": "concept/guddo-dezain.md",
       "label": "日本「好设计」运动（guddo dezain）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/handle-and-spout-law.md",
+      "label": "把手与壶嘴配置定律（law of handle and spout）",
       "type": "concept"
     },
     {
@@ -1886,6 +2001,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/infinite-variety-few-elements.md",
+      "label": "少元素与无限变化（infinite variety from few elements）",
+      "type": "concept"
+    },
+    {
       "id": "concept/information-industries.md",
       "label": "信息产业转向（information industries）",
       "type": "concept"
@@ -1983,6 +2103,11 @@
     {
       "id": "concept/machinery-question.md",
       "label": "机械问题（the machinery question）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/man-versus-tool.md",
+      "label": "造人还是造工具（man versus tool）",
       "type": "concept"
     },
     {
@@ -2176,6 +2301,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/noble-imperfection.md",
+      "label": "高贵的不完美（noble imperfection）",
+      "type": "concept"
+    },
+    {
       "id": "concept/non-excludability-of-design.md",
       "label": "设计的非排他性（non-excludability of design）",
       "type": "concept"
@@ -2308,6 +2438,11 @@
     {
       "id": "concept/politics-of-design.md",
       "label": "设计的政治（politics of design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/popular-art.md",
+      "label": "民众艺术（popular art）",
       "type": "concept"
     },
     {
@@ -2446,6 +2581,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/redundance.md",
+      "label": "冗余（redundance）",
+      "type": "concept"
+    },
+    {
       "id": "concept/references.md",
       "label": "适宜性（references）",
       "type": "concept"
@@ -2471,8 +2611,23 @@
       "type": "concept"
     },
     {
+      "id": "concept/repose.md",
+      "label": "静穆（repose）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/restoration-controversy.md",
+      "label": "古建筑修复之争（The Restoration Controversy）",
+      "type": "concept"
+    },
+    {
       "id": "concept/return-to-order.md",
       "label": "回归秩序（return-to-order）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/rigidity.md",
+      "label": "刚性（rigidity）",
       "type": "concept"
     },
     {
@@ -2493,6 +2648,11 @@
     {
       "id": "concept/sachplakat.md",
       "label": "实情招贴（sachplakat）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/savageness.md",
+      "label": "粗野（savageness）",
       "type": "concept"
     },
     {
@@ -2531,6 +2691,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/sham-art.md",
+      "label": "伪艺术（假冒艺术）（Sham Art）",
+      "type": "concept"
+    },
+    {
       "id": "concept/shape-of-time.md",
       "label": "时间的形状（shape of time）",
       "type": "concept"
@@ -2548,6 +2713,11 @@
     {
       "id": "concept/sign-value.md",
       "label": "符号价值（sign value）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/simplicity-of-life.md",
+      "label": "生活的简朴（Simplicity of Life）",
       "type": "concept"
     },
     {
@@ -2646,6 +2816,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/subtlety-of-curve-and-proportion.md",
+      "label": "曲线与比例的微妙性（subtlety of curve and proportion）",
+      "type": "concept"
+    },
+    {
       "id": "concept/supergraphics.md",
       "label": "超级图形（суперграфика）（Supergraphics (Supergrafika)）",
       "type": "concept"
@@ -2683,6 +2858,11 @@
     {
       "id": "concept/symbolic-handaxe-hypothesis.md",
       "label": "手斧象征说（symbolic-handaxe-hypothesis）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/symbolic-ornament.md",
+      "label": "象征性装饰（symbolic ornament）",
       "type": "concept"
     },
     {
@@ -2766,6 +2946,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/thirty-seven-propositions.md",
+      "label": "装饰通则三十七条（thirty-seven propositions）",
+      "type": "concept"
+    },
+    {
       "id": "concept/three-components-of-soviet-design.md",
       "label": "苏联设计形成的三个构成因素（Three Components of Soviet Design Formation）",
       "type": "concept"
@@ -2776,8 +2961,23 @@
       "type": "concept"
     },
     {
+      "id": "concept/three-kinds-of-labour.md",
+      "label": "三类劳动：机械苦役、智力劳动、想象劳动（Mechanical Toil, Intelligent Work and Imaginative Work）",
+      "type": "concept"
+    },
+    {
       "id": "concept/three-major-compositions.md",
       "label": "三大构成（形态构成、空间构成、色彩构成）（Three Major Compositions (Form, Space, Colour)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/three-rules-of-manufacture.md",
+      "label": "制作的三条规则（three rules of manufacture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/threefold-hope-of-work.md",
+      "label": "劳动的三种希望（hope of rest, product, and pleasure）（threefold hope of work）",
       "type": "concept"
     },
     {
@@ -2811,6 +3011,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/truth-beauty-power.md",
+      "label": "真、美、力（Truth, Beauty, and Power）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/truthfulness-in-ornament.md",
+      "label": "装饰中的真实（truthfulness in ornament）",
+      "type": "concept"
+    },
+    {
       "id": "concept/tughra.md",
       "label": "图格拉（tughra）",
       "type": "concept"
@@ -2821,8 +3031,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/useful-work-and-useless-toil.md",
+      "label": "有用劳动与无用苦役之分（useful work versus useless toil）",
+      "type": "concept"
+    },
+    {
       "id": "concept/user-centred-design.md",
       "label": "以用户为中心的设计（user-centred design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/utility-before-beauty.md",
+      "label": "效用先于美（utility before beauty）",
       "type": "concept"
     },
     {
@@ -3056,6 +3276,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/celtic-ornament.md",
+      "label": "凯尔特装饰（Celtic ornament）",
+      "type": "culture"
+    },
+    {
       "id": "culture/chavin-culture.md",
       "label": "查文文化（Chavín）（Chavín culture）",
       "type": "culture"
@@ -3121,6 +3346,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/egyptian-ornament.md",
+      "label": "埃及装饰（Egyptian ornament）",
+      "type": "culture"
+    },
+    {
       "id": "culture/egyptian.md",
       "label": "埃及体（egyptian）",
       "type": "culture"
@@ -3181,6 +3411,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/greek-ornament.md",
+      "label": "希腊装饰（Greek ornament）",
+      "type": "culture"
+    },
+    {
       "id": "culture/group-of-seven.md",
       "label": "七人画派（group-of-seven）",
       "type": "culture"
@@ -3203,6 +3438,11 @@
     {
       "id": "culture/historicism.md",
       "label": "历史折中主义（historicism）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/indian-ornament.md",
+      "label": "印度装饰（Indian ornament）",
       "type": "culture"
     },
     {
@@ -3268,6 +3508,11 @@
     {
       "id": "culture/modernisme.md",
       "label": "现代主义（加泰罗尼亚）（modernisme）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/moresque-ornament.md",
+      "label": "摩尔式装饰（Moresque ornament）",
       "type": "culture"
     },
     {
@@ -5131,6 +5376,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/birmingham-society-of-arts.md",
+      "label": "伯明翰艺术协会（Birmingham Society of Arts）",
+      "type": "institution"
+    },
+    {
       "id": "institution/black-mountain-college.md",
       "label": "黑山学院（Black Mountain College）",
       "type": "institution"
@@ -5583,6 +5833,11 @@
     {
       "id": "institution/david-jones.md",
       "label": "大卫·琼斯百货公司（David Jones）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/day-and-son.md",
+      "label": "戴与儿子出版社（Day and Son）",
       "type": "institution"
     },
     {
@@ -11646,6 +11901,11 @@
       "type": "person"
     },
     {
+      "id": "person/james-wild.md",
+      "label": "詹姆斯·怀尔德（James Wild）",
+      "type": "person"
+    },
+    {
       "id": "person/jamsetji-tata.md",
       "label": "贾姆谢特吉·纳斯尔万吉·塔塔（jamsetji-tata）",
       "type": "person"
@@ -13878,6 +14138,11 @@
     {
       "id": "person/raja-ravi-varma.md",
       "label": "拉亚·拉维·瓦尔玛（raja-ravi-varma）",
+      "type": "person"
+    },
+    {
+      "id": "person/ram-raz.md",
+      "label": "拉姆·拉兹（Ram Raz）",
       "type": "person"
     },
     {
@@ -18116,6 +18381,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/hopes-and-fears-for-art.md",
+      "label": "《对艺术的希望与恐惧》（Hopes and Fears for Art）",
+      "type": "publication"
+    },
+    {
       "id": "publication/horizons.md",
       "label": "《地平线》（horizons）",
       "type": "publication"
@@ -18696,6 +18966,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/principles-of-decorative-design.md",
+      "label": "《装饰设计原理》（Principles of Decorative Design）",
+      "type": "publication"
+    },
+    {
       "id": "publication/pro-dva-kvadrata.md",
       "label": "《关于两个方块》（Про два квадрата）（Pro dva kvadrata）",
       "type": "publication"
@@ -18986,6 +19261,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/the-nature-of-gothic.md",
+      "label": "《哥特的天性》（The Nature of Gothic）",
+      "type": "publication"
+    },
+    {
       "id": "publication/the-negro-artisan.md",
       "label": "《黑人工匠》（The Negro Artisan）",
       "type": "publication"
@@ -19068,6 +19348,11 @@
     {
       "id": "publication/unto-this-last.md",
       "label": "给未来者言（unto-this-last）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/useful-work-versus-useless-toil.md",
+      "label": "《有用劳动与无用苦役》（useful-work-versus-useless-toil）（Useful Work versus Useless Toil）",
       "type": "publication"
     },
     {
@@ -19488,6 +19773,11 @@
     {
       "id": "term/dragonfly-eye-glass.md",
       "label": "蜻蜓眼玻璃（dragonfly-eye glass）",
+      "type": "term"
+    },
+    {
+      "id": "term/egyptian-lotus-ornament.md",
+      "label": "埃及莲花纹样（Egyptian lotus ornament）",
       "type": "term"
     },
     {
@@ -20273,6 +20563,11 @@
     {
       "id": "term/textura.md",
       "label": "Textura 哥特体",
+      "type": "term"
+    },
+    {
+      "id": "term/the-lesser-arts.md",
+      "label": "小艺术（装饰艺术）（The Lesser Arts）",
       "type": "term"
     },
     {
@@ -35001,7 +35296,577 @@
       "source": "units/concept/corporate-patronage-of-modern-architecture",
       "target": "units/institution/museum-of-modern-art",
       "predicate": "proposed_by"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/person/christopher-dresser",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/art-manufactures",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/truth-beauty-power",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/art-knowledge",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/utility-before-beauty",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/truthfulness-in-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/colour-harmony",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/conventional-treatment-of-plant-forms",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/symbolic-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/concept/design-versus-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/principles-of-decorative-design",
+      "target": "units/term/egyptian-lotus-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/truth-beauty-power",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/art-knowledge",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/utility-before-beauty",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/utility-before-beauty",
+      "target": "units/concept/fitness-for-purpose",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/truthfulness-in-ornament",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/truthfulness-in-ornament",
+      "target": "units/concept/honesty-of-materials-and-construction",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/conventional-treatment-of-plant-forms",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/colour-harmony",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/subtlety-of-curve-and-proportion",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/repose",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/repose",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/repose",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/grotesque-in-ornament",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/designer-as-artist-scientist",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/handle-and-spout-law",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/conventional-representation",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/conventional-representation",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/geometrical-construction",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/geometrical-construction",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/chromatic-equivalents",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/chromatic-equivalents",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/decline-through-naturalism",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/decline-through-naturalism",
+      "target": "units/concept/conventional-representation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/decline-through-naturalism",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/infinite-variety-few-elements",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/infinite-variety-few-elements",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/thirty-seven-propositions",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/thirty-seven-propositions",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/thirty-seven-propositions",
+      "target": "units/concept/repose",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/thirty-seven-propositions",
+      "target": "units/concept/geometrical-construction",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/thirty-seven-propositions",
+      "target": "units/concept/conventional-representation",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/thirty-seven-propositions",
+      "target": "units/concept/chromatic-equivalents",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/culture/egyptian-ornament",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/culture/egyptian-ornament",
+      "target": "units/culture/greek-ornament",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/culture/greek-ornament",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/culture/greek-ornament",
+      "target": "units/culture/egyptian-ornament",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/greek-ornament",
+      "target": "units/culture/moresque-ornament",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/culture/moresque-ornament",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/culture/moresque-ornament",
+      "target": "units/building/alhambra",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/culture/moresque-ornament",
+      "target": "units/concept/geometrical-construction",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/celtic-ornament",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/culture/indian-ornament",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/culture/indian-ornament",
+      "target": "units/event/great-exhibition-1851",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/james-wild",
+      "target": "units/person/owen-jones",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/ram-raz",
+      "target": "units/person/owen-jones",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/institution/day-and-son",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "publisher_of"
+    },
+    {
+      "source": "units/institution/day-and-son",
+      "target": "units/procedure/chromolithography",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/the-nature-of-gothic",
+      "target": "units/person/john-ruskin",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/the-nature-of-gothic",
+      "target": "units/publication/the-stones-of-venice",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/the-nature-of-gothic",
+      "target": "units/institution/kelmscott-press",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/the-nature-of-gothic",
+      "target": "units/concept/gothicness",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/gothicness",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/gothicness",
+      "target": "units/culture/gothic",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/savageness",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/savageness",
+      "target": "units/concept/gothicness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/savageness",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/changefulness",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/changefulness",
+      "target": "units/concept/gothicness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/gothic-naturalism",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/gothic-naturalism",
+      "target": "units/concept/gothicness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/grotesqueness",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/grotesqueness",
+      "target": "units/concept/gothicness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/rigidity",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/rigidity",
+      "target": "units/concept/gothicness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/redundance",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/redundance",
+      "target": "units/concept/gothicness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/redundance",
+      "target": "units/concept/gothic-naturalism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/noble-imperfection",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/noble-imperfection",
+      "target": "units/concept/savageness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/noble-imperfection",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/man-versus-tool",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/man-versus-tool",
+      "target": "units/concept/division-of-labour",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/man-versus-tool",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/three-rules-of-manufacture",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/three-rules-of-manufacture",
+      "target": "units/concept/noble-imperfection",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/three-rules-of-manufacture",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/gothic-form",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/gothic-form",
+      "target": "units/concept/gothicness",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/hopes-and-fears-for-art",
+      "target": "units/person/william-morris",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/concept/democracy-of-art",
+      "target": "units/person/john-ruskin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/simplicity-of-life",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/art-as-pleasure-in-labour",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/art-as-pleasure-in-labour",
+      "target": "units/person/john-ruskin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/restoration-controversy",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/three-kinds-of-labour",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/three-kinds-of-labour",
+      "target": "units/concept/division-of-labour",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/art-and-equality",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/decline-of-indian-arts",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/institution/birmingham-society-of-arts",
+      "target": "units/person/william-morris",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/birmingham-society-of-arts",
+      "target": "units/place/birmingham",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/publication/useful-work-versus-useless-toil",
+      "target": "units/person/william-morris",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/useful-work-versus-useless-toil",
+      "target": "units/concept/useful-work-and-useless-toil",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/useful-work-and-useless-toil",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/useful-work-and-useless-toil",
+      "target": "units/concept/machinery-question",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/useful-work-and-useless-toil",
+      "target": "units/concept/threefold-hope-of-work",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/threefold-hope-of-work",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/attractiveness-of-labour",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/attractiveness-of-labour",
+      "target": "units/concept/useful-work-and-useless-toil",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/popular-art",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/popular-art",
+      "target": "units/concept/attractiveness-of-labour",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/popular-art",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/class-robbery",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/class-robbery",
+      "target": "units/culture/guild-socialism",
+      "predicate": "influenced"
     }
   ],
-  "pending_relations": 1504
+  "pending_relations": 1509
 }

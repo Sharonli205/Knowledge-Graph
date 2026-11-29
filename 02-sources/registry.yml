@@ -3216,3 +3216,58 @@ sources:
     title_zh: "Buildings for Business and Government（MoMA，1957）"
     source_note: "英文展览图录；含 Markdown + images；1957 MoMA 商业与政府建筑展"
     accessed_date: "2026-11-29"
+  dresser-principles-of-decorative-design-1873:
+    kind: "text"
+    path: "02-sources/dresser-principles-of-decorative-design-1873/full.md"
+    original_path: "02-sources/dresser-principles-of-decorative-design-1873/origin.pdf"
+    work_id: "dresser-principles-of-decorative-design-1873"
+    independence_group: "book_dresser-principles-of-decorative-design-1873"
+    bytes: 393800
+    sha256_16: "1c6d2b013bb9f85d"
+    title_zh: "Principles of Decorative Design（Christopher Dresser，1873）"
+    source_note: "1873；英文；含 Markdown + images；19 世纪装饰设计理论"
+    accessed_date: "2026-11-29"
+  jones-grammar-of-ornament-1856:
+    kind: "text"
+    path: "02-sources/jones-grammar-of-ornament-1856/full.md"
+    original_path: "02-sources/jones-grammar-of-ornament-1856/origin.pdf"
+    work_id: "jones-grammar-of-ornament-1856"
+    independence_group: "book_jones-grammar-of-ornament-1856"
+    bytes: 447571
+    sha256_16: "199c7f0533bc183d"
+    title_zh: "The Grammar of Ornament（Owen Jones，1856）"
+    source_note: "1856；英文；含 Markdown + images；装饰语法与 112 图版"
+    accessed_date: "2026-11-29"
+  ruskin-nature-of-gothic-1853:
+    kind: "text"
+    path: "02-sources/ruskin-nature-of-gothic-1853/full.md"
+    original_path: "02-sources/ruskin-nature-of-gothic-1853/origin.pdf"
+    work_id: "ruskin-nature-of-gothic-1853"
+    independence_group: "book_ruskin-nature-of-gothic-1853"
+    bytes: 185863
+    sha256_16: "6edce9b20a3eb11b"
+    title_zh: "The Nature of Gothic（John Ruskin，1853）"
+    source_note: "1853；英文；含 Markdown + images；哥特建筑与工艺伦理"
+    accessed_date: "2026-11-29"
+  morris-hopes-and-fears-for-art:
+    kind: "text"
+    path: "02-sources/morris-hopes-and-fears-for-art/full.md"
+    original_path: "02-sources/morris-hopes-and-fears-for-art/origin.pdf"
+    work_id: "morris-hopes-and-fears-for-art"
+    independence_group: "book_morris-hopes-and-fears-for-art"
+    bytes: 314222
+    sha256_16: "bd8769c2ba30ec91"
+    title_zh: "Hopes and Fears for Art（William Morris）"
+    source_note: "英文；含 Markdown；艺术与社会讲演集"
+    accessed_date: "2026-11-29"
+  morris-useful-work-versus-useless-toil:
+    kind: "text"
+    path: "02-sources/morris-useful-work-versus-useless-toil/full.md"
+    original_path: "02-sources/morris-useful-work-versus-useless-toil/origin.pdf"
+    work_id: "morris-useful-work-versus-useless-toil"
+    independence_group: "book_morris-useful-work-versus-useless-toil"
+    bytes: 45614
+    sha256_16: "3b3e0fff5bc203d0"
+    title_zh: "Useful Work versus Useless Toil（William Morris）"
+    source_note: "英文；含 Markdown；劳动与艺术随笔"
+    accessed_date: "2026-11-29"

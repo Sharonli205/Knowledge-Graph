@@ -1,0 +1,8 @@
+# 证据：useful-work-and-useless-toil
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-useful-work-and-useless-toil-001 | units/concept/useful-work-and-useless-toil | 两种工作 | morris-useful-work-versus-useless-toil | L25 | Here, you see, are two kinds of work—one good, the other bad: one not far removed from a blessing, a lightening of life; the other a mere curse, a burden to life. | source_claim | book_morris-useful-work-versus-useless-toil | — |
+| evd-useful-work-and-useless-toil-002 | units/concept/useful-work-and-useless-toil | 区分标准 | morris-useful-work-versus-useless-toil | L27 | What is the difference between them, then? This: the one has hope in it, the other has not. | source_claim | book_morris-useful-work-versus-useless-toil | — |
+| evd-useful-work-and-useless-toil-003 | units/concept/useful-work-and-useless-toil | 无用苦役 | morris-useful-work-versus-useless-toil | L41 | All other work but this is worthless; it is slaves' work—mere toiling to live, that we may live to toil. | source_claim | book_morris-useful-work-versus-useless-toil | — |
+| evd-useful-work-and-useless-toil-004 | units/concept/useful-work-and-useless-toil | 结论 | morris-useful-work-versus-useless-toil | L131 | the semi-theological dogma that all labour under any circumstances, is a blessing to the labourer, is hypocritical and false; that on the other hand labour is good when due hope of rest and pleasure accompanies it. | source_claim | book_morris-useful-work-versus-useless-toil | — |

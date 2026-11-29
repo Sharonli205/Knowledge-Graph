@@ -153,6 +153,37 @@
 - [浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）](../../units/work/paloma-ensangrentada.md) — 证据（政治海报/丝网/胶印）
 - [解构（Deconstruction）](../../units/concept/deconstruccion.md) — 证据（政治海报/丝网/胶印）
 
+- [《装饰设计原理》（Principles of Decorative Design）](../../units/publication/principles-of-decorative-design.md) — 证据（装饰语法/设计著作）
+- [真、美、力（Truth, Beauty, and Power）](../../units/concept/truth-beauty-power.md) — 证据（装饰语法/设计著作）
+- [艺术知识（art-knowledge）](../../units/concept/art-knowledge.md) — 证据（装饰语法/设计著作）
+- [效用先于美（utility before beauty）](../../units/concept/utility-before-beauty.md) — 证据（装饰语法/设计著作）
+- [装饰中的真实（truthfulness in ornament）](../../units/concept/truthfulness-in-ornament.md) — 证据（装饰语法/设计著作）
+- [植物纹样的程式化处理（conventional treatment of plant forms）](../../units/concept/conventional-treatment-of-plant-forms.md) — 证据（装饰语法/设计著作）
+- [色彩和谐（德雷瑟体系）（colour harmony）](../../units/concept/colour-harmony.md) — 证据（装饰语法/设计著作）
+- [曲线与比例的微妙性（subtlety of curve and proportion）](../../units/concept/subtlety-of-curve-and-proportion.md) — 证据（装饰语法/设计著作）
+- [象征性装饰（symbolic ornament）](../../units/concept/symbolic-ornament.md) — 证据（装饰语法/设计著作）
+- [静穆（repose）](../../units/concept/repose.md) — 证据（装饰语法/设计著作）
+- [设计与装饰之分（design versus ornament）](../../units/concept/design-versus-ornament.md) — 证据（装饰语法/设计著作）
+- [装饰中的怪诞（the grotesque in ornament）](../../units/concept/grotesque-in-ornament.md) — 证据（装饰语法/设计著作）
+- [设计师作为艺术家—科学家（designer as artist-scientist）](../../units/concept/designer-as-artist-scientist.md) — 证据（装饰语法/设计著作）
+- [把手与壶嘴配置定律（law of handle and spout）](../../units/concept/handle-and-spout-law.md) — 证据（装饰语法/设计著作）
+- [埃及莲花纹样（Egyptian lotus ornament）](../../units/term/egyptian-lotus-ornament.md) — 证据（装饰语法/设计著作）
+- [静穆（repose）](../../units/concept/repose.md) — 证据（装饰语法/设计著作）
+- [程式化表现（conventional representation）](../../units/concept/conventional-representation.md) — 证据（装饰语法/设计著作）
+- [几何建构（geometrical construction）](../../units/concept/geometrical-construction.md) — 证据（装饰语法/设计著作）
+- [色彩当量（chromatic equivalents）](../../units/concept/chromatic-equivalents.md) — 证据（装饰语法/设计著作）
+- [自然主义与风格衰落（decline through naturalism）](../../units/concept/decline-through-naturalism.md) — 证据（装饰语法/设计著作）
+- [少元素与无限变化（infinite variety from few elements）](../../units/concept/infinite-variety-few-elements.md) — 证据（装饰语法/设计著作）
+- [装饰通则三十七条（thirty-seven propositions）](../../units/concept/thirty-seven-propositions.md) — 证据（装饰语法/设计著作）
+- [埃及装饰（Egyptian ornament）](../../units/culture/egyptian-ornament.md) — 证据（装饰语法/设计著作）
+- [希腊装饰（Greek ornament）](../../units/culture/greek-ornament.md) — 证据（装饰语法/设计著作）
+- [摩尔式装饰（Moresque ornament）](../../units/culture/moresque-ornament.md) — 证据（装饰语法/设计著作）
+- [凯尔特装饰（Celtic ornament）](../../units/culture/celtic-ornament.md) — 证据（装饰语法/设计著作）
+- [印度装饰（Indian ornament）](../../units/culture/indian-ornament.md) — 证据（装饰语法/设计著作）
+- [詹姆斯·怀尔德（James Wild）](../../units/person/james-wild.md) — 证据（装饰语法/设计著作）
+- [拉姆·拉兹（Ram Raz）](../../units/person/ram-raz.md) — 证据（装饰语法/设计著作）
+- [戴与儿子出版社（Day and Son）](../../units/institution/day-and-son.md) — 证据（装饰语法/设计著作）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

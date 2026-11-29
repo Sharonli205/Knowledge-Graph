@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与publication**
+- `part_of`（入）：[《哥特的天性》](../publication/the-nature-of-gothic.md)。该章原为《威尼斯之石》的一章

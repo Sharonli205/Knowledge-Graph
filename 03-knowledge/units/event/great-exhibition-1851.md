@@ -48,6 +48,7 @@ location: ""
 
 **与culture**
 - `instantiates`（出）：[历史折中主义](../culture/historicism.md)。展品呈现历史折中与仿古混搭
+- `exemplified_by`（入）：[印度装饰](../culture/indian-ornament.md)。印度装饰的图版材料来自1851年博览会印度藏品
 
 **与place**
 - `occurred_at`（出）：[伦敦](../place/london.md)。博览会在伦敦举行

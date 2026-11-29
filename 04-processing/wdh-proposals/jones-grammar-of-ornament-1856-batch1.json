@@ -1,0 +1,437 @@
+{
+  "batch": "jones-grammar-of-ornament-1856-batch1",
+  "source_ids": ["jones-grammar-of-ornament-1856"],
+  "items": [
+    {
+      "slug": "repose",
+      "title_zh": "静谧",
+      "name_en": "repose",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["repose", "静谧", "安宁", "restfulness"],
+      "location": "",
+      "description_zh": "琼斯装饰理论的核心结果概念：建筑与装饰具备适用、比例与和谐之后，当眼、理智与情感都无所缺时，心灵所感到的安定就是美。他在摩尔式章节又以阿尔罕布拉重申这一定义。",
+      "description_en": "Owen Jones's central resultant concept: when architecture and ornament possess fitness, proportion and harmony, the mind's repose—the satisfaction of eye, intellect and affections—is true beauty.",
+      "body": [
+        {"field": "领域", "value": "装饰理论"},
+        {"field": "出处", "value": "《装饰法则》命题3、命题4；摩尔式章节"},
+        {"field": "相关概念", "value": "适用、比例、和谐"}
+      ],
+      "context": "命题3把适用、比例、和谐的结果称为静谧；命题4给出美的定义；摩尔式章节论阿尔罕布拉时再次引用该定义。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "琼斯形式与色彩理论的核心概念，在命题与各文明章节反复出现。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "定义", "span": "L81", "quote": "As Architecture, so all works of the Decorative Arts; should possess fitness, proportion, harmony, the result of all which is repose.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "美的条件", "span": "L85", "quote": "True beauty results from that repose which the mind feels when the eye, the intellect, and the affections, are satisfied from the absence of any want.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "摩尔式印证", "span": "L2159", "quote": "We believe that true beauty in architecture results from that “repose which the mind feels when the eye, the intellect, and the affections are satisfied, from the absence of any want.”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/owen-jones", "note": "琼斯在命题3、4中提出静谧说"},
+        {"predicate": "part_of", "target": "concept/thirty-seven-propositions", "note": "命题3、4属于卷首三十七条通则"},
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "《装饰法则》以静谧为形式原则的归宿"}
+      ]
+    },
+    {
+      "slug": "conventional-representation",
+      "title_zh": "程式化表现",
+      "name_en": "conventional representation",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["conventional representation", "程式化表现", "程式化处理", "conventionalisation"],
+      "location": "",
+      "description_zh": "琼斯主张装饰不应直接摹写自然物，而应依据自然生长法则作程式化处理，既能唤起意象又不破坏被装饰物的统一。他反复把越过这一界限视为艺术衰落的症候。",
+      "description_en": "Jones's principle that ornament should not copy natural objects directly but render them conventionally, suggestive enough to convey the image without destroying the unity of the decorated object.",
+      "body": [
+        {"field": "领域", "value": "装饰理论"},
+        {"field": "出处", "value": "《装饰法则》命题13；第二十章"},
+        {"field": "对立做法", "value": "直接摹写自然、以明暗塑造花卉"}
+      ],
+      "context": "命题13给出原则；第二十章论自然叶花时再次强调理想化而非复制，并以中国与晚期哥特为例说明越界之弊。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "贯穿全书各文明评价的核心形式原则，且直接关联设计教育改革主张。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "原则", "span": "L127", "quote": "Flowers or other natural objects should not be used as ornaments, but conventional representations founded upon them sufficiently suggestive to convey the intended image to the mind, without destroying the unity of the object they are employed to decorate.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "总论", "span": "L4491", "quote": "in the best periods of art, all ornament was rather based upon an observation of the principles which regulate the arrangement of form in nature, than on an attempt to imitate the absolute forms of those works; and that whenever this limit was exceeded in any art, it was one of the strongest symptoms of decline: true art consisting in idealizing, and not copying, the forms of nature.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "中国例证", "span": "L2804", "quote": "In all cases, however, their instinct restrains them within the true limit; and although the arrangement is generally unnatural and unartistic, they never, by shades and shadows, as with us, violate consistency.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/owen-jones", "note": "琼斯以命题13确立程式化表现原则"},
+        {"predicate": "part_of", "target": "concept/thirty-seven-propositions", "note": "命题13属于卷首三十七条通则"},
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "全书以程式化程度评判各文明装饰"}
+      ]
+    },
+    {
+      "slug": "geometrical-construction",
+      "title_zh": "几何建构",
+      "name_en": "geometrical construction",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["geometrical construction", "几何建构", "几何构造", "geometrical basis"],
+      "location": "",
+      "description_zh": "琼斯认为一切装饰都应建立在几何构造之上；摩尔式装饰无论多复杂，其底层都是几何组合，自然叶花的匀称也源于几何。",
+      "description_en": "Jones's principle that all ornament should be based on a geometrical construction; even the most intricate Moorish patterns and the symmetry of natural leaves rest on geometry.",
+      "body": [
+        {"field": "领域", "value": "装饰理论"},
+        {"field": "出处", "value": "《装饰法则》命题8；摩尔式章节；第二十章"},
+        {"field": "相关风格", "value": "摩尔式、拜占庭、阿拉伯"}
+      ],
+      "context": "命题8给出原则；摩尔式章节称全部摩尔装饰皆几何建构；第二十章把自然形态的对称归于几何。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "装饰语法的形式基础，连接命题、图版分析与自然研究。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "原则", "span": "L103", "quote": "All ornament should be based upon a geometrical construction.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "摩尔式", "span": "L2321", "quote": "However much disguised, the whole of the ornamentation of the Moors is constructed geometrically.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "自然形态", "span": "L4527", "quote": "the basis of all form is geometry, the impulse which forms the surface, starting from the centre with equal force, necessarily stops at equal distances; the result is symmetry and regularity.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/owen-jones", "note": "琼斯以命题8确立几何建构原则"},
+        {"predicate": "part_of", "target": "concept/thirty-seven-propositions", "note": "命题8属于卷首三十七条通则"},
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "几何分析是全书图版比较的方法基础"}
+      ]
+    },
+    {
+      "slug": "chromatic-equivalents",
+      "title_zh": "色彩当量",
+      "name_en": "chromatic equivalents",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["chromatic equivalents", "色彩当量", "色彩等量", "Field's chromatic equivalents"],
+      "location": "",
+      "description_zh": "琼斯在命题18中引“Field's Chromatic equivalents”，以数量比例说明色彩中和：三原色按黄3、红5、蓝8相互平衡，间色与复色各有对应比例。这为装饰配色提供了可计算的依据。",
+      "description_en": "Jones's Proposition 18 adopts Field's chromatic equivalents: primaries neutralise each other in the proportions yellow 3, red 5, blue 8, with corresponding ratios for secondaries and tertiaries.",
+      "body": [
+        {"field": "领域", "value": "色彩理论"},
+        {"field": "出处", "value": "《装饰法则》命题18"},
+        {"field": "比例", "value": "原色 3:5:8；间色 8:13:11；复色 19:21:24"}
+      ],
+      "context": "命题18标题为“(Field's Chromatic equivalents.)”，正文列出三原色、间色、复色的中和比例，后续命题19–21据此讨论色调与明暗调整。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "琼斯色彩体系的核心量化原则，支撑全书配色与图版设色。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "原色比例", "span": "L149", "quote": "The primaries of equal intensities will harmonise or neutralise each other, in the proportions of 3 yellow, 5 red, and 8 blue,—integrally as 16.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "间色比例", "span": "L151", "quote": "The secondaries in the proportions of 8 orange, 13 purple, 11 green,—integrally as 32.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "复色比例", "span": "L153", "quote": "The tertiaries, citrine (compound of orange and green), 19; russet (orange and purple), 21; olive (green and purple), 24;—integrally as 64.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/owen-jones", "note": "琼斯在命题18中采用菲尔德色度当量"},
+        {"predicate": "part_of", "target": "concept/thirty-seven-propositions", "note": "命题18属于卷首三十七条通则"},
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "色彩当量是全书图版设色的量化依据"}
+      ]
+    },
+    {
+      "slug": "decline-through-naturalism",
+      "title_zh": "自然主义与风格衰落",
+      "name_en": "decline through naturalism",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["decline through naturalism", "自然主义衰落论", "风格衰落", "naturalism as decline"],
+      "location": "",
+      "description_zh": "琼斯以“直接摹写自然”为风格衰落的症候：亚述雕刻追求肌肉与肉感，盛期哥特之后的装饰转向写实，都是理想化让位于复制。他据此主张自然应被理想化而非复制。",
+      "description_en": "Jones's historical theory that direct imitation of nature marks stylistic decline: Assyrian sculpture, later Gothic ornament and modern floral design lose idealisation as copying increases.",
+      "body": [
+        {"field": "领域", "value": "艺术史观"},
+        {"field": "出处", "value": "《装饰法则》亚述章、中世纪章、第二十章"},
+        {"field": "判断标准", "value": "理想化 versus 复制"}
+      ],
+      "context": "亚述章以肌肉刻画为衰落征兆；中世纪章以早期英国式向写实转变说明装饰失去结构性；第二十章把同一逻辑用于当代花卉壁纸与地毯。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "琼斯解释风格兴衰的核心理论，贯穿各文明章节并支撑其设计改革主张。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "亚述例证", "span": "L1053", "quote": "in all art this is a symptom of decline, Nature should be idealised not copied.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "哥特例证", "span": "L3137", "quote": "But it remained perfect only so long as the style remained conventional. As this style became less idealised and more direct in imitation, its peculiar beauties disappeared, and it ceased to be an ornamentation of structural features, but became ornament applied.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "总判断", "span": "L4493", "quote": "the more closely nature is copied, the farther we are removed from producing a work of art.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/owen-jones", "note": "琼斯以自然复制解释风格衰落"},
+        {"predicate": "influenced_by", "target": "concept/conventional-representation", "note": "以程式化标准衡量各时代装饰的兴衰"},
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "衰落论贯穿全书文明比较"}
+      ]
+    },
+    {
+      "slug": "infinite-variety-few-elements",
+      "title_zh": "少元素与无限变化",
+      "name_en": "infinite variety from few elements",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["infinite variety", "少元素与无限变化", "以少生多", "repetition of few elements"],
+      "location": "",
+      "description_zh": "琼斯认为各风格表面千变万化，底层主导观念却很少；成功装饰在于以少量简单元素的重复产生整体效果，变化应求于排布，而非形体的繁多。摩尔式图案正是这一原则的极致。",
+      "description_en": "Jones's principle that styles vary endlessly but rest on few leading ideas; successful ornament produces broad effects by repeating a few simple elements, seeking variety in arrangement rather than in many forms.",
+      "body": [
+        {"field": "领域", "value": "装饰理论"},
+        {"field": "出处", "value": "《装饰法则》序言、原始部落章、摩尔式章节"},
+        {"field": "典型", "value": "摩尔式 diaper 与阿尔罕布拉图案"}
+      ],
+      "context": "序言第二条事实提出主导观念很少；原始部落章以木戳印花说明少元素生多变；摩尔式章节以阿尔罕布拉图案印证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "连接琼斯的历史比较与设计方法，是装饰语法的生成原则。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "序言命题", "span": "L34", "quote": "That however varied the manifestations in accordance with these laws, the leading ideas on which they are based are very few.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "方法", "span": "L575", "quote": "The secret of success in all ornament is the production of a broad general effect by the repetition of a few simple elements; variety should rather be sought in the arrangement of the several portions of a design, than in the multiplicity of varied forms.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "摩尔式印证", "span": "L2319", "quote": "by the repetition of a few simple elements the most beautiful and complicated effects were produced.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/owen-jones", "note": "琼斯在序言与各章反复陈述该原则"},
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "少元素生多变是全书图版比较的结论之一"}
+      ]
+    },
+    {
+      "slug": "thirty-seven-propositions",
+      "title_zh": "装饰通则三十七条",
+      "name_en": "thirty-seven propositions",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["thirty-seven propositions", "37 propositions", "三十七条命题", "General Principles"],
+      "location": "",
+      "description_zh": "《装饰法则》卷首列出的三十七条通则，涵盖装饰与建筑的关系、形式与色彩原则，以及艺术教育。首条主张装饰艺术源于建筑，末条把艺术进步系于艺术家、制造商与公众的共同教育。",
+      "description_en": "The thirty-seven 'General Principles in the Arrangement of Form and Colour' prefixed to The Grammar of Ornament, ranging from the dependence of decoration on architecture to the need for art education.",
+      "body": [
+        {"field": "数量", "value": "37"},
+        {"field": "位置", "value": "《装饰法则》卷首"},
+        {"field": "首条", "value": "装饰艺术源于并应附属建筑"},
+        {"field": "末条", "value": "艺术进步有赖各阶层艺术教育"}
+      ],
+      "context": "卷首标题为“GENERAL PRINCIPLES IN THE ARRANGEMENT OF FORM AND COLOUR”，下分 PROPOSITION 1 至 37，后接图版目录与二十章正文。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "全书理论纲领，也是19世纪装饰改革最具影响力的原则清单之一。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "命题1", "span": "L71", "quote": "The Decorative Arts arise from, and should properly be attendant upon, Architecture.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "命题36", "span": "L237", "quote": "The principles discoverable in the works of the past belong to us; not so the results. It is taking the end for the means.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "命题37", "span": "L241", "quote": "No improvement can take place in the Art of the present generation until all classes, Artists, Manufacturers, and the Public, are better educated in Art, and the existence of general principles is more fully recognised.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/owen-jones", "note": "琼斯在《装饰法则》卷首提出三十七条通则"},
+        {"predicate": "part_of", "target": "publication/the-grammar-of-ornament", "note": "三十七条通则是全书卷首部分"},
+        {"predicate": "has_part", "target": "concept/repose", "note": "命题3、4以静谧为形式原则的归宿"},
+        {"predicate": "has_part", "target": "concept/geometrical-construction", "note": "命题8要求装饰基于几何构造"},
+        {"predicate": "has_part", "target": "concept/conventional-representation", "note": "命题13要求程式化表现而非直接摹写"},
+        {"predicate": "has_part", "target": "concept/chromatic-equivalents", "note": "命题18列出色彩当量比例"}
+      ]
+    },
+    {
+      "slug": "egyptian-ornament",
+      "title_zh": "埃及装饰",
+      "name_en": "Egyptian ornament",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": ["Egyptian ornament", "埃及装饰", "Egyptian style"],
+      "location": "埃及",
+      "description_zh": "琼斯视埃及装饰为最古老却最完美的风格：愈古老的纪念物艺术愈完整。其装饰分建构性、再现性与纯装饰三类，始终是象征性的、程式化的，并建立于少数自然类型之上。",
+      "description_en": "Jones treats Egyptian ornament as the oldest yet most perfect style: the older the monument the more perfect the art, with constructive, representative and purely decorative kinds, always symbolic and conventional.",
+      "body": [
+        {"field": "图版", "value": "第4–11号（第二至三章前段）"},
+        {"field": "类型划分", "value": "建构性、再现性、纯装饰"},
+        {"field": "典型母题", "value": "莲花、纸莎草、羽毛、棕榈"}
+      ],
+      "context": "埃及章开篇比较埃及与亚述、希腊的源流，随后按三类装饰展开，并以色彩与象征作结。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "琼斯装饰史叙事的起点，也是其“最完美风格”判断的样板。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "历史判断", "span": "L909", "quote": "THE Architecture of Egypt has this peculiarity over all other styles, that the more ancient the monument the more perfect is the art.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "分类", "span": "L913", "quote": "Egyptian ornament is of three kinds: that which is constructive, or forming part of the monument itself, of which it is the outward and graceful covering of the skeleton within; that which is representative, but at the same time conventionally rendered; and that which is simply decorative. In all cases it was symbolic, and, as we have observed, formed on some few types, which were but slightly changed during the whole period of Egyptian civilisation.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "评价", "span": "L927", "quote": "We venture, therefore, to claim for the Egyptian style, that though the oldest, it is, in all that is requisite to constitute a true style of art, the most perfect.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "埃及装饰见第4–11号图版及埃及章"},
+        {"predicate": "predecessor_of", "target": "culture/greek-ornament", "note": "希腊艺术部分借自埃及，见希腊章开篇"}
+      ]
+    },
+    {
+      "slug": "greek-ornament",
+      "title_zh": "希腊装饰",
+      "name_en": "Greek ornament",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": ["Greek ornament", "希腊装饰", "Greek style"],
+      "location": "希腊",
+      "description_zh": "琼斯认为希腊装饰借自埃及与亚述，却在不受宗教律法约束下迅速达到纯粹形式的顶点。其弱点在缺乏象征意义，但对辐射、面积分配与切线曲率三法则的遵守近乎无误。",
+      "description_en": "Greek ornament, borrowed from Egypt and Assyria yet freed from religious law, reached the highest perfection of pure form; its lack was symbolism, but it obeyed the three natural laws of radiation, proportional areas and tangential curvature.",
+      "body": [
+        {"field": "图版", "value": "第15–22号"},
+        {"field": "源流", "value": "部分借自埃及与亚述"},
+        {"field": "三法则", "value": "辐射、面积比例、切线曲率"}
+      ],
+      "context": "希腊章在埃及、亚述之后展开，先论源流与形式成就，再论象征之缺与三法则，最后讨论彩绘与回纹。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "琼斯形式原则的正面样板，连接埃及源流与阿拉伯/摩尔式回纹谱系。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "源流与成就", "span": "L1151", "quote": "Greek Art, on the contrary, though borrowed partly from the Egyptian and partly from the Assyrian, was the development of an old idea in a new direction; and, unrestrained by religious laws, as would appear to have been both the Assyrian and the Egyptian, Greek Art rose rapidly to a high state of perfection", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "象征之缺", "span": "L1164", "quote": "Greek ornament was wanting, however, in one of the great charms which should always accompany ornament,—viz. Symbolism.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "三法则", "span": "L1174", "quote": "The three great laws which we find everywhere in nature—radiation from the parent stem, proportionate distribution of the areas, and the tangential curvature of the lines—are always obeyed", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "希腊装饰见第15–22号图版及希腊章"},
+        {"predicate": "influenced_by", "target": "culture/egyptian-ornament", "note": "希腊艺术部分借自埃及"},
+        {"predicate": "predecessor_of", "target": "culture/moresque-ornament", "note": "希腊回纹经阿拉伯回纹衍生出摩尔式交织图案"}
+      ]
+    },
+    {
+      "slug": "moresque-ornament",
+      "title_zh": "摩尔式装饰",
+      "name_en": "Moresque ornament",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": ["Moresque ornament", "摩尔式装饰", "Moorish ornament", "Moresque"],
+      "location": "西班牙格拉纳达",
+      "description_zh": "以阿尔罕布拉为顶点的摩尔式装饰，被琼斯视为集埃及的象征性、希腊的优雅与罗马、拜占庭、阿拉伯的几何组合于一身。其首要原则是装饰建构而非建构装饰，并以蓝占最大面积取得色彩平衡。",
+      "description_en": "Moresque ornament, culminating at the Alhambra, unites Egyptian symbolism, Greek grace and Greco-Byzantine-Arab geometry; its first principle is to decorate construction, never to construct decoration, with blue dominant in diaper grounds.",
+      "body": [
+        {"field": "代表建筑", "value": "阿尔罕布拉"},
+        {"field": "图版", "value": "第39–43号"},
+        {"field": "首要原则", "value": "装饰建构，不建构装饰"},
+        {"field": "色彩", "value": "蓝、红、金为主，蓝占最大面积"}
+      ],
+      "context": "摩尔式章以阿尔罕布拉为唯一取材对象，列出十四条原则，覆盖形式、线条、几何、程式化与色彩，并附交织、菱形、方形图案与马赛克说明。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "琼斯心中装饰语法最完整的实现，也是全书图版分析的重心。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "历史地位", "span": "L2144", "quote": "The Alhambra is at the very summit of perfection of Moorish art, as is the Parthenon of Greek art.", "scope": "interpretive_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "综合来源", "span": "L2146", "quote": "We find in the Alhambra the speaking art of the Egyptians, the natural grace and refinement of the Greeks, the geometrical combinations of the Romans, the Byzantines, and the Arabs.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "首要原则", "span": "L2157", "quote": "The Moors ever regarded what we hold to be the first principle in architecture—to decorate construction, never to construct decoration", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "色彩原则", "span": "L2287", "quote": "In colouring the grounds of the various diapers the blue always occupies the largest area", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "摩尔式装饰见第39–43号图版及摩尔式章"},
+        {"predicate": "exemplified_by", "target": "building/alhambra", "note": "阿尔罕布拉是摩尔式装饰的顶点与唯一取材对象"},
+        {"predicate": "influenced_by", "target": "concept/geometrical-construction", "note": "摩尔式图案无论多复杂皆以几何构造为基础"}
+      ]
+    },
+    {
+      "slug": "celtic-ornament",
+      "title_zh": "凯尔特装饰",
+      "name_en": "Celtic ornament",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": ["Celtic ornament", "凯尔特装饰", "Celtic style", "Irish ornament"],
+      "location": "不列颠群岛",
+      "description_zh": "凯尔特装饰以无叶饰、交织缎带、对角与螺旋线、怪兽缠结为特征，见于爱尔兰与盎格鲁-撒克逊抄本、石十字与金属器。其螺旋线总取C形而非S形，成为鉴别真伪的细节。",
+      "description_en": "Celtic ornament is marked by the absence of foliage, interlaced ribbon-work, diagonal and spiral lines and monstrous intertwined animals; its spiral lines always take a C-direction, never an S.",
+      "body": [
+        {"field": "图版", "value": "第63–65号"},
+        {"field": "载体", "value": "抄本、石十字、金属器"},
+        {"field": "核心母题", "value": "交织缎带、三叶结、螺旋、Z形、红点"},
+        {"field": "鉴别细节", "value": "螺旋取C形而非S形"}
+      ],
+      "context": "凯尔特章由 J. O. Westwood 撰写，分历史证据、特征、起源、晚期盎格鲁-撒克逊四节，并以抄本与石十字图版取证。",
+      "controversy": "作者反对将凯尔特装饰归于罗马或斯堪的纳维亚起源，主张其在不列颠群岛独立发展。",
+      "admission": {"role": "subject", "reason": "非地中海装饰体系的代表，支撑琼斯“多文明同法则”的比较框架。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "特征", "span": "L2972", "quote": "The chief peculiarities of the Celtic ornamentation consist, first, in the entire absence of foliage or other phyllomorphic or vegetable ornament,—the classical acanthus being entirely ignored; and secondly, in the extreme intricacy, and excessive minuteness and elaboration, of the various patterns, mostly geometrical, consisting of interlaced ribbon-work, diagonal or spiral lines, and strange, monstrous animals and birds", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "典型母题", "span": "L2982", "quote": "The most characteristic, however, of all the Celtic patterns, is that produced by two or three spiral lines starting from a fixed point, their opposite extremities going off to the centres of coils formed by other spiral lines.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "鉴别细节", "span": "L2982", "quote": "these spiral lines always take the direction of a C, and never that of a S.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "凯尔特装饰见第63–65号图版及凯尔特章"}
+      ]
+    },
+    {
+      "slug": "indian-ornament",
+      "title_zh": "印度装饰",
+      "name_en": "Indian ornament",
+      "type": "culture",
+      "sub_type": "style",
+      "aliases": ["Indian ornament", "印度装饰", "Indian style"],
+      "location": "印度",
+      "description_zh": "琼斯据1851、1855年博览会的印度藏品论印度装饰：其形式分配法则与阿拉伯、摩尔式相同，区别只在个体表达。摩尔式拱肩与印度披肩在他看来基于完全相同的原理。",
+      "description_en": "Drawing on Indian objects shown in 1851 and 1855, Jones argues that Indian ornament follows the same laws of form distribution as Arabian and Moresque work; a Moorish spandrel and an Indian shawl rest on identical principles.",
+      "body": [
+        {"field": "图版", "value": "第49–55号"},
+        {"field": "材料来源", "value": "1851年伦敦、1855年巴黎博览会印度藏品"},
+        {"field": "判断", "value": "法则同于阿拉伯/摩尔式，表达更具波斯影响"}
+      ],
+      "context": "印度章以1851年博览会为引，比较欧洲的模仿与伊斯兰诸国的统一，随后分析金属器、织物、漆器与书籍封面。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "连接博览会、殖民工艺展示与装饰语法普遍性的关键案例。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "博览会观察", "span": "L2578", "quote": "there were to be found in isolated collections at the four corners of the transepts all the principles, all the unity, all the truth, for which we had looked elsewhere in vain", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "法则共通", "span": "L2580", "quote": "All the laws of the distribution of form which we have already observed in the Arabian and Moresque Ornament are equally to be found in the productions of India.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "比较", "span": "L2606", "quote": "The spandril of a Moorish arch, and an Indian shawl, are constructed precisely on the same principles.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "印度装饰见第49–55号图版及印度章"},
+        {"predicate": "exemplified_by", "target": "event/great-exhibition-1851", "note": "印度装饰的图版材料来自1851年博览会印度藏品"}
+      ]
+    },
+    {
+      "slug": "james-wild",
+      "title_zh": "詹姆斯·怀尔德",
+      "name_en": "James Wild",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["James Wild", "James William Wild", "詹姆斯·怀尔德"],
+      "location": "开罗",
+      "description_zh": "英国建筑师，长期居留开罗，为《装饰法则》的埃及收藏提供协助，并贡献阿拉伯（开罗）装饰图版材料。书中称他提供的五幅图版是开罗装饰的忠实摹本。",
+      "description_en": "British architect long resident in Cairo who assisted Jones's Egyptian collection and supplied the materials for the Arabian plates, described in the book as faithful transcripts of Cairene ornament.",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "活动地", "value": "开罗"},
+        {"field": "贡献", "value": "埃及收藏协助；阿拉伯（开罗）图版材料"}
+      ],
+      "context": "序言致谢提到他协助埃及收藏并提供阿拉伯收藏材料；阿拉伯章图版说明再次说明五幅图版由其提供。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "《装饰法则》阿拉伯图版的主要材料提供者，连接开罗实地考察与伦敦出版。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "贡献", "span": "L44", "quote": "In the formation of the Egyptian Collection I received much valuable assistance from Mr. J. Bonomi, and from Mr. James Wild, who has also contributed the materials for the Arabian Collection, his long residence in Cairo having afforded him the opportunity of forming a very large collection of Cairean Ornament", "scope": "bibliographic_fact"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "图版材料", "span": "L1786", "quote": "The materials for these five Plates have been kindly furnished by Mr. James William Wild, who passed considerable time in Cairo studying the interior decoration of the Arabian houses, and they may be regarded as very faithful transcripts of Cairean ornament.", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "person/owen-jones", "note": "其开罗考察与装饰收藏构成琼斯阿拉伯章节的材料基础"}
+      ]
+    },
+    {
+      "slug": "ram-raz",
+      "title_zh": "拉姆·拉兹",
+      "name_en": "Ram Raz",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Ram Raz", "拉姆·拉兹", "Ramraz"],
+      "location": "印度",
+      "description_zh": "《印度建筑论》（Essay on Hindoo Architecture）的作者，被琼斯用来证明印度建筑拥有精确的比例与装饰细分规则。他引述的箴言要求建筑各部位合乎对称比例，并记载了柱径递减的计算法。",
+      "description_en": "Author of the Essay on Hindoo Architecture, cited by Jones as evidence that Indian architecture possessed precise rules of proportion and ornamental subdivision, including a rule for tapering columns.",
+      "body": [
+        {"field": "身份", "value": "《印度建筑论》作者"},
+        {"field": "被引内容", "value": "对称比例箴言；柱径递减规则"},
+        {"field": "在书中的位置", "value": "印度教（Hindoo）装饰章"}
+      ],
+      "context": "印度教装饰章在讨论印度建筑资料不足时，以 Ram Raz 的著作与箴言作为比例规则的主要书面证据。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "琼斯论证非欧洲建筑亦具系统比例规则的关键印度文献作者。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "评价", "span": "L2734", "quote": "without feeling that a higher state of architectural perfection has been reached than the works published up to the present time would lead us to believe.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "引述箴言", "span": "L2736", "quote": "Woe to them who dwell in a house not built according to the proportions of symmetry. In building an edifice, therefore, let all its parts, from the basement to the roof, be duly considered.", "scope": "source_claim"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "柱式规则", "span": "L2740", "quote": "Ram Raz says, that the general rule adopted by the Hindoo architects was to divide the diameter of the column at the base by as many parts as there were diameters in the whole height of the column, and that one of these parts was invariably deducted to form the upper diameter.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "person/owen-jones", "note": "其《印度建筑论》为琼斯印度教装饰章提供比例规则证据"}
+      ]
+    },
+    {
+      "slug": "day-and-son",
+      "title_zh": "戴与儿子出版社",
+      "name_en": "Day and Son",
+      "type": "institution",
+      "sub_type": "publisher",
+      "aliases": ["Day and Son", "Day & Son", "戴与儿子出版社", "戴与子出版公司"],
+      "location": "伦敦",
+      "description_zh": "伦敦出版与印刷商，1856年出版《装饰法则》并同时承印其图版。琼斯称其既出版又印刷，在大量印制压力下仍按时、甚至提前向订户交付全书。",
+      "description_en": "London publisher and printer of The Grammar of Ornament (1856), which Jones praises for delivering the work to subscribers with perfect regularity and even before the appointed time.",
+      "body": [
+        {"field": "类型", "value": "出版与印刷商"},
+        {"field": "地点", "value": "伦敦 Gate Street, Lincoln's Inn Fields"},
+        {"field": "相关出版物", "value": "《装饰法则》（1856）"}
+      ],
+      "context": "书名页标明出版者；序言末段专门致谢其出版与印刷工作，并说明交付进度。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "《装饰法则》的出版与印制机构，体现19世纪中期彩色图版书的产业条件。"},
+      "claims": [
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "出版", "span": "L19", "quote": "PUBLISHED BY DAY AND SON, LIMITED,", "scope": "bibliographic_fact"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "角色", "span": "L60", "quote": "Messrs. Day and Son, the enterprising publishers, and at the same time the printers of the work, have put forth all their strength", "scope": "bibliographic_fact"},
+        {"source_id": "jones-grammar-of-ornament-1856", "field": "交付", "span": "L60", "quote": "the resources of their establishment have enabled them, not only to deliver the work with perfect regularity to the Subscribers, but even to complete it before the appointed time.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "publisher_of", "target": "publication/the-grammar-of-ornament", "note": "戴与儿子出版社1856年出版《装饰法则》"},
+        {"predicate": "uses_procedure", "target": "procedure/chromolithography", "note": "该书图版以彩色石版印制"}
+      ]
+    }
+  ]
+}

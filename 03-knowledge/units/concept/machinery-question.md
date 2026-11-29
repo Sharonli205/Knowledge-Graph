@@ -48,6 +48,7 @@ links: []
 **与concept**
 - `influenced_by`（出）：[劳动分工（division-of-labour）](../concept/division-of-labour.md)。劳动分工是机械问题在设计领域的核心变量
 - `part_of`（入）：[设计盗版](../concept/design-piracy.md)。盗版与版权之争被作者纳入机械问题的美学面向
+- `influenced_by`（入）：[有用劳动与无用苦役之分（useful work versus useless toil）](../concept/useful-work-and-useless-toil.md)。莫里斯对机器、劳动分工与劳动价值的批判承接19世纪机械问题论争
 
 **与person**
 - `influenced`（出）：[威廉·莫里斯（william-morris）](../person/william-morris.md)。作者把莫里斯的审美社会批评追溯到1830—40年代的机械问题论争

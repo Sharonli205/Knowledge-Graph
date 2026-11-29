@@ -47,3 +47,22 @@ location: ""
 
 **与person**
 - `authored_by`（出）：[欧文·琼斯](../person/owen-jones.md)。琼斯1856年出版
+
+**与concept**
+- `subject_of`（入）：[静穆](../concept/repose.md)。《装饰法则》以静谧为形式原则的归宿
+- `subject_of`（入）：[程式化表现](../concept/conventional-representation.md)。全书以程式化程度评判各文明装饰
+- `subject_of`（入）：[几何建构](../concept/geometrical-construction.md)。几何分析是全书图版比较的方法基础
+- `subject_of`（入）：[色彩当量](../concept/chromatic-equivalents.md)。色彩当量是全书图版设色的量化依据
+- `subject_of`（入）：[自然主义与风格衰落](../concept/decline-through-naturalism.md)。衰落论贯穿全书文明比较
+- `subject_of`（入）：[少元素与无限变化](../concept/infinite-variety-few-elements.md)。少元素生多变是全书图版比较的结论之一
+- `part_of`（入）：[装饰通则三十七条](../concept/thirty-seven-propositions.md)。三十七条通则是全书卷首部分
+
+**与culture**
+- `subject_of`（入）：[埃及装饰](../culture/egyptian-ornament.md)。埃及装饰见第4–11号图版及埃及章
+- `subject_of`（入）：[希腊装饰](../culture/greek-ornament.md)。希腊装饰见第15–22号图版及希腊章
+- `subject_of`（入）：[摩尔式装饰](../culture/moresque-ornament.md)。摩尔式装饰见第39–43号图版及摩尔式章
+- `subject_of`（入）：[凯尔特装饰](../culture/celtic-ornament.md)。凯尔特装饰见第63–65号图版及凯尔特章
+- `subject_of`（入）：[印度装饰](../culture/indian-ornament.md)。印度装饰见第49–55号图版及印度章
+
+**与institution**
+- `publisher_of`（入）：[戴与儿子出版社](../institution/day-and-son.md)。戴与儿子出版社1856年出版《装饰法则》

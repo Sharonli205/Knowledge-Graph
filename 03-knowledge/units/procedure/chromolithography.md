@@ -61,6 +61,7 @@ location: ""
 **与institution**
 - `uses_procedure`（入）：[斯通和金博尔公司](../institution/stone-and-kimball.md)。斯通和金博尔以平版印刷制作招贴
 - `uses_procedure`（入）：[柯里尔和艾伍兹公司](../institution/currier-and-ives.md)。柯里尔和艾伍兹以平版印刷出版版画
+- `uses_procedure`（入）：[戴与儿子出版社](../institution/day-and-son.md)。该书图版以彩色石版印制
 
 **与person**
 - `uses_procedure`（入）：[路易斯·普朗](../person/louis-prang.md)。普朗公司以平版套色印刷出版版画与卡片

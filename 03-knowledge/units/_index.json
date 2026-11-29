@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1339,
+    "person": 1341,
     "family": 2,
-    "institution": 792,
+    "institution": 794,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 115,
+    "culture": 120,
     "place": 129,
     "building": 133,
     "work": 650,
-    "publication": 350,
+    "publication": 354,
     "archive": 22,
-    "term": 239,
-    "concept": 421,
+    "term": 241,
+    "concept": 465,
     "event": 233,
     "procedure": 196
   },
-  "total": 4732,
+  "total": 4791,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1757,11 +1757,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/art-and-equality.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "艺术、平等与社会改造（Art, Equality and Social Reform）",
+      "name_en": "Art, Equality and Social Reform",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/art-and-technology-unity.md",
       "type": "concept",
       "sub_type": "principle",
       "title": "艺术与技术的新统一（Art and Technology: A New Unity）",
       "name_en": "Art and Technology: A New Unity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/art-as-pleasure-in-labour.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "艺术作为劳动愉悦的表达（Art as the Expression of Pleasure in Labour）",
+      "name_en": "Art as the Expression of Pleasure in Labour",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1789,6 +1807,15 @@
       "sub_type": "concept",
       "title": "设计的艺术史（art history of design）",
       "name_en": "art history of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/art-knowledge.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "艺术知识（art-knowledge）",
+      "name_en": "art-knowledge",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1852,6 +1879,15 @@
       "sub_type": "concept",
       "title": "气氛（atmosphere）",
       "name_en": "atmosphere",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/attractiveness-of-labour.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "劳动的魅力化（attractiveness of labour）",
+      "name_en": "attractiveness of labour",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1933,6 +1969,15 @@
       "sub_type": "theory",
       "title": "包豪斯与呼捷玛斯的“相交平行线”论（The Intersecting Parallels Thesis）",
       "name_en": "The Intersecting Parallels Thesis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/beauty-of-life.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "生活的美（The Beauty of Life）",
+      "name_en": "The Beauty of Life",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2036,11 +2081,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/changefulness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "变化性（changefulness）",
+      "name_en": "Changefulness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/chinese-architectural-education-soviet-transplant.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "中国建筑教育的苏联模式移植（Soviet transplant in Chinese architectural education）",
       "name_en": "Soviet transplant in Chinese architectural education",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/chromatic-equivalents.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "色彩当量（chromatic equivalents）",
+      "name_en": "chromatic equivalents",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2059,6 +2122,15 @@
       "sub_type": "concept",
       "title": "文明（civilization）",
       "name_en": "civilization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/class-robbery.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "阶级掠夺（class robbery）",
+      "name_en": "class robbery",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2140,6 +2212,15 @@
       "sub_type": "principle",
       "title": "色彩本质原则（Colour Essence Principle）",
       "name_en": "Colour Essence Principle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/colour-harmony.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "色彩和谐（德雷瑟体系）（colour harmony）",
+      "name_en": "colour harmony",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2360,6 +2441,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/conventional-representation.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "程式化表现（conventional representation）",
+      "name_en": "conventional representation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/conventional-treatment-of-plant-forms.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "植物纹样的程式化处理（conventional treatment of plant forms）",
+      "name_en": "conventional treatment of plant forms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cool-japan.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2558,6 +2657,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/decline-of-indian-arts.md",
+      "type": "concept",
+      "sub_type": "other",
+      "title": "印度工艺在殖民商业下的衰亡（The Decline of Indian Arts under Colonial Commerce）",
+      "name_en": "The Decline of Indian Arts under Colonial Commerce",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/decline-through-naturalism.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "自然主义与风格衰落（decline through naturalism）",
+      "name_en": "decline through naturalism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/decommoditization.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2581,6 +2698,15 @@
       "sub_type": "concept",
       "title": "风格的缺陷（deficiencies of style）",
       "name_en": "deficiencies of style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/democracy-of-art.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "艺术的民主（人民的艺术）（Democracy of Art）",
+      "name_en": "Democracy of Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2675,6 +2801,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/design-versus-ornament.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计与装饰之分（design versus ornament）",
+      "name_en": "design versus ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2689,6 +2824,15 @@
       "sub_type": "concept",
       "title": "被设计的童年（designed childhood）",
       "name_en": "designed childhood",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/designer-as-artist-scientist.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计师作为艺术家—科学家（designer as artist-scientist）",
+      "name_en": "designer as artist-scientist",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3125,6 +3269,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/geometrical-construction.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "几何建构（geometrical construction）",
+      "name_en": "geometrical construction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/gesamtkunstwerk.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3188,6 +3341,33 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/gothic-form.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "哥特形式定义（尖拱、山墙与叶饰）（Gothic Form: Pointed Arch, Gable and Foliation）",
+      "name_en": "Gothic Form: Pointed Arch, Gable and Foliation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/gothic-naturalism.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "哥特的自然主义（gothic naturalism）",
+      "name_en": "Gothic Naturalism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/gothicness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "哥特性（Gothicness）",
+      "name_en": "Gothicness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/grammar-of-ornament.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3206,6 +3386,24 @@
       "confidence": "high"
     },
     {
+      "path": "concept/grotesque-in-ornament.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "装饰中的怪诞（the grotesque in ornament）",
+      "name_en": "the grotesque in ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/grotesqueness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "怪诞（grotesqueness）",
+      "name_en": "Grotesqueness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/gruenderzeit.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3220,6 +3418,15 @@
       "sub_type": "concept",
       "title": "日本「好设计」运动（guddo dezain）",
       "name_en": "guddo dezain",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/handle-and-spout-law.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "把手与壶嘴配置定律（law of handle and spout）",
+      "name_en": "law of handle and spout",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3413,6 +3620,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/infinite-variety-few-elements.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "少元素与无限变化（infinite variety from few elements）",
+      "name_en": "infinite variety from few elements",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/information-industries.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3589,6 +3805,15 @@
       "sub_type": "concept",
       "title": "机械问题（the machinery question）",
       "name_en": "the machinery question",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/man-versus-tool.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "造人还是造工具（man versus tool）",
+      "name_en": "Man versus Tool",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3935,6 +4160,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/noble-imperfection.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "高贵的不完美（noble imperfection）",
+      "name_en": "Noble Imperfection",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/non-excludability-of-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4174,6 +4408,15 @@
       "sub_type": "concept",
       "title": "设计的政治（politics of design）",
       "name_en": "politics of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/popular-art.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "民众艺术（popular art）",
+      "name_en": "popular art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4421,6 +4664,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/redundance.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "冗余（redundance）",
+      "name_en": "Redundance",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/references.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4466,11 +4718,38 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/repose.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "静穆（repose）",
+      "name_en": "repose",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "concept/restoration-controversy.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "古建筑修复之争（The Restoration Controversy）",
+      "name_en": "The Restoration Controversy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/return-to-order.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "回归秩序（return-to-order）",
       "name_en": "return-to-order",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/rigidity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "刚性（rigidity）",
+      "name_en": "Rigidity",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4509,6 +4788,15 @@
       "name_en": "sachplakat",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/savageness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "粗野（savageness）",
+      "name_en": "Savageness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/school-of-design-as-workshop.md",
@@ -4574,6 +4862,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/sham-art.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "伪艺术（假冒艺术）（Sham Art）",
+      "name_en": "Sham Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/shape-of-time.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4606,6 +4903,15 @@
       "sub_type": "concept",
       "title": "符号价值（sign value）",
       "name_en": "sign value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/simplicity-of-life.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "生活的简朴（Simplicity of Life）",
+      "name_en": "Simplicity of Life",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4781,6 +5087,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/subtlety-of-curve-and-proportion.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "曲线与比例的微妙性（subtlety of curve and proportion）",
+      "name_en": "subtlety of curve and proportion",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/supergraphics.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4851,6 +5166,15 @@
       "name_en": "symbolic-handaxe-hypothesis",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/symbolic-ornament.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "象征性装饰（symbolic ornament）",
+      "name_en": "symbolic ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/synthetic-art.md",
@@ -4997,6 +5321,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/thirty-seven-propositions.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "装饰通则三十七条（thirty-seven propositions）",
+      "name_en": "thirty-seven propositions",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/three-components-of-soviet-design.md",
       "type": "concept",
       "sub_type": "theory",
@@ -5015,11 +5348,38 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/three-kinds-of-labour.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "三类劳动：机械苦役、智力劳动、想象劳动（Mechanical Toil, Intelligent Work and Imaginative Work）",
+      "name_en": "Mechanical Toil, Intelligent Work and Imaginative Work",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/three-major-compositions.md",
       "type": "concept",
       "sub_type": "theory",
       "title": "三大构成（形态构成、空间构成、色彩构成）（Three Major Compositions (Form, Space, Colour)）",
       "name_en": "Three Major Compositions (Form, Space, Colour)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/three-rules-of-manufacture.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "制作的三条规则（three rules of manufacture）",
+      "name_en": "Three Rules of Manufacture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/threefold-hope-of-work.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "劳动的三种希望（hope of rest, product, and pleasure）（threefold hope of work）",
+      "name_en": "threefold hope of work",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5078,6 +5438,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/truth-beauty-power.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "真、美、力（Truth, Beauty, and Power）",
+      "name_en": "Truth, Beauty, and Power",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/truthfulness-in-ornament.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "装饰中的真实（truthfulness in ornament）",
+      "name_en": "truthfulness in ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/tughra.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5096,11 +5474,29 @@
       "confidence": "high"
     },
     {
+      "path": "concept/useful-work-and-useless-toil.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "有用劳动与无用苦役之分（useful work versus useless toil）",
+      "name_en": "useful work versus useless toil",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/user-centred-design.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "以用户为中心的设计（user-centred design）",
       "name_en": "user-centred design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/utility-before-beauty.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "效用先于美（utility before beauty）",
+      "name_en": "utility before beauty",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5519,6 +5915,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/celtic-ornament.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "凯尔特装饰（Celtic ornament）",
+      "name_en": "Celtic ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/chavin-culture.md",
       "type": "culture",
       "sub_type": "style",
@@ -5636,6 +6041,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/egyptian-ornament.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "埃及装饰（Egyptian ornament）",
+      "name_en": "Egyptian ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/egyptian.md",
       "type": "culture",
       "sub_type": "style",
@@ -5744,6 +6158,15 @@
       "confidence": "high"
     },
     {
+      "path": "culture/greek-ornament.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "希腊装饰（Greek ornament）",
+      "name_en": "Greek ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/group-of-seven.md",
       "type": "culture",
       "sub_type": "movement",
@@ -5785,6 +6208,15 @@
       "sub_type": "style",
       "title": "历史折中主义（historicism）",
       "name_en": "historicism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/indian-ornament.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "印度装饰（Indian ornament）",
+      "name_en": "Indian ornament",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5902,6 +6334,15 @@
       "sub_type": "style",
       "title": "现代主义（加泰罗尼亚）（modernisme）",
       "name_en": "modernisme",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/moresque-ornament.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "摩尔式装饰（Moresque ornament）",
+      "name_en": "Moresque ornament",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9254,6 +9695,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/birmingham-society-of-arts.md",
+      "type": "institution",
+      "sub_type": "society",
+      "title": "伯明翰艺术协会（Birmingham Society of Arts）",
+      "name_en": "Birmingham Society of Arts",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/black-mountain-college.md",
       "type": "institution",
       "sub_type": "school",
@@ -10069,6 +10519,15 @@
       "sub_type": "company",
       "title": "大卫·琼斯百货公司（David Jones）",
       "name_en": "David Jones",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/day-and-son.md",
+      "type": "institution",
+      "sub_type": "publisher",
+      "title": "戴与儿子出版社（Day and Son）",
+      "name_en": "Day and Son",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20981,6 +21440,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/james-wild.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "詹姆斯·怀尔德（James Wild）",
+      "name_en": "James Wild",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jamsetji-tata.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -25002,6 +25470,15 @@
       "name_en": "raja-ravi-varma",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/ram-raz.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "拉姆·拉兹（Ram Raz）",
+      "name_en": "Ram Raz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/ramananda-chatterjee.md",
@@ -32627,6 +33104,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/hopes-and-fears-for-art.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《对艺术的希望与恐惧》（Hopes and Fears for Art）",
+      "name_en": "Hopes and Fears for Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/horizons.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -33671,6 +34157,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/principles-of-decorative-design.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《装饰设计原理》（Principles of Decorative Design）",
+      "name_en": "Principles of Decorative Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/pro-dva-kvadrata.md",
       "type": "publication",
       "sub_type": "book",
@@ -34193,6 +34688,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/the-nature-of-gothic.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《哥特的天性》（The Nature of Gothic）",
+      "name_en": "The Nature of Gothic",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/the-negro-artisan.md",
       "type": "publication",
       "sub_type": "other",
@@ -34342,6 +34846,15 @@
       "sub_type": "book",
       "title": "给未来者言（unto-this-last）",
       "name_en": "unto-this-last",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/useful-work-versus-useless-toil.md",
+      "type": "publication",
+      "sub_type": "pamphlet",
+      "title": "《有用劳动与无用苦役》（useful-work-versus-useless-toil）（Useful Work versus Useless Toil）",
+      "name_en": "Useful Work versus Useless Toil",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35098,6 +35611,15 @@
       "sub_type": "object_type",
       "title": "蜻蜓眼玻璃（dragonfly-eye glass）",
       "name_en": "dragonfly-eye glass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/egyptian-lotus-ornament.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "埃及莲花纹样（Egyptian lotus ornament）",
+      "name_en": "Egyptian lotus ornament",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36511,6 +37033,15 @@
       "sub_type": "typeface",
       "title": "Textura 哥特体",
       "name_en": "Textura",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/the-lesser-arts.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "小艺术（装饰艺术）（The Lesser Arts）",
+      "name_en": "The Lesser Arts",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

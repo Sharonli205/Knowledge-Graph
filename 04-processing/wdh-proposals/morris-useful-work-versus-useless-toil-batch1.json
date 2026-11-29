@@ -1,0 +1,206 @@
+{
+  "batch": "morris-useful-work-versus-useless-toil-batch1",
+  "source_ids": ["morris-useful-work-versus-useless-toil"],
+  "items": [
+    {
+      "slug": "useful-work-versus-useless-toil",
+      "title_zh": "《有用劳动与无用苦役》（useful-work-versus-useless-toil）",
+      "name_en": "Useful Work versus Useless Toil",
+      "type": "publication",
+      "sub_type": "pamphlet",
+      "aliases": ["Useful Work versus Useless Toil", "有用劳动与无用苦役", "useful work versus useless toil"],
+      "location": "",
+      "description_zh": "威廉·莫里斯以「有用劳动与无用苦役」为题写成的论说文本，文中自称 a paper。开篇即说标题可能令读者觉得奇怪，随后区分两种工作，并以劳动中的希望、社会主义与艺术为线索展开论述，结尾归结为对和平的期待。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "威廉·莫里斯（William Morris）"},
+        {"field": "体裁", "value": "论说文本（来源自称 a paper）"},
+        {"field": "核心论题", "value": "有用劳动与无用苦役之别，以及劳动中的希望、社会主义与艺术"}
+      ],
+      "context": "全文；开篇指出标题可能令读者奇怪，并声明要重新审视「一切劳动本身皆善」的现代道德信条。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以完整的标题、作者署名与自称为 paper 的论述构成可识别的文本实体，且全文围绕其标题命题展开"
+      },
+      "claims": [
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "题名", "span": "L3", "quote": "USEFUL WORK", "scope": "entity_identity_only"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "题名", "span": "L7", "quote": "USELESS TOIL", "scope": "entity_identity_only"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "作者", "span": "L9", "quote": "BY WILLIAM MORRIS", "scope": "bibliographic_fact"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "体裁", "span": "L99", "quote": "How can this be done?—is the question the answer to which will take up the rest of this paper.", "scope": "bibliographic_fact"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "标题自述", "span": "L19", "quote": "THE above title may strike some of my readers as strange.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/william-morris", "note": "封面署名作者为 William Morris"},
+        {"predicate": "has_subject", "target": "concept/useful-work-and-useless-toil", "note": "全文围绕有用劳动与无用苦役的区分展开"}
+      ]
+    },
+    {
+      "slug": "useful-work-and-useless-toil",
+      "title_zh": "有用劳动与无用苦役之分（useful work versus useless toil）",
+      "name_en": "useful work versus useless toil",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["useful work", "useless toil", "有用劳动", "无用苦役"],
+      "location": "",
+      "description_zh": "莫里斯对工作的核心区分：一种工作含有希望，近乎祝福并使生活轻快；另一种工作没有希望，只是诅咒与负担。判断标准不在工作本身是否「被雇用」，而在其中有没有对休息、产品与工作乐趣的希望。",
+      "description_en": "",
+      "body": [
+        {"field": "区分标准", "value": "工作中是否含有希望"},
+        {"field": "有用劳动", "value": "含有希望，近乎祝福，使生活轻快"},
+        {"field": "无用苦役", "value": "没有希望，是诅咒与生活负担"},
+        {"field": "批判对象", "value": "「一切劳动本身皆善」的现代道德信条"}
+      ],
+      "context": "L19—L41 提出两种工作之分，L131 在结尾再次总结。",
+      "controversy": "莫里斯明确反对当时把一切劳动都视为善的流行信条，认为其中有无希望才是关键。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专门段落提出并反复界定这一区分，构成全文的核心观念"
+      },
+      "claims": [
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "两种工作", "span": "L25", "quote": "Here, you see, are two kinds of work—one good, the other bad: one not far removed from a blessing, a lightening of life; the other a mere curse, a burden to life.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "区分标准", "span": "L27", "quote": "What is the difference between them, then? This: the one has hope in it, the other has not.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "无用苦役", "span": "L41", "quote": "All other work but this is worthless; it is slaves' work—mere toiling to live, that we may live to toil.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "结论", "span": "L131", "quote": "the semi-theological dogma that all labour under any circumstances, is a blessing to the labourer, is hypocritical and false; that on the other hand labour is good when due hope of rest and pleasure accompanies it.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯在本文中系统提出这一区分"},
+        {"predicate": "influenced_by", "target": "concept/machinery-question", "note": "莫里斯对机器、劳动分工与劳动价值的批判承接19世纪机械问题论争"},
+        {"predicate": "has_part", "target": "concept/threefold-hope-of-work", "note": "三重希望是判定有用劳动的具体内容"}
+      ]
+    },
+    {
+      "slug": "threefold-hope-of-work",
+      "title_zh": "劳动的三种希望（hope of rest, product, and pleasure）",
+      "name_en": "threefold hope of work",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["threefold hope", "hope of rest, hope of product, hope of pleasure", "劳动的三种希望"],
+      "location": "",
+      "description_zh": "莫里斯所说值得做的工作所包含的三重希望：对休息的希望、对产品的希望、对工作本身乐趣的希望，且三者都须充足而优质。休息须长到足以享受且不受焦虑打扰；产品须是人真正想要和使用的东西；乐趣须让劳动者在工作时自觉到它。",
+      "description_en": "",
+      "body": [
+        {"field": "希望一", "value": "对休息的希望"},
+        {"field": "希望二", "value": "对产品的希望"},
+        {"field": "希望三", "value": "对工作本身乐趣的希望"},
+        {"field": "质量要求", "value": "三者都须充足而优质"}
+      ],
+      "context": "L29—L39 回答「使工作值得做的希望是什么性质」，并逐项展开。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落明确列出三重希望并分别说明，构成可独立成条的规范性原则"
+      },
+      "claims": [
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "三重希望", "span": "L31", "quote": "It is threefold, I think—hope of rest, hope of product, hope of pleasure in the work itself; and hope of these also in some abundance and of good quality; rest enough and good enough to be worth having; product worth having by one who is neither a fool nor an ascetic; pleasure enough for all for us to be conscious of it while we are at work; not a mere habit, the loss of which we shall feel as a fidgetty man feels the loss of the bit of string he fidgets with.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "休息的希望", "span": "L33", "quote": "We must feel while we are working that the time will come when we shall not have to work.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "创造的乐趣", "span": "L37", "quote": "a man at work making something which he feels will exist because he is working at it and wills it, is exercising the energies of his mind and soul as well as of his body.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "总结", "span": "L39", "quote": "Thus worthy work carries with it the hope of pleasure in rest, the hope of the pleasure in our using what it makes, and the hope of pleasure in our daily creative skill.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯在本文中提出并逐项解释三重希望"},
+        {"predicate": "part_of", "target": "concept/useful-work-and-useless-toil", "note": "三重希望构成有用劳动与无用苦役的区分标准"}
+      ]
+    },
+    {
+      "slug": "attractiveness-of-labour",
+      "title_zh": "劳动的魅力化（attractiveness of labour）",
+      "name_en": "attractiveness of labour",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["attractive labour", "labour made attractive", "劳动的魅力化", "劳动的吸引力"],
+      "location": "",
+      "description_zh": "莫里斯的社会主义劳动纲领：即使最普通、最必要的劳动也必须变得有吸引力。其条件包括劳动指向明显有用的目的、工作日缩短、工作种类多样、劳动环境宜人；最终目标是使劳动成为生活乐趣的一部分。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "一切劳动，包括最普通者，都必须变得有吸引力"},
+        {"field": "条件", "value": "明显有用、工时短、工作多样、环境宜人"},
+        {"field": "终极目标", "value": "劳动成为生活乐趣的一部分"}
+      ],
+      "context": "L83 提出自然只有在劳动成为生活乐趣时才被最终征服；L97—L115 展开使劳动有吸引力的各项条件。",
+      "controversy": "莫里斯承认使劳动有吸引力需要作出一定牺牲，但反对以延长工时来支付这种精致化。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节篇幅提出并论证这一纲领，且反复以 must be made attractive 表述"
+      },
+      "claims": [
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "终极目标", "span": "L83", "quote": "What we want to do is to add to our wealth without diminishing our pleasure. Nature will not be finally conquered till our work becomes a part of the pleasure of our lives.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "核心主张", "span": "L97", "quote": "In other words, all labour, even the commonest, must be made attractive.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "有用性条件", "span": "L101", "quote": "From all that has been said already it follows, that labour, to be attractive, must be directed towards some obviously useful end, unless in cases where it is undertaken voluntarily by each individual as a pastime.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "工时条件", "span": "L101", "quote": "Next, the day's work will be short.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "四项条件", "span": "L115", "quote": "I claim that work in a duly-ordered community should be made attractive by the consciousness of usefulness, by its being carried on with intelligent interest, by variety, and by its being exercised amidst pleasurable surroundings.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯在本文中系统提出劳动魅力化的纲领"},
+        {"predicate": "part_of", "target": "concept/useful-work-and-useless-toil", "note": "属于莫里斯消除无用苦役、恢复有用劳动的整体方案"}
+      ]
+    },
+    {
+      "slug": "popular-art",
+      "title_zh": "民众艺术（popular art）",
+      "name_en": "popular art",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["popular art", "民众艺术", "民众的艺术"],
+      "location": "",
+      "description_zh": "莫里斯用来指普通工人在日常工作中完成的那部分艺术：工匠在制作器物时自然而然地加以装饰，实用部分与装饰部分往往难以分辨。这种艺术源于工人对工作多样性的需要，已被商业主义杀死；如今装饰变成工人被迫假装快乐的额外负担，成为无用苦役的枷锁之一。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "普通工人在日常工作中完成的艺术"},
+        {"field": "产生根源", "value": "工人对工作多样性的需要"},
+        {"field": "命运", "value": "已被商业主义杀死"},
+        {"field": "当代后果", "value": "装饰成为工人被迫生产的额外负担与无用苦役的枷锁"}
+      ],
+      "context": "L107 在讨论「工作多样性」时插入，用一整段说明民众艺术的兴衰。",
+      "controversy": "莫里斯认为商业主义使装饰从劳动的慰藉变成额外负担，这与把装饰视为独立商品的观点相对立。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专段定义民众艺术、追溯其起源并说明其被商业主义摧毁，超出单纯提及"
+      },
+      "claims": [
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "定义", "span": "L107", "quote": "I mean that side of art which is, or ought to be, done by the ordinary workman while he is about his ordinary work, and which has got to be called, very properly, popular art.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "命运", "span": "L107", "quote": "This art, I repeat, no longer exists now, having been killed by commercialism.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "工艺特征", "span": "L107", "quote": "The craftsman, as he fashioned the thing he had under his hand, ornamented it so naturally and so entirely without conscious effort, that it is often difficult to distinguish where the mere utilitarian part of his work ended and the ornamental began.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "当代后果", "span": "L107", "quote": "He is compelled to pretend happiness in his work, so that the beauty produced by man's hand, which was once a solace to his labour, has now become an extra burden to him, and ornament is now but one of the follies of useless toil, and perhaps not the least irksome of its fetters.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯在本文中提出并界定这一艺术形态"},
+        {"predicate": "part_of", "target": "concept/attractiveness-of-labour", "note": "民众艺术源于工人对工作多样性的需要，是劳动魅力化的历史形态"},
+        {"predicate": "influenced", "target": "culture/arts-and-crafts-movement", "note": "莫里斯对民众艺术及其被商业主义摧毁的论述成为工艺美术运动的核心论题"}
+      ]
+    },
+    {
+      "slug": "class-robbery",
+      "title_zh": "阶级掠夺（class robbery）",
+      "name_en": "class robbery",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["class robbery", "阶级掠夺", "阶级抢劫"],
+      "location": "",
+      "description_zh": "莫里斯对少数特权阶级依靠他人劳动生活、并大规模浪费劳动与产品的指称。他认为正是这种掠夺与浪费使多数人贫穷；第一步应废除不必劳动的特权阶级，使人人按能力劳动、人人享有应得的休息与闲暇。",
+      "description_en": "",
+      "body": [
+        {"field": "指称", "value": "少数特权阶级依靠他人劳动生活并浪费劳动与产品"},
+        {"field": "后果", "value": "使多数人贫穷，浪费文明世界的可用劳动力"},
+        {"field": "第一步", "value": "废除不必劳动的特权阶级"},
+        {"field": "目标", "value": "人人按能力劳动，人人享有应得的休息与闲暇"}
+      ],
+      "context": "L77—L83 在讨论如何补救时提出，L91 再次以 robbery 概括现行制度。",
+      "controversy": "莫里斯把现有财产与阶级关系直接称为「掠夺」，并否认特权阶级对财富生产是必要的。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以明确术语反复界定这一指称，并提出废除特权阶级的第一步，构成可独立成条的观念"
+      },
+      "claims": [
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "后果", "span": "L77", "quote": "It is this robbery and waste on the part of the minority which keeps the majority poor", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "第一步", "span": "L79", "quote": "The first step to be taken then is to abolish a class of men privileged to shirk their duties as men, thus forcing others to do the work which they refuse to do.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "目标", "span": "L83", "quote": "When class robbery is abolished, every man will reap the fruits of his labour, every man will have due rest—leisure, that is.", "scope": "source_claim"},
+        {"source_id": "morris-useful-work-versus-useless-toil", "field": "制度批判", "span": "L91", "quote": "it is this robbery (there is no other word for it) which wastes the available labour-power of the civilised world, forcing many men to do nothing, and many, very many more to do nothing useful; and forcing those who carry on really useful labour to most burdensome overwork.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯在本文中以这一术语概括现行阶级关系"},
+        {"predicate": "influenced", "target": "culture/guild-socialism", "note": "莫里斯对阶级掠夺与劳动解放的论述成为行会社会主义的思想资源之一"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "batch": "ruskin-nature-of-gothic-1853-batch1",
+  "source_ids": [
+    "ruskin-nature-of-gothic-1853"
+  ],
+  "items": [
+    {
+      "slug": "the-nature-of-gothic",
+      "title_zh": "《哥特的天性》",
+      "name_en": "The Nature of Gothic",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "the-nature-of-gothic",
+        "The Nature of Gothic",
+        "哥特的天性"
+      ],
+      "location": "",
+      "description_zh": "约翰·拉斯金1853年《威尼斯之石》中的一章，后由威廉·莫里斯作序、凯尔姆斯哥特印刷厂印行单行本。该章从建造者的精神倾向与外部形式两方面界定哥特建筑，并论及工匠劳动与基督教伦理。莫里斯在1892年序言中称其为作者最重要的作品之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "初刊",
+          "value": "1853年，《威尼斯之石》中的一章"
+        },
+        {
+          "field": "单行本序",
+          "value": "威廉·莫里斯，1892年"
+        },
+        {
+          "field": "印制",
+          "value": "凯尔姆斯哥特印刷厂"
+        }
+      ],
+      "context": "该章原为《威尼斯之石》中论述威尼斯哥特建筑的部分；本文件是莫里斯作序的凯尔姆斯哥特版。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该章有独立的题名、作者、序言与印制信息，并构成一个可识别的书目单元"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "作者",
+          "span": "L17",
+          "quote": "BY JOHN RUSKIN.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "书目地位",
+          "span": "L21",
+          "quote": "Chapter which is here put before the reader can be well considered as a separate piece of work, although it contains here & there references to what has gone before in The Stones of Venice.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "莫里斯的评价",
+          "span": "L21",
+          "quote": "it is one of the most important things written by the author",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "版本",
+          "span": "L909",
+          "quote": "HERE ends the Nature of Gothic, by John Ruskin, printed by William Morris at the Kelmscott Press, Hammersmith, and published by George Allen, 8, Bell Yard, Temple Bar, London, and Sunnyside, Orpington.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金为该章作者"
+        },
+        {
+          "predicate": "part_of",
+          "target": "publication/the-stones-of-venice",
+          "note": "该章原为《威尼斯之石》的一章"
+        },
+        {
+          "predicate": "published_by",
+          "target": "institution/kelmscott-press",
+          "note": "凯尔姆斯哥特版由莫里斯在该印刷厂印制"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/gothicness",
+          "note": "该章的核心任务是界定哥特性"
+        }
+      ]
+    },
+    {
+      "slug": "gothicness",
+      "title_zh": "哥特性",
+      "name_en": "Gothicness",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "gothicness",
+        "哥特性",
+        "哥特本质"
+      ],
+      "location": "",
+      "description_zh": "拉斯金用以界定哥特建筑的核心概念：不存在纯粹的哥特类型，只有每座建筑中程度不等的哥特性。哥特性由建造者的精神要素与尖拱、拱顶等外部形式共同构成，二者缺一不可。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "构成",
+          "value": "精神要素与外部形式的结合"
+        },
+        {
+          "field": "判定方式",
+          "value": "程度而非种类"
+        }
+      ],
+      "context": "全章开篇的方法论部分，拉斯金以化学分析矿物作类比，说明哥特只能被界定为程度问题。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用整节篇幅反复界定哥特性及其构成，构成可定义的思想整体"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "定义",
+          "span": "L49",
+          "quote": "all we have to reason upon is merely, if I may be allowed so to express it, a greater or less degree of Gothicness in each building we examine.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "非充分条件",
+          "span": "L49",
+          "quote": "pointed arches do not constitute Gothic, nor vaulted roofs, nor flying buttresses, nor grotesque sculptures; but all or some of these things, and many other things with them, when they come together so as to have life.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "内外构成",
+          "span": "L61",
+          "quote": "Gothic architecture has external forms and internal elements. Its elements are certain mental tendencies of the builders, legibly expressed in it; as fancifulness, love of variety, love of richness, & such others. Its external forms are pointed arches, vaulted roofs, etc. And unless both the elements & the forms are there, we have no right to call the style Gothic.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金提出以哥特性程度界定哥特建筑"
+        },
+        {
+          "predicate": "part_of",
+          "target": "culture/gothic",
+          "note": "对既有哥特风格的重新理论界定"
+        }
+      ]
+    },
+    {
+      "slug": "savageness",
+      "title_zh": "粗野（savageness）",
+      "name_en": "Savageness",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "savageness",
+        "Savageness or Rudeness",
+        "粗野",
+        "粗野性"
+      ],
+      "location": "",
+      "description_zh": "拉斯金列为哥特精神第一要素的品质，既指北方建筑语言的粗犷，也指建造者承认自身不完美的基督教谦卑。它使工匠的个性与缺陷留在作品中，因此被视为哥特建筑高贵性的必要条件。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "序列",
+          "value": "第一要素"
+        },
+        {
+          "field": "工匠侧品质",
+          "value": "Savageness or Rudeness"
+        },
+        {
+          "field": "宗教根据",
+          "value": "基督教承认每个灵魂的价值并容许不完美"
+        }
+      ],
+      "context": "第一章“Savageness”节，先论北方气候与民族性格，再转入宗教原则及奴役式、宪政式、革命式三种装饰体系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节系统论述粗野的含义、宗教根据与建筑后果，是哥特六要素之一"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "要素序列",
+          "span": "L89",
+          "quote": "These characters are here expressed as belonging to the building; as belonging to the builder, they would be expressed thus: 1. Savageness or Rudeness. 2. Love of Change. 3. Love of Nature. 4. Disturbed Imagination. 5. Obstinacy. 6. Generosity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "价值判断",
+          "span": "L93",
+          "quote": "It is true, greatly and deeply true, that the architecture of the North is rude and wild; but it is not true, that, for this reason, we are to condemn it, or despise. Far otherwise: I believe it is in this very character that it deserves our profoundest reverence.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "基督教伦理",
+          "span": "L105",
+          "quote": "Therefore, to every spirit which Christianity summons to her service, her exhortation is: Do what you can, & confess frankly what you are unable to do; neither let your effort be shortened for fear of failure, nor your confession silenced for fear of shame.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "建筑后果",
+          "span": "L105",
+          "quote": "it is, perhaps, the principal admirableness of the Gothic schools of architecture, that they thus receive the results of the labour of inferior minds; and out of fragments full of imperfection, and betraying that imperfection in every touch, indulgently raise up a stately and unaccusable whole.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金把粗野列为哥特精神的第一要素"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/gothicness",
+          "note": "粗野是构成哥特性的精神要素之一"
+        },
+        {
+          "predicate": "influenced",
+          "target": "culture/arts-and-crafts-movement",
+          "note": "对粗朴手工与不完美的推重成为工艺美术运动的思想资源"
+        }
+      ]
+    },
+    {
+      "slug": "changefulness",
+      "title_zh": "变化性（changefulness）",
+      "name_en": "Changefulness",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "changefulness",
+        "Variety",
+        "变化性",
+        "爱变化"
+      ],
+      "location": "",
+      "description_zh": "哥特精神的第二要素，指建造者对变化与多样性的热爱。拉斯金认为，工匠若被奴役，建筑各部分必然雷同；哥特建筑则让设计与执行不断变化，并以尖拱、束柱、窗花格等形式容纳无穷变体。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "序列",
+          "value": "第二要素"
+        },
+        {
+          "field": "工匠侧品质",
+          "value": "Love of Change"
+        },
+        {
+          "field": "建筑表现",
+          "value": "尖拱、束柱与窗花格的无穷变体"
+        }
+      ],
+      "context": "第二章“Changefulness”节，讨论哥特装饰的无穷变化、健康与病态的爱变化之别。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节系统论述变化性的含义、建筑表现与伦理意义，是哥特六要素之一"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "奴役与雷同",
+          "span": "L199",
+          "quote": "Wherever the workman is utterly enslaved, the parts of the building must of course be absolutely like each other; for the perfection of his execution can only be reached by exercising him in doing one thing, and giving him nothing else to do.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "自由与变化",
+          "span": "L199",
+          "quote": "if, as in Gothic work, there is perpetual change both in design & execution, the workman must have been altogether set free.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "形式变体",
+          "span": "L227",
+          "quote": "The pointed arch was not merely a bold variation from the round, but it admitted of millions of variations in itself; for the proportions of a pointed arch are changeable to infinity, while a circular arch is always the same.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "适应性",
+          "span": "L269",
+          "quote": "in one point of view Gothic is not only the best, but the only rational architecture, as being that which can fit itself most easily to all services, vulgar or noble.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金把变化性列为哥特精神的第二要素"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/gothicness",
+          "note": "变化性是构成哥特性的精神要素之一"
+        }
+      ]
+    },
+    {
+      "slug": "gothic-naturalism",
+      "title_zh": "哥特的自然主义（gothic naturalism）",
+      "name_en": "Gothic Naturalism",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "gothic-naturalism",
+        "Naturalism",
+        "哥特的自然主义",
+        "哥特自然主义"
+      ],
+      "location": "",
+      "description_zh": "哥特精神的第三要素：为自然对象本身而爱自然，并努力如实表现它们，不受艺术法则约束。拉斯金强调哥特建造者属于兼重事实与设计的“中央”等级，并特别热爱植物形态。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "序列",
+          "value": "第三要素"
+        },
+        {
+          "field": "工匠侧品质",
+          "value": "Love of Nature"
+        },
+        {
+          "field": "核心",
+          "value": "爱自然对象本身并如实表现"
+        }
+      ],
+      "context": "第三章“Naturalism”节，先区分事实、设计、兼重两者三类艺术家，再论哥特自然主义与植物纹样。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节界定哥特的自然主义并区分其健康与病态形态，是哥特六要素之一"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "定义",
+          "span": "L287",
+          "quote": "the love of natural objects for their own sake, and the effort to represent them frankly, unconstrained by artistical laws.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "艺术家等级",
+          "span": "L418",
+          "quote": "considering all artists as either Purists, Naturalists, or Sensualists, the Gothic builders were Naturalists.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "植物形态",
+          "span": "L456",
+          "quote": "But to the Gothic workman the living foliage became a subject of intense affection, and he struggled to render all its characters with as much accuracy as was compatible with the laws of his design and the nature of his material, not unfrequently tempted in his enthusiasm to transgress the one and disguise the other.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金把自然主义列为哥特精神的第三要素"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/gothicness",
+          "note": "自然主义是构成哥特性的精神要素之一"
+        }
+      ]
+    },
+    {
+      "slug": "grotesqueness",
+      "title_zh": "怪诞（grotesqueness）",
+      "name_en": "Grotesqueness",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "grotesqueness",
+        "Grotesque",
+        "怪诞",
+        "怪诞性"
+      ],
+      "location": "",
+      "description_zh": "哥特精神的第四要素，指对奇幻、滑稽乃至崇高形象的普遍爱好。拉斯金在本章只作提示，把严格定义推迟到讨论受其病态影响的文艺复兴流派时。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "序列",
+          "value": "第四要素"
+        },
+        {
+          "field": "工匠侧品质",
+          "value": "Disturbed Imagination"
+        },
+        {
+          "field": "本章处理",
+          "value": "暂缓严格定义"
+        }
+      ],
+      "context": "第四章“Grotesqueness”节，拉斯金仅指出其为哥特想象力的普遍本能，并预告在文艺复兴部分再作定义。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确将其列为哥特精神第四要素，并对其性质与处理方式有连续陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "普遍本能",
+          "span": "L499",
+          "quote": "the tendency to delight in fantastic and ludicrous, as well as in sublime, images, is a universal instinct of the Gothic imagination.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "论述安排",
+          "span": "L499",
+          "quote": "It is the less necessary to insist upon it here, because every reader familiar with Gothic architecture must understand what I mean",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金把怪诞列为哥特精神的第四要素"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/gothicness",
+          "note": "怪诞是构成哥特性的精神要素之一"
+        }
+      ]
+    },
+    {
+      "slug": "rigidity",
+      "title_zh": "刚性（rigidity）",
+      "name_en": "Rigidity",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "rigidity",
+        "Active Rigidity",
+        "刚性",
+        "能动刚性"
+      ],
+      "location": "",
+      "description_zh": "哥特精神的第五要素，拉斯金用它指一种能动的刚性：使运动保持张力、使抵抗保持坚硬的能量。它见于哥特拱顶、窗花格与装饰的尖利独立形态，也被视为北方民族意志与自立的表达。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "序列",
+          "value": "第五要素"
+        },
+        {
+          "field": "工匠侧品质",
+          "value": "Obstinacy"
+        },
+        {
+          "field": "含义",
+          "value": "能动的刚性，而非单纯的稳定"
+        }
+      ],
+      "context": "第五章“Rigidity”节，先从结构中的弹性张力论到北方气候与民族性格中的意志。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节界定能动的刚性及其建筑与民族性格表现，是哥特六要素之一"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "定义",
+          "span": "L503–L505",
+          "quote": "I mean, not merely stable, but active rigidity; the peculiar energy which gives tension to movement, and stiffness to resistance, which makes the fiercest lightning forked rather than curved, & the stoutest oak-branch angular rather than bending, and is as much seen in the quivering of the lance as in the glittering of the icicle.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "装饰表现",
+          "span": "L511",
+          "quote": "But the Gothic ornament stands out in prickly independence, and frosty fortitude, jutting into crockets, & freezing into pinnacles",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "限度",
+          "span": "L525",
+          "quote": "It is more definitely Gothic than any other, but the best Gothic building is not that which is most Gothic",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金把刚性列为哥特精神的第五要素"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/gothicness",
+          "note": "刚性是构成哥特性的精神要素之一"
+        }
+      ]
+    },
+    {
+      "slug": "redundance",
+      "title_zh": "冗余（redundance）",
+      "name_en": "Redundance",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "redundance",
+        "Redundance",
+        "冗余",
+        "丰盛"
+      ],
+      "location": "",
+      "description_zh": "哥特精神的第六要素，即不计代价地献出劳动的丰盛。拉斯金认为装饰的丰盛并非浪费，而是哥特谦卑的一部分：它容纳能力较弱的工匠，并回应自然造物的无穷丰富。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "序列",
+          "value": "第六要素"
+        },
+        {
+          "field": "工匠侧品质",
+          "value": "Generosity"
+        },
+        {
+          "field": "含义",
+          "value": "不计代价地献出劳动"
+        }
+      ],
+      "context": "第六章“Redundance”节，论装饰积累如何体现谦卑、慷慨与对自然丰盛的同情。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节论述冗余的含义、伦理根据与自然主义来源，是哥特六要素之一"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "定义",
+          "span": "L533",
+          "quote": "REDUNDANCE, the uncalculating bestowal of the wealth of its labour.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "谦卑",
+          "span": "L533",
+          "quote": "the richness of the work is, paradoxical as the statement may appear, a part of its humility.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "自然主义来源",
+          "span": "L537",
+          "quote": "The sculptor who sought for his models among the forest leaves, could not but quickly and deeply feel that complexity need not involve the loss of grace, nor richness that of repose",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金把冗余列为哥特精神的第六要素"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/gothicness",
+          "note": "冗余是构成哥特性的精神要素之一"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "concept/gothic-naturalism",
+          "note": "对自然丰盛的体认支撑了哥特装饰的冗余"
+        }
+      ]
+    },
+    {
+      "slug": "noble-imperfection",
+      "title_zh": "高贵的不完美（noble imperfection）",
+      "name_en": "Noble Imperfection",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "noble-imperfection",
+        "Noble Imperfection",
+        "高贵的不完美",
+        "不完美"
+      ],
+      "location": "",
+      "description_zh": "拉斯金由哥特的粗野引申出的普遍命题：任何好的作品都不可能完美，对完美的要求本身即误解了艺术的目的。不完美是生命、进步与变化的标志，取消不完美也就取消了表现与活力。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "命题",
+          "value": "好的作品不可能完美，对完美的要求误解艺术目的"
+        },
+        {
+          "field": "理由",
+          "value": "不完美是生命、进步与变化的标志"
+        }
+      ],
+      "context": "第一章末尾由建筑推及一切人类作品，是拉斯金工艺伦理的形而上学根据。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续论证提出并展开该命题，构成可定义的思想整体"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "命题",
+          "span": "L183",
+          "quote": "no good work whatever can be perfect, and THE DEMAND FOR PERFECTION IS ALWAYS A SIGN OF A MISUNDERSTANDING OF THE ENDS OF ART.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "生命标志",
+          "span": "L193",
+          "quote": "imperfection is in some sort essential to all that we know of life. It is the sign of life in a mortal body, that is to say, of a state of progress & change. Nothing that lives is, or can be, rigidly perfect",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "取消不完美的后果",
+          "span": "L193",
+          "quote": "to banish imperfection is to destroy expression, to check exertion, to paralyze vitality.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "建筑推论",
+          "span": "L177",
+          "quote": "no architecture can be truly noble which is not imperfect.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金提出不完美乃高贵之必要条件"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/savageness",
+          "note": "该命题由粗野作为第一要素的论证引申而来"
+        },
+        {
+          "predicate": "influenced",
+          "target": "culture/arts-and-crafts-movement",
+          "note": "对不完美的肯定支撑了工艺美术运动对手工痕迹的推崇"
+        }
+      ]
+    },
+    {
+      "slug": "man-versus-tool",
+      "title_zh": "造人还是造工具（man versus tool）",
+      "name_en": "Man versus Tool",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "man-versus-tool",
+        "tool or man",
+        "造人还是造工具",
+        "工具与人"
+      ],
+      "location": "",
+      "description_zh": "拉斯金对工业劳动的核心质问：要么把人变成工具，要么把人变成人，二者不能兼得。要求工人以机械精度劳动会摧毁其心智；反之，让工人思考与想象，虽失去精确，却获得完整的人。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "核心选择",
+          "value": "工具或人，不能兼得"
+        },
+        {
+          "field": "后果",
+          "value": "机械精确导致非人化；思考与想象恢复人性"
+        }
+      ],
+      "context": "第一章论粗野与工匠自由时提出，紧接对英国式完美工艺与劳动分工的批判。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续论证提出工具与人的二难选择，是拉斯金工匠伦理的核心命题"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "二难选择",
+          "span": "L115",
+          "quote": "You must either make a tool of the creature, or a man of him. You cannot make both.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "思考与人性",
+          "span": "L111",
+          "quote": "But you have made a man of him for all that. He was only a machine before, an animated tool.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "劳动分工批判",
+          "span": "L135",
+          "quote": "It is not, truly speaking, the labour that is divided; but the men",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金提出把人变成工具还是人的二难命题"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "concept/division-of-labour",
+          "note": "该命题针对劳动分工使工人碎片化、工具化的后果"
+        },
+        {
+          "predicate": "influenced",
+          "target": "culture/arts-and-crafts-movement",
+          "note": "对劳动者完整人格的强调成为工艺美术运动的核心伦理"
+        }
+      ]
+    },
+    {
+      "slug": "three-rules-of-manufacture",
+      "title_zh": "制作的三条规则（three rules of manufacture）",
+      "name_en": "Three Rules of Manufacture",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "three-rules-of-manufacture",
+        "Three Rules",
+        "制作三规则",
+        "制造三原则"
+      ],
+      "location": "",
+      "description_zh": "拉斯金为纠正工业生产的堕落而提出的三条否定性规则：不鼓励没有发明的制造；不为自身缘故要求精确完工；不鼓励任何模仿或复制。它们把对工匠的尊重转化为消费与生产的选择标准。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "规则一",
+          "value": "不鼓励没有发明参与的制造"
+        },
+        {
+          "field": "规则二",
+          "value": "不为自身缘故要求精确完工"
+        },
+        {
+          "field": "规则三",
+          "value": "不鼓励任何模仿或复制"
+        }
+      ],
+      "context": "第一章论如何识别并需求健康劳动的产品时提出，其中第二条直接来自哥特粗野的论证。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以编号列表明确提出三条规则并逐条解释，构成可定义的原则体系"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "规则一",
+          "span": "L141",
+          "quote": "NEVER encourage the manufacture of any article not absolutely necessary, in the production of which Invention has no share.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "规则二",
+          "span": "L143",
+          "quote": "NEVER demand an exact finish for its own sake, but only for some practical or noble end.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "规则三",
+          "span": "L145",
+          "quote": "NEVER encourage imitation or copying of any kind, except for the sake of preserving records of great works.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金提出三条制作规则"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/noble-imperfection",
+          "note": "第二条规则直接由不完美论与粗野要素引出"
+        },
+        {
+          "predicate": "influenced",
+          "target": "culture/arts-and-crafts-movement",
+          "note": "以发明与手工价值衡量产品的主张影响了工艺美术运动"
+        }
+      ]
+    },
+    {
+      "slug": "gothic-form",
+      "title_zh": "哥特形式定义（尖拱、山墙与叶饰）",
+      "name_en": "Gothic Form: Pointed Arch, Gable and Foliation",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "gothic-form",
+        "Gothic Form",
+        "哥特形式",
+        "哥特建筑定义"
+      ],
+      "location": "",
+      "description_zh": "拉斯金对哥特建筑外部形式的层层界定：以尖拱作屋顶主体，以山墙作屋顶面罩，并以叶形装饰（foliation）为必备特征。最终定义是“叶饰建筑：屋顶主体用尖拱，屋顶面罩用山墙”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "约翰·拉斯金"
+        },
+        {
+          "field": "屋顶主体",
+          "value": "尖拱"
+        },
+        {
+          "field": "屋顶面罩",
+          "value": "山墙"
+        },
+        {
+          "field": "必备装饰",
+          "value": "叶饰（foliation）"
+        }
+      ],
+      "context": "全章后半部分，拉斯金从精神要素转向外部形式，并以《威尼斯之石》前卷的屋顶分析为基础逐步给出定义。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续论证逐步给出并修正哥特形式的最终定义，构成可定义的理论"
+      },
+      "claims": [
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "第一步",
+          "span": "L558",
+          "quote": "Gothic architecture is that which uses, if possible, the pointed arch in the roof proper.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "第二步",
+          "span": "L562",
+          "quote": "Gothic architecture is that which uses the pointed arch for the roof proper, and the gable for the roof-mask.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "叶饰必备",
+          "span": "L774",
+          "quote": "No Gothic is either good or characteristic, which is not foliated either in its arches or apertures.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ruskin-nature-of-gothic-1853",
+          "field": "最终定义",
+          "span": "L778",
+          "quote": "FOLIATED Architecture, which uses the pointed arch for the roof proper, and the gable for the roof-mask.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/john-ruskin",
+          "note": "拉斯金逐步提出哥特形式的最终定义"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/gothicness",
+          "note": "形式定义与精神要素共同构成哥特性"
+        }
+      ]
+    }
+  ]
+}

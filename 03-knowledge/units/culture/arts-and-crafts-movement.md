@@ -84,3 +84,8 @@ location: ""
 
 **与concept**
 - `part_of`（入）：[现代版中世纪主义](../concept/modern-medievalism.md)。属于工艺美术运动的中世纪主义与共同体想象
+- `influenced`（入）：[粗野（savageness）](../concept/savageness.md)。对粗朴手工与不完美的推重成为工艺美术运动的思想资源
+- `influenced`（入）：[高贵的不完美（noble imperfection）](../concept/noble-imperfection.md)。对不完美的肯定支撑了工艺美术运动对手工痕迹的推崇
+- `influenced`（入）：[造人还是造工具（man versus tool）](../concept/man-versus-tool.md)。对劳动者完整人格的强调成为工艺美术运动的核心伦理
+- `influenced`（入）：[制作的三条规则（three rules of manufacture）](../concept/three-rules-of-manufacture.md)。以发明与手工价值衡量产品的主张影响了工艺美术运动
+- `influenced`（入）：[民众艺术（popular art）](../concept/popular-art.md)。莫里斯对民众艺术及其被商业主义摧毁的论述成为工艺美术运动的核心论题

@@ -167,6 +167,67 @@
 - [汤因比馆（Toynbee Hall）](../../units/institution/toynbee-hall.md) — 证据（英国工业化/设计改革）
 - [帝国关税改革（Imperial Tariff Reform）](../../units/concept/imperial-tariff-reform.md) — 证据（英国工业化/设计改革）
 
+- [《装饰设计原理》（Principles of Decorative Design）](../../units/publication/principles-of-decorative-design.md) — 证据（19 世纪装饰/设计改革）
+- [真、美、力（Truth, Beauty, and Power）](../../units/concept/truth-beauty-power.md) — 证据（19 世纪装饰/设计改革）
+- [艺术知识（art-knowledge）](../../units/concept/art-knowledge.md) — 证据（19 世纪装饰/设计改革）
+- [效用先于美（utility before beauty）](../../units/concept/utility-before-beauty.md) — 证据（19 世纪装饰/设计改革）
+- [装饰中的真实（truthfulness in ornament）](../../units/concept/truthfulness-in-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [植物纹样的程式化处理（conventional treatment of plant forms）](../../units/concept/conventional-treatment-of-plant-forms.md) — 证据（19 世纪装饰/设计改革）
+- [色彩和谐（德雷瑟体系）（colour harmony）](../../units/concept/colour-harmony.md) — 证据（19 世纪装饰/设计改革）
+- [曲线与比例的微妙性（subtlety of curve and proportion）](../../units/concept/subtlety-of-curve-and-proportion.md) — 证据（19 世纪装饰/设计改革）
+- [象征性装饰（symbolic ornament）](../../units/concept/symbolic-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [静穆（repose）](../../units/concept/repose.md) — 证据（19 世纪装饰/设计改革）
+- [设计与装饰之分（design versus ornament）](../../units/concept/design-versus-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [装饰中的怪诞（the grotesque in ornament）](../../units/concept/grotesque-in-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [设计师作为艺术家—科学家（designer as artist-scientist）](../../units/concept/designer-as-artist-scientist.md) — 证据（19 世纪装饰/设计改革）
+- [把手与壶嘴配置定律（law of handle and spout）](../../units/concept/handle-and-spout-law.md) — 证据（19 世纪装饰/设计改革）
+- [埃及莲花纹样（Egyptian lotus ornament）](../../units/term/egyptian-lotus-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [静穆（repose）](../../units/concept/repose.md) — 证据（19 世纪装饰/设计改革）
+- [程式化表现（conventional representation）](../../units/concept/conventional-representation.md) — 证据（19 世纪装饰/设计改革）
+- [几何建构（geometrical construction）](../../units/concept/geometrical-construction.md) — 证据（19 世纪装饰/设计改革）
+- [色彩当量（chromatic equivalents）](../../units/concept/chromatic-equivalents.md) — 证据（19 世纪装饰/设计改革）
+- [自然主义与风格衰落（decline through naturalism）](../../units/concept/decline-through-naturalism.md) — 证据（19 世纪装饰/设计改革）
+- [少元素与无限变化（infinite variety from few elements）](../../units/concept/infinite-variety-few-elements.md) — 证据（19 世纪装饰/设计改革）
+- [装饰通则三十七条（thirty-seven propositions）](../../units/concept/thirty-seven-propositions.md) — 证据（19 世纪装饰/设计改革）
+- [埃及装饰（Egyptian ornament）](../../units/culture/egyptian-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [希腊装饰（Greek ornament）](../../units/culture/greek-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [摩尔式装饰（Moresque ornament）](../../units/culture/moresque-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [凯尔特装饰（Celtic ornament）](../../units/culture/celtic-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [印度装饰（Indian ornament）](../../units/culture/indian-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [詹姆斯·怀尔德（James Wild）](../../units/person/james-wild.md) — 证据（19 世纪装饰/设计改革）
+- [拉姆·拉兹（Ram Raz）](../../units/person/ram-raz.md) — 证据（19 世纪装饰/设计改革）
+- [戴与儿子出版社（Day and Son）](../../units/institution/day-and-son.md) — 证据（19 世纪装饰/设计改革）
+- [《哥特的天性》（The Nature of Gothic）](../../units/publication/the-nature-of-gothic.md) — 证据（19 世纪装饰/设计改革）
+- [哥特性（Gothicness）](../../units/concept/gothicness.md) — 证据（19 世纪装饰/设计改革）
+- [粗野（savageness）](../../units/concept/savageness.md) — 证据（19 世纪装饰/设计改革）
+- [变化性（changefulness）](../../units/concept/changefulness.md) — 证据（19 世纪装饰/设计改革）
+- [哥特的自然主义（gothic naturalism）](../../units/concept/gothic-naturalism.md) — 证据（19 世纪装饰/设计改革）
+- [怪诞（grotesqueness）](../../units/concept/grotesqueness.md) — 证据（19 世纪装饰/设计改革）
+- [刚性（rigidity）](../../units/concept/rigidity.md) — 证据（19 世纪装饰/设计改革）
+- [冗余（redundance）](../../units/concept/redundance.md) — 证据（19 世纪装饰/设计改革）
+- [高贵的不完美（noble imperfection）](../../units/concept/noble-imperfection.md) — 证据（19 世纪装饰/设计改革）
+- [造人还是造工具（man versus tool）](../../units/concept/man-versus-tool.md) — 证据（19 世纪装饰/设计改革）
+- [制作的三条规则（three rules of manufacture）](../../units/concept/three-rules-of-manufacture.md) — 证据（19 世纪装饰/设计改革）
+- [哥特形式定义（尖拱、山墙与叶饰）（Gothic Form: Pointed Arch, Gable and Foliation）](../../units/concept/gothic-form.md) — 证据（19 世纪装饰/设计改革）
+- [《对艺术的希望与恐惧》（Hopes and Fears for Art）](../../units/publication/hopes-and-fears-for-art.md) — 证据（19 世纪装饰/设计改革）
+- [小艺术（装饰艺术）（The Lesser Arts）](../../units/term/the-lesser-arts.md) — 证据（19 世纪装饰/设计改革）
+- [艺术的民主（人民的艺术）（Democracy of Art）](../../units/concept/democracy-of-art.md) — 证据（19 世纪装饰/设计改革）
+- [生活的美（The Beauty of Life）](../../units/concept/beauty-of-life.md) — 证据（19 世纪装饰/设计改革）
+- [生活的简朴（Simplicity of Life）](../../units/concept/simplicity-of-life.md) — 证据（19 世纪装饰/设计改革）
+- [艺术作为劳动愉悦的表达（Art as the Expression of Pleasure in Labour）](../../units/concept/art-as-pleasure-in-labour.md) — 证据（19 世纪装饰/设计改革）
+- [伪艺术（假冒艺术）（Sham Art）](../../units/concept/sham-art.md) — 证据（19 世纪装饰/设计改革）
+- [古建筑修复之争（The Restoration Controversy）](../../units/concept/restoration-controversy.md) — 证据（19 世纪装饰/设计改革）
+- [三类劳动：机械苦役、智力劳动、想象劳动（Mechanical Toil, Intelligent Work and Imaginative Work）](../../units/concept/three-kinds-of-labour.md) — 证据（19 世纪装饰/设计改革）
+- [艺术、平等与社会改造（Art, Equality and Social Reform）](../../units/concept/art-and-equality.md) — 证据（19 世纪装饰/设计改革）
+- [印度工艺在殖民商业下的衰亡（The Decline of Indian Arts under Colonial Commerce）](../../units/concept/decline-of-indian-arts.md) — 证据（19 世纪装饰/设计改革）
+- [伯明翰艺术协会（Birmingham Society of Arts）](../../units/institution/birmingham-society-of-arts.md) — 证据（19 世纪装饰/设计改革）
+- [《有用劳动与无用苦役》（useful-work-versus-useless-toil）（Useful Work versus Useless Toil）](../../units/publication/useful-work-versus-useless-toil.md) — 证据（19 世纪装饰/设计改革）
+- [有用劳动与无用苦役之分（useful work versus useless toil）](../../units/concept/useful-work-and-useless-toil.md) — 证据（19 世纪装饰/设计改革）
+- [劳动的三种希望（hope of rest, product, and pleasure）（threefold hope of work）](../../units/concept/threefold-hope-of-work.md) — 证据（19 世纪装饰/设计改革）
+- [劳动的魅力化（attractiveness of labour）](../../units/concept/attractiveness-of-labour.md) — 证据（19 世纪装饰/设计改革）
+- [民众艺术（popular art）](../../units/concept/popular-art.md) — 证据（19 世纪装饰/设计改革）
+- [阶级掠夺（class robbery）](../../units/concept/class-robbery.md) — 证据（19 世纪装饰/设计改革）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

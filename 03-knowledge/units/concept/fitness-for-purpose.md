@@ -49,3 +49,6 @@ location: ""
 
 **与institution**
 - `instantiates`（入）：[设计与产业协会](../institution/design-and-industries-association.md)。协会以适用性为座右铭，主张朴素诚信的商品
+
+**与concept**
+- `predecessor_of`（入）：[效用先于美](../concept/utility-before-beauty.md)。德雷瑟 1873 年的效用优先说早于“设计与产业协会”的适用性口号，命题相近；非直接师承

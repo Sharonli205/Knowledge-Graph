@@ -87,6 +87,37 @@
 
 - [查尔斯·罗伯特·阿什比（Charles Robert Ashbee）](../../units/person/c-r-ashbee.md) — 核心人物/工艺美术运动
 
+- [《哥特的天性》（The Nature of Gothic）](../../units/publication/the-nature-of-gothic.md) — 证据（Ruskin/Morris 工艺伦理）
+- [哥特性（Gothicness）](../../units/concept/gothicness.md) — 证据（Ruskin/Morris 工艺伦理）
+- [粗野（savageness）](../../units/concept/savageness.md) — 证据（Ruskin/Morris 工艺伦理）
+- [变化性（changefulness）](../../units/concept/changefulness.md) — 证据（Ruskin/Morris 工艺伦理）
+- [哥特的自然主义（gothic naturalism）](../../units/concept/gothic-naturalism.md) — 证据（Ruskin/Morris 工艺伦理）
+- [怪诞（grotesqueness）](../../units/concept/grotesqueness.md) — 证据（Ruskin/Morris 工艺伦理）
+- [刚性（rigidity）](../../units/concept/rigidity.md) — 证据（Ruskin/Morris 工艺伦理）
+- [冗余（redundance）](../../units/concept/redundance.md) — 证据（Ruskin/Morris 工艺伦理）
+- [高贵的不完美（noble imperfection）](../../units/concept/noble-imperfection.md) — 证据（Ruskin/Morris 工艺伦理）
+- [造人还是造工具（man versus tool）](../../units/concept/man-versus-tool.md) — 证据（Ruskin/Morris 工艺伦理）
+- [制作的三条规则（three rules of manufacture）](../../units/concept/three-rules-of-manufacture.md) — 证据（Ruskin/Morris 工艺伦理）
+- [哥特形式定义（尖拱、山墙与叶饰）（Gothic Form: Pointed Arch, Gable and Foliation）](../../units/concept/gothic-form.md) — 证据（Ruskin/Morris 工艺伦理）
+- [《对艺术的希望与恐惧》（Hopes and Fears for Art）](../../units/publication/hopes-and-fears-for-art.md) — 证据（Ruskin/Morris 工艺伦理）
+- [小艺术（装饰艺术）（The Lesser Arts）](../../units/term/the-lesser-arts.md) — 证据（Ruskin/Morris 工艺伦理）
+- [艺术的民主（人民的艺术）（Democracy of Art）](../../units/concept/democracy-of-art.md) — 证据（Ruskin/Morris 工艺伦理）
+- [生活的美（The Beauty of Life）](../../units/concept/beauty-of-life.md) — 证据（Ruskin/Morris 工艺伦理）
+- [生活的简朴（Simplicity of Life）](../../units/concept/simplicity-of-life.md) — 证据（Ruskin/Morris 工艺伦理）
+- [艺术作为劳动愉悦的表达（Art as the Expression of Pleasure in Labour）](../../units/concept/art-as-pleasure-in-labour.md) — 证据（Ruskin/Morris 工艺伦理）
+- [伪艺术（假冒艺术）（Sham Art）](../../units/concept/sham-art.md) — 证据（Ruskin/Morris 工艺伦理）
+- [古建筑修复之争（The Restoration Controversy）](../../units/concept/restoration-controversy.md) — 证据（Ruskin/Morris 工艺伦理）
+- [三类劳动：机械苦役、智力劳动、想象劳动（Mechanical Toil, Intelligent Work and Imaginative Work）](../../units/concept/three-kinds-of-labour.md) — 证据（Ruskin/Morris 工艺伦理）
+- [艺术、平等与社会改造（Art, Equality and Social Reform）](../../units/concept/art-and-equality.md) — 证据（Ruskin/Morris 工艺伦理）
+- [印度工艺在殖民商业下的衰亡（The Decline of Indian Arts under Colonial Commerce）](../../units/concept/decline-of-indian-arts.md) — 证据（Ruskin/Morris 工艺伦理）
+- [伯明翰艺术协会（Birmingham Society of Arts）](../../units/institution/birmingham-society-of-arts.md) — 证据（Ruskin/Morris 工艺伦理）
+- [《有用劳动与无用苦役》（useful-work-versus-useless-toil）（Useful Work versus Useless Toil）](../../units/publication/useful-work-versus-useless-toil.md) — 证据（Ruskin/Morris 工艺伦理）
+- [有用劳动与无用苦役之分（useful work versus useless toil）](../../units/concept/useful-work-and-useless-toil.md) — 证据（Ruskin/Morris 工艺伦理）
+- [劳动的三种希望（hope of rest, product, and pleasure）（threefold hope of work）](../../units/concept/threefold-hope-of-work.md) — 证据（Ruskin/Morris 工艺伦理）
+- [劳动的魅力化（attractiveness of labour）](../../units/concept/attractiveness-of-labour.md) — 证据（Ruskin/Morris 工艺伦理）
+- [民众艺术（popular art）](../../units/concept/popular-art.md) — 证据（Ruskin/Morris 工艺伦理）
+- [阶级掠夺（class robbery）](../../units/concept/class-robbery.md) — 证据（Ruskin/Morris 工艺伦理）
+
 ## 边界
 英国本土运动为主；美国、匈牙利等区域成员作为多父例外保留（详见 `regional-craft-revivals`）；`brussels-exhibition-1891` 为海外展证据，不视为英国本土分支。不含新艺术运动。
 

@@ -44,3 +44,6 @@ location: ""
 - `instantiates`（入）：[巴黎圣母院](../building/notre-dame-de-paris.md)。巴黎圣母院是哥特式教堂的代表作
 - `instantiates`（入）：[沙特尔大教堂](../building/chartres-cathedral.md)。沙特尔大教堂属哥特式教堂建造潮
 - `instantiates`（入）：[鲁昂大教堂](../building/rouen-cathedral.md)。鲁昂大教堂属哥特式教堂建造潮
+
+**与concept**
+- `part_of`（入）：[哥特性](../concept/gothicness.md)。对既有哥特风格的重新理论界定

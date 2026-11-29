@@ -45,3 +45,6 @@ location: ""
 
 **与procedure**
 - `operationalizes`（入）：[印花布印花工艺](../procedure/calico-printing.md)。波特把印花布业称为“art manufacture”，该工艺是其物质基础
+
+**与publication**
+- `has_subject`（入）：[《装饰设计原理》](../publication/principles-of-decorative-design.md)。序言称本书论装饰知识在工业制造中的应用

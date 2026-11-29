@@ -1,0 +1,438 @@
+{
+  "batch": "dresser-principles-of-decorative-design-1873-batch1",
+  "source_ids": ["dresser-principles-of-decorative-design-1873"],
+  "items": [
+    {
+      "slug": "principles-of-decorative-design",
+      "title_zh": "《装饰设计原理》",
+      "name_en": "Principles of Decorative Design",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": ["Principles of Decorative Design", "装饰设计原理", "装饰设计的原则"],
+      "location": "",
+      "description_zh": "克里斯托弗·德雷瑟的装饰设计教程，第四版由 Cassell, Petter, Galpin & Co. 在伦敦、巴黎与纽约出版。作者自述写作目的是帮助学习装饰的人，把装饰知识应用于工业制造；全书由《Technical Educator》的连载课程汇集修订而成，面向工人读者。正文依次讨论艺术知识、真美力原则、色彩、家具、建筑装饰、地毯、织物、陶器、玻璃、金属、五金与彩绘玻璃。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Christopher Dresser"},
+        {"field": "版本", "value": "第四版（Fourth Edition）"},
+        {"field": "出版者", "value": "Cassell, Petter, Galpin & Co.（London, Paris & New York）"},
+        {"field": "初版形态", "value": "《Technical Educator》连载课程汇集并修订"},
+        {"field": "读者", "value": "工人及学习装饰设计者"}
+      ],
+      "context": "序言说明成书缘起与读者对象；正文十章依次论艺术知识、原则、色彩、家具、建筑装饰、地毯、织物、陶器、玻璃、金属、五金与彩绘玻璃。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "序言、目录与正文显示全书以装饰设计原理为论题，且有大量实质陈述"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "写作目的", "span": "L36", "quote": "object in writing this work has been that of aiding in the art-education of those who seek a knowledge of ornament as applied to our industrial manufactures.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "成书方式", "span": "L42", "quote": "The substance of the present work was first published as a series of lessons in the Technical Educator.", "scope": "basic_fact"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "版本", "span": "L26", "quote": "FOURTH EDITION.", "scope": "basic_fact"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "出版者", "span": "L28", "quote": "Cassell, Petter, Galpin & Co.:", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/christopher-dresser", "note": "德雷瑟为本书作者"},
+        {"predicate": "has_subject", "target": "concept/art-manufactures", "note": "序言称本书论装饰知识在工业制造中的应用"},
+        {"predicate": "has_subject", "target": "concept/truth-beauty-power", "note": "第一章以真、美、力三原则组织论述"},
+        {"predicate": "has_subject", "target": "concept/art-knowledge", "note": "第一章论艺术知识的价值与判断"},
+        {"predicate": "has_subject", "target": "concept/utility-before-beauty", "note": "第一章把效用列为设计第一法则"},
+        {"predicate": "has_subject", "target": "concept/truthfulness-in-ornament", "note": "第一章“真”一节反对材料仿冒"},
+        {"predicate": "has_subject", "target": "concept/colour-harmony", "note": "第二章以命题形式论色彩和谐"},
+        {"predicate": "has_subject", "target": "concept/conventional-treatment-of-plant-forms", "note": "论植物装饰须程式化处理"},
+        {"predicate": "has_subject", "target": "concept/symbolic-ornament", "note": "第一章论埃及与哥特装饰的象征性"},
+        {"predicate": "has_subject", "target": "concept/design-versus-ornament", "note": "第三章开篇区分设计与装饰"},
+        {"predicate": "has_subject", "target": "term/egyptian-lotus-ornament", "note": "第一章以埃及莲花为装饰言说的例证"}
+      ]
+    },
+    {
+      "slug": "truth-beauty-power",
+      "title_zh": "真、美、力",
+      "name_en": "Truth, Beauty, and Power",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["Truth, Beauty, and Power", "truth beauty power", "真美力", "真、美、力"],
+      "location": "",
+      "description_zh": "德雷瑟提出的装饰艺术三原则：真（truth）、美（beauty）、力（power）。他认为艺术可辨真伪、有道德后果，装饰因此不是形式的堆叠，而是能提升或贬低民族的力量；真须以力说出，并采取美的形式。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章 Division II"},
+        {"field": "三项", "value": "Truth、Beauty、Power"},
+        {"field": "核心", "value": "装饰是能提升或贬低民族的道德力量"}
+      ],
+      "context": "第一章 Division II 开宗明义提出三原则，并分别以“Truth.”“Beauty.”“Power.”为题展开。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅界定并展开三项原则，非单句提及"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "原则提出", "span": "L229", "quote": "In this chapter I have to speak primarily of Truth, Beauty, and Power.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "装饰的地位", "span": "L233", "quote": "Ornamentation is in the highest sense of the word a Fine Art; there is no art more noble, none more exalted.", "scope": "interpretive_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "三者关系", "span": "L247", "quote": "let truth, then, be uttered with power, and in the form of beauty.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在本书第一章提出三原则"}
+      ]
+    },
+    {
+      "slug": "art-knowledge",
+      "title_zh": "艺术知识",
+      "name_en": "art-knowledge",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["art-knowledge", "艺术知识", "艺术的知识"],
+      "location": "",
+      "description_zh": "德雷瑟主张，唯有知识才能使人准确判断对象的美丑，艺术知识对个人是财富、对国家可免于贫困。他以黏土为例：同一材料在无知者手中做成花盆，在有知者手中成为高价瓶饰，价值来自艺术而非材料。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章 Division I"},
+        {"field": "核心命题", "value": "知识是判断美丑与创造价值的唯一可靠基础"},
+        {"field": "例证", "value": "同一块黏土可成花盆或高价瓶饰"}
+      ],
+      "context": "第一章 Division I 论艺术知识的价值，并以黏土制品说明艺术赋予材料以价值。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以连续三段论述知识与艺术判断、个人收益及国家财富的关系"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "判断基础", "span": "L110", "quote": "It may be taken as an invariable truth that knowledge, and knowledge alone, can enable us to form an accurate judgment respecting the beauty or want of beauty of an object", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "个人与国家价值", "span": "L112", "quote": "Art-knowledge is of value to the individual and to the country at large. To the individual it is riches and wealth, and to the nation it saves impoverishment.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "美的商业价值", "span": "L106", "quote": "At the very outset we must recognise the fact that the beautiful has a commercial or money value.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在第一章论证艺术知识的价值"}
+      ]
+    },
+    {
+      "slug": "utility-before-beauty",
+      "title_zh": "效用先于美",
+      "name_en": "utility before beauty",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["utility before beauty", "utility first", "效用先于美", "先有用后美"],
+      "location": "",
+      "description_zh": "德雷瑟的设计第一原则：任何物件必须先被造成合用的作品，然后才可加以美化；设计师应先问“是否有用”，再问“是否美”。他把效用称为首要法则，认为不合用的美最终会被弃置。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章 Division II"},
+        {"field": "核心", "value": "效用是设计的第一法则，美在合用之后"},
+        {"field": "检验问题", "value": "是否有用？是否坚固？是否合材料？然后是否美？"}
+      ],
+      "context": "第一章 Division II 把效用列为继真、美、力之后的又一原则，并在家具章反复引用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段及多处重申论述效用优先于美，具备原则性实质"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "首要目的", "span": "L249", "quote": "the first aim of the designer of any article must be to render the object which he produces useful", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "先后次序", "span": "L249", "quote": "It matters not how beautiful the object is intended to be, it must first be formed as though it were a mere work of utility, and after it has been carefully created with this end in view it may then be rendered as beautiful as you please.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "自述立场", "span": "L274", "quote": "I shall, as I love art, consider utility before beauty, in order that my art may be fostered and not despised.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟把效用列为设计第一法则"},
+        {"predicate": "predecessor_of", "target": "concept/fitness-for-purpose", "note": "德雷瑟 1873 年的效用优先说早于“设计与产业协会”的适用性口号，命题相近；非直接师承"}
+      ]
+    },
+    {
+      "slug": "truthfulness-in-ornament",
+      "title_zh": "装饰中的真实",
+      "name_en": "truthfulness in ornament",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["truthfulness in ornament", "truth in ornament", "装饰中的真实", "装饰的真实"],
+      "location": "",
+      "description_zh": "德雷瑟的真实原则：仿木纹、仿大理石、以陶器仿柳编等都是欺骗性的不真实，因一种材料被做成另一种材料的样子。他主张每种材料应以其自身方式表现美，装饰的表达必须真实。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章 Division II"},
+        {"field": "核心", "value": "反对以材料仿冒另一种材料，主张真实表达"},
+        {"field": "典型反例", "value": "仿木纹、仿大理石、陶器仿柳编"}
+      ],
+      "context": "第一章 Division II“Truth”一节；此原则随后贯穿家具、墙面、彩绘玻璃等材料章节。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段列举仿冒材料并反复申说真实原则，非单句提及"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "核心命题", "span": "L241", "quote": "All graining of wood is false, inasmuch as it attempts to deceive; the effort being made at causing one material to look like another which it is not.", "scope": "interpretive_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "准则", "span": "L241", "quote": "Let the expression of our art ever be truthful.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "道德维度", "span": "L231", "quote": "There can be morality or immorality in art, the utterance of truth or of falsehood; and by his art the ornamentist may exalt or debase a nation.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在“真”一节提出材料真实原则"},
+        {"predicate": "predecessor_of", "target": "concept/honesty-of-materials-and-construction", "note": "在“材料真实、不作虚假表现”议题上早于凡·德·维尔德—康拉德的表述；非直接师承"}
+      ]
+    },
+    {
+      "slug": "conventional-treatment-of-plant-forms",
+      "title_zh": "植物纹样的程式化处理",
+      "name_en": "conventional treatment of plant forms",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["conventional treatment of plant forms", "conventionalisation", "植物纹样的程式化处理", "植物装饰程式化"],
+      "location": "",
+      "description_zh": "德雷瑟的植物纹样原则：植物用于装饰时不可写实模仿，而须程式化、转化为装饰；研究自然是为了抽取其生长法则，而非复制其外形。装饰者应把心智或灵魂注入所借用的自然形式。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章与第五章"},
+        {"field": "核心", "value": "自然形式须经程式化转化为装饰，不可写实复制"},
+        {"field": "方法", "value": "研究植物生长法则，再把心智注入所借形式"}
+      ],
+      "context": "第一章论交替时提出；第五章以植物侧视/俯视说明墙饰与地毯纹样，并重申不可模仿。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源多处段落论述植物装饰的程式化方法与理由，具备原则性实质"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "核心原则", "span": "L306", "quote": "If plants are employed as ornaments they must not be treated imilatirely, but must be conventionally treated, or rendered into ornaments", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "与写实艺术的分工", "span": "L1119", "quote": "Knowledge of the laws which govern the development of plant-growth is very desirable; but it is not our place to imitate even the most beautiful of plant-forms—this being the work of the pictorial artists.", "scope": "interpretive_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "注入心智", "span": "L1123", "quote": "we must infuse mind or soul into whatever we borrow from her.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在本书中系统提出植物装饰的程式化原则"}
+      ]
+    },
+    {
+      "slug": "colour-harmony",
+      "title_zh": "色彩和谐（德雷瑟体系）",
+      "name_en": "colour harmony",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["colour harmony", "color harmony", "色彩和谐", "德雷瑟色彩体系"],
+      "location": "",
+      "description_zh": "德雷瑟的色彩体系：只有蓝、红、黄三原色，间色与三次色由原色混合而成；和谐来自对立色的合宜对比，并以 8 蓝、5 红、3 黄的比例为纯色和谐基准。他区分光色与颜料，强调颜料混合会降低明度，故多以并置而非混合取得色彩辉光。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第二章"},
+        {"field": "三原色", "value": "蓝、红、黄"},
+        {"field": "和谐比例", "value": "蓝 8、红 5、黄 3"},
+        {"field": "核心", "value": "和谐来自合宜对比；光色与颜料须区分"}
+      ],
+      "context": "第二章《色彩》以 27 条命题形式列出对比、和谐、色性与经验法则，并附分析表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整章命题系统论述色彩分类、对比与和谐比例"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "三原色", "span": "L395", "quote": "Regarded from an art point of view, there are but three colours—i.e., blue, red, and yellow.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "和谐定义", "span": "L419", "quote": "Harmony results from an agreeable contrast.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "和谐比例", "span": "L427", "quote": "It has been found that the primary colours in perfect purity produce exact harmonics in the proportions of eight parts of blue, 5 of red, and 3 of yellow", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "色彩的两重用途", "span": "L389", "quote": "These, then, are the two objects of colour.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在第二章以命题形式建立色彩和谐体系"}
+      ]
+    },
+    {
+      "slug": "subtlety-of-curve-and-proportion",
+      "title_zh": "曲线与比例的微妙性",
+      "name_en": "subtlety of curve and proportion",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["subtlety of curve and proportion", "subtle curves", "曲线与比例的微妙性", "微妙曲线"],
+      "location": "",
+      "description_zh": "德雷瑟的形式原则：曲线越难辨识其来源越美，圆弧最不美，椭圆、卵形曲线依次更美；比例亦须微妙，1:1 与 2:1 不佳，3:8、5:8、5:13 较佳。装饰构图还须有秩序，并以有规律的重复与交替产生效果。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章 Division II"},
+        {"field": "曲线", "value": "越难辨识来源越美；圆弧最不美"},
+        {"field": "比例", "value": "1:1 与 2:1 不佳，3:8、5:8、5:13 较佳"},
+        {"field": "构图", "value": "须有秩序，可用重复与交替"}
+      ],
+      "context": "第一章 Division II 末尾以格言式短句列出曲线、比例、秩序、重复与交替诸原则。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以连续多条格言论述曲线、比例与构图秩序，具备原则性实质"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "曲线", "span": "L282", "quote": "Curves will be found to be beautiful just as they are subtle in character; those which are most subtle in character being most beautiful.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "比例", "span": "L288", "quote": "A surface must never be divided for the purpose of decoration into halves. The proportion of 1 to 1 is bad.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "秩序", "span": "L290", "quote": "A principle of order must prevail in every ornamental composition.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在第一章提出曲线、比例与秩序原则"}
+      ]
+    },
+    {
+      "slug": "symbolic-ornament",
+      "title_zh": "象征性装饰",
+      "name_en": "symbolic ornament",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["symbolic ornament", "symbolism in ornament", "象征性装饰", "装饰的象征性"],
+      "location": "",
+      "description_zh": "德雷瑟认为一切好的装饰都在“言说”，形式承载意义；埃及装饰由祭司规定，因而具有象征性，哥特装饰同样本质上是象征的。理解形式的意图，是正确判断装饰性质的前提。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章 Division I"},
+        {"field": "核心", "value": "装饰形式承载并传达意义"},
+        {"field": "例证", "value": "埃及莲花、翼球、哥特三一符号"}
+      ],
+      "context": "第一章 Division I 依次论埃及、希腊、哥特装饰，强调埃及与哥特的象征性质。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以多段论述埃及与哥特装饰的象征意义及“装饰言说”命题"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "核心命题", "span": "L146", "quote": "we must not forget the fact that all good ornaments make utterance", "scope": "interpretive_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "哥特装饰", "span": "L196", "quote": "Gothic ornament, like the Egyptian, is essentially symbolic.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "埃及装饰", "span": "L142", "quote": "Hence Egyptian ornament is said to be symbolic.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "制度来源", "span": "L134", "quote": "The ornaments of the ancient Egyptians were all ordered by the priesthood, amongst whom the learning of this people was stored.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "repose",
+      "title_zh": "静穆",
+      "name_en": "repose",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["repose", "静穆", "安谧"],
+      "location": "",
+      "description_zh": "德雷瑟反复申说的艺术目标：艺术的目的是产生静穆（repose），而非刺激或炫技。装饰过量、雕饰过密会破坏静穆，故雕刻应节制、宝石应少用。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》家具章与金属章"},
+        {"field": "核心", "value": "艺术以静穆为目标，过量装饰破坏静穆"},
+        {"field": "实践要求", "value": "雕刻节制、宝石少用、留出素面"}
+      ],
+      "context": "家具章论雕刻时提出，金属章论宝石时重申；并引欧文·琼斯“fit, proportion, harmony; the result of all which is repose”。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在两章中重复以“repose”为艺术目标，并给出具体实践要求"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "艺术目标", "span": "L760", "quote": "The aim of art is the production of repose.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "装饰限度", "span": "L1686", "quote": "the aim of the ornamentist must in all cases be the production of repose.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "引欧文·琼斯", "span": "L268", "quote": "As architecture, so all works of the decorative arts, should possess fitness, proportion, harmony; the result of all which is repose.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟把静穆确立为装饰艺术的目标"}
+      ]
+    },
+    {
+      "slug": "design-versus-ornament",
+      "title_zh": "设计与装饰之分",
+      "name_en": "design versus ornament",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["design versus ornament", "design and ornament", "设计与装饰之分", "设计与装饰"],
+      "location": "",
+      "description_zh": "德雷瑟借雷德格雷夫的定义区分设计与装饰：设计关涉作品为用与为美的构造，因而包含装饰；装饰只是对所构造之物的点缀。他据此主张器物的构造与装饰应分开考虑，装饰不是构造的必要部分。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser（引 Redgrave 定义）"},
+        {"field": "出处", "value": "《装饰设计原理》第三章与第七章"},
+        {"field": "设计", "value": "为用与为美的构造，包含装饰"},
+        {"field": "装饰", "value": "对所构造之物的点缀，与构造分离"}
+      ],
+      "context": "第三章《家具》开篇引雷德格雷夫定义；第七章论银器把手时重申装饰与构造分离。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源两处以定义与重申区分设计与装饰，具备概念实质"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "核心区分", "span": "L607", "quote": "design and ornamentation may be essentially different things", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "雷德格雷夫定义", "span": "L607", "quote": "\"Design,\" says Redgrave, \"has reference to the construction of any work both for use and beauty, and therefore includes its ornamentation also. Ornament is merely the decoration of a thing constructed.\"", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "二者分离", "span": "L1626", "quote": "ornamentation must ever be regarded as separate from construction.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "grotesque-in-ornament",
+      "title_zh": "装饰中的怪诞",
+      "name_en": "the grotesque in ornament",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["the grotesque in ornament", "grotesque", "装饰中的怪诞", "怪诞装饰"],
+      "location": "",
+      "description_zh": "德雷瑟把装饰中的怪诞视为文学幽默的对应物：它满足人的诙谐感，见于几乎所有时代与民族。怪诞越远离自然对象的模仿、越有活力，就越好；无力或过于写实的怪诞则只令人不适。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第一章 Division III"},
+        {"field": "核心", "value": "怪诞是装饰中的幽默，须有活力且非模仿"},
+        {"field": "佳例", "value": "凯尔特字母怪诞、暹罗怪诞头、中国与日本龙"}
+      ],
+      "context": "第一章 Division III《装饰中的幽默》以多幅图例讨论怪诞的性质与成败。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节及多幅图例论述怪诞的定义、历史与制作要求"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "定义", "span": "L318", "quote": "The feeling for humour is ministered to in ornament by the grotesque, and the grotesque occurs in the works of almost all ages and all peoples.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "与幽默类比", "span": "L322", "quote": "We have said that the grotesque in ornament is the analogue of humour in literature.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "制作原则", "span": "L328", "quote": "I think it may be taken as a principle, that the further the grotesque is removed from an imitation of a natural object the better it is, provided that it be energetic and vigorous—lifelike.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在第一章 Division III 提出怪诞装饰原则"}
+      ]
+    },
+    {
+      "slug": "designer-as-artist-scientist",
+      "title_zh": "设计师作为艺术家—科学家",
+      "name_en": "designer as artist-scientist",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["designer as artist-scientist", "artist-scientist", "设计师作为艺术家—科学家", "设计职业"],
+      "location": "",
+      "description_zh": "德雷瑟对设计职业的界定：设计师既从事艺术，又与科学专业相连，植物学、动物学、自然哲学与化学都能用于装饰；因此设计师应以专业人和最高等级艺术家的身份自居。作品会显露制作者的知识或无知。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第十章《结论》"},
+        {"field": "核心", "value": "设计是艺术，也是与自然科学相连的专业"},
+        {"field": "相关学科", "value": "植物学、动物学、自然哲学、化学"}
+      ],
+      "context": "第十章《结论》面向工人读者，论设计职业的自我定位与作品所显露的制作者知识。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以结论段与前后文论述设计师的职业身份、科学素养与作品关系"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "职业界定", "span": "L1841", "quote": "we are called to exercise an art, yet at the same time our art is associated with the scientific professions—a knowledge of natural sciences, of botany, zoology, natural philosophy, and chemistry can be very fully utilised in our art—and that we should, therefore, act as professional men and as artists of the highest rank", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "作品显露知识", "span": "L1831", "quote": "if the designer is a man of knowledge, his ornamental compositions will never fail to reveal his learning", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在结论中界定设计师的职业身份"}
+      ]
+    },
+    {
+      "slug": "handle-and-spout-law",
+      "title_zh": "把手与壶嘴配置定律",
+      "name_en": "law of handle and spout",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["law of handle and spout", "handle and spout law", "把手与壶嘴配置定律", "把手壶嘴定律"],
+      "location": "",
+      "description_zh": "德雷瑟提出的器物配置定律：先求器物重心，再经把手中心作一直线穿过重心，壶嘴须与此线成直角；如此倾倒时液体流畅，器物不显过重。把手偏离重心线会产生不利杠杆。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Christopher Dresser"},
+        {"field": "出处", "value": "《装饰设计原理》第七章 Division III"},
+        {"field": "核心", "value": "壶嘴须与“把手中心—重心”连线成直角"},
+        {"field": "适用", "value": "金属、玻璃、陶器等一切有把手与壶嘴的器物"}
+      ],
+      "context": "第七章论银器与金属器皿时，以茶壶、水罐为例说明把手与壶嘴的位置定律。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段及多幅图解提出并论证把手与壶嘴的配置定律"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "定律适用范围", "span": "L1654", "quote": "The law governing the application of handle and spout to vessels is this, and the same principle applies whether the vessel be formed of metal, glass, or earthenware", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "几何关系", "span": "L1654", "quote": "The spout must now be at right angles to this line.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "杠杆弊端", "span": "L1648", "quote": "there is leverage acting to the disadvantage of the person desiring to pour from that vessel", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/christopher-dresser", "note": "德雷瑟在第七章提出把手与壶嘴的配置定律"}
+      ]
+    },
+    {
+      "slug": "egyptian-lotus-ornament",
+      "title_zh": "埃及莲花纹样",
+      "name_en": "Egyptian lotus ornament",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["Egyptian lotus ornament", "Egyptian lotus", "埃及莲花纹样", "埃及莲花"],
+      "location": "",
+      "description_zh": "古埃及装饰中的莲花（蓝睡莲）母题，见于木乃伊棺与圣所；它以严整、挺劲的线条反复出现，是埃及装饰刚劲风格的典型。对埃及人而言，莲花象征尼罗河退水后小麦的萌发与丰饶，因而被祭司赋予神性并用于宗教建筑。",
+      "description_en": "",
+      "body": [
+        {"field": "类别", "value": "植物母题／装饰纹样"},
+        {"field": "文化语境", "value": "古埃及"},
+        {"field": "形态特征", "value": "线条严整、刚劲，程式化绘制"},
+        {"field": "象征", "value": "尼罗河退水后小麦萌发与丰饶"}
+      ],
+      "context": "第一章 Division I 以木乃伊棺上的莲花为例，说明埃及装饰的象征性与风格特征。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以连续段落论述莲花的形态、象征与宗教用途，非图版说明"},
+      "claims": [
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "形态", "span": "L130", "quote": "which is a conventional drawing of the Egyptian lotus, or blue water-lily", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "象征", "span": "L144", "quote": "This flower was to the Egyptians the harbinger of coming plenty, for it symbolised the springing forth of the wheat.", "scope": "source_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "风格特征", "span": "L132", "quote": "Length of line, firmness of drawing, severity of form, and subtlety of curve are the great characteristics of Egyptian ornamentation.", "scope": "interpretive_claim"},
+        {"source_id": "dresser-principles-of-decorative-design-1873", "field": "象征体系", "span": "L142", "quote": "Hence Egyptian ornament is said to be symbolic.", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# 证据：celtic-ornament
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-celtic-ornament-001 | units/culture/celtic-ornament | 特征 | jones-grammar-of-ornament-1856 | L2972 | The chief peculiarities of the Celtic ornamentation consist, first, in the entire absence of foliage or other phyllomorphic or vegetable ornament,—the classical acanthus being entirely ignored; and secondly, in the extreme intricacy, and excessive minuteness and elaboration, of the various patterns, mostly geometrical, consisting of interlaced ribbon-work, diagonal or spiral lines, and strange, monstrous animals and birds | source_claim | book_jones-grammar-of-ornament-1856 | — |
+| evd-celtic-ornament-002 | units/culture/celtic-ornament | 典型母题 | jones-grammar-of-ornament-1856 | L2982 | The most characteristic, however, of all the Celtic patterns, is that produced by two or three spiral lines starting from a fixed point, their opposite extremities going off to the centres of coils formed by other spiral lines. | source_claim | book_jones-grammar-of-ornament-1856 | — |
+| evd-celtic-ornament-003 | units/culture/celtic-ornament | 鉴别细节 | jones-grammar-of-ornament-1856 | L2982 | these spiral lines always take the direction of a C, and never that of a S. | source_claim | book_jones-grammar-of-ornament-1856 | — |

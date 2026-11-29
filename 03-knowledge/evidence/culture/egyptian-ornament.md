@@ -1,0 +1,7 @@
+# 证据：egyptian-ornament
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-egyptian-ornament-001 | units/culture/egyptian-ornament | 历史判断 | jones-grammar-of-ornament-1856 | L909 | THE Architecture of Egypt has this peculiarity over all other styles, that the more ancient the monument the more perfect is the art. | source_claim | book_jones-grammar-of-ornament-1856 | — |
+| evd-egyptian-ornament-002 | units/culture/egyptian-ornament | 分类 | jones-grammar-of-ornament-1856 | L913 | Egyptian ornament is of three kinds: that which is constructive, or forming part of the monument itself, of which it is the outward and graceful covering of the skeleton within; that which is representative, but at the same time conventionally rendered; and that which is simply decorative. In all cases it was symbolic, and, as we have observed, formed on some few types, which were but slightly changed during the whole period of Egyptian civilisation. | source_claim | book_jones-grammar-of-ornament-1856 | — |
+| evd-egyptian-ornament-003 | units/culture/egyptian-ornament | 评价 | jones-grammar-of-ornament-1856 | L927 | We venture, therefore, to claim for the Egyptian style, that though the oldest, it is, in all that is requisite to constitute a true style of art, the most perfect. | interpretive_claim | book_jones-grammar-of-ornament-1856 | — |

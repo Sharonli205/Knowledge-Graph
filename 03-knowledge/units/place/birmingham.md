@@ -48,3 +48,4 @@ location: "英国"
 
 **与institution**
 - `located_at`（入）：[索霍工厂](../institution/soho-manufactory.md)。索霍位于伯明翰附近
+- `located_at`（入）：[伯明翰艺术协会](../institution/birmingham-society-of-arts.md)。莫里斯在讲演中直接以伯明翰称呼听众所在城市

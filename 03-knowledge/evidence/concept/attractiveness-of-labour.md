@@ -1,0 +1,9 @@
+# 证据：attractiveness-of-labour
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-attractiveness-of-labour-001 | units/concept/attractiveness-of-labour | 终极目标 | morris-useful-work-versus-useless-toil | L83 | What we want to do is to add to our wealth without diminishing our pleasure. Nature will not be finally conquered till our work becomes a part of the pleasure of our lives. | source_claim | book_morris-useful-work-versus-useless-toil | — |
+| evd-attractiveness-of-labour-002 | units/concept/attractiveness-of-labour | 核心主张 | morris-useful-work-versus-useless-toil | L97 | In other words, all labour, even the commonest, must be made attractive. | source_claim | book_morris-useful-work-versus-useless-toil | — |
+| evd-attractiveness-of-labour-003 | units/concept/attractiveness-of-labour | 有用性条件 | morris-useful-work-versus-useless-toil | L101 | From all that has been said already it follows, that labour, to be attractive, must be directed towards some obviously useful end, unless in cases where it is undertaken voluntarily by each individual as a pastime. | source_claim | book_morris-useful-work-versus-useless-toil | — |
+| evd-attractiveness-of-labour-004 | units/concept/attractiveness-of-labour | 工时条件 | morris-useful-work-versus-useless-toil | L101 | Next, the day's work will be short. | source_claim | book_morris-useful-work-versus-useless-toil | — |
+| evd-attractiveness-of-labour-005 | units/concept/attractiveness-of-labour | 四项条件 | morris-useful-work-versus-useless-toil | L115 | I claim that work in a duly-ordered community should be made attractive by the consciousness of usefulness, by its being carried on with intelligent interest, by variety, and by its being exercised amidst pleasurable surroundings. | source_claim | book_morris-useful-work-versus-useless-toil | — |

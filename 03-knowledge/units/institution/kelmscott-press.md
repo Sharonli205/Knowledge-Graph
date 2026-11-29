@@ -50,3 +50,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[《杰弗雷·乔叟作品集》](../work/kelmscott-chaucer.md)。该书为印刷厂最高成果
+
+**与publication**
+- `published_by`（入）：[《哥特的天性》](../publication/the-nature-of-gothic.md)。凯尔姆斯哥特版由莫里斯在该印刷厂印制

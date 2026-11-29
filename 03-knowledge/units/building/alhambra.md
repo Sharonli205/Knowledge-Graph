@@ -48,3 +48,6 @@ location: "西班牙格拉纳达"
 **与term**
 - `instantiates`（出）：[穆卡纳斯](../term/muqarnas.md)。双姊妹厅穹顶为五千余单元的穆卡纳斯构图。
 
+**与culture**
+- `exemplified_by`（入）：[摩尔式装饰](../culture/moresque-ornament.md)。阿尔罕布拉是摩尔式装饰的顶点与唯一取材对象
+

@@ -1,0 +1,695 @@
+{
+  "batch": "morris-hopes-and-fears-for-art-batch1",
+  "source_ids": ["morris-hopes-and-fears-for-art"],
+  "items": [
+    {
+      "slug": "hopes-and-fears-for-art",
+      "title_zh": "《对艺术的希望与恐惧》",
+      "name_en": "Hopes and Fears for Art",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Hopes and Fears for Art", "Hopes and Fears for Art.", "《希望与恐惧》", "对艺术的希望与恐惧"],
+      "location": "",
+      "description_zh": "威廉·莫里斯的讲演集，由 Longmans, Green, and Co. 出版，收录他以系列讲演形式讨论装饰艺术、艺术与人民、生活的美以及建筑前景的文字。书名页题作“HOPES AND FEARS FOR ART.”。莫里斯在开篇即说明，这些内容原是为听众所作的讲演。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "威廉·莫里斯（William Morris）"},
+        {"field": "出版者", "value": "Longmans, Green, and Co."},
+        {"field": "体裁", "value": "讲演集"},
+        {"field": "收录讲演", "value": "《小艺术》《人民的艺术》《生活的美》《尽力而为》《文明中建筑的前景》"}
+      ],
+      "context": "该书为莫里斯 1870 年代末至 1880 年代初所作艺术讲演的结集，是艺术与手工艺运动及英国社会主义艺术思想的重要文本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以书名页、目录与开篇自述明确给出书名、出版者与讲演集性质；知识库尚无该书卡。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "书名",
+          "span": "L7",
+          "quote": "HOPES AND FEARS FOR ART.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "出版者",
+          "span": "L19",
+          "quote": "LONGMANS, GREEN, AND CO.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "体裁",
+          "span": "L49",
+          "quote": "HEREAFTER I hope in another lecture to have the pleasure of laying before you an historical survey of the lesser, or as they are called the Decorative Arts",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/william-morris", "note": "书名页署 WILLIAM MORRIS，且书中讲演均以第一人称出自莫里斯"}
+      ]
+    },
+    {
+      "slug": "the-lesser-arts",
+      "title_zh": "小艺术（装饰艺术）",
+      "name_en": "The Lesser Arts",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["lesser arts", "decorative arts", "小艺术", "装饰艺术", "次等艺术"],
+      "location": "",
+      "description_zh": "莫里斯用来指称装饰艺术的总称：一切为日常用品增添美感的技艺，包括建房、绘画、细木工、铁工、陶艺、玻璃与织造等。他认为小艺术与大艺术本不可分，二者分离会使小艺术变得琐碎、机械、无智，大艺术则失去民众艺术的尊严。装饰的两大功用，是让人喜爱必须使用之物，也让人喜爱必须制作之物。",
+      "description_en": "",
+      "body": [
+        {"field": "别称", "value": "小艺术（the lesser arts）、装饰艺术（decorative arts）"},
+        {"field": "范围", "value": "建房、绘画、细木工、铁工、陶艺、玻璃、织造等"},
+        {"field": "功用", "value": "使人喜爱必须使用之物；使人喜爱必须制作之物"}
+      ],
+      "context": "《小艺术》为全书首篇讲演，莫里斯在此界定全书讨论的对象及其与建筑、雕塑、绘画的关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落界定小艺术的范围、与大人艺术的分合及其双重功用，具备术语定义所需的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "定义",
+          "span": "L53",
+          "quote": "Our subject is that great body of art, by means of which men have at all times more or less striven to beautify the familiar matters of every-day life",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "范围",
+          "span": "L55",
+          "quote": "comprising the crafts of house-building, painting, joinery and carpentry, smiths' work, pottery and glass-making, weaving, and many others",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "大小艺术的分合",
+          "span": "L51",
+          "quote": "the lesser ones become trivial, mechanical, unintelligent, incapable of resisting the changes pressed upon them by fashion or dishonesty; while the greater, however they may be practised for a while by men of great minds and wonder-working hands, unhelped by the lesser, unhelped by each other, are sure to lose their dignity of popular arts, and become nothing but dull adjuncts to unmeaning pomp, or ingenious toys for a few rich and idle men.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "功用",
+          "span": "L57",
+          "quote": "To give people pleasure in the things they must perforce use, that is one great office of decoration; to give people pleasure in the things they must perforce make, that is the other use of it.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "democracy-of-art",
+      "title_zh": "艺术的民主（人民的艺术）",
+      "name_en": "Democracy of Art",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["Democracy of Art", "art by the people for the people", "人民的艺术", "艺术民主", "由人民、为人民、属于人民的艺术"],
+      "location": "",
+      "description_zh": "莫里斯提出的艺术纲领：艺术不应只为少数人，而应是由人民制作、为人民制作、并让制作者与使用者都获得快乐的“人民的艺术”。他把这一事业称为“艺术的民主”，认为日常劳动的高尚化将以希望和快乐取代恐惧与痛苦。他还认为，历史记住的是创造的人民，而非毁灭的君王与战士。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "核心", "value": "艺术由人民制作、为人民制作，使制作者与使用者都快乐"},
+        {"field": "纲领名称", "value": "艺术的民主（Democracy of Art）"},
+        {"field": "对立面", "value": "为少数人、脱离人民的艺术"}
+      ],
+      "context": "该主张贯穿《小艺术》《人民的艺术》《生活的美》《文明中建筑的前景》诸篇，是全书的核心纲领。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源反复以“by the people, for the people”“Democracy of Art”等表述阐明同一纲领，并给出其历史与道德依据。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "核心主张",
+          "span": "L181",
+          "quote": "I do not want art for a few, any more than education for a few, or freedom for a few.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "历史观",
+          "span": "L219",
+          "quote": "History (so called) has remembered the kings and warriors, because they destroyed; Art has remembered the people, because they created.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "艺术的定义",
+          "span": "L295",
+          "quote": "and with that seed would be sown also the seed of real art, the expression of man's happiness in his labor,—an art made by the people, and for the people, as a happiness to the maker and the user.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "纲领名称",
+          "span": "L539",
+          "quote": "That cause is the Democracy of Art, the ennobling of daily and common work, which will one day put hope and pleasure in the place of fear and pain, as the forces which move men to labor and keep the world a-going.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "与平等的关系",
+          "span": "L899",
+          "quote": "if art which is now sick is to live and not die, it must in the future be of the people, for the people, and by the people; it must understand all and be understood by all: equality must be the answer to tyranny: if that be not attained, art will die.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/john-ruskin", "note": "莫里斯自称在艺术与劳动问题上只是重复拉斯金《哥特的天性》中的观点"}
+      ]
+    },
+    {
+      "slug": "beauty-of-life",
+      "title_zh": "生活的美",
+      "name_en": "The Beauty of Life",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["the beauty of life", "beauty of life", "生活的美", "生活之美"],
+      "location": "",
+      "description_zh": "莫里斯认为美——即广义的艺术——不是生活的偶然装饰，而是人按本性生活所必需的条件。他警告现代文明在让最强的一部分人追逐奢侈时，可能摧毁全人类共享的生活之美，使人“不如人”。在机器时代之前，凡人手所触之物大多美，所有制作与使用物品的人都分享艺术。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "核心", "value": "美是生活的必要条件，而非可有可无的装饰"},
+        {"field": "威胁", "value": "现代文明对奢侈的追逐"},
+        {"field": "历史判断", "value": "机器时代之前，所有人都在制作与使用中分享艺术"}
+      ],
+      "context": "《生活的美》一篇把美提升为文明存续的条件，并以此批评 19 世纪工业城市与奢侈风气。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整篇讲演反复论证美对生活的必要性、其被现代文明摧毁的危险及其历史普遍性。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "危险",
+          "span": "L337",
+          "quote": "a danger that the strongest and wisest of mankind, in striving to attain to a complete mastery over nature, should destroy her simplest and widest-spread gifts",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "美的必要性",
+          "span": "L349",
+          "quote": "for that beauty, which is what is meant by art, using the word in its widest sense, is, I contend, no mere accident to human life, which people can take or leave as they choose, but a positive necessity of life, if we are to live as nature meant us to; that is, unless we are content to be less than men.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "文明批判",
+          "span": "L353",
+          "quote": "I say that the answer which must be made to that question justifies my fear that modern civilization is on the road to trample out all the beauty of life, and to make us less than men.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "历史判断",
+          "span": "L359",
+          "quote": "down to very recent days everything that the hand of man touched was more or less beautiful: so that in those days all people who made anything shared in art, as well as all people who used the things so made: that is, all people shared in art.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "simplicity-of-life",
+      "title_zh": "生活的简朴",
+      "name_en": "Simplicity of Life",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["simplicity of life", "生活的简朴", "简朴生活", "simplicity"],
+      "location": "",
+      "description_zh": "莫里斯认为生活的简朴是新生艺术的前提：简朴滋生纯正的趣味，且在宫殿与茅屋同样必要。他断言奢侈是艺术最大的敌人，艺术无法在奢侈的氛围中生存，并提出著名准则：“家中不要放你不知道有用、或不相信美的东西。”简朴甚至是最基本的精致之基。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "核心", "value": "简朴是新生艺术与精致生活的前提"},
+        {"field": "著名准则", "value": "家中不要放你不知道有用、或不相信美的东西"},
+        {"field": "对立面", "value": "奢侈（luxury）"}
+      ],
+      "context": "该原则在《小艺术》《人民的艺术》《生活的美》《文明中建筑的前景》中反复出现，并在《生活的美》中凝结为居家布置的“黄金法则”。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次以同一措辞阐述简朴与奢侈的对立，并给出可引用的准则与论证。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "核心",
+          "span": "L171",
+          "quote": "Simplicity of life, begetting simplicity of taste, that is, a love for sweet and lofty things, is of all matters most necessary for the birth of the new and better art we crave for; simplicity everywhere, in the palace as well as in the cottage.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "两种美德",
+          "span": "L305",
+          "quote": "These virtues are honesty, and simplicity of life.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "奢侈与艺术",
+          "span": "L507",
+          "quote": "Once more I say that the greatest foe to art is luxury, art cannot live in its atmosphere.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "著名准则",
+          "span": "L517",
+          "quote": "Have nothing in your houses that you do not know to be useful, or believe to be beautiful.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "简朴与精致",
+          "span": "L1025",
+          "quote": "Simplicity of life, even the barest, is not misery, but the very foundation of refinement",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯以第一人称提出并反复申说该原则"}
+      ]
+    },
+    {
+      "slug": "art-as-pleasure-in-labour",
+      "title_zh": "艺术作为劳动愉悦的表达",
+      "name_en": "Art as the Expression of Pleasure in Labour",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["art as pleasure in labour", "pleasure in labour", "艺术是劳动愉悦的表达", "劳动的愉悦"],
+      "location": "",
+      "description_zh": "莫里斯对艺术的界定：真正的艺术是人在劳动中愉悦的表达。艺术家就是决心把工作做到卓越的工匠，装饰则是人在成功劳动中的快乐的表现。他主张日常必要劳动应当有人性、严肃而愉快，而非机械、琐碎或痛苦。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "核心", "value": "艺术是人在劳动中愉悦的表达"},
+        {"field": "推论", "value": "艺术家即决心把工作做到卓越的工匠"},
+        {"field": "伦理要求", "value": "日常劳动应有人性、严肃而愉快"}
+      ],
+      "context": "该理论是《人民的艺术》与《文明中建筑的前景》的论证核心，莫里斯明言其源自拉斯金《哥特的天性》。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出明确的定义句、艺术家定义与劳动伦理要求，构成可独立成卡的理论主张。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "定义",
+          "span": "L275",
+          "quote": "That thing which I understand by real art is the expression by man of his pleasure in labor.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "艺术家的定义",
+          "span": "L167",
+          "quote": "and what is an artist but a workman who is determined that, whatever else happens, his work shall be excellent?",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "装饰的本质",
+          "span": "L167",
+          "quote": "the decoration of workmanship, what is it but the expression of man's pleasure in successful labor?",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "劳动伦理",
+          "span": "L949",
+          "quote": "that our daily and necessary work, which we could not escape if we would, which we would not forego if we could, should be human, serious, and pleasurable, not machine-like, trivial, or grievous.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "艺术与休息",
+          "span": "L59",
+          "quote": "without these arts, our rest would be vacant and uninteresting, our labor mere endurance, mere wearing away of body and mind.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯以“我所理解的真实艺术”提出该定义"},
+        {"predicate": "influenced_by", "target": "person/john-ruskin", "note": "莫里斯自承其说只是拉斯金《哥特的天性》的回声"}
+      ]
+    },
+    {
+      "slug": "sham-art",
+      "title_zh": "伪艺术（假冒艺术）",
+      "name_en": "Sham Art",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["sham art", "sham work", "伪艺术", "假冒艺术", "劣质仿制品"],
+      "location": "",
+      "description_zh": "莫里斯对工业时代劣质仿制品的批判：大量“伪作”既伤害买主，更伤害制作者。当人们无力辨别或购买真品时，便以机械替代品充数，伪艺术由此滋长。他呼吁即便不能爱真艺术，至少应憎恨并拒斥伪艺术。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "核心", "value": "劣质仿制品同时伤害买主、卖者与制作者"},
+        {"field": "成因", "value": "无力辨别或购买真品时以机械替代品充数"},
+        {"field": "对策", "value": "拒斥伪艺术，学会不用"}
+      ],
+      "context": "《小艺术》与《生活的美》均以“sham work”“sham art”批评廉价仿制与商业欺诈。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次以“sham art/sham work”指称同一现象，并给出其成因、危害与对策。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "危害",
+          "span": "L159",
+          "quote": "There is a great deal of sham work in the world, hurtful to the buyer, more hurtful to the seller, if he only knew it, most hurtful to the maker",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "成因",
+          "span": "L1021",
+          "quote": "it is full surely one of the curses of modern life, that if people have not time and eyes to discern or money to buy the real object of their desire, they must needs have its mechanical substitute.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "公众态度",
+          "span": "L1023",
+          "quote": "if the public knew anything of art, that is excellence in things made by man, they would not abide the shams of it; and if the real thing were not to be had, they would learn to do without",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "对策",
+          "span": "L1027",
+          "quote": "So I say, if you cannot learn to love real art, at least learn to hate sham art and reject it.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "restoration-controversy",
+      "title_zh": "古建筑修复之争",
+      "name_en": "The Restoration Controversy",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["restoration", "anti-restoration", "古建筑修复", "修复争议", "反修复"],
+      "location": "",
+      "description_zh": "莫里斯对当时“修复”古建筑做法的批判。他认为古建筑既是艺术品又是历史纪念物，今天的模仿性技艺无法替代古代作品；把新作叠加在旧作上，会同时毁掉其艺术与史料价值。他主张先把问题搁置，待艺术进步后再议。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "核心", "value": "修复既不可能，又会毁掉古建筑的艺术与史料价值"},
+        {"field": "理由", "value": "今日的模仿性技艺不能等同于古代艺术"},
+        {"field": "主张", "value": "先搁置修复，妥善保养，待艺术进步后再议"}
+      ],
+      "context": "《小艺术》与《生活的美》都以相当篇幅批评“restoration”，后者还提到为威尼斯圣马可教堂修复问题向意大利方面陈情。",
+      "controversy": "莫里斯与“修复派”立场相反，承认双方缺乏共同前提，因而主张把问题搁置。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源在两篇讲演中系统陈述反修复立场、理由与暂缓主张，构成可独立成卡的论题。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "核心判断",
+          "span": "L145",
+          "quote": "this restoration must be as impossible to bring about, as the attempt at it is destructive to the buildings so dealt with",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "性质",
+          "span": "L455",
+          "quote": "a method of dealing with works of by-gone days which, though not so degrading in its spirit as downright destruction, is nevertheless little better in its results on the condition of those works of art",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "三条理由",
+          "span": "L457",
+          "quote": "That ancient buildings, being both works of art and monuments of history, must obviously be treated with great care and delicacy; that the imitative art of to-day is not, and cannot be the same thing as ancient art, and cannot replace it; and that therefore if we superimpose this work on the old, we destroy it both as art and as a record of history; lastly, that the natural weathering of the surface of a building is beautiful, and its loss disastrous.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "暂缓主张",
+          "span": "L461",
+          "quote": "if it should turn out that we are right, how can the 'restored' buildings be restored?",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "公共属性",
+          "span": "L463",
+          "quote": "these monuments of our art and history, which, whatever the lawyers may say, belong not to a coterie, or to a rich man here and there, but to the nation at large",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯以第一人称提出反修复立场并代表“我们”发言"}
+      ]
+    },
+    {
+      "slug": "three-kinds-of-labour",
+      "title_zh": "三类劳动：机械苦役、智力劳动、想象劳动",
+      "name_en": "Mechanical Toil, Intelligent Work and Imaginative Work",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["Mechanical Toil", "Intelligent Work", "Imaginative Work", "三类劳动", "机械苦役"],
+      "location": "",
+      "description_zh": "莫里斯在《文明中建筑的前景》中把与建筑相关的劳动分为三类：纯机械的“机械苦役”、可做好做坏并留下个人印记的“智力劳动”、以及完全个体化的“想象劳动”。他指出机械苦役已吞并智力劳动与想象劳动的下层，使艺术退守到最高智性艺术的堡垒。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "第一类", "value": "机械苦役（Mechanical Toil）：工人只是机器"},
+        {"field": "第二类", "value": "智力劳动（Intelligent Work）：可做好做坏，留下个人印记"},
+        {"field": "第三类", "value": "想象劳动（Imaginative Work）：完全个体化，非他人可代"}
+      ],
+      "context": "该三分法见于《文明中建筑的前景》，用来说明机械劳动如何侵蚀工艺与艺术。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落逐一命名、定义三类劳动，并说明三者的现状与后果。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "分类",
+          "span": "L991",
+          "quote": "I think one may divide the work with which Architecture is conversant into three classes: first there is the purely mechanical",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "第一类",
+          "span": "L991",
+          "quote": "Let us call this kind of work Mechanical Toil.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "第二类",
+          "span": "L993",
+          "quote": "This work I would call Intelligent Work.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "第三类",
+          "span": "L995",
+          "quote": "I would call this Imaginative Work.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "现状",
+          "span": "L1005",
+          "quote": "Mechanical Toil has swallowed Intelligent Work and all the lower part of Imaginative Work, and the enormous mass of the very worst now confronts the slender but still bright array of the very best",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯以“我想可以把……分为三类”提出该分类"},
+        {"predicate": "influenced_by", "target": "concept/division-of-labour", "note": "莫里斯称劳动分工把工匠变成不满的鼓动者，并催生机械化的劳作"}
+      ]
+    },
+    {
+      "slug": "art-and-equality",
+      "title_zh": "艺术、平等与社会改造",
+      "name_en": "Art, Equality and Social Reform",
+      "type": "concept",
+      "sub_type": "ideology",
+      "aliases": ["art and equality", "art and socialism", "艺术与社会主义", "艺术与平等", "艺术与社会改造"],
+      "location": "",
+      "description_zh": "莫里斯把艺术问题与社会政治相连，认为艺术无法与道德、政治和宗教分离。他主张文明若不能把全体人民带入其中便注定衰亡，并把只惠及少数人的文明称为“有组织的非义”。他期待在自由之后实现平等，而平等即博爱。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "核心", "value": "艺术与道德、政治、宗教不可分离"},
+        {"field": "文明判断", "value": "不把全体人民带入其中的文明注定衰亡"},
+        {"field": "政治理想", "value": "自由之后实现平等，平等即博爱"}
+      ],
+      "context": "该论题在《人民的艺术》《生活的美》《文明中建筑的前景》中反复出现，把艺术问题与政治、社会改造直接相连。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确把艺术与政治、道德相连，并以自由、平等、博爱与“有组织的非义”等概念展开论证；知识库无同一论题卡。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "自由与平等",
+          "span": "L185",
+          "quote": "I believe that as we have even now partly achieved LIBERTY, so we shall one day achieve EQUALITY, which, and which only, means FRATERNITY, and so have leisure from poverty and all its griping, sordid cares.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "艺术与政治",
+          "span": "L303",
+          "quote": "I cannot forget that, in my mind, it is not possible to dissociate art from morality, politics, and religion.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "文明判断",
+          "span": "L421",
+          "quote": "the civilization which does not carry the whole people with it, is doomed to fall, and give place to one which at least aims at doing so.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "对文明的批判",
+          "span": "L431",
+          "quote": "if it does not aim at getting rid of this misery and giving some share in the happiness and dignity of life to all the people that it has created, and which it spends such unwearying energy in creating, it is simply an organized injustice, a mere instrument for oppression",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯以第一人称提出自由—平等—博爱及艺术不可脱离政治的主张"}
+      ]
+    },
+    {
+      "slug": "decline-of-indian-arts",
+      "title_zh": "印度工艺在殖民商业下的衰亡",
+      "name_en": "The Decline of Indian Arts under Colonial Commerce",
+      "type": "concept",
+      "sub_type": "other",
+      "aliases": ["decline of Indian arts", "destruction of Indian handicrafts", "印度工艺衰亡", "印度手工艺的破坏"],
+      "location": "",
+      "description_zh": "莫里斯以印度为例批评英国殖民商业对东方手工艺的破坏：半岛上著名的历史性工艺长期被视为无足轻重，让位于廉价的“商业”。他断言印度艺术已死，而杀死它的是现代文明的商业；同样趋势也遍及整个东方。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "威廉·莫里斯"},
+        {"field": "对象", "value": "印度的珠宝、金属工艺、陶器、印花布、织锦、地毯等历史性工艺"},
+        {"field": "原因", "value": "英国殖民统治与“现代文明的商业”"},
+        {"field": "判断", "value": "印度艺术已死，商业将其杀死"}
+      ],
+      "context": "《人民的艺术》一篇以印度为例，说明“文明”的普遍趋势如何摧毁仍存活的民众艺术，并提及伯德伍德博士关于印度制造的小册子。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续数段陈述印度各门工艺的衰败、原因与责任，并明确其与全书艺术—商业论题的关系。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "衰败",
+          "span": "L245",
+          "quote": "all the famous and historical arts of the great peninsula have been for long treated as matters of no importance, to be thrust aside for the advantage of any paltry scrap of so-called commerce",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "结论",
+          "span": "L245",
+          "quote": "In short, their art is dead, and the commerce of modern civilization has slain it.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "范围",
+          "span": "L247",
+          "quote": "What is going on in India is also going on, more or less, all over the East",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "不可逆性",
+          "span": "L251",
+          "quote": "The general tendency of civilization is against them, and is too strong for them.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-morris", "note": "莫里斯以亲历与阅读为据提出该判断"}
+      ]
+    },
+    {
+      "slug": "birmingham-society-of-arts",
+      "title_zh": "伯明翰艺术协会",
+      "name_en": "Birmingham Society of Arts",
+      "type": "institution",
+      "sub_type": "society",
+      "aliases": ["Birmingham Society of Arts", "Birmingham School of Art", "伯明翰艺术协会", "伯明翰艺术学校"],
+      "location": "英国伯明翰",
+      "description_zh": "莫里斯演讲所面对的伯明翰艺术协会及其附属艺术学校。该会宗旨是通过广泛传播的教育推进艺术；莫里斯称自己过去一年被选为该会会长，并在此发表讲演。",
+      "description_en": "",
+      "body": [
+        {"field": "地点", "value": "英国伯明翰"},
+        {"field": "性质", "value": "艺术协会及附属艺术学校"},
+        {"field": "宗旨", "value": "通过广泛传播的教育推进艺术"},
+        {"field": "与莫里斯的关系", "value": "莫里斯曾任会长并在此发表讲演"}
+      ],
+      "context": "《人民的艺术》与《生活的美》均为莫里斯在伯明翰该会所作讲演，他因此在开场说明自己与该会的关系与宗旨。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确提到“你们的艺术协会与学校”、其宗旨、莫里斯任会长及伯明翰这一地点，足以成卡；知识库中的 society-of-arts 为伦敦机构，非此会。"
+      },
+      "claims": [
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "与莫里斯的关系",
+          "span": "L203",
+          "quote": "since you have done me the great honor of choosing me for the President of your Society of Arts for the past year, and of asking me to speak to you tonight",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "宗旨",
+          "span": "L205",
+          "quote": "The aim of your Society and School of Arts is, as I understand it, to further those arts by education widely spread.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "morris-hopes-and-fears-for-art",
+          "field": "地点",
+          "span": "L205",
+          "quote": "Birmingham has also, I rejoice to know, a great reputation for not allowing things to go about shamming life when the brains are knocked out of them",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "led_by", "target": "person/william-morris", "note": "莫里斯称自己过去一年被选为该会会长"},
+        {"predicate": "located_at", "target": "place/birmingham", "note": "莫里斯在讲演中直接以伯明翰称呼听众所在城市"}
+      ]
+    }
+  ]
+}

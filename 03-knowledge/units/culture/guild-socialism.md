@@ -56,3 +56,6 @@ links: []
 **与institution**
 - `influenced`（出）：[国家行会联盟](../institution/national-guild-league.md)。行会社会主义者于1915年另立国家行会联盟
 
+**与concept**
+- `influenced`（入）：[阶级掠夺（class robbery）](../concept/class-robbery.md)。莫里斯对阶级掠夺与劳动解放的论述成为行会社会主义的思想资源之一
+
