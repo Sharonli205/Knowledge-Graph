@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 28,
+      "count": 29,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -59,6 +59,10 @@
         {
           "path": "topics/islamic-and-middle-east-design.md",
           "title": "伊斯兰与中东设计"
+        },
+        {
+          "path": "topics/italian-radical-design.md",
+          "title": "意大利激进设计"
         },
         {
           "path": "topics/japan-design-policy.md",

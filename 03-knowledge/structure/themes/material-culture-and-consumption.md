@@ -4,6 +4,7 @@
 设计如何把材料、商品与日常经验组织成消费文化？
 
 ## 构成 Topic
+- [意大利激进设计](../topics/italian-radical-design.md)
 - [物质文化理论](../topics/material-culture-theory.md)
 - [美国工业设计与流线型](../topics/us-industrial-design.md)
 - [消费、广告与电气化生活](../topics/consumer-life.md)
