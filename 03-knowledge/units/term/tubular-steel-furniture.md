@@ -44,3 +44,4 @@ location: ""
 - `instantiates`（入）：[瓦西里椅](../work/wassily-chair.md)。椅子以镀镍钢管制成框架
 - `instantiates`（入）：[西斯卡椅](../work/cesca-chair.md)。椅子仅在结构部分使用钢管
 - `instantiates`（入）：[MR10型悬臂椅](../work/mr10-cantilever-chair.md)。椅子为镀铬钢管悬臂结构
+- `instantiates`（入）：[B9凳（Model B9 Stool）](../work/b9-stool.md)。凳以两段弯钢管构成

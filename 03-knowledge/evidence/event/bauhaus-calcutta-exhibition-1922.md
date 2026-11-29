@@ -1,0 +1,7 @@
+# 证据：bauhaus-calcutta-exhibition-1922
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bauhaus-calcutta-exhibition-1922-001 | units/event/bauhaus-calcutta-exhibition-1922 | 展览内容 | bauhaus-imaginista-exhibition-guide | L384 | The 14th Annual Exhibition of the Indian Society of Oriental Art, Calcutta (today: Kolkata), held in 1922, was distinguished by the fact that it included Bauhaus masters shown alongside Indian artists, mostly from the Bengal School. | basic_fact | book_bauhaus-imaginista-exhibition-guide | — |
+| evd-bauhaus-calcutta-exhibition-1922-002 | units/event/bauhaus-calcutta-exhibition-1922 | 历史意义 | bauhaus-imaginista-exhibition-guide | L384 | The exhibition represents a remarkable encounter of early twentieth-century transcultural modernism, as well as being the first Bauhaus exhibition held outside Germany. | source_claim | book_bauhaus-imaginista-exhibition-guide | — |
+| evd-bauhaus-calcutta-exhibition-1922-003 | units/event/bauhaus-calcutta-exhibition-1922 | 缘起 | bauhaus-imaginista-exhibition-guide | L374 | As a result of correspondence between the two schools, work by Bauhaus masters was exhibited in Kolkata in 1922, and Kala Bhavan also maintained a cosmopolitan culture through Tagore’s international travels and networks as well as research trips undertaken by artist-teachers, particularly within Asia. | basic_fact | book_bauhaus-imaginista-exhibition-guide | — |

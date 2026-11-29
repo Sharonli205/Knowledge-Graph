@@ -76,6 +76,10 @@ location: "意大利"
 - `has_subject`（入）：[《宣言》（圣埃利亚）](../publication/messaggio.md)。把未来主义的机器崇拜转译为建筑与城市纲领
 - `part_of`（入）：[《未来主义建筑宣言》](../publication/manifesto-of-futurist-architecture.md)。未来主义建筑的纲领性文本
 - `part_of`（入）：[《未来主义》](../publication/le-futurisme.md)。未来主义理论著作
+- `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 FUTURISMUS 词条与图版
 
 **与work**
 - `instantiates`（入）：[新城市（Città Nuova）](../work/citta-nuova.md)。未来主义城市想象的代表性方案
+
+**与culture**
+- `influenced_by`（入）：[形而上学绘画（Metaphysical painting）](../culture/metaphysical-painting.md)。词条称其“作为未来主义者”曾欲焚毁博物馆

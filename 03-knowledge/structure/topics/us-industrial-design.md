@@ -73,6 +73,12 @@
 - [乔治·纳尔逊（George Nelson）](../../units/person/george-nelson.md) — 证据（美国工业设计）
 - [特百惠（Tupperware）](../../units/work/tupperware.md) — 证据（美国工业设计）
 
+- [弗兰克住宅（Frank House）](../../units/building/frank-house.md) — 证据（Breuer 美国阶段）
+- [盖勒住宅（Geller House）](../../units/building/geller-house.md) — 证据（Breuer 美国阶段）
+- [布劳耶与约克建筑事务所（Breuer & Yorke）](../../units/institution/breuer-yorke.md) — 证据（Breuer 美国阶段）
+- [1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）](../../units/event/moma-1948-low-cost-furniture-competition.md) — 证据（Breuer 美国阶段）
+- [胶合板切割家具原则（Cutout-Plywood Furniture）](../../units/concept/cutout-plywood-furniture.md) — 证据（Breuer 美国阶段）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1294,
+    "person": 1307,
     "family": 2,
-    "institution": 749,
+    "institution": 761,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 108,
+    "culture": 113,
     "place": 128,
-    "building": 119,
-    "work": 620,
-    "publication": 326,
+    "building": 122,
+    "work": 631,
+    "publication": 338,
     "archive": 22,
     "term": 233,
-    "concept": 383,
-    "event": 214,
-    "procedure": 188
+    "concept": 393,
+    "event": 219,
+    "procedure": 189
   },
-  "total": 4497,
+  "total": 4569,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -488,6 +488,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/frank-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "弗兰克住宅（Frank House）",
+      "name_en": "Frank House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/galerie-des-machines.md",
       "type": "building",
       "sub_type": "other",
@@ -502,6 +511,15 @@
       "sub_type": "other",
       "title": "花园宫（garden-palace）",
       "name_en": "garden-palace",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/geller-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "盖勒住宅（Geller House）",
+      "name_en": "Geller House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1062,6 +1080,15 @@
       "name_en": "sen-no-rikyu-tea-house",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/sommerfeld-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "索默费尔德住宅（Sommerfeld House）",
+      "name_en": "Sommerfeld House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/soviet-pavilion-paris-1925.md",
@@ -1784,6 +1811,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/bauhaus-style.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "“包豪斯风格”（Bauhaus Style）",
+      "name_en": "Bauhaus Style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/bauhaus-vkhutemas-parallel-lines-thesis.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2225,6 +2261,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/craft-continuum.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "工艺连续体（craft continuum）",
+      "name_en": "Craft continuum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/craft-romanticism.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2329,6 +2374,15 @@
       "sub_type": "concept",
       "title": "百元文化生活（100-yen cultured living）",
       "name_en": "100-yen cultured living",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/cutout-plywood-furniture.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "胶合板切割家具原则（Cutout-Plywood Furniture）",
+      "name_en": "Cutout-Plywood Furniture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2810,6 +2864,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/freedom-from-ornament.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "摆脱装饰（Freedom from Ornament）",
+      "name_en": "Freedom from Ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/from-image-to-construction.md",
       "type": "concept",
       "sub_type": "principle",
@@ -3017,6 +3080,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/honesty-of-materials-and-construction.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "材料与构造的诚实（Honesty of Materials and Construction）",
+      "name_en": "Honesty of Materials and Construction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/human-sacrifice-aztec.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3204,6 +3276,15 @@
       "name_en": "konstruktsiya (Gan's third discipline)",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/kosei-education.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "构成教育（Kōsei education）",
+      "name_en": "Kōsei education",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/kunstgewerbe.md",
@@ -3548,6 +3629,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/neoplasticism.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "新造型主义（Neoplasticism）",
+      "name_en": "neoplasticism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/new-type-artist.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3634,6 +3724,15 @@
       "sub_type": "theory",
       "title": "运筹学（operations-research）",
       "name_en": "operations-research",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/organic-architecture.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "有机建筑（Organic Architecture）",
+      "name_en": "Organic Architecture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4201,6 +4300,15 @@
       "sub_type": "concept",
       "title": "符号价值（sign value）",
       "name_en": "sign value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/simultanism.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "色彩同时性（Simultanism）",
+      "name_en": "simultanism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4781,6 +4889,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/wabenbau.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "蜂窝式建造（Wabenbau (Honeycomb Construction)）",
+      "name_en": "Wabenbau (Honeycomb Construction)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/wabi.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -4876,6 +4993,24 @@
       "sub_type": "movement",
       "title": "7艺术（7-arts）",
       "name_en": "7-arts",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/abstract-art.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "抽象艺术（Abstract art）",
+      "name_en": "abstract art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/abstract-film.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "抽象电影（Abstract film）",
+      "name_en": "abstract film",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5339,6 +5474,24 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/merz.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "梅尔兹（Merz）",
+      "name_en": "Merz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/metaphysical-painting.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "形而上学绘画（Metaphysical painting）",
+      "name_en": "metaphysical painting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/mingei.md",
       "type": "culture",
       "sub_type": "movement",
@@ -5789,6 +5942,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/verism.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "真实主义（Verism）",
+      "name_en": "verism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/viking-revival.md",
       "type": "culture",
       "sub_type": "style",
@@ -6014,11 +6176,29 @@
       "confidence": "medium"
     },
     {
+      "path": "event/bauhaus-calcutta-exhibition-1922.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "包豪斯加尔各答展览（1922）（Bauhaus Calcutta Exhibition (1922)）",
+      "name_en": "Bauhaus Calcutta Exhibition (1922)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/bauhaus-closure.md",
       "type": "event",
       "sub_type": "closure",
       "title": "包豪斯关闭（bauhaus-closure）",
       "name_en": "bauhaus-closure",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/bauhaus-debate-1953.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "1953年包豪斯论战（The Bauhaus Debate of 1953）",
+      "name_en": "The Bauhaus Debate of 1953",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6500,6 +6680,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/german-people-german-work.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“德意志民族—德意志劳动”展（German People—German Work）",
+      "name_en": "German People—German Work",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/glavsilikat-china-design-contest-1922.md",
       "type": "event",
       "sub_type": "competition",
@@ -6865,6 +7054,15 @@
       "sub_type": "revolution",
       "title": "墨西哥革命（mexican-revolution）",
       "name_en": "mexican-revolution",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/moma-1948-low-cost-furniture-competition.md",
+      "type": "event",
+      "sub_type": "competition",
+      "title": "1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）",
+      "name_en": "MoMA International Competition for Low-Cost Furniture Design, 1948",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7504,6 +7702,15 @@
       "sub_type": "political_event",
       "title": "第三国际第三次代表大会（Third Congress of the Communist International）",
       "name_en": "Third Congress of the Communist International",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/third-german-exhibition-of-applied-art-1906.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）",
+      "name_en": "Third German Exhibition of Applied Art, Dresden 1906",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8381,11 +8588,47 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/bauhaus-carpentry-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "包豪斯木工工坊（Bauhaus Carpentry Workshop）",
+      "name_en": "Bauhaus Carpentry Workshop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bauhaus-gmbh.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "包豪斯有限公司（Bauhaus GmbH (Bauhaus Ltd.)）",
+      "name_en": "Bauhaus GmbH (Bauhaus Ltd.)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/bauhaus-metal-workshop.md",
       "type": "institution",
       "sub_type": "workshop",
       "title": "包豪斯金属工坊（Bauhaus Metal Workshop）",
       "name_en": "Bauhaus Metal Workshop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bauhaus-theater-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "包豪斯剧院工坊（Bauhaus Theater Workshop）",
+      "name_en": "Bauhaus Theater Workshop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bauhaus-weaving-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "包豪斯编织工坊（Bauhaus Weaving Workshop）",
+      "name_en": "Bauhaus Weaving Workshop",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8458,6 +8701,15 @@
       "sub_type": "publisher",
       "title": "光与和平出版社（Berhanena Salam）",
       "name_en": "Berhanena Salam",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/berlin-weissensee-art-academy.md",
+      "type": "institution",
+      "sub_type": "academy",
+      "title": "柏林-魏森湖艺术学院（Berlin-Weißensee Art Academy）",
+      "name_en": "Berlin-Weißensee Art Academy",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8548,6 +8800,15 @@
       "sub_type": "company",
       "title": "博朗（Braun）",
       "name_en": "Braun",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/breuer-yorke.md",
+      "type": "institution",
+      "sub_type": "firm",
+      "title": "布劳耶与约克建筑事务所（Breuer & Yorke）",
+      "name_en": "Breuer & Yorke",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9911,6 +10172,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/eugen-rentsch-verlag.md",
+      "type": "institution",
+      "sub_type": "publisher",
+      "title": "Eugen Rentsch 出版社（Eugen Rentsch Verlag）",
+      "name_en": "Eugen Rentsch Verlag",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/famae.md",
       "type": "institution",
       "sub_type": "company",
@@ -10294,6 +10564,15 @@
       "sub_type": "school",
       "title": "政府设计学校（government-school-of-design）",
       "name_en": "government-school-of-design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/grand-ducal-saxon-school-of-arts-and-crafts.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "大公萨克森工艺美术学校（Grand Ducal Saxon School of Arts and Crafts）",
+      "name_en": "Grand Ducal Saxon School of Arts and Crafts",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11160,6 +11439,15 @@
       "name_en": "Junkers Flugzeug und Motorenwerke",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/kala-bhavan.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "卡拉巴万（Kala Bhavan）",
+      "name_en": "Kala Bhavan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/kampfbund.md",
@@ -12197,6 +12485,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/national-institute-of-design.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "国家设计学院（NID）（National Institute of Design (NID)）",
+      "name_en": "National Institute of Design (NID)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/national-school-of-arts-and-crafts-budapest.md",
       "type": "institution",
       "sub_type": "school",
@@ -12926,6 +13223,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/rimpl-architectural-office.md",
+      "type": "institution",
+      "sub_type": "firm",
+      "title": "里姆普尔建筑事务所（Rimpl Architectural Office）",
+      "name_en": "Rimpl Architectural Office",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/riverside-press.md",
       "type": "institution",
       "sub_type": "publisher",
@@ -13588,6 +13894,15 @@
       "sub_type": "company",
       "title": "S.S.怀特牙科设备生产制造公司（S.S. White Dental Manufacturing Company）",
       "name_en": "S.S. White Dental Manufacturing Company",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/standard-mobel.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "标准家具公司（Standard-Möbel）",
+      "name_en": "Standard-Möbel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15345,6 +15660,15 @@
       "name_en": "Anton Lavinsky",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/anton-lorenz.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "安东·洛伦茨（Anton Lorenz）",
+      "name_en": "Anton Lorenz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/anton-philips.md",
@@ -17444,6 +17768,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/farid-belkahia.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "法里德·贝尔卡希亚（Farid Belkahia）",
+      "name_en": "Farid Belkahia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/federico-seneca.md",
       "type": "person",
       "sub_type": "designer",
@@ -19289,6 +19622,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/hubert-hoffmann.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "胡伯特·霍夫曼（Hubert Hoffmann）",
+      "name_en": "Hubert Hoffmann",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/hugh-dalton.md",
       "type": "person",
       "sub_type": "official",
@@ -19654,6 +19996,15 @@
       "sub_type": "official",
       "title": "杰克·贝丁顿（jack-beddington）",
       "name_en": "jack-beddington",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/jack-pritchard.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "杰克·普里查德（Jack Pritchard）",
+      "name_en": "Jack Pritchard",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21206,6 +21557,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/lena-bergner.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "莱娜·贝格纳（Lena Bergner）",
+      "name_en": "Lena Bergner",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/leo-marfurt.md",
       "type": "person",
       "sub_type": "designer",
@@ -21377,6 +21737,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/lina-bo-bardi.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "丽娜·博·巴尔迪（Lina Bo Bardi）",
+      "name_en": "Lina Bo Bardi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/linus-yale.md",
       "type": "person",
       "sub_type": "inventor",
@@ -21544,6 +21913,15 @@
       "sub_type": "artist",
       "title": "老卢卡斯·克拉纳赫（lucas-cranach）",
       "name_en": "lucas-cranach",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/lucia-moholy.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "露西娅·莫霍利（Lucia Moholy）",
+      "name_en": "Lucia Moholy",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21850,6 +22228,15 @@
       "sub_type": "designer",
       "title": "玛丽安·布兰德（marianne-brandt）",
       "name_en": "marianne-brandt",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/marianne-strengell.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "玛丽安·斯特伦格尔（Marianne Strengell）",
+      "name_en": "Marianne Strengell",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22394,6 +22781,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/nandalal-bose.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "南达拉尔·博斯（Nandalal Bose）",
+      "name_en": "Nandalal Bose",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/napoleon-iii.md",
       "type": "person",
       "sub_type": "official",
@@ -22770,6 +23166,15 @@
       "name_en": "Olga Rozanova",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/olinde-rodrigues.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "奥兰德·罗德里格（Olinde Rodrigues）",
+      "name_en": "Olinde Rodrigues",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/oliver-evans.md",
@@ -23578,6 +23983,15 @@
       "sub_type": "engineer",
       "title": "R.J.米切尔（r-j-mitchell）",
       "name_en": "r-j-mitchell",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/rabindranath-tagore.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "罗宾德拉纳特·泰戈尔（Rabindranath Tagore）",
+      "name_en": "Rabindranath Tagore",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24505,6 +24919,15 @@
       "sub_type": "designer",
       "title": "斯蒂芬·诺尔布林（stefan-norblin）",
       "name_en": "stefan-norblin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/stella-kramrisch.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "斯特拉·克拉姆里施（Stella Kramrisch）",
+      "name_en": "Stella Kramrisch",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25531,6 +25954,15 @@
       "sub_type": "designer",
       "title": "瓦尔特·玛丽亚·克斯廷（Walter Maria Kersting）",
       "name_en": "Walter Maria Kersting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/walter-peterhans.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "瓦尔特·彼得汉斯（Walter Peterhans）",
+      "name_en": "Walter Peterhans",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28370,6 +28802,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/bauhaus-photography-instruction.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "包豪斯摄影教学（Bauhaus Photography Instruction）",
+      "name_en": "Bauhaus Photography Instruction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/bauhaus-workshop-curriculum.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -30629,6 +31070,24 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/die-kunstismen-1990-reprint.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "诸艺术主义（1990年重印本）（Die Kunstismen, 1990 reprint）",
+      "name_en": "Die Kunstismen, 1990 reprint",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/die-kunstismen.md",
+      "type": "publication",
+      "sub_type": "reference_work",
+      "title": "诸艺术主义（Die Kunstismen / The Isms of Art）",
+      "name_en": "Die Kunstismen / The Isms of Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/die-neue-typographie.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -31241,6 +31700,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/kosei-kyoiku-taikei.md",
+      "type": "publication",
+      "sub_type": "textbook",
+      "title": "《构成教育体系》（Kōsei Kyōiku Taikei）（Kōsei Kyōiku Taikei (Handbook for Design Education)）",
+      "name_en": "Kōsei Kyōiku Taikei (Handbook for Design Education)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/kritisk-revy.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -31421,6 +31889,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/loos-ornament-and-crime-1908.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "卢斯《装饰与罪恶》（1908）（Ornament and Crime (1908)）",
+      "name_en": "Ornament and Crime (1908)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/luther-new-testament.md",
       "type": "publication",
       "sub_type": "religious_text",
@@ -31565,6 +32042,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/merz-journal.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《MERZ》杂志（MERZ (journal)）",
+      "name_en": "MERZ (journal)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/messaggio.md",
       "type": "publication",
       "sub_type": "manifesto",
@@ -31642,6 +32128,15 @@
       "sub_type": "periodical",
       "title": "《乌拉圭世界》（mundo-uruguay）",
       "name_en": "mundo-uruguay",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/muthesius-aims-of-the-werkbund.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "穆特修斯《制造联盟的目标》（节选）（Aims of the Werkbund (excerpt)）",
+      "name_en": "Aims of the Werkbund (excerpt)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31790,6 +32285,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/painting-photography-film.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《绘画、摄影、电影》（Painting, Photography, Film）",
+      "name_en": "Painting, Photography, Film",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/pan.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -31885,6 +32389,15 @@
       "sub_type": "book",
       "title": "《气体力学》（Pneumatics）",
       "name_en": "Pneumatics",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/poelzig-fermentation-in-architecture-1906.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "波尔齐希《建筑中的发酵》（1906）（Fermentation in Architecture (1906)）",
+      "name_en": "Fermentation in Architecture (1906)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32384,6 +32897,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/the-house-interior.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《室内》（The House Interior）",
+      "name_en": "The House Interior",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/the-illustrated-london-news.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -32600,6 +33122,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/van-de-velde-programme-1903.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "凡·德·维尔德《1903 年纲领》（Programme (1903)）",
+      "name_en": "Programme (1903)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/vedomosti.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -32717,6 +33248,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/werkbund-theses-and-antitheses-1914.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "《制造联盟论点与反论点》（1914）（Werkbund Theses and Antitheses (1914)）",
+      "name_en": "Werkbund Theses and Antitheses (1914)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/whole-earth-catalog.md",
       "type": "publication",
       "sub_type": "catalog",
@@ -32740,6 +33280,15 @@
       "sub_type": "periodical",
       "title": "《木刻界》（woodcut-world）",
       "name_en": "woodcut-world",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/wright-organic-architecture-1910.md",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "title": "赖特《有机建筑》（1910 节选）（Organic Architecture (excerpt, 1910)）",
+      "name_en": "Organic Architecture (excerpt, 1910)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35228,6 +35777,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/armchair-1922.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "1922年扶手椅（Armchair, 1922）",
+      "name_en": "Armchair, 1922",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/armstrong-breech-loading-cannon.md",
       "type": "work",
       "sub_type": "product",
@@ -35372,6 +35930,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/b9-stool.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "B9凳（Model B9 Stool）",
+      "name_en": "Model B9 Stool",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/babichev-mobile-theatre.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -35422,6 +35989,15 @@
       "sub_type": "metalwork",
       "title": "圣路易洗礼盆（Baptistère de St Louis）",
       "name_en": "Baptistère de St Louis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/bauhaus-wallpaper.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "包豪斯壁纸（Bauhaus Wallpaper）",
+      "name_en": "Bauhaus Wallpaper",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36461,6 +37037,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/ein-bauhaus-film.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "《一部包豪斯电影：五年》（ein bauhaus-film. fünf jahre lang）",
+      "name_en": "ein bauhaus-film. fünf jahre lang",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/elephant-chair.md",
       "type": "work",
       "sub_type": "furniture",
@@ -36790,6 +37375,15 @@
       "sub_type": "product",
       "title": "加恩的农村书亭（Rural Kiosk）（Gan's Rural Kiosk）",
       "name_en": "Gan's Rural Kiosk",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/gane-house-interior.md",
+      "type": "work",
+      "sub_type": "interior",
+      "title": "盖恩住宅室内（Gane House Interior）",
+      "name_en": "Gane House Interior",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37224,6 +37818,15 @@
       "name_en": "isokon-long-chair",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/isokon-stacking-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "Isokon堆叠椅（Isokon Stacking Chair）",
+      "name_en": "Isokon Stacking Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/italian-still-life.md",
@@ -37991,6 +38594,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/maquette-of-a-bauhaus-book.md",
+      "type": "work",
+      "sub_type": "book_design",
+      "title": "包豪斯书稿模型（Maquette of a Bauhaus Book）",
+      "name_en": "Maquette of a Bauhaus Book",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/mark-i-tank.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -38599,6 +39211,15 @@
       "sub_type": "metalwork",
       "title": "比萨狮鹫（Pisa Griffin）",
       "name_en": "Pisa Griffin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/piscator-apartment.md",
+      "type": "work",
+      "sub_type": "interior",
+      "title": "皮斯卡托公寓室内（Piscator Apartment）",
+      "name_en": "Piscator Apartment",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39728,6 +40349,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/teppich-paul-klee.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "《地毯》（Teppich）（Teppich (Carpet)）",
+      "name_en": "Teppich (Carpet)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/terracotta-army-of-qin-shi-huang.md",
       "type": "work",
       "sub_type": "artifact",
@@ -39872,6 +40502,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/triadic-ballet.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "《三元芭蕾》（The Triadic Ballet）",
+      "name_en": "The Triadic Ballet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/tribune-lenina.md",
       "type": "work",
       "sub_type": "monument",
@@ -39967,6 +40606,15 @@
       "sub_type": "ceramic",
       "title": "奥贝德彩陶碗（ubaid-bowl）",
       "name_en": "ubaid-bowl",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/ulm-hocker.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "乌尔姆凳（Ulm Hocker）",
+      "name_en": "Ulm Hocker",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

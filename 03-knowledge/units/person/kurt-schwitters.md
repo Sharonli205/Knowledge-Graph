@@ -47,3 +47,9 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与culture**
+- `has_member`（入）：[梅尔兹（Merz）](../culture/merz.md)。施维特斯为 MERZ 的提出者与宣言署名者
+
+**与publication**
+- `created_by`（入）：[《MERZ》杂志](../publication/merz-journal.md)。施维特斯主持该杂志

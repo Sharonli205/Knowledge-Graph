@@ -50,3 +50,9 @@ location: ""
 
 **与building**
 - `created_by`（入）：[施泰纳住宅](../building/steiner-house.md)。卢斯设计
+
+**与publication**
+- `authored_by`（入）：[卢斯《装饰与罪恶》（1908）](../publication/loos-ornament-and-crime-1908.md)。文章为卢斯所撰
+
+**与concept**
+- `proposed_by`（入）：[摆脱装饰](../concept/freedom-from-ornament.md)。命题由卢斯在 1908 年文章中提出

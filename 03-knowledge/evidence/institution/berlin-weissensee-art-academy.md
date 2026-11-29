@@ -1,0 +1,8 @@
+# 证据：berlin-weissensee-art-academy
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-berlin-weissensee-art-academy-001 | units/institution/berlin-weissensee-art-academy | 改组 | james-chakraborty-bauhaus-culture-2006 | L1520 | Strauss and the party transferred him to the Berlin-Weißensee Art Academy, another institution in need of an overhaul. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-berlin-weissensee-art-academy-002 | units/institution/berlin-weissensee-art-academy | 研究所 | james-chakraborty-bauhaus-culture-2006 | L1522 | In collaboration with the [East] German Bureau of Standardization and Product Testing, and the state Ministries of Heavy Industry and Popular Education, Berlin-Weißensee's Institute of Industrial Design, Ceramics [Division], was established in 1951. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-berlin-weissensee-art-academy-003 | units/institution/berlin-weissensee-art-academy | 政治清洗 | james-chakraborty-bauhaus-culture-2006 | L1531 | The Zhdanovshchina arrived at the art academy in Berlin-Weißensee in February 1950, just prior to Stam's directorship. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-berlin-weissensee-art-academy-004 | units/institution/berlin-weissensee-art-academy | 解职 | james-chakraborty-bauhaus-culture-2006 | L1533 | In September 1952, he was replaced as director of the Berlin-Weißensee Art Academy. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |

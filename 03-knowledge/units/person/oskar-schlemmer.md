@@ -44,3 +44,9 @@ location: ""
 
 **与person**
 - `influenced_by`（入）：[苏珊娜·赫伦](../person/susanna-heron.md)。来源称其塑料首饰形态受 1927 年 Schlemmer 编舞电影启发
+
+**与institution**
+- `led_by`（入）：[包豪斯剧院工坊](../institution/bauhaus-theater-workshop.md)。施莱默1923—1929年主持剧院工坊
+
+**与work**
+- `created_by`（入）：[《三元芭蕾》](../work/triadic-ballet.md)。施莱默1912年开始创作，1922年完整首演

@@ -68,6 +68,13 @@ location: ""
 - `member_of`（出）：[二十人](../institution/les-vingt.md)。1888年加入二十人
 - `member_of`（出）：[德意志制造联盟](../institution/deutscher-werkbund.md)。凡·德·维尔德的加盟促进了制造联盟的发展
 - `founder_of`（出）：[高等装饰艺术学院](../institution/institut-superieur-des-arts-decoratifs.md)。ISAD 由凡·德·威尔德组建并主持
+- `founded_by`（入）：[大公萨克森工艺美术学校](../institution/grand-ducal-saxon-school-of-arts-and-crafts.md)。1907年由凡·德·维尔德创办并任首任校长；该校为其后包豪斯的直接前身
 
 **与event**
 - `has_subject`（入）：[1914 年制造联盟论战](../event/werkbund-debate-1914.md)。论战另一方的主将
+
+**与publication**
+- `authored_by`（入）：[凡·德·维尔德《1903 年纲领》](../publication/van-de-velde-programme-1903.md)。纲领为凡·德·维尔德所撰
+
+**与concept**
+- `proposed_by`（入）：[材料与构造的诚实](../concept/honesty-of-materials-and-construction.md)。原则出自凡·德·维尔德《新风格》的信条

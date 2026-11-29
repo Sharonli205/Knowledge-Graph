@@ -109,6 +109,22 @@
 - [呼捷玛斯建筑工地实习（Construction-site internship）（Vkhutemas construction-site internship）](../../units/procedure/vkhutemas-construction-site-internship.md) — 证据（呼捷玛斯中文文献第三波）
 - [呼捷玛斯建筑系毕业设计教学（Graduation design teaching）（Vkhutemas graduation design teaching）](../../units/procedure/vkhutemas-graduation-design-teaching.md) — 证据（呼捷玛斯中文文献第三波）
 
+- [卡拉巴万（Kala Bhavan）](../../units/institution/kala-bhavan.md) — 证据（全球包豪斯/跨文化接受）
+- [南达拉尔·博斯（Nandalal Bose）](../../units/person/nandalal-bose.md) — 证据（全球包豪斯/跨文化接受）
+- [斯特拉·克拉姆里施（Stella Kramrisch）](../../units/person/stella-kramrisch.md) — 证据（全球包豪斯/跨文化接受）
+- [包豪斯加尔各答展览（1922）（Bauhaus Calcutta Exhibition (1922)）](../../units/event/bauhaus-calcutta-exhibition-1922.md) — 证据（全球包豪斯/跨文化接受）
+- [《构成教育体系》（Kōsei Kyōiku Taikei）（Kōsei Kyōiku Taikei (Handbook for Design Education)）](../../units/publication/kosei-kyoiku-taikei.md) — 证据（全球包豪斯/跨文化接受）
+- [构成教育（Kōsei education）](../../units/concept/kosei-education.md) — 证据（全球包豪斯/跨文化接受）
+- [工艺连续体（craft continuum）](../../units/concept/craft-continuum.md) — 证据（全球包豪斯/跨文化接受）
+- [罗宾德拉纳特·泰戈尔（Rabindranath Tagore）](../../units/person/rabindranath-tagore.md) — 证据（全球包豪斯/跨文化接受）
+- [包豪斯书稿模型（Maquette of a Bauhaus Book）](../../units/work/maquette-of-a-bauhaus-book.md) — 证据（全球包豪斯/跨文化接受）
+- [《地毯》（Teppich）（Teppich (Carpet)）](../../units/work/teppich-paul-klee.md) — 证据（全球包豪斯/跨文化接受）
+- [《一部包豪斯电影：五年》（ein bauhaus-film. fünf jahre lang）](../../units/work/ein-bauhaus-film.md) — 证据（全球包豪斯/跨文化接受）
+- [法里德·贝尔卡希亚（Farid Belkahia）](../../units/person/farid-belkahia.md) — 证据（全球包豪斯/跨文化接受）
+- [莱娜·贝格纳（Lena Bergner）](../../units/person/lena-bergner.md) — 证据（全球包豪斯/跨文化接受）
+- [丽娜·博·巴尔迪（Lina Bo Bardi）](../../units/person/lina-bo-bardi.md) — 证据（全球包豪斯/跨文化接受）
+- [国家设计学院（NID）（National Institute of Design (NID)）](../../units/institution/national-institute-of-design.md) — 证据（全球包豪斯/跨文化接受）
+
 ## 边界
 两校建校背景、人员流动、教学比较、1927 莫斯科展、1923 柏林俄国新设计展、中国接受与再解释；不含单校通史（另见 vkhutemas-foundation / bauhaus-werkbund）；不含苏联构成主义通史（另见 russian-constructivism）。
 

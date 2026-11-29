@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与concept**
+- `proposed_by`（入）：[新造型主义（Neoplasticism）](../concept/neoplasticism.md)。词条署名 MONDRIAN

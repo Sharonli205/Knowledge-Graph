@@ -42,3 +42,6 @@ location: ""
 
 **与building**
 - `instantiates`（入）：[包豪斯校舍](../building/bauhaus-building-dessau.md)。原书称校舍充分展示了新生现代主义运动所倡导的理性主义概念
+
+**与concept**
+- `part_of`（入）：[“包豪斯风格”](../concept/bauhaus-style.md)。来源称“包豪斯”一词在魏玛常与设计上的新客观主义（neue Sachlichkeit）混同

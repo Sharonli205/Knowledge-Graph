@@ -13844,5 +13844,712 @@
     "predicate": "procedure_used_by",
     "target": "units/institution/architecture-faculty-vkhutemas",
     "evidence": "来源称建筑系在教师带领下组织学习作业与毕业设计"
+  },
+  {
+    "rel_id": "rel-vkh-0052649938",
+    "source": "units/institution/kala-bhavan",
+    "predicate": "founded_by",
+    "target": "units/person/rabindranath-tagore",
+    "evidence": "泰戈尔1919年在圣蒂尼克坦创办"
+  },
+  {
+    "rel_id": "rel-vkh-401f744c63",
+    "source": "units/institution/kala-bhavan",
+    "predicate": "led_by",
+    "target": "units/person/nandalal-bose",
+    "evidence": "由艺术家南达拉尔·博斯主持，前二十年形成教育伦理"
+  },
+  {
+    "rel_id": "rel-vkh-3fff600872",
+    "source": "units/person/stella-kramrisch",
+    "predicate": "member_of",
+    "target": "units/institution/kala-bhavan",
+    "evidence": "曾在 Kala Bhavan 任教"
+  },
+  {
+    "rel_id": "rel-vkh-af02f5f127",
+    "source": "units/event/bauhaus-calcutta-exhibition-1922",
+    "predicate": "occurred_at",
+    "target": "units/place/calcutta",
+    "evidence": "1922年12月在加尔各答印度东方艺术协会举行"
+  },
+  {
+    "rel_id": "rel-vkh-d103419bc8",
+    "source": "units/publication/kosei-kyoiku-taikei",
+    "predicate": "authored_by",
+    "target": "units/person/kawakita-shichiro",
+    "evidence": "川喜田七郎为主要作者"
+  },
+  {
+    "rel_id": "rel-vkh-f38d71b93d",
+    "source": "units/publication/kosei-kyoiku-taikei",
+    "predicate": "has_subject",
+    "target": "units/concept/kosei-education",
+    "evidence": "系统阐述 Kōsei 教育理论"
+  },
+  {
+    "rel_id": "rel-vkh-0d76e2478e",
+    "source": "units/concept/kosei-education",
+    "predicate": "proposed_by",
+    "target": "units/person/kawakita-shichiro",
+    "evidence": "川喜田七郎提出并推行"
+  },
+  {
+    "rel_id": "rel-vkh-a420b732d9",
+    "source": "units/concept/kosei-education",
+    "predicate": "influenced_by",
+    "target": "units/person/johannes-itten",
+    "evidence": "吸收伊顿的表现主义教学风格与东方思想兴趣"
+  },
+  {
+    "rel_id": "rel-vkh-8d8e0a65f4",
+    "source": "units/concept/kosei-education",
+    "predicate": "influenced_by",
+    "target": "units/person/laszlo-moholy-nagy",
+    "evidence": "吸收莫霍利-纳吉的理性主义教学风格"
+  },
+  {
+    "rel_id": "rel-vkh-840a64fbb9",
+    "source": "units/concept/craft-continuum",
+    "predicate": "proposed_by",
+    "target": "units/person/nandalal-bose",
+    "evidence": "源于南达拉尔·博斯关于艺术应回应社会需要的信念"
+  },
+  {
+    "rel_id": "rel-vkh-3a6ea2bc35",
+    "source": "units/concept/craft-continuum",
+    "predicate": "exemplified_by",
+    "target": "units/institution/kala-bhavan",
+    "evidence": "在 Kala Bhavan 的教学中得到制度化实践"
+  },
+  {
+    "rel_id": "rel-vkh-ffd1de4647",
+    "source": "units/work/maquette-of-a-bauhaus-book",
+    "predicate": "created_by",
+    "target": "units/person/hannes-meyer",
+    "evidence": "迈耶在墨西哥城制作手绘版面"
+  },
+  {
+    "rel_id": "rel-vkh-630877580a",
+    "source": "units/work/teppich-paul-klee",
+    "predicate": "created_by",
+    "target": "units/person/paul-klee",
+    "evidence": "克利1927年创作"
+  },
+  {
+    "rel_id": "rel-vkh-c8b0ff9c24",
+    "source": "units/work/ein-bauhaus-film",
+    "predicate": "created_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "布罗伊尔1926年制作"
+  },
+  {
+    "rel_id": "rel-vkh-68eb0d2224",
+    "source": "units/work/ein-bauhaus-film",
+    "predicate": "part_of",
+    "target": "units/publication/bauhaus-journal",
+    "evidence": "发表于《bauhaus》杂志创刊号"
+  },
+  {
+    "rel_id": "rel-vkh-d0ce836e34",
+    "source": "units/person/farid-belkahia",
+    "predicate": "leader_of",
+    "target": "units/institution/casablanca-school-of-fine-arts",
+    "evidence": "1962年起任院长并主导课程改革"
+  },
+  {
+    "rel_id": "rel-vkh-365f3304e1",
+    "source": "units/person/farid-belkahia",
+    "predicate": "influenced_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "课程改革重访包豪斯综合各艺术的教学策略"
+  },
+  {
+    "rel_id": "rel-vkh-c117586e62",
+    "source": "units/person/lena-bergner",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯培养的织工"
+  },
+  {
+    "rel_id": "rel-vkh-17e47672ed",
+    "source": "units/person/lena-bergner",
+    "predicate": "student_of",
+    "target": "units/person/paul-klee",
+    "evidence": "在克利课上研究非欧洲纺织"
+  },
+  {
+    "rel_id": "rel-vkh-24a3fefc0f",
+    "source": "units/person/lena-bergner",
+    "predicate": "member_of",
+    "target": "units/institution/taller-grafica-popular",
+    "evidence": "与迈耶同为 TGP 成员和编辑"
+  },
+  {
+    "rel_id": "rel-vkh-4cf57be345",
+    "source": "units/person/lina-bo-bardi",
+    "predicate": "influenced_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "IAC 的活动构想明确受包豪斯及其后续院校影响"
+  },
+  {
+    "rel_id": "rel-vkh-fd6ebd3d41",
+    "source": "units/institution/national-institute-of-design",
+    "predicate": "influenced_by",
+    "target": "units/institution/hfg-ulm",
+    "evidence": "1960年代与乌尔姆 HfG 建立紧密课程联系"
+  },
+  {
+    "rel_id": "rel-vkh-5b2cdc54ed",
+    "source": "units/institution/national-institute-of-design",
+    "predicate": "influenced_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "基础课程承袭包豪斯式初步课程，并加入印度环境研究"
+  },
+  {
+    "rel_id": "rel-vkh-708e97a6ab",
+    "source": "units/institution/grand-ducal-saxon-school-of-arts-and-crafts",
+    "predicate": "located_at",
+    "target": "units/place/weimar",
+    "evidence": "校舍位于魏玛，后成为包豪斯第一个校址"
+  },
+  {
+    "rel_id": "rel-vkh-610d5c5629",
+    "source": "units/institution/grand-ducal-saxon-school-of-arts-and-crafts",
+    "predicate": "predecessor_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "格罗皮乌斯1919年改组该校与邻近美术学院而成立包豪斯"
+  },
+  {
+    "rel_id": "rel-vkh-ebbd4eb973",
+    "source": "units/institution/grand-ducal-saxon-school-of-arts-and-crafts",
+    "predicate": "founded_by",
+    "target": "units/person/henry-van-de-velde",
+    "evidence": "1907年由凡·德·维尔德创办并任首任校长；该校为其后包豪斯的直接前身"
+  },
+  {
+    "rel_id": "rel-vkh-d7b635023a",
+    "source": "units/person/lucia-moholy",
+    "predicate": "spouse_of",
+    "target": "units/person/laszlo-moholy-nagy",
+    "evidence": "1921年结婚，1929年分居；两人共同进行摄影与照相拼贴实验"
+  },
+  {
+    "rel_id": "rel-vkh-37f1f40bd4",
+    "source": "units/person/walter-peterhans",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "受汉内斯·迈耶聘请在包豪斯教授摄影"
+  },
+  {
+    "rel_id": "rel-vkh-07a3fd87bf",
+    "source": "units/person/hubert-hoffmann",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "在格罗皮乌斯、迈耶与密斯三任校长任内就读的校友"
+  },
+  {
+    "rel_id": "rel-vkh-63af6aab21",
+    "source": "units/institution/bauhaus-theater-workshop",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯校内负责舞台与表演的工坊"
+  },
+  {
+    "rel_id": "rel-vkh-bded408b27",
+    "source": "units/institution/bauhaus-theater-workshop",
+    "predicate": "led_by",
+    "target": "units/person/oskar-schlemmer",
+    "evidence": "施莱默1923—1929年主持剧院工坊"
+  },
+  {
+    "rel_id": "rel-vkh-fad3c50ea6",
+    "source": "units/institution/bauhaus-weaving-workshop",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯校内负责织造与纺织设计的工坊"
+  },
+  {
+    "rel_id": "rel-vkh-83f8f9dc0e",
+    "source": "units/institution/bauhaus-weaving-workshop",
+    "predicate": "led_by",
+    "target": "units/person/gunta-stoelzl",
+    "evidence": "施特尔茨尔1927年获“青年大师”称号并主持编织工坊"
+  },
+  {
+    "rel_id": "rel-vkh-e10238eeb4",
+    "source": "units/institution/bauhaus-gmbh",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "作为包豪斯设计与产品的独家代理公司，1925年成立"
+  },
+  {
+    "rel_id": "rel-vkh-8a045487b7",
+    "source": "units/institution/berlin-weissensee-art-academy",
+    "predicate": "located_at",
+    "target": "units/place/berlin",
+    "evidence": "校址位于柏林魏森湖"
+  },
+  {
+    "rel_id": "rel-vkh-52321ffb9a",
+    "source": "units/institution/berlin-weissensee-art-academy",
+    "predicate": "led_by",
+    "target": "units/person/mart-stam",
+    "evidence": "斯坦1950年前后任院长，1952年9月被解职"
+  },
+  {
+    "rel_id": "rel-vkh-e1ca4707ed",
+    "source": "units/institution/rimpl-architectural-office",
+    "predicate": "has_member",
+    "target": "units/person/hubert-hoffmann",
+    "evidence": "霍夫曼是里姆普尔事务所雇用的包豪斯建筑师之一"
+  },
+  {
+    "rel_id": "rel-vkh-6763d9b9e6",
+    "source": "units/work/triadic-ballet",
+    "predicate": "created_by",
+    "target": "units/person/oskar-schlemmer",
+    "evidence": "施莱默1912年开始创作，1922年完整首演"
+  },
+  {
+    "rel_id": "rel-vkh-f0d9d819a2",
+    "source": "units/work/bauhaus-wallpaper",
+    "predicate": "created_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "由包豪斯壁画工坊在欣纳克·舍佩尔主持下设计"
+  },
+  {
+    "rel_id": "rel-vkh-349a6f5ea5",
+    "source": "units/publication/painting-photography-film",
+    "predicate": "authored_by",
+    "target": "units/person/laszlo-moholy-nagy",
+    "evidence": "莫霍利-纳吉撰写，1925年出版"
+  },
+  {
+    "rel_id": "rel-vkh-f1e6203cab",
+    "source": "units/publication/painting-photography-film",
+    "predicate": "part_of",
+    "target": "units/publication/bauhausbuecher",
+    "evidence": "包豪斯丛书第八种"
+  },
+  {
+    "rel_id": "rel-vkh-a628e3b543",
+    "source": "units/concept/wabenbau",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯以标准化构件与可变组合为核心的住宅建造原则"
+  },
+  {
+    "rel_id": "rel-vkh-b88187f373",
+    "source": "units/procedure/bauhaus-photography-instruction",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "1928年后成为包豪斯正式课程的一部分"
+  },
+  {
+    "rel_id": "rel-vkh-1580761e70",
+    "source": "units/procedure/bauhaus-photography-instruction",
+    "predicate": "procedure_used_by",
+    "target": "units/person/walter-peterhans",
+    "evidence": "彼得汉斯主持摄影教学并强调技术性练习"
+  },
+  {
+    "rel_id": "rel-vkh-fecec4f961",
+    "source": "units/building/sommerfeld-house",
+    "predicate": "created_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯与阿道夫·迈耶设计，格罗皮乌斯事务所1922年完成"
+  },
+  {
+    "rel_id": "rel-vkh-492cd30331",
+    "source": "units/work/ulm-hocker",
+    "predicate": "created_by",
+    "target": "units/institution/hfg-ulm",
+    "evidence": "乌尔姆造型学院的协作设计产品"
+  },
+  {
+    "rel_id": "rel-vkh-be6bb41ef9",
+    "source": "units/work/ulm-hocker",
+    "predicate": "influenced_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "其多功能逻辑参照布劳耶在德绍包豪斯的早期钢管家具"
+  },
+  {
+    "rel_id": "rel-vkh-4b0b0cfed6",
+    "source": "units/publication/van-de-velde-programme-1903",
+    "predicate": "authored_by",
+    "target": "units/person/henry-van-de-velde",
+    "evidence": "纲领为凡·德·维尔德所撰"
+  },
+  {
+    "rel_id": "rel-vkh-e91308e2b1",
+    "source": "units/publication/poelzig-fermentation-in-architecture-1906",
+    "predicate": "authored_by",
+    "target": "units/person/hans-poelzig",
+    "evidence": "文章为波尔齐希所撰"
+  },
+  {
+    "rel_id": "rel-vkh-0589854987",
+    "source": "units/publication/poelzig-fermentation-in-architecture-1906",
+    "predicate": "has_subject",
+    "target": "units/concept/honesty-of-materials-and-construction",
+    "evidence": "文中主张材料与构造应自觉适配目的，不能被装饰替代"
+  },
+  {
+    "rel_id": "rel-vkh-860f4185cd",
+    "source": "units/publication/loos-ornament-and-crime-1908",
+    "predicate": "authored_by",
+    "target": "units/person/adolf-loos",
+    "evidence": "文章为卢斯所撰"
+  },
+  {
+    "rel_id": "rel-vkh-f1d3fb445c",
+    "source": "units/publication/loos-ornament-and-crime-1908",
+    "predicate": "has_subject",
+    "target": "units/concept/freedom-from-ornament",
+    "evidence": "全文即“摆脱装饰”命题的展开"
+  },
+  {
+    "rel_id": "rel-vkh-2453a0dbfc",
+    "source": "units/publication/wright-organic-architecture-1910",
+    "predicate": "authored_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "导论为赖特所撰"
+  },
+  {
+    "rel_id": "rel-vkh-c41893c21a",
+    "source": "units/publication/wright-organic-architecture-1910",
+    "predicate": "has_subject",
+    "target": "units/concept/organic-architecture",
+    "evidence": "导论是赖特有机建筑观念的纲领性表述"
+  },
+  {
+    "rel_id": "rel-vkh-6d9f5e99e5",
+    "source": "units/publication/muthesius-aims-of-the-werkbund",
+    "predicate": "authored_by",
+    "target": "units/person/hermann-muthesius",
+    "evidence": "纲领为穆特修斯所撰"
+  },
+  {
+    "rel_id": "rel-vkh-9ffc8ec24e",
+    "source": "units/publication/werkbund-theses-and-antitheses-1914",
+    "predicate": "has_subject",
+    "target": "units/concept/standardization",
+    "evidence": "十组论点的核心争点即标准化"
+  },
+  {
+    "rel_id": "rel-vkh-c0fa4f39a7",
+    "source": "units/concept/honesty-of-materials-and-construction",
+    "predicate": "proposed_by",
+    "target": "units/person/henry-van-de-velde",
+    "evidence": "原则出自凡·德·维尔德《新风格》的信条"
+  },
+  {
+    "rel_id": "rel-vkh-ff8826c687",
+    "source": "units/concept/freedom-from-ornament",
+    "predicate": "proposed_by",
+    "target": "units/person/adolf-loos",
+    "evidence": "命题由卢斯在 1908 年文章中提出"
+  },
+  {
+    "rel_id": "rel-vkh-de41d2e11e",
+    "source": "units/concept/organic-architecture",
+    "predicate": "proposed_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "观念由赖特在 1910 年导论中提出"
+  },
+  {
+    "rel_id": "rel-vkh-de33500ef2",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "created_by",
+    "target": "units/person/el-lissitzky",
+    "evidence": "书名页署 Herausgegeben von El Lissitzky"
+  },
+  {
+    "rel_id": "rel-vkh-5e754db050",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "created_by",
+    "target": "units/person/hans-arp",
+    "evidence": "书名页署与 Hans Arp 共同编辑"
+  },
+  {
+    "rel_id": "rel-vkh-f08cdeb37e",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "has_subject",
+    "target": "units/culture/cubism",
+    "evidence": "书中设 KUBISMUS 词条与图版"
+  },
+  {
+    "rel_id": "rel-vkh-64a1c65b60",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "has_subject",
+    "target": "units/culture/futurism",
+    "evidence": "书中设 FUTURISMUS 词条与图版"
+  },
+  {
+    "rel_id": "rel-vkh-bce8d49ffa",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "has_subject",
+    "target": "units/culture/expressionism",
+    "evidence": "书中设 EXPRESSIONISMUS 词条与图版"
+  },
+  {
+    "rel_id": "rel-vkh-3bfc104962",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "has_subject",
+    "target": "units/culture/suprematism",
+    "evidence": "书中设 SUPREMATISMUS 词条与图版"
+  },
+  {
+    "rel_id": "rel-vkh-31f45a9fe9",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "has_subject",
+    "target": "units/culture/constructivism",
+    "evidence": "书中设 KONSTRUKTIVISMUS 词条与图版"
+  },
+  {
+    "rel_id": "rel-vkh-08f1135d7c",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "has_subject",
+    "target": "units/culture/dada",
+    "evidence": "书中设 DADA 词条与图版"
+  },
+  {
+    "rel_id": "rel-vkh-d6fb52e6f8",
+    "source": "units/publication/die-kunstismen",
+    "predicate": "has_subject",
+    "target": "units/culture/purism",
+    "evidence": "书中设 PURISMUS 词条与图版"
+  },
+  {
+    "rel_id": "rel-vkh-ba06624f54",
+    "source": "units/publication/die-kunstismen-1990-reprint",
+    "predicate": "successor_of",
+    "target": "units/publication/die-kunstismen",
+    "evidence": "1990年据原书重印的后续版本"
+  },
+  {
+    "rel_id": "rel-vkh-3b40b89ad3",
+    "source": "units/institution/eugen-rentsch-verlag",
+    "predicate": "publisher_of",
+    "target": "units/publication/die-kunstismen",
+    "evidence": "书名页出版印记"
+  },
+  {
+    "rel_id": "rel-vkh-4370047e7f",
+    "source": "units/culture/verism",
+    "predicate": "has_member",
+    "target": "units/person/george-grosz",
+    "evidence": "格罗斯为该词条唯一具名的艺术家与自述者"
+  },
+  {
+    "rel_id": "rel-vkh-b844787ff8",
+    "source": "units/culture/merz",
+    "predicate": "has_member",
+    "target": "units/person/kurt-schwitters",
+    "evidence": "施维特斯为 MERZ 的提出者与宣言署名者"
+  },
+  {
+    "rel_id": "rel-vkh-32bc646832",
+    "source": "units/publication/merz-journal",
+    "predicate": "created_by",
+    "target": "units/person/kurt-schwitters",
+    "evidence": "施维特斯主持该杂志"
+  },
+  {
+    "rel_id": "rel-vkh-bfe7ced982",
+    "source": "units/publication/merz-journal",
+    "predicate": "created_by",
+    "target": "units/person/el-lissitzky",
+    "evidence": "与施维特斯合编第8/9期（Nasci）"
+  },
+  {
+    "rel_id": "rel-vkh-c6322eb58b",
+    "source": "units/culture/metaphysical-painting",
+    "predicate": "influenced_by",
+    "target": "units/culture/futurism",
+    "evidence": "词条称其“作为未来主义者”曾欲焚毁博物馆"
+  },
+  {
+    "rel_id": "rel-vkh-79ac09434a",
+    "source": "units/concept/neoplasticism",
+    "predicate": "proposed_by",
+    "target": "units/person/piet-mondrian",
+    "evidence": "词条署名 MONDRIAN"
+  },
+  {
+    "rel_id": "rel-vkh-51f2e15d57",
+    "source": "units/concept/simultanism",
+    "predicate": "proposed_by",
+    "target": "units/person/robert-delaunay",
+    "evidence": "词条署名 DELAUNAY"
+  },
+  {
+    "rel_id": "rel-vkh-e9bec27af3",
+    "source": "units/person/olinde-rodrigues",
+    "predicate": "proposer_of",
+    "target": "units/concept/avant-garde",
+    "evidence": "据本来源导论，其1825年对话最早让艺术家自称先锋"
+  },
+  {
+    "rel_id": "rel-vkh-d32bcd8a94",
+    "source": "units/institution/standard-mobel",
+    "predicate": "founded_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "来源称公司由伦吉尔与布劳耶合伙创办"
+  },
+  {
+    "rel_id": "rel-vkh-f3218b624a",
+    "source": "units/institution/bauhaus-carpentry-workshop",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "木工工坊为包豪斯下属工坊"
+  },
+  {
+    "rel_id": "rel-vkh-9f53c8422e",
+    "source": "units/institution/bauhaus-carpentry-workshop",
+    "predicate": "led_by",
+    "target": "units/person/johannes-itten",
+    "evidence": "1921年伊顿任形式导师"
+  },
+  {
+    "rel_id": "rel-vkh-60e63c5a1c",
+    "source": "units/institution/bauhaus-carpentry-workshop",
+    "predicate": "led_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "布劳耶1925至1928年任木工工坊负责人"
+  },
+  {
+    "rel_id": "rel-vkh-e3d5dea713",
+    "source": "units/institution/breuer-yorke",
+    "predicate": "founded_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "布劳耶为合伙关系的一方"
+  },
+  {
+    "rel_id": "rel-vkh-cd23b4e69d",
+    "source": "units/person/anton-lorenz",
+    "predicate": "member_of",
+    "target": "units/institution/standard-mobel",
+    "evidence": "1928年起任Standard-Möbel总经理"
+  },
+  {
+    "rel_id": "rel-vkh-ef6a2255ce",
+    "source": "units/person/jack-pritchard",
+    "predicate": "founder_of",
+    "target": "units/institution/isokon",
+    "evidence": "来源称其主导创立Isokon公司"
+  },
+  {
+    "rel_id": "rel-vkh-54307f4084",
+    "source": "units/work/piscator-apartment",
+    "predicate": "created_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "布劳耶受委托改造公寓"
+  },
+  {
+    "rel_id": "rel-vkh-ed0322e1c6",
+    "source": "units/work/piscator-apartment",
+    "predicate": "located_at",
+    "target": "units/place/berlin",
+    "evidence": "公寓位于柏林"
+  },
+  {
+    "rel_id": "rel-vkh-24595a48a4",
+    "source": "units/work/armchair-1922",
+    "predicate": "created_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "1922年扶手椅为布劳耶设计"
+  },
+  {
+    "rel_id": "rel-vkh-d1b5d3dea7",
+    "source": "units/work/armchair-1922",
+    "predicate": "influenced_by",
+    "target": "units/culture/de-stijl-movement",
+    "evidence": "来源称布劳耶1921至1925年家具明显受风格派影响"
+  },
+  {
+    "rel_id": "rel-vkh-0de45aacfb",
+    "source": "units/work/armchair-1922",
+    "predicate": "instantiates",
+    "target": "units/culture/de-stijl-movement",
+    "evidence": "来源称其为新风格派构造"
+  },
+  {
+    "rel_id": "rel-vkh-d2b2b34fb0",
+    "source": "units/work/b9-stool",
+    "predicate": "created_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "B9凳为布劳耶设计"
+  },
+  {
+    "rel_id": "rel-vkh-e539f30917",
+    "source": "units/work/b9-stool",
+    "predicate": "instantiates",
+    "target": "units/term/tubular-steel-furniture",
+    "evidence": "凳以两段弯钢管构成"
+  },
+  {
+    "rel_id": "rel-vkh-0b46f0f0d6",
+    "source": "units/work/isokon-stacking-chair",
+    "predicate": "created_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "堆叠椅为布劳耶设计"
+  },
+  {
+    "rel_id": "rel-vkh-dbff9c651f",
+    "source": "units/work/gane-house-interior",
+    "predicate": "created_by",
+    "target": "units/institution/breuer-yorke",
+    "evidence": "英国建筑工作以Breuer & Yorke名义发表"
+  },
+  {
+    "rel_id": "rel-vkh-cc6f0c05b8",
+    "source": "units/building/frank-house",
+    "predicate": "created_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯与布劳耶共同设计"
+  },
+  {
+    "rel_id": "rel-vkh-7a954f20f9",
+    "source": "units/building/frank-house",
+    "predicate": "created_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "布劳耶负责大部分室内与家具"
+  },
+  {
+    "rel_id": "rel-vkh-12958de157",
+    "source": "units/building/frank-house",
+    "predicate": "instantiates",
+    "target": "units/culture/international-style",
+    "evidence": "当时被称为国际风格中最大的住宅"
+  },
+  {
+    "rel_id": "rel-vkh-ff5175ba8d",
+    "source": "units/building/geller-house",
+    "predicate": "created_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "盖勒住宅为布劳耶独立执业后的首个建成项目"
+  },
+  {
+    "rel_id": "rel-vkh-a9231d1bc2",
+    "source": "units/event/moma-1948-low-cost-furniture-competition",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "竞赛由纽约现代艺术博物馆举办"
+  },
+  {
+    "rel_id": "rel-vkh-a20d5a6db6",
+    "source": "units/publication/the-house-interior",
+    "predicate": "authored_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "文章由布劳耶演讲并改写发表"
+  },
+  {
+    "rel_id": "rel-vkh-a3e533618d",
+    "source": "units/concept/cutout-plywood-furniture",
+    "predicate": "proposed_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "该原则由布劳耶提出并实践"
   }
 ]

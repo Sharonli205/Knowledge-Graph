@@ -44,4 +44,5 @@ ch21「前卫艺术」与「左翼平面设计」两节记其达达团体、党�
 
 **与culture**
 - `member_of`（出）：[达达主义（dada）](../culture/dada.md)。柏林达达成员
+- `has_member`（入）：[真实主义（Verism）](../culture/verism.md)。格罗斯为该词条唯一具名的艺术家与自述者
 

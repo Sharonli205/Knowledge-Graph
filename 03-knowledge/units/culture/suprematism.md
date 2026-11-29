@@ -60,6 +60,7 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《关于两个方块》（Про два квадрата）](../publication/pro-dva-kvadrata.md)。来源称其连接利西茨基的至上主义与构成主义阶段
+- `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 SUPREMATISMUS 词条与图版
 
 **与building**
 - `instantiates`（入）：[维特拉消防站（Vitra Fire Station）](../building/vitra-fire-station.md)。作者称其把马列维奇/至上主义的平面思想移植到建筑中

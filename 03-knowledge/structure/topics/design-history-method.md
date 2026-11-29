@@ -200,6 +200,38 @@
 - [布劳恩泽尔厨房（Bruynzeel Kitchen）](../../units/work/bruynzeel-kitchen.md) — 证据（Heskett 1980 工业设计史）
 - [道尔顿公司（Doulton）](../../units/institution/doulton.md) — 证据（Heskett 1980 工业设计史）
 
+- [大公萨克森工艺美术学校（Grand Ducal Saxon School of Arts and Crafts）](../../units/institution/grand-ducal-saxon-school-of-arts-and-crafts.md) — 证据（包豪斯文化史）
+- [露西娅·莫霍利（Lucia Moholy）](../../units/person/lucia-moholy.md) — 证据（包豪斯文化史）
+- [瓦尔特·彼得汉斯（Walter Peterhans）](../../units/person/walter-peterhans.md) — 证据（包豪斯文化史）
+- [胡伯特·霍夫曼（Hubert Hoffmann）](../../units/person/hubert-hoffmann.md) — 证据（包豪斯文化史）
+- [玛丽安·斯特伦格尔（Marianne Strengell）](../../units/person/marianne-strengell.md) — 证据（包豪斯文化史）
+- [包豪斯剧院工坊（Bauhaus Theater Workshop）](../../units/institution/bauhaus-theater-workshop.md) — 证据（包豪斯文化史）
+- [包豪斯编织工坊（Bauhaus Weaving Workshop）](../../units/institution/bauhaus-weaving-workshop.md) — 证据（包豪斯文化史）
+- [包豪斯有限公司（Bauhaus GmbH (Bauhaus Ltd.)）](../../units/institution/bauhaus-gmbh.md) — 证据（包豪斯文化史）
+- [柏林-魏森湖艺术学院（Berlin-Weißensee Art Academy）](../../units/institution/berlin-weissensee-art-academy.md) — 证据（包豪斯文化史）
+- [里姆普尔建筑事务所（Rimpl Architectural Office）](../../units/institution/rimpl-architectural-office.md) — 证据（包豪斯文化史）
+- [《三元芭蕾》（The Triadic Ballet）](../../units/work/triadic-ballet.md) — 证据（包豪斯文化史）
+- [包豪斯壁纸（Bauhaus Wallpaper）](../../units/work/bauhaus-wallpaper.md) — 证据（包豪斯文化史）
+- [《绘画、摄影、电影》（Painting, Photography, Film）](../../units/publication/painting-photography-film.md) — 证据（包豪斯文化史）
+- [“包豪斯风格”（Bauhaus Style）](../../units/concept/bauhaus-style.md) — 证据（包豪斯文化史）
+- [蜂窝式建造（Wabenbau (Honeycomb Construction)）](../../units/concept/wabenbau.md) — 证据（包豪斯文化史）
+- [包豪斯摄影教学（Bauhaus Photography Instruction）](../../units/procedure/bauhaus-photography-instruction.md) — 证据（包豪斯文化史）
+- [“德意志民族—德意志劳动”展（German People—German Work）](../../units/event/german-people-german-work.md) — 证据（包豪斯文化史）
+- [1953年包豪斯论战（The Bauhaus Debate of 1953）](../../units/event/bauhaus-debate-1953.md) — 证据（包豪斯文化史）
+- [索默费尔德住宅（Sommerfeld House）](../../units/building/sommerfeld-house.md) — 证据（包豪斯文化史）
+- [乌尔姆凳（Ulm Hocker）](../../units/work/ulm-hocker.md) — 证据（包豪斯文化史）
+
+- [凡·德·维尔德《1903 年纲领》（Programme (1903)）](../../units/publication/van-de-velde-programme-1903.md) — 证据（1900s 宣言/纲领）
+- [波尔齐希《建筑中的发酵》（1906）（Fermentation in Architecture (1906)）](../../units/publication/poelzig-fermentation-in-architecture-1906.md) — 证据（1900s 宣言/纲领）
+- [卢斯《装饰与罪恶》（1908）（Ornament and Crime (1908)）](../../units/publication/loos-ornament-and-crime-1908.md) — 证据（1900s 宣言/纲领）
+- [赖特《有机建筑》（1910 节选）（Organic Architecture (excerpt, 1910)）](../../units/publication/wright-organic-architecture-1910.md) — 证据（1900s 宣言/纲领）
+- [穆特修斯《制造联盟的目标》（节选）（Aims of the Werkbund (excerpt)）](../../units/publication/muthesius-aims-of-the-werkbund.md) — 证据（1900s 宣言/纲领）
+- [《制造联盟论点与反论点》（1914）（Werkbund Theses and Antitheses (1914)）](../../units/publication/werkbund-theses-and-antitheses-1914.md) — 证据（1900s 宣言/纲领）
+- [材料与构造的诚实（Honesty of Materials and Construction）](../../units/concept/honesty-of-materials-and-construction.md) — 证据（1900s 宣言/纲领）
+- [摆脱装饰（Freedom from Ornament）](../../units/concept/freedom-from-ornament.md) — 证据（1900s 宣言/纲领）
+- [有机建筑（Organic Architecture）](../../units/concept/organic-architecture.md) — 证据（1900s 宣言/纲领）
+- [第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）](../../units/event/third-german-exhibition-of-applied-art-1906.md) — 证据（1900s 宣言/纲领）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

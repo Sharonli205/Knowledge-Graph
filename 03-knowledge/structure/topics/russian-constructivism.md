@@ -115,6 +115,19 @@
 - [恰伊科夫（И·恰伊科夫）（I. Chaikov）](../../units/person/alexei-chaikov.md) — 证据（构成主义/苏联前卫）
 - [1927年莫斯科首届现代建筑展海报（Poster for the First Exhibition of Contemporary Architecture in Moscow, 1927）](../../units/work/first-modern-architecture-exhibition-poster-1927.md) — 证据（构成主义/苏联前卫）
 
+- [诸艺术主义（Die Kunstismen / The Isms of Art）](../../units/publication/die-kunstismen.md) — 证据（现代艺术运动/构成主义）
+- [诸艺术主义（1990年重印本）（Die Kunstismen, 1990 reprint）](../../units/publication/die-kunstismen-1990-reprint.md) — 证据（现代艺术运动/构成主义）
+- [Eugen Rentsch 出版社（Eugen Rentsch Verlag）](../../units/institution/eugen-rentsch-verlag.md) — 证据（现代艺术运动/构成主义）
+- [真实主义（Verism）](../../units/culture/verism.md) — 证据（现代艺术运动/构成主义）
+- [梅尔兹（Merz）](../../units/culture/merz.md) — 证据（现代艺术运动/构成主义）
+- [《MERZ》杂志（MERZ (journal)）](../../units/publication/merz-journal.md) — 证据（现代艺术运动/构成主义）
+- [形而上学绘画（Metaphysical painting）](../../units/culture/metaphysical-painting.md) — 证据（现代艺术运动/构成主义）
+- [抽象电影（Abstract film）](../../units/culture/abstract-film.md) — 证据（现代艺术运动/构成主义）
+- [抽象艺术（Abstract art）](../../units/culture/abstract-art.md) — 证据（现代艺术运动/构成主义）
+- [新造型主义（Neoplasticism）](../../units/concept/neoplasticism.md) — 证据（现代艺术运动/构成主义）
+- [色彩同时性（Simultanism）](../../units/concept/simultanism.md) — 证据（现代艺术运动/构成主义）
+- [奥兰德·罗德里格（Olinde Rodrigues）](../../units/person/olinde-rodrigues.md) — 证据（现代艺术运动/构成主义）
+
 ## 边界
 不含 Vkhutemas 基础课程制度（另属 Vkhutemas Topic）；不含苏联后期社会主义现实主义。
 

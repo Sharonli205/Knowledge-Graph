@@ -46,6 +46,7 @@ location: ""
 
 **与person**
 - `founder_of`（入）：[莱奥波多·门德斯](../person/leopoldo-mendez.md)。门德斯提出创办工作室的想法
+- `member_of`（入）：[莱娜·贝格纳](../person/lena-bergner.md)。与迈耶同为 TGP 成员和编辑
 
 **与procedure**
 - `uses_procedure`（出）：[亚麻油毡浮雕版](../procedure/linoleum-cut.md)。TGP传单多以亚麻油毡浮雕版制作插画

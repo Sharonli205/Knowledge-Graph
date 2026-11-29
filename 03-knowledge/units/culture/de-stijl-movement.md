@@ -45,6 +45,7 @@ location: ""
 
 **与work**
 - `instantiates`（入）：[红蓝椅](../work/red-and-blue-chair.md)。红蓝椅以线与面构成体现风格派原则
+- `influenced_by`（入）：[1922年扶手椅（Armchair, 1922）](../work/armchair-1922.md)。来源称布劳耶1921至1925年家具明显受风格派影响
 
 **与person**
 - `member_of`（入）：[维尔莫什·哈查尔](../person/vilmos-huszar.md)。1918年签署第一个风格派宣言

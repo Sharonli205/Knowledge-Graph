@@ -46,3 +46,6 @@ location: ""
 
 **与institution**
 - `part_of`（出）：[包豪斯](../institution/bauhaus.md)。丛书由格罗皮乌斯与莫霍利合作编辑，用于介绍包豪斯
+
+**与publication**
+- `part_of`（入）：[《绘画、摄影、电影》](../publication/painting-photography-film.md)。包豪斯丛书第八种

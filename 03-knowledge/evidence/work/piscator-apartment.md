@@ -1,0 +1,8 @@
+# 证据：piscator-apartment
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-piscator-apartment-001 | units/work/piscator-apartment | 委托 | wilk-marcel-breuer-furniture-and-interiors-1981 | L660 | In 1927, Breuer was commissioned to renovate the apartment of one of the best-known members of the European avant-garde, the theater producer Erwin Piscator. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
+| evd-piscator-apartment-002 | units/work/piscator-apartment | 餐厅 | wilk-marcel-breuer-furniture-and-interiors-1981 | L662 | Perhaps the most dramatic space was the dining room (fig. 56). As in most of Breuer's newly renovated apartments, he stripped the walls of moldings, leaving them completely bare and, in all likelihood, painted white. | interpretive_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
+| evd-piscator-apartment-003 | units/work/piscator-apartment | 卧室 | wilk-marcel-breuer-furniture-and-interiors-1981 | L666 | The bedroom of Mr. Piscator (fig. 59) (as usual, there were separate bedrooms for married couples) could more properly be termed a bedroom-gymnasium. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
+| evd-piscator-apartment-004 | units/work/piscator-apartment | 健身器械 | wilk-marcel-breuer-furniture-and-interiors-1981 | L687 | An entire wall was devoted to carefully arranged exercise equipment, which was used by Piscator each day upon rising. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |

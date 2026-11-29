@@ -1,0 +1,450 @@
+{
+  "batch": "wilk-marcel-breuer-furniture-and-interiors-1981-batch1",
+  "source_ids": ["wilk-marcel-breuer-furniture-and-interiors-1981"],
+  "items": [
+    {
+      "slug": "standard-mobel",
+      "title_zh": "标准家具公司（Standard-Möbel）",
+      "name_en": "Standard-Möbel",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Standard-Möbel", "标准家具公司", "Standard-Möbel Lengyel & Co."],
+      "location": "",
+      "description_zh": "1926年末或1927年初由匈牙利建筑师卡尔曼·伦吉尔与布劳耶合伙创办，制造并销售布劳耶的钢管家具。1927年首次在住宅展展出，首批产品目录由赫伯特·拜耳设计、包豪斯印刷厂印制。1929年4月被索耐特收购，其设计权随之转移。",
+      "description_en": "",
+      "body": [
+        {"field": "创办时间", "value": "约1926年末至1927年初"},
+        {"field": "创办人", "value": "卡尔曼·伦吉尔、马塞尔·布劳耶"},
+        {"field": "产品", "value": "布劳耶钢管家具"},
+        {"field": "结局", "value": "1929年4月被索耐特收购"}
+      ],
+      "context": "威克在叙述布劳耶德绍时期钢管家具的商品化时，专节讨论Standard-Möbel的成立、目录与出售。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出创办人、时间、产品目录与出售经过的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "创办", "span": "L593", "quote": "The firm, Standard-Möbel, later known as Standard-Möbel G.m.b.H. and then as Standard-Möbel Lengyel & Co., was begun by another Hungarian architect, Kalman Lengyel, in partnership with Breuer.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "创办时间", "span": "L593", "quote": "Although the founding date of the company is unknown, Lengyel must have come to Breuer either in late 1926 or early 1927 and proposed a joint business venture.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "早期记录", "span": "L609", "quote": "The earliest record of Standard-Möbel's existence is the exhibition of their furniture at a housing exhibition in June 1927.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "首批目录", "span": "L609–L611", "quote": "Around that time they probably issued their first catalog (fig. 45), which was designed by Breuer's Bauhaus friend and colleague Herbert Bayer and printed by the Bauhaus printing press.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "目录", "span": "L631", "quote": "A second Standard-Möbel catalog was printed in mid-1928.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "出售", "span": "L856", "quote": "It was not until 11 April 1929 that Thonet puchased Standard-Möbel from Lorenz, including the rights to all of the other Breuer designs.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/marcel-breuer", "note": "来源称公司由伦吉尔与布劳耶合伙创办"}
+      ]
+    },
+    {
+      "slug": "bauhaus-carpentry-workshop",
+      "title_zh": "包豪斯木工工坊（Bauhaus Carpentry Workshop）",
+      "name_en": "Bauhaus Carpentry Workshop",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["包豪斯木工工坊", "Bauhaus carpentry workshop", "Bauhaus woodworking shop"],
+      "location": "",
+      "description_zh": "包豪斯魏玛时期的木工／家具工坊。1921年由形式导师约翰内斯·伊顿与工艺导师约瑟夫·扎赫曼指导；1922年格罗皮乌斯接任形式导师，1925年布劳耶任负责人至1928年。德绍时期该工坊制作了食堂长桌等家具。",
+      "description_en": "",
+      "body": [
+        {"field": "所属", "value": "包豪斯"},
+        {"field": "1921年导师", "value": "约翰内斯·伊顿（形式）、约瑟夫·扎赫曼（工艺）"},
+        {"field": "1925年负责人", "value": "马塞尔·布劳耶"}
+      ],
+      "context": "威克以该工坊为线索叙述布劳耶从学生到工坊负责人的经历，以及包豪斯家具生产的组织方式。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出工坊导师、负责人更替与生产活动的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "1921年导师", "span": "L255", "quote": "In 1921, the wood or carpentry workshop was directed by Form Master Johannes Itten, one of the most charismatic and controversial of the original Bauhaus masters, who also taught the introductory course, and Craft Master Joseph Zachmann.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "导师更替", "span": "L322", "quote": "In this same year Gropius became Form Master of the shop, replacing Itten, and Reinhold Weidensee became Crafts Master.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "负责人", "span": "L210", "quote": "Marcel Breuer entered the Bauhaus in Weimar in 1920 as a student. He graduated in 1924, left briefly to live and work in Paris, but returned in 1925 to become head of the carpentry workshop, remaining until 1928, when he left for good.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "生产", "span": "L507", "quote": "For the adjacent Bauhaus canteen (fig. 30), Breuer designed, and the cabinetmaking workshop built, a series of long dining tables, extremely simple in construction and appearance, based on his design of 1923 (fig. 11).", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/bauhaus", "note": "木工工坊为包豪斯下属工坊"},
+        {"predicate": "led_by", "target": "person/johannes-itten", "note": "1921年伊顿任形式导师"},
+        {"predicate": "led_by", "target": "person/marcel-breuer", "note": "布劳耶1925至1928年任木工工坊负责人"}
+      ]
+    },
+    {
+      "slug": "breuer-yorke",
+      "title_zh": "布劳耶与约克建筑事务所（Breuer & Yorke）",
+      "name_en": "Breuer & Yorke",
+      "type": "institution",
+      "sub_type": "firm",
+      "aliases": ["Breuer & Yorke", "布劳耶与约克"],
+      "location": "",
+      "description_zh": "布劳耶1935年移居英国后与英国建筑师F. S. R. 约克组成的建筑合伙关系。布劳耶所有英国建筑工作均以该名义发表，盖恩住宅室内即以此名义面世。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "1935"},
+        {"field": "合伙人", "value": "马塞尔·布劳耶、F. S. R. 约克"},
+        {"field": "地点", "value": "英国"}
+      ],
+      "context": "威克在“England and Isokon”一章叙述布劳耶移居英国、与约克合伙及以此名义发表的室内与建筑作品。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出合伙关系的建立、名义使用与代表作品的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "合伙与署名", "span": "L1472", "quote": "He had visited England that summer, and although their formal agreement was not reached until November, Breuer had already designed one interior which, like all of his English architectural work, was published under the name of Breuer & Yorke.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "通信", "span": "L1330", "quote": "Yorke and Breuer began corresponding about the possibility of Breuer's coming to England to form a partnership with Yorke.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "盖恩馆", "span": "L1533", "quote": "The open planning of the pavilion and the details of construction were completely Miesian in origin.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/marcel-breuer", "note": "布劳耶为合伙关系的一方"}
+      ]
+    },
+    {
+      "slug": "anton-lorenz",
+      "title_zh": "安东·洛伦茨（Anton Lorenz）",
+      "name_en": "Anton Lorenz",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": ["Anton Lorenz", "安东·洛伦茨"],
+      "location": "",
+      "description_zh": "1891年生于布达佩斯，原为历史和地理教师，1920年转入锁业，1927年结识伦吉尔。1928年起在自有金属工坊制造布劳耶椅子并任标准家具总经理；1929年注册悬臂扶手椅、成立DESTA并起诉索耐特，由此长期控制直腿悬臂椅权利。后移居美国，1964年去世。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1891—1964"},
+        {"field": "出生地", "value": "布达佩斯"},
+        {"field": "角色", "value": "企业家、专利持有人"},
+        {"field": "相关公司", "value": "Standard-Möbel、DESTA"}
+      ],
+      "context": "威克用专节“Anton Lorenz and the Business of Tubular Steel”说明早期悬臂椅设计归属混乱的商业与法律原因。",
+      "controversy": "布劳耶称洛伦茨为“专利强盗”；洛伦茨则自认是商业侵权受害者，双方对设计归属各执一词。",
+      "admission": {"role": "subject", "reason": "来源给出其生平、职务、公司设立与诉讼结果的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "生平", "span": "L840", "quote": "Lorenz was born in Budapest in 1891. He taught history and geography there until 1919, when he moved to Leipzig with his wife, an opera singer who had been offered a contract to sing there.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "转入商界", "span": "L840", "quote": "In 1920 he went into the lock business and became successful enough to move to Berlin, where in 1927 he met Kalman Lengyel, who had already founded Standard-Möbel, and who was looking for a firm to make the small line of Breuer's furniture in larger quantities.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "任职", "span": "L840", "quote": "At the beginning of 1928 Lorenz came to an agreement whereby he began to manufacture the chairs in his own metal workshop, and became general manager of Standard.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "DESTA", "span": "L866", "quote": "Finally, in September of 1929, Lorenz began a new tubular-steel company, Deutsche Stahlmöbel, or DESTA, which issued its first catalog in October.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "诉讼结果", "span": "L874", "quote": "The result of these decisions was that Lorenz, who now owned the original Stam design, was confirmed as the sole owner of an artistic copyright on the aesthetic or artistic principle of the straight-legged cantilever in side chairs and armchairs.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "晚年", "span": "L886", "quote": "After Lorenz immigrated to the United States, he contracted with the Barcolo Company to market a new, upholstered version of his adjustable reclining chair as the Barca Lounger, one of the most popular chairs of the postwar period, one which appeared to be completely unrelated to the progressive designs Lorenz had previously marketed. In 1964 Lorenz died.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/standard-mobel", "note": "1928年起任Standard-Möbel总经理"}
+      ]
+    },
+    {
+      "slug": "jack-pritchard",
+      "title_zh": "杰克·普里查德（Jack Pritchard）",
+      "name_en": "Jack Pritchard",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": ["Jack Pritchard", "杰克·普里查德"],
+      "location": "",
+      "description_zh": "1899年生于伦敦，在剑桥学习工程与经济学，1925年入Venesta胶合板公司。1931年主导创立Isokon公司，1935年末另设Isokon家具公司，推动现代家具与胶合板家具在英国的产销。",
+      "description_en": "",
+      "body": [
+        {"field": "生年", "value": "1899"},
+        {"field": "出生地", "value": "伦敦"},
+        {"field": "职务", "value": "Isokon创始人"},
+        {"field": "相关公司", "value": "Venesta、Isokon"}
+      ],
+      "context": "威克在Isokon章节以普里查德为英国现代设计与胶合板家具推广的核心人物。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出其教育、任职、公司创立与家具公司设立时间的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "生平", "span": "L1345", "quote": "Jack Pritchard is a unique individual who was the driving force behind several attempts at introducing modern architecture and design into England. Born in 1899 in London and educated in engineering and economics at Cambridge, Pritchard has a deep interest in design and design education, particularly as taught and practiced at the Bauhaus.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "Venesta", "span": "L1345", "quote": "After marrying his wife Molly, a bacteriologist, he went to work for the Venesta Plywood Company in 1925.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "创立Isokon", "span": "L1347", "quote": "Pritchard's most impressive accomplishment was his leading role in the founding of the Isokon Company, established in 1931 to promote and realize modern design.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "家具公司", "span": "L1353", "quote": "The Isokon Furniture Company (fig. 127) was established at the end of November or beginning of December 1935.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founder_of", "target": "institution/isokon", "note": "来源称其主导创立Isokon公司"}
+      ]
+    },
+    {
+      "slug": "piscator-apartment",
+      "title_zh": "皮斯卡托公寓室内（Piscator Apartment）",
+      "name_en": "Piscator Apartment",
+      "type": "work",
+      "sub_type": "interior",
+      "aliases": ["Piscator apartment", "皮斯卡托公寓"],
+      "location": "柏林",
+      "description_zh": "1927年布劳耶为剧院导演埃尔温·皮斯卡托改造的柏林公寓。餐厅墙面去除线脚、通体刷白，沿墙设悬挂储物带；皮斯卡托卧室兼作健身房，整面墙布置健身器械。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1927"},
+        {"field": "地点", "value": "柏林"},
+        {"field": "委托人", "value": "埃尔温·皮斯卡托"},
+        {"field": "类型", "value": "公寓改造"}
+      ],
+      "context": "威克将皮斯卡托公寓列为布劳耶柏林时期最重要的室内改造之一，并借其说明现代室内与健康、健身话语的关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出委托、时间、地点与具体房间设计的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "委托", "span": "L660", "quote": "In 1927, Breuer was commissioned to renovate the apartment of one of the best-known members of the European avant-garde, the theater producer Erwin Piscator.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "餐厅", "span": "L662", "quote": "Perhaps the most dramatic space was the dining room (fig. 56). As in most of Breuer's newly renovated apartments, he stripped the walls of moldings, leaving them completely bare and, in all likelihood, painted white.", "scope": "interpretive_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "卧室", "span": "L666", "quote": "The bedroom of Mr. Piscator (fig. 59) (as usual, there were separate bedrooms for married couples) could more properly be termed a bedroom-gymnasium.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "健身器械", "span": "L687", "quote": "An entire wall was devoted to carefully arranged exercise equipment, which was used by Piscator each day upon rising.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/marcel-breuer", "note": "布劳耶受委托改造公寓"},
+        {"predicate": "located_at", "target": "place/berlin", "note": "公寓位于柏林"}
+      ]
+    },
+    {
+      "slug": "armchair-1922",
+      "title_zh": "1922年扶手椅（Armchair, 1922）",
+      "name_en": "Armchair, 1922",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["1922 armchair", "1922年扶手椅"],
+      "location": "",
+      "description_zh": "布劳耶1922年设计的扶手椅，在包豪斯木工坊制作多个版本。椅子由悬浮于空间的平面构件组成，被视为新风格派构造，与里特维德的椅子关系密切，并已显露悬挑结构原则。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1922"},
+        {"field": "制作", "value": "包豪斯木工工坊"}
+      ],
+      "context": "威克在讨论风格派影响时，把1922年扶手椅作为布劳耶木制家具中最典型的新风格派构造。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出年代、制作工坊、形式分析与风格派关系的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "年代与制作", "span": "L320–L321", "quote": "In 1922, the constructivist aesthetic implicit in Breuer's Sommerfeld house furniture emerged full-blown in an important armchair (fig. 7), several versions of which were made in the Bauhaus woodworking shop.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "风格", "span": "L324", "quote": "Without precedent at the Bauhaus, the chair is a carefully composed series of planar elements floating in space. It is a neo-de Stijl construction very much related to the chairs of Gerrit Rietveld.", "scope": "interpretive_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "悬挑", "span": "L330", "quote": "What becomes of some interest in the 1922 chair is the structural principle of the cantilever, that is, the projection of a given element beyond its support.", "scope": "interpretive_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "风格派影响", "span": "L316", "quote": "All of his known furniture from 1921 until 1925 showed the clear and unmistakable influence of de Stijl, particularly of Rietveld's furniture, which played a singularly important role in Breuer's art.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/marcel-breuer", "note": "1922年扶手椅为布劳耶设计"},
+        {"predicate": "influenced_by", "target": "person/gerrit-rietveld", "note": "来源称其与里特维德的椅子关系密切"},
+        {"predicate": "influenced_by", "target": "culture/de-stijl-movement", "note": "来源称布劳耶1921至1925年家具明显受风格派影响"},
+        {"predicate": "instantiates", "target": "culture/de-stijl-movement", "note": "来源称其为新风格派构造"}
+      ]
+    },
+    {
+      "slug": "b9-stool",
+      "title_zh": "B9凳（Model B9 Stool）",
+      "name_en": "Model B9 Stool",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["B9 stool", "B9凳", "nesting stools"],
+      "location": "",
+      "description_zh": "布劳耶1925—26年设计的两段弯钢管凳，可作凳或小桌，1927年衍生为套叠桌。它是布劳耶最喜欢的设计，极轻、不占视觉空间、为钢管家具中最便宜者；米斯与勒·柯布西耶都设计过明显模仿它的凳子。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1925—26"},
+        {"field": "材料", "value": "钢管"},
+        {"field": "型号", "value": "B9"},
+        {"field": "用途", "value": "凳／套叠桌"}
+      ],
+      "context": "威克把B9凳视为布劳耶对钢管家具最简单、最成功的解答，并作为其后续套叠桌与悬臂椅构思的起点。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出年代、构造、用途与影响评价的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "设计年代", "span": "L484", "quote": "In late 1925 and early 1926, he designed a set of folding theater chairs (fig. 29), a small stool (fig. 31), and a side chair (fig. 32).", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "年代与评价", "span": "L509", "quote": "The stool, which was modified in size as a group of nesting tables in 1927, was a refined and elegant design—it was also Breuer's favorite.", "scope": "source_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "构造与特点", "span": "L511", "quote": "Made from two pieces of bent tubular steel, the stool was so successful because it was remarkably light, visually unobtrusive, the least expensive of all the tubular-steel designs, and could be used either as a stool or as a table.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "影响", "span": "L511", "quote": "Testimony to its ingenuity was provided by both Mies van der Rohe and Le Corbusier, who designed stools which were clearly imitations of the Breuer original.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/marcel-breuer", "note": "B9凳为布劳耶设计"},
+        {"predicate": "instantiates", "target": "term/tubular-steel-furniture", "note": "凳以两段弯钢管构成"}
+      ]
+    },
+    {
+      "slug": "isokon-stacking-chair",
+      "title_zh": "Isokon堆叠椅（Isokon Stacking Chair）",
+      "name_en": "Isokon Stacking Chair",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Isokon stacking chair", "Isokon堆叠椅"],
+      "location": "",
+      "description_zh": "Isokon 1936年末生产的胶合板堆叠椅。每把需九个部件，两对腿由宽胶合板横撑连接；结构依赖大量胶接与螺栓节点，整体稳定性不足。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1936"},
+        {"field": "材料", "value": "胶合板"},
+        {"field": "制造", "value": "Isokon"},
+        {"field": "结构", "value": "九件式"}
+      ],
+      "context": "威克以Isokon堆叠椅说明布劳耶把胶合板家具投入量产时遇到的结构与成本矛盾。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出生产时间、部件数量、构造与结构缺陷的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "生产与年代", "span": "L1432", "quote": "The stacking chair that was finally manufactured and sold by Isokon (figs. 134, 135) was a far more complex but only slightly less problematic design. It dated from late 1936.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "构造", "span": "L1432", "quote": "Nine pieces were required for the construction of each stacking side chair.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "结构缺陷", "span": "L1446", "quote": "Yet it too suffered from an overall lack of stability. It had no inherent strength; everything was dependent on glued or bolted joints—of which there were too many.", "scope": "interpretive_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "市场预期", "span": "L1428", "quote": "Pritchard thought it would be Isokon's most successful model.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/marcel-breuer", "note": "堆叠椅为布劳耶设计"}
+      ]
+    },
+    {
+      "slug": "gane-house-interior",
+      "title_zh": "盖恩住宅室内（Gane House Interior）",
+      "name_en": "Gane House Interior",
+      "type": "work",
+      "sub_type": "interior",
+      "aliases": ["Gane house", "盖恩住宅"],
+      "location": "布里斯托",
+      "description_zh": "1935年布劳耶为布里斯托家具制造商克罗夫顿·盖恩改造的住宅室内，以Breuer & Yorke名义发表。入口设钢管栏杆楼梯，起居室有嵌入式枫木书桌与书架；作者称其为英国最引人注目的新室内之一。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1935"},
+        {"field": "地点", "value": "布里斯托"},
+        {"field": "委托人", "value": "克罗夫顿·盖恩"},
+        {"field": "设计者", "value": "Breuer & Yorke"}
+      ],
+      "context": "威克把盖恩住宅视为布劳耶英国时期室内设计的高点，并强调其适应英国趣味的柔和风格。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出委托、时间、地点、具体做法与评价的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "委托", "span": "L1474", "quote": "This first commission, carried out during mid-1935, before Breuer had taken up residence in England, was the renovation of a nondescript free-standing two-story house recently purchased by Crofton Gane of Bristol.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "评价", "span": "L1482", "quote": "The Gane commission resulted in one of the most striking new interiors in England, and a significant work in Breuer's career.", "scope": "interpretive_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "楼梯", "span": "L1494", "quote": "The entrance to the house was dominated by a staircase, a light and transparent structure made with tubular-steel balustrade, metal supports, and risers all painted gray and blue.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "历史定位", "span": "L1580", "quote": "He designed one of the finest interiors of the period: the Gane house.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/breuer-yorke", "note": "英国建筑工作以Breuer & Yorke名义发表"}
+      ]
+    },
+    {
+      "slug": "frank-house",
+      "title_zh": "弗兰克住宅（Frank House）",
+      "name_en": "Frank House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Frank house", "弗兰克住宅"],
+      "location": "匹兹堡",
+      "description_zh": "1939年格罗皮乌斯与布劳耶为匹兹堡弗兰克家族设计的住宅，当时被称为国际风格中最大的住宅。室内几乎全部家具与灯具由建筑师设计，专为住宅制作至少九十件家具；材料与形式极为丰富，作者认为其克制不足。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1939"},
+        {"field": "地点", "value": "匹兹堡"},
+        {"field": "设计者", "value": "格罗皮乌斯、布劳耶"},
+        {"field": "家具", "value": "至少九十件专为住宅制作"}
+      ],
+      "context": "威克把弗兰克住宅作为布劳耶美国时期最完整的室内工程，同时批评其形式与材料过于繁复。",
+      "controversy": "同时代评论称赞其材料运用，但认为独立家具造型怪诞、材料组合奇特；威克也认为其缺乏克制。",
+      "admission": {"role": "subject", "reason": "来源给出委托、年代、地点、规模与家具数量的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "委托", "span": "L1620", "quote": "In 1939, Gropius and Breuer were commissioned to design a house for the Frank family of Pittsburgh.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "规模", "span": "L1620", "quote": "At the time, it was described as \"probably the largest residence ever built in the International Style.\"", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "家具数量", "span": "L1672", "quote": "There were at least ninety pieces of furniture specially made for the Frank house, and well over twenty lighting units, all designed by the architects.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "评价", "span": "L1686", "quote": "What made it so unusual was the lack of restraint in terms of the variety of materials and forms employed; the results did indeed appear to be extreme.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/walter-gropius", "note": "格罗皮乌斯与布劳耶共同设计"},
+        {"predicate": "created_by", "target": "person/marcel-breuer", "note": "布劳耶负责大部分室内与家具"},
+        {"predicate": "instantiates", "target": "culture/international-style", "note": "当时被称为国际风格中最大的住宅"}
+      ]
+    },
+    {
+      "slug": "geller-house",
+      "title_zh": "盖勒住宅（Geller House）",
+      "name_en": "Geller House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Geller house", "盖勒住宅"],
+      "location": "长岛",
+      "description_zh": "1945年布劳耶在长岛为盖勒家族设计的住宅，是他战时首个独立建成的委托，也是其“双核”住宅的代表。原计划为九个房间设计四十把椅子，实际有三种基本椅型。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1945"},
+        {"field": "地点", "value": "长岛"},
+        {"field": "类型", "value": "双核住宅"},
+        {"field": "家具", "value": "原计划四十把椅子，三种基本椅型"}
+      ],
+      "context": "威克以盖勒住宅说明布劳耶战后独立执业与“双核”住宅理念的形成。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出年代、地点、独立执业意义与家具计划的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "委托与定位", "span": "L1736", "quote": "His first independent commission to be built during the war years was a house for the Geller family, on Long Island.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "历史评价", "span": "L1736", "quote": "The Geller house (figs. 166-69) was a landmark of Breuer's later career and, with the exception of the Harnismacher house, was the most extensively published of his buildings.", "scope": "source_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "双核", "span": "L1736", "quote": "It was a \"binuclear\" house, based on a design idea Breuer had been working on during the preceding years, one that would be widely imitated during the next decade.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "家具计划", "span": "L1746", "quote": "The original plans for the nine-room house (excluding the guest wing) called for forty specially designed chairs.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "椅型", "span": "L1746", "quote": "There were actually three basic chair designs: a large lounge chair (fig. 168), a dining side chair or armchair (fig. 169), and a stacking side chair (fig. 171).", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/marcel-breuer", "note": "盖勒住宅为布劳耶独立执业后的首个建成项目"}
+      ]
+    },
+    {
+      "slug": "moma-1948-low-cost-furniture-competition",
+      "title_zh": "1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）",
+      "name_en": "MoMA International Competition for Low-Cost Furniture Design, 1948",
+      "type": "event",
+      "sub_type": "competition",
+      "aliases": ["1948 MoMA competition", "MoMA低成本家具竞赛"],
+      "location": "纽约",
+      "description_zh": "纽约现代艺术博物馆1948年举办的低成本家具设计国际竞赛，旨在推动战后住房市场可负担家具的生产。布劳耶与美国林产品实验室合作参赛，作品未获奖；椅子以酚醛胶合板与橡胶连接件构成。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1948"},
+        {"field": "主办", "value": "纽约现代艺术博物馆"},
+        {"field": "布劳耶结果", "value": "未获奖"},
+        {"field": "合作机构", "value": "United States Forests Products Laboratory"}
+      ],
+      "context": "威克以该竞赛说明布劳耶战后在胶合板家具上追求低成本、可量产与弹性的设计研究。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出竞赛名称、目的、时间、参赛结果与技术方案的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "竞赛", "span": "L1761", "quote": "The culmination of these ideas came in the chairs he designed two years later for The Museum of Modern Art's 1948 International Competition for Low-Cost Furniture Design.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "目的", "span": "L1761", "quote": "The competition was intended to encourage the production of affordable, well-designed furniture to fulfill the demand for such products in the burgeoning postwar housing market.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "参赛", "span": "L1761", "quote": "Breuer's project for the competition (which in fact did not win a prize) was carried out as a \"design research team\" project in association with the United States Forests Products Laboratory, which provided technical assistance on materials and construction techniques.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "材料", "span": "L1804", "quote": "The supporting members were made of one-inch bakelite-glued plywood with cross-laminations of hardwood.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "连接", "span": "L1806", "quote": "The various parts were connected not only with screws, but with small pieces of rubber of varying widths.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "竞赛由纽约现代艺术博物馆举办"}
+      ]
+    },
+    {
+      "slug": "the-house-interior",
+      "title_zh": "《室内》（The House Interior）",
+      "name_en": "The House Interior",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": ["The House Interior", "《室内》", "Das Haus-Interieur"],
+      "location": "",
+      "description_zh": "布劳耶1931年在代尔夫特技术大学演讲、同年5月7日以改写形式发表于《Bauwelt》的文章。文中主张室内应从内部与平面出发，空间经济要求住宅像机器一样建造，构件应标准化、可组合。",
+      "description_en": "",
+      "body": [
+        {"field": "初刊", "value": "1931"},
+        {"field": "载体", "value": "代尔夫特技术大学演讲；《Bauwelt》1931年5月7日"},
+        {"field": "作者", "value": "马塞尔·布劳耶"}
+      ],
+      "context": "威克将这篇演讲作为附录二全文收录，用以呈现布劳耶本人的室内设计理论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出演讲地点、时间、发表载体与主要论点的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "发表信息", "span": "L1948", "quote": "From a lecture given by Breuer at the Technical University, Delft, 1931, published in a slightly different form in the German magazine Bauwelt (7 May 1931).", "scope": "bibliographic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "室内观", "span": "L1950", "quote": "The crucial formation of the new home finds its initial solution from within, in other words, from the interior.", "scope": "source_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "机器住宅", "span": "L1972", "quote": "The necessity for the utmost economy in space demands a machine for living, which must actually be constructed like a machine, with engineering developments and the latest in mechanization.", "scope": "source_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "标准化", "span": "L1984", "quote": "Such units should be standard, so that they can be combined. The goal must be not to produce a finished model complete in itself, but rather to produce basic units that can be combined and recombined at any time.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/marcel-breuer", "note": "文章由布劳耶演讲并改写发表"}
+      ]
+    },
+    {
+      "slug": "cutout-plywood-furniture",
+      "title_zh": "胶合板切割家具原则（Cutout-Plywood Furniture）",
+      "name_en": "Cutout-Plywood Furniture",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["cutout-plywood furniture", "胶合板切割家具"],
+      "location": "",
+      "description_zh": "布劳耶在Isokon模压胶合板实验之后发展的胶合板家具原则：胶合板没有木材的纹理结构，因而可自由切割、打孔而不牺牲强度，并可在小工坊用拼图锯制作、低成本组装。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "马塞尔·布劳耶"},
+        {"field": "材料", "value": "胶合板"},
+        {"field": "特征", "value": "自由切割、打孔而不牺牲强度"},
+        {"field": "生产", "value": "小工坊制作、低前期成本"}
+      ],
+      "context": "威克在“Cutout-Plywood Furniture”一节引用布劳耶的自述，阐明该原则的材料学依据与经济动机。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出原则提出者、材料依据、形式可能性和生产方式的实质陈述"},
+      "claims": [
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "起源", "span": "L1690", "quote": "Breuer began designing cutout-plywood furniture after his first experiments with molded and bent plywood for Isokon.", "scope": "basic_fact"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "生产动机", "span": "L1690", "quote": "The main appeal of furniture made from pieces of plywood that needed only to be cut out with a jigsaw and then assembled was that models could be made in a small workshop, and since the furniture could be easily produced, it could be sold at a relatively low price.", "scope": "source_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "原则", "span": "L1694", "quote": "This type of furniture represents a new principle in using plywood, which allows forms characteristic only of this material. The quality of plywood which mainly differentiates it from wood is the elimination of the structural quality of its grain.", "scope": "source_claim"},
+        {"source_id": "wilk-marcel-breuer-furniture-and-interiors-1981", "field": "形式可能", "span": "L1694", "quote": "It is therefore possible to cut out plywood in free forms, or to perforate it, without sacrificing its strength.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/marcel-breuer", "note": "该原则由布劳耶提出并实践"}
+      ]
+    }
+  ]
+}

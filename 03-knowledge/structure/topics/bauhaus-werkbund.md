@@ -101,6 +101,79 @@
 - [新包豪斯（New Bauhaus, Chicago）](../../units/institution/new-bauhaus-chicago.md) — 证据（呼捷玛斯—包豪斯交流）
 - [构成主义向包豪斯的迁移（Transfer of Constructivism to the Bauhaus）](../../units/concept/constructivism-transfer-to-bauhaus.md) — 证据（呼捷玛斯—包豪斯交流）
 
+- [构成教育（Kōsei education）](../../units/concept/kosei-education.md) — 证据（跨域文献：包豪斯/先锋派）
+- [诸艺术主义（Die Kunstismen / The Isms of Art）](../../units/publication/die-kunstismen.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《MERZ》杂志（MERZ (journal)）](../../units/publication/merz-journal.md) — 证据（跨域文献：包豪斯/先锋派）
+- [安东·洛伦茨（Anton Lorenz）](../../units/person/anton-lorenz.md) — 证据（跨域文献：包豪斯/先锋派）
+- [皮斯卡托公寓室内（Piscator Apartment）](../../units/work/piscator-apartment.md) — 证据（跨域文献：包豪斯/先锋派）
+- [有机建筑（Organic Architecture）](../../units/concept/organic-architecture.md) — 证据（跨域文献：包豪斯/先锋派）
+- [杰克·普里查德（Jack Pritchard）](../../units/person/jack-pritchard.md) — 证据（跨域文献：包豪斯/先锋派）
+- [布劳耶与约克建筑事务所（Breuer & Yorke）](../../units/institution/breuer-yorke.md) — 证据（跨域文献：包豪斯/先锋派）
+- [摆脱装饰（Freedom from Ornament）](../../units/concept/freedom-from-ornament.md) — 证据（跨域文献：包豪斯/先锋派）
+- [奥兰德·罗德里格（Olinde Rodrigues）](../../units/person/olinde-rodrigues.md) — 证据（跨域文献：包豪斯/先锋派）
+- [色彩同时性（Simultanism）](../../units/concept/simultanism.md) — 证据（跨域文献：包豪斯/先锋派）
+- [盖勒住宅（Geller House）](../../units/building/geller-house.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《三元芭蕾》（The Triadic Ballet）](../../units/work/triadic-ballet.md) — 证据（跨域文献：包豪斯/先锋派）
+- [柏林-魏森湖艺术学院（Berlin-Weißensee Art Academy）](../../units/institution/berlin-weissensee-art-academy.md) — 证据（跨域文献：包豪斯/先锋派）
+- [第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）](../../units/event/third-german-exhibition-of-applied-art-1906.md) — 证据（跨域文献：包豪斯/先锋派）
+- [卡拉巴万（Kala Bhavan）](../../units/institution/kala-bhavan.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯编织工坊（Bauhaus Weaving Workshop）](../../units/institution/bauhaus-weaving-workshop.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯壁纸（Bauhaus Wallpaper）](../../units/work/bauhaus-wallpaper.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《制造联盟论点与反论点》（1914）（Werkbund Theses and Antitheses (1914)）](../../units/publication/werkbund-theses-and-antitheses-1914.md) — 证据（跨域文献：包豪斯/先锋派）
+- [法里德·贝尔卡希亚（Farid Belkahia）](../../units/person/farid-belkahia.md) — 证据（跨域文献：包豪斯/先锋派）
+- [真实主义（Verism）](../../units/culture/verism.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯木工工坊（Bauhaus Carpentry Workshop）](../../units/institution/bauhaus-carpentry-workshop.md) — 证据（跨域文献：包豪斯/先锋派）
+- [里姆普尔建筑事务所（Rimpl Architectural Office）](../../units/institution/rimpl-architectural-office.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯有限公司（Bauhaus GmbH (Bauhaus Ltd.)）](../../units/institution/bauhaus-gmbh.md) — 证据（跨域文献：包豪斯/先锋派）
+- [“包豪斯风格”（Bauhaus Style）](../../units/concept/bauhaus-style.md) — 证据（跨域文献：包豪斯/先锋派）
+- [胶合板切割家具原则（Cutout-Plywood Furniture）](../../units/concept/cutout-plywood-furniture.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯剧院工坊（Bauhaus Theater Workshop）](../../units/institution/bauhaus-theater-workshop.md) — 证据（跨域文献：包豪斯/先锋派）
+- [胡伯特·霍夫曼（Hubert Hoffmann）](../../units/person/hubert-hoffmann.md) — 证据（跨域文献：包豪斯/先锋派）
+- [1953年包豪斯论战（The Bauhaus Debate of 1953）](../../units/event/bauhaus-debate-1953.md) — 证据（跨域文献：包豪斯/先锋派）
+- [穆特修斯《制造联盟的目标》（节选）（Aims of the Werkbund (excerpt)）](../../units/publication/muthesius-aims-of-the-werkbund.md) — 证据（跨域文献：包豪斯/先锋派）
+- [B9凳（Model B9 Stool）](../../units/work/b9-stool.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯摄影教学（Bauhaus Photography Instruction）](../../units/procedure/bauhaus-photography-instruction.md) — 证据（跨域文献：包豪斯/先锋派）
+- [露西娅·莫霍利（Lucia Moholy）](../../units/person/lucia-moholy.md) — 证据（跨域文献：包豪斯/先锋派）
+- [斯特拉·克拉姆里施（Stella Kramrisch）](../../units/person/stella-kramrisch.md) — 证据（跨域文献：包豪斯/先锋派）
+- [Isokon堆叠椅（Isokon Stacking Chair）](../../units/work/isokon-stacking-chair.md) — 证据（跨域文献：包豪斯/先锋派）
+- [索默费尔德住宅（Sommerfeld House）](../../units/building/sommerfeld-house.md) — 证据（跨域文献：包豪斯/先锋派）
+- [玛丽安·斯特伦格尔（Marianne Strengell）](../../units/person/marianne-strengell.md) — 证据（跨域文献：包豪斯/先锋派）
+- [1922年扶手椅（Armchair, 1922）](../../units/work/armchair-1922.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯书稿模型（Maquette of a Bauhaus Book）](../../units/work/maquette-of-a-bauhaus-book.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《构成教育体系》（Kōsei Kyōiku Taikei）（Kōsei Kyōiku Taikei (Handbook for Design Education)）](../../units/publication/kosei-kyoiku-taikei.md) — 证据（跨域文献：包豪斯/先锋派）
+- [梅尔兹（Merz）](../../units/culture/merz.md) — 证据（跨域文献：包豪斯/先锋派）
+- [Eugen Rentsch 出版社（Eugen Rentsch Verlag）](../../units/institution/eugen-rentsch-verlag.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《地毯》（Teppich）（Teppich (Carpet)）](../../units/work/teppich-paul-klee.md) — 证据（跨域文献：包豪斯/先锋派）
+- [工艺连续体（craft continuum）](../../units/concept/craft-continuum.md) — 证据（跨域文献：包豪斯/先锋派）
+- [大公萨克森工艺美术学校（Grand Ducal Saxon School of Arts and Crafts）](../../units/institution/grand-ducal-saxon-school-of-arts-and-crafts.md) — 证据（跨域文献：包豪斯/先锋派）
+- [赖特《有机建筑》（1910 节选）（Organic Architecture (excerpt, 1910)）](../../units/publication/wright-organic-architecture-1910.md) — 证据（跨域文献：包豪斯/先锋派）
+- [诸艺术主义（1990年重印本）（Die Kunstismen, 1990 reprint）](../../units/publication/die-kunstismen-1990-reprint.md) — 证据（跨域文献：包豪斯/先锋派）
+- [标准家具公司（Standard-Möbel）](../../units/institution/standard-mobel.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《室内》（The House Interior）](../../units/publication/the-house-interior.md) — 证据（跨域文献：包豪斯/先锋派）
+- [罗宾德拉纳特·泰戈尔（Rabindranath Tagore）](../../units/person/rabindranath-tagore.md) — 证据（跨域文献：包豪斯/先锋派）
+- [南达拉尔·博斯（Nandalal Bose）](../../units/person/nandalal-bose.md) — 证据（跨域文献：包豪斯/先锋派）
+- [莱娜·贝格纳（Lena Bergner）](../../units/person/lena-bergner.md) — 证据（跨域文献：包豪斯/先锋派）
+- [丽娜·博·巴尔迪（Lina Bo Bardi）](../../units/person/lina-bo-bardi.md) — 证据（跨域文献：包豪斯/先锋派）
+- [“德意志民族—德意志劳动”展（German People—German Work）](../../units/event/german-people-german-work.md) — 证据（跨域文献：包豪斯/先锋派）
+- [材料与构造的诚实（Honesty of Materials and Construction）](../../units/concept/honesty-of-materials-and-construction.md) — 证据（跨域文献：包豪斯/先锋派）
+- [凡·德·维尔德《1903 年纲领》（Programme (1903)）](../../units/publication/van-de-velde-programme-1903.md) — 证据（跨域文献：包豪斯/先锋派）
+- [蜂窝式建造（Wabenbau (Honeycomb Construction)）](../../units/concept/wabenbau.md) — 证据（跨域文献：包豪斯/先锋派）
+- [形而上学绘画（Metaphysical painting）](../../units/culture/metaphysical-painting.md) — 证据（跨域文献：包豪斯/先锋派）
+- [1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）](../../units/event/moma-1948-low-cost-furniture-competition.md) — 证据（跨域文献：包豪斯/先锋派）
+- [抽象艺术（Abstract art）](../../units/culture/abstract-art.md) — 证据（跨域文献：包豪斯/先锋派）
+- [乌尔姆凳（Ulm Hocker）](../../units/work/ulm-hocker.md) — 证据（跨域文献：包豪斯/先锋派）
+- [国家设计学院（NID）（National Institute of Design (NID)）](../../units/institution/national-institute-of-design.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《一部包豪斯电影：五年》（ein bauhaus-film. fünf jahre lang）](../../units/work/ein-bauhaus-film.md) — 证据（跨域文献：包豪斯/先锋派）
+- [波尔齐希《建筑中的发酵》（1906）（Fermentation in Architecture (1906)）](../../units/publication/poelzig-fermentation-in-architecture-1906.md) — 证据（跨域文献：包豪斯/先锋派）
+- [抽象电影（Abstract film）](../../units/culture/abstract-film.md) — 证据（跨域文献：包豪斯/先锋派）
+- [盖恩住宅室内（Gane House Interior）](../../units/work/gane-house-interior.md) — 证据（跨域文献：包豪斯/先锋派）
+- [《绘画、摄影、电影》（Painting, Photography, Film）](../../units/publication/painting-photography-film.md) — 证据（跨域文献：包豪斯/先锋派）
+- [包豪斯加尔各答展览（1922）（Bauhaus Calcutta Exhibition (1922)）](../../units/event/bauhaus-calcutta-exhibition-1922.md) — 证据（跨域文献：包豪斯/先锋派）
+- [瓦尔特·彼得汉斯（Walter Peterhans）](../../units/person/walter-peterhans.md) — 证据（跨域文献：包豪斯/先锋派）
+- [新造型主义（Neoplasticism）](../../units/concept/neoplasticism.md) — 证据（跨域文献：包豪斯/先锋派）
+- [卢斯《装饰与罪恶》（1908）（Ornament and Crime (1908)）](../../units/publication/loos-ornament-and-crime-1908.md) — 证据（跨域文献：包豪斯/先锋派）
+- [弗兰克住宅（Frank House）](../../units/building/frank-house.md) — 证据（跨域文献：包豪斯/先锋派）
+
 ## 边界
 不含美国流线型与消费设计；不含战后乌尔姆/系统设计。
 

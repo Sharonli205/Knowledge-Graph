@@ -73,6 +73,8 @@ location: ""
 - `created_by`（入）：[《关于两个方块》（Про два квадрата）](../publication/pro-dva-kvadrata.md)。来源称该书由利西茨基构思并出版
 - `created_by`（入）：[《为声音而作的马雅可夫斯基》（Маяковский для голоса）](../publication/mayakovsky-dlia-golosa.md)。来源称该书由利西茨基设计
 - `created_by`（入）：[《呼捷玛斯建筑学》](../publication/vkhutemas-architecture-publication.md)。来源称该刊封面由李西茨基设计
+- `created_by`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书名页署 Herausgegeben von El Lissitzky
+- `created_by`（入）：[《MERZ》杂志](../publication/merz-journal.md)。与施维特斯合编第8/9期（Nasci）
 
 **与work**
 - `created_by`（入）：[红色的楔子打击白色](../work/beat-the-whites-with-the-red-wedge.md)。利西茨基1920年海报采用至上主义语言变体

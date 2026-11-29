@@ -60,6 +60,7 @@ location: ""
 - `has_subject`（入）：[《现代建筑》杂志（Современная архитектура）](../publication/sovremennaya-arkhitektura.md)。来源称该刊是构成主义的实验场与宣传刊物
 - `has_subject`（入）：[《建筑》杂志（Архитектура，莫斯科建筑学会机关刊）](../publication/arkhitektura-mao.md)。来源称该封面是早期构成主义书籍图形的经典
 - `has_subject`（入）：[《呼捷玛斯建筑学》](../publication/vkhutemas-architecture-publication.md)。来源称其版式与字体设计充满构成主义意味
+- `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 KONSTRUKTIVISMUS 词条与图版
 
 **与work**
 - `instantiates`（入）：[工人俱乐部模型](../work/workers-club-model.md)。原书称该设计集中基本要素并传达共产主义的纪律性

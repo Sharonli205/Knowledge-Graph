@@ -2985,3 +2985,58 @@ sources:
     title_zh: "将现代教育作为一种创新的方法：呼捷玛斯建筑系教学的创造（张思宇，硕士论文）"
     source_note: "硕士学位论文；含 Markdown + images；呼捷玛斯建筑系教学"
     accessed_date: "2026-11-27"
+  bauhaus-imaginista-exhibition-guide:
+    kind: "text"
+    path: "02-sources/bauhaus-imaginista-exhibition-guide/full.md"
+    original_path: "02-sources/bauhaus-imaginista-exhibition-guide/origin.pdf"
+    work_id: "bauhaus-imaginista-exhibition-guide"
+    independence_group: "book_bauhaus-imaginista-exhibition-guide"
+    bytes: 187656
+    sha256_16: "82d2673e0d293d58"
+    title_zh: "Bauhaus Imaginista（展览指南）"
+    source_note: "英文展览指南；含 Markdown + images；全球包豪斯与跨文化接受"
+    accessed_date: "2026-11-29"
+  james-chakraborty-bauhaus-culture-2006:
+    kind: "text"
+    path: "02-sources/james-chakraborty-bauhaus-culture-2006/full.md"
+    original_path: "02-sources/james-chakraborty-bauhaus-culture-2006/origin.pdf"
+    work_id: "james-chakraborty-bauhaus-culture-2006"
+    independence_group: "book_james-chakraborty-bauhaus-culture-2006"
+    bytes: 724077
+    sha256_16: "3d28ec9c2ec6e29c"
+    title_zh: "Bauhaus Culture: From Wilhelmine to the Third Reich（Kathleen James-Chakraborty 编，2006）"
+    source_note: "University of Minnesota Press 2006；英文；含 Markdown + images；包豪斯文化史论文集"
+    accessed_date: "2026-11-29"
+  conrad-programs-and-manifestoes-excerpt:
+    kind: "text"
+    path: "02-sources/conrad-programs-and-manifestoes-excerpt/full.md"
+    original_path: "02-sources/conrad-programs-and-manifestoes-excerpt/origin.pdf"
+    work_id: "conrad-programs-and-manifestoes-excerpt"
+    independence_group: "article_conrad-programs-and-manifestoes-excerpt"
+    bytes: 49947
+    sha256_16: "8155c96875154bf5"
+    title_zh: "Programs and Manifestoes on 20th-Century Architecture（Ulrich Conrads 编，节选）"
+    source_note: "英文节选；含 Markdown；1900s 建筑/设计宣言选"
+    accessed_date: "2026-11-29"
+  lissitzky-arp-die-kunstismen-1925:
+    kind: "text"
+    path: "02-sources/lissitzky-arp-die-kunstismen-1925/full.md"
+    original_path: "02-sources/lissitzky-arp-die-kunstismen-1925/origin.pdf"
+    work_id: "lissitzky-arp-die-kunstismen-1925"
+    independence_group: "book_lissitzky-arp-die-kunstismen-1925"
+    bytes: 29982
+    sha256_16: "843f059387affaf4"
+    title_zh: "Die Kunstismen / Les Ismes de l'Art / The Isms of Art（Lissitzky & Arp，1925）"
+    source_note: "1925；多语；含 Markdown + images；现代艺术运动词典式图录"
+    accessed_date: "2026-11-29"
+  wilk-marcel-breuer-furniture-and-interiors-1981:
+    kind: "text"
+    path: "02-sources/wilk-marcel-breuer-furniture-and-interiors-1981/full.md"
+    original_path: "02-sources/wilk-marcel-breuer-furniture-and-interiors-1981/origin.pdf"
+    work_id: "wilk-marcel-breuer-furniture-and-interiors-1981"
+    independence_group: "book_wilk-marcel-breuer-furniture-and-interiors-1981"
+    bytes: 393942
+    sha256_16: "7fe59d37759ff797"
+    title_zh: "Marcel Breuer: Furniture and Interiors（Christopher Wilk，1981）"
+    source_note: "MoMA 1981；英文；含 Markdown + images；Breuer 家具与室内设计专著"
+    accessed_date: "2026-11-29"

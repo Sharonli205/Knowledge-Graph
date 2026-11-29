@@ -1,0 +1,7 @@
+# 证据：bauhaus-theater-workshop
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bauhaus-theater-workshop-001 | units/institution/bauhaus-theater-workshop | 成立与主持 | james-chakraborty-bauhaus-culture-2006 | L873 | The theater workshop, created in the summer of 1921 and overseen initially by Lothar Schreyer, is associated most closely with Oskar Schlemmer (who ran it from early 1923 until his departure in 1929) and particularly with his Triadic Ballet, first performed in full in 1922. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-bauhaus-theater-workshop-002 | units/institution/bauhaus-theater-workshop | 德绍礼堂 | james-chakraborty-bauhaus-culture-2006 | L873 | When the Dessau Bauhaus was built that year, the auditorium was located near the center of the building's triadic pinwheel, between the entrance hall and the canteen, as if to indicate theater's pivotal status within the school's social and professional life. | source_claim | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-bauhaus-theater-workshop-003 | units/institution/bauhaus-theater-workshop | 技术转向 | james-chakraborty-bauhaus-culture-2006 | L904 | technology became the guiding force of Bauhaus creativity, and theater provided an ideal showcase for contending with the body's increasing reification, mechanization, and androgyny. | source_claim | book_james-chakraborty-bauhaus-culture-2006 | — |

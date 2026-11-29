@@ -61,3 +61,6 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[“国际主义风格展”](../event/international-style-exhibition.md)。展览提出“国际主义风格”
+
+**与building**
+- `instantiates`（入）：[弗兰克住宅（Frank House）](../building/frank-house.md)。当时被称为国际风格中最大的住宅

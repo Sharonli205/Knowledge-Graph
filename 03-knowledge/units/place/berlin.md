@@ -51,3 +51,7 @@ location: ""
 - `located_at`（入）：[马利克出版社](../institution/malik-verlag.md)。马利克出版社为柏林左翼出版社
 - `located_at`（入）：[柏林皇家瓷厂（KPM）](../institution/kpm-berlin.md)。柏林皇家瓷厂位于柏林
 - `located_at`（入）：[德土联合会](../institution/german-turkish-union.md)。来源称其办公室位于柏林、与制造联盟同楼
+- `located_at`（入）：[柏林-魏森湖艺术学院](../institution/berlin-weissensee-art-academy.md)。校址位于柏林魏森湖
+
+**与work**
+- `located_at`（入）：[皮斯卡托公寓室内（Piscator Apartment）](../work/piscator-apartment.md)。公寓位于柏林

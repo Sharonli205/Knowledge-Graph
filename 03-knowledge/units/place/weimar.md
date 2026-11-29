@@ -45,3 +45,4 @@ location: ""
 
 **与institution**
 - `located_at`（入）：[包豪斯](../institution/bauhaus.md)。包豪斯1919年在魏玛建校
+- `located_at`（入）：[大公萨克森工艺美术学校](../institution/grand-ducal-saxon-school-of-arts-and-crafts.md)。校舍位于魏玛，后成为包豪斯第一个校址

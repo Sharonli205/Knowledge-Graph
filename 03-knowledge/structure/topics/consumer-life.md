@@ -174,6 +174,22 @@
 - [康宁玻璃公司（Corning Glass Works）](../../units/institution/corning-glass.md) — 证据（消费品）
 - [布劳恩泽尔厨房（Bruynzeel Kitchen）](../../units/work/bruynzeel-kitchen.md) — 证据（消费品）
 
+- [标准家具公司（Standard-Möbel）](../../units/institution/standard-mobel.md) — 证据（Breuer 家具与室内）
+- [包豪斯木工工坊（Bauhaus Carpentry Workshop）](../../units/institution/bauhaus-carpentry-workshop.md) — 证据（Breuer 家具与室内）
+- [布劳耶与约克建筑事务所（Breuer & Yorke）](../../units/institution/breuer-yorke.md) — 证据（Breuer 家具与室内）
+- [安东·洛伦茨（Anton Lorenz）](../../units/person/anton-lorenz.md) — 证据（Breuer 家具与室内）
+- [杰克·普里查德（Jack Pritchard）](../../units/person/jack-pritchard.md) — 证据（Breuer 家具与室内）
+- [皮斯卡托公寓室内（Piscator Apartment）](../../units/work/piscator-apartment.md) — 证据（Breuer 家具与室内）
+- [1922年扶手椅（Armchair, 1922）](../../units/work/armchair-1922.md) — 证据（Breuer 家具与室内）
+- [B9凳（Model B9 Stool）](../../units/work/b9-stool.md) — 证据（Breuer 家具与室内）
+- [Isokon堆叠椅（Isokon Stacking Chair）](../../units/work/isokon-stacking-chair.md) — 证据（Breuer 家具与室内）
+- [盖恩住宅室内（Gane House Interior）](../../units/work/gane-house-interior.md) — 证据（Breuer 家具与室内）
+- [弗兰克住宅（Frank House）](../../units/building/frank-house.md) — 证据（Breuer 家具与室内）
+- [盖勒住宅（Geller House）](../../units/building/geller-house.md) — 证据（Breuer 家具与室内）
+- [1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）](../../units/event/moma-1948-low-cost-furniture-competition.md) — 证据（Breuer 家具与室内）
+- [《室内》（The House Interior）](../../units/publication/the-house-interior.md) — 证据（Breuer 家具与室内）
+- [胶合板切割家具原则（Cutout-Plywood Furniture）](../../units/concept/cutout-plywood-furniture.md) — 证据（Breuer 家具与室内）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

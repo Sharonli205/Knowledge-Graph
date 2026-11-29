@@ -89,6 +89,19 @@
 - [《Emigre》杂志](../../units/publication/emigre-magazine.md) — 证据（平面设计/印刷）
 - [苏珊·凯尔（Susan Kare）](../../units/person/susan-kare.md) — 证据（平面设计/印刷）
 
+- [诸艺术主义（Die Kunstismen / The Isms of Art）](../../units/publication/die-kunstismen.md) — 证据（运动词典/出版物）
+- [诸艺术主义（1990年重印本）（Die Kunstismen, 1990 reprint）](../../units/publication/die-kunstismen-1990-reprint.md) — 证据（运动词典/出版物）
+- [Eugen Rentsch 出版社（Eugen Rentsch Verlag）](../../units/institution/eugen-rentsch-verlag.md) — 证据（运动词典/出版物）
+- [真实主义（Verism）](../../units/culture/verism.md) — 证据（运动词典/出版物）
+- [梅尔兹（Merz）](../../units/culture/merz.md) — 证据（运动词典/出版物）
+- [《MERZ》杂志（MERZ (journal)）](../../units/publication/merz-journal.md) — 证据（运动词典/出版物）
+- [形而上学绘画（Metaphysical painting）](../../units/culture/metaphysical-painting.md) — 证据（运动词典/出版物）
+- [抽象电影（Abstract film）](../../units/culture/abstract-film.md) — 证据（运动词典/出版物）
+- [抽象艺术（Abstract art）](../../units/culture/abstract-art.md) — 证据（运动词典/出版物）
+- [新造型主义（Neoplasticism）](../../units/concept/neoplasticism.md) — 证据（运动词典/出版物）
+- [色彩同时性（Simultanism）](../../units/concept/simultanism.md) — 证据（运动词典/出版物）
+- [奥兰德·罗德里格（Olinde Rodrigues）](../../units/person/olinde-rodrigues.md) — 证据（运动词典/出版物）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

@@ -53,3 +53,4 @@ location: ""
 
 **与work**
 - `created_by`（入）：[红蓝椅](../work/red-and-blue-chair.md)。红蓝椅为里特维德设计
+- `influenced_by`（入）：[1922年扶手椅（Armchair, 1922）](../work/armchair-1922.md)。来源称其与里特维德的椅子关系密切

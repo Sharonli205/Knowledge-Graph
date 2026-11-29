@@ -48,3 +48,7 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[包豪斯](../institution/bauhaus.md)。伊顿被聘为包豪斯基础课教师
+- `led_by`（入）：[包豪斯木工工坊（Bauhaus Carpentry Workshop）](../institution/bauhaus-carpentry-workshop.md)。1921年伊顿任形式导师
+
+**与concept**
+- `influenced_by`（入）：[构成教育（Kōsei education）](../concept/kosei-education.md)。吸收伊顿的表现主义教学风格与东方思想兴趣

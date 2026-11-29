@@ -59,9 +59,12 @@ location: ""
 
 **与person**
 - `student_of`（入）：[威廉·华根菲尔德](../person/wilhelm-wagenfeld.md)。莫霍利·纳吉金属工作室的学生
+- `spouse_of`（入）：[露西娅·莫霍利](../person/lucia-moholy.md)。1921年结婚，1929年分居；两人共同进行摄影与照相拼贴实验
 
 **与publication**
 - `authored_by`（入）：[《从材料到建筑》](../publication/von-material-zu-architektur.md)。作者为莫霍利-纳吉
+- `authored_by`（入）：[《绘画、摄影、电影》](../publication/painting-photography-film.md)。莫霍利-纳吉撰写，1925年出版
 
 **与concept**
 - `influenced_by`（入）：[构成主义向包豪斯的迁移](../concept/constructivism-transfer-to-bauhaus.md)。来源称纳吉把呼捷玛斯构成主义新理念移植到包豪斯
+- `influenced_by`（入）：[构成教育（Kōsei education）](../concept/kosei-education.md)。吸收莫霍利-纳吉的理性主义教学风格

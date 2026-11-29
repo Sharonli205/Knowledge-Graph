@@ -41,3 +41,9 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与work**
+- `created_by`（入）：[《地毯》（Teppich）](../work/teppich-paul-klee.md)。克利1927年创作
+
+**与person**
+- `student_of`（入）：[莱娜·贝格纳](../person/lena-bergner.md)。在克利课上研究非欧洲纺织

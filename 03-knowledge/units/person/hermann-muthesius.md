@@ -69,6 +69,7 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[《英国之家》](../publication/das-englische-haus.md)。穆特修斯于1904年出版三册《英国之家》
+- `authored_by`（入）：[穆特修斯《制造联盟的目标》（节选）](../publication/muthesius-aims-of-the-werkbund.md)。纲领为穆特修斯所撰
 
 **与event**
 - `has_subject`（入）：[1914 年制造联盟论战](../event/werkbund-debate-1914.md)。论战一方的主将

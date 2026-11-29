@@ -60,3 +60,6 @@ location: ""
 
 **与building**
 - `created_by`（入）：[日内瓦国际联盟大厦竞赛方案（迈耶、威特沃，1927）](../building/geneva-league-of-nations-palace.md)。来源称该方案由迈耶与威特沃一同设计
+
+**与work**
+- `created_by`（入）：[包豪斯书稿模型（Maquette of a Bauhaus Book）](../work/maquette-of-a-bauhaus-book.md)。迈耶在墨西哥城制作手绘版面

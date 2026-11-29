@@ -1,0 +1,8 @@
+# 证据：farid-belkahia
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-farid-belkahia-001 | units/person/farid-belkahia | 任职 | bauhaus-imaginista-exhibition-guide | L723 | In 1962, six years after Morocco achieved independence from France, the artist Farid Belkahia became director of the École des Beaux Arts (School of Fine Arts) in Casablanca. | basic_fact | book_bauhaus-imaginista-exhibition-guide | — |
+| evd-farid-belkahia-002 | units/person/farid-belkahia | 改革 | bauhaus-imaginista-exhibition-guide | L723 | Belkahia urged radical pedagogical change. | basic_fact | book_bauhaus-imaginista-exhibition-guide | — |
+| evd-farid-belkahia-003 | units/person/farid-belkahia | 去殖民课程 | bauhaus-imaginista-exhibition-guide | L723 | Asserting the need to decolonize Moroccan cultural production, the art school’s curriculum was revised by Belkahia and the artists and intellectuals teaching at the Casablanca School—including figures such as Mohamed Chabâa, Bert Flint, Toni Maraini, and Mohamed Melehi. | basic_fact | book_bauhaus-imaginista-exhibition-guide | — |
+| evd-farid-belkahia-004 | units/person/farid-belkahia | 重访包豪斯 | bauhaus-imaginista-exhibition-guide | L723 | Belkahia and his colleagues’ reformulations included an acknowledgment of the transcultural character of early modernism, which in the course of devising their new curriculum for Casablanca led them to revisit the Bauhaus pedagogical stratagems that had aimed to synthesize the arts. | source_claim | book_bauhaus-imaginista-exhibition-guide | — |

@@ -1,0 +1,890 @@
+{
+  "batch": "conrad-programs-and-manifestoes-excerpt-batch1",
+  "source_ids": [
+    "conrad-programs-and-manifestoes-excerpt"
+  ],
+  "items": [
+    {
+      "slug": "van-de-velde-programme-1903",
+      "title_zh": "凡·德·维尔德《1903 年纲领》",
+      "name_en": "Programme (1903)",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "Programme",
+        "1903 Programme",
+        "凡·德·维尔德纲领"
+      ],
+      "location": "",
+      "description_zh": "亨利·凡·德·维尔德 1903 年发表的纲领性短文。它要求以希腊人把握柱式的意义、形式与目的那样的真确，去认识现代物质世界一切事物的意义、形式与目的；认为当代人的艺术感受力并不逊于希腊人，欠缺的是对完美的感觉，因而呼吁人人理性思考、培养艺术感受力，以形成新的社会气氛。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "亨利·凡·德·维尔德"
+        },
+        {
+          "field": "年份",
+          "value": "1903"
+        },
+        {
+          "field": "文体",
+          "value": "纲领／宣言"
+        },
+        {
+          "field": "先导文本",
+          "value": "《工艺美术的平信徒布道》（Kunstgewerblichen Laienpredigten，莱比锡，1902）"
+        }
+      ],
+      "context": "Conrads 选本以凡·德·维尔德 1903 年纲领开篇，并在导言中把它接到 1900 年前后他关于“纯粹形式”的功能美学与《平信徒布道》上。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出纲领的作者、年代、核心主张与前后文本关系，且有四条以上实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "纲领主张",
+          "span": "L7",
+          "quote": "To recognize the meaning, the form, the purpose of all the things of the material modern world with the same truth as the Greeks, among many others, recognized the meaning, form, and purpose of the column.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "纲领主张",
+          "span": "L9",
+          "quote": "It will take us a long time to recognize the exact form of a table, a chair, a house.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "纲领主张",
+          "span": "L15",
+          "quote": "It seems to me that artistic sensibility is just as highly developed among ourselves as among the Greeks; what is less highly developed and weaker among ourselves, however, is the sense of perfection.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "社会主张",
+          "span": "L23",
+          "quote": "Think rationally, cultivate artistic sensibility! Each one of us today can do this for himself; if only a large number of people do this a new social atmosphere will be brought about.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "书目",
+          "span": "L5",
+          "quote": "On a trip to Germany in the winter of 1900/I he proclaimed in Kunstgewerblichen Laienpredigten (Lay Sermons on Applied Art) his functional aesthetic, the aesthetic of 'pure form'. The publication of these lectures (Leipzig 1902) preceded the 'programme'.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/henry-van-de-velde",
+          "note": "纲领为凡·德·维尔德所撰"
+        }
+      ]
+    },
+    {
+      "slug": "poelzig-fermentation-in-architecture-1906",
+      "title_zh": "波尔齐希《建筑中的发酵》（1906）",
+      "name_en": "Fermentation in Architecture (1906)",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "Fermentation in architecture",
+        "Die Dritte Deutsche Kunstgewerbe-Ausstellung"
+      ],
+      "location": "",
+      "description_zh": "汉斯·波尔齐希 1906 年评论德累斯顿第三届德国应用艺术展的短文。他把当时的建筑比作一场结局未卜、产物尚难辨认的发酵过程，认为现代建筑的主要任务由经济问题主导；真正的建筑无法靠装饰的军械库达成，客观性只能建立在健全构造与由之生长的形式语言上，同时强调不能抛弃过去在构造问题上的成就。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "汉斯·波尔齐希"
+        },
+        {
+          "field": "年份",
+          "value": "1906"
+        },
+        {
+          "field": "文体",
+          "value": "评论／纲领性文章"
+        },
+        {
+          "field": "评论对象",
+          "value": "德累斯顿第三届德国应用艺术展（1906）"
+        }
+      ],
+      "context": "Conrads 把此文放在 1906 年德累斯顿应用艺术展的语境中，并称波尔齐希是浪漫—理想主义与新建筑中激进客观倾向之间的“连接人”。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出文章作者、年代、评论对象与关于建筑、装饰、构造的多条实质主张"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "作者定位",
+          "span": "L27",
+          "quote": "Hans Poelzig (b. 1869 in Berlin, d. 1936 in Berlin) was link-man between the romantic-idealistic and radical-objective tendencies in the new architecture.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "时代判断",
+          "span": "L29",
+          "quote": "Essentially, the buildings at the Dresden Exhibition of Applied Art of 1906 mirror the process of fermentation which our architecture is today passing through, whose end cannot yet be foreseen and whose products are as yet scarcely to be recognized.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "建筑任务",
+          "span": "L31",
+          "quote": "The main tasks of modern architecture do not lie in the ecclesiastical sphere, nor do monumental constructions of a secular character exercise a decisive influence. Life in the modern era is dominated by economic questions; thus the participation of the people and of artists in architectural problems of this kind - from the private dwelling to town planning - is constantly growing.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "装饰批判",
+          "span": "L45",
+          "quote": "But both the successful and the unsuccessful solutions clearly reveal that a true architecture is not to be achieved with the armoury of decoration, that the problems of modern architecture cannot be mastered by purely external means.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "构造内核",
+          "span": "L73",
+          "quote": "Every real tectonic constructionalform has an absolute nucleus, to which the decorative embellishment, which within certain limits is changeable, lends a varying charm.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "客观性",
+          "span": "L85",
+          "quote": "Objectivity is possible in architecture only on the basis of sound construction and a formal idiom evolved out of it.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "传统",
+          "span": "L55",
+          "quote": "We cannot do without the past in solving the architectural problems of our own day. We may dispense with the externals, but not with the work done in the past on the mastery of tectonic problems.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/hans-poelzig",
+          "note": "文章为波尔齐希所撰"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/honesty-of-materials-and-construction",
+          "note": "文中主张材料与构造应自觉适配目的，不能被装饰替代"
+        }
+      ]
+    },
+    {
+      "slug": "loos-ornament-and-crime-1908",
+      "title_zh": "卢斯《装饰与罪恶》（1908）",
+      "name_en": "Ornament and Crime (1908)",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "Ornament and crime",
+        "Ornament und Verbrechen",
+        "装饰与罪恶"
+      ],
+      "location": "",
+      "description_zh": "阿道夫·卢斯 1908 年的论战文章。它以文化进化的名义宣称：文化的进化等同于从实用物品中去除装饰；现代人已经超越装饰，装饰是不再与自身文化有机相连的残余，既浪费劳动力与健康，也损害国民经济。文章同时以殖民时代族群与“犯罪／退化”的类比来构造论证。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "阿道夫·卢斯"
+        },
+        {
+          "field": "年份",
+          "value": "1908"
+        },
+        {
+          "field": "文体",
+          "value": "论战文章／宣言"
+        },
+        {
+          "field": "核心命题",
+          "value": "文化的进化＝从实用物品中去除装饰"
+        }
+      ],
+      "context": "Conrads 以卢斯 1908 年文章作为“装饰与罪恶”的完整文本，并在导言中把他对装饰与制造联盟的敌意接到沙利文带回维也纳的一句话上。",
+      "controversy": "文中以巴布亚人、“Negro”、“Kaffir”等殖民时代族群称谓作类比，把装饰等同于犯罪与退化；这套种族化修辞是 1900 年代欧洲现代主义话语的历史产物，摘录保留原文。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出文章作者、年代、核心命题及关于文化、劳动、经济的多条实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "书目",
+          "span": "L99",
+          "quote": "1908 Adolf Loos: Ornament and crime",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "思想来源",
+          "span": "L101",
+          "quote": "From this Loos developed his radical aesthetic purism, which made him a zealous foe of Art Nouveau and the German Werkbund: 'The German Werkbund has set out to discover the style of our age. This is unnecessary labour. We already have the style of our age.'",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "核心命题",
+          "span": "L113",
+          "quote": "The evolution of culture is synonymous with the removal of ornament from utilitarian objects.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "核心命题",
+          "span": "L113",
+          "quote": "We have outgrown ornament; we have fought our way through to freedom from ornament.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "劳动批判",
+          "span": "L133",
+          "quote": "Ornament is wasted labour power and hence wasted health. It has always been so.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "文化判断",
+          "span": "L135",
+          "quote": "Since ornament is no longer organically linked with our culture, it is also no longer the expression of our culture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "文化判断",
+          "span": "L153",
+          "quote": "No ornament can any longer be made today by anyone who lives on our cultural level.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/adolf-loos",
+          "note": "文章为卢斯所撰"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/freedom-from-ornament",
+          "note": "全文即“摆脱装饰”命题的展开"
+        }
+      ]
+    },
+    {
+      "slug": "wright-organic-architecture-1910",
+      "title_zh": "赖特《有机建筑》（1910 节选）",
+      "name_en": "Organic Architecture (excerpt, 1910)",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "Organic Architecture",
+        "有机建筑"
+      ],
+      "location": "",
+      "description_zh": "弗兰克·劳埃德·赖特为其 1910 年由 Ernst Wasmuth 出版的建筑作品集所写的导论节选。它主张有机建筑不能把房屋、家具与场地分开看待，三者应作为一件整体来构思；椅子、桌子与柜子尽可能属于建筑本身而非附加的固定装置，由此把住宅视为一个整体，而非许多部件的争吵集合。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "弗兰克·劳埃德·赖特"
+        },
+        {
+          "field": "年份",
+          "value": "1910"
+        },
+        {
+          "field": "文体",
+          "value": "作品集导论（节选）"
+        },
+        {
+          "field": "出版者",
+          "value": "Ernst Wasmuth"
+        }
+      ],
+      "context": "Conrads 说明赖特 1910 年应出版商 Wasmuth 之邀赴德监督作品集出版并亲撰导论，借此把自由流动的空间与 L、X、T 形平面的有机发展带入欧洲。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出导论作者、年代、出版背景与有机建筑的整体性主张"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "出版背景",
+          "span": "L165",
+          "quote": "With this publication, for which Wright himself wrote an introduction, the architectural idea of a free spatial flow between the various dwelling-areas, and the organic development of a building on an L-, X-, or T-shaped ground plan gained a firm foothold in Europe.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "整体性",
+          "span": "L167",
+          "quote": "In Organic Architecture then, it is quite impossible to consider the building as one thing, its furnishings another and its setting and environment still another.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "家具归属",
+          "span": "L167",
+          "quote": "The very chairs and tables, cabinets and even musical instruments, where practicable, are of the building itself, never fixtures upon it .",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "整体性",
+          "span": "L169",
+          "quote": "An organic-entity, this modern building as contrasted with that former insensate aggregation of parts.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "整体性",
+          "span": "L169",
+          "quote": "One great thing instead of a quarrelling collection of so many little things.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/frank-lloyd-wright",
+          "note": "导论为赖特所撰"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/organic-architecture",
+          "note": "导论是赖特有机建筑观念的纲领性表述"
+        }
+      ]
+    },
+    {
+      "slug": "muthesius-aims-of-the-werkbund",
+      "title_zh": "穆特修斯《制造联盟的目标》（节选）",
+      "name_en": "Aims of the Werkbund (excerpt)",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "Aims of the Werkbund",
+        "制造联盟的目标"
+      ],
+      "location": "",
+      "description_zh": "赫尔曼·穆特修斯为德意志制造联盟撰写的纲领性文字节选。它在联盟成立数年后主张：让形式重获权利是时代的基本任务；德国仍深陷形式的野蛮化，而比材料、目的与技术更高的是形式，缺少对形式的普遍尊重便谈不上文化，建筑文化始终是一国文化的真正指标。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "赫尔曼·穆特修斯"
+        },
+        {
+          "field": "文体",
+          "value": "纲领（节选）"
+        },
+        {
+          "field": "涉及机构",
+          "value": "德意志制造联盟"
+        }
+      ],
+      "context": "Conrads 在导言中说明制造联盟的直接契机是 1906 年德累斯顿第三届德国应用艺术展，1907 年 10 月 6 日付诸成立，穆特修斯虽非创会成员，却最先拟定联盟纲领。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出纲领作者、联盟成立背景与关于形式的优先性的多条实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "联盟起源",
+          "span": "L173",
+          "quote": "The true occasion of the birth of the Deutscher Werkbund (German Arts and Crafts Society) was the Third German Exhibition of Appi ied Art in Dresden in 1906.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "联盟成立",
+          "span": "L173",
+          "quote": "The proposal of certain friends who shared the same outlook that the exhibition should end in the founding of a society of artists and highly qualified representatives of trade and industry' was put into practice on 6 October 1907.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "作者角色",
+          "span": "L173",
+          "quote": "Although one of the movers of this proposal, Hermann Muthesius (b. 1861 in Gross-Neuhausen, d. 1927 in Berlin) was notamong thefounder members. Nevertheless Muthesius was the first to formulate the society's programme.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "基本任务",
+          "span": "L175",
+          "quote": "To help form to recover its rights must be the fundamental task of our era; in particular it must be the content of any work of artistic reform embarked upon today.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "形式批判",
+          "span": "L175",
+          "quote": "For in spite of all we have achieved we are still wading up to our knees in the brutalization of forms.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "形式优先",
+          "span": "L179",
+          "quote": "Far more important than the material aspect is the spiritual; higher than purpose, material, and technique stands form.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "形式与文化",
+          "span": "L179",
+          "quote": "Without a total respect for form, culture is unthinkable, and formlessness is synonymous with lack of culture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "建筑与文化",
+          "span": "L179",
+          "quote": "For its architectonic culture is and remains the true index of a nation's culture as a whole.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/hermann-muthesius",
+          "note": "纲领为穆特修斯所撰"
+        }
+      ]
+    },
+    {
+      "slug": "werkbund-theses-and-antitheses-1914",
+      "title_zh": "《制造联盟论点与反论点》（1914）",
+      "name_en": "Werkbund Theses and Antitheses (1914)",
+      "type": "publication",
+      "sub_type": "manifesto",
+      "aliases": [
+        "Werkbund theses and antitheses",
+        "Werkbund Thesen und Gegenthesen"
+      ],
+      "location": "科隆",
+      "description_zh": "1914 年 7 月科隆制造联盟会议上双方各十条主张的文本。穆特修斯一方把标准化视为联盟活动走向普遍意义的唯一途径，认为标准化来自有益的集中，可造就普遍有效而可靠的好品位；另一方则申明艺术家是本能的自由创造者，只要联盟中还有艺术家，他们就会反对任何教条与标准化，并称在风格尚未成立前强求标准型无异于本末倒置。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1914 年 7 月"
+        },
+        {
+          "field": "地点",
+          "value": "科隆"
+        },
+        {
+          "field": "文体",
+          "value": "会议论点与反论点（各十条）"
+        },
+        {
+          "field": "一方",
+          "value": "穆特修斯：集中与标准化"
+        },
+        {
+          "field": "另一方",
+          "value": "凡·德·维尔德：艺术家的自由创造"
+        }
+      ],
+      "context": "Conrads 以 1914 年 6 月科隆制造联盟首届大展为背景，说明展览本身已显露联盟内部对立，7 月初会议上的标准化之争把这些力量全面引爆。",
+      "controversy": "选本把第二组十点排在“Hermann Muthesius”小标题之下，但该组通篇反对标准化并在篇末署“Henry van de Velde”，与导言所述凡·德·维尔德持相反论点的说法一致；此处标题很可能是原书排印错置，本卡按反论点归入凡·德·维尔德一方。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出会议时间地点、双方立场及两组各十条的逐字论点，是制造联盟标准化论争的核心文本"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "会议背景",
+          "span": "L183",
+          "quote": "In June 1914 the first great exhibition of the Deutscher Werkbund was opened in Cologne.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "双方立场",
+          "span": "L185",
+          "quote": "They clashed with full vigour at the Werkbund conference in Cologne at the beginning of July, when Muthesius proclaimed concentration and standardization as the aims of Werkbund design, while van de Velde advanced the contrary thesis of the artist as a creative individualist.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "论点一",
+          "span": "L187",
+          "quote": "Architecture, and with it the whole area of the Werkbund's activities, is pressing towards standardization, and only through standardization can it recover that universal significance which was characteristic of it in times of harmonious culture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "论点二",
+          "span": "L189",
+          "quote": "Standardization, to be understood as the result of a beneficial concentration, will alone make possible the development of a universally valid, unfailing good taste.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "反论点一",
+          "span": "L209",
+          "quote": "So long as there are still artists in the Werkbund and so long as they exercise some influence on its destiny, they will protest against every suggestion for the establishment of a canon and for standardization.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "反论点二",
+          "span": "L209",
+          "quote": "By his innermost essence the artist is a burning idealist, a free spontaneous creator.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "反论点三",
+          "span": "L217",
+          "quote": "The desire to see a standard type come into being before the establishment of a style is exactly like wanting to see the effect before the cause. It would be to destroy the embryo in the egg.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "反论点四",
+          "span": "L219",
+          "quote": "And it would be nothing short of castration to tie down this rich, many-sided, creative élan so soon.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "反论点五",
+          "span": "L225",
+          "quote": "Quality will not be created out of the spirit of export.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_subject",
+          "target": "concept/standardization",
+          "note": "十组论点的核心争点即标准化"
+        }
+      ]
+    },
+    {
+      "slug": "honesty-of-materials-and-construction",
+      "title_zh": "材料与构造的诚实",
+      "name_en": "Honesty of Materials and Construction",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "honesty of materials",
+        "honesty of construction",
+        "材料的诚实",
+        "构造的诚实"
+      ],
+      "location": "",
+      "description_zh": "Conrads 从凡·德·维尔德的《新风格》中归纳出的新建筑两条基本要求：材料的诚实与构造的诚实。它要求只在最严格、最基本逻辑及其存在理由的意义上理解一切对象的形式与构造，并使形式与构造服从所用材料的本质用途；波尔齐希也从另一侧呼应，认为材料与构造自觉适配目的所产生的内在优势无法由装饰取代。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "亨利·凡·德·维尔德（Conrads 归纳）"
+        },
+        {
+          "field": "出处",
+          "value": "《新风格》（Vom Neuen Stil）中的“信条”章"
+        },
+        {
+          "field": "核心",
+          "value": "材料与构造须合乎自身逻辑与用途，不作虚假表现"
+        }
+      ],
+      "context": "Conrads 在凡·德·维尔德《新风格》的“信条”段落之后，把材料与构造的诚实列为新建筑理论与实践的两条基本要求，并称二者此前未受质疑。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源直接命名该原则并给出其两条戒律式表述，另有波尔齐希的呼应陈述"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "原则命名",
+          "span": "L93",
+          "quote": "In fact there arise from them the two basic demands not merely of the theory and critique of the new architecture, but also of its practice: honesty of materials, honesty of construction. Both have been till now uncontested.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "戒律一",
+          "span": "L95",
+          "quote": "Thou shalt comprehend the form and construction of all objects only in the sense of their strictest, elementary logic and justification for their existence.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "戒律二",
+          "span": "L95",
+          "quote": "Thou shalt adapt and subordinate these forms and constructions to the essential use of the material which thou employest.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "构造与目的",
+          "span": "L53",
+          "quote": "We also forget that the utilization of structures from earlier times for a building designed to meet the demands of modern life must be accompanied by an unmistakably modern adaptation of these structures, and that the correct use of materials and construction consciously adapted to purpose produce inner advantages that cannot be replaced by decorative embellishments, however skilfully applied.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/henry-van-de-velde",
+          "note": "原则出自凡·德·维尔德《新风格》的信条"
+        }
+      ]
+    },
+    {
+      "slug": "freedom-from-ornament",
+      "title_zh": "摆脱装饰",
+      "name_en": "Freedom from Ornament",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "freedom from ornament",
+        "removal of ornament",
+        "去除装饰",
+        "无装饰"
+      ],
+      "location": "",
+      "description_zh": "卢斯在《装饰与罪恶》中提出的文化进化命题：文化的进化等同于从实用物品中去除装饰；无装饰使其他艺术达到意想不到的高度，艺术已取代装饰的位置；现代人一眼即可辨认现代装饰那种受折磨、紧张而病态的品质。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "阿道夫·卢斯"
+        },
+        {
+          "field": "出处",
+          "value": "《装饰与罪恶》（1908）"
+        },
+        {
+          "field": "核心",
+          "value": "文化进化＝实用物品去除装饰"
+        }
+      ],
+      "context": "该命题是卢斯 1908 年文章的中心论点，Conrads 选本以全文呈现，并以它对照凡·德·维尔德与制造联盟的装饰路线。",
+      "controversy": "命题以殖民时代族群与“犯罪／退化”的类比建立，带有明显的种族化与文明等级预设；作为历史文本保留，不视为中性技术判断。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源反复以定义式语句陈述该命题，并给出其文化、劳动与制作层面的推论"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "核心命题",
+          "span": "L113",
+          "quote": "The evolution of culture is synonymous with the removal of ornament from utilitarian objects.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "其他艺术",
+          "span": "L161",
+          "quote": "Absence of ornament has brought the other arts to unsuspected heights.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "艺术替代",
+          "span": "L161",
+          "quote": "We have art, which has taken the place of ornament.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "现代装饰判断",
+          "span": "L153",
+          "quote": "The modern man who holds ornament sacred as a sign of the artistic superabundance of past ages will immediately recognize the tortured, strained, and morbid quality of modern ornaments.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/adolf-loos",
+          "note": "命题由卢斯在 1908 年文章中提出"
+        },
+        {
+          "predicate": "subject_of",
+          "target": "publication/loos-ornament-and-crime-1908",
+          "note": "该文即此命题的完整展开"
+        }
+      ]
+    },
+    {
+      "slug": "organic-architecture",
+      "title_zh": "有机建筑",
+      "name_en": "Organic Architecture",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "organic architecture",
+        "有机建筑"
+      ],
+      "location": "",
+      "description_zh": "赖特在 1910 年导论中提出的建筑观念：不能把房屋、家具、场地与环境分开看待，它们应作为一件整体被构思；住宅应成为一件完整艺术品，全部构件应成为整体性格与完整性的细节，与过去那种无机的部件聚合相对。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "弗兰克·劳埃德·赖特"
+        },
+        {
+          "field": "出处",
+          "value": "1910 年作品集导论《有机建筑》"
+        },
+        {
+          "field": "核心",
+          "value": "建筑、家具与环境作为单一有机整体"
+        }
+      ],
+      "context": "Conrads 以赖特 1910 年柏林作品集导论呈现该观念，并指出它随出版物在欧洲获得立足点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以定义式语句陈述建筑、家具与场地的一体性，并与旧式部件聚合相对照"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "整体性",
+          "span": "L167",
+          "quote": "In Organic Architecture then, it is quite impossible to consider the building as one thing, its furnishings another and its setting and environment still another.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "整体性",
+          "span": "L167",
+          "quote": "The Spirit in which these buildings are conceived sees all these together at work as one thing.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "住宅理想",
+          "span": "L169",
+          "quote": "To thus make of a human dwelling-place a complete work of art, in itself expressive and beautiful, intimately related to modern life and fit to live in, lending itself more freely and suitably to the individual needs of the dwellers as itself an harmonious entity, fitting in colour, pattern and nature the utilities and be really an expression of them in character, - this is the tall modern American opportunity in Architecture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "从属性",
+          "span": "L167",
+          "quote": "All these should become mere details of the character and completeness of the structure.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/frank-lloyd-wright",
+          "note": "观念由赖特在 1910 年导论中提出"
+        },
+        {
+          "predicate": "subject_of",
+          "target": "publication/wright-organic-architecture-1910",
+          "note": "该导论即此观念的纲领性表述"
+        }
+      ]
+    },
+    {
+      "slug": "third-german-exhibition-of-applied-art-1906",
+      "title_zh": "第三届德国应用艺术展（德累斯顿，1906）",
+      "name_en": "Third German Exhibition of Applied Art, Dresden 1906",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Dritte Deutsche Kunstgewerbe-Ausstellung",
+        "Third German Exhibition of Applied Art"
+      ],
+      "location": "德累斯顿",
+      "description_zh": "1906 年在德累斯顿举办的第三届德国应用艺术展。制造联盟的导言称它是联盟诞生的真正契机；波尔齐希则把它视为当时建筑发酵过程的镜像，认为展览中的壁纸、织物、玻璃窗与表面装饰已显出装饰技艺，并借此说明从应用艺术到建筑不止一步。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1906"
+        },
+        {
+          "field": "地点",
+          "value": "德累斯顿"
+        },
+        {
+          "field": "性质",
+          "value": "德国应用艺术展（第三届）"
+        },
+        {
+          "field": "后续",
+          "value": "被追溯为德意志制造联盟成立的直接契机"
+        }
+      ],
+      "context": "Conrads 选本中，同一展览在波尔齐希 1906 年评论与穆特修斯联盟纲领导言两处出现，构成从应用艺术展到制造联盟成立的一条线索。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出展览的时间、地点、届次，并有两篇文本对它的实质评价"
+      },
+      "claims": [
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "联盟契机",
+          "span": "L173",
+          "quote": "The true occasion of the birth of the Deutscher Werkbund (German Arts and Crafts Society) was the Third German Exhibition of Appi ied Art in Dresden in 1906.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "建筑史意义",
+          "span": "L29",
+          "quote": "Essentially, the buildings at the Dresden Exhibition of Applied Art of 1906 mirror the process of fermentation which our architecture is today passing through, whose end cannot yet be foreseen and whose products are as yet scarcely to be recognized.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "学科关系",
+          "span": "L27",
+          "quote": "Poelzig, then head of the Academy of Arts in Breslau, makes it plain that there is more than just one step from applied art to architecture.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "conrad-programs-and-manifestoes-excerpt",
+          "field": "展品判断",
+          "span": "L45",
+          "quote": "Above all, wallpapers, textiles, glass windows, surface decoration, and minor arts of all kinds at the German Exhibition of Applied Art show this clearly enough, and architecture too demonstrates the decorative skill of its creators.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

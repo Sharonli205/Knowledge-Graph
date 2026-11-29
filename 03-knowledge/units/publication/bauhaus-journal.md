@@ -46,3 +46,6 @@ location: "德绍"
 **与institution**
 - `published_by`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。来源称《Bauhaus》为包豪斯杂志
 
+**与work**
+- `part_of`（入）：[《一部包豪斯电影：五年》（ein bauhaus-film. fünf jahre lang）](../work/ein-bauhaus-film.md)。发表于《bauhaus》杂志创刊号
+

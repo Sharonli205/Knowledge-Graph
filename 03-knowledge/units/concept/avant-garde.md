@@ -48,3 +48,6 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《俄国新艺术，1914–1919》（New Art in Russia, 1914–1919）](../publication/new-art-in-russia-1914-1919.md)。来源称该书系统记述革命前后俄国前卫艺术的发展。
+
+**与person**
+- `proposer_of`（入）：[奥兰德·罗德里格（Olinde Rodrigues）](../person/olinde-rodrigues.md)。据本来源导论，其1825年对话最早让艺术家自称先锋

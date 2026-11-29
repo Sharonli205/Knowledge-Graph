@@ -57,3 +57,6 @@ location: ""
 - `located_at`（入）：[加尔各答陶瓷厂](../institution/calcutta-pottery-works.md)。厂名与论述均指加尔各答
 - `located_at`（入）：[印度斯坦汽车公司](../institution/hindustan-motors.md)。来源称公司设于加尔各答
 - `located_at`（入）：[杰工程工坊](../institution/jay-engineering-works.md)。工坊位于加尔各答
+
+**与event**
+- `occurred_at`（入）：[包豪斯加尔各答展览（1922）](../event/bauhaus-calcutta-exhibition-1922.md)。1922年12月在加尔各答印度东方艺术协会举行

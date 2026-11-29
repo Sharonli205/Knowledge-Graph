@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与institution**
+- `led_by`（入）：[包豪斯编织工坊](../institution/bauhaus-weaving-workshop.md)。施特尔茨尔1927年获“青年大师”称号并主持编织工坊

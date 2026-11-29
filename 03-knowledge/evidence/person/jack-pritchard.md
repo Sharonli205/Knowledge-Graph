@@ -1,0 +1,8 @@
+# 证据：jack-pritchard
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-jack-pritchard-001 | units/person/jack-pritchard | 生平 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1345 | Jack Pritchard is a unique individual who was the driving force behind several attempts at introducing modern architecture and design into England. Born in 1899 in London and educated in engineering and economics at Cambridge, Pritchard has a deep interest in design and design education, particularly as taught and practiced at the Bauhaus. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
+| evd-jack-pritchard-002 | units/person/jack-pritchard | Venesta | wilk-marcel-breuer-furniture-and-interiors-1981 | L1345 | After marrying his wife Molly, a bacteriologist, he went to work for the Venesta Plywood Company in 1925. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
+| evd-jack-pritchard-003 | units/person/jack-pritchard | 创立Isokon | wilk-marcel-breuer-furniture-and-interiors-1981 | L1347 | Pritchard's most impressive accomplishment was his leading role in the founding of the Isokon Company, established in 1931 to promote and realize modern design. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
+| evd-jack-pritchard-004 | units/person/jack-pritchard | 家具公司 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1353 | The Isokon Furniture Company (fig. 127) was established at the end of November or beginning of December 1935. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |

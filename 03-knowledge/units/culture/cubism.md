@@ -55,3 +55,6 @@ location: ""
 
 **与person**
 - `influenced_by`（入）：[恰伊科夫（И·恰伊科夫）](../person/alexei-chaikov.md)。来源称其用立体主义方法组合构成主义元素
+
+**与publication**
+- `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 KUBISMUS 词条与图版

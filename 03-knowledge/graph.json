@@ -261,6 +261,11 @@
       "type": "building"
     },
     {
+      "id": "building/frank-house.md",
+      "label": "弗兰克住宅（Frank House）",
+      "type": "building"
+    },
+    {
       "id": "building/galerie-des-machines.md",
       "label": "机械馆（galerie-des-machines）",
       "type": "building"
@@ -268,6 +273,11 @@
     {
       "id": "building/garden-palace.md",
       "label": "花园宫（garden-palace）",
+      "type": "building"
+    },
+    {
+      "id": "building/geller-house.md",
+      "label": "盖勒住宅（Geller House）",
       "type": "building"
     },
     {
@@ -578,6 +588,11 @@
     {
       "id": "building/sen-no-rikyu-tea-house.md",
       "label": "千利休茶室（sen-no-rikyu-tea-house）",
+      "type": "building"
+    },
+    {
+      "id": "building/sommerfeld-house.md",
+      "label": "索默费尔德住宅（Sommerfeld House）",
       "type": "building"
     },
     {
@@ -981,6 +996,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/bauhaus-style.md",
+      "label": "“包豪斯风格”（Bauhaus Style）",
+      "type": "concept"
+    },
+    {
       "id": "concept/bauhaus-vkhutemas-parallel-lines-thesis.md",
       "label": "包豪斯与呼捷玛斯的“相交平行线”论（The Intersecting Parallels Thesis）",
       "type": "concept"
@@ -1226,6 +1246,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/craft-continuum.md",
+      "label": "工艺连续体（craft continuum）",
+      "type": "concept"
+    },
+    {
       "id": "concept/craft-romanticism.md",
       "label": "手工浪漫主义（craft-romanticism）",
       "type": "concept"
@@ -1283,6 +1308,11 @@
     {
       "id": "concept/cultured-living.md",
       "label": "百元文化生活（100-yen cultured living）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/cutout-plywood-furniture.md",
+      "label": "胶合板切割家具原则（Cutout-Plywood Furniture）",
       "type": "concept"
     },
     {
@@ -1551,6 +1581,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/freedom-from-ornament.md",
+      "label": "摆脱装饰（Freedom from Ornament）",
+      "type": "concept"
+    },
+    {
       "id": "concept/from-image-to-construction.md",
       "label": "“从图像到构成”（阶段与口号）（From Image to Construction）",
       "type": "concept"
@@ -1666,6 +1701,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/honesty-of-materials-and-construction.md",
+      "label": "材料与构造的诚实（Honesty of Materials and Construction）",
+      "type": "concept"
+    },
+    {
       "id": "concept/human-sacrifice-aztec.md",
       "label": "阿兹特克人祭（Aztec human sacrifice）",
       "type": "concept"
@@ -1768,6 +1808,11 @@
     {
       "id": "concept/konstruktsiya.md",
       "label": "构成（конструкция）（konstruktsiya (Gan's third discipline)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/kosei-education.md",
+      "label": "构成教育（Kōsei education）",
       "type": "concept"
     },
     {
@@ -1961,6 +2006,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/neoplasticism.md",
+      "label": "新造型主义（Neoplasticism）",
+      "type": "concept"
+    },
+    {
       "id": "concept/new-type-artist.md",
       "label": "“新型艺术家”（Artist of the New Type）",
       "type": "concept"
@@ -2008,6 +2058,11 @@
     {
       "id": "concept/operations-research.md",
       "label": "运筹学（operations-research）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/organic-architecture.md",
+      "label": "有机建筑（Organic Architecture）",
       "type": "concept"
     },
     {
@@ -2323,6 +2378,11 @@
     {
       "id": "concept/sign-value.md",
       "label": "符号价值（sign value）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/simultanism.md",
+      "label": "色彩同时性（Simultanism）",
       "type": "concept"
     },
     {
@@ -2646,6 +2706,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/wabenbau.md",
+      "label": "蜂窝式建造（Wabenbau (Honeycomb Construction)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/wabi.md",
       "label": "侘寂（wabi）",
       "type": "concept"
@@ -2698,6 +2763,16 @@
     {
       "id": "culture/7-arts.md",
       "label": "7艺术（7-arts）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/abstract-art.md",
+      "label": "抽象艺术（Abstract art）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/abstract-film.md",
+      "label": "抽象电影（Abstract film）",
       "type": "culture"
     },
     {
@@ -2956,6 +3031,16 @@
       "type": "culture"
     },
     {
+      "id": "culture/merz.md",
+      "label": "梅尔兹（Merz）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/metaphysical-painting.md",
+      "label": "形而上学绘画（Metaphysical painting）",
+      "type": "culture"
+    },
+    {
       "id": "culture/mingei.md",
       "label": "民艺（mingei）",
       "type": "culture"
@@ -3206,6 +3291,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/verism.md",
+      "label": "真实主义（Verism）",
+      "type": "culture"
+    },
+    {
       "id": "culture/viking-revival.md",
       "label": "维京复兴风格（viking-revival）",
       "type": "culture"
@@ -3331,8 +3421,18 @@
       "type": "event"
     },
     {
+      "id": "event/bauhaus-calcutta-exhibition-1922.md",
+      "label": "包豪斯加尔各答展览（1922）（Bauhaus Calcutta Exhibition (1922)）",
+      "type": "event"
+    },
+    {
       "id": "event/bauhaus-closure.md",
       "label": "包豪斯关闭（bauhaus-closure）",
+      "type": "event"
+    },
+    {
+      "id": "event/bauhaus-debate-1953.md",
+      "label": "1953年包豪斯论战（The Bauhaus Debate of 1953）",
       "type": "event"
     },
     {
@@ -3601,6 +3701,11 @@
       "type": "event"
     },
     {
+      "id": "event/german-people-german-work.md",
+      "label": "“德意志民族—德意志劳动”展（German People—German Work）",
+      "type": "event"
+    },
+    {
       "id": "event/glavsilikat-china-design-contest-1922.md",
       "label": "1922 年 Glavsilikat 瓷器设计竞赛（Glavsilikat China Design Contest (1922)）",
       "type": "event"
@@ -3803,6 +3908,11 @@
     {
       "id": "event/mexican-revolution.md",
       "label": "墨西哥革命（mexican-revolution）",
+      "type": "event"
+    },
+    {
+      "id": "event/moma-1948-low-cost-furniture-competition.md",
+      "label": "1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）",
       "type": "event"
     },
     {
@@ -4158,6 +4268,11 @@
     {
       "id": "event/third-congress-comintern.md",
       "label": "第三国际第三次代表大会（Third Congress of the Communist International）",
+      "type": "event"
+    },
+    {
+      "id": "event/third-german-exhibition-of-applied-art-1906.md",
+      "label": "第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）",
       "type": "event"
     },
     {
@@ -4646,8 +4761,28 @@
       "type": "institution"
     },
     {
+      "id": "institution/bauhaus-carpentry-workshop.md",
+      "label": "包豪斯木工工坊（Bauhaus Carpentry Workshop）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-gmbh.md",
+      "label": "包豪斯有限公司（Bauhaus GmbH (Bauhaus Ltd.)）",
+      "type": "institution"
+    },
+    {
       "id": "institution/bauhaus-metal-workshop.md",
       "label": "包豪斯金属工坊（Bauhaus Metal Workshop）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-theater-workshop.md",
+      "label": "包豪斯剧院工坊（Bauhaus Theater Workshop）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-weaving-workshop.md",
+      "label": "包豪斯编织工坊（Bauhaus Weaving Workshop）",
       "type": "institution"
     },
     {
@@ -4688,6 +4823,11 @@
     {
       "id": "institution/berhanena-salam.md",
       "label": "光与和平出版社（Berhanena Salam）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/berlin-weissensee-art-academy.md",
+      "label": "柏林-魏森湖艺术学院（Berlin-Weißensee Art Academy）",
       "type": "institution"
     },
     {
@@ -4738,6 +4878,11 @@
     {
       "id": "institution/braun.md",
       "label": "博朗（Braun）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/breuer-yorke.md",
+      "label": "布劳耶与约克建筑事务所（Breuer & Yorke）",
       "type": "institution"
     },
     {
@@ -5496,6 +5641,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/eugen-rentsch-verlag.md",
+      "label": "Eugen Rentsch 出版社（Eugen Rentsch Verlag）",
+      "type": "institution"
+    },
+    {
       "id": "institution/famae.md",
       "label": "智利军工厂和军械库（famae）",
       "type": "institution"
@@ -5708,6 +5858,11 @@
     {
       "id": "institution/government-school-of-design.md",
       "label": "政府设计学校（government-school-of-design）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/grand-ducal-saxon-school-of-arts-and-crafts.md",
+      "label": "大公萨克森工艺美术学校（Grand Ducal Saxon School of Arts and Crafts）",
       "type": "institution"
     },
     {
@@ -6188,6 +6343,11 @@
     {
       "id": "institution/junkers.md",
       "label": "容克飞机汽车制造厂（Junkers Flugzeug und Motorenwerke）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/kala-bhavan.md",
+      "label": "卡拉巴万（Kala Bhavan）",
       "type": "institution"
     },
     {
@@ -6766,6 +6926,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/national-institute-of-design.md",
+      "label": "国家设计学院（NID）（National Institute of Design (NID)）",
+      "type": "institution"
+    },
+    {
       "id": "institution/national-school-of-arts-and-crafts-budapest.md",
       "label": "匈牙利国家艺术与手工艺学院（national-school-of-arts-and-crafts-budapest）",
       "type": "institution"
@@ -7171,6 +7336,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/rimpl-architectural-office.md",
+      "label": "里姆普尔建筑事务所（Rimpl Architectural Office）",
+      "type": "institution"
+    },
+    {
       "id": "institution/riverside-press.md",
       "label": "河畔印刷所（riverside-press）",
       "type": "institution"
@@ -7538,6 +7708,11 @@
     {
       "id": "institution/ss-white-dental-manufacturing-company.md",
       "label": "S.S.怀特牙科设备生产制造公司（S.S. White Dental Manufacturing Company）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/standard-mobel.md",
+      "label": "标准家具公司（Standard-Möbel）",
       "type": "institution"
     },
     {
@@ -8513,6 +8688,11 @@
     {
       "id": "person/anton-lavinsky.md",
       "label": "安东·拉文斯基（Anton Lavinsky）",
+      "type": "person"
+    },
+    {
+      "id": "person/anton-lorenz.md",
+      "label": "安东·洛伦茨（Anton Lorenz）",
       "type": "person"
     },
     {
@@ -9681,6 +9861,11 @@
       "type": "person"
     },
     {
+      "id": "person/farid-belkahia.md",
+      "label": "法里德·贝尔卡希亚（Farid Belkahia）",
+      "type": "person"
+    },
+    {
       "id": "person/federico-seneca.md",
       "label": "费德里克·塞涅卡（Federico Seneca）",
       "type": "person"
@@ -10706,6 +10891,11 @@
       "type": "person"
     },
     {
+      "id": "person/hubert-hoffmann.md",
+      "label": "胡伯特·霍夫曼（Hubert Hoffmann）",
+      "type": "person"
+    },
+    {
       "id": "person/hugh-dalton.md",
       "label": "休·道尔顿（hugh-dalton）",
       "type": "person"
@@ -10908,6 +11098,11 @@
     {
       "id": "person/jack-beddington.md",
       "label": "杰克·贝丁顿（jack-beddington）",
+      "type": "person"
+    },
+    {
+      "id": "person/jack-pritchard.md",
+      "label": "杰克·普里查德（Jack Pritchard）",
       "type": "person"
     },
     {
@@ -11771,6 +11966,11 @@
       "type": "person"
     },
     {
+      "id": "person/lena-bergner.md",
+      "label": "莱娜·贝格纳（Lena Bergner）",
+      "type": "person"
+    },
+    {
       "id": "person/leo-marfurt.md",
       "label": "里奥·马福特（Leo Marfurt）",
       "type": "person"
@@ -11866,6 +12066,11 @@
       "type": "person"
     },
     {
+      "id": "person/lina-bo-bardi.md",
+      "label": "丽娜·博·巴尔迪（Lina Bo Bardi）",
+      "type": "person"
+    },
+    {
       "id": "person/linus-yale.md",
       "label": "小莱纳斯·耶鲁（Linus Yale, Jr.）",
       "type": "person"
@@ -11958,6 +12163,11 @@
     {
       "id": "person/lucas-cranach.md",
       "label": "老卢卡斯·克拉纳赫（lucas-cranach）",
+      "type": "person"
+    },
+    {
+      "id": "person/lucia-moholy.md",
+      "label": "露西娅·莫霍利（Lucia Moholy）",
       "type": "person"
     },
     {
@@ -12128,6 +12338,11 @@
     {
       "id": "person/marianne-brandt.md",
       "label": "玛丽安·布兰德（marianne-brandt）",
+      "type": "person"
+    },
+    {
+      "id": "person/marianne-strengell.md",
+      "label": "玛丽安·斯特伦格尔（Marianne Strengell）",
       "type": "person"
     },
     {
@@ -12431,6 +12646,11 @@
       "type": "person"
     },
     {
+      "id": "person/nandalal-bose.md",
+      "label": "南达拉尔·博斯（Nandalal Bose）",
+      "type": "person"
+    },
+    {
       "id": "person/napoleon-iii.md",
       "label": "拿破仑三世（napoleon-iii）",
       "type": "person"
@@ -12638,6 +12858,11 @@
     {
       "id": "person/olga-rozanova.md",
       "label": "奥尔加·罗扎诺娃（Olga Rozanova）",
+      "type": "person"
+    },
+    {
+      "id": "person/olinde-rodrigues.md",
+      "label": "奥兰德·罗德里格（Olinde Rodrigues）",
       "type": "person"
     },
     {
@@ -13088,6 +13313,11 @@
     {
       "id": "person/r-j-mitchell.md",
       "label": "R.J.米切尔（r-j-mitchell）",
+      "type": "person"
+    },
+    {
+      "id": "person/rabindranath-tagore.md",
+      "label": "罗宾德拉纳特·泰戈尔（Rabindranath Tagore）",
       "type": "person"
     },
     {
@@ -13603,6 +13833,11 @@
     {
       "id": "person/stefan-norblin.md",
       "label": "斯蒂芬·诺尔布林（stefan-norblin）",
+      "type": "person"
+    },
+    {
+      "id": "person/stella-kramrisch.md",
+      "label": "斯特拉·克拉姆里施（Stella Kramrisch）",
       "type": "person"
     },
     {
@@ -14173,6 +14408,11 @@
     {
       "id": "person/walter-maria-kersting.md",
       "label": "瓦尔特·玛丽亚·克斯廷（Walter Maria Kersting）",
+      "type": "person"
+    },
+    {
+      "id": "person/walter-peterhans.md",
+      "label": "瓦尔特·彼得汉斯（Walter Peterhans）",
       "type": "person"
     },
     {
@@ -15751,6 +15991,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/bauhaus-photography-instruction.md",
+      "label": "包豪斯摄影教学（Bauhaus Photography Instruction）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/bauhaus-workshop-curriculum.md",
       "label": "包豪斯作坊教学与四年学制（Bauhaus Workshop Curriculum and Four-Year System）",
       "type": "procedure"
@@ -17006,6 +17251,16 @@
       "type": "publication"
     },
     {
+      "id": "publication/die-kunstismen-1990-reprint.md",
+      "label": "诸艺术主义（1990年重印本）（Die Kunstismen, 1990 reprint）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/die-kunstismen.md",
+      "label": "诸艺术主义（Die Kunstismen / The Isms of Art）",
+      "type": "publication"
+    },
+    {
       "id": "publication/die-neue-typographie.md",
       "label": "新版式（专著）（die-neue-typographie）",
       "type": "publication"
@@ -17346,6 +17601,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/kosei-kyoiku-taikei.md",
+      "label": "《构成教育体系》（Kōsei Kyōiku Taikei）（Kōsei Kyōiku Taikei (Handbook for Design Education)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/kritisk-revy.md",
       "label": "《批评评论》（kritisk-revy）",
       "type": "publication"
@@ -17446,6 +17706,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/loos-ornament-and-crime-1908.md",
+      "label": "卢斯《装饰与罪恶》（1908）（Ornament and Crime (1908)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/luther-new-testament.md",
       "label": "路德《新约》德译本（luther-new-testament）",
       "type": "publication"
@@ -17526,6 +17791,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/merz-journal.md",
+      "label": "《MERZ》杂志（MERZ (journal)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/messaggio.md",
       "label": "《宣言》（圣埃利亚）（Messaggio）",
       "type": "publication"
@@ -17568,6 +17838,11 @@
     {
       "id": "publication/mundo-uruguay.md",
       "label": "《乌拉圭世界》（mundo-uruguay）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/muthesius-aims-of-the-werkbund.md",
+      "label": "穆特修斯《制造联盟的目标》（节选）（Aims of the Werkbund (excerpt)）",
       "type": "publication"
     },
     {
@@ -17651,6 +17926,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/painting-photography-film.md",
+      "label": "《绘画、摄影、电影》（Painting, Photography, Film）",
+      "type": "publication"
+    },
+    {
       "id": "publication/pan.md",
       "label": "《潘》（pan）",
       "type": "publication"
@@ -17703,6 +17983,11 @@
     {
       "id": "publication/pneumatics.md",
       "label": "《气体力学》（Pneumatics）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/poelzig-fermentation-in-architecture-1906.md",
+      "label": "波尔齐希《建筑中的发酵》（1906）（Fermentation in Architecture (1906)）",
       "type": "publication"
     },
     {
@@ -17981,6 +18266,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/the-house-interior.md",
+      "label": "《室内》（The House Interior）",
+      "type": "publication"
+    },
+    {
       "id": "publication/the-illustrated-london-news.md",
       "label": "《伦敦新闻画报》（the-illustrated-london-news）",
       "type": "publication"
@@ -18101,6 +18391,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/van-de-velde-programme-1903.md",
+      "label": "凡·德·维尔德《1903 年纲领》（Programme (1903)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/vedomosti.md",
       "label": "新闻（vedomosti）",
       "type": "publication"
@@ -18166,6 +18461,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/werkbund-theses-and-antitheses-1914.md",
+      "label": "《制造联盟论点与反论点》（1914）（Werkbund Theses and Antitheses (1914)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/whole-earth-catalog.md",
       "label": "《全球概览》（Whole Earth Catalog）",
       "type": "publication"
@@ -18178,6 +18478,11 @@
     {
       "id": "publication/woodcut-world.md",
       "label": "《木刻界》（woodcut-world）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/wright-organic-architecture-1910.md",
+      "label": "赖特《有机建筑》（1910 节选）（Organic Architecture (excerpt, 1910)）",
       "type": "publication"
     },
     {
@@ -19561,6 +19866,11 @@
       "type": "work"
     },
     {
+      "id": "work/armchair-1922.md",
+      "label": "1922年扶手椅（Armchair, 1922）",
+      "type": "work"
+    },
+    {
       "id": "work/armstrong-breech-loading-cannon.md",
       "label": "阿姆斯特朗后膛加农炮（armstrong-breech-loading-cannon）",
       "type": "work"
@@ -19641,6 +19951,11 @@
       "type": "work"
     },
     {
+      "id": "work/b9-stool.md",
+      "label": "B9凳（Model B9 Stool）",
+      "type": "work"
+    },
+    {
       "id": "work/babichev-mobile-theatre.md",
       "label": "巴比切夫流动宣传剧场（Babichev's Mobile Agit-Theatre）",
       "type": "work"
@@ -19668,6 +19983,11 @@
     {
       "id": "work/baptistere-de-st-louis.md",
       "label": "圣路易洗礼盆（Baptistère de St Louis）",
+      "type": "work"
+    },
+    {
+      "id": "work/bauhaus-wallpaper.md",
+      "label": "包豪斯壁纸（Bauhaus Wallpaper）",
       "type": "work"
     },
     {
@@ -20246,6 +20566,11 @@
       "type": "work"
     },
     {
+      "id": "work/ein-bauhaus-film.md",
+      "label": "《一部包豪斯电影：五年》（ein bauhaus-film. fünf jahre lang）",
+      "type": "work"
+    },
+    {
       "id": "work/elephant-chair.md",
       "label": "大象椅（elephant-chair）",
       "type": "work"
@@ -20428,6 +20753,11 @@
     {
       "id": "work/gan-rural-kiosk.md",
       "label": "加恩的农村书亭（Rural Kiosk）（Gan's Rural Kiosk）",
+      "type": "work"
+    },
+    {
+      "id": "work/gane-house-interior.md",
+      "label": "盖恩住宅室内（Gane House Interior）",
       "type": "work"
     },
     {
@@ -20668,6 +20998,11 @@
     {
       "id": "work/isokon-long-chair.md",
       "label": "Isokon斜躺长椅（isokon-long-chair）",
+      "type": "work"
+    },
+    {
+      "id": "work/isokon-stacking-chair.md",
+      "label": "Isokon堆叠椅（Isokon Stacking Chair）",
       "type": "work"
     },
     {
@@ -21096,6 +21431,11 @@
       "type": "work"
     },
     {
+      "id": "work/maquette-of-a-bauhaus-book.md",
+      "label": "包豪斯书稿模型（Maquette of a Bauhaus Book）",
+      "type": "work"
+    },
+    {
       "id": "work/mark-i-tank.md",
       "label": "马克I型坦克（mark-i-tank）",
       "type": "work"
@@ -21433,6 +21773,11 @@
     {
       "id": "work/pisa-griffin.md",
       "label": "比萨狮鹫（Pisa Griffin）",
+      "type": "work"
+    },
+    {
+      "id": "work/piscator-apartment.md",
+      "label": "皮斯卡托公寓室内（Piscator Apartment）",
       "type": "work"
     },
     {
@@ -22061,6 +22406,11 @@
       "type": "work"
     },
     {
+      "id": "work/teppich-paul-klee.md",
+      "label": "《地毯》（Teppich）（Teppich (Carpet)）",
+      "type": "work"
+    },
+    {
       "id": "work/terracotta-army-of-qin-shi-huang.md",
       "label": "秦始皇陵兵马俑（terracotta-army-of-qin-shi-huang）",
       "type": "work"
@@ -22141,6 +22491,11 @@
       "type": "work"
     },
     {
+      "id": "work/triadic-ballet.md",
+      "label": "《三元芭蕾》（The Triadic Ballet）",
+      "type": "work"
+    },
+    {
       "id": "work/tribune-lenina.md",
       "label": "列宁讲台（Lenin Tribune）",
       "type": "work"
@@ -22193,6 +22548,11 @@
     {
       "id": "work/ubaid-bowl.md",
       "label": "奥贝德彩陶碗（ubaid-bowl）",
+      "type": "work"
+    },
+    {
+      "id": "work/ulm-hocker.md",
+      "label": "乌尔姆凳（Ulm Hocker）",
       "type": "work"
     },
     {
@@ -32376,7 +32736,512 @@
       "source": "units/procedure/vkhutemas-graduation-design-teaching",
       "target": "units/institution/architecture-faculty-vkhutemas",
       "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/institution/kala-bhavan",
+      "target": "units/person/rabindranath-tagore",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/kala-bhavan",
+      "target": "units/person/nandalal-bose",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/person/stella-kramrisch",
+      "target": "units/institution/kala-bhavan",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/event/bauhaus-calcutta-exhibition-1922",
+      "target": "units/place/calcutta",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/publication/kosei-kyoiku-taikei",
+      "target": "units/person/kawakita-shichiro",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/kosei-kyoiku-taikei",
+      "target": "units/concept/kosei-education",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/kosei-education",
+      "target": "units/person/kawakita-shichiro",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/kosei-education",
+      "target": "units/person/johannes-itten",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/kosei-education",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/craft-continuum",
+      "target": "units/person/nandalal-bose",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/craft-continuum",
+      "target": "units/institution/kala-bhavan",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/maquette-of-a-bauhaus-book",
+      "target": "units/person/hannes-meyer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/teppich-paul-klee",
+      "target": "units/person/paul-klee",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/ein-bauhaus-film",
+      "target": "units/person/marcel-breuer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/ein-bauhaus-film",
+      "target": "units/publication/bauhaus-journal",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/farid-belkahia",
+      "target": "units/institution/casablanca-school-of-fine-arts",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/farid-belkahia",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/lena-bergner",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/lena-bergner",
+      "target": "units/person/paul-klee",
+      "predicate": "student_of"
+    },
+    {
+      "source": "units/person/lena-bergner",
+      "target": "units/institution/taller-grafica-popular",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/lina-bo-bardi",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/national-institute-of-design",
+      "target": "units/institution/hfg-ulm",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/national-institute-of-design",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/grand-ducal-saxon-school-of-arts-and-crafts",
+      "target": "units/place/weimar",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/grand-ducal-saxon-school-of-arts-and-crafts",
+      "target": "units/institution/bauhaus",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/institution/grand-ducal-saxon-school-of-arts-and-crafts",
+      "target": "units/person/henry-van-de-velde",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/person/lucia-moholy",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "spouse_of"
+    },
+    {
+      "source": "units/person/walter-peterhans",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/hubert-hoffmann",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/bauhaus-theater-workshop",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-theater-workshop",
+      "target": "units/person/oskar-schlemmer",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/bauhaus-weaving-workshop",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-weaving-workshop",
+      "target": "units/person/gunta-stoelzl",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/bauhaus-gmbh",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/berlin-weissensee-art-academy",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/berlin-weissensee-art-academy",
+      "target": "units/person/mart-stam",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/rimpl-architectural-office",
+      "target": "units/person/hubert-hoffmann",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/work/triadic-ballet",
+      "target": "units/person/oskar-schlemmer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/bauhaus-wallpaper",
+      "target": "units/institution/bauhaus",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/painting-photography-film",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/painting-photography-film",
+      "target": "units/publication/bauhausbuecher",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/wabenbau",
+      "target": "units/person/walter-gropius",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/bauhaus-photography-instruction",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/bauhaus-photography-instruction",
+      "target": "units/person/walter-peterhans",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/building/sommerfeld-house",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/ulm-hocker",
+      "target": "units/institution/hfg-ulm",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/ulm-hocker",
+      "target": "units/person/marcel-breuer",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/publication/van-de-velde-programme-1903",
+      "target": "units/person/henry-van-de-velde",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/poelzig-fermentation-in-architecture-1906",
+      "target": "units/person/hans-poelzig",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/poelzig-fermentation-in-architecture-1906",
+      "target": "units/concept/honesty-of-materials-and-construction",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/loos-ornament-and-crime-1908",
+      "target": "units/person/adolf-loos",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/loos-ornament-and-crime-1908",
+      "target": "units/concept/freedom-from-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/wright-organic-architecture-1910",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/wright-organic-architecture-1910",
+      "target": "units/concept/organic-architecture",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/muthesius-aims-of-the-werkbund",
+      "target": "units/person/hermann-muthesius",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/werkbund-theses-and-antitheses-1914",
+      "target": "units/concept/standardization",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/honesty-of-materials-and-construction",
+      "target": "units/person/henry-van-de-velde",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/freedom-from-ornament",
+      "target": "units/person/adolf-loos",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/organic-architecture",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/person/el-lissitzky",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/person/hans-arp",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/culture/cubism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/culture/futurism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/culture/expressionism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/culture/suprematism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/culture/constructivism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/culture/dada",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/die-kunstismen",
+      "target": "units/culture/purism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/die-kunstismen-1990-reprint",
+      "target": "units/publication/die-kunstismen",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/institution/eugen-rentsch-verlag",
+      "target": "units/publication/die-kunstismen",
+      "predicate": "publisher_of"
+    },
+    {
+      "source": "units/culture/verism",
+      "target": "units/person/george-grosz",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/culture/merz",
+      "target": "units/person/kurt-schwitters",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/publication/merz-journal",
+      "target": "units/person/kurt-schwitters",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/merz-journal",
+      "target": "units/person/el-lissitzky",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/culture/metaphysical-painting",
+      "target": "units/culture/futurism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/neoplasticism",
+      "target": "units/person/piet-mondrian",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/simultanism",
+      "target": "units/person/robert-delaunay",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/person/olinde-rodrigues",
+      "target": "units/concept/avant-garde",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/institution/standard-mobel",
+      "target": "units/person/marcel-breuer",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/bauhaus-carpentry-workshop",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-carpentry-workshop",
+      "target": "units/person/johannes-itten",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/bauhaus-carpentry-workshop",
+      "target": "units/person/marcel-breuer",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/breuer-yorke",
+      "target": "units/person/marcel-breuer",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/person/anton-lorenz",
+      "target": "units/institution/standard-mobel",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/jack-pritchard",
+      "target": "units/institution/isokon",
+      "predicate": "founder_of"
+    },
+    {
+      "source": "units/work/piscator-apartment",
+      "target": "units/person/marcel-breuer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/piscator-apartment",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/armchair-1922",
+      "target": "units/person/marcel-breuer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/armchair-1922",
+      "target": "units/culture/de-stijl-movement",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/armchair-1922",
+      "target": "units/culture/de-stijl-movement",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/b9-stool",
+      "target": "units/person/marcel-breuer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/b9-stool",
+      "target": "units/term/tubular-steel-furniture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/isokon-stacking-chair",
+      "target": "units/person/marcel-breuer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/gane-house-interior",
+      "target": "units/institution/breuer-yorke",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/frank-house",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/frank-house",
+      "target": "units/person/marcel-breuer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/frank-house",
+      "target": "units/culture/international-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/geller-house",
+      "target": "units/person/marcel-breuer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/event/moma-1948-low-cost-furniture-competition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/publication/the-house-interior",
+      "target": "units/person/marcel-breuer",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/concept/cutout-plywood-furniture",
+      "target": "units/person/marcel-breuer",
+      "predicate": "proposed_by"
     }
   ],
-  "pending_relations": 1483
+  "pending_relations": 1489
 }

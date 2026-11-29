@@ -46,3 +46,4 @@ location: ""
 
 **与person**
 - `member_of`（入）：[马塞尔·布劳耶](../person/marcel-breuer.md)。布劳耶经格罗皮乌斯推荐任Isokon首席设计师
+- `founder_of`（入）：[杰克·普里查德（Jack Pritchard）](../person/jack-pritchard.md)。来源称其主导创立Isokon公司

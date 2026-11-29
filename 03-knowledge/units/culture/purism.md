@@ -42,3 +42,6 @@ location: ""
 
 **与person**
 - `proposed_by`（出）：[阿米蒂·奥泽方](../person/amedee-ozenfant.md)。奥泽方与勒·柯布西耶在《新精神》第四期提出纯粹主义
+
+**与publication**
+- `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 PURISMUS 词条与图版

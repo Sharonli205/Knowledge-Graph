@@ -48,3 +48,9 @@ location: ""
 
 **与institution**
 - `founder_of`（出）：[新建筑工业艺术大学](../institution/shin-kenchiku-kogei-gakuin.md)。川喜田七郎1931年开办新建筑工业艺术大学
+
+**与publication**
+- `authored_by`（入）：[《构成教育体系》（Kōsei Kyōiku Taikei）](../publication/kosei-kyoiku-taikei.md)。川喜田七郎为主要作者
+
+**与concept**
+- `proposed_by`（入）：[构成教育（Kōsei education）](../concept/kosei-education.md)。川喜田七郎提出并推行

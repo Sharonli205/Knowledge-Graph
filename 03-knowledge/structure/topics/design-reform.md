@@ -127,6 +127,17 @@
 - [施耐德杯飞行竞赛（Schneider Trophy）](../../units/event/schneider-trophy.md) — 证据（工业设计改革）
 - [维克多·帕帕奈克（Victor Papanek）](../../units/person/victor-papanek.md) — 证据（工业设计改革）
 
+- [凡·德·维尔德《1903 年纲领》（Programme (1903)）](../../units/publication/van-de-velde-programme-1903.md) — 证据（艺术与工业/装饰论争）
+- [波尔齐希《建筑中的发酵》（1906）（Fermentation in Architecture (1906)）](../../units/publication/poelzig-fermentation-in-architecture-1906.md) — 证据（艺术与工业/装饰论争）
+- [卢斯《装饰与罪恶》（1908）（Ornament and Crime (1908)）](../../units/publication/loos-ornament-and-crime-1908.md) — 证据（艺术与工业/装饰论争）
+- [赖特《有机建筑》（1910 节选）（Organic Architecture (excerpt, 1910)）](../../units/publication/wright-organic-architecture-1910.md) — 证据（艺术与工业/装饰论争）
+- [穆特修斯《制造联盟的目标》（节选）（Aims of the Werkbund (excerpt)）](../../units/publication/muthesius-aims-of-the-werkbund.md) — 证据（艺术与工业/装饰论争）
+- [《制造联盟论点与反论点》（1914）（Werkbund Theses and Antitheses (1914)）](../../units/publication/werkbund-theses-and-antitheses-1914.md) — 证据（艺术与工业/装饰论争）
+- [材料与构造的诚实（Honesty of Materials and Construction）](../../units/concept/honesty-of-materials-and-construction.md) — 证据（艺术与工业/装饰论争）
+- [摆脱装饰（Freedom from Ornament）](../../units/concept/freedom-from-ornament.md) — 证据（艺术与工业/装饰论争）
+- [有机建筑（Organic Architecture）](../../units/concept/organic-architecture.md) — 证据（艺术与工业/装饰论争）
+- [第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）](../../units/event/third-german-exhibition-of-applied-art-1906.md) — 证据（艺术与工业/装饰论争）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

@@ -55,8 +55,27 @@ location: ""
 **与institution**
 - `member_of`（出）：[包豪斯](../institution/bauhaus.md)。布劳耶由学生成为家具工作室负责人
 - `member_of`（出）：[Isokon](../institution/isokon.md)。布劳耶经格罗皮乌斯推荐任Isokon首席设计师
+- `founded_by`（入）：[标准家具公司（Standard-Möbel）](../institution/standard-mobel.md)。来源称公司由伦吉尔与布劳耶合伙创办
+- `led_by`（入）：[包豪斯木工工坊（Bauhaus Carpentry Workshop）](../institution/bauhaus-carpentry-workshop.md)。布劳耶1925至1928年任木工工坊负责人
+- `founded_by`（入）：[布劳耶与约克建筑事务所（Breuer & Yorke）](../institution/breuer-yorke.md)。布劳耶为合伙关系的一方
 
 **与work**
 - `created_by`（入）：[瓦西里椅](../work/wassily-chair.md)。瓦西里椅为布劳耶1925年设计
 - `created_by`（入）：[西斯卡椅](../work/cesca-chair.md)。西斯卡椅为布劳耶1928年设计
 - `created_by`（入）：[Isokon斜躺长椅](../work/isokon-long-chair.md)。长椅为布劳耶在Isokon任首席设计师时的作品
+- `created_by`（入）：[《一部包豪斯电影：五年》（ein bauhaus-film. fünf jahre lang）](../work/ein-bauhaus-film.md)。布罗伊尔1926年制作
+- `influenced_by`（入）：[乌尔姆凳](../work/ulm-hocker.md)。其多功能逻辑参照布劳耶在德绍包豪斯的早期钢管家具
+- `created_by`（入）：[皮斯卡托公寓室内（Piscator Apartment）](../work/piscator-apartment.md)。布劳耶受委托改造公寓
+- `created_by`（入）：[1922年扶手椅（Armchair, 1922）](../work/armchair-1922.md)。1922年扶手椅为布劳耶设计
+- `created_by`（入）：[B9凳（Model B9 Stool）](../work/b9-stool.md)。B9凳为布劳耶设计
+- `created_by`（入）：[Isokon堆叠椅（Isokon Stacking Chair）](../work/isokon-stacking-chair.md)。堆叠椅为布劳耶设计
+
+**与building**
+- `created_by`（入）：[弗兰克住宅（Frank House）](../building/frank-house.md)。布劳耶负责大部分室内与家具
+- `created_by`（入）：[盖勒住宅（Geller House）](../building/geller-house.md)。盖勒住宅为布劳耶独立执业后的首个建成项目
+
+**与publication**
+- `authored_by`（入）：[《室内》（The House Interior）](../publication/the-house-interior.md)。文章由布劳耶演讲并改写发表
+
+**与concept**
+- `proposed_by`（入）：[胶合板切割家具原则（Cutout-Plywood Furniture）](../concept/cutout-plywood-furniture.md)。该原则由布劳耶提出并实践

@@ -1,0 +1,8 @@
+# 证据：hubert-hoffmann
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-hubert-hoffmann-001 | units/person/hubert-hoffmann | 战后任务 | james-chakraborty-bauhaus-culture-2006 | L1487 | He resolved to resuscitate the Bauhaus and assigned the project to Hubert Hoffmann, one of its few alumni to have experienced the school under all three of its directors: Gropius, Meyer, and Mies van der Rohe. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-hubert-hoffmann-002 | units/person/hubert-hoffmann | 战时经历 | james-chakraborty-bauhaus-culture-2006 | L1489 | While retaining allegiances to left-leaning Bauhaus comrades, he worked as a planner engaged to redevelop Nazi-occupied Lithuania as a Third Reich colony. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-hubert-hoffmann-003 | units/person/hubert-hoffmann | 复校措施 | james-chakraborty-bauhaus-culture-2006 | L1493 | He recruited former alumni as prospective teachers: Carl Fieger, Carl Marx, Georg Neidenberger, Rolf Radack, Hinnerk Scheper, and Max Ursin were among the first wave to return to Dessau. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
+| evd-hubert-hoffmann-004 | units/person/hubert-hoffmann | 校舍修复 | james-chakraborty-bauhaus-culture-2006 | L1493 | The roof was patched, and fire-damaged walls were replastered, but a nationwide glass shortage made restoration of the famous curtain-wall facade impossible. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |

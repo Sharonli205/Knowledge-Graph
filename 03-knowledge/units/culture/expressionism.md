@@ -50,3 +50,6 @@ location: ""
 
 **与person**
 - `member_of`（入）：[奥斯卡·柯克西卡](../person/oskar-kokoschka.md)。在表现主义章节中与桥社艺术家并列的维也纳艺术家
+
+**与publication**
+- `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 EXPRESSIONISMUS 词条与图版

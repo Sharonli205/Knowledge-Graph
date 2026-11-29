@@ -45,3 +45,6 @@ ch18「起源于苏黎世」一节记其伏尔泰酒馆与达达出版物的图�
 **与culture**
 - `member_of`（出）：[达达主义（dada）](../culture/dada.md)。达达运动主要发起人之一
 
+**与publication**
+- `created_by`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书名页署与 Hans Arp 共同编辑
+

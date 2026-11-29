@@ -57,6 +57,7 @@ location: ""
 
 **与institution**
 - `has_member`（入）：[基建（建筑俱乐部）](../institution/de-opbouw.md)。1920年成立时的成员
+- `led_by`（入）：[柏林-魏森湖艺术学院](../institution/berlin-weissensee-art-academy.md)。斯坦1950年前后任院长，1952年9月被解职
 
 **与publication**
 - `created_by`（入）：[《ABC》](../publication/abc-magazine.md)。马特·斯坦为联合创始人

@@ -64,3 +64,7 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[《机器的艺术与工艺》](../publication/the-art-and-craft-of-the-machine.md)。赖特撰写并宣读
+- `authored_by`（入）：[赖特《有机建筑》（1910 节选）](../publication/wright-organic-architecture-1910.md)。导论为赖特所撰
+
+**与concept**
+- `proposed_by`（入）：[有机建筑](../concept/organic-architecture.md)。观念由赖特在 1910 年导论中提出

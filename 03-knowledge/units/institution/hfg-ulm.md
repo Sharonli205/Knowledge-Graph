@@ -45,8 +45,12 @@ location: "德国"
 
 **与institution**
 - `successor_of`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。来源称乌尔姆造型学院是包豪斯的直接后继者
+- `influenced_by`（入）：[国家设计学院（NID）](../institution/national-institute-of-design.md)。1960年代与乌尔姆 HfG 建立紧密课程联系
 
 **与person**
 - `leader_of`（入）：[托马斯·马尔多纳多](../person/tomas-maldonado.md)。来源称马尔多纳多是乌尔姆造型学院基础课程负责人
 - `member_of`（入）：[圭·邦西佩](../person/gui-bonsieppe.md)。曾任乌尔姆设计学院教师
+
+**与work**
+- `created_by`（入）：[乌尔姆凳](../work/ulm-hocker.md)。乌尔姆造型学院的协作设计产品
 

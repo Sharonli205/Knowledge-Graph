@@ -63,3 +63,6 @@ location: ""
 - `member_of`（入）：[汉斯·阿尔普](../person/hans-arp.md)。达达运动主要发起人之一
 - `member_of`（入）：[劳尔·豪斯曼](../person/raoul-hausmann.md)。柏林达达核心成员
 - `member_of`（入）：[乔治·格罗兹](../person/george-grosz.md)。柏林达达成员
+
+**与publication**
+- `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 DADA 词条与图版
