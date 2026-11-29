@@ -15118,5 +15118,327 @@
     "predicate": "exemplified_by",
     "target": "units/work/tokyo-station-plaza-plan-1952",
     "evidence": "来源以东京站前广场计划的设计者参与未被正式记录为例说明公共设计中的匿名"
+  },
+  {
+    "rel_id": "rel-vkh-e3dc85bb03",
+    "source": "units/person/james-thomson",
+    "predicate": "member_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "萨默塞特宫设计学校理事会成员"
+  },
+  {
+    "rel_id": "rel-vkh-3bfd1dd70b",
+    "source": "units/person/james-thomson",
+    "predicate": "influenced",
+    "target": "units/concept/design-piracy",
+    "evidence": "其反盗版游说塑造了1830—1840年代的设计版权话语"
+  },
+  {
+    "rel_id": "rel-vkh-de34344b41",
+    "source": "units/person/edmund-potter",
+    "predicate": "influenced",
+    "target": "units/concept/machinery-question",
+    "evidence": "以“机器扩散趣味”论参与机械问题的美学辩论"
+  },
+  {
+    "rel_id": "rel-vkh-318b67ff7a",
+    "source": "units/concept/machinery-question",
+    "predicate": "influenced_by",
+    "target": "units/concept/division-of-labour",
+    "evidence": "劳动分工是机械问题在设计领域的核心变量"
+  },
+  {
+    "rel_id": "rel-vkh-ca358116b6",
+    "source": "units/concept/machinery-question",
+    "predicate": "influenced",
+    "target": "units/person/william-morris",
+    "evidence": "作者把莫里斯的审美社会批评追溯到1830—40年代的机械问题论争"
+  },
+  {
+    "rel_id": "rel-vkh-850f670802",
+    "source": "units/concept/design-piracy",
+    "predicate": "part_of",
+    "target": "units/concept/machinery-question",
+    "evidence": "盗版与版权之争被作者纳入机械问题的美学面向"
+  },
+  {
+    "rel_id": "rel-vkh-1a8c360c60",
+    "source": "units/event/copyright-of-designs-act-1842",
+    "predicate": "has_subject",
+    "target": "units/concept/design-piracy",
+    "evidence": "立法直接回应图案盗版问题"
+  },
+  {
+    "rel_id": "rel-vkh-bcf8f7d302",
+    "source": "units/procedure/calico-printing",
+    "predicate": "operationalizes",
+    "target": "units/concept/art-manufactures",
+    "evidence": "波特把印花布业称为“art manufacture”，该工艺是其物质基础"
+  },
+  {
+    "rel_id": "rel-vkh-a825bacd17",
+    "source": "units/procedure/draw-loom-weaving",
+    "predicate": "operationalizes",
+    "target": "units/concept/division-of-labour",
+    "evidence": "织工与拉花童的两人配合是劳动分工在提花织造中的原型"
+  },
+  {
+    "rel_id": "rel-vkh-4ca765b534",
+    "source": "units/event/print-works-act-1845",
+    "predicate": "has_subject",
+    "target": "units/culture/child-labour-textile-print",
+    "evidence": "立法针对印花业与提花业童工问题"
+  },
+  {
+    "rel_id": "rel-vkh-bf091bf6ca",
+    "source": "units/event/manchester-mechanics-institution-exhibition-1837",
+    "predicate": "has_subject",
+    "target": "units/concept/exhibition-as-taste-education",
+    "evidence": "展览以向工人普及趣味与制造知识为宗旨"
+  },
+  {
+    "rel_id": "rel-vkh-9683c60095",
+    "source": "units/institution/manchester-school-of-design",
+    "predicate": "part_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "后成为萨默塞特宫政府设计学校的联系学校"
+  },
+  {
+    "rel_id": "rel-vkh-3c4308aa93",
+    "source": "units/institution/manchester-school-of-design",
+    "predicate": "has_member",
+    "target": "units/person/james-thomson",
+    "evidence": "汤姆森为管理委员会成员与主要资助者"
+  },
+  {
+    "rel_id": "rel-vkh-0c77a6373f",
+    "source": "units/institution/manchester-school-of-design",
+    "predicate": "has_member",
+    "target": "units/person/edmund-potter",
+    "evidence": "波特为管理委员会成员"
+  },
+  {
+    "rel_id": "rel-vkh-534852237c",
+    "source": "units/institution/leeds-mechanics-institute",
+    "predicate": "part_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "1847年在其内设政府设计学校分校"
+  },
+  {
+    "rel_id": "rel-vkh-7e2af9b8f9",
+    "source": "units/institution/leeds-mechanics-institute",
+    "predicate": "instantiates",
+    "target": "units/concept/design-education-as-technical-education",
+    "evidence": "机械学院绘画班是设计教育作为技术教育的实例"
+  },
+  {
+    "rel_id": "rel-vkh-6195c1172a",
+    "source": "units/concept/design-education-as-technical-education",
+    "predicate": "exemplified_by",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "政府设计学校以培养工业设计师为目标"
+  },
+  {
+    "rel_id": "rel-vkh-131aebaeb7",
+    "source": "units/concept/school-of-design-as-workshop",
+    "predicate": "proposed_by",
+    "target": "units/person/william-dyce",
+    "evidence": "戴斯主张设计学校应成为图案工场"
+  },
+  {
+    "rel_id": "rel-vkh-ba7c497716",
+    "source": "units/concept/school-of-design-as-workshop",
+    "predicate": "influenced",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "该设想在萨默塞特宫设计学校试验"
+  },
+  {
+    "rel_id": "rel-vkh-c8a1a866f8",
+    "source": "units/concept/novelty-in-design",
+    "predicate": "subject_of",
+    "target": "units/publication/journal-of-design-and-manufactures",
+    "evidence": "《设计学报》持续批评“为新奇而新奇”的风气"
+  },
+  {
+    "rel_id": "rel-vkh-735862a334",
+    "source": "units/concept/arbiters-of-taste",
+    "predicate": "influenced_by",
+    "target": "units/concept/novelty-in-design",
+    "evidence": "以新奇为核心的营销使商人成为趣味裁决者"
+  },
+  {
+    "rel_id": "rel-vkh-a6695354ad",
+    "source": "units/concept/exhibition-as-taste-education",
+    "predicate": "exemplified_by",
+    "target": "units/event/manchester-mechanics-institution-exhibition-1837",
+    "evidence": "机械学院展览是趣味教育理念的早期实践"
+  },
+  {
+    "rel_id": "rel-vkh-6f9febb317",
+    "source": "units/concept/exhibition-as-taste-education",
+    "predicate": "exemplified_by",
+    "target": "units/event/great-exhibition-1851",
+    "evidence": "1851年博览会继承并放大展览的趣味教育功能"
+  },
+  {
+    "rel_id": "rel-vkh-43d6a9f19c",
+    "source": "units/concept/control-of-the-machine",
+    "predicate": "proposed_by",
+    "target": "units/person/c-r-ashbee",
+    "evidence": "阿什比在《社会主义与政治》中提出以艺术统制机械"
+  },
+  {
+    "rel_id": "rel-vkh-053ce04b94",
+    "source": "units/concept/control-of-the-machine",
+    "predicate": "influenced_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "赖特的机械乐观论为阿什比提供理论支撑"
+  },
+  {
+    "rel_id": "rel-vkh-e356256434",
+    "source": "units/concept/standard-of-design-quality",
+    "predicate": "proposed_by",
+    "target": "units/person/c-r-ashbee",
+    "evidence": "阿什比在《竞争性产业中的工艺》中提出设计质量标准"
+  },
+  {
+    "rel_id": "rel-vkh-8fa3091bf7",
+    "source": "units/concept/standard-of-design-quality",
+    "predicate": "part_of",
+    "target": "units/concept/control-of-the-machine",
+    "evidence": "标准是统制机械、保证品质的具体手段"
+  },
+  {
+    "rel_id": "rel-vkh-0fcf53f7a8",
+    "source": "units/concept/modern-medievalism",
+    "predicate": "proposed_by",
+    "target": "units/person/c-r-ashbee",
+    "evidence": "阿什比把工坊界定为修正过的中世纪主义"
+  },
+  {
+    "rel_id": "rel-vkh-0a1f1ee131",
+    "source": "units/concept/modern-medievalism",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动的中世纪主义与共同体想象"
+  },
+  {
+    "rel_id": "rel-vkh-ea3a219073",
+    "source": "units/culture/guild-socialism",
+    "predicate": "influenced_by",
+    "target": "units/person/c-r-ashbee",
+    "evidence": "阿什比的工坊与行会实践为其提供了具体形态"
+  },
+  {
+    "rel_id": "rel-vkh-6c55fd7c94",
+    "source": "units/culture/guild-socialism",
+    "predicate": "influenced_by",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "彭蒂称行会运动源于工艺美术运动的财政失败"
+  },
+  {
+    "rel_id": "rel-vkh-4aded810ec",
+    "source": "units/culture/guild-socialism",
+    "predicate": "influenced",
+    "target": "units/institution/national-guild-league",
+    "evidence": "行会社会主义者于1915年另立国家行会联盟"
+  },
+  {
+    "rel_id": "rel-vkh-8db0044f3c",
+    "source": "units/person/a-j-penty",
+    "predicate": "member_of",
+    "target": "units/culture/guild-socialism",
+    "evidence": "行会社会主义的代表理论家"
+  },
+  {
+    "rel_id": "rel-vkh-2e16e3ae02",
+    "source": "units/institution/toynbee-hall",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦东区"
+  },
+  {
+    "rel_id": "rel-vkh-4b0c1a4ef6",
+    "source": "units/institution/toynbee-hall",
+    "predicate": "has_member",
+    "target": "units/person/c-r-ashbee",
+    "evidence": "阿什比在此参与工人教育并讲授拉斯金著作"
+  },
+  {
+    "rel_id": "rel-vkh-c07bdb756b",
+    "source": "units/person/e-c-woodward",
+    "predicate": "leader_of",
+    "target": "units/institution/woodward-and-withers",
+    "evidence": "来源称伍德沃德与阿格尼斯·威瑟斯共同经营该工坊"
+  },
+  {
+    "rel_id": "rel-vkh-fb527770e3",
+    "source": "units/person/e-c-woodward",
+    "predicate": "member_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将伍德沃德列为英国工艺美术运动中的女性企业主"
+  },
+  {
+    "rel_id": "rel-vkh-c0a1251dae",
+    "source": "units/institution/woodward-and-withers",
+    "predicate": "instantiates",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将该工坊视为英国工艺美术运动中女性经营的金属工企业"
+  },
+  {
+    "rel_id": "rel-vkh-e252567b54",
+    "source": "units/institution/woodward-and-withers",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "工坊设于伦敦诺丁山门约翰街"
+  },
+  {
+    "rel_id": "rel-vkh-5edccdcaa7",
+    "source": "units/person/ruth-cross",
+    "predicate": "member_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将其列为在《英国妇女》刊登广告的工艺美术运动女性从业者"
+  },
+  {
+    "rel_id": "rel-vkh-e9e20e178d",
+    "source": "units/person/florence-m-rimmington",
+    "predicate": "member_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将其列为在《英国妇女》刊登广告的工艺美术运动金属工"
+  },
+  {
+    "rel_id": "rel-vkh-eff4ac9b1c",
+    "source": "units/person/charlotte-newman",
+    "predicate": "member_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将纽曼列为英国工艺美术运动中女性珠宝企业主的代表"
+  },
+  {
+    "rel_id": "rel-vkh-b8698da2db",
+    "source": "units/person/annie-garnett",
+    "predicate": "member_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将加内特列为在英格兰乡村推广工艺美术 ethos 的女性企业主"
+  },
+  {
+    "rel_id": "rel-vkh-517bd5317d",
+    "source": "units/person/mary-lowndes",
+    "predicate": "member_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将朗兹列为英国工艺美术运动中的彩绘玻璃设计师与企业主"
+  },
+  {
+    "rel_id": "rel-vkh-c58c098078",
+    "source": "units/institution/pomona-toys",
+    "predicate": "instantiates",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "来源将波莫纳玩具视为工艺美术运动审美进入玩具市场的企业实例"
+  },
+  {
+    "rel_id": "rel-vkh-7316b8d522",
+    "source": "units/institution/pomona-toys",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "公司设于伦敦切尔西"
   }
 ]

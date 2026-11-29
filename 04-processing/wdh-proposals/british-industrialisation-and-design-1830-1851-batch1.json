@@ -1,0 +1,560 @@
+{
+  "batch": "british-industrialisation-and-design-1830-1851-batch1",
+  "source_ids": ["british-industrialisation-and-design-1830-1851"],
+  "items": [
+    {
+      "slug": "james-thomson",
+      "title_zh": "詹姆斯·汤姆森（克利瑟罗）",
+      "name_en": "James Thomson of Clitheroe",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": ["James Thomson", "James Thomson of Clitheroe", "詹姆斯·汤姆森"],
+      "location": "Clitheroe",
+      "description_zh": "兰开夏郡克利瑟罗的印花布制造商，1830—1840年代英国设计版权扩展运动中最积极的倡导者。他同时是曼彻斯特设计学校的主要资助者与萨默塞特宫设计学校理事会成员，主张保护设计产权与兴办设计学校必须并行。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "印花布制造商、设计版权倡导者"},
+        {"field": "活动地", "value": "Clitheroe、Manchester、London"},
+        {"field": "代表作", "value": "A Letter to the Right Honourable Sir Robert Peel, Bart, On Copyright in Original Designs and Patterns for Printing (1840)"}
+      ],
+      "context": "第四章论设计学校的资助与课程之争，第六章论设计版权立法；汤姆森在两处都是核心人物。",
+      "controversy": "作者反驳昆汀·贝尔把汤姆森暗示为反对设计学校的技术教育、纵容盗版的制造商；作者认为汤姆森支持学校但反对把学校变成图案工场。",
+      "admission": {"role": "subject", "reason": "来源以大量篇幅呈现其设计版权与设计教育主张，且为1830—1850年代英国设计改革的关键行动者。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "身份", "span": "L6246", "quote": "Among the supporters of copyright extension, James Thomson of Clitheroe, was the most indefatigable advocate.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "主张", "span": "L3910", "quote": "The success of France is to be found in PROTECTION TO PROPERTY IN DESIGNS. Let me not be misunderstood. PROTECTION, without schools of design, will do much. SCHOOLS OF DESIGN, without protection, will accomplish nothing; both united will place us in due time on a level with the most distinguished nations.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "设计学校资助", "span": "L3930", "quote": "The Manchester School of Design may be said to have been almost exclusively supported by his purse and influence; and this is quite certain, that had it not been for his indomitable perseverance and determination, it would have been long since abandoned.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "反对工厂立法", "span": "L2779", "quote": "A calico printer cannot work to a stock as a spinner or weaver, whose production being the same from year to year, is saleable sometime or other. The consequence is, that the printer is often idle for weeks, and often has double the work he can perform in the ordinary hours of labour...It is irremediable: and the law that imposed restriction on the hours of labour in calico-printing would destroy the trade, and involve masters and labourers in common ruin.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/manchester-school-of-design", "note": "曼彻斯特设计学校管理委员会成员与主要资助者"},
+        {"predicate": "member_of", "target": "institution/government-school-of-design", "note": "萨默塞特宫设计学校理事会成员"},
+        {"predicate": "influenced", "target": "concept/design-piracy", "note": "其反盗版游说塑造了1830—1840年代的设计版权话语"}
+      ]
+    },
+    {
+      "slug": "edmund-potter",
+      "title_zh": "埃德蒙·波特",
+      "name_en": "Edmund Potter",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": ["Edmund Potter", "Ed. Potter", "埃德蒙·波特"],
+      "location": "Manchester",
+      "description_zh": "曼彻斯特印花布制造商，Dinting Vale 工厂主人，1851年万国工业博览会评审。他以机器能“把艺术家的心智复制千倍”为由为机械化辩护，并主张英国印花业的优势在于面向大众的“安静、朴素、实用”趣味。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "印花布制造商、1851年博览会评审"},
+        {"field": "企业", "value": "Edmund Potter & Co., Dinting Vale"},
+        {"field": "主张", "value": "机械扩散趣味；大众市场的中庸美学"}
+      ],
+      "context": "第二章论机械与设计，第五章论博览会与商业；波特既是机器印花的实践者，也是其意识形态辩护者。",
+      "controversy": "作者指出波特既支持机械化又支持版权扩展，说明“机械化”与“盗版”并非同一阵营。",
+      "admission": {"role": "subject", "reason": "来源多次引用其证词与小册子，作为制造商机器审美观的代表。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "机械观", "span": "L1646", "quote": "The manufacturer thinks machinery the greatest possible blessing to society, and even to taste, as enabling him to multiply a thousandfold the genius and mind of the artist, cheapened so as to refine and civilise thousands, rather than selected classes.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "市场美学", "span": "L1716", "quote": "The sober careful classes of society cling to an inoffensive taste, which will not look obsolete and extravagant after the lapse of such a time as would render a garment comparatively tasteless and unfashionable in a higher class. This trade is the printers' most extensive and valuable, and has its necessary and practical bearing on his taste, and hence it is in this branch of the business, the English printer is most decidedly superior to his French competitors.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "博览会观", "span": "L5691", "quote": "Few have enjoyed the two Exhibitions more than myself. I have been anxious both should succeed, and have supported both, and after all, the conclusion I came to is this (and it was one expressed somewhat boldly, before the first Exhibition), that such exhibitions are no test of the real producing power of a country. They are tests, in fact, beneath the dignity of a manufacturer to submit to: beautiful and interesting exhibitions, conductive to good feeling, and as exhibitions of art, may do good, but meaning nothing as to the power of Trade, except perhaps in the one point first introduced into the French Exhibition - the contest of price, - and that contest was almost entirely shirked by our foreign competitors.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/manchester-school-of-design", "note": "曼彻斯特设计学校管理委员会成员"},
+        {"predicate": "influenced", "target": "concept/machinery-question", "note": "以“机器扩散趣味”论参与机械问题的美学辩论"}
+      ]
+    },
+    {
+      "slug": "thomas-bull",
+      "title_zh": "托马斯·布尔（原误作 John Graham）",
+      "name_en": "Thomas Bull",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Thomas Bull", "John Graham of Stalybridge", "John Graham", "托马斯·布尔"],
+      "location": "Manchester",
+      "description_zh": "曼彻斯特印花布设计师，1853年以小册子《A Voice from the Bench》为英国设计师辩护，强调设计师的价值在于服务大众市场。论文正文误作“Stalybridge 的 John Graham”，卷首勘误表更正为曼彻斯特的 Thomas Bull。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "印花布设计师、小册子作者"},
+        {"field": "活动地", "value": "Manchester"},
+        {"field": "著作", "value": "A Voice from the Bench (1853)"}
+      ],
+      "context": "第二章末讨论英国设计师对法国设计师的自我辩护；作者据其小册子说明设计师的大众市场认同。",
+      "controversy": "来源正文与勘误表对作者姓名不一致；本卡从勘误表作 Thomas Bull，并保留原误名作别名。",
+      "admission": {"role": "subject", "reason": "来源以其小册子呈现英国设计师的自我理解，并有勘误表可核其身份。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "身份", "span": "L1722", "quote": "John Graham of Stalybridge, a calico designer, wrote in 1853 a short pamphlet called A Voice from the Bench.", "scope": "bibliographic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "勘误", "span": "L36", "quote": "72 John Graham of Stalybridge - Thomas Bull of Manchester", "scope": "bibliographic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "设计师观", "span": "L1758", "quote": "The Designer, who watches closely the current of public want, and can feel his way some few months before the demand, he is the valuable Man of Taste, because he caters for the public, who are his censors, and his abilities are only valuable when he gives them up to the public.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "市场立场", "span": "L1746", "quote": "we do the bulk, and they [the French] may with all my heart wear the honour, so long as we reap the profit, and get through the quantity", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "machinery-question",
+      "title_zh": "机械问题",
+      "name_en": "the machinery question",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["machinery question", "机械问题", "machinery question in design"],
+      "location": "",
+      "description_zh": "19世纪英国围绕工业化后果展开的公共辩论，被作者称为“19世纪特有的现象”，参与者包括政治经济学家、工会分子、工厂主与社会改革者。在设计领域，它特指机器与劳动分工是否导致审美标准下降的争论。",
+      "description_en": "",
+      "body": [
+        {"field": "时段", "value": "19世纪，尤其1820—1850年代"},
+        {"field": "核心问题", "value": "机械化与劳动分工对设计/趣味的影响"},
+        {"field": "参与者", "value": "政治经济学家、工厂主、工人、改革者、艺术批评家"}
+      ],
+      "context": "导论与第二章反复使用该词，构成全书的分析框架。",
+      "controversy": "作者主张机械问题不仅是经济与社会问题，也包含美学面向，这是其对既有机械问题研究的补充。",
+      "admission": {"role": "subject", "reason": "该概念是全书组织材料的主线，来源对其有明确定义与多次使用。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "定义", "span": "L251", "quote": "This awareness of dramatic changes brought by industrialisation was discussed as the \"machinery question\", a peculiarly nineteenth-century phenomenon.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "范围", "span": "L1199", "quote": "There follows a discussion of what might be called the \"machinery question in design\": the debate as to whether the introduction of machinery would lead to lower aesthetic standards.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "美学面向", "span": "L1636", "quote": "The machinery question thus included aesthetic considerations.", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "批评", "span": "L303", "quote": "Many critics directly blamed mechanisation and the division of labour for the degradation of the standard of British design.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/division-of-labour", "note": "劳动分工是机械问题在设计领域的核心变量"},
+        {"predicate": "influenced", "target": "person/william-morris", "note": "作者把莫里斯的审美社会批评追溯到1830—40年代的机械问题论争"}
+      ]
+    },
+    {
+      "slug": "design-piracy",
+      "title_zh": "设计盗版",
+      "name_en": "design piracy",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["piracy of designs", "design piracy", "设计盗版", "图案盗版"],
+      "location": "",
+      "description_zh": "通过复制他人成功图案并以更廉价布料仿制牟利的做法。作者指出它与学徒制下的“模仿”不同，且机械化与市场扩张使盗版在19世纪上半叶成为设计生产的结构性问题。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "复制他人设计/图案以牟利"},
+        {"field": "关键时段", "value": "1830—1850年代"},
+        {"field": "制度回应", "value": "设计版权立法（1839、1842、1843、1850）"}
+      ],
+      "context": "第六章开篇即区分“模仿”与“盗版”，并以此解释版权运动。",
+      "controversy": "支持版权者视盗版为机械化内在弊端；反对者以自由贸易为盗版辩护。",
+      "admission": {"role": "subject", "reason": "来源以整章讨论盗版与版权的因果关系，并有明确定义。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "定义", "span": "L6095", "quote": "Piracy, however, the theft by copying of the ideas of others, was an altogether different practice from the traditional training by imitation. Such theft of designs was in fact promoted by the changing nature of 'art' in the period under discussion.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "机械化关系", "span": "L6200", "quote": "the discoveries and improvements in machinery and chemistry which have taken place within the same period, have materially accelerated the rapidity with which a copyist can imitate and reproduce his designs", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "性质", "span": "L6351", "quote": "Endemic piracy was an integral part of mechanisation: this seems to be the message of the supporters of copyright extension.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/machinery-question", "note": "盗版与版权之争被作者纳入机械问题的美学面向"}
+      ]
+    },
+    {
+      "slug": "copyright-of-designs-act-1842",
+      "title_zh": "1842年设计版权法",
+      "name_en": "Copyright of Designs Act 1842",
+      "type": "event",
+      "sub_type": "political_event",
+      "aliases": ["Ornamental Designs Act", "5 & 6 Vict. c. 100", "Copyright of Designs Act 1842", "1842年设计版权法"],
+      "location": "",
+      "description_zh": "1842年英国《装饰设计法》（5 & 6 Vict. c. 100），把制成品分为十三类并分别给予长短不一的版权；印花布设计保护期由三个月延至九个月。该法并未满足印花商全部要求，但奠定了近代设计登记制度。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1842"},
+        {"field": "法令编号", "value": "5 & 6 Vict. c. 100"},
+        {"field": "内容", "value": "十三类制成品；3个月至3年版权"}
+      ],
+      "context": "第六章“设计版权立法史”一节的核心立法。",
+      "controversy": "条文只保护设计在特定材料上的应用，而非设计本身；保护期仍偏短。",
+      "admission": {"role": "subject", "reason": "来源详述其分类、期限与登记数据，是1830—1851设计改革的关键制度事件。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "内容", "span": "L6574", "quote": "The first Act (5 & 6 Vict. c. 100) was the Ornamental Designs Act, or the Copyright of Designs Act 1842, which classified manufactured goods into thirteen classes and granted various terms of copyright to the design of these.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "期限", "span": "L6582", "quote": "The Act did not fully meet the demands of the calico-printers, but it at least extended the period of protection from three months to nine.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "保护对象", "span": "L6588", "quote": "it is not the design which is the subject of copyright, but the application thereof to the articles of manufacture", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "制度意义", "span": "L6600", "quote": "by 1843 our system of modern design registration had become established in more or less its modern form", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/design-piracy", "note": "立法直接回应图案盗版问题"}
+      ]
+    },
+    {
+      "slug": "calico-printing",
+      "title_zh": "印花布印花工艺",
+      "name_en": "calico printing",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": ["calico-printing", "calico printing", "印花布印花", "棉布印花"],
+      "location": "Lancashire",
+      "description_zh": "在棉布上印制图案的工艺。18世纪末已有木版、铜版与滚筒三种方法；19世纪上半叶滚筒印花在兰开夏普及，1830年代起常以四至五只滚筒套印同一图案。",
+      "description_en": "",
+      "body": [
+        {"field": "主要方法", "value": "木版、铜版、滚筒印花"},
+        {"field": "关键人物", "value": "Thomas Bell（滚筒印花机）"},
+        {"field": "中心产区", "value": "Lancashire（Preston、Manchester）"}
+      ],
+      "context": "第二章“印花布”一节的工艺史，为后文设计分工与童工讨论提供技术基础。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专节描述其技术演变与对设计生产的影响。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "方法", "span": "L1448", "quote": "wood-block printing, copper-plate printing and cylinder-machine printing, in which copper-rollers were employed. The last method was developed in the first half of the nineteenth century, and the hand-block method became significant only in superior prints, whereas copper-plate printing ceased to be used by the middle of the nineteenth century.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "发明", "span": "L1572", "quote": "The rotary printing machine was invented by a Scot, Thomas Bell, who introduced an engraved copper-cylinder which made continuous printing possible.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "套色", "span": "L1602", "quote": "As in block-printing, each cylinder printed one colour only, but, from the 1830s onward, it was normal for four or five colours to be printed from the same number of cylinders.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/art-manufactures", "note": "波特把印花布业称为“art manufacture”，该工艺是其物质基础"}
+      ]
+    },
+    {
+      "slug": "jacquard-loom",
+      "title_zh": "雅卡尔提花机",
+      "name_en": "Jacquard loom",
+      "type": "work",
+      "sub_type": "machine",
+      "aliases": ["Jacquard loom", "Jacquard engine", "Jacquard machine", "雅卡尔提花机", "提花机"],
+      "location": "",
+      "description_zh": "1800年由里昂的 Louis Marie Jacquard 发明、1801年巴黎博览会展出的提花装置，以穿孔卡片控制经线以织出复杂图案。1818年前后传入伦敦斯皮塔菲尔德丝绸业，1827年进入西赖丁，1832年后才在约克郡毛织业确立。",
+      "description_en": "",
+      "body": [
+        {"field": "发明者", "value": "Louis Marie Jacquard"},
+        {"field": "年代", "value": "1800年发明，1801年展出"},
+        {"field": "英国传入", "value": "1818 Spitalfields；1827 West Riding"}
+      ],
+      "context": "第二章“花式织造”一节的主角，也是设计教育与博览会中的常见展品。",
+      "controversy": "其扩散缓慢被归因于织工反对，但作者引 Rothstein 指出被砸的是动力织机而非提花机，技术困难与成本更可能是主因。",
+      "admission": {"role": "subject", "reason": "来源对其发明、传播与对图案生产的影响有系统叙述。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "发明", "span": "L1272", "quote": "The Jacquard loom was invented by Louis Marie Jacquard of Lyons in 1800 and his machine was exhibited in the Paris Exhibition in 1801.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "英国传播", "span": "L1272", "quote": "In England, it was first introduced to the silk industry of Spitalfields in about 1818, but the woollen textile industry was slow to take advantage of the Jacquard. The carpet manufacture of Scotland was the next to use the Jacquard loom, and Coventry ribbon manufacturers were to introduce it in about 1822. James Akroyd, Junior, damask manufacturer of Halifax and a man of enterprise, first introduced it to the West Riding in 1827.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "确立时间", "span": "L1340", "quote": "Although the first Jacquard is said to have been introduced in the West Riding in 1827, the success of the machine did not become certain until 1832.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "draw-loom-weaving",
+      "title_zh": "拉花机织造",
+      "name_en": "draw-loom weaving",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": ["draw loom", "drawboy weaving", "draw-boy weaving", "拉花机织造", "拉花童织造"],
+      "location": "Yorkshire",
+      "description_zh": "雅卡尔提花机普及前织造复杂花纹的工艺：织工控制踏板与梭，拉花童（draw-boy）在机上拉线提经。该工艺使童工成为生产必需，并让织工对从设计到织成全流程负责。",
+      "description_en": "",
+      "body": [
+        {"field": "操作者", "value": "织工 + 拉花童"},
+        {"field": "主要产区", "value": "Yorkshire（Halifax、Huddersfield、Keighley）、Kidderminster、Paisley"},
+        {"field": "衰落", "value": "19世纪后半叶仍存于高档织物"}
+      ],
+      "context": "第二章与第三章“童工”一节；拉花童是作者讨论童工剥削的两个极端案例之一。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对工艺操作、分工与童工有连续两处实质描述。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "操作", "span": "L1209", "quote": "The draw loom was operated by two persons: the weaver who managed the treadles, shuttles and lay; and the draw-boy who pulled the lashes and simples, hence the cloth woven by this loom was sometimes called drawboy.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "设计责任", "span": "L2705", "quote": "When complicated patterns were woven by draw-boys, the weaver had absolute responsibility from designing to making.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "分工", "span": "L2729", "quote": "The division of labour, however, is carried still further: the mounting of a loom in the figured department is frequently the business of several persons, and the working of it that of from one to six others.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/division-of-labour", "note": "织工与拉花童的两人配合是劳动分工在提花织造中的原型"}
+      ]
+    },
+    {
+      "slug": "child-labour-textile-print",
+      "title_zh": "印花与提花业童工",
+      "name_en": "child labour in textile printing and figure weaving",
+      "type": "culture",
+      "sub_type": "other",
+      "aliases": ["child labour", "teerers", "tierers", "draw-boys", "印花业童工", "提花业童工"],
+      "location": "Lancashire",
+      "description_zh": "印花布与拉花织造中大规模使用童工的劳动形态：儿童充当 teerer（为印花版上色）或拉花童。图案越复杂，所需童工越多；1840年代童工调查委员会将其曝光，并促成1845年印花厂立法。",
+      "description_en": "",
+      "body": [
+        {"field": "典型工种", "value": "teerer（tier-boy）、draw-boy、hooker and latcher"},
+        {"field": "年龄", "value": "兰开夏多为8—9岁，最小4—5岁"},
+        {"field": "曝光", "value": "Children's Employment Commission, Second Report (1843)"}
+      ],
+      "context": "第三章末“童工”一节；作者以此批评设计史只谈美丽图案而回避生产苦难。",
+      "controversy": "作者指出一个悖论：越奢华的图案越需要熟练工，而熟练工的工作又依赖非熟练童工。",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅描述其工种、年龄、工时与立法后果，且为作者核心论点之一。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "总述", "span": "L2761", "quote": "Both in printing and in figure weaving, the increasing complexity of patterns meant more sweated labour.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "机制", "span": "L2765", "quote": "The more complicated and elaborate patterns became, the more their production involved the exploitation of unskilled labour, and of children in particular.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "年龄", "span": "L2817", "quote": "The majority of children who worked in Lancashire and its neighbourhood were aged eight or nine years, and the youngest was between four and five.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "工时证词", "span": "L2988", "quote": "I go to work at five and six o'clock in the morning and leave at ten or half-past ten at night, winter and summer; I work sometimes at twelve or one again until twelve the next morning, that is, thirty-one hours out of thirty-six, with only two or three hours of sleep, and only one meal in all that time.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "print-works-act-1845",
+      "title_zh": "1845年印花厂劳动法",
+      "name_en": "Print Works Act 1845",
+      "type": "event",
+      "sub_type": "political_event",
+      "aliases": ["8 & 9 Vict. c.29", "Print Works Act", "1845年印花厂劳动法", "印花厂儿童劳动法"],
+      "location": "",
+      "description_zh": "1845年英国《规范印花厂儿童、青少年与妇女劳动法》（8 & 9 Vict. c.29），源自童工调查委员会报告。它禁止13岁以下童工夜班并规范童工教育，但未限制工时，也未扩展至漂白、染色等相关行业。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1845"},
+        {"field": "法令编号", "value": "8 & 9 Vict. c.29"},
+        {"field": "范围", "value": "印花厂；1847年修订（10 & 11 Vict. c.70）"}
+      ],
+      "context": "第三章童工节的制度后果，作者视之为自由贸易压力下的妥协立法。",
+      "controversy": "作者认为该法虽改善童工状况，但对13岁以上儿童保护仍不足。",
+      "admission": {"role": "subject", "reason": "来源对其起因、条款与局限有完整交代。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "立法", "span": "L2992", "quote": "The consequence of the enquiry conducted by the Children's Employment Commission was the \"Act to regulate the Labour of Children, Young Persons, and Women, in Print Works\" (8 & 9 Vict., c.29).", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "条款", "span": "L2992", "quote": "The Act forbade the employment of children under the age of thirteen in night-work, a modified version of Ashley's proposal; but hours of work were not restricted, nor was the legislation extended to related industries.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "教育条款", "span": "L2992", "quote": "The Act also regulated the education of children in print-works, and it was subsequently amended by an Act of 1847 (10 & 11 Vict., c.70).", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "culture/child-labour-textile-print", "note": "立法针对印花业与提花业童工问题"}
+      ]
+    },
+    {
+      "slug": "manchester-mechanics-institution-exhibition-1837",
+      "title_zh": "1837年曼彻斯特机械学院展览",
+      "name_en": "Manchester Mechanics' Institution Exhibition 1837",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Manchester Mechanics' Exhibition", "1837年曼彻斯特机械学院展览", "曼彻斯特机械学院展览"],
+      "location": "Manchester",
+      "description_zh": "1837年12月曼彻斯特机械学院开办的机械、仪器、美术与制造品公开展览，以低廉票价向工人阶级开放。它被视为英国机械学院展览运动的开端，1837—1842年间曼彻斯特四次展览共吸引逾30万观众。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1837年12月（圣诞节假期）"},
+        {"field": "地点", "value": "Manchester Mechanics' Institution"},
+        {"field": "观众", "value": "1837—1842年四次展览逾30万人"}
+      ],
+      "context": "第五章“工业展览”一节，作者以此论证机械学院展览是1851年博览会的先声。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其缘起、展品与观众规模有连续叙述，并视之为展览史转折点。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "缘起", "span": "L5115", "quote": "In December 1837, the directors of the Manchester Mechanics' Institution expressed their intention to hold an exhibition during the Christmas vacation.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "宗旨", "span": "L5123", "quote": "The Directors beg to announce, that they intend...to Open the Institution for a POPULAR EXHIBITION of Models of Machinery, Philosophical Instruments, Works in Fine and Useful Arts, Objects in Natural History, and Specimens of British Manufactures, &c. &c. In the Exhibition the Directors are desirous of affording to the working classes a convenient opportunity of inspecting the present state of our arts and manufactures and to present them with a source of rational and agreeable relaxation...", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "规模", "span": "L5137", "quote": "In Manchester alone four exhibitions were held between 1837 and 1842, drawing altogether more than 300,000 visitors. The Leeds Exhibition attracted nearly 200,000 people in the single year of 1840.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "历史地位", "span": "L6040", "quote": "As I have argued, mechanics' exhibitions were an important landmark in the history of the industrial exhibition in Britain.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/exhibition-as-taste-education", "note": "展览以向工人普及趣味与制造知识为宗旨"}
+      ]
+    },
+    {
+      "slug": "manchester-school-of-design",
+      "title_zh": "曼彻斯特设计学校",
+      "name_en": "Manchester School of Design",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Manchester School of Design", "曼彻斯特设计学校"],
+      "location": "Manchester",
+      "description_zh": "1838年由曼彻斯特制造商捐资创立的设计学校，1844年 Wallis 任校长时学生增至约220人。后因 Heath Wilson 强行推行学院式教学，Jackson 与 Wallis 辞职，学生骤降至不足百人。",
+      "description_en": "",
+      "body": [
+        {"field": "创立", "value": "1838"},
+        {"field": "地点", "value": "Manchester"},
+        {"field": "隶属", "value": "1840年代与萨默塞特宫政府设计学校建立联系"}
+      ],
+      "context": "第四章“设计学校”一节，是作者讨论地方设计学校与制造商关系的核心案例。",
+      "controversy": "制造商对学校态度分裂：大厂主担心学校抬高全体设计师水平、削弱其垄断；小厂主则希望获得廉价图案。",
+      "admission": {"role": "subject", "reason": "来源对其创立、资助、课程争议与学生人数变化有详细记录。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "创立", "span": "L3414", "quote": "Heywood's desire to establish a school of design in Manchester became reality in 1838, when manufacturers co-operated, partly at the suggestion of Haydon and partly in the hope of a grant", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "资助", "span": "L4184", "quote": "For example, in 1843, such eminent printers as Hargreaves, Dugdale and Co., Fort Brothers, John Brooks and Thomas Hoyle and Sons each paid £100 to the school.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "学生人数", "span": "L4117", "quote": "The school has gone down very much; it fell off almost immediately afterwards. The whole of the superior students who had been working their way up in the designing class, and had been stimulated by the prize which we had given for the production of original designs, did not like going back to the old elementary system again, and they accordingly left. Before that time we had 220 students, and they fell down to something less than 100 immediately.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/government-school-of-design", "note": "后成为萨默塞特宫政府设计学校的联系学校"},
+        {"predicate": "has_member", "target": "person/james-thomson", "note": "汤姆森为管理委员会成员与主要资助者"},
+        {"predicate": "has_member", "target": "person/edmund-potter", "note": "波特为管理委员会成员"}
+      ]
+    },
+    {
+      "slug": "leeds-mechanics-institute",
+      "title_zh": "利兹机械学院",
+      "name_en": "Leeds Mechanics' Institute",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Leeds Mechanics' Institute", "Leeds Mechanics' Institution", "利兹机械学院"],
+      "location": "Leeds",
+      "description_zh": "利兹的机械学院，1824年起设绘画班，1847年在其内设立政府设计学校分校。其年报以“图案之美”为地方制造业在国内外市场竞争的必要条件。",
+      "description_en": "",
+      "body": [
+        {"field": "绘画班", "value": "1824年设立"},
+        {"field": "设计学校分校", "value": "1847年"},
+        {"field": "地点", "value": "Leeds"}
+      ],
+      "context": "第四章“机械学院”一节，作者以利兹说明机械学院如何过渡为设计学校。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其绘画班、分校设立与办学理由有三处以上实质陈述。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "绘画班", "span": "L3504", "quote": "there is in the Institution a Drawing Class, which has existed from its commencement in 1824, in which mechanical, architectural, oramental, & perspective, drawing is taught", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "学员", "span": "L3508", "quote": "The number of pupils in the class was between 52 and 63 in the few years before 1841, and they included mechanics, engravers, engineers, joiners, masons, bricklayers, wood-carvers, painters, and others.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "分校", "span": "L3530", "quote": "the central Government School of Design has entered into their view in this respect, and that Leeds can now boast a school of that description in connection with this Mechanics' Institution", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "办学理由", "span": "L3544", "quote": "That beauty of pattern is essential to the success of a very great portion of the manufactures of the district, is generally acknowledged.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/government-school-of-design", "note": "1847年在其内设政府设计学校分校"},
+        {"predicate": "exemplified_by", "target": "concept/design-education-as-technical-education", "note": "机械学院绘画班是设计教育作为技术教育的实例"}
+      ]
+    },
+    {
+      "slug": "design-education-as-technical-education",
+      "title_zh": "设计教育作为技术教育",
+      "name_en": "design education as technical education",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["design education as technical education", "设计教育作为技术教育"],
+      "location": "",
+      "description_zh": "作者的核心论点：19世纪英国设计教育主要被视为技术教育的一部分，政府设计学校在地方常以机械学院为原型；因此设计教育是英国技术教育的先声，而非单纯的美术教育。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Toshio Kusamitsu（作者论点）"},
+        {"field": "关键机构", "value": "机械学院、政府设计学校"},
+        {"field": "时段", "value": "1830—1850年代"}
+      ],
+      "context": "第四章开篇方法论的自我定位，作者称此前教育史家很少从此角度处理。",
+      "controversy": "与把设计学校视为美术学院前身的叙事相对。",
+      "admission": {"role": "subject", "reason": "该论点在来源中被明确表述并贯穿第四章。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "定位", "span": "L3150", "quote": "design education in the nineteenth century was regarded at most as a part of technical education", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "机械学院原型", "span": "L3160", "quote": "the schools of design established by the Government had in many places models, if imperfect ones, in the mechanics' institutes, where artistic education was very much a synonym of technical education.", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "先声", "span": "L3172", "quote": "In this sense, design education was a precursor of technical education in Britain.", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "地方例证", "span": "L3178", "quote": "In Nottingham it was in the field of design that the first efforts were made in technical education", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "institution/leeds-mechanics-institute", "note": "利兹机械学院绘画班与设计学校分校体现设计教育的技术教育路径"},
+        {"predicate": "exemplified_by", "target": "institution/government-school-of-design", "note": "政府设计学校以培养工业设计师为目标"}
+      ]
+    },
+    {
+      "slug": "school-of-design-as-workshop",
+      "title_zh": "设计学校作为图案工场",
+      "name_en": "school of design as workshop",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["school of design as workshop", "设计学校作为图案工场", "图案工场方案"],
+      "location": "",
+      "description_zh": "威廉·戴斯等人的主张：设计学校应成为“生产图案并供应制造商的真正工场”，而非纯艺术学院。该方案在萨默塞特宫以织机与提花机试验，因制造商与学院派抵制、学生就业无着而失败。",
+      "description_en": "",
+      "body": [
+        {"field": "主张者", "value": "William Dyce"},
+        {"field": "试验地", "value": "Government School of Design, Somerset House"},
+        {"field": "结果", "value": "学生减少、织造班停办"}
+      ],
+      "context": "第四章课程争议的核心；作者借此讨论设计学校应服务产业还是培养艺术家。",
+      "controversy": "汤姆森等制造商反对把学校变成图案工场；戴斯则批评制造商因私利抵制图案设计课程。",
+      "admission": {"role": "subject", "reason": "来源对戴斯方案、试验与失败有连续叙述。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "主张", "span": "L3756", "quote": "the school should become an actual workshop for the production of patterns which would be supplied to manufacturers", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "试验", "span": "L3988", "quote": "When Dyce complained of manufacturers' reluctance to employ original designers, he probably had in mind the failure of his own remarkable experiment at Somerset House of introducing a loom and a Jacquard machine, with all the necessary apparatus, for teaching weaving.", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "阻力", "span": "L4022", "quote": "The prejudice that existed against the introduction of pattern designing as a branch of instruction is so strong and so much connected with views of self-interest on the part of those who, on the whole, are the best supporters of the school, that it seems to me useless to contend with it.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-dyce", "note": "戴斯主张设计学校应成为图案工场"},
+        {"predicate": "influenced", "target": "institution/government-school-of-design", "note": "该设想在萨默塞特宫设计学校试验"}
+      ]
+    },
+    {
+      "slug": "artisan",
+      "title_zh": "工匠（artisan）",
+      "name_en": "artisan",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": ["artisan", "artizans", "工匠", "技工"],
+      "location": "",
+      "description_zh": "“工匠”一词在18世纪及以前的英国经济文献中很少出现，19世纪初随学徒制保卫运动与技工政治意识的觉醒而普及，并与工厂“operative”相区分。",
+      "description_en": "",
+      "body": [
+        {"field": "词性", "value": "职业称谓"},
+        {"field": "流行时段", "value": "19世纪初"},
+        {"field": "相关词", "value": "artificer、craftsman、mechanic、operative"}
+      ],
+      "context": "第一章“工匠的兴起”一节，作者以词汇史映射阶级与技能观念的变化。",
+      "controversy": "作者承认其结论“极其推测性”，因难以精确断代词义变化的时间与地点。",
+      "admission": {"role": "subject", "reason": "来源以专节讨论该词的出现、用法与政治意涵，并有明确论断。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "罕见", "span": "L950", "quote": "For those who are accustomed to the word \"artisan\" as meaning \"a skilled worker in urban industry\", it might be something of a surprise to find, when they read economic documents or tracts and pamphlets of the eighteenth century and before, that the word \"artisan\" appears very rarely.", "scope": "basic_fact"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "断代", "span": "L950", "quote": "The word is, to my mind, very much a nineteenth century one.", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "兴起", "span": "L1020", "quote": "The early nineteenth century saw the emergence of \"artisans\" and \"mechanics\".", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "政治意涵", "span": "L1134", "quote": "The term \"artisan\" is thus seen to have re-emerged contemporaneously with the defence of privileged skills in the new era of industrialization, and with the awakening of political consciousness, (clearly demonstrated by the apprenticeship campaign) among skilled workers.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "novelty-in-design",
+      "title_zh": "设计中的“新奇”",
+      "name_en": "novelty in design",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["novelty", "新奇", "设计新奇"],
+      "location": "",
+      "description_zh": "19世纪纺织品与印花业以“新奇”为竞争核心：制造商与商人不断推出新图案以刺激需求。作者与《设计学报》批评“为新奇而新奇”使设计进一步退化，尽管它也扩大了消费者选择。",
+      "description_en": "",
+      "body": [
+        {"field": "关键机制", "value": "季节性的图案更新"},
+        {"field": "规模", "value": "印花业每年登记约6000图案"},
+        {"field": "批评者", "value": "James Thomson、《设计学报》"}
+      ],
+      "context": "第七章“设计的营销”；作者以新奇说明时尚如何被生产者制造。",
+      "controversy": "新奇既是商业必要，也被当代批评者视为设计退化的加速器。",
+      "admission": {"role": "subject", "reason": "来源对“novelty”有定义性引文与多处讨论。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "定义", "span": "L7336", "quote": "In the production of patterns for printed calicoes, novelty of conception, and constant variety of effect, are of equal importance with elegance and beauty of execution; and...a perpetual succession of designs is indispensable in order to meet the passion for novelty which prevails, not only in the home market, but in every country to which we export calicoes.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "批评", "span": "L7340", "quote": "the enemy of TASTE, enjoys but a short and fleeting existence - it is of its very essence, quickly to fade and pass away", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "期刊批评", "span": "L7368", "quote": "There is a morbid craving in the public mind for novelty as mere novelty, without regard to intrinsic goodness; and all manufacturers, in the present mischievous race for competition, are driven to pander to it.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "数量", "span": "L7368", "quote": "There are upwards of six thousand patterns for calico-printing registered annually, and this we estimate to be only a third of the number produced.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "subject_of", "target": "publication/journal-of-design-and-manufactures", "note": "《设计学报》持续批评“为新奇而新奇”的风气"}
+      ]
+    },
+    {
+      "slug": "arbiters-of-taste",
+      "title_zh": "趣味的裁决者",
+      "name_en": "arbiters of taste",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["arbiters of taste", "趣味的裁决者", "趣味仲裁者"],
+      "location": "",
+      "description_zh": "作者的核心论点：19世纪大众市场趣味的真正裁决者是制造商与商人（尤其是商人/推销员），而非设计师或消费者。时尚因此是生产者制造的，而非消费者自发形成的。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Toshio Kusamitsu（并引申 Klingender）"},
+        {"field": "关键角色", "value": "制造商、商人、推销员"},
+        {"field": "对立面", "value": "设计师、消费者"},
+        {"field": "时段", "value": "18世纪下半叶—19世纪中叶"}
+      ],
+      "context": "导论提出问题，第七章以商人信件与营销实践作答，结论章重申。",
+      "controversy": "与把趣味视为消费者需求或设计师个人天才的叙述相对。",
+      "admission": {"role": "subject", "reason": "该论点是全书结论之一，来源在导论、第七章与结论三处明确表述。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "问题", "span": "L425", "quote": "The analysis of these changes would show who were the real arbiters of taste controlling the mass market.", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "商人角色", "span": "L7386", "quote": "Already in the second half of the eighteenth century the real arbiter of taste was no longer the designer or even the manufacturer, but the salesman, whose business it was both to sense every fluctuation in the public mood and, if possible, to anticipate change and to motivate fashion by a ceaseless flow of \"novelties\".", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "生产者制造时尚", "span": "L7332", "quote": "As will be seen, fashion was to be the creation of producers rather than of consumers.", "scope": "interpretive_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "自我认知", "span": "L8151", "quote": "Moreover, manufacturers and merchants, the latter in particular, believed themselves to be the ultimate judges of design, the arbiters of taste.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/novelty-in-design", "note": "以新奇为核心的营销使商人成为趣味裁决者"}
+      ]
+    },
+    {
+      "slug": "exhibition-as-taste-education",
+      "title_zh": "展览作为趣味教育",
+      "name_en": "exhibition as taste education",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["exhibition as taste education", "展览作为趣味教育", "趣味教育展览"],
+      "location": "",
+      "description_zh": "19世纪英国工业展览的初衷之一，是以优良样品与机器向公众和工人普及趣味。该理念从1835—36年艺术与制造委员会、机械学院展览延续到1851年万国工业博览会。",
+      "description_en": "",
+      "body": [
+        {"field": "制度源头", "value": "1835—36 Select Committee on Arts and Manufactures"},
+        {"field": "实践", "value": "机械学院展览、设计学校展览、1851年博览会"},
+        {"field": "手段", "value": "实物样品、运转机器、低票价"}
+      ],
+      "context": "第五章“工业展览”的总论点，作者以此把展览史纳入设计教育改革。",
+      "controversy": "作者指出展览对公众趣味的实际影响难以量化。",
+      "admission": {"role": "subject", "reason": "来源在导论与第五章反复表述展览的趣味教育宗旨。"},
+      "claims": [
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "宗旨", "span": "L387", "quote": "Exhibitions were originally conceived as a means to diffuse taste to the public and to the workers by the display of exemplary specimen products and machines.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "证人共识", "span": "L5011", "quote": "Witnesses were unanimous in their opinion that exhibitions of the arts, from fine arts and sculptures to manufactures, would be extremely useful for improving taste and the standards of design.", "scope": "source_claim"},
+        {"source_id": "british-industrialisation-and-design-1830-1851", "field": "实例", "span": "L5039", "quote": "Charles Harriot Smith, a sculptor of architectural ornaments, believed that a public exhibition would be \"the best plan that could readily be put in practice for diffusing taste\", and he found \"often among workmen a desire of going to those exhibitions\".", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "event/manchester-mechanics-institution-exhibition-1837", "note": "机械学院展览是趣味教育理念的早期实践"},
+        {"predicate": "exemplified_by", "target": "event/great-exhibition-1851", "note": "1851年博览会继承并放大展览的趣味教育功能"}
+      ]
+    }
+  ]
+}

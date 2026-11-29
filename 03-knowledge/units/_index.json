@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1320,
+    "person": 1330,
     "family": 2,
-    "institution": 776,
+    "institution": 782,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 113,
+    "culture": 115,
     "place": 128,
     "building": 124,
-    "work": 638,
+    "work": 639,
     "publication": 346,
     "archive": 22,
-    "term": 238,
-    "concept": 401,
-    "event": 224,
-    "procedure": 193
+    "term": 239,
+    "concept": 412,
+    "event": 227,
+    "procedure": 195
   },
-  "total": 4636,
+  "total": 4672,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1640,6 +1640,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/arbiters-of-taste.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "趣味的裁决者（arbiters of taste）",
+      "name_en": "arbiters of taste",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/archaic-suppressive-utopian.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2243,6 +2252,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/control-of-the-machine.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "机械的统制（Control of the Machine）",
+      "name_en": "Control of the Machine",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cool-japan.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2486,6 +2504,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/design-education-as-technical-education.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "设计教育作为技术教育（design education as technical education）",
+      "name_en": "design education as technical education",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/design-history.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2500,6 +2527,15 @@
       "sub_type": "concept",
       "title": "设计中介（mediation）（design mediation）",
       "name_en": "design mediation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-piracy.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计盗版（design piracy）",
+      "name_en": "design piracy",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2716,6 +2752,15 @@
       "sub_type": "concept",
       "title": "国家主义（etatism）",
       "name_en": "etatism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/exhibition-as-taste-education.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "展览作为趣味教育（exhibition as taste education）",
+      "name_en": "exhibition as taste education",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3143,6 +3188,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/imperial-tariff-reform.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "帝国关税改革（Imperial Tariff Reform）",
+      "name_en": "Imperial Tariff Reform",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/import-substitution.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3386,6 +3440,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/machinery-question.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机械问题（the machinery question）",
+      "name_en": "the machinery question",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/marginal-difference.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3620,6 +3683,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/modern-medievalism.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "现代版中世纪主义（Modern Medievalism）",
+      "name_en": "Modern Medievalism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/modular-production.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3724,6 +3796,15 @@
       "sub_type": "concept",
       "title": "设计的非排他性（non-excludability of design）",
       "name_en": "non-excludability of design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/novelty-in-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计中的“新奇”（novelty in design）",
+      "name_en": "novelty in design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4286,6 +4367,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/school-of-design-as-workshop.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计学校作为图案工场（school of design as workshop）",
+      "name_en": "school of design as workshop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/scientific-management.md",
       "type": "concept",
       "sub_type": "theory",
@@ -4489,6 +4579,15 @@
       "sub_type": "ideology",
       "title": "斯大林模式（Stalinism）",
       "name_en": "Stalinism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/standard-of-design-quality.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计的「标准」（Standard of Design Quality）",
+      "name_en": "Standard of Design Quality",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5267,6 +5366,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/child-labour-textile-print.md",
+      "type": "culture",
+      "sub_type": "other",
+      "title": "印花与提花业童工（child labour in textile printing and figure weaving）",
+      "name_en": "child labour in textile printing and figure weaving",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/chinoiserie.md",
       "type": "culture",
       "sub_type": "style",
@@ -5479,6 +5587,15 @@
       "sub_type": "movement",
       "title": "七人画派（group-of-seven）",
       "name_en": "group-of-seven",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/guild-socialism.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "行会社会主义（Guild Socialism）",
+      "name_en": "Guild Socialism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6473,6 +6590,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/copyright-of-designs-act-1842.md",
+      "type": "event",
+      "sub_type": "political_event",
+      "title": "1842年设计版权法（Copyright of Designs Act 1842）",
+      "name_en": "Copyright of Designs Act 1842",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/creation-of-vkhutemas-1920.md",
       "type": "event",
       "sub_type": "founding",
@@ -7121,6 +7247,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/manchester-mechanics-institution-exhibition-1837.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1837年曼彻斯特机械学院展览（Manchester Mechanics' Institution Exhibition 1837）",
+      "name_en": "Manchester Mechanics' Institution Exhibition 1837",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/manhattan-project.md",
       "type": "event",
       "sub_type": "scientific_project",
@@ -7531,6 +7666,15 @@
       "sub_type": "exhibition",
       "title": "1928年科隆国际新闻展览（Pressa）（International Press Exhibition, Pressa (Cologne 1928)）",
       "name_en": "International Press Exhibition, Pressa (Cologne 1928)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/print-works-act-1845.md",
+      "type": "event",
+      "sub_type": "political_event",
+      "title": "1845年印花厂劳动法（Print Works Act 1845）",
+      "name_en": "Print Works Act 1845",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11963,6 +12107,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/leeds-mechanics-institute.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "利兹机械学院（Leeds Mechanics' Institute）",
+      "name_en": "Leeds Mechanics' Institute",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/leerdam.md",
       "type": "institution",
       "sub_type": "company",
@@ -12175,6 +12328,15 @@
       "sub_type": "publisher",
       "title": "马利克出版社（malik-verlag）",
       "name_en": "malik-verlag",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/manchester-school-of-design.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "曼彻斯特设计学校（Manchester School of Design）",
+      "name_en": "Manchester School of Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12728,6 +12890,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/national-guild-league.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "国家行会联盟（National Guild League）",
+      "name_en": "National Guild League",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/national-institute-of-design.md",
       "type": "institution",
       "sub_type": "school",
@@ -13239,6 +13410,15 @@
       "name_en": "Polygraphic (Graphic) Faculty of Vkhutemas-Vkhutein",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/pomona-toys.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "波莫纳玩具（Pomona Toys）",
+      "name_en": "Pomona Toys",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/practical-equipment-ltd.md",
@@ -14591,6 +14771,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/toynbee-hall.md",
+      "type": "institution",
+      "sub_type": "social_service",
+      "title": "汤因比馆（Toynbee Hall）",
+      "name_en": "Toynbee Hall",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/toyota.md",
       "type": "institution",
       "sub_type": "company",
@@ -15014,6 +15203,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/woodward-and-withers.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "伍德沃德与威瑟斯（Woodward and Withers）",
+      "name_en": "Woodward and Withers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/working-group-of-architects.md",
       "type": "institution",
       "sub_type": "research_group",
@@ -15118,6 +15316,15 @@
       "sub_type": "designer",
       "title": "А. 加拉季奥诺夫（A. Galaktionov）",
       "name_en": "A. Galaktionov",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/a-j-penty.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "A. J. 彭蒂（A. J. Penty）",
+      "name_en": "A. J. Penty",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15901,6 +16108,15 @@
       "sub_type": "artist",
       "title": "安妮·阿尔伯斯（Anni Albers）",
       "name_en": "Anni Albers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/annie-garnett.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "安妮·加内特（Annie Garnett）",
+      "name_en": "Annie Garnett",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16976,6 +17192,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/charlotte-newman.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "夏洛特·纽曼（Charlotte Newman）",
+      "name_en": "Charlotte Newman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/charlotte-perriand.md",
       "type": "person",
       "sub_type": "designer",
@@ -17471,6 +17696,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/e-c-woodward.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "E. C. 伍德沃德（E. C. Woodward）",
+      "name_en": "E. C. Woodward",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/e-mcknight-kauffer.md",
       "type": "person",
       "sub_type": "designer",
@@ -17514,6 +17748,15 @@
       "name_en": "edmund-anscombe",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/edmund-potter.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "埃德蒙·波特（Edmund Potter）",
+      "name_en": "Edmund Potter",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/edoardo-persico.md",
@@ -18171,6 +18414,15 @@
       "name_en": "filippo-tommaso-marinetti",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/florence-m-rimmington.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "弗洛伦丝·M·里明顿（Florence M. Rimmington）",
+      "name_en": "Florence M. Rimmington",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/fortunato-depero.md",
@@ -20387,6 +20639,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/james-thomson.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "詹姆斯·汤姆森（克利瑟罗）（James Thomson of Clitheroe）",
+      "name_en": "James Thomson of Clitheroe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/james-walter-chapman-taylor.md",
       "type": "person",
       "sub_type": "architect",
@@ -22588,6 +22849,15 @@
       "sub_type": "religious_leader",
       "title": "马丁·路德（Martin Luther）",
       "name_en": "Martin Luther",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/mary-lowndes.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "玛丽·朗兹（Mary Lowndes）",
+      "name_en": "Mary Lowndes",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24833,6 +25103,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/ruth-cross.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "露丝·克罗斯（Ruth Cross）",
+      "name_en": "Ruth Cross",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ruth-reeves.md",
       "type": "person",
       "sub_type": "designer",
@@ -25684,6 +25963,15 @@
       "sub_type": "educator",
       "title": "托马斯·布雷德伍德（Thomas Braidwood）",
       "name_en": "Thomas Braidwood",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/thomas-bull.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "托马斯·布尔（原误作 John Graham）（Thomas Bull）",
+      "name_en": "Thomas Bull",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29270,6 +29558,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/calico-printing.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "印花布印花工艺（calico printing）",
+      "name_en": "calico printing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/carved-lacquer.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -29509,6 +29806,15 @@
       "sub_type": "craft_technique",
       "title": "东阳木雕（Dongyang woodcarving）",
       "name_en": "Dongyang woodcarving",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/draw-loom-weaving.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "拉花机织造（draw-loom weaving）",
+      "name_en": "draw-loom weaving",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33986,6 +34292,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/artisan.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "工匠（artisan）",
+      "name_en": "artisan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/artist-constructor.md",
       "type": "term",
       "sub_type": "role",
@@ -38412,6 +38727,15 @@
       "name_en": "iznik-tiles",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/jacquard-loom.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "雅卡尔提花机（Jacquard loom）",
+      "name_en": "Jacquard loom",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/japanese-sword.md",

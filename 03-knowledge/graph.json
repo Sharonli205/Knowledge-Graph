@@ -901,6 +901,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/arbiters-of-taste.md",
+      "label": "趣味的裁决者（arbiters of taste）",
+      "type": "concept"
+    },
+    {
       "id": "concept/archaic-suppressive-utopian.md",
       "label": "拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery）",
       "type": "concept"
@@ -1236,6 +1241,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/control-of-the-machine.md",
+      "label": "机械的统制（Control of the Machine）",
+      "type": "concept"
+    },
+    {
       "id": "concept/cool-japan.md",
       "label": "酷日本（Cool Japan）",
       "type": "concept"
@@ -1371,6 +1381,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/design-education-as-technical-education.md",
+      "label": "设计教育作为技术教育（design education as technical education）",
+      "type": "concept"
+    },
+    {
       "id": "concept/design-history.md",
       "label": "设计史（学科）（design history）",
       "type": "concept"
@@ -1378,6 +1393,11 @@
     {
       "id": "concept/design-mediation.md",
       "label": "设计中介（mediation）（design mediation）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-piracy.md",
+      "label": "设计盗版（design piracy）",
       "type": "concept"
     },
     {
@@ -1498,6 +1518,11 @@
     {
       "id": "concept/etatism.md",
       "label": "国家主义（etatism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/exhibition-as-taste-education.md",
+      "label": "展览作为趣味教育（exhibition as taste education）",
       "type": "concept"
     },
     {
@@ -1736,6 +1761,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/imperial-tariff-reform.md",
+      "label": "帝国关税改革（Imperial Tariff Reform）",
+      "type": "concept"
+    },
+    {
       "id": "concept/import-substitution.md",
       "label": "进口替代（import-substitution）",
       "type": "concept"
@@ -1871,6 +1901,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/machinery-question.md",
+      "label": "机械问题（the machinery question）",
+      "type": "concept"
+    },
+    {
       "id": "concept/marginal-difference.md",
       "label": "边缘差异（marginal difference）",
       "type": "concept"
@@ -2001,6 +2036,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/modern-medievalism.md",
+      "label": "现代版中世纪主义（Modern Medievalism）",
+      "type": "concept"
+    },
+    {
       "id": "concept/modular-production.md",
       "label": "模块化生产（modular-production）",
       "type": "concept"
@@ -2058,6 +2098,11 @@
     {
       "id": "concept/non-excludability-of-design.md",
       "label": "设计的非排他性（non-excludability of design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/novelty-in-design.md",
+      "label": "设计中的“新奇”（novelty in design）",
       "type": "concept"
     },
     {
@@ -2371,6 +2416,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/school-of-design-as-workshop.md",
+      "label": "设计学校作为图案工场（school of design as workshop）",
+      "type": "concept"
+    },
+    {
       "id": "concept/scientific-management.md",
       "label": "科学管理（scientific-management）",
       "type": "concept"
@@ -2483,6 +2533,11 @@
     {
       "id": "concept/stalinism.md",
       "label": "斯大林模式（Stalinism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/standard-of-design-quality.md",
+      "label": "设计的「标准」（Standard of Design Quality）",
       "type": "concept"
     },
     {
@@ -2916,6 +2971,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/child-labour-textile-print.md",
+      "label": "印花与提花业童工（child labour in textile printing and figure weaving）",
+      "type": "culture"
+    },
+    {
       "id": "culture/chinoiserie.md",
       "label": "中国风（chinoiserie）",
       "type": "culture"
@@ -3033,6 +3093,11 @@
     {
       "id": "culture/group-of-seven.md",
       "label": "七人画派（group-of-seven）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/guild-socialism.md",
+      "label": "行会社会主义（Guild Socialism）",
       "type": "culture"
     },
     {
@@ -3586,6 +3651,11 @@
       "type": "event"
     },
     {
+      "id": "event/copyright-of-designs-act-1842.md",
+      "label": "1842年设计版权法（Copyright of Designs Act 1842）",
+      "type": "event"
+    },
+    {
       "id": "event/creation-of-vkhutemas-1920.md",
       "label": "1920年VKhUTEMAS创建（Creation of VKhUTEMAS (1920)）",
       "type": "event"
@@ -3946,6 +4016,11 @@
       "type": "event"
     },
     {
+      "id": "event/manchester-mechanics-institution-exhibition-1837.md",
+      "label": "1837年曼彻斯特机械学院展览（Manchester Mechanics' Institution Exhibition 1837）",
+      "type": "event"
+    },
+    {
       "id": "event/manhattan-project.md",
       "label": "曼哈顿计划（manhattan-project）",
       "type": "event"
@@ -4173,6 +4248,11 @@
     {
       "id": "event/pressa-1928.md",
       "label": "1928年科隆国际新闻展览（Pressa）（International Press Exhibition, Pressa (Cologne 1928)）",
+      "type": "event"
+    },
+    {
+      "id": "event/print-works-act-1845.md",
+      "label": "1845年印花厂劳动法（Print Works Act 1845）",
       "type": "event"
     },
     {
@@ -6636,6 +6716,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/leeds-mechanics-institute.md",
+      "label": "利兹机械学院（Leeds Mechanics' Institute）",
+      "type": "institution"
+    },
+    {
       "id": "institution/leerdam.md",
       "label": "莱尔丹玻璃公司（leerdam）",
       "type": "institution"
@@ -6753,6 +6838,11 @@
     {
       "id": "institution/malik-verlag.md",
       "label": "马利克出版社（malik-verlag）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/manchester-school-of-design.md",
+      "label": "曼彻斯特设计学校（Manchester School of Design）",
       "type": "institution"
     },
     {
@@ -7061,6 +7151,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/national-guild-league.md",
+      "label": "国家行会联盟（National Guild League）",
+      "type": "institution"
+    },
+    {
       "id": "institution/national-institute-of-design.md",
       "label": "国家设计学院（NID）（National Institute of Design (NID)）",
       "type": "institution"
@@ -7343,6 +7438,11 @@
     {
       "id": "institution/polygraphic-faculty-vkhutemas.md",
       "label": "呼捷玛斯—呼捷因印刷（图形）系（Polygraphic (Graphic) Faculty of Vkhutemas-Vkhutein）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/pomona-toys.md",
+      "label": "波莫纳玩具（Pomona Toys）",
       "type": "institution"
     },
     {
@@ -8096,6 +8196,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/toynbee-hall.md",
+      "label": "汤因比馆（Toynbee Hall）",
+      "type": "institution"
+    },
+    {
       "id": "institution/toyota.md",
       "label": "丰田（Toyota）",
       "type": "institution"
@@ -8331,6 +8436,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/woodward-and-withers.md",
+      "label": "伍德沃德与威瑟斯（Woodward and Withers）",
+      "type": "institution"
+    },
+    {
       "id": "institution/working-group-of-architects.md",
       "label": "建筑师工人小组（Working Group of Architects）",
       "type": "institution"
@@ -8388,6 +8498,11 @@
     {
       "id": "person/a-galaktionov.md",
       "label": "А. 加拉季奥诺夫（A. Galaktionov）",
+      "type": "person"
+    },
+    {
+      "id": "person/a-j-penty.md",
+      "label": "A. J. 彭蒂（A. J. Penty）",
       "type": "person"
     },
     {
@@ -8823,6 +8938,11 @@
     {
       "id": "person/anni-albers.md",
       "label": "安妮·阿尔伯斯（Anni Albers）",
+      "type": "person"
+    },
+    {
+      "id": "person/annie-garnett.md",
+      "label": "安妮·加内特（Annie Garnett）",
       "type": "person"
     },
     {
@@ -9421,6 +9541,11 @@
       "type": "person"
     },
     {
+      "id": "person/charlotte-newman.md",
+      "label": "夏洛特·纽曼（Charlotte Newman）",
+      "type": "person"
+    },
+    {
       "id": "person/charlotte-perriand.md",
       "label": "夏洛特·贝里安（charlotte-perriand）",
       "type": "person"
@@ -9696,6 +9821,11 @@
       "type": "person"
     },
     {
+      "id": "person/e-c-woodward.md",
+      "label": "E. C. 伍德沃德（E. C. Woodward）",
+      "type": "person"
+    },
+    {
       "id": "person/e-mcknight-kauffer.md",
       "label": "E.麦克莱特·考福尔（e-mcknight-kauffer）",
       "type": "person"
@@ -9718,6 +9848,11 @@
     {
       "id": "person/edmund-anscombe.md",
       "label": "埃德蒙·安斯科姆（edmund-anscombe）",
+      "type": "person"
+    },
+    {
+      "id": "person/edmund-potter.md",
+      "label": "埃德蒙·波特（Edmund Potter）",
       "type": "person"
     },
     {
@@ -10083,6 +10218,11 @@
     {
       "id": "person/filippo-tommaso-marinetti.md",
       "label": "菲利波·托马索·马里内蒂（filippo-tommaso-marinetti）",
+      "type": "person"
+    },
+    {
+      "id": "person/florence-m-rimmington.md",
+      "label": "弗洛伦丝·M·里明顿（Florence M. Rimmington）",
       "type": "person"
     },
     {
@@ -11316,6 +11456,11 @@
       "type": "person"
     },
     {
+      "id": "person/james-thomson.md",
+      "label": "詹姆斯·汤姆森（克利瑟罗）（James Thomson of Clitheroe）",
+      "type": "person"
+    },
+    {
       "id": "person/james-walter-chapman-taylor.md",
       "label": "詹姆斯·沃尔特·查普曼-泰勒（james-walter-chapman-taylor）",
       "type": "person"
@@ -12538,6 +12683,11 @@
     {
       "id": "person/martin-luther.md",
       "label": "马丁·路德（Martin Luther）",
+      "type": "person"
+    },
+    {
+      "id": "person/mary-lowndes.md",
+      "label": "玛丽·朗兹（Mary Lowndes）",
       "type": "person"
     },
     {
@@ -13786,6 +13936,11 @@
       "type": "person"
     },
     {
+      "id": "person/ruth-cross.md",
+      "label": "露丝·克罗斯（Ruth Cross）",
+      "type": "person"
+    },
+    {
       "id": "person/ruth-reeves.md",
       "label": "露丝·李维斯（Ruth Reeves）",
       "type": "person"
@@ -14258,6 +14413,11 @@
     {
       "id": "person/thomas-braidwood.md",
       "label": "托马斯·布雷德伍德（Thomas Braidwood）",
+      "type": "person"
+    },
+    {
+      "id": "person/thomas-bull.md",
+      "label": "托马斯·布尔（原误作 John Graham）（Thomas Bull）",
       "type": "person"
     },
     {
@@ -16251,6 +16411,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/calico-printing.md",
+      "label": "印花布印花工艺（calico printing）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/carved-lacquer.md",
       "label": "雕漆（carved lacquer）",
       "type": "procedure"
@@ -16383,6 +16548,11 @@
     {
       "id": "procedure/dongyang-woodcarving.md",
       "label": "东阳木雕（Dongyang woodcarving）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/draw-loom-weaving.md",
+      "label": "拉花机织造（draw-loom weaving）",
       "type": "procedure"
     },
     {
@@ -18871,6 +19041,11 @@
       "type": "term"
     },
     {
+      "id": "term/artisan.md",
+      "label": "工匠（artisan）",
+      "type": "term"
+    },
+    {
       "id": "term/artist-constructor.md",
       "label": "“艺术家-构造师”（Artist-Constructor）",
       "type": "term"
@@ -21328,6 +21503,11 @@
     {
       "id": "work/iznik-tiles.md",
       "label": "伊兹尼克瓷砖（iznik-tiles）",
+      "type": "work"
+    },
+    {
+      "id": "work/jacquard-loom.md",
+      "label": "雅卡尔提花机（Jacquard loom）",
       "type": "work"
     },
     {
@@ -33981,7 +34161,237 @@
       "source": "units/concept/public-design-anonymity",
       "target": "units/work/tokyo-station-plaza-plan-1952",
       "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/james-thomson",
+      "target": "units/institution/government-school-of-design",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/james-thomson",
+      "target": "units/concept/design-piracy",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/edmund-potter",
+      "target": "units/concept/machinery-question",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/machinery-question",
+      "target": "units/concept/division-of-labour",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/machinery-question",
+      "target": "units/person/william-morris",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/design-piracy",
+      "target": "units/concept/machinery-question",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/copyright-of-designs-act-1842",
+      "target": "units/concept/design-piracy",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/procedure/calico-printing",
+      "target": "units/concept/art-manufactures",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/draw-loom-weaving",
+      "target": "units/concept/division-of-labour",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/event/print-works-act-1845",
+      "target": "units/culture/child-labour-textile-print",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/manchester-mechanics-institution-exhibition-1837",
+      "target": "units/concept/exhibition-as-taste-education",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/manchester-school-of-design",
+      "target": "units/institution/government-school-of-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/manchester-school-of-design",
+      "target": "units/person/james-thomson",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/manchester-school-of-design",
+      "target": "units/person/edmund-potter",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/leeds-mechanics-institute",
+      "target": "units/institution/government-school-of-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/leeds-mechanics-institute",
+      "target": "units/concept/design-education-as-technical-education",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/design-education-as-technical-education",
+      "target": "units/institution/government-school-of-design",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/school-of-design-as-workshop",
+      "target": "units/person/william-dyce",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/school-of-design-as-workshop",
+      "target": "units/institution/government-school-of-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/novelty-in-design",
+      "target": "units/publication/journal-of-design-and-manufactures",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/arbiters-of-taste",
+      "target": "units/concept/novelty-in-design",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/exhibition-as-taste-education",
+      "target": "units/event/manchester-mechanics-institution-exhibition-1837",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/exhibition-as-taste-education",
+      "target": "units/event/great-exhibition-1851",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/control-of-the-machine",
+      "target": "units/person/c-r-ashbee",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/control-of-the-machine",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/standard-of-design-quality",
+      "target": "units/person/c-r-ashbee",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/standard-of-design-quality",
+      "target": "units/concept/control-of-the-machine",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/modern-medievalism",
+      "target": "units/person/c-r-ashbee",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/modern-medievalism",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/culture/guild-socialism",
+      "target": "units/person/c-r-ashbee",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/guild-socialism",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/guild-socialism",
+      "target": "units/institution/national-guild-league",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/a-j-penty",
+      "target": "units/culture/guild-socialism",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/toynbee-hall",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/toynbee-hall",
+      "target": "units/person/c-r-ashbee",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/person/e-c-woodward",
+      "target": "units/institution/woodward-and-withers",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/e-c-woodward",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/woodward-and-withers",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/woodward-and-withers",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/ruth-cross",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/florence-m-rimmington",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/charlotte-newman",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/annie-garnett",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/mary-lowndes",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/pomona-toys",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/pomona-toys",
+      "target": "units/place/london",
+      "predicate": "located_at"
     }
   ],
-  "pending_relations": 1496
+  "pending_relations": 1501
 }

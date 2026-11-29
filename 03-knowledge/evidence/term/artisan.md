@@ -1,0 +1,8 @@
+# 证据：artisan
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-artisan-001 | units/term/artisan | 罕见 | british-industrialisation-and-design-1830-1851 | L950 | For those who are accustomed to the word "artisan" as meaning "a skilled worker in urban industry", it might be something of a surprise to find, when they read economic documents or tracts and pamphlets of the eighteenth century and before, that the word "artisan" appears very rarely. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-artisan-002 | units/term/artisan | 断代 | british-industrialisation-and-design-1830-1851 | L950 | The word is, to my mind, very much a nineteenth century one. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-artisan-003 | units/term/artisan | 兴起 | british-industrialisation-and-design-1830-1851 | L1020 | The early nineteenth century saw the emergence of "artisans" and "mechanics". | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-artisan-004 | units/term/artisan | 政治意涵 | british-industrialisation-and-design-1830-1851 | L1134 | The term "artisan" is thus seen to have re-emerged contemporaneously with the defence of privileged skills in the new era of industrialization, and with the awakening of political consciousness, (clearly demonstrated by the apprenticeship campaign) among skilled workers. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |

@@ -46,9 +46,16 @@ location: ""
 
 **与institution**
 - `part_of`（入）：[女子设计学校](../institution/female-school-of-design.md)。该校为政府下设的女子设计学校
+- `part_of`（入）：[曼彻斯特设计学校](../institution/manchester-school-of-design.md)。后成为萨默塞特宫政府设计学校的联系学校
+- `part_of`（入）：[利兹机械学院](../institution/leeds-mechanics-institute.md)。1847年在其内设政府设计学校分校
 
 **与person**
 - `member_of`（入）：[威廉·戴斯](../person/william-dyce.md)。戴斯在伦敦的设计学校任教并强调装饰设计
 - `member_of`（入）：[戈特弗里德·森佩尔](../person/gottfried-semper.md)。科尔雇森佩尔等人做教师
 - `member_of`（入）：[欧文·琼斯](../person/owen-jones.md)。琼斯被科尔雇为教师
 - `member_of`（入）：[克里斯托弗·德雷瑟](../person/christopher-dresser.md)。德雷瑟1847年进入伦敦的老艺术学校
+- `member_of`（入）：[詹姆斯·汤姆森（克利瑟罗）](../person/james-thomson.md)。萨默塞特宫设计学校理事会成员
+
+**与concept**
+- `exemplified_by`（入）：[设计教育作为技术教育](../concept/design-education-as-technical-education.md)。政府设计学校以培养工业设计师为目标
+- `influenced`（入）：[设计学校作为图案工场](../concept/school-of-design-as-workshop.md)。该设想在萨默塞特宫设计学校试验

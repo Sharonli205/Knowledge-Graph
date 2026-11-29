@@ -42,3 +42,6 @@ location: ""
 
 **与institution**
 - `instantiates`（入）：[萨默利艺术产品公司](../institution/summerly-art-manufactures.md)。公司宗旨为结合最好的艺术与日常用具
+
+**与procedure**
+- `operationalizes`（入）：[印花布印花工艺](../procedure/calico-printing.md)。波特把印花布业称为“art manufacture”，该工艺是其物质基础

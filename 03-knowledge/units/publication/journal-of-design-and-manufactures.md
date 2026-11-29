@@ -53,3 +53,4 @@ location: ""
 
 **与concept**
 - `subject_of`（入）：[机器谬误（machine fallacy）](../concept/machine-fallacy.md)。《Journal of Design》所代表的改革话语是机器谬误传播的重要载体
+- `subject_of`（入）：[设计中的“新奇”](../concept/novelty-in-design.md)。《设计学报》持续批评“为新奇而新奇”的风气

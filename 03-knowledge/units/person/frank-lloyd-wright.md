@@ -68,3 +68,4 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[有机建筑](../concept/organic-architecture.md)。观念由赖特在 1910 年导论中提出
+- `influenced_by`（入）：[机械的统制](../concept/control-of-the-machine.md)。赖特的机械乐观论为阿什比提供理论支撑

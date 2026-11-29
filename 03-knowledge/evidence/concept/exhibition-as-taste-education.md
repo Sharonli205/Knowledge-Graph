@@ -1,0 +1,7 @@
+# 证据：exhibition-as-taste-education
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-exhibition-as-taste-education-001 | units/concept/exhibition-as-taste-education | 宗旨 | british-industrialisation-and-design-1830-1851 | L387 | Exhibitions were originally conceived as a means to diffuse taste to the public and to the workers by the display of exemplary specimen products and machines. | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-exhibition-as-taste-education-002 | units/concept/exhibition-as-taste-education | 证人共识 | british-industrialisation-and-design-1830-1851 | L5011 | Witnesses were unanimous in their opinion that exhibitions of the arts, from fine arts and sculptures to manufactures, would be extremely useful for improving taste and the standards of design. | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-exhibition-as-taste-education-003 | units/concept/exhibition-as-taste-education | 实例 | british-industrialisation-and-design-1830-1851 | L5039 | Charles Harriot Smith, a sculptor of architectural ornaments, believed that a public exhibition would be "the best plan that could readily be put in practice for diffusing taste", and he found "often among workmen a desire of going to those exhibitions". | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |

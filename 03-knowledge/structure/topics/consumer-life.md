@@ -244,6 +244,15 @@
 - [1925 年三越厨房设计竞赛（Mitsukoshi kitchen design contest (1925)）](../../units/event/mitsukoshi-kitchen-design-contest-1925.md) — 证据（日本消费/广告）
 - [舶来（Hakurai）](../../units/term/hakurai.md) — 证据（日本消费/广告）
 
+- [E. C. 伍德沃德（E. C. Woodward）](../../units/person/e-c-woodward.md) — 证据（女性工艺企业/消费）
+- [伍德沃德与威瑟斯（Woodward and Withers）](../../units/institution/woodward-and-withers.md) — 证据（女性工艺企业/消费）
+- [露丝·克罗斯（Ruth Cross）](../../units/person/ruth-cross.md) — 证据（女性工艺企业/消费）
+- [弗洛伦丝·M·里明顿（Florence M. Rimmington）](../../units/person/florence-m-rimmington.md) — 证据（女性工艺企业/消费）
+- [夏洛特·纽曼（Charlotte Newman）](../../units/person/charlotte-newman.md) — 证据（女性工艺企业/消费）
+- [安妮·加内特（Annie Garnett）](../../units/person/annie-garnett.md) — 证据（女性工艺企业/消费）
+- [玛丽·朗兹（Mary Lowndes）](../../units/person/mary-lowndes.md) — 证据（女性工艺企业/消费）
+- [波莫纳玩具（Pomona Toys）](../../units/institution/pomona-toys.md) — 证据（女性工艺企业/消费）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

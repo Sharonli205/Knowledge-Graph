@@ -1,0 +1,8 @@
+# 证据：design-education-as-technical-education
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-design-education-as-technical-education-001 | units/concept/design-education-as-technical-education | 定位 | british-industrialisation-and-design-1830-1851 | L3150 | design education in the nineteenth century was regarded at most as a part of technical education | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-design-education-as-technical-education-002 | units/concept/design-education-as-technical-education | 机械学院原型 | british-industrialisation-and-design-1830-1851 | L3160 | the schools of design established by the Government had in many places models, if imperfect ones, in the mechanics' institutes, where artistic education was very much a synonym of technical education. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-design-education-as-technical-education-003 | units/concept/design-education-as-technical-education | 先声 | british-industrialisation-and-design-1830-1851 | L3172 | In this sense, design education was a precursor of technical education in Britain. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-design-education-as-technical-education-004 | units/concept/design-education-as-technical-education | 地方例证 | british-industrialisation-and-design-1830-1851 | L3178 | In Nottingham it was in the field of design that the first efforts were made in technical education | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |

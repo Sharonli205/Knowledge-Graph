@@ -48,3 +48,6 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[政府设计学校](../institution/government-school-of-design.md)。戴斯在伦敦的设计学校任教并强调装饰设计
+
+**与concept**
+- `proposed_by`（入）：[设计学校作为图案工场](../concept/school-of-design-as-workshop.md)。戴斯主张设计学校应成为图案工场

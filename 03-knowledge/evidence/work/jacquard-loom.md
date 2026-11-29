@@ -1,0 +1,7 @@
+# 证据：jacquard-loom
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-jacquard-loom-001 | units/work/jacquard-loom | 发明 | british-industrialisation-and-design-1830-1851 | L1272 | The Jacquard loom was invented by Louis Marie Jacquard of Lyons in 1800 and his machine was exhibited in the Paris Exhibition in 1801. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-jacquard-loom-002 | units/work/jacquard-loom | 英国传播 | british-industrialisation-and-design-1830-1851 | L1272 | In England, it was first introduced to the silk industry of Spitalfields in about 1818, but the woollen textile industry was slow to take advantage of the Jacquard. The carpet manufacture of Scotland was the next to use the Jacquard loom, and Coventry ribbon manufacturers were to introduce it in about 1822. James Akroyd, Junior, damask manufacturer of Halifax and a man of enterprise, first introduced it to the West Riding in 1827. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |
+| evd-jacquard-loom-003 | units/work/jacquard-loom | 确立时间 | british-industrialisation-and-design-1830-1851 | L1340 | Although the first Jacquard is said to have been introduced in the West Riding in 1827, the success of the machine did not become certain until 1832. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |

@@ -59,6 +59,12 @@ location: ""
 **与person**
 - `proposed_by`（出）：[T. J. 科布登-桑德森](../person/t-j-cobden-sanderson.md)。科布登-桑德森提议使用该词
 - `influenced_by`（入）：[赫伯特·贝克（Herbert Baker）](../person/herbert-baker.md)。来源称其具有工艺美术运动感性
+- `member_of`（入）：[E. C. 伍德沃德](../person/e-c-woodward.md)。来源将伍德沃德列为英国工艺美术运动中的女性企业主
+- `member_of`（入）：[露丝·克罗斯](../person/ruth-cross.md)。来源将其列为在《英国妇女》刊登广告的工艺美术运动女性从业者
+- `member_of`（入）：[弗洛伦丝·M·里明顿](../person/florence-m-rimmington.md)。来源将其列为在《英国妇女》刊登广告的工艺美术运动金属工
+- `member_of`（入）：[夏洛特·纽曼](../person/charlotte-newman.md)。来源将纽曼列为英国工艺美术运动中女性珠宝企业主的代表
+- `member_of`（入）：[安妮·加内特](../person/annie-garnett.md)。来源将加内特列为在英格兰乡村推广工艺美术 ethos 的女性企业主
+- `member_of`（入）：[玛丽·朗兹](../person/mary-lowndes.md)。来源将朗兹列为英国工艺美术运动中的彩绘玻璃设计师与企业主
 
 **与publication**
 - `has_subject`（入）：[《工作室》](../publication/the-studio.md)。该刊推动艺术与手工艺运动的传播
@@ -69,6 +75,12 @@ location: ""
 
 **与institution**
 - `influenced_by`（入）：[德意志手工艺工场](../institution/deutsche-werkstaetten-fuer-handwerkskunst.md)。施密特早年受英国艺术与手工艺运动影响
+- `instantiates`（入）：[伍德沃德与威瑟斯](../institution/woodward-and-withers.md)。来源将该工坊视为英国工艺美术运动中女性经营的金属工企业
+- `instantiates`（入）：[波莫纳玩具](../institution/pomona-toys.md)。来源将波莫纳玩具视为工艺美术运动审美进入玩具市场的企业实例
 
 **与culture**
 - `influenced_by`（入）：[艺术家具运动（art furnishing）](../culture/art-furnishing.md)。艺术家具的诚实构造与反浮饰原则承接艺术与手工艺运动
+- `influenced_by`（入）：[行会社会主义](../culture/guild-socialism.md)。彭蒂称行会运动源于工艺美术运动的财政失败
+
+**与concept**
+- `part_of`（入）：[现代版中世纪主义](../concept/modern-medievalism.md)。属于工艺美术运动的中世纪主义与共同体想象

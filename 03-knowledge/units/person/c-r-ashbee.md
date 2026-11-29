@@ -49,3 +49,12 @@ location: ""
 **与institution**
 - `founder_of`（出）：[手工艺行会与学校](../institution/guild-and-school-of-handicraft.md)。阿什比1888年创办该行会
 - `member_of`（出）：[艺术工作者协会](../institution/art-workers-guild.md)。阿什比为手工艺复兴运动中有影响成员
+- `has_member`（入）：[汤因比馆](../institution/toynbee-hall.md)。阿什比在此参与工人教育并讲授拉斯金著作
+
+**与concept**
+- `proposed_by`（入）：[机械的统制](../concept/control-of-the-machine.md)。阿什比在《社会主义与政治》中提出以艺术统制机械
+- `proposed_by`（入）：[设计的「标准」](../concept/standard-of-design-quality.md)。阿什比在《竞争性产业中的工艺》中提出设计质量标准
+- `proposed_by`（入）：[现代版中世纪主义](../concept/modern-medievalism.md)。阿什比把工坊界定为修正过的中世纪主义
+
+**与culture**
+- `influenced_by`（入）：[行会社会主义](../culture/guild-socialism.md)。阿什比的工坊与行会实践为其提供了具体形态

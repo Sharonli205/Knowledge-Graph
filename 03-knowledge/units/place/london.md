@@ -86,6 +86,9 @@ location: ""
 - `located_at`（入）：[独立小组](../institution/independent-group.md)。来源称该小组在伦敦当代艺术学院聚会
 - `located_at`（入）：[锅炉房项目（Boilerhouse Project）](../institution/boilerhouse-project.md)。来源称其新址在伦敦塔桥附近的巴特勒码头
 - `located_at`（入）：[道尔顿公司](../institution/doulton.md)。Lambeth Studio位于伦敦
+- `located_at`（入）：[汤因比馆](../institution/toynbee-hall.md)。位于伦敦东区
+- `located_at`（入）：[伍德沃德与威瑟斯](../institution/woodward-and-withers.md)。工坊设于伦敦诺丁山门约翰街
+- `located_at`（入）：[波莫纳玩具](../institution/pomona-toys.md)。公司设于伦敦切尔西
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

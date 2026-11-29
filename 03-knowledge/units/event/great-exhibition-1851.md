@@ -54,3 +54,4 @@ location: ""
 
 **与concept**
 - `subject_of`（入）：[设计的政治（politics of design）](../concept/politics-of-design.md)。1851 年万国工业博览会是这场设计改革政治的高潮与展示场
+- `exemplified_by`（入）：[展览作为趣味教育](../concept/exhibition-as-taste-education.md)。1851年博览会继承并放大展览的趣味教育功能

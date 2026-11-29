@@ -49,7 +49,9 @@ location: ""
 
 **与procedure**
 - `operationalizes`（入）：[流水线造船](../procedure/assembly-line-shipbuilding.md)。把船体建造拆成顺序工序，并将部件标准化储存，以劳动分工实现快速组装
+- `operationalizes`（入）：[拉花机织造](../procedure/draw-loom-weaving.md)。织工与拉花童的两人配合是劳动分工在提花织造中的原型
 
 **与concept**
 - `influenced_by`（入）：[机械化（Giedion 的 mechanization）](../concept/mechanization.md)。吉迪翁称机械化生产即把工作分解为组成操作，源自劳动分工原则
 - `influenced_by`（入）：[设计作为独立生产环节（design as a separate activity）](../concept/design-as-separate-activity.md)。设计成为独立阶段被解释为工厂劳动分工的直接结果
+- `influenced_by`（入）：[机械问题](../concept/machinery-question.md)。劳动分工是机械问题在设计领域的核心变量

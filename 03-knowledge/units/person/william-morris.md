@@ -62,3 +62,6 @@ location: ""
 
 **与culture**
 - `influenced_by`（入）：[艺术家具运动（art furnishing）](../culture/art-furnishing.md)。莫里斯的壁纸、地毯与家具实践是艺术家具运动的重要参照
+
+**与concept**
+- `influenced`（入）：[机械问题](../concept/machinery-question.md)。作者把莫里斯的审美社会批评追溯到1830—40年代的机械问题论争

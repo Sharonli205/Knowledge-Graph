@@ -3117,3 +3117,36 @@ sources:
     title_zh: "The Department Store as Spectacular Space: Mitsukoshi（Tamari）"
     source_note: "英文论文；含 Markdown；三越百货与消费空间"
     accessed_date: "2026-11-29"
+  british-industrialisation-and-design-1830-1851:
+    kind: "text"
+    path: "02-sources/british-industrialisation-and-design-1830-1851/full.md"
+    original_path: "02-sources/british-industrialisation-and-design-1830-1851/origin.pdf"
+    work_id: "british-industrialisation-and-design-1830-1851"
+    independence_group: "thesis_british-industrialisation-and-design-1830-1851"
+    bytes: 570842
+    sha256_16: "c91fe20f6b419497"
+    title_zh: "British Industrialisation and Design, 1830–1851（学位论文）"
+    source_note: "英文学位论文；含 Markdown + images；英国工业化与设计/设计教育"
+    accessed_date: "2026-11-29"
+  suga-ashbee-arts-and-crafts-modernism-1999:
+    kind: "text"
+    path: "02-sources/suga-ashbee-arts-and-crafts-modernism-1999/full.md"
+    original_path: "02-sources/suga-ashbee-arts-and-crafts-modernism-1999/origin.pdf"
+    work_id: "suga-ashbee-arts-and-crafts-modernism-1999"
+    independence_group: "article_suga-ashbee-arts-and-crafts-modernism-1999"
+    bytes: 49793
+    sha256_16: "85c251e1b9df3ef4"
+    title_zh: "アーツ・アンド・クラフツ運動とモダニズムのはざまで：チャールズ・ロバート・アシュビーの機械文明観（菅靖子，1999）"
+    source_note: "日文论文；含 Markdown + images；Ashbee 与工艺美术/现代主义"
+    accessed_date: "2026-11-29"
+  thomas-between-art-and-commerce:
+    kind: "text"
+    path: "02-sources/thomas-between-art-and-commerce/full.md"
+    original_path: "02-sources/thomas-between-art-and-commerce/origin.pdf"
+    work_id: "thomas-between-art-and-commerce"
+    independence_group: "article_thomas-between-art-and-commerce"
+    bytes: 79364
+    sha256_16: "62adc7723631f662"
+    title_zh: "Between Art and Commerce: Women, Business Ownership, and the Arts and Crafts Movement（Zoe Thomas）"
+    source_note: "英文论文；含 Markdown + images；女性、企业所有权与工艺美术运动"
+    accessed_date: "2026-11-29"

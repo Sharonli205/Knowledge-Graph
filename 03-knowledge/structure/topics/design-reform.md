@@ -138,6 +138,35 @@
 - [有机建筑（Organic Architecture）](../../units/concept/organic-architecture.md) — 证据（艺术与工业/装饰论争）
 - [第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）](../../units/event/third-german-exhibition-of-applied-art-1906.md) — 证据（艺术与工业/装饰论争）
 
+- [詹姆斯·汤姆森（克利瑟罗）（James Thomson of Clitheroe）](../../units/person/james-thomson.md) — 证据（英国工业化/设计改革）
+- [埃德蒙·波特（Edmund Potter）](../../units/person/edmund-potter.md) — 证据（英国工业化/设计改革）
+- [托马斯·布尔（原误作 John Graham）（Thomas Bull）](../../units/person/thomas-bull.md) — 证据（英国工业化/设计改革）
+- [机械问题（the machinery question）](../../units/concept/machinery-question.md) — 证据（英国工业化/设计改革）
+- [设计盗版（design piracy）](../../units/concept/design-piracy.md) — 证据（英国工业化/设计改革）
+- [1842年设计版权法（Copyright of Designs Act 1842）](../../units/event/copyright-of-designs-act-1842.md) — 证据（英国工业化/设计改革）
+- [印花布印花工艺（calico printing）](../../units/procedure/calico-printing.md) — 证据（英国工业化/设计改革）
+- [雅卡尔提花机（Jacquard loom）](../../units/work/jacquard-loom.md) — 证据（英国工业化/设计改革）
+- [拉花机织造（draw-loom weaving）](../../units/procedure/draw-loom-weaving.md) — 证据（英国工业化/设计改革）
+- [印花与提花业童工（child labour in textile printing and figure weaving）](../../units/culture/child-labour-textile-print.md) — 证据（英国工业化/设计改革）
+- [1845年印花厂劳动法（Print Works Act 1845）](../../units/event/print-works-act-1845.md) — 证据（英国工业化/设计改革）
+- [1837年曼彻斯特机械学院展览（Manchester Mechanics' Institution Exhibition 1837）](../../units/event/manchester-mechanics-institution-exhibition-1837.md) — 证据（英国工业化/设计改革）
+- [曼彻斯特设计学校（Manchester School of Design）](../../units/institution/manchester-school-of-design.md) — 证据（英国工业化/设计改革）
+- [利兹机械学院（Leeds Mechanics' Institute）](../../units/institution/leeds-mechanics-institute.md) — 证据（英国工业化/设计改革）
+- [设计教育作为技术教育（design education as technical education）](../../units/concept/design-education-as-technical-education.md) — 证据（英国工业化/设计改革）
+- [设计学校作为图案工场（school of design as workshop）](../../units/concept/school-of-design-as-workshop.md) — 证据（英国工业化/设计改革）
+- [工匠（artisan）](../../units/term/artisan.md) — 证据（英国工业化/设计改革）
+- [设计中的“新奇”（novelty in design）](../../units/concept/novelty-in-design.md) — 证据（英国工业化/设计改革）
+- [趣味的裁决者（arbiters of taste）](../../units/concept/arbiters-of-taste.md) — 证据（英国工业化/设计改革）
+- [展览作为趣味教育（exhibition as taste education）](../../units/concept/exhibition-as-taste-education.md) — 证据（英国工业化/设计改革）
+- [机械的统制（Control of the Machine）](../../units/concept/control-of-the-machine.md) — 证据（英国工业化/设计改革）
+- [设计的「标准」（Standard of Design Quality）](../../units/concept/standard-of-design-quality.md) — 证据（英国工业化/设计改革）
+- [现代版中世纪主义（Modern Medievalism）](../../units/concept/modern-medievalism.md) — 证据（英国工业化/设计改革）
+- [行会社会主义（Guild Socialism）](../../units/culture/guild-socialism.md) — 证据（英国工业化/设计改革）
+- [国家行会联盟（National Guild League）](../../units/institution/national-guild-league.md) — 证据（英国工业化/设计改革）
+- [A. J. 彭蒂（A. J. Penty）](../../units/person/a-j-penty.md) — 证据（英国工业化/设计改革）
+- [汤因比馆（Toynbee Hall）](../../units/institution/toynbee-hall.md) — 证据（英国工业化/设计改革）
+- [帝国关税改革（Imperial Tariff Reform）](../../units/concept/imperial-tariff-reform.md) — 证据（英国工业化/设计改革）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 
