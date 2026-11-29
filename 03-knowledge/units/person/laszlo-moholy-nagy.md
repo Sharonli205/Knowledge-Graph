@@ -64,7 +64,11 @@ location: ""
 **与publication**
 - `authored_by`（入）：[《从材料到建筑》](../publication/von-material-zu-architektur.md)。作者为莫霍利-纳吉
 - `authored_by`（入）：[《绘画、摄影、电影》](../publication/painting-photography-film.md)。莫霍利-纳吉撰写，1925年出版
+- `authored_by`（入）：[《魏玛国立包豪斯1919—1923》](../publication/staatliches-bauhaus-weimar-1919-1923.md)。莫霍利-纳吉为编者兼排版
 
 **与concept**
 - `influenced_by`（入）：[构成主义向包豪斯的迁移](../concept/constructivism-transfer-to-bauhaus.md)。来源称纳吉把呼捷玛斯构成主义新理念移植到包豪斯
 - `influenced_by`（入）：[构成教育（Kōsei education）](../concept/kosei-education.md)。吸收莫霍利-纳吉的理性主义教学风格
+
+**与procedure**
+- `proposed_by`（入）：[莫霍利-纳吉的预备课程](../procedure/moholy-nagy-preliminary-course.md)。由莫霍利-纳吉主持并讲授

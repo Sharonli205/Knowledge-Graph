@@ -67,3 +67,9 @@ location: ""
 
 **与work**
 - `created_by`（入）：[通用字母表](../work/universal-alphabet.md)。拜耳1925年设计通用字母表
+
+**与publication**
+- `created_by`（入）：[《Bauhaus 1919–1928》（MoMA 展览图录）](../publication/bauhaus-1919-1928-moma-catalogue.md)。拜耳负责排版与封面设计并参与编辑
+
+**与procedure**
+- `proposed_by`（入）：[包豪斯展览技术](../procedure/bauhaus-exhibition-technique.md)。拜耳的展览塔、球体与展亭是早期代表

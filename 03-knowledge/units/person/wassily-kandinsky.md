@@ -62,3 +62,6 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[《从马列维奇到康定斯基——欧洲的构成主义》展览](../event/malevich-to-kandinsky-exhibition-2012.md)。康定斯基为展览标题所指人物之一
+
+**与procedure**
+- `proposed_by`（入）：[康定斯基的分析素描课](../procedure/kandinsky-analytical-drawing-course.md)。由康定斯基设计并教授

@@ -275,6 +275,34 @@
 - [克拉拉·波塞特设计奖（Premio de Diseño Clara Porset）](../../units/event/premio-clara-porset.md) — 证据（Porset 家具/日常生活）
 - [棕色亚特兰蒂斯（Brown Atlantis）](../../units/concept/brown-atlantis.md) — 证据（Porset 家具/日常生活）
 
+- [“The Modern Poster”展览（MoMA，1988）（The Modern Poster exhibition, MoMA, 1988）](../../units/event/the-modern-poster-exhibition-1988.md) — 证据（现代海报/广告）
+- [“Word and Image”展览（MoMA，1968）（Word and Image exhibition, MoMA, 1968）](../../units/event/word-and-image-exhibition-1968.md) — 证据（现代海报/广告）
+- [MoMA 1933年排版竞赛（MoMA Typography Competition, 1933）](../../units/event/moma-typography-competition-1933.md) — 证据（现代海报/广告）
+- [斯图尔特·弗雷德（Stuart Wrede）](../../units/person/stuart-wrede.md) — 证据（现代海报/广告）
+- [首届罗丝十字沙龙海报（1892）（Poster for the first Salon Rose + Croix exhibition）](../../units/work/salon-rose-croix-poster-1892.md) — 证据（现代海报/广告）
+- [“乞丐帮”（Beggarstaffs）（The Beggarstaffs）](../../units/institution/beggarstaffs.md) — 证据（现代海报/广告）
+- [迷幻海报（psychedelic poster）](../../units/culture/psychedelic-poster.md) — 证据（现代海报/广告）
+- [维克多·莫斯科索（Victor Moscoso）](../../units/person/victor-moscoso.md) — 证据（现代海报/广告）
+- [阿明·霍夫曼（Armin Hofmann）](../../units/person/armin-hofmann.md) — 证据（现代海报/广告）
+- [特奥·H·巴尔默（Theo H. Ballmer）](../../units/person/theo-h-ballmer.md) — 证据（现代海报/广告）
+- [乔瓦尼·平托里（Giovanni Pintori）](../../units/person/giovanni-pintori.md) — 证据（现代海报/广告）
+- [尼克劳斯·特罗克斯勒（Niklaus Troxler）](../../units/person/niklaus-troxler.md) — 证据（现代海报/广告）
+- [特罗蓬公司（Tropon）](../../units/institution/tropon.md) — 证据（现代海报/广告）
+- [《大都市交响曲》电影海报（Symphony of a Great City film poster）](../../units/work/symphony-of-a-great-city-poster.md) — 证据（现代海报/广告）
+- [田中一光（Ikko Tanaka）](../../units/person/ikko-tanaka.md) — 证据（现代海报/广告）
+- [文字与图像（图文一体）（Word and Image）](../../units/concept/word-and-image.md) — 证据（现代海报/广告）
+- [《文字与图像：现代艺术博物馆海报收藏》（1968）（Word and Image: Posters from the Collection of The Museum of Modern Art）](../../units/publication/word-and-image-posters-from-the-collection.md) — 证据（现代海报/广告）
+- [“Word and Image”展览（MoMA，1968）（Word and Image exhibition, MoMA, 1968）](../../units/event/word-and-image-exhibition-1968.md) — 证据（现代海报/广告）
+- [现代艺术博物馆建筑与设计部（Department of Architecture and Design, The Museum of Modern Art）](../../units/institution/moma-department-of-architecture-and-design.md) — 证据（现代海报/广告）
+- [《日本酒馆》（Divan Japonais）](../../units/work/divan-japonais.md) — 证据（现代海报/广告）
+- [《法国香槟》（France-Champagne）](../../units/work/france-champagne.md) — 证据（现代海报/广告）
+- [皮埃尔·博纳尔（Pierre Bonnard）](../../units/person/pierre-bonnard.md) — 证据（现代海报/广告）
+- [《浮士德！莉迪亚·汤普森》（Faust! Lydia Thompson）](../../units/work/faust-lydia-thompson.md) — 证据（现代海报/广告）
+- [《杜博·杜邦·杜博内》（Dubo Dubon Dubonnet）](../../units/work/dubo-dubon-dubonnet.md) — 证据（现代海报/广告）
+- [艺术家海报（artist's poster）](../../units/concept/artists-poster.md) — 证据（现代海报/广告）
+- [特罗蓬海报与企业视觉体系（Tropon）](../../units/work/tropon.md) — 证据（现代海报/广告）
+- [凯绥·柯勒惠支（Käthe Kollwitz）](../../units/person/kathe-kollwitz.md) — 证据（现代海报/广告）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

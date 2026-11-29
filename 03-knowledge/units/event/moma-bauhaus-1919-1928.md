@@ -49,3 +49,6 @@ location: "纽约"
 **与event**
 - `successor_of`（出）：[“国际主义风格展”（International Style exhibition）](../event/international-style-exhibition.md)。二者同属MoMA现代建筑系列展览，1932年国际风格展在前
 
+**与concept**
+- `subject_of`（入）：[MoMA 对包豪斯的经典化（1938）](../concept/moma-canonization-of-the-bauhaus.md)。该经典化命题是1938年MoMA包豪斯展及其图录的核心叙述
+

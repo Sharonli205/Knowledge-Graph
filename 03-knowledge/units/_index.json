@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1341,
+    "person": 1354,
     "family": 2,
-    "institution": 794,
+    "institution": 804,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 120,
+    "culture": 121,
     "place": 129,
-    "building": 133,
-    "work": 650,
-    "publication": 354,
+    "building": 134,
+    "work": 661,
+    "publication": 359,
     "archive": 22,
     "term": 241,
-    "concept": 465,
-    "event": 233,
-    "procedure": 196
+    "concept": 475,
+    "event": 236,
+    "procedure": 200
   },
-  "total": 4791,
+  "total": 4849,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -421,6 +421,15 @@
       "sub_type": "domestic",
       "title": "总统阿莱曼城市中心（Centro Urbano Presidente Alemán）",
       "name_en": "Centro Urbano Presidente Alemán",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/dessau-torten-housing-estate.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "德绍-特尔滕住宅区（Dessau-Törten Housing Estate）",
+      "name_en": "Dessau-Törten Housing Estate",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1874,6 +1883,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/artists-poster.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "艺术家海报（artist's poster）",
+      "name_en": "artist's poster",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/atmosphere.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3269,6 +3287,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/geometrical-beauty.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "几何之美（机器艺术的几何美）（Geometrical Beauty）",
+      "name_en": "Geometrical Beauty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/geometrical-construction.md",
       "type": "concept",
       "sub_type": "principle",
@@ -3620,6 +3647,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/industry-culture-divorce.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "工业与文化的分离（Divorce of Industry and Culture）",
+      "name_en": "Divorce of Industry and Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/infinite-variety-few-elements.md",
       "type": "concept",
       "sub_type": "principle",
@@ -3791,11 +3827,29 @@
       "confidence": "high"
     },
     {
+      "path": "concept/machine-art-and-fine-art.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机器艺术与纯艺术的独立（Machine Art and Fine Art）",
+      "name_en": "Machine Art and Fine Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/machine-fallacy.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "机器谬误（machine fallacy）",
       "name_en": "machine fallacy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/machine-versus-handicraft.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "机器与手工艺的对立（Machine versus Handicraft）",
+      "name_en": "Machine versus Handicraft",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4070,6 +4124,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/moma-canonization-of-the-bauhaus.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "MoMA 对包豪斯的经典化（1938）（MoMA's Canonization of the Bauhaus (1938)）",
+      "name_en": "MoMA's Canonization of the Bauhaus (1938)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/mongrel-forms.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4156,6 +4219,15 @@
       "sub_type": "concept",
       "title": "日本趣味（Nihon shumi）（Nihon shumi (Japanese taste)）",
       "name_en": "Nihon shumi (Japanese taste)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/nineteenth-century-anomaly.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "十九世纪的例外（技术与设计的分离）（Nineteenth-Century Anomaly）",
+      "name_en": "Nineteenth-Century Anomaly",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5024,6 +5096,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/spread-of-the-bauhaus-idea.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "包豪斯理念的传播（Spread of the Bauhaus Idea）",
+      "name_en": "Spread of the Bauhaus Idea",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/stalinism.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -5474,6 +5555,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/unintentional-beauty.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "无意的美（功能的副产品）（Unintentional Beauty）",
+      "name_en": "Unintentional Beauty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/useful-work-and-useless-toil.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5686,6 +5776,15 @@
       "sub_type": "concept",
       "title": "白人的澳大利亚（white-australia-policy）",
       "name_en": "white-australia-policy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/word-and-image.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "文字与图像（图文一体）（Word and Image）",
+      "name_en": "Word and Image",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6559,6 +6658,15 @@
       "sub_type": "movement",
       "title": "无产阶级美术运动（proletarian-art-movement）",
       "name_en": "proletarian-art-movement",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/psychedelic-poster.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "迷幻海报（psychedelic poster）",
+      "name_en": "Psychedelic poster",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7976,6 +8084,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/moma-typography-competition-1933.md",
+      "type": "event",
+      "sub_type": "competition",
+      "title": "MoMA 1933年排版竞赛（MoMA Typography Competition, 1933）",
+      "name_en": "MoMA Typography Competition, 1933",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/moscow-first-modern-architecture-exhibition-1927.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -8624,6 +8741,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/the-modern-poster-exhibition-1988.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“The Modern Poster”展览（MoMA，1988）（The Modern Poster exhibition, MoMA, 1988）",
+      "name_en": "The Modern Poster exhibition, MoMA, 1988",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/third-congress-comintern.md",
       "type": "event",
       "sub_type": "political_event",
@@ -8865,6 +8991,15 @@
       "name_en": "World Design Conference (WoDeCo), 1960",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "event/word-and-image-exhibition-1968.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“Word and Image”展览（MoMA，1968）（Word and Image exhibition, MoMA, 1968）",
+      "name_en": "Word and Image exhibition, MoMA, 1968",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "event/world-columbian-exposition-1893.md",
@@ -9533,6 +9668,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/bauhaus-architecture-department.md",
+      "type": "institution",
+      "sub_type": "other",
+      "title": "包豪斯建筑系（Bauhaus Architecture Department）",
+      "name_en": "Bauhaus Architecture Department",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bauhaus-band.md",
+      "type": "institution",
+      "sub_type": "other",
+      "title": "包豪斯乐队（Bauhaus Band）",
+      "name_en": "Bauhaus Band",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/bauhaus-carpentry-workshop.md",
       "type": "institution",
       "sub_type": "workshop",
@@ -9560,11 +9713,47 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/bauhaus-pottery-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "包豪斯陶艺工坊（Bauhaus Pottery Workshop）",
+      "name_en": "Bauhaus Pottery Workshop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bauhaus-press.md",
+      "type": "institution",
+      "sub_type": "publisher",
+      "title": "包豪斯出版社（Bauhausverlag）（Bauhaus Press (Bauhausverlag)）",
+      "name_en": "Bauhaus Press (Bauhausverlag)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/bauhaus-theater-workshop.md",
       "type": "institution",
       "sub_type": "workshop",
       "title": "包豪斯剧院工坊（Bauhaus Theater Workshop）",
       "name_en": "Bauhaus Theater Workshop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bauhaus-typography-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "包豪斯印刷与版式工坊（Bauhaus Typography and Layout Workshop）",
+      "name_en": "Bauhaus Typography and Layout Workshop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bauhaus-wall-painting-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "包豪斯壁画工坊（Bauhaus Wall-Painting Workshop）",
+      "name_en": "Bauhaus Wall-Painting Workshop",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9601,6 +9790,15 @@
       "sub_type": "company",
       "title": "英国广播公司（BBC）（bbc）",
       "name_en": "bbc",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/beggarstaffs.md",
+      "type": "institution",
+      "sub_type": "studio",
+      "title": "“乞丐帮”（Beggarstaffs）（The Beggarstaffs）",
+      "name_en": "The Beggarstaffs",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11338,6 +11536,15 @@
       "sub_type": "school",
       "title": "国立自由艺术工作室（Free Art Studios）",
       "name_en": "Free Art Studios",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/friends-of-the-bauhaus.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "包豪斯之友（The Friends of the Bauhaus）",
+      "name_en": "The Friends of the Bauhaus",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -13390,6 +13597,15 @@
       "sub_type": "company",
       "title": "Moderno 家具公司",
       "name_en": "Moderno",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/moma-department-of-architecture-and-design.md",
+      "type": "institution",
+      "sub_type": "other",
+      "title": "现代艺术博物馆建筑与设计部（Department of Architecture and Design, The Museum of Modern Art）",
+      "name_en": "Department of Architecture and Design, The Museum of Modern Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15581,6 +15797,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/tropon.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "特罗蓬公司（Tropon）",
+      "name_en": "Tropon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/tsuji-workshop.md",
       "type": "institution",
       "sub_type": "workshop",
@@ -17062,6 +17287,15 @@
       "sub_type": "scholar",
       "title": "阿尔君·阿帕杜莱（Arjun Appadurai）",
       "name_en": "Arjun Appadurai",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/armin-hofmann.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "阿明·霍夫曼（Armin Hofmann）",
+      "name_en": "Armin Hofmann",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -19820,6 +20054,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/gerhard-marcks.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "格哈德·马尔克斯（Gerhard Marcks）",
+      "name_en": "Gerhard Marcks",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/gerrit-rietveld.md",
       "type": "person",
       "sub_type": "designer",
@@ -19924,6 +20167,15 @@
       "sub_type": "political_leader",
       "title": "乔瓦尼·乔利蒂（Giovanni Giolitti）",
       "name_en": "Giovanni Giolitti",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/giovanni-pintori.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "乔瓦尼·平托里（Giovanni Pintori）",
+      "name_en": "Giovanni Pintori",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21067,6 +21319,15 @@
       "sub_type": "designer",
       "title": "伊哈珀·胡鲁斯·戈里（ihap-hulusi-gorey）",
       "name_en": "ihap-hulusi-gorey",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ikko-tanaka.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "田中一光（Ikko Tanaka）",
+      "name_en": "Ikko Tanaka",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22493,6 +22754,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/kathe-kollwitz.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "凯绥·柯勒惠支（Käthe Kollwitz）",
+      "name_en": "Käthe Kollwitz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/kawakita-shichiro.md",
       "type": "person",
       "sub_type": "designer",
@@ -23321,6 +23591,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/ludwig-hirschfeld-mack.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "路德维希·希尔施费尔德-马克（Ludwig Hirschfeld-Mack）",
+      "name_en": "Ludwig Hirschfeld-Mack",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ludwig-hohlwein.md",
       "type": "person",
       "sub_type": "designer",
@@ -23335,6 +23614,15 @@
       "sub_type": "architect",
       "title": "路易斯·巴拉甘（Luis Barragán）",
       "name_en": "Luis Barragán",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/lyonel-feininger.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "莱昂内尔·法宁格（Lyonel Feininger）",
+      "name_en": "Lyonel Feininger",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24356,6 +24644,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/niklaus-troxler.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "尼克劳斯·特罗克斯勒（Niklaus Troxler）",
+      "name_en": "Niklaus Troxler",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/nikola-tesla.md",
       "type": "person",
       "sub_type": "engineer",
@@ -25184,6 +25481,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/philip-johnson.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "菲利普·约翰逊（Philip Johnson）",
+      "name_en": "Philip Johnson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/philip-webb.md",
       "type": "person",
       "sub_type": "architect",
@@ -25225,6 +25531,15 @@
       "sub_type": "engineer",
       "title": "拜占庭的菲隆（philon-of-byzantium）",
       "name_en": "philon-of-byzantium",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/pierre-bonnard.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "皮埃尔·博纳尔（Pierre Bonnard）",
+      "name_en": "Pierre Bonnard",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26489,6 +26804,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/stuart-wrede.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "斯图尔特·弗雷德（Stuart Wrede）",
+      "name_en": "Stuart Wrede",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sugiura-hisui.md",
       "type": "person",
       "sub_type": "designer",
@@ -26746,6 +27070,15 @@
       "sub_type": "designer",
       "title": "特蕾莎·阿诺尔（teresa-zarnower）",
       "name_en": "teresa-zarnower",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/theo-h-ballmer.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "特奥·H·巴尔默（Theo H. Ballmer）",
+      "name_en": "Theo H. Ballmer",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27205,6 +27538,15 @@
       "sub_type": "architect",
       "title": "维克多·霍塔（victor-horta）",
       "name_en": "victor-horta",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/victor-moscoso.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "维克多·莫斯科索（Victor Moscoso）",
+      "name_en": "Victor Moscoso",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30341,6 +30683,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/bauhaus-administration-and-student-participation.md",
+      "type": "procedure",
+      "sub_type": "other",
+      "title": "包豪斯的行政与学生参与（Bauhaus Administration and Student Participation）",
+      "name_en": "Bauhaus Administration and Student Participation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/bauhaus-dual-track-teaching.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -30348,6 +30699,15 @@
       "name_en": "Bauhaus Dual-Track Teaching (Form Master and Craft Master)",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "procedure/bauhaus-exhibition-technique.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "包豪斯展览技术（Bauhaus Exhibition Technique）",
+      "name_en": "Bauhaus Exhibition Technique",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "procedure/bauhaus-photography-instruction.md",
@@ -30971,6 +31331,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/kandinsky-analytical-drawing-course.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "康定斯基的分析素描课（Kandinsky's Analytical Drawing Course）",
+      "name_en": "Kandinsky's Analytical Drawing Course",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/kite-making.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -31248,6 +31617,15 @@
       "name_en": "Concrete-to-abstract teaching method",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "procedure/moholy-nagy-preliminary-course.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "莫霍利-纳吉的预备课程（Moholy-Nagy's Preliminary Course）",
+      "name_en": "Moholy-Nagy's Preliminary Course",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "procedure/molded-plywood.md",
@@ -32200,6 +32578,15 @@
       "sub_type": "book",
       "title": "《法国建筑：铁与钢筋混凝土》（Bauen in Frankreich: Eisen, Eisenbeton）",
       "name_en": "Bauen in Frankreich: Eisen, Eisenbeton",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/bauhaus-1919-1928-moma-catalogue.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《Bauhaus 1919–1928》（MoMA 展览图录）（Bauhaus 1919-1928 (MoMA catalogue)）",
+      "name_en": "Bauhaus 1919-1928 (MoMA catalogue)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33608,6 +33995,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/machine-art-1934-catalog.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《机器艺术》（1934年展览图录）（Machine Art）",
+      "name_en": "Machine Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/magasin-pittoresque.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -34436,6 +34832,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/staatliches-bauhaus-weimar-1919-1923.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《魏玛国立包豪斯1919—1923》（Staatliches Bauhaus in Weimar 1919-1923）",
+      "name_en": "Staatliches Bauhaus in Weimar 1919-1923",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/studio-potter.md",
       "type": "publication",
       "sub_type": "journal",
@@ -34778,6 +35183,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/theory-and-organization-of-the-bauhaus.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《包豪斯的理论与组织》（The Theory and Organization of the Bauhaus）",
+      "name_en": "The Theory and Organization of the Bauhaus",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/thonet-catalogue.md",
       "type": "publication",
       "sub_type": "catalog",
@@ -35035,6 +35449,15 @@
       "sub_type": "periodical",
       "title": "《木刻界》（woodcut-world）",
       "name_en": "woodcut-world",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/word-and-image-posters-from-the-collection.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《文字与图像：现代艺术博物馆海报收藏》（1968）（Word and Image: Posters from the Collection of The Museum of Modern Art）",
+      "name_en": "Word and Image: Posters from the Collection of The Museum of Modern Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37838,6 +38261,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/bearing-spring.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "轴承弹簧（第1号展品）（Bearing Spring (No. 1)）",
+      "name_en": "Bearing Spring (No. 1)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/beat-the-whites-with-the-red-wedge.md",
       "type": "work",
       "sub_type": "poster",
@@ -38720,6 +39152,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/divan-japonais.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《日本酒馆》（Divan Japonais）",
+      "name_en": "Divan Japonais",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/dominion-howe-grain-unloader.md",
       "type": "work",
       "sub_type": "product",
@@ -38779,6 +39220,15 @@
       "sub_type": "product",
       "title": "德雷瑟电镀茶具（dresser-electroplated-tea-service）",
       "name_en": "dresser-electroplated-tea-service",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/dubo-dubon-dubonnet.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《杜博·杜邦·杜博内》（Dubo Dubon Dubonnet）",
+      "name_en": "Dubo Dubon Dubonnet",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39044,6 +39494,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/faust-lydia-thompson.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《浮士德！莉迪亚·汤普森》（Faust! Lydia Thompson）",
+      "name_en": "Faust! Lydia Thompson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/fenton-buchanan-maori-carved-chair.md",
       "type": "work",
       "sub_type": "furniture",
@@ -39193,6 +39652,15 @@
       "sub_type": "vehicle",
       "title": "福特三引擎飞机（“锡鹅”）（Ford Trimotor）",
       "name_en": "Ford Trimotor",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/france-champagne.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《法国香槟》（France-Champagne）",
+      "name_en": "France-Champagne",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40979,6 +41447,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/outboard-propeller.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "舷外螺旋桨（第41号展品）（Outboard Propeller (No. 41)）",
+      "name_en": "Outboard Propeller (No. 41)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/ox-wagon.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -41708,6 +42185,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/salon-rose-croix-poster-1892.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "首届罗丝十字沙龙海报（1892）（Poster for the first Salon Rose + Croix exhibition）",
+      "name_en": "Poster for the first Salon Rose + Croix exhibition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/sanchi-gateway-cast.md",
       "type": "work",
       "sub_type": "sculpture",
@@ -41760,6 +42246,15 @@
       "name_en": "see-europe-next-poster",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/self-aligning-ball-bearing.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "自调心滚珠轴承（第50号展品）（Self-Aligning Ball Bearing (No. 50)）",
+      "name_en": "Self-Aligning Ball Bearing (No. 50)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/sella-curulis.md",
@@ -42221,6 +42716,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/symphony-of-a-great-city-poster.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《大都市交响曲》电影海报（Symphony of a Great City film poster）",
+      "name_en": "Symphony of a Great City film poster",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/t-34.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -42554,6 +43058,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/tropon.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "特罗蓬海报与企业视觉体系（Tropon）",
+      "name_en": "Tropon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/tudric-tray.md",
       "type": "work",
       "sub_type": "metalwork",
@@ -42813,6 +43326,15 @@
       "name_en": "wassily-chair",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/watch-spring.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "钟表发条（第7号展品）（Watch Spring (No. 7)）",
+      "name_en": "Watch Spring (No. 7)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/water-frame.md",

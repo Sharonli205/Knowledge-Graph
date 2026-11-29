@@ -3271,3 +3271,47 @@ sources:
     title_zh: "Useful Work versus Useless Toil（William Morris）"
     source_note: "英文；含 Markdown；劳动与艺术随笔"
     accessed_date: "2026-11-29"
+  moma-bauhaus-1919-1928:
+    kind: "text"
+    path: "02-sources/moma-bauhaus-1919-1928/full.md"
+    original_path: "02-sources/moma-bauhaus-1919-1928/origin.pdf"
+    work_id: "moma-bauhaus-1919-1928"
+    independence_group: "book_moma-bauhaus-1919-1928"
+    bytes: 281843
+    sha256_16: "05c15279383d8693"
+    title_zh: "Bauhaus 1919–1928（MoMA，1938）"
+    source_note: "MoMA 1938 展览图录；英文；含 Markdown + images；包豪斯经典化图录"
+    accessed_date: "2026-11-29"
+  moma-machine-art-1934:
+    kind: "text"
+    path: "02-sources/moma-machine-art-1934/full.md"
+    original_path: "02-sources/moma-machine-art-1934/origin.pdf"
+    work_id: "moma-machine-art-1934"
+    independence_group: "book_moma-machine-art-1934"
+    bytes: 94067
+    sha256_16: "bc3d20bbe6a66557"
+    title_zh: "Machine Art（MoMA，1934）"
+    source_note: "MoMA 1934 展览图录；英文；含 Markdown + images；机器艺术展"
+    accessed_date: "2026-11-29"
+  moma-the-modern-poster:
+    kind: "text"
+    path: "02-sources/moma-the-modern-poster/full.md"
+    original_path: "02-sources/moma-the-modern-poster/origin.pdf"
+    work_id: "moma-the-modern-poster"
+    independence_group: "book_moma-the-modern-poster"
+    bytes: 261462
+    sha256_16: "af5df9de32b30e49"
+    title_zh: "The Modern Poster（MoMA）"
+    source_note: "MoMA 海报图录；英文；含 Markdown + images；现代海报史"
+    accessed_date: "2026-11-29"
+  constantine-word-and-image-1968:
+    kind: "text"
+    path: "02-sources/constantine-word-and-image-1968/full.md"
+    original_path: "02-sources/constantine-word-and-image-1968/origin.pdf"
+    work_id: "constantine-word-and-image-1968"
+    independence_group: "book_constantine-word-and-image-1968"
+    bytes: 233075
+    sha256_16: "8d38963ad1fe12ed"
+    title_zh: "Word and Image: Posters from the Collection of the Museum of Modern Art（Mildred Constantine，1968）"
+    source_note: "MoMA 1968；英文；含 Markdown + images；海报收藏与文字/图像关系"
+    accessed_date: "2026-11-29"

@@ -87,3 +87,4 @@ location: ""
 
 **与work**
 - `uses_procedure`（入）：[关于它](../work/pro-eto.md)。书中使用八张由照片碎片组成的蒙太奇照片
+- `uses_procedure`（入）：[《大都市交响曲》电影海报](../work/symphony-of-a-great-city-poster.md)。海报改编 Umbo 的摄影蒙太奇

@@ -54,6 +54,7 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[包豪斯](../institution/bauhaus.md)。迈耶1927年领导建筑学院，1928年任校长
+- `led_by`（入）：[包豪斯建筑系](../institution/bauhaus-architecture-department.md)。1927年起任建筑讲师并主持建筑系
 
 **与person**
 - `influenced_by`（入）：[路德维希·希尔伯塞默](../person/ludwig-hilberseimer.md)。在迈耶支持下建立城市规划系并受其路线影响

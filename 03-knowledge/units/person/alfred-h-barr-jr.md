@@ -41,3 +41,15 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与concept**
+- `proposed_by`（入）：[MoMA 对包豪斯的经典化（1938）](../concept/moma-canonization-of-the-bauhaus.md)。巴尔在1938年图录序言中提出并推行这一经典化叙述
+- `proposed_by`（入）：[几何之美（机器艺术的几何美）](../concept/geometrical-beauty.md)。巴瑞在《机器艺术》图录前言中提出并论证
+- `proposed_by`（入）：[机器与手工艺的对立](../concept/machine-versus-handicraft.md)。巴瑞在〈机器艺术史〉中提出这一对立
+- `proposed_by`（入）：[无意的美（功能的副产品）](../concept/unintentional-beauty.md)。巴瑞在《机器艺术》图录前言中提出
+- `proposed_by`（入）：[工业与文化的分离](../concept/industry-culture-divorce.md)。巴瑞在《机器艺术》图录前言中援引并发挥杰克斯的论断
+- `proposed_by`（入）：[机器艺术与纯艺术的独立](../concept/machine-art-and-fine-art.md)。巴瑞在《机器艺术》图录前言中提出
+- `proposed_by`（入）：[十九世纪的例外（技术与设计的分离）](../concept/nineteenth-century-anomaly.md)。巴瑞在〈机器艺术史〉中提出这一历史分期论点
+
+**与publication**
+- `authored_by`（入）：[《机器艺术》（1934年展览图录）](../publication/machine-art-1934-catalog.md)。图录前言与〈机器艺术史〉由巴瑞署名 A. H. B., Jr. 撰写

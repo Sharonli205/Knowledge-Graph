@@ -226,6 +226,11 @@
       "type": "building"
     },
     {
+      "id": "building/dessau-torten-housing-estate.md",
+      "label": "德绍-特尔滕住宅区（Dessau-Törten Housing Estate）",
+      "type": "building"
+    },
+    {
       "id": "building/dojunkai-jingu-apartments.md",
       "label": "同润会神宫公寓（Dōjunkai Jingū Apartments）",
       "type": "building"
@@ -1031,6 +1036,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/artists-poster.md",
+      "label": "艺术家海报（artist's poster）",
+      "type": "concept"
+    },
+    {
       "id": "concept/atmosphere.md",
       "label": "气氛（atmosphere）",
       "type": "concept"
@@ -1806,6 +1816,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/geometrical-beauty.md",
+      "label": "几何之美（机器艺术的几何美）（Geometrical Beauty）",
+      "type": "concept"
+    },
+    {
       "id": "concept/geometrical-construction.md",
       "label": "几何建构（geometrical construction）",
       "type": "concept"
@@ -2001,6 +2016,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/industry-culture-divorce.md",
+      "label": "工业与文化的分离（Divorce of Industry and Culture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/infinite-variety-few-elements.md",
       "label": "少元素与无限变化（infinite variety from few elements）",
       "type": "concept"
@@ -2096,8 +2116,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/machine-art-and-fine-art.md",
+      "label": "机器艺术与纯艺术的独立（Machine Art and Fine Art）",
+      "type": "concept"
+    },
+    {
       "id": "concept/machine-fallacy.md",
       "label": "机器谬误（machine fallacy）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/machine-versus-handicraft.md",
+      "label": "机器与手工艺的对立（Machine versus Handicraft）",
       "type": "concept"
     },
     {
@@ -2251,6 +2281,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/moma-canonization-of-the-bauhaus.md",
+      "label": "MoMA 对包豪斯的经典化（1938）（MoMA's Canonization of the Bauhaus (1938)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/mongrel-forms.md",
       "label": "混合形式（mongrel-forms）",
       "type": "concept"
@@ -2298,6 +2333,11 @@
     {
       "id": "concept/nihon-shumi.md",
       "label": "日本趣味（Nihon shumi）（Nihon shumi (Japanese taste)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/nineteenth-century-anomaly.md",
+      "label": "十九世纪的例外（技术与设计的分离）（Nineteenth-Century Anomaly）",
       "type": "concept"
     },
     {
@@ -2781,6 +2821,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/spread-of-the-bauhaus-idea.md",
+      "label": "包豪斯理念的传播（Spread of the Bauhaus Idea）",
+      "type": "concept"
+    },
+    {
       "id": "concept/stalinism.md",
       "label": "斯大林模式（Stalinism）",
       "type": "concept"
@@ -3031,6 +3076,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/unintentional-beauty.md",
+      "label": "无意的美（功能的副产品）（Unintentional Beauty）",
+      "type": "concept"
+    },
+    {
       "id": "concept/useful-work-and-useless-toil.md",
       "label": "有用劳动与无用苦役之分（useful work versus useless toil）",
       "type": "concept"
@@ -3148,6 +3198,11 @@
     {
       "id": "concept/white-australia-policy.md",
       "label": "白人的澳大利亚（white-australia-policy）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/word-and-image.md",
+      "label": "文字与图像（图文一体）（Word and Image）",
       "type": "concept"
     },
     {
@@ -3633,6 +3688,11 @@
     {
       "id": "culture/proletarian-art-movement.md",
       "label": "无产阶级美术运动（proletarian-art-movement）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/psychedelic-poster.md",
+      "label": "迷幻海报（psychedelic poster）",
       "type": "culture"
     },
     {
@@ -4421,6 +4481,11 @@
       "type": "event"
     },
     {
+      "id": "event/moma-typography-competition-1933.md",
+      "label": "MoMA 1933年排版竞赛（MoMA Typography Competition, 1933）",
+      "type": "event"
+    },
+    {
       "id": "event/moscow-first-modern-architecture-exhibition-1927.md",
       "label": "1927年莫斯科首届当代建筑展览（First Exhibition of Modern Architecture, Moscow 1927）",
       "type": "event"
@@ -4781,6 +4846,11 @@
       "type": "event"
     },
     {
+      "id": "event/the-modern-poster-exhibition-1988.md",
+      "label": "“The Modern Poster”展览（MoMA，1988）（The Modern Poster exhibition, MoMA, 1988）",
+      "type": "event"
+    },
+    {
       "id": "event/third-congress-comintern.md",
       "label": "第三国际第三次代表大会（Third Congress of the Communist International）",
       "type": "event"
@@ -4913,6 +4983,11 @@
     {
       "id": "event/wodeco-1960.md",
       "label": "1960 年世界设计会议（World Design Conference (WoDeCo), 1960）",
+      "type": "event"
+    },
+    {
+      "id": "event/word-and-image-exhibition-1968.md",
+      "label": "“Word and Image”展览（MoMA，1968）（Word and Image exhibition, MoMA, 1968）",
       "type": "event"
     },
     {
@@ -5286,6 +5361,16 @@
       "type": "institution"
     },
     {
+      "id": "institution/bauhaus-architecture-department.md",
+      "label": "包豪斯建筑系（Bauhaus Architecture Department）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-band.md",
+      "label": "包豪斯乐队（Bauhaus Band）",
+      "type": "institution"
+    },
+    {
       "id": "institution/bauhaus-carpentry-workshop.md",
       "label": "包豪斯木工工坊（Bauhaus Carpentry Workshop）",
       "type": "institution"
@@ -5301,8 +5386,28 @@
       "type": "institution"
     },
     {
+      "id": "institution/bauhaus-pottery-workshop.md",
+      "label": "包豪斯陶艺工坊（Bauhaus Pottery Workshop）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-press.md",
+      "label": "包豪斯出版社（Bauhausverlag）（Bauhaus Press (Bauhausverlag)）",
+      "type": "institution"
+    },
+    {
       "id": "institution/bauhaus-theater-workshop.md",
       "label": "包豪斯剧院工坊（Bauhaus Theater Workshop）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-typography-workshop.md",
+      "label": "包豪斯印刷与版式工坊（Bauhaus Typography and Layout Workshop）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bauhaus-wall-painting-workshop.md",
+      "label": "包豪斯壁画工坊（Bauhaus Wall-Painting Workshop）",
       "type": "institution"
     },
     {
@@ -5323,6 +5428,11 @@
     {
       "id": "institution/bbc.md",
       "label": "英国广播公司（BBC）（bbc）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/beggarstaffs.md",
+      "label": "“乞丐帮”（Beggarstaffs）（The Beggarstaffs）",
       "type": "institution"
     },
     {
@@ -6288,6 +6398,11 @@
     {
       "id": "institution/free-art-studios.md",
       "label": "国立自由艺术工作室（Free Art Studios）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/friends-of-the-bauhaus.md",
+      "label": "包豪斯之友（The Friends of the Bauhaus）",
       "type": "institution"
     },
     {
@@ -7428,6 +7543,11 @@
     {
       "id": "institution/moderno.md",
       "label": "Moderno 家具公司",
+      "type": "institution"
+    },
+    {
+      "id": "institution/moma-department-of-architecture-and-design.md",
+      "label": "现代艺术博物馆建筑与设计部（Department of Architecture and Design, The Museum of Modern Art）",
       "type": "institution"
     },
     {
@@ -8646,6 +8766,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/tropon.md",
+      "label": "特罗蓬公司（Tropon）",
+      "type": "institution"
+    },
+    {
       "id": "institution/tsuji-workshop.md",
       "label": "辻作坊（Tsuji workshop）",
       "type": "institution"
@@ -9468,6 +9593,11 @@
     {
       "id": "person/arjun-appadurai.md",
       "label": "阿尔君·阿帕杜莱（Arjun Appadurai）",
+      "type": "person"
+    },
+    {
+      "id": "person/armin-hofmann.md",
+      "label": "阿明·霍夫曼（Armin Hofmann）",
       "type": "person"
     },
     {
@@ -11001,6 +11131,11 @@
       "type": "person"
     },
     {
+      "id": "person/gerhard-marcks.md",
+      "label": "格哈德·马尔克斯（Gerhard Marcks）",
+      "type": "person"
+    },
+    {
       "id": "person/gerrit-rietveld.md",
       "label": "赫里特·里特维德（gerrit-rietveld）",
       "type": "person"
@@ -11058,6 +11193,11 @@
     {
       "id": "person/giovanni-giolitti.md",
       "label": "乔瓦尼·乔利蒂（Giovanni Giolitti）",
+      "type": "person"
+    },
+    {
+      "id": "person/giovanni-pintori.md",
+      "label": "乔瓦尼·平托里（Giovanni Pintori）",
       "type": "person"
     },
     {
@@ -11693,6 +11833,11 @@
     {
       "id": "person/ihap-hulusi-gorey.md",
       "label": "伊哈珀·胡鲁斯·戈里（ihap-hulusi-gorey）",
+      "type": "person"
+    },
+    {
+      "id": "person/ikko-tanaka.md",
+      "label": "田中一光（Ikko Tanaka）",
       "type": "person"
     },
     {
@@ -12486,6 +12631,11 @@
       "type": "person"
     },
     {
+      "id": "person/kathe-kollwitz.md",
+      "label": "凯绥·柯勒惠支（Käthe Kollwitz）",
+      "type": "person"
+    },
+    {
       "id": "person/kawakita-shichiro.md",
       "label": "川喜田七郎（kawakita-shichiro）",
       "type": "person"
@@ -12946,6 +13096,11 @@
       "type": "person"
     },
     {
+      "id": "person/ludwig-hirschfeld-mack.md",
+      "label": "路德维希·希尔施费尔德-马克（Ludwig Hirschfeld-Mack）",
+      "type": "person"
+    },
+    {
       "id": "person/ludwig-hohlwein.md",
       "label": "路德维希·霍尔维恩（ludwig-hohlwein）",
       "type": "person"
@@ -12953,6 +13108,11 @@
     {
       "id": "person/luis-barragan.md",
       "label": "路易斯·巴拉甘（Luis Barragán）",
+      "type": "person"
+    },
+    {
+      "id": "person/lyonel-feininger.md",
+      "label": "莱昂内尔·法宁格（Lyonel Feininger）",
       "type": "person"
     },
     {
@@ -13521,6 +13681,11 @@
       "type": "person"
     },
     {
+      "id": "person/niklaus-troxler.md",
+      "label": "尼克劳斯·特罗克斯勒（Niklaus Troxler）",
+      "type": "person"
+    },
+    {
       "id": "person/nikola-tesla.md",
       "label": "尼古拉·特斯拉（nikola-tesla）",
       "type": "person"
@@ -13981,6 +14146,11 @@
       "type": "person"
     },
     {
+      "id": "person/philip-johnson.md",
+      "label": "菲利普·约翰逊（Philip Johnson）",
+      "type": "person"
+    },
+    {
       "id": "person/philip-webb.md",
       "label": "菲利普·韦伯（philip-webb）",
       "type": "person"
@@ -14003,6 +14173,11 @@
     {
       "id": "person/philon-of-byzantium.md",
       "label": "拜占庭的菲隆（philon-of-byzantium）",
+      "type": "person"
+    },
+    {
+      "id": "person/pierre-bonnard.md",
+      "label": "皮埃尔·博纳尔（Pierre Bonnard）",
       "type": "person"
     },
     {
@@ -14706,6 +14881,11 @@
       "type": "person"
     },
     {
+      "id": "person/stuart-wrede.md",
+      "label": "斯图尔特·弗雷德（Stuart Wrede）",
+      "type": "person"
+    },
+    {
       "id": "person/sugiura-hisui.md",
       "label": "杉浦非水（sugiura-hisui）",
       "type": "person"
@@ -14848,6 +15028,11 @@
     {
       "id": "person/teresa-zarnower.md",
       "label": "特蕾莎·阿诺尔（teresa-zarnower）",
+      "type": "person"
+    },
+    {
+      "id": "person/theo-h-ballmer.md",
+      "label": "特奥·H·巴尔默（Theo H. Ballmer）",
       "type": "person"
     },
     {
@@ -15103,6 +15288,11 @@
     {
       "id": "person/victor-horta.md",
       "label": "维克多·霍塔（victor-horta）",
+      "type": "person"
+    },
+    {
+      "id": "person/victor-moscoso.md",
+      "label": "维克多·莫斯科索（Victor Moscoso）",
       "type": "person"
     },
     {
@@ -16846,8 +17036,18 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/bauhaus-administration-and-student-participation.md",
+      "label": "包豪斯的行政与学生参与（Bauhaus Administration and Student Participation）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/bauhaus-dual-track-teaching.md",
       "label": "包豪斯双轨制教学（形式大师与工艺大师）（Bauhaus Dual-Track Teaching (Form Master and Craft Master)）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/bauhaus-exhibition-technique.md",
+      "label": "包豪斯展览技术（Bauhaus Exhibition Technique）",
       "type": "procedure"
     },
     {
@@ -17196,6 +17396,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/kandinsky-analytical-drawing-course.md",
+      "label": "康定斯基的分析素描课（Kandinsky's Analytical Drawing Course）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/kite-making.md",
       "label": "风筝制作（kite making）",
       "type": "procedure"
@@ -17348,6 +17553,11 @@
     {
       "id": "procedure/metod-ot-konkretnogo-k-abstraktnomu.md",
       "label": "“从具体到抽象”教学法（Concrete-to-abstract teaching method）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/moholy-nagy-preliminary-course.md",
+      "label": "莫霍利-纳吉的预备课程（Moholy-Nagy's Preliminary Course）",
       "type": "procedure"
     },
     {
@@ -17878,6 +18088,11 @@
     {
       "id": "publication/bauen-in-frankreich.md",
       "label": "《法国建筑：铁与钢筋混凝土》（Bauen in Frankreich: Eisen, Eisenbeton）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/bauhaus-1919-1928-moma-catalogue.md",
+      "label": "《Bauhaus 1919–1928》（MoMA 展览图录）（Bauhaus 1919-1928 (MoMA catalogue)）",
       "type": "publication"
     },
     {
@@ -18661,6 +18876,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/machine-art-1934-catalog.md",
+      "label": "《机器艺术》（1934年展览图录）（Machine Art）",
+      "type": "publication"
+    },
+    {
       "id": "publication/magasin-pittoresque.md",
       "label": "《如画杂志》（magasin-pittoresque）",
       "type": "publication"
@@ -19121,6 +19341,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/staatliches-bauhaus-weimar-1919-1923.md",
+      "label": "《魏玛国立包豪斯1919—1923》（Staatliches Bauhaus in Weimar 1919-1923）",
+      "type": "publication"
+    },
+    {
       "id": "publication/studio-potter.md",
       "label": "《工作室陶艺家》（Studio Potter）",
       "type": "publication"
@@ -19311,6 +19536,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/theory-and-organization-of-the-bauhaus.md",
+      "label": "《包豪斯的理论与组织》（The Theory and Organization of the Bauhaus）",
+      "type": "publication"
+    },
+    {
       "id": "publication/thonet-catalogue.md",
       "label": "索耐特产品目录（thonet-catalogue）",
       "type": "publication"
@@ -19453,6 +19683,11 @@
     {
       "id": "publication/woodcut-world.md",
       "label": "《木刻界》（woodcut-world）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/word-and-image-posters-from-the-collection.md",
+      "label": "《文字与图像：现代艺术博物馆海报收藏》（1968）（Word and Image: Posters from the Collection of The Museum of Modern Art）",
       "type": "publication"
     },
     {
@@ -21011,6 +21246,11 @@
       "type": "work"
     },
     {
+      "id": "work/bearing-spring.md",
+      "label": "轴承弹簧（第1号展品）（Bearing Spring (No. 1)）",
+      "type": "work"
+    },
+    {
       "id": "work/beat-the-whites-with-the-red-wedge.md",
       "label": "红色的楔子打击白色（beat-the-whites-with-the-red-wedge）",
       "type": "work"
@@ -21501,6 +21741,11 @@
       "type": "work"
     },
     {
+      "id": "work/divan-japonais.md",
+      "label": "《日本酒馆》（Divan Japonais）",
+      "type": "work"
+    },
+    {
       "id": "work/dominion-howe-grain-unloader.md",
       "label": "多米宁-豪粮食卸货机（dominion-howe-grain-unloader）",
       "type": "work"
@@ -21533,6 +21778,11 @@
     {
       "id": "work/dresser-electroplated-tea-service.md",
       "label": "德雷瑟电镀茶具（dresser-electroplated-tea-service）",
+      "type": "work"
+    },
+    {
+      "id": "work/dubo-dubon-dubonnet.md",
+      "label": "《杜博·杜邦·杜博内》（Dubo Dubon Dubonnet）",
       "type": "work"
     },
     {
@@ -21681,6 +21931,11 @@
       "type": "work"
     },
     {
+      "id": "work/faust-lydia-thompson.md",
+      "label": "《浮士德！莉迪亚·汤普森》（Faust! Lydia Thompson）",
+      "type": "work"
+    },
+    {
       "id": "work/fenton-buchanan-maori-carved-chair.md",
       "label": "芬顿与布坎南毛利雕刻椅（fenton-buchanan-maori-carved-chair）",
       "type": "work"
@@ -21763,6 +22018,11 @@
     {
       "id": "work/ford-trimotor.md",
       "label": "福特三引擎飞机（“锡鹅”）（Ford Trimotor）",
+      "type": "work"
+    },
+    {
+      "id": "work/france-champagne.md",
+      "label": "《法国香槟》（France-Champagne）",
       "type": "work"
     },
     {
@@ -22756,6 +23016,11 @@
       "type": "work"
     },
     {
+      "id": "work/outboard-propeller.md",
+      "label": "舷外螺旋桨（第41号展品）（Outboard Propeller (No. 41)）",
+      "type": "work"
+    },
+    {
       "id": "work/ox-wagon.md",
       "label": "牛拉棚车（ox-wagon）",
       "type": "work"
@@ -23161,6 +23426,11 @@
       "type": "work"
     },
     {
+      "id": "work/salon-rose-croix-poster-1892.md",
+      "label": "首届罗丝十字沙龙海报（1892）（Poster for the first Salon Rose + Croix exhibition）",
+      "type": "work"
+    },
+    {
       "id": "work/sanchi-gateway-cast.md",
       "label": "桑奇大塔东门石膏模制品（Cast of the Eastern Gateway of the Great Stupa at Sanchi）",
       "type": "work"
@@ -23188,6 +23458,11 @@
     {
       "id": "work/see-europe-next-poster.md",
       "label": "《看见下一个欧洲》海报（see-europe-next-poster）",
+      "type": "work"
+    },
+    {
+      "id": "work/self-aligning-ball-bearing.md",
+      "label": "自调心滚珠轴承（第50号展品）（Self-Aligning Ball Bearing (No. 50)）",
       "type": "work"
     },
     {
@@ -23446,6 +23721,11 @@
       "type": "work"
     },
     {
+      "id": "work/symphony-of-a-great-city-poster.md",
+      "label": "《大都市交响曲》电影海报（Symphony of a Great City film poster）",
+      "type": "work"
+    },
+    {
       "id": "work/t-34.md",
       "label": "T-34坦克（t-34）",
       "type": "work"
@@ -23631,6 +23911,11 @@
       "type": "work"
     },
     {
+      "id": "work/tropon.md",
+      "label": "特罗蓬海报与企业视觉体系（Tropon）",
+      "type": "work"
+    },
+    {
       "id": "work/tudric-tray.md",
       "label": "Tudric托盘与茶具（tudric-tray）",
       "type": "work"
@@ -23773,6 +24058,11 @@
     {
       "id": "work/wassily-chair.md",
       "label": "瓦西里椅（wassily-chair）",
+      "type": "work"
+    },
+    {
+      "id": "work/watch-spring.md",
+      "label": "钟表发条（第7号展品）（Watch Spring (No. 7)）",
       "type": "work"
     },
     {
@@ -35866,7 +36156,427 @@
       "source": "units/concept/class-robbery",
       "target": "units/culture/guild-socialism",
       "predicate": "influenced"
+    },
+    {
+      "source": "units/person/lyonel-feininger",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/lyonel-feininger",
+      "target": "units/publication/bauhaus-manifesto",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/gerhard-marcks",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/ludwig-hirschfeld-mack",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/bauhaus-pottery-workshop",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-pottery-workshop",
+      "target": "units/person/gerhard-marcks",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/bauhaus-wall-painting-workshop",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-architecture-department",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-architecture-department",
+      "target": "units/person/hannes-meyer",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/bauhaus-architecture-department",
+      "target": "units/place/dessau",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/bauhaus-press",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bauhaus-press",
+      "target": "units/publication/bauhausbuecher",
+      "predicate": "publisher_of"
+    },
+    {
+      "source": "units/institution/bauhaus-typography-workshop",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/dessau-torten-housing-estate",
+      "target": "units/person/walter-gropius",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/dessau-torten-housing-estate",
+      "target": "units/place/dessau",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/publication/staatliches-bauhaus-weimar-1919-1923",
+      "target": "units/institution/bauhaus-press",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/staatliches-bauhaus-weimar-1919-1923",
+      "target": "units/person/walter-gropius",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/staatliches-bauhaus-weimar-1919-1923",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/bauhaus-1919-1928-moma-catalogue",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/bauhaus-1919-1928-moma-catalogue",
+      "target": "units/person/herbert-bayer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/theory-and-organization-of-the-bauhaus",
+      "target": "units/person/walter-gropius",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/theory-and-organization-of-the-bauhaus",
+      "target": "units/institution/bauhaus-press",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/procedure/kandinsky-analytical-drawing-course",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/kandinsky-analytical-drawing-course",
+      "target": "units/person/wassily-kandinsky",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/moholy-nagy-preliminary-course",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/moholy-nagy-preliminary-course",
+      "target": "units/person/laszlo-moholy-nagy",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/moma-canonization-of-the-bauhaus",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/moma-canonization-of-the-bauhaus",
+      "target": "units/event/moma-bauhaus-1919-1928",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/procedure/bauhaus-exhibition-technique",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/bauhaus-exhibition-technique",
+      "target": "units/person/herbert-bayer",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/institution/bauhaus-band",
+      "target": "units/institution/bauhaus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/bauhaus-administration-and-student-participation",
+      "target": "units/institution/bauhaus",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/publication/machine-art-1934-catalog",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/machine-art-1934-catalog",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/machine-art-1934-catalog",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/machine-art-1934-catalog",
+      "target": "units/concept/geometrical-beauty",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/philip-johnson",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/self-aligning-ball-bearing",
+      "target": "units/concept/geometrical-beauty",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/bearing-spring",
+      "target": "units/concept/unintentional-beauty",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/bearing-spring",
+      "target": "units/concept/geometrical-beauty",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/outboard-propeller",
+      "target": "units/concept/geometrical-beauty",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/watch-spring",
+      "target": "units/concept/geometrical-beauty",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/geometrical-beauty",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/geometrical-beauty",
+      "target": "units/event/machine-art-exhibition",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/machine-versus-handicraft",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/unintentional-beauty",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/unintentional-beauty",
+      "target": "units/event/machine-art-exhibition",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/industry-culture-divorce",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/industry-culture-divorce",
+      "target": "units/event/machine-art-exhibition",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/machine-art-and-fine-art",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/machine-art-and-fine-art",
+      "target": "units/event/machine-art-exhibition",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/nineteenth-century-anomaly",
+      "target": "units/person/alfred-h-barr-jr",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/event/the-modern-poster-exhibition-1988",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/word-and-image-exhibition-1968",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/word-and-image-exhibition-1968",
+      "target": "units/event/the-modern-poster-exhibition-1988",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/event/word-and-image-exhibition-1968",
+      "target": "units/concept/word-and-image",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/moma-typography-competition-1933",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/person/stuart-wrede",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/salon-rose-croix-poster-1892",
+      "target": "units/culture/symbolism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/beggarstaffs",
+      "target": "units/person/william-nicholson",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/beggarstaffs",
+      "target": "units/person/henri-de-toulouse-lautrec",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/psychedelic-poster",
+      "target": "units/culture/art-nouveau",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/psychedelic-poster",
+      "target": "units/institution/vienna-secession",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/victor-moscoso",
+      "target": "units/person/josef-albers",
+      "predicate": "student_of"
+    },
+    {
+      "source": "units/person/theo-h-ballmer",
+      "target": "units/institution/bauhaus",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/symphony-of-a-great-city-poster",
+      "target": "units/person/vladimir-stenberg",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/symphony-of-a-great-city-poster",
+      "target": "units/person/georgii-stenberg",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/symphony-of-a-great-city-poster",
+      "target": "units/procedure/photomontage",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/concept/word-and-image",
+      "target": "units/work/france-champagne",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/publication/word-and-image-posters-from-the-collection",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/word-and-image-posters-from-the-collection",
+      "target": "units/concept/word-and-image",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/moma-department-of-architecture-and-design",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/divan-japonais",
+      "target": "units/person/henri-de-toulouse-lautrec",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/divan-japonais",
+      "target": "units/concept/word-and-image",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/france-champagne",
+      "target": "units/person/jules-cheret",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/pierre-bonnard",
+      "target": "units/work/france-champagne",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/pierre-bonnard",
+      "target": "units/person/henri-de-toulouse-lautrec",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/pierre-bonnard",
+      "target": "units/person/jules-cheret",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/faust-lydia-thompson",
+      "target": "units/person/jules-cheret",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/faust-lydia-thompson",
+      "target": "units/concept/word-and-image",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/dubo-dubon-dubonnet",
+      "target": "units/person/a-m-cassandre",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/artists-poster",
+      "target": "units/concept/word-and-image",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/tropon",
+      "target": "units/person/henry-van-de-velde",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tropon",
+      "target": "units/concept/corporate-identity",
+      "predicate": "instantiates"
     }
   ],
-  "pending_relations": 1509
+  "pending_relations": 1516
 }

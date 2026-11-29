@@ -51,3 +51,6 @@ location: ""
 
 **与publication**
 - `published_by`（入）：[《圣春》](../publication/ver-sacrum.md)。《圣春》为分离派机关刊
+
+**与culture**
+- `influenced_by`（入）：[迷幻海报（psychedelic poster）](../culture/psychedelic-poster.md)。来源称维也纳分离派海报是其形式来源之一

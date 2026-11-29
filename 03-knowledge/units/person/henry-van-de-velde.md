@@ -78,3 +78,6 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[材料与构造的诚实](../concept/honesty-of-materials-and-construction.md)。原则出自凡·德·维尔德《新风格》的信条
+
+**与work**
+- `created_by`（入）：[特罗蓬海报与企业视觉体系（Tropon）](../work/tropon.md)。凡·德·维尔德设计

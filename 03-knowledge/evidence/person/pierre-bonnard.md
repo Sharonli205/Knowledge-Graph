@@ -1,0 +1,8 @@
+# 证据：pierre-bonnard
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pierre-bonnard-001 | units/person/pierre-bonnard | 委托 | constantine-word-and-image-1968 | L212 | In 1889 a champagne bottler in Reims commissioned a young but promising painter, Pierre Bonnard, to design a poster worthy to be shown next to a Chéret. | basic_fact | book_constantine-word-and-image-1968 | — |
+| evd-pierre-bonnard-002 | units/person/pierre-bonnard | 其他设计 | constantine-word-and-image-1968 | L216 | Bonnard and another friend, Edouard Vuillard, also designed theater programs and book covers, and with Chéret can share the distinction of departing from the traditional dull paper binding in France. | basic_fact | book_constantine-word-and-image-1968 | — |
+| evd-pierre-bonnard-003 | units/person/pierre-bonnard | 艺术定位 | constantine-word-and-image-1968 | L238 | Bonnard and Lautrec were not merely followers of Chéret. They were serious painters, alert to the lessons of other adventurous French artists in a time of considerable artistic ferment, and anxious to learn the lessons of color and composition to be found in such far-off sources as the Japanese woodcut. | source_claim | book_constantine-word-and-image-1968 | — |
+| evd-pierre-bonnard-004 | units/person/pierre-bonnard | 风格 | constantine-word-and-image-1968 | L214 | In France-Champagne the nervous, broken outline, the restricted color scheme, and the freely drawn lettering all seem to emerge from the work of Chéret, but they are transformed. | source_claim | book_constantine-word-and-image-1968 | — |

@@ -48,3 +48,10 @@ location: ""
 
 **与work**
 - `created_by`（入）：[《红磨坊》海报](../work/moulin-rouge-poster.md)。劳特累克1891年设计该海报
+- `created_by`（入）：[《日本酒馆》（Divan Japonais）](../work/divan-japonais.md)。洛特雷克设计
+
+**与institution**
+- `influenced_by`（入）：[“乞丐帮”（Beggarstaffs）](../institution/beggarstaffs.md)。其平涂色块与粗重轮廓取自 Toulouse-Lautrec 改编自日本版画的手法
+
+**与person**
+- `influenced`（入）：[皮埃尔·博纳尔](../person/pierre-bonnard.md)。《法国香槟》使洛特雷克注意到博纳尔，其后洛特雷克转向海报设计

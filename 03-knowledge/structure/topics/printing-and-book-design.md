@@ -184,6 +184,65 @@
 - [拉姆·拉兹（Ram Raz）](../../units/person/ram-raz.md) — 证据（装饰语法/设计著作）
 - [戴与儿子出版社（Day and Son）](../../units/institution/day-and-son.md) — 证据（装饰语法/设计著作）
 
+- [莱昂内尔·法宁格（Lyonel Feininger）](../../units/person/lyonel-feininger.md) — 证据（图录/海报/出版物）
+- [格哈德·马尔克斯（Gerhard Marcks）](../../units/person/gerhard-marcks.md) — 证据（图录/海报/出版物）
+- [路德维希·希尔施费尔德-马克（Ludwig Hirschfeld-Mack）](../../units/person/ludwig-hirschfeld-mack.md) — 证据（图录/海报/出版物）
+- [包豪斯陶艺工坊（Bauhaus Pottery Workshop）](../../units/institution/bauhaus-pottery-workshop.md) — 证据（图录/海报/出版物）
+- [包豪斯壁画工坊（Bauhaus Wall-Painting Workshop）](../../units/institution/bauhaus-wall-painting-workshop.md) — 证据（图录/海报/出版物）
+- [包豪斯建筑系（Bauhaus Architecture Department）](../../units/institution/bauhaus-architecture-department.md) — 证据（图录/海报/出版物）
+- [包豪斯出版社（Bauhausverlag）（Bauhaus Press (Bauhausverlag)）](../../units/institution/bauhaus-press.md) — 证据（图录/海报/出版物）
+- [包豪斯印刷与版式工坊（Bauhaus Typography and Layout Workshop）](../../units/institution/bauhaus-typography-workshop.md) — 证据（图录/海报/出版物）
+- [包豪斯之友（The Friends of the Bauhaus）](../../units/institution/friends-of-the-bauhaus.md) — 证据（图录/海报/出版物）
+- [德绍-特尔滕住宅区（Dessau-Törten Housing Estate）](../../units/building/dessau-torten-housing-estate.md) — 证据（图录/海报/出版物）
+- [《魏玛国立包豪斯1919—1923》（Staatliches Bauhaus in Weimar 1919-1923）](../../units/publication/staatliches-bauhaus-weimar-1919-1923.md) — 证据（图录/海报/出版物）
+- [《Bauhaus 1919–1928》（MoMA 展览图录）（Bauhaus 1919-1928 (MoMA catalogue)）](../../units/publication/bauhaus-1919-1928-moma-catalogue.md) — 证据（图录/海报/出版物）
+- [《包豪斯的理论与组织》（The Theory and Organization of the Bauhaus）](../../units/publication/theory-and-organization-of-the-bauhaus.md) — 证据（图录/海报/出版物）
+- [康定斯基的分析素描课（Kandinsky's Analytical Drawing Course）](../../units/procedure/kandinsky-analytical-drawing-course.md) — 证据（图录/海报/出版物）
+- [莫霍利-纳吉的预备课程（Moholy-Nagy's Preliminary Course）](../../units/procedure/moholy-nagy-preliminary-course.md) — 证据（图录/海报/出版物）
+- [MoMA 对包豪斯的经典化（1938）（MoMA's Canonization of the Bauhaus (1938)）](../../units/concept/moma-canonization-of-the-bauhaus.md) — 证据（图录/海报/出版物）
+- [包豪斯理念的传播（Spread of the Bauhaus Idea）](../../units/concept/spread-of-the-bauhaus-idea.md) — 证据（图录/海报/出版物）
+- [包豪斯展览技术（Bauhaus Exhibition Technique）](../../units/procedure/bauhaus-exhibition-technique.md) — 证据（图录/海报/出版物）
+- [包豪斯乐队（Bauhaus Band）](../../units/institution/bauhaus-band.md) — 证据（图录/海报/出版物）
+- [包豪斯的行政与学生参与（Bauhaus Administration and Student Participation）](../../units/procedure/bauhaus-administration-and-student-participation.md) — 证据（图录/海报/出版物）
+- [《机器艺术》（1934年展览图录）（Machine Art）](../../units/publication/machine-art-1934-catalog.md) — 证据（图录/海报/出版物）
+- [菲利普·约翰逊（Philip Johnson）](../../units/person/philip-johnson.md) — 证据（图录/海报/出版物）
+- [自调心滚珠轴承（第50号展品）（Self-Aligning Ball Bearing (No. 50)）](../../units/work/self-aligning-ball-bearing.md) — 证据（图录/海报/出版物）
+- [轴承弹簧（第1号展品）（Bearing Spring (No. 1)）](../../units/work/bearing-spring.md) — 证据（图录/海报/出版物）
+- [舷外螺旋桨（第41号展品）（Outboard Propeller (No. 41)）](../../units/work/outboard-propeller.md) — 证据（图录/海报/出版物）
+- [钟表发条（第7号展品）（Watch Spring (No. 7)）](../../units/work/watch-spring.md) — 证据（图录/海报/出版物）
+- [几何之美（机器艺术的几何美）（Geometrical Beauty）](../../units/concept/geometrical-beauty.md) — 证据（图录/海报/出版物）
+- [机器与手工艺的对立（Machine versus Handicraft）](../../units/concept/machine-versus-handicraft.md) — 证据（图录/海报/出版物）
+- [无意的美（功能的副产品）（Unintentional Beauty）](../../units/concept/unintentional-beauty.md) — 证据（图录/海报/出版物）
+- [工业与文化的分离（Divorce of Industry and Culture）](../../units/concept/industry-culture-divorce.md) — 证据（图录/海报/出版物）
+- [机器艺术与纯艺术的独立（Machine Art and Fine Art）](../../units/concept/machine-art-and-fine-art.md) — 证据（图录/海报/出版物）
+- [十九世纪的例外（技术与设计的分离）（Nineteenth-Century Anomaly）](../../units/concept/nineteenth-century-anomaly.md) — 证据（图录/海报/出版物）
+- [“The Modern Poster”展览（MoMA，1988）（The Modern Poster exhibition, MoMA, 1988）](../../units/event/the-modern-poster-exhibition-1988.md) — 证据（图录/海报/出版物）
+- [“Word and Image”展览（MoMA，1968）（Word and Image exhibition, MoMA, 1968）](../../units/event/word-and-image-exhibition-1968.md) — 证据（图录/海报/出版物）
+- [MoMA 1933年排版竞赛（MoMA Typography Competition, 1933）](../../units/event/moma-typography-competition-1933.md) — 证据（图录/海报/出版物）
+- [斯图尔特·弗雷德（Stuart Wrede）](../../units/person/stuart-wrede.md) — 证据（图录/海报/出版物）
+- [首届罗丝十字沙龙海报（1892）（Poster for the first Salon Rose + Croix exhibition）](../../units/work/salon-rose-croix-poster-1892.md) — 证据（图录/海报/出版物）
+- [“乞丐帮”（Beggarstaffs）（The Beggarstaffs）](../../units/institution/beggarstaffs.md) — 证据（图录/海报/出版物）
+- [迷幻海报（psychedelic poster）](../../units/culture/psychedelic-poster.md) — 证据（图录/海报/出版物）
+- [维克多·莫斯科索（Victor Moscoso）](../../units/person/victor-moscoso.md) — 证据（图录/海报/出版物）
+- [阿明·霍夫曼（Armin Hofmann）](../../units/person/armin-hofmann.md) — 证据（图录/海报/出版物）
+- [特奥·H·巴尔默（Theo H. Ballmer）](../../units/person/theo-h-ballmer.md) — 证据（图录/海报/出版物）
+- [乔瓦尼·平托里（Giovanni Pintori）](../../units/person/giovanni-pintori.md) — 证据（图录/海报/出版物）
+- [尼克劳斯·特罗克斯勒（Niklaus Troxler）](../../units/person/niklaus-troxler.md) — 证据（图录/海报/出版物）
+- [特罗蓬公司（Tropon）](../../units/institution/tropon.md) — 证据（图录/海报/出版物）
+- [《大都市交响曲》电影海报（Symphony of a Great City film poster）](../../units/work/symphony-of-a-great-city-poster.md) — 证据（图录/海报/出版物）
+- [田中一光（Ikko Tanaka）](../../units/person/ikko-tanaka.md) — 证据（图录/海报/出版物）
+- [文字与图像（图文一体）（Word and Image）](../../units/concept/word-and-image.md) — 证据（图录/海报/出版物）
+- [《文字与图像：现代艺术博物馆海报收藏》（1968）（Word and Image: Posters from the Collection of The Museum of Modern Art）](../../units/publication/word-and-image-posters-from-the-collection.md) — 证据（图录/海报/出版物）
+- [现代艺术博物馆建筑与设计部（Department of Architecture and Design, The Museum of Modern Art）](../../units/institution/moma-department-of-architecture-and-design.md) — 证据（图录/海报/出版物）
+- [《日本酒馆》（Divan Japonais）](../../units/work/divan-japonais.md) — 证据（图录/海报/出版物）
+- [《法国香槟》（France-Champagne）](../../units/work/france-champagne.md) — 证据（图录/海报/出版物）
+- [皮埃尔·博纳尔（Pierre Bonnard）](../../units/person/pierre-bonnard.md) — 证据（图录/海报/出版物）
+- [《浮士德！莉迪亚·汤普森》（Faust! Lydia Thompson）](../../units/work/faust-lydia-thompson.md) — 证据（图录/海报/出版物）
+- [《杜博·杜邦·杜博内》（Dubo Dubon Dubonnet）](../../units/work/dubo-dubon-dubonnet.md) — 证据（图录/海报/出版物）
+- [艺术家海报（artist's poster）](../../units/concept/artists-poster.md) — 证据（图录/海报/出版物）
+- [特罗蓬海报与企业视觉体系（Tropon）](../../units/work/tropon.md) — 证据（图录/海报/出版物）
+- [凯绥·柯勒惠支（Käthe Kollwitz）](../../units/person/kathe-kollwitz.md) — 证据（图录/海报/出版物）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

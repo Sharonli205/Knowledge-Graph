@@ -43,6 +43,8 @@ location: ""
 **与building**
 - `located_at`（入）：[包豪斯校舍](../building/bauhaus-building-dessau.md)。校舍位于德绍，由市政府出资兴建
 - `located_at`（入）：[德绍包豪斯大师住宅群](../building/masters-houses-dessau.md)。名称与正文均指明位于德绍
+- `located_at`（入）：[德绍-特尔滕住宅区](../building/dessau-torten-housing-estate.md)。位于德绍市特尔滕
 
 **与institution**
 - `located_at`（入）：[包豪斯](../institution/bauhaus.md)。1925年包豪斯在德绍复校
+- `located_at`（入）：[包豪斯建筑系](../institution/bauhaus-architecture-department.md)。1927年后的建筑系设于德绍

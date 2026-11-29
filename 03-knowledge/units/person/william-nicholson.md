@@ -48,3 +48,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[朗特里可可海报](../work/rowntree-cocoa-poster.md)。贝格斯塔夫兄弟设计该海报
+
+**与institution**
+- `has_member`（入）：[“乞丐帮”（Beggarstaffs）](../institution/beggarstaffs.md)。William Nicholson 是“乞丐帮”成员之一

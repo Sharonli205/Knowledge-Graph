@@ -56,6 +56,7 @@ location: ""
 
 **与person**
 - `spouse_of`（入）：[安妮·阿尔伯斯（Anni Albers）](../person/anni-albers.md)。来源称 Josef Albers 为其丈夫。
+- `student_of`（入）：[维克多·莫斯科索（Victor Moscoso）](../person/victor-moscoso.md)。曾在耶鲁师从 Albers，学习其包豪斯式色彩课程
 
 **与procedure**
 - `proposed_by`（入）：[材料研究课程](../procedure/material-study-course.md)。来源称该课程由阿尔伯斯发展并开设

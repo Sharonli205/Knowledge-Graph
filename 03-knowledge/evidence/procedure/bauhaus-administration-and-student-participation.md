@@ -1,0 +1,8 @@
+# 证据：bauhaus-administration-and-student-participation
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bauhaus-administration-and-student-participation-001 | units/procedure/bauhaus-administration-and-student-participation | 管辖机构 | moma-bauhaus-1919-1928 | L3195 | at weimar, the whole institute, including the director, was under the jurisdiction of the ministry of public education; at dessau, this authority was vested in the municipal council. | basic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-bauhaus-administration-and-student-participation-002 | units/procedure/bauhaus-administration-and-student-participation | 校长权力 | moma-bauhaus-1919-1928 | L3197 | in the bauhaus itself, the director had far-reaching powers. he was given "full charge of the creative and administrative activities of the bauhaus." | basic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-bauhaus-administration-and-student-participation-003 | units/procedure/bauhaus-administration-and-student-participation | 表决权取消 | moma-bauhaus-1919-1928 | L3197 | in the belief that problems affecting creative work can never be solved by a majority, the right to vote was discarded in subsequent statutes; in fact, decisions by majority vote were dropped altogether. | basic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-bauhaus-administration-and-student-participation-004 | units/procedure/bauhaus-administration-and-student-participation | 学生代表 | moma-bauhaus-1919-1928 | L3207 | still later, in dessau, one or two student representatives attended all meetings of the faculty council. | basic_fact | book_moma-bauhaus-1919-1928 | — |

@@ -51,6 +51,9 @@ location: ""
 - `occurred_at`（入）：[“Bauhaus1919-1928”展览](../event/moma-bauhaus-1919-1928.md)。展览在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）](../event/moma-1948-low-cost-furniture-competition.md)。竞赛由纽约现代艺术博物馆举办
 - `occurred_at`（入）：[「商业与政府建筑」展览（1957，MoMA）](../event/buildings-for-business-and-government-1957.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[“The Modern Poster”展览（MoMA，1988）](../event/the-modern-poster-exhibition-1988.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[“Word and Image”展览（MoMA，1968）](../event/word-and-image-exhibition-1968.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[MoMA 1933年排版竞赛](../event/moma-typography-competition-1933.md)。竞赛由位于纽约的现代艺术博物馆举办
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司

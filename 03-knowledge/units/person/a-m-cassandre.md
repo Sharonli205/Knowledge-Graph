@@ -53,3 +53,4 @@ location: ""
 - `created_by`（入）：[《不妥协者》海报](../work/l-intransigeant-poster.md)。卡桑德拉1925年为该报设计海报
 - `created_by`（入）：[《北部之星》海报](../work/etoile-du-nord-poster.md)。海报为卡桑德拉为法国铁路设计
 - `created_by`（入）：[毕弗体](../work/bifur.md)。毕弗体由卡桑德拉为该公司设计
+- `created_by`（入）：[《杜博·杜邦·杜博内》（Dubo Dubon Dubonnet）](../work/dubo-dubon-dubonnet.md)。卡桑德拉设计

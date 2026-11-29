@@ -56,3 +56,6 @@ location: ""
 
 **与work**
 - `instantiates`（入）：[蜗牛屋](../work/snail-room.md)。蜗牛屋以循环曲线与流苏构成室内
+
+**与culture**
+- `influenced_by`（入）：[迷幻海报（psychedelic poster）](../culture/psychedelic-poster.md)。来源称迷幻海报的形式灵感包括对新艺术的重新发现

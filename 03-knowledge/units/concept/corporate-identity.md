@@ -55,3 +55,6 @@ location: "日本"
 **与building**
 - `instantiates`（入）：[Spiral 文化综合体](../building/spiral.md)。Wacoal 借文化综合体塑造企业形象，属来源所述 CI／文化战略
 - `instantiates`（入）：[Bunkamura 文化村](../building/bunkamura.md)。东急以文化综合体传达较不商业化的企业形象，属来源所述文化战略
+
+**与work**
+- `instantiates`（入）：[特罗蓬海报与企业视觉体系（Tropon）](../work/tropon.md)。海报、商标与包装共用图形体系，形成企业身份

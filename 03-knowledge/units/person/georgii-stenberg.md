@@ -49,3 +49,6 @@ location: "苏联"
 **与archive**
 - `authored_by`（入）：[《构成主义》报告提纲](../archive/theses-for-the-paper-constructivism.md)。来源称该报告由斯坦伯格兄弟与梅杜涅茨基所作。
 
+**与work**
+- `created_by`（入）：[《大都市交响曲》电影海报](../work/symphony-of-a-great-city-poster.md)。Stenberg 兄弟之一，合作设计该海报
+

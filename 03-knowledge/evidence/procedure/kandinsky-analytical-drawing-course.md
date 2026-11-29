@@ -1,0 +1,8 @@
+# 证据：kandinsky-analytical-drawing-course
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-kandinsky-analytical-drawing-course-001 | units/procedure/kandinsky-analytical-drawing-course | 第一阶段 | moma-bauhaus-1919-1928 | L3130 | the students began with still-life compositions, and their first analytical problems were: | basic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-kandinsky-analytical-drawing-course-002 | units/procedure/kandinsky-analytical-drawing-course | 简化主要形式 | moma-bauhaus-1919-1928 | L3132 | I reduction of the entire composition to a simple, major form, to be carefully drawn within certain limits to be determined by the student himself. | basic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-kandinsky-analytical-drawing-course-003 | units/procedure/kandinsky-analytical-drawing-course | 第三阶段 | moma-bauhaus-1919-1928 | L3148 | I the objects are considered solely as energy-tensions; the composition is reduced to arrangements of lines. | basic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-kandinsky-analytical-drawing-course-004 | units/procedure/kandinsky-analytical-drawing-course | 教学目标 | moma-bauhaus-1919-1928 | L3158 | I drawing instruction at the bauhaus is training in observation, in exact seeing and exact rendering, not of the external appearance of an object, but of its constructional elements, of their logical forces or tensions which are to be discovered in the objects themselves and in the logical arrangement of them. | source_claim | book_moma-bauhaus-1919-1928 | — |

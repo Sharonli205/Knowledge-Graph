@@ -48,3 +48,10 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《插图海报》](../publication/les-affiches-illustrees.md)。该书讨论现代海报并推重谢雷特
+
+**与work**
+- `influenced_by`（入）：[《法国香槟》（France-Champagne）](../work/france-champagne.md)。断续轮廓、受限色彩与自由字体源自谢雷特而被转化
+- `created_by`（入）：[《浮士德！莉迪亚·汤普森》（Faust! Lydia Thompson）](../work/faust-lydia-thompson.md)。谢雷特设计
+
+**与person**
+- `influenced_by`（入）：[皮埃尔·博纳尔](../person/pierre-bonnard.md)。早期海报的轮廓、色彩与字体受谢雷特启发

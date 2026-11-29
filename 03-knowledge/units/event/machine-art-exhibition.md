@@ -41,3 +41,9 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与concept**
+- `subject_of`（入）：[几何之美（机器艺术的几何美）](../concept/geometrical-beauty.md)。1934年机器艺术展以前言的几何美论点作为策展纲领
+- `subject_of`（入）：[无意的美（功能的副产品）](../concept/unintentional-beauty.md)。该展的选件逻辑包含展示无设计师参与的工业制品之美
+- `subject_of`（入）：[工业与文化的分离](../concept/industry-culture-divorce.md)。图录把机器艺术展表述为在审美上同化机器、弥合工业与文化裂痕的举措
+- `subject_of`（入）：[机器艺术与纯艺术的独立](../concept/machine-art-and-fine-art.md)。该展以区分机器艺术与纯艺术、同时展示二者影响为策展论点

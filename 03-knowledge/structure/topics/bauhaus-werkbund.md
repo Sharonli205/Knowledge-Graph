@@ -174,6 +174,27 @@
 - [卢斯《装饰与罪恶》（1908）（Ornament and Crime (1908)）](../../units/publication/loos-ornament-and-crime-1908.md) — 证据（跨域文献：包豪斯/先锋派）
 - [弗兰克住宅（Frank House）](../../units/building/frank-house.md) — 证据（跨域文献：包豪斯/先锋派）
 
+- [莱昂内尔·法宁格（Lyonel Feininger）](../../units/person/lyonel-feininger.md) — 证据（1938 MoMA 包豪斯图录）
+- [格哈德·马尔克斯（Gerhard Marcks）](../../units/person/gerhard-marcks.md) — 证据（1938 MoMA 包豪斯图录）
+- [路德维希·希尔施费尔德-马克（Ludwig Hirschfeld-Mack）](../../units/person/ludwig-hirschfeld-mack.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯陶艺工坊（Bauhaus Pottery Workshop）](../../units/institution/bauhaus-pottery-workshop.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯壁画工坊（Bauhaus Wall-Painting Workshop）](../../units/institution/bauhaus-wall-painting-workshop.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯建筑系（Bauhaus Architecture Department）](../../units/institution/bauhaus-architecture-department.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯出版社（Bauhausverlag）（Bauhaus Press (Bauhausverlag)）](../../units/institution/bauhaus-press.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯印刷与版式工坊（Bauhaus Typography and Layout Workshop）](../../units/institution/bauhaus-typography-workshop.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯之友（The Friends of the Bauhaus）](../../units/institution/friends-of-the-bauhaus.md) — 证据（1938 MoMA 包豪斯图录）
+- [德绍-特尔滕住宅区（Dessau-Törten Housing Estate）](../../units/building/dessau-torten-housing-estate.md) — 证据（1938 MoMA 包豪斯图录）
+- [《魏玛国立包豪斯1919—1923》（Staatliches Bauhaus in Weimar 1919-1923）](../../units/publication/staatliches-bauhaus-weimar-1919-1923.md) — 证据（1938 MoMA 包豪斯图录）
+- [《Bauhaus 1919–1928》（MoMA 展览图录）（Bauhaus 1919-1928 (MoMA catalogue)）](../../units/publication/bauhaus-1919-1928-moma-catalogue.md) — 证据（1938 MoMA 包豪斯图录）
+- [《包豪斯的理论与组织》（The Theory and Organization of the Bauhaus）](../../units/publication/theory-and-organization-of-the-bauhaus.md) — 证据（1938 MoMA 包豪斯图录）
+- [康定斯基的分析素描课（Kandinsky's Analytical Drawing Course）](../../units/procedure/kandinsky-analytical-drawing-course.md) — 证据（1938 MoMA 包豪斯图录）
+- [莫霍利-纳吉的预备课程（Moholy-Nagy's Preliminary Course）](../../units/procedure/moholy-nagy-preliminary-course.md) — 证据（1938 MoMA 包豪斯图录）
+- [MoMA 对包豪斯的经典化（1938）（MoMA's Canonization of the Bauhaus (1938)）](../../units/concept/moma-canonization-of-the-bauhaus.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯理念的传播（Spread of the Bauhaus Idea）](../../units/concept/spread-of-the-bauhaus-idea.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯展览技术（Bauhaus Exhibition Technique）](../../units/procedure/bauhaus-exhibition-technique.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯乐队（Bauhaus Band）](../../units/institution/bauhaus-band.md) — 证据（1938 MoMA 包豪斯图录）
+- [包豪斯的行政与学生参与（Bauhaus Administration and Student Participation）](../../units/procedure/bauhaus-administration-and-student-participation.md) — 证据（1938 MoMA 包豪斯图录）
+
 ## 边界
 不含美国流线型与消费设计；不含战后乌尔姆/系统设计。
 

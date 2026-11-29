@@ -88,6 +88,19 @@
 - [美国驻新德里大使馆（United States Embassy for New Delhi）](../../units/building/united-states-embassy-new-delhi.md) — 证据（美国企业/政府建筑）
 - [「客户成为赞助人」：企业与政府的现代建筑赞助（Clients Becoming Patrons）](../../units/concept/corporate-patronage-of-modern-architecture.md) — 证据（美国企业/政府建筑）
 
+- [《机器艺术》（1934年展览图录）（Machine Art）](../../units/publication/machine-art-1934-catalog.md) — 证据（1934 机器艺术展）
+- [菲利普·约翰逊（Philip Johnson）](../../units/person/philip-johnson.md) — 证据（1934 机器艺术展）
+- [自调心滚珠轴承（第50号展品）（Self-Aligning Ball Bearing (No. 50)）](../../units/work/self-aligning-ball-bearing.md) — 证据（1934 机器艺术展）
+- [轴承弹簧（第1号展品）（Bearing Spring (No. 1)）](../../units/work/bearing-spring.md) — 证据（1934 机器艺术展）
+- [舷外螺旋桨（第41号展品）（Outboard Propeller (No. 41)）](../../units/work/outboard-propeller.md) — 证据（1934 机器艺术展）
+- [钟表发条（第7号展品）（Watch Spring (No. 7)）](../../units/work/watch-spring.md) — 证据（1934 机器艺术展）
+- [几何之美（机器艺术的几何美）（Geometrical Beauty）](../../units/concept/geometrical-beauty.md) — 证据（1934 机器艺术展）
+- [机器与手工艺的对立（Machine versus Handicraft）](../../units/concept/machine-versus-handicraft.md) — 证据（1934 机器艺术展）
+- [无意的美（功能的副产品）（Unintentional Beauty）](../../units/concept/unintentional-beauty.md) — 证据（1934 机器艺术展）
+- [工业与文化的分离（Divorce of Industry and Culture）](../../units/concept/industry-culture-divorce.md) — 证据（1934 机器艺术展）
+- [机器艺术与纯艺术的独立（Machine Art and Fine Art）](../../units/concept/machine-art-and-fine-art.md) — 证据（1934 机器艺术展）
+- [十九世纪的例外（技术与设计的分离）（Nineteenth-Century Anomaly）](../../units/concept/nineteenth-century-anomaly.md) — 证据（1934 机器艺术展）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

@@ -46,3 +46,4 @@ location: ""
 
 **与person**
 - `authored_by`（出）：[沃尔特·格罗皮乌斯](../person/walter-gropius.md)。包豪斯成立宣言由格罗皮乌斯撰写
+- `creator_of`（入）：[莱昂内尔·法宁格](../person/lyonel-feininger.md)。为1919年《包豪斯宣言》设计木刻封面

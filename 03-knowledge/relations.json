@@ -16672,5 +16672,593 @@
     "predicate": "influenced",
     "target": "units/culture/guild-socialism",
     "evidence": "莫里斯对阶级掠夺与劳动解放的论述成为行会社会主义的思想资源之一"
+  },
+  {
+    "rel_id": "rel-vkh-ee4269f578",
+    "source": "units/person/lyonel-feininger",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "1919年5月起任包豪斯首批大师之一"
+  },
+  {
+    "rel_id": "rel-vkh-25f3000627",
+    "source": "units/person/lyonel-feininger",
+    "predicate": "creator_of",
+    "target": "units/publication/bauhaus-manifesto",
+    "evidence": "为1919年《包豪斯宣言》设计木刻封面"
+  },
+  {
+    "rel_id": "rel-vkh-74ea41fd19",
+    "source": "units/person/gerhard-marcks",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "1919年5月起任包豪斯首批大师之一"
+  },
+  {
+    "rel_id": "rel-vkh-2740610214",
+    "source": "units/person/ludwig-hirschfeld-mack",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "1922年在魏玛包豪斯制作反射光构成"
+  },
+  {
+    "rel_id": "rel-vkh-9107f62e5a",
+    "source": "units/institution/bauhaus-pottery-workshop",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "魏玛时期包豪斯下属陶艺工坊"
+  },
+  {
+    "rel_id": "rel-vkh-bd2048ca9b",
+    "source": "units/institution/bauhaus-pottery-workshop",
+    "predicate": "led_by",
+    "target": "units/person/gerhard-marcks",
+    "evidence": "1919年起由马尔克斯任主任"
+  },
+  {
+    "rel_id": "rel-vkh-1ead4ca4f0",
+    "source": "units/institution/bauhaus-wall-painting-workshop",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯下属壁画工坊"
+  },
+  {
+    "rel_id": "rel-vkh-4311330103",
+    "source": "units/institution/bauhaus-architecture-department",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯下属建筑系"
+  },
+  {
+    "rel_id": "rel-vkh-67ae4b3355",
+    "source": "units/institution/bauhaus-architecture-department",
+    "predicate": "led_by",
+    "target": "units/person/hannes-meyer",
+    "evidence": "1927年起任建筑讲师并主持建筑系"
+  },
+  {
+    "rel_id": "rel-vkh-7c4836d317",
+    "source": "units/institution/bauhaus-architecture-department",
+    "predicate": "located_at",
+    "target": "units/place/dessau",
+    "evidence": "1927年后的建筑系设于德绍"
+  },
+  {
+    "rel_id": "rel-vkh-6b316afa1e",
+    "source": "units/institution/bauhaus-press",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯为出版其活动与理念而设的出版社"
+  },
+  {
+    "rel_id": "rel-vkh-0bd3f12a70",
+    "source": "units/institution/bauhaus-press",
+    "predicate": "publisher_of",
+    "target": "units/publication/bauhausbuecher",
+    "evidence": "策划并出版包豪斯丛书"
+  },
+  {
+    "rel_id": "rel-vkh-385a9c192a",
+    "source": "units/institution/bauhaus-typography-workshop",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯下属印刷与版式工坊"
+  },
+  {
+    "rel_id": "rel-vkh-ae00ecf7af",
+    "source": "units/building/dessau-torten-housing-estate",
+    "predicate": "created_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯设计特尔滕住宅区"
+  },
+  {
+    "rel_id": "rel-vkh-4567fbfdca",
+    "source": "units/building/dessau-torten-housing-estate",
+    "predicate": "located_at",
+    "target": "units/place/dessau",
+    "evidence": "位于德绍市特尔滕"
+  },
+  {
+    "rel_id": "rel-vkh-309f36f4b2",
+    "source": "units/publication/staatliches-bauhaus-weimar-1919-1923",
+    "predicate": "published_by",
+    "target": "units/institution/bauhaus-press",
+    "evidence": "由新成立的包豪斯出版社出版"
+  },
+  {
+    "rel_id": "rel-vkh-11070fb182",
+    "source": "units/publication/staatliches-bauhaus-weimar-1919-1923",
+    "predicate": "authored_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯为编者"
+  },
+  {
+    "rel_id": "rel-vkh-761433bbe9",
+    "source": "units/publication/staatliches-bauhaus-weimar-1919-1923",
+    "predicate": "authored_by",
+    "target": "units/person/laszlo-moholy-nagy",
+    "evidence": "莫霍利-纳吉为编者兼排版"
+  },
+  {
+    "rel_id": "rel-vkh-8b9d104eb6",
+    "source": "units/publication/bauhaus-1919-1928-moma-catalogue",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "由纽约现代艺术博物馆出版"
+  },
+  {
+    "rel_id": "rel-vkh-7910ade9cc",
+    "source": "units/publication/bauhaus-1919-1928-moma-catalogue",
+    "predicate": "created_by",
+    "target": "units/person/herbert-bayer",
+    "evidence": "拜耳负责排版与封面设计并参与编辑"
+  },
+  {
+    "rel_id": "rel-vkh-671cda3d8e",
+    "source": "units/publication/theory-and-organization-of-the-bauhaus",
+    "predicate": "authored_by",
+    "target": "units/person/walter-gropius",
+    "evidence": "格罗皮乌斯撰写的理论文本"
+  },
+  {
+    "rel_id": "rel-vkh-896500aa59",
+    "source": "units/publication/theory-and-organization-of-the-bauhaus",
+    "predicate": "published_by",
+    "target": "units/institution/bauhaus-press",
+    "evidence": "1923年由包豪斯出版社出版"
+  },
+  {
+    "rel_id": "rel-vkh-9fad71dba6",
+    "source": "units/procedure/kandinsky-analytical-drawing-course",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "康定斯基在包豪斯开设的分析素描课程"
+  },
+  {
+    "rel_id": "rel-vkh-bb002f139f",
+    "source": "units/procedure/kandinsky-analytical-drawing-course",
+    "predicate": "proposed_by",
+    "target": "units/person/wassily-kandinsky",
+    "evidence": "由康定斯基设计并教授"
+  },
+  {
+    "rel_id": "rel-vkh-a97a6c0351",
+    "source": "units/procedure/moholy-nagy-preliminary-course",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "德绍时期包豪斯预备课程的第二学期"
+  },
+  {
+    "rel_id": "rel-vkh-45fc971093",
+    "source": "units/procedure/moholy-nagy-preliminary-course",
+    "predicate": "proposed_by",
+    "target": "units/person/laszlo-moholy-nagy",
+    "evidence": "由莫霍利-纳吉主持并讲授"
+  },
+  {
+    "rel_id": "rel-vkh-69b1e30f12",
+    "source": "units/concept/moma-canonization-of-the-bauhaus",
+    "predicate": "proposed_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "巴尔在1938年图录序言中提出并推行这一经典化叙述"
+  },
+  {
+    "rel_id": "rel-vkh-409a12d4e4",
+    "source": "units/concept/moma-canonization-of-the-bauhaus",
+    "predicate": "subject_of",
+    "target": "units/event/moma-bauhaus-1919-1928",
+    "evidence": "该经典化命题是1938年MoMA包豪斯展及其图录的核心叙述"
+  },
+  {
+    "rel_id": "rel-vkh-9ae05cf0cd",
+    "source": "units/procedure/bauhaus-exhibition-technique",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯成员在展览与展示设计中形成的做法"
+  },
+  {
+    "rel_id": "rel-vkh-bba9f42e18",
+    "source": "units/procedure/bauhaus-exhibition-technique",
+    "predicate": "proposed_by",
+    "target": "units/person/herbert-bayer",
+    "evidence": "拜耳的展览塔、球体与展亭是早期代表"
+  },
+  {
+    "rel_id": "rel-vkh-86ce13cd76",
+    "source": "units/institution/bauhaus-band",
+    "predicate": "part_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯成员组成的乐队"
+  },
+  {
+    "rel_id": "rel-vkh-494cd3f2c5",
+    "source": "units/procedure/bauhaus-administration-and-student-participation",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "包豪斯的行政组织与学生参与方式"
+  },
+  {
+    "rel_id": "rel-vkh-7c9535e1b4",
+    "source": "units/publication/machine-art-1934-catalog",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "版权页注明由纽约现代艺术博物馆出版"
+  },
+  {
+    "rel_id": "rel-vkh-f4d1b5a416",
+    "source": "units/publication/machine-art-1934-catalog",
+    "predicate": "authored_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "图录前言与〈机器艺术史〉由巴瑞署名 A. H. B., Jr. 撰写"
+  },
+  {
+    "rel_id": "rel-vkh-9b2556a6d1",
+    "source": "units/publication/machine-art-1934-catalog",
+    "predicate": "has_subject",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "图录系统阐述并为机器美学辩护"
+  },
+  {
+    "rel_id": "rel-vkh-0a6f23e45e",
+    "source": "units/publication/machine-art-1934-catalog",
+    "predicate": "has_subject",
+    "target": "units/concept/geometrical-beauty",
+    "evidence": "前言以几何美作为机器艺术的核心论点"
+  },
+  {
+    "rel_id": "rel-vkh-468b9bfe57",
+    "source": "units/person/philip-johnson",
+    "predicate": "member_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "图录名录列其为建筑部主席，并任机器艺术展展览主任"
+  },
+  {
+    "rel_id": "rel-vkh-dd917efcfd",
+    "source": "units/work/self-aligning-ball-bearing",
+    "predicate": "instantiates",
+    "target": "units/concept/geometrical-beauty",
+    "evidence": "球性与圆性被用作机器艺术几何美的范例"
+  },
+  {
+    "rel_id": "rel-vkh-ba18b1fd64",
+    "source": "units/work/bearing-spring",
+    "predicate": "instantiates",
+    "target": "units/concept/unintentional-beauty",
+    "evidence": "被举为无艺术家设计师参与、美出自功能副产品的展品"
+  },
+  {
+    "rel_id": "rel-vkh-1298b2d377",
+    "source": "units/work/bearing-spring",
+    "predicate": "instantiates",
+    "target": "units/concept/geometrical-beauty",
+    "evidence": "被举为螺旋与螺旋面几何美的应用"
+  },
+  {
+    "rel_id": "rel-vkh-2b8134d457",
+    "source": "units/work/outboard-propeller",
+    "predicate": "instantiates",
+    "target": "units/concept/geometrical-beauty",
+    "evidence": "被举为螺旋与螺旋面几何美的应用"
+  },
+  {
+    "rel_id": "rel-vkh-b59ae0bc70",
+    "source": "units/work/watch-spring",
+    "predicate": "instantiates",
+    "target": "units/concept/geometrical-beauty",
+    "evidence": "螺旋形状被用作机器艺术几何美的例证"
+  },
+  {
+    "rel_id": "rel-vkh-7cf985d62a",
+    "source": "units/concept/geometrical-beauty",
+    "predicate": "proposed_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "巴瑞在《机器艺术》图录前言中提出并论证"
+  },
+  {
+    "rel_id": "rel-vkh-6a3c1a58ed",
+    "source": "units/concept/geometrical-beauty",
+    "predicate": "subject_of",
+    "target": "units/event/machine-art-exhibition",
+    "evidence": "1934年机器艺术展以前言的几何美论点作为策展纲领"
+  },
+  {
+    "rel_id": "rel-vkh-dcf366f43d",
+    "source": "units/concept/machine-versus-handicraft",
+    "predicate": "proposed_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "巴瑞在〈机器艺术史〉中提出这一对立"
+  },
+  {
+    "rel_id": "rel-vkh-a0f6f17b29",
+    "source": "units/concept/unintentional-beauty",
+    "predicate": "proposed_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "巴瑞在《机器艺术》图录前言中提出"
+  },
+  {
+    "rel_id": "rel-vkh-0a6bb11c79",
+    "source": "units/concept/unintentional-beauty",
+    "predicate": "subject_of",
+    "target": "units/event/machine-art-exhibition",
+    "evidence": "该展的选件逻辑包含展示无设计师参与的工业制品之美"
+  },
+  {
+    "rel_id": "rel-vkh-031d39146a",
+    "source": "units/concept/industry-culture-divorce",
+    "predicate": "proposed_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "巴瑞在《机器艺术》图录前言中援引并发挥杰克斯的论断"
+  },
+  {
+    "rel_id": "rel-vkh-d75b600cb6",
+    "source": "units/concept/industry-culture-divorce",
+    "predicate": "subject_of",
+    "target": "units/event/machine-art-exhibition",
+    "evidence": "图录把机器艺术展表述为在审美上同化机器、弥合工业与文化裂痕的举措"
+  },
+  {
+    "rel_id": "rel-vkh-a1f31db2b1",
+    "source": "units/concept/machine-art-and-fine-art",
+    "predicate": "proposed_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "巴瑞在《机器艺术》图录前言中提出"
+  },
+  {
+    "rel_id": "rel-vkh-10785dff0f",
+    "source": "units/concept/machine-art-and-fine-art",
+    "predicate": "subject_of",
+    "target": "units/event/machine-art-exhibition",
+    "evidence": "该展以区分机器艺术与纯艺术、同时展示二者影响为策展论点"
+  },
+  {
+    "rel_id": "rel-vkh-1b7223c599",
+    "source": "units/concept/nineteenth-century-anomaly",
+    "predicate": "proposed_by",
+    "target": "units/person/alfred-h-barr-jr",
+    "evidence": "巴瑞在〈机器艺术史〉中提出这一历史分期论点"
+  },
+  {
+    "rel_id": "rel-vkh-b7a8ac22b9",
+    "source": "units/event/the-modern-poster-exhibition-1988",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "展览在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-99027a0d50",
+    "source": "units/event/word-and-image-exhibition-1968",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "展览在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-cefc7a40b5",
+    "source": "units/event/word-and-image-exhibition-1968",
+    "predicate": "predecessor_of",
+    "target": "units/event/the-modern-poster-exhibition-1988",
+    "evidence": "1988年图录称其为该馆上一次同类海报展"
+  },
+  {
+    "rel_id": "rel-vkh-a3d9bcbf47",
+    "source": "units/event/word-and-image-exhibition-1968",
+    "predicate": "has_subject",
+    "target": "units/concept/word-and-image",
+    "evidence": "展览以文字与图像的关系为主题"
+  },
+  {
+    "rel_id": "rel-vkh-5dff333788",
+    "source": "units/event/moma-typography-competition-1933",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "竞赛由位于纽约的现代艺术博物馆举办"
+  },
+  {
+    "rel_id": "rel-vkh-7629e7a0ce",
+    "source": "units/person/stuart-wrede",
+    "predicate": "member_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "任建筑与设计部主任，并策划该馆1988年海报展"
+  },
+  {
+    "rel_id": "rel-vkh-6d8efb7394",
+    "source": "units/work/salon-rose-croix-poster-1892",
+    "predicate": "instantiates",
+    "target": "units/culture/symbolism",
+    "evidence": "海报以寓意形式体现象征主义运动“通过艺术获得救赎”的目标"
+  },
+  {
+    "rel_id": "rel-vkh-c349319f58",
+    "source": "units/institution/beggarstaffs",
+    "predicate": "has_member",
+    "target": "units/person/william-nicholson",
+    "evidence": "William Nicholson 是“乞丐帮”成员之一"
+  },
+  {
+    "rel_id": "rel-vkh-90a272cb87",
+    "source": "units/institution/beggarstaffs",
+    "predicate": "influenced_by",
+    "target": "units/person/henri-de-toulouse-lautrec",
+    "evidence": "其平涂色块与粗重轮廓取自 Toulouse-Lautrec 改编自日本版画的手法"
+  },
+  {
+    "rel_id": "rel-vkh-8cb50536c9",
+    "source": "units/culture/psychedelic-poster",
+    "predicate": "influenced_by",
+    "target": "units/culture/art-nouveau",
+    "evidence": "来源称迷幻海报的形式灵感包括对新艺术的重新发现"
+  },
+  {
+    "rel_id": "rel-vkh-a680adf75b",
+    "source": "units/culture/psychedelic-poster",
+    "predicate": "influenced_by",
+    "target": "units/institution/vienna-secession",
+    "evidence": "来源称维也纳分离派海报是其形式来源之一"
+  },
+  {
+    "rel_id": "rel-vkh-5752a54ba9",
+    "source": "units/person/victor-moscoso",
+    "predicate": "student_of",
+    "target": "units/person/josef-albers",
+    "evidence": "曾在耶鲁师从 Albers，学习其包豪斯式色彩课程"
+  },
+  {
+    "rel_id": "rel-vkh-e255b8fb4a",
+    "source": "units/person/theo-h-ballmer",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "来源称其1928年海报反映其包豪斯训练"
+  },
+  {
+    "rel_id": "rel-vkh-a80414c398",
+    "source": "units/work/symphony-of-a-great-city-poster",
+    "predicate": "created_by",
+    "target": "units/person/vladimir-stenberg",
+    "evidence": "Stenberg 兄弟之一，合作设计该海报"
+  },
+  {
+    "rel_id": "rel-vkh-50915c36f3",
+    "source": "units/work/symphony-of-a-great-city-poster",
+    "predicate": "created_by",
+    "target": "units/person/georgii-stenberg",
+    "evidence": "Stenberg 兄弟之一，合作设计该海报"
+  },
+  {
+    "rel_id": "rel-vkh-f92c56c23d",
+    "source": "units/work/symphony-of-a-great-city-poster",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/photomontage",
+    "evidence": "海报改编 Umbo 的摄影蒙太奇"
+  },
+  {
+    "rel_id": "rel-vkh-6f86c090d1",
+    "source": "units/concept/word-and-image",
+    "predicate": "exemplified_by",
+    "target": "units/work/france-champagne",
+    "evidence": "博纳尔把自由书写的字体纳入画面设计"
+  },
+  {
+    "rel_id": "rel-vkh-3577783915",
+    "source": "units/publication/word-and-image-posters-from-the-collection",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "由纽约现代艺术博物馆出版"
+  },
+  {
+    "rel_id": "rel-vkh-7f6ee8f7d8",
+    "source": "units/publication/word-and-image-posters-from-the-collection",
+    "predicate": "has_subject",
+    "target": "units/concept/word-and-image",
+    "evidence": "全书以文字与图像的关系为论述核心"
+  },
+  {
+    "rel_id": "rel-vkh-2906896b80",
+    "source": "units/institution/moma-department-of-architecture-and-design",
+    "predicate": "part_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "为现代艺术博物馆下属部门"
+  },
+  {
+    "rel_id": "rel-vkh-7f47c8970f",
+    "source": "units/work/divan-japonais",
+    "predicate": "created_by",
+    "target": "units/person/henri-de-toulouse-lautrec",
+    "evidence": "洛特雷克设计"
+  },
+  {
+    "rel_id": "rel-vkh-71fc98f8cc",
+    "source": "units/work/divan-japonais",
+    "predicate": "instantiates",
+    "target": "units/concept/word-and-image",
+    "evidence": "图像与字体、平涂色块整合为单一设计"
+  },
+  {
+    "rel_id": "rel-vkh-90628e9fcd",
+    "source": "units/work/france-champagne",
+    "predicate": "influenced_by",
+    "target": "units/person/jules-cheret",
+    "evidence": "断续轮廓、受限色彩与自由字体源自谢雷特而被转化"
+  },
+  {
+    "rel_id": "rel-vkh-0051270b52",
+    "source": "units/person/pierre-bonnard",
+    "predicate": "creator_of",
+    "target": "units/work/france-champagne",
+    "evidence": "设计《法国香槟》海报"
+  },
+  {
+    "rel_id": "rel-vkh-ccebfcce90",
+    "source": "units/person/pierre-bonnard",
+    "predicate": "influenced",
+    "target": "units/person/henri-de-toulouse-lautrec",
+    "evidence": "《法国香槟》使洛特雷克注意到博纳尔，其后洛特雷克转向海报设计"
+  },
+  {
+    "rel_id": "rel-vkh-f2116294a0",
+    "source": "units/person/pierre-bonnard",
+    "predicate": "influenced_by",
+    "target": "units/person/jules-cheret",
+    "evidence": "早期海报的轮廓、色彩与字体受谢雷特启发"
+  },
+  {
+    "rel_id": "rel-vkh-9aa946f44f",
+    "source": "units/work/faust-lydia-thompson",
+    "predicate": "created_by",
+    "target": "units/person/jules-cheret",
+    "evidence": "谢雷特设计"
+  },
+  {
+    "rel_id": "rel-vkh-e5b06c584a",
+    "source": "units/work/faust-lydia-thompson",
+    "predicate": "instantiates",
+    "target": "units/concept/word-and-image",
+    "evidence": "图画与手绘字体结合为现代图画海报的起点"
+  },
+  {
+    "rel_id": "rel-vkh-612387b7fc",
+    "source": "units/work/dubo-dubon-dubonnet",
+    "predicate": "created_by",
+    "target": "units/person/a-m-cassandre",
+    "evidence": "卡桑德拉设计"
+  },
+  {
+    "rel_id": "rel-vkh-a0f5e66ff6",
+    "source": "units/concept/artists-poster",
+    "predicate": "part_of",
+    "target": "units/concept/word-and-image",
+    "evidence": "艺术家海报是文字与图像关系的战后形态"
+  },
+  {
+    "rel_id": "rel-vkh-1267b9baf7",
+    "source": "units/work/tropon",
+    "predicate": "created_by",
+    "target": "units/person/henry-van-de-velde",
+    "evidence": "凡·德·维尔德设计"
+  },
+  {
+    "rel_id": "rel-vkh-ded357a45d",
+    "source": "units/work/tropon",
+    "predicate": "instantiates",
+    "target": "units/concept/corporate-identity",
+    "evidence": "海报、商标与包装共用图形体系，形成企业身份"
   }
 ]

@@ -1,0 +1,7 @@
+# 证据：theory-and-organization-of-the-bauhaus
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-theory-and-organization-of-the-bauhaus-001 | units/publication/theory-and-organization-of-the-bauhaus | 文本来源 | moma-bauhaus-1919-1928 | L587 | Translation of Idee und Aufbau des Staatlichen Bauhauses Weimar. | bibliographic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-theory-and-organization-of-the-bauhaus-002 | units/publication/theory-and-organization-of-the-bauhaus | 出版 | moma-bauhaus-1919-1928 | L591 | Published in 1923 at the Bauhausverlag, Munich, during the 4th year of the Bauhaus at Weimar. A few paragraphs and occasional sentences have been omitted, for the sake of brevity. Many of the subheadings have been added. | bibliographic_fact | book_moma-bauhaus-1919-1928 | — |
+| evd-theory-and-organization-of-the-bauhaus-003 | units/publication/theory-and-organization-of-the-bauhaus | 宗旨 | moma-bauhaus-1919-1928 | L631 | Its credo was: "The Bauhaus strives to coordinate all creative effort, to achieve, in a new architecture, the unification of all training in art and design. The ultimate, if distant, goal of the Bauhaus is the collective work of art—the Building—in which no barriers exist between the structural and the decorative arts." | source_claim | book_moma-bauhaus-1919-1928 | — |
