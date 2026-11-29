@@ -1,0 +1,8 @@
+# 证据：organic-design-competition-1940
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-organic-design-competition-1940-001 | units/event/organic-design-competition-1940 | 发起 | noyes-organic-design-in-home-furnishings-1941 | L219 | On the first of October, 1940, the Museum's Department of Industrial Design inaugurated an inter-American competition for the design of furniture, fabrics and lamps. | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-organic-design-competition-1940-002 | units/event/organic-design-competition-1940 | 赞助与奖品 | noyes-organic-design-in-home-furnishings-1941 | L219 | Twelve important stores in major cities throughout the United States sponsored the competition and offered contracts with manufacturers as prizes to the winners, whose names appear at the beginning of the book. | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-organic-design-competition-1940-003 | units/event/organic-design-competition-1940 | 拉美分区 | noyes-organic-design-in-home-furnishings-1941 | L221 | A separate division of the competition was established for entrants from the other American republics (see page 39). | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-organic-design-competition-1940-004 | units/event/organic-design-competition-1940 | 竞赛目的 | noyes-organic-design-in-home-furnishings-1941 | L223 | as the purpose of this competition was to select designers rather than individual pieces | source_claim | book_noyes-organic-design-in-home-furnishings-1941 | — |

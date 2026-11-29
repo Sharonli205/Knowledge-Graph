@@ -45,3 +45,4 @@ location: ""
 - `instantiates`（入）：[西斯卡椅](../work/cesca-chair.md)。椅子仅在结构部分使用钢管
 - `instantiates`（入）：[MR10型悬臂椅](../work/mr10-cantilever-chair.md)。椅子为镀铬钢管悬臂结构
 - `instantiates`（入）：[B9凳（Model B9 Stool）](../work/b9-stool.md)。凳以两段弯钢管构成
+- `instantiates`（入）：[旋转皮革椅](../work/revolving-leather-chair.md)。以镀铬钢管背框与管状金属腿构成开放结构

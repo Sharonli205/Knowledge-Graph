@@ -1,0 +1,9 @@
+# 证据：unit-furniture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-unit-furniture-001 | units/concept/unit-furniture | 定义与起源 | noyes-organic-design-in-home-furnishings-1941 | L287 | In furniture for storage purposes the twentieth century has introduced one completely fresh idea — unit furniture. The idea originated in the 1890's in the United States. | source_claim | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-unit-furniture-002 | units/concept/unit-furniture | 美国先例 | noyes-organic-design-in-home-furnishings-1941 | L287 | As early as 1909, the Sears Roebuck catalog advertised and illustrated "sectional bookcases." | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-unit-furniture-003 | units/concept/unit-furniture | 德国标准件 | noyes-organic-design-in-home-furnishings-1941 | L287 | Borrowing the idea from this country, the Deutsche Werkstätten made studies of standardization, and the first pieces which they displayed were the cases published by Bruno Paul in 1910 | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-unit-furniture-004 | units/concept/unit-furniture | 布劳尔系统 | noyes-organic-design-in-home-furnishings-1941 | L287 | Although standardized units for office furniture were common, there seems to have been no further progress of importance made in this approach to domestic furnishings until the system developed by Marcel Breuer in 1925-26 during the opening years of the Bauhaus. | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-unit-furniture-005 | units/concept/unit-furniture | 美国发展 | noyes-organic-design-in-home-furnishings-1941 | L291 | Unit furniture appeared in the United States about 1929 or 1930 in designs by Donald Deskey and Gilbert Rohde. | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |

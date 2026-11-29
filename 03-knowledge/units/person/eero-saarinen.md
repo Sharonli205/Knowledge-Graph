@@ -51,3 +51,8 @@ location: ""
 
 **与building**
 - `created_by`（入）：[通用汽车技术中心](../building/general-motors-technical-center.md)。Eero Saarinen & Associates 为建筑师
+
+**与work**
+- `created_by`（入）：[有机设计扶手椅（萨里宁与伊姆斯）](../work/organic-design-armchair.md)。与伊姆斯共同设计
+- `created_by`（入）：[有机设计组合沙发单元（萨里宁与伊姆斯）](../work/organic-design-sectional-sofa.md)。与伊姆斯共同设计
+- `created_by`（入）：[萨里宁与伊姆斯单元柜家具（18英寸模数系统）](../work/saarinen-eames-unit-furniture.md)。与伊姆斯共同设计

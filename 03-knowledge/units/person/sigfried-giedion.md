@@ -55,3 +55,4 @@ location: ""
 **与concept**
 - `proposed_by`（入）：[动态平衡（dynamic equilibrium）](../concept/dynamic-equilibrium.md)。吉迪翁在结论中提出「平衡中的人」与动态平衡
 - `proposed_by`（入）：[搁置的发明（shelved inventions）](../concept/shelved-inventions.md)。吉迪翁以该概念解释技术史的断裂与延迟采用
+- `proposed_by`（入）：[批量生产纯化的形式](../concept/form-purified-by-serial-production.md)。吉迪恩在《机械化统领一切》中以「form purified by serial production」概括索耐特椅

@@ -45,3 +45,6 @@ location: "美国"
 **与person**
 - `created_by`（出）：[戈登·布厄瑞格](../person/gordon-buehrig.md)。布厄瑞格设计
 
+**与concept**
+- `exemplified_by`（入）：[汽车作为「空心滚动雕塑」](../concept/automobile-as-hollow-rolling-sculpture.md)。图录以 Cord 说明盒状车身与气球状翼子板的对比组合
+

@@ -54,6 +54,10 @@ location: ""
 - `occurred_at`（入）：[“The Modern Poster”展览（MoMA，1988）](../event/the-modern-poster-exhibition-1988.md)。展览在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[“Word and Image”展览（MoMA，1968）](../event/word-and-image-exhibition-1968.md)。展览在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[MoMA 1933年排版竞赛](../event/moma-typography-competition-1933.md)。竞赛由位于纽约的现代艺术博物馆举办
+- `occurred_at`（入）：[意大利：新的家庭景观（MoMA 1972 展览）](../event/italy-the-new-domestic-landscape-exhibition.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[索耐特家具1830–1953展（MoMA）](../event/thonet-furniture-1830-1953-exhibition.md)。在纽约现代艺术博物馆举办
+- `occurred_at`（入）：[1940年现代艺术博物馆家居有机设计竞赛](../event/organic-design-competition-1940.md)。由位于纽约的现代艺术博物馆工业设计部发起
+- `occurred_at`（入）：[「8 Automobiles」汽车设计美学展（1951，MoMA）](../event/8-automobiles-1951.md)。1951年秋在纽约现代艺术博物馆举行
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司

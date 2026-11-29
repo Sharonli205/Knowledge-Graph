@@ -56,3 +56,5 @@ location: ""
 
 **与work**
 - `uses_procedure`（入）：[第14号椅](../work/thonet-no-14-chair.md)。椅子以弯曲木板制成
+- `uses_procedure`（入）：[道姆咖啡馆弯木单板椅](../work/cafe-daum-bent-veneer-chair.md)。以弯木单板层压、弯曲与胶合成形
+- `uses_procedure`（入）：[弯木摇椅（1860）](../work/bentwood-rocking-chair-1860.md)。以弯曲木材构成双弧框架

@@ -1,0 +1,557 @@
+{
+  "batch": "moma-thonet-furniture-1830-1953-batch1",
+  "source_ids": ["moma-thonet-furniture-1830-1953"],
+  "items": [
+    {
+      "slug": "cafe-daum-bent-veneer-chair",
+      "title_zh": "道姆咖啡馆弯木单板椅",
+      "name_en": "Café Daum Bent Veneer Chair",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Café Daum Bent Veneer Chair", "Cafe Daum chair", "道姆咖啡馆椅"],
+      "location": "维也纳",
+      "description_zh": "索耐特父子1849年自建工坊后最早的设计之一，1850年与复杂镶木地板一同展出，引起公众注意。道姆咖啡馆的首批大订单使其获得商业成功，该咖啡馆也成为第一个以弯木椅装备的公共场所。椅背以四层木、座框以五层木弯曲制成：木条先经沸水软化，在模具中弯曲干燥，再逐层胶合。来源称其形态不像沿用旧时代设计原则，而像是从材料中生长出来。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1850"},
+        {"field": "结构", "value": "椅背四层木、座框五层木，弯曲后胶合"},
+        {"field": "首次重要订单", "value": "道姆咖啡馆"},
+        {"field": "收藏", "value": "维也纳 F. Thonet 夫人藏（图版14）"}
+      ],
+      "context": "来源在「CAFE DAUM BENT VENEER CHAIR, 1850」一节中，把此椅作为索耐特自建工坊后的早期代表作，并借道姆咖啡馆订单说明弯木家具的早期商业突破。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其制作年代、展出去向、道姆咖啡馆订单、层数与弯曲胶合工序、以及形态评价均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "年代与展出",
+          "span": "L443-L447",
+          "quote": "This chair (Frame no. 14) was one of the first designs produced after Thonet and his sons opened their own workshop in 1849. It drew much public attention when it was exhibited in 1850 together with some of the intricate parquet designs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "道姆咖啡馆订单",
+          "span": "L451-L459",
+          "quote": "but the greatest commercial success was the first large order which came from Madame Daum, owner of a famous café. Café Daum was the first public place to be furnished with bentwood chairs (made especially from the finest mahogany and in use until 1876, when they were replaced by new Thonet designs).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "结构与工序",
+          "span": "L461-L467",
+          "quote": "This chair was manufactured by bending four layers of wood for the back support and five layers for the seat frame. These wood strips were first softened in boiling water, then bent in prepared molds and dried. The individual bent veneer shapes were then glued together.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "形态评价",
+          "span": "L471-L476",
+          "quote": "Its shape, rather than con- forming to the design principles of a past period, seems to be born out of the material. It rises lightly from the ground and follows naturally the bending lines of the wood grain.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/michael-thonet", "note": "索耐特与四子在其自建工坊制作，来源称此椅为工坊最早设计之一"},
+        {"predicate": "uses_procedure", "target": "procedure/bentwood", "note": "以弯木单板层压、弯曲与胶合成形"}
+      ]
+    },
+    {
+      "slug": "bentwood-rocking-chair-1860",
+      "title_zh": "弯木摇椅（1860）",
+      "name_en": "Bentwood Rocking Chair, 1860",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Bentwood Rocking Chair", "1860 弯木摇椅", "曲木摇椅"],
+      "location": "伯明翰，阿拉巴马",
+      "description_zh": "1860年生产的第一把弯木摇椅。此前奥地利只有沉重、软包的铁摇椅，价格高且不便推广，即使更轻的弯木摇椅也起初销路缓慢。其双弧框架由弯曲工艺发展而来，形似雪橇滑板；来源称这一元素五十年后出现在密斯的弹性悬臂椅中。半水平造型需要更长的弯杆，也使弯木杆件获得最大的表现自由。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1860"},
+        {"field": "类型", "value": "摇椅"},
+        {"field": "收藏", "value": "Robbie M. Griggs 小姐，伯明翰，阿拉巴马（图版17）"},
+        {"field": "结构特征", "value": "双弧框架，前伸后弯如雪橇滑板"}
+      ],
+      "context": "来源在「BENTWOOD ROCKING CHAIR, 1860」一节中，把摇椅作为弯木工艺从既有椅型解放出来的例证，并与后来密斯的悬臂椅建立形式联系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其1860年首创、奥地利铁摇椅前史、双弧框架来源、与密斯悬臂椅的形式关联及半水平造型均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "首创与背景",
+          "span": "L558",
+          "quote": "The first bentwood rocking chair was produced in 1860. In Austria up to that time only heavy, upholstery-padded iron rocking chairs were known.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "形式来源",
+          "span": "L603-L607",
+          "quote": "The design of the bentwood rocking chair was developed from the bending process- a double frame, shooting forward in two vigorous arcs and bending backward like the runners of a sleigh",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "与悬臂椅的关联",
+          "span": "L607-L609",
+          "quote": "an element which fifty years later appears in the re- silient cantilever chair of Mies van der Rohe (see Frame no. 31).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "造型特征",
+          "span": "L611-L612",
+          "quote": "The chair's semi-horizontal shape, which requires longer rails, produces a racy, sleek appearance.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/gebrueder-thonet", "note": "1860年由索耐特兄弟公司生产"},
+        {"predicate": "uses_procedure", "target": "procedure/bentwood", "note": "以弯曲木材构成双弧框架"}
+      ]
+    },
+    {
+      "slug": "liechtenstein-palais-bentwood-parquet",
+      "title_zh": "列支敦士登宫弯木镶木地板",
+      "name_en": "Bentwood Parquet Floor, Liechtenstein Palais",
+      "type": "work",
+      "sub_type": "interior",
+      "aliases": ["Bentwood Parquet Floor", "Liechtenstein Palais parquet", "列支敦士登宫镶木地板"],
+      "location": "维也纳",
+      "description_zh": "1843至1849年间，索耐特与四个儿子受维也纳细木匠合约，为列支敦士登宫改建设计制作镶木地板与家具，以第二洛可可风格完成。来源称这些弯木镶木地板与椅子是索耐特早期的重要作品，并称其设计兼有折衷与流畅之美。图版12记录该镶木地板。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1843–1849"},
+        {"field": "地点", "value": "维也纳列支敦士登宫"},
+        {"field": "风格", "value": "第二洛可可"},
+        {"field": "制作者", "value": "迈克尔·索耐特及四子"}
+      ],
+      "context": "来源在「FIRST BENT VENEER CHAIR」与「CAFE DAUM BENT VENEER CHAIR」两节之间，以列支敦士登宫合约说明索耐特迁居维也纳后的早期重要委托。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、委托关系、所在宫殿、第二洛可可风格及设计评价均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "名称与年代",
+          "span": "L78",
+          "quote": "Bentwood Parquet Floor, Liechtenstein Palace, Vienna, 1843-49 (Frame 12)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "委托与制作",
+          "span": "L433-L441",
+          "quote": "For four years he and four of his sons were under contract to a Viennese cabinet maker, commissioned to design and manufacture parquet floors and furniture used in remodeling the huge Liechtenstein Palais (for pictures of Thonet's bentwood parquets and chairs in the Liechtenstein Palais, executed in the style of the second Rococo, see Frames no. 12 and 13).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "设计评价",
+          "span": "L469-L471",
+          "quote": "the eclectic but remarkably handsome and fluid Liechtenstein designs (see Frames no. 11 and 13).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/michael-thonet", "note": "索耐特与四子受合约设计制作"},
+        {"predicate": "located_at", "target": "place/vienna", "note": "位于维也纳列支敦士登宫"}
+      ]
+    },
+    {
+      "slug": "bentwood-arm-chair-1870",
+      "title_zh": "弯木扶手椅（约1870）",
+      "name_en": "Bentwood Arm Chair, c. 1870",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Bentwood Arm Chair 1870", "1870 弯木扶手椅", "曲木扶手椅"],
+      "location": "纽约",
+      "description_zh": "约1870年的索耐特标准弯木扶手椅，来源称其在同时代大量设计中最为出色，把轻巧结构与优雅形式结合，并达到高度「还原到本质」的程度。其简洁直接预示了后来钢管家具的开放式笼状造型。此椅连续生产逾五十年，1925年被勒·柯布西耶与皮埃尔·让纳雷选入巴黎装饰艺术博览会的新精神馆。现藏纽约现代艺术博物馆。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "约1870"},
+        {"field": "收藏", "value": "纽约现代艺术博物馆（图版24）"},
+        {"field": "连续生产", "value": "50余年"},
+        {"field": "重要选用", "value": "1925年巴黎装饰艺术博览会新精神馆"}
+      ],
+      "context": "来源在「BENTWOOD ARM CHAIR, 1870」一节中，以此椅为弯木家具形式成就的高点，并把它与勒·柯布西耶的新精神馆及后来的钢管家具联系起来。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、形式评价、与钢管家具的预示关系、连续生产年限及新精神馆选用均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "形式评价",
+          "span": "L719-L725",
+          "quote": "Many of these designs possess great beauty and ingenuity, but none of them measures up to this chair of c. 1870, which combines lightness of con- struction with elegance of form,-nor do they achieve this degree of reduction to essentials.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "比例与预示",
+          "span": "L733-L741",
+          "quote": "This arm chair (Frame no. 24) is unusually well proportioned: There is a generous seat on sturdy but well tapered legs, and a sweeping curve which runs over the back from one edge of the seat to the other, forms the arms. Its simplicity and directness foreshadow the open-cage shapes of the later tubular steel furniture; its refinement is heightened through the tapering lines possible in wood.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "新精神馆选用",
+          "span": "L743-L747",
+          "quote": "It was this standardized chair, then in continuous production for over 50 years, which Le Corbusier and Pierre Jeanneret selected for their famous Pavillon de L'Esprit Nouveau at the 1925 Exposition des Arts Decoratifs in Paris.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/gebrueder-thonet", "note": "索耐特兄弟公司的标准化弯木产品"},
+        {"predicate": "influenced", "target": "work/revolving-leather-chair", "note": "来源称1927年旋转皮革椅的外观可追溯至此椅"}
+      ]
+    },
+    {
+      "slug": "thonet-koritschan-factory",
+      "title_zh": "科里昌索耐特工厂",
+      "name_en": "Thonet Factory at Koritschan",
+      "type": "building",
+      "sub_type": "industrial",
+      "aliases": ["Koritschan factory", "科里昌工厂", "索耐特科里昌工厂"],
+      "location": "摩拉维亚科里昌",
+      "description_zh": "1857年在摩拉维亚小城科里昌开设的索耐特第一座大型工厂，当地山毛榉林丰富，农场人口可提供廉价劳力。来源称全面工业化在此引入：不再雇用专业细木匠，劳动按重体力与打磨、抛光、编藤、包装等工序在成年男性与年轻帮手之间分割。工厂机器均由索耐特家族自行发明制造，家具部件改用螺钉连接，可拆散运输以节省空间。",
+      "description_en": "",
+      "body": [
+        {"field": "开设", "value": "1857"},
+        {"field": "地点", "value": "摩拉维亚科里昌"},
+        {"field": "性质", "value": "索耐特第一座大型工厂"},
+        {"field": "意义", "value": "全面工业化在此引入，不再雇用专业细木匠"},
+        {"field": "技术", "value": "自制机器；部件以螺钉连接，可拆散运输"}
+      ],
+      "context": "来源在「VIENNA BENTWOOD SIDE CHAIR」一节中，以科里昌工厂说明索耐特从工坊转向全面工业化的关键一步。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其开设年代、地点、林业与劳力条件、全面工业化的劳动分工及机器与螺钉连接方式均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "开设与意义",
+          "span": "L508-L512",
+          "quote": "The first large scale factory was opened in 1857 in Koritschan, a small country town in Moravia, abundant in beechwood forests and with a local farm population to provide cheap labor. It was here that full industrialization was introduced.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "劳动分工",
+          "span": "L514-L520",
+          "quote": "Professional cabinet makers were no longer employed. Labor was divided between men to do heavy work and youthful helpers, mostly girls, for sanding, polishing, weaving and packing.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "机器与运输",
+          "span": "L522-L526",
+          "quote": "More machines were installed (all invented and built by the Thonets themselves), and production continuously improved: furniture parts were no longer glued, but screwed together, so that they could be shipped demounted at great space savings.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/gebrueder-thonet", "note": "1857年由索耐特兄弟公司开设"}
+      ]
+    },
+    {
+      "slug": "revolving-leather-chair",
+      "title_zh": "旋转皮革椅",
+      "name_en": "Revolving Leather Chair",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Revolving Leather Chair", "旋转皮革椅", "LC7"],
+      "location": "",
+      "description_zh": "勒·柯布西耶、皮埃尔·让纳雷与夏洛特·贝里安1927年设计的旋转皮革椅，试图把办公转椅改造成家用家具。来源称其外观可追溯至勒·柯布西耶住宅中广泛使用的1870年弯木扶手椅，但这一转化属于20世纪。蛛形交叉腿与背部镀铬横杆构成闪亮的开放结构，其上再附实心形体。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "1927"},
+        {"field": "设计者", "value": "勒·柯布西耶、皮埃尔·让纳雷、夏洛特·贝里安"},
+        {"field": "类型", "value": "旋转扶手椅"},
+        {"field": "形式来源", "value": "办公转椅与1870年弯木扶手椅"}
+      ],
+      "context": "来源在「REVOLVING LEATHER CHAIR」一节中，把此椅作为勒·柯布西耶团队把办公家具转译为家用现代家具的例证，并明确其与1870年弯木扶手椅的形式谱系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其年代、三位设计者、办公转椅原型、与1870年弯木扶手椅的谱系及金属结构均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "设计意图",
+          "span": "L1004-L1006",
+          "quote": "This revolving leather chair (Frame no. 35) of the same period represents an attempt to modify for home use the revolving desk chair used in offices.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "形式谱系",
+          "span": "L1006-L1012",
+          "quote": "Its appearance goes back to the beautiful bentwood arm chair of 1870 (see Frame no. 24) admired and extensively used by Le Corbusier in his houses, but its trans- formation is authentically of the 20th century.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "结构",
+          "span": "L1012-L1018",
+          "quote": "The crosswise arrangement of the spiderlike legs, also found at this time in many tubular metal bases for tables, and the surmounting chrome rail of the back support, form a glittering open structure on which solid shapes have been applied.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "年代与设计者",
+          "span": "L975-L976",
+          "quote": "REVOLVING LEATHER CHAIR. LE CORBUSIER, PIERRE JEANNERET AND CHARLOTTE PERRIAND, 1927",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/le-corbusier", "note": "与皮埃尔·让纳雷、夏洛特·贝里安合作设计"},
+        {"predicate": "created_by", "target": "person/charlotte-perriand", "note": "与勒·柯布西耶、皮埃尔·让纳雷合作设计"},
+        {"predicate": "influenced_by", "target": "work/bentwood-arm-chair-1870", "note": "来源称其外观回到1870年弯木扶手椅"},
+        {"predicate": "instantiates", "target": "term/tubular-steel-furniture", "note": "以镀铬钢管背框与管状金属腿构成开放结构"}
+      ]
+    },
+    {
+      "slug": "tapiovaara-adjustable-lounge-chair",
+      "title_zh": "塔皮奥瓦拉可调躺椅",
+      "name_en": "Adjustable Lounge Chair (Ilmari Tapiovaara)",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Adjustable Lounge Chair", "Tapiovaara lounge chair", "塔皮奥瓦拉躺椅"],
+      "location": "",
+      "description_zh": "伊尔马里·塔皮奥瓦拉的可拆装躺椅，可完全拆散平放运输，由支撑框与座框组成，座面绷两张皮革，可调三档。正文标题标1949年，图版目录标1929年，来源内部年代不一致。索耐特工业公司藏。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "伊尔马里·塔皮奥瓦拉（Ilmari Tapiovaara）"},
+        {"field": "年代", "value": "1949（正文标题）；1929（图版目录），来源不一致"},
+        {"field": "结构", "value": "支撑框与座框，座面绷两张皮革"},
+        {"field": "功能", "value": "可完全拆散平放运输；座面三档可调"},
+        {"field": "收藏", "value": "索耐特工业公司（图版38）"}
+      ],
+      "context": "来源在「MOLDED PLYWOOD」部分把此椅列为索耐特美国公司的新近产品，说明模压胶合板与可拆装设计延续了索耐特的量产思路。",
+      "controversy": "来源正文标题记为1949年，图版目录记为1929年，二者相差二十年，本卡并列保留。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其设计者、可拆散平放运输、框体与皮革座面结构、三档调节及年代异文均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "结构与功能",
+          "span": "L1047",
+          "quote": "The knock-down lounge chair (Frame no. 38) by Ilmari Tapiovaara can be completely dismantled for flat shipping. It consists of a supporting frame and a seat frame, the latter being spanned by two sheets of leather. The seat can be adjusted to three positions.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "年代（正文）",
+          "span": "L1039",
+          "quote": "ADJUSTABLE LOUNGE CHAIR. ILMARI TAPIOVAARA, 1949.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "年代异文（图版目录）",
+          "span": "L161",
+          "quote": "Adjustable Lounge Chair. Ilmari Tapiovaara, 1929. Owned by Thonet Industries, Inc. (Frame 38)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "产品定位",
+          "span": "L321-L329",
+          "quote": "Knock-down plywood and leather chairs by Ilmari Tapiovaara and molded plywood chairs by Joe Adkinson (Frames no. 38 and 39) indicate the endless possibilities open to the inventive mind in designs which are as different from the rigid precision of the metal pieces of the 1920s as they are from the sinuous interlacings of the earlier bentwood chairs.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/plywood-moulding", "note": "来源称其为胶合板与皮革的可拆装椅，属于模压胶合板的新探索"}
+      ]
+    },
+    {
+      "slug": "vienna-chair",
+      "title_zh": "维也纳椅",
+      "name_en": "Vienna Chair",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["Vienna chair", "维也纳椅", "Thonet Vienna chair"],
+      "location": "奥地利",
+      "description_zh": "索耐特公司1859年推出的简朴廉价小边椅，1876年版本成为最知名的索耐特产品。其原始设计的关键是圆形弯木座框与环箍支撑；到1900年，这一圆座可与约一百种靠背设计组合。该椅通称「维也纳椅」，后来成为公司主营产品；据来源，1900年弯木业已生产约四千万把，写作时已逾一亿把。",
+      "description_en": "",
+      "body": [
+        {"field": "首次推出", "value": "1859"},
+        {"field": "定型版本", "value": "1876"},
+        {"field": "结构", "value": "圆形弯木座框，环箍支撑"},
+        {"field": "组合方式", "value": "1900年圆座可与约一百种靠背设计组合"},
+        {"field": "产量", "value": "1900年约4000万把；写作时逾1亿把"}
+      ],
+      "context": "来源在「VIENNA BENTWOOD SIDE CHAIR, 1876 MODEL--1953 MODEL」一节中，把此椅作为索耐特标准化生产与市场成功的核心产品；本卡记录其通称与类型特征，具体型号另见第14号椅卡。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其1859年推出、1876年定型、圆座与靠背组合、通称、主营地位及产量均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "首次推出",
+          "span": "L550",
+          "quote": "A small side chair was added to the firm's line in 1859 in an effort to introduce a particularly simple, inexpensive chair.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "圆座与组合",
+          "span": "L550",
+          "quote": "The important innovation of the original 1859 design was the circular bent seat frame, supported by a ring brace. By 1900 this round seat was used in connection with about one hundred different back designs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "定型版本",
+          "span": "L550",
+          "quote": "The two pieces shown here (Frame no. 16) are the 1876 version of this chair (eventually to become the best known of all Thonet products) and the same chair as it is still produced today by Thonet Industries.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "通称与地位",
+          "span": "L550",
+          "quote": "Known as the Vienna chair, eventually it became the firm's main product.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "产量",
+          "span": "L550",
+          "quote": "By 1900 the bentwood industry had produced an estimated 40 million Vienna chairs, a figure which by this time has grown to well over 100 million.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "work/thonet-no-14-chair", "note": "1859年小边椅即通称维也纳椅，第14号椅为其代表型号"}
+      ]
+    },
+    {
+      "slug": "thonet-furniture-1830-1953-exhibition",
+      "title_zh": "索耐特家具1830–1953展（MoMA）",
+      "name_en": "Thonet Furniture 1830–1953",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Thonet Furniture 1830-1953", "索耐特家具展", "MoMA Thonet exhibition"],
+      "location": "纽约",
+      "description_zh": "1953年在纽约现代艺术博物馆举办的索耐特家具展，由索耐特工业公司借其美国百年（1853–1953）之机呈献。配套幻灯片共41帧，其中8帧取自印刷品、33帧为展览与展品实景，分为展览景观、弯木家具、钢管家具、模压胶合板家具四部分。来源称索耐特家具的故事像工业史的一章。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1953"},
+        {"field": "地点", "value": "纽约现代艺术博物馆"},
+        {"field": "呈献", "value": "索耐特工业公司，纪念其美国百年（1853–1953）"},
+        {"field": "载体", "value": "41帧幻灯片，分四个部分"},
+        {"field": "四部分", "value": "展览景观、弯木家具、钢管家具、模压胶合板家具"}
+      ],
+      "context": "该展览即本来源幻灯片的主题；来源开篇说明其为纽约现代艺术博物馆的展览，并将索耐特史叙述为工业化的一章。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其时间、地点、百年纪念背景、幻灯片帧数与四部分结构均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "幻灯片构成",
+          "span": "L59",
+          "quote": "This filmstrip consists of 41 frames, of which 8 are from printed sources and 33 are actual views of the exhibition and of furniture featured in the exhibition.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "四部分结构",
+          "span": "L61",
+          "quote": "The filmstrip is divided into four main sections: VIEWS OF THE EXHIBITION, BENTWOOD FURNITURE, TUBULAR STEEL FURNITURE, and MOLDED PLYWOOD FURNITURE.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "呈献与百年纪念",
+          "span": "L45-L49",
+          "quote": "This filmstrip is presented by Thonet Industries, Inc. on the occasion of their 100th anniversary in America 1853-1953",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "展览叙事定位",
+          "span": "L179-L183",
+          "quote": "The story of Thonet furniture (presented here on the occasion of the firm's 100th anniversary in the United States) reads like a chapter in the history of industrialization.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "在纽约现代艺术博物馆举办"}
+      ]
+    },
+    {
+      "slug": "form-purified-by-serial-production",
+      "title_zh": "批量生产纯化的形式",
+      "name_en": "Form Purified by Serial Production",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["form purified by serial production", "批量生产纯化的形式", "serial production as purification"],
+      "location": "",
+      "description_zh": "吉迪恩在《机械化统领一切》中用以概括索耐特椅的表述：批量生产不是形式的损失，而是对形式的提纯。勒·柯布西耶在1925年新精神馆选用索耐特椅时称，这把「卑微的」蒸木椅虽最普通、最廉价，「却具有高贵性」。来源进一步解释，索耐特接受并把机器生产的限制转为优势，因为良好的机器生产要求匿名、简朴、去除工匠繁复细节的形状。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "西格弗里德·吉迪恩"},
+        {"field": "出处", "value": "《机械化统领一切》（Mechanization Takes Command）"},
+        {"field": "相关表述", "value": "勒·柯布西耶称索耐特椅「具有高贵性」"},
+        {"field": "内涵", "value": "机器生产的限制被转为形式提纯的优势"}
+      ],
+      "context": "来源在总论部分先引勒·柯布西耶对新精神馆索耐特椅的评价，再引吉迪恩「form purified by serial production」的概括，构成对索耐特家具经典化的核心解释。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对吉迪恩的表述、勒·柯布西耶的「高贵性」评价及机器生产限制转为形式优势的解释均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "吉迪恩表述",
+          "span": "L271-L275",
+          "quote": "Siegfried Giedion in his book \"Mechanization Takes Command\" terms them \"form purified by serial production.\"",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "勒·柯布西耶评价",
+          "span": "L265-L271",
+          "quote": "We have introduced the humble Thonet chair of steamed wood, certainly the most common as well as the least costly of chairs. And we believe that this chair, whose millions of representatives are used on the Continent and in the two Americas, possesses nobility.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-thonet-furniture-1830-1953",
+          "field": "机器限制转为优势",
+          "span": "L249-L253",
+          "quote": "It not only accepted but turned to positive advantage the limitations of machine production, which for good results asks for anonymous, simple shapes devoid of the craftsman's rich and intricate detail.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/sigfried-giedion", "note": "吉迪恩在《机械化统领一切》中以「form purified by serial production」概括索耐特椅"},
+        {"predicate": "exemplified_by", "target": "work/bentwood-arm-chair-1870", "note": "勒·柯布西耶在新精神馆所用的约1870年标准化索耐特椅"}
+      ]
+    }
+  ]
+}

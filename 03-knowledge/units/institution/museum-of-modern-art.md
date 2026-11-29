@@ -70,6 +70,7 @@ location: "纽约"
 - `member_of`（入）：[赫伯特·拜耳](../person/herbert-bayer.md)。拜耶为现代艺术博物馆设计“胜利之路”“飞向和平”
 - `member_of`（入）：[菲利普·约翰逊](../person/philip-johnson.md)。图录名录列其为建筑部主席，并任机器艺术展展览主任
 - `member_of`（入）：[斯图尔特·弗雷德（Stuart Wrede）](../person/stuart-wrede.md)。任建筑与设计部主任，并策划该馆1988年海报展
+- `member_of`（入）：[艾略特·诺伊斯（Eliot F. Noyes）](../person/eliot-noyes.md)。任该馆工业设计部主任
 
 **与place**
 - `located_at`（出）：[纽约](../place/new-york.md)。现代艺术博物馆位于纽约
@@ -81,6 +82,10 @@ location: "纽约"
 - `published_by`（入）：[《Bauhaus 1919–1928》（MoMA 展览图录）](../publication/bauhaus-1919-1928-moma-catalogue.md)。由纽约现代艺术博物馆出版
 - `published_by`（入）：[《机器艺术》（1934年展览图录）](../publication/machine-art-1934-catalog.md)。版权页注明由纽约现代艺术博物馆出版
 - `published_by`（入）：[《文字与图像：现代艺术博物馆海报收藏》（1968）](../publication/word-and-image-posters-from-the-collection.md)。由纽约现代艺术博物馆出版
+- `published_by`（入）：[《意大利：新的家庭景观》图录](../publication/italy-new-domestic-landscape-catalog.md)。由 MoMA 与 Centro Di 合作出版
+- `published_by`（入）：[《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》](../publication/charles-eames-furniture-design-collection-1973.md)。图录由现代艺术博物馆出版
+- `published_by`（入）：[《家居有机设计》（Organic Design in Home Furnishings）](../publication/organic-design-in-home-furnishings-1941.md)。版权页注明由纽约现代艺术博物馆出版
 
 **与institution**
 - `part_of`（入）：[现代艺术博物馆建筑与设计部](../institution/moma-department-of-architecture-and-design.md)。为现代艺术博物馆下属部门
+- `part_of`（入）：[现代艺术博物馆设计收藏](../institution/moma-design-collection.md)。为现代艺术博物馆下属馆藏

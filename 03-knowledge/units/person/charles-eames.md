@@ -60,9 +60,20 @@ location: ""
 
 **与work**
 - `created_by`（入）：[鳗鱼夹板](../work/eames-splint.md)。“鳗鱼”夹板由查尔斯与雷·伊姆斯为海军生产
+- `created_by`（入）：[伊姆斯模压胶合板餐椅（1946）](../work/eames-molded-plywood-dining-chair-1946.md)。伊姆斯工作室设计
+- `created_by`（入）：[伊姆斯休闲椅与脚凳（1956）](../work/eames-lounge-chair-and-ottoman-1956.md)。伊姆斯设计
+- `created_by`（入）：[伊姆斯“铝组”座椅（1958）](../work/eames-aluminum-group-1958.md)。伊姆斯设计
+- `created_by`（入）：[伊姆斯模压塑料壳椅（1950）](../work/eames-molded-plastic-shell-chair-1950.md)。伊姆斯设计
+- `created_by`（入）：[伊姆斯沙发（1954）](../work/eames-sofa-1954.md)。伊姆斯设计
+- `created_by`（入）：[“躺椅”（La Chaise，1948）](../work/la-chaise-1948.md)。伊姆斯设计
+- `created_by`（入）：[伊姆斯加垫塑料壳扶手椅（1971）](../work/eames-padded-plastic-armchair-1971.md)。伊姆斯设计
+- `created_by`（入）：[有机设计扶手椅（萨里宁与伊姆斯）](../work/organic-design-armchair.md)。与萨里宁共同设计
+- `created_by`（入）：[有机设计组合沙发单元（萨里宁与伊姆斯）](../work/organic-design-sectional-sofa.md)。与萨里宁共同设计
+- `created_by`（入）：[萨里宁与伊姆斯单元柜家具（18英寸模数系统）](../work/saarinen-eames-unit-furniture.md)。与萨里宁共同设计
 
 **与publication**
 - `authored_by`（入）：[《印度报告》（The India Report）](../publication/the-india-report.md)。伊姆斯为报告主要作者与考察者
+- `has_subject`（入）：[《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》](../publication/charles-eames-furniture-design-collection-1973.md)。图录以伊姆斯家具为调查对象
 
 **与person**
 - `spouse_of`（入）：[雷·伊姆斯（Ray Eames）](../person/ray-eames.md)。查尔斯·伊姆斯的妻子与设计同事
@@ -75,3 +86,4 @@ location: ""
 
 **与procedure**
 - `proposed_by`（入）：[穷尽分析与具体陈述（exhaustive analysis and specific statement）](../procedure/exhaustive-analysis-and-specific-statement.md)。伊姆斯在报告中提出这一项目方法
+- `proposed_by`（入）：[伊姆斯足尺模板设计法](../procedure/eames-full-scale-template-design-method.md)。伊姆斯及其合作者采用并发展此法

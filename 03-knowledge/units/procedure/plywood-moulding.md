@@ -42,3 +42,4 @@ location: ""
 
 **与work**
 - `uses_procedure`（入）：[Isokon斜躺长椅](../work/isokon-long-chair.md)。长椅使用胶合板框架与填充软垫
+- `uses_procedure`（入）：[塔皮奥瓦拉可调躺椅](../work/tapiovaara-adjustable-lounge-chair.md)。来源称其为胶合板与皮革的可拆装椅，属于模压胶合板的新探索

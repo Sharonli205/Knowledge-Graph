@@ -101,6 +101,35 @@
 - [机器艺术与纯艺术的独立（Machine Art and Fine Art）](../../units/concept/machine-art-and-fine-art.md) — 证据（1934 机器艺术展）
 - [十九世纪的例外（技术与设计的分离）（Nineteenth-Century Anomaly）](../../units/concept/nineteenth-century-anomaly.md) — 证据（1934 机器艺术展）
 
+- [《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》（Charles Eames: Furniture from the Design Collection, The Museum of Modern Art, New York）](../../units/publication/charles-eames-furniture-design-collection-1973.md) — 证据（美国家具/汽车工业设计）
+- [现代艺术博物馆设计收藏（The Design Collection, The Museum of Modern Art）](../../units/institution/moma-design-collection.md) — 证据（美国家具/汽车工业设计）
+- [伊姆斯模压胶合板餐椅（1946）（Eames Molded Plywood Dining Chair (DCM)）](../../units/work/eames-molded-plywood-dining-chair-1946.md) — 证据（美国家具/汽车工业设计）
+- [伊姆斯休闲椅与脚凳（1956）（Eames Lounge Chair and Ottoman）](../../units/work/eames-lounge-chair-and-ottoman-1956.md) — 证据（美国家具/汽车工业设计）
+- [伊姆斯“铝组”座椅（1958）（Eames Aluminum Group）](../../units/work/eames-aluminum-group-1958.md) — 证据（美国家具/汽车工业设计）
+- [伊姆斯模压塑料壳椅（1950）（Eames Molded Plastic Shell Chair (1950)）](../../units/work/eames-molded-plastic-shell-chair-1950.md) — 证据（美国家具/汽车工业设计）
+- [伊姆斯沙发（1954）（Eames Sofa (1954)）](../../units/work/eames-sofa-1954.md) — 证据（美国家具/汽车工业设计）
+- [“躺椅”（La Chaise，1948）](../../units/work/la-chaise-1948.md) — 证据（美国家具/汽车工业设计）
+- [伊姆斯加垫塑料壳扶手椅（1971）（Eames Padded Molded Plastic Armchair (1971)）](../../units/work/eames-padded-plastic-armchair-1971.md) — 证据（美国家具/汽车工业设计）
+- [伊姆斯足尺模板设计法（Eames Full-Scale Template Design Method）](../../units/procedure/eames-full-scale-template-design-method.md) — 证据（美国家具/汽车工业设计）
+- [《家居有机设计》（Organic Design in Home Furnishings）](../../units/publication/organic-design-in-home-furnishings-1941.md) — 证据（美国家具/汽车工业设计）
+- [艾略特·诺伊斯（Eliot F. Noyes）](../../units/person/eliot-noyes.md) — 证据（美国家具/汽车工业设计）
+- [1940年现代艺术博物馆家居有机设计竞赛（Museum of Modern Art Inter-American Competition for Organic Design in Home Furnishings）](../../units/event/organic-design-competition-1940.md) — 证据（美国家具/汽车工业设计）
+- [玛莉·埃尔曼（Marli Ehrman）](../../units/person/marli-ehrman.md) — 证据（美国家具/汽车工业设计）
+- [安东宁·雷蒙德（Antonin Raymond）](../../units/person/antonin-raymond.md) — 证据（美国家具/汽车工业设计）
+- [哈斯凯莱特制造公司（Haskelite Manufacturing Corp.）](../../units/institution/haskelite-manufacturing-corp.md) — 证据（美国家具/汽车工业设计）
+- [有机设计扶手椅（萨里宁与伊姆斯）（Organic Design Armchair by Saarinen and Eames）](../../units/work/organic-design-armchair.md) — 证据（美国家具/汽车工业设计）
+- [有机设计组合沙发单元（萨里宁与伊姆斯）（Organic Design Sectional Sofa Unit by Saarinen and Eames）](../../units/work/organic-design-sectional-sofa.md) — 证据（美国家具/汽车工业设计）
+- [萨里宁与伊姆斯单元柜家具（18英寸模数系统）（Saarinen and Eames Unit Case Furniture）](../../units/work/saarinen-eames-unit-furniture.md) — 证据（美国家具/汽车工业设计）
+- [单元家具（unit furniture）](../../units/concept/unit-furniture.md) — 证据（美国家具/汽车工业设计）
+- [「8 Automobiles」汽车设计美学展（1951，MoMA）](../../units/event/8-automobiles-1951.md) — 证据（美国家具/汽车工业设计）
+- [汽车作为「空心滚动雕塑」（Automobile as Hollow Rolling Sculpture）](../../units/concept/automobile-as-hollow-rolling-sculpture.md) — 证据（美国家具/汽车工业设计）
+- [平宁·法里纳（Pinin Farina）](../../units/person/pinin-farina.md) — 证据（美国家具/汽车工业设计）
+- [西斯塔利亚跑车（Cisitalia）](../../units/work/cisitalia-202.md) — 证据（美国家具/汽车工业设计）
+- [梅赛德斯 SS（Mercedes Model SS，1930）](../../units/work/mercedes-benz-ss.md) — 证据（美国家具/汽车工业设计）
+- [宾利「剃刀边缘」（Bentley，1939）（Bentley Razor Edge）](../../units/work/bentley-razor-edge.md) — 证据（美国家具/汽车工业设计）
+- [塔尔博特（Talbot Lago）](../../units/work/talbot-lago.md) — 证据（美国家具/汽车工业设计）
+- [MG TC（1948）](../../units/work/mg-tc.md) — 证据（美国家具/汽车工业设计）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

@@ -1,0 +1,7 @@
+# 证据：form-purified-by-serial-production
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-form-purified-by-serial-production-001 | units/concept/form-purified-by-serial-production | 吉迪恩表述 | moma-thonet-furniture-1830-1953 | L271-L275 | Siegfried Giedion in his book "Mechanization Takes Command" terms them "form purified by serial production." | source_claim | book_moma-thonet-furniture-1830-1953 | — |
+| evd-form-purified-by-serial-production-002 | units/concept/form-purified-by-serial-production | 勒·柯布西耶评价 | moma-thonet-furniture-1830-1953 | L265-L271 | We have introduced the humble Thonet chair of steamed wood, certainly the most common as well as the least costly of chairs. And we believe that this chair, whose millions of representatives are used on the Continent and in the two Americas, possesses nobility. | source_claim | book_moma-thonet-furniture-1830-1953 | — |
+| evd-form-purified-by-serial-production-003 | units/concept/form-purified-by-serial-production | 机器限制转为优势 | moma-thonet-furniture-1830-1953 | L249-L253 | It not only accepted but turned to positive advantage the limitations of machine production, which for good results asks for anonymous, simple shapes devoid of the craftsman's rich and intricate detail. | interpretive_claim | book_moma-thonet-furniture-1830-1953 | — |

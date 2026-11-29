@@ -79,3 +79,4 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[胶合板切割家具原则（Cutout-Plywood Furniture）](../concept/cutout-plywood-furniture.md)。该原则由布劳耶提出并实践
+- `influenced_by`（入）：[单元家具（unit furniture）](../concept/unit-furniture.md)。1925–26年在包豪斯发展出完整单元家具系统

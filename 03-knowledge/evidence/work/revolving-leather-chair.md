@@ -1,0 +1,8 @@
+# 证据：revolving-leather-chair
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-revolving-leather-chair-001 | units/work/revolving-leather-chair | 设计意图 | moma-thonet-furniture-1830-1953 | L1004-L1006 | This revolving leather chair (Frame no. 35) of the same period represents an attempt to modify for home use the revolving desk chair used in offices. | basic_fact | book_moma-thonet-furniture-1830-1953 | — |
+| evd-revolving-leather-chair-002 | units/work/revolving-leather-chair | 形式谱系 | moma-thonet-furniture-1830-1953 | L1006-L1012 | Its appearance goes back to the beautiful bentwood arm chair of 1870 (see Frame no. 24) admired and extensively used by Le Corbusier in his houses, but its trans- formation is authentically of the 20th century. | source_claim | book_moma-thonet-furniture-1830-1953 | — |
+| evd-revolving-leather-chair-003 | units/work/revolving-leather-chair | 结构 | moma-thonet-furniture-1830-1953 | L1012-L1018 | The crosswise arrangement of the spiderlike legs, also found at this time in many tubular metal bases for tables, and the surmounting chrome rail of the back support, form a glittering open structure on which solid shapes have been applied. | source_claim | book_moma-thonet-furniture-1830-1953 | — |
+| evd-revolving-leather-chair-004 | units/work/revolving-leather-chair | 年代与设计者 | moma-thonet-furniture-1830-1953 | L975-L976 | REVOLVING LEATHER CHAIR. LE CORBUSIER, PIERRE JEANNERET AND CHARLOTTE PERRIAND, 1927 | basic_fact | book_moma-thonet-furniture-1830-1953 | — |

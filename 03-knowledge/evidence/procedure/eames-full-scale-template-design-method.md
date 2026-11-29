@@ -1,0 +1,8 @@
+# 证据：eames-full-scale-template-design-method
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-eames-full-scale-template-design-method-001 | units/procedure/eames-full-scale-template-design-method | 草图 | moma-charles-eames-furniture | L343 | Eames and his associates seldom work from drawings; preliminary sketches, according to Eames, have consisted mostly of rough notes meant to indicate a general configuration. | basic_fact | book_moma-charles-eames-furniture | — |
+| evd-eames-full-scale-template-design-method-002 | units/procedure/eames-full-scale-template-design-method | 足尺模板 | moma-charles-eames-furniture | L343 | Designs are worked out at full scale, the compound curves of seat and back elements being developed over closely spaced templates. | basic_fact | book_moma-charles-eames-furniture | — |
+| evd-eames-full-scale-template-design-method-003 | units/procedure/eames-full-scale-template-design-method | 测试与制模 | moma-charles-eames-furniture | L343 | This method allows frequent tests for comfort, and construction drawings for the metal molds that will later be required for mass production are made from the templates themselves. | basic_fact | book_moma-charles-eames-furniture | — |
+| evd-eames-full-scale-template-design-method-004 | units/procedure/eames-full-scale-template-design-method | 技术优先 | moma-charles-eames-furniture | L209 | He has tended to develop sophisticated technical solutions first, and only later re-design the sometimes disparate parts to make them harmonize. | interpretive_claim | book_moma-charles-eames-furniture | — |

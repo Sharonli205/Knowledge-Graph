@@ -46,3 +46,6 @@ location: ""
 
 **与political_entity**
 - `located_at`（出）：[美国](../political_entity/united-states.md)。威利斯吉普为美国陆军车辆
+
+**与concept**
+- `exemplified_by`（入）：[汽车作为「空心滚动雕塑」](../concept/automobile-as-hollow-rolling-sculpture.md)。图录以 Jeep 说明盒体路径与「机器艺术」的直接构造

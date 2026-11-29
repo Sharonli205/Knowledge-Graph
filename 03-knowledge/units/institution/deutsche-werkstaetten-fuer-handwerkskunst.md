@@ -53,4 +53,5 @@ location: "Dresden, Germany"
 
 **与concept**
 - `instantiates`（出）：[标准化（standardization）](../concept/standardization.md)。1910年展出Typenmöbel标准件家具，推动部件标准化
+- `influenced_by`（入）：[单元家具（unit furniture）](../concept/unit-furniture.md)。该工场借美国观念研究标准化，并于1910年发表首批标准件家具
 

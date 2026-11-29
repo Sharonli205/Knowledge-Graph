@@ -71,6 +71,7 @@ location: ""
 - `member_of`（入）：[格哈德·马尔克斯](../person/gerhard-marcks.md)。1919年5月起任包豪斯首批大师之一
 - `member_of`（入）：[路德维希·希尔施费尔德-马克](../person/ludwig-hirschfeld-mack.md)。1922年在魏玛包豪斯制作反射光构成
 - `member_of`（入）：[特奥·H·巴尔默（Theo H. Ballmer）](../person/theo-h-ballmer.md)。来源称其1928年海报反映其包豪斯训练
+- `member_of`（入）：[玛莉·埃尔曼（Marli Ehrman）](../person/marli-ehrman.md)。曾就读魏玛与德绍包豪斯，并在实验织造工坊工作
 
 **与place**
 - `located_at`（出）：[魏玛](../place/weimar.md)。包豪斯1919年在魏玛建校

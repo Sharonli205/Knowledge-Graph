@@ -1,0 +1,8 @@
+# 证据：gaetano-pesce
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-gaetano-pesce-001 | units/person/gaetano-pesce | 出生与教育 | ambasz-italy-new-domestic-landscape-1972 | L1926 | Born in La Spezia in 1939, Gaetano Pesce studied at the School of Architecture and the Institute of Industrial Design in Venice. | basic_fact | book_ambasz-italy-new-domestic-landscape-1972 | — |
+| evd-gaetano-pesce-002 | units/person/gaetano-pesce | 团体经历 | ambasz-italy-new-domestic-landscape-1972 | L1926 | He was a cofounder, in 1949, of Group N in Padua, devoted to the study of programmed art, and at that time began his first investigations in visual communication. | basic_fact | book_ambasz-italy-new-domestic-landscape-1972 | — |
+| evd-gaetano-pesce-003 | units/person/gaetano-pesce | 方案主题 | ambasz-italy-new-domestic-landscape-1972 | L1944 | Subject: The discovery of a small subterranean city, belonging to the epoch known as 'The Period of the Great Contaminations'; location: Southern Europe (Alps). | source_claim | book_ambasz-italy-new-domestic-landscape-1972 | — |
+| evd-gaetano-pesce-004 | units/person/gaetano-pesce | 虚构社群 | ambasz-italy-new-domestic-landscape-1972 | L1948 | It is nevertheless possible to state with a fair degree of certainty that the communities of the 'Great Contaminations' (to give them a name) exploited underground cavities for their settlements, having first drained off mineral oils, water, etc. | source_claim | book_ambasz-italy-new-domestic-landscape-1972 | — |

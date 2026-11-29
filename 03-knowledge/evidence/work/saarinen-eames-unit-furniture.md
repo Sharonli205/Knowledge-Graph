@@ -1,0 +1,8 @@
+# 证据：saarinen-eames-unit-furniture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-saarinen-eames-unit-furniture-001 | units/work/saarinen-eames-unit-furniture | 模数与材料 | noyes-organic-design-in-home-furnishings-1941 | L418 | The case furniture designed by Saarinen and Eames is veneered in Honduras mahogany. It carries the principle of standardization farther than any other group yet produced in this country. An 18 inch module was adopted, the units being 18 inches square (or 36 inches in length for the dining room cases). | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-saarinen-eames-unit-furniture-002 | units/work/saarinen-eames-unit-furniture | 独立底座 | noyes-organic-design-in-home-furnishings-1941 | L444 | These designs by Saarinen and Eames, probably for the first time, exploit the base for itself. | source_claim | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-saarinen-eames-unit-furniture-003 | units/work/saarinen-eames-unit-furniture | 抽屉构想 | noyes-organic-design-in-home-furnishings-1941 | L446 | The designers planned to have the drawers in these units completely interchangeable. | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-saarinen-eames-unit-furniture-004 | units/work/saarinen-eames-unit-furniture | 组合方式 | noyes-organic-design-in-home-furnishings-1941 | L424 | Independent pieces of furniture of almost any size and scale may be assembled by grouping them horizontally or vertically, or both, as shown above. | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |

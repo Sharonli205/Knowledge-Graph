@@ -1,0 +1,8 @@
+# 证据：charles-eames-furniture-design-collection-1973
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-charles-eames-furniture-design-collection-1973-001 | units/publication/charles-eames-furniture-design-collection-1973 | 作者 | moma-charles-eames-furniture | L3 | By Arthur Drexler | bibliographic_fact | book_moma-charles-eames-furniture | — |
+| evd-charles-eames-furniture-design-collection-1973-002 | units/publication/charles-eames-furniture-design-collection-1973 | 丛书性质 | moma-charles-eames-furniture | L117 | This survey of furniture by Charles Eames is the first in a series devoted to important groups of material in the Design Collection of the Museum of Modern Art. | bibliographic_fact | book_moma-charles-eames-furniture | — |
+| evd-charles-eames-furniture-design-collection-1973-003 | units/publication/charles-eames-furniture-design-collection-1973 | 馆藏规模 | moma-charles-eames-furniture | L119 | Since then furniture by Eames has been mass-produced in quantities that must now be counted by the millions, and more than 50 examples of his work have entered the Museum's Design Collection. | basic_fact | book_moma-charles-eames-furniture | — |
+| evd-charles-eames-furniture-design-collection-1973-004 | units/publication/charles-eames-furniture-design-collection-1973 | 历史评价 | moma-charles-eames-furniture | L119 | The most original American furniture designer since Duncan Phyfe, Charles Eames has contributed at least three of the major chair designs of the twentieth century. | source_claim | book_moma-charles-eames-furniture | — |

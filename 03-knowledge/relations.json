@@ -17260,5 +17260,656 @@
     "predicate": "instantiates",
     "target": "units/concept/corporate-identity",
     "evidence": "海报、商标与包装共用图形体系，形成企业身份"
+  },
+  {
+    "rel_id": "rel-vkh-931bb011e9",
+    "source": "units/event/italy-the-new-domestic-landscape-exhibition",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "展览在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-8db83c0dba",
+    "source": "units/event/italy-the-new-domestic-landscape-exhibition",
+    "predicate": "has_subject",
+    "target": "units/concept/domestic-landscape",
+    "evidence": "展览以“家庭景观”为核心框架"
+  },
+  {
+    "rel_id": "rel-vkh-0ea6cb158c",
+    "source": "units/event/italy-the-new-domestic-landscape-exhibition",
+    "predicate": "has_subject",
+    "target": "units/concept/counterdesign",
+    "evidence": "展览并置设计作为解决问题与反设计两种态度"
+  },
+  {
+    "rel_id": "rel-vkh-9a99bcbb9f",
+    "source": "units/person/emilio-ambasz",
+    "predicate": "proposer_of",
+    "target": "units/concept/domestic-landscape",
+    "evidence": "以“家庭景观”作为展览的组织框架"
+  },
+  {
+    "rel_id": "rel-vkh-427e7c759d",
+    "source": "units/person/emilio-ambasz",
+    "predicate": "proposer_of",
+    "target": "units/concept/counterdesign",
+    "evidence": "在导论中提出 conformist / reformist / contestation 三分，并把“反设计”作为第三种态度"
+  },
+  {
+    "rel_id": "rel-vkh-e4722f51b2",
+    "source": "units/concept/negative-utopia",
+    "predicate": "part_of",
+    "target": "units/concept/counterdesign",
+    "evidence": "否定性乌托邦是反设计团体的方案形态"
+  },
+  {
+    "rel_id": "rel-vkh-3b2c9f2e20",
+    "source": "units/concept/negative-utopia",
+    "predicate": "exemplified_by",
+    "target": "units/institution/superstudio",
+    "evidence": "Superstudio 的“十二座理想城市”等方案被归入此类"
+  },
+  {
+    "rel_id": "rel-vkh-f06bf84325",
+    "source": "units/concept/negative-utopia",
+    "predicate": "exemplified_by",
+    "target": "units/institution/archizoom",
+    "evidence": "Archizoom 的“无停止城市/住宅停车场”等方案被归入此类"
+  },
+  {
+    "rel_id": "rel-vkh-b5e88c5c05",
+    "source": "units/institution/superstudio",
+    "predicate": "instantiates",
+    "target": "units/concept/radical-architecture",
+    "evidence": "Celant 将其列为激进建筑的代表团体"
+  },
+  {
+    "rel_id": "rel-vkh-1d22d0455f",
+    "source": "units/institution/superstudio",
+    "predicate": "instantiates",
+    "target": "units/concept/counterdesign",
+    "evidence": "其“没有物品的生活”方案属于反设计一翼"
+  },
+  {
+    "rel_id": "rel-vkh-3fd45aeafe",
+    "source": "units/institution/archizoom",
+    "predicate": "instantiates",
+    "target": "units/concept/radical-architecture",
+    "evidence": "Celant 将其列为激进建筑的代表团体"
+  },
+  {
+    "rel_id": "rel-vkh-58d35a0a7c",
+    "source": "units/institution/archizoom",
+    "predicate": "instantiates",
+    "target": "units/concept/counterdesign",
+    "evidence": "其文字方案属于反设计的“销毁物件”路线"
+  },
+  {
+    "rel_id": "rel-vkh-ab82b5b753",
+    "source": "units/institution/gruppo-strum",
+    "predicate": "instantiates",
+    "target": "units/concept/counterdesign",
+    "evidence": "以政治宣传与照片故事代替实体环境，属反设计阵营"
+  },
+  {
+    "rel_id": "rel-vkh-31bec0ac1b",
+    "source": "units/person/germano-celant",
+    "predicate": "proposer_of",
+    "target": "units/concept/radical-architecture",
+    "evidence": "以《Radical Architecture》一文系统提出并命名该范畴"
+  },
+  {
+    "rel_id": "rel-vkh-b0c94ccc04",
+    "source": "units/publication/italy-new-domestic-landscape-catalog",
+    "predicate": "authored_by",
+    "target": "units/person/emilio-ambasz",
+    "evidence": "图录由 Ambasz 编辑（编者署名）"
+  },
+  {
+    "rel_id": "rel-vkh-25e174e1a6",
+    "source": "units/publication/italy-new-domestic-landscape-catalog",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "由 MoMA 与 Centro Di 合作出版"
+  },
+  {
+    "rel_id": "rel-vkh-9762aad0bf",
+    "source": "units/publication/italy-new-domestic-landscape-catalog",
+    "predicate": "has_subject",
+    "target": "units/concept/domestic-landscape",
+    "evidence": "图录围绕“家庭景观”组织对象、环境与评论"
+  },
+  {
+    "rel_id": "rel-vkh-1bc93d137a",
+    "source": "units/publication/italy-new-domestic-landscape-catalog",
+    "predicate": "has_subject",
+    "target": "units/concept/counterdesign",
+    "evidence": "图录系统呈现反设计立场"
+  },
+  {
+    "rel_id": "rel-vkh-327a420f7c",
+    "source": "units/publication/charles-eames-furniture-design-collection-1973",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "图录由现代艺术博物馆出版"
+  },
+  {
+    "rel_id": "rel-vkh-62d114beb1",
+    "source": "units/publication/charles-eames-furniture-design-collection-1973",
+    "predicate": "has_subject",
+    "target": "units/person/charles-eames",
+    "evidence": "图录以伊姆斯家具为调查对象"
+  },
+  {
+    "rel_id": "rel-vkh-659c07d550",
+    "source": "units/institution/moma-design-collection",
+    "predicate": "part_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "为现代艺术博物馆下属馆藏"
+  },
+  {
+    "rel_id": "rel-vkh-b4db2be5eb",
+    "source": "units/work/eames-molded-plywood-dining-chair-1946",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯工作室设计"
+  },
+  {
+    "rel_id": "rel-vkh-e6eee12d22",
+    "source": "units/work/eames-molded-plywood-dining-chair-1946",
+    "predicate": "created_by",
+    "target": "units/institution/herman-miller-furniture-company",
+    "evidence": "由赫尔曼·米勒公司接手生产"
+  },
+  {
+    "rel_id": "rel-vkh-1b6a7fc91a",
+    "source": "units/work/eames-molded-plywood-dining-chair-1946",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/molded-plywood",
+    "evidence": "以模压胶合板制作座面与靠背壳"
+  },
+  {
+    "rel_id": "rel-vkh-d1b974d51d",
+    "source": "units/work/eames-molded-plywood-dining-chair-1946",
+    "predicate": "part_of",
+    "target": "units/institution/moma-design-collection",
+    "evidence": "图录列为设计收藏所藏伊姆斯家具之一"
+  },
+  {
+    "rel_id": "rel-vkh-4537a35eb4",
+    "source": "units/work/eames-lounge-chair-and-ottoman-1956",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-9f8eccd899",
+    "source": "units/work/eames-lounge-chair-and-ottoman-1956",
+    "predicate": "created_by",
+    "target": "units/institution/herman-miller-furniture-company",
+    "evidence": "图录载其为赫尔曼·米勒公司产品"
+  },
+  {
+    "rel_id": "rel-vkh-71bf40a172",
+    "source": "units/work/eames-lounge-chair-and-ottoman-1956",
+    "predicate": "part_of",
+    "target": "units/institution/moma-design-collection",
+    "evidence": "图录列为设计收藏所藏伊姆斯家具之一"
+  },
+  {
+    "rel_id": "rel-vkh-67463fed2c",
+    "source": "units/work/eames-aluminum-group-1958",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-b10c7ec158",
+    "source": "units/work/eames-aluminum-group-1958",
+    "predicate": "created_by",
+    "target": "units/institution/herman-miller-furniture-company",
+    "evidence": "图录编目载其为赫尔曼·米勒公司产品"
+  },
+  {
+    "rel_id": "rel-vkh-9dc13d6b9c",
+    "source": "units/work/eames-aluminum-group-1958",
+    "predicate": "part_of",
+    "target": "units/institution/moma-design-collection",
+    "evidence": "图录列为设计收藏所藏伊姆斯家具之一"
+  },
+  {
+    "rel_id": "rel-vkh-e96baf1809",
+    "source": "units/work/eames-molded-plastic-shell-chair-1950",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-dbff846908",
+    "source": "units/work/eames-molded-plastic-shell-chair-1950",
+    "predicate": "created_by",
+    "target": "units/institution/herman-miller-furniture-company",
+    "evidence": "由赫尔曼·米勒公司以模压塑料投产"
+  },
+  {
+    "rel_id": "rel-vkh-65ae478fc3",
+    "source": "units/work/eames-molded-plastic-shell-chair-1950",
+    "predicate": "part_of",
+    "target": "units/institution/moma-design-collection",
+    "evidence": "图录列为设计收藏所藏伊姆斯家具之一"
+  },
+  {
+    "rel_id": "rel-vkh-428fc5e216",
+    "source": "units/work/eames-sofa-1954",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-8814ab87c5",
+    "source": "units/work/la-chaise-1948",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-9b884491e4",
+    "source": "units/work/la-chaise-1948",
+    "predicate": "part_of",
+    "target": "units/institution/moma-design-collection",
+    "evidence": "图录列为设计收藏所藏伊姆斯作品之一"
+  },
+  {
+    "rel_id": "rel-vkh-b97339671f",
+    "source": "units/work/eames-padded-plastic-armchair-1971",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-39cd7d0fb4",
+    "source": "units/work/eames-padded-plastic-armchair-1971",
+    "predicate": "part_of",
+    "target": "units/institution/moma-design-collection",
+    "evidence": "图录编目列为设计收藏所藏伊姆斯家具之一"
+  },
+  {
+    "rel_id": "rel-vkh-3d98cec7f3",
+    "source": "units/procedure/eames-full-scale-template-design-method",
+    "predicate": "proposed_by",
+    "target": "units/person/charles-eames",
+    "evidence": "伊姆斯及其合作者采用并发展此法"
+  },
+  {
+    "rel_id": "rel-vkh-e0cf3993c6",
+    "source": "units/procedure/eames-full-scale-template-design-method",
+    "predicate": "procedure_used_by",
+    "target": "units/work/eames-molded-plywood-dining-chair-1946",
+    "evidence": "1946年胶合板餐椅的复合曲面即以此法发展"
+  },
+  {
+    "rel_id": "rel-vkh-2ed2ca1abe",
+    "source": "units/work/cafe-daum-bent-veneer-chair",
+    "predicate": "created_by",
+    "target": "units/person/michael-thonet",
+    "evidence": "索耐特与四子在其自建工坊制作，来源称此椅为工坊最早设计之一"
+  },
+  {
+    "rel_id": "rel-vkh-3f79a9d1e7",
+    "source": "units/work/cafe-daum-bent-veneer-chair",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/bentwood",
+    "evidence": "以弯木单板层压、弯曲与胶合成形"
+  },
+  {
+    "rel_id": "rel-vkh-123a87333d",
+    "source": "units/work/bentwood-rocking-chair-1860",
+    "predicate": "created_by",
+    "target": "units/institution/gebrueder-thonet",
+    "evidence": "1860年由索耐特兄弟公司生产"
+  },
+  {
+    "rel_id": "rel-vkh-1725d15552",
+    "source": "units/work/bentwood-rocking-chair-1860",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/bentwood",
+    "evidence": "以弯曲木材构成双弧框架"
+  },
+  {
+    "rel_id": "rel-vkh-cdeaee7409",
+    "source": "units/work/liechtenstein-palais-bentwood-parquet",
+    "predicate": "created_by",
+    "target": "units/person/michael-thonet",
+    "evidence": "索耐特与四子受合约设计制作"
+  },
+  {
+    "rel_id": "rel-vkh-525fc9ad73",
+    "source": "units/work/liechtenstein-palais-bentwood-parquet",
+    "predicate": "located_at",
+    "target": "units/place/vienna",
+    "evidence": "位于维也纳列支敦士登宫"
+  },
+  {
+    "rel_id": "rel-vkh-a602bb7410",
+    "source": "units/work/bentwood-arm-chair-1870",
+    "predicate": "created_by",
+    "target": "units/institution/gebrueder-thonet",
+    "evidence": "索耐特兄弟公司的标准化弯木产品"
+  },
+  {
+    "rel_id": "rel-vkh-340a23139d",
+    "source": "units/work/bentwood-arm-chair-1870",
+    "predicate": "influenced",
+    "target": "units/work/revolving-leather-chair",
+    "evidence": "来源称1927年旋转皮革椅的外观可追溯至此椅"
+  },
+  {
+    "rel_id": "rel-vkh-1efb29df3a",
+    "source": "units/building/thonet-koritschan-factory",
+    "predicate": "created_by",
+    "target": "units/institution/gebrueder-thonet",
+    "evidence": "1857年由索耐特兄弟公司开设"
+  },
+  {
+    "rel_id": "rel-vkh-7f6ddb9881",
+    "source": "units/work/revolving-leather-chair",
+    "predicate": "created_by",
+    "target": "units/person/le-corbusier",
+    "evidence": "与皮埃尔·让纳雷、夏洛特·贝里安合作设计"
+  },
+  {
+    "rel_id": "rel-vkh-12bea0f7d1",
+    "source": "units/work/revolving-leather-chair",
+    "predicate": "created_by",
+    "target": "units/person/charlotte-perriand",
+    "evidence": "与勒·柯布西耶、皮埃尔·让纳雷合作设计"
+  },
+  {
+    "rel_id": "rel-vkh-9c4c41213f",
+    "source": "units/work/revolving-leather-chair",
+    "predicate": "instantiates",
+    "target": "units/term/tubular-steel-furniture",
+    "evidence": "以镀铬钢管背框与管状金属腿构成开放结构"
+  },
+  {
+    "rel_id": "rel-vkh-288c9b84dc",
+    "source": "units/work/tapiovaara-adjustable-lounge-chair",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/plywood-moulding",
+    "evidence": "来源称其为胶合板与皮革的可拆装椅，属于模压胶合板的新探索"
+  },
+  {
+    "rel_id": "rel-vkh-a62b1ade01",
+    "source": "units/term/vienna-chair",
+    "predicate": "exemplified_by",
+    "target": "units/work/thonet-no-14-chair",
+    "evidence": "1859年小边椅即通称维也纳椅，第14号椅为其代表型号"
+  },
+  {
+    "rel_id": "rel-vkh-3e5041d200",
+    "source": "units/event/thonet-furniture-1830-1953-exhibition",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "在纽约现代艺术博物馆举办"
+  },
+  {
+    "rel_id": "rel-vkh-617ce7ca11",
+    "source": "units/concept/form-purified-by-serial-production",
+    "predicate": "proposed_by",
+    "target": "units/person/sigfried-giedion",
+    "evidence": "吉迪恩在《机械化统领一切》中以「form purified by serial production」概括索耐特椅"
+  },
+  {
+    "rel_id": "rel-vkh-411144e670",
+    "source": "units/concept/form-purified-by-serial-production",
+    "predicate": "exemplified_by",
+    "target": "units/work/bentwood-arm-chair-1870",
+    "evidence": "勒·柯布西耶在新精神馆所用的约1870年标准化索耐特椅"
+  },
+  {
+    "rel_id": "rel-vkh-43033b2b3c",
+    "source": "units/publication/organic-design-in-home-furnishings-1941",
+    "predicate": "authored_by",
+    "target": "units/person/eliot-noyes",
+    "evidence": "封面署名 BY ELIOT F. NOYES"
+  },
+  {
+    "rel_id": "rel-vkh-5cb5db1f24",
+    "source": "units/publication/organic-design-in-home-furnishings-1941",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "版权页注明由纽约现代艺术博物馆出版"
+  },
+  {
+    "rel_id": "rel-vkh-e00089c4cd",
+    "source": "units/publication/organic-design-in-home-furnishings-1941",
+    "predicate": "has_subject",
+    "target": "units/concept/organic-design",
+    "evidence": "图录系统阐述有机设计的定义与竞赛作品"
+  },
+  {
+    "rel_id": "rel-vkh-5f72f9285c",
+    "source": "units/person/eliot-noyes",
+    "predicate": "member_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "任该馆工业设计部主任"
+  },
+  {
+    "rel_id": "rel-vkh-e6fa78a416",
+    "source": "units/event/organic-design-competition-1940",
+    "predicate": "instantiates",
+    "target": "units/concept/organic-design",
+    "evidence": "竞赛以“有机设计”为命题，获奖作品即该概念的实例"
+  },
+  {
+    "rel_id": "rel-vkh-b2deeaa1db",
+    "source": "units/event/organic-design-competition-1940",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "由位于纽约的现代艺术博物馆工业设计部发起"
+  },
+  {
+    "rel_id": "rel-vkh-bd20c4e8ca",
+    "source": "units/person/marli-ehrman",
+    "predicate": "member_of",
+    "target": "units/institution/bauhaus",
+    "evidence": "曾就读魏玛与德绍包豪斯，并在实验织造工坊工作"
+  },
+  {
+    "rel_id": "rel-vkh-a9c87dc1ec",
+    "source": "units/person/antonin-raymond",
+    "predicate": "influenced_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "1916年进入赖特事务所，1920年随其赴日本"
+  },
+  {
+    "rel_id": "rel-vkh-c6d7823a1f",
+    "source": "units/institution/haskelite-manufacturing-corp",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/molded-plywood",
+    "evidence": "以铸铁模胶合木单板制造三维椅壳"
+  },
+  {
+    "rel_id": "rel-vkh-d9e381a118",
+    "source": "units/work/organic-design-armchair",
+    "predicate": "created_by",
+    "target": "units/person/eero-saarinen",
+    "evidence": "与伊姆斯共同设计"
+  },
+  {
+    "rel_id": "rel-vkh-1d12b3b482",
+    "source": "units/work/organic-design-armchair",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "与萨里宁共同设计"
+  },
+  {
+    "rel_id": "rel-vkh-a40d3f3a41",
+    "source": "units/work/organic-design-armchair",
+    "predicate": "created_by",
+    "target": "units/institution/haskelite-manufacturing-corp",
+    "evidence": "壳体由该公司以铸铁模胶合制作"
+  },
+  {
+    "rel_id": "rel-vkh-6127487ed5",
+    "source": "units/work/organic-design-armchair",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/molded-plywood",
+    "evidence": "以模压胶合板成形三维壳体"
+  },
+  {
+    "rel_id": "rel-vkh-6b25cee050",
+    "source": "units/work/organic-design-armchair",
+    "predicate": "instantiates",
+    "target": "units/concept/organic-design",
+    "evidence": "竞赛中体现有机设计原则的代表作"
+  },
+  {
+    "rel_id": "rel-vkh-e8b3e3b91e",
+    "source": "units/work/organic-design-sectional-sofa",
+    "predicate": "created_by",
+    "target": "units/person/eero-saarinen",
+    "evidence": "与伊姆斯共同设计"
+  },
+  {
+    "rel_id": "rel-vkh-db9d54d80f",
+    "source": "units/work/organic-design-sectional-sofa",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "与萨里宁共同设计"
+  },
+  {
+    "rel_id": "rel-vkh-bac5bb4141",
+    "source": "units/work/organic-design-sectional-sofa",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/molded-plywood",
+    "evidence": "以模压胶合板壳体承托弹簧"
+  },
+  {
+    "rel_id": "rel-vkh-172f2f7406",
+    "source": "units/work/organic-design-sectional-sofa",
+    "predicate": "instantiates",
+    "target": "units/concept/organic-design",
+    "evidence": "竞赛获奖的组合座椅方案"
+  },
+  {
+    "rel_id": "rel-vkh-b6e22dc6b2",
+    "source": "units/work/saarinen-eames-unit-furniture",
+    "predicate": "created_by",
+    "target": "units/person/eero-saarinen",
+    "evidence": "与伊姆斯共同设计"
+  },
+  {
+    "rel_id": "rel-vkh-6fbe8b1f95",
+    "source": "units/work/saarinen-eames-unit-furniture",
+    "predicate": "created_by",
+    "target": "units/person/charles-eames",
+    "evidence": "与萨里宁共同设计"
+  },
+  {
+    "rel_id": "rel-vkh-d0fa92ab26",
+    "source": "units/work/saarinen-eames-unit-furniture",
+    "predicate": "instantiates",
+    "target": "units/concept/unit-furniture",
+    "evidence": "以18英寸模数实现标准化单元组合"
+  },
+  {
+    "rel_id": "rel-vkh-cae255edcc",
+    "source": "units/work/saarinen-eames-unit-furniture",
+    "predicate": "instantiates",
+    "target": "units/concept/standardization",
+    "evidence": "图录称其标准化程度超过当时美国任何同类家具"
+  },
+  {
+    "rel_id": "rel-vkh-b358e02890",
+    "source": "units/concept/unit-furniture",
+    "predicate": "influenced_by",
+    "target": "units/institution/deutsche-werkstaetten-fuer-handwerkskunst",
+    "evidence": "该工场借美国观念研究标准化，并于1910年发表首批标准件家具"
+  },
+  {
+    "rel_id": "rel-vkh-9823d52fc3",
+    "source": "units/concept/unit-furniture",
+    "predicate": "influenced_by",
+    "target": "units/person/marcel-breuer",
+    "evidence": "1925–26年在包豪斯发展出完整单元家具系统"
+  },
+  {
+    "rel_id": "rel-vkh-2483166797",
+    "source": "units/event/8-automobiles-1951",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "1951年秋在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-00ead1d25c",
+    "source": "units/event/8-automobiles-1951",
+    "predicate": "has_subject",
+    "target": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "evidence": "展览以图录前言提出的汽车造型美学为论述主题"
+  },
+  {
+    "rel_id": "rel-vkh-1c88838342",
+    "source": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "predicate": "exemplified_by",
+    "target": "units/work/willys-jeep",
+    "evidence": "图录以 Jeep 说明盒体路径与「机器艺术」的直接构造"
+  },
+  {
+    "rel_id": "rel-vkh-7b428b95aa",
+    "source": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "predicate": "exemplified_by",
+    "target": "units/work/cord-810",
+    "evidence": "图录以 Cord 说明盒状车身与气球状翼子板的对比组合"
+  },
+  {
+    "rel_id": "rel-vkh-d4b8c748c4",
+    "source": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "predicate": "exemplified_by",
+    "target": "units/work/lincoln-continental",
+    "evidence": "图录称 Lincoln Continental 基本上是加了翼子板的盒体"
+  },
+  {
+    "rel_id": "rel-vkh-1e4f0b2f0a",
+    "source": "units/work/cisitalia-202",
+    "predicate": "created_by",
+    "target": "units/person/pinin-farina",
+    "evidence": "车身由 Pinin Farina 设计制作"
+  },
+  {
+    "rel_id": "rel-vkh-87030f35f3",
+    "source": "units/work/cisitalia-202",
+    "predicate": "instantiates",
+    "target": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "evidence": "单一金属外壳路径的代表"
+  },
+  {
+    "rel_id": "rel-vkh-95eb2c54c7",
+    "source": "units/work/mercedes-benz-ss",
+    "predicate": "instantiates",
+    "target": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "evidence": "盒体加附加部件路径的典型"
+  },
+  {
+    "rel_id": "rel-vkh-c3d5e6e595",
+    "source": "units/work/bentley-razor-edge",
+    "predicate": "instantiates",
+    "target": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "evidence": "盒体路径中以面交线为核心的变体"
+  },
+  {
+    "rel_id": "rel-vkh-9a125a3b46",
+    "source": "units/work/talbot-lago",
+    "predicate": "instantiates",
+    "target": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "evidence": "以重复母题统一多个独立雕塑体块"
+  },
+  {
+    "rel_id": "rel-vkh-3d5b1f43fc",
+    "source": "units/work/mg-tc",
+    "predicate": "instantiates",
+    "target": "units/concept/automobile-as-hollow-rolling-sculpture",
+    "evidence": "前后独立盒体经浅座舱连接的路径"
   }
 ]

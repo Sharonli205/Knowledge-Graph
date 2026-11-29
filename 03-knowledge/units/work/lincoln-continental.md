@@ -51,3 +51,6 @@ location: ""
 
 **与work**
 - `predecessor_of`（入）：[林肯“和风”汽车](../work/lincoln-zephyr.md)。“和风”汽车在林肯“大陆”车的开发中起到原型参照作用
+
+**与concept**
+- `exemplified_by`（入）：[汽车作为「空心滚动雕塑」](../concept/automobile-as-hollow-rolling-sculpture.md)。图录称 Lincoln Continental 基本上是加了翼子板的盒体

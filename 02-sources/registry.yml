@@ -3315,3 +3315,58 @@ sources:
     title_zh: "Word and Image: Posters from the Collection of the Museum of Modern Art（Mildred Constantine，1968）"
     source_note: "MoMA 1968；英文；含 Markdown + images；海报收藏与文字/图像关系"
     accessed_date: "2026-11-29"
+  ambasz-italy-new-domestic-landscape-1972:
+    kind: "text"
+    path: "02-sources/ambasz-italy-new-domestic-landscape-1972/full.md"
+    original_path: "02-sources/ambasz-italy-new-domestic-landscape-1972/origin.pdf"
+    work_id: "ambasz-italy-new-domestic-landscape-1972"
+    independence_group: "book_ambasz-italy-new-domestic-landscape-1972"
+    bytes: 825869
+    sha256_16: "ee17f4ed7ac5bde4"
+    title_zh: "Italy: The New Domestic Landscape（Emilio Ambasz 编，MoMA 1972）"
+    source_note: "MoMA 1972；英文；含 Markdown + images；意大利激进设计/ domestic landscape"
+    accessed_date: "2026-11-29"
+  moma-charles-eames-furniture:
+    kind: "text"
+    path: "02-sources/moma-charles-eames-furniture/full.md"
+    original_path: "02-sources/moma-charles-eames-furniture/origin.pdf"
+    work_id: "moma-charles-eames-furniture"
+    independence_group: "book_moma-charles-eames-furniture"
+    bytes: 65239
+    sha256_16: "dcfee26ef5b80802"
+    title_zh: "Charles Eames: Furniture from the Design Collection（MoMA）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；Eames 家具收藏"
+    accessed_date: "2026-11-29"
+  moma-thonet-furniture-1830-1953:
+    kind: "text"
+    path: "02-sources/moma-thonet-furniture-1830-1953/full.md"
+    original_path: "02-sources/moma-thonet-furniture-1830-1953/origin.pdf"
+    work_id: "moma-thonet-furniture-1830-1953"
+    independence_group: "book_moma-thonet-furniture-1830-1953"
+    bytes: 56372
+    sha256_16: "20595b006e27265f"
+    title_zh: "Thonet Furniture, 1830–1953（MoMA）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；Thonet 曲木家具"
+    accessed_date: "2026-11-29"
+  noyes-organic-design-in-home-furnishings-1941:
+    kind: "text"
+    path: "02-sources/noyes-organic-design-in-home-furnishings-1941/full.md"
+    original_path: "02-sources/noyes-organic-design-in-home-furnishings-1941/origin.pdf"
+    work_id: "noyes-organic-design-in-home-furnishings-1941"
+    independence_group: "book_noyes-organic-design-in-home-furnishings-1941"
+    bytes: 75151
+    sha256_16: "24657a77d2766897"
+    title_zh: "Organic Design in Home Furnishings（Eliot F. Noyes，MoMA 1941）"
+    source_note: "MoMA 1941；英文；含 Markdown + images；有机设计竞赛/家具"
+    accessed_date: "2026-11-29"
+  moma-8-automobiles:
+    kind: "text"
+    path: "02-sources/moma-8-automobiles/full.md"
+    original_path: "02-sources/moma-8-automobiles/origin.pdf"
+    work_id: "moma-8-automobiles"
+    independence_group: "book_moma-8-automobiles"
+    bytes: 37016
+    sha256_16: "a82f89bdbb6c2800"
+    title_zh: "8 Automobiles（MoMA，1951）"
+    source_note: "MoMA 1951；英文；含 Markdown + images；汽车设计美学展"
+    accessed_date: "2026-11-29"

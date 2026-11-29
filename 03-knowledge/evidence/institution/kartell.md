@@ -1,0 +1,8 @@
+# 证据：kartell
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-kartell-001 | units/institution/kartell | 成立与行业地位 | ambasz-italy-new-domestic-landscape-1972 | L3573 | Other developments of this time included the founding of Kartell, which for many years was to exercise leadership in the field of design in plastic materials (fig. 26); Solari, which collaborated with the BBPR design group in the field of electric clocks (fig. 27); and the activities of Pellizzari, an exceptional intellectual industrialist keenly aware of the importance of design. | basic_fact | book_ambasz-italy-new-domestic-landscape-1972 | — |
+| evd-kartell-002 | units/institution/kartell | 产品主张 | ambasz-italy-new-domestic-landscape-1972 | L4224 | Kartell's production of household furniture made of colored plastic advanced a radically new proposition. | source_claim | book_ambasz-italy-new-domestic-landscape-1972 | — |
+| evd-kartell-003 | units/institution/kartell | 形式与符号 | ambasz-italy-new-domestic-landscape-1972 | L4224 | The shapes are not governed by any fixed or precise aesthetic notions but serve as typical signs. | source_claim | book_ambasz-italy-new-domestic-landscape-1972 | — |
+| evd-kartell-004 | units/institution/kartell | 物品性质 | ambasz-italy-new-domestic-landscape-1972 | L4224 | The 'thing,' besides not being of any great intrinsic worth, and therefore not requiring preservation indefinitely, is also light, resilient, and almost transparent. | source_claim | book_ambasz-italy-new-domestic-landscape-1972 | — |

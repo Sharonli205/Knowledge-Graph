@@ -1,0 +1,8 @@
+# 证据：organic-design-in-home-furnishings-1941
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-organic-design-in-home-furnishings-1941-001 | units/publication/organic-design-in-home-furnishings-1941 | 题名与作者 | noyes-organic-design-in-home-furnishings-1941 | L1 | Organic design in home furnishings By Eliot F. Noyes | bibliographic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-organic-design-in-home-furnishings-1941-002 | units/publication/organic-design-in-home-furnishings-1941 | 版权与出版者 | noyes-organic-design-in-home-furnishings-1941 | L187 | COPYRIGHT 1941, THE MUSEUM OF MODERN ART, 11 WEST 53 STREET, NEW YORK, N. Y. | bibliographic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-organic-design-in-home-furnishings-1941-003 | units/publication/organic-design-in-home-furnishings-1941 | 印量 | noyes-organic-design-in-home-furnishings-1941 | L987 | 10,500 copies of this book were printed for the Trustees of the Museum of Modern Art in September, 1941, by William E. Rudge's Sons, New York. | bibliographic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |
+| evd-organic-design-in-home-furnishings-1941-004 | units/publication/organic-design-in-home-furnishings-1941 | 收录范围 | noyes-organic-design-in-home-furnishings-1941 | L62 | The illustrations in this book show work of the following designers selected in competition throughout the United States and the twenty Latin American Republics. | basic_fact | book_noyes-organic-design-in-home-furnishings-1941 | — |

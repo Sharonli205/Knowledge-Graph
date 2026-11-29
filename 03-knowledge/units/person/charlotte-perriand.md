@@ -60,3 +60,4 @@ location: ""
 
 **与work**
 - `created_by`（入）：[钢管躺椅](../work/lc4-chaise-longue.md)。躺椅由贝里安与勒·柯布西耶、纳雷共同设计
+- `created_by`（入）：[旋转皮革椅](../work/revolving-leather-chair.md)。与勒·柯布西耶、皮埃尔·让纳雷合作设计

@@ -62,6 +62,7 @@ location: ""
 **与work**
 - `instantiates`（入）：[耶鲁圆柱锁（Yale cylinder lock）](../work/yale-cylinder-lock.md)。该锁实现锁与钥匙的标准化和互换
 - `instantiates`（入）：[布劳恩泽尔厨房](../work/bruynzeel-kitchen.md)。以标准模块单元适配不同面积的厨房
+- `instantiates`（入）：[萨里宁与伊姆斯单元柜家具（18英寸模数系统）](../work/saarinen-eames-unit-furniture.md)。图录称其标准化程度超过当时美国任何同类家具
 
 **与publication**
 - `has_subject`（入）：[《制造联盟论点与反论点》（1914）](../publication/werkbund-theses-and-antitheses-1914.md)。十组论点的核心争点即标准化

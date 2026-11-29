@@ -52,3 +52,7 @@ location: ""
 **与procedure**
 - `uses_procedure`（出）：[曲木工艺](../procedure/bentwood.md)。索耐特1830年起弯木制作家具
 - `proposed_by`（入）：[托内特法（Thonet method）](../procedure/thonet-method.md)。来源称托内特于1856年取得该弯曲椅腿方法的专利并以此确立托内特法
+
+**与work**
+- `created_by`（入）：[道姆咖啡馆弯木单板椅](../work/cafe-daum-bent-veneer-chair.md)。索耐特与四子在其自建工坊制作，来源称此椅为工坊最早设计之一
+- `created_by`（入）：[列支敦士登宫弯木镶木地板](../work/liechtenstein-palais-bentwood-parquet.md)。索耐特与四子受合约设计制作

@@ -1,0 +1,7 @@
+# 证据：thonet-koritschan-factory
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-thonet-koritschan-factory-001 | units/building/thonet-koritschan-factory | 开设与意义 | moma-thonet-furniture-1830-1953 | L508-L512 | The first large scale factory was opened in 1857 in Koritschan, a small country town in Moravia, abundant in beechwood forests and with a local farm population to provide cheap labor. It was here that full industrialization was introduced. | basic_fact | book_moma-thonet-furniture-1830-1953 | — |
+| evd-thonet-koritschan-factory-002 | units/building/thonet-koritschan-factory | 劳动分工 | moma-thonet-furniture-1830-1953 | L514-L520 | Professional cabinet makers were no longer employed. Labor was divided between men to do heavy work and youthful helpers, mostly girls, for sanding, polishing, weaving and packing. | basic_fact | book_moma-thonet-furniture-1830-1953 | — |
+| evd-thonet-koritschan-factory-003 | units/building/thonet-koritschan-factory | 机器与运输 | moma-thonet-furniture-1830-1953 | L522-L526 | More machines were installed (all invented and built by the Thonets themselves), and production continuously improved: furniture parts were no longer glued, but screwed together, so that they could be shipped demounted at great space savings. | basic_fact | book_moma-thonet-furniture-1830-1953 | — |

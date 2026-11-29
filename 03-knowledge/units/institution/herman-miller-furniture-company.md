@@ -48,3 +48,9 @@ location: "密歇根"
 **与person**
 - `member_of`（入）：[吉尔伯特·罗德](../person/gilbert-rohde.md)。罗德任赫尔曼·米勒公司设计总监至1941年去世
 - `member_of`（入）：[乔治·纳尔逊](../person/george-nelson.md)。为Herman Miller设计Storagewall及模块化系统
+
+**与work**
+- `created_by`（入）：[伊姆斯模压胶合板餐椅（1946）](../work/eames-molded-plywood-dining-chair-1946.md)。由赫尔曼·米勒公司接手生产
+- `created_by`（入）：[伊姆斯休闲椅与脚凳（1956）](../work/eames-lounge-chair-and-ottoman-1956.md)。图录载其为赫尔曼·米勒公司产品
+- `created_by`（入）：[伊姆斯“铝组”座椅（1958）](../work/eames-aluminum-group-1958.md)。图录编目载其为赫尔曼·米勒公司产品
+- `created_by`（入）：[伊姆斯模压塑料壳椅（1950）](../work/eames-molded-plastic-shell-chair-1950.md)。由赫尔曼·米勒公司以模压塑料投产

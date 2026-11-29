@@ -59,3 +59,8 @@ location: ""
 
 **与work**
 - `created_by`（入）：[第14号椅](../work/thonet-no-14-chair.md)。第14号椅为公司产品
+- `created_by`（入）：[弯木摇椅（1860）](../work/bentwood-rocking-chair-1860.md)。1860年由索耐特兄弟公司生产
+- `created_by`（入）：[弯木扶手椅（约1870）](../work/bentwood-arm-chair-1870.md)。索耐特兄弟公司的标准化弯木产品
+
+**与building**
+- `created_by`（入）：[科里昌索耐特工厂](../building/thonet-koritschan-factory.md)。1857年由索耐特兄弟公司开设

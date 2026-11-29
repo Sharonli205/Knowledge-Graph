@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1354,
+    "person": 1367,
     "family": 2,
-    "institution": 804,
+    "institution": 810,
     "political_entity": 96,
     "civilization": 15,
     "culture": 121,
     "place": 129,
-    "building": 134,
-    "work": 661,
-    "publication": 359,
+    "building": 135,
+    "work": 682,
+    "publication": 362,
     "archive": 22,
-    "term": 241,
-    "concept": 475,
-    "event": 236,
-    "procedure": 200
+    "term": 242,
+    "concept": 483,
+    "event": 240,
+    "procedure": 201
   },
-  "total": 4849,
+  "total": 4907,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1280,6 +1280,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/thonet-koritschan-factory.md",
+      "type": "building",
+      "sub_type": "industrial",
+      "title": "科里昌索耐特工厂（Thonet Factory at Koritschan）",
+      "name_en": "Thonet Factory at Koritschan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/tinmal-mosque.md",
       "type": "building",
       "sub_type": "religious",
@@ -1937,6 +1946,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/automobile-as-hollow-rolling-sculpture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "汽车作为「空心滚动雕塑」（Automobile as Hollow Rolling Sculpture）",
+      "name_en": "Automobile as Hollow Rolling Sculpture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/avant-garde-and-revolutionary-state.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2513,6 +2531,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/counterdesign.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "反设计（counterdesign）",
+      "name_en": "counterdesign",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/craft-as-horizon.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2572,6 +2599,15 @@
       "sub_type": "ideology",
       "title": "进步信条（creed of progress）",
       "name_en": "creed of progress",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/crisis-of-the-object.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "物的危机（crisis of the object）",
+      "name_en": "crisis of the object",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2900,6 +2936,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/domestic-landscape.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "家庭景观（domestic landscape）",
+      "name_en": "domestic landscape",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/domestication.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3193,6 +3238,15 @@
       "sub_type": "concept",
       "title": "外资消费品公司在殖民地印度的扩张（foreign consumer-goods firms in colonial India）",
       "name_en": "foreign consumer-goods firms in colonial India",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/form-purified-by-serial-production.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "批量生产纯化的形式（Form Purified by Serial Production）",
+      "name_en": "Form Purified by Serial Production",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4178,6 +4232,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/negative-utopia.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "否定性乌托邦（negative utopia）",
+      "name_en": "negative utopia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/neoengineering.md",
       "type": "concept",
       "sub_type": "theory",
@@ -4696,6 +4759,15 @@
       "sub_type": "principle",
       "title": "合目的构成性（целесообразная конструктивность）（purposeful constructivity）",
       "name_en": "purposeful constructivity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/radical-architecture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "激进建筑（radical architecture）",
+      "name_en": "radical architecture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5560,6 +5632,15 @@
       "sub_type": "principle",
       "title": "无意的美（功能的副产品）（Unintentional Beauty）",
       "name_en": "Unintentional Beauty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/unit-furniture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "单元家具（unit furniture）",
+      "name_en": "Unit Furniture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6932,6 +7013,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/8-automobiles-1951.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "「8 Automobiles」汽车设计美学展（1951，MoMA）",
+      "name_en": "8 Automobiles",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/abd-al-malik-coinage-reform.md",
       "type": "event",
       "sub_type": "economic_event",
@@ -7841,6 +7931,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/italy-the-new-domestic-landscape-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "意大利：新的家庭景观（MoMA 1972 展览）（Italy: The New Domestic Landscape）",
+      "name_en": "Italy: The New Domestic Landscape",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/iwakura-embassy.md",
       "type": "event",
       "sub_type": "other",
@@ -8278,6 +8377,15 @@
       "sub_type": "exhibition",
       "title": "奥林匹亚国家展览（olympia-national-exhibitions）",
       "name_en": "olympia-national-exhibitions",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/organic-design-competition-1940.md",
+      "type": "event",
+      "sub_type": "competition",
+      "title": "1940年现代艺术博物馆家居有机设计竞赛（Museum of Modern Art Inter-American Competition for Organic Design in Home Furnishings）",
+      "name_en": "Museum of Modern Art Inter-American Competition for Organic Design in Home Furnishings",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8764,6 +8872,15 @@
       "sub_type": "exhibition",
       "title": "第三届德国应用艺术展（德累斯顿，1906）（Third German Exhibition of Applied Art, Dresden 1906）",
       "name_en": "Third German Exhibition of Applied Art, Dresden 1906",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/thonet-furniture-1830-1953-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "索耐特家具1830–1953展（MoMA）（Thonet Furniture 1830–1953）",
+      "name_en": "Thonet Furniture 1830–1953",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9376,6 +9493,15 @@
       "sub_type": "school",
       "title": "呼捷玛斯建筑系（Architecture Faculty of Vkhutemas）",
       "name_en": "Architecture Faculty of Vkhutemas",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/archizoom.md",
+      "type": "institution",
+      "sub_type": "design_team",
+      "title": "Archizoom 事务所（Archizoom Associati）",
+      "name_en": "Archizoom Associati",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11918,6 +12044,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/gruppo-strum.md",
+      "type": "institution",
+      "sub_type": "design_team",
+      "title": "Gruppo Strum（工具建筑小组）",
+      "name_en": "Gruppo Strum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/guild-and-school-of-handicraft.md",
       "type": "institution",
       "sub_type": "workshop",
@@ -12013,6 +12148,15 @@
       "sub_type": "publisher",
       "title": "哈珀兄弟公司（harper-and-brothers）",
       "name_en": "harper-and-brothers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/haskelite-manufacturing-corp.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "哈斯凯莱特制造公司（Haskelite Manufacturing Corp.）",
+      "name_en": "Haskelite Manufacturing Corp.",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12787,6 +12931,15 @@
       "sub_type": "company",
       "title": "Kare Metal 公司",
       "name_en": "Kare Metal",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/kartell.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "卡特尔（Kartell）",
+      "name_en": "Kartell",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -13606,6 +13759,15 @@
       "sub_type": "other",
       "title": "现代艺术博物馆建筑与设计部（Department of Architecture and Design, The Museum of Modern Art）",
       "name_en": "Department of Architecture and Design, The Museum of Modern Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/moma-design-collection.md",
+      "type": "institution",
+      "sub_type": "other",
+      "title": "现代艺术博物馆设计收藏（The Design Collection, The Museum of Modern Art）",
+      "name_en": "The Design Collection, The Museum of Modern Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15446,6 +15608,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/superstudio.md",
+      "type": "institution",
+      "sub_type": "design_team",
+      "title": "超级工作室（Superstudio）",
+      "name_en": "Superstudio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/supreme-muslim-council.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -16526,6 +16697,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/alberto-rosselli.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "阿尔贝托·罗塞利（Alberto Rosselli）",
+      "name_en": "Alberto Rosselli",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/albrecht-durer.md",
       "type": "person",
       "sub_type": "artist",
@@ -16612,6 +16792,15 @@
       "sub_type": "designer",
       "title": "亚历山德罗·布蒂（Alessandro Butti）",
       "name_en": "Alessandro Butti",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/alessandro-mendini.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "亚历山德罗·门迪尼（Alessandro Mendini）",
+      "name_en": "Alessandro Mendini",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -17179,6 +17368,15 @@
       "sub_type": "designer",
       "title": "安东尼·奈忍（Antonín Heythum）",
       "name_en": "Antonín Heythum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/antonin-raymond.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "安东宁·雷蒙德（Antonin Raymond）",
+      "name_en": "Antonin Raymond",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18920,6 +19118,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/eliot-noyes.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "艾略特·诺伊斯（Eliot F. Noyes）",
+      "name_en": "Eliot F. Noyes",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ellen-kay.md",
       "type": "person",
       "sub_type": "theorist",
@@ -18992,6 +19199,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/emilio-ambasz.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "埃米利奥·安巴兹（Emilio Ambasz）",
+      "name_en": "Emilio Ambasz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/emilio-treves.md",
       "type": "person",
       "sub_type": "publisher",
@@ -19035,6 +19251,15 @@
       "name_en": "enrique-garcia-cabrera",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/enzo-mari.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "恩佐·马里（Enzo Mari）",
+      "name_en": "Enzo Mari",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/ephraim-moshe-lilien.md",
@@ -19784,6 +20009,24 @@
       "confidence": "high"
     },
     {
+      "path": "person/gae-aulenti.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "盖·奥伦蒂（Gae Aulenti）",
+      "name_en": "Gae Aulenti",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/gaetano-pesce.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "加埃塔诺·佩谢（Gaetano Pesce）",
+      "name_en": "Gaetano Pesce",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/galileo-galilei.md",
       "type": "person",
       "sub_type": "engineer",
@@ -20059,6 +20302,15 @@
       "sub_type": "artist",
       "title": "格哈德·马尔克斯（Gerhard Marcks）",
       "name_en": "Gerhard Marcks",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/germano-celant.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "杰尔马诺·切兰特（Germano Celant）",
+      "name_en": "Germano Celant",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21931,6 +22183,15 @@
       "sub_type": "artist",
       "title": "华金·托雷斯-加西亚（joaquin-torres-garcia）",
       "name_en": "joaquin-torres-garcia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/joe-colombo.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "乔·科伦坡（Joe Colombo）",
+      "name_en": "Joe Colombo",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23924,6 +24185,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/marli-ehrman.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "玛莉·埃尔曼（Marli Ehrman）",
+      "name_en": "Marli Ehrman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/marshall-mcluhan.md",
       "type": "person",
       "sub_type": "theorist",
@@ -25614,6 +25884,15 @@
       "name_en": "Pietro Chiesa",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/pinin-farina.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "平宁·法里纳（Pinin Farina）",
+      "name_en": "Pinin Farina",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/pio-collivadino.md",
@@ -27403,6 +27682,15 @@
       "sub_type": "designer",
       "title": "图维亚·阿哈若尼（Tuvia Aharoni）",
       "name_en": "Tuvia Aharoni",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ugo-la-pietra.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "乌戈·拉·皮耶特拉（Ugo La Pietra）",
+      "name_en": "Ugo La Pietra",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31052,6 +31340,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/eames-full-scale-template-design-method.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "伊姆斯足尺模板设计法（Eames Full-Scale Template Design Method）",
+      "name_en": "Eames Full-Scale Template Design Method",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/electroplating.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -32825,6 +33122,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/charles-eames-furniture-design-collection-1973.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》（Charles Eames: Furniture from the Design Collection, The Museum of Modern Art, New York）",
+      "name_en": "Charles Eames: Furniture from the Design Collection, The Museum of Modern Art, New York",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/claridad.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -33644,6 +33950,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/italy-new-domestic-landscape-catalog.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《意大利：新的家庭景观》图录（Italy: The New Domestic Landscape (catalogue)）",
+      "name_en": "Italy: The New Domestic Landscape (catalogue)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/izvestiia-asnova.md",
       "type": "publication",
       "sub_type": "journal",
@@ -34360,6 +34675,15 @@
       "sub_type": "design_manual",
       "title": "《Onchi zuroku》产品设计图集",
       "name_en": "Onchi zuroku",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/organic-design-in-home-furnishings-1941.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《家居有机设计》（Organic Design in Home Furnishings）",
+      "name_en": "Organic Design in Home Furnishings",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37586,6 +37910,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/vienna-chair.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "维也纳椅（Vienna Chair）",
+      "name_en": "Vienna Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/vishwakarma.md",
       "type": "term",
       "sub_type": "role",
@@ -38315,6 +38648,33 @@
       "confidence": "high"
     },
     {
+      "path": "work/bentley-razor-edge.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "宾利「剃刀边缘」（Bentley，1939）（Bentley Razor Edge）",
+      "name_en": "Bentley Razor Edge",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/bentwood-arm-chair-1870.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "弯木扶手椅（约1870）（Bentwood Arm Chair, c. 1870）",
+      "name_en": "Bentwood Arm Chair, c. 1870",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/bentwood-rocking-chair-1860.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "弯木摇椅（1860）（Bentwood Rocking Chair, 1860）",
+      "name_en": "Bentwood Rocking Chair, 1860",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bentzon-teapot.md",
       "type": "work",
       "sub_type": "metalwork",
@@ -38630,6 +38990,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/cafe-daum-bent-veneer-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "道姆咖啡馆弯木单板椅（Café Daum Bent Veneer Chair）",
+      "name_en": "Café Daum Bent Veneer Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/caique.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -38887,6 +39256,15 @@
       "sub_type": "vehicle",
       "title": "克莱斯勒6（Chrysler Six）",
       "name_en": "Chrysler Six",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/cisitalia-202.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "西斯塔利亚跑车（Cisitalia）",
+      "name_en": "Cisitalia",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39274,6 +39652,60 @@
       "sub_type": "graphic",
       "title": "《动态城市》（The Dynamic City，照相蒙太奇）（The Dynamic City (photomontage)）",
       "name_en": "The Dynamic City (photomontage)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/eames-aluminum-group-1958.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "伊姆斯“铝组”座椅（1958）（Eames Aluminum Group）",
+      "name_en": "Eames Aluminum Group",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/eames-lounge-chair-and-ottoman-1956.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "伊姆斯休闲椅与脚凳（1956）（Eames Lounge Chair and Ottoman）",
+      "name_en": "Eames Lounge Chair and Ottoman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/eames-molded-plastic-shell-chair-1950.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "伊姆斯模压塑料壳椅（1950）（Eames Molded Plastic Shell Chair (1950)）",
+      "name_en": "Eames Molded Plastic Shell Chair (1950)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/eames-molded-plywood-dining-chair-1946.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "伊姆斯模压胶合板餐椅（1946）（Eames Molded Plywood Dining Chair (DCM)）",
+      "name_en": "Eames Molded Plywood Dining Chair (DCM)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/eames-padded-plastic-armchair-1971.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "伊姆斯加垫塑料壳扶手椅（1971）（Eames Padded Molded Plastic Armchair (1971)）",
+      "name_en": "Eames Padded Molded Plastic Armchair (1971)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/eames-sofa-1954.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "伊姆斯沙发（1954）（Eames Sofa (1954)）",
+      "name_en": "Eames Sofa (1954)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40601,6 +41033,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/la-chaise-1948.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "“躺椅”（La Chaise，1948）",
+      "name_en": "La Chaise",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/la-leyenda-de-los-volcanes.md",
       "type": "work",
       "sub_type": "graphic",
@@ -40741,6 +41182,15 @@
       "sub_type": "vehicle",
       "title": "自由轮（Liberty Ship）",
       "name_en": "Liberty Ship",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/liechtenstein-palais-bentwood-parquet.md",
+      "type": "work",
+      "sub_type": "interior",
+      "title": "列支敦士登宫弯木镶木地板（Bentwood Parquet Floor, Liechtenstein Palais）",
+      "name_en": "Bentwood Parquet Floor, Liechtenstein Palais",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41096,6 +41546,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/mercedes-benz-ss.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "梅赛德斯 SS（Mercedes Model SS，1930）",
+      "name_en": "Mercedes Model SS",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/merlin-baby-food-poster.md",
       "type": "work",
       "sub_type": "poster",
@@ -41119,6 +41578,15 @@
       "sub_type": "graphic",
       "title": "墨西哥68奥运会视觉识别系统（Mexico 68 Olympic Graphic Identity）",
       "name_en": "Mexico 68 Olympic Graphic Identity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/mg-tc.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "MG TC（1948）",
+      "name_en": "MG TC",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41434,6 +41902,24 @@
       "sub_type": "vehicle",
       "title": "树蛙（opel-tree-frog）",
       "name_en": "opel-tree-frog",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/organic-design-armchair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "有机设计扶手椅（萨里宁与伊姆斯）（Organic Design Armchair by Saarinen and Eames）",
+      "name_en": "Organic Design Armchair by Saarinen and Eames",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/organic-design-sectional-sofa.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "有机设计组合沙发单元（萨里宁与伊姆斯）（Organic Design Sectional Sofa Unit by Saarinen and Eames）",
+      "name_en": "Organic Design Sectional Sofa Unit by Saarinen and Eames",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42014,6 +42500,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/revolving-leather-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "旋转皮革椅（Revolving Leather Chair）",
+      "name_en": "Revolving Leather Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/rickshaw.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -42172,6 +42667,15 @@
       "sub_type": "metalwork",
       "title": "俄式茶壶（Russian Samovar）",
       "name_en": "Russian Samovar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/saarinen-eames-unit-furniture.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "萨里宁与伊姆斯单元柜家具（18英寸模数系统）（Saarinen and Eames Unit Case Furniture）",
+      "name_en": "Saarinen and Eames Unit Case Furniture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42752,6 +43256,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/talbot-lago.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "塔尔博特（Talbot Lago）",
+      "name_en": "Talbot Lago",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/tale-of-priest-and-balda-puppet-designs.md",
       "type": "work",
       "sub_type": "exhibition_design",
@@ -42793,6 +43306,15 @@
       "sub_type": "book_design",
       "title": "陶元庆《彷徨》封面（tao-yuanqing-wandering-cover）",
       "name_en": "tao-yuanqing-wandering-cover",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/tapiovaara-adjustable-lounge-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "塔皮奥瓦拉可调躺椅（Adjustable Lounge Chair (Ilmari Tapiovaara)）",
+      "name_en": "Adjustable Lounge Chair (Ilmari Tapiovaara)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

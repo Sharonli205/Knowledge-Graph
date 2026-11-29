@@ -42,3 +42,9 @@ location: ""
 
 **与work**
 - `uses_procedure`（入）：[鳗鱼夹板](../work/eames-splint.md)。“鳗鱼”夹板以模压胶合板制成
+- `uses_procedure`（入）：[伊姆斯模压胶合板餐椅（1946）](../work/eames-molded-plywood-dining-chair-1946.md)。以模压胶合板制作座面与靠背壳
+- `uses_procedure`（入）：[有机设计扶手椅（萨里宁与伊姆斯）](../work/organic-design-armchair.md)。以模压胶合板成形三维壳体
+- `uses_procedure`（入）：[有机设计组合沙发单元（萨里宁与伊姆斯）](../work/organic-design-sectional-sofa.md)。以模压胶合板壳体承托弹簧
+
+**与institution**
+- `uses_procedure`（入）：[哈斯凯莱特制造公司（Haskelite Manufacturing Corp.）](../institution/haskelite-manufacturing-corp.md)。以铸铁模胶合木单板制造三维椅壳

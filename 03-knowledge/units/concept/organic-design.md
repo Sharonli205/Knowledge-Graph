@@ -50,3 +50,11 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[“家居有机设计展”](../event/organic-design-exhibition.md)。展览提出并展示“有机设计”
+- `instantiates`（入）：[1940年现代艺术博物馆家居有机设计竞赛](../event/organic-design-competition-1940.md)。竞赛以“有机设计”为命题，获奖作品即该概念的实例
+
+**与publication**
+- `has_subject`（入）：[《家居有机设计》（Organic Design in Home Furnishings）](../publication/organic-design-in-home-furnishings-1941.md)。图录系统阐述有机设计的定义与竞赛作品
+
+**与work**
+- `instantiates`（入）：[有机设计扶手椅（萨里宁与伊姆斯）](../work/organic-design-armchair.md)。竞赛中体现有机设计原则的代表作
+- `instantiates`（入）：[有机设计组合沙发单元（萨里宁与伊姆斯）](../work/organic-design-sectional-sofa.md)。竞赛获奖的组合座椅方案

@@ -73,3 +73,6 @@ location: "奥地利"
 
 **与political_entity**
 - `located_at`（出）：[奥匈帝国](../political_entity/austro-hungarian-empire.md)。维也纳为奥匈帝国首都
+
+**与work**
+- `located_at`（入）：[列支敦士登宫弯木镶木地板](../work/liechtenstein-palais-bentwood-parquet.md)。位于维也纳列支敦士登宫

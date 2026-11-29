@@ -1,0 +1,1585 @@
+{
+  "batch": "ambasz-italy-new-domestic-landscape-1972-batch1",
+  "source_ids": [
+    "ambasz-italy-new-domestic-landscape-1972"
+  ],
+  "items": [
+    {
+      "slug": "italy-the-new-domestic-landscape-exhibition",
+      "title_zh": "意大利：新的家庭景观（MoMA 1972 展览）",
+      "name_en": "Italy: The New Domestic Landscape",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Italy: The New Domestic Landscape",
+        "New Domestic Landscape",
+        "1972 年 MoMA 意大利设计展"
+      ],
+      "location": "美国纽约",
+      "description_zh": "1972 年 5 月 26 日至 9 月 11 日在纽约现代艺术博物馆举办，由 Emilio Ambasz 策划，意大利外贸部与 ICE、Gruppo ENI 赞助。展览分为“对象”和“环境”两部分，邀请一批成名设计师提交环境方案，并举办限 35 岁以下意大利设计师参加的竞赛。策展框架以“家庭景观”检视意大利设计的成就与其背后的社会文化问题。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1972 年 5 月 26 日—9 月 11 日"
+        },
+        {
+          "field": "地点",
+          "value": "The Museum of Modern Art, New York"
+        },
+        {
+          "field": "赞助",
+          "value": "意大利外贸部与 ICE（对外贸易学院）、Gruppo ENI"
+        },
+        {
+          "field": "策展人",
+          "value": "Emilio Ambasz"
+        },
+        {
+          "field": "结构",
+          "value": "对象（objects）与环境（environments）两部分，另设青年设计师竞赛"
+        }
+      ],
+      "context": "该展是全书的核心对象；前言、Design Program 与总结三处分别交代其缘起、组织方式与策展意图。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对展期、地点、赞助方、策展人与展览结构均有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "时间、地点与赞助",
+          "span": "L71",
+          "quote": "The exhibition 'Italy: The New Domestic Landscape,' shown at The Museum of Modern Art, New York, from May 26 to September 11, 1972, is presented under the sponsorship of the Italian Ministry for Foreign Trade and ICE — Institute for Foreign Trade, and the Gruppo ENI.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "筹备",
+          "span": "L182",
+          "quote": "Although the present exhibition was first conceived in May, 1970, intensive work on it began only in January, 1971, after a number of administrative and financial problems had been resolved.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "竞赛设置",
+          "span": "L1239",
+          "quote": "This program was submitted to a number of invited designers of established reputation and also formed the basis of a competition, open only to Italian designers under the age of thirty-five, so that they might have an opportunity of expressing their points of view.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "策展意图",
+          "span": "L4786",
+          "quote": "The intention of the exhibition 'Italy: The New Domestic Landscape' and of this publication has been to recognize the cultural achievements of modern Italian design, to honor the accomplishments of Italy's gifted designers, and, by presenting a selection of the most outstanding examples of their works during the last decade, to illustrate the diversity of their approaches to design.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/new-york",
+          "note": "展览在纽约现代艺术博物馆举行"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/domestic-landscape",
+          "note": "展览以“家庭景观”为核心框架"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/counterdesign",
+          "note": "展览并置设计作为解决问题与反设计两种态度"
+        }
+      ]
+    },
+    {
+      "slug": "emilio-ambasz",
+      "title_zh": "埃米利奥·安巴兹（Emilio Ambasz）",
+      "name_en": "Emilio Ambasz",
+      "type": "person",
+      "sub_type": "curator",
+      "aliases": [
+        "Emilio Ambasz",
+        "E. Ambasz",
+        "安巴兹"
+      ],
+      "location": "美国纽约",
+      "description_zh": "1972 年 MoMA 展览“Italy: The New Domestic Landscape”的展览总监与图录编者。他把展览构思为揭示意大利设计内部矛盾与冲突的“挑拨”装置，并挑选约十二位最具代表性的设计师，让每人以单独陈述的方式呈现自己的立场。他在总结中强调，意大利设计的局限与战后建筑、住房和工业结构密切相关。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "展览总监、图录编者"
+        },
+        {
+          "field": "任职机构",
+          "value": "The Museum of Modern Art, Department of Architecture and Design（借调期间）"
+        },
+        {
+          "field": "代表工作",
+          "value": "策划并安装“Italy: The New Domestic Landscape”（1972）"
+        }
+      ],
+      "context": "前言署名与图录版权页确认其编者与展览总监身份；正文中的第一人称段落说明其策展方法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其展览角色、策展方法与图录编者身份有连续的第一人称与署名陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "身份",
+          "span": "L230",
+          "quote": "— Emilio Ambasz, Director of the Exhibition",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "职责",
+          "span": "L4832",
+          "quote": "Exhibition directed and installed by Emilio Ambasz",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "策展方法",
+          "span": "L184",
+          "quote": "Its complex marches and countermarches made it necessary to develop what might be called 'provocation' techniques that would result in an exhibition revealing the contradictions and conflicts underlying a feverish production of objects, which are constantly generated by designers, and which in turn generate a state of doubt among them as to the ultimate significance of their activity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "设计师选择",
+          "span": "L186",
+          "quote": "In order to aid comprehension of what the living process of Italian design actually is, a dozen of Italy's most outstanding designers were selected, on the basis of the formal and ideological positions they represent, and each was invited to give a solo performance as a statement of his position.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "对意大利设计的判断",
+          "span": "L4794",
+          "quote": "With few exceptions, opportunities for town planning and large-scale architecture in Italy are frozen, thus forcing most architects, designers, and would-be planners to take refuge in the peripheral areas of product design.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposer_of",
+          "target": "concept/domestic-landscape",
+          "note": "以“家庭景观”作为展览的组织框架"
+        },
+        {
+          "predicate": "proposer_of",
+          "target": "concept/counterdesign",
+          "note": "在导论中提出 conformist / reformist / contestation 三分，并把“反设计”作为第三种态度"
+        }
+      ]
+    },
+    {
+      "slug": "domestic-landscape",
+      "title_zh": "家庭景观（domestic landscape）",
+      "name_en": "domestic landscape",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "domestic landscape",
+        "the domestic landscape",
+        "家庭景观"
+      ],
+      "location": "",
+      "description_zh": "展览用来指称住宅内部空间、物件、仪式与行为相互构成的环境整体，而非孤立物品的集合。策展人要求设计师带着对“场所”的意识去探索它，提出赋予场所形式的物件与空间，以及赋予其意义的仪式与行为。这一框架把设计从物件美学转向对使用方式与环境关系的关注。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出语境",
+          "value": "1972 年 MoMA 意大利设计展的策展框架"
+        },
+        {
+          "field": "核心主张",
+          "value": "物件不再被视为自足的孤立实体，而是自然与社会文化环境的一部分"
+        },
+        {
+          "field": "方法",
+          "value": "以场所、空间、物件、仪式与行为共同描述家庭环境"
+        }
+      ],
+      "context": "导论与 Design Program 反复使用该词，把“对象”与“环境”两大部分联系起来。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该概念的内涵、构成要素与策展用法有多处定义性陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "物件与环境",
+          "span": "L174",
+          "quote": "Thus, the object is no longer conceived as an isolated entity, sufficient unto itself, but rather as an integral part of the larger natural and sociocultural environment.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "策展要求",
+          "span": "L266",
+          "quote": "Both the commissioned designers and those entering the competition were requested to explore the domestic landscape with a sense for its 'places,' and to propose the spaces and artifacts that give them form, the ceremonies and behaviors that assign them meaning.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "住宅与城市",
+          "span": "L1365",
+          "quote": "The domestic environment appears to be more readily the basic unit or individual cell, for it acts as the direct connection between the individual and urban environment.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "设计任务的重新定义",
+          "span": "L4826",
+          "quote": "Together with a shift of concern from object to environment, it has brought about a redefinition of the task of design.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "设计范围",
+          "span": "L4830",
+          "quote": "Thus, design ultimately transcends both object-making and conflict, to encompass all the processes whereby man gives meaning and order to his surroundings and his daily patterns of life.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "counterdesign",
+      "title_zh": "反设计（counterdesign）",
+      "name_en": "counterdesign",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "counterdesign",
+        "counter-design",
+        "反设计"
+      ],
+      "location": "",
+      "description_zh": "Ambasz 在展览中区分出的第三种设计态度：不把设计视为在既有社会结构内解决问题的技术，而强调哲学话语的更新以及社会与政治介入，以促成社会的结构性变化。展览邀请这一态度的代表阐述“销毁物件”的方案与文化变迁策略，因而与“设计作为后设/注释”的实物环境形成对照。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Emilio Ambasz（展览策展框架）"
+        },
+        {
+          "field": "核心主张",
+          "value": "设计应推动哲学、社会与政治层面的结构变革"
+        },
+        {
+          "field": "展览中的表现",
+          "value": "以宣言、文字、照片故事等非实物方式呈现，而非提供家具或环境模型"
+        }
+      ],
+      "context": "导论把意大利设计分为 conformist、reformist、contestation 三种态度，反设计属于第三种；环境部分导言与总结再次界定。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该态度的定义、展览中的呈现方式及其与另两种态度的区别有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "定义",
+          "span": "L1237",
+          "quote": "The opposite attitude, which we may call one of counterdesign, chooses instead to emphasize the need for a renewal of philosophical discourse and for social and political involvement as a way of bringing about structural changes in our society.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "展览布置",
+          "span": "L1251",
+          "quote": "By contrast, the exponents of the counterdesign position were invited to elaborate on their designs for destruction of the object and to expound their strategies for cultural change.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "总结中的定义",
+          "span": "L4802",
+          "quote": "By contrast, the attitude we have characterized as that of ‘counterdesign’ prefers to emphasize the need for a renewal of philosophical discourse and for social and political involvement as the way in which to bring about structural changes in society.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "对实体设计的质疑",
+          "span": "L4808",
+          "quote": "Those who believe that only sociopolitical involvement and concentration on urban problems can provide substantial solutions bring into question the entire concept of physical design as the designer's prime task.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "radical-architecture",
+      "title_zh": "激进建筑（radical architecture）",
+      "name_en": "radical architecture",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "radical architecture",
+        "Radical Architecture",
+        "激进建筑"
+      ],
+      "location": "",
+      "description_zh": "Germano Celant 在图录文章中用以概括 Archizoom、Superstudio 等新一代意大利建筑与设计的范畴。它主张设计的目标是概念与行为，而不是建成物或制成品；计划、委托、生产、信息与媒介本身都可以成为建筑。其“作品”因此可以是文字、照片、电影或多媒体方案。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Germano Celant"
+        },
+        {
+          "field": "代表团体",
+          "value": "Archizoom、Superstudio、Gruppo 9999 等"
+        },
+        {
+          "field": "核心主张",
+          "value": "从建成物/制成品转向概念、行为与信息媒介"
+        }
+      ],
+      "context": "Celant 的《Radical Architecture》一文把 1960 年代意大利先锋派的“非建成”实践理论化，并与 arte povera、概念艺术并置。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该范畴的命名、代表团体与核心主张有连续论述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "代表团体",
+          "span": "L4387",
+          "quote": "All the new Italian architecture — Archizoom, Superstudio, etc. — has asserted that its aims are conceptual and behavioral.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "重心转移",
+          "span": "L4375",
+          "quote": "They sought to deny the importance placed upon completing the construction of a work and stress instead a concept and an attitude regarding a new mode of being and acting in design and architecture, corresponding to a new mode of social existence and action.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "定义",
+          "span": "L4427",
+          "quote": "They are, in fact, not additional ideas having anything to do with a system of production, but liberating gestures in their own right, hence 'architecture and design in their pure state' — radical architecture.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "concept/crisis-of-the-object",
+          "note": "激进建筑对“销毁物件”的诉求与1960年代“物的危机”相衔接"
+        }
+      ]
+    },
+    {
+      "slug": "negative-utopia",
+      "title_zh": "否定性乌托邦（negative utopia）",
+      "name_en": "negative utopia",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "negative utopia",
+        "negative utopias",
+        "否定性乌托邦"
+      ],
+      "location": "",
+      "description_zh": "Ambasz 对反设计团体乌托邦方案的概括：它们不追求建造理想城市，而要求消除建筑与城市规划，以把人从阻碍其自由判断自身处境与历史的形式与道德束缚中解放出来。这种乌托邦不是面向未来，而是针对当下，作为对既有设计体制的否定。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出语境",
+          "value": "对 Archizoom、Superstudio 等反设计团体方案的概括"
+        },
+        {
+          "field": "核心主张",
+          "value": "不是建造理想城市，而是消除建筑与城市规划"
+        },
+        {
+          "field": "时间指向",
+          "value": "面向当下，而非未来"
+        }
+      ],
+      "context": "Menna 文章末尾与 Ambasz 总结都用“negative utopia”描述佛罗伦萨团体的方案。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该概念的定义、代表团体与时间指向有明确陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "定义",
+          "span": "L4728",
+          "quote": "They are negative utopias in that they are not yet aimed at the building of ideal cities, but rather at an eradication of architecture and city planning, in order to liberate man 'from all formal and moral structures preventing him from being in a position to pass judgment freely on his own condition and design history'",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "目标",
+          "span": "L4812",
+          "quote": "They do not aim at ideal cities, but rather at the eradication of architecture and city planning, in order to free man from all the formal and moral strictures that prevent him from passing free judgment on his own condition and history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "时间指向",
+          "span": "L4812",
+          "quote": "The negative utopia, however, is not intended for the future, but for the present.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/counterdesign",
+          "note": "否定性乌托邦是反设计团体的方案形态"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "institution/superstudio",
+          "note": "Superstudio 的“十二座理想城市”等方案被归入此类"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "institution/archizoom",
+          "note": "Archizoom 的“无停止城市/住宅停车场”等方案被归入此类"
+        }
+      ]
+    },
+    {
+      "slug": "crisis-of-the-object",
+      "title_zh": "物的危机（crisis of the object）",
+      "name_en": "crisis of the object",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "crisis of the object",
+        "the crisis of the object",
+        "物的危机"
+      ],
+      "location": "",
+      "description_zh": "1960 年代艺术与设计中对“物”的怀疑：注意力从完成的、封闭于自身形式的对象，转向生成它的过程以及它所生成的过程。在设计中，这一转向与对环境、行为和信息的关注相连，也解释了反设计团体为何以“销毁物件”为口号。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "约 1960 年代起"
+        },
+        {
+          "field": "核心主张",
+          "value": "从完成物转向生成过程，从对象转向环境与行为"
+        },
+        {
+          "field": "在本书中的论述者",
+          "value": "Filiberto Menna（《The Crisis of the Object》）与 Emilio Ambasz（总结）"
+        }
+      ],
+      "context": "Menna 文章以“The Crisis of the Object”为题，Ambasz 总结把它与“从对象到环境”的转向并置。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该现象的表现、原因与设计后果有连续论述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "现象",
+          "span": "L4694",
+          "quote": "Hypotheses of the possible rejection, destruction, or surmounting of the object have become increasingly frequent in the last few years in various fields of artistic endeavor.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "过程优先",
+          "span": "L4694",
+          "quote": "What matters is no longer the finished object, enclosed within the absoluteness of its form, but the process that led to the result.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "原因",
+          "span": "L4816",
+          "quote": "Generally speaking, the international rebellion against the object came about not only because of the doctrines of cultural vanguards, nor the hysteria induced by 'technological despair' in the face of an increasingly mechanized civilization, but also because the object lacks a suitable sociocultural context.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "设计中的表现",
+          "span": "L4826",
+          "quote": "In design, as in several avant-garde tendencies in other arts, attention is increasingly shifting from an exclusive concentration on the form of an artifact to encompass the processes that generated it, and the processes which it in turn generates.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "superstudio",
+      "title_zh": "超级工作室（Superstudio）",
+      "name_en": "Superstudio",
+      "type": "institution",
+      "sub_type": "design_team",
+      "aliases": [
+        "Superstudio",
+        "超级工作室"
+      ],
+      "location": "意大利佛罗伦萨",
+      "description_zh": "1966 年 12 月在佛罗伦萨开始活动的建筑与设计团体，成员包括 Adolfo Natalini、Cristiano Toraldo di Francia、Roberto 与 Alessandro Magris、Piero Frassinelli。在展览中，他们以黑毡房间、镜面立方与电视影像构成一个“没有物品的生活”的微事件，并在文字中设想以能源与信息网络取代形式结构。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1966 年 12 月，佛罗伦萨"
+        },
+        {
+          "field": "成员",
+          "value": "Adolfo Natalini、Cristiano Toraldo di Francia、Roberto Magris、Alessandro Magris、Piero Frassinelli"
+        },
+        {
+          "field": "领域",
+          "value": "建筑、室内与工业设计、展览装置"
+        },
+        {
+          "field": "展览方案",
+          "value": "以镜面立方、黑毡墙地与影像构成的“没有物品的生活”微环境"
+        }
+      ],
+      "context": "该团体出现在对象图录、环境部分与 Celant/Menna 的批评文章中，是反设计与激进建筑的核心案例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成员、成立时间、领域与展览方案有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "成员",
+          "span": "L877",
+          "quote": "Superstudio (Adolfo Natalini, Cristiano Toraldo di Francia, Roberto and Alessandro Magris, Piero Frassinelli)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "成立与领域",
+          "span": "L2200",
+          "quote": "Superstudio began their group activity in Florence in December, 1966, working in the fields of architecture and interior and industrial design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "展览方案",
+          "span": "L2204",
+          "quote": "The proposed microevent is a critical reappraisal of the possibilities of life without objects.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "环境观",
+          "span": "L2262",
+          "quote": "The membrane dividing exterior and interior becomes increasingly tenuous: the next step will be the disappearance of this membrane and the control of the environment through energy (air-cushions, artificial air currents, barriers of hot or cold air, heat-radiating plates, radiation surfaces, etc.).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/radical-architecture",
+          "note": "Celant 将其列为激进建筑的代表团体"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/counterdesign",
+          "note": "其“没有物品的生活”方案属于反设计一翼"
+        }
+      ]
+    },
+    {
+      "slug": "archizoom",
+      "title_zh": "Archizoom 事务所（Archizoom Associati）",
+      "name_en": "Archizoom Associati",
+      "type": "institution",
+      "sub_type": "design_team",
+      "aliases": [
+        "Archizoom",
+        "Archizoom Associati",
+        "阿基佐姆"
+      ],
+      "location": "意大利佛罗伦萨",
+      "description_zh": "1966 年起活跃于佛罗伦萨的团体，从事产品、建筑、室内与展览装置设计；成员包括 Andrea Branzi、Gilberto Corretti、Dario 与 Lucia Bartolini、Massimo Morozzi、Paolo Deganello。在展览中，他们拒绝提供实体环境，而以文字讲述一个“无限个乌托邦”的居住场景，主张住宅唯一重要的是使用而非形式。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1966 年起，佛罗伦萨"
+        },
+        {
+          "field": "成员",
+          "value": "Andrea Branzi、Gilberto Corretti、Dario Bartolini、Lucia Bartolini、Massimo Morozzi、Paolo Deganello"
+        },
+        {
+          "field": "领域",
+          "value": "产品、建筑、室内与展览装置"
+        },
+        {
+          "field": "展览方案",
+          "value": "以文字叙述代替实体环境模型"
+        }
+      ],
+      "context": "Archizoom 的图录条目、其展览陈述以及 Celant/Menna 的文章共同构成其激进建筑身份。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成员、活动时间、领域与展览陈述有实质内容"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "成员",
+          "span": "L883",
+          "quote": "Archizoom (Andrea Branzi, Gilberto Corretti, Dario and Lucia Bartolini, Massimo Morozzi, Paolo Deganello)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "活动与领域",
+          "span": "L2116",
+          "quote": "Archizoom Associati have been active as a group since 1966, maintaining a studio in Florence for product design, architecture, interior design, and the installation of exhibitions.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "环境观",
+          "span": "L2130",
+          "quote": "What we use, then, in creating our environment is the least physical thing in the world, namely, words.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "乌托邦观",
+          "span": "L2132",
+          "quote": "Not a single utopia, then, but an infinity of utopias, as many as there are listeners.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "住宅观",
+          "span": "L2152",
+          "quote": "So, then, it's no longer of any importance to imagine the form of this home, because the only thing that matters is the use made of it.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/radical-architecture",
+          "note": "Celant 将其列为激进建筑的代表团体"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/counterdesign",
+          "note": "其文字方案属于反设计的“销毁物件”路线"
+        }
+      ]
+    },
+    {
+      "slug": "gruppo-strum",
+      "title_zh": "Gruppo Strum（工具建筑小组）",
+      "name_en": "Gruppo Strum",
+      "type": "institution",
+      "sub_type": "design_team",
+      "aliases": [
+        "Gruppo Strum",
+        "Group for Instrumental Architecture",
+        "工具建筑小组"
+      ],
+      "location": "意大利都灵",
+      "description_zh": "以都灵为基地的松散建筑师与设计师团体，成员包括 Giorgio Ceretti、Piero Derossi、Riccardo Rosso。其共同兴趣是把建筑用作政治宣传的主动工具，并通过与空间组织相关的活动与理论介入住房斗争。在展览中，他们放弃实体形式，改以免费发放的“照片故事”小报陈述住房、乌托邦与“中介城市”等议题。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "基地",
+          "value": "都灵"
+        },
+        {
+          "field": "成员",
+          "value": "Giorgio Ceretti、Piero Derossi、Riccardo Rosso"
+        },
+        {
+          "field": "性质",
+          "value": "松散的建筑师与设计师联合"
+        },
+        {
+          "field": "展览方案",
+          "value": "三组免费发放的“照片故事”小报（住房斗争、乌托邦、中介城市）"
+        }
+      ],
+      "context": "该团体被列入反设计阵营；其展览陈述明确解释为何拒绝制作实体环境。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其成员、基地、政治取向与展览媒介有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "成员",
+          "span": "L891",
+          "quote": "Gruppo Strum (Giorgio Ceretti, Piero Derossi, Riccardo Rosso)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "性质与基地",
+          "span": "L2430",
+          "quote": "Gruppo Strum (Group for Instrumental Architecture), centered in Turin, is a loosely knit association of architects and designers, whose individual members have won numerous national and international competitions and have frequently had their works published in Italian and foreign periodicals.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "政治取向",
+          "span": "L2430",
+          "quote": "Their common interest is in the use of architecture as an active instrument for political propaganda, by means of activities and theories connected with the physical organization of space.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "拒绝实体形式",
+          "span": "L2434",
+          "quote": "we were unable to invent any 'physical forms' capable of communicating our thought — or even part of our thought — on the problems of the 'New Domestic Landscape' in Italy.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "展览媒介",
+          "span": "L2438",
+          "quote": "As the instrument for developing our approach, we chose a sort of newspaper, or rather, 'photo-stories with documents' — an odd kind of symbiosis between an illustrated adventure story and the descriptive catalogue of a department store:",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/counterdesign",
+          "note": "以政治宣传与照片故事代替实体环境，属反设计阵营"
+        }
+      ]
+    },
+    {
+      "slug": "ugo-la-pietra",
+      "title_zh": "乌戈·拉·皮耶特拉（Ugo La Pietra）",
+      "name_en": "Ugo La Pietra",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Ugo La Pietra",
+        "La Pietra",
+        "拉·皮耶特拉"
+      ],
+      "location": "意大利米兰",
+      "description_zh": "在米兰从事设计、研究、教学与写作的设计师，兼任《IN: Argomenti e immagini di design》主编。他提出“失衡系统”（Unbalancing System），把住宅单元理解为信息与传播网络中的节点，而不是靠发明新物件来解决社会问题。其展览方案因此以信息媒介与空间经验为核心。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "设计师、研究者、教师、写作者"
+        },
+        {
+          "field": "基地",
+          "value": "米兰"
+        },
+        {
+          "field": "理论",
+          "value": "失衡系统（Unbalancing Systems）"
+        },
+        {
+          "field": "职务",
+          "value": "《IN: Argomenti e immagini di design》主编"
+        }
+      ],
+      "context": "其环境方案与自述位于环境部分“反设计作为后设”之后，是信息社会取向的反设计案例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其经历、理论著作、主编职务与展览方案有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "身份与基地",
+          "span": "L2028",
+          "quote": "Ugo La Pietra lives and works in Milan, where he carries on extensive activities in design, research, teaching, and writing.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "理论著作",
+          "span": "L2028",
+          "quote": "His theory on 'Unbalancing Systems,' which he elaborates here, has been propounded in two books: Sistema disequilibrante (Milan: Toselli, 1970) and Sistema disequilibrante, II (Genoa: Masnata, 1971).",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "方案定位",
+          "span": "L2039",
+          "quote": "The proposal for the space that I have designed for the 'New Domestic Landscape' exhibition is not meant to be one of the many contributions to the development of the 'domicile cell' through individual environmental solutions; still less is it an attempt to rediscover through the invention of 'new objects' a possible solution to the knotty social problems that find one of their chief outlets of expression in the domestic environment.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "理论命名",
+          "span": "L2068",
+          "quote": "I have therefore decided to give this complex of forms and behaviors the name UNBALANCING SYSTEM.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "住宅单元的角色",
+          "span": "L2093",
+          "quote": "The domicile nucleus thus assumes a further role; it becomes a center for gathering, processing, and communicating information; a microstructure that can intervene in the information system by enlarging and multiplying exchanges among people, with everyone participating in the dynamics of communication.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "gaetano-pesce",
+      "title_zh": "加埃塔诺·佩谢（Gaetano Pesce）",
+      "name_en": "Gaetano Pesce",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Gaetano Pesce",
+        "G. Pesce",
+        "佩谢"
+      ],
+      "location": "意大利",
+      "description_zh": "1939 年生于拉斯佩齐亚，在威尼斯学习建筑与工业设计，1949 年参与共同创立帕多瓦的 Group N，研究程序艺术与视觉传播。其展览环境以“大污染时期”的地下城市考古为叙事框架，用模型、影片与文字重建一个假想社群的居住方式。这一方案属于展览中“设计作为注释”的一类。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "出生",
+          "value": "1939 年，La Spezia"
+        },
+        {
+          "field": "教育",
+          "value": "威尼斯建筑学院与工业设计研究所"
+        },
+        {
+          "field": "团体",
+          "value": "Group N（帕多瓦，1949 年共同创立）"
+        },
+        {
+          "field": "展览方案",
+          "value": "“大污染时期”地下城市考古叙事"
+        }
+      ],
+      "context": "其环境被安排在“设计作为注释”组，以虚构考古学的方式评论家庭与城市。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其出生、教育、团体经历与展览叙事有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "出生与教育",
+          "span": "L1926",
+          "quote": "Born in La Spezia in 1939, Gaetano Pesce studied at the School of Architecture and the Institute of Industrial Design in Venice.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "团体经历",
+          "span": "L1926",
+          "quote": "He was a cofounder, in 1949, of Group N in Padua, devoted to the study of programmed art, and at that time began his first investigations in visual communication.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "方案主题",
+          "span": "L1944",
+          "quote": "Subject: The discovery of a small subterranean city, belonging to the epoch known as 'The Period of the Great Contaminations'; location: Southern Europe (Alps).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "虚构社群",
+          "span": "L1948",
+          "quote": "It is nevertheless possible to state with a fair degree of certainty that the communities of the 'Great Contaminations' (to give them a name) exploited underground cavities for their settlements, having first drained off mineral oils, water, etc.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "joe-colombo",
+      "title_zh": "乔·科伦坡（Joe Colombo）",
+      "name_en": "Joe Colombo",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Joe Colombo",
+        "Cesare Colombo",
+        "科伦坡"
+      ],
+      "location": "意大利米兰",
+      "description_zh": "1930 年生于米兰、1971 年去世的设计师，1962 年起专注于设计，并以与产业和百货公司的合作推动好设计向社会各阶层普及。他晚年的生态学与人体工学研究把个体居住视为微观宇宙，主张住宅应适应人而非相反。他在展览中的环境由可移动、可组合的设备单元构成，项目在其去世后依图纸建成。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1930—1971，米兰"
+        },
+        {
+          "field": "专业转向",
+          "value": "1962 年起专注设计"
+        },
+        {
+          "field": "研究重点",
+          "value": "生态学、人体工学、个体居住作为微观宇宙"
+        },
+        {
+          "field": "展览方案",
+          "value": "可移动、可组合的设备单元；去世后依图纸建成"
+        }
+      ],
+      "context": "其图录小传、环境自述与前言中的悼念段落共同构成其条目。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生卒、职业转向、研究取向与展览项目有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "生卒与声誉",
+          "span": "L1614",
+          "quote": "Joe Colombo was born in Milan in 1930 and died in 1971 at the early age of forty-one, having attained international renown both for his design and his research.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "居住观",
+          "span": "L1614",
+          "quote": "His researches in ecology and ergonomics led him increasingly to view the individual habitat as a microcosm, which should serve as the point of departure for a macrocosm attainable in the future by means of coordinated structures created through programmed systems of production.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "住宅应适应人",
+          "span": "L1626",
+          "quote": "On the contrary, the dwelling should be adapted more and more to man, rather than the other way around.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "动态空间",
+          "span": "L1630",
+          "quote": "The space within this unit should be dynamic; that is, it should be in a continual state of transformation, so that a cubic space smaller than the conventional norm can nevertheless be exploited to the maximum, with a maximum economy in its interior arrangement.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "去世与项目",
+          "span": "L198",
+          "quote": "The sudden and untimely death of Joe Colombo, one of Italy's best-known designers, took place during the summer of 1971, while his project was in preparation.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "enzo-mari",
+      "title_zh": "恩佐·马里（Enzo Mari）",
+      "name_en": "Enzo Mari",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Enzo Mari",
+        "E. Mari",
+        "马里"
+      ],
+      "location": "意大利米兰",
+      "description_zh": "1932 年生、在米兰工作的设计师与理论研究者，长期研究视觉心理、知觉系统与设计方法。尽管其多件作品入选展览，他拒绝为展览设计环境，认为设计师唯一有效的行动领域是传播，唯一诚实的策略是更新语言（包括字母表）。他在图录中以《Proposal for Behavior》一文陈述这一立场。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "出生",
+          "value": "1932 年"
+        },
+        {
+          "field": "基地",
+          "value": "米兰"
+        },
+        {
+          "field": "研究",
+          "value": "视觉心理、知觉系统、设计方法"
+        },
+        {
+          "field": "展览立场",
+          "value": "拒绝设计环境，主张设计转向传播与语言更新"
+        }
+      ],
+      "context": "策展人在其文章前加编者按说明拒绝参展的经过，随后是 Mari 本人的《Proposal for Behavior》。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其出生、研究、拒绝参展的决定与替代主张有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "出生与基地",
+          "span": "L2516",
+          "quote": "Enzo Mari was born in 1932 and works in Milan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "拒绝参展",
+          "span": "L2518",
+          "quote": "Knowing Mr. Mari's position, the Museum extended him a formal invitation not to design an environment.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "替代主张",
+          "span": "L2518",
+          "quote": "He proposes, instead, that the only valid sphere of action for the designer is that of communications, and that the only honorable strategy open to him is that of renewing language — the alphabet included.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "传播观",
+          "span": "L2534",
+          "quote": "Producing art, and the philosophy related to it, are aspects of communication among mankind.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "gae-aulenti",
+      "title_zh": "盖·奥伦蒂（Gae Aulenti）",
+      "name_en": "Gae Aulenti",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Gae Aulenti",
+        "Aulenti",
+        "奥伦蒂"
+      ],
+      "location": "意大利米兰",
+      "description_zh": "在米兰活动的建筑师与设计师，毕业于米兰理工大学建筑系，曾在威尼斯与米兰大学教授建筑构图；1954—1962 年任《Casabella Continuità》编辑，1966—1969 年任意大利工业设计协会（ADI）副主席。其展览环境以城市为标准来构思家庭空间，用线性与角形构件组合出床、柜、书架与座位等可变区域。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师、设计师"
+        },
+        {
+          "field": "教育",
+          "value": "米兰理工大学建筑系"
+        },
+        {
+          "field": "编辑",
+          "value": "《Casabella Continuità》编辑（1954—1962）"
+        },
+        {
+          "field": "协会",
+          "value": "ADI 副主席（1966—1969）"
+        },
+        {
+          "field": "展览方案",
+          "value": "以三种构件组合床、柜、书架、座位等可变区域"
+        }
+      ],
+      "context": "其小传与环境自述位于“设计作为后设”组首位。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其教育、教职、编辑与协会职务、环境方案有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "教育",
+          "span": "L1489",
+          "quote": "Gae Aulenti, active as a designer in Milan, took her degree in architecture at the Politecnico in Milan, and has been assistant lecturer on architectural composition at the universities of Venice and Milan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "编辑与协会职务",
+          "span": "L1489",
+          "quote": "From 1954 to 1962, she was a member of the editorial staff of Casabella Continuità; and from 1966 to 1969 served as vice-president of the Association for Industrial Design (ADI).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "建筑观",
+          "span": "L1497",
+          "quote": "Architecture is concrete space, a positive thing that has as its substance the city, in which both private and collective factors join to transform nature through the exercise of reason and memory.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "家庭环境与城市",
+          "span": "L1507",
+          "quote": "A domestic environment should be designed in its general form, for its positive qualities can reside only in the sum of the conditions in accordance with which its spatial elements and attribution of meanings approach a synthesis, which is possible only by using and testing all the criteria applied to defining a city.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "设计原则",
+          "span": "L1513",
+          "quote": "The conscious principle in this design has been to achieve forms that could create experiences, and that could at the same time welcome everyone's experiences with the serenity of an effortless development, determined by an independent critical faculty.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "alberto-rosselli",
+      "title_zh": "阿尔贝托·罗塞利（Alberto Rosselli）",
+      "name_en": "Alberto Rosselli",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Alberto Rosselli",
+        "Rosselli",
+        "罗塞利"
+      ],
+      "location": "意大利米兰",
+      "description_zh": "1921 年生，毕业于米兰理工大学建筑系，1950 年起在米兰同时从事建筑与设计；1953 年创办并主编《Stile Industria》至 1963 年，曾任意大利工业设计协会（ADI）主席。其展览方案提出一种可扩展的移动住宅：运输时约 100 平方米，完全展开后可达 300 平方米，四侧沿伸缩轨道展开。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "出生",
+          "value": "1921 年"
+        },
+        {
+          "field": "教育",
+          "value": "米兰理工大学建筑系"
+        },
+        {
+          "field": "出版",
+          "value": "创办并主编《Stile Industria》（1953—1963）"
+        },
+        {
+          "field": "协会",
+          "value": "ADI 主席"
+        },
+        {
+          "field": "展览方案",
+          "value": "可扩展移动住宅：100 平方米展开至 300 平方米"
+        }
+      ],
+      "context": "其环境方案以“移动住宅”回应意大利住房与建造工业的僵局，属于“设计作为后设”的技术路线。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生平、出版与协会职务、移动住宅方案有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "生平",
+          "span": "L1664",
+          "quote": "Alberto Rosselli, born in 1921, completed his study of architecture at the Politecnico of Milan, and since 1950 has been active in that city as designer as well as architect.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "创办期刊",
+          "span": "L1664",
+          "quote": "In 1953, he founded the periodical Stile Industria, which he continued to direct until 1963.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "协会职务",
+          "span": "L1664",
+          "quote": "He has served as president of the ADI (Association for Industrial Design) and as a member of its Council.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "移动住宅理念",
+          "span": "L1670",
+          "quote": "But surely we can overcome the limitations of the mobile house by giving it a new form of expression, discovering in it the concept of the mobility of interior space, and of its transformation and connection with other spaces.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "扩展尺度",
+          "span": "L1678",
+          "quote": "Its special characteristic is that it can be transformed from over 1,000 square feet (100 square meters) when in transit, to a maximum of 3,230 square feet (300 square meters) when totally expanded.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "germano-celant",
+      "title_zh": "杰尔马诺·切兰特（Germano Celant）",
+      "name_en": "Germano Celant",
+      "type": "person",
+      "sub_type": "curator",
+      "aliases": [
+        "Germano Celant",
+        "Celant",
+        "切兰特"
+      ],
+      "location": "意大利都灵",
+      "description_zh": "都灵实验当代美术馆策展人，研究并讲授激进建筑与贫困艺术（arte povera），著有《Arte povera + Azioni Povere》《Art Povera》《Conceptual Art, Arte Povera, Land Art》等。他为本书撰写《Radical Architecture》，主张设计/建筑的重心应从建成物转向概念、行为与信息媒介。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "策展人、批评家"
+        },
+        {
+          "field": "任职",
+          "value": "都灵实验当代美术馆（Experimental Museum of Contemporary Art）"
+        },
+        {
+          "field": "研究",
+          "value": "激进建筑、贫困艺术、概念艺术"
+        },
+        {
+          "field": "本书文章",
+          "value": "《Radical Architecture》"
+        }
+      ],
+      "context": "其文章位于批评文章部分，为 Archizoom/Superstudio 等团体的“非建成”实践提供理论框架。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其策展职务、著作、研究领域与本书文章主旨有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "身份与任职",
+          "span": "L4363",
+          "quote": "Germano Celant is curator at the Experimental Museum of Contemporary Art in Turin and has lectured on radical architecture and arte povera at several American and Canadian colleges and universities, including the University of Minnesota, the College of Art and Design in Minneapolis, and the College of Visual Art, Toronto.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "写作计划",
+          "span": "L4363",
+          "quote": "currently, he is preparing a book on radical architecture.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "对设计政治的判断",
+          "span": "L4365",
+          "quote": "During the 1960s, the 'politics of design and architecture,' the activity of the designer and architect, were enhanced by a new slogan, capable of breathing new life into a sphere of action that for the past few decades had undergone sad vicissitudes and was demonstrably in a state of crisis, owing to its having fulfilled none of the main premises on which its operating strategy was based.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "对设计活动的批评",
+          "span": "L4373",
+          "quote": "All this is because designers and architects still regard the manufactured object and the constructed building as the sole and inevitable bases for their own activity.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "信息即建筑",
+          "span": "L4397",
+          "quote": "Information is architecture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "建筑师作为媒介",
+          "span": "L4423",
+          "quote": "the architect or designer, also, with his own behavioral and imaginative ideological office, has become a medium — the architect as architecture.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposer_of",
+          "target": "concept/radical-architecture",
+          "note": "以《Radical Architecture》一文系统提出并命名该范畴"
+        }
+      ]
+    },
+    {
+      "slug": "alessandro-mendini",
+      "title_zh": "亚历山德罗·门迪尼（Alessandro Mendini）",
+      "name_en": "Alessandro Mendini",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": [
+        "Alessandro Mendini",
+        "Mendini",
+        "门迪尼"
+      ],
+      "location": "意大利米兰",
+      "description_zh": "1959 年毕业于米兰理工大学建筑系，长期从事建筑与设计理论研究；1965—1970 年任《Casabella》主编，后为该刊编委。其文章把设计定义为“人有意识地塑造世界表面”，并批评意大利市场缺乏以社区为委托人的“社会设计”，把风格竞争与产品更新视为消费体制的产物。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "教育",
+          "value": "米兰理工大学建筑系（1959）"
+        },
+        {
+          "field": "编辑",
+          "value": "《Casabella》主编（1965—1970）"
+        },
+        {
+          "field": "研究",
+          "value": "设计理论、批评、视觉工程"
+        },
+        {
+          "field": "本书文章",
+          "value": "论意大利设计市场、文化需求与教育问题"
+        }
+      ],
+      "context": "其文章位于批评文章部分，从市场、文化需求与教育三方面分析意大利设计。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其教育、编辑职务、设计定义与市场批评有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "教育与身份",
+          "span": "L4234",
+          "quote": "Alessandro Mendini, who received his degree in architecture from the Politecnico of Milan in 1959, is a practicing architect especially concerned with theoretical and critical studies.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "编辑职务",
+          "span": "L4234",
+          "quote": "From 1965 to 1970, he was editor-in-chief of Casabella and is currently a member of its editorial staff.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "设计定义",
+          "span": "L4236",
+          "quote": "Design is the process whereby mankind should accomplish a conscious formation of the world's surfaces, in order to create symbolic and functional surroundings appropriate to his life.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "社会设计的缺失",
+          "span": "L4257",
+          "quote": "There is a total lack of interest in so-called 'social design,' in which the patron is the community, not a private individual, and in which the object fulfils a specific service and not merely a need stimulated by the object itself and the bombardment of advertising.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "对意大利市场的批评",
+          "span": "L4263",
+          "quote": "The very serious deficiency of the Italian market must be strongly denounced, inasmuch as it also implicates industrial design in its acts of conditioning and violence.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kartell",
+      "title_zh": "卡特尔（Kartell）",
+      "name_en": "Kartell",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Kartell",
+        "卡特尔"
+      ],
+      "location": "意大利米兰",
+      "description_zh": "意大利塑料家具与家居用品公司，1950 年代成立后长期在塑料设计领域处于领先地位。其彩色塑料家具以低价格、持续变化与可替换性为特征，被 Argan 视为以“符号”取代物品物质价值的激进提案，也是意大利设计工业面向大众市场的一个案例。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "塑料家具与家居用品公司"
+        },
+        {
+          "field": "成立",
+          "value": "1950 年代（本书称“这一时期”）"
+        },
+        {
+          "field": "领域",
+          "value": "塑料家具、灯具、小型家居用品"
+        },
+        {
+          "field": "设计特征",
+          "value": "低价、彩色、持续变化、以符号性取代物质价值"
+        }
+      ],
+      "context": "Gregotti 的历史文章把 Kartell 的成立列为战后意大利设计产业化的标志之一；Argan 的批评文章则分析其塑料家具的文化意义。",
+      "controversy": "",
+      "admission": {
+        "role": "context",
+        "reason": "来源对其成立、行业地位与产品设计特征有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "成立与行业地位",
+          "span": "L3573",
+          "quote": "Other developments of this time included the founding of Kartell, which for many years was to exercise leadership in the field of design in plastic materials (fig. 26); Solari, which collaborated with the BBPR design group in the field of electric clocks (fig. 27); and the activities of Pellizzari, an exceptional intellectual industrialist keenly aware of the importance of design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "产品主张",
+          "span": "L4224",
+          "quote": "Kartell's production of household furniture made of colored plastic advanced a radically new proposition.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "形式与符号",
+          "span": "L4224",
+          "quote": "The shapes are not governed by any fixed or precise aesthetic notions but serve as typical signs.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "物品性质",
+          "span": "L4224",
+          "quote": "The 'thing,' besides not being of any great intrinsic worth, and therefore not requiring preservation indefinitely, is also light, resilient, and almost transparent.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "italy-new-domestic-landscape-catalog",
+      "title_zh": "《意大利：新的家庭景观》图录",
+      "name_en": "Italy: The New Domestic Landscape (catalogue)",
+      "type": "publication",
+      "sub_type": "catalog",
+      "aliases": [
+        "Italy: The New Domestic Landscape catalogue",
+        "Italy: the new domestic landscape achievements and problems of Italian design"
+      ],
+      "location": "纽约 / 佛罗伦萨",
+      "description_zh": "1972 年 MoMA 展览“Italy: The New Domestic Landscape”的图录，由 Emilio Ambasz 编辑，MoMA 与佛罗伦萨 Centro Di 合作出版，1972 年 4 月在意大利印刷。全书按展览结构分为对象、环境、历史文章与批评文章四部分，并附设计项目、总结与制作人员名单。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "编者",
+          "value": "Emilio Ambasz"
+        },
+        {
+          "field": "出版",
+          "value": "The Museum of Modern Art 与 Centro Di（佛罗伦萨）合作"
+        },
+        {
+          "field": "印刷",
+          "value": "1972 年 4 月，意大利"
+        },
+        {
+          "field": "发行",
+          "value": "非英语国家由 Centro Di 发行；美国由 New York Graphic Society 发行"
+        },
+        {
+          "field": "结构",
+          "value": "对象、环境、历史文章、批评文章、总结"
+        }
+      ],
+      "context": "该图录既是本批次的证据来源，也是展览的文献载体；版权页与致谢页提供其书目信息。",
+      "controversy": "",
+      "admission": {
+        "role": "source_document",
+        "reason": "来源即该图录本身，版权页、编者署名与出版说明提供书目事实"
+      },
+      "claims": [
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "编者",
+          "span": "L47",
+          "quote": "Edited by Emilio Ambasz",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "书目号",
+          "span": "L49",
+          "quote": "Library of Congress Catalog Card Number 73-164878",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "印刷",
+          "span": "L53",
+          "quote": "Printed in Italy, April 1972",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "发行",
+          "span": "L54",
+          "quote": "Distributed in non-English-speaking countries by Centro Di, 1r piazza de' Mozzi, 50125 Florence",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "制作",
+          "span": "L56",
+          "quote": "Produced by Centro Di, Florence",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "编辑协调",
+          "span": "L57",
+          "quote": "Coordinating editor: Helen M. Franc",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "ambasz-italy-new-domestic-landscape-1972",
+          "field": "出版说明",
+          "span": "L220",
+          "quote": "This publication is issued by The Museum of Modern Art in collaboration with Centro Di of Florence, where it was designed and produced.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/emilio-ambasz",
+          "note": "图录由 Ambasz 编辑（编者署名）"
+        },
+        {
+          "predicate": "published_by",
+          "target": "institution/museum-of-modern-art",
+          "note": "由 MoMA 与 Centro Di 合作出版"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/domestic-landscape",
+          "note": "图录围绕“家庭景观”组织对象、环境与评论"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/counterdesign",
+          "note": "图录系统呈现反设计立场"
+        }
+      ]
+    }
+  ]
+}
