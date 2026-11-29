@@ -50,3 +50,11 @@ location: ""
 
 **与institution**
 - `founder_of`（出）：[贝扎雷艺术与手工艺学校](../institution/bezalel-school-of-arts-and-crafts.md)。斯科特兹创办贝扎雷艺术与手工艺学校
+- `influenced_by`（入）：[伦敦贝扎雷协会](../institution/london-bezalel-association.md)。受Schatz号召而成立，为其学校募款
+
+**与publication**
+- `authored_by`（入）：[《耶路撒冷重建》](../publication/jerusalem-rebuilt-1925.md)。Schatz所著乌托邦小说
+
+**与concept**
+- `proposed_by`（入）：[犹太房间（家中犹太角落）](../concept/the-jewish-room.md)。Schatz在《犹太房间》一文中提出该家居观念
+- `proposed_by`（入）：[犹太生产力](../concept/jewish-productivity.md)。Schatz在1919年演讲中将其表述为贝扎雷的办学规则

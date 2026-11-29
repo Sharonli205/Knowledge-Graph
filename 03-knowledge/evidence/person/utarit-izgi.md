@@ -1,0 +1,9 @@
+# 证据：utarit-izgi
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-utarit-izgi-001 | units/person/utarit-izgi | 教育与出生 | can-gurpinar-furniture-design-history-turkey-2021 | L123 | Born in İstanbul in 1920, Utarit İzgi graduates from Galatasaray High School and İstanbul State Academy of Fine Arts Department of Architecture. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
+| evd-utarit-izgi-002 | units/person/utarit-izgi | 师承 | can-gurpinar-furniture-design-history-turkey-2021 | L123 | Following his graduation in 1946, he does not embark upon constructing buildings for ten years; instead, as soon as he finishes university, he becomes the assistant of Sedad Hakkı Eldem. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
+| evd-utarit-izgi-003 | units/person/utarit-izgi | 任教 | can-gurpinar-furniture-design-history-turkey-2021 | L123 | He continues to teach courses on fine structure, architectural project studio, and interior architecture studio at the Department of Decorative Arts. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
+| evd-utarit-izgi-004 | units/person/utarit-izgi | 业务重心 | can-gurpinar-furniture-design-history-turkey-2021 | L123 | as of 1952, his work focuses on residences and office buildings, organisation of interior space, and furniture design both individually and in collaboration with his colleagues | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
+| evd-utarit-izgi-005 | units/person/utarit-izgi | GİMA 项目 | can-gurpinar-furniture-design-history-turkey-2021 | L136 | The store's project and its supervision are entrusted to Utarit İzgi and Önder Küçükerman. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |

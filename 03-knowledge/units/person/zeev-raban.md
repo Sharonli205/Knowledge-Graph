@@ -47,3 +47,6 @@ location: ""
 
 **与institution**
 - `founder_of`（出）：[工业艺术工作室](../institution/industrial-art-studio.md)。拉班与古尔-阿里创办工业艺术工作室
+
+**与work**
+- `created_by`（入）：[贝扎雷圣柜](../work/bezalel-holy-ark.md)。Raban主持设计制作

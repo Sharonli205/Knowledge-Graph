@@ -49,3 +49,13 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[金属镶嵌（大马士革工艺）](../procedure/damascene-work.md)。贝扎雷学校开设金属镶嵌工作室
+
+**与publication**
+- `published_by`（入）：[《贝扎雷档案》季刊](../publication/bezalel-archives-yelkot-bezalel.md)。由贝扎雷学校刊行
+
+**与work**
+- `created_by`（入）：[莫泽委托贝扎雷地毯](../work/moser-carpet.md)。由贝扎雷地毯织造部制作
+- `created_by`（入）：[贝扎雷宣传明信片套装](../work/bezalel-postcard-sets.md)。贝扎雷学校发行用于宣传其工作坊
+
+**与institution**
+- `part_of`（入）：[贝扎雷地毯织造工作坊](../institution/bezalel-carpet-weaving-workshop.md)。贝扎雷学校下属的第一个工艺工作坊

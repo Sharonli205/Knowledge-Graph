@@ -1,0 +1,609 @@
+{
+  "batch": "can-gurpinar-furniture-design-history-turkey-2021-batch1",
+  "source_ids": ["can-gurpinar-furniture-design-history-turkey-2021"],
+  "items": [
+    {
+      "slug": "dolmabahce-palace",
+      "title_zh": "多尔玛巴赫切宫",
+      "name_en": "Dolmabahçe Palace",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Dolmabahçe Palace", "Dolmabahçe Sarayı", "多尔玛巴赫切宫"],
+      "location": "伊斯坦布尔",
+      "description_zh": "奥斯曼帝国宫殿，1843 年在拆除贝西克塔什宫后动工，1856 年建成，由 Garabet 与 Nicogos Balyan 设计。新巴洛克风格的外观、内立面与装饰配合洛可可家具，体现当时的西化倾向，平面则类似大型土耳其住宅。宫殿家具部分购自欧洲、美国与远东，部分购自加拉塔、佩拉和尼什塔什的店铺；论文将其视为西式家具进入土耳其室内空间的最早实例之一。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "奥斯曼帝国宫殿"},
+        {"field": "地点", "value": "伊斯坦布尔贝西克塔什"},
+        {"field": "建成", "value": "1856 年（1843 年动工）"},
+        {"field": "设计者", "value": "Garabet Balyan、Nicogos Balyan"},
+        {"field": "风格", "value": "新巴洛克外观与装饰，洛可可家具"},
+        {"field": "家具来源", "value": "欧洲、美国、远东，以及加拉塔、佩拉、尼什塔什的店铺"}
+      ],
+      "context": "论文以多尔玛巴赫切宫作为土耳其现代家具史的第一个里程碑，认为它象征国家从旧土耳其街区迁往新式宫殿的现代化转向。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段叙述其建造、建筑风格、家具采购方式与家具史意义，并明确将其作为论文起点"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "建造",
+          "span": "L51",
+          "quote": "The foundations of Dolmabahçe Palace, designed by Garabet and Nicogos Balyan, are laid the same year, and the building was completed in 1856.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "建筑风格",
+          "span": "L51",
+          "quote": "While Neo-Baroque style dominates its interior and exterior façades and ornaments in line with the period's Westernisation tendencies, the palace resembles a large Turkish House regarding its architectural plan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "家具风格",
+          "span": "L51",
+          "quote": "The furniture chosen to suit the preponderant decoration is in Rococo style; the interior space design is modelled after Western palaces.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "家具采购",
+          "span": "L51",
+          "quote": "Some of the furniture of Dolmabahçe Palace is procured from Europe, the USA and the Far East.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "家具的移动性",
+          "span": "L51",
+          "quote": "Sitting, study and storage units that used to exist inside the building as a part/ an extension of it detach from the building for the first time and become \"mobile\" as the Turkish word for furniture (mobilya) implies",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "历史意义",
+          "span": "L51",
+          "quote": "The Palace can be considered one of the first examples wherein furniture, in what we could call the Western sense, enters the domestic space in Turkey.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/istanbul", "note": "宫殿位于伊斯坦布尔贝西克塔什"}
+      ]
+    },
+    {
+      "slug": "hereke-imperial-factory",
+      "title_zh": "赫雷凯帝国工厂",
+      "name_en": "Hereke Imperial Factory",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["Hereke Imperial Factory", "Hereke Fabrika-i Humayunu", "赫雷凯帝国工厂", "Hereke 帝国工厂"],
+      "location": "赫雷凯",
+      "description_zh": "1843 年创立的帝国丝织工厂，1845 年以 Hereke Fabrika-i Humayunu 之名投产，为当时在建的宫殿供应软包与帷幔，并从法国引进提花织机与设计师。1891 年在苏丹阿卜杜勒哈米德二世赞助下，以一百台新织机开始生产地毯，工匠来自锡瓦斯、拉迪克与马尼萨，先按宫廷提供的样稿织造，后发展出正宗的赫雷凯风格。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "帝国丝织与地毯工厂"},
+        {"field": "创立", "value": "1843 年"},
+        {"field": "投产", "value": "1845 年"},
+        {"field": "地点", "value": "赫雷凯"},
+        {"field": "产品", "value": "丝织软包与帷幔；1891 年起生产地毯"},
+        {"field": "赞助", "value": "苏丹阿卜杜勒哈米德二世（1876–1909 在位）"}
+      ],
+      "context": "论文将赫雷凯工厂列为晚期奥斯曼家具与室内装饰生产的另一关键里程碑，说明宫殿需求如何带动本土丝织与地毯业。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段叙述其创立、投产、产品、技术引进与地毯生产转型，构成实质机构史"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "创立与投产",
+          "span": "L53",
+          "quote": "founded in 1843, the Hereke Factory begins production in 1845 under the name Hereke Fabrika-i Humayunu (Hereke Imperial Factory) to meet the upholstery and drapery needs of the palaces under construction at the time.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "地毯生产",
+          "span": "L53",
+          "quote": "In 1891, which could be considered a milestone year for Ottoman carpet weaving, Hereke Imperial Factory starts manufacturing carpets with one hundred new looms, almost half a century after its establishment.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "工匠与风格",
+          "span": "L53",
+          "quote": "with artisans brought from Sivas, Ladik and Manisa, the craftsmen are first asked to weave sample patterns provided by the court, which are later elaborated to create an authentic Hereke style.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "丝织地位",
+          "span": "L53",
+          "quote": "Jacquard Ioom and designers are brought from France for the Hereke Factory, the most comprehensive factory for silk weaving yet established in the Ottoman Empire, and production is launched.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "maison-psalty",
+      "title_zh": "普萨尔蒂家具工坊",
+      "name_en": "Maison Psalty",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Maison Psalty", "Psalty", "普萨尔蒂家具工坊"],
+      "location": "伊斯坦布尔",
+      "description_zh": "1867 年由 Jean Psalty 在贝伊奥卢开设的家具工坊，把欧洲时尚潮流引入奥斯曼帝国，有时甚至直接模仿。其家具主要受宫廷圈与富裕家庭青睐，在伊斯坦布尔拥有四家店铺，并进口奥地利 Thonet 椅；所有售出的家具，包括进口品，都贴有店铺标签。公司也设计室内空间并常在当时的报纸上刊登广告，1952 年关闭。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "家具工坊与商店"},
+        {"field": "创立", "value": "1867 年"},
+        {"field": "创立者", "value": "Jean Psalty"},
+        {"field": "地点", "value": "伊斯坦布尔贝伊奥卢"},
+        {"field": "店铺", "value": "四家，含 İstiklal 大街、加拉塔、1893 年 Tünel、1913 年 Tepebaşı"},
+        {"field": "关闭", "value": "1952 年"}
+      ],
+      "context": "论文以 Maison Psalty 说明晚期奥斯曼家具零售与工坊如何把欧洲时尚、进口家具与店铺品牌带入伊斯坦布尔市场。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段叙述其创立者、经营方式、店铺网络、进口与品牌实践及关闭时间"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "创立",
+          "span": "L61",
+          "quote": "Furniture Workshop in Beyoğlu opened by Jean Psalty in 1867, adapts the fashion trends in Europa to the Ottoman Empire, at times altogether imitating them.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "客户与店铺",
+          "span": "L61",
+          "quote": "Psalty, whose furniture is preferred mostly by the court circles and affluent families, owns four shops, including one on İstiklal Avenue and one in Galata, in addition to those opened in Tünel in 1893 and Tepebaşı in 1913.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "进口与品牌",
+          "span": "L61",
+          "quote": "Known to have also imported \"Thonet\" chairs from Austria during this period, all furniture sold in Psalty, including imports; bear the store's label.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "关闭",
+          "span": "L61",
+          "quote": "The Psalty Furniture Decoration Company, which also designs interior spaces and is often found to advertise in the newspapers of the period, closes down in 1952",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/istanbul", "note": "工坊与店铺位于伊斯坦布尔贝伊奥卢一带"}
+      ]
+    },
+    {
+      "slug": "arkitekt",
+      "title_zh": "《Arkitekt》杂志",
+      "name_en": "Arkitekt",
+      "type": "publication",
+      "sub_type": "journal",
+      "aliases": ["Arkitekt", "Arkitekt magazine", "《Arkitekt》杂志"],
+      "location": "土耳其",
+      "description_zh": "土耳其建筑期刊，1930 年代给予室内空间与家具布置更多版面，建筑师由此从只设计自建建筑的室内，转向也设计家具。其创办人、建筑师 Zeki Sayar 于 1950 年发表《Mobilya Meselesi》，称在国内几乎不可能找到好家具；1931 年 Sedad Hakkı Eldem 也在其上发表《Mobilya》，主张家具形式应由建筑师决定。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "建筑期刊"},
+        {"field": "创办人", "value": "Zeki Sayar（建筑师）"},
+        {"field": "相关文章", "value": "Sedad Hakkı Eldem《Mobilya》（1931）；Zeki Sayar《Mobilya Meselesi》（1950）"},
+        {"field": "作用", "value": "扩大室内与家具设计的讨论版面"}
+      ],
+      "context": "论文用《Arkitekt》说明早期共和国时期建筑话语如何把家具纳入建筑师的职责范围，并成为家具问题讨论的公共平台。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次具体陈述该刊对室内与家具的关注、创办人身份及两篇家具文章，超出单句提及"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "编辑取向",
+          "span": "L71",
+          "quote": "The journal Arkitekt devotes more coverage to interior spaces and furniture arrangements.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "建筑师角色转变",
+          "span": "L71",
+          "quote": "Architects, who only designed the interior spaces of their buildings, also start to design furniture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "创办人",
+          "span": "L89",
+          "quote": "Zeki Sayar, the founder of the Arkitekt magazine and an architect",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "家具问题",
+          "span": "L89",
+          "quote": "In his article Mobilya Meselesi (The Furniture Question) Zeki Sayar, the founder of the Arkitekt magazine and an architect, says that finding good furniture, particularly in the country is virtually impossible.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "Eldem 的家具主张",
+          "span": "L77",
+          "quote": "In his article titled Mobilya (Furniture) he emphasises, that, in order to suit people’s taste and needs, and at the same time be simple and affordable, furniture forms must be determined by an architect (Eldem, 1931).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "yalova-thermal-hotel",
+      "title_zh": "亚洛瓦温泉酒店",
+      "name_en": "Yalova Thermal Hotel",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["Yalova Thermal Hotel", "Yalova Termal Otel", "亚洛瓦温泉酒店"],
+      "location": "亚洛瓦",
+      "description_zh": "1934 年由 Sedad Hakkı Eldem 设计，室内设计师 Fazıl Aysu 参与其室内空间与家具设计。据 Eldem 本人说法，这是土耳其首次从外部到内部、直至最细微之处都统一设计的项目：家具、门把手、灯具、地毯、帷幔与窗帘均按建筑师图纸定制。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "温泉酒店"},
+        {"field": "地点", "value": "亚洛瓦"},
+        {"field": "设计", "value": "Sedad Hakkı Eldem，1934 年"},
+        {"field": "室内与家具", "value": "Fazıl Aysu"},
+        {"field": "特点", "value": "建筑、室内、家具与陈设整体统一设计"}
+      ],
+      "context": "论文以亚洛瓦温泉酒店说明 1930 年代土耳其建筑师的“总体设计”观念如何延伸到家具与固定陈设。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源具体叙述其设计者、年份、室内合作者与整体设计方式，并引述 Eldem 的评价"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "设计",
+          "span": "L79",
+          "quote": "Sedad Hakkı Eldem worked together with Fazıl Aysu, an important interior designer, for the interior space and furniture design of the Yalova Thermal Hotel, designed by Eldem in 1934.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "总体设计",
+          "span": "L79",
+          "quote": "In Eldem's words, for the first time in the county, all projects down to the very last detail, from the exterior to the interior, were unified.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "定制家具与陈设",
+          "span": "L79",
+          "quote": "The furniture, doorknobs, lamps, carpets, drapery, and curtains were all tailor-made in accordance with the drawings of an architect (Tanju and Tanyeli, 2009).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/sedad-eldem", "note": "Sedad Hakkı Eldem 设计该酒店，并与 Fazıl Aysu 合作室内与家具"}
+      ]
+    },
+    {
+      "slug": "moderno",
+      "title_zh": "Moderno 家具公司",
+      "name_en": "Moderno",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Moderno", "Moderno 家具公司"],
+      "location": "伊斯坦布尔",
+      "description_zh": "1953 年 10 月 8 日由 Fazıl Aysu 与 Baki Aktar 共同创立的家具公司，经营家具制造、室内设计与材料供应。公司在贝伊奥卢设有展厅，在邻楼设工厂，在吉汉吉尔另设工坊、工厂与仓库，并在加拉塔的 Arşimidis Han 设办公室；İlhan Koman、Şadi Çalık、Nuri Doğan 等曾与之合作，1966 年因财务问题关闭。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "家具制造与室内设计公司"},
+        {"field": "创立", "value": "1953 年 10 月 8 日"},
+        {"field": "创立者", "value": "Fazıl Aysu、Baki Aktar"},
+        {"field": "地点", "value": "伊斯坦布尔"},
+        {"field": "业务", "value": "家具制造、室内设计、材料供应"},
+        {"field": "关闭", "value": "1966 年"}
+      ],
+      "context": "论文将 Moderno 列为 1950 年代伊斯坦布尔家具设计师自营工坊与商店的代表之一。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源具体叙述其创立者、日期、空间分布、合作者与关闭原因"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "创立",
+          "span": "L95",
+          "quote": "One of them is Moderno, cofounded by Fazıl Aysu and Baki Aktar on October 8, 1953.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "业务与空间",
+          "span": "L95",
+          "quote": "Active in furniture manufacturing, interior design and material supply, Moderno owns a showroom in Beyoğlu, a manufactory in the adjoining building, a second workshop, manufactory and storage room in Cihangir, and an office in Galata Arşimidis Han.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "合作者",
+          "span": "L95",
+          "quote": "Among the several figures that have worked with the company alongside its founders are İlhan Koman, Şadi Çalık and Nuri Doğan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "关闭",
+          "span": "L95",
+          "quote": "Moderno closes down in 1966 due to financial troubles.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/istanbul", "note": "展厅、工厂与办公室均位于伊斯坦布尔"}
+      ]
+    },
+    {
+      "slug": "sim-mobilya",
+      "title_zh": "Sim 家具公司",
+      "name_en": "Sim Mobilya",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Sim Mobilya", "Sim Furniture Company", "Sim 家具公司"],
+      "location": "土耳其",
+      "description_zh": "由 Mehmet İrfan Dolgun 创立的家具公司。1957 年生产土耳其家具业首个批量生产的便携扶手椅，并成为首家在软包中使用压缩钉枪的工厂；1972 年生产土耳其首个批量生产的沙发床，1975 年向利比亚出口部分产品，成为土耳其首家家具出口商。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "家具制造公司"},
+        {"field": "创立者", "value": "Mehmet İrfan Dolgun"},
+        {"field": "首个批量扶手椅", "value": "1957 年"},
+        {"field": "首个批量沙发床", "value": "1972 年"},
+        {"field": "首次出口", "value": "1975 年出口利比亚"}
+      ],
+      "context": "论文以 Sim 家具说明战后土耳其家具业从手工小作坊转向批量生产与出口的工业化节点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源具体列举其创立者与多项“土耳其首次”的生产与出口记录，构成实质机构史"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "创立与首个产品",
+          "span": "L106",
+          "quote": "Established by Mehmet İrfan Dolgun, Sim Furniture Company produces the first mass-produced portable armchair model in the furniture industry in Turkey in 1957.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "软包技术",
+          "span": "L106",
+          "quote": "Sim Mobilya also goes down in history as the first factory that uses compression nail gun for upholstery.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "沙发床",
+          "span": "L106",
+          "quote": "In 1972, it produces the first mass-produced sofa bed in Turkey.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "出口",
+          "span": "L106",
+          "quote": "With some of its production exported to Libya in 1975, Sim Furniture becomes Turkey's first furniture exporter (URL-2).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "nezih-eldem",
+      "title_zh": "内齐赫·埃尔登",
+      "name_en": "Nezih Eldem",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Nezih Eldem", "内齐赫·埃尔登"],
+      "location": "伊斯坦布尔",
+      "description_zh": "1921 年生于伊斯坦布尔，1944 年毕业于美术学院建筑系，同年开始教授建筑测绘与自由绘画课程。他曾任 Paul Bonatz 的助手，1952 年赴意大利修读 Gio Ponti 在米兰理工学院的课程，并在 Ponti 事务所参与建筑与工业产品设计，同时负责土耳其制造的阿尼特卡比尔（Anıtkabir）马赛克与青铜栏杆。1954 年任副教授、1962 年任教授，1988 年退休；以安卡拉市政厅（1949）等建筑及历史建筑适应性再利用的室内项目著称。",
+      "description_en": "",
+      "body": [
+        {"field": "生", "value": "1921 年，伊斯坦布尔"},
+        {"field": "身份", "value": "建筑师、教授"},
+        {"field": "学历", "value": "美术学院建筑系，1944 年"},
+        {"field": "师承", "value": "Paul Bonatz 助手；Gio Ponti 课程与事务所"},
+        {"field": "任教", "value": "1954 年副教授，1962 年教授，1988 年退休"},
+        {"field": "代表作", "value": "安卡拉市政厅（1949）"}
+      ],
+      "context": "论文把 Nezih Eldem 列为 1960–1970 年代以教授兼职业设计师身份出现在家具与室内设计舞台的代表人物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段叙述其生平、教育、师承、任教、代表建筑与室内项目，实质陈述充分"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "早年与教育",
+          "span": "L119",
+          "quote": "Born in 1921 in İstanbul, he participates in State Painting Exhibitions and all Istanbul and Ankara exhibitions of the Association of Fine Arts, of which he becomes a member at the age of fifteen.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "任教起点",
+          "span": "L119",
+          "quote": "After graduating from the Department of Architecture at the Academy of Fine Arts in 1944, Eldem starts to teach architectural survey and freestyle painting courses at the School of Engineering Department of Architecture in the same year.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "意大利经历",
+          "span": "L119",
+          "quote": "He travels to Italy in 1952 and participates in courses given by Gio Ponti in the Polytechnic University of Milan, as well as contributing to some architectural and industrial product designs in Ponti’s office.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "阿尼特卡比尔工程",
+          "span": "L119",
+          "quote": "During his two years in Italy, he is also in charge of designing and overseeing the production of the mosaics and bronze railings of Anıtkabir manufactured in his country.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "历史地位",
+          "span": "L119",
+          "quote": "He can be deemed as one of the most significant designers of the 20th century Turkey, not only with the prominent buildings he designs, most notably the building of Ankara Municipality completed in 1949, but also with his interior design projects.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/gio-ponti", "note": "1952 年在米兰修读 Ponti 的课程，并在其事务所参与建筑与工业产品设计"}
+      ]
+    },
+    {
+      "slug": "utarit-izgi",
+      "title_zh": "乌塔里特·伊兹吉",
+      "name_en": "Utarit İzgi",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Utarit İzgi", "乌塔里特·伊兹吉"],
+      "location": "伊斯坦布尔",
+      "description_zh": "1920 年生于伊斯坦布尔，毕业于加拉塔萨雷高中与国立美术学院建筑系。1946 年毕业后十年不从事建筑设计，而是先任 Sedad Hakkı Eldem 的助手，后在伊斯坦布尔理工大学建筑学院任教。1952 年起专注住宅、办公楼、室内空间组织与家具设计，先后主持 Utarit İzgi+Mahmut、M6、M3、Armo 等事务所，1980 年创立 Utarit İzgi 建筑事务所；1966 年与 Önder Küçükerman 共同负责安卡拉 GİMA 商店项目。",
+      "description_en": "",
+      "body": [
+        {"field": "生", "value": "1920 年，伊斯坦布尔"},
+        {"field": "身份", "value": "建筑师、室内设计师、教授"},
+        {"field": "学历", "value": "加拉塔萨雷高中；国立美术学院建筑系，1946 年"},
+        {"field": "师承", "value": "Sedad Hakkı Eldem 的助手"},
+        {"field": "事务所", "value": "Utarit İzgi+Mahmut（1956–1959）、M6（1959–1962）、M3（1962–1975）、Armo（1975–1980）、Utarit İzgi Architecture Firm（1980–2003）"},
+        {"field": "代表项目", "value": "安卡拉 GİMA 商店（1966）"}
+      ],
+      "context": "论文把 Utarit İzgi 列为以室内设计与家具设计见长的职业建筑师，并以其事务所序列说明战后土耳其设计实践的组织方式。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段叙述其生平、师承、任教、事务所沿革与代表项目，实质陈述充分"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "教育与出生",
+          "span": "L123",
+          "quote": "Born in İstanbul in 1920, Utarit İzgi graduates from Galatasaray High School and İstanbul State Academy of Fine Arts Department of Architecture.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "师承",
+          "span": "L123",
+          "quote": "Following his graduation in 1946, he does not embark upon constructing buildings for ten years; instead, as soon as he finishes university, he becomes the assistant of Sedad Hakkı Eldem.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "任教",
+          "span": "L123",
+          "quote": "He continues to teach courses on fine structure, architectural project studio, and interior architecture studio at the Department of Decorative Arts.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "业务重心",
+          "span": "L123",
+          "quote": "as of 1952, his work focuses on residences and office buildings, organisation of interior space, and furniture design both individually and in collaboration with his colleagues",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "GİMA 项目",
+          "span": "L136",
+          "quote": "The store's project and its supervision are entrusted to Utarit İzgi and Önder Küçükerman.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/sedad-eldem", "note": "毕业后即任 Sedad Hakkı Eldem 的助手"}
+      ]
+    },
+    {
+      "slug": "onder-kucukerman",
+      "title_zh": "恩德尔·屈丘克曼",
+      "name_en": "Önder Küçükerman",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Önder Küçükerman", "Onder Kucukerman", "恩德尔·屈丘克曼"],
+      "location": "伊斯坦布尔",
+      "description_zh": "1939 年生，1965 年毕业于国立美术学院并留校任助教。1971 年在该学院创立土耳其第一个工业设计系并任系主任至 1980 年，1987–1993 年两度任米马尔·希南大学建筑学院院长，至 2006 年退休。他认为设计必须以工业为基础；1984–1992 年任总理府与文化旅游部部委顾问，为土耳其传统工业资源的设计与创意发展制定项目；1966 年与 Utarit İzgi 共同负责安卡拉 GİMA 商店项目。",
+      "description_en": "",
+      "body": [
+        {"field": "生", "value": "1939 年"},
+        {"field": "身份", "value": "工业设计师、教授"},
+        {"field": "学历", "value": "国立美术学院，1965 年"},
+        {"field": "创建", "value": "土耳其第一个工业设计系（1971）"},
+        {"field": "行政", "value": "米马尔·希南大学建筑学院院长（1987–1993）"},
+        {"field": "退休", "value": "2006 年"}
+      ],
+      "context": "论文将 Önder Küçükerman 列为 1970 年代以教授身份主导家具与工业设计制度建设的核心人物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段叙述其学历、建系、行政职务、顾问工作与设计观点，实质陈述充分"
+      },
+      "claims": [
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "教育与任教",
+          "span": "L140",
+          "quote": "Born in 1939, Önder Küçükerman graduates from İstanbul State Academy of Fine Arts in 1965 and begins to work as a teaching assistant in the same institution.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "创建工业设计系",
+          "span": "L140",
+          "quote": "In 1971, he establishes the first industrial design department in Turkey at the academy and serves as the department chair until 1980.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "行政职务",
+          "span": "L140",
+          "quote": "Between 1987 and 1993, he works as Dean of the Faculty of Architecture at Mimar Sinan University for two terms and serves as the chair of the Department of Industrial Design from 1971 onwards until his retirement in 2006.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "设计观点",
+          "span": "L140",
+          "quote": "Küçükerman believes that the design must be industrially grounded, and, in his own words, his one-onone relationship with furniture design comes to a halt.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "can-gurpinar-furniture-design-history-turkey-2021",
+          "field": "部委顾问",
+          "span": "L140",
+          "quote": "Between 1984 and 1992, as an advisor to state ministries under the Prime Ministry and the Ministry of Culture and Tourism, he prepares projects explicitly aimed at the multidimensional organisation, development and enhancement of traditional industrial resources in Turkey from the perspectives of design and creativity.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

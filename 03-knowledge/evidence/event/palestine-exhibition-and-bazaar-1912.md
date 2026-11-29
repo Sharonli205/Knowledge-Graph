@@ -1,0 +1,8 @@
+# 证据：palestine-exhibition-and-bazaar-1912
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-palestine-exhibition-and-bazaar-1912-001 | units/event/palestine-exhibition-and-bazaar-1912 | 时间与展品 | bentley-bezalel-school-1906-1929 | L503 | In May 1912 Bezalel objects were brought to London in large quantities as part of the Palestine Exhibition and Bazaar. | basic_fact | thesis_bentley-bezalel-school-1906-1929 | — |
+| evd-palestine-exhibition-and-bazaar-1912-002 | units/event/palestine-exhibition-and-bazaar-1912 | 组织与目的 | bentley-bezalel-school-1906-1929 | L503 | The exhibition was organised by leading members of the Anglo-Jewish community to raise awareness of Jewish work in Palestine and funds for two Jerusalem schools; the Evelina de Rothschild School for Girls and the Bezalel School of Arts and Crafts. | basic_fact | thesis_bentley-bezalel-school-1906-1929 | — |
+| evd-palestine-exhibition-and-bazaar-1912-003 | units/event/palestine-exhibition-and-bazaar-1912 | 政治距离 | bentley-bezalel-school-1906-1929 | L513 | The organisers made a concerted effort to disassociate the exhibition from the Zionist movement. | basic_fact | thesis_bentley-bezalel-school-1906-1929 | — |
+| evd-palestine-exhibition-and-bazaar-1912-004 | units/event/palestine-exhibition-and-bazaar-1912 | 展陈取向 | bentley-bezalel-school-1906-1929 | L524 | The exhibition organisers seemed more concerned with appealing to popular fascinations with orientalism and the exotic than presenting a realistic portrayal of Jewish life in Palestine. | interpretive_claim | thesis_bentley-bezalel-school-1906-1929 | — |

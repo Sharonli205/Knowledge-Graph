@@ -1,0 +1,8 @@
+# 证据：maison-psalty
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-maison-psalty-001 | units/institution/maison-psalty | 创立 | can-gurpinar-furniture-design-history-turkey-2021 | L61 | Furniture Workshop in Beyoğlu opened by Jean Psalty in 1867, adapts the fashion trends in Europa to the Ottoman Empire, at times altogether imitating them. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
+| evd-maison-psalty-002 | units/institution/maison-psalty | 客户与店铺 | can-gurpinar-furniture-design-history-turkey-2021 | L61 | Psalty, whose furniture is preferred mostly by the court circles and affluent families, owns four shops, including one on İstiklal Avenue and one in Galata, in addition to those opened in Tünel in 1893 and Tepebaşı in 1913. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
+| evd-maison-psalty-003 | units/institution/maison-psalty | 进口与品牌 | can-gurpinar-furniture-design-history-turkey-2021 | L61 | Known to have also imported "Thonet" chairs from Austria during this period, all furniture sold in Psalty, including imports; bear the store's label. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
+| evd-maison-psalty-004 | units/institution/maison-psalty | 关闭 | can-gurpinar-furniture-design-history-turkey-2021 | L61 | The Psalty Furniture Decoration Company, which also designs interior spaces and is often found to advertise in the newspapers of the period, closes down in 1952 | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |

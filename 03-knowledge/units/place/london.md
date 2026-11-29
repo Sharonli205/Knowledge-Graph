@@ -73,6 +73,7 @@ location: ""
 - `occurred_at`（入）：[“工业中的英国艺术”展](../event/british-art-in-industry-1935.md)。1935年展览在伦敦举行
 - `occurred_at`（入）：[内森·邓恩中国收藏展](../event/nathan-dunn-chinese-collection.md)。1842年起在伦敦圣乔治广场展出
 - `occurred_at`（入）：[“英国制造”展览](../event/britain-can-make-it.md)。1946年在伦敦举办
+- `occurred_at`（入）：[1912年巴勒斯坦展览与义卖会](../event/palestine-exhibition-and-bazaar-1912.md)。展览在伦敦贝克街Portman Rooms举行
 
 **与institution**
 - `located_at`（入）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。博物馆设于伦敦南肯辛顿

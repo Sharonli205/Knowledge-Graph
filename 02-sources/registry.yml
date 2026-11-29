@@ -3150,3 +3150,25 @@ sources:
     title_zh: "Between Art and Commerce: Women, Business Ownership, and the Arts and Crafts Movement（Zoe Thomas）"
     source_note: "英文论文；含 Markdown + images；女性、企业所有权与工艺美术运动"
     accessed_date: "2026-11-29"
+  bentley-bezalel-school-1906-1929:
+    kind: "text"
+    path: "02-sources/bentley-bezalel-school-1906-1929/full.md"
+    original_path: "02-sources/bentley-bezalel-school-1906-1929/origin.pdf"
+    work_id: "bentley-bezalel-school-1906-1929"
+    independence_group: "thesis_bentley-bezalel-school-1906-1929"
+    bytes: 178480
+    sha256_16: "9db4dd9b79b012fe"
+    title_zh: "The Bezalel School of Arts and Crafts, 1906–1929（学位论文）"
+    source_note: "英文学位论文；含 Markdown + images；贝扎莱尔工艺学校与巴勒斯坦/以色列设计"
+    accessed_date: "2026-11-29"
+  can-gurpinar-furniture-design-history-turkey-2021:
+    kind: "text"
+    path: "02-sources/can-gurpinar-furniture-design-history-turkey-2021/full.md"
+    original_path: "02-sources/can-gurpinar-furniture-design-history-turkey-2021/origin.pdf"
+    work_id: "can-gurpinar-furniture-design-history-turkey-2021"
+    independence_group: "article_can-gurpinar-furniture-design-history-turkey-2021"
+    bytes: 47396
+    sha256_16: "5df2108d435bec99"
+    title_zh: "The Furniture Design History of Turkey, 1800–2000（Can-Gürpınar，2021）"
+    source_note: "英文/土耳其文论文；含 Markdown + images；土耳其家具设计史"
+    accessed_date: "2026-11-29"

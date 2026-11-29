@@ -253,6 +253,17 @@
 - [玛丽·朗兹（Mary Lowndes）](../../units/person/mary-lowndes.md) — 证据（女性工艺企业/消费）
 - [波莫纳玩具（Pomona Toys）](../../units/institution/pomona-toys.md) — 证据（女性工艺企业/消费）
 
+- [多尔玛巴赫切宫（Dolmabahçe Palace）](../../units/building/dolmabahce-palace.md) — 证据（土耳其家具/消费）
+- [赫雷凯帝国工厂（Hereke Imperial Factory）](../../units/institution/hereke-imperial-factory.md) — 证据（土耳其家具/消费）
+- [普萨尔蒂家具工坊（Maison Psalty）](../../units/institution/maison-psalty.md) — 证据（土耳其家具/消费）
+- [《Arkitekt》杂志](../../units/publication/arkitekt.md) — 证据（土耳其家具/消费）
+- [亚洛瓦温泉酒店（Yalova Thermal Hotel）](../../units/building/yalova-thermal-hotel.md) — 证据（土耳其家具/消费）
+- [Moderno 家具公司](../../units/institution/moderno.md) — 证据（土耳其家具/消费）
+- [Sim 家具公司（Sim Mobilya）](../../units/institution/sim-mobilya.md) — 证据（土耳其家具/消费）
+- [内齐赫·埃尔登（Nezih Eldem）](../../units/person/nezih-eldem.md) — 证据（土耳其家具/消费）
+- [乌塔里特·伊兹吉（Utarit İzgi）](../../units/person/utarit-izgi.md) — 证据（土耳其家具/消费）
+- [恩德尔·屈丘克曼（Önder Küçükerman）](../../units/person/onder-kucukerman.md) — 证据（土耳其家具/消费）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

@@ -59,3 +59,6 @@ location: ""
 
 **与publication**
 - `creator_of`（出）：[多姆斯（domus）](../publication/domus.md)。庞蒂1927年创办《多姆斯》
+
+**与person**
+- `influenced_by`（入）：[内齐赫·埃尔登](../person/nezih-eldem.md)。1952 年在米兰修读 Ponti 的课程，并在其事务所参与建筑与工业产品设计

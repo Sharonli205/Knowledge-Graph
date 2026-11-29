@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1330,
+    "person": 1334,
     "family": 2,
-    "institution": 782,
+    "institution": 788,
     "political_entity": 96,
     "civilization": 15,
     "culture": 115,
     "place": 128,
-    "building": 124,
-    "work": 639,
-    "publication": 346,
+    "building": 126,
+    "work": 643,
+    "publication": 349,
     "archive": 22,
     "term": 239,
-    "concept": 412,
-    "event": 227,
+    "concept": 414,
+    "event": 228,
     "procedure": 195
   },
-  "total": 4672,
+  "total": 4694,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -412,6 +412,15 @@
       "sub_type": "domestic",
       "title": "同润会神宫公寓（Dōjunkai Jingū Apartments）",
       "name_en": "Dōjunkai Jingū Apartments",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/dolmabahce-palace.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "多尔玛巴赫切宫（Dolmabahçe Palace）",
+      "name_en": "Dolmabahçe Palace",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1330,6 +1339,15 @@
       "sub_type": "domestic",
       "title": "亚尔曼住宅（Yalman Evi）",
       "name_en": "Yalman Evi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/yalova-thermal-hotel.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "亚洛瓦温泉酒店（Yalova Thermal Hotel）",
+      "name_en": "Yalova Thermal Hotel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3350,6 +3368,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/jewish-productivity.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "犹太生产力（Jewish Productivity）",
+      "name_en": "Jewish Productivity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/konstruktsiya.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4795,6 +4822,15 @@
       "sub_type": "concept",
       "title": "文本化（textualizing）",
       "name_en": "textualizing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/the-jewish-room.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "犹太房间（家中犹太角落）（The Jewish Room）",
+      "name_en": "The Jewish Room",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7544,6 +7580,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/palestine-exhibition-and-bazaar-1912.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1912年巴勒斯坦展览与义卖会（Palestine Exhibition and Bazaar, London, 1912）",
+      "name_en": "Palestine Exhibition and Bazaar, London, 1912",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/pan-american-congress-architects-1920.md",
       "type": "event",
       "sub_type": "conference",
@@ -9007,6 +9052,15 @@
       "sub_type": "newspaper",
       "title": "《柏林日报》（Berliner Tageblatt）",
       "name_en": "Berliner Tageblatt",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bezalel-carpet-weaving-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "贝扎雷地毯织造工作坊（Bezalel Carpet-Weaving Workshop）",
+      "name_en": "Bezalel Carpet-Weaving Workshop",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11126,6 +11180,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/hereke-imperial-factory.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "赫雷凯帝国工厂（Hereke Imperial Factory）",
+      "name_en": "Hereke Imperial Factory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/herman-miller-furniture-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -12224,6 +12287,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/london-bezalel-association.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "伦敦贝扎雷协会（London Bezalel Association）",
+      "name_en": "London Bezalel Association",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/london-mechanics-institute.md",
       "type": "institution",
       "sub_type": "school",
@@ -12310,6 +12382,15 @@
       "sub_type": "company",
       "title": "现代之家（La Maison Moderne）",
       "name_en": "La Maison Moderne",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/maison-psalty.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "普萨尔蒂家具工坊（Maison Psalty）",
+      "name_en": "Maison Psalty",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12634,6 +12715,15 @@
       "sub_type": "association",
       "title": "现代版画会（modern-woodcut-society）",
       "name_en": "modern-woodcut-society",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/moderno.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "Moderno 家具公司",
+      "name_en": "Moderno",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14128,6 +14218,15 @@
       "sub_type": "company",
       "title": "西门子-哈尔斯克公司（siemens-halske）",
       "name_en": "siemens-halske",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/sim-mobilya.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "Sim 家具公司（Sim Mobilya）",
+      "name_en": "Sim Mobilya",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20549,6 +20648,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/jacob-moser.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "雅各布·莫泽（Jacob Moser）",
+      "name_en": "Jacob Moser",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jacques-doucet.md",
       "type": "person",
       "sub_type": "patron",
@@ -23483,6 +23591,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/nezih-eldem.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "内齐赫·埃尔登（Nezih Eldem）",
+      "name_en": "Nezih Eldem",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/nicolai-diulgheroff.md",
       "type": "person",
       "sub_type": "designer",
@@ -23794,6 +23911,15 @@
       "sub_type": "designer",
       "title": "恩地孝四郎（onchi-koshiro）",
       "name_en": "onchi-koshiro",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/onder-kucukerman.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "恩德尔·屈丘克曼（Önder Küçükerman）",
+      "name_en": "Önder Küçükerman",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26242,6 +26368,15 @@
       "sub_type": "artist",
       "title": "歌川芳虎（utagawa-yoshikazu）",
       "name_en": "utagawa-yoshikazu",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/utarit-izgi.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "乌塔里特·伊兹吉（Utarit İzgi）",
+      "name_en": "Utarit İzgi",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31223,6 +31358,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/arkitekt.md",
+      "type": "publication",
+      "sub_type": "journal",
+      "title": "《Arkitekt》杂志",
+      "name_en": "Arkitekt",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/art-and-industry.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -31363,6 +31507,15 @@
       "sub_type": "periodical",
       "title": "柏林画报（berliner-illustrierte-zeitung）",
       "name_en": "berliner-illustrierte-zeitung",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/bezalel-archives-yelkot-bezalel.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《贝扎雷档案》季刊（Yelkot Bezalel / Bezalel Archives）",
+      "name_en": "Yelkot Bezalel / Bezalel Archives",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32362,6 +32515,15 @@
       "sub_type": "article",
       "title": "《爵士乐队》（Jazz-Band (article)）",
       "name_en": "Jazz-Band (article)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/jerusalem-rebuilt-1925.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《耶路撒冷重建》（Jerusalem Rebuilt）",
+      "name_en": "Jerusalem Rebuilt",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36938,6 +37100,33 @@
       "confidence": "high"
     },
     {
+      "path": "work/bezalel-at-work-1911.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "《贝扎雷在工作》（Bezalel at Work）",
+      "name_en": "Bezalel at Work",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/bezalel-holy-ark.md",
+      "type": "work",
+      "sub_type": "metalwork",
+      "title": "贝扎雷圣柜（Bezalel Holy Ark）",
+      "name_en": "Bezalel Holy Ark",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/bezalel-postcard-sets.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "贝扎雷宣传明信片套装（Bezalel Postcard Sets）",
+      "name_en": "Bezalel Postcard Sets",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bifur.md",
       "type": "work",
       "sub_type": "typography",
@@ -39762,6 +39951,15 @@
       "name_en": "Moscow Supreme Soviet Headquarters Proposal",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/moser-carpet.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "莫泽委托贝扎雷地毯（Moser Carpet）",
+      "name_en": "Moser Carpet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/moulin-rouge-poster.md",

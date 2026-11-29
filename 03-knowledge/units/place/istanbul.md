@@ -60,6 +60,8 @@ location: ""
 - `located_at`（入）：[穆特菲卡印刷所](../institution/muteferrika-press.md)。设于伊斯坦布尔
 - `located_at`（入）：[Kare Metal 公司](../institution/kare-metal.md)。公司以伊斯坦布尔为基地
 - `located_at`（入）：[Interno 设计公司](../institution/interno.md)。公司在伊斯坦布尔设办公室与展厅
+- `located_at`（入）：[普萨尔蒂家具工坊](../institution/maison-psalty.md)。工坊与店铺位于伊斯坦布尔贝伊奥卢一带
+- `located_at`（入）：[Moderno 家具公司](../institution/moderno.md)。展厅、工厂与办公室均位于伊斯坦布尔
 
 **与building**
 - `located_at`（入）：[苏丹艾哈迈德清真寺](../building/sultan-ahmed-mosque.md)。位于伊斯坦布尔
@@ -67,3 +69,4 @@ location: ""
 - `located_at`（入）：[伊斯坦布尔希尔顿酒店](../building/istanbul-hilton.md)。酒店位于伊斯坦布尔
 - `located_at`（入）：[亚尔曼住宅（Yalman Evi）](../building/yalman-evi.md)。王子群岛属伊斯坦布尔
 - `located_at`（入）：[苏莱曼尼耶清真寺](../building/suleymaniye-mosque.md)。位于伊斯坦布尔。
+- `located_at`（入）：[多尔玛巴赫切宫](../building/dolmabahce-palace.md)。宫殿位于伊斯坦布尔贝西克塔什

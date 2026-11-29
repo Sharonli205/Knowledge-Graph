@@ -221,6 +221,11 @@
       "type": "building"
     },
     {
+      "id": "building/dolmabahce-palace.md",
+      "label": "多尔玛巴赫切宫（Dolmabahçe Palace）",
+      "type": "building"
+    },
+    {
       "id": "building/dome-of-the-rock.md",
       "label": "圆顶岩石清真寺（Dome of the Rock）",
       "type": "building"
@@ -728,6 +733,11 @@
     {
       "id": "building/yalman-evi.md",
       "label": "亚尔曼住宅（Yalman Evi）",
+      "type": "building"
+    },
+    {
+      "id": "building/yalova-thermal-hotel.md",
+      "label": "亚洛瓦温泉酒店（Yalova Thermal Hotel）",
       "type": "building"
     },
     {
@@ -1851,6 +1861,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/jewish-productivity.md",
+      "label": "犹太生产力（Jewish Productivity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/konstruktsiya.md",
       "label": "构成（конструкция）（konstruktsiya (Gan's third discipline)）",
       "type": "concept"
@@ -2653,6 +2668,11 @@
     {
       "id": "concept/textualizing.md",
       "label": "文本化（textualizing）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/the-jewish-room.md",
+      "label": "犹太房间（家中犹太角落）（The Jewish Room）",
       "type": "concept"
     },
     {
@@ -4181,6 +4201,11 @@
       "type": "event"
     },
     {
+      "id": "event/palestine-exhibition-and-bazaar-1912.md",
+      "label": "1912年巴勒斯坦展览与义卖会（Palestine Exhibition and Bazaar, London, 1912）",
+      "type": "event"
+    },
+    {
       "id": "event/pan-american-congress-architects-1920.md",
       "label": "第1届泛美建筑师大会（pan-american-congress-architects-1920）",
       "type": "event"
@@ -4993,6 +5018,11 @@
     {
       "id": "institution/berliner-tageblatt.md",
       "label": "《柏林日报》（Berliner Tageblatt）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bezalel-carpet-weaving-workshop.md",
+      "label": "贝扎雷地毯织造工作坊（Bezalel Carpet-Weaving Workshop）",
       "type": "institution"
     },
     {
@@ -6171,6 +6201,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/hereke-imperial-factory.md",
+      "label": "赫雷凯帝国工厂（Hereke Imperial Factory）",
+      "type": "institution"
+    },
+    {
       "id": "institution/herman-miller-furniture-company.md",
       "label": "赫尔曼·米勒家具公司（herman-miller-furniture-company）",
       "type": "institution"
@@ -6781,6 +6816,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/london-bezalel-association.md",
+      "label": "伦敦贝扎雷协会（London Bezalel Association）",
+      "type": "institution"
+    },
+    {
       "id": "institution/london-mechanics-institute.md",
       "label": "伦敦机械学院（London Mechanics Institute）",
       "type": "institution"
@@ -6828,6 +6868,11 @@
     {
       "id": "institution/maison-moderne.md",
       "label": "现代之家（La Maison Moderne）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/maison-psalty.md",
+      "label": "普萨尔蒂家具工坊（Maison Psalty）",
       "type": "institution"
     },
     {
@@ -7008,6 +7053,11 @@
     {
       "id": "institution/modern-woodcut-society.md",
       "label": "现代版画会（modern-woodcut-society）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/moderno.md",
+      "label": "Moderno 家具公司",
       "type": "institution"
     },
     {
@@ -7838,6 +7888,11 @@
     {
       "id": "institution/siemens-halske.md",
       "label": "西门子-哈尔斯克公司（siemens-halske）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/sim-mobilya.md",
+      "label": "Sim 家具公司（Sim Mobilya）",
       "type": "institution"
     },
     {
@@ -11406,6 +11461,11 @@
       "type": "person"
     },
     {
+      "id": "person/jacob-moser.md",
+      "label": "雅各布·莫泽（Jacob Moser）",
+      "type": "person"
+    },
+    {
       "id": "person/jacques-doucet.md",
       "label": "雅克·杜塞（jacques-doucet）",
       "type": "person"
@@ -13036,6 +13096,11 @@
       "type": "person"
     },
     {
+      "id": "person/nezih-eldem.md",
+      "label": "内齐赫·埃尔登（Nezih Eldem）",
+      "type": "person"
+    },
+    {
       "id": "person/nicolai-diulgheroff.md",
       "label": "尼古拉·丢勒格若夫（Nicolai Diulgheroff）",
       "type": "person"
@@ -13208,6 +13273,11 @@
     {
       "id": "person/onchi-koshiro.md",
       "label": "恩地孝四郎（onchi-koshiro）",
+      "type": "person"
+    },
+    {
+      "id": "person/onder-kucukerman.md",
+      "label": "恩德尔·屈丘克曼（Önder Küçükerman）",
       "type": "person"
     },
     {
@@ -14568,6 +14638,11 @@
     {
       "id": "person/utagawa-yoshikazu.md",
       "label": "歌川芳虎（utagawa-yoshikazu）",
+      "type": "person"
+    },
+    {
+      "id": "person/utarit-izgi.md",
+      "label": "乌塔里特·伊兹吉（Utarit İzgi）",
       "type": "person"
     },
     {
@@ -17336,6 +17411,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/arkitekt.md",
+      "label": "《Arkitekt》杂志",
+      "type": "publication"
+    },
+    {
       "id": "publication/art-and-industry.md",
       "label": "艺术与工业（art-and-industry）",
       "type": "publication"
@@ -17413,6 +17493,11 @@
     {
       "id": "publication/berliner-illustrierte-zeitung.md",
       "label": "柏林画报（berliner-illustrierte-zeitung）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/bezalel-archives-yelkot-bezalel.md",
+      "label": "《贝扎雷档案》季刊（Yelkot Bezalel / Bezalel Archives）",
       "type": "publication"
     },
     {
@@ -17968,6 +18053,11 @@
     {
       "id": "publication/jazz-band-article.md",
       "label": "《爵士乐队》（Jazz-Band (article)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/jerusalem-rebuilt-1925.md",
+      "label": "《耶路撒冷重建》（Jerusalem Rebuilt）",
       "type": "publication"
     },
     {
@@ -20511,6 +20601,21 @@
       "type": "work"
     },
     {
+      "id": "work/bezalel-at-work-1911.md",
+      "label": "《贝扎雷在工作》（Bezalel at Work）",
+      "type": "work"
+    },
+    {
+      "id": "work/bezalel-holy-ark.md",
+      "label": "贝扎雷圣柜（Bezalel Holy Ark）",
+      "type": "work"
+    },
+    {
+      "id": "work/bezalel-postcard-sets.md",
+      "label": "贝扎雷宣传明信片套装（Bezalel Postcard Sets）",
+      "type": "work"
+    },
+    {
       "id": "work/bifur.md",
       "label": "毕弗体（bifur）",
       "type": "work"
@@ -22078,6 +22183,11 @@
     {
       "id": "work/moscow-soviet-headquarters.md",
       "label": "莫斯科最高苏维埃总部提案（Moscow Supreme Soviet Headquarters Proposal）",
+      "type": "work"
+    },
+    {
+      "id": "work/moser-carpet.md",
+      "label": "莫泽委托贝扎雷地毯（Moser Carpet）",
       "type": "work"
     },
     {
@@ -34391,7 +34501,97 @@
       "source": "units/institution/pomona-toys",
       "target": "units/place/london",
       "predicate": "located_at"
+    },
+    {
+      "source": "units/event/palestine-exhibition-and-bazaar-1912",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/publication/bezalel-archives-yelkot-bezalel",
+      "target": "units/institution/bezalel-school-of-arts-and-crafts",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/jerusalem-rebuilt-1925",
+      "target": "units/person/boris-schatz",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/concept/the-jewish-room",
+      "target": "units/person/boris-schatz",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/work/bezalel-holy-ark",
+      "target": "units/person/zeev-raban",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/bezalel-holy-ark",
+      "target": "units/person/meir-gur-arie",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/moser-carpet",
+      "target": "units/person/jacob-moser",
+      "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/work/moser-carpet",
+      "target": "units/institution/bezalel-school-of-arts-and-crafts",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/london-bezalel-association",
+      "target": "units/person/boris-schatz",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/bezalel-carpet-weaving-workshop",
+      "target": "units/institution/bezalel-school-of-arts-and-crafts",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/jewish-productivity",
+      "target": "units/person/boris-schatz",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/work/bezalel-postcard-sets",
+      "target": "units/institution/bezalel-school-of-arts-and-crafts",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/dolmabahce-palace",
+      "target": "units/place/istanbul",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/maison-psalty",
+      "target": "units/place/istanbul",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/yalova-thermal-hotel",
+      "target": "units/person/sedad-eldem",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/moderno",
+      "target": "units/place/istanbul",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/nezih-eldem",
+      "target": "units/person/gio-ponti",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/utarit-izgi",
+      "target": "units/person/sedad-eldem",
+      "predicate": "influenced_by"
     }
   ],
-  "pending_relations": 1501
+  "pending_relations": 1502
 }

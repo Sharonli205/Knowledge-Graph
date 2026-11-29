@@ -15440,5 +15440,131 @@
     "predicate": "located_at",
     "target": "units/place/london",
     "evidence": "公司设于伦敦切尔西"
+  },
+  {
+    "rel_id": "rel-vkh-57f6a2ff53",
+    "source": "units/event/palestine-exhibition-and-bazaar-1912",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "展览在伦敦贝克街Portman Rooms举行"
+  },
+  {
+    "rel_id": "rel-vkh-aa5cfc0582",
+    "source": "units/publication/bezalel-archives-yelkot-bezalel",
+    "predicate": "published_by",
+    "target": "units/institution/bezalel-school-of-arts-and-crafts",
+    "evidence": "由贝扎雷学校刊行"
+  },
+  {
+    "rel_id": "rel-vkh-2d4652370c",
+    "source": "units/publication/jerusalem-rebuilt-1925",
+    "predicate": "authored_by",
+    "target": "units/person/boris-schatz",
+    "evidence": "Schatz所著乌托邦小说"
+  },
+  {
+    "rel_id": "rel-vkh-e68b41dafb",
+    "source": "units/concept/the-jewish-room",
+    "predicate": "proposed_by",
+    "target": "units/person/boris-schatz",
+    "evidence": "Schatz在《犹太房间》一文中提出该家居观念"
+  },
+  {
+    "rel_id": "rel-vkh-fbc4a5a792",
+    "source": "units/work/bezalel-holy-ark",
+    "predicate": "created_by",
+    "target": "units/person/zeev-raban",
+    "evidence": "Raban主持设计制作"
+  },
+  {
+    "rel_id": "rel-vkh-40b0392753",
+    "source": "units/work/bezalel-holy-ark",
+    "predicate": "created_by",
+    "target": "units/person/meir-gur-arie",
+    "evidence": "Gur-Arieh共同主持设计制作"
+  },
+  {
+    "rel_id": "rel-vkh-d486e155bc",
+    "source": "units/work/moser-carpet",
+    "predicate": "commissioned_by",
+    "target": "units/person/jacob-moser",
+    "evidence": "Moser于1912年委托制作"
+  },
+  {
+    "rel_id": "rel-vkh-b18eca918d",
+    "source": "units/work/moser-carpet",
+    "predicate": "created_by",
+    "target": "units/institution/bezalel-school-of-arts-and-crafts",
+    "evidence": "由贝扎雷地毯织造部制作"
+  },
+  {
+    "rel_id": "rel-vkh-930ef007e1",
+    "source": "units/institution/london-bezalel-association",
+    "predicate": "influenced_by",
+    "target": "units/person/boris-schatz",
+    "evidence": "受Schatz号召而成立，为其学校募款"
+  },
+  {
+    "rel_id": "rel-vkh-88f4e1c94b",
+    "source": "units/institution/bezalel-carpet-weaving-workshop",
+    "predicate": "part_of",
+    "target": "units/institution/bezalel-school-of-arts-and-crafts",
+    "evidence": "贝扎雷学校下属的第一个工艺工作坊"
+  },
+  {
+    "rel_id": "rel-vkh-931e38fb3d",
+    "source": "units/concept/jewish-productivity",
+    "predicate": "proposed_by",
+    "target": "units/person/boris-schatz",
+    "evidence": "Schatz在1919年演讲中将其表述为贝扎雷的办学规则"
+  },
+  {
+    "rel_id": "rel-vkh-a0781ab67d",
+    "source": "units/work/bezalel-postcard-sets",
+    "predicate": "created_by",
+    "target": "units/institution/bezalel-school-of-arts-and-crafts",
+    "evidence": "贝扎雷学校发行用于宣传其工作坊"
+  },
+  {
+    "rel_id": "rel-vkh-b939a3b72a",
+    "source": "units/building/dolmabahce-palace",
+    "predicate": "located_at",
+    "target": "units/place/istanbul",
+    "evidence": "宫殿位于伊斯坦布尔贝西克塔什"
+  },
+  {
+    "rel_id": "rel-vkh-a0fbf63827",
+    "source": "units/institution/maison-psalty",
+    "predicate": "located_at",
+    "target": "units/place/istanbul",
+    "evidence": "工坊与店铺位于伊斯坦布尔贝伊奥卢一带"
+  },
+  {
+    "rel_id": "rel-vkh-3bce9d5f3a",
+    "source": "units/building/yalova-thermal-hotel",
+    "predicate": "created_by",
+    "target": "units/person/sedad-eldem",
+    "evidence": "Sedad Hakkı Eldem 设计该酒店，并与 Fazıl Aysu 合作室内与家具"
+  },
+  {
+    "rel_id": "rel-vkh-9232328a80",
+    "source": "units/institution/moderno",
+    "predicate": "located_at",
+    "target": "units/place/istanbul",
+    "evidence": "展厅、工厂与办公室均位于伊斯坦布尔"
+  },
+  {
+    "rel_id": "rel-vkh-35a5029250",
+    "source": "units/person/nezih-eldem",
+    "predicate": "influenced_by",
+    "target": "units/person/gio-ponti",
+    "evidence": "1952 年在米兰修读 Ponti 的课程，并在其事务所参与建筑与工业产品设计"
+  },
+  {
+    "rel_id": "rel-vkh-626f8441b6",
+    "source": "units/person/utarit-izgi",
+    "predicate": "influenced_by",
+    "target": "units/person/sedad-eldem",
+    "evidence": "毕业后即任 Sedad Hakkı Eldem 的助手"
   }
 ]

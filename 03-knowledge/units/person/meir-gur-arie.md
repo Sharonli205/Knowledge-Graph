@@ -46,3 +46,6 @@ ch32 将古尔-阿里列为贝扎雷教师与工业艺术工作室的共同创�
 - `founder_of`（出）：[工业艺术工作室（industrial-art-studio）](../institution/industrial-art-studio.md)。古尔-阿里与拉班共同建立工业艺术工作室
 - `member_of`（出）：[贝扎雷艺术与手工艺学校（bezalel-school-of-arts-and-crafts）](../institution/bezalel-school-of-arts-and-crafts.md)。古尔-阿里毕业于贝扎雷并留校任教
 
+**与work**
+- `created_by`（入）：[贝扎雷圣柜](../work/bezalel-holy-ark.md)。Gur-Arieh共同主持设计制作
+

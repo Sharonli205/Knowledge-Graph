@@ -78,6 +78,29 @@
 - [让·索瓦热（Jean Sauvaget）](../../units/person/jean-sauvaget.md) — 证据（伊斯兰艺术形成）
 - [奥列格·格拉巴尔（Oleg Grabar）](../../units/person/oleg-grabar.md) — 证据（伊斯兰艺术形成）
 
+- [雅各布·莫泽（Jacob Moser）](../../units/person/jacob-moser.md) — 证据（跨域文献：中东现代设计）
+- [1912年巴勒斯坦展览与义卖会（Palestine Exhibition and Bazaar, London, 1912）](../../units/event/palestine-exhibition-and-bazaar-1912.md) — 证据（跨域文献：中东现代设计）
+- [《贝扎雷档案》季刊（Yelkot Bezalel / Bezalel Archives）](../../units/publication/bezalel-archives-yelkot-bezalel.md) — 证据（跨域文献：中东现代设计）
+- [《耶路撒冷重建》（Jerusalem Rebuilt）](../../units/publication/jerusalem-rebuilt-1925.md) — 证据（跨域文献：中东现代设计）
+- [犹太房间（家中犹太角落）（The Jewish Room）](../../units/concept/the-jewish-room.md) — 证据（跨域文献：中东现代设计）
+- [《贝扎雷在工作》（Bezalel at Work）](../../units/work/bezalel-at-work-1911.md) — 证据（跨域文献：中东现代设计）
+- [贝扎雷圣柜（Bezalel Holy Ark）](../../units/work/bezalel-holy-ark.md) — 证据（跨域文献：中东现代设计）
+- [莫泽委托贝扎雷地毯（Moser Carpet）](../../units/work/moser-carpet.md) — 证据（跨域文献：中东现代设计）
+- [伦敦贝扎雷协会（London Bezalel Association）](../../units/institution/london-bezalel-association.md) — 证据（跨域文献：中东现代设计）
+- [贝扎雷地毯织造工作坊（Bezalel Carpet-Weaving Workshop）](../../units/institution/bezalel-carpet-weaving-workshop.md) — 证据（跨域文献：中东现代设计）
+- [犹太生产力（Jewish Productivity）](../../units/concept/jewish-productivity.md) — 证据（跨域文献：中东现代设计）
+- [贝扎雷宣传明信片套装（Bezalel Postcard Sets）](../../units/work/bezalel-postcard-sets.md) — 证据（跨域文献：中东现代设计）
+- [多尔玛巴赫切宫（Dolmabahçe Palace）](../../units/building/dolmabahce-palace.md) — 证据（跨域文献：中东现代设计）
+- [赫雷凯帝国工厂（Hereke Imperial Factory）](../../units/institution/hereke-imperial-factory.md) — 证据（跨域文献：中东现代设计）
+- [普萨尔蒂家具工坊（Maison Psalty）](../../units/institution/maison-psalty.md) — 证据（跨域文献：中东现代设计）
+- [《Arkitekt》杂志](../../units/publication/arkitekt.md) — 证据（跨域文献：中东现代设计）
+- [亚洛瓦温泉酒店（Yalova Thermal Hotel）](../../units/building/yalova-thermal-hotel.md) — 证据（跨域文献：中东现代设计）
+- [Moderno 家具公司](../../units/institution/moderno.md) — 证据（跨域文献：中东现代设计）
+- [Sim 家具公司（Sim Mobilya）](../../units/institution/sim-mobilya.md) — 证据（跨域文献：中东现代设计）
+- [内齐赫·埃尔登（Nezih Eldem）](../../units/person/nezih-eldem.md) — 证据（跨域文献：中东现代设计）
+- [乌塔里特·伊兹吉（Utarit İzgi）](../../units/person/utarit-izgi.md) — 证据（跨域文献：中东现代设计）
+- [恩德尔·屈丘克曼（Önder Küçükerman）](../../units/person/onder-kucukerman.md) — 证据（跨域文献：中东现代设计）
+
 ## 边界
 不含欧洲伊斯兰风；不含当代中东政治。
 
