@@ -1,0 +1,2612 @@
+[
+  {
+    "type": "text",
+    "text": "Road to victory, a procession of photographs of the nation at war directed by Lt. Comdr. Edward Steichen, U.S.N.R.",
+    "text_level": 1,
+    "bbox": [
+      63,
+      85,
+      573,
+      179
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Text by Carl Sandburg",
+    "bbox": [
+      63,
+      182,
+      287,
+      203
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Author\nMuseum of Modern Art (New York, N.Y.)",
+    "bbox": [
+      63,
+      279,
+      329,
+      309
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Date 1942",
+    "bbox": [
+      63,
+      327,
+      102,
+      356
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Publisher\nThe Museum of Modern Art",
+    "bbox": [
+      63,
+      374,
+      248,
+      406
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Exhibition URL\nwww.moma.org/calendar/exhibitions/3038",
+    "bbox": [
+      63,
+      423,
+      339,
+      454
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art's exhibition history—from our founding in 1929 to the present—is available online. It includes exhibition catalogues, primary documents, installation views, and an index of participating artists.",
+    "bbox": [
+      63,
+      471,
+      322,
+      548
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "MoMA",
+    "bbox": [
+      63,
+      777,
+      115,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "© 2017 The Museum of Modern Art",
+    "bbox": [
+      672,
+      777,
+      860,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "chart",
+    "img_path": "images/4db9d0727ec5721e62af0d2faf5e62cb99bc58146685d1068888336bbbcc0525.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      0,
+      8,
+      1000,
+      994
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "MoMA\n182\nc.2",
+    "bbox": [
+      109,
+      825,
+      182,
+      891
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "LIBRARY",
+    "text_level": 2,
+    "bbox": [
+      104,
+      124,
+      267,
+      164
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "THE MUSEUM\nOF MODERNART",
+    "bbox": [
+      99,
+      164,
+      267,
+      202
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Received:",
+    "bbox": [
+      95,
+      202,
+      185,
+      219
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "image",
+    "img_path": "images/3b5a699bd669941bfdeef0fe42384ddd15a40775469fae40ed0d88f39cdccc26.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      5,
+      24,
+      985,
+      989
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "image",
+    "img_path": "images/676a1822e20c22a565e6f730a4f3e5d6832380f82a99f5f244f8d8503cc598b5.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      34,
+      23,
+      994,
+      979
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "ROAD TO VICTORY",
+    "text_level": 2,
+    "bbox": [
+      53,
+      89,
+      900,
+      157
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "A PROCESSION OF PHOTOGRAPHS OF THE NATION AT WAR DIRECTED BY LT. COMDR. EDWARD STEICHEN, U.S.N.R. TEXT BY CARL SANDBURG",
+    "bbox": [
+      53,
+      165,
+      900,
+      216
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "LIBRARY\nTHE MUSEUM\nOF MODERN ART\nReceived:",
+    "bbox": [
+      114,
+      834,
+      295,
+      946
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "The Bulletin of the\nMUSEUM OF MODERN ART\n5-6 VOLUME IX JUNE 1942",
+    "bbox": [
+      495,
+      845,
+      898,
+      937
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "image",
+    "img_path": "images/616a05d6a739f2a322a73384a3aadf95f6b7278355aea0de95974930e255a814.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      46,
+      27,
+      956,
+      505
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "In the beginning was virgin land and America was promises—and the buffalo by thousands pawed the Great Plains—and the Red Man gave over to an endless tide of white men in endless numbers with a land hunger and no end to the land they wanted—over the eastern seaboard through the Appalachians moved this human tide of pioneers and home-seekers—out among the spreading arteries of the Mississippi waterway system—out to the Rockies and beyond to the long sunsets of the west coast.",
+    "bbox": [
+      300,
+      525,
+      918,
+      688
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "ROAD TO VICTORY, a procession of photographs of the nation at war, directed by Lieutenant Commander Edward Steichen, U. S. N. R. Text by Carl Sandburg. Installation designed by Herbert Bayer.",
+    "bbox": [
+      183,
+      709,
+      915,
+      741
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "page_footnote",
+    "text": "Individual photograph credits on page 21.",
+    "bbox": [
+      183,
+      842,
+      472,
+      861
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "page_footnote",
+    "text": "The Museum of Modern Art gratefully acknowledges the cooperation of the U. S. Army; U. S. Navy; U. S. Department of Agriculture: Farm Security Administration, Agricultural Adjustment Administration, Bureau of Agricultural Economics, Extension Service; U. S. Department of the Interior; Office for Emergency Management; Tennessee Valley Authority; Time, Inc.; PM; The Associated Press; International News Photos; Acme News Pictures, Inc. Farm Security Administration enlargements for the exhibition by Edward M. Allen and Royden J. Dixon, Jr.; other enlargements and murals by Drix Duryea, Inc.",
+    "bbox": [
+      183,
+      747,
+      917,
+      838
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "footer",
+    "text": "Copyright 1942, The Museum of Modern Art, 11 West 53 Street, New York City.",
+    "bbox": [
+      183,
+      888,
+      630,
+      904
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "page_number",
+    "text": "2",
+    "bbox": [
+      275,
+      917,
+      290,
+      932
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "image",
+    "img_path": "images/af6ed9753851b4370d35774e0c2ad19665fa5364d6712e6d93f0a3b0b43905e9.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      279,
+      119,
+      957,
+      476
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Grain to the skyline and beyond.",
+    "bbox": [
+      103,
+      494,
+      397,
+      516
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Wheat makes bread and bread breaks hunger—bread is the renewer of life.",
+    "bbox": [
+      105,
+      549,
+      759,
+      572
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "image",
+    "img_path": "images/757f8fee842585cdbf2c3016663e7657b88b779d5e0ff80f9014f38c1b9e2687.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      28,
+      591,
+      957,
+      985
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "image",
+    "img_path": "images/44bc88f6fd08bff88c3a90768ae9e9b855099cd3b8792daca6e1301471f85505.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      41,
+      28,
+      961,
+      544
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "image",
+    "img_path": "images/766b7ea212755c5efa116118fcb5ebdbaacfc6b72bc506b4dfaf7e13fa1b4c8a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      34,
+      566,
+      447,
+      979
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Above: Haying, Vermont.\nLeft: Connecticut tobacco farmers.",
+    "bbox": [
+      567,
+      564,
+      801,
+      608
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "The earth is alive. The land laughs. The people laugh. And the fat of the land is here.",
+    "bbox": [
+      567,
+      799,
+      903,
+      870
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "page_number",
+    "text": "4",
+    "bbox": [
+      887,
+      927,
+      901,
+      943
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "image",
+    "img_path": "images/2ed49aa717f380e2eed17d1904906e3e51518d01cf160600967e27af87527da2.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Home interior, Connecticut."
+    ],
+    "content": "",
+    "bbox": [
+      179,
+      34,
+      955,
+      525
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Many people, many faces, in their homes, their home towns, their churches, shops, schools where books say their country is \"the last, best hope of earth.\"",
+    "bbox": [
+      174,
+      574,
+      839,
+      645
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/45047745475ef0b5e3d776e411ef4c9928b2ab86e01619464fbe8266ad8ed045.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      176,
+      693,
+      955,
+      984
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "page_number",
+    "text": "5",
+    "bbox": [
+      116,
+      927,
+      130,
+      942
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/ec3f444ef5241f21df8deb00394e33f834190258a5ad3f2833c853e722787cf6.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      47,
+      43,
+      954,
+      432
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Power, doms, generators, transmission, to water desert farms, to central floods, in bring light and power to homes and factories—horses, billions of horses, hauling, pounding, boring, drilling, lifting—electric dynamic wild horses turned in help man locked in concrete, singing through overland wires, the five kilow arms go where man wants them for the day shift or the night gang.",
+    "bbox": [
+      778,
+      90,
+      925,
+      191
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Power dams, generators, transmission, to water desert farms, to control floods, to bring light and power to homes and factories—horses, billions of horses, hauling, pounding, boring, drilling, lifting—electric-dynamic wild horses tamed to help man, locked in concrete, singing through overland wires, the live kilowatts go where man wants them for the day shift or the night gang.",
+    "bbox": [
+      164,
+      474,
+      905,
+      577
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "image",
+    "img_path": "images/99cafe2c7b816e607600238b8c84e604a5acb6296bf418975840d97723b53fa3.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      36,
+      598,
+      634,
+      981
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "footer",
+    "text": "Boulder Dam.",
+    "bbox": [
+      659,
+      896,
+      755,
+      911
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "page_number",
+    "text": "6",
+    "bbox": [
+      887,
+      927,
+      903,
+      942
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "image",
+    "img_path": "images/511c7487f94ad90442a80db15dfbb0817780771bf7aac34b17c1e3e2f860bcc8.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Oil storage tanks, Borger, Texas."
+    ],
+    "content": "",
+    "bbox": [
+      269,
+      34,
+      957,
+      331
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/d4b0463bc0bd7da332d0fc400d9b6beb4b3efca753f216df0e09ccbd63876264.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "\"The men behind the man behind the gun,\" they dig out ore from deep down in the"
+    ],
+    "content": "",
+    "bbox": [
+      42,
+      425,
+      957,
+      842
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "page_number",
+    "text": "7",
+    "bbox": [
+      112,
+      922,
+      128,
+      937
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "dark, they shoot the oil wells, they chase the slag out of copper, steel-driving men they drill and twist deep rock, they hammer steel bars for rifle and cannon, they rivet the steel sheets and sew them tight with steel buttons to meet storms or torpedoes—listen, they clank and boom the mighty song of steel—the breath of their assembly lines is in miles of tanks—their thumbprints are on bombers over five oceans.",
+    "bbox": [
+      121,
+      95,
+      580,
+      350
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Right: Battleship under construction.",
+    "bbox": [
+      631,
+      272,
+      891,
+      291
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Below: Army inspector checking construction of Wright \"Cyclone\" airplane motor.",
+    "bbox": [
+      629,
+      295,
+      922,
+      347
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "image",
+    "img_path": "images/1f5a108dc043a3441b5a546238b1fc68ac32caf2ee416bd139903a7608880076.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      37,
+      385,
+      922,
+      984
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "image",
+    "img_path": "images/cb0362ac8723fcde7b8e8422fbe0693fbb49a36fe4f5943c6209e3b669837d92.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      98,
+      41,
+      959,
+      982
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "The quick brown fox jumps over the lazy dog.",
+    "text_level": 2,
+    "bbox": [
+      482,
+      337,
+      576,
+      441
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "\"War—they asked for it—now, by the living God, they'll get it.\"",
+    "bbox": [
+      506,
+      549,
+      951,
+      598
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "page_number",
+    "text": "10",
+    "bbox": [
+      99,
+      916,
+      122,
+      933
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/a9f823e6b290cea93f45ca1e1e934f5f366e2e9347d8883964d5af084c870f14.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      40,
+      38,
+      915,
+      985
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "\"December 7, 1941\"",
+    "bbox": [
+      553,
+      655,
+      911,
+      705
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/0246f85690c6c360134335451a849e1d36ee64077f619b779c07fd5b3c04e468.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      41,
+      28,
+      974,
+      482
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Country boys, big city lads, home town fellers, they're in the Army now—behind a jeep instead of a plow—engineers bridging a river, chutists in the sky, skirmishers on the land, troopers on sea transports—into sea fog and land smoke—into the test of fire.... Trouble shooters, millions stepping along now, millions more on the way—killers in khaki riding smoke wagons—ready for long war or short—trouble shooters in the first round-the-world war.",
+    "bbox": [
+      168,
+      501,
+      904,
+      622
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "image",
+    "img_path": "images/1a3dc2bd37227b37ab32c8a326a267e9a09d702802f577e4a3de025f426bb3c7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      37,
+      638,
+      631,
+      982
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "page_number",
+    "text": "12",
+    "bbox": [
+      878,
+      927,
+      902,
+      942
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "image",
+    "img_path": "images/d48c6ffc0ca73f4368785928b864a36422374e918eec5189eb6a53e06c7a006f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      233,
+      50,
+      842,
+      614
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Silence, yes.\nLet them have silence.\nCall the roll of their names\nand let it go at that.\nTo long sleep and deep silence\nthey have gone.\nDeep among the never forgotten.",
+    "bbox": [
+      494,
+      634,
+      789,
+      787
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "page_number",
+    "text": "13",
+    "bbox": [
+      127,
+      926,
+      150,
+      942
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "footer",
+    "text": "BATAAN-CORREGIDOR",
+    "bbox": [
+      475,
+      910,
+      874,
+      950
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Smooth and terrible birds of death—smooth they fly, terrible their spit of flame, their hammering cry, \"Here's lead in your guts.\"",
+    "bbox": [
+      154,
+      142,
+      596,
+      203
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "image",
+    "img_path": "images/4fe8d3fc59772b20dbaa5e62a4aad83211ec532c669e597ada96ad96928fe437.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      41,
+      230,
+      971,
+      777
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Loads of death, tons on tons of annihilation, out of the sky and down down down on the enemies of the free world—killers with wings—dropping polished cylinders to let loose tornadoes of hell and ashes on the hideouts of the “New Order.”",
+    "bbox": [
+      149,
+      808,
+      594,
+      909
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "page_number",
+    "text": "14",
+    "bbox": [
+      153,
+      920,
+      176,
+      936
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "image",
+    "img_path": "images/492b798d1bdfbc33f74ba6eeefa6a813174458dad8237d09ce77fbe046450319.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      363,
+      34,
+      957,
+      695
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Fog gray sea or mist green, sun-silver water or storm salt and spray, daylight or midnight, two bells or eight bells, tropic sea or arctic, antarctic or equatorial, the navy knows them all. Colossal the navy—and paradoxical—hairy-chested and many-armed yet glinting its gun-barrels with astronomical precision and split-second timing—turbine web-feet on the open sea, submarine fins undersea, plane wings overhead. Hunting the enemy, slugging, pounding, blasting. And always chores we got with tenders, oilers, tugs, smoke-screens, with harbor submarine nets, minelayers, minesweepers, torpedo and depth bomb—heavy chores with endless patrols and long breathing convoys, caravans of the sea. \"In the navy you get every snootful of the sea there is.\"",
+    "bbox": [
+      116,
+      725,
+      890,
+      910
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "page_number",
+    "text": "15",
+    "bbox": [
+      864,
+      919,
+      887,
+      935
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "America, thy seeds of fate have borne a fruit of many breeds, many pages of hard work, sorrow and suffering—tough strugglers of oaken men—women of rich torsos—they live on—the fathers and mothers of soldiers, sailors, fliers, farmers, builders, workers—their sons and daughters take over—tomorrow belongs to the children.",
+    "bbox": [
+      239,
+      171,
+      425,
+      372
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/878547c3ebbcef22e570be767098addaa2ed62ce66943a3d3d9780b4b95e1e6d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      31,
+      955,
+      991
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/aadb5ad1785dd07f3e36178bb2258904f6f30f6ead06d693e59a1e4ebd2e72c0.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Model of the entire second floor constructed by the Museum and used by Herbert Bayer and Lieut. Commander Steichen to indicate exactly where each photograph in the exhibition was to be placed."
+    ],
+    "content": "",
+    "bbox": [
+      43,
+      34,
+      969,
+      536
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "A NOTE ON THE EXHIBITION",
+    "text_level": 2,
+    "bbox": [
+      174,
+      670,
+      458,
+      689
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Although Road to Victory was planned in October 1941, America's entrance into the war immediately charged it with new significance. Lieutenant Commander Edward Steichen, U.S.N.R., was especially assigned by the Navy to assemble the exhibition. During six months of research and preparation, Commander Steichen examined tens of thousands of photographs generously submitted by those whose names are listed on page 2. Nearly ninety per cent of the pictures have been supplied by departments and agencies of the United States Government, the largest number coming from the Farm Security Administration, the Army Signal Corps and the Navy Bureau of Aeronautics.",
+    "bbox": [
+      172,
+      725,
+      528,
+      867
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      548,
+      728,
+      904,
+      868
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "page_number",
+    "text": "18",
+    "bbox": [
+      879,
+      881,
+      901,
+      897
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "The 150 photographs finally selected have all been enlarged to mural sizes varying from three by four feet to ten by forty feet.\\*",
+    "bbox": [
+      112,
+      109,
+      461,
+      161
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "It is noteworthy that Commander Steichen—perhaps the most celebrated living technician of the camera—has neither included any of his own photographs nor limited his choice of examples to those of technical excellence. Fascination with technical perfection has distracted many photographers and connoisseurs of photography from its chief natural functions of documentation and human interest recording. Commander Steichen's selection comprises examples that are above all thrilling visual images of our nation in this critical day and age.",
+    "bbox": [
+      112,
+      161,
+      461,
+      385
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "Commander Steichen enlisted the services of his illustrious brother-in-law, Carl Sandburg, who, in his characteristic brilliant and",
+    "bbox": [
+      112,
+      385,
+      461,
+      438
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "\\*To make the large murals, the negatives were enlarged in sections upon strips of photographic paper forty inches wide. The museum wall was first sized, then covered with a layer of wallpaper, next with one of cloth, and then the photographs were pasted on the cloth by paper hangers. The seams were lightly airbrushed, imperfections were retouched by hand, and finally the whole mural was painted with dull varnish to eliminate the glaring reflections rendered by the surface of photographic paper.",
+    "bbox": [
+      114,
+      464,
+      461,
+      613
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "Lieutenant Commander Steichen and Carl Sandburg preparing the exhibition.",
+    "bbox": [
+      116,
+      836,
+      464,
+      874
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "colloquial style, has accompanied the photographic sequence with an intelligent and inspiring commentary. This has been printed in beautiful Bodoni type, and enlarged and displayed upon placards of various sizes—some of them as large as the photo-murals. This combination of creative writing and pictorial art of the same inspiration is so successful that it is impossible to dissociate the work of the collaborators.",
+    "bbox": [
+      480,
+      108,
+      830,
+      281
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "The photographic procession occupies the entire second floor of the Museum. From the outset it was apparent that so vast and complex an exhibition would require a very special arrangement. The technical installation was assigned to Herbert Bayer, who installed the Museum's Bauhaus exhibition in 1938. Because of one of the remarkable architectural features of the Museum, its movable walls, the vast, free space required for the great murals could easily be provided.",
+    "bbox": [
+      482,
+      279,
+      832,
+      473
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "The force of the exhibition lies above all in the sequence of the pictures. Each room is a chapter, each photograph a sentence. It moves with magnificent simplicity and a kind of visual eloquence from the landscape of the primeval continent through the folkways of simple Americans, the extraordinary mechanism of peace and war, to the cavalcade of men flying and sailing and motoring and marching to the defense of that continent.",
+    "bbox": [
+      482,
+      486,
+      832,
+      575
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "image",
+    "img_path": "images/7eb4b3480424544ca78f5b42fa8fd4e044892622e8edf0ce01436012bcb76e29.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      492,
+      593,
+      922,
+      946
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "page_number",
+    "text": "19",
+    "bbox": [
+      117,
+      887,
+      140,
+      903
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      174,
+      108,
+      532,
+      196
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "Following the entrance hall, there is a series of small rooms in which are shown photographs of American daily life (pp. 4–5). Thereafter, one is confronted with an immense mural of the construction of Shasta Dam, and photographs which represent production, including one of Boulder Dam, of which one awed visitor said, \"It is a combination of Rheims Cathedral and Niagara Falls.\" Then one comes upon a long, winding ramp, which gives a view of photographs variously placed—some standing free, some sloping at angles on the floor below the ramp, and some hanging from the ceiling.",
+    "bbox": [
+      174,
+      197,
+      530,
+      440
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "Then one sees a great mural of an America First meeting upon which appear as captions the complacent isolationist phrases of a year or two ago: \"It can't happen to us\"; \"We've got two oceans protecting us\"; \"The United States is not in the slightest danger of invasion.\" This serves as an introduction to the most dramatic point in the exhibition (pp. 10-11), an alcove showing the powder magazine of the destroyer Shaw exploding at Pearl Harbor. Below this is an enlarged photograph of the Japanese Ambassador Nomura and the Japanese peace envoy, Kurusu, both laughing heartily. To the left is a Texas Farmer whose eyes are fixed upon the Pearl Harbor explosion as he says: \"War—they asked for it—now, by the living God, they'll get it.\" Certain Americans are still unwilling to arouse or inspire hate, even of a mortal enemy, but the emotion which this alcove evokes is not so much hate as a sense of terrible necessity and noble strength.",
+    "bbox": [
+      174,
+      438,
+      530,
+      819
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "Then follow American troops on a transport sailing to Ireland, tanks, planes, ships, and among them all the faces of the men and women who constitute the basic strength of the country. And this theme of Commander Steichen's great pictorial composition is made very clear at the end by a sequence of six photos of fathers and mothers in front of an immense mural of marching sons (pp. 16–17).",
+    "bbox": [
+      174,
+      819,
+      530,
+      873
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      550,
+      109,
+      908,
+      230
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "There has been no minimizing of the gravity of the war, but few people will see this exhibition without feeling that they are part of the power of America, and that if that power is exerted to the utmost our freedom shall endure.",
+    "bbox": [
+      550,
+      230,
+      908,
+      333
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "MONROE WHEELER",
+    "bbox": [
+      746,
+      333,
+      906,
+      350
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "THE FOUR FREEDOMS",
+    "text_level": 2,
+    "bbox": [
+      553,
+      386,
+      771,
+      402
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "(Message to the 77th Congress, January 6, 1942)",
+    "bbox": [
+      553,
+      405,
+      906,
+      438
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "In the future days, which we seek to make secure, we look forward to a world founded upon four essential human freedoms.",
+    "bbox": [
+      550,
+      441,
+      908,
+      509
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The first is freedom of speech and expression—everywhere in the world.",
+    "bbox": [
+      553,
+      510,
+      906,
+      544
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The second is freedom of every person to worship God in his own way—everywhere in the world.",
+    "bbox": [
+      553,
+      544,
+      906,
+      595
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The third is freedom from want—which, translated into world terms, means economic understandings which will secure to every nation a healthy peacetime life for its inhabitants—everywhere in the world.",
+    "bbox": [
+      553,
+      595,
+      908,
+      699
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The fourth is freedom from fear—which, translated into world terms, means a worldwide reduction of armaments to such a point and in such a thorough fashion that no nation will be in a position to commit an act of physical aggression against any neighbor—anywhere.",
+    "bbox": [
+      550,
+      699,
+      908,
+      839
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "FRANKLIN DELANO ROOSEVELT",
+    "text_level": 2,
+    "bbox": [
+      586,
+      855,
+      906,
+      874
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "page_number",
+    "text": "20",
+    "bbox": [
+      174,
+      888,
+      199,
+      904
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "PRESS COMMENTS ON ROAD TO VICTORY:",
+    "text_level": 2,
+    "bbox": [
+      114,
+      108,
+      330,
+      144
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "\"Every one with two eyes and a heart should go at once to the Museum of Modern Art to see Road to Victory. Your eyes will meet something bigger and better and 25 years more advanced than the World's Fair; your heart will be warmed by a fullscale picture of the great country and its people.\"",
+    "bbox": [
+      112,
+      164,
+      461,
+      285
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "—PM, May 31, 1942",
+    "bbox": [
+      286,
+      284,
+      459,
+      303
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "\"Breathtaking and poignantly memorable. I think it would be no exaggeration to say that the Museum of Modern Art has not, since its career began, performed a more valuable service to the public. This magnificent and stirring and timely display should keep the Museum of Modern Art packed for months to come. Road to Victory is a genuine contribution to the war effort. It is a portrait of a nation, heroic in stature. And as such, needless to say, it is art.\"",
+    "bbox": [
+      112,
+      324,
+      463,
+      516
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "May 21, 1942",
+    "bbox": [
+      348,
+      515,
+      461,
+      533
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "\"The supreme war contribution . . . the season's most moving experience.\"",
+    "bbox": [
+      114,
+      545,
+      461,
+      582
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "June 7, 1942",
+    "bbox": [
+      355,
+      580,
+      461,
+      597
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "—Edward Alden Jewell in The New York Times",
+    "bbox": [
+      251,
+      597,
+      461,
+      633
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "\"A show of inspiring purposes . . . a declaration of power and an affirmation of our will to win the war . . . a stimulating exhibition . . . at every stage in a spectacular tour of the second floor galleries there is a dramatic spot with a compelling message.\"",
+    "bbox": [
+      114,
+      647,
+      464,
+      751
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "—Carlyle Burrows in",
+    "bbox": [
+      290,
+      750,
+      463,
+      767
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "The New York Herald-Tribune, May 24, 1942",
+    "bbox": [
+      117,
+      767,
+      463,
+      787
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "\"...as fine an exhibition as I have ever seen, as effective as the best drama.\"",
+    "bbox": [
+      116,
+      806,
+      461,
+      841
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "—Robert van Gelder in",
+    "bbox": [
+      272,
+      839,
+      461,
+      857
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "The New York Times, May 31, 1942 \"It is the most sensational exhibit of photographs that ever was shown in these parts. What a country to fight for!\"",
+    "bbox": [
+      177,
+      857,
+      463,
+      877
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      482,
+      109,
+      829,
+      161
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "—Daily Worker, May 24, 1942",
+    "bbox": [
+      584,
+      161,
+      830,
+      180
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "\"When his (Edward Steichen's) sense of drama is united to that possessed by the young men directing the shows in the Modern Museum, then indeed you get something terrific. The effect of these enormous photographs of war efforts with life-size portraits of typical citizens posed against them, is overwhelming.\"",
+    "bbox": [
+      482,
+      196,
+      832,
+      334
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "—Henry McBride in",
+    "bbox": [
+      660,
+      333,
+      830,
+      350
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "The New York Sun, May 22, 1942",
+    "bbox": [
+      561,
+      350,
+      830,
+      370
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "PHOTOGRAPH CREDITS:",
+    "text_level": 2,
+    "bbox": [
+      485,
+      451,
+      672,
+      468
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Cover: U. S. Army Signal Corps",
+    "bbox": [
+      485,
+      483,
+      705,
+      500
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 2: Samuel H. Gottscho",
+    "bbox": [
+      485,
+      500,
+      670,
+      516
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 3 (top): A.A.A. photo by Harmon (bottom): Gottscho",
+    "bbox": [
+      485,
+      516,
+      741,
+      548
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 4 (top): F.S.A. photo by Rothstein (bottom): F.S.A. photo by Delano",
+    "bbox": [
+      485,
+      549,
+      755,
+      580
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 5 (top): F.S.A. photo by Delano (bottom): Gottscho",
+    "bbox": [
+      485,
+      580,
+      732,
+      611
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 6 (top): Gottscho\n(bottom): U. S. Dept. of the Interior photo by\nSegerbloom",
+    "bbox": [
+      485,
+      611,
+      830,
+      656
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 7 (top): Robert Yarnall Richie (bottom): Gottscho",
+    "bbox": [
+      485,
+      658,
+      720,
+      688
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 8: Robert Yarnall Richie",
+    "bbox": [
+      485,
+      689,
+      683,
+      705
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 9: International News Photo",
+    "bbox": [
+      487,
+      707,
+      705,
+      722
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "pp. 10–11: Gottscho",
+    "bbox": [
+      487,
+      724,
+      628,
+      741
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 12 (top): Gottscho\n(bottom): U. S. Army Signal Corps",
+    "bbox": [
+      485,
+      741,
+      762,
+      773
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 13: Gottscho",
+    "bbox": [
+      487,
+      773,
+      596,
+      790
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 14: Gottscho",
+    "bbox": [
+      487,
+      790,
+      596,
+      806
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 15: Gottscho",
+    "bbox": [
+      487,
+      808,
+      596,
+      823
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "pp. 16–17: Gottscho",
+    "bbox": [
+      487,
+      825,
+      626,
+      842
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 18: Beaumont Newhall",
+    "bbox": [
+      485,
+      842,
+      661,
+      858
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "p. 19: Albert Fenn",
+    "bbox": [
+      485,
+      858,
+      617,
+      877
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "page_number",
+    "text": "21",
+    "bbox": [
+      806,
+      888,
+      830,
+      904
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Museum Notes",
+    "text_level": 2,
+    "bbox": [
+      179,
+      75,
+      434,
+      108
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "EXHIBITIONS:",
+    "text_level": 2,
+    "bbox": [
+      179,
+      119,
+      317,
+      139
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "ROAD TO VICTORY: A procession of photographs of the nation at war, directed by Lieutenant Commander Edward Steichen, U.S.N.R., with text by Carl Sandburg and installation by Herbert Bayer. Open through September 20.",
+    "bbox": [
+      177,
+      151,
+      531,
+      226
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "NEW ACQUISITIONS: June 23-August 16.",
+    "bbox": [
+      177,
+      236,
+      479,
+      255
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "PAVEL TCHELITCHEW: October 6–November 29. A retrospective exhibition of the work of one of the most brilliant painters of the neo-romantic school.",
+    "bbox": [
+      177,
+      266,
+      531,
+      313
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "JOHN FLANNAGAN: October 20–November 29. A memorial exhibition of the major work of the highly talented and original American sculptor who died this year. The showing will include approximately 35 pieces, which will be carefully selected to avoid duplication of theme.",
+    "bbox": [
+      177,
+      324,
+      531,
+      412
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "NEW RUGS BY AMERICAN ARTISTS: An exhibition of rugs which have been executed by Stanislav V'Soske from designs made at the invitation of the Museum of Modern Art by the following ten artists: Stuart Davis, John Ferren, A. E. Gallatin, Arshile Gorky, Charles Howard, E. McKnight Kauffer, Loren MacIver, George L. K. Morris, I. Rice Pereira and Marguerite Zorach. The Museum has worked with the artists on developing their designs into rugs, and the rugs were made in the V'Soske shops in Grand Rapids, interpreting the original paintings as accurately as possible and following the artists' instructions as to choice of textures. The rugs are all hand-hooked. They vary in size from about three feet in diameter to ten feet in length. All are for sale. Unfortunately only one of each kind will be available because of war limitations on wool supplies. In addition to the completed rugs the exhibition will include the original studies and paintings for the rugs, and photographs and other material showing the method by which they are made. June 30-August 9.",
+    "bbox": [
+      177,
+      422,
+      531,
+      728
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "UNITED HEMISPHERE POSTER COMPETITION:",
+    "text_level": 2,
+    "bbox": [
+      177,
+      738,
+      529,
+      753
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Owing to delays in transportation from Latin America, it has been found advisable to postpone the closing date of the Latin-American section of the United Hemisphere Poster Competition from July 28 to September 30. The North American section of the Competition will close, as announced, on July 28, but the announcement and exhibition of the winning posters will be deferred to coincide with that of the Latin-American section. According to present plans, the exhibition will open October 27 and continue to January 3, 1943.",
+    "bbox": [
+      177,
+      753,
+      531,
+      914
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Circulating Exhibitions to be shown in the Museum:",
+    "bbox": [
+      554,
+      75,
+      904,
+      111
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "JOSEPHINE JOY: ROMANTIC PAINTER. Twelve paintings by the Los Angeles modern primitive painter who, though past seventy, paints with a youthful vigor and imaginative zest. June 11–July 12.",
+    "bbox": [
+      552,
+      118,
+      906,
+      181
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "CAMOUFLAGE FOR CIVILIAN DEFENSE: The progress of \"the art of concealment\" since 1917, an exhibition organized in collaboration with Army authorities. Various methods, practiced by ally and enemy alike, of protecting vital areas against observation and attack will be shown in photographs, diagrams and small models. The exhibition has been designed expressly for civilian information—to warn the private citizen of the dangers of insufficient or incorrect camouflage. August 11–September 9.",
+    "bbox": [
+      552,
+      187,
+      906,
+      336
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Young People's Gallery:",
+    "text_level": 2,
+    "bbox": [
+      554,
+      354,
+      771,
+      373
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "UNDERSTANDING MODERN ART: An exhibition of the work of the Educational Project's classes for New York public high school students. Open through June 28.",
+    "bbox": [
+      552,
+      378,
+      906,
+      438
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "BAMBI: THE EVOLUTION OF A FILM CHARACTER. Concurrently with the film at Radio City Music Hall, the Educational Project will exhibit material showing how Bambi was produced. The exhibition will include the entire sequence, from the first rough pencil sketches through various phases of character development and stages of production to the finished \"cels\" as actually photographed. Opening July 9.",
+    "bbox": [
+      552,
+      444,
+      906,
+      578
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "FILMS:",
+    "text_level": 2,
+    "bbox": [
+      554,
+      594,
+      626,
+      611
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "The repeat showing of \"A Cycle of 300 Films\" which began February 15 will enter its second phase, \"The Sound Film,\" on July 5 and continue through September. Any members who may have mislaid the complete film schedule mailed to them in February will receive copies on request.",
+    "bbox": [
+      552,
+      619,
+      908,
+      709
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "PUBLICATIONS:",
+    "text_level": 2,
+    "bbox": [
+      554,
+      725,
+      703,
+      744
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Vincent van Gogh: A Bibliography, by Charles Mattoon Brooks, Jr. Published by the Museum for Claremont Colleges, Claremont, Cal. This is the first comprehensive van Gogh bibliography in English. An introduction analyzes the significance of van Gogh literature and also sheds light on the painter's own writings. The bibliography, comprising 777 annotated and cross-referenced entries, is divided in two parts: writings by van Gogh, and literature about the artist published from 1890 to 1941. Cloth; 76 pages; price \\$2.75; 25% discount to members.",
+    "bbox": [
+      552,
+      751,
+      908,
+      914
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "page_number",
+    "text": "22",
+    "bbox": [
+      177,
+      927,
+      199,
+      942
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "What Is Modern Architecture? An explanatory picture-book with concise, simple text designed to introduce modern architecture to the layman. To be published in early autumn. Paper; 40 pages; 80 plates; price 50 cents.",
+    "bbox": [
+      110,
+      60,
+      457,
+      135
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Painting and Sculpture in the Museum of Modern Art. The first printed record of an entire section of the Museum Collection, this volume contains a complete list of its paintings and sculpture, giving name, nationality and dates of artist, and title, date, medium, size and provenance of works of art and where they are reproduced. The catalog is cross-indexed by nationality, medium and school and contains an interpretive index of art movements. Edited by Alfred H. Barr, Jr. To be published in July. Paper; 70 pages; 130 plates; price if purchased in the Museum, 60 cents. A bound trade edition will be available for \\$1.25.",
+    "bbox": [
+      110,
+      142,
+      457,
+      331
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "GARDEN:",
+    "text_level": 2,
+    "bbox": [
+      110,
+      340,
+      202,
+      357
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "The part of the sculpture garden which has been redesigned to enable us to serve luncheon and tea outdoors during the summer opened with tea for the members on May 27 and was open to the public for lunch and tea beginning May 28. Unprepared for the great success of the opening luncheon, the Museum planned for 175 people, but 250 came to lunch. Now that it is obvious how attractive the garden is, facilities have been extended so that any number of people can be served. The price is \\$1.00 for cold buffet lunch and 35 cents for afternoon tea. Wines and beers of both North and South America are also available. Although tea will be not be served after 6 o'clock, the garden will remain open until 7.",
+    "bbox": [
+      109,
+      360,
+      457,
+      565
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "MEMBERSHIP:",
+    "text_level": 2,
+    "bbox": [
+      110,
+      574,
+      250,
+      591
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Memberships in the Museum taken out any time during the summer are automatically post-dated October 1, but privileges are effective at once. This makes the months of June, July, August and September an excellent time to present gifts of membership or to urge friends to join the Museum.",
+    "bbox": [
+      109,
+      597,
+      455,
+      686
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "ART SALE:",
+    "text_level": 2,
+    "bbox": [
+      110,
+      695,
+      214,
+      712
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "The proceeds from the Art Sale for the Museum's Armed Services Program, to which members and their friends generously contributed important works of art, now amount to approximately \\$11,000. By the time the Bulletin comes off the press, the remaining works of art will have been sold at auction at a party in the Museum garden on June 16. It is hoped that the auction will bring the total amount of the proceeds to \\$20,000.",
+    "bbox": [
+      107,
+      717,
+      455,
+      849
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "CIRCULATING EXHIBITIONS:",
+    "text_level": 2,
+    "bbox": [
+      109,
+      855,
+      375,
+      874
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "The Department of Circulating Exhibitions has just issued a catalog of traveling exhibitions for the",
+    "bbox": [
+      107,
+      875,
+      455,
+      907
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "1942–43 season. Fifty-three exhibitions are listed including a special group entitled \"Wartime Exhibitions,\" as well as painting and sculpture, architecture, industrial design, graphic arts, posters, photography, the dance, films, and special educational shows consisting of photographs and color reproductions. In addition there are seventeen exhibitions specially designed for secondary schools.",
+    "bbox": [
+      478,
+      60,
+      827,
+      177
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "From the replies to a recent questionnaire sent out by the Department of Circulating Exhibitions, the Museum found that museums, colleges and schools are particularly interested in receiving exhibitions on wartime subjects. Ten such exhibitions have therefore been prepared for circulation, three of them in both small and large editions for various types of galleries. A special effort is being made to collect war posters from various countries and the Department hopes to have from five to ten exhibitions which may be rented at fees of five, ten, fifteen and twenty dollars. One large group of sixty posters from the United Nations is already in circulation. Several American collections and possibly two or three English collections will follow.",
+    "bbox": [
+      478,
+      177,
+      827,
+      393
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "MUSEUM ENTERTAINMENTS FOR SOLDIERS AND SAILORS:",
+    "text_level": 2,
+    "bbox": [
+      480,
+      432,
+      794,
+      467
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Members of the Museum will be interested to know of the parties which the Museum has been giving for enlisted men in the Army, Navy and Merchant Marine services of the United Nations. Supper is served to the men in the penthouse or in the garden, and there is entertainment for them in the auditorium afterwards, followed by singing, dancing and games. There are approximately 150 service men in each of the parties. Many of the men come from ships recently torpedoed, some of them are here on furlough, some are in New York on sick leave; all of them are in need of human contacts and relaxation afforded them by informal parties of this kind.",
+    "bbox": [
+      477,
+      474,
+      825,
+      663
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "These parties have been paid for by individuals or by groups of people interested in helping the men; they are not financed from the Museum's own budget.",
+    "bbox": [
+      477,
+      662,
+      825,
+      718
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "It is reported by the people in charge of the service clubs that many of the men are particularly lonely in the late afternoon when there are no parties for them to attend, and that a place for them to go at this time would make an important contribution to their morale. The Museum suggests that members who would like to contribute to the entertainment of the soldiers and sailors send small contributions to the Museum for the purchase of tickets which will entitle the men to beer or afternoon tea in the garden. A contribution of 35 cents entitles one man to tea or to two beers. The tickets will be given to the service organizations to distribute.",
+    "bbox": [
+      477,
+      718,
+      825,
+      909
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "page_number",
+    "text": "23",
+    "bbox": [
+      801,
+      916,
+      823,
+      932
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Circulating Exhibitions—SUMMER, 1942",
+    "text_level": 1,
+    "bbox": [
+      226,
+      83,
+      769,
+      122
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "City\nInstitution\nANDOVER, MASS.\nAddison Gallery of American Art\nCHICAGO, ILL.\nArt Institute of Chicago",
+    "bbox": [
+      219,
+      129,
+      592,
+      186
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "DAYTON, OHIO\nHAMILTON, N. Y.\nHARLAN, KY.\nDayton Art Institute\nColgate University\nHarlan County Board of Education",
+    "bbox": [
+      217,
+      190,
+      588,
+      249
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "LOS ANGELES, CAL. Los Angeles County Museum\nMADISON, WIS. University of Wisconsin\nNEW HAVEN, CONN. Yale University Art Gallery",
+    "bbox": [
+      216,
+      245,
+      574,
+      318
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "NEW ORLEANS, LA. Isadore Newman School\nNEWPORT, R. I. Art Association of Newport",
+    "bbox": [
+      212,
+      327,
+      557,
+      365
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "POUGHKEEPSIE, N. Y. Vassar College",
+    "bbox": [
+      212,
+      369,
+      472,
+      389
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "PROVIDENCE, R. I. Rhode Island School of Design",
+    "bbox": [
+      212,
+      409,
+      576,
+      432
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "SAN FRANCISCO, CAL. San Francisco Museum of Art\nSPRINGFIELD, MASS. Museum of Fine Arts\nTULSA, OKLA. Philbrook Art Museum\nUTICA, N. Y. Munson Williams Proctor Institute\nWILMINGTON, DEL. Society of Fine Arts\nWORCESTER, MASS. Worcester Art Museum",
+    "bbox": [
+      209,
+      435,
+      579,
+      539
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "SECONDARY SCHOOL EXHIBITIONS:\nCOSHOCTON, OHIO The Johnson-Humrickhouse Memorial Museum\nHAMILTON, N. Y. Colgate University",
+    "bbox": [
+      205,
+      549,
+      555,
+      617
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "TRUSTEES OF THE MUSEUM:",
+    "text_level": 2,
+    "bbox": [
+      202,
+      691,
+      425,
+      709
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Stephen C. Clark, Chairman of the Board; Mrs. John D. Rockefeller, Jr., 1st Vice-Chairman; Samuel A. Lewisohn, 2nd Vice-Chairman; John Hay Whitney, President; David H. McAlpin, Treasurer; Alfred H. Barr, Jr., Vice-President and Director; John E. Abbott, Executive Vice-President; Mrs. Robert Woods Bliss, Mrs. W. Murray Crane, Marshall Field, Edsel B. Ford, Philip L. Goodwin, A. Conger Goodyear, Mrs. Simon Guggenheim, Mrs. David M.",
+    "bbox": [
+      198,
+      712,
+      546,
+      845
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Camouflage for Civilian Defense\nCivil War and Frontier Photographs\nTwelve Small Pictures",
+    "bbox": [
+      597,
+      157,
+      813,
+      225
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Dates\nJune 1-July 10\nMay 25-July 15\nJune 5-June 26\nJuly 20-Aug. 3",
+    "bbox": [
+      820,
+      142,
+      931,
+      235
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Latin American Art #3, Sect. C\nIndian Art of the United States\nThe Art of Australia\nLatin American Art #3, Sect. C\n“ “ “ “ B\n“ “ “ #1, Sects.",
+    "bbox": [
+      595,
+      238,
+      808,
+      327
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "A and C\nPictures for Children II\nLatin American Art #1, Sects.\nA and C\n20th Century Sculpture and\nConstructions\nPicasso: Epochs in His Art\nU. S. Army Illustrators of Fort\nCuster, Mich.\nAmericans 1942\nLatin American Art #3, Sect. A\nThe Plan of a Painting",
+    "bbox": [
+      590,
+      324,
+      803,
+      490
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Children in England Paint June 7-June 30\nThe Art of Australia June 1-June 27\nLatin American Art #1, Sect. B July 8-July 29",
+    "bbox": [
+      586,
+      497,
+      920,
+      548
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Graphic Arts\nThe Shape of Things",
+    "bbox": [
+      583,
+      587,
+      727,
+      621
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "May 27-June 10\nMay 26-June 9",
+    "bbox": [
+      806,
+      590,
+      919,
+      624
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Levy, Henry R. Luce, Archibald MacLeish, William S. Paley, Mrs. John Parkinson, Jr., Mrs. Charles S. Payson, Beardsley Ruml, James T. Soby, Carleton Sprague Smith, Edward M. M. Warburg.",
+    "bbox": [
+      569,
+      698,
+      915,
+      761
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "HONORARY TRUSTEES:",
+    "text_level": 2,
+    "bbox": [
+      567,
+      782,
+      746,
+      800
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Frederic Clay Bartlett, Frank Crowninshield, Duncan Phillips, Mrs. Rainey Rogers, Paul J. Sachs, Mrs. John S. Sheppard.",
+    "bbox": [
+      565,
+      803,
+      913,
+      852
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "image",
+    "img_path": "images/8545c7b1297431ac53638aad4fb7e5308cdab3f499642108ce8a7c5edb65e9b6.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      21,
+      996,
+      988
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "image",
+    "img_path": "images/783d991a85b17d49086cc1a60caf7385521e10279f2cd61ec208fc3b87aae269.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      1,
+      25,
+      998,
+      987
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/c082fdb7ea963a1581347ac9c26d991d8198a2366e8e02d857c9288a79083f9c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      12,
+      14,
+      993,
+      987
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "chart",
+    "img_path": "images/aa8c5cd19a2163187ed42e32cf08ace42536ef9ab921fbd5582ddd3bdf9cd510.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      0,
+      20,
+      996,
+      981
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "image",
+    "img_path": "images/18b4e8550f9db8f14674b3856e966c8321212d3db727934b63e1834e15c9f058.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      22,
+      15,
+      987,
+      988
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "image",
+    "img_path": "images/f8da20aa63cd509ff36de3aae2ae100e7710b0a61f35e5d39c2adabe863ca71b.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      3,
+      18,
+      998,
+      992
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "image",
+    "img_path": "images/7e46c4c836aab3f648103889596580853302ceaff2242f452454e113f93f70c9.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      14,
+      18,
+      992,
+      984
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "image",
+    "img_path": "images/d897a271bc3a9d0bfd604b784600d31a56cc6438411b0ab3fd4e1719a9439ba2.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      17,
+      1000,
+      989
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "image",
+    "img_path": "images/c5862fc68b28ee06ef46860b43d513bdd547d605b21906844936dace4785bb30.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      21,
+      1000,
+      991
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "image",
+    "img_path": "images/9b6a68740e6158e0737e3885a1cf4ba55a9081557c40762da7589db923131fa0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      14,
+      998,
+      989
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "image",
+    "img_path": "images/b2357ce97f65631482b27794170e005a883a343ebe14a4740000863adae3e5f5.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      10,
+      21,
+      994,
+      979
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "chart",
+    "img_path": "images/b3aab7fb14a57c1185c56e3cc3f77e528345bdb138af6837d37f16f8b69d900b.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      0,
+      17,
+      998,
+      992
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "image",
+    "img_path": "images/cbe04b665cd13316f3cad14a58b3ab3d628659e19c89b6d14603c8c6089a432c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      12,
+      998,
+      989
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "chart",
+    "img_path": "images/b86fff1101436e272f83073c5570492488e771a0d4fa69ed37ddbbc520afa208.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      17,
+      24,
+      1000,
+      981
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "image",
+    "img_path": "images/d35bab81c166804d09e06da5030be30dc5f893ed04532161d299d339ec2acfa7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      15,
+      996,
+      991
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "image",
+    "img_path": "images/bdcc2d0efad1406d7b17f2350476ef507b5a2f97995fcec0dc514c1e0ba74386.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      783,
+      64,
+      942,
+      106
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "300191619",
+    "bbox": [
+      808,
+      105,
+      919,
+      121
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "header",
+    "text": "Braumstein 8/5/42",
+    "bbox": [
+      98,
+      31,
+      302,
+      63
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      797,
+      61,
+      935,
+      74
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "chart",
+    "img_path": "images/69feb982b542ec08beb7ed0646935a1b824fd79416f7bb38af12f1df92699ee3.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      0,
+      5,
+      1000,
+      992
+    ],
+    "page_idx": 60
+  }
+]
