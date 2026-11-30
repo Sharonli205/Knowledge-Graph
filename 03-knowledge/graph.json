@@ -51,6 +51,11 @@
       "type": "archive"
     },
     {
+      "id": "archive/mies-van-der-rohe-archive.md",
+      "label": "密斯·凡·德·罗档案馆（Mies van der Rohe Archive）",
+      "type": "archive"
+    },
+    {
       "id": "archive/new-methodology-of-instruction-outline.md",
       "label": "《论教学的新方法（VKhutemas 绘画系基础部第一学科）》演讲提纲（Outline for a Speech: The Question of the New Methodology of Instruction (First Discipline of the Basic Department of the VKhUTEMAS Painting Faculty)）",
       "type": "archive"
@@ -116,6 +121,11 @@
       "type": "building"
     },
     {
+      "id": "building/860-lake-shore-drive-apartments.md",
+      "label": "湖滨大道860号公寓（860 Lake Shore Drive Apartments）",
+      "type": "building"
+    },
+    {
       "id": "building/aeg-turbine-factory.md",
       "label": "AEG涡轮机工厂（aeg-turbine-factory）",
       "type": "building"
@@ -123,6 +133,11 @@
     {
       "id": "building/alhambra.md",
       "label": "阿尔罕布拉宫（Alhambra）",
+      "type": "building"
+    },
+    {
+      "id": "building/baldwin-hills-village.md",
+      "label": "鲍德温山村庄（Baldwin Hills Village）",
       "type": "building"
     },
     {
@@ -143,6 +158,11 @@
     {
       "id": "building/bloemenwerf.md",
       "label": "居住的房子（bloemenwerf）",
+      "type": "building"
+    },
+    {
+      "id": "building/brick-country-house.md",
+      "label": "砖砌乡村住宅（Brick Country House）",
       "type": "building"
     },
     {
@@ -216,6 +236,11 @@
       "type": "building"
     },
     {
+      "id": "building/crow-island-school.md",
+      "label": "克罗岛小学（Crow Island Elementary School）",
+      "type": "building"
+    },
+    {
       "id": "building/crystal-palace.md",
       "label": "水晶宫（crystal-palace）",
       "type": "building"
@@ -261,6 +286,11 @@
       "type": "building"
     },
     {
+      "id": "building/eames-house.md",
+      "label": "伊姆斯住宅（Eames House, Case Study House）",
+      "type": "building"
+    },
+    {
       "id": "building/edificio-bacardi.md",
       "label": "百加得大厦（edificio-bacardi）",
       "type": "building"
@@ -281,6 +311,16 @@
       "type": "building"
     },
     {
+      "id": "building/fallingwater.md",
+      "label": "流水别墅（Falling Water）",
+      "type": "building"
+    },
+    {
+      "id": "building/farnsworth-house.md",
+      "label": "范斯沃斯住宅（Farnsworth House）",
+      "type": "building"
+    },
+    {
       "id": "building/ford-river-rouge-complex.md",
       "label": "福特红河工厂（ford-river-rouge-complex）",
       "type": "building"
@@ -288,6 +328,11 @@
     {
       "id": "building/frank-house.md",
       "label": "弗兰克住宅（Frank House）",
+      "type": "building"
+    },
+    {
+      "id": "building/friedrichstrasse-office-building-1919.md",
+      "label": "弗里德里希大街办公楼（1919）（Friedrichstrasse Office Building, 1919）",
       "type": "building"
     },
     {
@@ -396,8 +441,23 @@
       "type": "building"
     },
     {
+      "id": "building/iit-campus.md",
+      "label": "伊利诺伊理工学院校园（IIT Campus）（Illinois Institute of Technology Campus）",
+      "type": "building"
+    },
+    {
+      "id": "building/iit-library-and-administration-building.md",
+      "label": "伊利诺伊理工学院图书馆与行政楼（IIT Library and Administration Building）",
+      "type": "building"
+    },
+    {
       "id": "building/istanbul-hilton.md",
       "label": "伊斯坦布尔希尔顿酒店（Istanbul Hilton）",
+      "type": "building"
+    },
+    {
+      "id": "building/johnson-wax-research-tower.md",
+      "label": "约翰逊制蜡公司研究塔（Johnson Wax Research Tower）",
       "type": "building"
     },
     {
@@ -431,6 +491,11 @@
       "type": "building"
     },
     {
+      "id": "building/lever-house.md",
+      "label": "利华大厦（Lever House）",
+      "type": "building"
+    },
+    {
       "id": "building/llao-llao-hotel.md",
       "label": "李奥-李奥宾馆（llao-llao-hotel）",
       "type": "building"
@@ -456,6 +521,11 @@
       "type": "building"
     },
     {
+      "id": "building/mit-senior-dormitory.md",
+      "label": "麻省理工学院高年级宿舍（MIT Senior Dormitory）",
+      "type": "building"
+    },
+    {
       "id": "building/mitsukoshi-nihonbashi-store.md",
       "label": "三越日本桥本店（Mitsukoshi Nihonbashi Store）",
       "type": "building"
@@ -478,6 +548,11 @@
     {
       "id": "building/mshatta.md",
       "label": "姆沙塔宫（Mshatta）",
+      "type": "building"
+    },
+    {
+      "id": "building/museum-for-a-small-city.md",
+      "label": "小城市博物馆（Museum for a Small City）",
       "type": "building"
     },
     {
@@ -546,6 +621,11 @@
       "type": "building"
     },
     {
+      "id": "building/philip-johnson-glass-house.md",
+      "label": "菲利普·约翰逊玻璃住宅（Glass House）",
+      "type": "building"
+    },
+    {
       "id": "building/piggly-wiggly.md",
       "label": "猪仔超市（piggly-wiggly）",
       "type": "building"
@@ -558,6 +638,11 @@
     {
       "id": "building/prague-castle.md",
       "label": "布拉格城堡（prague-castle）",
+      "type": "building"
+    },
+    {
+      "id": "building/psfs-building.md",
+      "label": "费城储蓄基金协会大楼（PSFS Building）（Philadelphia Saving Fund Society Building）",
       "type": "building"
     },
     {
@@ -691,6 +776,11 @@
       "type": "building"
     },
     {
+      "id": "building/taliesin-west.md",
+      "label": "西塔里埃森（Taliesin West）",
+      "type": "building"
+    },
+    {
       "id": "building/tassel-house.md",
       "label": "塔赛尔公馆（tassel-house）",
       "type": "building"
@@ -741,6 +831,11 @@
       "type": "building"
     },
     {
+      "id": "building/united-nations-secretariat.md",
+      "label": "联合国秘书处大楼（United Nations Secretariat）",
+      "type": "building"
+    },
+    {
       "id": "building/united-states-air-force-academy.md",
       "label": "美国空军学院（United States Air Force Academy）",
       "type": "building"
@@ -753,6 +848,16 @@
     {
       "id": "building/van-nelle-factory.md",
       "label": "范内尔工厂（Van Nelle Factory）",
+      "type": "building"
+    },
+    {
+      "id": "building/vc-morris-store.md",
+      "label": "V. C. 莫里斯商店（V. C. Morris Store）",
+      "type": "building"
+    },
+    {
+      "id": "building/viipuri-municipal-library.md",
+      "label": "维普里市立图书馆（Viipuri Municipal Library）",
       "type": "building"
     },
     {
@@ -2291,6 +2396,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/less-is-more.md",
+      "label": "少即是多（Less is More）",
+      "type": "concept"
+    },
+    {
       "id": "concept/life-building.md",
       "label": "生活建设（жизнестроительство）（life-building）",
       "type": "concept"
@@ -2518,6 +2628,11 @@
     {
       "id": "concept/national-policy.md",
       "label": "发展方案（national-policy）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/nature-as-standardization-model.md",
+      "label": "自然作为标准化的范本（Nature as the Model for Standardization）",
       "type": "concept"
     },
     {
@@ -4221,6 +4336,11 @@
       "type": "event"
     },
     {
+      "id": "event/alvar-aalto-1938-exhibition.md",
+      "label": "阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）（Alvar Aalto: Architecture and Furniture (1938 MoMA exhibition)）",
+      "type": "event"
+    },
+    {
       "id": "event/american-civil-war.md",
       "label": "美国内战（american-civil-war）",
       "type": "event"
@@ -4358,6 +4478,11 @@
     {
       "id": "event/buildings-for-business-and-government-1957.md",
       "label": "「商业与政府建筑」展览（1957，MoMA）（Buildings for Business and Government）",
+      "type": "event"
+    },
+    {
+      "id": "event/built-in-usa-1932-1944-exhibition.md",
+      "label": "「Built in USA: 1932–1944」展览",
       "type": "event"
     },
     {
@@ -5716,6 +5841,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/bamberg-metallwerkstatten.md",
+      "label": "巴姆贝格金属工场（Bamberg Metallwerkstätten）",
+      "type": "institution"
+    },
+    {
       "id": "institution/bang-olufsen.md",
       "label": "邦 & 奥拉夫森（bang-olufsen）",
       "type": "institution"
@@ -6731,6 +6861,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/farm-security-administration.md",
+      "label": "农场安全管理局（Farm Security Administration）",
+      "type": "institution"
+    },
+    {
       "id": "institution/federal-art-project.md",
       "label": "联邦艺术项目（Federal Art Project）",
       "type": "institution"
@@ -7521,6 +7656,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/karhula-iittala.md",
+      "label": "卡胡拉–伊塔拉玻璃厂（Karhula-Iittala）",
+      "type": "institution"
+    },
+    {
       "id": "institution/kartell.md",
       "label": "卡特尔（Kartell）",
       "type": "institution"
@@ -7548,6 +7688,11 @@
     {
       "id": "institution/kner-printing-house.md",
       "label": "卡内尔印刷厂（kner-printing-house）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/knoll-international.md",
+      "label": "克诺尔国际（Knoll International）",
       "type": "institution"
     },
     {
@@ -9093,6 +9238,11 @@
     {
       "id": "institution/telefunken.md",
       "label": "德律风根（Telefunken）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/tennessee-valley-authority.md",
+      "label": "田纳西河谷管理局（Tennessee Valley Authority）",
       "type": "institution"
     },
     {
@@ -10978,6 +11128,11 @@
     {
       "id": "person/eliot-noyes.md",
       "label": "艾略特·诺伊斯（Eliot F. Noyes）",
+      "type": "person"
+    },
+    {
+      "id": "person/elizabeth-mock.md",
+      "label": "伊丽莎白·莫克（Elizabeth Mock）",
       "type": "person"
     },
     {
@@ -13126,6 +13281,11 @@
       "type": "person"
     },
     {
+      "id": "person/karl-friedrich-schinkel.md",
+      "label": "卡尔·弗里德里希·申克尔（Karl Friedrich Schinkel）",
+      "type": "person"
+    },
+    {
       "id": "person/karl-ioganson.md",
       "label": "卡尔·约甘松（Karl Ioganson）",
       "type": "person"
@@ -14453,6 +14613,11 @@
     {
       "id": "person/otto-eckmann.md",
       "label": "奥托·埃克曼（Otto Eckmann）",
+      "type": "person"
+    },
+    {
+      "id": "person/otto-korhonen.md",
+      "label": "奥托·科霍宁（Otto Korhonen）",
       "type": "person"
     },
     {
@@ -17871,6 +18036,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/fan-leg.md",
+      "label": "扇形腿（Fan Leg）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/favorsky-theory-courses.md",
       "label": "法沃尔斯基理论课程（«Введение в теорию пространственных искусств»、«Теория композиции»）（Favorsky Theory Courses）",
       "type": "procedure"
@@ -18138,6 +18308,11 @@
     {
       "id": "procedure/malevich-teaching-system.md",
       "label": "马列维奇教学法（Malevich's Teaching System）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/mannesmann-seamless-tubing.md",
+      "label": "曼内斯曼无缝钢管工艺（Mannesmann Seamless Tubing Process）",
       "type": "procedure"
     },
     {
@@ -18441,6 +18616,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/stressed-skin-plywood-construction.md",
+      "label": "应力蒙皮胶合板构造（stressed-skin plywood construction）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/study-of-ornament.md",
       "label": "装饰学习法（自然与旧作并行）（Method of Studying Ornament）",
       "type": "procedure"
@@ -18583,6 +18763,11 @@
     {
       "id": "procedure/woodcut.md",
       "label": "木版画刻印（woodcut）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/y-leg.md",
+      "label": "Y 形腿（Y Leg）",
       "type": "procedure"
     },
     {
@@ -20701,6 +20886,11 @@
       "type": "term"
     },
     {
+      "id": "term/curtain-wall.md",
+      "label": "幕墙（Curtain Wall）",
+      "type": "term"
+    },
+    {
       "id": "term/da-afu.md",
       "label": "大阿福（Da Afu）",
       "type": "term"
@@ -21441,6 +21631,11 @@
       "type": "term"
     },
     {
+      "id": "term/skin-and-bones-architecture.md",
+      "label": "皮骨建筑（Skin and Bones Architecture）",
+      "type": "term"
+    },
+    {
       "id": "term/slip.md",
       "label": "化妆土（slip）",
       "type": "term"
@@ -22006,6 +22201,21 @@
       "type": "work"
     },
     {
+      "id": "work/barcelona-chair.md",
+      "label": "巴塞罗那椅（Barcelona Chair）",
+      "type": "work"
+    },
+    {
+      "id": "work/barcelona-ottoman.md",
+      "label": "巴塞罗那凳（Barcelona Ottoman）",
+      "type": "work"
+    },
+    {
+      "id": "work/barcelona-table.md",
+      "label": "巴塞罗那桌（X形咖啡桌）（Barcelona Table (X Coffee Table)）",
+      "type": "work"
+    },
+    {
       "id": "work/bauhaus-wallpaper.md",
       "label": "包豪斯壁纸（Bauhaus Wallpaper）",
       "type": "work"
@@ -22191,6 +22401,11 @@
       "type": "work"
     },
     {
+      "id": "work/brno-chair.md",
+      "label": "布尔诺椅（Brno Chair）",
+      "type": "work"
+    },
+    {
       "id": "work/broadway-limited.md",
       "label": "“百老汇特快列车”（broadway-limited）",
       "type": "work"
@@ -22278,6 +22493,11 @@
     {
       "id": "work/canadian-cantilever-chair.md",
       "label": "加拿大悬臂椅（canadian-cantilever-chair）",
+      "type": "work"
+    },
+    {
+      "id": "work/cantilevered-armchair.md",
+      "label": "C 形悬臂扶手椅（Cantilevered Armchair）",
       "type": "work"
     },
     {
@@ -22828,6 +23048,11 @@
     {
       "id": "work/flint-sickle.md",
       "label": "火石镰刀（flint-sickle）",
+      "type": "work"
+    },
+    {
+      "id": "work/flower-of-riihimaki.md",
+      "label": "里希迈基之花（Flower of Riihimäki）",
       "type": "work"
     },
     {
@@ -23786,6 +24011,11 @@
       "type": "work"
     },
     {
+      "id": "work/monument-liebknecht-luxemburg.md",
+      "label": "卡尔·李卜克内西与罗莎·卢森堡纪念碑（Monument to Karl Liebknecht and Rosa Luxemburg）",
+      "type": "work"
+    },
+    {
       "id": "work/monument-red-wedge.md",
       "label": "《红色楔子》纪念碑（Monument 'Red Wedge'）",
       "type": "work"
@@ -24551,6 +24781,11 @@
       "type": "work"
     },
     {
+      "id": "work/stacking-side-chair.md",
+      "label": "堆叠边椅（Stacking Side Chair）",
+      "type": "work"
+    },
+    {
       "id": "work/standard-gas-range.md",
       "label": "标准燃气设备公司电炉（standard-gas-range）",
       "type": "work"
@@ -24876,6 +25111,16 @@
       "type": "work"
     },
     {
+      "id": "work/tugendhat-chair.md",
+      "label": "图根哈特椅（Tugendhat Chair）",
+      "type": "work"
+    },
+    {
+      "id": "work/tugendhat-living-room.md",
+      "label": "图根哈特住宅起居厅（Tugendhat Living Room）",
+      "type": "work"
+    },
+    {
       "id": "work/tughra-of-suleiman.md",
       "label": "苏莱曼大帝图格拉（tughra-of-suleiman）",
       "type": "work"
@@ -24958,6 +25203,11 @@
     {
       "id": "work/veliero.md",
       "label": "魏立艾洛书架（veliero）",
+      "type": "work"
+    },
+    {
+      "id": "work/velvet-and-silk-cafe.md",
+      "label": "“天鹅绒与丝绸咖啡馆”装置（Velvet and Silk Café）",
       "type": "work"
     },
     {
@@ -39111,7 +39361,347 @@
       "source": "units/publication/middle-class-culture-in-the-nineteenth-century",
       "target": "units/concept/transatlantic-domestic-dialogue",
       "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/built-in-usa-1932-1944-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/built-in-usa-1932-1944-exhibition",
+      "target": "units/event/international-style-exhibition",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/person/elizabeth-mock",
+      "target": "units/institution/moma-department-of-architecture-and-design",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/building/fallingwater",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/fallingwater",
+      "target": "units/concept/organic-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/taliesin-west",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/psfs-building",
+      "target": "units/culture/international-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/crow-island-school",
+      "target": "units/person/eliel-saarinen",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/crow-island-school",
+      "target": "units/person/eero-saarinen",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/farnsworth-house",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/860-lake-shore-drive-apartments",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/860-lake-shore-drive-apartments",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/860-lake-shore-drive-apartments",
+      "target": "units/term/curtain-wall",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/eames-house",
+      "target": "units/person/charles-eames",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/philip-johnson-glass-house",
+      "target": "units/person/philip-johnson",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/lever-house",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/lever-house",
+      "target": "units/term/curtain-wall",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/united-nations-secretariat",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/united-nations-secretariat",
+      "target": "units/term/curtain-wall",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/johnson-wax-research-tower",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/johnson-wax-research-tower",
+      "target": "units/concept/organic-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/vc-morris-store",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/vc-morris-store",
+      "target": "units/concept/organic-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/mit-senior-dormitory",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/less-is-more",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/term/skin-and-bones-architecture",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/work/barcelona-chair",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tugendhat-living-room",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tugendhat-living-room",
+      "target": "units/building/villa-tugendhat",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/monument-liebknecht-luxemburg",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/monument-liebknecht-luxemburg",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/brick-country-house",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/brick-country-house",
+      "target": "units/building/barcelona-pavilion",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/building/friedrichstrasse-office-building-1919",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/friedrichstrasse-office-building-1919",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/iit-campus",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/iit-campus",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/iit-library-and-administration-building",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/iit-library-and-administration-building",
+      "target": "units/building/iit-campus",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/iit-library-and-administration-building",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/museum-for-a-small-city",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/person/karl-friedrich-schinkel",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/work/barcelona-ottoman",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tugendhat-chair",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/tugendhat-chair",
+      "target": "units/work/mr10-cantilever-chair",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/brno-chair",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/barcelona-table",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/velvet-and-silk-cafe",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/velvet-and-silk-cafe",
+      "target": "units/person/lilly-reich",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/bamberg-metallwerkstatten",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/procedure/mannesmann-seamless-tubing",
+      "target": "units/work/mr10-cantilever-chair",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/archive/mies-van-der-rohe-archive",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/otto-korhonen",
+      "target": "units/work/paimio-chair-41",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/work/flower-of-riihimaki",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/viipuri-municipal-library",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/viipuri-municipal-library",
+      "target": "units/procedure/bent-knee",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/cantilevered-armchair",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/stacking-side-chair",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/stacking-side-chair",
+      "target": "units/person/otto-korhonen",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/procedure/fan-leg",
+      "target": "units/person/alvar-aalto",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/fan-leg",
+      "target": "units/procedure/y-leg",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/procedure/y-leg",
+      "target": "units/person/alvar-aalto",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/y-leg",
+      "target": "units/procedure/bent-knee",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/event/alvar-aalto-1938-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/alvar-aalto-1938-exhibition",
+      "target": "units/person/alvar-aalto",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/nature-as-standardization-model",
+      "target": "units/person/alvar-aalto",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/nature-as-standardization-model",
+      "target": "units/work/stool-60",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/nature-as-standardization-model",
+      "target": "units/procedure/bent-knee",
+      "predicate": "operationalized_by"
     }
   ],
-  "pending_relations": 1535
+  "pending_relations": 1541
 }

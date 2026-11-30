@@ -1,0 +1,363 @@
+{
+  "batch": "hitchcock-drexler-built-in-usa-post-war-architecture-1944-batch1",
+  "source_ids": ["hitchcock-drexler-built-in-usa-post-war-architecture-1944"],
+  "items": [
+    {
+      "slug": "farnsworth-house",
+      "title_zh": "范斯沃斯住宅（Farnsworth House）",
+      "name_en": "Farnsworth House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Farnsworth House", "范斯沃斯住宅", "Dr. Edith Farnsworth house"],
+      "location": "Plano, Illinois",
+      "description_zh": "密斯·凡·德·罗为伊迪丝·范斯沃斯医生设计的伊利诺伊州住宅，由露台、楼板与屋顶三片水平面构成，楼板与屋顶悬吊于8根钢柱之间，外墙全部为玻璃。室内以一座木质设备核（含厨房、浴室、供暖与壁炉）取代隔墙，被视为“屋中之屋”。德雷克斯勒称它是“夹在楼板与屋顶之间的一团空气”，并认为它最清楚地展示了显眼空间与生成它的结构之间的关系。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Ludwig Mies van der Rohe"},
+        {"field": "地点", "value": "美国伊利诺伊州普莱诺"},
+        {"field": "年代", "value": "1950年"},
+        {"field": "结构", "value": "楼板与屋顶悬吊于8根钢柱；钢构件喷砂后漆白"},
+        {"field": "材料", "value": "玻璃外墙、意大利洞石地面与台阶、木质设备核"},
+        {"field": "空间特征", "value": "单一房间内含设备核，形成“屋中之屋”"}
+      ],
+      "context": "见于阿瑟·德雷克斯勒《战后建筑》一文中对密斯住宅的分析，以及图录第84页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷克斯勒以整段篇幅分析其水平面、钢结构、设备核与材料工艺，图录另给出结构、材料与尺寸说明，是本文论述密斯空间观的核心例证。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "结构与材料", "span": "L775", "quote": "The house consists of floor and roof planes suspended between 8 steel columns, to which their steel channel fascias are welded.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "外墙与设备核", "span": "L775", "quote": "Exterior walls are of glass; a wood-panelled utility core at one side of the room contains kitchen, bathrooms, heating unit, and fireplace.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "表面工艺", "span": "L775", "quote": "The steel frame was sandblasted and painted white; the steps and all floors are of Italian travertine.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "空间观念", "span": "L246", "quote": "The Farnsworth house is, indeed, a quantity of air caught between a floor and a roof.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "空间观念", "span": "L248", "quote": "The house must be thought of as a single room containing a box, and thus the utility core stops short of the ceiling, emphasizing its character as a house within a house.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/mies-van-der-rohe", "note": "图录列为密斯·凡·德·罗设计的范斯沃斯住宅"}
+      ]
+    },
+    {
+      "slug": "860-lake-shore-drive-apartments",
+      "title_zh": "湖滨大道860号公寓（860 Lake Shore Drive Apartments）",
+      "name_en": "860 Lake Shore Drive Apartments",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["860 Lake Shore Drive", "Lake Shore Drive Apartments", "湖滨大道860号公寓"],
+      "location": "Chicago, Illinois",
+      "description_zh": "密斯·凡·德·罗在芝加哥密歇根湖畔设计的两座相同高层公寓，26层，外墙全为玻璃，是钢包混凝土框架。立面附加的竖向钢工字梁既作窗棂，又形成随视角变化的装饰竖条。德雷克斯勒称它们是“美国最雄伟的城市物体”，并把钢构件主要用于非结构目的的做法读作一种内在于钢笼概念的装饰语汇。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Ludwig Mies van der Rohe"},
+        {"field": "地点", "value": "美国芝加哥密歇根湖畔"},
+        {"field": "年代", "value": "1951年"},
+        {"field": "高度", "value": "26层，两座同尺寸塔楼"},
+        {"field": "结构", "value": "钢包混凝土框架，外墙全玻璃"},
+        {"field": "立面", "value": "附加竖向钢工字梁作窗棂与装饰竖条"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对密斯高层建筑的评论，以及图录第86页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷克斯勒以数段分析其平面、比例、玻璃幕面与钢装饰构件，图录另详列结构、材料与设备，是本文讨论密斯与幕墙美学的关键案例。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "体量与外墙", "span": "L795", "quote": "These two buildings, identical in size, overlook Lake Michigan. Exterior walls are entirely of glass. Both buildings are steel-clad concrete frames 26 stories high.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "立面构件", "span": "L795", "quote": "Steel I-beams applied to the facades serve as window mullions and make decorative vertical stripes, changing in density according to the angle at which the buildings are viewed.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "平面与朝向", "span": "L266", "quote": "Regular in plan and twenty-six stories high, both towers are placed at oblique angles to the drive and at right angles to each other.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "结构观念", "span": "L268", "quote": "In an architecture based on the logic of construction Mies has used structural elements primarily for a non-structural purpose.", "scope": "interpretive_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "评价", "span": "L252", "quote": "The most formidable urban objects in the United States are Mies' twin glass and steel apartment towers on Chicago's Lake Shore Drive.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/mies-van-der-rohe", "note": "图录列为密斯·凡·德·罗设计的湖滨大道860号公寓"},
+        {"predicate": "located_at", "target": "place/chicago", "note": "来源称两座塔楼位于芝加哥密歇根湖畔"},
+        {"predicate": "instantiates", "target": "term/curtain-wall", "note": "来源在幕墙讨论中称其立面覆以竖向钢条"}
+      ]
+    },
+    {
+      "slug": "eames-house",
+      "title_zh": "伊姆斯住宅（Eames House, Case Study House）",
+      "name_en": "Eames House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Eames House", "Case Study House", "伊姆斯住宅"],
+      "location": "Los Angeles, California",
+      "description_zh": "查尔斯·伊姆斯自用并建于加州的案例研究住宅，由《Arts and Architecture》杂志作为持续计划的一部分委托建造。住宅以标准工厂预制构件组成两层金属笼，墙体主要是现成钢窗与推拉门，间以红、蓝、白色粉刷实心板及少量半透明玻璃。德雷克斯勒认为它从工业技术中意外引出了日本式的精致与装饰性。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Charles Eames"},
+        {"field": "地点", "value": "美国加州洛杉矶"},
+        {"field": "年代", "value": "1950年"},
+        {"field": "项目", "value": "《Arts and Architecture》杂志案例研究住宅计划"},
+        {"field": "结构与材料", "value": "标准工厂预制钢框架、钢窗与推拉门、粉刷实心板、半透明玻璃"},
+        {"field": "空间", "value": "两层金属笼，夹层卧室开向两层高起居室"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对预制与加速建造的讨论，以及图录第58页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段分析其预制构件、墙体构成与空间效果，并把它作为密斯式纪律与工业化建造结合的例证，图录另列材料与房间布置。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "结构与墙体", "span": "L392", "quote": "Put together with standard, factory produced elements, Eames' house is a two story metal cage.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "建造方式", "span": "L580", "quote": "Factory produced steel window and door units, as well as steel framing and roof decking, accelerated construction of this house.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "空间布置", "span": "L580", "quote": "The main part of the living area is two stories high. Bedrooms are on a mezzanine floor which opens into the living room; beneath the mezzanine is a small alcove with built-in seats and bookcases.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "形式评价", "span": "L394", "quote": "The alternately opaque, transparent, and translucent walls produce richly varied effects of scale; the steel frame itself is varied to include many small panels as well as single large sheets of plate glass, and the house unexpectedly draws out of industrial techniques a Japanese delicacy and decorativeness.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "设计渊源", "span": "L387", "quote": "The Miesian discipline, fixing its practitioners on the business of piecing together the elements of modern building, seems to have contributed to the success of the Case Study House designed by Charles Eames, for his own use, and built in California by the magazine Arts and Architecture as part of a continuing program already responsible for several distinguished buildings.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/charles-eames", "note": "来源称该案例研究住宅由查尔斯·伊姆斯自用设计"}
+      ]
+    },
+    {
+      "slug": "philip-johnson-glass-house",
+      "title_zh": "菲利普·约翰逊玻璃住宅（Glass House）",
+      "name_en": "Glass House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Glass House", "Philip Johnson Glass House", "菲利普·约翰逊玻璃住宅"],
+      "location": "New Canaan, Connecticut",
+      "description_zh": "菲利普·约翰逊在康涅狄格州新迦南为自己建造的玻璃住宅，整栋为一个矩形单间，四壁全为玻璃，室内无柱，所有结构构件都并入外墙。空间由一座含浴室与壁炉的砖圆柱，以及胡桃木矮柜等元素划分，每面立面中央各开一门以建立对称轴。德雷克斯勒称它比密斯的范斯沃斯住宅更富绘画性与灵活性，令人想起18世纪比例古典、情调浪漫的亭阁。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Philip C. Johnson"},
+        {"field": "地点", "value": "美国康涅狄格州新迦南"},
+        {"field": "年代", "value": "1949年"},
+        {"field": "结构", "value": "单间玻璃住宅，室内无柱，结构构件并入外墙"},
+        {"field": "空间划分", "value": "砖圆柱（浴室、壁炉）与胡桃木矮柜划分空间"},
+        {"field": "附属", "value": "另有一栋空白砖墙客房与户外雕塑"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对玻璃住宅的对比分析，以及图录第72页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段分析其无柱玻璃结构、室内划分与古典比例，并与密斯的范斯沃斯住宅对照，图录另列材料与附属建筑。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "身份与地点", "span": "L407", "quote": "Almost diametrically opposed to this rigidly organized kind of space is the glass house built by Philip Johnson in New Canaan, Connecticut.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "结构", "span": "L407", "quote": "There are no columns inside the house: all structural elements are part of the exterior wall, and the carefully articulated transitions from glass panel to steel column, as well as the subtle punctuation of space inside the house, constitute all its architecture.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "空间划分", "span": "L689", "quote": "Spatial divisions in the glass building are achieved by a brick cylinder containing a bathroom, and by low walnut cabinets—one of them containing kitchen equipment.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "形式评价", "span": "L415", "quote": "More painterly and flexible in its spatial organization than the glass house designed by Mies for Dr. Edith Farnsworth, the Johnson house, set on a flat shelf of lawn overlooking a wooded valley, calls to mind an eighteenth-century pavilion of classical proportions and romantic mood.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/philip-johnson", "note": "来源称玻璃住宅由菲利普·约翰逊为自己建造"}
+      ]
+    },
+    {
+      "slug": "lever-house",
+      "title_zh": "利华大厦（Lever House）",
+      "name_en": "Lever House",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["Lever House", "利华大厦", "Lever Brothers Building"],
+      "location": "New York City, New York",
+      "description_zh": "SOM 为利华兄弟公司在纽约公园大道建造的28层办公大楼，由戈登·邦夏夫特任首席设计师。方案把密斯式的细部纪律与勒·柯布西耶三十年前提出的概念结合：玻璃幕墙板楼由实体端墙框住，并被抬离地面，让花园与步道从下方通过。塔楼以不锈钢与蓝绿色耐热玻璃包覆（1404块玻璃），德雷克斯勒称它“仅仅为了被看见，就为周围街道献上空气与光”。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Skidmore, Owings and Merrill；Gordon Bunschaft 任首席设计师"},
+        {"field": "地点", "value": "美国纽约公园大道"},
+        {"field": "年代", "value": "1952年"},
+        {"field": "高度", "value": "28层（图录另作24层塔楼）"},
+        {"field": "幕墙", "value": "不锈钢与蓝绿色耐热玻璃，1404块玻璃"},
+        {"field": "城市策略", "value": "塔楼抬离地面，底层仅设接待与陈列室，其余为步道与花园"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对幕墙高层建筑的评论，以及图录第102页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段分析其勒·柯布西耶式概念、抬升体量、玻璃与不锈钢幕墙及城市贡献，图录另列层数、玻璃数量与底层功能。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "身份与设计渊源", "span": "L286", "quote": "Lever House, the twenty-eight story office building on New York's Park Avenue for Lever Brothers' own use, combines a Miesian discipline of detail with a basic concept outlined thirty years ago by Le Corbusier.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "幕墙与体量", "span": "L921", "quote": "The 24 story tower, occupying considerably less of its site than is allowed by law, is sheathed in stainless steel and blue-green heat resistant glass (1404 panes).", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "幕墙构造", "span": "L290", "quote": "The tower is sheathed entirely in glass; glare and heat resistant green glass for the windows and a darker blue-green glass for the solid parapets.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "底层功能", "span": "L921", "quote": "The only enclosed areas on the ground floor of this office building for Lever Brothers are reception and display rooms.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "评价", "span": "L286", "quote": "What they have attempted and achieved is a building which, simply in order to be seen, makes a great gift of air and light to the streets around it.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/new-york", "note": "来源称其位于纽约公园大道"},
+        {"predicate": "instantiates", "target": "term/curtain-wall", "note": "来源将其列为以玻璃幕帘悬挂于结构之外的幕墙实例"}
+      ]
+    },
+    {
+      "slug": "united-nations-secretariat",
+      "title_zh": "联合国秘书处大楼（United Nations Secretariat）",
+      "name_en": "United Nations Secretariat",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["United Nations Secretariat", "UN Secretariat", "联合国秘书处大楼"],
+      "location": "New York City, New York",
+      "description_zh": "联合国总部最先落成的秘书处塔楼，39层，为3400名职员提供办公空间。狭长的端墙以灰白色大理石饰面，朝东河与纽约天际线的两片长立面全部覆以绿色玻璃，顶层以铝格栅遮蔽设备。德雷克斯勒指出，作为竖向薄板楼，它遵循勒·柯布西耶确立的先例，而勒·柯布西耶正是代表法国参加设计顾问委员会、其概念主导整个项目的建筑师。",
+      "description_en": "",
+      "body": [
+        {"field": "设计主持", "value": "Wallace K. Harrison 任规划主任；Max Abramovitz 任副主任"},
+        {"field": "地点", "value": "美国纽约"},
+        {"field": "年代", "value": "1950年"},
+        {"field": "高度与容量", "value": "39层，容纳3400名办公人员"},
+        {"field": "材料", "value": "白色大理石端墙、绿色玻璃长立面、屋顶铝格栅"},
+        {"field": "设计顾问委员会", "value": "包括 Le Corbusier、Oscar Niemeyer、Ssu-Ch'eng Liang 等十国建筑师"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对联合国秘书处的分析，以及图录第68页的作品说明与设计顾问名单。",
+      "controversy": "德雷克斯勒提到该楼常因让普通办公人员居于主导性纪念体量中而受批评，并批评其转角玻璃与大理石的交接细部含糊。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段分析其体量、幕墙、勒·柯布西耶的设计主导与细部得失，图录另列层数、材料、容量与十国顾问委员会名单。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "容量与体量", "span": "L659", "quote": "Providing office accommodation for 3,400 employees, the Secretariat is a 39 story building with an aluminum grille to conceal equipment on the roof.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "材料", "span": "L659", "quote": "The narrow end walls are of white marble; the other two elevations are surfaced with green-tinted glass.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "建成顺序与形式", "span": "L272", "quote": "The first of the United Nations buildings to be completed is the Secretariat tower. It is a thin slab rising directly from the ground for thirty-nine floors, terminated by a grille intended to conceal mechanical equipment on the roof.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "设计渊源", "span": "L278", "quote": "as a narrow vertical slab the building follows precedents well established by Le Corbusier, the great French architect who represented his country on the board of design consultants and whose concepts dominate the entire project.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "评价", "span": "L270", "quote": "No doubt architecture has had no client, for many years, as distractingly ennobling as the United Nations Organization.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/new-york", "note": "来源称秘书处大楼位于纽约东河畔"},
+        {"predicate": "instantiates", "target": "term/curtain-wall", "note": "来源将其列为悬有玻璃幕帘、遮蔽内部结构的幕墙实例"}
+      ]
+    },
+    {
+      "slug": "johnson-wax-research-tower",
+      "title_zh": "约翰逊制蜡公司研究塔（Johnson Wax Research Tower）",
+      "name_en": "Johnson Wax Research Tower",
+      "type": "building",
+      "sub_type": "industrial",
+      "aliases": ["Johnson Wax Research Tower", "Johnson Wax Laboratory Tower", "约翰逊制蜡公司研究塔"],
+      "location": "Racine, Wisconsin",
+      "description_zh": "赖特为威斯康星州拉辛的约翰逊制蜡公司增建的研究实验塔，14层，围绕容纳电梯、楼梯与机械设备的中央竖井，将方形与圆形楼板交替悬挑而出。两层高的外墙以水平半透明玻璃管构成，除结构核心外整座塔脱离地面，立于围合庭院中。德雷克斯勒称赖特很少有建筑像这座塔一样把技术精湛当作不受拘束的游戏。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Frank Lloyd Wright"},
+        {"field": "地点", "value": "美国威斯康星州拉辛"},
+        {"field": "年代", "value": "1949年"},
+        {"field": "高度", "value": "14层"},
+        {"field": "结构", "value": "中央竖井，方形与圆形楼板交替悬挑"},
+        {"field": "外墙", "value": "两层高水平半透明玻璃管"},
+        {"field": "群体关系", "value": "与1939年行政楼相连，置于围合庭院中"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对赖特晚期作品的评论，以及图录第114页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷克斯勒以整段分析其悬挑楼板、玻璃管外墙与光影效果，图录另列结构核心、层高与庭院关系，是本文论述赖特新形式的代表。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "结构与楼板", "span": "L1008", "quote": "Alternating square and circular floors are cantilevered from a central shaft containing an elevator, stairs, and plumbing.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "外墙材料", "span": "L1008", "quote": "The two story high exterior walls are made of horizontal translucent glass tubing.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "体量与场地", "span": "L1008", "quote": "Except for its structural core, the whole tower stands free of the ground and is set in a walled courtyard.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "形式评价", "span": "L329", "quote": "But even Wright himself has seldom produced a building that makes such uninhibited sport of technical virtuosity as his research laboratory tower for the Johnson Wax Company in Racine, Wisconsin.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "空间效果", "span": "L331", "quote": "From this shaft the floors are cantilevered like the numerous layers of an old-fashioned tier table. Each laboratory is two stories high.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/frank-lloyd-wright", "note": "图录列为赖特为约翰逊制蜡公司设计的研究实验塔"},
+        {"predicate": "instantiates", "target": "concept/organic-architecture", "note": "来源将赖特与“有机”方向并置，并强调该塔从结构出发的个体形式"}
+      ]
+    },
+    {
+      "slug": "vc-morris-store",
+      "title_zh": "V. C. 莫里斯商店（V. C. Morris Store）",
+      "name_en": "V. C. Morris Store",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["V. C. Morris Store", "Morris Store", "V. C. 莫里斯商店"],
+      "location": "San Francisco, California",
+      "description_zh": "赖特在旧金山梅登巷设计的商店，临街立面是一堵无窗的浅褐色砖墙，仅在一侧开小拱门。拱门通向半砖半玻璃的低矮拱顶隧道，玻璃段充当商店的“橱窗”，精确控制室内首次显露的角度。进入后，巨大的圆形坡道几乎占满空间，把空间搅动得像碗中液体；德雷克斯勒认为该店把建筑引入了一种在美国通常平庸的建筑类型。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Frank Lloyd Wright"},
+        {"field": "地点", "value": "美国旧金山梅登巷"},
+        {"field": "年代", "value": "1949年"},
+        {"field": "立面", "value": "无窗浅褐色砖墙，单侧小拱门"},
+        {"field": "入口", "value": "半砖半玻璃的低矮拱顶隧道，玻璃段作橱窗"},
+        {"field": "内部", "value": "巨大圆形坡道、发光塑料天花、胡桃木陈列柜"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对赖特商店空间序列的分析，以及图录第118页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷克斯勒以整段分析其立面、入口隧道、坡道与光的效果，图录另列材料、陈列与色彩，是本文论述赖特战后新形式的又一核心案例。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "身份与地点", "span": "L333", "quote": "This is the store for V. C. Morris on San Francisco's Maiden Lane.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "立面", "span": "L1026", "quote": "On San Francisco's Maiden Lane passers-by discover a windowless buff-colored brick wall with a single arched opening cut into it.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "入口构造", "span": "L335", "quote": "This opens to a tunnel with a very low vaulted roof, half brick and half glass", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "空间效果", "span": "L348", "quote": "On entering the store one realizes that the great circular ramp almost fills the available space, or rather it shapes the space like an eggbeater stirring liquid in a bowl.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "类型意义", "span": "L348", "quote": "Certainly the Morris store introduces architecture to a kind of building usually without distinction in this country, and the response of the crowds who visit the store indicate that it is a welcome departure.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/frank-lloyd-wright", "note": "来源称该商店为赖特设计"},
+        {"predicate": "instantiates", "target": "concept/organic-architecture", "note": "来源把该店列为赖特战后延续其空间与光之处理的作品"}
+      ]
+    },
+    {
+      "slug": "mit-senior-dormitory",
+      "title_zh": "麻省理工学院高年级宿舍（MIT Senior Dormitory）",
+      "name_en": "MIT Senior Dormitory",
+      "type": "building",
+      "sub_type": "educational",
+      "aliases": ["MIT Senior Dormitory", "麻省理工学院高年级宿舍"],
+      "location": "Cambridge, Massachusetts",
+      "description_zh": "阿尔瓦·阿尔托为麻省理工学院设计的沿查尔斯河宿舍，平面作扁平的W形（图录称蛇形），使多数房间获得开阔河景，起伏的红砖立面成为小餐厅的背景。北侧面向运动场的一面呈锯齿状角形构图，两条沿建筑外侧悬挑的连续楼梯反向上升，在每层留下供休息室使用的空间。德雷克斯勒称它也许是近年来最引人注目的矫饰建筑，并把其棱角形式读作一种表现主义的雕塑。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "Alvar Aalto；Perry, Shaw, and Hepburn 协作"},
+        {"field": "地点", "value": "美国马萨诸塞州剑桥"},
+        {"field": "年代", "value": "1948年"},
+        {"field": "平面", "value": "扁平W形／蛇形，多数房间面向查尔斯河"},
+        {"field": "立面", "value": "起伏红砖；北侧为灰色石材与红砖的斜向交接"},
+        {"field": "特征", "value": "两条外侧悬挑连续楼梯，每层留下休息室空间"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》对阿尔托宿舍的评论，以及图录第38页的作品说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷克斯勒以数段分析其蛇形平面、锯齿立面、悬挑楼梯与表现主义形式，图录另列平面与楼梯布置，是本文论述新形式的代表。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "平面与景观", "span": "L442", "quote": "The building was made serpentine in plan to give all rooms a broad view of the Charles River; the undulating red brick facade serves as a backdrop for the small dining room.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "楼梯与休息空间", "span": "L442", "quote": "Stairs climbing up the side of the building leave extra space behind them, on each floor, for a lounge.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "评价", "span": "L372", "quote": "Perhaps the most strikingly mannered building of recent years is Alvar Aalto's dormitory for the Massachusetts Institute of Technology, in Cambridge.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "平面形式", "span": "L372", "quote": "By planning it as a flattened W, Aalto was able to give most of the rooms a broad view of the river.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "楼梯构造", "span": "L374", "quote": "The effect is derived from a novel planning device: beginning at the ground floor, two continuous stairs cantilevered along the side of the building rise in opposite directions.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "图录列为阿尔瓦·阿尔托设计的麻省理工学院宿舍"}
+      ]
+    },
+    {
+      "slug": "curtain-wall",
+      "title_zh": "幕墙（Curtain Wall）",
+      "name_en": "Curtain Wall",
+      "type": "term",
+      "sub_type": "technique_term",
+      "aliases": ["Curtain Wall", "幕墙", "玻璃幕墙"],
+      "location": "",
+      "description_zh": "德雷克斯勒用以讨论战后美国高层建筑外墙的术语：幕墙即悬挂于多层结构框架之外、不承担结构荷载的围护外墙，通常为玻璃或金属薄板。文中列举了数种解释：密斯在湖滨大道860号以竖向钢条覆面，利华大厦与联合国秘书处以大片玻璃幕帘遮蔽内部结构，贝卢斯基的公平储蓄贷款协会大楼以铝与玻璃紧贴混凝土框架，哈里森与阿布拉莫维茨的阿尔科亚大厦则以冲压铝板构成“墙上开洞”。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "悬挂于多层结构框架之外的非承重围护外墙"},
+        {"field": "常见材料", "value": "玻璃、铝板、不锈钢"},
+        {"field": "关键案例", "value": "湖滨大道860号、利华大厦、联合国秘书处、公平储蓄贷款协会大楼、阿尔科亚大厦"},
+        {"field": "论述出处", "value": "德雷克斯勒《战后建筑》"},
+        {"field": "核心议题", "value": "幕墙使多层结构框架的表现变得含混"}
+      ],
+      "context": "见于德雷克斯勒《战后建筑》以“幕墙”为线索比较战后美国高层建筑外墙的段落。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续数段把幕墙作为分析战后高层建筑的核心术语，逐一比较密斯、SOM、贝卢斯基与哈里森和布拉莫维茨的不同解释，具备可定义的术语内涵与多个实例。"
+      },
+      "claims": [
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "定义与问题", "span": "L297", "quote": "The best of the recent skyscrapers use curtain walls, if not walls entirely of glass, in ways that demonstrate the ambiguity of the multi-story structural frame.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "实例：公平大楼", "span": "L297", "quote": "Pietro Belluschi's office building for the Equitable Savings and Loan Association, in Portland, Oregon, is a concrete frame so tightly sheathed in aluminum and glass that no part projects more than seven-eighths of an inch, producing a dazzling but uniformly flush surface.", "scope": "basic_fact"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "实例比较", "span": "L303", "quote": "860 Lake Shore Drive is clad in a vertical pin-stripe of steel, and Lever House and the United Nations Secretariat are hung with great glass curtains which tend to conceal the underlying structure rather than assign to it a specific directional character.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "实例：阿尔科亚", "span": "L305", "quote": "A fourth interpretation of the curtain wall—perhaps the most original that we have yet had—is that designed by Harrison and Abramovitz for the Alcoa building in Pittsburgh.", "scope": "source_claim"},
+        {"source_id": "hitchcock-drexler-built-in-usa-post-war-architecture-1944", "field": "构造", "span": "L305", "quote": "Here the wall is composed of light screens of aluminum, 6' × 12', with an almost square window punched through the center.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "building/860-lake-shore-drive-apartments", "note": "来源以湖滨大道860号的竖向钢条立面说明幕墙的一种解释"},
+        {"predicate": "exemplified_by", "target": "building/lever-house", "note": "来源以利华大厦的玻璃幕帘说明幕墙的一种解释"},
+        {"predicate": "exemplified_by", "target": "building/united-nations-secretariat", "note": "来源以联合国秘书处的玻璃幕帘说明幕墙的一种解释"}
+      ]
+    }
+  ]
+}

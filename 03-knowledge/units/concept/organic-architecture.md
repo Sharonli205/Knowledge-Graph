@@ -47,3 +47,8 @@ Conrads 以赖特 1910 年柏林作品集导论呈现该观念，并指出它随
 **与publication**
 - `subject_of`（出）：[赖特《有机建筑》（1910 节选）](../publication/wright-organic-architecture-1910.md)。该导论即此观念的纲领性表述
 
+**与building**
+- `instantiates`（入）：[流水别墅（Falling Water）](../building/fallingwater.md)。石核与混凝土悬挑随岩壁与溪流展开，体现材料、形式与场地的整合
+- `instantiates`（入）：[约翰逊制蜡公司研究塔（Johnson Wax Research Tower）](../building/johnson-wax-research-tower.md)。来源将赖特与“有机”方向并置，并强调该塔从结构出发的个体形式
+- `instantiates`（入）：[V. C. 莫里斯商店（V. C. Morris Store）](../building/vc-morris-store.md)。来源把该店列为赖特战后延续其空间与光之处理的作品
+

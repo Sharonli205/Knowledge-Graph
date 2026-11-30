@@ -64,3 +64,4 @@ location: ""
 
 **与building**
 - `instantiates`（入）：[弗兰克住宅（Frank House）](../building/frank-house.md)。当时被称为国际风格中最大的住宅
+- `instantiates`（入）：[费城储蓄基金协会大楼（PSFS Building）](../building/psfs-building.md)。1932年国际现代建筑展入选的美国代表作，图录称其至今仍是同类中的佼佼者

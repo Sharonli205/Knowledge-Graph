@@ -130,6 +130,27 @@
 - [塔尔博特（Talbot Lago）](../../units/work/talbot-lago.md) — 证据（美国家具/汽车工业设计）
 - [MG TC（1948）](../../units/work/mg-tc.md) — 证据（美国家具/汽车工业设计）
 
+- [「Built in USA: 1932–1944」展览](../../units/event/built-in-usa-1932-1944-exhibition.md) — 证据（美国现代建筑）
+- [伊丽莎白·莫克（Elizabeth Mock）](../../units/person/elizabeth-mock.md) — 证据（美国现代建筑）
+- [流水别墅（Falling Water）](../../units/building/fallingwater.md) — 证据（美国现代建筑）
+- [西塔里埃森（Taliesin West）](../../units/building/taliesin-west.md) — 证据（美国现代建筑）
+- [费城储蓄基金协会大楼（PSFS Building）（Philadelphia Saving Fund Society Building）](../../units/building/psfs-building.md) — 证据（美国现代建筑）
+- [克罗岛小学（Crow Island Elementary School）](../../units/building/crow-island-school.md) — 证据（美国现代建筑）
+- [鲍德温山村庄（Baldwin Hills Village）](../../units/building/baldwin-hills-village.md) — 证据（美国现代建筑）
+- [农场安全管理局（Farm Security Administration）](../../units/institution/farm-security-administration.md) — 证据（美国现代建筑）
+- [田纳西河谷管理局（Tennessee Valley Authority）](../../units/institution/tennessee-valley-authority.md) — 证据（美国现代建筑）
+- [应力蒙皮胶合板构造（stressed-skin plywood construction）](../../units/procedure/stressed-skin-plywood-construction.md) — 证据（美国现代建筑）
+- [范斯沃斯住宅（Farnsworth House）](../../units/building/farnsworth-house.md) — 证据（美国现代建筑）
+- [湖滨大道860号公寓（860 Lake Shore Drive Apartments）](../../units/building/860-lake-shore-drive-apartments.md) — 证据（美国现代建筑）
+- [伊姆斯住宅（Eames House, Case Study House）](../../units/building/eames-house.md) — 证据（美国现代建筑）
+- [菲利普·约翰逊玻璃住宅（Glass House）](../../units/building/philip-johnson-glass-house.md) — 证据（美国现代建筑）
+- [利华大厦（Lever House）](../../units/building/lever-house.md) — 证据（美国现代建筑）
+- [联合国秘书处大楼（United Nations Secretariat）](../../units/building/united-nations-secretariat.md) — 证据（美国现代建筑）
+- [约翰逊制蜡公司研究塔（Johnson Wax Research Tower）](../../units/building/johnson-wax-research-tower.md) — 证据（美国现代建筑）
+- [V. C. 莫里斯商店（V. C. Morris Store）](../../units/building/vc-morris-store.md) — 证据（美国现代建筑）
+- [麻省理工学院高年级宿舍（MIT Senior Dormitory）](../../units/building/mit-senior-dormitory.md) — 证据（美国现代建筑）
+- [幕墙（Curtain Wall）](../../units/term/curtain-wall.md) — 证据（美国现代建筑）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

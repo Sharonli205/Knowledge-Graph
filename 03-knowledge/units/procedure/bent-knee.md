@@ -49,3 +49,13 @@ location: ""
 
 **与person**
 - `proposed_by`（出）：[阿尔瓦·阿尔托](../person/alvar-aalto.md)。弯曲膝盖技术由阿尔托与柯霍勒开发
+- `proposer_of`（入）：[奥托·科霍宁](../person/otto-korhonen.md)。来源称弯曲与层压技术由阿尔托在科霍宁协助下发展
+
+**与building**
+- `uses_procedure`（入）：[维普里市立图书馆](../building/viipuri-municipal-library.md)。为其配置家具时发展出 L 形弯木腿技术；来源称这是阿尔托自认最重要的家具设计贡献之一
+
+**与procedure**
+- `successor_of`（入）：[Y 形腿](../procedure/y-leg.md)。来源称 Y 形腿由劈开 L 形腿而来
+
+**与concept**
+- `operationalized_by`（入）：[自然作为标准化的范本](../concept/nature-as-standardization-model.md)。该原则通过 L 形弯木腿的标准部件体系落实

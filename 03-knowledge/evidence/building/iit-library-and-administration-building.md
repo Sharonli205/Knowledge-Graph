@@ -1,0 +1,9 @@
+# 证据：iit-library-and-administration-building
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-iit-library-and-administration-building-001 | units/building/iit-library-and-administration-building | 评价 | johnson-mies-van-der-rohe-1947 | L719 | This building, possibly Mies's greatest single design, has a rectangular plan of the utmost simplicity. | source_claim | book_johnson-mies-van-der-rohe-1947 | — |
+| evd-iit-library-and-administration-building-002 | units/building/iit-library-and-administration-building | 尺度 | johnson-mies-van-der-rohe-1947 | L719 | What is difficult to grasp from the drawings is its size: 300 feet by 200 feet by 30 feet high. | basic_fact | book_johnson-mies-van-der-rohe-1947 | — |
+| evd-iit-library-and-administration-building-003 | units/building/iit-library-and-administration-building | 贝尔拉赫影响 | johnson-mies-van-der-rohe-1947 | L721 | According to Mies, he would not have designed this building as he has without the example of Berlage. | source_claim | book_johnson-mies-van-der-rohe-1947 | — |
+| evd-iit-library-and-administration-building-004 | units/building/iit-library-and-administration-building | 结构表现 | johnson-mies-van-der-rohe-1947 | L721 | Structural elements are revealed as are those of a Gothic cathedral: the inside and outside of the enclosing walls are identical in appearance, since the same steel columns and brick panels of the exterior are visible on the interior (pages 144-145). | interpretive_claim | book_johnson-mies-van-der-rohe-1947 | — |
+| evd-iit-library-and-administration-building-005 | units/building/iit-library-and-administration-building | 年代与地点 | johnson-mies-van-der-rohe-1947 | L726 | Project: Library and Administration Building, I.I.T. Chicago. 1944. Corner | bibliographic_fact | book_johnson-mies-van-der-rohe-1947 | — |

@@ -1,0 +1,7 @@
+# 证据：barcelona-ottoman
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-barcelona-ottoman-001 | units/work/barcelona-ottoman | 历史前身 | moma-mies-van-der-rohe-furniture-and-drawings | L158 | The ottoman, perhaps the most derivative of the Barcelona pieces, has the longest line of predecessors—from the folding stools of ancient Egypt and the curule chairs of the Romans to the Neoclassicist revivals of the early nineteenth century. | source_claim | book_moma-mies-van-der-rohe-furniture-and-drawings | — |
+| evd-barcelona-ottoman-002 | units/work/barcelona-ottoman | 对后期长凳的影响 | moma-mies-van-der-rohe-furniture-and-drawings | L158 | In correspondence with the proportions of the Barcelona chair, the ottoman is wider than it is deep, and its alignment in rows in the pavilion anticipates its later elongation into a bench for his 2400 Lakeview Avenue apartment building in Chicago, of 1962. | basic_fact | book_moma-mies-van-der-rohe-furniture-and-drawings | — |
+| evd-barcelona-ottoman-003 | units/work/barcelona-ottoman | 改造为咖啡桌 | moma-mies-van-der-rohe-furniture-and-drawings | L158 | While Mies never used the Barcelona table design again, he converted the ottoman into a coffee table for his own apartment in Chicago, replacing the seat with a travertine top. | basic_fact | book_moma-mies-van-der-rohe-furniture-and-drawings | — |

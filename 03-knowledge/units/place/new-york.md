@@ -58,6 +58,8 @@ location: ""
 - `occurred_at`（入）：[索耐特家具1830–1953展（MoMA）](../event/thonet-furniture-1830-1953-exhibition.md)。在纽约现代艺术博物馆举办
 - `occurred_at`（入）：[1940年现代艺术博物馆家居有机设计竞赛](../event/organic-design-competition-1940.md)。由位于纽约的现代艺术博物馆工业设计部发起
 - `occurred_at`（入）：[「8 Automobiles」汽车设计美学展（1951，MoMA）](../event/8-automobiles-1951.md)。1951年秋在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[「Built in USA: 1932–1944」展览](../event/built-in-usa-1932-1944-exhibition.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）](../event/alvar-aalto-1938-exhibition.md)。展览在纽约现代艺术博物馆举行
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司
@@ -75,3 +77,5 @@ location: ""
 **与building**
 - `located_at`（入）：[西格拉姆大厦](../building/seagram-building.md)。位于纽约公园大道375号
 - `located_at`（入）：[大通曼哈顿银行大楼](../building/chase-manhattan-bank-building.md)。位于纽约华尔街
+- `located_at`（入）：[利华大厦（Lever House）](../building/lever-house.md)。来源称其位于纽约公园大道
+- `located_at`（入）：[联合国秘书处大楼（United Nations Secretariat）](../building/united-nations-secretariat.md)。来源称秘书处大楼位于纽约东河畔

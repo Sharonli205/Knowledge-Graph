@@ -1,0 +1,318 @@
+{
+  "batch": "wdh-moma-alvar-aalto-furniture-and-glass-batch1",
+  "source_ids": ["moma-alvar-aalto-furniture-and-glass"],
+  "items": [
+    {
+      "slug": "otto-korhonen",
+      "title_zh": "奥托·科霍宁",
+      "name_en": "Otto Korhonen",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["otto-korhonen", "奥托·科霍宁", "Otto Korhonen"],
+      "location": "芬兰图尔库",
+      "description_zh": "图尔库附近一家家具厂的技术经理。1927 年起，阿尔托把此后全部设计的制作托付给他；两人在厂中实验锯切桦木、胶合木层并使其弯曲成更古怪的形状，共同推进层压与弯曲技术。来源把科霍宁写成阿尔托家具得以实现的关键技术合作者。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "图尔库附近家具厂的技术经理"},
+        {"field": "与阿尔托合作", "value": "1927 年起负责阿尔托此后全部设计的制作"},
+        {"field": "技术实验", "value": "锯切桦木、胶合木层并弯曲成形"}
+      ],
+      "context": "正文论述阿尔托 1927 年转向个人风格后的早期座椅与弯木实验，把科霍宁写成其技术执行者与共同实验者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其职务、与阿尔托的合作起点与范围、以及共同进行桦木层压弯曲实验的实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "身份", "span": "L59", "quote": "working with Otto Korhonen, the technical manager of a furniture factory near Turku to whom he would entrust the execution of all of his subsequent designs", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "技术协作", "span": "L83", "quote": "In Korhonen's factory the two men would experiment by cutting into blocks of birch, bonding layers of wood together, and trying to coax them into ever more eccentric forms.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "层压与弯曲", "span": "L165", "quote": "Aalto, with the help of Korhonen, had already achieved considerable success with laminating and bending.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "proposer_of", "target": "procedure/bent-knee", "note": "来源称弯曲与层压技术由阿尔托在科霍宁协助下发展"},
+        {"predicate": "creator_of", "target": "work/paimio-chair-41", "note": "既有卡记为阿尔托与科霍宁共同设计；本来源称两人在家具厂共同实验弯木"},
+        {"predicate": "creator_of", "target": "work/stacking-side-chair", "note": "来源称阿尔托 1927 年与科霍宁合作制作该堆叠边椅"}
+      ]
+    },
+    {
+      "slug": "flower-of-riihimaki",
+      "title_zh": "里希迈基之花",
+      "name_en": "Flower of Riihimäki",
+      "type": "work",
+      "sub_type": "glass",
+      "aliases": ["flower-of-riihimaki", "Flower of Riihimäki", "里希迈基之花", "Aalto's Flower"],
+      "location": "芬兰",
+      "description_zh": "阿尔托参加 1933 年 Riihimäki Oy 邀请竞赛的五件套叠玻璃器皿，获二等奖。该套器皿由薄壁截锥组成，完全不加装饰，美感依赖比例的优雅；既可整套叠放，也可分开使用。图录另列 1936–39 年生产的 “Aalto's Flower”，属同一套叠构想的后续产品。",
+      "description_en": "",
+      "body": [
+        {"field": "年份", "value": "1933"},
+        {"field": "竞赛", "value": "Riihimäki Oy 邀请竞赛二等奖"},
+        {"field": "构成", "value": "五件薄壁截锥套叠器皿"},
+        {"field": "装饰", "value": "完全无装饰，依赖比例"}
+      ],
+      "context": "玻璃设计段落先述艾诺 1932 年压制玻璃获奖，再述阿尔托次年在 Riihimäki 竞赛中以薄壁套叠器皿获二等奖。",
+      "controversy": "图录把 1936–39 年的 “Aalto's Flower” 套叠器皿另列；它与 1933 年获奖的 “Flower of Riihimäki” 构图相近，但并非同一组作品，本卡以前者正文所述 1933 年设计为准。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其参赛年份、主办方、奖项、材质构造、装饰处理与命名由来的实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "获奖", "span": "L229", "quote": "his entry of a nest of five stacking glass vessels won second prize in an invitational competition sponsored by Oy Riihimäki.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "名称", "span": "L229", "quote": "This suite of thin-walled, truncated cones came to be known as the \"Flower of Riihimäki,\"", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "形式与装饰", "span": "L229", "quote": "The Flower of Riihimäki was left completely undecorated, its beauty depending upon the elegance of its proportions.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "来源记为阿尔瓦·阿尔托参赛并获奖的设计"}
+      ]
+    },
+    {
+      "slug": "viipuri-municipal-library",
+      "title_zh": "维普里市立图书馆",
+      "name_en": "Viipuri Municipal Library",
+      "type": "building",
+      "sub_type": "civic",
+      "aliases": ["viipuri-municipal-library", "Viipuri Municipal Library", "维普里市立图书馆"],
+      "location": "芬兰维普里",
+      "description_zh": "阿尔托在 1929–1936 年高产期设计并建成的另一座重要建筑，位于芬兰东部的维普里。他被委托为图书馆配置合适的家具，并为此创造出他自认为对家具设计最重要的贡献之一——可直接固定于桌面的 L 形弯木腿。",
+      "description_en": "",
+      "body": [
+        {"field": "地点", "value": "芬兰东部维普里"},
+        {"field": "类型", "value": "市立图书馆"},
+        {"field": "家具", "value": "阿尔托负责配置，并为此发展 L 形弯木腿"}
+      ],
+      "context": "在拜米欧疗养院之后，正文以维普里图书馆说明 1929–1936 年间阿尔托建筑与家具设计的并行推进。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其设计建成、地理位置以及阿尔托为其配置家具并由此发展重要腿件的实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "设计与地点", "span": "L159", "quote": "he also designed and completed another major building, the municipal library at Viipuri, at the eastern edge of Finland.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "家具委托", "span": "L159", "quote": "he was entrusted with the job of supplying appropriate furnishings, and there too he met the challenge by creating one of his most seminal and characteristic designs.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托设计并建成"},
+        {"predicate": "uses_procedure", "target": "procedure/bent-knee", "note": "为其配置家具时发展出 L 形弯木腿技术；来源称这是阿尔托自认最重要的家具设计贡献之一"}
+      ]
+    },
+    {
+      "slug": "cantilevered-armchair",
+      "title_zh": "C 形悬臂扶手椅",
+      "name_en": "Cantilevered Armchair",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["cantilevered-armchair", "Cantilevered Armchair", "C 形悬臂扶手椅", "悬臂扶手椅"],
+      "location": "",
+      "description_zh": "阿尔托把 C 形框架向上延伸，用两个 C 形构件悬挂座面而成的扶手椅。C 形构件无需加粗即可承重，因受压更小而显得比座面轻得多；该悬臂支撑成为他最常用的设计之一，此后反复用于胶合板、软垫、织带与藤编等不同版本。",
+      "description_en": "",
+      "body": [
+        {"field": "结构", "value": "两个 C 形木构件悬挂座面"},
+        {"field": "特点", "value": "无传统四腿，C 形件视觉上更轻"},
+        {"field": "衍生", "value": "胶合板、软垫、织带、藤编等多种版本"}
+      ],
+      "context": "正文在讨论钢管与层压木悬臂椅之后，说明 C 形框架扶手椅的成型及其长期沿用。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其结构原理、视觉特征与后续多种版本演变的实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "结构", "span": "L128", "quote": "Aalto had far better luck when he extended the C-shape upward so that, rather than fitting it under the seat of a side chair, he could suspend the seat within two of the Cs, creating an armchair.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "沿用与版本", "span": "L128", "quote": "This cantilevered armchair support was to be one of Aalto's most useful designs, and over the years he returned to it repeatedly, using it with bent-plywood seats, with seats that could be upholstered, and with others that could be covered with webbing or woven rattan.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托的设计"}
+      ]
+    },
+    {
+      "slug": "stacking-side-chair",
+      "title_zh": "堆叠边椅",
+      "name_en": "Stacking Side Chair",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["stacking-side-chair", "Stacking Side Chair", "堆叠边椅"],
+      "location": "芬兰",
+      "description_zh": "阿尔托 1927 年与科霍宁合作设计的边椅，以实心桦木构件框住薄胶合板座面与靠背，便于生产。它可轻易堆叠、闲置时收纳；唯一复杂处是深削角的前横档，用以减轻框架的厚重感。来源称这件椅子预示了阿尔托此后一生家具设计的关怀。",
+      "description_en": "",
+      "body": [
+        {"field": "年份", "value": "1927（图录列为 1929 年）"},
+        {"field": "材料", "value": "实心桦木、薄胶合板"},
+        {"field": "特征", "value": "可堆叠收纳，前横档深削角"}
+      ],
+      "context": "阿尔托告别北欧古典主义、转向个人风格后的第一件重要座椅，被视为其堆叠椅系列的起点。",
+      "controversy": "正文记为 1927 年创作，图录则列为 1929 年的 “Stacking Side Chairs”；两者年份不一致，均照录。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其材料构造、生产方式、堆叠功能、细部处理与设计史意义的实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "材料与生产", "span": "L59", "quote": "Constructed of solid birch members framing a thin plywood seat and back, it was economical to produce.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "堆叠功能", "span": "L59", "quote": "it was designed so that it could be readily stacked and stored out of the way when not in use.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "细部", "span": "L59", "quote": "Its only complication (aside from the slightly curved contours of the seat and back) is the deeply chamfered front rail, which reduces the mass of the frame, making it seem less ponderous than it is.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "设计史意义", "span": "L59", "quote": "he created a side chair that presaged the concerns that would occupy him in designing furniture throughout his career.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托的设计"},
+        {"predicate": "created_by", "target": "person/otto-korhonen", "note": "来源称阿尔托 1927 年与科霍宁合作制作该椅"}
+      ]
+    },
+    {
+      "slug": "fan-leg",
+      "title_zh": "扇形腿",
+      "name_en": "Fan Leg",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": ["fan-leg", "Fan Leg", "扇形腿"],
+      "location": "芬兰",
+      "description_zh": "1954 年阿尔托把基本 L 形腿切成五片窄楔形木片，呈扇形排布，使膝部完成完整的 90 度转折。扇腿不再塞在桌面下方，而以木销固定于桌面边缘、与台面齐平，因此需在桌面切出弧形缺口，也不能用于柜类。作者称它像里外翻转的卡布里腿，从水平台面到垂直腿的过渡具有哥特扇形拱顶般的力量与优雅。",
+      "description_en": "",
+      "body": [
+        {"field": "年份", "value": "1954"},
+        {"field": "构造", "value": "L 形腿切成五片楔形，扇形排布"},
+        {"field": "固定", "value": "木销固定于桌面边缘，与台面齐平"},
+        {"field": "限制", "value": "需在桌面切弧形缺口，不能用于柜类"}
+      ],
+      "context": "正文追溯 L 形腿用于桌角的难题：1947 年 Y 形腿之后，1954 年扇腿被视为最终、最精致的解法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其制作方法、固定方式、适用限制，并以卡布里腿与哥特拱顶作形式比较，构成两项以上实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "制作方法", "span": "L201", "quote": "he now cut his basic L-leg into five narrow wedge-shaped pieces and arranged them in a fan so that the knee made a full ninety-degree sweep.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "固定方式", "span": "L201", "quote": "This new fan leg, instead of fitting under a table top, is fastened with dowels to the edge, so it is flush with it.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "形式比较", "span": "L211", "quote": "Aalto's fan leg is a bit like a cabriole leg turned inside out.", "scope": "interpretive_claim"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "形式评价", "span": "L211", "quote": "The front surface is concave rather than convex, and the fluid transition from horizontal top to vertical leg has much of the strength and grace of gothic fan vaulting.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托 1954 年的设计"},
+        {"predicate": "successor_of", "target": "procedure/y-leg", "note": "来源称扇腿由 1947 年 Y 形腿发展而来"}
+      ]
+    },
+    {
+      "slug": "y-leg",
+      "title_zh": "Y 形腿",
+      "name_en": "Y Leg",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": ["y-leg", "Y Leg", "Y 形腿"],
+      "location": "芬兰",
+      "description_zh": "1947 年阿尔托为把 L 形腿用于桌角，将 L 形腿劈成两半并互成直角，形成 Y 形。传统卡布里腿在膝部木料最厚处，Y 形腿却只有空气，只保留轮廓而无实体。作者称它轻巧、通透而机智，最适合暴露框架的桌几，置于实心台面下则显得局促。",
+      "description_en": "",
+      "body": [
+        {"field": "年份", "value": "1947"},
+        {"field": "构造", "value": "L 形腿劈成两半，互成直角"},
+        {"field": "特征", "value": "膝部中空，只有轮廓没有实体"}
+      ],
+      "context": "L 形腿用于矩形桌面转角时方向单一、过渡显得任意，Y 形腿是阿尔托首次尝试的转角解法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其 1947 年的做法、与卡布里腿的结构对比，并对其视觉效果作出评价"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "年份与构造", "span": "L199", "quote": "His first attempt at a corner leg, in 1947, was to split his L-leg and turn the two half-sections at right angles to each other.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "结构特征", "span": "L199", "quote": "At the junction of the two arms of the Y at the knee, where in a traditional cabriole leg one would expect to find the greatest bulk of wood, there is nothing, only air; for Aalto has provided not the substance of a cabriole knee but merely its outline.", "scope": "source_claim"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "形式评价", "span": "L199", "quote": "The Y-leg is light, airy (literally), and witty.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托 1947 年的设计"},
+        {"predicate": "successor_of", "target": "procedure/bent-knee", "note": "来源称 Y 形腿由劈开 L 形腿而来"}
+      ]
+    },
+    {
+      "slug": "alvar-aalto-1938-exhibition",
+      "title_zh": "阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）",
+      "name_en": "Alvar Aalto: Architecture and Furniture (1938 MoMA exhibition)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["alvar-aalto-1938-exhibition", "1938 Aalto exhibition", "阿尔托 1938 年 MoMA 展览"],
+      "location": "美国纽约",
+      "description_zh": "1938 年 3 月 15 日由纽约现代艺术博物馆开幕的阿尔托建筑与家具展，是任何博物馆首次为阿尔托举办的个展。展览让家具与建筑获得同等篇幅，并把此前主要只有少数建筑师与设计师熟知的作品介绍给广大美国观众；MoMA 此后持续收藏和展出阿尔托的设计。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1938 年 3 月 15 日开幕"},
+        {"field": "地点", "value": "纽约现代艺术博物馆"},
+        {"field": "性质", "value": "首个献给阿尔托的博物馆个展"},
+        {"field": "意义", "value": "家具与建筑并重，向美国公众介绍其作品"}
+      ],
+      "context": "图录前言回顾 MoMA 与阿尔托的长期关系，以 1938 年展作为收藏与展出的起点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出开幕日期、主办机构、展览范围、首次性、观众影响与后续收藏的实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "开幕", "span": "L45", "quote": "On March 15, 1938, The Museum of Modern Art opened an exhibition devoted to the buildings and furniture designed by the Finnish architect Alvar Aalto.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "展览定位", "span": "L45", "quote": "It is significant that his furniture shared equal billing with his architecture, for from the start of his career Aalto had devoted much of his time and thought to developing innovative designs for furniture that complemented his buildings, giving their interiors consistency and point.", "scope": "source_claim"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "历史意义", "span": "L47", "quote": "The 1938 exhibition, the first in any museum to be devoted to Aalto, served to bring to the attention of a broad American audience a growing body of work that had up until then been known primarily to a small group of architects and designers.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "展览在纽约现代艺术博物馆举行"},
+        {"predicate": "has_subject", "target": "person/alvar-aalto", "note": "展览以阿尔托的建筑与家具为主题"}
+      ]
+    },
+    {
+      "slug": "karhula-iittala",
+      "title_zh": "卡胡拉–伊塔拉玻璃厂",
+      "name_en": "Karhula-Iittala",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["karhula-iittala", "Karhula-Iittala", "Karhula-littala", "卡胡拉–伊塔拉玻璃厂"],
+      "location": "芬兰",
+      "description_zh": "芬兰玻璃厂。1932 年卡胡拉与伊塔拉两厂合办竞赛，阿尔托参赛的套叠玻璃杯未获奖，卡胡拉厂提出修改后生产但被他拒绝；1936 年秋阿尔托在卡胡拉–伊塔拉竞赛中以萨沃伊花瓶系列获一等奖，1937 年再获艺术玻璃竞赛一等奖。",
+      "description_en": "",
+      "body": [
+        {"field": "国别", "value": "芬兰"},
+        {"field": "1932 年竞赛", "value": "卡胡拉与伊塔拉玻璃厂合办"},
+        {"field": "1936 年竞赛", "value": "阿尔托以萨沃伊花瓶系列获一等奖"},
+        {"field": "1937 年竞赛", "value": "艺术玻璃竞赛一等奖"}
+      ],
+      "context": "玻璃设计段落以多次竞赛串联阿尔托与芬兰玻璃工业的关系，并交代萨沃伊花瓶的获奖背景。",
+      "controversy": "原文 OCR 把厂名写作 “littala”（小写 L），应为 Iittala；引文照录。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次给出该厂主办竞赛、提出生产方案及阿尔托获奖的实质陈述"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "1932 年竞赛", "span": "L219", "quote": "He entered these in a competition held in 1932 by the Karhula and littala glass factories, and although his designs did not win a prize, the Karhula factory did offer to produce them with modifications.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "1936 年竞赛", "span": "L250", "quote": "the entry with which he took the first prize in a Karhula-littala competition announced in autumn 1936.", "scope": "basic_fact"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "1937 年竞赛", "span": "L597", "quote": "Aalto was awarded first prize for this design in the 1937 Karhula-littala Glass Competition for art glass.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "nature-as-standardization-model",
+      "title_zh": "自然作为标准化的范本",
+      "name_en": "Nature as the Model for Standardization",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["nature-as-standardization-model", "自然作为标准化的范本", "Nature as the Model for Standardization"],
+      "location": "",
+      "description_zh": "阿尔托的标准观：家具设计需要标准化，但不能以牺牲多样性为代价。他认为世界上最伟大的标准化委员会是自然本身，而自然主要在细胞这类最小单位上标准化，由此产生数百万种灵活组合，从不出现刻板重复。这一原则把标准化从工业统一性转向有机的多样生成。",
+      "description_en": "",
+      "body": [
+        {"field": "主张", "value": "标准化不应牺牲多样性"},
+        {"field": "范本", "value": "自然与细胞"},
+        {"field": "结果", "value": "灵活组合而非刻板重复"}
+      ],
+      "context": "正文在总结阿尔托家具与玻璃时，以标准化与有机形式的关系收束，并直接引用其原话。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确陈述阿尔托对标准化与多样性关系的信念，并以其原话说明自然作为标准化范本，构成一项可定义的设计原则"
+      },
+      "claims": [
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "标准化与多样性", "span": "L181", "quote": "Aalto believed deeply in the need for standardization in furniture design, but not at the expense of variety.", "scope": "source_claim"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "标准化的自然范本", "span": "L262", "quote": "The best standardization committee in the world is nature herself, but in nature standardization occurs mainly in connection with the smallest possible units, cells.", "scope": "source_claim"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "灵活组合", "span": "L262", "quote": "The result is millions of flexible combinations in which one never encounters the stereotyped.", "scope": "source_claim"},
+        {"source_id": "moma-alvar-aalto-furniture-and-glass", "field": "非单调", "span": "L181", "quote": "This furniture, though simple and designed with an eye to efficiency both in production and use, was not monotonous.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托的标准化主张"},
+        {"predicate": "exemplified_by", "target": "work/stool-60", "note": "以标准化腿件组合的堆叠凳体现标准化不牺牲多样的原则"},
+        {"predicate": "operationalized_by", "target": "procedure/bent-knee", "note": "该原则通过 L 形弯木腿的标准部件体系落实"}
+      ]
+    }
+  ]
+}

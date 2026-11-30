@@ -52,7 +52,31 @@ location: ""
 
 **与work**
 - `created_by`（入）：[MR10型悬臂椅](../work/mr10-cantilever-chair.md)。MR10由米斯在魏森霍夫展期间设计
+- `created_by`（入）：[巴塞罗那椅（Barcelona Chair）](../work/barcelona-chair.md)。密斯设计的巴塞罗那椅
+- `created_by`（入）：[图根哈特住宅起居厅（Tugendhat Living Room）](../work/tugendhat-living-room.md)。密斯设计的图根哈特住宅室内
+- `created_by`（入）：[卡尔·李卜克内西与罗莎·卢森堡纪念碑](../work/monument-liebknecht-luxemburg.md)。密斯设计的纪念碑
+- `created_by`（入）：[巴塞罗那凳](../work/barcelona-ottoman.md)。1929年巴塞罗那德国馆的配套坐具
+- `created_by`（入）：[图根哈特椅](../work/tugendhat-chair.md)。为图根哈特别墅设计
+- `created_by`（入）：[布尔诺椅](../work/brno-chair.md)。为图根哈特别墅设计
+- `created_by`（入）：[巴塞罗那桌（X形咖啡桌）](../work/barcelona-table.md)。约1930年为图根哈特别墅设计
+- `created_by`（入）：[“天鹅绒与丝绸咖啡馆”装置](../work/velvet-and-silk-cafe.md)。与莱许共同设计
 
 **与building**
 - `created_by`（入）：[巴塞罗那德国馆](../building/barcelona-pavilion.md)。密斯设计
 - `created_by`（入）：[西格拉姆大厦](../building/seagram-building.md)。密斯与菲利普·约翰逊为建筑师
+- `created_by`（入）：[范斯沃斯住宅（Farnsworth House）](../building/farnsworth-house.md)。图录列为密斯·凡·德·罗设计的范斯沃斯住宅
+- `created_by`（入）：[湖滨大道860号公寓（860 Lake Shore Drive Apartments）](../building/860-lake-shore-drive-apartments.md)。图录列为密斯·凡·德·罗设计的湖滨大道860号公寓
+- `created_by`（入）：[砖砌乡村住宅（Brick Country House）](../building/brick-country-house.md)。密斯设计的砖砌乡村住宅方案
+- `created_by`（入）：[弗里德里希大街办公楼（1919）](../building/friedrichstrasse-office-building-1919.md)。密斯设计的弗里德里希大街玻璃摩天楼
+- `created_by`（入）：[伊利诺伊理工学院校园（IIT Campus）](../building/iit-campus.md)。密斯设计的伊利诺伊理工学院校园
+- `created_by`（入）：[伊利诺伊理工学院图书馆与行政楼](../building/iit-library-and-administration-building.md)。密斯设计的图书馆与行政楼
+- `created_by`（入）：[小城市博物馆（Museum for a Small City）](../building/museum-for-a-small-city.md)。密斯设计的小城市博物馆方案
+
+**与concept**
+- `proposed_by`（入）：[少即是多（Less is More）](../concept/less-is-more.md)。约翰逊称此为密斯始终遵循的个人箴言
+
+**与term**
+- `proposed_by`（入）：[皮骨建筑（Skin and Bones Architecture）](../term/skin-and-bones-architecture.md)。密斯用该说法描述自己的骨架结构体系
+
+**与person**
+- `influenced`（入）：[卡尔·弗里德里希·申克尔（Karl Friedrich Schinkel）](../person/karl-friedrich-schinkel.md)。申克尔的比例感与母题影响密斯早年设计

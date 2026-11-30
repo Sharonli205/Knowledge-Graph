@@ -54,6 +54,10 @@ location: ""
 
 **与building**
 - `created_by`（入）：[罗比住宅](../building/robbie-house.md)。赖特设计罗比住宅及其家具
+- `created_by`（入）：[流水别墅（Falling Water）](../building/fallingwater.md)。赖特设计，1937–39年建成
+- `created_by`（入）：[西塔里埃森（Taliesin West）](../building/taliesin-west.md)。赖特设计，并由其学徒参与建造
+- `created_by`（入）：[约翰逊制蜡公司研究塔（Johnson Wax Research Tower）](../building/johnson-wax-research-tower.md)。图录列为赖特为约翰逊制蜡公司设计的研究实验塔
+- `created_by`（入）：[V. C. 莫里斯商店（V. C. Morris Store）](../building/vc-morris-store.md)。来源称该商店为赖特设计
 
 **与work**
 - `created_by`（入）：[约翰逊石蜡公司办公大楼室内](../work/johnson-wax-headquarters-interior.md)。赖特为约翰逊石蜡公司设计办公空间与家具

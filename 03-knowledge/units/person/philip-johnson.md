@@ -45,3 +45,9 @@ location: "New York"
 **与institution**
 - `member_of`（出）：[现代艺术博物馆（MoMA）（museum-of-modern-art）](../institution/museum-of-modern-art.md)。图录名录列其为建筑部主席，并任机器艺术展展览主任
 
+**与building**
+- `created_by`（入）：[菲利普·约翰逊玻璃住宅（Glass House）](../building/philip-johnson-glass-house.md)。来源称玻璃住宅由菲利普·约翰逊为自己建造
+
+**与archive**
+- `created_by`（入）：[密斯·凡·德·罗档案馆](../archive/mies-van-der-rohe-archive.md)。最初四十五张建筑图由约翰逊为1947年密斯展收集
+

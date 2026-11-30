@@ -50,3 +50,4 @@ location: ""
 
 **与person**
 - `created_by`（出）：[阿尔瓦·阿尔托](../person/alvar-aalto.md)。拜米欧41号椅为阿尔托与柯霍勒设计
+- `creator_of`（入）：[奥托·科霍宁](../person/otto-korhonen.md)。既有卡记为阿尔托与科霍宁共同设计；本来源称两人在家具厂共同实验弯木

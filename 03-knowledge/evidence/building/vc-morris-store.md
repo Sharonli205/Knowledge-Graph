@@ -1,0 +1,9 @@
+# 证据：vc-morris-store
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-vc-morris-store-001 | units/building/vc-morris-store | 身份与地点 | hitchcock-drexler-built-in-usa-post-war-architecture-1944 | L333 | This is the store for V. C. Morris on San Francisco's Maiden Lane. | basic_fact | book_hitchcock-drexler-built-in-usa-post-war-architecture-1944 | — |
+| evd-vc-morris-store-002 | units/building/vc-morris-store | 立面 | hitchcock-drexler-built-in-usa-post-war-architecture-1944 | L1026 | On San Francisco's Maiden Lane passers-by discover a windowless buff-colored brick wall with a single arched opening cut into it. | basic_fact | book_hitchcock-drexler-built-in-usa-post-war-architecture-1944 | — |
+| evd-vc-morris-store-003 | units/building/vc-morris-store | 入口构造 | hitchcock-drexler-built-in-usa-post-war-architecture-1944 | L335 | This opens to a tunnel with a very low vaulted roof, half brick and half glass | basic_fact | book_hitchcock-drexler-built-in-usa-post-war-architecture-1944 | — |
+| evd-vc-morris-store-004 | units/building/vc-morris-store | 空间效果 | hitchcock-drexler-built-in-usa-post-war-architecture-1944 | L348 | On entering the store one realizes that the great circular ramp almost fills the available space, or rather it shapes the space like an eggbeater stirring liquid in a bowl. | source_claim | book_hitchcock-drexler-built-in-usa-post-war-architecture-1944 | — |
+| evd-vc-morris-store-005 | units/building/vc-morris-store | 类型意义 | hitchcock-drexler-built-in-usa-post-war-architecture-1944 | L348 | Certainly the Morris store introduces architecture to a kind of building usually without distinction in this country, and the response of the crowds who visit the store indicate that it is a welcome departure. | source_claim | book_hitchcock-drexler-built-in-usa-post-war-architecture-1944 | — |

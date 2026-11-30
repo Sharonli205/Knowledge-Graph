@@ -390,6 +390,27 @@
 - [阿莱西家族（Alessi family）](../../units/family/alessi-family.md) — 证据（Alessi/意大利性）
 - [意大利设计史学（Italian design historiography）](../../units/concept/italian-design-historiography.md) — 证据（Alessi/意大利性）
 
+- [巴塞罗那椅（Barcelona Chair）](../../units/work/barcelona-chair.md) — 证据（Mies/Aalto 家具）
+- [巴塞罗那凳（Barcelona Ottoman）](../../units/work/barcelona-ottoman.md) — 证据（Mies/Aalto 家具）
+- [图根哈特椅（Tugendhat Chair）](../../units/work/tugendhat-chair.md) — 证据（Mies/Aalto 家具）
+- [布尔诺椅（Brno Chair）](../../units/work/brno-chair.md) — 证据（Mies/Aalto 家具）
+- [巴塞罗那桌（X形咖啡桌）（Barcelona Table (X Coffee Table)）](../../units/work/barcelona-table.md) — 证据（Mies/Aalto 家具）
+- [“天鹅绒与丝绸咖啡馆”装置（Velvet and Silk Café）](../../units/work/velvet-and-silk-cafe.md) — 证据（Mies/Aalto 家具）
+- [巴姆贝格金属工场（Bamberg Metallwerkstätten）](../../units/institution/bamberg-metallwerkstatten.md) — 证据（Mies/Aalto 家具）
+- [克诺尔国际（Knoll International）](../../units/institution/knoll-international.md) — 证据（Mies/Aalto 家具）
+- [曼内斯曼无缝钢管工艺（Mannesmann Seamless Tubing Process）](../../units/procedure/mannesmann-seamless-tubing.md) — 证据（Mies/Aalto 家具）
+- [密斯·凡·德·罗档案馆（Mies van der Rohe Archive）](../../units/archive/mies-van-der-rohe-archive.md) — 证据（Mies/Aalto 家具）
+- [奥托·科霍宁（Otto Korhonen）](../../units/person/otto-korhonen.md) — 证据（Mies/Aalto 家具）
+- [里希迈基之花（Flower of Riihimäki）](../../units/work/flower-of-riihimaki.md) — 证据（Mies/Aalto 家具）
+- [维普里市立图书馆（Viipuri Municipal Library）](../../units/building/viipuri-municipal-library.md) — 证据（Mies/Aalto 家具）
+- [C 形悬臂扶手椅（Cantilevered Armchair）](../../units/work/cantilevered-armchair.md) — 证据（Mies/Aalto 家具）
+- [堆叠边椅（Stacking Side Chair）](../../units/work/stacking-side-chair.md) — 证据（Mies/Aalto 家具）
+- [扇形腿（Fan Leg）](../../units/procedure/fan-leg.md) — 证据（Mies/Aalto 家具）
+- [Y 形腿（Y Leg）](../../units/procedure/y-leg.md) — 证据（Mies/Aalto 家具）
+- [阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）（Alvar Aalto: Architecture and Furniture (1938 MoMA exhibition)）](../../units/event/alvar-aalto-1938-exhibition.md) — 证据（Mies/Aalto 家具）
+- [卡胡拉–伊塔拉玻璃厂（Karhula-Iittala）](../../units/institution/karhula-iittala.md) — 证据（Mies/Aalto 家具）
+- [自然作为标准化的范本（Nature as the Model for Standardization）](../../units/concept/nature-as-standardization-model.md) — 证据（Mies/Aalto 家具）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

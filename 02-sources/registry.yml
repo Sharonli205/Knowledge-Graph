@@ -3535,3 +3535,58 @@ sources:
     title_zh: "A Special Relationship: The UK–US Transatlantic Domestic Dialogue（Lees-Maffei）"
     source_note: "英文论文；含 Markdown；英美家居/消费对话"
     accessed_date: "2026-11-30"
+  moma-built-in-usa-1932-1944:
+    kind: "text"
+    path: "02-sources/moma-built-in-usa-1932-1944/full.md"
+    original_path: "02-sources/moma-built-in-usa-1932-1944/origin.pdf"
+    work_id: "moma-built-in-usa-1932-1944"
+    independence_group: "book_moma-built-in-usa-1932-1944"
+    bytes: 188960
+    sha256_16: "b3c047ecde2a7b9a"
+    title_zh: "Built in USA: 1932–1944（MoMA）"
+    source_note: "MoMA 1944 图录；英文；含 Markdown + images；美国现代建筑"
+    accessed_date: "2026-11-30"
+  hitchcock-drexler-built-in-usa-post-war-architecture-1944:
+    kind: "text"
+    path: "02-sources/hitchcock-drexler-built-in-usa-post-war-architecture-1944/full.md"
+    original_path: "02-sources/hitchcock-drexler-built-in-usa-post-war-architecture-1944/origin.pdf"
+    work_id: "hitchcock-drexler-built-in-usa-post-war-architecture-1944"
+    independence_group: "book_hitchcock-drexler-built-in-usa-post-war-architecture-1944"
+    bytes: 106777
+    sha256_16: "964e1ac8f932fe3b"
+    title_zh: "Built in USA: Post-war Architecture（Hitchcock & Drexler，MoMA 1944）"
+    source_note: "MoMA 1944；英文；含 Markdown + images；战后美国建筑"
+    accessed_date: "2026-11-30"
+  johnson-mies-van-der-rohe-1947:
+    kind: "text"
+    path: "02-sources/johnson-mies-van-der-rohe-1947/full.md"
+    original_path: "02-sources/johnson-mies-van-der-rohe-1947/origin.pdf"
+    work_id: "johnson-mies-van-der-rohe-1947"
+    independence_group: "book_johnson-mies-van-der-rohe-1947"
+    bytes: 142952
+    sha256_16: "7fe92580cc380cf8"
+    title_zh: "Mies van der Rohe（Philip C. Johnson，MoMA 1947）"
+    source_note: "MoMA 1947；英文；含 Markdown + images；密斯专著/图录"
+    accessed_date: "2026-11-30"
+  moma-mies-van-der-rohe-furniture-and-drawings:
+    kind: "text"
+    path: "02-sources/moma-mies-van-der-rohe-furniture-and-drawings/full.md"
+    original_path: "02-sources/moma-mies-van-der-rohe-furniture-and-drawings/origin.pdf"
+    work_id: "moma-mies-van-der-rohe-furniture-and-drawings"
+    independence_group: "book_moma-mies-van-der-rohe-furniture-and-drawings"
+    bytes: 123946
+    sha256_16: "11f0ffe055fa5307"
+    title_zh: "Ludwig Mies van der Rohe: Furniture and Furniture Drawings（MoMA）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；密斯家具与图纸"
+    accessed_date: "2026-11-30"
+  moma-alvar-aalto-furniture-and-glass:
+    kind: "text"
+    path: "02-sources/moma-alvar-aalto-furniture-and-glass/full.md"
+    original_path: "02-sources/moma-alvar-aalto-furniture-and-glass/origin.pdf"
+    work_id: "moma-alvar-aalto-furniture-and-glass"
+    independence_group: "book_moma-alvar-aalto-furniture-and-glass"
+    bytes: 50994
+    sha256_16: "283f61e20687ad72"
+    title_zh: "Alvar Aalto: Furniture and Glass（MoMA）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；阿尔托家具与玻璃"
+    accessed_date: "2026-11-30"

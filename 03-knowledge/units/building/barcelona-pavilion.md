@@ -52,3 +52,6 @@ location: "西班牙巴塞罗那"
 **与concept**
 - `instantiates`（出）：[要素主义](../concept/elementarism.md)。空间组织被班厄姆判为严格的要素主义
 
+**与building**
+- `predecessor_of`（入）：[砖砌乡村住宅（Brick Country House）](../building/brick-country-house.md)。其流动空间母题在巴塞罗那德国馆达到顶峰
+

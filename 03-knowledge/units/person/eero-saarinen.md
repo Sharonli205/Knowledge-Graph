@@ -51,6 +51,7 @@ location: ""
 
 **与building**
 - `created_by`（入）：[通用汽车技术中心](../building/general-motors-technical-center.md)。Eero Saarinen & Associates 为建筑师
+- `created_by`（入）：[克罗岛小学（Crow Island Elementary School）](../building/crow-island-school.md)。与 Eliel Saarinen、Perkins, Wheeler and Will 合作设计
 
 **与work**
 - `created_by`（入）：[有机设计扶手椅（萨里宁与伊姆斯）](../work/organic-design-armchair.md)。与伊姆斯共同设计

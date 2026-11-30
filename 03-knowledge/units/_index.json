@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1382,
+    "person": 1385,
     "family": 3,
-    "institution": 817,
+    "institution": 822,
     "political_entity": 96,
     "civilization": 15,
     "culture": 122,
     "place": 131,
-    "building": 136,
-    "work": 700,
+    "building": 156,
+    "work": 711,
     "publication": 374,
-    "archive": 22,
-    "term": 249,
-    "concept": 541,
-    "event": 242,
-    "procedure": 211
+    "archive": 23,
+    "term": 251,
+    "concept": 543,
+    "event": 244,
+    "procedure": 215
   },
-  "total": 5041,
+  "total": 5091,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -106,6 +106,15 @@
       "sub_type": "document",
       "title": "1922 年基础部生产工作室备忘录（Memorandum on a Production Studio）",
       "name_en": "Memorandum on a Production Studio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "archive/mies-van-der-rohe-archive.md",
+      "type": "archive",
+      "sub_type": "other",
+      "title": "密斯·凡·德·罗档案馆（Mies van der Rohe Archive）",
+      "name_en": "Mies van der Rohe Archive",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -227,6 +236,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/860-lake-shore-drive-apartments.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "湖滨大道860号公寓（860 Lake Shore Drive Apartments）",
+      "name_en": "860 Lake Shore Drive Apartments",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/aeg-turbine-factory.md",
       "type": "building",
       "sub_type": "other",
@@ -241,6 +259,15 @@
       "sub_type": "domestic",
       "title": "阿尔罕布拉宫（Alhambra）",
       "name_en": "Alhambra",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/baldwin-hills-village.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "鲍德温山村庄（Baldwin Hills Village）",
+      "name_en": "Baldwin Hills Village",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -279,6 +306,15 @@
       "name_en": "bloemenwerf",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/brick-country-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "砖砌乡村住宅（Brick Country House）",
+      "name_en": "Brick Country House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/britz-housing.md",
@@ -407,6 +443,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/crow-island-school.md",
+      "type": "building",
+      "sub_type": "educational",
+      "title": "克罗岛小学（Crow Island Elementary School）",
+      "name_en": "Crow Island Elementary School",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/crystal-palace.md",
       "type": "building",
       "sub_type": "other",
@@ -488,6 +533,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/eames-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "伊姆斯住宅（Eames House, Case Study House）",
+      "name_en": "Eames House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/edificio-bacardi.md",
       "type": "building",
       "sub_type": "other",
@@ -524,6 +578,24 @@
       "confidence": "high"
     },
     {
+      "path": "building/fallingwater.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "流水别墅（Falling Water）",
+      "name_en": "Falling Water",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/farnsworth-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "范斯沃斯住宅（Farnsworth House）",
+      "name_en": "Farnsworth House",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "building/ford-river-rouge-complex.md",
       "type": "building",
       "sub_type": "other",
@@ -538,6 +610,15 @@
       "sub_type": "domestic",
       "title": "弗兰克住宅（Frank House）",
       "name_en": "Frank House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/friedrichstrasse-office-building-1919.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "弗里德里希大街办公楼（1919）（Friedrichstrasse Office Building, 1919）",
+      "name_en": "Friedrichstrasse Office Building, 1919",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -731,11 +812,38 @@
       "confidence": "medium"
     },
     {
+      "path": "building/iit-campus.md",
+      "type": "building",
+      "sub_type": "educational",
+      "title": "伊利诺伊理工学院校园（IIT Campus）（Illinois Institute of Technology Campus）",
+      "name_en": "Illinois Institute of Technology Campus",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/iit-library-and-administration-building.md",
+      "type": "building",
+      "sub_type": "educational",
+      "title": "伊利诺伊理工学院图书馆与行政楼（IIT Library and Administration Building）",
+      "name_en": "IIT Library and Administration Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/istanbul-hilton.md",
       "type": "building",
       "sub_type": "commercial",
       "title": "伊斯坦布尔希尔顿酒店（Istanbul Hilton）",
       "name_en": "Istanbul Hilton",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/johnson-wax-research-tower.md",
+      "type": "building",
+      "sub_type": "industrial",
+      "title": "约翰逊制蜡公司研究塔（Johnson Wax Research Tower）",
+      "name_en": "Johnson Wax Research Tower",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -794,6 +902,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/lever-house.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "利华大厦（Lever House）",
+      "name_en": "Lever House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/llao-llao-hotel.md",
       "type": "building",
       "sub_type": "other",
@@ -839,6 +956,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/mit-senior-dormitory.md",
+      "type": "building",
+      "sub_type": "educational",
+      "title": "麻省理工学院高年级宿舍（MIT Senior Dormitory）",
+      "name_en": "MIT Senior Dormitory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/mitsukoshi-nihonbashi-store.md",
       "type": "building",
       "sub_type": "commercial",
@@ -880,6 +1006,15 @@
       "sub_type": "domestic",
       "title": "姆沙塔宫（Mshatta）",
       "name_en": "Mshatta",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/museum-for-a-small-city.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "小城市博物馆（Museum for a Small City）",
+      "name_en": "Museum for a Small City",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1001,6 +1136,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/philip-johnson-glass-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "菲利普·约翰逊玻璃住宅（Glass House）",
+      "name_en": "Glass House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/piggly-wiggly.md",
       "type": "building",
       "sub_type": "other",
@@ -1024,6 +1168,15 @@
       "sub_type": "civic",
       "title": "布拉格城堡（prague-castle）",
       "name_en": "prague-castle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/psfs-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "费城储蓄基金协会大楼（PSFS Building）（Philadelphia Saving Fund Society Building）",
+      "name_en": "Philadelphia Saving Fund Society Building",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1262,6 +1415,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/taliesin-west.md",
+      "type": "building",
+      "sub_type": "educational",
+      "title": "西塔里埃森（Taliesin West）",
+      "name_en": "Taliesin West",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/tassel-house.md",
       "type": "building",
       "sub_type": "other",
@@ -1352,6 +1514,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/united-nations-secretariat.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "联合国秘书处大楼（United Nations Secretariat）",
+      "name_en": "United Nations Secretariat",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/united-states-air-force-academy.md",
       "type": "building",
       "sub_type": "educational",
@@ -1377,6 +1548,24 @@
       "name_en": "Van Nelle Factory",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/vc-morris-store.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "V. C. 莫里斯商店（V. C. Morris Store）",
+      "name_en": "V. C. Morris Store",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/viipuri-municipal-library.md",
+      "type": "building",
+      "sub_type": "civic",
+      "title": "维普里市立图书馆（Viipuri Municipal Library）",
+      "name_en": "Viipuri Municipal Library",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/villa-tugendhat.md",
@@ -4142,6 +4331,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/less-is-more.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "少即是多（Less is More）",
+      "name_en": "Less is More",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/life-building.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4552,6 +4750,15 @@
       "sub_type": "concept",
       "title": "发展方案（national-policy）",
       "name_en": "national-policy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/nature-as-standardization-model.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "自然作为标准化的范本（Nature as the Model for Standardization）",
+      "name_en": "Nature as the Model for Standardization",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7616,6 +7823,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/alvar-aalto-1938-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）（Alvar Aalto: Architecture and Furniture (1938 MoMA exhibition)）",
+      "name_en": "Alvar Aalto: Architecture and Furniture (1938 MoMA exhibition)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/american-civil-war.md",
       "type": "event",
       "sub_type": "war",
@@ -7864,6 +8080,15 @@
       "sub_type": "exhibition",
       "title": "「商业与政府建筑」展览（1957，MoMA）（Buildings for Business and Government）",
       "name_en": "Buildings for Business and Government",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/built-in-usa-1932-1944-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "「Built in USA: 1932–1944」展览",
+      "name_en": "Built in USA: 1932–1944",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10307,6 +10532,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/bamberg-metallwerkstatten.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "巴姆贝格金属工场（Bamberg Metallwerkstätten）",
+      "name_en": "Bamberg Metallwerkstätten",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/bang-olufsen.md",
       "type": "institution",
       "sub_type": "company",
@@ -12134,6 +12368,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/farm-security-administration.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "农场安全管理局（Farm Security Administration）",
+      "name_en": "Farm Security Administration",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/federal-art-project.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -13556,6 +13799,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/karhula-iittala.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "卡胡拉–伊塔拉玻璃厂（Karhula-Iittala）",
+      "name_en": "Karhula-Iittala",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/kartell.md",
       "type": "institution",
       "sub_type": "company",
@@ -13606,6 +13858,15 @@
       "sub_type": "publisher",
       "title": "卡内尔印刷厂（kner-printing-house）",
       "name_en": "kner-printing-house",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/knoll-international.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "克诺尔国际（Knoll International）",
+      "name_en": "Knoll International",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16389,6 +16650,15 @@
       "name_en": "Telefunken",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/tennessee-valley-authority.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "田纳西河谷管理局（Tennessee Valley Authority）",
+      "name_en": "Tennessee Valley Authority",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/textile-faculty-vkhutemas.md",
@@ -19780,6 +20050,15 @@
       "sub_type": "curator",
       "title": "艾略特·诺伊斯（Eliot F. Noyes）",
       "name_en": "Eliot F. Noyes",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/elizabeth-mock.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "伊丽莎白·莫克（Elizabeth Mock）",
+      "name_en": "Elizabeth Mock",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23645,6 +23924,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/karl-friedrich-schinkel.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "卡尔·弗里德里希·申克尔（Karl Friedrich Schinkel）",
+      "name_en": "Karl Friedrich Schinkel",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/karl-ioganson.md",
       "type": "person",
       "sub_type": "artist",
@@ -26035,6 +26323,15 @@
       "sub_type": "designer",
       "title": "奥托·埃克曼（Otto Eckmann）",
       "name_en": "Otto Eckmann",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/otto-korhonen.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "奥托·科霍宁（Otto Korhonen）",
+      "name_en": "Otto Korhonen",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32186,6 +32483,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/fan-leg.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "扇形腿（Fan Leg）",
+      "name_en": "Fan Leg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/favorsky-theory-courses.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -32670,6 +32976,15 @@
       "name_en": "Malevich's Teaching System",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "procedure/mannesmann-seamless-tubing.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "曼内斯曼无缝钢管工艺（Mannesmann Seamless Tubing Process）",
+      "name_en": "Mannesmann Seamless Tubing Process",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "procedure/material-design-of-the-performance.md",
@@ -33212,6 +33527,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/stressed-skin-plywood-construction.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "应力蒙皮胶合板构造（stressed-skin plywood construction）",
+      "name_en": "stressed-skin plywood construction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/study-of-ornament.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -33469,6 +33793,15 @@
       "sub_type": "craft_technique",
       "title": "木版画刻印（woodcut）",
       "name_en": "woodcut",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/y-leg.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "Y 形腿（Y Leg）",
+      "name_en": "Y Leg",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37280,6 +37613,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/curtain-wall.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "幕墙（Curtain Wall）",
+      "name_en": "Curtain Wall",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/da-afu.md",
       "type": "term",
       "sub_type": "object_type",
@@ -38612,6 +38954,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/skin-and-bones-architecture.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "皮骨建筑（Skin and Bones Architecture）",
+      "name_en": "Skin and Bones Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/slip.md",
       "type": "term",
       "sub_type": "material_term",
@@ -39629,6 +39980,33 @@
       "confidence": "medium"
     },
     {
+      "path": "work/barcelona-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "巴塞罗那椅（Barcelona Chair）",
+      "name_en": "Barcelona Chair",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "work/barcelona-ottoman.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "巴塞罗那凳（Barcelona Ottoman）",
+      "name_en": "Barcelona Ottoman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/barcelona-table.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "巴塞罗那桌（X形咖啡桌）（Barcelona Table (X Coffee Table)）",
+      "name_en": "Barcelona Table (X Coffee Table)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bauhaus-wallpaper.md",
       "type": "work",
       "sub_type": "product",
@@ -39962,6 +40340,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/brno-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "布尔诺椅（Brno Chair）",
+      "name_en": "Brno Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/broadway-limited.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -40120,6 +40507,15 @@
       "sub_type": "furniture",
       "title": "加拿大悬臂椅（canadian-cantilever-chair）",
       "name_en": "canadian-cantilever-chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/cantilevered-armchair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "C 形悬臂扶手椅（Cantilevered Armchair）",
+      "name_en": "Cantilevered Armchair",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41110,6 +41506,15 @@
       "sub_type": "artifact",
       "title": "火石镰刀（flint-sickle）",
       "name_en": "flint-sickle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/flower-of-riihimaki.md",
+      "type": "work",
+      "sub_type": "glass",
+      "title": "里希迈基之花（Flower of Riihimäki）",
+      "name_en": "Flower of Riihimäki",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42833,6 +43238,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/monument-liebknecht-luxemburg.md",
+      "type": "work",
+      "sub_type": "monument",
+      "title": "卡尔·李卜克内西与罗莎·卢森堡纪念碑（Monument to Karl Liebknecht and Rosa Luxemburg）",
+      "name_en": "Monument to Karl Liebknecht and Rosa Luxemburg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/monument-red-wedge.md",
       "type": "work",
       "sub_type": "monument",
@@ -44210,6 +44624,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/stacking-side-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "堆叠边椅（Stacking Side Chair）",
+      "name_en": "Stacking Side Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/standard-gas-range.md",
       "type": "work",
       "sub_type": "product",
@@ -44795,6 +45218,24 @@
       "confidence": "high"
     },
     {
+      "path": "work/tugendhat-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "图根哈特椅（Tugendhat Chair）",
+      "name_en": "Tugendhat Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/tugendhat-living-room.md",
+      "type": "work",
+      "sub_type": "interior",
+      "title": "图根哈特住宅起居厅（Tugendhat Living Room）",
+      "name_en": "Tugendhat Living Room",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/tughra-of-suleiman.md",
       "type": "work",
       "sub_type": "graphic",
@@ -44946,6 +45387,15 @@
       "name_en": "veliero",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/velvet-and-silk-cafe.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "“天鹅绒与丝绸咖啡馆”装置（Velvet and Silk Café）",
+      "name_en": "Velvet and Silk Café",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/venezuela-pavilion-1939.md",

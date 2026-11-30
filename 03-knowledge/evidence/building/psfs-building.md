@@ -1,0 +1,8 @@
+# 证据：psfs-building
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-psfs-building-001 | units/building/psfs-building | 名称与年代 | moma-built-in-usa-1932-1944 | L1043 | George Howe and William Lescaze: Philadelphia Saving Fund Society Building, Market Street at 12th, Philadelphia, Pennsylvania. 1932 | basic_fact | book_moma-built-in-usa-1932-1944 | — |
+| evd-psfs-building-002 | units/building/psfs-building | 结构与类型 | moma-built-in-usa-1932-1944 | L1045 | Built by the oldest bank in the United States, the PSFS is a dramatic expression of the steel skeleton and the many identical floors of the modern office building. | basic_fact | book_moma-built-in-usa-1932-1944 | — |
+| evd-psfs-building-003 | units/building/psfs-building | 平面与立面 | moma-built-in-usa-1932-1944 | L1047 | Above the fifth floor the building assumes its characteristic T-shape. The typical plan shows how elevators and ducts are concentrated in one smooth block of glazed black brick. Offices project in a narrow wing for favorable light, with columns revealed on either side as vertical shafts. At the front, floors are cantilevered beyond the columns to allow continuous glass for maximum light and freedom of interior arrangement. | basic_fact | book_moma-built-in-usa-1932-1944 | — |
+| evd-psfs-building-004 | units/building/psfs-building | 建筑史评价 | moma-built-in-usa-1932-1944 | L177 | Howe and Lescaze (their PSFS skyscraper, shown on page 100, is still outstanding in its field), Richard Neutra, Raymond Hood and the Bowman brothers of Chicago. | source_claim | book_moma-built-in-usa-1932-1944 | — |

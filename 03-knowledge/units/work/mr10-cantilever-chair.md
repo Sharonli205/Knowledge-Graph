@@ -53,3 +53,9 @@ location: ""
 
 **与concept**
 - `exemplified_by`（入）：[构成性家具（constituent furniture）](../concept/constituent-furniture.md)。二十世纪钢管悬臂椅延续了通过机械适应姿态的构成性路线
+
+**与work**
+- `influenced_by`（入）：[图根哈特椅](../work/tugendhat-chair.md)。把1927年钢管椅的悬臂原理转用于扁钢框架
+
+**与procedure**
+- `procedure_used_by`（入）：[曼内斯曼无缝钢管工艺](../procedure/mannesmann-seamless-tubing.md)。密斯1927年悬臂椅使用24×2毫米冷拔钢管

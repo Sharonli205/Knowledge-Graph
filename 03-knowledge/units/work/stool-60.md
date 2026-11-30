@@ -47,3 +47,6 @@ location: ""
 
 **与person**
 - `created_by`（出）：[阿尔瓦·阿尔托](../person/alvar-aalto.md)。三腿堆叠凳为阿尔托设计
+
+**与concept**
+- `exemplified_by`（入）：[自然作为标准化的范本](../concept/nature-as-standardization-model.md)。以标准化腿件组合的堆叠凳体现标准化不牺牲多样的原则

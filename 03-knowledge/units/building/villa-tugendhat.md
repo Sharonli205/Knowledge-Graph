@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与work**
+- `part_of`（入）：[图根哈特住宅起居厅（Tugendhat Living Room）](../work/tugendhat-living-room.md)。该起居厅属于图根哈特住宅主起居层

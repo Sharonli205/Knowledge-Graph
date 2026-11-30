@@ -89,3 +89,6 @@ location: "纽约"
 **与institution**
 - `part_of`（入）：[现代艺术博物馆建筑与设计部](../institution/moma-department-of-architecture-and-design.md)。为现代艺术博物馆下属部门
 - `part_of`（入）：[现代艺术博物馆设计收藏](../institution/moma-design-collection.md)。为现代艺术博物馆下属馆藏
+
+**与archive**
+- `part_of`（入）：[密斯·凡·德·罗档案馆](../archive/mies-van-der-rohe-archive.md)。MoMA建筑与设计部的下属部门

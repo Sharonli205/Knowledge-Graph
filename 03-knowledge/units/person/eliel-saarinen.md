@@ -51,3 +51,6 @@ location: ""
 
 **与institution**
 - `founder_of`（出）：[克兰布鲁克艺术学院](../institution/cranbrook-academy-of-art.md)。沙里宁与布斯共同创办克兰布鲁克学院并任第一任院长
+
+**与building**
+- `created_by`（入）：[克罗岛小学（Crow Island Elementary School）](../building/crow-island-school.md)。与 Eero Saarinen、Perkins, Wheeler and Will 合作设计

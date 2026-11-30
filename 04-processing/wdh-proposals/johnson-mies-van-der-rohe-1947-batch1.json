@@ -1,0 +1,932 @@
+{
+  "batch": "johnson-mies-van-der-rohe-1947-batch1",
+  "source_ids": [
+    "johnson-mies-van-der-rohe-1947"
+  ],
+  "items": [
+    {
+      "slug": "less-is-more",
+      "title_zh": "少即是多（Less is More）",
+      "name_en": "Less is More",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Less is More",
+        "less is more",
+        "少即是多"
+      ],
+      "location": "",
+      "description_zh": "约翰逊把“少即是多”称为密斯始终遵循的个人箴言。在展览设计中，密斯以极少的展台、展柜与隔断获得最大的个体和整体效果，使物品陈列本身成为一种艺术。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "密斯·凡·德·罗"
+        },
+        {
+          "field": "出处",
+          "value": "约翰逊1947年专著，论密斯的展览装置"
+        },
+        {
+          "field": "内涵",
+          "value": "以最少手段获得最大效果"
+        }
+      ],
+      "context": "约翰逊在讨论密斯1927年以来的展览装置时，把“少即是多”作为其贯穿建筑与陈列的个人箴言。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯设计思想的核心口号，来源有明确表述并展开说明。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "箴言",
+          "span": "L321",
+          "quote": "As in architecture, he has always been guided by his personal motto, \"less is more.\"",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "陈列原则",
+          "span": "L321",
+          "quote": "The sparseness of his installations focuses attention on each object and makes the arrangement of the objects all-important.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "约翰逊称此为密斯始终遵循的个人箴言"
+        }
+      ]
+    },
+    {
+      "slug": "skin-and-bones-architecture",
+      "title_zh": "皮骨建筑（Skin and Bones Architecture）",
+      "name_en": "Skin and Bones Architecture",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": [
+        "skin and bones architecture",
+        "skin and bone construction",
+        "皮骨建筑",
+        "皮与骨的建造"
+      ],
+      "location": "",
+      "description_zh": "密斯用来描述其骨架建筑的说法：由柱与梁取代承重墙，结构如骨架，外墙如皮。约翰逊指出，密斯在《G》创刊号中称之为“皮骨建筑”，范·杜斯堡因此称他为“解剖建筑师”；密斯在1923年《办公楼》一文中则写“这是皮与骨的建造”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "密斯·凡·德·罗"
+        },
+        {
+          "field": "文献",
+          "value": "《G》创刊号；1923年《办公楼》（Bürohaus）"
+        },
+        {
+          "field": "含义",
+          "value": "柱梁骨架取代承重墙，外墙成为不承重的皮"
+        }
+      ],
+      "context": "约翰逊以该说法解释密斯1922年混凝土办公楼的纯粹结构体系，并引述密斯本人文本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯建筑语言中的关键术语，来源给出命名语境与本人文本。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "命名",
+          "span": "L211",
+          "quote": "he called it \"skin and bones architecture\" (page 183), a description which led Theo van Doesburg to label him an \"anatomical architect.\"",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "定义",
+          "span": "L955",
+          "quote": "Reinforced concrete structures are skeletons by nature. No gingerbread. No fortress. Columns and girders eliminate bearing walls. This is skin and bone construction.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯用该说法描述自己的骨架结构体系"
+        }
+      ]
+    },
+    {
+      "slug": "barcelona-chair",
+      "title_zh": "巴塞罗那椅（Barcelona Chair）",
+      "name_en": "Barcelona Chair",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": [
+        "Barcelona chair",
+        "Barcelona Chair",
+        "巴塞罗那椅"
+      ],
+      "location": "",
+      "description_zh": "密斯1929年设计的巴塞罗那椅。约翰逊称它是密斯设计过的最美家具，宽大到可坐两人；靠背的单曲线与座面的反曲线相交，比任何当代模型都更能表达“椅子”。钢带宽度、皮革编带间距与软包细节都被计算到毫米。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1929"
+        },
+        {
+          "field": "设计者",
+          "value": "密斯·凡·德·罗"
+        },
+        {
+          "field": "材料",
+          "value": "钢带、皮革软包"
+        },
+        {
+          "field": "特征",
+          "value": "双人宽度，靠背与座面反向曲线"
+        }
+      ],
+      "context": "约翰逊在讨论密斯的家具设计时，把巴塞罗那椅列为其家具成就的顶点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯最著名的家具作品，来源有形态、尺度与工艺的实质描述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "评价",
+          "span": "L325",
+          "quote": "The Barcelona chair (page 54), the most beautiful piece of furniture he has ever designed, is large enough for two people to sit in.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "形态",
+          "span": "L325",
+          "quote": "The single curve of the back crossing the reverse curve of the seat expresses \"chair\" better than any other contemporary model.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "工艺",
+          "span": "L327",
+          "quote": "Everything is calculated to the last millimeter: the width and thickness of the strap metal and the radius of the curves at the joints; the width and spacing of the leather strapping, the size of the upholstery buttons, the fineness of the welting and the proportions of the leather rectangles on the cushions.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "年代",
+          "span": "L1653",
+          "quote": "Barcelona chair. 1929. 49; ill 54",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的巴塞罗那椅"
+        }
+      ]
+    },
+    {
+      "slug": "tugendhat-living-room",
+      "title_zh": "图根哈特住宅起居厅（Tugendhat Living Room）",
+      "name_en": "Tugendhat Living Room",
+      "type": "work",
+      "sub_type": "interior",
+      "aliases": [
+        "Tugendhat living room",
+        "Tugendhat living-dining area",
+        "图根哈特起居厅",
+        "图根哈特住宅起居厅"
+      ],
+      "location": "捷克斯洛伐克布尔诺",
+      "description_zh": "图根哈特住宅主起居层约50×80英尺的起居-餐厅，由一道玛瑙直墙与一道马卡萨黑檀曲墙划分出起居、餐、图书与门厅四个功能区。两道全玻璃外墙把花园与城市景观引入室内，按下按钮时玻璃窗可降入地板；家具与墙面、隔断的关系被精确计算。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1930"
+        },
+        {
+          "field": "地点",
+          "value": "捷克斯洛伐克布尔诺"
+        },
+        {
+          "field": "尺寸",
+          "value": "约50×80英尺"
+        },
+        {
+          "field": "材料",
+          "value": "玛瑙、马卡萨黑檀、玻璃"
+        }
+      ],
+      "context": "约翰逊以图根哈特住宅的起居-餐厅为“经典现代室内”的范例，详述其空间划分、材料与家具布置。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对图根哈特主起居厅有独立而密集的空间与材料描述，可作为室内作品单列。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "空间划分",
+          "span": "L375",
+          "quote": "A huge area measuring 50 by 80 feet, this main room is articulated by a straight wall of onyx and a curved wall of Macassar ebony which define the four functional areas: living room, dining room, library and entrance hall.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "玻璃墙",
+          "span": "L375",
+          "quote": "The feeling of endless, flowing space is increased by the two outer walls, composed entirely of glass, which command a view of the sloping garden and the city beyond.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "可降玻璃",
+          "span": "L375",
+          "quote": "At the press of a button alternating panes slide into the floor, further uniting interior and exterior.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "家具布置",
+          "span": "L379",
+          "quote": "The relation of one piece of furniture to another, of one group to another, and of the groups to the walls and partitions is so carefully calculated as to seem inevitable.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "年代与地点",
+          "span": "L373",
+          "quote": "the well-known Tugendhat house in Brno, Czechoslovakia of 1930",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的图根哈特住宅室内"
+        },
+        {
+          "predicate": "part_of",
+          "target": "building/villa-tugendhat",
+          "note": "该起居厅属于图根哈特住宅主起居层"
+        }
+      ]
+    },
+    {
+      "slug": "monument-liebknecht-luxemburg",
+      "title_zh": "卡尔·李卜克内西与罗莎·卢森堡纪念碑",
+      "name_en": "Monument to Karl Liebknecht and Rosa Luxemburg",
+      "type": "work",
+      "sub_type": "monument",
+      "aliases": [
+        "Monument to Karl Liebknecht and Rosa Luxemburg",
+        "李卜克内西与卢森堡纪念碑",
+        "李卜克内西纪念碑"
+      ],
+      "location": "德国柏林",
+      "description_zh": "密斯1926年在柏林为卡尔·李卜克内西与罗莎·卢森堡设计的砖砌纪念碑，以扭曲的紫色硬砖砌成。约翰逊认为其重叠的矩形体量近似风格派构图，但体块并不互锁，强调重量而非平面。该碑后被毁。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1926"
+        },
+        {
+          "field": "地点",
+          "value": "柏林"
+        },
+        {
+          "field": "材料",
+          "value": "紫色硬砖"
+        },
+        {
+          "field": "状态",
+          "value": "已毁"
+        }
+      ],
+      "context": "约翰逊在讨论密斯1925-1929年的砖建筑时，以该纪念碑说明其对砖材砌合与体量的处理。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯砖构时期的代表作，来源有材料与形式的两条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "材料",
+          "span": "L242",
+          "quote": "Also characteristic are refinements such as the twisted purple clinker brick of the monument to Karl Liebknecht and Rosa Luxemburg (page 37) and the precise bonding of the imported Dutch brick in the Wolf house (pages 38-39).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "形式",
+          "span": "L242",
+          "quote": "while the monument bears some resemblance to a Stijl composition, although its overlapping rectangular forms do not interlock and they suggest weight rather than planes.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "年代与状态",
+          "span": "L249",
+          "quote": "Monument to Karl Liebknecht and Rosa Luxemburg, Berlin. 1926. Destroyed",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的纪念碑"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/berlin",
+          "note": "纪念碑位于柏林"
+        }
+      ]
+    },
+    {
+      "slug": "brick-country-house",
+      "title_zh": "砖砌乡村住宅（Brick Country House）",
+      "name_en": "Brick Country House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": [
+        "Brick Country House",
+        "brick country house",
+        "砖砌乡村住宅",
+        "砖乡村住宅"
+      ],
+      "location": "德国",
+      "description_zh": "密斯1923年的砖砌乡村住宅方案，把设计单元从立方房间改为独立墙体：墙从屋顶下伸出并延伸入景观，彼此仅以玻璃面相连，形成室内外互相流动的空间。约翰逊认为这一流动空间母题在1929年巴塞罗那德国馆达到顶峰。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1923"
+        },
+        {
+          "field": "类型",
+          "value": "未建方案"
+        },
+        {
+          "field": "材料",
+          "value": "砖、玻璃"
+        },
+        {
+          "field": "意义",
+          "value": "密斯流动空间母题的起点"
+        }
+      ],
+      "context": "约翰逊在梳理密斯1919-1924年五个开创性方案时，把砖砌乡村住宅视为独立墙与流动空间的开端。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯空间观念转变的关键方案，来源有墙体概念与后续影响的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "墙体概念",
+          "span": "L213",
+          "quote": "The unit of design is no longer the cubic room but the free-standing wall, which breaks the traditional box by sliding out from beneath the roof and extending into the landscape.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "流动空间",
+          "span": "L213",
+          "quote": "This concept of an architecture of flowing space, channeled by free-standing planes, plays an important rôle in Mies's later development and reaches its supreme expression in the Barcelona Pavilion of 1929 (pages 66-74).",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "年代与谱系",
+          "span": "L855",
+          "quote": "The concept of flowing horizontal space, first expressed in the brick country house of 1923 (page 32) and carried on to its triumphant culmination in the Barcelona Pavilion (page 67), now expands: space eddies in all directions among interior planes of subaqueous weightlessness.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的砖砌乡村住宅方案"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "building/barcelona-pavilion",
+          "note": "其流动空间母题在巴塞罗那德国馆达到顶峰"
+        }
+      ]
+    },
+    {
+      "slug": "friedrichstrasse-office-building-1919",
+      "title_zh": "弗里德里希大街办公楼（1919）",
+      "name_en": "Friedrichstrasse Office Building, 1919",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": [
+        "Friedrichstrasse office building",
+        "Friedrichstrasse skyscraper",
+        "弗里德里希大街办公楼",
+        "弗里德里希大街玻璃摩天楼"
+      ],
+      "location": "德国柏林",
+      "description_zh": "密斯1919年为柏林弗里德里希大街车站旁三角地块设计的玻璃摩天楼方案。约翰逊称其标志着首次提出把玻璃用作办公楼的外墙表面；密斯采用棱柱形平面，并通过实际玻璃模型发现，重要的是反射的游戏而非普通建筑的光影效果。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1919"
+        },
+        {
+          "field": "地点",
+          "value": "柏林弗里德里希大街"
+        },
+        {
+          "field": "类型",
+          "value": "未建竞赛方案"
+        },
+        {
+          "field": "结构",
+          "value": "玻璃幕墙、棱柱形平面"
+        }
+      ],
+      "context": "约翰逊把该方案列为密斯五个开创性方案之首，并引述密斯《两个玻璃摩天楼》一文。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "玻璃摩天楼构想的首个重要方案，来源有历史地位与设计方法的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "历史地位",
+          "span": "L192",
+          "quote": "These buildings, which Mies discusses in his article Two Glass Skyscrapers (page 182), mark the first proposed use of glass as the exterior surface of an office building.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "玻璃表现",
+          "span": "L194",
+          "quote": "No building could be more \"glass\" than these.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "平面",
+          "span": "L935",
+          "quote": "In my project for a skyscraper at the Friedrichstrasse Station in Berlin [page 24] I used a prismatic form which seemed to me to fit best the triangular site of the building.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "设计方法",
+          "span": "L937",
+          "quote": "I discovered by working with actual glass models that the important thing is the play of reflections and not the effect of light and shadow as in ordinary buildings.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的弗里德里希大街玻璃摩天楼"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/berlin",
+          "note": "方案位于柏林弗里德里希大街"
+        }
+      ]
+    },
+    {
+      "slug": "farnsworth-house",
+      "title_zh": "法恩斯沃斯住宅（Farnsworth House）",
+      "name_en": "Farnsworth House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": [
+        "Farnsworth house",
+        "Farnsworth House",
+        "法恩斯沃斯住宅"
+      ],
+      "location": "美国伊利诺伊州福克斯河",
+      "description_zh": "密斯1946年设计的法恩斯沃斯住宅，被约翰逊视为“漂浮的自足笼子”这一想法的更纯粹表达：连续玻璃墙使笼体的纯净不受干扰，悬吊的钢柱与独立漂浮平台都不破坏紧绷的表皮。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1946"
+        },
+        {
+          "field": "地点",
+          "value": "伊利诺伊州福克斯河"
+        },
+        {
+          "field": "结构",
+          "value": "钢柱悬吊、连续玻璃墙"
+        },
+        {
+          "field": "特征",
+          "value": "漂浮的笼体"
+        }
+      ],
+      "context": "约翰逊在讨论密斯美国时期住宅时，把法恩斯沃斯住宅与Resor住宅并列为“漂浮笼子”的两个版本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯美国时期住宅的代表作，来源有结构、表皮与概念的三条陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "概念",
+          "span": "L834",
+          "quote": "Like the project for the Farnsworth house (page 167), designed nine years later, it is conceived as a floating self-contained cage—a radical departure from his last European domestic projects, the earth-hugging court-houses.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "玻璃墙",
+          "span": "L834",
+          "quote": "The Farnsworth house with its continuous glass walls is an even simpler interpretation of the idea.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "结构",
+          "span": "L834",
+          "quote": "Neither the steel columns from which it is suspended nor the independent floating terrace break the taut skin.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "年代与地点",
+          "span": "L1692",
+          "quote": "Farnsworth house, Fox River, Illinois. 1946. 162; ill 166-167",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的法恩斯沃斯住宅"
+        }
+      ]
+    },
+    {
+      "slug": "iit-campus",
+      "title_zh": "伊利诺伊理工学院校园（IIT Campus）",
+      "name_en": "Illinois Institute of Technology Campus",
+      "type": "building",
+      "sub_type": "educational",
+      "aliases": [
+        "Illinois Institute of Technology campus",
+        "IIT campus",
+        "伊利诺伊理工学院校园",
+        "IIT校园"
+      ],
+      "location": "美国芝加哥",
+      "description_zh": "密斯自1939年起为芝加哥伊利诺伊理工学院设计的校园，约翰逊称其为密斯在美国的主要创作，也是其整个生涯最重要的作品。校园以24×24×12英尺的立方开间为统一模数，建筑围绕中央广场错动布置，形成开合交替的空间，而非依赖轴线对称。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1939-1940"
+        },
+        {
+          "field": "地点",
+          "value": "芝加哥南区"
+        },
+        {
+          "field": "模数",
+          "value": "24×24×12英尺立方开间"
+        },
+        {
+          "field": "委托",
+          "value": "伊利诺伊理工学院（时称Armour Institute）"
+        }
+      ],
+      "context": "约翰逊以整章篇幅讨论密斯美国时期的校园规划，视其为密斯群体规划能力的唯一大规模实现。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯美国生涯的核心作品，来源有规划概念、模数与设计过程的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "地位",
+          "span": "L646",
+          "quote": "Mies van der Rohe's main creative work in America, and the most important of his entire career, is the new campus for Illinois Institute of Technology.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "模数秩序",
+          "span": "L710",
+          "quote": "Unlike the Jefferson campus, order is not dependent on axial grouping, but on a subtler symmetry deriving from the fact that every building, no matter what its size, is based on the same cubic bay, 24 feet by 24 feet by 12 feet high, and that the spaces between the buildings are regulated by the same 24 foot module.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "首轮方案",
+          "span": "L648",
+          "quote": "In the first scheme (pages 132-133), begun in 1939, Mies planned to remove the long center street from the rectangular site—eight blocks in Chicago's South Side—in order to dispose a unified group of large buildings around an open plaza.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的伊利诺伊理工学院校园"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/chicago",
+          "note": "校园位于芝加哥南区"
+        }
+      ]
+    },
+    {
+      "slug": "iit-library-and-administration-building",
+      "title_zh": "伊利诺伊理工学院图书馆与行政楼",
+      "name_en": "IIT Library and Administration Building",
+      "type": "building",
+      "sub_type": "educational",
+      "aliases": [
+        "Library and Administration Building, IIT",
+        "IIT Library and Administration Building",
+        "伊利诺伊理工学院图书馆与行政楼"
+      ],
+      "location": "美国芝加哥",
+      "description_zh": "伊利诺伊理工学院校园中的图书馆与行政楼，约翰逊称其可能是密斯最伟大的单体设计：矩形平面极简，尺寸为300×200×30英尺，入口玻璃窗格达18×12英尺。其结构把贝尔拉赫的结构诚实原则推到极致，钢柱与砖板在内外一致显露。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1944"
+        },
+        {
+          "field": "地点",
+          "value": "芝加哥"
+        },
+        {
+          "field": "尺寸",
+          "value": "300×200×30英尺"
+        },
+        {
+          "field": "结构",
+          "value": "钢框架、砖板、暴露结构"
+        }
+      ],
+      "context": "约翰逊在IIT校园章节中，把图书馆与行政楼作为校园开间体系与结构表现的高潮。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以“可能是密斯最伟大的单体设计”评价，并有尺度与结构表现的详细陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "评价",
+          "span": "L719",
+          "quote": "This building, possibly Mies's greatest single design, has a rectangular plan of the utmost simplicity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "尺度",
+          "span": "L719",
+          "quote": "What is difficult to grasp from the drawings is its size: 300 feet by 200 feet by 30 feet high.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "贝尔拉赫影响",
+          "span": "L721",
+          "quote": "According to Mies, he would not have designed this building as he has without the example of Berlage.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "结构表现",
+          "span": "L721",
+          "quote": "Structural elements are revealed as are those of a Gothic cathedral: the inside and outside of the enclosing walls are identical in appearance, since the same steel columns and brick panels of the exterior are visible on the interior (pages 144-145).",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "年代与地点",
+          "span": "L726",
+          "quote": "Project: Library and Administration Building, I.I.T. Chicago. 1944. Corner",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的图书馆与行政楼"
+        },
+        {
+          "predicate": "part_of",
+          "target": "building/iit-campus",
+          "note": "该楼是伊利诺伊理工学院校园的核心单体"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/chicago",
+          "note": "位于芝加哥IIT校园"
+        }
+      ]
+    },
+    {
+      "slug": "museum-for-a-small-city",
+      "title_zh": "小城市博物馆（Museum for a Small City）",
+      "name_en": "Museum for a Small City",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Museum for a small city",
+        "Museum for a Small City",
+        "小城市博物馆"
+      ],
+      "location": "",
+      "description_zh": "密斯1942年的“小城市博物馆”方案，源于为毕加索《格尔尼卡》提供展示背景的愿望。结构被化约为楼板、柱、屋面板、独立隔断与几乎不可见的玻璃外墙，使空间成为界定而非封闭；《格尔尼卡》既保持独立，又充当界定周围空间的屏风。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1942"
+        },
+        {
+          "field": "类型",
+          "value": "文化建筑方案"
+        },
+        {
+          "field": "结构",
+          "value": "钢框架、自由隔断、玻璃外墙"
+        },
+        {
+          "field": "关联作品",
+          "value": "毕加索《格尔尼卡》"
+        }
+      ],
+      "context": "约翰逊把该方案视为密斯处理艺术与建筑关系的理论的最完整表达，并另引密斯1943年同名文章。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯晚期博物馆与艺术展示思想的代表方案，来源有两段实质描述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "缘起",
+          "span": "L851",
+          "quote": "This grew out of a desire to provide a setting for Picasso's great painting Guernica.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "结构",
+          "span": "L853",
+          "quote": "In order that the arrangement of the museum may be as flexible as possible, the structure is reduced to its simplest terms: floor slab, columns, roof plate, free-standing partitions and exterior walls which, being of glass, scarcely function visibly as walls.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "博物馆理念",
+          "span": "L1269",
+          "quote": "The museum for a small city should not emulate its metropolitan counterparts.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "格尔尼卡展示",
+          "span": "L1271",
+          "quote": "A work such as Picasso's Guernica [page 176] has been difficult to place in the usual museum gallery.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "年代",
+          "span": "L1798",
+          "quote": "Museum for a small city. 1942. 164; ill 174-179",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计的小城市博物馆方案"
+        }
+      ]
+    },
+    {
+      "slug": "karl-friedrich-schinkel",
+      "title_zh": "卡尔·弗里德里希·申克尔（Karl Friedrich Schinkel）",
+      "name_en": "Karl Friedrich Schinkel",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Karl Friedrich Schinkel",
+        "Schinkel",
+        "卡尔·弗里德里希·申克尔",
+        "申克尔"
+      ],
+      "location": "德国",
+      "description_zh": "卡尔·弗里德里希·申克尔（1781-1840），约翰逊称为欧洲浪漫主义时期最伟大的建筑师；其真正伟大处在于独特的比例感，能改造他所用的任何风格。申克尔对密斯的影响最早见于1911年珀尔斯住宅，内凹门廊、深檐口与缓坡屋顶都是申克尔母题。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1781-1840"
+        },
+        {
+          "field": "身份",
+          "value": "德国建筑师，欧洲浪漫主义时期代表"
+        },
+        {
+          "field": "代表作",
+          "value": "阿尔特斯博物馆、国家剧院"
+        },
+        {
+          "field": "对密斯的影响",
+          "value": "比例感与建筑母题"
+        }
+      ],
+      "context": "约翰逊在追溯密斯早年风格来源时，把申克尔置于贝伦斯之上，作为密斯新古典与浪漫主义教养的源头。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "密斯早年风格的关键影响者，来源有身份、成就与影响路径的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "历史地位",
+          "span": "L127",
+          "quote": "Karl Friedrich Schinkel (1781-1840) was the greatest architect of the Romantic period in Europe.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "比例感",
+          "span": "L127",
+          "quote": "His greatness, however, lay in his unique sense of proportion, which transformed whatever style he used.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "对密斯的影响",
+          "span": "L129",
+          "quote": "Schinkel's influence on Mies van der Rohe is first seen in the house the young architect built for Hugo Perls in 1911 (page 13).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "建筑母题",
+          "span": "L129",
+          "quote": "The countersunk portico, the deep cornice and the low-pitched roof are all Schinkel motifs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "johnson-mies-van-der-rohe-1947",
+          "field": "代表作",
+          "span": "L127",
+          "quote": "Until the recent destruction of Berlin, his buildings, especially the Altes Museum and the Staatstheater, were landmarks in a city otherwise devoid of fine architecture.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "person/mies-van-der-rohe",
+          "note": "申克尔的比例感与母题影响密斯早年设计"
+        }
+      ]
+    }
+  ]
+}

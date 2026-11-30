@@ -50,8 +50,23 @@ location: ""
 
 **与procedure**
 - `proposed_by`（入）：[弯曲的膝盖](../procedure/bent-knee.md)。弯曲膝盖技术由阿尔托与柯霍勒开发
+- `proposed_by`（入）：[扇形腿](../procedure/fan-leg.md)。来源记为阿尔托 1954 年的设计
+- `proposed_by`（入）：[Y 形腿](../procedure/y-leg.md)。来源记为阿尔托 1947 年的设计
 
 **与work**
 - `created_by`（入）：[萨沃伊花瓶](../work/savoy-vase.md)。萨沃伊花瓶为阿尔瓦·阿尔托设计
 - `created_by`（入）：[拜米欧41号扶手椅](../work/paimio-chair-41.md)。拜米欧41号椅为阿尔托与柯霍勒设计
 - `created_by`（入）：[三腿堆叠凳](../work/stool-60.md)。三腿堆叠凳为阿尔托设计
+- `created_by`（入）：[里希迈基之花](../work/flower-of-riihimaki.md)。来源记为阿尔瓦·阿尔托参赛并获奖的设计
+- `created_by`（入）：[C 形悬臂扶手椅](../work/cantilevered-armchair.md)。来源记为阿尔托的设计
+- `created_by`（入）：[堆叠边椅](../work/stacking-side-chair.md)。来源记为阿尔托的设计
+
+**与building**
+- `created_by`（入）：[麻省理工学院高年级宿舍（MIT Senior Dormitory）](../building/mit-senior-dormitory.md)。图录列为阿尔瓦·阿尔托设计的麻省理工学院宿舍
+- `created_by`（入）：[维普里市立图书馆](../building/viipuri-municipal-library.md)。来源记为阿尔托设计并建成
+
+**与event**
+- `has_subject`（入）：[阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）](../event/alvar-aalto-1938-exhibition.md)。展览以阿尔托的建筑与家具为主题
+
+**与concept**
+- `proposed_by`（入）：[自然作为标准化的范本](../concept/nature-as-standardization-model.md)。来源记为阿尔托的标准化主张

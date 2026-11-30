@@ -46,3 +46,6 @@ location: "New York"
 **与institution**
 - `part_of`（出）：[现代艺术博物馆（MoMA）（museum-of-modern-art）](../institution/museum-of-modern-art.md)。为现代艺术博物馆下属部门
 
+**与person**
+- `member_of`（入）：[伊丽莎白·莫克（Elizabeth Mock）](../person/elizabeth-mock.md)。1943年起任建筑部代理策展人
+

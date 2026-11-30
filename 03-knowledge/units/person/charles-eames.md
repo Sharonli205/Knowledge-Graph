@@ -87,3 +87,6 @@ location: ""
 **与procedure**
 - `proposed_by`（入）：[穷尽分析与具体陈述（exhaustive analysis and specific statement）](../procedure/exhaustive-analysis-and-specific-statement.md)。伊姆斯在报告中提出这一项目方法
 - `proposed_by`（入）：[伊姆斯足尺模板设计法](../procedure/eames-full-scale-template-design-method.md)。伊姆斯及其合作者采用并发展此法
+
+**与building**
+- `created_by`（入）：[伊姆斯住宅（Eames House, Case Study House）](../building/eames-house.md)。来源称该案例研究住宅由查尔斯·伊姆斯自用设计
