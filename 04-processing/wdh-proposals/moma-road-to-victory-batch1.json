@@ -1,0 +1,698 @@
+{
+  "batch": "moma-road-to-victory-batch1",
+  "source_ids": [
+    "moma-road-to-victory"
+  ],
+  "items": [
+    {
+      "slug": "road-to-victory-exhibition",
+      "title_zh": "「胜利之路」展览",
+      "name_en": "Road to Victory",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Road to Victory",
+        "Road to Victory: A Procession of Photographs of the Nation at War",
+        "胜利之路",
+        "胜利之路展"
+      ],
+      "location": "New York",
+      "description_zh": "1942年纽约现代艺术博物馆举办的战争摄影展，由美国海军后备队少校爱德华·斯泰肯受海军指派筹组，卡尔·桑德堡撰文，赫伯特·拜耶设计装置。斯泰肯经六个月研究，从各方送来的数万张照片中选出150张，其中近九成由美国政府各部门提供，以农业安全局、陆军通信兵团与海军航空局最多。全部照片放大为三乘四英尺至十乘四十英尺的壁画，占据博物馆整个二层，展至1942年9月20日。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1942年"
+        },
+        {
+          "field": "地点",
+          "value": "纽约现代艺术博物馆"
+        },
+        {
+          "field": "指导",
+          "value": "爱德华·斯泰肯（美国海军后备队少校）"
+        },
+        {
+          "field": "撰文",
+          "value": "卡尔·桑德堡"
+        },
+        {
+          "field": "装置设计",
+          "value": "赫伯特·拜耶"
+        },
+        {
+          "field": "规模",
+          "value": "150张照片，放大为3×4至10×40英尺壁画"
+        },
+        {
+          "field": "展期",
+          "value": "至1942年9月20日"
+        },
+        {
+          "field": "照片来源",
+          "value": "近九成来自美国政府各部门；农业安全局、陆军通信兵团、海军航空局最多"
+        }
+      ],
+      "context": "本批来源为1942年6月《现代艺术博物馆公报》第IX卷第5–6期，该期即「胜利之路」展册；展览说明由门罗·惠勒署名。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "本批来源的核心事件；展册全部内容围绕该展的筹办、装置与接受展开"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "名称与主创",
+          "span": "L52",
+          "quote": "ROAD TO VICTORY, a procession of photographs of the nation at war, directed by Lieutenant Commander Edward Steichen, U. S. N. R. Text by Carl Sandburg. Installation designed by Herbert Bayer.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "筹办与选片",
+          "span": "L145",
+          "quote": "Although Road to Victory was planned in October 1941, America's entrance into the war immediately charged it with new significance. Lieutenant Commander Edward Steichen, U.S.N.R., was especially assigned by the Navy to assemble the exhibition. During six months of research and preparation, Commander Steichen examined tens of thousands of photographs generously submitted by those whose names are listed on page 2. Nearly ninety per cent of the pictures have been supplied by departments and agencies of the United States Government, the largest number coming from the Farm Security Administration, the Army Signal Corps and the Navy Bureau of Aeronautics.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "规模",
+          "span": "L147",
+          "quote": "The 150 photographs finally selected have all been enlarged to mural sizes varying from three by four feet to ten by forty feet.\\*",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "展期",
+          "span": "L270",
+          "quote": "ROAD TO VICTORY: A procession of photographs of the nation at war, directed by Lieutenant Commander Edward Steichen, U.S.N.R., with text by Carl Sandburg and installation by Herbert Bayer. Open through September 20.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/new-york",
+          "note": "展览占据现代艺术博物馆整个二层"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/four-freedoms",
+          "note": "展册重刊四大自由全文，展览叙事以美国参战与自由存续作结"
+        }
+      ]
+    },
+    {
+      "slug": "edward-steichen",
+      "title_zh": "爱德华·斯泰肯（Edward Steichen）",
+      "name_en": "Edward Steichen",
+      "type": "person",
+      "sub_type": "photographer",
+      "aliases": [
+        "Edward Steichen",
+        "Lt. Comdr. Edward Steichen",
+        "Lieutenant Commander Edward Steichen",
+        "爱德华·斯泰肯"
+      ],
+      "location": "",
+      "description_zh": "美国海军后备队少校、摄影家，1942年受海军指派筹组「胜利之路」展览。他用六个月研究各方送来的数万张照片，最终选出150张；展册称他为“当代最著名的摄影技术家”，但他既未收入自己的作品，也未把选片限于技术完美之作，而着眼于记录与人性趣味。他还请姻亲卡尔·桑德堡为照片序列撰写文字，并与拜耶用博物馆制作的二层模型确定每张照片的位置。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "美国海军后备队少校、摄影家"
+        },
+        {
+          "field": "展览角色",
+          "value": "受海军指派筹组「胜利之路」"
+        },
+        {
+          "field": "研究时间",
+          "value": "六个月"
+        },
+        {
+          "field": "选片",
+          "value": "从数万张中选出150张；不含本人作品；不以技术完美为限"
+        },
+        {
+          "field": "协作",
+          "value": "请卡尔·桑德堡撰文；与赫伯特·拜耶用二层模型定位照片"
+        }
+      ],
+      "context": "展览说明特别强调斯泰肯的选片标准，并解释其不以技术完美为取舍依据；照片版权页亦显示其本人作品未入选。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "他受海军指派实际主持展览筹办与选片，是展览叙事的主要作者"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "指派与选片",
+          "span": "L145",
+          "quote": "Lieutenant Commander Edward Steichen, U.S.N.R., was especially assigned by the Navy to assemble the exhibition. During six months of research and preparation, Commander Steichen examined tens of thousands of photographs generously submitted by those whose names are listed on page 2.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "选片原则",
+          "span": "L149",
+          "quote": "It is noteworthy that Commander Steichen—perhaps the most celebrated living technician of the camera—has neither included any of his own photographs nor limited his choice of examples to those of technical excellence.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "摄影观",
+          "span": "L149",
+          "quote": "Fascination with technical perfection has distracted many photographers and connoisseurs of photography from its chief natural functions of documentation and human interest recording.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "协作",
+          "span": "L151-152",
+          "quote": "Commander Steichen enlisted the services of his illustrious brother-in-law, Carl Sandburg, who, in his characteristic brilliant and\n",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "布展",
+          "span": "L141",
+          "quote": "Model of the entire second floor constructed by the Museum and used by Herbert Bayer and Lieut. Commander Steichen to indicate exactly where each photograph in the exhibition was to be placed.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "relative_of",
+          "target": "person/carl-sandburg",
+          "note": "源文称桑德堡为斯泰肯的 brother-in-law（姻亲）"
+        }
+      ]
+    },
+    {
+      "slug": "carl-sandburg",
+      "title_zh": "卡尔·桑德堡（Carl Sandburg）",
+      "name_en": "Carl Sandburg",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": [
+        "Carl Sandburg",
+        "卡尔·桑德堡"
+      ],
+      "location": "",
+      "description_zh": "美国作家，斯泰肯的姻亲（brother-in-law）。他为「胜利之路」的照片序列撰写解说文字，文字以 Bodoni 字体排印，并放大到各种尺寸的标语牌上，有的与摄影壁画同样巨大；展览说明称文字与图像灵感相同，二者已不可分割。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "美国作家"
+        },
+        {
+          "field": "与斯泰肯关系",
+          "value": "姻亲（brother-in-law）"
+        },
+        {
+          "field": "展览贡献",
+          "value": "为照片序列撰写解说文字"
+        },
+        {
+          "field": "文字呈现",
+          "value": "Bodoni 字体排印，放大为标语牌，最大者与摄影壁画同大"
+        }
+      ],
+      "context": "展览说明以“collaborators”称斯泰肯与桑德堡，并强调文字与照片在灵感上的一致。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "其文字构成展览叙事的一半，展册称文字与图像不可分割"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "撰文",
+          "span": "L37",
+          "quote": "A PROCESSION OF PHOTOGRAPHS OF THE NATION AT WAR DIRECTED BY LT. COMDR. EDWARD STEICHEN, U.S.N.R. TEXT BY CARL SANDBURG",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "受邀与文体",
+          "span": "L151-152",
+          "quote": "Commander Steichen enlisted the services of his illustrious brother-in-law, Carl Sandburg, who, in his characteristic brilliant and\n",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "文字呈现",
+          "span": "L157",
+          "quote": "colloquial style, has accompanied the photographic sequence with an intelligent and inspiring commentary. This has been printed in beautiful Bodoni type, and enlarged and displayed upon placards of various sizes—some of them as large as the photo-murals. This combination of creative writing and pictorial art of the same inspiration is so successful that it is impossible to dissociate the work of the collaborators.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "relative_of",
+          "target": "person/edward-steichen",
+          "note": "源文称桑德堡为斯泰肯的 brother-in-law（姻亲）"
+        },
+        {
+          "predicate": "author_of",
+          "target": "publication/road-to-victory-bulletin",
+          "note": "展册文字由桑德堡撰写"
+        }
+      ]
+    },
+    {
+      "slug": "four-freedoms",
+      "title_zh": "四大自由（Four Freedoms）",
+      "name_en": "Four Freedoms",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Four Freedoms",
+        "四大自由",
+        "四项自由"
+      ],
+      "location": "",
+      "description_zh": "罗斯福在致第77届国会咨文中提出的四项基本人类自由：言论与表达自由、按各自方式信仰上帝的自由、免于匮乏的自由、免于恐惧的自由。源文将咨文标为1942年1月6日，全文重刊于「胜利之路」展册；四项自由均以“全世界”为范围，其中免于匮乏被解释为保障各国居民健康和平生活的经济安排，免于恐惧被解释为世界范围裁军至任何国家都不能对邻国发动侵略。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "富兰克林·德拉诺·罗斯福"
+        },
+        {
+          "field": "文献",
+          "value": "致第77届国会咨文"
+        },
+        {
+          "field": "源文日期",
+          "value": "1942年1月6日（通行史载为1941年，见争议）"
+        },
+        {
+          "field": "第一项",
+          "value": "言论与表达自由"
+        },
+        {
+          "field": "第二项",
+          "value": "按各自方式信仰上帝的自由"
+        },
+        {
+          "field": "第三项",
+          "value": "免于匮乏的自由"
+        },
+        {
+          "field": "第四项",
+          "value": "免于恐惧的自由"
+        },
+        {
+          "field": "适用范围",
+          "value": "全世界"
+        }
+      ],
+      "context": "「胜利之路」展册在展览说明之后全文重刊该咨文，作为展览“自由存续”主题的纲领性文本。",
+      "controversy": "源文将咨文日期标为1942年1月6日；通行的历史记载为1941年1月6日罗斯福致第77届国会咨文。本卡从源文引录，日期待核。",
+      "admission": {
+        "role": "subject",
+        "reason": "该观念是展册重刊的纲领文本，也是本批“宣传/展览设计”主题的思想框架"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "文献出处",
+          "span": "L177-178",
+          "quote": "(Message to the 77th Congress, January 6, 1942)\n",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "总纲",
+          "span": "L179",
+          "quote": "In the future days, which we seek to make secure, we look forward to a world founded upon four essential human freedoms.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "第一项",
+          "span": "L181",
+          "quote": "The first is freedom of speech and expression—everywhere in the world.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "第二项",
+          "span": "L183",
+          "quote": "The second is freedom of every person to worship God in his own way—everywhere in the world.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "第三项",
+          "span": "L185",
+          "quote": "The third is freedom from want—which, translated into world terms, means economic understandings which will secure to every nation a healthy peacetime life for its inhabitants—everywhere in the world.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "第四项",
+          "span": "L187",
+          "quote": "The fourth is freedom from fear—which, translated into world terms, means a worldwide reduction of armaments to such a point and in such a thorough fashion that no nation will be in a position to commit an act of physical aggression against any neighbor—anywhere.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "subject_of",
+          "target": "publication/road-to-victory-bulletin",
+          "note": "展册全文重刊四大自由咨文"
+        }
+      ]
+    },
+    {
+      "slug": "photomural-exhibition-technique",
+      "title_zh": "摄影壁画展陈技术",
+      "name_en": "Photo-mural Exhibition Technique",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "aliases": [
+        "photo-mural exhibition technique",
+        "摄影壁画展陈",
+        "壁画照片展陈法"
+      ],
+      "location": "",
+      "description_zh": "「胜利之路」把照片放大为壁画并组织为连续空间序列的展陈方法。底片分段放大到四十英寸宽的相纸上，博物馆墙面先施胶、裱纸、覆布，再由裱糊工把照片贴到布上；接缝轻喷修，瑕疵手工修补，最后涂哑光清漆消除相纸反光。赫伯特·拜耶负责技术装置，利用博物馆的可移动墙提供大壁画所需空间，并以房间为章节、照片为句子，设置坡道、悬吊与倾斜陈列，以及珍珠港事件的壁龛。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "展览设计/摄影放大方法"
+        },
+        {
+          "field": "输入",
+          "value": "照片底片"
+        },
+        {
+          "field": "放大",
+          "value": "分段放大到40英寸宽相纸"
+        },
+        {
+          "field": "壁画尺寸",
+          "value": "3×4至10×40英尺"
+        },
+        {
+          "field": "安装步骤",
+          "value": "墙面施胶→裱纸→覆布→粘贴照片→喷修接缝→手工修补→哑光清漆"
+        },
+        {
+          "field": "空间组织",
+          "value": "可移动墙、坡道、悬吊/倾斜陈列、壁龛"
+        },
+        {
+          "field": "执行者",
+          "value": "赫伯特·拜耶"
+        }
+      ],
+      "context": "展览说明与脚注详述壁画制作，正文说明拜耶的技术装置与房间序列；二者共同构成该展的展陈方法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该方法把照片转化为壁画并组织为沉浸式叙事，是本批“展览设计”主题的核心对象"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "壁画制作",
+          "span": "L153",
+          "quote": "To make the large murals, the negatives were enlarged in sections upon strips of photographic paper forty inches wide. The museum wall was first sized, then covered with a layer of wallpaper, next with one of cloth, and then the photographs were pasted on the cloth by paper hangers. The seams were lightly airbrushed, imperfections were retouched by hand, and finally the whole mural was painted with dull varnish to eliminate the glaring reflections rendered by the surface of photographic paper.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "技术装置",
+          "span": "L159",
+          "quote": "The technical installation was assigned to Herbert Bayer, who installed the Museum's Bauhaus exhibition in 1938. Because of one of the remarkable architectural features of the Museum, its movable walls, the vast, free space required for the great murals could easily be provided.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "空间序列",
+          "span": "L161",
+          "quote": "The force of the exhibition lies above all in the sequence of the pictures. Each room is a chapter, each photograph a sentence. It moves with magnificent simplicity and a kind of visual eloquence from the landscape of the primeval continent through the folkways of simple Americans, the extraordinary mechanism of peace and war, to the cavalcade of men flying and sailing and motoring and marching to the defense of that continent.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "焦点壁龛",
+          "span": "L167",
+          "quote": "Then one sees a great mural of an America First meeting upon which appear as captions the complacent isolationist phrases of a year or two ago: \"It can't happen to us\"; \"We've got two oceans protecting us\"; \"The United States is not in the slightest danger of invasion.\" This serves as an introduction to the most dramatic point in the exhibition (pp. 10-11), an alcove showing the powder magazine of the destroyer Shaw exploding at Pearl Harbor.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/herbert-bayer",
+          "note": "拜耶负责该展技术装置，以可移动墙、坡道与壁龛组织壁画序列"
+        }
+      ]
+    },
+    {
+      "slug": "moma-department-of-circulating-exhibitions",
+      "title_zh": "现代艺术博物馆巡回展览部",
+      "name_en": "Department of Circulating Exhibitions (MoMA)",
+      "type": "institution",
+      "sub_type": "exhibition_organizer",
+      "aliases": [
+        "Department of Circulating Exhibitions",
+        "巡回展览部",
+        "MoMA Circulating Exhibitions"
+      ],
+      "location": "New York",
+      "description_zh": "现代艺术博物馆负责组织巡回展览的部门。1942–43年度它编印了巡回展览目录，列出53项展览，包括“战时展览”专组，以及绘画雕塑、建筑、工业设计、平面艺术、海报、摄影、舞蹈、电影与教育展，另有17项专为中学设计。问卷显示博物馆、学院与学校尤其需要战时题材展览，该部因此准备十项，其中三项分大小版；它还收集各国战争海报，计划以5、10、15、20美元出租五至十项展览，已有60张联合国海报在巡回中。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "现代艺术博物馆下属巡回展览部门"
+        },
+        {
+          "field": "年度目录",
+          "value": "1942–43年度，53项展览"
+        },
+        {
+          "field": "战时展览",
+          "value": "设“Wartime Exhibitions”专组；准备10项"
+        },
+        {
+          "field": "中学展览",
+          "value": "17项专为中学设计"
+        },
+        {
+          "field": "租金",
+          "value": "5、10、15、20美元"
+        },
+        {
+          "field": "海报收藏",
+          "value": "已有一组60张联合国海报在巡回"
+        }
+      ],
+      "context": "该部门消息见于展册“Museum Notes”与“Circulating Exhibitions”部分，说明MoMA在战时把展览作为向外输送的宣传与教育工具。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该部门是战时展览流通的组织者，体现展览设计向宣传网络的延伸"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "年度目录",
+          "span": "L322-323",
+          "quote": "The Department of Circulating Exhibitions has just issued a catalog of traveling exhibitions for the\n",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "战时展览与租金",
+          "span": "L326",
+          "quote": "From the replies to a recent questionnaire sent out by the Department of Circulating Exhibitions, the Museum found that museums, colleges and schools are particularly interested in receiving exhibitions on wartime subjects. Ten such exhibitions have therefore been prepared for circulation, three of them in both small and large editions for various types of galleries. A special effort is being made to collect war posters from various countries and the Department hopes to have from five to ten exhibitions which may be rented at fees of five, ten, fifteen and twenty dollars. One large group of sixty posters from the United Nations is already in circulation. Several American collections and possibly two or three English collections will follow.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/museum-of-modern-art",
+          "note": "现代艺术博物馆下属部门"
+        }
+      ]
+    },
+    {
+      "slug": "camouflage-for-civilian-defense-exhibition",
+      "title_zh": "「民防伪装」展览",
+      "name_en": "Camouflage for Civilian Defense",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Camouflage for Civilian Defense",
+        "民防伪装",
+        "民防伪装展"
+      ],
+      "location": "New York",
+      "description_zh": "1942年8月11日至9月9日在现代艺术博物馆举行的民防展览，与陆军当局合作组织，检视1917年以来伪装术的进展。展览以照片、图解与小模型展示协约国与敌方保护要害地区免遭观察和攻击的各种方法，目的是向普通公民说明伪装不足或不当的危险。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1942年8月11日–9月9日"
+        },
+        {
+          "field": "地点",
+          "value": "现代艺术博物馆"
+        },
+        {
+          "field": "合作方",
+          "value": "陆军当局"
+        },
+        {
+          "field": "内容",
+          "value": "1917年以来的伪装术；照片、图解、小模型"
+        },
+        {
+          "field": "目的",
+          "value": "向公民说明伪装不足或不当的危险"
+        }
+      ],
+      "context": "该展见于展册“Museum Notes”的展览预告，与「胜利之路」同属MoMA战时的国防教育展览。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该展是MoMA战时民防宣传展览的实例，与战争摄影展构成同一宣传语境"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "性质与合作",
+          "span": "L288",
+          "quote": "CAMOUFLAGE FOR CIVILIAN DEFENSE: The progress of \"the art of concealment\" since 1917, an exhibition organized in collaboration with Army authorities.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "展示方法",
+          "span": "L288",
+          "quote": "Various methods, practiced by ally and enemy alike, of protecting vital areas against observation and attack will be shown in photographs, diagrams and small models.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "目的与日期",
+          "span": "L288",
+          "quote": "The exhibition has been designed expressly for civilian information—to warn the private citizen of the dangers of insufficient or incorrect camouflage. August 11–September 9.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/new-york",
+          "note": "在现代艺术博物馆举行"
+        }
+      ]
+    },
+    {
+      "slug": "road-to-victory-bulletin",
+      "title_zh": "《Road to Victory》展册（MoMA Bulletin, Vol. IX, No. 5–6）",
+      "name_en": "Road to Victory (The Bulletin of the Museum of Modern Art, Vol. IX, No. 5-6)",
+      "type": "publication",
+      "sub_type": "catalog",
+      "aliases": [
+        "Road to Victory catalog",
+        "The Bulletin of the Museum of Modern Art, Vol. IX, No. 5-6",
+        "胜利之路展册",
+        "MoMA Bulletin June 1942"
+      ],
+      "location": "",
+      "description_zh": "1942年6月《现代艺术博物馆公报》第IX卷第5–6期，即「胜利之路」展览的展册。题名页标明展览由斯泰肯少校指导、桑德堡撰文；册中收录展览说明与装置记录、罗斯福四大自由咨文、各报评论摘录、照片版权与馆务消息，并注明展览开放至9月20日。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "刊名",
+          "value": "The Bulletin of the Museum of Modern Art"
+        },
+        {
+          "field": "卷期",
+          "value": "Vol. IX, No. 5–6"
+        },
+        {
+          "field": "出版时间",
+          "value": "1942年6月"
+        },
+        {
+          "field": "出版者",
+          "value": "现代艺术博物馆"
+        },
+        {
+          "field": "文字",
+          "value": "卡尔·桑德堡"
+        },
+        {
+          "field": "内容",
+          "value": "展览说明、四大自由咨文、报刊评论、照片版权、馆务消息"
+        },
+        {
+          "field": "展期",
+          "value": "至1942年9月20日"
+        }
+      ],
+      "context": "本批来源文件即该期公报；它同时是展览图录与馆务通报，兼载展览接受与战时活动。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该刊是展览的原始图录与一手文献，承载展览说明、文本与接受记录"
+      },
+      "claims": [
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "书目信息",
+          "span": "L44-46",
+          "quote": "The Bulletin of the\nMUSEUM OF MODERN ART\n5-6 VOLUME IX JUNE 1942",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "题名与撰文",
+          "span": "L37",
+          "quote": "A PROCESSION OF PHOTOGRAPHS OF THE NATION AT WAR DIRECTED BY LT. COMDR. EDWARD STEICHEN, U.S.N.R. TEXT BY CARL SANDBURG",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "展期",
+          "span": "L270",
+          "quote": "ROAD TO VICTORY: A procession of photographs of the nation at war, directed by Lieutenant Commander Edward Steichen, U.S.N.R., with text by Carl Sandburg and installation by Herbert Bayer. Open through September 20.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-road-to-victory",
+          "field": "收录文献",
+          "span": "L177-178",
+          "quote": "(Message to the 77th Congress, January 6, 1942)\n",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "published_by",
+          "target": "institution/museum-of-modern-art",
+          "note": "由纽约现代艺术博物馆出版"
+        },
+        {
+          "predicate": "authored_by",
+          "target": "person/carl-sandburg",
+          "note": "展册文字由桑德堡撰写"
+        }
+      ]
+    }
+  ]
+}

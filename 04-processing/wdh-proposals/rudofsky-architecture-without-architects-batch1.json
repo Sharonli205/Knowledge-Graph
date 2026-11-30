@@ -1,0 +1,345 @@
+{
+  "batch": "rudofsky-architecture-without-architects-batch1",
+  "source_ids": ["rudofsky-architecture-without-architects"],
+  "items": [
+    {
+      "slug": "architecture-without-architects-exhibition",
+      "title_zh": "无建筑师建筑（展览）",
+      "name_en": "Architecture Without Architects (exhibition)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Architecture Without Architects", "Architecture Without Architects exhibition", "无建筑师建筑展", "没有建筑师的建筑（展览）"],
+      "location": "New York",
+      "description_zh": "1964年11月9日至1965年2月7日在纽约现代艺术博物馆举办的展览，由巡回展览部策划、在国际理事会主持下推出。展览与同名出版物均由伯纳德·鲁道夫斯基筹备和设计。鲁道夫斯基称其明确带有论战性，以所谓不发达地区的建筑宁静对照工业国家的建筑衰败。",
+      "description_en": "",
+      "body": [
+        {"field": "日期", "value": "1964年11月9日–1965年2月7日"},
+        {"field": "地点", "value": "纽约现代艺术博物馆"},
+        {"field": "主办", "value": "巡回展览部（Department of Circulating Exhibitions），国际理事会（International Council）主持"},
+        {"field": "筹备与设计", "value": "Bernard Rudofsky（建筑与设计部顾问）"},
+        {"field": "性质", "value": "论战性展览"}
+      ],
+      "context": "致谢页说明展览的展期、主办与筹备者；导论说明展览的论战意图。",
+      "controversy": "鲁道夫斯基自认展览“frankly polemic”，以乡土建筑的“宁静”对照工业国家的“建筑衰败”。",
+      "admission": {"role": "subject", "reason": "来源给出展期、主办机构、筹备者与展览意图的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "展期与主办", "span": "L75", "quote": "The exhibition Architecture Without Architects, shown at the Museum of Modern Art from November 9, 1964 to February 7, 1965, was commissioned by the Department of Circulating Exhibitions under the auspices of the International Council of the Museum of Modern Art.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "筹备与设计", "span": "L75", "quote": "Both the exhibition and the accompanying publication were prepared and designed by the author, Consultant to the Department of Architecture and Design.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "展览性质", "span": "L108", "quote": "It is frankly polemic, comparing as it does, if only by implication, the serenity of the architecture in so-called underdeveloped countries with the architectural blight in industrial countries.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/new-york", "note": "1964年11月至1965年2月在纽约现代艺术博物馆展出"},
+        {"predicate": "has_subject", "target": "concept/non-pedigreed-architecture", "note": "展览以非谱系／乡土建筑为主题"}
+      ]
+    },
+    {
+      "slug": "architecture-without-architects-book",
+      "title_zh": "无建筑师建筑（书）",
+      "name_en": "Architecture Without Architects: An Introduction to Non-Pedigreed Architecture",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Architecture Without Architects", "An Introduction to Non-Pedigreed Architecture", "无建筑师建筑（书）", "没有建筑师的建筑"],
+      "location": "New York",
+      "description_zh": "1964年由纽约现代艺术博物馆出版、Doubleday 发行的书，副标题为“An Introduction to Non-Pedigreed Architecture”，由鲁道夫斯基设计。鲁道夫斯基称此书是展览的延伸，旨在把匿名建造者的哲学与技艺呈现为工业人尚未开发的建筑灵感来源。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Bernard Rudofsky"},
+        {"field": "出版", "value": "The Museum of Modern Art；Doubleday 发行"},
+        {"field": "年份", "value": "1964"},
+        {"field": "设计", "value": "Bernard Rudofsky"},
+        {"field": "副标题", "value": "An Introduction to Non-Pedigreed Architecture"}
+      ],
+      "context": "版权页与书名页给出出版、设计与副标题；导论说明书与展览的关系及核心主张。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出出版者、年份、作者、设计者与核心论点的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "出版与发行", "span": "L13", "quote": "The Museum of Modern Art: Distributed by Doubleday, Garden City, N.Y.", "scope": "bibliographic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "书籍设计", "span": "L70", "quote": "Designed by Bernard Rudofsky", "scope": "bibliographic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "核心主张", "span": "L141", "quote": "The present exhibition is a preview of a book on the subject, the vehicle of the idea that the philosophy and know-how of the anonymous builders presents the largest untapped source of architectural inspiration for industrial man.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "主题", "span": "L39", "quote": "In short, Architecture Without Architects, introduces the reader to communal architecture—architecture produced not by specialists but by the spontaneous and continuing activity of a whole people with a common heritage, acting within a community of experience.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/bernard-rudofsky", "note": "鲁道夫斯基著并设计此书"},
+        {"predicate": "published_by", "target": "institution/museum-of-modern-art", "note": "1964年由MoMA出版，Doubleday发行"},
+        {"predicate": "has_subject", "target": "concept/non-pedigreed-architecture", "note": "书名副标题即“非谱系建筑导论”"}
+      ]
+    },
+    {
+      "slug": "non-pedigreed-architecture",
+      "title_zh": "非谱系建筑",
+      "name_en": "Non-Pedigreed Architecture",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["nonpedigreed architecture", "non-pedigreed architecture", "非谱系建筑", "无谱系建筑"],
+      "location": "",
+      "description_zh": "鲁道夫斯基为展览与书提出的统称，指没有专业建筑师、由拥有共同遗产的共同体自发而持续地建造的建筑。他称这类建筑鲜为人知，甚至没有现成名称，只能暂以 vernacular、anonymous、spontaneous、indigenous、rural 等词代指。与正统建筑史聚焦个体建筑师不同，它把重点放在共同体的营建上。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Bernard Rudofsky"},
+        {"field": "出处", "value": "1964年MoMA展览与同名书"},
+        {"field": "代称", "value": "vernacular, anonymous, spontaneous, indigenous, rural"},
+        {"field": "对象", "value": "无专业建筑师、由共同体自发延续建造的建筑"}
+      ],
+      "context": "导论开篇界定“nonpedigreed architecture”并说明其命名困难与展览的侧重点。",
+      "controversy": "鲁道夫斯基承认这类建筑缺乏文献与图像记录，其“全貌”因而被扭曲。",
+      "admission": {"role": "subject", "reason": "来源反复界定该概念的内涵、命名与史学立场"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "定义与代称", "span": "L89", "quote": "Architecture Without Architects attempts to break down our narrow concepts of the art of building by introducing the unfamiliar world of nonpedigreed architecture. It is so little known that we don't even have a name for it. For want of a generic label, we shall call it vernacular, anonymous, spontaneous, indigenous, rural, as the case may be.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "与正统建筑史的区别", "span": "L108", "quote": "In orthodox architectural history, the emphasis is on the work of the individual architect; here the accent is on communal enterprise.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "向专家艺术之前学习", "span": "L110", "quote": "There is much to learn from architecture before it became an expert's art.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/bernard-rudofsky", "note": "鲁道夫斯基在1964年展览与书中提出并推广这一统称"}
+      ]
+    },
+    {
+      "slug": "communal-architecture",
+      "title_zh": "共同体建筑",
+      "name_en": "Communal Architecture",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["communal architecture", "communal art", "共同体建筑", " communal enterprise"],
+      "location": "",
+      "description_zh": "彼得罗·贝卢斯基将“共同体建筑”定义为一种共同体艺术：不由少数知识分子或专家生产，而由拥有共同遗产的全体人民在共同经验中自发而持续地建造。鲁道夫斯基引用这一定义，把展览的着重点从个体建筑师转向共同体的营建。",
+      "description_en": "",
+      "body": [
+        {"field": "定义者", "value": "Pietro Belluschi"},
+        {"field": "定义", "value": "由拥有共同遗产的全体人民、在共同经验中自发持续建造的艺术"},
+        {"field": "采用", "value": "Rudofsky 用以概括展览主题"}
+      ],
+      "context": "导论在说明展览与正统建筑史的分野时引用贝卢斯基的定义。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出贝卢斯基的完整定义及鲁道夫斯基对它的采用"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "定义", "span": "L108", "quote": "a communal art, not produced by a few intellectuals or specialists but by the spontaneous and continuing activity of a whole people with a common heritage, acting under a community of experience.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "内涵", "span": "L39", "quote": "communal architecture—architecture produced not by specialists but by the spontaneous and continuing activity of a whole people with a common heritage, acting within a community of experience.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "史学侧重", "span": "L108", "quote": "In orthodox architectural history, the emphasis is on the work of the individual architect; here the accent is on communal enterprise.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/non-pedigreed-architecture", "note": "共同体营建是非谱系建筑的核心界定之一"}
+      ]
+    },
+    {
+      "slug": "parochialism-of-architectural-history",
+      "title_zh": "建筑史的偏狭性",
+      "name_en": "Parochialism of Architectural History",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["parochialism of architectural history", "建筑史的偏狭性", "建筑史偏狭", "architectural history bias"],
+      "location": "",
+      "description_zh": "鲁道夫斯基对西方建筑史书写的批评：它在地理上只关注少数精选文化，在社会层面则只记录纪念权力与财富的建筑，对普通人的住宅不置一词。史家反复强调建筑师与赞助人的角色，因而遮蔽了匿名建造者的才能与成就。",
+      "description_en": "",
+      "body": [
+        {"field": "批评者", "value": "Bernard Rudofsky"},
+        {"field": "对象", "value": "西方建筑史书写"},
+        {"field": "问题", "value": "地理上限于少数文化；社会上只记录权力与财富的建筑"},
+        {"field": "后果", "value": "遮蔽匿名建造者的才能与成就"}
+      ],
+      "context": "导论开篇批评建筑史的狭隘视野，并在后文再次归因于史家的偏向。",
+      "controversy": "这是鲁道夫斯基的论战性判断，而非中立的史学综述。",
+      "admission": {"role": "subject", "reason": "来源以两段篇幅系统陈述建筑史的地理与社会偏见及其后果"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "地理偏见", "span": "L87", "quote": "Architectural history, as written and taught in the Western world, has never been concerned with more than a few select cultures.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "社会偏见", "span": "L87", "quote": "It amounts to little more than a who’s who of architects who commemorated power and wealth; an anthology of buildings of, by, and for the privileged—the houses of true and false gods, of merchant princes and princes of the blood—with never a word about the houses of lesser people.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "后果", "span": "L116", "quote": "By invariably emphasizing the parts played by architects and their patrons he has obscured the talents and achievements of the anonymous builders, men whose concepts sometimes verge on the utopian, whose esthetics approach the sublime.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/bernard-rudofsky", "note": "鲁道夫斯基在导论中提出这一批评"}
+      ]
+    },
+    {
+      "slug": "vernacular-anticipation-of-modern-technology",
+      "title_zh": "乡土建筑对现代技术的先声",
+      "name_en": "Vernacular Anticipation of Modern Technology",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["vernacular anticipation of modern technology", "vernacular anticipation of modernism", "乡土建筑对现代技术的先声", "乡土先声"],
+      "location": "",
+      "description_zh": "鲁道夫斯基的论点：乡土建筑中许多大胆的“原始”方案早已预示现代技术，预制、构件标准化、灵活可移动结构、地暖、空调、采光控制乃至电梯都不新鲜。现代建筑先驱也从桩居（architecture à pilotis）与西班牙城堡的体量中取材。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Bernard Rudofsky"},
+        {"field": "论点", "value": "乡土建筑早已具备现代建筑与技术的诸多特征"},
+        {"field": "例证", "value": "预制、标准化、灵活可移动结构、地暖、空调、采光控制、电梯"},
+        {"field": "现代建筑取材", "value": "桩居（à pilotis）、西班牙城堡"}
+      ],
+      "context": "导论列举乡土建筑“先于”现代技术的特征；后文又举桩居与西班牙城堡说明现代建筑先驱的借鉴。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源用多处具体例证反复陈述乡土建筑对现代技术／现代建筑的先行与启发"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "技术先声", "span": "L132", "quote": "We learn that many audacious “primitive” solutions anticipate our cumbersome technology; that many a feature invented in recent years is old hat in vernacular architecture—prefabrication, standardization of building components, flexible and movable structures, and, more especially, floor-heating, air-conditioning, light control, even elevators.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "桩居与先锋建筑师", "span": "L572", "quote": "Pile dwellings held a special fascination for the founding fathers of modern architecture who adopted them as architecture à pilotis. Yet they have never been adopted for practical purposes.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "西班牙城堡的启发", "span": "L651", "quote": "The founding fathers of modern architecture took more than one cue from Spanish castles. Functional, austere, and remarkably free of confectionary château-style detail, the volumes of these fortifications are composed mainly of cubic and cylindrical forms.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/bernard-rudofsky", "note": "鲁道夫斯基以此论证乡土建筑对现代建筑的启发"}
+      ]
+    },
+    {
+      "slug": "muyu-uray",
+      "title_zh": "穆尤-乌赖圆形剧场群",
+      "name_en": "Muyu-uray",
+      "type": "place",
+      "sub_type": "site",
+      "aliases": ["Muyu-uray", "Muyu Uray", "穆尤-乌赖", "穆尤乌赖剧场群"],
+      "location": "秘鲁，库斯科与马丘比丘之间",
+      "description_zh": "秘鲁境内、库斯科与马丘比丘之间的古代剧场中心，由 Maras 的印加部落建造，包含四个圆形剧场与一个马蹄形剧场，最大者可容纳六万人。剧场群还以凿入巨石的一英尺宽水管引山泉。",
+      "description_en": "",
+      "body": [
+        {"field": "位置", "value": "秘鲁，库斯科与马丘比丘之间"},
+        {"field": "建造者", "value": "Maras 的印加部落"},
+        {"field": "构成", "value": "四个圆形剧场 + 一个马蹄形剧场"},
+        {"field": "最大容量", "value": "约60,000人"},
+        {"field": "供水", "value": "凿入巨石的管道引山泉"}
+      ],
+      "context": "“The amphitheaters of Muyu-uray”一节专述该遗址的规模、构造与供水。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出位置、建造者、剧场数量、容量与供水设施的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "位置与构成", "span": "L159", "quote": "In Peru, halfway between Cuzco and Machu Picchu, lies an ancient theater center that has no counterpart anywhere else. Built by the Inca tribe of the Maras, it comprises four theaters in the round and one in the form of a horseshoe.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "容量", "span": "L161", "quote": "The largest theater—probably set into a meteoric crater—accommodated as many as 60,000 people.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "供水", "span": "L161", "quote": "Water pipes, one foot wide, carved into stone monoliths, carried spring water from a nearby mountain peak.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "place/andean-region", "note": "位于安第斯山区库斯科与马丘比丘之间"}
+      ]
+    },
+    {
+      "slug": "underground-village-loyang",
+      "title_zh": "洛阳地下村落",
+      "name_en": "Underground Village near Loyang",
+      "type": "place",
+      "sub_type": "site",
+      "aliases": ["underground village near Loyang", "Loyang underground village", "洛阳地下村落", "洛阳地下村"],
+      "location": "中国河南洛阳",
+      "description_zh": "中国北方洛阳附近的地下村落：看似平屋顶的部分其实是裸露的土地，每间房都有凿入土中的拱顶，屋顶则自然形成。除住宅外，工厂、学校、旅馆与政府机关也全部建于地下，室内冬暖夏凉、清洁无虫。",
+      "description_en": "",
+      "body": [
+        {"field": "位置", "value": "中国河南洛阳附近"},
+        {"field": "类型", "value": "地下村落"},
+        {"field": "特征", "value": "屋顶即耕地，房间拱顶凿入土中"},
+        {"field": "功能", "value": "住宅、工厂、学校、旅馆、政府机关均在地下"},
+        {"field": "文献", "value": "George B. Cressey《Land of the 500 million》描述"}
+      ],
+      "context": "地下村落一节以洛阳附近的照片与 Cressey 的描述说明黄土地区的地下居住方式。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出地点、构造方式、室内环境与地下功能构成的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "位置与构造", "span": "L195", "quote": "Opposite, a partial view of an underground village near Loyang in northern China. It takes a second glance to notice that what looks like flat roofs is earth, bare except for a few trees. Every room has a vaulted ceiling carved into the soil while the roof comes free.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "居住环境与功能", "span": "L203", "quote": "The dwellings are clean and free of vermin, warm in winter and cool in summer. Not only habitations but factories, schools, hotels, and government offices are built entirely underground.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "总体规模", "span": "L39", "quote": "underground towns and villages (complete with schools, offices, and factories) inhabited by millions of people", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "trulli",
+      "title_zh": "特鲁利（普利亚圆锥石屋）",
+      "name_en": "Trulli",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["trulli", "trullo", "特鲁利", "普利亚圆锥石屋"],
+      "location": "意大利南部普利亚",
+      "description_zh": "意大利南部普利亚橄榄与杏树园中的农民石屋，由环形石层叠成假圆锥顶，顶部以拱顶石收束。它属于早期巨石文明的古老住屋类型，与巴利阿里 talyots、撒丁 nuraghi 及潘泰莱里亚 sesi 相关，自公元前二千年以来几乎未变。",
+      "description_en": "",
+      "body": [
+        {"field": "名称", "value": "trulli（单数 trullo）"},
+        {"field": "位置", "value": "意大利南部普利亚"},
+        {"field": "材料与结构", "value": "环形石层、假圆锥顶、拱顶石"},
+        {"field": "源流", "value": "早期巨石文明；与 talayots、nuraghi、sesi 相关"},
+        {"field": "延续", "value": "自公元前二千年几乎未变"}
+      ],
+      "context": "“Primeval forms”一节以 trulli 说明古老住屋类型的延续。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出名称、地点、构造、源流与延续时间的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "名称与构造", "span": "L326", "quote": "Peasant houses, called trulli (below), dot the almond and olive groves of southern Apulia. They are built of annular layers of stone that terminate in a false conic cupola crowned by a keystone.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "源流与延续", "span": "L326", "quote": "The archaic house form of an early megalithic civilization, they are related to the Balearic talyots, Sardinian nuraghi, and the sesi of pantelleria. Despite the passage of a dozen nations, the type has survived almost without change since the second millennium B.C. It still serves the inhabitants well.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "horreo",
+      "title_zh": "奥雷奥（加利西亚高脚粮仓）",
+      "name_en": "Horreo",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["horreo", "horreos", "hórreo", "奥雷奥", "加利西亚高脚粮仓"],
+      "location": "西班牙加利西亚",
+      "description_zh": "西班牙西北加利西亚乡村的石砌高脚玉米仓，形似带支柱的小礼拜堂，线条严峻。它以花岗岩大板构成，防火防虫，架在柱上，柱顶圆石作防鼠盘，墙缝用于通风。",
+      "description_en": "",
+      "body": [
+        {"field": "名称", "value": "horreo（复数 horreos）"},
+        {"field": "位置", "value": "西班牙加利西亚"},
+        {"field": "用途", "value": "玉米仓"},
+        {"field": "材料", "value": "花岗岩大板"},
+        {"field": "结构", "value": "支柱 + 圆石防鼠盘 + 通风缝隙"},
+        {"field": "类比", "value": "带支柱的小礼拜堂"}
+      ],
+      "context": "“Quasi-sacral architecture”与“Granaries, continued”两节专述加利西亚 horreos 及其葡萄牙对应物。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出名称、地点、用途、材料、构造与外观类比的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "位置与类别", "span": "L491", "quote": "Among some of the least known manifestations of rural architecture are the granaries in the Spanish province of Galicia, the northwest corner of the Iberian peninsula.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "材料与构造", "span": "L493", "quote": "Put together from large granite slabs, a horreo is fire- and vermin-proof. It rests on pillars topped by circular stones that act as rat-guards, and, incidentally, are the fore-runners of the classical capital.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "外观", "span": "L491", "quote": "Built for eternity, resembling nothing so much as chapels à pilotis, they are conspicuous for their severe lines.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "bad-gir",
+      "title_zh": "巴德吉尔（信德风斗）",
+      "name_en": "Bad-gir (windscoop)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["bad-gir", "badgir", "windscoop", "巴德吉尔", "信德风斗"],
+      "location": "巴基斯坦信德省",
+      "description_zh": "巴基斯坦下信德地区屋顶上的捕风装置，每室一个，把恒向风引入室内；因风向固定，其位置也永久固定。多层住宅中风斗贯通上下，兼作楼内传声筒，至少已使用五百年。",
+      "description_en": "",
+      "body": [
+        {"field": "名称", "value": "bad-gir（windscoop）"},
+        {"field": "位置", "value": "巴基斯坦下信德"},
+        {"field": "功能", "value": "每室一个，引入恒向风"},
+        {"field": "构造", "value": "多层住宅中贯通上下"},
+        {"field": "历史", "value": "至少五百年"},
+        {"field": "兼用", "value": "楼内传声筒"}
+      ],
+      "context": "“The air-conditioners of Hyderabad Sind”一节专述信德风斗的气候功能与构造。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出名称、地点、气候数据、构造方式与使用历史的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "位置与气候", "span": "L596", "quote": "These unusual roofscapes are a prominent feature of the lower Sind district in west Pakistan. From April to June, temperatures range above 120°F., lowered by an afternoon breeze to a pleasant 95°.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "装置与原理", "span": "L596", "quote": "To channel the wind into every building, \"bad-gir,\" windscoops, are installed on the roofs, one to each room. Since the wind always blows from the same direction, the position of the windscoops is permanently fixed.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "兼用与历史", "span": "L596", "quote": "In multistoried houses they reach all the way down, doubling as intramural telephones. Although the origin of this contraption is unknown, it has been in use for at least five hundred years.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dogon",
+      "title_zh": "多贡人",
+      "name_en": "Dogon",
+      "type": "culture",
+      "sub_type": "other",
+      "aliases": ["Dogon", "Dogons", "多贡人", "多贡"],
+      "location": "马里邦贾加拉高原",
+      "description_zh": "苏丹诸部族之一，约二十五万人，居于通布图以南的邦贾加拉高原，村落建在高崖崩落的岩石上。其建筑表达共同体组织，木雕人像与建筑结合，宗教雕塑属非洲艺术上乘；多贡粮仓的纪念性也不亚于加利西亚或利比亚的粮仓。",
+      "description_en": "",
+      "body": [
+        {"field": "族群", "value": "Dogon（Dogons）"},
+        {"field": "人口", "value": "约25万"},
+        {"field": "位置", "value": "邦贾加拉高原，通布图以南"},
+        {"field": "建筑", "value": "平顶住宅与草顶屋；建筑表达共同体组织"},
+        {"field": "艺术", "value": "木雕人像；宗教雕塑属非洲艺术上乘"},
+        {"field": "粮仓", "value": "与加利西亚、利比亚粮仓同样具纪念性"}
+      ],
+      "context": "“Cliff dwellers of the Dogon”与“Storage towers”两节分别叙述多贡人的聚落、建筑、雕塑与粮仓。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出族群、人口、地点、建筑、雕塑与粮仓的实质陈述"},
+      "claims": [
+        {"source_id": "rudofsky-architecture-without-architects", "field": "族群与位置", "span": "L279", "quote": "Among Sudanese tribes, one of the best known—for their art rather than for their architecture—are the Dogons. Numbering about a quarter of a million people, they live along the plateau of Bandiagara, south of Tombouctou.", "scope": "basic_fact"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "建筑与雕塑", "span": "L285", "quote": "The Dogons' architecture expresses communal organization; their religiously inspired sculpture ranks among the best of African art. Typical subjects are human figures sculpted from tree trunks that form an integral part of architecture.", "scope": "source_claim"},
+        {"source_id": "rudofsky-architecture-without-architects", "field": "粮仓", "span": "L530", "quote": "The granaries of the Dogon people (see 40, 41) in what was once the French Sudan are hardly less monumental than those of Galicia or Libya.", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

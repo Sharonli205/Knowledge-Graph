@@ -61,6 +61,8 @@ location: "纽约"
 - `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。机器美学由现代艺术博物馆1934年展览及其目录提倡
 - `proposed_by`（入）：[有机设计](../concept/organic-design.md)。有机设计的定义出自现代艺术博物馆1941年展览
 - `proposed_by`（入）：[「客户成为赞助人」：企业与政府的现代建筑赞助](../concept/corporate-patronage-of-modern-architecture.md)。命题由MoMA 1957年展览图录导言提出
+- `proposed_by`（入）：[建筑展览作为公共教育（Architecture Exhibition as Public Education）](../concept/architecture-exhibition-as-public-education.md)。册中把举办全面现代建筑展表述为博物馆的长期需要
+- `proposed_by`（入）：[实用物品评选标准](../concept/useful-objects-selection-criteria.md)。年度展最初采用并保持不变
 
 **与culture**
 - `instantiates`（出）：[国际主义风格](../culture/international-style.md)。现代艺术博物馆1932年举办“国际主义风格展”
@@ -72,6 +74,7 @@ location: "纽约"
 - `member_of`（入）：[斯图尔特·弗雷德（Stuart Wrede）](../person/stuart-wrede.md)。任建筑与设计部主任，并策划该馆1988年海报展
 - `member_of`（入）：[艾略特·诺伊斯（Eliot F. Noyes）](../person/eliot-noyes.md)。任该馆工业设计部主任
 - `member_of`（入）：[帕特里夏·菲尔普斯·德·西斯内罗斯](../person/patricia-phelps-de-cisneros.md)。MoMA 董事会成员，推动拉美艺术购藏与制度化
+- `member_of`（入）：[爱丽丝·M. 卡森](../person/alice-m-carson.md)。任工业设计部代理主任
 
 **与place**
 - `located_at`（出）：[纽约](../place/new-york.md)。现代艺术博物馆位于纽约
@@ -86,10 +89,16 @@ location: "纽约"
 - `published_by`（入）：[《意大利：新的家庭景观》图录](../publication/italy-new-domestic-landscape-catalog.md)。由 MoMA 与 Centro Di 合作出版
 - `published_by`（入）：[《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》](../publication/charles-eames-furniture-design-collection-1973.md)。图录由现代艺术博物馆出版
 - `published_by`（入）：[《家居有机设计》（Organic Design in Home Furnishings）](../publication/organic-design-in-home-furnishings-1941.md)。版权页注明由纽约现代艺术博物馆出版
+- `published_by`（入）：[《Built to Live In》（为居住而建）](../publication/built-to-live-in.md)。1931年由现代艺术博物馆印行
+- `published_by`（入）：[《现代建筑：国际展览》图录](../publication/modern-architecture-international-exhibition-catalog.md)。由纽约现代艺术博物馆于1932年出版
+- `published_by`（入）：[《Road to Victory》展册（MoMA Bulletin, Vol. IX, No. 5–6）](../publication/road-to-victory-bulletin.md)。由纽约现代艺术博物馆出版
+- `published_by`（入）：[无建筑师建筑（书）](../publication/architecture-without-architects-book.md)。1964年由MoMA出版，Doubleday发行
 
 **与institution**
 - `part_of`（入）：[现代艺术博物馆建筑与设计部](../institution/moma-department-of-architecture-and-design.md)。为现代艺术博物馆下属部门
 - `part_of`（入）：[现代艺术博物馆设计收藏](../institution/moma-design-collection.md)。为现代艺术博物馆下属馆藏
+- `part_of`（入）：[现代艺术博物馆巡回展览部](../institution/moma-department-of-circulating-exhibitions.md)。现代艺术博物馆下属部门
+- `part_of`（入）：[现代艺术博物馆工业设计部](../institution/moma-department-of-industrial-design.md)。现代艺术博物馆的内设部门
 
 **与archive**
 - `part_of`（入）：[密斯·凡·德·罗档案馆](../archive/mies-van-der-rohe-archive.md)。MoMA建筑与设计部的下属部门

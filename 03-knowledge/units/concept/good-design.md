@@ -42,9 +42,14 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[戈雷尔报告](../event/gorrell-report.md)。报告力推并鼓励优秀设计
+- `has_subject`（入）：[“战时实用物品展”（1942）](../event/useful-objects-in-wartime-1942.md)。年度展以“readily available and of good design”为选件宗旨
+- `instantiates`（入）：[“什么是好设计？”巡回展](../event/what-is-good-design-traveling-exhibition.md)。以按材料、功能、工艺分组的展品示范好设计要素
 
 **与institution**
 - `instantiates`（入）：[工业设计委员会](../institution/council-of-industrial-design.md)。来源称该机构以推广“良好设计”、提升国内趣味为核心任务
 
 **与publication**
 - `has_subject`（入）：[《德意志货品学》](../publication/deutsche-warenkunde.md)。试图界定并传播日用品设计标准
+
+**与concept**
+- `influenced_by`（入）：[实用物品评选标准](../concept/useful-objects-selection-criteria.md)。标准把好设计落实为可操作的选件准则

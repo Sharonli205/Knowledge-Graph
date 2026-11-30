@@ -50,6 +50,7 @@ location: ""
 - `created_by`（入）：[新精神馆](../building/pavillon-de-l-esprit-nouveau.md)。新精神馆由勒·柯布西耶设计
 - `created_by`（入）：[消费合作社中央联盟大楼（Tsentrosoyuz Building）](../building/tsentrosoyuz-building.md)。来源称柯布西耶与科利合作设计该楼
 - `created_by`（入）：[马赛公寓](../building/unite-d-habitation-marseille.md)。来源称马赛公寓为柯布西耶设计
+- `created_by`（入）：[萨伏依别墅（Villa Savoye）](../building/savoye-house.md)。Le Corbusier设计，与Pierre Jeanneret合作
 
 **与concept**
 - `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。勒·柯布西耶在《走向新建筑》中坚持机器美学的论战

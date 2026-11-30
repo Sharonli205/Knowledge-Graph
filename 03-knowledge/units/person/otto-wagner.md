@@ -50,3 +50,6 @@ location: ""
 
 **与building**
 - `created_by`（入）：[维也纳邮政储蓄银行](../building/post-office-savings-bank-vienna.md)。瓦格纳设计
+
+**与person**
+- `influenced_by`（入）：[理查德·诺伊特拉（Richard Neutra）](../person/richard-neutra.md)。自小钦佩Otto Wagner的实验建筑

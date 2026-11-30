@@ -66,6 +66,7 @@ location: ""
 - `influenced`（入）：[路易斯·沙利文](../person/louis-sullivan.md)。赖特是沙利文的学生与追随者，其早期住宅与高层设计均受沙利文影响
 - `influenced`（入）：[亨利·霍布森·理查森](../person/henry-hobson-richardson.md)。佩夫斯纳指出赖特的住宅灵感来自理查森的住宅
 - `influenced_by`（入）：[安东宁·雷蒙德（Antonin Raymond）](../person/antonin-raymond.md)。1916年进入赖特事务所，1920年随其赴日本
+- `influenced_by`（入）：[理查德·诺伊特拉（Richard Neutra）](../person/richard-neutra.md)。1924年在塔里埃森与赖特相处数月
 
 **与publication**
 - `authored_by`（入）：[《机器的艺术与工艺》](../publication/the-art-and-craft-of-the-machine.md)。赖特撰写并宣读

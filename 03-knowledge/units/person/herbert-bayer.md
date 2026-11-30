@@ -73,3 +73,4 @@ location: ""
 
 **与procedure**
 - `proposed_by`（入）：[包豪斯展览技术](../procedure/bauhaus-exhibition-technique.md)。拜耳的展览塔、球体与展亭是早期代表
+- `proposed_by`（入）：[摄影壁画展陈技术](../procedure/photomural-exhibition-technique.md)。拜耶负责该展技术装置，以可移动墙、坡道与壁龛组织壁画序列

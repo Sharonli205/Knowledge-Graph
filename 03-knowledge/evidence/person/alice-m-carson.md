@@ -1,0 +1,9 @@
+# 证据：alice-m-carson
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-alice-m-carson-001 | units/person/alice-m-carson | 署名 | moma-useful-objects-in-wartime | L126 | Alice M. Carson | bibliographic_fact | book_moma-useful-objects-in-wartime | — |
+| evd-alice-m-carson-002 | units/person/alice-m-carson | 职务 | moma-useful-objects-in-wartime | L126-130 | Alice M. Carson  Acting Director  Department of Industrial Design | basic_fact | book_moma-useful-objects-in-wartime | — |
+| evd-alice-m-carson-003 | units/person/alice-m-carson | 设计批评 | moma-useful-objects-in-wartime | L124 | However, few appliances, such as toasters and coffee makers, have been shown. This is chiefly because designers and manufacturers have insisted on ornamenting with stamped patterns or meaningless lines objects intended for utilitarian purposes. In other cases, static objects have been streamlined into grotesque forms or their shape has been hidden under a deformed covering. | source_claim | book_moma-useful-objects-in-wartime | — |
+| evd-alice-m-carson-004 | units/person/alice-m-carson | 对“式样化”的批评 | moma-useful-objects-in-wartime | L142 | To find that a good design has been superseded by a new and often inferior "styling," or has been abandoned, is discouraging evidence of the "conspicuous waste" for which Americans are noted. | source_claim | book_moma-useful-objects-in-wartime | — |
+| evd-alice-m-carson-005 | units/person/alice-m-carson | 烤面包机对比 | moma-useful-objects-in-wartime | L134 | Toaster of 1940 which is streamlined as if it were intended to hurtle through the air at 200 miles an hour (an unhappy use for a breakfast-table utensil) and ornamented with trivial loops, bandings and flutings. | source_claim | book_moma-useful-objects-in-wartime | — |

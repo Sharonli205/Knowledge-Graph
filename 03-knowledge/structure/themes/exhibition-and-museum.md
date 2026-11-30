@@ -4,6 +4,7 @@
 博览会与博物馆如何把器物、帝国与工业成就组织成可观看的秩序？
 
 ## 构成 Topic
+- [MoMA 展览与现代设计经典化](../topics/moma-exhibitions.md)
 - [博览会与帝国展示](../topics/exhibitions-empire.md)
 - [全球瓷器贸易与跨文化器物](../topics/global-porcelain.md)
 - [日本设计政策与百货公司](../topics/japan-design-policy.md)

@@ -1,0 +1,7 @@
+# 证据：parochialism-of-architectural-history
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-parochialism-of-architectural-history-001 | units/concept/parochialism-of-architectural-history | 地理偏见 | rudofsky-architecture-without-architects | L87 | Architectural history, as written and taught in the Western world, has never been concerned with more than a few select cultures. | source_claim | book_rudofsky-architecture-without-architects | — |
+| evd-parochialism-of-architectural-history-002 | units/concept/parochialism-of-architectural-history | 社会偏见 | rudofsky-architecture-without-architects | L87 | It amounts to little more than a who’s who of architects who commemorated power and wealth; an anthology of buildings of, by, and for the privileged—the houses of true and false gods, of merchant princes and princes of the blood—with never a word about the houses of lesser people. | source_claim | book_rudofsky-architecture-without-architects | — |
+| evd-parochialism-of-architectural-history-003 | units/concept/parochialism-of-architectural-history | 后果 | rudofsky-architecture-without-architects | L116 | By invariably emphasizing the parts played by architects and their patrons he has obscured the talents and achievements of the anonymous builders, men whose concepts sometimes verge on the utopian, whose esthetics approach the sublime. | source_claim | book_rudofsky-architecture-without-architects | — |

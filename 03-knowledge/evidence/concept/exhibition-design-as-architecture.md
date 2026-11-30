@@ -1,0 +1,8 @@
+# 证据：exhibition-design-as-architecture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-exhibition-design-as-architecture-001 | units/concept/exhibition-design-as-architecture | 核心主张 | moma-built-to-live-in | L155 | The art of exhibiting is in itself a province of modern architecture. | source_claim | book_moma-built-to-live-in | — |
+| evd-exhibition-design-as-architecture-002 | units/concept/exhibition-design-as-architecture | 执行者 | moma-built-to-live-in | L155 | In view of this fact, one of the most prominent modern architects, Mies van der Rohe of Berlin, has been chosen to plan the installation of the Exhibition. His arrangement of the German exhibits at the Barcelona Exposition in 1929 won him an international reputation. | source_claim | book_moma-built-to-live-in | — |
+| evd-exhibition-design-as-architecture-003 | units/concept/exhibition-design-as-architecture | 设计内容 | moma-built-to-live-in | L157 | The work of arrangement includes designing bases for the models, tables for the literature, chairs, photograph racks and partition screens of glass and metal. | source_claim | book_moma-built-to-live-in | — |
+| evd-exhibition-design-as-architecture-004 | units/concept/exhibition-design-as-architecture | 实物论证 | moma-built-to-live-in | L159 | Though space, of course, prevents the display of any full-sized work of architecture, these incidental fixtures and the furniture will show to some extent in actual objects what has been achieved in modern architecture. | source_claim | book_moma-built-to-live-in | — |

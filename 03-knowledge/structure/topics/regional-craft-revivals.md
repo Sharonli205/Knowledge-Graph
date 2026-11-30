@@ -49,6 +49,19 @@
 - [犹太生产力（Jewish Productivity）](../../units/concept/jewish-productivity.md) — 证据（贝扎莱尔工艺学校）
 - [贝扎雷宣传明信片套装（Bezalel Postcard Sets）](../../units/work/bezalel-postcard-sets.md) — 证据（贝扎莱尔工艺学校）
 
+- [无建筑师建筑（展览）（Architecture Without Architects (exhibition)）](../../units/event/architecture-without-architects-exhibition.md) — 证据（乡土/非谱系建筑）
+- [无建筑师建筑（书）（Architecture Without Architects: An Introduction to Non-Pedigreed Architecture）](../../units/publication/architecture-without-architects-book.md) — 证据（乡土/非谱系建筑）
+- [非谱系建筑（Non-Pedigreed Architecture）](../../units/concept/non-pedigreed-architecture.md) — 证据（乡土/非谱系建筑）
+- [共同体建筑（Communal Architecture）](../../units/concept/communal-architecture.md) — 证据（乡土/非谱系建筑）
+- [建筑史的偏狭性（Parochialism of Architectural History）](../../units/concept/parochialism-of-architectural-history.md) — 证据（乡土/非谱系建筑）
+- [乡土建筑对现代技术的先声（Vernacular Anticipation of Modern Technology）](../../units/concept/vernacular-anticipation-of-modern-technology.md) — 证据（乡土/非谱系建筑）
+- [穆尤-乌赖圆形剧场群（Muyu-uray）](../../units/place/muyu-uray.md) — 证据（乡土/非谱系建筑）
+- [洛阳地下村落（Underground Village near Loyang）](../../units/place/underground-village-loyang.md) — 证据（乡土/非谱系建筑）
+- [特鲁利（普利亚圆锥石屋）（Trulli）](../../units/term/trulli.md) — 证据（乡土/非谱系建筑）
+- [奥雷奥（加利西亚高脚粮仓）（Horreo）](../../units/term/horreo.md) — 证据（乡土/非谱系建筑）
+- [巴德吉尔（信德风斗）（Bad-gir (windscoop)）](../../units/term/bad-gir.md) — 证据（乡土/非谱系建筑）
+- [多贡人（Dogon）](../../units/culture/dogon.md) — 证据（乡土/非谱系建筑）
+
 ## 边界
 以区域分支为主；英国母体机构（`central-school-of-arts-and-crafts`、`arts-and-crafts-exhibition-society`）作为多父例外保留，不视为区域分支。不含当代手工艺。
 

@@ -246,8 +246,18 @@
       "type": "building"
     },
     {
+      "id": "building/chrystie-forsyth-housing-development.md",
+      "label": "Chrystie-Forsyth 住房项目（Chrystie-Forsyth Housing Development）",
+      "type": "building"
+    },
+    {
       "id": "building/clifton-suspension-bridge.md",
       "label": "克里夫顿吊桥（clifton-suspension-bridge）",
+      "type": "building"
+    },
+    {
+      "id": "building/country-tower.md",
+      "label": "乡村塔楼（Country Tower）",
       "type": "building"
     },
     {
@@ -546,6 +556,11 @@
       "type": "building"
     },
     {
+      "id": "building/mcgraw-hill-building.md",
+      "label": "麦格劳-希尔大厦（McGraw-Hill Building）",
+      "type": "building"
+    },
+    {
       "id": "building/mit-senior-dormitory.md",
       "label": "麻省理工学院高年级宿舍（MIT Senior Dormitory）",
       "type": "building"
@@ -706,6 +721,11 @@
       "type": "building"
     },
     {
+      "id": "building/rothenberg-housing-development.md",
+      "label": "罗滕贝格住宅区（Rothenberg Housing Development）",
+      "type": "building"
+    },
+    {
       "id": "building/rouen-cathedral.md",
       "label": "鲁昂大教堂（rouen-cathedral）",
       "type": "building"
@@ -718,6 +738,11 @@
     {
       "id": "building/sagrada-familia.md",
       "label": "圣家族大教堂（sagrada-familia）",
+      "type": "building"
+    },
+    {
+      "id": "building/savoye-house.md",
+      "label": "萨伏依别墅（Villa Savoye）",
       "type": "building"
     },
     {
@@ -1151,6 +1176,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/architecture-exhibition-as-public-education.md",
+      "label": "建筑展览作为公共教育（Architecture Exhibition as Public Education）",
+      "type": "concept"
+    },
+    {
       "id": "concept/architecture-versus-building.md",
       "label": "建筑与建造之别（Architecture versus Building）",
       "type": "concept"
@@ -1421,6 +1451,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/climate-site-responsive-design.md",
+      "label": "气候与基地响应式设计（Climate- and Site-Responsive Design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/cognitive-path-theory.md",
       "label": "认知路径理论（Cognitive Path Theory）",
       "type": "concept"
@@ -1483,6 +1518,11 @@
     {
       "id": "concept/commodity-situation.md",
       "label": "商品情境（commodity situation）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/communal-architecture.md",
+      "label": "共同体建筑（Communal Architecture）",
       "type": "concept"
     },
     {
@@ -2011,6 +2051,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/exhibition-design-as-architecture.md",
+      "label": "展览设计作为现代建筑（Exhibition Design as a Province of Modern Architecture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/expediency.md",
       "label": "合目的性（expediency）",
       "type": "concept"
@@ -2133,6 +2178,11 @@
     {
       "id": "concept/formal-sequence.md",
       "label": "形式序列（formal sequence）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/four-freedoms.md",
+      "label": "四大自由（Four Freedoms）",
       "type": "concept"
     },
     {
@@ -2821,6 +2871,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/minimum-wage-housing.md",
+      "label": "最低工资者住房（Housing for Minimum Wage Earners）",
+      "type": "concept"
+    },
+    {
       "id": "concept/mirroring-the-gaze.md",
       "label": "镜中凝视（Mirroring the Gaze）",
       "type": "concept"
@@ -2843,6 +2898,11 @@
     {
       "id": "concept/model-and-series.md",
       "label": "模型与系列（model and series）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/modern-architecture.md",
+      "label": "现代建筑（Modern Architecture）",
       "type": "concept"
     },
     {
@@ -2966,6 +3026,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/non-pedigreed-architecture.md",
+      "label": "非谱系建筑（Non-Pedigreed Architecture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/novelty-in-design.md",
       "label": "设计中的“新奇”（novelty in design）",
       "type": "concept"
@@ -3061,6 +3126,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/parochialism-of-architectural-history.md",
+      "label": "建筑史的偏狭性（Parochialism of Architectural History）",
+      "type": "concept"
+    },
+    {
       "id": "concept/pastoral.md",
       "label": "田园牧歌（pastoral）",
       "type": "concept"
@@ -3098,6 +3168,11 @@
     {
       "id": "concept/planned-obsolescence.md",
       "label": "有计划废止制（planned-obsolescence）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/planning-primacy.md",
+      "label": "以规划为本（Planning as the Basis of Modern Architecture）",
       "type": "concept"
     },
     {
@@ -3153,6 +3228,11 @@
     {
       "id": "concept/princely-art-in-early-islam.md",
       "label": "早期伊斯兰王公艺术（Princely Art in Early Islam）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/principles-of-the-international-style.md",
+      "label": "国际风格的原则（Principles of the International Style）",
       "type": "concept"
     },
     {
@@ -3876,6 +3956,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/useful-objects-selection-criteria.md",
+      "label": "实用物品评选标准（Useful Objects Selection Criteria）",
+      "type": "concept"
+    },
+    {
       "id": "concept/useful-work-and-useless-toil.md",
       "label": "有用劳动与无用苦役之分（useful work versus useless toil）",
       "type": "concept"
@@ -3913,6 +3998,11 @@
     {
       "id": "concept/value-creation-by-design.md",
       "label": "设计价值创造论（value creation by design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/vernacular-anticipation-of-modern-technology.md",
+      "label": "乡土建筑对现代技术的先声（Vernacular Anticipation of Modern Technology）",
       "type": "concept"
     },
     {
@@ -3988,6 +4078,11 @@
     {
       "id": "concept/wall-paper-decoration-scheme.md",
       "label": "壁纸整室装饰方案（wall-paper decoration scheme）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/wartime-material-substitution.md",
+      "label": "战时材料替代（Wartime Material Substitution）",
       "type": "concept"
     },
     {
@@ -4228,6 +4323,11 @@
     {
       "id": "culture/devetsil.md",
       "label": "德夫采勒（devetsil）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/dogon.md",
+      "label": "多贡人（Dogon）",
       "type": "culture"
     },
     {
@@ -4791,6 +4891,11 @@
       "type": "event"
     },
     {
+      "id": "event/architecture-without-architects-exhibition.md",
+      "label": "无建筑师建筑（展览）（Architecture Without Architects (exhibition)）",
+      "type": "event"
+    },
+    {
       "id": "event/armory-show.md",
       "label": "1913年军械库展览（armory-show）",
       "type": "event"
@@ -4918,6 +5023,11 @@
     {
       "id": "event/built-in-usa-1932-1944-exhibition.md",
       "label": "「Built in USA: 1932–1944」展览",
+      "type": "event"
+    },
+    {
+      "id": "event/camouflage-for-civilian-defense-exhibition.md",
+      "label": "「民防伪装」展览（Camouflage for Civilian Defense）",
       "type": "event"
     },
     {
@@ -5646,6 +5756,11 @@
       "type": "event"
     },
     {
+      "id": "event/road-to-victory-exhibition.md",
+      "label": "「胜利之路」展览（Road to Victory）",
+      "type": "event"
+    },
+    {
       "id": "event/russian-new-design-exhibition-1923.md",
       "label": "1923年俄国新设计展览（柏林）（1923 Exhibition of New Russian Design, Berlin）",
       "type": "event"
@@ -5866,6 +5981,11 @@
       "type": "event"
     },
     {
+      "id": "event/useful-objects-in-wartime-1942.md",
+      "label": "“战时实用物品展”（1942）（Useful Objects in Wartime）",
+      "type": "event"
+    },
+    {
       "id": "event/vesuvius-eruption.md",
       "label": "维苏威火山爆发（vesuvius-eruption）",
       "type": "event"
@@ -5928,6 +6048,11 @@
     {
       "id": "event/werkbund-vienna-conference-1912.md",
       "label": "1912 年制造联盟维也纳年会（Werkbund Vienna Conference, 1912）",
+      "type": "event"
+    },
+    {
+      "id": "event/what-is-good-design-traveling-exhibition.md",
+      "label": "“什么是好设计？”巡回展（What is Good Design?）",
       "type": "event"
     },
     {
@@ -6493,6 +6618,11 @@
     {
       "id": "institution/bond-voor-kunst-in-industrie.md",
       "label": "工业艺术协会（bond-voor-kunst-in-industrie）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/bowman-brothers.md",
+      "label": "鲍曼兄弟（Bowman Brothers）",
       "type": "institution"
     },
     {
@@ -8621,6 +8751,16 @@
       "type": "institution"
     },
     {
+      "id": "institution/moma-department-of-circulating-exhibitions.md",
+      "label": "现代艺术博物馆巡回展览部（Department of Circulating Exhibitions (MoMA)）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/moma-department-of-industrial-design.md",
+      "label": "现代艺术博物馆工业设计部（Department of Industrial Design (MoMA)）",
+      "type": "institution"
+    },
+    {
       "id": "institution/moma-design-collection.md",
       "label": "现代艺术博物馆设计收藏（The Design Collection, The Museum of Modern Art）",
       "type": "institution"
@@ -10491,6 +10631,11 @@
       "type": "person"
     },
     {
+      "id": "person/alice-m-carson.md",
+      "label": "爱丽丝·M. 卡森（Alice M. Carson）",
+      "type": "person"
+    },
+    {
       "id": "person/aline-chastel.md",
       "label": "阿琳·沙斯特尔（Aline Chastel）",
       "type": "person"
@@ -11116,6 +11261,11 @@
       "type": "person"
     },
     {
+      "id": "person/carl-sandburg.md",
+      "label": "卡尔·桑德堡（Carl Sandburg）",
+      "type": "person"
+    },
+    {
       "id": "person/carlo-enrico-rava.md",
       "label": "卡洛·恩里科·拉瓦（carlo-enrico-rava）",
       "type": "person"
@@ -11633,6 +11783,11 @@
     {
       "id": "person/edward-s-prior.md",
       "label": "爱德华·S·普赖尔（Edward S. Prior）",
+      "type": "person"
+    },
+    {
+      "id": "person/edward-steichen.md",
+      "label": "爱德华·斯泰肯（Edward Steichen）",
       "type": "person"
     },
     {
@@ -12291,6 +12446,11 @@
       "type": "person"
     },
     {
+      "id": "person/george-howe.md",
+      "label": "乔治·豪（George Howe）",
+      "type": "person"
+    },
+    {
       "id": "person/george-lois.md",
       "label": "乔治·路易斯（George Lois）",
       "type": "person"
@@ -12766,6 +12926,11 @@
       "type": "person"
     },
     {
+      "id": "person/harvey-a-anderson.md",
+      "label": "哈维·A. 安德森（Harvey A. Anderson）",
+      "type": "person"
+    },
+    {
       "id": "person/haryu-ichiro.md",
       "label": "针生一郎（Haryū Ichirō）",
       "type": "person"
@@ -12893,6 +13058,11 @@
     {
       "id": "person/henry-luce.md",
       "label": "亨利·卢斯（henry-luce）",
+      "type": "person"
+    },
+    {
+      "id": "person/henry-russell-hitchcock.md",
+      "label": "亨利-拉塞尔·希区柯克（Henry-Russell Hitchcock, Jr.）",
       "type": "person"
     },
     {
@@ -15251,6 +15421,11 @@
       "type": "person"
     },
     {
+      "id": "person/otto-haesler.md",
+      "label": "奥托·黑斯勒（Otto Haesler）",
+      "type": "person"
+    },
+    {
       "id": "person/otto-korhonen.md",
       "label": "奥托·科霍宁（Otto Korhonen）",
       "type": "person"
@@ -15731,6 +15906,11 @@
       "type": "person"
     },
     {
+      "id": "person/raymond-hood.md",
+      "label": "雷蒙德·胡德（Raymond Hood）",
+      "type": "person"
+    },
+    {
       "id": "person/raymond-loewy.md",
       "label": "雷蒙德·罗维（raymond-loewy）",
       "type": "person"
@@ -15793,6 +15973,11 @@
     {
       "id": "person/richard-john-seddon.md",
       "label": "理查德·约翰·塞登（Richard John Seddon）",
+      "type": "person"
+    },
+    {
+      "id": "person/richard-neutra.md",
+      "label": "理查德·诺伊特拉（Richard Neutra）（Richard J. Neutra）",
       "type": "person"
     },
     {
@@ -17031,6 +17216,11 @@
       "type": "person"
     },
     {
+      "id": "person/william-lescaze.md",
+      "label": "威廉·莱斯卡兹（William Lescaze）",
+      "type": "person"
+    },
+    {
       "id": "person/william-morris.md",
       "label": "威廉·莫里斯（william-morris）",
       "type": "person"
@@ -17686,6 +17876,11 @@
       "type": "place"
     },
     {
+      "id": "place/muyu-uray.md",
+      "label": "穆尤-乌赖圆形剧场群（Muyu-uray）",
+      "type": "place"
+    },
+    {
       "id": "place/nancy.md",
       "label": "南锡（nancy）",
       "type": "place"
@@ -17888,6 +18083,11 @@
     {
       "id": "place/tula.md",
       "label": "图拉（托尔特克都城）（Tula）",
+      "type": "place"
+    },
+    {
+      "id": "place/underground-village-loyang.md",
+      "label": "洛阳地下村落（Underground Village near Loyang）",
       "type": "place"
     },
     {
@@ -18453,6 +18653,11 @@
     {
       "id": "procedure/arabic-linotype-composition.md",
       "label": "阿拉伯语整行铸排（arabic-linotype-composition）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/architectural-model-exhibition.md",
+      "label": "建筑模型展示法（Architectural Model Exhibition）",
       "type": "procedure"
     },
     {
@@ -19221,6 +19426,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/photomural-exhibition-technique.md",
+      "label": "摄影壁画展陈技术（Photo-mural Exhibition Technique）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/piece-mold-casting.md",
       "label": "范铸法（piece-mold-casting）",
       "type": "procedure"
@@ -19641,6 +19851,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/architecture-without-architects-book.md",
+      "label": "无建筑师建筑（书）（Architecture Without Architects: An Introduction to Non-Pedigreed Architecture）",
+      "type": "publication"
+    },
+    {
       "id": "publication/arkhitektura-1927.md",
       "label": "《建筑：呼捷玛斯建筑系作品，1920–1927》（Arkhitektura: Raboty arkhitekturnogo fakulteta Vkhutemasa, 1920–1927）",
       "type": "publication"
@@ -19803,6 +20018,11 @@
     {
       "id": "publication/building-space-composition-elements.md",
       "label": "《建筑空间构图要素》（Elements of Architectural and Spatial Composition）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/built-to-live-in.md",
+      "label": "《Built to Live In》（为居住而建）",
       "type": "publication"
     },
     {
@@ -20286,6 +20506,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/housing.md",
+      "label": "《住房》（Housing）",
+      "type": "publication"
+    },
+    {
       "id": "publication/hsin-ching-nien.md",
       "label": "《新青年》（hsin-ching-nien）",
       "type": "publication"
@@ -20686,6 +20911,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/modern-architecture-international-exhibition-catalog.md",
+      "label": "《现代建筑：国际展览》图录（Modern Architecture: International Exhibition）",
+      "type": "publication"
+    },
+    {
       "id": "publication/modern-review.md",
       "label": "《现代评论》（modern-review）",
       "type": "publication"
@@ -20963,6 +21193,11 @@
     {
       "id": "publication/ritm-i-sintaksis.md",
       "label": "《节奏与句法》（Rhythm and Syntax）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/road-to-victory-bulletin.md",
+      "label": "《Road to Victory》展册（MoMA Bulletin, Vol. IX, No. 5–6）（Road to Victory (The Bulletin of the Museum of Modern Art, Vol. IX, No. 5-6)）",
       "type": "publication"
     },
     {
@@ -21586,6 +21821,11 @@
       "type": "term"
     },
     {
+      "id": "term/bad-gir.md",
+      "label": "巴德吉尔（信德风斗）（Bad-gir (windscoop)）",
+      "type": "term"
+    },
+    {
       "id": "term/bamum-script.md",
       "label": "巴姆穆文字（bamum-script）",
       "type": "term"
@@ -21983,6 +22223,11 @@
     {
       "id": "term/homo-sapiens.md",
       "label": "智人（homo-sapiens）",
+      "type": "term"
+    },
+    {
+      "id": "term/horreo.md",
+      "label": "奥雷奥（加利西亚高脚粮仓）（Horreo）",
       "type": "term"
     },
     {
@@ -22723,6 +22968,11 @@
     {
       "id": "term/tribune.md",
       "label": "讲台（трибуна）（Tribune (Tribuna)）",
+      "type": "term"
+    },
+    {
+      "id": "term/trulli.md",
+      "label": "特鲁利（普利亚圆锥石屋）（Trulli）",
       "type": "term"
     },
     {
@@ -42071,7 +42321,367 @@
       "source": "units/concept/academic-writing-norms",
       "target": "units/person/grace-lees-maffei",
       "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/built-to-live-in",
+      "target": "units/person/philip-johnson",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/built-to-live-in",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/concept/modern-architecture",
+      "target": "units/building/crystal-palace",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/modern-architecture",
+      "target": "units/building/barcelona-pavilion",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/modern-architecture",
+      "target": "units/publication/built-to-live-in",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/planning-primacy",
+      "target": "units/concept/modern-architecture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/planning-primacy",
+      "target": "units/publication/built-to-live-in",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/minimum-wage-housing",
+      "target": "units/concept/standardization",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/minimum-wage-housing",
+      "target": "units/publication/built-to-live-in",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/procedure/architectural-model-exhibition",
+      "target": "units/concept/modern-architecture",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/concept/exhibition-design-as-architecture",
+      "target": "units/concept/modern-architecture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/exhibition-design-as-architecture",
+      "target": "units/building/barcelona-pavilion",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/exhibition-design-as-architecture",
+      "target": "units/publication/built-to-live-in",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/architecture-exhibition-as-public-education",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/architecture-exhibition-as-public-education",
+      "target": "units/publication/built-to-live-in",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/climate-site-responsive-design",
+      "target": "units/concept/modern-architecture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/climate-site-responsive-design",
+      "target": "units/publication/built-to-live-in",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/person/henry-russell-hitchcock",
+      "target": "units/publication/modern-architecture-international-exhibition-catalog",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/person/raymond-hood",
+      "target": "units/building/mcgraw-hill-building",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/raymond-hood",
+      "target": "units/building/country-tower",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/richard-neutra",
+      "target": "units/person/adolf-loos",
+      "predicate": "student_of"
+    },
+    {
+      "source": "units/person/richard-neutra",
+      "target": "units/person/otto-wagner",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/richard-neutra",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/otto-haesler",
+      "target": "units/building/rothenberg-housing-development",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/george-howe",
+      "target": "units/building/psfs-building",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/george-howe",
+      "target": "units/building/chrystie-forsyth-housing-development",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/william-lescaze",
+      "target": "units/building/psfs-building",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/william-lescaze",
+      "target": "units/building/chrystie-forsyth-housing-development",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/institution/bowman-brothers",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/mcgraw-hill-building",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/chrystie-forsyth-housing-development",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/country-tower",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/savoye-house",
+      "target": "units/person/le-corbusier",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/savoye-house",
+      "target": "units/culture/international-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/modern-architecture-international-exhibition-catalog",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/modern-architecture-international-exhibition-catalog",
+      "target": "units/culture/international-style",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/housing",
+      "target": "units/person/lewis-mumford",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/housing",
+      "target": "units/publication/modern-architecture-international-exhibition-catalog",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/principles-of-the-international-style",
+      "target": "units/event/international-style-exhibition",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/principles-of-the-international-style",
+      "target": "units/culture/international-style",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/road-to-victory-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/road-to-victory-exhibition",
+      "target": "units/concept/four-freedoms",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/edward-steichen",
+      "target": "units/person/carl-sandburg",
+      "predicate": "relative_of"
+    },
+    {
+      "source": "units/concept/four-freedoms",
+      "target": "units/publication/road-to-victory-bulletin",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/procedure/photomural-exhibition-technique",
+      "target": "units/person/herbert-bayer",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/institution/moma-department-of-circulating-exhibitions",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/camouflage-for-civilian-defense-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/publication/road-to-victory-bulletin",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/road-to-victory-bulletin",
+      "target": "units/person/carl-sandburg",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/event/useful-objects-in-wartime-1942",
+      "target": "units/concept/good-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/useful-objects-in-wartime-1942",
+      "target": "units/concept/wartime-material-substitution",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/useful-objects-in-wartime-1942",
+      "target": "units/concept/useful-objects-selection-criteria",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/alice-m-carson",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/alice-m-carson",
+      "target": "units/institution/moma-department-of-industrial-design",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/institution/moma-department-of-industrial-design",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/wartime-material-substitution",
+      "target": "units/institution/war-production-board",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/wartime-material-substitution",
+      "target": "units/event/useful-objects-in-wartime-1942",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/harvey-a-anderson",
+      "target": "units/institution/war-production-board",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/harvey-a-anderson",
+      "target": "units/concept/wartime-material-substitution",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/event/what-is-good-design-traveling-exhibition",
+      "target": "units/concept/good-design",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/useful-objects-selection-criteria",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/useful-objects-selection-criteria",
+      "target": "units/concept/good-design",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/event/architecture-without-architects-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/event/architecture-without-architects-exhibition",
+      "target": "units/concept/non-pedigreed-architecture",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/architecture-without-architects-book",
+      "target": "units/person/bernard-rudofsky",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/architecture-without-architects-book",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/architecture-without-architects-book",
+      "target": "units/concept/non-pedigreed-architecture",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/non-pedigreed-architecture",
+      "target": "units/person/bernard-rudofsky",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/communal-architecture",
+      "target": "units/concept/non-pedigreed-architecture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/parochialism-of-architectural-history",
+      "target": "units/person/bernard-rudofsky",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/vernacular-anticipation-of-modern-technology",
+      "target": "units/person/bernard-rudofsky",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/place/muyu-uray",
+      "target": "units/place/andean-region",
+      "predicate": "part_of"
     }
   ],
-  "pending_relations": 1567
+  "pending_relations": 1569
 }

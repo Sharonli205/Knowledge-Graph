@@ -21691,5 +21691,509 @@
     "predicate": "influenced",
     "target": "units/person/grace-lees-maffei",
     "evidence": "来源叙述该规范如何约束其具身研究写作：同事质疑、编辑要求删去第一人称"
+  },
+  {
+    "rel_id": "rel-vkh-8df84415f5",
+    "source": "units/publication/built-to-live-in",
+    "predicate": "authored_by",
+    "target": "units/person/philip-johnson",
+    "evidence": "册子由菲利普·约翰逊为现代艺术博物馆撰写"
+  },
+  {
+    "rel_id": "rel-vkh-cc130008ec",
+    "source": "units/publication/built-to-live-in",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "1931年由现代艺术博物馆印行"
+  },
+  {
+    "rel_id": "rel-vkh-9933afaf56",
+    "source": "units/concept/modern-architecture",
+    "predicate": "exemplified_by",
+    "target": "units/building/crystal-palace",
+    "evidence": "册中称水晶宫是新风格的最初预言"
+  },
+  {
+    "rel_id": "rel-vkh-6b07c15038",
+    "source": "units/concept/modern-architecture",
+    "predicate": "exemplified_by",
+    "target": "units/building/barcelona-pavilion",
+    "evidence": "册中以密斯1929年巴塞罗那德国馆为现代建筑实例"
+  },
+  {
+    "rel_id": "rel-vkh-0259271e05",
+    "source": "units/concept/modern-architecture",
+    "predicate": "subject_of",
+    "target": "units/publication/built-to-live-in",
+    "evidence": "册中“什么是现代建筑？”一节以该概念为主题"
+  },
+  {
+    "rel_id": "rel-vkh-7026b26232",
+    "source": "units/concept/planning-primacy",
+    "predicate": "part_of",
+    "target": "units/concept/modern-architecture",
+    "evidence": "规划原则是册中现代建筑定义的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-48665eeed1",
+    "source": "units/concept/planning-primacy",
+    "predicate": "subject_of",
+    "target": "units/publication/built-to-live-in",
+    "evidence": "册中以连续段落阐述该原则"
+  },
+  {
+    "rel_id": "rel-vkh-8483f96274",
+    "source": "units/concept/minimum-wage-housing",
+    "predicate": "influenced_by",
+    "target": "units/concept/standardization",
+    "evidence": "册中认为标准化构件与批量生产使现代建筑师得以进入工人住宅领域"
+  },
+  {
+    "rel_id": "rel-vkh-4edf771353",
+    "source": "units/concept/minimum-wage-housing",
+    "predicate": "subject_of",
+    "target": "units/publication/built-to-live-in",
+    "evidence": "册中将该问题列为三项美国建筑问题之一"
+  },
+  {
+    "rel_id": "rel-vkh-27e50933f4",
+    "source": "units/procedure/architectural-model-exhibition",
+    "predicate": "operationalizes",
+    "target": "units/concept/modern-architecture",
+    "evidence": "以模型证明现代建筑可适用于一切建筑类型"
+  },
+  {
+    "rel_id": "rel-vkh-0df88e08a6",
+    "source": "units/concept/exhibition-design-as-architecture",
+    "predicate": "part_of",
+    "target": "units/concept/modern-architecture",
+    "evidence": "册中称展示艺术本身属于现代建筑的一个领域"
+  },
+  {
+    "rel_id": "rel-vkh-836ae6b76c",
+    "source": "units/concept/exhibition-design-as-architecture",
+    "predicate": "exemplified_by",
+    "target": "units/building/barcelona-pavilion",
+    "evidence": "册中以密斯在1929年巴塞罗那博览会的德国展布置说明其装置能力"
+  },
+  {
+    "rel_id": "rel-vkh-4356bd1053",
+    "source": "units/concept/exhibition-design-as-architecture",
+    "predicate": "subject_of",
+    "target": "units/publication/built-to-live-in",
+    "evidence": "册末以该主张解释展览装置的设计安排"
+  },
+  {
+    "rel_id": "rel-vkh-00349ae182",
+    "source": "units/concept/architecture-exhibition-as-public-education",
+    "predicate": "proposed_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "册中把举办全面现代建筑展表述为博物馆的长期需要"
+  },
+  {
+    "rel_id": "rel-vkh-af3e65c9cd",
+    "source": "units/concept/architecture-exhibition-as-public-education",
+    "predicate": "subject_of",
+    "target": "units/publication/built-to-live-in",
+    "evidence": "册中以专节论证该主张"
+  },
+  {
+    "rel_id": "rel-vkh-d963ae0ab8",
+    "source": "units/concept/climate-site-responsive-design",
+    "predicate": "part_of",
+    "target": "units/concept/modern-architecture",
+    "evidence": "册中将气候与基地适应列为现代建筑规划原则的延伸"
+  },
+  {
+    "rel_id": "rel-vkh-11136195c9",
+    "source": "units/concept/climate-site-responsive-design",
+    "predicate": "subject_of",
+    "target": "units/publication/built-to-live-in",
+    "evidence": "册中以该段说明现代建筑作为灵活工具"
+  },
+  {
+    "rel_id": "rel-vkh-5ce49819f9",
+    "source": "units/person/henry-russell-hitchcock",
+    "predicate": "author_of",
+    "target": "units/publication/modern-architecture-international-exhibition-catalog",
+    "evidence": "撰写图录历史沿革及多位建筑师章节，与约翰逊共同梳理国际风格历史"
+  },
+  {
+    "rel_id": "rel-vkh-4c4d39dd6b",
+    "source": "units/person/raymond-hood",
+    "predicate": "creator_of",
+    "target": "units/building/mcgraw-hill-building",
+    "evidence": "麦格劳-希尔大厦设计者"
+  },
+  {
+    "rel_id": "rel-vkh-75c469e9ca",
+    "source": "units/person/raymond-hood",
+    "predicate": "creator_of",
+    "target": "units/building/country-tower",
+    "evidence": "乡村塔楼公寓方案设计者"
+  },
+  {
+    "rel_id": "rel-vkh-f6842a90e5",
+    "source": "units/person/richard-neutra",
+    "predicate": "student_of",
+    "target": "units/person/adolf-loos",
+    "evidence": "1920年代曾随Adolf Loos学习"
+  },
+  {
+    "rel_id": "rel-vkh-408c468a50",
+    "source": "units/person/richard-neutra",
+    "predicate": "influenced_by",
+    "target": "units/person/otto-wagner",
+    "evidence": "自小钦佩Otto Wagner的实验建筑"
+  },
+  {
+    "rel_id": "rel-vkh-0cba1a43d5",
+    "source": "units/person/richard-neutra",
+    "predicate": "influenced_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "1924年在塔里埃森与赖特相处数月"
+  },
+  {
+    "rel_id": "rel-vkh-4632ca0825",
+    "source": "units/person/otto-haesler",
+    "predicate": "creator_of",
+    "target": "units/building/rothenberg-housing-development",
+    "evidence": "卡塞尔罗滕贝格住宅区的建筑师与规划师"
+  },
+  {
+    "rel_id": "rel-vkh-a538a520c8",
+    "source": "units/person/george-howe",
+    "predicate": "creator_of",
+    "target": "units/building/psfs-building",
+    "evidence": "与William Lescaze合伙设计PSFS大楼"
+  },
+  {
+    "rel_id": "rel-vkh-b92ecdc56f",
+    "source": "units/person/george-howe",
+    "predicate": "creator_of",
+    "target": "units/building/chrystie-forsyth-housing-development",
+    "evidence": "与William Lescaze合伙设计Chrystie-Forsyth住房项目"
+  },
+  {
+    "rel_id": "rel-vkh-e4945553ee",
+    "source": "units/person/william-lescaze",
+    "predicate": "creator_of",
+    "target": "units/building/psfs-building",
+    "evidence": "与George Howe合伙设计PSFS大楼"
+  },
+  {
+    "rel_id": "rel-vkh-c2e258ecdd",
+    "source": "units/person/william-lescaze",
+    "predicate": "creator_of",
+    "target": "units/building/chrystie-forsyth-housing-development",
+    "evidence": "与George Howe合伙设计Chrystie-Forsyth住房项目"
+  },
+  {
+    "rel_id": "rel-vkh-7d6be89753",
+    "source": "units/institution/bowman-brothers",
+    "predicate": "located_at",
+    "target": "units/place/chicago",
+    "evidence": "事务所以芝加哥为基地"
+  },
+  {
+    "rel_id": "rel-vkh-14e71ad2c0",
+    "source": "units/building/mcgraw-hill-building",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "位于纽约西42街"
+  },
+  {
+    "rel_id": "rel-vkh-f611eaea69",
+    "source": "units/building/chrystie-forsyth-housing-development",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "位于纽约曼哈顿桥附近"
+  },
+  {
+    "rel_id": "rel-vkh-534a99bcd9",
+    "source": "units/building/country-tower",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "纽约郊区的公寓塔楼方案"
+  },
+  {
+    "rel_id": "rel-vkh-7c65447ba0",
+    "source": "units/building/savoye-house",
+    "predicate": "created_by",
+    "target": "units/person/le-corbusier",
+    "evidence": "Le Corbusier设计，与Pierre Jeanneret合作"
+  },
+  {
+    "rel_id": "rel-vkh-890e349773",
+    "source": "units/building/savoye-house",
+    "predicate": "instantiates",
+    "target": "units/culture/international-style",
+    "evidence": "图录将其作为国际风格的住宅典范展出"
+  },
+  {
+    "rel_id": "rel-vkh-9fb212d867",
+    "source": "units/publication/modern-architecture-international-exhibition-catalog",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "由纽约现代艺术博物馆于1932年出版"
+  },
+  {
+    "rel_id": "rel-vkh-93b48d8518",
+    "source": "units/publication/modern-architecture-international-exhibition-catalog",
+    "predicate": "has_subject",
+    "target": "units/culture/international-style",
+    "evidence": "图录以国际风格为展览与论述对象"
+  },
+  {
+    "rel_id": "rel-vkh-0773bb914e",
+    "source": "units/publication/housing",
+    "predicate": "authored_by",
+    "target": "units/person/lewis-mumford",
+    "evidence": "Lewis Mumford撰写"
+  },
+  {
+    "rel_id": "rel-vkh-792c24835a",
+    "source": "units/publication/housing",
+    "predicate": "part_of",
+    "target": "units/publication/modern-architecture-international-exhibition-catalog",
+    "evidence": "收录于图录第三部分“HOUSING”"
+  },
+  {
+    "rel_id": "rel-vkh-3f65920f07",
+    "source": "units/concept/principles-of-the-international-style",
+    "predicate": "subject_of",
+    "target": "units/event/international-style-exhibition",
+    "evidence": "图录前言以该组原则解释1932年展览所呈现的国际风格"
+  },
+  {
+    "rel_id": "rel-vkh-109184e909",
+    "source": "units/concept/principles-of-the-international-style",
+    "predicate": "part_of",
+    "target": "units/culture/international-style",
+    "evidence": "构成该风格定义中的美学原则"
+  },
+  {
+    "rel_id": "rel-vkh-6c1fe827c1",
+    "source": "units/event/road-to-victory-exhibition",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "展览占据现代艺术博物馆整个二层"
+  },
+  {
+    "rel_id": "rel-vkh-eaa5698c2d",
+    "source": "units/event/road-to-victory-exhibition",
+    "predicate": "has_subject",
+    "target": "units/concept/four-freedoms",
+    "evidence": "展册重刊四大自由全文，展览叙事以美国参战与自由存续作结"
+  },
+  {
+    "rel_id": "rel-vkh-7dc9b67659",
+    "source": "units/person/edward-steichen",
+    "predicate": "relative_of",
+    "target": "units/person/carl-sandburg",
+    "evidence": "源文称桑德堡为斯泰肯的 brother-in-law（姻亲）"
+  },
+  {
+    "rel_id": "rel-vkh-49ee0d3ebb",
+    "source": "units/concept/four-freedoms",
+    "predicate": "subject_of",
+    "target": "units/publication/road-to-victory-bulletin",
+    "evidence": "展册全文重刊四大自由咨文"
+  },
+  {
+    "rel_id": "rel-vkh-43283fb669",
+    "source": "units/procedure/photomural-exhibition-technique",
+    "predicate": "proposed_by",
+    "target": "units/person/herbert-bayer",
+    "evidence": "拜耶负责该展技术装置，以可移动墙、坡道与壁龛组织壁画序列"
+  },
+  {
+    "rel_id": "rel-vkh-9a7b3f638f",
+    "source": "units/institution/moma-department-of-circulating-exhibitions",
+    "predicate": "part_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "现代艺术博物馆下属部门"
+  },
+  {
+    "rel_id": "rel-vkh-b004585850",
+    "source": "units/event/camouflage-for-civilian-defense-exhibition",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "在现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-5526dc4d5b",
+    "source": "units/publication/road-to-victory-bulletin",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "由纽约现代艺术博物馆出版"
+  },
+  {
+    "rel_id": "rel-vkh-3e6546e142",
+    "source": "units/publication/road-to-victory-bulletin",
+    "predicate": "authored_by",
+    "target": "units/person/carl-sandburg",
+    "evidence": "展册文字由桑德堡撰写"
+  },
+  {
+    "rel_id": "rel-vkh-85dcc6e695",
+    "source": "units/event/useful-objects-in-wartime-1942",
+    "predicate": "has_subject",
+    "target": "units/concept/good-design",
+    "evidence": "年度展以“readily available and of good design”为选件宗旨"
+  },
+  {
+    "rel_id": "rel-vkh-aefdcf4ca6",
+    "source": "units/event/useful-objects-in-wartime-1942",
+    "predicate": "has_subject",
+    "target": "units/concept/wartime-material-substitution",
+    "evidence": "展览依战时材料限制选件"
+  },
+  {
+    "rel_id": "rel-vkh-983bf435dd",
+    "source": "units/event/useful-objects-in-wartime-1942",
+    "predicate": "has_subject",
+    "target": "units/concept/useful-objects-selection-criteria",
+    "evidence": "展览沿用功能、材料、工艺、综合四项评选标准"
+  },
+  {
+    "rel_id": "rel-vkh-c7f7daa81e",
+    "source": "units/person/alice-m-carson",
+    "predicate": "member_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "任工业设计部代理主任"
+  },
+  {
+    "rel_id": "rel-vkh-a1e5cd2d9e",
+    "source": "units/person/alice-m-carson",
+    "predicate": "leader_of",
+    "target": "units/institution/moma-department-of-industrial-design",
+    "evidence": "以代理主任身份领导该部门"
+  },
+  {
+    "rel_id": "rel-vkh-c5c7ac1986",
+    "source": "units/institution/moma-department-of-industrial-design",
+    "predicate": "part_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "现代艺术博物馆的内设部门"
+  },
+  {
+    "rel_id": "rel-vkh-ed27090aed",
+    "source": "units/concept/wartime-material-substitution",
+    "predicate": "proposed_by",
+    "target": "units/institution/war-production-board",
+    "evidence": "保护与替代处隶属战时生产委员会，向博物馆提出选件建议"
+  },
+  {
+    "rel_id": "rel-vkh-661305eff4",
+    "source": "units/concept/wartime-material-substitution",
+    "predicate": "exemplified_by",
+    "target": "units/event/useful-objects-in-wartime-1942",
+    "evidence": "1942年展览按替代政策排除金属与多数塑料"
+  },
+  {
+    "rel_id": "rel-vkh-d34070b106",
+    "source": "units/person/harvey-a-anderson",
+    "predicate": "member_of",
+    "target": "units/institution/war-production-board",
+    "evidence": "任保护与替代处处长"
+  },
+  {
+    "rel_id": "rel-vkh-db4b04aa74",
+    "source": "units/person/harvey-a-anderson",
+    "predicate": "influenced",
+    "target": "units/concept/wartime-material-substitution",
+    "evidence": "其来函建议指导展览的材料选择"
+  },
+  {
+    "rel_id": "rel-vkh-eaf404669c",
+    "source": "units/event/what-is-good-design-traveling-exhibition",
+    "predicate": "instantiates",
+    "target": "units/concept/good-design",
+    "evidence": "以按材料、功能、工艺分组的展品示范好设计要素"
+  },
+  {
+    "rel_id": "rel-vkh-01b1fb6d30",
+    "source": "units/concept/useful-objects-selection-criteria",
+    "predicate": "proposed_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "年度展最初采用并保持不变"
+  },
+  {
+    "rel_id": "rel-vkh-2b95604f38",
+    "source": "units/concept/useful-objects-selection-criteria",
+    "predicate": "influenced_by",
+    "target": "units/concept/good-design",
+    "evidence": "标准把好设计落实为可操作的选件准则"
+  },
+  {
+    "rel_id": "rel-vkh-221e734fa3",
+    "source": "units/event/architecture-without-architects-exhibition",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "1964年11月至1965年2月在纽约现代艺术博物馆展出"
+  },
+  {
+    "rel_id": "rel-vkh-840ff3115b",
+    "source": "units/event/architecture-without-architects-exhibition",
+    "predicate": "has_subject",
+    "target": "units/concept/non-pedigreed-architecture",
+    "evidence": "展览以非谱系／乡土建筑为主题"
+  },
+  {
+    "rel_id": "rel-vkh-4f1d0079fc",
+    "source": "units/publication/architecture-without-architects-book",
+    "predicate": "authored_by",
+    "target": "units/person/bernard-rudofsky",
+    "evidence": "鲁道夫斯基著并设计此书"
+  },
+  {
+    "rel_id": "rel-vkh-77e256a2ae",
+    "source": "units/publication/architecture-without-architects-book",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "1964年由MoMA出版，Doubleday发行"
+  },
+  {
+    "rel_id": "rel-vkh-944ece3961",
+    "source": "units/publication/architecture-without-architects-book",
+    "predicate": "has_subject",
+    "target": "units/concept/non-pedigreed-architecture",
+    "evidence": "书名副标题即“非谱系建筑导论”"
+  },
+  {
+    "rel_id": "rel-vkh-a94b29541a",
+    "source": "units/concept/non-pedigreed-architecture",
+    "predicate": "proposed_by",
+    "target": "units/person/bernard-rudofsky",
+    "evidence": "鲁道夫斯基在1964年展览与书中提出并推广这一统称"
+  },
+  {
+    "rel_id": "rel-vkh-3dfb193503",
+    "source": "units/concept/communal-architecture",
+    "predicate": "part_of",
+    "target": "units/concept/non-pedigreed-architecture",
+    "evidence": "共同体营建是非谱系建筑的核心界定之一"
+  },
+  {
+    "rel_id": "rel-vkh-2bf644cab8",
+    "source": "units/concept/parochialism-of-architectural-history",
+    "predicate": "proposed_by",
+    "target": "units/person/bernard-rudofsky",
+    "evidence": "鲁道夫斯基在导论中提出这一批评"
+  },
+  {
+    "rel_id": "rel-vkh-46d0d0b716",
+    "source": "units/concept/vernacular-anticipation-of-modern-technology",
+    "predicate": "proposed_by",
+    "target": "units/person/bernard-rudofsky",
+    "evidence": "鲁道夫斯基以此论证乡土建筑对现代建筑的启发"
+  },
+  {
+    "rel_id": "rel-vkh-cad18b6b4e",
+    "source": "units/place/muyu-uray",
+    "predicate": "part_of",
+    "target": "units/place/andean-region",
+    "evidence": "位于安第斯山区库斯科与马丘比丘之间"
   }
 ]

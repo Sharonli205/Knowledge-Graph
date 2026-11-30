@@ -52,3 +52,9 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[焊接造船](../procedure/welded-shipbuilding.md)。战时生产委员会推动自由舰量产，凯泽船厂以焊接法建造
+
+**与concept**
+- `proposed_by`（入）：[战时材料替代](../concept/wartime-material-substitution.md)。保护与替代处隶属战时生产委员会，向博物馆提出选件建议
+
+**与person**
+- `member_of`（入）：[哈维·A. 安德森](../person/harvey-a-anderson.md)。任保护与替代处处长

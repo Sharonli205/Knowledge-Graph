@@ -51,6 +51,8 @@ location: "西班牙巴塞罗那"
 
 **与concept**
 - `instantiates`（出）：[要素主义](../concept/elementarism.md)。空间组织被班厄姆判为严格的要素主义
+- `exemplified_by`（入）：[现代建筑（Modern Architecture）](../concept/modern-architecture.md)。册中以密斯1929年巴塞罗那德国馆为现代建筑实例
+- `exemplified_by`（入）：[展览设计作为现代建筑（Exhibition Design as a Province of Modern Architecture）](../concept/exhibition-design-as-architecture.md)。册中以密斯在1929年巴塞罗那博览会的德国展布置说明其装置能力
 
 **与building**
 - `predecessor_of`（入）：[砖砌乡村住宅（Brick Country House）](../building/brick-country-house.md)。其流动空间母题在巴塞罗那德国馆达到顶峰

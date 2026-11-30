@@ -47,3 +47,7 @@ location: "Philadelphia, Pennsylvania"
 **与culture**
 - `instantiates`（出）：[国际主义风格（international-style）](../culture/international-style.md)。1932年国际现代建筑展入选的美国代表作，图录称其至今仍是同类中的佼佼者
 
+**与person**
+- `creator_of`（入）：[乔治·豪（George Howe）](../person/george-howe.md)。与William Lescaze合伙设计PSFS大楼
+- `creator_of`（入）：[威廉·莱斯卡兹（William Lescaze）](../person/william-lescaze.md)。与George Howe合伙设计PSFS大楼
+

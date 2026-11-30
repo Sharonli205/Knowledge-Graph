@@ -3876,3 +3876,58 @@ sources:
     title_zh: "Knowing Hands: Writing Embodied Research（Lees-Maffei）"
     source_note: "英文论文；含 Markdown；具身研究与写作"
     accessed_date: "2026-11-30"
+  moma-built-to-live-in:
+    kind: "text"
+    path: "02-sources/moma-built-to-live-in/full.md"
+    original_path: "02-sources/moma-built-to-live-in/origin.pdf"
+    work_id: "moma-built-to-live-in"
+    independence_group: "book_moma-built-to-live-in"
+    bytes: 16213
+    sha256_16: "8c91adfaeac05e6f"
+    title_zh: "Built to Live In（MoMA）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；现代住宅/建筑展"
+    accessed_date: "2026-11-30"
+  moma-modern-architecture-international-exhibition:
+    kind: "text"
+    path: "02-sources/moma-modern-architecture-international-exhibition/full.md"
+    original_path: "02-sources/moma-modern-architecture-international-exhibition/origin.pdf"
+    work_id: "moma-modern-architecture-international-exhibition"
+    independence_group: "book_moma-modern-architecture-international-exhibition"
+    bytes: 254603
+    sha256_16: "8337e29cfba6ccbb"
+    title_zh: "Modern Architecture: International Exhibition（MoMA 1932）"
+    source_note: "MoMA 1932；英文；含 Markdown + images；国际风格展"
+    accessed_date: "2026-11-30"
+  moma-road-to-victory:
+    kind: "text"
+    path: "02-sources/moma-road-to-victory/full.md"
+    original_path: "02-sources/moma-road-to-victory/origin.pdf"
+    work_id: "moma-road-to-victory"
+    independence_group: "book_moma-road-to-victory"
+    bytes: 30415
+    sha256_16: "1bd48d41cbebb899"
+    title_zh: "Road to Victory（MoMA，Steichen）"
+    source_note: "MoMA 1942；英文；含 Markdown + images；战争摄影展"
+    accessed_date: "2026-11-30"
+  moma-useful-objects-in-wartime:
+    kind: "text"
+    path: "02-sources/moma-useful-objects-in-wartime/full.md"
+    original_path: "02-sources/moma-useful-objects-in-wartime/origin.pdf"
+    work_id: "moma-useful-objects-in-wartime"
+    independence_group: "book_moma-useful-objects-in-wartime"
+    bytes: 29300
+    sha256_16: "cfaad4bedcb93175"
+    title_zh: "Useful Objects in Wartime（MoMA）"
+    source_note: "MoMA 1942；英文；含 Markdown + images；战时日用品设计"
+    accessed_date: "2026-11-30"
+  rudofsky-architecture-without-architects:
+    kind: "text"
+    path: "02-sources/rudofsky-architecture-without-architects/full.md"
+    original_path: "02-sources/rudofsky-architecture-without-architects/origin.pdf"
+    work_id: "rudofsky-architecture-without-architects"
+    independence_group: "book_rudofsky-architecture-without-architects"
+    bytes: 85052
+    sha256_16: "464d9019dedfc48d"
+    title_zh: "Architecture without Architects（Rudofsky，MoMA）"
+    source_note: "MoMA 1964；英文；含 Markdown + images；非正统建筑/乡土建筑"
+    accessed_date: "2026-11-30"

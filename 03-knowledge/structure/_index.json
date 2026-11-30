@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 33,
+      "count": 34,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -91,6 +91,10 @@
         {
           "path": "topics/material-culture-theory.md",
           "title": "物质文化理论"
+        },
+        {
+          "path": "topics/moma-exhibitions.md",
+          "title": "MoMA 展览与现代设计经典化"
         },
         {
           "path": "topics/museum-and-collection.md",

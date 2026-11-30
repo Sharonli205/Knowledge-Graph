@@ -293,6 +293,15 @@
 - [涂工纸与非涂工纸（Coated and Uncoated Paper）](../../units/term/coated-and-uncoated-paper.md) — 证据（海报印刷技法）
 - [特色版与特殊印刷（Special Color Plates and Special Printing）](../../units/term/special-color-plates-and-special-printing.md) — 证据（海报印刷技法）
 
+- [「胜利之路」展览（Road to Victory）](../../units/event/road-to-victory-exhibition.md) — 证据（Road to Victory 展册/图像）
+- [爱德华·斯泰肯（Edward Steichen）](../../units/person/edward-steichen.md) — 证据（Road to Victory 展册/图像）
+- [卡尔·桑德堡（Carl Sandburg）](../../units/person/carl-sandburg.md) — 证据（Road to Victory 展册/图像）
+- [四大自由（Four Freedoms）](../../units/concept/four-freedoms.md) — 证据（Road to Victory 展册/图像）
+- [摄影壁画展陈技术（Photo-mural Exhibition Technique）](../../units/procedure/photomural-exhibition-technique.md) — 证据（Road to Victory 展册/图像）
+- [现代艺术博物馆巡回展览部（Department of Circulating Exhibitions (MoMA)）](../../units/institution/moma-department-of-circulating-exhibitions.md) — 证据（Road to Victory 展册/图像）
+- [「民防伪装」展览（Camouflage for Civilian Defense）](../../units/event/camouflage-for-civilian-defense-exhibition.md) — 证据（Road to Victory 展册/图像）
+- [《Road to Victory》展册（MoMA Bulletin, Vol. IX, No. 5–6）（Road to Victory (The Bulletin of the Museum of Modern Art, Vol. IX, No. 5-6)）](../../units/publication/road-to-victory-bulletin.md) — 证据（Road to Victory 展册/图像）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

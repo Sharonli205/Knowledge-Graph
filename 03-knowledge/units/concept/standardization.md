@@ -66,3 +66,6 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《制造联盟论点与反论点》（1914）](../publication/werkbund-theses-and-antitheses-1914.md)。十组论点的核心争点即标准化
+
+**与concept**
+- `influenced_by`（入）：[最低工资者住房（Housing for Minimum Wage Earners）](../concept/minimum-wage-housing.md)。册中认为标准化构件与批量生产使现代建筑师得以进入工人住宅领域

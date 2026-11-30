@@ -56,3 +56,6 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[摆脱装饰](../concept/freedom-from-ornament.md)。命题由卢斯在 1908 年文章中提出
+
+**与person**
+- `student_of`（入）：[理查德·诺伊特拉（Richard Neutra）](../person/richard-neutra.md)。1920年代曾随Adolf Loos学习

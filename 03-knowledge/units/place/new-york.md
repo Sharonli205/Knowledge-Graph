@@ -60,6 +60,9 @@ location: ""
 - `occurred_at`（入）：[「8 Automobiles」汽车设计美学展（1951，MoMA）](../event/8-automobiles-1951.md)。1951年秋在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[「Built in USA: 1932–1944」展览](../event/built-in-usa-1932-1944-exhibition.md)。展览在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）](../event/alvar-aalto-1938-exhibition.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[「胜利之路」展览](../event/road-to-victory-exhibition.md)。展览占据现代艺术博物馆整个二层
+- `occurred_at`（入）：[「民防伪装」展览](../event/camouflage-for-civilian-defense-exhibition.md)。在现代艺术博物馆举行
+- `located_at`（入）：[无建筑师建筑（展览）](../event/architecture-without-architects-exhibition.md)。1964年11月至1965年2月在纽约现代艺术博物馆展出
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司
@@ -79,3 +82,6 @@ location: ""
 - `located_at`（入）：[大通曼哈顿银行大楼](../building/chase-manhattan-bank-building.md)。位于纽约华尔街
 - `located_at`（入）：[利华大厦（Lever House）](../building/lever-house.md)。来源称其位于纽约公园大道
 - `located_at`（入）：[联合国秘书处大楼（United Nations Secretariat）](../building/united-nations-secretariat.md)。来源称秘书处大楼位于纽约东河畔
+- `located_at`（入）：[麦格劳-希尔大厦（McGraw-Hill Building）](../building/mcgraw-hill-building.md)。位于纽约西42街
+- `located_at`（入）：[Chrystie-Forsyth 住房项目（Chrystie-Forsyth Housing Development）](../building/chrystie-forsyth-housing-development.md)。位于纽约曼哈顿桥附近
+- `located_at`（入）：[乡村塔楼（Country Tower）](../building/country-tower.md)。纽约郊区的公寓塔楼方案

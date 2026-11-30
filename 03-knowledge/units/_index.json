@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1423,
+    "person": 1433,
     "family": 3,
-    "institution": 837,
+    "institution": 840,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 135,
-    "place": 133,
-    "building": 163,
+    "culture": 136,
+    "place": 135,
+    "building": 168,
     "work": 747,
-    "publication": 387,
+    "publication": 392,
     "archive": 24,
-    "term": 270,
-    "concept": 609,
-    "event": 248,
-    "procedure": 225
+    "term": 273,
+    "concept": 623,
+    "event": 253,
+    "procedure": 227
   },
-  "total": 5315,
+  "total": 5365,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -461,6 +461,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/chrystie-forsyth-housing-development.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "Chrystie-Forsyth 住房项目（Chrystie-Forsyth Housing Development）",
+      "name_en": "Chrystie-Forsyth Housing Development",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/clifton-suspension-bridge.md",
       "type": "building",
       "sub_type": "other",
@@ -468,6 +477,15 @@
       "name_en": "clifton-suspension-bridge",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/country-tower.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "乡村塔楼（Country Tower）",
+      "name_en": "Country Tower",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/crow-island-school.md",
@@ -1001,6 +1019,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/mcgraw-hill-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "麦格劳-希尔大厦（McGraw-Hill Building）",
+      "name_en": "McGraw-Hill Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/mit-senior-dormitory.md",
       "type": "building",
       "sub_type": "educational",
@@ -1289,6 +1316,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/rothenberg-housing-development.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "罗滕贝格住宅区（Rothenberg Housing Development）",
+      "name_en": "Rothenberg Housing Development",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/rouen-cathedral.md",
       "type": "building",
       "sub_type": "other",
@@ -1312,6 +1348,15 @@
       "sub_type": "religious",
       "title": "圣家族大教堂（sagrada-familia）",
       "name_en": "sagrada-familia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/savoye-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "萨伏依别墅（Villa Savoye）",
+      "name_en": "Villa Savoye",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2090,6 +2135,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/architecture-exhibition-as-public-education.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "建筑展览作为公共教育（Architecture Exhibition as Public Education）",
+      "name_en": "Architecture Exhibition as Public Education",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/architecture-versus-building.md",
       "type": "concept",
       "sub_type": "principle",
@@ -2576,6 +2630,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/climate-site-responsive-design.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "气候与基地响应式设计（Climate- and Site-Responsive Design）",
+      "name_en": "Climate- and Site-Responsive Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cognitive-path-theory.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2689,6 +2752,15 @@
       "sub_type": "concept",
       "title": "商品情境（commodity situation）",
       "name_en": "commodity situation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/communal-architecture.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "共同体建筑（Communal Architecture）",
+      "name_en": "Communal Architecture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3638,6 +3710,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/exhibition-design-as-architecture.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "展览设计作为现代建筑（Exhibition Design as a Province of Modern Architecture）",
+      "name_en": "Exhibition Design as a Province of Modern Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/expediency.md",
       "type": "concept",
       "sub_type": "principle",
@@ -3859,6 +3940,15 @@
       "sub_type": "concept",
       "title": "形式序列（formal sequence）",
       "name_en": "formal sequence",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/four-freedoms.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "四大自由（Four Freedoms）",
+      "name_en": "Four Freedoms",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5096,6 +5186,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/minimum-wage-housing.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "最低工资者住房（Housing for Minimum Wage Earners）",
+      "name_en": "Housing for Minimum Wage Earners",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/mirroring-the-gaze.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5137,6 +5236,15 @@
       "sub_type": "concept",
       "title": "模型与系列（model and series）",
       "name_en": "model and series",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/modern-architecture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "现代建筑（Modern Architecture）",
+      "name_en": "Modern Architecture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5357,6 +5465,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/non-pedigreed-architecture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "非谱系建筑（Non-Pedigreed Architecture）",
+      "name_en": "Non-Pedigreed Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/novelty-in-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5528,6 +5645,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/parochialism-of-architectural-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "建筑史的偏狭性（Parochialism of Architectural History）",
+      "name_en": "Parochialism of Architectural History",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/pastoral.md",
       "type": "concept",
       "sub_type": "theory",
@@ -5598,6 +5724,15 @@
       "name_en": "planned-obsolescence",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/planning-primacy.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "以规划为本（Planning as the Basis of Modern Architecture）",
+      "name_en": "Planning as the Basis of Modern Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/poetism.md",
@@ -5695,6 +5830,15 @@
       "sub_type": "concept",
       "title": "早期伊斯兰王公艺术（Princely Art in Early Islam）",
       "name_en": "Princely Art in Early Islam",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/principles-of-the-international-style.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "国际风格的原则（Principles of the International Style）",
+      "name_en": "Principles of the International Style",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6995,6 +7139,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/useful-objects-selection-criteria.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "实用物品评选标准（Useful Objects Selection Criteria）",
+      "name_en": "Useful Objects Selection Criteria",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/useful-work-and-useless-toil.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7063,6 +7216,15 @@
       "sub_type": "theory",
       "title": "设计价值创造论（value creation by design）",
       "name_en": "value creation by design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/vernacular-anticipation-of-modern-technology.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "乡土建筑对现代技术的先声（Vernacular Anticipation of Modern Technology）",
+      "name_en": "Vernacular Anticipation of Modern Technology",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7198,6 +7360,15 @@
       "sub_type": "principle",
       "title": "壁纸整室装饰方案（wall-paper decoration scheme）",
       "name_en": "wall-paper decoration scheme",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/wartime-material-substitution.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "战时材料替代（Wartime Material Substitution）",
+      "name_en": "Wartime Material Substitution",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7630,6 +7801,15 @@
       "sub_type": "movement",
       "title": "德夫采勒（devetsil）",
       "name_en": "devetsil",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/dogon.md",
+      "type": "culture",
+      "sub_type": "other",
+      "title": "多贡人（Dogon）",
+      "name_en": "Dogon",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8642,6 +8822,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/architecture-without-architects-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "无建筑师建筑（展览）（Architecture Without Architects (exhibition)）",
+      "name_en": "Architecture Without Architects (exhibition)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/armory-show.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -8872,6 +9061,15 @@
       "sub_type": "exhibition",
       "title": "「Built in USA: 1932–1944」展览",
       "name_en": "Built in USA: 1932–1944",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/camouflage-for-civilian-defense-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "「民防伪装」展览（Camouflage for Civilian Defense）",
+      "name_en": "Camouflage for Civilian Defense",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10181,6 +10379,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/road-to-victory-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "「胜利之路」展览（Road to Victory）",
+      "name_en": "Road to Victory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/russian-new-design-exhibition-1923.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -10577,6 +10784,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/useful-objects-in-wartime-1942.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“战时实用物品展”（1942）（Useful Objects in Wartime）",
+      "name_en": "Useful Objects in Wartime",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/vesuvius-eruption.md",
       "type": "event",
       "sub_type": "natural_disaster",
@@ -10690,6 +10906,15 @@
       "sub_type": "conference",
       "title": "1912 年制造联盟维也纳年会（Werkbund Vienna Conference, 1912）",
       "name_en": "Werkbund Vienna Conference, 1912",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/what-is-good-design-traveling-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“什么是好设计？”巡回展（What is Good Design?）",
+      "name_en": "What is Good Design?",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11707,6 +11932,15 @@
       "sub_type": "association",
       "title": "工业艺术协会（bond-voor-kunst-in-industrie）",
       "name_en": "bond-voor-kunst-in-industrie",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bowman-brothers.md",
+      "type": "institution",
+      "sub_type": "firm",
+      "title": "鲍曼兄弟（Bowman Brothers）",
+      "name_en": "Bowman Brothers",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15536,6 +15770,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/moma-department-of-circulating-exhibitions.md",
+      "type": "institution",
+      "sub_type": "exhibition_organizer",
+      "title": "现代艺术博物馆巡回展览部（Department of Circulating Exhibitions (MoMA)）",
+      "name_en": "Department of Circulating Exhibitions (MoMA)",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "institution/moma-department-of-industrial-design.md",
+      "type": "institution",
+      "sub_type": "exhibition_organizer",
+      "title": "现代艺术博物馆工业设计部（Department of Industrial Design (MoMA)）",
+      "name_en": "Department of Industrial Design (MoMA)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/moma-design-collection.md",
       "type": "institution",
       "sub_type": "other",
@@ -18902,6 +19154,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/alice-m-carson.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "爱丽丝·M. 卡森（Alice M. Carson）",
+      "name_en": "Alice M. Carson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/aline-chastel.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -20027,6 +20288,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/carl-sandburg.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "卡尔·桑德堡（Carl Sandburg）",
+      "name_en": "Carl Sandburg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/carlo-enrico-rava.md",
       "type": "person",
       "sub_type": "architect",
@@ -20959,6 +21229,15 @@
       "sub_type": "designer",
       "title": "爱德华·S·普赖尔（Edward S. Prior）",
       "name_en": "Edward S. Prior",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/edward-steichen.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "爱德华·斯泰肯（Edward Steichen）",
+      "name_en": "Edward Steichen",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22142,6 +22421,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/george-howe.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "乔治·豪（George Howe）",
+      "name_en": "George Howe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/george-lois.md",
       "type": "person",
       "sub_type": "designer",
@@ -22997,6 +23285,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/harvey-a-anderson.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "哈维·A. 安德森（Harvey A. Anderson）",
+      "name_en": "Harvey A. Anderson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/haryu-ichiro.md",
       "type": "person",
       "sub_type": "theorist",
@@ -23229,6 +23526,15 @@
       "name_en": "henry-luce",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/henry-russell-hitchcock.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "亨利-拉塞尔·希区柯克（Henry-Russell Hitchcock, Jr.）",
+      "name_en": "Henry-Russell Hitchcock, Jr.",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/henry-van-de-velde.md",
@@ -27470,6 +27776,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/otto-haesler.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "奥托·黑斯勒（Otto Haesler）",
+      "name_en": "Otto Haesler",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/otto-korhonen.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -28334,6 +28649,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/raymond-hood.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "雷蒙德·胡德（Raymond Hood）",
+      "name_en": "Raymond Hood",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/raymond-loewy.md",
       "type": "person",
       "sub_type": "designer",
@@ -28447,6 +28771,15 @@
       "sub_type": "political_leader",
       "title": "理查德·约翰·塞登（Richard John Seddon）",
       "name_en": "Richard John Seddon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/richard-neutra.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "理查德·诺伊特拉（Richard Neutra）（Richard J. Neutra）",
+      "name_en": "Richard J. Neutra",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30674,6 +31007,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/william-lescaze.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "威廉·莱斯卡兹（William Lescaze）",
+      "name_en": "William Lescaze",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/william-morris.md",
       "type": "person",
       "sub_type": "designer",
@@ -31853,6 +32195,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/muyu-uray.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "穆尤-乌赖圆形剧场群（Muyu-uray）",
+      "name_en": "Muyu-uray",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/nancy.md",
       "type": "place",
       "sub_type": "city",
@@ -32218,6 +32569,15 @@
       "sub_type": "site",
       "title": "图拉（托尔特克都城）（Tula）",
       "name_en": "Tula",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/underground-village-loyang.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "洛阳地下村落（Underground Village near Loyang）",
+      "name_en": "Underground Village near Loyang",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33235,6 +33595,15 @@
       "sub_type": "printing_process",
       "title": "阿拉伯语整行铸排（arabic-linotype-composition）",
       "name_en": "arabic-linotype-composition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/architectural-model-exhibition.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "建筑模型展示法（Architectural Model Exhibition）",
+      "name_en": "Architectural Model Exhibition",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34616,6 +34985,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/photomural-exhibition-technique.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "摄影壁画展陈技术（Photo-mural Exhibition Technique）",
+      "name_en": "Photo-mural Exhibition Technique",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/piece-mold-casting.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -35372,6 +35750,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/architecture-without-architects-book.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "无建筑师建筑（书）（Architecture Without Architects: An Introduction to Non-Pedigreed Architecture）",
+      "name_en": "Architecture Without Architects: An Introduction to Non-Pedigreed Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/arkhitektura-1927.md",
       "type": "publication",
       "sub_type": "book",
@@ -35667,6 +36054,15 @@
       "name_en": "Elements of Architectural and Spatial Composition",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/built-to-live-in.md",
+      "type": "publication",
+      "sub_type": "pamphlet",
+      "title": "《Built to Live In》（为居住而建）",
+      "name_en": "Built to Live In",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/cabinet-maker-and-upholsterers-guide.md",
@@ -36533,6 +36929,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/housing.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《住房》（Housing）",
+      "name_en": "Housing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/hsin-ching-nien.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -37253,6 +37658,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/modern-architecture-international-exhibition-catalog.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《现代建筑：国际展览》图录（Modern Architecture: International Exhibition）",
+      "name_en": "Modern Architecture: International Exhibition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/modern-review.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -37753,6 +38167,15 @@
       "sub_type": "article",
       "title": "《节奏与句法》（Rhythm and Syntax）",
       "name_en": "Rhythm and Syntax",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/road-to-victory-bulletin.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《Road to Victory》展册（MoMA Bulletin, Vol. IX, No. 5–6）（Road to Victory (The Bulletin of the Museum of Modern Art, Vol. IX, No. 5-6)）",
+      "name_en": "Road to Victory (The Bulletin of the Museum of Modern Art, Vol. IX, No. 5-6)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38873,6 +39296,15 @@
       "confidence": "high"
     },
     {
+      "path": "term/bad-gir.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "巴德吉尔（信德风斗）（Bad-gir (windscoop)）",
+      "name_en": "Bad-gir (windscoop)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/bamum-script.md",
       "type": "term",
       "sub_type": "script",
@@ -39589,6 +40021,15 @@
       "sub_type": "classification",
       "title": "智人（homo-sapiens）",
       "name_en": "homo-sapiens",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/horreo.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "奥雷奥（加利西亚高脚粮仓）（Horreo）",
+      "name_en": "Horreo",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40921,6 +41362,15 @@
       "sub_type": "object_type",
       "title": "讲台（трибуна）（Tribune (Tribuna)）",
       "name_en": "Tribune (Tribuna)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/trulli.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "特鲁利（普利亚圆锥石屋）（Trulli）",
+      "name_en": "Trulli",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

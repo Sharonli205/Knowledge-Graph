@@ -1,0 +1,7 @@
+# 证据：minimum-wage-housing
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-minimum-wage-housing-001 | units/concept/minimum-wage-housing | 问题与方案 | moma-built-to-live-in | L151 | Housing of minimum wage earners is a subject claiming the attention of the nation. Private enterprise, under existing construction methods, realizes a return of but 2% on capital invested. The state and city governments are faced with the problem of subsidizing this type of building. The model with accompanying reports will propose a solution, taking into account lower construction cost while maintaining a high standard of living conditions. | source_claim | book_moma-built-to-live-in | — |
+| evd-minimum-wage-housing-002 | units/concept/minimum-wage-housing | 标准化住宅 | moma-built-to-live-in | L91 | When the units are thus standardized and the houses designed purposely for middle class homes or workers' dwellings, no competitor can enter the field with the modern architect. | source_claim | book_moma-built-to-live-in | — |
+| evd-minimum-wage-housing-003 | units/concept/minimum-wage-housing | 展览报告 | moma-built-to-live-in | L153 | A concise, understandable presentation of plans, construction methods and costs will be prepared for easy access to those visiting the Exhibition. | source_claim | book_moma-built-to-live-in | — |

@@ -65,3 +65,10 @@ location: ""
 **与building**
 - `instantiates`（入）：[弗兰克住宅（Frank House）](../building/frank-house.md)。当时被称为国际风格中最大的住宅
 - `instantiates`（入）：[费城储蓄基金协会大楼（PSFS Building）](../building/psfs-building.md)。1932年国际现代建筑展入选的美国代表作，图录称其至今仍是同类中的佼佼者
+- `instantiates`（入）：[萨伏依别墅（Villa Savoye）](../building/savoye-house.md)。图录将其作为国际风格的住宅典范展出
+
+**与publication**
+- `has_subject`（入）：[《现代建筑：国际展览》图录](../publication/modern-architecture-international-exhibition-catalog.md)。图录以国际风格为展览与论述对象
+
+**与concept**
+- `part_of`（入）：[国际风格的原则（Principles of the International Style）](../concept/principles-of-the-international-style.md)。构成该风格定义中的美学原则

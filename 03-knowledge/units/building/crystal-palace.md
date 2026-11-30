@@ -50,3 +50,6 @@ location: "伦敦海德公园"
 
 **与place**
 - `part_of`（出）：[海德公园](../place/hyde-park.md)。水晶宫建于海德公园内
+
+**与concept**
+- `exemplified_by`（入）：[现代建筑（Modern Architecture）](../concept/modern-architecture.md)。册中称水晶宫是新风格的最初预言

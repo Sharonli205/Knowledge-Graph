@@ -51,3 +51,6 @@ location: ""
 
 **与building**
 - `located_at`（入）：[纳斯卡线条](../building/nazca-lines.md)。位于安第斯南部海岸高原。
+
+**与place**
+- `part_of`（入）：[穆尤-乌赖圆形剧场群](../place/muyu-uray.md)。位于安第斯山区库斯科与马丘比丘之间

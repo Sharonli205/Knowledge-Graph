@@ -51,3 +51,6 @@ location: "New York"
 **与archive**
 - `created_by`（入）：[密斯·凡·德·罗档案馆](../archive/mies-van-der-rohe-archive.md)。最初四十五张建筑图由约翰逊为1947年密斯展收集
 
+**与publication**
+- `authored_by`（入）：[《Built to Live In》（为居住而建）](../publication/built-to-live-in.md)。册子由菲利普·约翰逊为现代艺术博物馆撰写
+

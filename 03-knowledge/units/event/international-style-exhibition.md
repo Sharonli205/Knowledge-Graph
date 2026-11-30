@@ -52,3 +52,6 @@ location: "美国"
 - `successor_of`（入）：[“Bauhaus1919-1928”展览](../event/moma-bauhaus-1919-1928.md)。二者同属MoMA现代建筑系列展览，1932年国际风格展在前
 - `successor_of`（入）：[「Built in USA: 1932–1944」展览](../event/built-in-usa-1932-1944-exhibition.md)。本展延续1932年国际现代建筑展的选例工作，覆盖1932年以来的美国建筑
 
+**与concept**
+- `subject_of`（入）：[国际风格的原则（Principles of the International Style）](../concept/principles-of-the-international-style.md)。图录前言以该组原则解释1932年展览所呈现的国际风格
+
