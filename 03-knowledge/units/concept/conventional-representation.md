@@ -47,6 +47,8 @@ links: []
 **与concept**
 - `part_of`（出）：[装饰通则三十七条](../concept/thirty-seven-propositions.md)。命题13属于卷首三十七条通则
 - `influenced_by`（入）：[自然主义与风格衰落](../concept/decline-through-naturalism.md)。以程式化标准衡量各时代装饰的兴衰
+- `influenced_by`（入）：[程式化须自行再造（活的程式化）](../concept/convention-as-renewed-practice.md)。承接琼斯的程式化命题，但强调程式须由设计者重新制作而非接受现成类型
+- `influenced_by`（入）：[装饰改动中的一致性](../concept/consistency-in-ornament.md)。回应琼斯“越接近自然越不配称装饰”的绝对命题，主张自然与装饰折中
 
 **与publication**
 - `subject_of`（出）：[《装饰法则》（the-grammar-of-ornament）](../publication/the-grammar-of-ornament.md)。全书以程式化程度评判各文明装饰

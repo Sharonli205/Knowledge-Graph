@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1372,
+    "person": 1377,
     "family": 2,
-    "institution": 813,
+    "institution": 815,
     "political_entity": 96,
     "civilization": 15,
     "culture": 122,
     "place": 129,
-    "building": 135,
-    "work": 689,
-    "publication": 367,
+    "building": 136,
+    "work": 696,
+    "publication": 370,
     "archive": 22,
-    "term": 242,
-    "concept": 491,
+    "term": 244,
+    "concept": 525,
     "event": 240,
-    "procedure": 202
+    "procedure": 211
   },
-  "total": 4937,
+  "total": 5000,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -430,6 +430,15 @@
       "sub_type": "domestic",
       "title": "德绍-特尔滕住宅区（Dessau-Törten Housing Estate）",
       "name_en": "Dessau-Törten Housing Estate",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/doges-palace.md",
+      "type": "building",
+      "sub_type": "civic",
+      "title": "威尼斯总督府（Doge's Palace, Venice）",
+      "name_en": "Doge's Palace, Venice",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1622,6 +1631,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/adaptation-to-material.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "自然形式对材料与作法的适应（Adaptation of Natural Form to Material and Workmanship）",
+      "name_en": "Adaptation of Natural Form to Material and Workmanship",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/adding-value-vs-creating-value.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1721,6 +1739,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/animal-forms-in-decoration.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "装饰与纹章中的动物形式（animal forms in decoration and heraldry）",
+      "name_en": "animal forms in decoration and heraldry",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/animals-in-ornament.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "装饰中的动物（Animals in Ornament）",
+      "name_en": "Animals in Ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/anonymous-history.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1775,6 +1811,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/architecture-versus-building.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "建筑与建造之别（Architecture versus Building）",
+      "name_en": "Architecture versus Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/arrested-class.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1807,6 +1852,15 @@
       "sub_type": "theory",
       "title": "艺术作为劳动愉悦的表达（Art as the Expression of Pleasure in Labour）",
       "name_en": "Art as the Expression of Pleasure in Labour",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/art-cannot-be-taught.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "艺术不可教，只能教方法（art cannot be taught）",
+      "name_en": "art cannot be taught",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2077,6 +2131,15 @@
       "sub_type": "concept",
       "title": "闪电战（blitzkrieg）",
       "name_en": "blitzkrieg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/book-cover-design.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "书籍封面设计原则（book-cover design）",
+      "name_en": "book-cover design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2396,6 +2459,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/consistency-in-ornament.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "装饰改动中的一致性（Consistency in the Modification of Nature）",
+      "name_en": "Consistency in the Modification of Nature",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/conspicuous-consumption.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2491,6 +2563,15 @@
       "sub_type": "principle",
       "title": "机械的统制（Control of the Machine）",
       "name_en": "Control of the Machine",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/convention-as-renewed-practice.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "程式化须自行再造（活的程式化）（Convention as Renewed Practice）",
+      "name_en": "Convention as Renewed Practice",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2774,6 +2855,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/decoration-fits-place.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "装饰须合其位（decoration must fit its place）",
+      "name_en": "decoration must fit its place",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/deficiencies-of-style.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3017,6 +3107,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/easel-picture-decorative-relation.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "架上绘画与装饰艺术的关系（easel picture and decorative art）（the relation of the easel picture to decorative art）",
+      "name_en": "the relation of the easel picture to decorative art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/educating-the-masses.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -3040,6 +3139,15 @@
       "sub_type": "theory",
       "title": "“排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)）",
       "name_en": "Effect of Repulsion (Effekt Otalkivaniya)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/elaboration-of-natural-forms.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "自然形式的繁化（The Elaboration of Natural Forms）",
+      "name_en": "The Elaboration of Natural Forms",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3076,6 +3184,15 @@
       "sub_type": "theory",
       "title": "要素组合（Elementary Composition）",
       "name_en": "Elementary Composition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/english-tradition.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "英国家具传统（English tradition in furniture）",
+      "name_en": "English tradition in furniture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3159,6 +3276,15 @@
       "name_en": "faktura",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/false-cheapness.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "虚假的廉价（false cheapness）",
+      "name_en": "false cheapness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/fascist-corporatist-model.md",
@@ -3854,6 +3980,69 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/lamp-of-beauty.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "美之灯（The Lamp of Beauty）",
+      "name_en": "The Lamp of Beauty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/lamp-of-life.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "生命之灯（The Lamp of Life）",
+      "name_en": "The Lamp of Life",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/lamp-of-memory.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "记忆之灯（The Lamp of Memory）",
+      "name_en": "The Lamp of Memory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/lamp-of-obedience.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "服从之灯（The Lamp of Obedience）",
+      "name_en": "The Lamp of Obedience",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/lamp-of-power.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "力量之灯（The Lamp of Power）",
+      "name_en": "The Lamp of Power",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/lamp-of-sacrifice.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "牺牲之灯（The Lamp of Sacrifice）",
+      "name_en": "The Lamp of Sacrifice",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/lamp-of-truth.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "真理之灯（The Lamp of Truth）",
+      "name_en": "The Lamp of Truth",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/language-architecture-composition-analogy.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3870,6 +4059,15 @@
       "name_en": "life-building",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/literalism-in-ornament.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "装饰中的写实主义（直摹自然）（Literalism in Ornament）",
+      "name_en": "Literalism in Ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/literati-aesthetic.md",
@@ -4178,6 +4376,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/modern-conditions-and-sense-of-beauty.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "现代经济条件与美感（modern conditions and the sense of beauty）（modern social and economic conditions and the sense of beauty）",
+      "name_en": "modern social and economic conditions and the sense of beauty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/modern-girl.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4246,6 +4453,15 @@
       "sub_type": "concept",
       "title": "发展方案（national-policy）",
       "name_en": "national-policy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/nature-as-starting-point.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "自然是装饰的起点而非终点（Nature as the Starting-Point, Not the End, of Ornament）",
+      "name_en": "Nature as the Starting-Point, Not the End, of Ornament",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4421,6 +4637,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/operative-deceit.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "操作性欺骗（Operative Deceit）",
+      "name_en": "Operative Deceit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/organic-architecture.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4462,6 +4687,24 @@
       "sub_type": "concept",
       "title": "东方主义（orientalism）",
       "name_en": "orientalism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/ornament-symbolic-constructive.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "装饰的两种起源：象征与构造（symbolic and constructive ornament）（symbolic and constructive origins of ornament）",
+      "name_en": "symbolic and constructive origins of ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/ornamental-plant-repertoire.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "装饰植物母题的狭窄谱系（The Narrow Repertoire of Ornamental Plant Motifs）",
+      "name_en": "The Narrow Repertoire of Ornamental Plant Motifs",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4543,6 +4786,15 @@
       "sub_type": "concept",
       "title": "个性化（personalization）",
       "name_en": "personalization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/picturesque-as-parasitical-sublimity.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "如画作为寄生的崇高（Picturesque as Parasitical Sublimity）",
+      "name_en": "Picturesque as Parasitical Sublimity",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4916,6 +5168,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/restoration-as-destruction.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "修复即毁灭（Restoration as Destruction）",
+      "name_en": "Restoration as Destruction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/restoration-controversy.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4957,6 +5218,15 @@
       "sub_type": "concept",
       "title": "罗马法（Roman law）",
       "name_en": "Roman law",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/room-and-furniture.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "房间与家具一体（room and furniture as one design）",
+      "name_en": "room and furniture as one design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5105,6 +5375,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/simplification-of-natural-forms.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "自然形式的简化（The Simplification of Natural Forms）",
+      "name_en": "The Simplification of Natural Forms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/simultanism.md",
       "type": "concept",
       "sub_type": "theory",
@@ -5137,6 +5416,15 @@
       "sub_type": "concept",
       "title": "社会凝聚器（The Social Condenser）",
       "name_en": "Social Condenser",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/social-function-of-art.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "艺术的社会功能（social function of art）",
+      "name_en": "social function of art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5627,6 +5915,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/tradition-in-design.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "设计中的传统（Tradition in Design）",
+      "name_en": "Tradition in Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/transnational-beauty-imagery.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5713,6 +6010,15 @@
       "sub_type": "concept",
       "title": "单元家具（unit furniture）",
       "name_en": "Unit Furniture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/unity-of-the-arts.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "艺术的统一与互助（unity of the arts）",
+      "name_en": "unity of the arts",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5893,6 +6199,15 @@
       "sub_type": "ideology",
       "title": "侘寂（wabi）",
       "name_en": "wabi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/wall-paper-decoration-scheme.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "壁纸整室装饰方案（wall-paper decoration scheme）",
+      "name_en": "wall-paper decoration scheme",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11819,6 +12134,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/garden-city-association.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "田园城市协会（Garden City Association）",
+      "name_en": "Garden City Association",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/gatepac.md",
       "type": "institution",
       "sub_type": "association",
@@ -15905,6 +16229,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/the-fifteen.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "“十五人”协会（the Fifteen）",
+      "name_en": "the Fifteen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/thonet.md",
       "type": "institution",
       "sub_type": "company",
@@ -19150,6 +19483,15 @@
       "sub_type": "designer",
       "title": "爱德华·潘菲尔德（Edward Penfield）",
       "name_en": "Edward Penfield",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/edward-s-prior.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "爱德华·S·普赖尔（Edward S. Prior）",
+      "name_en": "Edward S. Prior",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24473,6 +24815,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/may-morris.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "梅·莫里斯（May Morris）",
+      "name_en": "May Morris",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/mehmed-ii.md",
       "type": "person",
       "sub_type": "political_leader",
@@ -26309,6 +26660,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/reginald-blomfield.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "雷金纳德·布洛姆菲尔德（Reginald Blomfield）",
+      "name_en": "Reginald Blomfield",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/rem-koolhaas.md",
       "type": "person",
       "sub_type": "architect",
@@ -27101,6 +27461,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/somers-clarke.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "萨默斯·克拉克（Somers Clarke）",
+      "name_en": "Somers Clarke",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sonia-delaunay.md",
       "type": "person",
       "sub_type": "designer",
@@ -27196,6 +27565,15 @@
       "sub_type": "official",
       "title": "史蒂芬·塔伦茨（stephen-tallents）",
       "name_en": "stephen-tallents",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/stephen-webb.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "斯蒂芬·韦布（Stephen Webb）",
+      "name_en": "Stephen Webb",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31025,6 +31403,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/artistic-dyeing.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "艺术染色（artistic dyeing）",
+      "name_en": "artistic dyeing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/assembly-line-body-production.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -31219,6 +31606,15 @@
       "sub_type": "craft_technique",
       "title": "脱胎漆器（bodiless lacquer ware）",
       "name_en": "bodiless lacquer ware",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/bookbinding.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "书籍装订（bookbinding）",
+      "name_en": "bookbinding",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31574,6 +31970,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/gesso-work.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "石膏装饰工艺（gesso work）",
+      "name_en": "gesso work",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/glass-blowing.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -31709,6 +32114,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/intarsia.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "细木镶嵌（intarsia）",
+      "name_en": "intarsia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/interchangeable-parts.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -31777,6 +32191,15 @@
       "sub_type": "printing_process",
       "title": "日本木版彩印（japanese-colour-woodblock）",
       "name_en": "japanese-colour-woodblock",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/japanning.md",
+      "type": "procedure",
+      "sub_type": "finishing_process",
+      "title": "日本漆涂装（japanning）",
+      "name_en": "Japanning",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32366,6 +32789,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/rules-of-perspective.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "透视绘图规则（Rules of Perspective）",
+      "name_en": "Rules of Perspective",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/scientific-organization-of-artistic-labour.md",
       "type": "procedure",
       "sub_type": "other",
@@ -32407,6 +32839,15 @@
       "sub_type": "printing_process",
       "title": "丝网印刷（serigraphy）",
       "name_en": "serigraphy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/sgraffito-work.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "灰泥刻划工艺（sgraffito）",
+      "name_en": "sgraffito",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32515,6 +32956,24 @@
       "sub_type": "design_method",
       "title": "流线型设计（streamlining）",
       "name_en": "streamlining",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/study-of-ornament.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "装饰学习法（自然与旧作并行）（Method of Studying Ornament）",
+      "name_en": "Method of Studying Ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/subscription-publication-director.md",
+      "type": "procedure",
+      "sub_type": "retail_method",
+      "title": "《指导》的订阅出版（Subscription publication of The Director）",
+      "name_en": "Subscription publication of The Director",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32985,6 +33444,15 @@
       "name_en": "artisans-du-quebec",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/arts-and-crafts-essays-1893.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《Arts and Crafts Essays》（1893）",
+      "name_en": "Arts and Crafts Essays",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/arts-and-crafts-journal-melbourne.md",
@@ -34013,6 +34481,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/ideals-in-art-1905.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《理想中的艺术》（Ideals in Art）（Ideals in Art: Papers Theoretical, Practical, Critical）",
+      "name_en": "Ideals in Art: Papers Theoretical, Practical, Critical",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/il-risorgimento-grafico.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -34738,6 +35215,15 @@
       "sub_type": "manifesto",
       "title": "穆特修斯《制造联盟的目标》（节选）（Aims of the Werkbund (excerpt)）",
       "name_en": "Aims of the Werkbund (excerpt)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/nature-in-ornament.md",
+      "type": "publication",
+      "sub_type": "textbook",
+      "title": "《装饰中的自然》（Nature in Ornament）",
+      "name_en": "Nature in Ornament",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36623,11 +37109,29 @@
       "confidence": "medium"
     },
     {
+      "path": "term/five-orders-of-architecture.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "建筑五柱式（Five Orders of Architecture）",
+      "name_en": "Five Orders of Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/four-famous-embroideries.md",
       "type": "term",
       "sub_type": "classification",
       "title": "四大名绣（four famous embroideries）",
       "name_en": "four famous embroideries",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/fretwork.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "镂空饰带（fretwork）",
+      "name_en": "Fretwork",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39431,6 +39935,24 @@
       "confidence": "medium"
     },
     {
+      "path": "work/china-case.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "瓷器橱（China Case）",
+      "name_en": "China Case",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/chinese-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "中国式椅子（Chinese Chair）",
+      "name_en": "Chinese Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/chinese-junk.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -39742,6 +40264,15 @@
       "sub_type": "poster",
       "title": "《日本酒馆》（Divan Japonais）",
       "name_en": "Divan Japonais",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/dome-bed.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "穹顶床（Dome-Bed）",
+      "name_en": "Dome-Bed",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40340,6 +40871,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/french-commode-table.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "法式多屉柜桌（French Commode Table）",
+      "name_en": "French Commode Table",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/fuhao-ivory-cup.md",
       "type": "work",
       "sub_type": "sculpture",
@@ -40435,6 +40975,15 @@
       "sub_type": "ceramic",
       "title": "供春壶（Gong Chun teapot）",
       "name_en": "Gong Chun teapot",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/gothic-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "哥特式椅子（Gothic Chair）",
+      "name_en": "Gothic Chair",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41407,6 +41956,15 @@
       "sub_type": "vehicle",
       "title": "自由轮（Liberty Ship）",
       "name_en": "Liberty Ship",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/library-book-case.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "图书馆书柜（Library Book-Case）",
+      "name_en": "Library Book-Case",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42730,6 +43288,15 @@
       "sub_type": "furniture",
       "title": "旋转皮革椅（Revolving Leather Chair）",
       "name_en": "Revolving Leather Chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/ribband-back-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "缎带背椅（Ribband-back Chair）",
+      "name_en": "Ribband-back Chair",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

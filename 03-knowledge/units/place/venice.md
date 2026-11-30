@@ -50,3 +50,6 @@ location: ""
 **与institution**
 - `located_at`（入）：[威尼斯军械厂](../institution/venetian-arsenal.md)。威尼斯军械厂是威尼斯共和国的国有造船厂
 - `located_at`（入）：[阿尔丁出版社](../institution/aldine-press.md)。他在1494年成立了阿尔丁出版社，威尼斯成为意大利印刷业的中心
+
+**与building**
+- `located_at`（入）：[威尼斯总督府](../building/doges-palace.md)。总督府位于威尼斯

@@ -51,3 +51,16 @@ links: []
 **与culture**
 - `has_subject`（出）：[艺术与手工艺运动（arts-and-crafts-movement）](../culture/arts-and-crafts-movement.md)。其手工制作与制作之喜悦的教义成为艺术与手工艺运动的理论源头
 
+**与concept**
+- `subject_of`（入）：[牺牲之灯](../concept/lamp-of-sacrifice.md)。《建筑七灯》第一章的主题
+- `subject_of`（入）：[真理之灯](../concept/lamp-of-truth.md)。《建筑七灯》第二章的主题
+- `subject_of`（入）：[力量之灯](../concept/lamp-of-power.md)。《建筑七灯》第三章的主题
+- `subject_of`（入）：[美之灯](../concept/lamp-of-beauty.md)。《建筑七灯》第四章的主题
+- `subject_of`（入）：[生命之灯](../concept/lamp-of-life.md)。《建筑七灯》第五章的主题
+- `subject_of`（入）：[记忆之灯](../concept/lamp-of-memory.md)。《建筑七灯》第六章的主题
+- `subject_of`（入）：[服从之灯](../concept/lamp-of-obedience.md)。《建筑七灯》第七章的主题
+- `subject_of`（入）：[建筑与建造之别](../concept/architecture-versus-building.md)。《建筑七灯》开篇的论域界定
+- `subject_of`（入）：[修复即毁灭](../concept/restoration-as-destruction.md)。《建筑七灯》第六章的核心论点之一
+- `subject_of`（入）：[操作性欺骗](../concept/operative-deceit.md)。《建筑七灯》第二章的一节
+- `subject_of`（入）：[如画作为寄生的崇高](../concept/picturesque-as-parasitical-sublimity.md)。《建筑七灯》第六章的一节
+

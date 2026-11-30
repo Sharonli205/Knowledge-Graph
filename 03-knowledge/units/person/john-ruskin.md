@@ -68,3 +68,14 @@ location: ""
 - `proposed_by`（入）：[哥特形式定义（尖拱、山墙与叶饰）](../concept/gothic-form.md)。拉斯金逐步提出哥特形式的最终定义
 - `influenced_by`（入）：[艺术的民主（人民的艺术）](../concept/democracy-of-art.md)。莫里斯自称在艺术与劳动问题上只是重复拉斯金《哥特的天性》中的观点
 - `influenced_by`（入）：[艺术作为劳动愉悦的表达](../concept/art-as-pleasure-in-labour.md)。莫里斯自承其说只是拉斯金《哥特的天性》的回声
+- `proposed_by`（入）：[牺牲之灯](../concept/lamp-of-sacrifice.md)。罗斯金在第一章提出并论证牺牲之灯
+- `proposed_by`（入）：[真理之灯](../concept/lamp-of-truth.md)。罗斯金在第二章提出真理之灯
+- `proposed_by`（入）：[力量之灯](../concept/lamp-of-power.md)。罗斯金在第三章提出力量之灯
+- `proposed_by`（入）：[美之灯](../concept/lamp-of-beauty.md)。罗斯金在第四章提出美之灯
+- `proposed_by`（入）：[生命之灯](../concept/lamp-of-life.md)。罗斯金在第五章提出生命之灯
+- `proposed_by`（入）：[记忆之灯](../concept/lamp-of-memory.md)。罗斯金在第六章提出记忆之灯
+- `proposed_by`（入）：[服从之灯](../concept/lamp-of-obedience.md)。罗斯金在第七章提出服从之灯
+- `proposed_by`（入）：[建筑与建造之别](../concept/architecture-versus-building.md)。罗斯金在第一章开篇提出建筑与建造的区分
+- `proposed_by`（入）：[修复即毁灭](../concept/restoration-as-destruction.md)。罗斯金在记忆之灯中提出反修复论
+- `proposed_by`（入）：[操作性欺骗](../concept/operative-deceit.md)。罗斯金在真理之灯中提出操作性欺骗
+- `proposed_by`（入）：[如画作为寄生的崇高](../concept/picturesque-as-parasitical-sublimity.md)。罗斯金在记忆之灯中提出寄生性崇高的如画理论

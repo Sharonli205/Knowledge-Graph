@@ -51,3 +51,6 @@ location: ""
 
 **与institution**
 - `founder_of`（出）：[丹弗印刷厂](../institution/doves-press.md)。科布登-桑德森与沃克1900年创办丹弗印刷厂
+
+**与procedure**
+- `procedure_used_by`（入）：[书籍装订](../procedure/bookbinding.md)。Cobden-Sanderson 以装订为业并在文中详述其工序

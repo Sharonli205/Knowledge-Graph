@@ -44,4 +44,5 @@ links: []
 
 **与publication**
 - `has_subject`（入）：[《装饰设计原理》](../publication/principles-of-decorative-design.md)。第一章论埃及与哥特装饰的象征性
+- `has_subject`（入）：[《装饰中的自然》](../publication/nature-in-ornament.md)。第十四章论象征装饰及其与艺术的关系
 

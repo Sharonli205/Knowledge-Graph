@@ -1,0 +1,7 @@
+# 证据：rules-of-perspective
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-rules-of-perspective-001 | units/procedure/rules-of-perspective | 画法步骤 | chippendale-gentleman-and-cabinet-makers-director-1754 | L627 | To draw a Chair (fig. III.) in Perfective, you must first draw the ground line E, then draw the horizontal line F, then mark your point of fight O, from thence set off eight feet fix inches to V, the point of distance | basic_fact | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |
+| evd-rules-of-perspective-002 | units/procedure/rules-of-perspective | 画法步骤 | chippendale-gentleman-and-cabinet-makers-director-1754 | L647 | TO draw a Drefling-Table in Perfpective, draw the line CAB; then from A to B fet off the length of your Table with its mouldings, and the recefs for the knees as you fee specified | basic_fact | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |
+| evd-rules-of-perspective-003 | units/procedure/rules-of-perspective | 画法步骤 | chippendale-gentleman-and-cabinet-makers-director-1754 | L663 | TO draw a Book-Cafe in Perpective, draw the line A, and fet off the length of your Book-Cafe with its mouldings, and the depth of it on the fame line | basic_fact | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |

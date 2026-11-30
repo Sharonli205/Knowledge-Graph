@@ -49,3 +49,6 @@ links: []
 **与person**
 - `proposed_by`（出）：[威廉·莫里斯（william-morris）](../person/william-morris.md)。莫里斯以第一人称提出反修复立场并代表“我们”发言
 
+**与concept**
+- `predecessor_of`（入）：[修复即毁灭](../concept/restoration-as-destruction.md)。罗斯金1849年的反修复论先于莫里斯19世纪后期的修复之争；非直接师承
+

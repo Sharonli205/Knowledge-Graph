@@ -48,3 +48,6 @@ location: ""
 - `member_of`（入）：[阿瑟·赫吉特·马克穆多](../person/arthur-heygate-mackmurdo.md)。马克穆多为手工艺复兴运动中有影响者
 - `member_of`（入）：[查尔斯·罗伯特·阿什比](../person/c-r-ashbee.md)。阿什比为手工艺复兴运动中有影响成员
 - `member_of`（入）：[威廉·理查德·莱斯比](../person/w-r-lethaby.md)。莱斯比为艺术工作者协会创办者之一
+
+**与institution**
+- `predecessor_of`（入）：[“十五人”协会（the Fifteen）](../institution/the-fifteen.md)。该小团体后来被艺术工作者协会吸收

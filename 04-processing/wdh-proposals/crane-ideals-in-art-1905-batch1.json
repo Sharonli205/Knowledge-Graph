@@ -1,0 +1,394 @@
+{
+  "batch": "crane-ideals-in-art-1905-batch1",
+  "source_ids": ["crane-ideals-in-art-1905"],
+  "items": [
+    {
+      "slug": "ideals-in-art-1905",
+      "title_zh": "《理想中的艺术》（Ideals in Art）",
+      "name_en": "Ideals in Art: Papers Theoretical, Practical, Critical",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Ideals in Art", "Ideals in Art: Papers Theoretical, Practical, Critical", "理想中的艺术"],
+      "location": "London",
+      "description_zh": "瓦尔特·克兰1905年在伦敦由George Bell & Sons出版的文集，副题为“理论、实践与批评论文”。书中所收文章写于不同时期，多数曾在艺术工作者协会宣读，也有部分以讲座或期刊文章形式发表。其中论工艺美术运动的一篇，是应艺术与手工艺展览协会展览期间的系列讲座而作，并首次完整印行。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "瓦尔特·克兰（Walter Crane）"},
+        {"field": "出版者", "value": "London: George Bell & Sons"},
+        {"field": "出版年份", "value": "1905"},
+        {"field": "体裁", "value": "文集（collected papers）"},
+        {"field": "内容范围", "value": "艺术理论、实践与批评文章，多与工艺美术运动、装饰设计及艺术教育有关"}
+      ],
+      "context": "书名页、序言与目录；序言说明各篇的写作与发表缘起。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "书名页给出完整书名、作者与出版者，序言说明其为汇编成书的论文集，具备可识别的书目身份"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "书名", "span": "L30", "quote": "IDEALS·IN·ART: PAPERS·THEORETICAL·PRACTICAL·CRITICAL BY·WALTER·CRANE", "scope": "entity_identity_only"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "作者", "span": "L30", "quote": "BY·WALTER·CRANE", "scope": "bibliographic_fact"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "出版信息", "span": "L33", "quote": "LONDON: GEORGE·BELL·&SONS:19°5", "scope": "bibliographic_fact"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "成书方式", "span": "L40", "quote": "THE collected papers which form this book have been written at different times, and in the intervals of other work.", "scope": "bibliographic_fact"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "篇目缘起", "span": "L44", "quote": "Of the former, the one upon the Arts and Crafts movement was prepared for and read as one of a series of lectures given during a recent exhibition of the Arts and Crafts Exhibition Society, and is now for the first time printed in its entirety.", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/walter-crane", "note": "书名页署名作者为 Walter Crane"},
+        {"predicate": "has_subject", "target": "culture/arts-and-crafts-movement", "note": "文集中论工艺美术运动的文章为全书核心篇目之一"}
+      ]
+    },
+    {
+      "slug": "gesso-work",
+      "title_zh": "石膏装饰工艺（gesso work）",
+      "name_en": "gesso work",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["gesso", "Gesso Duro", "石膏装饰", "gesso 工艺"],
+      "location": "",
+      "description_zh": "克兰所述介于绘画与雕塑之间的装饰工艺：以白垩粉、胶、亚麻籽油与少量树脂调成膏状，用长尖貂毛笔在木板上滴、拖、堆出浮雕纹样。精细家具与小型嵌板宜用Gesso Duro，其干后坚硬，可再堆叠或修整。克兰强调材料自身有最适合的纹样倾向，艺人应顺其特性而非掩饰。",
+      "description_en": "",
+      "body": [
+        {"field": "工艺定位", "value": "介于绘画与雕塑之间的装饰工艺"},
+        {"field": "主要材料", "value": "白垩粉（whitening）、胶或明胶、熟亚麻籽油、少量树脂"},
+        {"field": "工具", "value": "长尖貂毛笔（rigger）或小水彩笔"},
+        {"field": "适用对象", "value": "家具、小嵌板、画框、壁面与檐壁等"}
+      ],
+      "context": "《论石膏装饰中镀金的使用》一文，L2042起论gesso的性质，L2060—L2112述材料配方与刷绘方法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专文连续说明gesso的定位、配方、施工步骤与材料特性，构成可重复的工艺程序"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "工艺定位", "span": "L2042", "quote": "DECORATIVE design in gesso stands, it may be said, midway between painting and sculpture, partaking in its variations of the characters of each in turn—the child or younger sister of both, holding, as it were, the hands of each, playful, light-hearted, familiar, associated in its time with all kinds of domestic furniture and adornment.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "材料配方", "span": "L2062", "quote": "It is a mixture of whitening soaked in cold water till quite soft, glue or gelatine, boiled linseed oil, and a little resin, mixed well together to the consistency of cream.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "底板处理", "span": "L2064", "quote": "Supposing it is desired to work a design on a panel of wood, the wood had best have a coat of shellac or varnish first.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "刷绘方法", "span": "L2074", "quote": "lightly dropping the gesso from the point of the brush or slowly dragging it, so that the gesso may flow from its point, as the design may require, and adding more of the paste where greater relief is required.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "材料特性", "span": "L2112", "quote": "experience soon teaches us that it has its own most fitting characteristics and tendencies in ornament.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "book-cover-design",
+      "title_zh": "书籍封面设计原则（book-cover design）",
+      "name_en": "book-cover design",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["book-cover design", "designing of book-covers", "书籍封面设计"],
+      "location": "",
+      "description_zh": "克兰关于书籍封面作为表面设计领域的原则：封面首先是受矩形边界限定的平面，设计应从文字的排布到最繁复的烫金纹样都承认这一角性。封面设计成功与否，最终以“能否与它长期相处”为标准，而非仅求一时夺目。",
+      "description_en": "",
+      "body": [
+        {"field": "设计领域", "value": "书籍封面作为表面设计（surface design）"},
+        {"field": "形式条件", "value": "矩形边界决定文字、图版与纹样的尺度与排布"},
+        {"field": "核心原则", "value": "表达或承认封闭矩形的角性"},
+        {"field": "最终检验", "value": "“Can you live with it?”——能否长期相处"}
+      ],
+      "context": "《论书籍封面的设计》一文，L1855起提出封面作为设计领域，L1867—L1869论矩形，L1932提出最终检验。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专文连续提出封面设计的条件、形式原则与评价标准，构成可独立成条的设计原则"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "设计领域", "span": "L1855", "quote": "THE book-cover, as a field for surface design, appears at first sight to offer in its many varieties a less restricted field for invention than perhaps any portable object of common use which demands the attention of a decorator.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "矩形条件", "span": "L1867", "quote": "The rectangularity, however, is what will influence the designer, from the spacing of his block or tablet of lettering, to the intricate arabesque of the most elaborate gold tooling.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "角性表达", "span": "L1869", "quote": "The best cover designs are those, to my mind, wherein the feeling of the angularity of the enclosure is expressed or acknowledged in this way, but of course it may be felt and expressed in a variety of ways.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "最终检验", "span": "L1932", "quote": "The final test of all design, and especially design of book-covers—the apparel of our companions and friendly counsellors—seems to be wrapped up in the question: “Can you live with it?”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在本文中系统提出书籍封面设计原则"},
+        {"predicate": "part_of", "target": "culture/arts-and-crafts-movement", "note": "属于工艺美术运动对日常器物表面设计的理论讨论"}
+      ]
+    },
+    {
+      "slug": "ornament-symbolic-constructive",
+      "title_zh": "装饰的两种起源：象征与构造（symbolic and constructive ornament）",
+      "name_en": "symbolic and constructive origins of ornament",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["symbolic and constructive ornament", "two sources of ornament", "装饰的象征与构造起源"],
+      "location": "",
+      "description_zh": "克兰把装饰的意义来源分为两种：象征的与构造的。古典建筑中的齿饰、蛋箭饰、扭索饰等，可追溯到原始木构；而线条本身因方向、结构与性质不同，携带确定的意义。二者之外，线是装饰的重要元素。",
+      "description_en": "",
+      "body": [
+        {"field": "象征来源", "value": "符号、宗教信仰与纹章等赋予装饰意义"},
+        {"field": "构造来源", "value": "齿饰、蛋箭饰、扭索饰等源自原始木构与编织"},
+        {"field": "线的意义", "value": "水平、垂直、角形、波浪线等因方向与性质不同而携带不同意义"}
+      ],
+      "context": "《论装饰及其意义》一文，L922提出两种来源，L924举例，L932论线。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落明确区分装饰的两种意义来源并给出例证，构成可独立成条的理论"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "两种来源", "span": "L922", "quote": "There appear to me to be two sources of derivation or meaning in ornament; the Symbolic, which I have touched upon, and the Constructive.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "构造来源", "span": "L924", "quote": "To the latter may be traced many of the forms in use as enrichments in the various orders of classical architecture, which owe their origin to primitive wooden structures, such as the dentil, the egg and tongue, the guilloche, etc.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "线的意义", "span": "L932", "quote": "the association of restfulness with horizontal lines, and ornament constructed upon such lines; the suggestion of fixity and solidity by the use of horizontals with verticals; the stern and logical character given to a design in which only angular forms are used; the expression of movement by the waved or meandering line", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在本文中提出装饰的象征与构造两种来源"},
+        {"predicate": "part_of", "target": "culture/arts-and-crafts-movement", "note": "属于工艺美术运动对装饰本质与历史来源的理论探讨"}
+      ]
+    },
+    {
+      "slug": "wall-paper-decoration-scheme",
+      "title_zh": "壁纸整室装饰方案（wall-paper decoration scheme）",
+      "name_en": "wall-paper decoration scheme",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["wall-paper decoration", "wall-paper schemes", "壁纸装饰方案"],
+      "location": "",
+      "description_zh": "克兰把壁纸视为可提供整室墙面方案的材料，可同时处理墙场、檐壁、护墙与天花。壁纸与平涂并列为普通市民住宅室内壁画装饰的主要方法。整室设计的关键在于各部分之间保持关系，否则便沦为花纹与颜色的拼凑。",
+      "description_en": "",
+      "body": [
+        {"field": "方案范围", "value": "墙场（field）、檐壁（frieze）、护墙（dado）、天花（ceiling）"},
+        {"field": "适用对象", "value": "普通市民住宅的室内墙面装饰"},
+        {"field": "核心原则", "value": "各部分之间保持关系（relationship）"},
+        {"field": "失败状态", "value": "互冲突的花纹与颜色拼凑（patchwork）"}
+      ],
+      "context": "《住宅装饰随想》一文，L1371论壁纸整室方案，L1435—L1437论关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源连续讨论壁纸如何构成整室墙面方案及其关系原则，构成可独立成条的设计观念"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "方案范围", "span": "L1371", "quote": "Complete schemes for wall decorations (including field, frieze, dado, and ceiling), can, however, be had in wall-paper, which, with plain painting for the modest citizen, remains the chief method of interior mural decoration.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "关系原则", "span": "L1435", "quote": "one's aim has been to balance the different quantities of pattern in the different parts, and to re-echo the leading lines, masses, and colours by different expedients, so as to keep an essential relationship between each part.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "关系的重要性", "span": "L1437", "quote": "Relationship is, of course, the essential in all decoration, otherwise it becomes a patchwork of conflicting pattern and colour.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在住宅装饰论文中提出壁纸整室方案原则"},
+        {"predicate": "part_of", "target": "culture/arts-and-crafts-movement", "note": "属于工艺美术运动对家庭室内整体装饰的实践理论"}
+      ]
+    },
+    {
+      "slug": "easel-picture-decorative-relation",
+      "title_zh": "架上绘画与装饰艺术的关系（easel picture and decorative art）",
+      "name_en": "the relation of the easel picture to decorative art",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["easel picture and decorative art", "mural feeling", "架上绘画与装饰艺术"],
+      "location": "",
+      "description_zh": "克兰认为，架上绘画若被恰当安置，并以“壁画感”（mural feeling）处理，仍可成为装饰的最高形态。真正的装饰不在使用何种纹样单位，而在比例、安排与分配。壁画感包括平面的处理、简化的色面、低而纯的色彩，以及构图结构中的装饰尊严。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "架上绘画经恰当安置与壁画感处理，可成为装饰的最高形态"},
+        {"field": "装饰的本质", "value": "比例、安排与分配，而非特定纹样单位"},
+        {"field": "壁画感", "value": "平面处理、简化色面、低而纯的色彩、构图中的装饰尊严"},
+        {"field": "悬挂原则", "value": "画中地平线或灭点应与观者眼睛齐平"}
+      ],
+      "context": "《架上绘画与装饰艺术的关系》一文，L2199提出主张，L2205—L2207论装饰本质与壁画感，L2229论悬挂。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专文连续论证架上绘画与装饰艺术的关系，并界定壁画感，构成可独立成条的理论"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "核心主张", "span": "L2199", "quote": "I am still of the opinion that the easel picture, properly considered and placed in its right relationship to its surroundings, by judicious treatment and hanging, and above all by a certain mural feeling, may be the acme of decoration.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "装饰的本质", "span": "L2205", "quote": "This seems to point to the fact that true decoration lies rather in the sense of proportion and arrangement or distribution than in the use of particular units of ornament, styles, colours, or materials, and that one may destroy decorative effect by the very means of decoration", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "壁画感", "span": "L2207", "quote": "What is really comprehended by the phrase is appropriate treatment, or mural feeling.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "悬挂原则", "span": "L2229", "quote": "the placing of the picture so that its horizon or vanishing point shall be on a level with the eye of the spectator.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在本文中提出架上绘画的装饰关系与壁画感理论"},
+        {"predicate": "part_of", "target": "culture/arts-and-crafts-movement", "note": "属于工艺美术运动反对绘画与装饰分离的理论"}
+      ]
+    },
+    {
+      "slug": "art-cannot-be-taught",
+      "title_zh": "艺术不可教，只能教方法（art cannot be taught）",
+      "name_en": "art cannot be taught",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["teaching of art", "art teaching", "艺术不可教"],
+      "location": "",
+      "description_zh": "克兰的艺术教育观：艺术本身不能教，能教的是素描、绘画、雕刻、塑造、构造等方法，以及其中的逻辑与原则；但原创思想与表达的力量不能由教学给予。艺术还依赖对美的感受力与有利的生活环境，因此艺术不可与生活分离。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "艺术本身不可教；可教的是方法与原则"},
+        {"field": "不可教者", "value": "原创思想与表达的力量"},
+        {"field": "前提条件", "value": "对美的感受力，以及有利于其生长的生活环境"},
+        {"field": "教育推论", "value": "艺术不可与生活分离"}
+      ],
+      "context": "《论艺术的教学》与《论艺术教学方法》两文，L444开篇提出核心主张，L458—L460论条件，L530论艺术与生活。",
+      "controversy": "克兰反对把艺术教育化约为可传授的技术训练，强调其不可教的部分与生活条件。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续论述明确提出艺术不可教、只能教方法的命题，并说明其条件与推论"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "核心主张", "span": "L444", "quote": "THE teaching of Art! Well, to begin with, you cannot teach it. You can teach certain methods of drawing and painting, carving, modelling, construction, what not—you can teach the words, you can teach the logic and principles, but you cannot give the power of original thought and expression in them.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "环境条件", "span": "L458", "quote": "As we cannot see colour without light, neither can we expect sensibility to beauty to grow up naturally amid sordid and depressing surroundings.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "前提条件", "span": "L460", "quote": "To begin with, then, before we can have art we must have sensibility to beauty, and before we can have either we must have conditions which favour their existence and growth.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "艺术与生活", "span": "L530", "quote": "for we should then find that art was not separable from life.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在艺术教学论文中提出这一主张"},
+        {"predicate": "part_of", "target": "culture/arts-and-crafts-movement", "note": "属于工艺美术运动对艺术教育目的与方法的反思"}
+      ]
+    },
+    {
+      "slug": "social-function-of-art",
+      "title_zh": "艺术的社会功能（social function of art）",
+      "name_en": "social function of art",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["social function of art", "art and society", "艺术的社会功能"],
+      "location": "",
+      "description_zh": "克兰主张艺术具有重大社会功能：即使艺术只以自身完善为目的，它仍是个体最个人化形式中的共同体产物，是时代与社会的表现。艺术的存在本身即是社会生活的证据，而对艺术的垄断与对土地及生存手段的垄断相连。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "艺术具有重大社会功能"},
+        {"field": "艺术来源", "value": "艺术是共同体与时代的产物"},
+        {"field": "历史证据", "value": "艺术的存在本身即社会生活的证据"},
+        {"field": "批判对象", "value": "艺术垄断与土地、生存手段垄断相连"}
+      ],
+      "context": "《论艺术的社会与伦理意义》一文，L426—L428提出艺术的社会功能与共同体来源，L817与L864论艺术作为社会记录及艺术垄断。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续论述提出艺术的社会功能、共同体来源与反垄断主张，构成可独立成条的观念"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "核心主张", "span": "L426", "quote": "And, surely, art has a great social function, even though it may have no conscious aim but its own perfecting.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "共同体来源", "span": "L428", "quote": "Even in its most individual form it is a product of the community—of its age, and it is always impossible to say how many remote and mixed elements are combined to form that complex organism—an artistic temperament.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "社会记录", "span": "L817", "quote": "THE very existence of art in any form among a people is itself evidence of some kind of social life; and, indeed, as regards pre-historic or ancient life, is often the only record left of life at all.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "艺术垄断", "span": "L864", "quote": "Where there has been monopoly of art, and large masses of the people (the workers whose “surplus value” really pays for it) have been excluded from, or deprived of, its enjoyment and socializing influence, is it wonderful that monopoly in art should follow monopoly of land and the means of subsistence?", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在本文中系统论述艺术的社会功能"},
+        {"predicate": "part_of", "target": "culture/arts-and-crafts-movement", "note": "属于工艺美术运动将艺术与社会生活联系起来的理论"}
+      ]
+    },
+    {
+      "slug": "modern-conditions-and-sense-of-beauty",
+      "title_zh": "现代经济条件与美感（modern conditions and the sense of beauty）",
+      "name_en": "modern social and economic conditions and the sense of beauty",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["modern social and economic conditions", "sense of beauty", "现代经济条件与美感"],
+      "location": "",
+      "description_zh": "克兰认为现代生活条件破坏美感，因为美需要和谐、比例、平衡、单纯与形式色彩的魅力，而多数人却在为生存奔波。他进一步主张社会状况是经济条件的产物，财产所有制决定社会生活的形式，因此审美改革不能先于以社会主义为名的更大经济变革。",
+      "description_en": "",
+      "body": [
+        {"field": "诊断", "value": "现代生活条件破坏美感"},
+        {"field": "美的要素", "value": "和谐、比例、平衡、单纯、形式与色彩的魅力"},
+        {"field": "经济基础", "value": "社会状况是经济条件的产物，财产所有制决定社会生活形式"},
+        {"field": "政治结论", "value": "审美变革不能先于社会主义经济变革"}
+      ],
+      "context": "《论现代社会经济条件对美感的影响》一文，L749开篇提出命题，L793论美的要素，L811论经济基础，L874论社会主义。",
+      "controversy": "克兰明确不愿把“审美的马车”套在“经济的马”之前，主张经济变革先于审美变革。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专文连续论证现代经济条件对美感的破坏及社会主义结论，构成可独立成条的理论"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "核心命题", "span": "L749", "quote": "THAT modern conditions of life are destructive to the sense of beauty I do not doubt", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "美的要素", "span": "L793", "quote": "The essential qualities of beauty being harmony, proportion, balance, simplicity, charm of form and colour, can we expect to find much of it under conditions which make life a mere scramble for existence for the greater part of mankind?", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "经济基础", "span": "L811", "quote": "Social conditions are the outcome of economic conditions. In all ages it has been mainly the system under which property is held—the ownership of the means of production and exchange—which has decided the forms of social life.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "社会主义结论", "span": "L874", "quote": "Whether such changes can come before certain greater economic changes, comprehended by socialism, is another matter (I do not believe they can in their fulness), and I have no wish to put the aesthetic cart before the economic horse", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在本文中提出并论证这一理论"},
+        {"predicate": "part_of", "target": "culture/arts-and-crafts-movement", "note": "属于工艺美术运动内部的社会主义与艺术改革论述"}
+      ]
+    },
+    {
+      "slug": "animal-forms-in-decoration",
+      "title_zh": "装饰与纹章中的动物形式（animal forms in decoration and heraldry）",
+      "name_en": "animal forms in decoration and heraldry",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["animal forms in decoration", "heraldic animals", "装饰与纹章中的动物形式"],
+      "location": "",
+      "description_zh": "克兰论动物形式在装饰中的用法：动物可为图案带来对比的块面，使花纹与色彩获得变化、气度与识别度。其处理方式取决于作品条件、材料、用途与位置；纹章动物的设计原则则是大胆、有神、形色分明，并让特征服从装饰效果。",
+      "description_en": "",
+      "body": [
+        {"field": "功能", "value": "为装饰图案提供对比块面、变化、气度与识别度"},
+        {"field": "处理依据", "value": "作品条件、材料、用途与位置"},
+        {"field": "纹章动物原则", "value": "大胆、有神、形色分明，特征服从装饰色彩与效果"},
+        {"field": "历史语境", "value": "中世纪纹章使动物成为装饰的主要元素"}
+      ],
+      "context": "《论装饰与纹章中动物形式的处理》一文，L1682—L1690论动物形式的功能与材料条件，L1821总结纹章动物原则。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专文连续论述动物形式在装饰与纹章中的功能、处理条件与设计原则，构成可独立成条的原则"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "装饰功能", "span": "L1682", "quote": "THE forms of animals furnish the designer in all kinds of decorative work, whether flat or in-relief, with pleasant means of enriching and enlivening his pattern.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "对比块面", "span": "L1688", "quote": "Technically, by the use of animal forms contrasting masses can be obtained in design of a kind not possible in any other way.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "材料条件", "span": "L1690", "quote": "The treatment of animal forms in design of course depends greatly upon the conditions of the work, the material of its execution, and its use and position.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "纹章原则", "span": "L1821", "quote": "Boldness, spirit, distinctness of colour and form, and characterization governed by ornamental colour and effect, seem to be the chief principles in designing heraldic animals.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/walter-crane", "note": "克兰在本文中提出动物形式的装饰与纹章处理原则"},
+        {"predicate": "influenced_by", "target": "concept/heraldry", "note": "以中世纪纹章动物传统为讨论对象与设计资源"}
+      ]
+    },
+    {
+      "slug": "the-fifteen",
+      "title_zh": "“十五人”协会（the Fifteen）",
+      "name_en": "the Fifteen",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["the Fifteen", "Fifteen", "十五人协会"],
+      "location": "",
+      "description_zh": "由刘易斯·F. 戴依创立的一个装饰艺术家小团体，人数严格限定，因成员之间的炉边讨论而形成。该团体后来被规模更大的艺术工作者协会取代或吸收，后者包括建筑师、画家、设计师、雕塑家与各类工匠。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "装饰艺术家小团体"},
+        {"field": "创立者", "value": "刘易斯·F. 戴依（Lewis F. Day）"},
+        {"field": "规模", "value": "人数严格限定（strictly limited in number）"},
+        {"field": "结局", "value": "被艺术工作者协会（Art Workers' Guild）取代或吸收"}
+      ],
+      "context": "《论工艺美术运动》一文，L326叙述该团体与艺术工作者协会的关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出该团体的名称、创立者、规模与归宿，具备可识别的组织身份"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "创立", "span": "L326", "quote": "The immediate outcome of this sympathetic counsel took the form of fireside discussions by members of a society of decorative artists founded by Mr. Lewis F. Day, strictly limited in number, called “the Fifteen.”", "scope": "basic_fact"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "归宿", "span": "L326", "quote": "This small society was in course of time superseded, or rather absorbed, by a larger body known as the Art Workers’ Guild, which contained architects, painters, designers, sculptors, and craftsmen of all kinds", "scope": "basic_fact"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "后续", "span": "L326", "quote": "it has since thrown out a younger branch in the Junior Art Workers’ Guild.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/lewis-f-day", "note": "来源称该会由 Lewis F. Day 创立"},
+        {"predicate": "predecessor_of", "target": "institution/art-workers-guild", "note": "该小团体后来被艺术工作者协会吸收"}
+      ]
+    },
+    {
+      "slug": "garden-city-association",
+      "title_zh": "田园城市协会（Garden City Association）",
+      "name_en": "Garden City Association",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Garden City Association", "田园城市协会"],
+      "location": "",
+      "description_zh": "与埃比尼泽·霍华德（Ebenezer Howard）的田园城市方案相联系的协会，主张把农业、园艺与制造业结合，以美丽健康的住宅缓解大城市拥挤，并使居民成为城市的集体所有者。该协会还举办过 cottage 设计与建造竞赛，以实际推动住房问题。",
+      "description_en": "",
+      "body": [
+        {"field": "关联方案", "value": "Ebenezer Howard 的田园城市（garden cities）方案"},
+        {"field": "主张", "value": "结合农业、园艺与制造业，以健康住宅缓解城市拥挤"},
+        {"field": "所有权", "value": "使居民成为城市的集体所有者"},
+        {"field": "实践活动", "value": "举办 cottage 设计与建造竞赛"}
+      ],
+      "context": "《住宅装饰随想》一文，L1026介绍该协会与霍华德方案，L1248提及该协会举办的村舍设计竞赛。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确给出协会名称、关联方案、主张与实践活动，具备可识别的组织身份"
+      },
+      "claims": [
+        {"source_id": "crane-ideals-in-art-1905", "field": "组织与方案", "span": "L1026", "quote": "The Garden City Association is also in the field with Mr. Ebenezer Howard's scheme for uniting agriculture, horticulture and manufactures, with beautiful and healthy dwellings in garden cities which will, it is hoped, relieve the overcrowding of our great towns, and bring back the people to the country with all the conveniences and advantages of well-organized city life", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "集体所有", "span": "L1026", "quote": "enable the inhabitants to become the collective owners thereof.", "scope": "source_claim"},
+        {"source_id": "crane-ideals-in-art-1905", "field": "实践活动", "span": "L1248", "quote": "a practical effort is being made by the Garden City Association to solve the question in the competitive exhibition in cottage design and building they recently organized.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -48,3 +48,14 @@ location: ""
 **与person**
 - `member_of`（入）：[瓦尔特·克兰](../person/walter-crane.md)。克兰任协会首任主席
 - `member_of`（入）：[威廉·莫里斯](../person/william-morris.md)。莫里斯领导了这群设计师
+- `member_of`（入）：[梅·莫里斯](../person/may-morris.md)。书名页称作者均为协会成员
+- `member_of`（入）：[斯蒂芬·韦布](../person/stephen-webb.md)。书名页称作者均为协会成员
+- `member_of`（入）：[萨默斯·克拉克](../person/somers-clarke.md)。书名页称作者均为协会成员
+- `member_of`（入）：[爱德华·S·普赖尔](../person/edward-s-prior.md)。书名页称作者均为协会成员
+- `member_of`（入）：[雷金纳德·布洛姆菲尔德](../person/reginald-blomfield.md)。书名页称作者均为协会成员
+
+**与publication**
+- `created_by`（入）：[《Arts and Crafts Essays》（1893）](../publication/arts-and-crafts-essays-1893.md)。书名页署“Members of the Arts and Crafts Exhibition Society”
+
+**与concept**
+- `exemplified_by`（入）：[艺术的统一与互助](../concept/unity-of-the-arts.md)。协会以展览与论文实践这一原则

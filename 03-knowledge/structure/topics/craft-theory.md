@@ -125,6 +125,43 @@
 - [民众艺术（popular art）](../../units/concept/popular-art.md) — 证据（哥特本质/劳动与艺术）
 - [阶级掠夺（class robbery）](../../units/concept/class-robbery.md) — 证据（哥特本质/劳动与艺术）
 
+- [牺牲之灯（The Lamp of Sacrifice）](../../units/concept/lamp-of-sacrifice.md) — 证据（装饰/建筑/工艺理论）
+- [真理之灯（The Lamp of Truth）](../../units/concept/lamp-of-truth.md) — 证据（装饰/建筑/工艺理论）
+- [力量之灯（The Lamp of Power）](../../units/concept/lamp-of-power.md) — 证据（装饰/建筑/工艺理论）
+- [美之灯（The Lamp of Beauty）](../../units/concept/lamp-of-beauty.md) — 证据（装饰/建筑/工艺理论）
+- [生命之灯（The Lamp of Life）](../../units/concept/lamp-of-life.md) — 证据（装饰/建筑/工艺理论）
+- [记忆之灯（The Lamp of Memory）](../../units/concept/lamp-of-memory.md) — 证据（装饰/建筑/工艺理论）
+- [服从之灯（The Lamp of Obedience）](../../units/concept/lamp-of-obedience.md) — 证据（装饰/建筑/工艺理论）
+- [建筑与建造之别（Architecture versus Building）](../../units/concept/architecture-versus-building.md) — 证据（装饰/建筑/工艺理论）
+- [修复即毁灭（Restoration as Destruction）](../../units/concept/restoration-as-destruction.md) — 证据（装饰/建筑/工艺理论）
+- [操作性欺骗（Operative Deceit）](../../units/concept/operative-deceit.md) — 证据（装饰/建筑/工艺理论）
+- [如画作为寄生的崇高（Picturesque as Parasitical Sublimity）](../../units/concept/picturesque-as-parasitical-sublimity.md) — 证据（装饰/建筑/工艺理论）
+- [威尼斯总督府（Doge's Palace, Venice）](../../units/building/doges-palace.md) — 证据（装饰/建筑/工艺理论）
+- [《理想中的艺术》（Ideals in Art）（Ideals in Art: Papers Theoretical, Practical, Critical）](../../units/publication/ideals-in-art-1905.md) — 证据（装饰/建筑/工艺理论）
+- [石膏装饰工艺（gesso work）](../../units/procedure/gesso-work.md) — 证据（装饰/建筑/工艺理论）
+- [书籍封面设计原则（book-cover design）](../../units/concept/book-cover-design.md) — 证据（装饰/建筑/工艺理论）
+- [装饰的两种起源：象征与构造（symbolic and constructive ornament）（symbolic and constructive origins of ornament）](../../units/concept/ornament-symbolic-constructive.md) — 证据（装饰/建筑/工艺理论）
+- [壁纸整室装饰方案（wall-paper decoration scheme）](../../units/concept/wall-paper-decoration-scheme.md) — 证据（装饰/建筑/工艺理论）
+- [架上绘画与装饰艺术的关系（easel picture and decorative art）（the relation of the easel picture to decorative art）](../../units/concept/easel-picture-decorative-relation.md) — 证据（装饰/建筑/工艺理论）
+- [艺术不可教，只能教方法（art cannot be taught）](../../units/concept/art-cannot-be-taught.md) — 证据（装饰/建筑/工艺理论）
+- [艺术的社会功能（social function of art）](../../units/concept/social-function-of-art.md) — 证据（装饰/建筑/工艺理论）
+- [现代经济条件与美感（modern conditions and the sense of beauty）（modern social and economic conditions and the sense of beauty）](../../units/concept/modern-conditions-and-sense-of-beauty.md) — 证据（装饰/建筑/工艺理论）
+- [装饰与纹章中的动物形式（animal forms in decoration and heraldry）](../../units/concept/animal-forms-in-decoration.md) — 证据（装饰/建筑/工艺理论）
+- [“十五人”协会（the Fifteen）](../../units/institution/the-fifteen.md) — 证据（装饰/建筑/工艺理论）
+- [田园城市协会（Garden City Association）](../../units/institution/garden-city-association.md) — 证据（装饰/建筑/工艺理论）
+- [《装饰中的自然》（Nature in Ornament）](../../units/publication/nature-in-ornament.md) — 证据（装饰/建筑/工艺理论）
+- [自然是装饰的起点而非终点（Nature as the Starting-Point, Not the End, of Ornament）](../../units/concept/nature-as-starting-point.md) — 证据（装饰/建筑/工艺理论）
+- [装饰中的写实主义（直摹自然）（Literalism in Ornament）](../../units/concept/literalism-in-ornament.md) — 证据（装饰/建筑/工艺理论）
+- [程式化须自行再造（活的程式化）（Convention as Renewed Practice）](../../units/concept/convention-as-renewed-practice.md) — 证据（装饰/建筑/工艺理论）
+- [自然形式的简化（The Simplification of Natural Forms）](../../units/concept/simplification-of-natural-forms.md) — 证据（装饰/建筑/工艺理论）
+- [自然形式的繁化（The Elaboration of Natural Forms）](../../units/concept/elaboration-of-natural-forms.md) — 证据（装饰/建筑/工艺理论）
+- [装饰改动中的一致性（Consistency in the Modification of Nature）](../../units/concept/consistency-in-ornament.md) — 证据（装饰/建筑/工艺理论）
+- [自然形式对材料与作法的适应（Adaptation of Natural Form to Material and Workmanship）](../../units/concept/adaptation-to-material.md) — 证据（装饰/建筑/工艺理论）
+- [装饰学习法（自然与旧作并行）（Method of Studying Ornament）](../../units/procedure/study-of-ornament.md) — 证据（装饰/建筑/工艺理论）
+- [设计中的传统（Tradition in Design）](../../units/concept/tradition-in-design.md) — 证据（装饰/建筑/工艺理论）
+- [装饰中的动物（Animals in Ornament）](../../units/concept/animals-in-ornament.md) — 证据（装饰/建筑/工艺理论）
+- [装饰植物母题的狭窄谱系（The Narrow Repertoire of Ornamental Plant Motifs）](../../units/concept/ornamental-plant-repertoire.md) — 证据（装饰/建筑/工艺理论）
+
 ## 边界
 不含具体工艺门类史；不含设计史通论。
 

@@ -45,3 +45,6 @@ links: []
 **与person**
 - `proposed_by`（出）：[克里斯托弗·德雷瑟（christopher-dresser）](../person/christopher-dresser.md)。德雷瑟在第一章 Division III 提出怪诞装饰原则
 
+**与publication**
+- `has_subject`（入）：[《装饰中的自然》](../publication/nature-in-ornament.md)。第十二章论怪诞因素在装饰中的合理使用
+

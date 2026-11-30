@@ -1,0 +1,9 @@
+# 证据：doges-palace
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-doges-palace-001 | units/building/doges-palace | 总体评价 | ruskin-seven-lamps-of-architecture-1849 | L451 | Both these orders of form, as I think nearly every other source of power and beauty, are marvellously united in that building which I fear to weary the reader by bringing forward too frequently, as a model of all perfection—the Doge's palace at Venice | interpretive_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |
+| evd-doges-palace-002 | units/building/doges-palace | 形式 | ruskin-seven-lamps-of-architecture-1849 | L451 | its general arrangement, a hollow square; its principal façade, an oblong, elongated to the eye by a range of thirty-four small arches, and thirty-five columns | source_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |
+| evd-doges-palace-003 | units/building/doges-palace | 立面特征 | ruskin-seven-lamps-of-architecture-1849 | L443 | Sometimes the projection may be thrown lower, as in the Doge's palace of Venice, where the chief appearance of it is above the second arcade | source_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |
+| evd-doges-palace-004 | units/building/doges-palace | 柱头寓意 | ruskin-seven-lamps-of-architecture-1849 | L837 | every capital of its arcades was filled with meaning | source_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |
+| evd-doges-palace-005 | units/building/doges-palace | 柱头主题 | ruskin-seven-lamps-of-architecture-1849 | L837 | The large one, the corner stone of the whole, next the entrance, was devoted to the symbolisation of Abstract Justice | source_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |

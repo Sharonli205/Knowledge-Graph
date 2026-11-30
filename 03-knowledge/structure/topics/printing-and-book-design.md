@@ -261,6 +261,31 @@
 - [傻瓜（El Bobo）](../../units/work/el-bobo.md) — 证据（照相石版/漫画刊物）
 - [照相石版印刷（Photolithography）](../../units/procedure/impresion-fotolitografica.md) — 证据（照相石版/漫画刊物）
 
+- [建筑五柱式（Five Orders of Architecture）](../../units/term/five-orders-of-architecture.md) — 证据（家具图录/装饰手册）
+- [透视绘图规则（Rules of Perspective）](../../units/procedure/rules-of-perspective.md) — 证据（家具图录/装饰手册）
+- [《指导》的订阅出版（Subscription publication of The Director）](../../units/procedure/subscription-publication-director.md) — 证据（家具图录/装饰手册）
+- [日本漆涂装（japanning）](../../units/procedure/japanning.md) — 证据（家具图录/装饰手册）
+- [镂空饰带（fretwork）](../../units/term/fretwork.md) — 证据（家具图录/装饰手册）
+- [哥特式椅子（Gothic Chair）](../../units/work/gothic-chair.md) — 证据（家具图录/装饰手册）
+- [中国式椅子（Chinese Chair）](../../units/work/chinese-chair.md) — 证据（家具图录/装饰手册）
+- [缎带背椅（Ribband-back Chair）](../../units/work/ribband-back-chair.md) — 证据（家具图录/装饰手册）
+- [法式多屉柜桌（French Commode Table）](../../units/work/french-commode-table.md) — 证据（家具图录/装饰手册）
+- [穹顶床（Dome-Bed）](../../units/work/dome-bed.md) — 证据（家具图录/装饰手册）
+- [图书馆书柜（Library Book-Case）](../../units/work/library-book-case.md) — 证据（家具图录/装饰手册）
+- [瓷器橱（China Case）](../../units/work/china-case.md) — 证据（家具图录/装饰手册）
+- [《装饰中的自然》（Nature in Ornament）](../../units/publication/nature-in-ornament.md) — 证据（家具图录/装饰手册）
+- [自然是装饰的起点而非终点（Nature as the Starting-Point, Not the End, of Ornament）](../../units/concept/nature-as-starting-point.md) — 证据（家具图录/装饰手册）
+- [装饰中的写实主义（直摹自然）（Literalism in Ornament）](../../units/concept/literalism-in-ornament.md) — 证据（家具图录/装饰手册）
+- [程式化须自行再造（活的程式化）（Convention as Renewed Practice）](../../units/concept/convention-as-renewed-practice.md) — 证据（家具图录/装饰手册）
+- [自然形式的简化（The Simplification of Natural Forms）](../../units/concept/simplification-of-natural-forms.md) — 证据（家具图录/装饰手册）
+- [自然形式的繁化（The Elaboration of Natural Forms）](../../units/concept/elaboration-of-natural-forms.md) — 证据（家具图录/装饰手册）
+- [装饰改动中的一致性（Consistency in the Modification of Nature）](../../units/concept/consistency-in-ornament.md) — 证据（家具图录/装饰手册）
+- [自然形式对材料与作法的适应（Adaptation of Natural Form to Material and Workmanship）](../../units/concept/adaptation-to-material.md) — 证据（家具图录/装饰手册）
+- [装饰学习法（自然与旧作并行）（Method of Studying Ornament）](../../units/procedure/study-of-ornament.md) — 证据（家具图录/装饰手册）
+- [设计中的传统（Tradition in Design）](../../units/concept/tradition-in-design.md) — 证据（家具图录/装饰手册）
+- [装饰中的动物（Animals in Ornament）](../../units/concept/animals-in-ornament.md) — 证据（家具图录/装饰手册）
+- [装饰植物母题的狭窄谱系（The Narrow Repertoire of Ornamental Plant Motifs）](../../units/concept/ornamental-plant-repertoire.md) — 证据（家具图录/装饰手册）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

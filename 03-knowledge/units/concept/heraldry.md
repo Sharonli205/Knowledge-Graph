@@ -46,3 +46,6 @@ confidence: "medium"
 本章未出现可用的受控谓词关系；待相关对象建卡后补写。
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与concept**
+- `influenced_by`（入）：[装饰与纹章中的动物形式（animal forms in decoration and heraldry）](../concept/animal-forms-in-decoration.md)。以中世纪纹章动物传统为讨论对象与设计资源

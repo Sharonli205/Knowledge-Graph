@@ -3414,3 +3414,58 @@ sources:
     title_zh: "Usos comerciales de la caricatura en Cuba: Conrado Walter Massaguer y la revista Cinelandia（Rubira）"
     source_note: "西班牙文论文；含 Markdown + images；古巴漫画/《Cinelandia》/好莱坞明星制"
     accessed_date: "2026-11-29"
+  arts-and-crafts-essays-1893:
+    kind: "text"
+    path: "02-sources/arts-and-crafts-essays-1893/full.md"
+    original_path: "02-sources/arts-and-crafts-essays-1893/origin.pdf"
+    work_id: "arts-and-crafts-essays-1893"
+    independence_group: "book_arts-and-crafts-essays-1893"
+    bytes: 369648
+    sha256_16: "aa9c7819ce3d6192"
+    title_zh: "Arts and Crafts Essays（1893）"
+    source_note: "1893；英文；含 Markdown + images；工艺美术运动论文集"
+    accessed_date: "2026-11-30"
+  chippendale-gentleman-and-cabinet-makers-director-1754:
+    kind: "text"
+    path: "02-sources/chippendale-gentleman-and-cabinet-makers-director-1754/full.md"
+    original_path: "02-sources/chippendale-gentleman-and-cabinet-makers-director-1754/origin.pdf"
+    work_id: "chippendale-gentleman-and-cabinet-makers-director-1754"
+    independence_group: "book_chippendale-gentleman-and-cabinet-makers-director-1754"
+    bytes: 98724
+    sha256_16: "2e4653289aed512e"
+    title_zh: "The Gentleman and Cabinet-Maker's Director（Thomas Chippendale，1754）"
+    source_note: "1754；英文；含 Markdown + images；18 世纪英国家具图录"
+    accessed_date: "2026-11-30"
+  crane-ideals-in-art-1905:
+    kind: "text"
+    path: "02-sources/crane-ideals-in-art-1905/full.md"
+    original_path: "02-sources/crane-ideals-in-art-1905/origin.pdf"
+    work_id: "crane-ideals-in-art-1905"
+    independence_group: "book_crane-ideals-in-art-1905"
+    bytes: 281397
+    sha256_16: "f82dcad2fcff6818"
+    title_zh: "Ideals in Art（Walter Crane，1905）"
+    source_note: "1905；英文；含 Markdown + images；工艺美术运动理论/讲演"
+    accessed_date: "2026-11-30"
+  day-nature-in-ornament-1892:
+    kind: "text"
+    path: "02-sources/day-nature-in-ornament-1892/full.md"
+    original_path: "02-sources/day-nature-in-ornament-1892/origin.pdf"
+    work_id: "day-nature-in-ornament-1892"
+    independence_group: "book_day-nature-in-ornament-1892"
+    bytes: 290553
+    sha256_16: "3838e61979721167"
+    title_zh: "Nature in Ornament（Lewis F. Day，1892）"
+    source_note: "1892；英文；含 Markdown + images；装饰中的自然母题"
+    accessed_date: "2026-11-30"
+  ruskin-seven-lamps-of-architecture-1849:
+    kind: "text"
+    path: "02-sources/ruskin-seven-lamps-of-architecture-1849/full.md"
+    original_path: "02-sources/ruskin-seven-lamps-of-architecture-1849/origin.pdf"
+    work_id: "ruskin-seven-lamps-of-architecture-1849"
+    independence_group: "book_ruskin-seven-lamps-of-architecture-1849"
+    bytes: 467900
+    sha256_16: "cb0b7c8422ffa878"
+    title_zh: "The Seven Lamps of Architecture（John Ruskin，1849）"
+    source_note: "1849；英文；含 Markdown + images；建筑伦理七原则"
+    accessed_date: "2026-11-30"

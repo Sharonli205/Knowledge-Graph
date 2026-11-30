@@ -51,3 +51,14 @@ location: ""
 
 **与work**
 - `created_by`（入）：[中国风橱柜](../work/chinoiserie-cabinet.md)。中国风橱柜出自齐本德尔，1768—1778年
+- `created_by`（入）：[哥特式椅子](../work/gothic-chair.md)。齐本德尔设计并绘制六款哥特式椅子
+- `created_by`（入）：[中国式椅子](../work/chinese-chair.md)。齐本德尔设计并绘制九款中国式椅子
+- `created_by`（入）：[缎带背椅](../work/ribband-back-chair.md)。齐本德尔设计缎带背椅
+- `created_by`（入）：[法式多屉柜桌](../work/french-commode-table.md)。齐本德尔设计法式多屉柜桌
+- `created_by`（入）：[穹顶床](../work/dome-bed.md)。齐本德尔设计穹顶床
+- `created_by`（入）：[图书馆书柜](../work/library-book-case.md)。齐本德尔设计图书馆书柜系列
+- `created_by`（入）：[瓷器橱](../work/china-case.md)。齐本德尔设计瓷器橱系列
+
+**与procedure**
+- `procedure_used_by`（入）：[透视绘图规则](../procedure/rules-of-perspective.md)。齐本德尔用透视法绘制并说明家具图样
+- `procedure_used_by`（入）：[《指导》的订阅出版](../procedure/subscription-publication-director.md)。齐本德尔以作者身份自印自售并组织订阅

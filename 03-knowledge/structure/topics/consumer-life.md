@@ -351,6 +351,19 @@
 - [傻瓜（El Bobo）](../../units/work/el-bobo.md) — 证据（好莱坞明星制/商业视觉文化）
 - [照相石版印刷（Photolithography）](../../units/procedure/impresion-fotolitografica.md) — 证据（好莱坞明星制/商业视觉文化）
 
+- [建筑五柱式（Five Orders of Architecture）](../../units/term/five-orders-of-architecture.md) — 证据（18 世纪英国家具/市场）
+- [透视绘图规则（Rules of Perspective）](../../units/procedure/rules-of-perspective.md) — 证据（18 世纪英国家具/市场）
+- [《指导》的订阅出版（Subscription publication of The Director）](../../units/procedure/subscription-publication-director.md) — 证据（18 世纪英国家具/市场）
+- [日本漆涂装（japanning）](../../units/procedure/japanning.md) — 证据（18 世纪英国家具/市场）
+- [镂空饰带（fretwork）](../../units/term/fretwork.md) — 证据（18 世纪英国家具/市场）
+- [哥特式椅子（Gothic Chair）](../../units/work/gothic-chair.md) — 证据（18 世纪英国家具/市场）
+- [中国式椅子（Chinese Chair）](../../units/work/chinese-chair.md) — 证据（18 世纪英国家具/市场）
+- [缎带背椅（Ribband-back Chair）](../../units/work/ribband-back-chair.md) — 证据（18 世纪英国家具/市场）
+- [法式多屉柜桌（French Commode Table）](../../units/work/french-commode-table.md) — 证据（18 世纪英国家具/市场）
+- [穹顶床（Dome-Bed）](../../units/work/dome-bed.md) — 证据（18 世纪英国家具/市场）
+- [图书馆书柜（Library Book-Case）](../../units/work/library-book-case.md) — 证据（18 世纪英国家具/市场）
+- [瓷器橱（China Case）](../../units/work/china-case.md) — 证据（18 世纪英国家具/市场）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

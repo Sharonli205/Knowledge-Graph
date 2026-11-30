@@ -231,6 +231,11 @@
       "type": "building"
     },
     {
+      "id": "building/doges-palace.md",
+      "label": "威尼斯总督府（Doge's Palace, Venice）",
+      "type": "building"
+    },
+    {
       "id": "building/dojunkai-jingu-apartments.md",
       "label": "同润会神宫公寓（Dōjunkai Jingū Apartments）",
       "type": "building"
@@ -891,6 +896,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/adaptation-to-material.md",
+      "label": "自然形式对材料与作法的适应（Adaptation of Natural Form to Material and Workmanship）",
+      "type": "concept"
+    },
+    {
       "id": "concept/adding-value-vs-creating-value.md",
       "label": "增值与创造价值（adding value vs creating value）",
       "type": "concept"
@@ -946,6 +956,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/animal-forms-in-decoration.md",
+      "label": "装饰与纹章中的动物形式（animal forms in decoration and heraldry）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/animals-in-ornament.md",
+      "label": "装饰中的动物（Animals in Ornament）",
+      "type": "concept"
+    },
+    {
       "id": "concept/anonymous-history.md",
       "label": "匿名史（anonymous history）",
       "type": "concept"
@@ -976,6 +996,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/architecture-versus-building.md",
+      "label": "建筑与建造之别（Architecture versus Building）",
+      "type": "concept"
+    },
+    {
       "id": "concept/arrested-class.md",
       "label": "停滞类（arrested class）",
       "type": "concept"
@@ -993,6 +1018,11 @@
     {
       "id": "concept/art-as-pleasure-in-labour.md",
       "label": "艺术作为劳动愉悦的表达（Art as the Expression of Pleasure in Labour）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/art-cannot-be-taught.md",
+      "label": "艺术不可教，只能教方法（art cannot be taught）",
       "type": "concept"
     },
     {
@@ -1143,6 +1173,11 @@
     {
       "id": "concept/blitzkrieg.md",
       "label": "闪电战（blitzkrieg）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/book-cover-design.md",
+      "label": "书籍封面设计原则（book-cover design）",
       "type": "concept"
     },
     {
@@ -1321,6 +1356,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/consistency-in-ornament.md",
+      "label": "装饰改动中的一致性（Consistency in the Modification of Nature）",
+      "type": "concept"
+    },
+    {
       "id": "concept/conspicuous-consumption.md",
       "label": "炫耀性消费（Conspicuous consumption）",
       "type": "concept"
@@ -1373,6 +1413,11 @@
     {
       "id": "concept/control-of-the-machine.md",
       "label": "机械的统制（Control of the Machine）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/convention-as-renewed-practice.md",
+      "label": "程式化须自行再造（活的程式化）（Convention as Renewed Practice）",
       "type": "concept"
     },
     {
@@ -1531,6 +1576,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/decoration-fits-place.md",
+      "label": "装饰须合其位（decoration must fit its place）",
+      "type": "concept"
+    },
+    {
       "id": "concept/deficiencies-of-style.md",
       "label": "风格的缺陷（deficiencies of style）",
       "type": "concept"
@@ -1666,6 +1716,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/easel-picture-decorative-relation.md",
+      "label": "架上绘画与装饰艺术的关系（easel picture and decorative art）（the relation of the easel picture to decorative art）",
+      "type": "concept"
+    },
+    {
       "id": "concept/educating-the-masses.md",
       "label": "教育大众（Educating the Masses）",
       "type": "concept"
@@ -1678,6 +1733,11 @@
     {
       "id": "concept/effekt-otalkivaniya.md",
       "label": "“排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/elaboration-of-natural-forms.md",
+      "label": "自然形式的繁化（The Elaboration of Natural Forms）",
       "type": "concept"
     },
     {
@@ -1698,6 +1758,11 @@
     {
       "id": "concept/elementary-composition.md",
       "label": "要素组合（Elementary Composition）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/english-tradition.md",
+      "label": "英国家具传统（English tradition in furniture）",
       "type": "concept"
     },
     {
@@ -1743,6 +1808,11 @@
     {
       "id": "concept/faktura.md",
       "label": "材料质地（фактура）（faktura）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/false-cheapness.md",
+      "label": "虚假的廉价（false cheapness）",
       "type": "concept"
     },
     {
@@ -2131,6 +2201,41 @@
       "type": "concept"
     },
     {
+      "id": "concept/lamp-of-beauty.md",
+      "label": "美之灯（The Lamp of Beauty）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/lamp-of-life.md",
+      "label": "生命之灯（The Lamp of Life）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/lamp-of-memory.md",
+      "label": "记忆之灯（The Lamp of Memory）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/lamp-of-obedience.md",
+      "label": "服从之灯（The Lamp of Obedience）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/lamp-of-power.md",
+      "label": "力量之灯（The Lamp of Power）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/lamp-of-sacrifice.md",
+      "label": "牺牲之灯（The Lamp of Sacrifice）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/lamp-of-truth.md",
+      "label": "真理之灯（The Lamp of Truth）",
+      "type": "concept"
+    },
+    {
       "id": "concept/language-architecture-composition-analogy.md",
       "label": "语言与建筑构成规律的类比（Analogy between Linguistic and Architectural Composition）",
       "type": "concept"
@@ -2138,6 +2243,11 @@
     {
       "id": "concept/life-building.md",
       "label": "生活建设（жизнестроительство）（life-building）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/literalism-in-ornament.md",
+      "label": "装饰中的写实主义（直摹自然）（Literalism in Ornament）",
       "type": "concept"
     },
     {
@@ -2311,6 +2421,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/modern-conditions-and-sense-of-beauty.md",
+      "label": "现代经济条件与美感（modern conditions and the sense of beauty）（modern social and economic conditions and the sense of beauty）",
+      "type": "concept"
+    },
+    {
       "id": "concept/modern-girl.md",
       "label": "现代女孩（modern girl／moga）（Modern girl (moga)）",
       "type": "concept"
@@ -2348,6 +2463,11 @@
     {
       "id": "concept/national-policy.md",
       "label": "发展方案（national-policy）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/nature-as-starting-point.md",
+      "label": "自然是装饰的起点而非终点（Nature as the Starting-Point, Not the End, of Ornament）",
       "type": "concept"
     },
     {
@@ -2446,6 +2566,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/operative-deceit.md",
+      "label": "操作性欺骗（Operative Deceit）",
+      "type": "concept"
+    },
+    {
       "id": "concept/organic-architecture.md",
       "label": "有机建筑（Organic Architecture）",
       "type": "concept"
@@ -2468,6 +2593,16 @@
     {
       "id": "concept/orientalism.md",
       "label": "东方主义（orientalism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/ornament-symbolic-constructive.md",
+      "label": "装饰的两种起源：象征与构造（symbolic and constructive ornament）（symbolic and constructive origins of ornament）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/ornamental-plant-repertoire.md",
+      "label": "装饰植物母题的狭窄谱系（The Narrow Repertoire of Ornamental Plant Motifs）",
       "type": "concept"
     },
     {
@@ -2513,6 +2648,11 @@
     {
       "id": "concept/personalization.md",
       "label": "个性化（personalization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/picturesque-as-parasitical-sublimity.md",
+      "label": "如画作为寄生的崇高（Picturesque as Parasitical Sublimity）",
       "type": "concept"
     },
     {
@@ -2721,6 +2861,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/restoration-as-destruction.md",
+      "label": "修复即毁灭（Restoration as Destruction）",
+      "type": "concept"
+    },
+    {
       "id": "concept/restoration-controversy.md",
       "label": "古建筑修复之争（The Restoration Controversy）",
       "type": "concept"
@@ -2743,6 +2888,11 @@
     {
       "id": "concept/roman-law.md",
       "label": "罗马法（Roman law）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/room-and-furniture.md",
+      "label": "房间与家具一体（room and furniture as one design）",
       "type": "concept"
     },
     {
@@ -2826,6 +2976,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/simplification-of-natural-forms.md",
+      "label": "自然形式的简化（The Simplification of Natural Forms）",
+      "type": "concept"
+    },
+    {
       "id": "concept/simultanism.md",
       "label": "色彩同时性（Simultanism）",
       "type": "concept"
@@ -2843,6 +2998,11 @@
     {
       "id": "concept/social-condenser.md",
       "label": "社会凝聚器（The Social Condenser）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/social-function-of-art.md",
+      "label": "艺术的社会功能（social function of art）",
       "type": "concept"
     },
     {
@@ -3116,6 +3276,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/tradition-in-design.md",
+      "label": "设计中的传统（Tradition in Design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/transnational-beauty-imagery.md",
       "label": "跨国美容图像（Transnational Beauty Imagery）",
       "type": "concept"
@@ -3163,6 +3328,11 @@
     {
       "id": "concept/unit-furniture.md",
       "label": "单元家具（unit furniture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/unity-of-the-arts.md",
+      "label": "艺术的统一与互助（unity of the arts）",
       "type": "concept"
     },
     {
@@ -3263,6 +3433,11 @@
     {
       "id": "concept/wabi.md",
       "label": "侘寂（wabi）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/wall-paper-decoration-scheme.md",
+      "label": "壁纸整室装饰方案（wall-paper decoration scheme）",
       "type": "concept"
     },
     {
@@ -6556,6 +6731,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/garden-city-association.md",
+      "label": "田园城市协会（Garden City Association）",
+      "type": "institution"
+    },
+    {
       "id": "institution/gatepac.md",
       "label": "西班牙当代建筑进步建筑师和技工团（gatepac）",
       "type": "institution"
@@ -8826,6 +9006,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/the-fifteen.md",
+      "label": "“十五人”协会（the Fifteen）",
+      "type": "institution"
+    },
+    {
       "id": "institution/thonet.md",
       "label": "托尼特公司（thonet）",
       "type": "institution"
@@ -10628,6 +10813,11 @@
     {
       "id": "person/edward-penfield.md",
       "label": "爱德华·潘菲尔德（Edward Penfield）",
+      "type": "person"
+    },
+    {
+      "id": "person/edward-s-prior.md",
+      "label": "爱德华·S·普赖尔（Edward S. Prior）",
       "type": "person"
     },
     {
@@ -13586,6 +13776,11 @@
       "type": "person"
     },
     {
+      "id": "person/may-morris.md",
+      "label": "梅·莫里斯（May Morris）",
+      "type": "person"
+    },
+    {
       "id": "person/mehmed-ii.md",
       "label": "穆罕默德二世（mehmed-ii）",
       "type": "person"
@@ -14606,6 +14801,11 @@
       "type": "person"
     },
     {
+      "id": "person/reginald-blomfield.md",
+      "label": "雷金纳德·布洛姆菲尔德（Reginald Blomfield）",
+      "type": "person"
+    },
+    {
       "id": "person/rem-koolhaas.md",
       "label": "雷姆·库哈斯（Rem Koolhaas）",
       "type": "person"
@@ -15046,6 +15246,11 @@
       "type": "person"
     },
     {
+      "id": "person/somers-clarke.md",
+      "label": "萨默斯·克拉克（Somers Clarke）",
+      "type": "person"
+    },
+    {
       "id": "person/sonia-delaunay.md",
       "label": "索尼娅·德拉奈-特克（sonia-delaunay）",
       "type": "person"
@@ -15098,6 +15303,11 @@
     {
       "id": "person/stephen-tallents.md",
       "label": "史蒂芬·塔伦茨（stephen-tallents）",
+      "type": "person"
+    },
+    {
+      "id": "person/stephen-webb.md",
+      "label": "斯蒂芬·韦布（Stephen Webb）",
       "type": "person"
     },
     {
@@ -17226,6 +17436,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/artistic-dyeing.md",
+      "label": "艺术染色（artistic dyeing）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/assembly-line-body-production.md",
       "label": "流水线车身制造（assembly-line-body-production）",
       "type": "procedure"
@@ -17333,6 +17548,11 @@
     {
       "id": "procedure/bodiless-lacquer.md",
       "label": "脱胎漆器（bodiless lacquer ware）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/bookbinding.md",
+      "label": "书籍装订（bookbinding）",
       "type": "procedure"
     },
     {
@@ -17531,6 +17751,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/gesso-work.md",
+      "label": "石膏装饰工艺（gesso work）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/glass-blowing.md",
       "label": "玻璃吹制技术（glass-blowing）",
       "type": "procedure"
@@ -17606,6 +17831,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/intarsia.md",
+      "label": "细木镶嵌（intarsia）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/interchangeable-parts.md",
       "label": "可互换构件生产（interchangeable-parts）",
       "type": "procedure"
@@ -17643,6 +17873,11 @@
     {
       "id": "procedure/japanese-colour-woodblock.md",
       "label": "日本木版彩印（japanese-colour-woodblock）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/japanning.md",
+      "label": "日本漆涂装（japanning）",
       "type": "procedure"
     },
     {
@@ -17971,6 +18206,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/rules-of-perspective.md",
+      "label": "透视绘图规则（Rules of Perspective）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/scientific-organization-of-artistic-labour.md",
       "label": "艺术劳动的科学组织（scientific organization of artistic labour）",
       "type": "procedure"
@@ -17993,6 +18233,11 @@
     {
       "id": "procedure/serigraphy.md",
       "label": "丝网印刷（serigraphy）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/sgraffito-work.md",
+      "label": "灰泥刻划工艺（sgraffito）",
       "type": "procedure"
     },
     {
@@ -18053,6 +18298,16 @@
     {
       "id": "procedure/streamlining.md",
       "label": "流线型设计（streamlining）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/study-of-ornament.md",
+      "label": "装饰学习法（自然与旧作并行）（Method of Studying Ornament）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/subscription-publication-director.md",
+      "label": "《指导》的订阅出版（Subscription publication of The Director）",
       "type": "procedure"
     },
     {
@@ -18313,6 +18568,11 @@
     {
       "id": "publication/artisans-du-quebec.md",
       "label": "《魁北克工匠》（artisans-du-quebec）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/arts-and-crafts-essays-1893.md",
+      "label": "《Arts and Crafts Essays》（1893）",
       "type": "publication"
     },
     {
@@ -18886,6 +19146,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/ideals-in-art-1905.md",
+      "label": "《理想中的艺术》（Ideals in Art）（Ideals in Art: Papers Theoretical, Practical, Critical）",
+      "type": "publication"
+    },
+    {
       "id": "publication/il-risorgimento-grafico.md",
       "label": "《图形文艺复兴》（il-risorgimento-grafico）",
       "type": "publication"
@@ -19288,6 +19553,11 @@
     {
       "id": "publication/muthesius-aims-of-the-werkbund.md",
       "label": "穆特修斯《制造联盟的目标》（节选）（Aims of the Werkbund (excerpt)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/nature-in-ornament.md",
+      "label": "《装饰中的自然》（Nature in Ornament）",
       "type": "publication"
     },
     {
@@ -20336,8 +20606,18 @@
       "type": "term"
     },
     {
+      "id": "term/five-orders-of-architecture.md",
+      "label": "建筑五柱式（Five Orders of Architecture）",
+      "type": "term"
+    },
+    {
       "id": "term/four-famous-embroideries.md",
       "label": "四大名绣（four famous embroideries）",
+      "type": "term"
+    },
+    {
+      "id": "term/fretwork.md",
+      "label": "镂空饰带（fretwork）",
       "type": "term"
     },
     {
@@ -21896,6 +22176,16 @@
       "type": "work"
     },
     {
+      "id": "work/china-case.md",
+      "label": "瓷器橱（China Case）",
+      "type": "work"
+    },
+    {
+      "id": "work/chinese-chair.md",
+      "label": "中国式椅子（Chinese Chair）",
+      "type": "work"
+    },
+    {
       "id": "work/chinese-junk.md",
       "label": "中式帆船（junk）（Chinese junk）",
       "type": "work"
@@ -22068,6 +22358,11 @@
     {
       "id": "work/divan-japonais.md",
       "label": "《日本酒馆》（Divan Japonais）",
+      "type": "work"
+    },
+    {
+      "id": "work/dome-bed.md",
+      "label": "穹顶床（Dome-Bed）",
       "type": "work"
     },
     {
@@ -22401,6 +22696,11 @@
       "type": "work"
     },
     {
+      "id": "work/french-commode-table.md",
+      "label": "法式多屉柜桌（French Commode Table）",
+      "type": "work"
+    },
+    {
       "id": "work/fuhao-ivory-cup.md",
       "label": "妇好墓象牙杯（Ivory cup from the Fuhao tomb）",
       "type": "work"
@@ -22453,6 +22753,11 @@
     {
       "id": "work/gong-chun-teapot.md",
       "label": "供春壶（Gong Chun teapot）",
+      "type": "work"
+    },
+    {
+      "id": "work/gothic-chair.md",
+      "label": "哥特式椅子（Gothic Chair）",
       "type": "work"
     },
     {
@@ -22993,6 +23298,11 @@
     {
       "id": "work/liberty-ship.md",
       "label": "自由轮（Liberty Ship）",
+      "type": "work"
+    },
+    {
+      "id": "work/library-book-case.md",
+      "label": "图书馆书柜（Library Book-Case）",
       "type": "work"
     },
     {
@@ -23728,6 +24038,11 @@
     {
       "id": "work/revolving-leather-chair.md",
       "label": "旋转皮革椅（Revolving Leather Chair）",
+      "type": "work"
+    },
+    {
+      "id": "work/ribband-back-chair.md",
+      "label": "缎带背椅（Ribband-back Chair）",
       "type": "work"
     },
     {
@@ -37766,7 +38081,667 @@
       "source": "units/procedure/impresion-fotolitografica",
       "target": "units/institution/instituto-artes-graficas-la-habana",
       "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/publication/arts-and-crafts-essays-1893",
+      "target": "units/institution/arts-and-crafts-exhibition-society",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/arts-and-crafts-essays-1893",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/arts-and-crafts-essays-1893",
+      "target": "units/concept/unity-of-the-arts",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/may-morris",
+      "target": "units/institution/arts-and-crafts-exhibition-society",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/may-morris",
+      "target": "units/publication/arts-and-crafts-essays-1893",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/person/stephen-webb",
+      "target": "units/institution/arts-and-crafts-exhibition-society",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/stephen-webb",
+      "target": "units/publication/arts-and-crafts-essays-1893",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/person/somers-clarke",
+      "target": "units/institution/arts-and-crafts-exhibition-society",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/somers-clarke",
+      "target": "units/publication/arts-and-crafts-essays-1893",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/person/edward-s-prior",
+      "target": "units/institution/arts-and-crafts-exhibition-society",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/edward-s-prior",
+      "target": "units/publication/arts-and-crafts-essays-1893",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/person/reginald-blomfield",
+      "target": "units/institution/arts-and-crafts-exhibition-society",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/reginald-blomfield",
+      "target": "units/publication/arts-and-crafts-essays-1893",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/concept/unity-of-the-arts",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/unity-of-the-arts",
+      "target": "units/person/william-morris",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/unity-of-the-arts",
+      "target": "units/institution/arts-and-crafts-exhibition-society",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/decoration-fits-place",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/room-and-furniture",
+      "target": "units/person/edward-s-prior",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/english-tradition",
+      "target": "units/person/reginald-blomfield",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/false-cheapness",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/sgraffito-work",
+      "target": "units/concept/decoration-fits-place",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/intarsia",
+      "target": "units/concept/decoration-fits-place",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/bookbinding",
+      "target": "units/person/t-j-cobden-sanderson",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/bookbinding",
+      "target": "units/concept/unity-of-the-arts",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/artistic-dyeing",
+      "target": "units/person/william-morris",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/term/five-orders-of-architecture",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/procedure/rules-of-perspective",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/rules-of-perspective",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/subscription-publication-director",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/subscription-publication-director",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/japanning",
+      "target": "units/work/dome-bed",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/japanning",
+      "target": "units/work/china-case",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/term/fretwork",
+      "target": "units/work/china-case",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/gothic-chair",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/gothic-chair",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/gothic-chair",
+      "target": "units/culture/gothic",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/chinese-chair",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/chinese-chair",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/chinese-chair",
+      "target": "units/culture/chinoiserie",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/ribband-back-chair",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/ribband-back-chair",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/french-commode-table",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/french-commode-table",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/dome-bed",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/dome-bed",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/dome-bed",
+      "target": "units/culture/chinoiserie",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/library-book-case",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/library-book-case",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/china-case",
+      "target": "units/person/thomas-chippendale",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/china-case",
+      "target": "units/publication/gentleman-and-cabinet-makers-director",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/ideals-in-art-1905",
+      "target": "units/person/walter-crane",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/ideals-in-art-1905",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/book-cover-design",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/book-cover-design",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/ornament-symbolic-constructive",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/ornament-symbolic-constructive",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/wall-paper-decoration-scheme",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/wall-paper-decoration-scheme",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/easel-picture-decorative-relation",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/easel-picture-decorative-relation",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/art-cannot-be-taught",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/art-cannot-be-taught",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/social-function-of-art",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/social-function-of-art",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/modern-conditions-and-sense-of-beauty",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/modern-conditions-and-sense-of-beauty",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/animal-forms-in-decoration",
+      "target": "units/person/walter-crane",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/animal-forms-in-decoration",
+      "target": "units/concept/heraldry",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/the-fifteen",
+      "target": "units/person/lewis-f-day",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/the-fifteen",
+      "target": "units/institution/art-workers-guild",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/person/lewis-f-day",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/nature-as-starting-point",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/literalism-in-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/convention-as-renewed-practice",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/simplification-of-natural-forms",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/elaboration-of-natural-forms",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/consistency-in-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/adaptation-to-material",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/tradition-in-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/animals-in-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/ornamental-plant-repertoire",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/symbolic-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/nature-in-ornament",
+      "target": "units/concept/grotesque-in-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/nature-as-starting-point",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/literalism-in-ornament",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/convention-as-renewed-practice",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/convention-as-renewed-practice",
+      "target": "units/concept/conventional-representation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/simplification-of-natural-forms",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/simplification-of-natural-forms",
+      "target": "units/concept/convention-as-renewed-practice",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/elaboration-of-natural-forms",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/elaboration-of-natural-forms",
+      "target": "units/concept/convention-as-renewed-practice",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/consistency-in-ornament",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/consistency-in-ornament",
+      "target": "units/concept/conventional-representation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/adaptation-to-material",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/adaptation-to-material",
+      "target": "units/concept/convention-as-renewed-practice",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/adaptation-to-material",
+      "target": "units/concept/truthfulness-in-ornament",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/procedure/study-of-ornament",
+      "target": "units/concept/nature-as-starting-point",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/study-of-ornament",
+      "target": "units/concept/convention-as-renewed-practice",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/concept/tradition-in-design",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/tradition-in-design",
+      "target": "units/concept/convention-as-renewed-practice",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/animals-in-ornament",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/animals-in-ornament",
+      "target": "units/concept/convention-as-renewed-practice",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/ornamental-plant-repertoire",
+      "target": "units/person/lewis-f-day",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/ornamental-plant-repertoire",
+      "target": "units/concept/nature-as-starting-point",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/lamp-of-sacrifice",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/lamp-of-sacrifice",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/lamp-of-truth",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/lamp-of-truth",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/lamp-of-truth",
+      "target": "units/concept/operative-deceit",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/lamp-of-truth",
+      "target": "units/concept/truthfulness-in-ornament",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/lamp-of-power",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/lamp-of-power",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/lamp-of-power",
+      "target": "units/building/doges-palace",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/lamp-of-beauty",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/lamp-of-beauty",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/lamp-of-life",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/lamp-of-life",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/lamp-of-memory",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/lamp-of-memory",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/lamp-of-memory",
+      "target": "units/concept/restoration-as-destruction",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/lamp-of-obedience",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/lamp-of-obedience",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/architecture-versus-building",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/architecture-versus-building",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/restoration-as-destruction",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/restoration-as-destruction",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/restoration-as-destruction",
+      "target": "units/concept/restoration-controversy",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/operative-deceit",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/operative-deceit",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/picturesque-as-parasitical-sublimity",
+      "target": "units/person/john-ruskin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/picturesque-as-parasitical-sublimity",
+      "target": "units/publication/seven-lamps-of-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/building/doges-palace",
+      "target": "units/place/venice",
+      "predicate": "located_at"
     }
   ],
-  "pending_relations": 1531
+  "pending_relations": 1532
 }

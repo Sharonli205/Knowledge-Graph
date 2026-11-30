@@ -47,3 +47,6 @@ location: ""
 
 **与concept**
 - `part_of`（入）：[哥特性](../concept/gothicness.md)。对既有哥特风格的重新理论界定
+
+**与work**
+- `influenced_by`（入）：[哥特式椅子](../work/gothic-chair.md)。椅式取自哥特式建筑与装饰语汇

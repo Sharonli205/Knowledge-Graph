@@ -49,3 +49,5 @@ location: ""
 
 **与work**
 - `instantiates`（入）：[中国风橱柜](../work/chinoiserie-cabinet.md)。齐本德尔中国风橱柜把中国元素套用于英式家具
+- `instantiates`（入）：[中国式椅子](../work/chinese-chair.md)。九款椅子属18世纪英国家具的中国风
+- `instantiates`（入）：[穹顶床](../work/dome-bed.md)。床头中国神庙、神像与四角龙属中国风母题

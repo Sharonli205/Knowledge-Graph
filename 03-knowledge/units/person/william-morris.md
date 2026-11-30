@@ -54,6 +54,7 @@ location: ""
 
 **与procedure**
 - `uses_procedure`（出）：[挂毯编织](../procedure/tapestry-weaving.md)。莫里斯学习编织并安排织机生产挂毯
+- `procedure_used_by`（入）：[艺术染色](../procedure/artistic-dyeing.md)。Morris 以染色实践者身份叙述工艺与配方
 
 **与publication**
 - `authored_by`（入）：[《乌有乡消息》](../publication/news-from-nowhere.md)。莫里斯1893年出版该小说
@@ -79,3 +80,4 @@ location: ""
 - `proposed_by`（入）：[劳动的魅力化（attractiveness of labour）](../concept/attractiveness-of-labour.md)。莫里斯在本文中系统提出劳动魅力化的纲领
 - `proposed_by`（入）：[民众艺术（popular art）](../concept/popular-art.md)。莫里斯在本文中提出并界定这一艺术形态
 - `proposed_by`（入）：[阶级掠夺（class robbery）](../concept/class-robbery.md)。莫里斯在本文中以这一术语概括现行阶级关系
+- `proposed_by`（入）：[艺术的统一与互助](../concept/unity-of-the-arts.md)。Morris 在序言中把该原则表述为装饰日用品

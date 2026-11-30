@@ -47,6 +47,8 @@ links: []
 
 **与concept**
 - `predecessor_of`（出）：[材料与构造的诚实（Honesty of Materials and Construction）](../concept/honesty-of-materials-and-construction.md)。在“材料真实、不作虚假表现”议题上早于凡·德·维尔德—康拉德的表述；非直接师承
+- `influenced_by`（入）：[自然形式对材料与作法的适应](../concept/adaptation-to-material.md)。与德雷瑟的材料真实原则相通，但戴依允许材料特性有限度地互相借用
+- `predecessor_of`（入）：[真理之灯](../concept/lamp-of-truth.md)。同以材料与装饰的真实为核心议题，罗斯金1849年早于德雷瑟1873年；非直接师承
 
 **与publication**
 - `has_subject`（入）：[《装饰设计原理》](../publication/principles-of-decorative-design.md)。第一章“真”一节反对材料仿冒

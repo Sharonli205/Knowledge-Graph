@@ -18310,5 +18310,929 @@
     "predicate": "procedure_used_by",
     "target": "units/institution/instituto-artes-graficas-la-habana",
     "evidence": "该厂为拉丁美洲唯一采用此工艺的印刷厂"
+  },
+  {
+    "rel_id": "rel-vkh-32f0e6878a",
+    "source": "units/publication/arts-and-crafts-essays-1893",
+    "predicate": "created_by",
+    "target": "units/institution/arts-and-crafts-exhibition-society",
+    "evidence": "书名页署“Members of the Arts and Crafts Exhibition Society”"
+  },
+  {
+    "rel_id": "rel-vkh-e9f88bfd33",
+    "source": "units/publication/arts-and-crafts-essays-1893",
+    "predicate": "has_subject",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "文集是工艺美术运动设计主张的集体表述"
+  },
+  {
+    "rel_id": "rel-vkh-be4a459717",
+    "source": "units/publication/arts-and-crafts-essays-1893",
+    "predicate": "has_subject",
+    "target": "units/concept/unity-of-the-arts",
+    "evidence": "Crane 与 Morris 在文集中反复申说艺术与手工艺的统一"
+  },
+  {
+    "rel_id": "rel-vkh-8ddf190497",
+    "source": "units/person/may-morris",
+    "predicate": "member_of",
+    "target": "units/institution/arts-and-crafts-exhibition-society",
+    "evidence": "书名页称作者均为协会成员"
+  },
+  {
+    "rel_id": "rel-vkh-1bc866033f",
+    "source": "units/person/may-morris",
+    "predicate": "author_of",
+    "target": "units/publication/arts-and-crafts-essays-1893",
+    "evidence": "为文集撰写《刺绣》《材料》《色彩》三篇"
+  },
+  {
+    "rel_id": "rel-vkh-67a00fee8a",
+    "source": "units/person/stephen-webb",
+    "predicate": "member_of",
+    "target": "units/institution/arts-and-crafts-exhibition-society",
+    "evidence": "书名页称作者均为协会成员"
+  },
+  {
+    "rel_id": "rel-vkh-49585abfca",
+    "source": "units/person/stephen-webb",
+    "predicate": "author_of",
+    "target": "units/publication/arts-and-crafts-essays-1893",
+    "evidence": "为文集撰写《家具》《雕刻》《木材及其他材料》三篇"
+  },
+  {
+    "rel_id": "rel-vkh-8fb02b2e36",
+    "source": "units/person/somers-clarke",
+    "predicate": "member_of",
+    "target": "units/institution/arts-and-crafts-exhibition-society",
+    "evidence": "书名页称作者均为协会成员"
+  },
+  {
+    "rel_id": "rel-vkh-a028cd9935",
+    "source": "units/person/somers-clarke",
+    "predicate": "author_of",
+    "target": "units/publication/arts-and-crafts-essays-1893",
+    "evidence": "为文集撰写《石雕与木雕》《彩色玻璃》《桌玻璃》三篇"
+  },
+  {
+    "rel_id": "rel-vkh-32cd7b2290",
+    "source": "units/person/edward-s-prior",
+    "predicate": "member_of",
+    "target": "units/institution/arts-and-crafts-exhibition-society",
+    "evidence": "书名页称作者均为协会成员"
+  },
+  {
+    "rel_id": "rel-vkh-12eacecc98",
+    "source": "units/person/edward-s-prior",
+    "predicate": "author_of",
+    "target": "units/publication/arts-and-crafts-essays-1893",
+    "evidence": "为文集撰写《家具与房间》"
+  },
+  {
+    "rel_id": "rel-vkh-272333fa52",
+    "source": "units/person/reginald-blomfield",
+    "predicate": "member_of",
+    "target": "units/institution/arts-and-crafts-exhibition-society",
+    "evidence": "书名页称作者均为协会成员"
+  },
+  {
+    "rel_id": "rel-vkh-0fc892868a",
+    "source": "units/person/reginald-blomfield",
+    "predicate": "author_of",
+    "target": "units/publication/arts-and-crafts-essays-1893",
+    "evidence": "为文集撰写《书籍插图与书籍装饰》《英国传统》"
+  },
+  {
+    "rel_id": "rel-vkh-31e4c5cb6b",
+    "source": "units/concept/unity-of-the-arts",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "Crane 在首篇称协会已重新确立该原则"
+  },
+  {
+    "rel_id": "rel-vkh-83fde6d66b",
+    "source": "units/concept/unity-of-the-arts",
+    "predicate": "proposed_by",
+    "target": "units/person/william-morris",
+    "evidence": "Morris 在序言中把该原则表述为装饰日用品"
+  },
+  {
+    "rel_id": "rel-vkh-21e88a64dd",
+    "source": "units/concept/unity-of-the-arts",
+    "predicate": "exemplified_by",
+    "target": "units/institution/arts-and-crafts-exhibition-society",
+    "evidence": "协会以展览与论文实践这一原则"
+  },
+  {
+    "rel_id": "rel-vkh-e8206fb686",
+    "source": "units/concept/decoration-fits-place",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "Crane 在《装饰绘画与设计》中提出该判准"
+  },
+  {
+    "rel_id": "rel-vkh-f5b1d12f42",
+    "source": "units/concept/room-and-furniture",
+    "predicate": "proposed_by",
+    "target": "units/person/edward-s-prior",
+    "evidence": "Prior 在《家具与房间》中提出该原则"
+  },
+  {
+    "rel_id": "rel-vkh-3b2543f716",
+    "source": "units/concept/english-tradition",
+    "predicate": "proposed_by",
+    "target": "units/person/reginald-blomfield",
+    "evidence": "Blomfield 在《英国传统》中提出并界定该传统"
+  },
+  {
+    "rel_id": "rel-vkh-5b2ae8ebdb",
+    "source": "units/concept/false-cheapness",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "Crane 在首篇提出“廉价即廉价化生命与劳动”"
+  },
+  {
+    "rel_id": "rel-vkh-e9c52ba9ce",
+    "source": "units/procedure/sgraffito-work",
+    "predicate": "operationalizes",
+    "target": "units/concept/decoration-fits-place",
+    "evidence": "Sumner 称 sgraffito“守住墙面”，使装饰成为墙体的一部分"
+  },
+  {
+    "rel_id": "rel-vkh-077c862f5d",
+    "source": "units/procedure/intarsia",
+    "predicate": "operationalizes",
+    "target": "units/concept/decoration-fits-place",
+    "evidence": "Jackson 强调镶嵌须遵守平面与使用限度，装饰不得脱离家具"
+  },
+  {
+    "rel_id": "rel-vkh-6f57aa45aa",
+    "source": "units/procedure/bookbinding",
+    "predicate": "procedure_used_by",
+    "target": "units/person/t-j-cobden-sanderson",
+    "evidence": "Cobden-Sanderson 以装订为业并在文中详述其工序"
+  },
+  {
+    "rel_id": "rel-vkh-7f2abd6f67",
+    "source": "units/procedure/bookbinding",
+    "predicate": "operationalizes",
+    "target": "units/concept/unity-of-the-arts",
+    "evidence": "主张装订由一人统一构思与执行，反对执行者与艺术家分离"
+  },
+  {
+    "rel_id": "rel-vkh-3bbdccb67d",
+    "source": "units/procedure/artistic-dyeing",
+    "predicate": "procedure_used_by",
+    "target": "units/person/william-morris",
+    "evidence": "Morris 以染色实践者身份叙述工艺与配方"
+  },
+  {
+    "rel_id": "rel-vkh-b68940fc46",
+    "source": "units/term/five-orders-of-architecture",
+    "predicate": "subject_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "五柱式说明作为《指导》卷首部分刊行"
+  },
+  {
+    "rel_id": "rel-vkh-22d55cfb19",
+    "source": "units/procedure/rules-of-perspective",
+    "predicate": "procedure_used_by",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "《指导》卷首与图版 IX–XI 载有这套透视规则"
+  },
+  {
+    "rel_id": "rel-vkh-dd8292a20e",
+    "source": "units/procedure/rules-of-perspective",
+    "predicate": "procedure_used_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔用透视法绘制并说明家具图样"
+  },
+  {
+    "rel_id": "rel-vkh-c1bc5076bc",
+    "source": "units/procedure/subscription-publication-director",
+    "predicate": "procedure_used_by",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "《指导》以订阅方式出版发行"
+  },
+  {
+    "rel_id": "rel-vkh-ee6eb99d04",
+    "source": "units/procedure/subscription-publication-director",
+    "predicate": "procedure_used_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔以作者身份自印自售并组织订阅"
+  },
+  {
+    "rel_id": "rel-vkh-2e88b30b7c",
+    "source": "units/procedure/japanning",
+    "predicate": "procedure_used_by",
+    "target": "units/work/dome-bed",
+    "evidence": "穹顶床外侧拟上日本漆并绘马赛克"
+  },
+  {
+    "rel_id": "rel-vkh-8fa07e2ea1",
+    "source": "units/procedure/japanning",
+    "predicate": "procedure_used_by",
+    "target": "units/work/china-case",
+    "evidence": "瓷器橱上漆后被认为更美观"
+  },
+  {
+    "rel_id": "rel-vkh-2f3e6a06d4",
+    "source": "units/term/fretwork",
+    "predicate": "exemplified_by",
+    "target": "units/work/china-case",
+    "evidence": "瓷器橱以贴附与雕穿的镂空饰带装饰"
+  },
+  {
+    "rel_id": "rel-vkh-84b058bc4e",
+    "source": "units/work/gothic-chair",
+    "predicate": "created_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔设计并绘制六款哥特式椅子"
+  },
+  {
+    "rel_id": "rel-vkh-5437ce930b",
+    "source": "units/work/gothic-chair",
+    "predicate": "part_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "图版 XXI–XXII 收入《指导》"
+  },
+  {
+    "rel_id": "rel-vkh-dad556d7e6",
+    "source": "units/work/gothic-chair",
+    "predicate": "influenced_by",
+    "target": "units/culture/gothic",
+    "evidence": "椅式取自哥特式建筑与装饰语汇"
+  },
+  {
+    "rel_id": "rel-vkh-16ada154d9",
+    "source": "units/work/chinese-chair",
+    "predicate": "created_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔设计并绘制九款中国式椅子"
+  },
+  {
+    "rel_id": "rel-vkh-ce1aa813e7",
+    "source": "units/work/chinese-chair",
+    "predicate": "part_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "图版 XXIII–XXV 收入《指导》"
+  },
+  {
+    "rel_id": "rel-vkh-cf85e3e699",
+    "source": "units/work/chinese-chair",
+    "predicate": "instantiates",
+    "target": "units/culture/chinoiserie",
+    "evidence": "九款椅子属18世纪英国家具的中国风"
+  },
+  {
+    "rel_id": "rel-vkh-e46b3d7e57",
+    "source": "units/work/ribband-back-chair",
+    "predicate": "created_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔设计缎带背椅"
+  },
+  {
+    "rel_id": "rel-vkh-6e143026fe",
+    "source": "units/work/ribband-back-chair",
+    "predicate": "part_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "图版 XVI 收入《指导》"
+  },
+  {
+    "rel_id": "rel-vkh-9aebd2fe87",
+    "source": "units/work/french-commode-table",
+    "predicate": "created_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔设计法式多屉柜桌"
+  },
+  {
+    "rel_id": "rel-vkh-f05496f868",
+    "source": "units/work/french-commode-table",
+    "predicate": "part_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "图版 XLIII–XLVIII 收入《指导》"
+  },
+  {
+    "rel_id": "rel-vkh-c46dcc5a8c",
+    "source": "units/work/dome-bed",
+    "predicate": "created_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔设计穹顶床"
+  },
+  {
+    "rel_id": "rel-vkh-c87c12e91e",
+    "source": "units/work/dome-bed",
+    "predicate": "part_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "图版 XXXI 收入《指导》"
+  },
+  {
+    "rel_id": "rel-vkh-4d1096d722",
+    "source": "units/work/dome-bed",
+    "predicate": "instantiates",
+    "target": "units/culture/chinoiserie",
+    "evidence": "床头中国神庙、神像与四角龙属中国风母题"
+  },
+  {
+    "rel_id": "rel-vkh-19993c85d6",
+    "source": "units/work/library-book-case",
+    "predicate": "created_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔设计图书馆书柜系列"
+  },
+  {
+    "rel_id": "rel-vkh-7d2754f7be",
+    "source": "units/work/library-book-case",
+    "predicate": "part_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "图版 LX–LXXVI 收入《指导》"
+  },
+  {
+    "rel_id": "rel-vkh-9b2c27e371",
+    "source": "units/work/china-case",
+    "predicate": "created_by",
+    "target": "units/person/thomas-chippendale",
+    "evidence": "齐本德尔设计瓷器橱系列"
+  },
+  {
+    "rel_id": "rel-vkh-6577a29a7f",
+    "source": "units/work/china-case",
+    "predicate": "part_of",
+    "target": "units/publication/gentleman-and-cabinet-makers-director",
+    "evidence": "图版 CV–CXI 收入《指导》"
+  },
+  {
+    "rel_id": "rel-vkh-43a71b5608",
+    "source": "units/publication/ideals-in-art-1905",
+    "predicate": "authored_by",
+    "target": "units/person/walter-crane",
+    "evidence": "书名页署名作者为 Walter Crane"
+  },
+  {
+    "rel_id": "rel-vkh-71a3bab17b",
+    "source": "units/publication/ideals-in-art-1905",
+    "predicate": "has_subject",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "文集中论工艺美术运动的文章为全书核心篇目之一"
+  },
+  {
+    "rel_id": "rel-vkh-7272db44fa",
+    "source": "units/concept/book-cover-design",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在本文中系统提出书籍封面设计原则"
+  },
+  {
+    "rel_id": "rel-vkh-e749048e03",
+    "source": "units/concept/book-cover-design",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动对日常器物表面设计的理论讨论"
+  },
+  {
+    "rel_id": "rel-vkh-3ec3ade370",
+    "source": "units/concept/ornament-symbolic-constructive",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在本文中提出装饰的象征与构造两种来源"
+  },
+  {
+    "rel_id": "rel-vkh-18639e3e7b",
+    "source": "units/concept/ornament-symbolic-constructive",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动对装饰本质与历史来源的理论探讨"
+  },
+  {
+    "rel_id": "rel-vkh-59c8337e5e",
+    "source": "units/concept/wall-paper-decoration-scheme",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在住宅装饰论文中提出壁纸整室方案原则"
+  },
+  {
+    "rel_id": "rel-vkh-73e275be7b",
+    "source": "units/concept/wall-paper-decoration-scheme",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动对家庭室内整体装饰的实践理论"
+  },
+  {
+    "rel_id": "rel-vkh-81627f81a2",
+    "source": "units/concept/easel-picture-decorative-relation",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在本文中提出架上绘画的装饰关系与壁画感理论"
+  },
+  {
+    "rel_id": "rel-vkh-558a124199",
+    "source": "units/concept/easel-picture-decorative-relation",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动反对绘画与装饰分离的理论"
+  },
+  {
+    "rel_id": "rel-vkh-b9f304f9d9",
+    "source": "units/concept/art-cannot-be-taught",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在艺术教学论文中提出这一主张"
+  },
+  {
+    "rel_id": "rel-vkh-1227db911e",
+    "source": "units/concept/art-cannot-be-taught",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动对艺术教育目的与方法的反思"
+  },
+  {
+    "rel_id": "rel-vkh-01e1ae509d",
+    "source": "units/concept/social-function-of-art",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在本文中系统论述艺术的社会功能"
+  },
+  {
+    "rel_id": "rel-vkh-954448102c",
+    "source": "units/concept/social-function-of-art",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动将艺术与社会生活联系起来的理论"
+  },
+  {
+    "rel_id": "rel-vkh-5f8699be47",
+    "source": "units/concept/modern-conditions-and-sense-of-beauty",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在本文中提出并论证这一理论"
+  },
+  {
+    "rel_id": "rel-vkh-46acd21443",
+    "source": "units/concept/modern-conditions-and-sense-of-beauty",
+    "predicate": "part_of",
+    "target": "units/culture/arts-and-crafts-movement",
+    "evidence": "属于工艺美术运动内部的社会主义与艺术改革论述"
+  },
+  {
+    "rel_id": "rel-vkh-95a0863628",
+    "source": "units/concept/animal-forms-in-decoration",
+    "predicate": "proposed_by",
+    "target": "units/person/walter-crane",
+    "evidence": "克兰在本文中提出动物形式的装饰与纹章处理原则"
+  },
+  {
+    "rel_id": "rel-vkh-15e62bbd4c",
+    "source": "units/concept/animal-forms-in-decoration",
+    "predicate": "influenced_by",
+    "target": "units/concept/heraldry",
+    "evidence": "以中世纪纹章动物传统为讨论对象与设计资源"
+  },
+  {
+    "rel_id": "rel-vkh-3e5213a5c3",
+    "source": "units/institution/the-fifteen",
+    "predicate": "founded_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "来源称该会由 Lewis F. Day 创立"
+  },
+  {
+    "rel_id": "rel-vkh-3d0eec00f3",
+    "source": "units/institution/the-fifteen",
+    "predicate": "predecessor_of",
+    "target": "units/institution/art-workers-guild",
+    "evidence": "该小团体后来被艺术工作者协会吸收"
+  },
+  {
+    "rel_id": "rel-vkh-26895b3dd9",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "authored_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依为本书作者"
+  },
+  {
+    "rel_id": "rel-vkh-30f73f5715",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/nature-as-starting-point",
+    "evidence": "全书论证自然为装饰起点而非终点"
+  },
+  {
+    "rel_id": "rel-vkh-409bcabe5c",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/literalism-in-ornament",
+    "evidence": "导论批判以复制自然为艺术的写实主义"
+  },
+  {
+    "rel_id": "rel-vkh-493aefe477",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/convention-as-renewed-practice",
+    "evidence": "导论主张程式化须由设计者自行再造"
+  },
+  {
+    "rel_id": "rel-vkh-077b21ee8d",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/simplification-of-natural-forms",
+    "evidence": "第四章论自然形式的简化"
+  },
+  {
+    "rel_id": "rel-vkh-b2b991196a",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/elaboration-of-natural-forms",
+    "evidence": "第五章论自然形式的繁化及其工艺理由"
+  },
+  {
+    "rel_id": "rel-vkh-1eb5ef6861",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/consistency-in-ornament",
+    "evidence": "第六章论改动自然时的一致性"
+  },
+  {
+    "rel_id": "rel-vkh-63151396fa",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/adaptation-to-material",
+    "evidence": "第七章论材料与作法对自然形式的改动"
+  },
+  {
+    "rel_id": "rel-vkh-99ca8f37dd",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/tradition-in-design",
+    "evidence": "第九章论传统在装饰设计中的位置"
+  },
+  {
+    "rel_id": "rel-vkh-0d034dabc5",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/animals-in-ornament",
+    "evidence": "第十一章论动物与人物在装饰中的处理"
+  },
+  {
+    "rel_id": "rel-vkh-22559eba86",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/ornamental-plant-repertoire",
+    "evidence": "第二章论装饰植物母题的狭窄谱系"
+  },
+  {
+    "rel_id": "rel-vkh-b60d13641c",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/symbolic-ornament",
+    "evidence": "第十四章论象征装饰及其与艺术的关系"
+  },
+  {
+    "rel_id": "rel-vkh-8dfbe5d5e5",
+    "source": "units/publication/nature-in-ornament",
+    "predicate": "has_subject",
+    "target": "units/concept/grotesque-in-ornament",
+    "evidence": "第十二章论怪诞因素在装饰中的合理使用"
+  },
+  {
+    "rel_id": "rel-vkh-76acceead0",
+    "source": "units/concept/nature-as-starting-point",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依在本书中系统提出并反复申说"
+  },
+  {
+    "rel_id": "rel-vkh-aa33b04bf5",
+    "source": "units/concept/literalism-in-ornament",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依在导论中提出并批判这一倾向"
+  },
+  {
+    "rel_id": "rel-vkh-2e3506e75d",
+    "source": "units/concept/convention-as-renewed-practice",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依在导论中系统区分两种程式化"
+  },
+  {
+    "rel_id": "rel-vkh-1bb1a047f1",
+    "source": "units/concept/convention-as-renewed-practice",
+    "predicate": "influenced_by",
+    "target": "units/concept/conventional-representation",
+    "evidence": "承接琼斯的程式化命题，但强调程式须由设计者重新制作而非接受现成类型"
+  },
+  {
+    "rel_id": "rel-vkh-3f14006ebc",
+    "source": "units/concept/simplification-of-natural-forms",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依以专章论述简化的限度"
+  },
+  {
+    "rel_id": "rel-vkh-279527ed16",
+    "source": "units/concept/simplification-of-natural-forms",
+    "predicate": "part_of",
+    "target": "units/concept/convention-as-renewed-practice",
+    "evidence": "简化被界定为程式化的一种基本方式"
+  },
+  {
+    "rel_id": "rel-vkh-f62eb661fc",
+    "source": "units/concept/elaboration-of-natural-forms",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依以专章为繁化作有限辩护"
+  },
+  {
+    "rel_id": "rel-vkh-f889225e7f",
+    "source": "units/concept/elaboration-of-natural-forms",
+    "predicate": "part_of",
+    "target": "units/concept/convention-as-renewed-practice",
+    "evidence": "繁化与简化同为程式化的技术路径"
+  },
+  {
+    "rel_id": "rel-vkh-15b04f3068",
+    "source": "units/concept/consistency-in-ornament",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依以专章建立一致性原则"
+  },
+  {
+    "rel_id": "rel-vkh-74634fce04",
+    "source": "units/concept/consistency-in-ornament",
+    "predicate": "influenced_by",
+    "target": "units/concept/conventional-representation",
+    "evidence": "回应琼斯“越接近自然越不配称装饰”的绝对命题，主张自然与装饰折中"
+  },
+  {
+    "rel_id": "rel-vkh-3b7d8f07b6",
+    "source": "units/concept/adaptation-to-material",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依在多章中建立材料与作法决定形式的论点"
+  },
+  {
+    "rel_id": "rel-vkh-4ad719f531",
+    "source": "units/concept/adaptation-to-material",
+    "predicate": "part_of",
+    "target": "units/concept/convention-as-renewed-practice",
+    "evidence": "材料与作法被称作程式化的一半秘密"
+  },
+  {
+    "rel_id": "rel-vkh-c714cefb8a",
+    "source": "units/concept/adaptation-to-material",
+    "predicate": "influenced_by",
+    "target": "units/concept/truthfulness-in-ornament",
+    "evidence": "与德雷瑟的材料真实原则相通，但戴依允许材料特性有限度地互相借用"
+  },
+  {
+    "rel_id": "rel-vkh-2449712ad3",
+    "source": "units/procedure/study-of-ornament",
+    "predicate": "operationalizes",
+    "target": "units/concept/nature-as-starting-point",
+    "evidence": "把自然转化为装饰的训练程序"
+  },
+  {
+    "rel_id": "rel-vkh-a113b6f144",
+    "source": "units/procedure/study-of-ornament",
+    "predicate": "operationalizes",
+    "target": "units/concept/convention-as-renewed-practice",
+    "evidence": "训练学生自行程式化而非套用现成类型"
+  },
+  {
+    "rel_id": "rel-vkh-86a4ae0f8b",
+    "source": "units/concept/tradition-in-design",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依以专章建立其传统观"
+  },
+  {
+    "rel_id": "rel-vkh-bb2d179781",
+    "source": "units/concept/tradition-in-design",
+    "predicate": "part_of",
+    "target": "units/concept/convention-as-renewed-practice",
+    "evidence": "传统被理解为历代程式化的累积，须被继承并重新制作"
+  },
+  {
+    "rel_id": "rel-vkh-6ef2cacbc5",
+    "source": "units/concept/animals-in-ornament",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依以专章论动物与人物装饰"
+  },
+  {
+    "rel_id": "rel-vkh-09e73ba231",
+    "source": "units/concept/animals-in-ornament",
+    "predicate": "part_of",
+    "target": "units/concept/convention-as-renewed-practice",
+    "evidence": "动物形同样须服从装饰化的改动，并与周围叶饰保持程式程度一致"
+  },
+  {
+    "rel_id": "rel-vkh-97ea33a50d",
+    "source": "units/concept/ornamental-plant-repertoire",
+    "predicate": "proposed_by",
+    "target": "units/person/lewis-f-day",
+    "evidence": "戴依以专章勾勒植物母题谱系并指出未开采的自然细节"
+  },
+  {
+    "rel_id": "rel-vkh-a034b02384",
+    "source": "units/concept/ornamental-plant-repertoire",
+    "predicate": "part_of",
+    "target": "units/concept/nature-as-starting-point",
+    "evidence": "说明装饰所取材的自然虽丰富，实际被使用的母题却极窄"
+  },
+  {
+    "rel_id": "rel-vkh-4dade39b32",
+    "source": "units/concept/lamp-of-sacrifice",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第一章提出并论证牺牲之灯"
+  },
+  {
+    "rel_id": "rel-vkh-254eb2c37d",
+    "source": "units/concept/lamp-of-sacrifice",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第一章的主题"
+  },
+  {
+    "rel_id": "rel-vkh-7cd7b045ab",
+    "source": "units/concept/lamp-of-truth",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第二章提出真理之灯"
+  },
+  {
+    "rel_id": "rel-vkh-f8f23144fd",
+    "source": "units/concept/lamp-of-truth",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第二章的主题"
+  },
+  {
+    "rel_id": "rel-vkh-58842fbd92",
+    "source": "units/concept/lamp-of-truth",
+    "predicate": "has_part",
+    "target": "units/concept/operative-deceit",
+    "evidence": "操作性欺骗是真理之灯所列三类建筑欺骗之一"
+  },
+  {
+    "rel_id": "rel-vkh-57c2ef39ec",
+    "source": "units/concept/lamp-of-truth",
+    "predicate": "predecessor_of",
+    "target": "units/concept/truthfulness-in-ornament",
+    "evidence": "同以材料与装饰的真实为核心议题，罗斯金1849年早于德雷瑟1873年；非直接师承"
+  },
+  {
+    "rel_id": "rel-vkh-7f9a11a87e",
+    "source": "units/concept/lamp-of-power",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第三章提出力量之灯"
+  },
+  {
+    "rel_id": "rel-vkh-fd5c505826",
+    "source": "units/concept/lamp-of-power",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第三章的主题"
+  },
+  {
+    "rel_id": "rel-vkh-eee1bb33c7",
+    "source": "units/concept/lamp-of-power",
+    "predicate": "exemplified_by",
+    "target": "units/building/doges-palace",
+    "evidence": "罗斯金称威尼斯总督府为力量与美结合得近乎完美的范例"
+  },
+  {
+    "rel_id": "rel-vkh-3de86edcd3",
+    "source": "units/concept/lamp-of-beauty",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第四章提出美之灯"
+  },
+  {
+    "rel_id": "rel-vkh-71ca9fc5d9",
+    "source": "units/concept/lamp-of-beauty",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第四章的主题"
+  },
+  {
+    "rel_id": "rel-vkh-f0a5c4fb92",
+    "source": "units/concept/lamp-of-life",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第五章提出生命之灯"
+  },
+  {
+    "rel_id": "rel-vkh-fdf4866030",
+    "source": "units/concept/lamp-of-life",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第五章的主题"
+  },
+  {
+    "rel_id": "rel-vkh-ea5fecffcc",
+    "source": "units/concept/lamp-of-memory",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第六章提出记忆之灯"
+  },
+  {
+    "rel_id": "rel-vkh-8769bf7b86",
+    "source": "units/concept/lamp-of-memory",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第六章的主题"
+  },
+  {
+    "rel_id": "rel-vkh-6c16c7cd40",
+    "source": "units/concept/lamp-of-memory",
+    "predicate": "has_part",
+    "target": "units/concept/restoration-as-destruction",
+    "evidence": "修复论是记忆之灯第十八至二十节对保存责任的展开"
+  },
+  {
+    "rel_id": "rel-vkh-1db74785df",
+    "source": "units/concept/lamp-of-obedience",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第七章提出服从之灯"
+  },
+  {
+    "rel_id": "rel-vkh-063c8110e4",
+    "source": "units/concept/lamp-of-obedience",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第七章的主题"
+  },
+  {
+    "rel_id": "rel-vkh-695d920e4c",
+    "source": "units/concept/architecture-versus-building",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在第一章开篇提出建筑与建造的区分"
+  },
+  {
+    "rel_id": "rel-vkh-e70a3bbaeb",
+    "source": "units/concept/architecture-versus-building",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》开篇的论域界定"
+  },
+  {
+    "rel_id": "rel-vkh-ebb6450bed",
+    "source": "units/concept/restoration-as-destruction",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在记忆之灯中提出反修复论"
+  },
+  {
+    "rel_id": "rel-vkh-40e98b0130",
+    "source": "units/concept/restoration-as-destruction",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第六章的核心论点之一"
+  },
+  {
+    "rel_id": "rel-vkh-a3a8e567fe",
+    "source": "units/concept/restoration-as-destruction",
+    "predicate": "predecessor_of",
+    "target": "units/concept/restoration-controversy",
+    "evidence": "罗斯金1849年的反修复论先于莫里斯19世纪后期的修复之争；非直接师承"
+  },
+  {
+    "rel_id": "rel-vkh-9b9177ffc5",
+    "source": "units/concept/operative-deceit",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在真理之灯中提出操作性欺骗"
+  },
+  {
+    "rel_id": "rel-vkh-ea1129da9e",
+    "source": "units/concept/operative-deceit",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第二章的一节"
+  },
+  {
+    "rel_id": "rel-vkh-67ddba9f34",
+    "source": "units/concept/picturesque-as-parasitical-sublimity",
+    "predicate": "proposed_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "罗斯金在记忆之灯中提出寄生性崇高的如画理论"
+  },
+  {
+    "rel_id": "rel-vkh-434d97e51b",
+    "source": "units/concept/picturesque-as-parasitical-sublimity",
+    "predicate": "subject_of",
+    "target": "units/publication/seven-lamps-of-architecture",
+    "evidence": "《建筑七灯》第六章的一节"
+  },
+  {
+    "rel_id": "rel-vkh-96df55be88",
+    "source": "units/building/doges-palace",
+    "predicate": "located_at",
+    "target": "units/place/venice",
+    "evidence": "总督府位于威尼斯"
   }
 ]

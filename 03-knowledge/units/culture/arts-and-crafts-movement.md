@@ -69,6 +69,8 @@ location: ""
 **与publication**
 - `has_subject`（入）：[《工作室》](../publication/the-studio.md)。该刊推动艺术与手工艺运动的传播
 - `has_subject`（入）：[《建筑七灯》](../publication/seven-lamps-of-architecture.md)。其手工制作与制作之喜悦的教义成为艺术与手工艺运动的理论源头
+- `has_subject`（入）：[《Arts and Crafts Essays》（1893）](../publication/arts-and-crafts-essays-1893.md)。文集是工艺美术运动设计主张的集体表述
+- `has_subject`（入）：[《理想中的艺术》（Ideals in Art）](../publication/ideals-in-art-1905.md)。文集中论工艺美术运动的文章为全书核心篇目之一
 
 **与work**
 - `instantiates`（入）：[萨塞克斯椅](../work/sussex-chair.md)。以通用部件实现小批量生产
@@ -89,3 +91,10 @@ location: ""
 - `influenced`（入）：[造人还是造工具（man versus tool）](../concept/man-versus-tool.md)。对劳动者完整人格的强调成为工艺美术运动的核心伦理
 - `influenced`（入）：[制作的三条规则（three rules of manufacture）](../concept/three-rules-of-manufacture.md)。以发明与手工价值衡量产品的主张影响了工艺美术运动
 - `influenced`（入）：[民众艺术（popular art）](../concept/popular-art.md)。莫里斯对民众艺术及其被商业主义摧毁的论述成为工艺美术运动的核心论题
+- `part_of`（入）：[书籍封面设计原则（book-cover design）](../concept/book-cover-design.md)。属于工艺美术运动对日常器物表面设计的理论讨论
+- `part_of`（入）：[装饰的两种起源：象征与构造（symbolic and constructive ornament）](../concept/ornament-symbolic-constructive.md)。属于工艺美术运动对装饰本质与历史来源的理论探讨
+- `part_of`（入）：[壁纸整室装饰方案（wall-paper decoration scheme）](../concept/wall-paper-decoration-scheme.md)。属于工艺美术运动对家庭室内整体装饰的实践理论
+- `part_of`（入）：[架上绘画与装饰艺术的关系（easel picture and decorative art）](../concept/easel-picture-decorative-relation.md)。属于工艺美术运动反对绘画与装饰分离的理论
+- `part_of`（入）：[艺术不可教，只能教方法（art cannot be taught）](../concept/art-cannot-be-taught.md)。属于工艺美术运动对艺术教育目的与方法的反思
+- `part_of`（入）：[艺术的社会功能（social function of art）](../concept/social-function-of-art.md)。属于工艺美术运动将艺术与社会生活联系起来的理论
+- `part_of`（入）：[现代经济条件与美感（modern conditions and the sense of beauty）](../concept/modern-conditions-and-sense-of-beauty.md)。属于工艺美术运动内部的社会主义与艺术改革论述

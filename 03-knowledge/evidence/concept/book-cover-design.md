@@ -1,0 +1,8 @@
+# 证据：book-cover-design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-book-cover-design-001 | units/concept/book-cover-design | 设计领域 | crane-ideals-in-art-1905 | L1855 | THE book-cover, as a field for surface design, appears at first sight to offer in its many varieties a less restricted field for invention than perhaps any portable object of common use which demands the attention of a decorator. | source_claim | book_crane-ideals-in-art-1905 | — |
+| evd-book-cover-design-002 | units/concept/book-cover-design | 矩形条件 | crane-ideals-in-art-1905 | L1867 | The rectangularity, however, is what will influence the designer, from the spacing of his block or tablet of lettering, to the intricate arabesque of the most elaborate gold tooling. | source_claim | book_crane-ideals-in-art-1905 | — |
+| evd-book-cover-design-003 | units/concept/book-cover-design | 角性表达 | crane-ideals-in-art-1905 | L1869 | The best cover designs are those, to my mind, wherein the feeling of the angularity of the enclosure is expressed or acknowledged in this way, but of course it may be felt and expressed in a variety of ways. | source_claim | book_crane-ideals-in-art-1905 | — |
+| evd-book-cover-design-004 | units/concept/book-cover-design | 最终检验 | crane-ideals-in-art-1905 | L1932 | The final test of all design, and especially design of book-covers—the apparel of our companions and friendly counsellors—seems to be wrapped up in the question: “Can you live with it?” | source_claim | book_crane-ideals-in-art-1905 | — |

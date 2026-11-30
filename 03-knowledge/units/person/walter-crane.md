@@ -51,6 +51,20 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[《装饰艺术的主张》](../publication/the-claims-of-decorative-art.md)。克兰1892年出版该书
+- `authored_by`（入）：[《理想中的艺术》（Ideals in Art）](../publication/ideals-in-art-1905.md)。书名页署名作者为 Walter Crane
 
 **与work**
 - `created_by`（入）：[《仙船》](../work/the-fairy-ship.md)。克兰为该玩具书绘制插图
+
+**与concept**
+- `proposed_by`（入）：[艺术的统一与互助](../concept/unity-of-the-arts.md)。Crane 在首篇称协会已重新确立该原则
+- `proposed_by`（入）：[装饰须合其位](../concept/decoration-fits-place.md)。Crane 在《装饰绘画与设计》中提出该判准
+- `proposed_by`（入）：[虚假的廉价](../concept/false-cheapness.md)。Crane 在首篇提出“廉价即廉价化生命与劳动”
+- `proposed_by`（入）：[书籍封面设计原则（book-cover design）](../concept/book-cover-design.md)。克兰在本文中系统提出书籍封面设计原则
+- `proposed_by`（入）：[装饰的两种起源：象征与构造（symbolic and constructive ornament）](../concept/ornament-symbolic-constructive.md)。克兰在本文中提出装饰的象征与构造两种来源
+- `proposed_by`（入）：[壁纸整室装饰方案（wall-paper decoration scheme）](../concept/wall-paper-decoration-scheme.md)。克兰在住宅装饰论文中提出壁纸整室方案原则
+- `proposed_by`（入）：[架上绘画与装饰艺术的关系（easel picture and decorative art）](../concept/easel-picture-decorative-relation.md)。克兰在本文中提出架上绘画的装饰关系与壁画感理论
+- `proposed_by`（入）：[艺术不可教，只能教方法（art cannot be taught）](../concept/art-cannot-be-taught.md)。克兰在艺术教学论文中提出这一主张
+- `proposed_by`（入）：[艺术的社会功能（social function of art）](../concept/social-function-of-art.md)。克兰在本文中系统论述艺术的社会功能
+- `proposed_by`（入）：[现代经济条件与美感（modern conditions and the sense of beauty）](../concept/modern-conditions-and-sense-of-beauty.md)。克兰在本文中提出并论证这一理论
+- `proposed_by`（入）：[装饰与纹章中的动物形式（animal forms in decoration and heraldry）](../concept/animal-forms-in-decoration.md)。克兰在本文中提出动物形式的装饰与纹章处理原则

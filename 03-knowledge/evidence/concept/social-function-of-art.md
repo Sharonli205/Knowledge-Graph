@@ -1,0 +1,8 @@
+# 证据：social-function-of-art
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-social-function-of-art-001 | units/concept/social-function-of-art | 核心主张 | crane-ideals-in-art-1905 | L426 | And, surely, art has a great social function, even though it may have no conscious aim but its own perfecting. | source_claim | book_crane-ideals-in-art-1905 | — |
+| evd-social-function-of-art-002 | units/concept/social-function-of-art | 共同体来源 | crane-ideals-in-art-1905 | L428 | Even in its most individual form it is a product of the community—of its age, and it is always impossible to say how many remote and mixed elements are combined to form that complex organism—an artistic temperament. | source_claim | book_crane-ideals-in-art-1905 | — |
+| evd-social-function-of-art-003 | units/concept/social-function-of-art | 社会记录 | crane-ideals-in-art-1905 | L817 | THE very existence of art in any form among a people is itself evidence of some kind of social life; and, indeed, as regards pre-historic or ancient life, is often the only record left of life at all. | source_claim | book_crane-ideals-in-art-1905 | — |
+| evd-social-function-of-art-004 | units/concept/social-function-of-art | 艺术垄断 | crane-ideals-in-art-1905 | L864 | Where there has been monopoly of art, and large masses of the people (the workers whose “surplus value” really pays for it) have been excluded from, or deprived of, its enjoyment and socializing influence, is it wonderful that monopoly in art should follow monopoly of land and the means of subsistence? | source_claim | book_crane-ideals-in-art-1905 | — |

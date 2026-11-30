@@ -239,6 +239,70 @@
 - [索耐特家具1830–1953展（MoMA）（Thonet Furniture 1830–1953）](../../units/event/thonet-furniture-1830-1953-exhibition.md) — 证据（Thonet 曲木/批量生产）
 - [批量生产纯化的形式（Form Purified by Serial Production）](../../units/concept/form-purified-by-serial-production.md) — 证据（Thonet 曲木/批量生产）
 
+- [《Arts and Crafts Essays》（1893）](../../units/publication/arts-and-crafts-essays-1893.md) — 证据（19 世纪装饰/设计改革）
+- [梅·莫里斯（May Morris）](../../units/person/may-morris.md) — 证据（19 世纪装饰/设计改革）
+- [斯蒂芬·韦布（Stephen Webb）](../../units/person/stephen-webb.md) — 证据（19 世纪装饰/设计改革）
+- [萨默斯·克拉克（Somers Clarke）](../../units/person/somers-clarke.md) — 证据（19 世纪装饰/设计改革）
+- [爱德华·S·普赖尔（Edward S. Prior）](../../units/person/edward-s-prior.md) — 证据（19 世纪装饰/设计改革）
+- [雷金纳德·布洛姆菲尔德（Reginald Blomfield）](../../units/person/reginald-blomfield.md) — 证据（19 世纪装饰/设计改革）
+- [艺术的统一与互助（unity of the arts）](../../units/concept/unity-of-the-arts.md) — 证据（19 世纪装饰/设计改革）
+- [装饰须合其位（decoration must fit its place）](../../units/concept/decoration-fits-place.md) — 证据（19 世纪装饰/设计改革）
+- [房间与家具一体（room and furniture as one design）](../../units/concept/room-and-furniture.md) — 证据（19 世纪装饰/设计改革）
+- [英国家具传统（English tradition in furniture）](../../units/concept/english-tradition.md) — 证据（19 世纪装饰/设计改革）
+- [虚假的廉价（false cheapness）](../../units/concept/false-cheapness.md) — 证据（19 世纪装饰/设计改革）
+- [灰泥刻划工艺（sgraffito）](../../units/procedure/sgraffito-work.md) — 证据（19 世纪装饰/设计改革）
+- [细木镶嵌（intarsia）](../../units/procedure/intarsia.md) — 证据（19 世纪装饰/设计改革）
+- [书籍装订（bookbinding）](../../units/procedure/bookbinding.md) — 证据（19 世纪装饰/设计改革）
+- [艺术染色（artistic dyeing）](../../units/procedure/artistic-dyeing.md) — 证据（19 世纪装饰/设计改革）
+- [建筑五柱式（Five Orders of Architecture）](../../units/term/five-orders-of-architecture.md) — 证据（19 世纪装饰/设计改革）
+- [透视绘图规则（Rules of Perspective）](../../units/procedure/rules-of-perspective.md) — 证据（19 世纪装饰/设计改革）
+- [《指导》的订阅出版（Subscription publication of The Director）](../../units/procedure/subscription-publication-director.md) — 证据（19 世纪装饰/设计改革）
+- [日本漆涂装（japanning）](../../units/procedure/japanning.md) — 证据（19 世纪装饰/设计改革）
+- [镂空饰带（fretwork）](../../units/term/fretwork.md) — 证据（19 世纪装饰/设计改革）
+- [哥特式椅子（Gothic Chair）](../../units/work/gothic-chair.md) — 证据（19 世纪装饰/设计改革）
+- [中国式椅子（Chinese Chair）](../../units/work/chinese-chair.md) — 证据（19 世纪装饰/设计改革）
+- [缎带背椅（Ribband-back Chair）](../../units/work/ribband-back-chair.md) — 证据（19 世纪装饰/设计改革）
+- [法式多屉柜桌（French Commode Table）](../../units/work/french-commode-table.md) — 证据（19 世纪装饰/设计改革）
+- [穹顶床（Dome-Bed）](../../units/work/dome-bed.md) — 证据（19 世纪装饰/设计改革）
+- [图书馆书柜（Library Book-Case）](../../units/work/library-book-case.md) — 证据（19 世纪装饰/设计改革）
+- [瓷器橱（China Case）](../../units/work/china-case.md) — 证据（19 世纪装饰/设计改革）
+- [《理想中的艺术》（Ideals in Art）（Ideals in Art: Papers Theoretical, Practical, Critical）](../../units/publication/ideals-in-art-1905.md) — 证据（19 世纪装饰/设计改革）
+- [石膏装饰工艺（gesso work）](../../units/procedure/gesso-work.md) — 证据（19 世纪装饰/设计改革）
+- [书籍封面设计原则（book-cover design）](../../units/concept/book-cover-design.md) — 证据（19 世纪装饰/设计改革）
+- [装饰的两种起源：象征与构造（symbolic and constructive ornament）（symbolic and constructive origins of ornament）](../../units/concept/ornament-symbolic-constructive.md) — 证据（19 世纪装饰/设计改革）
+- [壁纸整室装饰方案（wall-paper decoration scheme）](../../units/concept/wall-paper-decoration-scheme.md) — 证据（19 世纪装饰/设计改革）
+- [架上绘画与装饰艺术的关系（easel picture and decorative art）（the relation of the easel picture to decorative art）](../../units/concept/easel-picture-decorative-relation.md) — 证据（19 世纪装饰/设计改革）
+- [艺术不可教，只能教方法（art cannot be taught）](../../units/concept/art-cannot-be-taught.md) — 证据（19 世纪装饰/设计改革）
+- [艺术的社会功能（social function of art）](../../units/concept/social-function-of-art.md) — 证据（19 世纪装饰/设计改革）
+- [现代经济条件与美感（modern conditions and the sense of beauty）（modern social and economic conditions and the sense of beauty）](../../units/concept/modern-conditions-and-sense-of-beauty.md) — 证据（19 世纪装饰/设计改革）
+- [装饰与纹章中的动物形式（animal forms in decoration and heraldry）](../../units/concept/animal-forms-in-decoration.md) — 证据（19 世纪装饰/设计改革）
+- [“十五人”协会（the Fifteen）](../../units/institution/the-fifteen.md) — 证据（19 世纪装饰/设计改革）
+- [田园城市协会（Garden City Association）](../../units/institution/garden-city-association.md) — 证据（19 世纪装饰/设计改革）
+- [《装饰中的自然》（Nature in Ornament）](../../units/publication/nature-in-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [自然是装饰的起点而非终点（Nature as the Starting-Point, Not the End, of Ornament）](../../units/concept/nature-as-starting-point.md) — 证据（19 世纪装饰/设计改革）
+- [装饰中的写实主义（直摹自然）（Literalism in Ornament）](../../units/concept/literalism-in-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [程式化须自行再造（活的程式化）（Convention as Renewed Practice）](../../units/concept/convention-as-renewed-practice.md) — 证据（19 世纪装饰/设计改革）
+- [自然形式的简化（The Simplification of Natural Forms）](../../units/concept/simplification-of-natural-forms.md) — 证据（19 世纪装饰/设计改革）
+- [自然形式的繁化（The Elaboration of Natural Forms）](../../units/concept/elaboration-of-natural-forms.md) — 证据（19 世纪装饰/设计改革）
+- [装饰改动中的一致性（Consistency in the Modification of Nature）](../../units/concept/consistency-in-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [自然形式对材料与作法的适应（Adaptation of Natural Form to Material and Workmanship）](../../units/concept/adaptation-to-material.md) — 证据（19 世纪装饰/设计改革）
+- [装饰学习法（自然与旧作并行）（Method of Studying Ornament）](../../units/procedure/study-of-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [设计中的传统（Tradition in Design）](../../units/concept/tradition-in-design.md) — 证据（19 世纪装饰/设计改革）
+- [装饰中的动物（Animals in Ornament）](../../units/concept/animals-in-ornament.md) — 证据（19 世纪装饰/设计改革）
+- [装饰植物母题的狭窄谱系（The Narrow Repertoire of Ornamental Plant Motifs）](../../units/concept/ornamental-plant-repertoire.md) — 证据（19 世纪装饰/设计改革）
+- [牺牲之灯（The Lamp of Sacrifice）](../../units/concept/lamp-of-sacrifice.md) — 证据（19 世纪装饰/设计改革）
+- [真理之灯（The Lamp of Truth）](../../units/concept/lamp-of-truth.md) — 证据（19 世纪装饰/设计改革）
+- [力量之灯（The Lamp of Power）](../../units/concept/lamp-of-power.md) — 证据（19 世纪装饰/设计改革）
+- [美之灯（The Lamp of Beauty）](../../units/concept/lamp-of-beauty.md) — 证据（19 世纪装饰/设计改革）
+- [生命之灯（The Lamp of Life）](../../units/concept/lamp-of-life.md) — 证据（19 世纪装饰/设计改革）
+- [记忆之灯（The Lamp of Memory）](../../units/concept/lamp-of-memory.md) — 证据（19 世纪装饰/设计改革）
+- [服从之灯（The Lamp of Obedience）](../../units/concept/lamp-of-obedience.md) — 证据（19 世纪装饰/设计改革）
+- [建筑与建造之别（Architecture versus Building）](../../units/concept/architecture-versus-building.md) — 证据（19 世纪装饰/设计改革）
+- [修复即毁灭（Restoration as Destruction）](../../units/concept/restoration-as-destruction.md) — 证据（19 世纪装饰/设计改革）
+- [操作性欺骗（Operative Deceit）](../../units/concept/operative-deceit.md) — 证据（19 世纪装饰/设计改革）
+- [如画作为寄生的崇高（Picturesque as Parasitical Sublimity）](../../units/concept/picturesque-as-parasitical-sublimity.md) — 证据（19 世纪装饰/设计改革）
+- [威尼斯总督府（Doge's Palace, Venice）](../../units/building/doges-palace.md) — 证据（19 世纪装饰/设计改革）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 
