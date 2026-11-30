@@ -1846,6 +1846,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/dongqing-xiyun.md",
+      "label": "东情西韵（Dongqing Xiyun (Eastern Sentiment, Western Rhythm)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/double-coding.md",
       "label": "双重编码（double coding）",
       "type": "concept"
@@ -2991,6 +2996,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/quxing-yanyi-chuanshen.md",
+      "label": "取形、延意、传神（Take the Form, Extend the Meaning, Transmit the Spirit）",
+      "type": "concept"
+    },
+    {
       "id": "concept/radical-architecture.md",
       "label": "激进建筑（radical architecture）",
       "type": "concept"
@@ -3093,6 +3103,11 @@
     {
       "id": "concept/sachplakat.md",
       "label": "实情招贴（sachplakat）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/sanjiao-hehe.md",
+      "label": "三教和合（Three Teachings Harmony）",
       "type": "concept"
     },
     {
@@ -3446,6 +3461,46 @@
       "type": "concept"
     },
     {
+      "id": "concept/tianren-heyi.md",
+      "label": "天人合（和）一（Unity of Heaven and Humanity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tiantai-hehe-connotation-two-views.md",
+      "label": "天台山和合文化内涵（两种界说）（Two Interpretations of Tiantai Mountain Hehe Culture's Connotation）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tiantai-hehe-contemporary-value.md",
+      "label": "天台山和合文化当代价值（Contemporary Value of Tiantai Mountain Hehe Culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tiantai-hehe-status-four-views.md",
+      "label": "天台山和合文化地位四说（Four Views on the Status of Tiantai Mountain Hehe Culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tiantai-hehexue.md",
+      "label": "天台山文化「和合学」（Tiantai Mountain Culture Hehexue）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tiantai-mountain-cultural-significance.md",
+      "label": "天台山的文化意义（Cultural Significance of Tiantai Mountain）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tiantai-school-hehe-thought.md",
+      "label": "天台宗和合思想（Hehe Thought of the Tiantai School）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/tiantai-source-of-hehe.md",
+      "label": "天台山为和合文化之源（Tiantai Mountain as the Source of Hehe Culture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/tokyo-1964-design-policy.md",
       "label": "东京 1964 奥运图形设计三项方针（Tokyo 1964 Olympic graphic design policy）",
       "type": "concept"
@@ -3701,6 +3756,21 @@
       "type": "concept"
     },
     {
+      "id": "concept/wuqing-youxing.md",
+      "label": "无情有性（Insentient Beings Have Buddha-nature）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/yiti-liangyi-sancengmian.md",
+      "label": "一体两翼三个层面（One Body, Two Wings, Three Levels）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/zhisheng-jidao.md",
+      "label": "治生即道（Managing Livelihood Is the Way）",
+      "type": "concept"
+    },
+    {
       "id": "concept/zionist-graphics.md",
       "label": "犹太复国主义图形（zionist-graphics）",
       "type": "concept"
@@ -3728,6 +3798,11 @@
     {
       "id": "culture/american-arts-and-crafts-movement.md",
       "label": "美国工艺美术运动（american-arts-and-crafts-movement）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/american-cold-mountain-craze.md",
+      "label": "美国「寒山热」（The Cold Mountain Craze in America）",
       "type": "culture"
     },
     {
@@ -4021,6 +4096,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/jiulong-zao-tiantai-legend.md",
+      "label": "九龙造天台传说（Legend of Nine Dragons Creating Tiantai Mountain）",
+      "type": "culture"
+    },
+    {
       "id": "culture/jugendstil.md",
       "label": "青年风格（jugendstil）",
       "type": "culture"
@@ -4033,6 +4113,11 @@
     {
       "id": "culture/la-tene.md",
       "label": "拉坦诺文化（la-tene）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/liu-ruan-tiantaishan-legend.md",
+      "label": "刘阮天台遇仙传说（Legend of Liu Chen and Ruan Zhao Encountering Immortals at Tiantai）",
       "type": "culture"
     },
     {
@@ -4303,6 +4388,11 @@
     {
       "id": "culture/tiantai-ganqi-jiazhu-craft.md",
       "label": "天台山干漆夹苎技艺（Tiantai Mountain Dry-Lacquer and Ramie Technique）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/tiantai-hehe-culture.md",
+      "label": "天台山和合文化（Tiantai Hehe Culture）",
       "type": "culture"
     },
     {
@@ -5573,6 +5663,11 @@
     {
       "id": "event/world-war-ii.md",
       "label": "第二次世界大战（world-war-ii）",
+      "type": "event"
+    },
+    {
+      "id": "event/yongzheng-canonization-hehe-two-saints.md",
+      "label": "雍正敕封寒山拾得为「和合二圣」（Yongzheng's Canonization of Hanshan and Shide as the Two Hehe Saints）",
       "type": "event"
     },
     {
@@ -9381,6 +9476,16 @@
       "type": "institution"
     },
     {
+      "id": "institution/tiantai-school.md",
+      "label": "天台宗（Tiantai School）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/tiantai-zong.md",
+      "label": "天台宗（Tiantai School）",
+      "type": "institution"
+    },
+    {
       "id": "institution/tiev.md",
       "label": "墨西哥邮票及证券印刷厂（tiev）",
       "type": "institution"
@@ -11021,6 +11126,11 @@
       "type": "person"
     },
     {
+      "id": "person/daoji-jigong.md",
+      "label": "道济（济公）（Daoji (Jigong)）",
+      "type": "person"
+    },
+    {
       "id": "person/dard-hunter.md",
       "label": "达得·亨特（Dard Hunter）",
       "type": "person"
@@ -11498,6 +11608,11 @@
     {
       "id": "person/feng-zikai.md",
       "label": "丰子恺（feng-zikai）",
+      "type": "person"
+    },
+    {
+      "id": "person/fenggan.md",
+      "label": "豐干（Fenggan）",
       "type": "person"
     },
     {
@@ -12078,6 +12193,11 @@
     {
       "id": "person/grete-schutte-lihotzky.md",
       "label": "格蕾特·许特·利霍茨基（grete-schutte-lihotzky）",
+      "type": "person"
+    },
+    {
+      "id": "person/gu-huan.md",
+      "label": "顾欢（Gu Huan）",
       "type": "person"
     },
     {
@@ -15696,6 +15816,11 @@
       "type": "person"
     },
     {
+      "id": "person/sima-chengzhen.md",
+      "label": "司马承祯（Sima Chengzhen）",
+      "type": "person"
+    },
+    {
       "id": "person/simon-gate.md",
       "label": "西蒙·戈特（simon-gate）",
       "type": "person"
@@ -15913,6 +16038,11 @@
     {
       "id": "person/takehisa-yumeji.md",
       "label": "竹久梦二（takehisa-yumeji）",
+      "type": "person"
+    },
+    {
+      "id": "person/tao-hongjing.md",
+      "label": "陶弘景（Tao Hongjing）",
       "type": "person"
     },
     {
@@ -16401,8 +16531,18 @@
       "type": "person"
     },
     {
+      "id": "person/wang-shixing.md",
+      "label": "王士性（Wang Shixing）",
+      "type": "person"
+    },
+    {
       "id": "person/wang-zhen.md",
       "label": "王祯（wang-zhen）",
+      "type": "person"
+    },
+    {
+      "id": "person/wanhui.md",
+      "label": "萬回（Wanhui）",
       "type": "person"
     },
     {
@@ -16706,6 +16846,11 @@
       "type": "person"
     },
     {
+      "id": "person/yongzheng.md",
+      "label": "雍正帝（Yongzheng Emperor）",
+      "type": "person"
+    },
+    {
       "id": "person/yoshino-shinji.md",
       "label": "吉野信次（yoshino-shinji）",
       "type": "person"
@@ -16731,6 +16876,11 @@
       "type": "person"
     },
     {
+      "id": "person/zhang-boduan.md",
+      "label": "张伯端（Zhang Boduan）",
+      "type": "person"
+    },
+    {
       "id": "person/zhang-guangyu.md",
       "label": "张光宇（zhang-guangyu）",
       "type": "person"
@@ -16743,6 +16893,21 @@
     {
       "id": "person/zheng-mantuo.md",
       "label": "郑曼陀（zheng-mantuo）",
+      "type": "person"
+    },
+    {
+      "id": "person/zheng-zhidao.md",
+      "label": "郑至道（Zheng Zhidao）",
+      "type": "person"
+    },
+    {
+      "id": "person/zhiyi-dashi.md",
+      "label": "智者大师（Master Zhiyi）",
+      "type": "person"
+    },
+    {
+      "id": "person/zhiyi.md",
+      "label": "智者大师（智顗）（Zhiyi (Master Zhiyi)）",
       "type": "person"
     },
     {
@@ -16878,6 +17043,11 @@
     {
       "id": "place/chichen-itza.md",
       "label": "奇琴伊察（Chichén Itza）",
+      "type": "place"
+    },
+    {
+      "id": "place/chicheng-mountain.md",
+      "label": "赤城山（Chicheng Mountain）",
       "type": "place"
     },
     {
@@ -18856,6 +19026,16 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/tiantai-five-throughs.md",
+      "label": "“五个通过”研究路径（The \"Five Throughs\" Research Approach）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/tiantai-hehe-origin-research-methods.md",
+      "label": "天台山和合文化探源方法（Methods for Tracing the Origins of Tiantai Mountain Hehe Culture）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/tie-dyeing.md",
       "label": "绞缬（扎染）（tie-dyeing）",
       "type": "procedure"
@@ -19636,6 +19816,16 @@
       "type": "publication"
     },
     {
+      "id": "publication/hanshan-poems-preface.md",
+      "label": "寒山子诗集序（Preface to the Collected Poems of Hanshan）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/hanshanzi-poetry-collection.md",
+      "label": "《寒山子诗集》（Collected Poems of Hanshanzi）",
+      "type": "publication"
+    },
+    {
       "id": "publication/harpers-weekly.md",
       "label": "哈珀周刊（harpers-weekly）",
       "type": "publication"
@@ -19728,6 +19918,11 @@
     {
       "id": "publication/industrial-evolution-in-india.md",
       "label": "《印度工业进化》（industrial-evolution-in-india）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/innovation-approach-tiantai-hehe-research-2017.md",
+      "label": "创新思路 推进天台山和合文化研究——基于文献综述的思考（Innovative Approaches to Advancing Tiantai Mountain Hehe Culture Research: Reflections Based on a Literature Review）",
       "type": "publication"
     },
     {
@@ -20401,6 +20596,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/shide-record.md",
+      "label": "拾得錄（Record of Shide）",
+      "type": "publication"
+    },
+    {
       "id": "publication/shirakaba.md",
       "label": "《白桦》（shirakaba）",
       "type": "publication"
@@ -20821,6 +21021,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/wuzhen-pian.md",
+      "label": "悟真篇（Wuzhen Pian）",
+      "type": "publication"
+    },
+    {
       "id": "publication/xianqing-oji.md",
       "label": "《闲情偶寄》（xianqing-oji）",
       "type": "publication"
@@ -21081,6 +21286,11 @@
       "type": "term"
     },
     {
+      "id": "term/composite-famous-mountain-culture.md",
+      "label": "复合型名山文化（Composite Famous-Mountain Culture）",
+      "type": "term"
+    },
+    {
       "id": "term/composite-tool.md",
       "label": "复合工具（composite-tool）",
       "type": "term"
@@ -21276,6 +21486,11 @@
       "type": "term"
     },
     {
+      "id": "term/guoqing-three-worthies.md",
+      "label": "国清三贤（Three Worthies of Guoqing）",
+      "type": "term"
+    },
+    {
       "id": "term/gupta-script.md",
       "label": "笈多文（gupta-script）",
       "type": "term"
@@ -21298,6 +21513,11 @@
     {
       "id": "term/hangul.md",
       "label": "谚文（hangul）",
+      "type": "term"
+    },
+    {
+      "id": "term/hehe-shen.md",
+      "label": "和合神（Hehe deity）",
       "type": "term"
     },
     {
@@ -21656,6 +21876,11 @@
       "type": "term"
     },
     {
+      "id": "term/nuitui.md",
+      "label": "牛腿（传统民居木雕构件）（Niu Tui (Corbel Bracket)）",
+      "type": "term"
+    },
+    {
       "id": "term/obektivnaya-massa.md",
       "label": "“客观体量”（Objective mass）",
       "type": "term"
@@ -21866,6 +22091,11 @@
       "type": "term"
     },
     {
+      "id": "term/shichuang.md",
+      "label": "石窗（传统建筑石构件）（Stone Window）",
+      "type": "term"
+    },
+    {
       "id": "term/shogyo-bijutsu.md",
       "label": "商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）",
       "type": "term"
@@ -22018,6 +22248,11 @@
     {
       "id": "term/three-age-system.md",
       "label": "三时代体系（three-age-system）",
+      "type": "term"
+    },
+    {
+      "id": "term/tiantai-two-saints.md",
+      "label": "天台二圣（Two Saints of Tiantai）",
       "type": "term"
     },
     {
@@ -23521,6 +23756,11 @@
       "type": "work"
     },
     {
+      "id": "work/guanxiu-hanshan-shide-painting.md",
+      "label": "五代贯休《寒山拾得图》（Guanxiu, Hanshan and Shide (Five Dynasties)）",
+      "type": "work"
+    },
+    {
       "id": "work/guffa.md",
       "label": "库筏（guffa）",
       "type": "work"
@@ -23603,6 +23843,11 @@
     {
       "id": "work/hecla-electric-heater.md",
       "label": "赫克拉电加热器（hecla-electric-heater）",
+      "type": "work"
+    },
+    {
+      "id": "work/hehe-erxian-painting-2005.md",
+      "label": "《和合二仙图》（徐庆平、张立文）（Painting of the Two Immortals of Harmony (2005)）",
       "type": "work"
     },
     {
@@ -24756,6 +25001,16 @@
       "type": "work"
     },
     {
+      "id": "work/qing-hehe-erxian-bed-panel.md",
+      "label": "清代和合二仙婚床挡板（Qing Dynasty Wedding Bed Panel with Hehe Erxian）",
+      "type": "work"
+    },
+    {
+      "id": "work/qing-hehe-erxian-titong.md",
+      "label": "清代和合二仙提桶（Qing Dynasty Hehe Erxian Wedding Bucket）",
+      "type": "work"
+    },
+    {
       "id": "work/qingming-shanghe-tu.md",
       "label": "清明上河图（Qingming Shanghe Tu (Pure Brightness Day on the River)）",
       "type": "work"
@@ -24823,6 +25078,11 @@
     {
       "id": "work/remington-no-2-typewriter.md",
       "label": "雷明顿2号打字机（remington-no-2-typewriter）",
+      "type": "work"
+    },
+    {
+      "id": "work/republic-hehe-erxian-candy-box.md",
+      "label": "民国和合二仙喜糖盒（Republican-era Hehe Erxian Wedding Candy Box）",
       "type": "work"
     },
     {
@@ -25263,6 +25523,16 @@
     {
       "id": "work/taiwan-light-rail-car.md",
       "label": "台湾轻车（taiwan-light-rail-car）",
+      "type": "work"
+    },
+    {
+      "id": "work/taizhou-hehe-institute-logo.md",
+      "label": "台州学院和合文化研究院标志（Logo of the Hehe Culture Research Institute, Taizhou University）",
+      "type": "work"
+    },
+    {
+      "id": "work/taizhou-hehe-institute-poster.md",
+      "label": "台州学院和合文化研究院形象海报（Image Posters for the Hehe Culture Research Institute, Taizhou University）",
       "type": "work"
     },
     {
@@ -25793,6 +26063,11 @@
     {
       "id": "work/yokosuka-mxy-7.md",
       "label": "MXY-7樱花特攻机（yokosuka-mxy-7）",
+      "type": "work"
+    },
+    {
+      "id": "work/you-tiantai-shan-fu.md",
+      "label": "游天台山赋（Rhapsody on Mount Tiantai）",
       "type": "work"
     },
     {
@@ -40431,7 +40706,317 @@
       "source": "units/culture/tiantai-yunwu-tea-craft",
       "target": "units/publication/tiantai-ich-list",
       "predicate": "part_of"
+    },
+    {
+      "source": "units/person/fenggan",
+      "target": "units/person/shide",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/term/hehe-shen",
+      "target": "units/term/hehe-two-saints",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/term/tiantai-two-saints",
+      "target": "units/term/hehe-two-saints",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/publication/hanshan-poems-preface",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/hanshan-poems-preface",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/hanshan-poems-preface",
+      "target": "units/person/fenggan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/shide-record",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/shide-record",
+      "target": "units/person/fenggan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/shide-record",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/yongzheng",
+      "target": "units/culture/hehe-two-immortals-belief",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/term/nuitui",
+      "target": "units/work/wooden-bracket-hehe-erxian-early-qing",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/term/shichuang",
+      "target": "units/work/openwork-stone-window-hehe-erxian",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/qing-hehe-erxian-titong",
+      "target": "units/culture/hehe-erxian",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/republic-hehe-erxian-candy-box",
+      "target": "units/culture/hehe-erxian",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/qing-hehe-erxian-bed-panel",
+      "target": "units/culture/hehe-erxian",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/guanxiu-hanshan-shide-painting",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/guanxiu-hanshan-shide-painting",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/taizhou-hehe-institute-logo",
+      "target": "units/culture/hehe-erxian",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/taizhou-hehe-institute-logo",
+      "target": "units/concept/quxing-yanyi-chuanshen",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/taizhou-hehe-institute-poster",
+      "target": "units/culture/hehe-erxian",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/taizhou-hehe-institute-poster",
+      "target": "units/concept/dongqing-xiyun",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/taizhou-hehe-institute-poster",
+      "target": "units/concept/quxing-yanyi-chuanshen",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/culture/tiantai-hehe-culture",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/culture/tiantai-hehe-culture",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/yiti-liangyi-sancengmian",
+      "target": "units/culture/tiantai-hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/sanjiao-hehe",
+      "target": "units/culture/tiantai-hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/sanjiao-hehe",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/tiantai-zong",
+      "target": "units/person/zhiyi-dashi",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/tiantai-zong",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/zhang-boduan",
+      "target": "units/publication/wuzhen-pian",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/work/you-tiantai-shan-fu",
+      "target": "units/concept/tiantai-mountain-cultural-significance",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+      "target": "units/concept/tiantai-hehe-status-four-views",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+      "target": "units/concept/tiantai-hehe-contemporary-value",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+      "target": "units/term/composite-famous-mountain-culture",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/tiantai-hehe-connotation-two-views",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/tiantai-hehe-connotation-two-views",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/tiantai-school-hehe-thought",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/tiantai-school-hehe-thought",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/tiantai-hehexue",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/tianren-heyi",
+      "target": "units/concept/tiantai-hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/tao-hongjing",
+      "target": "units/person/gu-huan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/sima-chengzhen",
+      "target": "units/person/tao-hongjing",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/zhiyi-dashi",
+      "target": "units/concept/zhisheng-jidao",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/zhiyi-dashi",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/wuqing-youxing",
+      "target": "units/concept/tiantai-hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/zheng-zhidao",
+      "target": "units/concept/zhisheng-jidao",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/tiantai-source-of-hehe",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/yongzheng-canonization-hehe-two-saints",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/yongzheng-canonization-hehe-two-saints",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/yongzheng-canonization-hehe-two-saints",
+      "target": "units/term/hehe-two-saints",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/daoji-jigong",
+      "target": "units/culture/jigong-legend",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/place/chicheng-mountain",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/culture/liu-ruan-tiantaishan-legend",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/culture/jiulong-zao-tiantai-legend",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/culture/american-cold-mountain-craze",
+      "target": "units/person/hanshan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/american-cold-mountain-craze",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/hanshanzi-poetry-collection",
+      "target": "units/person/hanshan",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/hanshanzi-poetry-collection",
+      "target": "units/culture/tiantai-mountain-culture",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/hehe-erxian-painting-2005",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/hehe-erxian-painting-2005",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/hehe-erxian-painting-2005",
+      "target": "units/culture/hehe-erxian",
+      "predicate": "instantiates"
     }
   ],
-  "pending_relations": 1553
+  "pending_relations": 1562
 }

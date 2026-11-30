@@ -46,3 +46,6 @@ links: []
 **与culture**
 - `has_subject`（出）：[和合二仙](../culture/hehe-erxian.md)。牛腿镂空雕和合二仙
 
+**与term**
+- `exemplified_by`（入）：[牛腿（传统民居木雕构件）](../term/nuitui.md)。清初和合二仙牛腿是该构件类型的实例
+

@@ -57,4 +57,10 @@ location: "中国"
 - `has_subject`（入）：[粉彩和合二仙瓷塑（魏洪泰造）](../work/famille-rose-hehe-erxian-statuette-wei-hongtai.md)。瓷塑为和合二仙造像
 - `has_subject`（入）：[木庵《寒拾图》](../work/muan-han-shan-shi-de-painting.md)。以寒山、拾得二大士为和合二仙人物形象
 - `has_subject`（入）：[白隐慧鹤《寒山拾得图》](../work/hakuin-han-shan-shi-de-painting.md)。以寒山、拾得二大士为和合二仙人物形象
+- `has_subject`（入）：[清代和合二仙提桶](../work/qing-hehe-erxian-titong.md)。桶柄正下方雕和合二仙
+- `has_subject`（入）：[民国和合二仙喜糖盒](../work/republic-hehe-erxian-candy-box.md)。盒面绘寒山、拾得和合二仙
+- `has_subject`（入）：[清代和合二仙婚床挡板](../work/qing-hehe-erxian-bed-panel.md)。挡板画面主体为和合二仙
+- `has_subject`（入）：[台州学院和合文化研究院标志](../work/taizhou-hehe-institute-logo.md)。以和合二仙的荷花意象抽象成两圈
+- `has_subject`（入）：[台州学院和合文化研究院形象海报](../work/taizhou-hehe-institute-poster.md)。以和合二仙的荷花、方盒暗元素为主题
+- `instantiates`（入）：[《和合二仙图》（徐庆平、张立文）](../work/hehe-erxian-painting-2005.md)。以和合二仙图式表现和合二仙信仰
 

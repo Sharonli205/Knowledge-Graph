@@ -44,3 +44,13 @@ links: []
 **与building**
 - `location_of`（出）：[国清寺](../building/guoqing-temple.md)。来源称「天台国清寺」，国清寺位于天台山
 
+**与institution**
+- `located_at`（入）：[天台宗](../institution/tiantai-zong.md)。来源称天台宗以天台为基础展开
+- `located_at`（入）：[天台宗](../institution/tiantai-school.md)。以天台山为国清寺祖庭与宗派命名地
+
+**与publication**
+- `has_subject`（入）：[创新思路 推进天台山和合文化研究——基于文献综述的思考](../publication/innovation-approach-tiantai-hehe-research-2017.md)。本文以天台山文化及其和合研究为综述对象
+
+**与place**
+- `part_of`（入）：[赤城山](../place/chicheng-mountain.md)。天台县境内的名山，属广义天台山脉
+

@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1400,
+    "person": 1412,
     "family": 3,
-    "institution": 830,
+    "institution": 832,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 130,
-    "place": 132,
+    "culture": 134,
+    "place": 133,
     "building": 158,
-    "work": 737,
-    "publication": 375,
+    "work": 745,
+    "publication": 380,
     "archive": 23,
-    "term": 261,
-    "concept": 545,
-    "event": 246,
-    "procedure": 218
+    "term": 267,
+    "concept": 559,
+    "event": 247,
+    "procedure": 220
   },
-  "total": 5169,
+  "total": 5224,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -3341,6 +3341,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/dongqing-xiyun.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "东情西韵（Dongqing Xiyun (Eastern Sentiment, Western Rhythm)）",
+      "name_en": "Dongqing Xiyun (Eastern Sentiment, Western Rhythm)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/double-coding.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5402,6 +5411,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/quxing-yanyi-chuanshen.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "取形、延意、传神（Take the Form, Extend the Meaning, Transmit the Spirit）",
+      "name_en": "Take the Form, Extend the Meaning, Transmit the Spirit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/radical-architecture.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5589,6 +5607,15 @@
       "name_en": "sachplakat",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/sanjiao-hehe.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "三教和合（Three Teachings Harmony）",
+      "name_en": "Three Teachings Harmony",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/savageness.md",
@@ -6221,6 +6248,78 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/tianren-heyi.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "天人合（和）一（Unity of Heaven and Humanity）",
+      "name_en": "Unity of Heaven and Humanity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tiantai-hehe-connotation-two-views.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "天台山和合文化内涵（两种界说）（Two Interpretations of Tiantai Mountain Hehe Culture's Connotation）",
+      "name_en": "Two Interpretations of Tiantai Mountain Hehe Culture's Connotation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tiantai-hehe-contemporary-value.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "天台山和合文化当代价值（Contemporary Value of Tiantai Mountain Hehe Culture）",
+      "name_en": "Contemporary Value of Tiantai Mountain Hehe Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tiantai-hehe-status-four-views.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "天台山和合文化地位四说（Four Views on the Status of Tiantai Mountain Hehe Culture）",
+      "name_en": "Four Views on the Status of Tiantai Mountain Hehe Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tiantai-hehexue.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "天台山文化「和合学」（Tiantai Mountain Culture Hehexue）",
+      "name_en": "Tiantai Mountain Culture Hehexue",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tiantai-mountain-cultural-significance.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "天台山的文化意义（Cultural Significance of Tiantai Mountain）",
+      "name_en": "Cultural Significance of Tiantai Mountain",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tiantai-school-hehe-thought.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "天台宗和合思想（Hehe Thought of the Tiantai School）",
+      "name_en": "Hehe Thought of the Tiantai School",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/tiantai-source-of-hehe.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "天台山为和合文化之源（Tiantai Mountain as the Source of Hehe Culture）",
+      "name_en": "Tiantai Mountain as the Source of Hehe Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/tokyo-1964-design-policy.md",
       "type": "concept",
       "sub_type": "principle",
@@ -6680,6 +6779,33 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/wuqing-youxing.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "无情有性（Insentient Beings Have Buddha-nature）",
+      "name_en": "Insentient Beings Have Buddha-nature",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/yiti-liangyi-sancengmian.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "一体两翼三个层面（One Body, Two Wings, Three Levels）",
+      "name_en": "One Body, Two Wings, Three Levels",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/zhisheng-jidao.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "治生即道（Managing Livelihood Is the Way）",
+      "name_en": "Managing Livelihood Is the Way",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/zionist-graphics.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6730,6 +6856,15 @@
       "sub_type": "movement",
       "title": "美国工艺美术运动（american-arts-and-crafts-movement）",
       "name_en": "american-arts-and-crafts-movement",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/american-cold-mountain-craze.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "美国「寒山热」（The Cold Mountain Craze in America）",
+      "name_en": "The Cold Mountain Craze in America",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7256,6 +7391,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/jiulong-zao-tiantai-legend.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "九龙造天台传说（Legend of Nine Dragons Creating Tiantai Mountain）",
+      "name_en": "Legend of Nine Dragons Creating Tiantai Mountain",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/jugendstil.md",
       "type": "culture",
       "sub_type": "style",
@@ -7279,6 +7423,15 @@
       "sub_type": "tradition",
       "title": "拉坦诺文化（la-tene）",
       "name_en": "la-tene",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/liu-ruan-tiantaishan-legend.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "刘阮天台遇仙传说（Legend of Liu Chen and Ruan Zhao Encountering Immortals at Tiantai）",
+      "name_en": "Legend of Liu Chen and Ruan Zhao Encountering Immortals at Tiantai",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7765,6 +7918,15 @@
       "sub_type": "tradition",
       "title": "天台山干漆夹苎技艺（Tiantai Mountain Dry-Lacquer and Ramie Technique）",
       "name_en": "Tiantai Mountain Dry-Lacquer and Ramie Technique",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/tiantai-hehe-culture.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "天台山和合文化（Tiantai Hehe Culture）",
+      "name_en": "Tiantai Hehe Culture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10053,6 +10215,15 @@
       "name_en": "world-war-ii",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "event/yongzheng-canonization-hehe-two-saints.md",
+      "type": "event",
+      "sub_type": "political_event",
+      "title": "雍正敕封寒山拾得为「和合二圣」（Yongzheng's Canonization of Hanshan and Shide as the Two Hehe Saints）",
+      "name_en": "Yongzheng's Canonization of Hanshan and Shide as the Two Hehe Saints",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "event/young-turk-revolution.md",
@@ -16904,6 +17075,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/tiantai-school.md",
+      "type": "institution",
+      "sub_type": "religious_community",
+      "title": "天台宗（Tiantai School）",
+      "name_en": "Tiantai School",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/tiantai-zong.md",
+      "type": "institution",
+      "sub_type": "religious_community",
+      "title": "天台宗（Tiantai School）",
+      "name_en": "Tiantai School",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "institution/tiev.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -19856,6 +20045,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/daoji-jigong.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "道济（济公）（Daoji (Jigong)）",
+      "name_en": "Daoji (Jigong)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/dard-hunter.md",
       "type": "person",
       "sub_type": "designer",
@@ -20718,6 +20916,15 @@
       "name_en": "feng-zikai",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "person/fenggan.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "豐干（Fenggan）",
+      "name_en": "Fenggan",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "person/ferdinand-dutert.md",
@@ -21762,6 +21969,15 @@
       "name_en": "grete-schutte-lihotzky",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "person/gu-huan.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "顾欢（Gu Huan）",
+      "name_en": "Gu Huan",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "person/guan-weinong.md",
@@ -28271,6 +28487,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/sima-chengzhen.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "司马承祯（Sima Chengzhen）",
+      "name_en": "Sima Chengzhen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/simon-gate.md",
       "type": "person",
       "sub_type": "designer",
@@ -28663,6 +28888,15 @@
       "sub_type": "artist",
       "title": "竹久梦二（takehisa-yumeji）",
       "name_en": "takehisa-yumeji",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/tao-hongjing.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "陶弘景（Tao Hongjing）",
+      "name_en": "Tao Hongjing",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29540,11 +29774,29 @@
       "confidence": "medium"
     },
     {
+      "path": "person/wang-shixing.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "王士性（Wang Shixing）",
+      "name_en": "Wang Shixing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/wang-zhen.md",
       "type": "person",
       "sub_type": "official",
       "title": "王祯（wang-zhen）",
       "name_en": "wang-zhen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/wanhui.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "萬回（Wanhui）",
+      "name_en": "Wanhui",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30089,6 +30341,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/yongzheng.md",
+      "type": "person",
+      "sub_type": "political_leader",
+      "title": "雍正帝（Yongzheng Emperor）",
+      "name_en": "Yongzheng Emperor",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/yoshino-shinji.md",
       "type": "person",
       "sub_type": "official",
@@ -30134,6 +30395,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/zhang-boduan.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "张伯端（Zhang Boduan）",
+      "name_en": "Zhang Boduan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/zhang-guangyu.md",
       "type": "person",
       "sub_type": "designer",
@@ -30159,6 +30429,33 @@
       "name_en": "zheng-mantuo",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "person/zheng-zhidao.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "郑至道（Zheng Zhidao）",
+      "name_en": "Zheng Zhidao",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/zhiyi-dashi.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "智者大师（Master Zhiyi）",
+      "name_en": "Master Zhiyi",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "person/zhiyi.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "智者大师（智顗）（Zhiyi (Master Zhiyi)）",
+      "name_en": "Zhiyi (Master Zhiyi)",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "person/zhou-muqiao.md",
@@ -30400,6 +30697,15 @@
       "sub_type": "site",
       "title": "奇琴伊察（Chichén Itza）",
       "name_en": "Chichén Itza",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/chicheng-mountain.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "赤城山（Chicheng Mountain）",
+      "name_en": "Chicheng Mountain",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33959,6 +34265,24 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/tiantai-five-throughs.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "“五个通过”研究路径（The \"Five Throughs\" Research Approach）",
+      "name_en": "The \"Five Throughs\" Research Approach",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/tiantai-hehe-origin-research-methods.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "天台山和合文化探源方法（Methods for Tracing the Origins of Tiantai Mountain Hehe Culture）",
+      "name_en": "Methods for Tracing the Origins of Tiantai Mountain Hehe Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/tie-dyeing.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -35363,6 +35687,24 @@
       "confidence": "high"
     },
     {
+      "path": "publication/hanshan-poems-preface.md",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "title": "寒山子诗集序（Preface to the Collected Poems of Hanshan）",
+      "name_en": "Preface to the Collected Poems of Hanshan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/hanshanzi-poetry-collection.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《寒山子诗集》（Collected Poems of Hanshanzi）",
+      "name_en": "Collected Poems of Hanshanzi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/harpers-weekly.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -35532,6 +35874,15 @@
       "name_en": "industrial-evolution-in-india",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/innovation-approach-tiantai-hehe-research-2017.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "创新思路 推进天台山和合文化研究——基于文献综述的思考（Innovative Approaches to Advancing Tiantai Mountain Hehe Culture Research: Reflections Based on a Literature Review）",
+      "name_en": "Innovative Approaches to Advancing Tiantai Mountain Hehe Culture Research: Reflections Based on a Literature Review",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/iran-e-emruz.md",
@@ -36740,6 +37091,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/shide-record.md",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "title": "拾得錄（Record of Shide）",
+      "name_en": "Record of Shide",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/shirakaba.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -37496,6 +37856,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/wuzhen-pian.md",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "title": "悟真篇（Wuzhen Pian）",
+      "name_en": "Wuzhen Pian",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/xianqing-oji.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -37964,6 +38333,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/composite-famous-mountain-culture.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "复合型名山文化（Composite Famous-Mountain Culture）",
+      "name_en": "Composite Famous-Mountain Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/composite-tool.md",
       "type": "term",
       "sub_type": "object_type",
@@ -38315,6 +38693,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/guoqing-three-worthies.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "国清三贤（Three Worthies of Guoqing）",
+      "name_en": "Three Worthies of Guoqing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/gupta-script.md",
       "type": "term",
       "sub_type": "script",
@@ -38356,6 +38743,15 @@
       "sub_type": "script",
       "title": "谚文（hangul）",
       "name_en": "hangul",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/hehe-shen.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "和合神（Hehe deity）",
+      "name_en": "Hehe deity",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38999,6 +39395,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/nuitui.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "牛腿（传统民居木雕构件）（Niu Tui (Corbel Bracket)）",
+      "name_en": "Niu Tui (Corbel Bracket)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/obektivnaya-massa.md",
       "type": "term",
       "sub_type": "other",
@@ -39377,6 +39782,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/shichuang.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "石窗（传统建筑石构件）（Stone Window）",
+      "name_en": "Stone Window",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/shogyo-bijutsu.md",
       "type": "term",
       "sub_type": "other",
@@ -39654,6 +40068,15 @@
       "name_en": "three-age-system",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "term/tiantai-two-saints.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "天台二圣（Two Saints of Tiantai）",
+      "name_en": "Two Saints of Tiantai",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "term/tiraz.md",
@@ -42356,6 +42779,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/guanxiu-hanshan-shide-painting.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "五代贯休《寒山拾得图》（Guanxiu, Hanshan and Shide (Five Dynasties)）",
+      "name_en": "Guanxiu, Hanshan and Shide (Five Dynasties)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/guffa.md",
       "type": "work",
       "sub_type": "artifact",
@@ -42507,6 +42939,15 @@
       "name_en": "hecla-electric-heater",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/hehe-erxian-painting-2005.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "《和合二仙图》（徐庆平、张立文）（Painting of the Two Immortals of Harmony (2005)）",
+      "name_en": "Painting of the Two Immortals of Harmony (2005)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/helvetica.md",
@@ -44579,6 +45020,24 @@
       "confidence": "medium"
     },
     {
+      "path": "work/qing-hehe-erxian-bed-panel.md",
+      "type": "work",
+      "sub_type": "artifact",
+      "title": "清代和合二仙婚床挡板（Qing Dynasty Wedding Bed Panel with Hehe Erxian）",
+      "name_en": "Qing Dynasty Wedding Bed Panel with Hehe Erxian",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/qing-hehe-erxian-titong.md",
+      "type": "work",
+      "sub_type": "artifact",
+      "title": "清代和合二仙提桶（Qing Dynasty Hehe Erxian Wedding Bucket）",
+      "name_en": "Qing Dynasty Hehe Erxian Wedding Bucket",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/qingming-shanghe-tu.md",
       "type": "work",
       "sub_type": "painting",
@@ -44703,6 +45162,15 @@
       "name_en": "remington-no-2-typewriter",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/republic-hehe-erxian-candy-box.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "民国和合二仙喜糖盒（Republican-era Hehe Erxian Wedding Candy Box）",
+      "name_en": "Republican-era Hehe Erxian Wedding Candy Box",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/revolving-leather-chair.md",
@@ -45493,6 +45961,24 @@
       "sub_type": "vehicle",
       "title": "台湾轻车（taiwan-light-rail-car）",
       "name_en": "taiwan-light-rail-car",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/taizhou-hehe-institute-logo.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "台州学院和合文化研究院标志（Logo of the Hehe Culture Research Institute, Taizhou University）",
+      "name_en": "Logo of the Hehe Culture Research Institute, Taizhou University",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/taizhou-hehe-institute-poster.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "台州学院和合文化研究院形象海报（Image Posters for the Hehe Culture Research Institute, Taizhou University）",
+      "name_en": "Image Posters for the Hehe Culture Research Institute, Taizhou University",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -46447,6 +46933,15 @@
       "sub_type": "vehicle",
       "title": "MXY-7樱花特攻机（yokosuka-mxy-7）",
       "name_en": "yokosuka-mxy-7",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/you-tiantai-shan-fu.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "游天台山赋（Rhapsody on Mount Tiantai）",
+      "name_en": "Rhapsody on Mount Tiantai",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

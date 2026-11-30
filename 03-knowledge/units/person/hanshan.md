@@ -45,4 +45,17 @@ location: "天台寒石山"
 
 **与culture**
 - `member_of`（出）：[和合二仙信仰](../culture/hehe-two-immortals-belief.md)。民间将寒山、拾得奉为婚神、喜神
+- `influenced_by`（入）：[美国「寒山热」](../culture/american-cold-mountain-craze.md)。以寒山其人其诗为精神源头
+
+**与publication**
+- `has_subject`（入）：[寒山子诗集序](../publication/hanshan-poems-preface.md)。序文以寒山为文殊化身，是寒山神格化的主要文本依据
+- `has_subject`（入）：[拾得錄](../publication/shide-record.md)。〈拾得录〉记拾得收贮残菜，寒山若来即负而去
+- `authored_by`（入）：[《寒山子诗集》](../publication/hanshanzi-poetry-collection.md)。寒山题诗，后人辑集
+
+**与work**
+- `has_subject`（入）：[五代贯休《寒山拾得图》](../work/guanxiu-hanshan-shide-painting.md)。画中人物之一为寒山
+- `has_subject`（入）：[《和合二仙图》（徐庆平、张立文）](../work/hehe-erxian-painting-2005.md)。画中持荷花的「和圣」
+
+**与event**
+- `has_subject`（入）：[雍正敕封寒山拾得为「和合二圣」](../event/yongzheng-canonization-hehe-two-saints.md)。敕封对象之一，受封「和圣」
 

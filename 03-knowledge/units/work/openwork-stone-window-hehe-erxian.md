@@ -46,3 +46,6 @@ links: []
 **与culture**
 - `has_subject`（出）：[和合二仙](../culture/hehe-erxian.md)。窗心圆形开光透雕和合二仙
 
+**与term**
+- `exemplified_by`（入）：[石窗（传统建筑石构件）](../term/shichuang.md)。透雕和合二仙石格窗是该构件类型的实例
+

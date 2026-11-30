@@ -43,8 +43,13 @@ links: []
 
 **与concept**
 - `part_of`（入）：[和合文化三大源头](../concept/hehe-three-origins.md)。来源将三大源头说置于中华和合文化的整体叙述之中
+- `part_of`（入）：[天台山和合文化内涵（两种界说）](../concept/tiantai-hehe-connotation-two-views.md)。天台山和合文化被视为中华和合文化的组成部分
+- `part_of`（入）：[天台宗和合思想](../concept/tiantai-school-hehe-thought.md)。天台宗和合思想是中华和合文化在天台山的典型表现
+- `part_of`（入）：[天台山为和合文化之源](../concept/tiantai-source-of-hehe.md)。作为和合文化起源论述中的核心命题
 
 **与culture**
 - `part_of`（入）：[天台山文化](../culture/tiantai-mountain-culture.md)。来源称天台山三教和合思想共同构成天台和合文化的有机整体
 - `part_of`（入）：[和合二仙信仰](../culture/hehe-two-immortals-belief.md)。来源将和合二仙信仰置于和合文化浸润下的天台民俗之中
+- `part_of`（入）：[天台山和合文化](../culture/tiantai-hehe-culture.md)。来源称其为中华和合文化的典型形态和活的样本，属于中华和合文化的表现形式
+- `part_of`（入）：[美国「寒山热」](../culture/american-cold-mountain-craze.md)。寒山诗海外传播，扩大和合文化的世界影响
 

@@ -43,3 +43,10 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与term**
+- `predecessor_of`（入）：[和合神](../term/hehe-shen.md)。来源称雍正敕封后，和合神由万回一人变为寒山、拾得「和合二圣」
+- `predecessor_of`（入）：[天台二圣](../term/tiantai-two-saints.md)。来源称天台二圣在元明演变为和合二仙，清雍正时成为和合二圣
+
+**与event**
+- `has_subject`（入）：[雍正敕封寒山拾得为「和合二圣」](../event/yongzheng-canonization-hehe-two-saints.md)。敕封确立了「和合二圣」合称

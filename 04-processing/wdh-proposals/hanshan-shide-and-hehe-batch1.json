@@ -1,0 +1,242 @@
+{
+  "batch": "hanshan-shide-and-hehe-batch1",
+  "source_ids": ["hanshan-shide-and-hehe"],
+  "items": [
+    {
+      "slug": "fenggan",
+      "title_zh": "豐干",
+      "name_en": "Fenggan",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": ["豐干", "丰干", "豐干禪師", "丰干禅师", "Fenggan"],
+      "location": "天台山國清寺",
+      "description_zh": "唐代国清寺僧人，与寒山、拾得并称「国清三贤」。来源据〈寒山子诗集序〉称其为弥陀转世，曾在閭丘胤任台州刺史前为其治疗头疾，并告以寒山、拾得为菩萨转世；〈丰干禅师录〉又记其常与虎为伴，并有骑虎入国清寺之举。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "唐代国清寺僧人"},
+        {"field": "并称", "value": "与寒山、拾得合称「国清三贤」"},
+        {"field": "传说神格", "value": "弥陀转世（据〈寒山子诗集序〉）"},
+        {"field": "传说事迹", "value": "为閭丘胤治头疾，告以寒山、拾得为菩萨转世"},
+        {"field": "异迹", "value": "常与虎为伴，曾骑虎入国清寺"}
+      ],
+      "context": "第二节「天台二圣：寒山、拾得」引〈寒山子诗集序〉与〈丰干禅师录〉述丰干的神格、治病与骑虎事迹。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对丰干的身份、与寒山拾得的关系及其神异传说有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "并称", "span": "L13", "quote": "「國清三賢」──寒山、拾得、豐干，確為莫逆", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "传说神格", "span": "L13", "quote": "豐干為彌陀轉世", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "传说事迹", "span": "L17", "quote": "言豐干禪師在閭丘胤任台州刺史前（貞觀十六年，642），主動為其治療頭疾", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "异迹", "span": "L17", "quote": "〈豐干禪師錄〉亦記豐干曾有騎虎入國清寺的舉動", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "wanhui",
+      "title_zh": "萬回",
+      "name_en": "Wanhui",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": ["萬回", "萬迴", "万回", "万迴", "萬回哥哥", "Wanhui", "Wan-hui"],
+      "location": "閿鄉",
+      "description_zh": "唐代神僧，閿鄉人，以一日往返万里探视戍守安西的兄长而得名，预言多中，受高宗、武则天、中宗、玄宗礼遇。南宋临安居民奉其为「和合之神」，称「万回哥哥」，其造型为蓬头笑面、身着彩衣、左手擎鼓、右手执棒。",
+      "description_en": "",
+      "body": [
+        {"field": "时代", "value": "初、盛唐"},
+        {"field": "籍贯", "value": "閿鄉"},
+        {"field": "身份", "value": "神僧"},
+        {"field": "赐号", "value": "法雲公（中宗賜）"},
+        {"field": "传说神职", "value": "和合之神"},
+        {"field": "形象", "value": "蓬頭笑面，身著綵衣，左手擎鼓，右手執棒"}
+      ],
+      "context": "第三节「『和合神』与『和合二仙』」引《宋高僧传》《开天传信记》《钱塘遗事》述万回由神僧变为和合之神的经过。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对万回的籍贯、神迹、帝王礼遇及和合神身份有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "身份", "span": "L51", "quote": "萬回者，《宋高僧傳》作萬迴，是初、盛唐時名動京師的神僧", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "赐号", "span": "L51", "quote": "中宗賜萬迴為法雲公", "scope": "basic_fact"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "得名", "span": "L59", "quote": "弘農抵安西萬餘里，以其萬里而回，故謂之萬回也。", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "和合神形象", "span": "L49", "quote": "云是和合之神，祀之可使人在萬里外，亦能回家，故名萬回。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "hehe-shen",
+      "title_zh": "和合神",
+      "name_en": "Hehe deity",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": ["和合神", "和合之神", "Hehe deity", "God of Harmony and Union"],
+      "location": "中国江南",
+      "description_zh": "南宋以来江南民间奉祀的司和合之神，最早指唐代神僧万回（万回哥哥）：「祀之可使人在万里外，亦能回家」。元代所祀和合神仍仅万回一人，明清以后加入草堂三郎等，名称虽变而保佑家庭和睦的本质不变；清雍正敕封寒山、拾得后，和合神正式由万回一人变为「和合二圣」。",
+      "description_en": "",
+      "body": [
+        {"field": "最早奉祀对象", "value": "万回（万回哥哥）"},
+        {"field": "职司", "value": "使人万里之外亦能回家，保佑家庭和睦"},
+        {"field": "造型", "value": "蓬头笑面、身着彩衣、左手擎鼓、右手执棒"},
+        {"field": "演变", "value": "元代仍仅万回一人，清雍正后变为寒山、拾得「和合二圣」"}
+      ],
+      "context": "第三节先述南宋临安祀「和合之神」的风俗，再以《钱塘遗事》等材料说明和合神由万回一人向寒山、拾得二圣的转变。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对和合神的奉祀对象、职司、造型与历史演变有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "南宋风俗", "span": "L47", "quote": "南宋時，臨安居民即有祀「和合之神」的風俗", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "职司", "span": "L49", "quote": "云是和合之神，祀之可使人在萬里外，亦能回家，故名萬回。", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "元代奉祀", "span": "L61", "quote": "可見到元代時，民間所祀之「和合神」，僅萬回哥哥一人，且遍及各地", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "演变", "span": "L69", "quote": "「和合神」正式由萬回一人變為「和合二聖」──寒山、拾得", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "predecessor_of", "target": "term/hehe-two-saints", "note": "来源称雍正敕封后，和合神由万回一人变为寒山、拾得「和合二圣」"}
+      ]
+    },
+    {
+      "slug": "tiantai-two-saints",
+      "title_zh": "天台二圣",
+      "name_en": "Two Saints of Tiantai",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": ["天台二聖", "天台二圣", "Two Saints of Tiantai"],
+      "location": "天台山國清寺",
+      "description_zh": "寒山与拾得的合称。来源称〈寒山子诗集序〉指寒山为文殊化身、拾得为普贤再来，二人在天台山国清寺行化，故有「天台二圣」的传说。此称号在元、明时期演变为「和合二仙」，清雍正时又被敕封为「和合二圣」。",
+      "description_en": "",
+      "body": [
+        {"field": "成员", "value": "寒山、拾得"},
+        {"field": "传说神格", "value": "寒山为文殊化身，拾得为普贤再来"},
+        {"field": "地点", "value": "天台山国清寺"},
+        {"field": "演变", "value": "元明演变为「和合二仙」，清雍正敕封为「和合二圣」"}
+      ],
+      "context": "全文以「天台二圣」为线索，第二节述其神格传说，第三节述其向「和合二仙」「和合二圣」的演变。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对天台二圣的成员、神格依据与称号演变有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "神格传说", "span": "L9", "quote": "寒山為文殊化身，拾得為普賢再來，所謂「天台二聖」的傳說", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "身份", "span": "L13", "quote": "寒山為隱居天台的逸士，拾得為國清寺僧", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "菩萨应身", "span": "L15", "quote": "奠定了清以前，寒山與拾得乃菩薩應身", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "称号演变", "span": "L47", "quote": "「天台二聖」寒山、拾得演變為「和合二仙」", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "predecessor_of", "target": "term/hehe-two-saints", "note": "来源称天台二圣在元明演变为和合二仙，清雍正时成为和合二圣"}
+      ]
+    },
+    {
+      "slug": "hanshan-poems-preface",
+      "title_zh": "寒山子诗集序",
+      "name_en": "Preface to the Collected Poems of Hanshan",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "aliases": ["寒山子詩集序", "寒山子诗集序", "偽序", "伪序", "Preface to the Collected Poems of Hanshan"],
+      "location": "",
+      "description_zh": "旧题閭丘胤所作的寒山诗集序，学界公认是伪序：閭丘胤为贞观时人，不可能为活动于开、天之后、贞元年间尚现身于天台的寒山作序。该序最先指寒山为文殊化身、拾得为普贤再来、丰干为弥陀转世，是「天台二圣」与「和合二仙」传说所本；虽属伪作，仍是考察二人由人而神过程的基本文献。",
+      "description_en": "",
+      "body": [
+        {"field": "旧题作者", "value": "閭丘胤"},
+        {"field": "性质", "value": "学界公认为伪序"},
+        {"field": "关键内容", "value": "寒山为文殊化身、拾得为普贤再来、丰干为弥陀转世"},
+        {"field": "文献地位", "value": "「和合二仙」「和合二圣」传说所本"},
+        {"field": "收录", "value": "《天祿》宋本《寒山詩集》"}
+      ],
+      "context": "第二节论寒山、拾得生平与神格时，反复以〈寒山子诗集序〉（简称〈伪序〉）为基本文献，并讨论其作伪问题。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该序的作者问题、内容与在寒山拾得传说中的地位有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "性质", "span": "L13", "quote": "學界有關寒山的研究，至今咸公認〈寒山子詩集序〉是個偽序", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "作伪依据", "span": "L13", "quote": "寒山非貞觀時人，學界於此早有定論", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "关键内容", "span": "L13", "quote": "〈寒山子詩集序〉是最先指出寒山為文殊化身，拾得為普賢再來，豐干為彌陀轉世", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "文献地位", "span": "L15", "quote": "探討「和合二仙」、「和合二聖」傳說之所由，仍須以〈寒山子詩集序〉為本", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "序文以寒山为文殊化身，是寒山神格化的主要文本依据"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "序文以拾得为普贤再来"},
+        {"predicate": "has_subject", "target": "person/fenggan", "note": "序文以丰干为弥陀转世"}
+      ]
+    },
+    {
+      "slug": "shide-record",
+      "title_zh": "拾得錄",
+      "name_en": "Record of Shide",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "aliases": ["拾得錄", "拾得录", "Record of Shide"],
+      "location": "",
+      "description_zh": "收录于《天禄》宋本《寒山诗集》的拾得传记。来源称其先赋予拾得非同常人的身世：拾得为丰干禅师游松径时所拾，故名「拾得」；继而描述拾得与佛像对坐同餐、杖打伽蓝神、唤前生僧人为牛等异迹，以显现其普贤转世的身份。",
+      "description_en": "",
+      "body": [
+        {"field": "收录", "value": "《天祿》宋本《寒山詩集》"},
+        {"field": "传主", "value": "拾得"},
+        {"field": "身世", "value": "丰干禅师游松径时所拾，故名「拾得」"},
+        {"field": "异迹", "value": "与像对坐同餐、杖打伽蓝神、唤前生僧人为牛"},
+        {"field": "神格", "value": "普贤转世"}
+      ],
+      "context": "第二节述拾得生平与普贤转世传说时，逐条引〈拾得录〉所记三则异迹。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对〈拾得录〉的收录、传主身世与三则异迹有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "收录与得名", "span": "L19", "quote": "《天祿》宋本〈拾得錄〉，言拾得乃豐干禪師遊松徑時所拾得，故名「拾得」", "scope": "bibliographic_fact"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "叙事主旨", "span": "L19", "quote": "〈拾得錄〉首先賦予拾得一個非同常人的身世，繼而描述拾得大展其為普賢轉世的異常行為", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "与寒山交情", "span": "L39", "quote": "拾得「收貯餘殘菜滓於竹筒內，寒山若來，即負而去。」", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "菩萨显现", "span": "L39", "quote": "〈拾得錄〉載：「盡代人仰，因此顯現。寺眾徬徨，咸歎菩薩，來於人世。」", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/shide", "note": "〈拾得录〉为拾得传记，述其身世与普贤转世异迹"},
+        {"predicate": "has_subject", "target": "person/fenggan", "note": "〈拾得录〉记拾得为丰干禅师游松径时所拾"},
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "〈拾得录〉记拾得收贮残菜，寒山若来即负而去"}
+      ]
+    },
+    {
+      "slug": "yongzheng",
+      "title_zh": "雍正帝",
+      "name_en": "Yongzheng Emperor",
+      "type": "person",
+      "sub_type": "political_leader",
+      "aliases": ["雍正", "雍正帝", "清世宗", "Yongzheng Emperor", "Yongzheng"],
+      "location": "北京",
+      "description_zh": "清朝皇帝。雍正十一年（1733）正式册封寒山为「妙觉普渡和圣寒山大士」、拾得为「圆觉普渡合圣拾得大士」，并作御笔序推许寒山诗「真乃古佛直心直语」；来源认为经此敕封，和合神正式由万回一人变为寒山、拾得「和合二圣」，和合二仙由此在民间广泛流行。",
+      "description_en": "",
+      "body": [
+        {"field": "朝代", "value": "清"},
+        {"field": "身份", "value": "皇帝"},
+        {"field": "年号", "value": "雍正"},
+        {"field": "敕封", "value": "雍正十一年（1733）封寒山「妙覺普渡和聖寒山大士」、拾得「圓覺普渡合聖拾得大士」"},
+        {"field": "文献", "value": "御笔序推许寒山诗「真乃古佛直心直语」"}
+      ],
+      "context": "第三节末论和合二仙在清代流行的原因，归功于康熙、雍正两帝，并引雍正十一年敕封与御笔序为证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对雍正敕封寒山拾得、御笔序及对和合二仙流行的推动有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "喜好寒山诗", "span": "L65", "quote": "受到康熙影響，雍正也喜歡寒山詩", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "敕封", "span": "L65", "quote": "雍正十一年（1733），正式冊封寒山為「妙覺普渡和聖寒山大士」、拾得為「圓覺普渡合聖拾得大士」", "scope": "basic_fact"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "御笔序", "span": "L67", "quote": "朕以為非俗非韻非教非禪，真乃古佛直心直語也。", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "钦定二圣", "span": "L69", "quote": "雍正視寒山為古佛，欽定寒山、拾得為「和合二聖」", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "culture/hehe-two-immortals-belief", "note": "来源称和合二仙成为江南传统艺术题材不得不归功于康熙、雍正二帝，雍正敕封使和合神变为和合二圣"}
+      ]
+    },
+    {
+      "slug": "guoqing-three-worthies",
+      "title_zh": "国清三贤",
+      "name_en": "Three Worthies of Guoqing",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": ["國清三賢", "国清三贤", "Three Worthies of Guoqing"],
+      "location": "天台山國清寺",
+      "description_zh": "寒山、拾得、丰干三人的合称。来源称寒山诗、拾得诗可证三人确为莫逆，〈丰干禅师录〉也说明三人真有往来；〈寒山子诗集序〉将三人分别指为文殊、普贤、弥陀的化身，使「国清三贤」完成了由人而神的转化。",
+      "description_en": "",
+      "body": [
+        {"field": "成员", "value": "寒山、拾得、丰干"},
+        {"field": "关系", "value": "三人确为莫逆，真有往来"},
+        {"field": "传说神格", "value": "寒山文殊、拾得普贤、丰干弥陀"},
+        {"field": "地点", "value": "天台山国清寺"}
+      ],
+      "context": "第二节以「国清三贤」概括寒山、拾得、丰干三人的交谊，并述其由人而神的文本依据。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对国清三贤的成员、交谊与神格化过程有连续实质陈述"},
+      "claims": [
+        {"source_id": "hanshan-shide-and-hehe", "field": "成员与交谊", "span": "L13", "quote": "然有關寒山個人的生平事蹟，除了寒山詩、拾得詩可證明「國清三賢」──寒山、拾得、豐干，確為莫逆", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "往来文献", "span": "L13", "quote": "〈豐干禪師錄〉也說明三人真有往來", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "神格化", "span": "L15", "quote": "「國清三賢」由人而神的過程", "scope": "source_claim"},
+        {"source_id": "hanshan-shide-and-hehe", "field": "神格对应", "span": "L13", "quote": "寒山為文殊化身，拾得為普賢再來，豐干為彌陀轉世", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

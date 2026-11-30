@@ -46,3 +46,6 @@ location: "天台县"
 **与publication**
 - `part_of`（出）：[天台县非物质文化遗产名录](../publication/tiantai-ich-list.md)。列入《天台县非物质文化遗产名录》国家级部分（民间文学类）
 
+**与person**
+- `influenced`（入）：[道济（济公）](../person/daoji-jigong.md)。济公其人及灵验事迹是济公传说的原型与核心
+

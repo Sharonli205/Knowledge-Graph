@@ -107,6 +107,17 @@
 - [天台山干漆夹苎技艺（Tiantai Mountain Dry-Lacquer and Ramie Technique）](../../units/culture/tiantai-ganqi-jiazhu-craft.md) — 证据（石/木雕与非遗技艺）
 - [天台山云雾茶制作技艺（Tiantai Mountain Yunwu Tea Production Technique）](../../units/culture/tiantai-yunwu-tea-craft.md) — 证据（石/木雕与非遗技艺）
 
+- [牛腿（传统民居木雕构件）（Niu Tui (Corbel Bracket)）](../../units/term/nuitui.md) — 证据（和合符号/构件工艺）
+- [石窗（传统建筑石构件）（Stone Window）](../../units/term/shichuang.md) — 证据（和合符号/构件工艺）
+- [清代和合二仙提桶（Qing Dynasty Hehe Erxian Wedding Bucket）](../../units/work/qing-hehe-erxian-titong.md) — 证据（和合符号/构件工艺）
+- [民国和合二仙喜糖盒（Republican-era Hehe Erxian Wedding Candy Box）](../../units/work/republic-hehe-erxian-candy-box.md) — 证据（和合符号/构件工艺）
+- [清代和合二仙婚床挡板（Qing Dynasty Wedding Bed Panel with Hehe Erxian）](../../units/work/qing-hehe-erxian-bed-panel.md) — 证据（和合符号/构件工艺）
+- [五代贯休《寒山拾得图》（Guanxiu, Hanshan and Shide (Five Dynasties)）](../../units/work/guanxiu-hanshan-shide-painting.md) — 证据（和合符号/构件工艺）
+- [台州学院和合文化研究院标志（Logo of the Hehe Culture Research Institute, Taizhou University）](../../units/work/taizhou-hehe-institute-logo.md) — 证据（和合符号/构件工艺）
+- [台州学院和合文化研究院形象海报（Image Posters for the Hehe Culture Research Institute, Taizhou University）](../../units/work/taizhou-hehe-institute-poster.md) — 证据（和合符号/构件工艺）
+- [东情西韵（Dongqing Xiyun (Eastern Sentiment, Western Rhythm)）](../../units/concept/dongqing-xiyun.md) — 证据（和合符号/构件工艺）
+- [取形、延意、传神（Take the Form, Extend the Meaning, Transmit the Spirit）](../../units/concept/quxing-yanyi-chuanshen.md) — 证据（和合符号/构件工艺）
+
 ## 边界
 不含中国现代设计；不含单纯器物断代。
 

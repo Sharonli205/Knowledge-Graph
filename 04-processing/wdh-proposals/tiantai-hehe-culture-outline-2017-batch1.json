@@ -1,0 +1,759 @@
+{
+  "batch": "tiantai-hehe-culture-outline-2017-batch1",
+  "source_ids": [
+    "tiantai-hehe-culture-outline-2017"
+  ],
+  "items": [
+    {
+      "slug": "tiantai-hehe-culture",
+      "title_zh": "天台山和合文化",
+      "name_en": "Tiantai Hehe Culture",
+      "type": "culture",
+      "sub_type": "tradition",
+      "aliases": [
+        "天台山和合文化",
+        "Tiantai Hehe culture",
+        "Tiantaishan Hehe culture"
+      ],
+      "location": "",
+      "description_zh": "何善蒙对天台山和合文化的总体界定。来源称和合文化是中国传统文化的本质特征，天台山和合文化则是基于天台山特殊地理环境在历史发展中不断形成的一种和合文化表现形式；其内涵是台州地域内因「和合」思想而产生的理论与实践的整体，以儒、释、道三教圆融为核心，以寒山、拾得「和合二圣」为突出代表，是天台山文化的精髓与本质特征，与台州民间生活密切相关，是中华和合文化的典型形态和活的样本。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "定义",
+          "value": "台州地域内因「和合」思想而产生的理论与实践的整体"
+        },
+        {
+          "field": "核心",
+          "value": "儒、释、道三教圆融"
+        },
+        {
+          "field": "突出代表",
+          "value": "寒山、拾得「和合二圣」"
+        },
+        {
+          "field": "地位",
+          "value": "天台山文化的精髓与本质特征；中华和合文化的典型形态和活的样本"
+        },
+        {
+          "field": "与民间生活",
+          "value": "密切相关"
+        }
+      ],
+      "context": "论文摘要、引言与第四节均围绕天台山和合文化的界定及其与中华和合文化的关系展开。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以论文核心概念形式反复界定天台山和合文化，并给出构成、代表与地位"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "界定",
+          "span": "L13",
+          "quote": "和合文化是中国传统文化的本质特征,而天台山和合文化,则是基于天台山的特殊地理环境而在历史的发展中不断形成的一种和合文化的表现形式。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "内涵",
+          "span": "L13",
+          "quote": "认为天台山和合文化是台州地域内因“和合”思想而产生的理论与实践的整体,是以儒、释、道三教圆融为核心,以寒山、拾得“和合二圣”为突出代表,是天台山文化的精髓与本质特征,与台州民间生活密切相关,是中华和合文化的典型形态和活的样本。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "内涵",
+          "span": "L19",
+          "quote": "天台山和合文化，是台州地域内因“和合”思想而产生的理论与实践的整体，是以儒、释、道三教圆融为核心，以寒山、拾得“和合二圣”为突出代表，是天台山文化的精髓与本质特征，与台州民间生活密切相关，是中华和合文化的典型形态和活的样本。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "与中华和合文化关系",
+          "span": "L77",
+          "quote": "天台山和合文化，对于中华和合文化来说，是一种典型代表。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "典型代表与鲜活样本",
+          "span": "L81",
+          "quote": "因此，典型代表是就历史的层面确立出来的天台山和合文化在中华和合文化中的地位，而鲜活样板事实上就是赋予天台山和合文化以更多未来发展的责任。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "culture/hehe-culture",
+          "note": "来源称其为中华和合文化的典型形态和活的样本，属于中华和合文化的表现形式"
+        },
+        {
+          "predicate": "part_of",
+          "target": "culture/tiantai-mountain-culture",
+          "note": "来源称其为天台山文化的精髓与本质特征"
+        }
+      ]
+    },
+    {
+      "slug": "tiantai-mountain-cultural-significance",
+      "title_zh": "天台山的文化意义",
+      "name_en": "Cultural Significance of Tiantai Mountain",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "天台山的文化意义",
+        "作为文化意义的天台山",
+        "文化意义的天台山"
+      ],
+      "location": "",
+      "description_zh": "何善蒙对「作为文化意义的天台山」的阐释。来源称天台山已超越自然山脉概念而具有明显的文化意义，其文化意义至少包含山水神秀、浙东的区域特征、南北交融三个维度；并认为从自然特征、文化地理与文化交融的事实来看，天台山文化意义的确立就是天台山和合文化的确立。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "三个维度",
+          "value": "山水神秀、浙东的区域特征、南北交融"
+        },
+        {
+          "field": "命名",
+          "value": "《真诰》「山有八重，四面如一，顶对三辰，当牛女之分，上应台宿，故名天台」"
+        },
+        {
+          "field": "结论",
+          "value": "天台山文化意义的确立即天台山和合文化的确立"
+        }
+      ],
+      "context": "论文第一节「天台山的文化意义和天台山和合文化的确立」提出并展开三个维度。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专门一节提出天台山文化意义的三个维度，并论证其与和合文化确立的关系"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "文化意义",
+          "span": "L25",
+          "quote": "天台山就已经超越了作为一个自然意义上的山脉的概念,而是具有了非常明显的文化意义。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "命名",
+          "span": "L25",
+          "quote": "“山有八重,四面如一,顶对三辰,当牛女之分,上应台宿,故名天台”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "三个维度",
+          "span": "L27",
+          "quote": "作为文化意义的天台山,至少是表达了以下三个层面的意思，或者说三个重要的维度：山水神秀、浙东的区域特征以及南北交融。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "结论",
+          "span": "L37",
+          "quote": "由此，从自然特征、文化地理以及文化交融的事实来看，作为文化意义的天台山实际上从其开始，就是同和合的特点相结合在一起的，天台山文化意义的确立，就是天台山和合文化的确立。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "yiti-liangyi-sancengmian",
+      "title_zh": "一体两翼三个层面",
+      "name_en": "One Body, Two Wings, Three Levels",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "一体两翼三个层面",
+        "一体、两翼、三个层面"
+      ],
+      "location": "",
+      "description_zh": "何善蒙为把握天台山和合文化基本内涵而提出的解释框架。来源称「一体」是以宗教文化为体，「两翼」是济公活佛与和合二圣两大代表性形象，「三个层面」是宗教哲学、宗教生活与世俗生活；三者构成从宗教哲学经宗教实践落实到世俗生活的整体系统。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "一体",
+          "value": "以宗教文化为体"
+        },
+        {
+          "field": "两翼",
+          "value": "济公活佛、和合二圣"
+        },
+        {
+          "field": "三个层面",
+          "value": "宗教哲学、宗教生活、世俗生活"
+        },
+        {
+          "field": "针对问题",
+          "value": "以往天人／社会／身心三层框架难以体现天台山文化的整体性与独特性"
+        }
+      ],
+      "context": "论文第二节「天台山和合文化的基本内涵：一体两翼三个层面」提出该框架并逐层说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专门一节提出「一体两翼三个层面」并对其三部分及整体关系有连续说明"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "一体",
+          "span": "L43",
+          "quote": "所谓一体,就是以宗教文化为体,这是天台山文化的最为显著的特征",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "两翼",
+          "span": "L45",
+          "quote": "而两翼，则是在天台山宗教文化基础上所产生的两大最具有代表性的形象，分别是济公活佛与和合二圣。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "三个层面",
+          "span": "L47",
+          "quote": "三个层面，是指天台山和合文化所涉及的三个方面的内容：宗教哲学、宗教生活以及世俗生活。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "问题意识",
+          "span": "L41",
+          "quote": "但是，这样的解释方式，存在着一个非常重大的问题，就是无法体现出天台山文化的整体性和独特性。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "整体系统",
+          "span": "L55",
+          "quote": "从宗教哲学出发,经由宗教生活(宗教实践),并因此落实到世俗生活,从而在宗教和世俗之间形成一个完整的、动态的展开系统,天台山和合文化由此具有了一个整体性的脉络。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "culture/tiantai-hehe-culture",
+          "note": "来源以该框架总体把握天台山和合文化的基本内涵"
+        }
+      ]
+    },
+    {
+      "slug": "sanjiao-hehe",
+      "title_zh": "三教和合",
+      "name_en": "Three Teachings Harmony",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "三教和合",
+        "三教并存",
+        "Three Teachings Harmony"
+      ],
+      "location": "",
+      "description_zh": "天台山文化的核心特征，也是天台山和合文化的本质基础。来源称天台山儒释道三教并存、融通发展，与以佛教或道教单一著称的名山不同；三教和合既是天台山文化最突出的特点，也支撑「天台山和合文化就是以三教和合为基础的社会和谐」这一定位。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "内涵",
+          "value": "儒释道三教并存、融通发展"
+        },
+        {
+          "field": "历史",
+          "value": "汉晋、南朝兴起，隋唐以后迅速发展，释道最盛"
+        },
+        {
+          "field": "典型例证",
+          "value": "赤城山兼为天台宗灌顶、湛然讲经地，道教葛洪、魏华存玉京洞，儒师教读处"
+        },
+        {
+          "field": "定位",
+          "value": "天台山和合文化以三教和合为基础的社会和谐"
+        }
+      ],
+      "context": "论文第三节「天台山和合文化的本质特征：三教和合为基础的社会和谐」集中论述。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源将三教和合作为天台山文化本质特征与和合文化根基，并有历史与例证陈述"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "三教并存",
+          "span": "L65",
+          "quote": "天台山的山水神秀，汉晋、南朝，天台山三教就先后开始兴起。及隋唐以后，三教迅速发展，尤其释道达到最盛时期，天台山境内佛教寺庙、道教宫观大量兴建，而儒家的书院也是迅速发展。三教共同发展，并且和合无碍，这是天台山最为突出的特点。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "名山比较",
+          "span": "L65",
+          "quote": "可以说，在中国诸多的名山之中，或是以佛教著称的（比如普陀山），或是以道教著称的（比如龙虎山），很少像天台山这样属于三教并存、融通发展的。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "本质定位",
+          "span": "L63",
+          "quote": "我认为，天台山和合文化就是以三教和合为基础的社会和谐。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "与中华和合文化",
+          "span": "L77",
+          "quote": "中华和合文化的基本价值理念是在解决三教并存共生的问题中呈现出来的。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "culture/tiantai-hehe-culture",
+          "note": "来源称三教和合是天台山和合文化的根基与本质特征"
+        },
+        {
+          "predicate": "part_of",
+          "target": "culture/tiantai-mountain-culture",
+          "note": "来源称三教并存融通是天台山文化最突出的特点"
+        }
+      ]
+    },
+    {
+      "slug": "zhiyi-dashi",
+      "title_zh": "智者大师",
+      "name_en": "Master Zhiyi",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": [
+        "智者大师",
+        "Zhiyi",
+        "Master Zhiyi"
+      ],
+      "location": "",
+      "description_zh": "佛教天台宗的创立者。来源称其在融合南北不同学术传统的基础上最终创立佛教天台宗，标志着佛教在中国的发展进入新的时期；其天台宗哲学在《法华经》「会三归一」启迪下，以「一心三观」「圆融三谛」「一念三千」「性具实相」「性具善恶」等命题，融合并超越了南北朝时期佛教各种异说。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "佛教天台宗创立者"
+        },
+        {
+          "field": "创宗基础",
+          "value": "融合南北不同学术传统"
+        },
+        {
+          "field": "核心命题",
+          "value": "一心三观、圆融三谛、一念三千、性具实相、性具善恶"
+        },
+        {
+          "field": "代表著作",
+          "value": "《摩诃止观》"
+        }
+      ],
+      "context": "论文第一节述南北交融与天台宗创立，第二节述天台宗哲学与止观修持时均以智者大师为核心。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对智者大师创宗、哲学命题与历史地位有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "创立天台宗",
+          "span": "L35",
+          "quote": "当然，最为重要的是，天台山文化的典型代表——佛教天台宗——就是在这个背景下产生的，智者大师在融合南北不同学术传统的基础上，最终创立佛教天台宗，这就标志着佛教在中国的发展进入了新的时期。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "哲学命题",
+          "span": "L49",
+          "quote": "智者大师的天台宗哲学,在《法华经》“会三归一”的智慧启迪之下,以“一心三观”、“圆融三谛”、“一念三千”、“性具实相”、“性具善恶”等基本哲学命题,实现了对于南北朝时期佛教各种异说的融合和超越",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "根本教义",
+          "span": "L67",
+          "quote": "智者大师开启的天台宗，以“一心三观”、“三谛圆融”为基础，强调真俗不二",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/tiantai-zong",
+          "note": "来源称智者大师在融合南北学术传统基础上创立佛教天台宗"
+        }
+      ]
+    },
+    {
+      "slug": "tiantai-zong",
+      "title_zh": "天台宗",
+      "name_en": "Tiantai School",
+      "type": "institution",
+      "sub_type": "religious_community",
+      "aliases": [
+        "天台宗",
+        "佛教天台宗",
+        "Tiantai School",
+        "Tiantai Buddhism"
+      ],
+      "location": "天台山",
+      "description_zh": "智者大师创立的中国佛教宗派，以天台山为根本道场。来源称天台宗以「一心三观」「三谛圆融」为基础，强调真俗不二；修持上主张止观双修、定慧并重，因而有「教观总持」的地位，成为中国佛教史上最为圆融、能兼融诸宗的形态。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "创立者",
+          "value": "智者大师"
+        },
+        {
+          "field": "根本教义",
+          "value": "一心三观、三谛圆融、真俗不二"
+        },
+        {
+          "field": "修持",
+          "value": "止观双修、定慧并重"
+        },
+        {
+          "field": "地位",
+          "value": "教观总持，兼融诸宗"
+        }
+      ],
+      "context": "论文第一、二、三节分别述天台宗创立、宗教哲学与修持方式，并以之为天台山宗教文化的典型代表。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对天台宗的创立、教义、修持与地位有多处实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "创立",
+          "span": "L35",
+          "quote": "智者大师在融合南北不同学术传统的基础上，最终创立佛教天台宗，这就标志着佛教在中国的发展进入了新的时期。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "修持方式",
+          "span": "L51",
+          "quote": "在天台宗方面，基于智者大师在宗教哲学角度的设定，天台宗也形成了极具特色的修持方式，强调止观双修，定慧并重，在天台宗，这两者就像鸟的双翼、车的双轮，想要到达目的地，必须两者兼备，缺一不可。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "教观总持",
+          "span": "L51",
+          "quote": "止观双修是对于天台宗人的最为根本的要求，在这个意义上天台宗才有“教观总持”的地位，在中国佛教的历史上才表达出最为圆融的一种形态，从而能够兼融诸宗。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "根本教义",
+          "span": "L67",
+          "quote": "智者大师开启的天台宗，以“一心三观”、“三谛圆融”为基础，强调真俗不二",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/zhiyi-dashi",
+          "note": "来源称智者大师融合南北学术传统创立佛教天台宗"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/tiantai-mountain",
+          "note": "来源称天台宗以天台为基础展开"
+        }
+      ]
+    },
+    {
+      "slug": "zhang-boduan",
+      "title_zh": "张伯端",
+      "name_en": "Zhang Boduan",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": [
+        "张伯端",
+        "Zhang Boduan"
+      ],
+      "location": "",
+      "description_zh": "宋代道教金丹派南宗之祖，《悟真篇》作者。来源称其在会通三教、道禅融全的基础上开创金丹派南宗传法体系（张伯端—石泰—薛道光—陈楠—白玉蟾），主张不离世俗、禅道兼修、性命双修，反对形式上的出家离俗。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "朝代",
+          "value": "宋代"
+        },
+        {
+          "field": "身份",
+          "value": "金丹派南宗之祖"
+        },
+        {
+          "field": "著作",
+          "value": "《悟真篇》"
+        },
+        {
+          "field": "传承",
+          "value": "张伯端—石泰—薛道光—陈楠—白玉蟾"
+        },
+        {
+          "field": "主张",
+          "value": "会通三教、道禅融全、不离世俗、性命双修"
+        }
+      ],
+      "context": "论文第二节述宗教哲学与宗教生活时，以张伯端及道教南宗为道教方面的典型。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对张伯端的身份、著作、传法体系与修持主张有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "身份与传承",
+          "span": "L49",
+          "quote": "宋代金丹派南宗之祖张伯端,其所著《悟真篇》,在会通三教、道禅融全的基础上,开创了道教发展史上重要的金丹派南宗传法体系,即所谓张伯端传石泰,石泰传薛道光,薛道光传陈楠,陈楠传白玉蟾的内丹传授体系,即道教南宗。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "修持主张",
+          "span": "L51",
+          "quote": "而道教南宗在修持方式上，同样极具兼容并蓄的特点，张伯端强调不离世俗、禅道兼修",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "世俗取向",
+          "span": "L67",
+          "quote": "张伯端强调对于世俗道德价值的遵从，修道不离世俗，反对在形式上的出家离俗、归隐山林。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "哲学基础",
+          "span": "L49",
+          "quote": "在《悟真篇》中,张伯端立足于“天人同构”的哲学基础,所谓“大丹妙用法乾坤”,即认为人与天地万物为一体,每个个体的人都是一个小宇宙;每个个体的人都可以通过修炼自身的阴阳,交媾坎离,返根复命,达到与大道的相通。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "publication/wuzhen-pian",
+          "note": "来源称《悟真篇》为张伯端所著"
+        }
+      ]
+    },
+    {
+      "slug": "wuzhen-pian",
+      "title_zh": "悟真篇",
+      "name_en": "Wuzhen Pian",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "aliases": [
+        "《悟真篇》",
+        "悟真篇",
+        "Wuzhen Pian"
+      ],
+      "location": "",
+      "description_zh": "张伯端所著道教内丹经典。来源称其立足「天人同构」，以「大丹妙用法乾坤」说明人与天地万物为一体；丁福保称其「辞旨畅达，义理渊深，乃修丹之金科，为养生之玉律」，《四库全书总目提要》将其与《周易参同契》并推为道家正宗。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "张伯端"
+        },
+        {
+          "field": "哲学基础",
+          "value": "天人同构"
+        },
+        {
+          "field": "评价",
+          "value": "丁福保：「辞旨畅达，义理渊深，乃修丹之金科，为养生之玉律」"
+        },
+        {
+          "field": "地位",
+          "value": "与《周易参同契》并推为道家正宗"
+        }
+      ],
+      "context": "论文第二节以《悟真篇》说明道教南宗的宗教哲学与修持理论。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对《悟真篇》的作者、哲学基础、历代评价与丹道地位有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "历代评价",
+          "span": "L49",
+          "quote": "近人丁福保在《道藏精华录百种》中,称《悟真篇》为“辞旨畅达,义理渊深,乃修丹之金科,为养生之玉律”。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "丹道地位",
+          "span": "L51",
+          "quote": "正是因为如此，张伯端所著《悟真篇》在丹道史上获得了与“万古丹经王”《周易参同契》并列的地位，“是专明金丹之要，与魏伯阳《参同契》，道家并推为正宗。”（《四库全书·总目提要》）",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "哲学基础",
+          "span": "L49",
+          "quote": "在《悟真篇》中,张伯端立足于“天人同构”的哲学基础,所谓“大丹妙用法乾坤”,即认为人与天地万物为一体,每个个体的人都是一个小宇宙;每个个体的人都可以通过修炼自身的阴阳,交媾坎离,返根复命,达到与大道的相通。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/zhang-boduan",
+          "note": "来源称《悟真篇》为张伯端所著"
+        }
+      ]
+    },
+    {
+      "slug": "gu-huan",
+      "title_zh": "顾欢",
+      "name_en": "Gu Huan",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": [
+        "顾欢",
+        "Gu Huan"
+      ],
+      "location": "",
+      "description_zh": "曾隐居天台山的学者。来源称其隐居天台山开馆授徒，受业者常近百人，所撰《夷夏论》在儒释道三教融合的历史中具有重要意义；又称其为目前可追溯的天台山最早个人讲学传统开启者，其思想清楚表达出儒道融通的特点。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "隐士、学者"
+        },
+        {
+          "field": "活动",
+          "value": "隐居天台山，开馆授徒，受业者常近百人"
+        },
+        {
+          "field": "著作",
+          "value": "《夷夏论》"
+        },
+        {
+          "field": "意义",
+          "value": "《夷夏论》在三教融合史上具有重要意义；天台山最早个人讲学传统开启者"
+        }
+      ],
+      "context": "论文第一节述衣冠南渡后天台山文化发展时提及顾欢，第三节述天台山儒学圆融特征时再次以之为最早讲学传统开启者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对顾欢隐居讲学、撰《夷夏论》及其思想史意义有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "隐居讲学与著作",
+          "span": "L35",
+          "quote": "此后，顾欢隐居天台山，开馆授徒，受业者常近百人，而其所撰《夷夏论》则更是在儒释道三教融合的历史中具有重要的意义。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "讲学传统与思想",
+          "span": "L53",
+          "quote": "这一点在目前所能追溯到的天台山最早个人讲学传统开启者顾欢那里就非常清楚地表达出儒道融通的特点",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "you-tiantai-shan-fu",
+      "title_zh": "游天台山赋",
+      "name_en": "Rhapsody on Mount Tiantai",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": [
+        "《游天台山赋》",
+        "游天台山赋",
+        "Rhapsody on Mount Tiantai"
+      ],
+      "location": "",
+      "description_zh": "章安令孙绰所作天台山赋。来源引其序称「天台山者，盖山岳之神秀者也」，认为此赋对天台山文化意义的形成影响很大，使山水神秀逐渐成为文人雅士向往之处；又称孙绰将山水神秀与宗教文化相联系，赋中「玄圣之所游化，灵仙之所窟宅」表达出山水神秀背后的宗教文化意义。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "孙绰（章安令）"
+        },
+        {
+          "field": "体裁",
+          "value": "赋"
+        },
+        {
+          "field": "名句",
+          "value": "「天台山者，盖山岳之神秀者也」"
+        },
+        {
+          "field": "影响",
+          "value": "促成天台山文化意义的形成，使山水神秀成为文人向往之地"
+        }
+      ],
+      "context": "论文第一节论山水神秀维度时，以孙绰《游天台山赋》为天台山文化形象形成的关键文本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对《游天台山赋》的作者、文本内容与文化影响有连续实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "文本",
+          "span": "L29",
+          "quote": "“天台山者,盖山岳之神秀者也。涉海则有方丈、蓬莱,登陆则有四明、天台。皆玄圣之所游化,灵仙之所窟宅。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "文化影响",
+          "span": "L29",
+          "quote": "章安令孙绰的《游天台山赋》对于天台山在文化意义上影响的形成,有非常重要的影响,从那个时候开始,天台山的山水神秀就逐渐成为了文人雅士所向往的地方,而至唐诗之路的出现,则把这样的一种文化风格彰显无疑。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "宗教文化意涵",
+          "span": "L29",
+          "quote": "孙绰很自然地将这种山水神秀和宗教文化联系在了一起,所谓“玄圣之所游化,灵仙之所窟宅”的说法,就是从这个角度表达出了山水神秀背后所承载的宗教文化意义。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "tiantai-hehe-culture-outline-2017",
+          "field": "向外推广",
+          "span": "L35",
+          "quote": "孙绰的《游天台山赋》、谢灵运的“伐木开径”对于天台山文化的向外推广来说，都是非常重要的。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_subject",
+          "target": "concept/tiantai-mountain-cultural-significance",
+          "note": "来源以该赋说明天台山山水神秀的文化意义"
+        }
+      ]
+    }
+  ]
+}

@@ -46,3 +46,17 @@ location: "国清寺"
 **与culture**
 - `member_of`（出）：[和合二仙信仰](../culture/hehe-two-immortals-belief.md)。民间将寒山、拾得奉为婚神、喜神
 
+**与person**
+- `influenced`（入）：[豐干](../person/fenggan.md)。于赤城道侧拾得幼童并携回国清寺，拾得因此得名
+
+**与publication**
+- `has_subject`（入）：[寒山子诗集序](../publication/hanshan-poems-preface.md)。序文以拾得为普贤再来
+- `has_subject`（入）：[拾得錄](../publication/shide-record.md)。〈拾得录〉为拾得传记，述其身世与普贤转世异迹
+
+**与work**
+- `has_subject`（入）：[五代贯休《寒山拾得图》](../work/guanxiu-hanshan-shide-painting.md)。画中人物之一为拾得
+- `has_subject`（入）：[《和合二仙图》（徐庆平、张立文）](../work/hehe-erxian-painting-2005.md)。画中捧盒的「合圣」
+
+**与event**
+- `has_subject`（入）：[雍正敕封寒山拾得为「和合二圣」](../event/yongzheng-canonization-hehe-two-saints.md)。敕封对象之一，受封「合圣」
+

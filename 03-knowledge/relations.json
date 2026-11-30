@@ -20417,5 +20417,439 @@
     "predicate": "part_of",
     "target": "units/publication/tiantai-ich-list",
     "evidence": "列入《天台县非物质文化遗产名录》省级部分（传统技艺类）"
+  },
+  {
+    "rel_id": "rel-vkh-96ffb1fda7",
+    "source": "units/person/fenggan",
+    "predicate": "influenced",
+    "target": "units/person/shide",
+    "evidence": "于赤城道侧拾得幼童并携回国清寺，拾得因此得名"
+  },
+  {
+    "rel_id": "rel-vkh-bc96d7b109",
+    "source": "units/term/hehe-shen",
+    "predicate": "predecessor_of",
+    "target": "units/term/hehe-two-saints",
+    "evidence": "来源称雍正敕封后，和合神由万回一人变为寒山、拾得「和合二圣」"
+  },
+  {
+    "rel_id": "rel-vkh-c2b33688ce",
+    "source": "units/term/tiantai-two-saints",
+    "predicate": "predecessor_of",
+    "target": "units/term/hehe-two-saints",
+    "evidence": "来源称天台二圣在元明演变为和合二仙，清雍正时成为和合二圣"
+  },
+  {
+    "rel_id": "rel-vkh-12ed95c985",
+    "source": "units/publication/hanshan-poems-preface",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "序文以寒山为文殊化身，是寒山神格化的主要文本依据"
+  },
+  {
+    "rel_id": "rel-vkh-b0a85ec389",
+    "source": "units/publication/hanshan-poems-preface",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "序文以拾得为普贤再来"
+  },
+  {
+    "rel_id": "rel-vkh-ca8545ff0c",
+    "source": "units/publication/hanshan-poems-preface",
+    "predicate": "has_subject",
+    "target": "units/person/fenggan",
+    "evidence": "序文以丰干为弥陀转世"
+  },
+  {
+    "rel_id": "rel-vkh-f36504fb97",
+    "source": "units/publication/shide-record",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "〈拾得录〉为拾得传记，述其身世与普贤转世异迹"
+  },
+  {
+    "rel_id": "rel-vkh-bc8d361fe6",
+    "source": "units/publication/shide-record",
+    "predicate": "has_subject",
+    "target": "units/person/fenggan",
+    "evidence": "〈拾得录〉记拾得为丰干禅师游松径时所拾"
+  },
+  {
+    "rel_id": "rel-vkh-2f2eb46b20",
+    "source": "units/publication/shide-record",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "〈拾得录〉记拾得收贮残菜，寒山若来即负而去"
+  },
+  {
+    "rel_id": "rel-vkh-47c770f1f8",
+    "source": "units/person/yongzheng",
+    "predicate": "influenced",
+    "target": "units/culture/hehe-two-immortals-belief",
+    "evidence": "来源称和合二仙成为江南传统艺术题材不得不归功于康熙、雍正二帝，雍正敕封使和合神变为和合二圣"
+  },
+  {
+    "rel_id": "rel-vkh-b3d4b72d71",
+    "source": "units/term/nuitui",
+    "predicate": "exemplified_by",
+    "target": "units/work/wooden-bracket-hehe-erxian-early-qing",
+    "evidence": "清初和合二仙牛腿是该构件类型的实例"
+  },
+  {
+    "rel_id": "rel-vkh-16ea958afa",
+    "source": "units/term/shichuang",
+    "predicate": "exemplified_by",
+    "target": "units/work/openwork-stone-window-hehe-erxian",
+    "evidence": "透雕和合二仙石格窗是该构件类型的实例"
+  },
+  {
+    "rel_id": "rel-vkh-7ed8ee86b3",
+    "source": "units/work/qing-hehe-erxian-titong",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "桶柄正下方雕和合二仙"
+  },
+  {
+    "rel_id": "rel-vkh-6291e6b81b",
+    "source": "units/work/republic-hehe-erxian-candy-box",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "盒面绘寒山、拾得和合二仙"
+  },
+  {
+    "rel_id": "rel-vkh-ef7b624b2f",
+    "source": "units/work/qing-hehe-erxian-bed-panel",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "挡板画面主体为和合二仙"
+  },
+  {
+    "rel_id": "rel-vkh-d6380442ad",
+    "source": "units/work/guanxiu-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中人物之一为寒山"
+  },
+  {
+    "rel_id": "rel-vkh-9d2475a024",
+    "source": "units/work/guanxiu-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中人物之一为拾得"
+  },
+  {
+    "rel_id": "rel-vkh-60f209093f",
+    "source": "units/work/taizhou-hehe-institute-logo",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "以和合二仙的荷花意象抽象成两圈"
+  },
+  {
+    "rel_id": "rel-vkh-be2310254a",
+    "source": "units/work/taizhou-hehe-institute-logo",
+    "predicate": "instantiates",
+    "target": "units/concept/quxing-yanyi-chuanshen",
+    "evidence": "抽象简化以取形、延意、传神"
+  },
+  {
+    "rel_id": "rel-vkh-68652900ee",
+    "source": "units/work/taizhou-hehe-institute-poster",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "以和合二仙的荷花、方盒暗元素为主题"
+  },
+  {
+    "rel_id": "rel-vkh-a9a899bc9d",
+    "source": "units/work/taizhou-hehe-institute-poster",
+    "predicate": "instantiates",
+    "target": "units/concept/dongqing-xiyun",
+    "evidence": "海报明确尝试东情西韵设计理念"
+  },
+  {
+    "rel_id": "rel-vkh-c8c4f6bba8",
+    "source": "units/work/taizhou-hehe-institute-poster",
+    "predicate": "instantiates",
+    "target": "units/concept/quxing-yanyi-chuanshen",
+    "evidence": "以现代设计手法延展和合之意与神"
+  },
+  {
+    "rel_id": "rel-vkh-4b1f462b65",
+    "source": "units/culture/tiantai-hehe-culture",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称其为中华和合文化的典型形态和活的样本，属于中华和合文化的表现形式"
+  },
+  {
+    "rel_id": "rel-vkh-aa3fa7981f",
+    "source": "units/culture/tiantai-hehe-culture",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "来源称其为天台山文化的精髓与本质特征"
+  },
+  {
+    "rel_id": "rel-vkh-99ce007c09",
+    "source": "units/concept/yiti-liangyi-sancengmian",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-hehe-culture",
+    "evidence": "来源以该框架总体把握天台山和合文化的基本内涵"
+  },
+  {
+    "rel_id": "rel-vkh-02e003659d",
+    "source": "units/concept/sanjiao-hehe",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-hehe-culture",
+    "evidence": "来源称三教和合是天台山和合文化的根基与本质特征"
+  },
+  {
+    "rel_id": "rel-vkh-df506d84f0",
+    "source": "units/concept/sanjiao-hehe",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "来源称三教并存融通是天台山文化最突出的特点"
+  },
+  {
+    "rel_id": "rel-vkh-37b08e05cd",
+    "source": "units/institution/tiantai-zong",
+    "predicate": "founded_by",
+    "target": "units/person/zhiyi-dashi",
+    "evidence": "来源称智者大师融合南北学术传统创立佛教天台宗"
+  },
+  {
+    "rel_id": "rel-vkh-fd5a7473d1",
+    "source": "units/institution/tiantai-zong",
+    "predicate": "located_at",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "来源称天台宗以天台为基础展开"
+  },
+  {
+    "rel_id": "rel-vkh-67954b4fb1",
+    "source": "units/person/zhang-boduan",
+    "predicate": "creator_of",
+    "target": "units/publication/wuzhen-pian",
+    "evidence": "来源称《悟真篇》为张伯端所著"
+  },
+  {
+    "rel_id": "rel-vkh-4ca6182331",
+    "source": "units/work/you-tiantai-shan-fu",
+    "predicate": "has_subject",
+    "target": "units/concept/tiantai-mountain-cultural-significance",
+    "evidence": "来源以该赋说明天台山山水神秀的文化意义"
+  },
+  {
+    "rel_id": "rel-vkh-1b89b48c1e",
+    "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+    "predicate": "has_subject",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "本文以天台山文化及其和合研究为综述对象"
+  },
+  {
+    "rel_id": "rel-vkh-d2fa6cec0e",
+    "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+    "predicate": "has_subject",
+    "target": "units/concept/tiantai-hehe-status-four-views",
+    "evidence": "综述专门梳理天台山和合文化的地位四说"
+  },
+  {
+    "rel_id": "rel-vkh-7916342889",
+    "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+    "predicate": "has_subject",
+    "target": "units/concept/tiantai-hehe-contemporary-value",
+    "evidence": "综述专门讨论天台山和合文化的当代价值"
+  },
+  {
+    "rel_id": "rel-vkh-d146d8c4db",
+    "source": "units/publication/innovation-approach-tiantai-hehe-research-2017",
+    "predicate": "has_subject",
+    "target": "units/term/composite-famous-mountain-culture",
+    "evidence": "综述述及连晓鸣的“复合型名山文化”界说"
+  },
+  {
+    "rel_id": "rel-vkh-a9ca8526c2",
+    "source": "units/concept/tiantai-hehe-connotation-two-views",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "两种界说均是对天台山和合文化内涵的概括"
+  },
+  {
+    "rel_id": "rel-vkh-3b1aacb322",
+    "source": "units/concept/tiantai-hehe-connotation-two-views",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "天台山和合文化被视为中华和合文化的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-01769b9806",
+    "source": "units/concept/tiantai-school-hehe-thought",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "天台宗被视为天台山文化的重要组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-70dd8c798e",
+    "source": "units/concept/tiantai-school-hehe-thought",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "天台宗和合思想是中华和合文化在天台山的典型表现"
+  },
+  {
+    "rel_id": "rel-vkh-0fcf2763dd",
+    "source": "units/concept/tiantai-hehexue",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "来源将天台山文化和合学作为天台山文化体系中的核心理念"
+  },
+  {
+    "rel_id": "rel-vkh-749563612d",
+    "source": "units/concept/tianren-heyi",
+    "predicate": "part_of",
+    "target": "units/concept/tiantai-hehexue",
+    "evidence": "来源称天人合（和）一是天台山文化和合学的理论依据与基本精神"
+  },
+  {
+    "rel_id": "rel-vkh-e665389c87",
+    "source": "units/person/tao-hongjing",
+    "predicate": "influenced_by",
+    "target": "units/person/gu-huan",
+    "evidence": "来源称陶弘景等受顾欢「有无相生」的「模糊哲学」影响"
+  },
+  {
+    "rel_id": "rel-vkh-6560a86d8b",
+    "source": "units/person/sima-chengzhen",
+    "predicate": "influenced_by",
+    "target": "units/person/tao-hongjing",
+    "evidence": "来源称司马承祯为陶弘景三传弟子，继承其道体与心性理论"
+  },
+  {
+    "rel_id": "rel-vkh-accbe5442a",
+    "source": "units/person/zhiyi-dashi",
+    "predicate": "proposer_of",
+    "target": "units/concept/zhisheng-jidao",
+    "evidence": "来源称「治生即道」为智者大师提出的思想"
+  },
+  {
+    "rel_id": "rel-vkh-a326c52ee8",
+    "source": "units/person/zhiyi-dashi",
+    "predicate": "influenced",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "以和合方法融通南北学风与三教，塑造天台山文化格局"
+  },
+  {
+    "rel_id": "rel-vkh-c1c39ce8a8",
+    "source": "units/concept/wuqing-youxing",
+    "predicate": "part_of",
+    "target": "units/concept/tiantai-hehexue",
+    "evidence": "来源将其置于「天人和合论」的佛教本体论部分"
+  },
+  {
+    "rel_id": "rel-vkh-d7ba6a27a1",
+    "source": "units/person/zheng-zhidao",
+    "predicate": "influenced_by",
+    "target": "units/concept/zhisheng-jidao",
+    "evidence": "来源称其「四民皆本」论受智者「三谛圆融、治生即道」和合文化影响"
+  },
+  {
+    "rel_id": "rel-vkh-3015bb0088",
+    "source": "units/concept/tiantai-source-of-hehe",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "作为和合文化起源论述中的核心命题"
+  },
+  {
+    "rel_id": "rel-vkh-669bb3c7df",
+    "source": "units/event/yongzheng-canonization-hehe-two-saints",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "敕封对象之一，受封「和圣」"
+  },
+  {
+    "rel_id": "rel-vkh-76e4660d0b",
+    "source": "units/event/yongzheng-canonization-hehe-two-saints",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "敕封对象之一，受封「合圣」"
+  },
+  {
+    "rel_id": "rel-vkh-a79f5f84bc",
+    "source": "units/event/yongzheng-canonization-hehe-two-saints",
+    "predicate": "has_subject",
+    "target": "units/term/hehe-two-saints",
+    "evidence": "敕封确立了「和合二圣」合称"
+  },
+  {
+    "rel_id": "rel-vkh-2adbcca0e0",
+    "source": "units/person/daoji-jigong",
+    "predicate": "influenced",
+    "target": "units/culture/jigong-legend",
+    "evidence": "济公其人及灵验事迹是济公传说的原型与核心"
+  },
+  {
+    "rel_id": "rel-vkh-bbdba50781",
+    "source": "units/place/chicheng-mountain",
+    "predicate": "part_of",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "天台县境内的名山，属广义天台山脉"
+  },
+  {
+    "rel_id": "rel-vkh-a6d71de13c",
+    "source": "units/culture/liu-ruan-tiantaishan-legend",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "天台山民间传说与民俗文化的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-9d5ba8784b",
+    "source": "units/culture/jiulong-zao-tiantai-legend",
+    "predicate": "part_of",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "天台山地方传说与民俗文化的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-b0a2144df5",
+    "source": "units/culture/american-cold-mountain-craze",
+    "predicate": "influenced_by",
+    "target": "units/person/hanshan",
+    "evidence": "以寒山其人其诗为精神源头"
+  },
+  {
+    "rel_id": "rel-vkh-723fd44848",
+    "source": "units/culture/american-cold-mountain-craze",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "寒山诗海外传播，扩大和合文化的世界影响"
+  },
+  {
+    "rel_id": "rel-vkh-7148e128c7",
+    "source": "units/publication/hanshanzi-poetry-collection",
+    "predicate": "authored_by",
+    "target": "units/person/hanshan",
+    "evidence": "寒山题诗，后人辑集"
+  },
+  {
+    "rel_id": "rel-vkh-84d04e79dc",
+    "source": "units/publication/hanshanzi-poetry-collection",
+    "predicate": "has_subject",
+    "target": "units/culture/tiantai-mountain-culture",
+    "evidence": "诗作以天台山寒岩隐逸生活为主要题材"
+  },
+  {
+    "rel_id": "rel-vkh-c67b6e7ccf",
+    "source": "units/work/hehe-erxian-painting-2005",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中持荷花的「和圣」"
+  },
+  {
+    "rel_id": "rel-vkh-250b3bfb3b",
+    "source": "units/work/hehe-erxian-painting-2005",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中捧盒的「合圣」"
+  },
+  {
+    "rel_id": "rel-vkh-ed282ccb3d",
+    "source": "units/work/hehe-erxian-painting-2005",
+    "predicate": "instantiates",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "以和合二仙图式表现和合二仙信仰"
   }
 ]
