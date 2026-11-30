@@ -51,7 +51,11 @@ links: []
 
 **与event**
 - `has_subject`（入）：[杜塞尔多夫进步艺术家大会](../event/dusseldorf-congress-progressive-artists.md)。跨国进步艺术家与抽象建筑运动的会议
+- `has_subject`（入）：[复数现代性 1905–1970（Modernités Plurielles）](../event/modernites-plurielles-1905-1970.md)。以世界现代艺术史与“复数现代性”为展览主题
 
 **与work**
 - `instantiates`（入）：[佩里安铬铜球项链（Perriand metal-ball necklace）](../work/perriand-metal-ball-necklace.md)。以金属球项链宣示机械时代的现代性
+
+**与publication**
+- `has_subject`（入）：[《Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture》](../publication/brazil-modern-2016.md)。以20世纪巴西现代主义家具为研究对象
 

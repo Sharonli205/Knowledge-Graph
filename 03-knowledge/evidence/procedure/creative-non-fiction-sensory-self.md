@@ -1,0 +1,8 @@
+# 证据：creative-non-fiction-sensory-self
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-creative-non-fiction-sensory-self-001 | units/procedure/creative-non-fiction-sensory-self | 课程 | lees-maffei-knowing-hands | L85 | in April 2020 I enrolled ion the UK’s National Centre for Writing course ‘Start Writing Creative Non-Fiction’. | basic_fact | article_lees-maffei-knowing-hands | — |
+| evd-creative-non-fiction-sensory-self-002 | units/procedure/creative-non-fiction-sensory-self | 写作手法 | lees-maffei-knowing-hands | L85 | The class was directed to follow Anton Chekhov’s principle of ‘show, don’t tell’ (Yarmonlinsky 1954, 14), by writing about small details to paint a picture for the reader. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-creative-non-fiction-sensory-self-003 | units/procedure/creative-non-fiction-sensory-self | 核心主张 | lees-maffei-knowing-hands | L87 | Arguably, the subjective and aesthetic impressions that embodied research yields are better communicated using creative non-fiction techniques rather than the academic writing standards that persist in a mainstream history which remains committed to external verifiable facts. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-creative-non-fiction-sensory-self-004 | units/procedure/creative-non-fiction-sensory-self | 作用 | lees-maffei-knowing-hands | L87 | It also helped me to use my imagination to understand what it would feel like to use the object I had handled. | source_claim | article_lees-maffei-knowing-hands | — |

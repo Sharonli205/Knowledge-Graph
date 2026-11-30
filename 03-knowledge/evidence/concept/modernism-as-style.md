@@ -1,0 +1,7 @@
+# 证据：modernism-as-style
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-modernism-as-style-001 | units/concept/modernism-as-style | 风格判断 | anatomia-de-um-movel-moderno | L151 | Percebe--se, nesse raciocínio, que ele transformava um edifício tradicional em ‘moderno’ com a simples eliminação de molduras e ornatos. Esse comportamento leva-nos a pensar que o arquiteto entendia mais a modernidade arquitetônica como um ‘estilo’ do que uma postura perante os recursos e pensamentos contemporâneos. | interpretive_claim | article_anatomia-de-um-movel-moderno | — |
+| evd-modernism-as-style-002 | units/concept/modernism-as-style | 形式而非技术 | anatomia-de-um-movel-moderno | L161 | De fato, o moderno inseria-se aí a partir das contingências do possível, não como realidade técnica e material, mas como forma pura, como “estilo”. | interpretive_claim | article_anatomia-de-um-movel-moderno | — |
+| evd-modernism-as-style-003 | units/concept/modernism-as-style | 家具例证 | anatomia-de-um-movel-moderno | L181 | O mobiliário da Casa Modernista é, assim, revelador das incongruências profundas entre os discursos e utopias modernistas e as práticas históricas concretas com que tais “pioneiros da modernidade” se defrontaram. | interpretive_claim | article_anatomia-de-um-movel-moderno | — |

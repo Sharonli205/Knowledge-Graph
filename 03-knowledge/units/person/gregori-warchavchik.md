@@ -47,3 +47,10 @@ location: ""
 
 **与building**
 - `created_by`（入）：[现代主义房屋](../building/casa-modernista.md)。该宅由沃彻维奇克设计建造
+- `created_by`（入）：[圣克鲁斯街住宅](../building/casa-da-rua-santa-cruz.md)。沃彻维奇克设计建造的圣保罗住宅
+
+**与work**
+- `created_by`（入）：[现代主义房屋客厅家具组](../work/casa-modernista-living-room-furniture.md)。来源称沃彻维奇克为 Casa Modernista 客厅设计并生产整套家具
+
+**与publication**
+- `authored_by`（入）：[《论现代建筑》](../publication/intorno-all-architettura-moderna.md)。沃彻维奇克 1925 年发表的现代建筑宣言文章

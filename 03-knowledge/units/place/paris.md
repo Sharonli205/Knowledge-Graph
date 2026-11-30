@@ -88,6 +88,7 @@ location: "法国"
 - `occurred_at`（入）：[1931年国际殖民地展](../event/exposition-coloniale-1931.md)。殖民地展在巴黎举办
 - `occurred_at`（入）：[1937年巴黎国际博览会](../event/paris-1937.md)。博览会1937年在巴黎举办
 - `occurred_at`（入）：[1925 年巴黎国际装饰艺术博览会](../event/exposition-internationale-arts-decoratifs-1925.md)。来源称该博览会在巴黎举行。
+- `located_at`（入）：[复数现代性 1905–1970（Modernités Plurielles）](../event/modernites-plurielles-1905-1970.md)。展览在巴黎蓬皮杜中心举行
 
 **与institution**
 - `located_at`（入）：[蓬马歇百货](../institution/bon-marche.md)。蓬马歇位于巴黎
@@ -100,6 +101,7 @@ location: "法国"
 - `located_at`（入）：[拉帕莱特画室](../institution/la-palette-academy.md)。画室位于巴黎
 - `located_at`（入）：[格拉皮斯](../institution/grapus.md)。巴黎-based 团体
 - `located_at`（入）：[中央装饰艺术联盟学校（Ecole de l'Union Centrale des Arts Décoratifs）](../institution/ecole-union-centrale-des-arts-decoratifs.md)。位于巴黎
+- `located_at`（入）：[蓬皮杜中心（Centre Pompidou）](../institution/centre-pompidou.md)。位于巴黎
 
 **与political_entity**
 - `located_at`（出）：[法国](../political_entity/france.md)。巴黎为法国首都

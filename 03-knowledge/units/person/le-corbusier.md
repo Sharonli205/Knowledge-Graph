@@ -67,6 +67,7 @@ location: ""
 - `influenced`（入）：[奥古斯特·佩雷](../person/auguste-perret.md)。勒·柯布西耶曾在其事务所工作并受其混凝土美学影响
 - `influenced`（入）：[奥古斯特·绍瓦西](../person/auguste-choisy.md)。其《建筑史》与图解被勒·柯布西耶采用，并影响后者的建筑观
 - `influenced_by`（入）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。文章称其行动亦受勒·柯布西耶思想影响
+- `influenced_by`（入）：[若阿金·滕雷罗（Joaquim Tenreiro）](../person/joaquim-tenreiro.md)。拍卖目录称其异域风格受勒·柯布西耶启发
 
 **与work**
 - `created_by`（入）：[旋转皮革椅](../work/revolving-leather-chair.md)。与皮埃尔·让纳雷、夏洛特·贝里安合作设计

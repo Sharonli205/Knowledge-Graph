@@ -49,6 +49,8 @@ links: []
 - `influenced_by`（入）：[设计文化的分析模型（Domains of Design Culture）](../concept/design-culture-model.md)。该框架以设计文化概念为研究对象与基础
 - `part_of`（入）：[作为能动性的设计文化](../concept/design-culture-as-agency.md)。该用法是 Julier 所列设计文化五种含义之一
 - `influenced_by`（入）：[城市设计景观](../concept/urban-designscapes.md)。Julier 称 Bell 与 Jayne 借用的是他自己提出的“design culture”概念；设计景观说在此概念基础上扩展
+- `part_of`（入）：[定位设计文化（设计文化的地理）](../concept/locating-design-cultures.md)。定位设计文化是 Julier 设计文化研究纲领中的地理分析框架
+- `part_of`（入）：[设计的去嵌入（disembedding of design）](../concept/disembedding-of-design.md)。去嵌入批判是 Julier 设计文化研究纲领的出发点
 
 **与person**
 - `proposer_of`（入）：[盖伊·朱利尔](../person/guy-julier.md)。Julier 是本文中设计文化概念的主要阐述者

@@ -63,3 +63,6 @@ location: ""
 
 **与place**
 - `located_at`（出）：[伦敦](../place/london.md)。协会为英国组织，1915年成立并在伦敦活动
+
+**与publication**
+- `published_by`（入）：[《设计协同的系统方法》（Systematic Methods in Design Co-ordination, 1968）](../publication/systematic-methods-in-design-coordination-1968.md)。文章发表于设计与产业协会 1967/8 年鉴（L45）

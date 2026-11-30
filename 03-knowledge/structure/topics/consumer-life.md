@@ -411,6 +411,15 @@
 - [卡胡拉–伊塔拉玻璃厂（Karhula-Iittala）](../../units/institution/karhula-iittala.md) — 证据（Mies/Aalto 家具）
 - [自然作为标准化的范本（Nature as the Model for Standardization）](../../units/concept/nature-as-standardization-model.md) — 证据（Mies/Aalto 家具）
 
+- [奥斯瓦尔多·克鲁兹基金会（Oswaldo Cruz Foundation, Fiocruz）](../../units/institution/fundacao-oswaldo-cruz.md) — 证据（Fiocruz 健康设计）
+- [奥斯瓦尔多·克鲁兹研究所（Instituto Oswaldo Cruz, IOC）](../../units/institution/instituto-oswaldo-cruz.md) — 证据（Fiocruz 健康设计）
+- [曼吉尼奥斯城堡（Pavilhão Mourisco）](../../units/building/pavilhao-mourisco.md) — 证据（Fiocruz 健康设计）
+- [塞尔吉奥·阿罗卡（Sergio Arouca）](../../units/person/sergio-arouca.md) — 证据（Fiocruz 健康设计）
+- [Fiocruz 工业设计核心（Núcleo de Design Industrial da Fiocruz）](../../units/institution/nucleo-design-industrial-fiocruz.md) — 证据（Fiocruz 健康设计）
+- [Fiocruz 实验室家具系列（Linha de Mobiliário para Laboratórios）](../../units/work/linha-mobiliario-para-laboratorios.md) — 证据（Fiocruz 健康设计）
+- [“空间、创造与欢乐”工作坊（Espaço, Criação e Alegria）](../../units/procedure/oficina-espaco-criacao-e-alegria.md) — 证据（Fiocruz 健康设计）
+- [健康促进（Health Promotion / promoção da saúde）](../../units/concept/promocao-da-saude.md) — 证据（Fiocruz 健康设计）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

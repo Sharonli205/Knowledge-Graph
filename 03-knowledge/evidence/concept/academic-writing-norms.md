@@ -1,0 +1,8 @@
+# 证据：academic-writing-norms
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-academic-writing-norms-001 | units/concept/academic-writing-norms | 与具身研究的冲突 | lees-maffei-knowing-hands | L65 | Writing about embodied research needs to recognise its personal and subjective nature, and that presents a challenge to academic writing standards such as apparent objectivity and a third-person register, to name just two characteristics of this genre. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-academic-writing-norms-002 | units/concept/academic-writing-norms | 规范特征 | lees-maffei-knowing-hands | L89 | Academic writing favours ‘illeism’, the third-person register, and the passive voice, as in ‘“The data were collected”’ (Ellingson 2006, 301). | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-academic-writing-norms-003 | units/concept/academic-writing-norms | 特权批判 | lees-maffei-knowing-hands | L79 | Researching and writing as though your body does not matter is a privileged position unavailable to people with protected characteristics of race and ethnicity, gender and sexuality, and non-Western and disabled people. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-academic-writing-norms-004 | units/concept/academic-writing-norms | 无身体的散文 | lees-maffei-knowing-hands | L79 | But, it is ‘disembodied prose’ that ‘appears to come from nowhere, implying a disembodied author’ (Ellingson 2017, 6, citing Haraway 1988). | source_claim | article_lees-maffei-knowing-hands | — |

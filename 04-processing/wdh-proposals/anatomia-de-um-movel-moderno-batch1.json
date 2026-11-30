@@ -1,0 +1,238 @@
+{
+  "batch": "anatomia-de-um-movel-moderno-batch1",
+  "source_ids": ["anatomia-de-um-movel-moderno"],
+  "items": [
+    {
+      "slug": "casa-modernista-living-room-furniture",
+      "title_zh": "现代主义房屋客厅家具组",
+      "name_en": "Casa Modernista living-room furniture set",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["mobiliário da Casa Modernista", "Casa Modernista living-room suite"],
+      "location": "巴西圣保罗",
+      "description_zh": "沃彻维奇克为圣保罗 Rua Itápolis 的 Casa Modernista（现代主义房屋）客厅设计并生产的成套家具，1930 年随房屋向公众开放。家具有明显的几何直线，以银色涂装的木结构配紫罗兰色天鹅绒软包形成色彩对比，在当时的圣保罗被视为“未来主义”式的新颖设计。作者指出其木结构被银漆伪装成金属，构成现代主义“材料真实”信条与本地可行做法之间的矛盾。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "格雷戈里·沃彻维奇克（Gregori Warchavchik）"},
+        {"field": "年代", "value": "1930"},
+        {"field": "所在地", "value": "圣保罗 Rua Itápolis，Casa Modernista 客厅"},
+        {"field": "材料", "value": "木结构，外施银色涂料；紫罗兰色天鹅绒软包"},
+        {"field": "形式", "value": "几何化、以直线为主的线条，银色与紫罗兰色形成强对比"},
+        {"field": "功能", "value": "Casa Modernista 客厅成套家具"}
+      ],
+      "context": "第一节叙述沃彻维奇克 1920 年代在圣保罗的现代主义实践与 Casa Modernista 的整体设计；第三节分析该套家具的材料矛盾及其与“材料真实”信条的距离。",
+      "controversy": "作者认为这套家具以银漆模仿金属，违背现代主义强调材料真实的原则；这一矛盾正是全文分析的核心。",
+      "admission": {"role": "subject", "reason": "来源对该套家具的设计者、所在房间、形式、色彩、材料及材料矛盾给出多条实质陈述"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "整体设计", "span": "L17", "quote": "A fachada, a estrutura da casa, a decoração interna – inclusive o mobiliário, as cortinas, os tapetes, as portas, as luminárias – e até mesmo sua parte externa, comportando o jardim, foram planejados em diálogo com os partidos estéticos modernistas, mormente de tipo funcionalista.", "scope": "basic_fact"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "形式与色彩", "span": "L43", "quote": "É com esse intuito que o arquiteto projeta e produz o conjunto de peças realizado para a sala de estar da casa da Rua Itápolis, o qual pode ser considerado como visivelmente inovador para o ambiente paulistano de outrora, ou, no jargão da época, “futurista”: suas linhas ostensivamente geométricas, predominantemente retas, são aguçadas pelo contraste cromático obtido pelo uso simultâneo da madeira prateada e estofados em veludo violeta.", "scope": "basic_fact"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "材料矛盾", "span": "L131", "quote": "a estrutura é toda de madeira, material desvalorizado pela crítica modernista internacional por ser tradicional, pesado, caro, nobre, inapropriado aos tempos de predomínio de uma civilização técnica.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/gregori-warchavchik", "note": "来源称沃彻维奇克为 Casa Modernista 客厅设计并生产整套家具"},
+        {"predicate": "part_of", "target": "building/casa-modernista", "note": "该套家具为 Rua Itápolis 现代主义房屋客厅而作"},
+        {"predicate": "uses_procedure", "target": "procedure/silver-painted-wood-imitation-metal", "note": "木结构表面施银漆，制造金属家具的视觉效果"},
+        {"predicate": "instantiates", "target": "concept/modernism-as-style", "note": "以形式与表面效果呈现现代性，而非以金属等真实现代材料构造"}
+      ]
+    },
+    {
+      "slug": "casa-da-rua-santa-cruz",
+      "title_zh": "圣克鲁斯街住宅",
+      "name_en": "Casa da Rua Santa Cruz",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Casa da Rua Santa Cruz", "圣克鲁斯街之家"],
+      "location": "巴西圣保罗",
+      "description_zh": "沃彻维奇克在 Casa Modernista 之前于圣保罗 Rua Santa Cruz 的住宅；他先为这所房子设计过部分后来用于 Casa Modernista 客厅的家具。Lira 把它视为巴西建筑转向最具象征性的作品，正因其矛盾性——都市与郊野、现代与古典、创新与因循并存——才显出巴西现代主义在特定社会文化土壤中的具体可能。",
+      "description_en": "",
+      "body": [
+        {"field": "建筑师", "value": "格雷戈里·沃彻维奇克（Gregori Warchavchik）"},
+        {"field": "位置", "value": "圣保罗 Rua Santa Cruz"},
+        {"field": "与 Casa Modernista 的关系", "value": "部分客厅家具先为此宅设计，初版保留深色木材"},
+        {"field": "评价", "value": "Lira 称其为巴西建筑转向最具象征性的作品，因矛盾而显出本地现代主义的可能"}
+      ],
+      "context": "第一节提到沃彻维奇克此前已为 Rua Santa Cruz 的住宅设计过部分同类家具；第三节引 Lira 的分析，以该宅说明现代主义理想与具体建造实践之间的距离。",
+      "controversy": "Lira 不把该宅的矛盾视为失败或局限，而视为巴西现代主义具体条件的表达；作者把这一视角推广到家具分析。",
+      "admission": {"role": "subject", "reason": "来源给出其建筑师、街道位置、与 Casa Modernista 家具的先后关系，并引 Lira 对其矛盾性的实质评价"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "家具先例", "span": "L43", "quote": "Warchavchik já havia desenhado anteriormente alguns desses móveis para sua casa na Rua Santa Cruz; porém, na versão inicial optou por manter a cor da madeira escura, encerada à boneca, ao passo que, neste caso, muito do efeito vanguardista pretendido resultou do emprego da cor metálica.", "scope": "basic_fact"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "Lira 的分析", "span": "L153", "quote": "Também José Lira analisa a distância entre as práticas construtivas mobilizadas e os ideais modernistas defendidos por Warchavchik, notadamente na Casa da Rua Santa Cruz, mas ao invés de condená-la, de ver nas incongruências sinais do fracasso do arquiteto, de sua limitação estética ou de sua adesão incompleta ao credo modernista, se propõe a tirar partido da contradição, pois como afirma o autor:", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "历史评价", "span": "L155", "quote": "a casa da rua Santa Cruz, porque contraditória, é a obra mais emblemática da virada arquitetônica brasileira. Urbana e suburbana, moderna e clássica, inovadora e convencional, provinciana e cosmopolita, a casa representa eloquentes matrizes compositivas e, simultaneamente, a negação de todos os estilos. [....] As discrepâncias visuais, concessões e desvios patentes em sua arquiteutra, em vez de atestarem uma defasagem, aludem às possibilidades concretas do modernismo no solo social e cultural específico em que se exprime", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/gregori-warchavchik", "note": "沃彻维奇克设计建造的圣保罗住宅"},
+        {"predicate": "instantiates", "target": "concept/modernism-as-style", "note": "Lira 视其矛盾为巴西现代主义在本地条件下以形式实现的例证"}
+      ]
+    },
+    {
+      "slug": "intorno-all-architettura-moderna",
+      "title_zh": "《论现代建筑》",
+      "name_en": "Intorno all'architettura moderna",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": ["Acerca da arquitetura moderna", "Intorno all’architettura moderna", "论现代建筑"],
+      "location": "",
+      "description_zh": "沃彻维奇克 1925 年发表的现代建筑宣言文章，先在圣保罗报纸 Il Piccolo 的“Il futurismo”艺术专栏以意大利文刊出，同年 11 月以葡文刊于里约《Correio da Manhã》。来源称其为巴西发表的第一篇拥护现代主义建筑的宣言，主张拒绝装饰、以建造理性与经济为原则，并与历史主义和折衷主义潮流决裂。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "格雷戈里·沃彻维奇克（Gregori Warchavchik）"},
+        {"field": "首发", "value": "1925 年，圣保罗报纸 Il Piccolo，“Il futurismo”专栏，意大利文"},
+        {"field": "葡文版", "value": "1925 年 11 月，《Correio da Manhã》，里约"},
+        {"field": "地位", "value": "来源称为巴西第一篇拥护现代主义建筑的宣言"},
+        {"field": "主张", "value": "拒绝装饰，主张建造理性与经济，摆脱历史主义与折衷主义"}
+      ],
+      "context": "第一节以该文说明沃彻维奇克如何在圣保罗确立现代建筑“先驱”身份，并引 Lira 概括其反对装饰、要求建造经济的主张。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出文章标题、发表时间、两种语言版本、发表报刊及其作为巴西首篇现代建筑宣言的地位与核心主张"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "发表", "span": "L13", "quote": "Apenas dois anos depois, em 1925, Warchavchik lança-se no campo local afirmando-se como um “precursor” da arquitetura moderna no Brasil, por meio da publicação do artigo “Intorno all’architettura moderna”, sob a rubrica “Il futurismo”, na coluna de arte do jornal paulistano Il Piccolo.", "scope": "basic_fact"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "葡文版", "span": "L13", "quote": "Em novembro daquele mesmo ano, o artigo saía publicado em português, no Correio da Manhã do Rio de Janeiro, mostrando a sua relativa repercussão", "scope": "basic_fact"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "历史地位", "span": "L15", "quote": "O texto é considerado o primeiro manifesto a favor da arquitetura modernista publicado no país", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "核心主张", "span": "L15", "quote": "A defesa da racionalidade construtiva passava, naquele momento, pela recusa absoluta ao ornamento e da reivindicação da economia construtiva, com isso afastando-se deliberadamente das correntes historicistas e ecléticas que dominavam o panorama arquitetônico local.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/gregori-warchavchik", "note": "沃彻维奇克 1925 年发表的现代建筑宣言文章"}
+      ]
+    },
+    {
+      "slug": "art-et-decoration",
+      "title_zh": "《艺术与装饰》",
+      "name_en": "Art et Décoration",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": ["Art et Décoration", "Art et Decoration", "艺术与装饰"],
+      "location": "法国",
+      "description_zh": "法国装饰艺术期刊，作者称其为当时最重要的装饰艺术刊物之一。1920 年代围绕“现代派/同时代派”以及木材与金属的论战在其页面展开，Janneau、Deshairs、Werth 等批评家评论沙龙与金属家具的文章均刊于此。",
+      "description_en": "",
+      "body": [
+        {"field": "国别", "value": "法国"},
+        {"field": "领域", "value": "装饰艺术"},
+        {"field": "地位", "value": "来源称为当时最重要的装饰艺术刊物之一"},
+        {"field": "作用", "value": "1920 年代现代派与同时代派、材料之争的主要论坛"}
+      ],
+      "context": "第二节以该刊为线索重建 1920 年代国际装饰艺术界关于材料与“现代/同时代”的论战，并引其 1925、1927 年的沙龙评论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源说明其国别、领域、重要性，并多次引用其刊载的批评文章以重建材料论战"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "刊物地位", "span": "L75", "quote": "Nas páginas da revista francesa Art et Décoration, um dos mais importantes periódicos dedicados às artes decorativas desse momento, é possível acompanhar tal celeuma.", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "论战场域", "span": "L75", "quote": "O campo das artes decorativas vivenciava uma grande proliferação de estilos, tendências, debates e disputas acirradas entre grupos", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "刊载文章", "span": "L123", "quote": "na revista Art et Décoration é esclarecedor dos sentido cultural que os materiais adquiriram, notadamente no que tange à crença no metal como um elemento de afirmação da sociedade do presente, e do futuro:", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/metal-furniture-as-emblem-of-modernity", "note": "该刊是 1920 年代金属家具作为现代性象征这一论战的主要论坛"}
+      ]
+    },
+    {
+      "slug": "modernos-e-contemporaneos",
+      "title_zh": "现代派与同时代派",
+      "name_en": "modernos e contemporâneos",
+      "type": "term",
+      "sub_type": "classification",
+      "aliases": ["modernos", "contemporâneos", "现代派", "同时代派"],
+      "location": "法国",
+      "description_zh": "1920 年代法国装饰艺术批评用来区分两种取向的一对分类：“同时代派”（contemporâneos）指 Ruhlmann、Süe、Mare、Groult 等延续法国细木工传统、只把传统样式适配当代需求者；“现代派”（modernos）指以功能、无装饰与新材料的 Le Corbusier、Perriand、Mallet-Stevens、Djo-Bourgeois 等。Janneau 强调前者只是事实状态，后者才是一种美学主张。",
+      "description_en": "",
+      "body": [
+        {"field": "使用者", "value": "批评家 Guillaume Janneau（1925 年评论）"},
+        {"field": "同时代派", "value": "Ruhlmann、Süe、Mare、Groult 等，延续法国细木工传统"},
+        {"field": "现代派", "value": "Le Corbusier、Perriand、Mallet-Stevens、Djo-Bourgeois 等，主张功能、无装饰与新材料"},
+        {"field": "区分标准", "value": "对传统与材料的态度；现代派是一种美学，同时代派是事实状态"}
+      ],
+      "context": "第二节引 Janneau 在《艺术与装饰》对 1925 年装饰艺术博览会的评论，说明当时已清楚区分“现代派”与“同时代派”两种取向。",
+      "controversy": "该分类出自当时批评话语，带有论战性；“contemporâneo”在此并非今日通常含义，而指取向较传统的艺术家。",
+      "admission": {"role": "subject", "reason": "来源对该对术语的定义、代表艺术家、区分标准及使用者给出多条实质陈述"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "同时代派", "span": "L79", "quote": "Louis Süe e André Mare se apegam às formulas da Restauração, Groult àquelas do século XVIII e Ruhlmann às do Império [...]. Eles próprios, aliás, declinam quanto à qualificação de artistas ‘modernos’. Eles são ‘contemporâneos’. Emile Ruhlmann cria móveis ‘contemporâneos’.", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "定义差异", "span": "L81", "quote": "‘Contemporâneo’ e não ‘moderno’: constatação de um estado de fato, mas não de profissão de uma doutrina. Quem diz ‘moderno define, com efeito, uma estética.", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "现代派特征", "span": "L83", "quote": "De outro lado, um grupo de jovens artistas ansioso justamente por romper com o passado, instaurando uma estética calcada na funcionalidade, livre de quaisquer tipos de ornamentações, elementos esses constantemente acusados nos discursos de serem historicistas, fúteis e atrelados a um tempo que deveria ser superado", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "代表人物", "span": "L83", "quote": "Tal grupo era denominado como os modernos, dentre os quais se contava a participação de Le Corbusier, Charlote Perriand, Mallet Stevens, Djo--Borjouis, entre outros.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "metal-furniture-as-emblem-of-modernity",
+      "title_zh": "金属家具作为现代性象征",
+      "name_en": "metal furniture as emblem of modernity",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["móvel metálico", "metal furniture", "金属家具", "钢管家具"],
+      "location": "",
+      "description_zh": "1920 年代国际装饰艺术界把金属家具抬升为现代性象征的观念：金属被认为适应机械文明，卫生、耐用、功能、清洁且可工业化生产，钢管逐渐等同于现代主义美学；相对地，木材被归为传统、手工艺与过去的材料。1925 年艺术家装饰家沙龙上金属家具成为现代性标志，Breuer 的钢管椅与 Perriand 的全金属酒吧是代表。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1920 年代"},
+        {"field": "核心", "value": "金属家具被赋予现代、机械文明与工业化的文化含义"},
+        {"field": "对立材料", "value": "木材被联想为传统、手工艺与过去"},
+        {"field": "代表", "value": "Breuer 的钢管椅；Perriand 1927 年全金属酒吧"},
+        {"field": "制度场域", "value": "Salon des Artistes Décorateurs 与《艺术与装饰》的论战"}
+      ],
+      "context": "第二节讨论 1925 年后金属在家具中的兴起，指出金属不仅是技术选择，更被赋予现代性的文化象征，并形成金属/木材的二元对立。",
+      "controversy": "作者同时指出，金属家具话语忽略了 Ruhlmann 先使用金属、金属成本高昂而精英化、以及 1930 年代双方都回归木材等事实。",
+      "admission": {"role": "subject", "reason": "来源对金属家具的象征意义、时间、代表作品、与木材的对立及话语盲点给出多条实质陈述"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "沙龙标志", "span": "L85", "quote": "Já em 1925, na exposição anual do Salon des Artistes Décorateurs, a mais afamada mostra internacional de artes decorativas, o uso do metal no mobiliário despontou como um emblema de modernidade.", "scope": "basic_fact"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "文化含义", "span": "L105", "quote": "O significado do uso do metal transcendia a sua mera aplicabilidade técnica, possuindo um profundo sentido cultural aos olhos de seus defensores. Era então alçado à condição de material emblematicamente moderno: adaptado à civilização mecânica, à era das máquinas e do trabalho, higiênico, resistente, funcional, limpo e prático, símbolo de modernidade.", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "材料对立", "span": "L105", "quote": "o uso do aço tubular paulatinamente tornou-se sinônimo de estética modernista, ao passo que a utilização da madeira associou-se, naquele decênio, à prática dos artistas tidos como contemporâneos", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "work/wassily-chair", "note": "Breuer 1925 年全钢管俱乐部椅（后称 Vassily）被来源视为金属家具先例"},
+        {"predicate": "exemplified_by", "target": "work/bar-sous-le-toit", "note": "Perriand 1927 年全金属酒吧项目在沙龙中突出，代表金属家具的现代性"}
+      ]
+    },
+    {
+      "slug": "silver-painted-wood-imitation-metal",
+      "title_zh": "银漆木材仿金属",
+      "name_en": "silver-painted wood imitating metal",
+      "type": "procedure",
+      "sub_type": "finishing_process",
+      "aliases": ["tinta prateada sobre madeira", "银色涂装木材", "银漆仿金属"],
+      "location": "",
+      "description_zh": "沃彻维奇克用于 Casa Modernista 客厅家具的表面处理：在木结构上施银色涂料，使家具看上去像金属制品。作者认为这一做法暴露了家具的核心矛盾——银亮效果来自模仿金属的漆，而非金属本身，木基材被遮掩，违背现代主义“材料真实”的要求。",
+      "description_en": "",
+      "body": [
+        {"field": "基底", "value": "木结构"},
+        {"field": "表面处理", "value": "银色涂料"},
+        {"field": "目的", "value": "使家具看起来像金属制品"},
+        {"field": "效果", "value": "获得先锋、现代的金属外观"},
+        {"field": "评价", "value": "遮掩木基材，违背材料真实原则"}
+      ],
+      "context": "第一节描述 Casa Modernista 家具的银色木结构与紫罗兰软包；第三节把银漆视为全文物件“伪装材料”的关键证据。",
+      "controversy": "作者视其为沃彻维奇克明知故犯的现代主义矛盾：以表面效果替代材料本身。",
+      "admission": {"role": "subject", "reason": "来源对该表面处理的基底、材料、目的、视觉后果及其与材料真实信条的关系给出多条实质陈述"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "银漆与矛盾", "span": "L45", "quote": "Precisamente esse uso da tinta prateada sobre a estrutura de madeira revela um dos aspectos mais interessantes, e contraditórios, de tal mobiliário", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "目的", "span": "L45", "quote": "O uso da pigmentação denota o desejo de obter um efeito específico: aparentar ser um móvel metálico.", "scope": "source_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "遮掩基材", "span": "L131", "quote": "Nele, a luminosidade prateada não advém de uma base metálica, como seria de se esperar, mas sim de uma tinta que imitaria o almejado material, sob a qual o arquiteto escondia, disfarçava mesmo, sua base real: a madeira.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/modernism-as-style", "note": "以银漆伪装金属，使木家具获得现代主义外观，体现以风格而非材料技术实现现代性"}
+      ]
+    },
+    {
+      "slug": "modernism-as-style",
+      "title_zh": "作为风格的现代主义",
+      "name_en": "modernism as style",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["modernismo como estilo", "现代主义作为风格", "作为风格的现代性"],
+      "location": "巴西",
+      "description_zh": "Carlos Lemos 与 Simioni 用来解释巴西早期现代主义实践的概念：现代性被当作可通过消除线脚与装饰、采用几何形式获得的“风格”，而非技术、材料与工业生产的实质转变。Warchavchik 的住宅与 Casa Modernista 家具正是这种“可能的现代主义”的例证——在国际话语与本地工业匮乏之间以形式实现现代外观。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Carlos Lemos（1983），Ana Paula Simioni 引申至家具"},
+        {"field": "核心", "value": "现代性作为可套用的形式风格，而非技术与材料的实质转变"},
+        {"field": "例证", "value": "Warchavchik 的住宅与 Casa Modernista 家具"},
+        {"field": "背景", "value": "巴西缺乏发达工业与相应技术，现代主义以“可能的”方式实现"}
+      ],
+      "context": "第三节引 Lemos 对 Vila Mariana 住宅的批评与 Lira 对 Santa Cruz 住宅的辩护，随后由 Simioni 把“现代主义作为风格”的判断推广到家具与巴西现代主义的整体处境。",
+      "controversy": "Lemos 视之为形式主义局限；Lira 与 Simioni 则把矛盾重读为本地现代主义的具体可能，评价方向不同。",
+      "admission": {"role": "subject", "reason": "来源借 Lemos 与 Simioni 的论述明确界定了这一概念，并给出住宅与家具的例证及工业条件背景"},
+      "claims": [
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "风格判断", "span": "L151", "quote": "Percebe--se, nesse raciocínio, que ele transformava um edifício tradicional em ‘moderno’ com a simples eliminação de molduras e ornatos. Esse comportamento leva-nos a pensar que o arquiteto entendia mais a modernidade arquitetônica como um ‘estilo’ do que uma postura perante os recursos e pensamentos contemporâneos.", "scope": "interpretive_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "形式而非技术", "span": "L161", "quote": "De fato, o moderno inseria-se aí a partir das contingências do possível, não como realidade técnica e material, mas como forma pura, como “estilo”.", "scope": "interpretive_claim"},
+        {"source_id": "anatomia-de-um-movel-moderno", "field": "家具例证", "span": "L181", "quote": "O mobiliário da Casa Modernista é, assim, revelador das incongruências profundas entre os discursos e utopias modernistas e as práticas históricas concretas com que tais “pioneiros da modernidade” se defrontaram.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

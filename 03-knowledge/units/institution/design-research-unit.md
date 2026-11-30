@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与concept**
+- `exemplified_by`（入）：[从制作到计划的转变（making-to-planning shift）](../concept/making-to-planning-shift.md)。Design Research Unit 的 Milner Gray 以手工制作与机器规划之别表述同一转变（L57）

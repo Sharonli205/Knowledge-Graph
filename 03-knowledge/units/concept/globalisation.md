@@ -49,6 +49,7 @@ links: []
 - `influenced_by`（入）：[设计中的民族身份](../concept/national-identity-in-design.md)。Julier 称设计中的国族身份与全球化进程紧密相连
 - `influenced_by`（入）：[跨国化](../concept/transnationalisation.md)。Julier 将跨国化与全球化并置，以 Sassen 的去国家化微观过程说明二者关联
 - `influenced_by`（入）：[能动边缘](../concept/active-periphery.md)。该路径须承认全球化过程中的权力与影响向量
+- `influenced_by`（入）：[全球设计文化（global design culture）](../concept/global-design-culture.md)。全球设计文化与新自由主义全球化的去地点化想象相绑定
 
 **与work**
 - `instantiates`（入）：[iPod 播放器](../work/ipod.md)。多国部件组装与无国别生产标识体现全球产品

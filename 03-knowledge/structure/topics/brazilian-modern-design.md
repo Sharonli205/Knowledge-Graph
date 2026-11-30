@@ -31,6 +31,31 @@
 - [大使扶手椅（Poltrona do Embaixador）](../../units/work/poltrona-do-embaixador.md) — 证据（巴西现代设计）
 - [雅卡兰达木（Jacarandá）](../../units/term/jacaranda.md) — 证据（巴西现代设计）
 
+- [现代主义房屋客厅家具组（Casa Modernista living-room furniture set）](../../units/work/casa-modernista-living-room-furniture.md) — 证据（巴西现代设计）
+- [圣克鲁斯街住宅（Casa da Rua Santa Cruz）](../../units/building/casa-da-rua-santa-cruz.md) — 证据（巴西现代设计）
+- [《论现代建筑》（Intorno all'architettura moderna）](../../units/publication/intorno-all-architettura-moderna.md) — 证据（巴西现代设计）
+- [《艺术与装饰》（Art et Décoration）](../../units/publication/art-et-decoration.md) — 证据（巴西现代设计）
+- [现代派与同时代派（modernos e contemporâneos）](../../units/term/modernos-e-contemporaneos.md) — 证据（巴西现代设计）
+- [金属家具作为现代性象征（metal furniture as emblem of modernity）](../../units/concept/metal-furniture-as-emblem-of-modernity.md) — 证据（巴西现代设计）
+- [银漆木材仿金属（silver-painted wood imitating metal）](../../units/procedure/silver-painted-wood-imitation-metal.md) — 证据（巴西现代设计）
+- [作为风格的现代主义（modernism as style）](../../units/concept/modernism-as-style.md) — 证据（巴西现代设计）
+- [乌尼昂庄园（Solar do Unhão）](../../units/building/solar-do-unhao.md) — 证据（巴西现代设计）
+- [Sesc 庞培亚工厂（Sesc Fábrica Pompeia）](../../units/building/sesc-fabrica-pompeia.md) — 证据（巴西现代设计）
+- [慈悲坡道修复工程（Ladeira da Misericórdia）](../../units/building/ladeira-da-misericordia.md) — 证据（巴西现代设计）
+- [批判性修复（Restauração crítica）（Restauração crítica (critical restoration)）](../../units/concept/restauracao-critica.md) — 证据（巴西现代设计）
+- [修复作为建筑项目（Restauração como projeto de arquitetura）](../../units/concept/restauracao-como-projeto-de-arquitetura.md) — 证据（巴西现代设计）
+- [《乌尼昂庄园修复准则》（Critério proposto para a restauração do “Solar do Unhão”）](../../units/archive/criterio-restauracao-solar-do-unhao.md) — 证据（巴西现代设计）
+- [雷纳托·博内利（Renato Bonelli）](../../units/person/renato-bonelli.md) — 证据（巴西现代设计）
+- [配筋砂浆预制技术（Argamassa armada）（Argamassa armada (reinforced mortar)）](../../units/procedure/argamassa-armada.md) — 证据（巴西现代设计）
+- [作者家具（móveis de autor）（Author furniture / collectible design）](../../units/term/moveis-de-autor.md) — 证据（巴西现代设计）
+- [艺术化（artificação）（Artification (artificação)）](../../units/concept/artificacao.md) — 证据（巴西现代设计）
+- [复数现代性 1905–1970（Modernités Plurielles）（Modernités Plurielles 1905-1970）](../../units/event/modernites-plurielles-1905-1970.md) — 证据（巴西现代设计）
+- [蓬皮杜中心（Centre Pompidou）](../../units/institution/centre-pompidou.md) — 证据（巴西现代设计）
+- [帕特里夏·菲尔普斯·德·西斯内罗斯（Patricia Phelps de Cisneros）](../../units/person/patricia-phelps-de-cisneros.md) — 证据（巴西现代设计）
+- [阿琳·沙斯特尔（Aline Chastel）](../../units/person/aline-chastel.md) — 证据（巴西现代设计）
+- [若阿金·滕雷罗（Joaquim Tenreiro）](../../units/person/joaquim-tenreiro.md) — 证据（巴西现代设计）
+- [《Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture》](../../units/publication/brazil-modern-2016.md) — 证据（巴西现代设计）
+
 ## 边界
 20 世纪巴西现代设计（MASP 时尚、Buffoni 壁画、Bo Bardi/Perriand、Sergio Rodrigues）；不含拉美通史（另见 latin-america-design）；不含意大利设计。
 

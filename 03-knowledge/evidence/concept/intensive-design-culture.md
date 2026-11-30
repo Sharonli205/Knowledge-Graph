@@ -1,0 +1,9 @@
+# 证据：intensive-design-culture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-intensive-design-culture-001 | units/concept/intensive-design-culture | 城市增值 | julier-locating-design-cultures | L41 | As an intensified centre of creativity, London provides additional capital to the brand. | source_claim | article_julier-locating-design-cultures | — |
+| evd-intensive-design-culture-002 | units/concept/intensive-design-culture | 政策表现 | julier-locating-design-cultures | L41 | In terms of design, the foundation or encouragement of ‘creative clusters’, ‘creative quarters’ or hubs has become an orthodox planning choice. | source_claim | article_julier-locating-design-cultures | — |
+| evd-intensive-design-culture-003 | units/concept/intensive-design-culture | 命名依据 | julier-locating-design-cultures | L41 | As such, an intensived design culture is located. | source_claim | article_julier-locating-design-cultures | — |
+| evd-intensive-design-culture-004 | units/concept/intensive-design-culture | 受到的质疑 | julier-locating-design-cultures | L41 | However, recent research has begun to challenge the significance of this creative quarter idea specifically and the cluster mantra more generally in terms of their relevance to commercial success. | source_claim | article_julier-locating-design-cultures | — |
+| evd-intensive-design-culture-005 | units/concept/intensive-design-culture | 设计性环境 | julier-locating-design-cultures | L41 | Intensive design cultures might be milieux that engender a heightened designerlyness, be it the furniture trade fair, the design festival, the design association or, indeed, the ‘design district’. | interpretive_claim | article_julier-locating-design-cultures | — |

@@ -49,3 +49,6 @@ location: ""
 
 **与political_entity**
 - `located_at`（出）：[巴西](../political_entity/brazil.md)。该宅在圣保罗
+
+**与work**
+- `part_of`（入）：[现代主义房屋客厅家具组](../work/casa-modernista-living-room-furniture.md)。该套家具为 Rua Itápolis 现代主义房屋客厅而作

@@ -1,0 +1,7 @@
+# 证据：modernites-plurielles-1905-1970
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-modernites-plurielles-1905-1970-001 | units/event/modernites-plurielles-1905-1970 | 展览 | circuitos-valorizacao-moveis-de-autor | L121 | Uma exposição que inseriu o desi<sub>g</sub>n brasileiro no panorama artístico mundial da arte moderna foi a realizada pelo Centre Pompidou, em 2013, com o título de programático Modernités Plurielles 1905-1970. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
+| evd-modernites-plurielles-1905-1970-002 | units/event/modernites-plurielles-1905-1970 | 制度背景 | circuitos-valorizacao-moveis-de-autor | L121 | Essa pluralidade de artistas, países, objetos e formas estéticas foi resultado de um novo programa de aquisições, iniciado em 2009, que implementou uma política de ação voltada para países da África, Oriente Médio, Sudeste Asiático e América Latina. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
+| evd-modernites-plurielles-1905-1970-003 | units/event/modernites-plurielles-1905-1970 | 巴西设计的位置 | circuitos-valorizacao-moveis-de-autor | L121 | O desi<sub>g</sub>n moderno brasileiro esteve ali representado junto a fotografias, maquetes e plantas de arquitetura moderna, e de alguns dos principais artistas brasileiros, como Tarsila do Amaral e Hélio Oiticica. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |

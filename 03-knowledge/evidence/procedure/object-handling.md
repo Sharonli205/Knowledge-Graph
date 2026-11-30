@@ -1,0 +1,9 @@
+# 证据：object-handling
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-object-handling-001 | units/procedure/object-handling | 定义 | lees-maffei-knowing-hands | L43 | Like embodied research, object handling exists in different forms for different groups: it forms part of curatorial training, in which the focus is the safety of the object; it is a practice used in museums and elsewhere to engage the public of lay visitors with objects by enabling them to get closer to collections; and it is a research method used by researchers in a variety of fields. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-object-handling-002 | units/procedure/object-handling | 认识价值 | lees-maffei-knowing-hands | L61 | What I learned about the objects through direct handling could not have been learned any other way. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-object-handling-003 | units/procedure/object-handling | 案例：Liberator 手枪 | lees-maffei-knowing-hands | L47 | I learned, through handling the Liberator guns, how heavy and unwieldy they are. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-object-handling-004 | units/procedure/object-handling | 案例：HMP Wandsworth 被子 | lees-maffei-knowing-hands | L51 | I therefore understood its scale through and in relation to my body, as appropriate for an artefact which takes the form of a quilt, an item for the bed, a whole-body human scale object. | source_claim | article_lees-maffei-knowing-hands | — |
+| evd-object-handling-005 | units/procedure/object-handling | 准入条件 | lees-maffei-knowing-hands | L43 | If the objects of study do not sit within already-specified handling collections, then it is necessary to negotiate access in archives and museum collections. | source_claim | article_lees-maffei-knowing-hands | — |

@@ -53,3 +53,4 @@ location: ""
 
 **与concept**
 - `exemplified_by`（入）：[生产主义](../concept/productivism.md)。来源称瓦西里椅体现资本主义语境下的生产主义实践
+- `exemplified_by`（入）：[金属家具作为现代性象征](../concept/metal-furniture-as-emblem-of-modernity.md)。Breuer 1925 年全钢管俱乐部椅（后称 Vassily）被来源视为金属家具先例

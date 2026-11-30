@@ -1,0 +1,9 @@
+# 证据：local-design-culture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-local-design-culture-001 | units/concept/local-design-culture | 核心价值 | julier-locating-design-cultures | L45 | Local design culture allows for the dignity of the specific. | interpretive_claim | article_julier-locating-design-cultures | — |
+| evd-local-design-culture-002 | units/concept/local-design-culture | 研究方法 | julier-locating-design-cultures | L45 | It allows the student of design culture to enter into the research using a mixture of methodologies. | source_claim | article_julier-locating-design-cultures | — |
+| evd-local-design-culture-003 | units/concept/local-design-culture | 扩展的地方观 | julier-locating-design-cultures | L45 | just as we must be careful with the word ‘community’ – often taken as some pre-postindustrial, romantic ideal of locality – so we must have, if you’ll excuse the apparent contradiction in terms, an expanded view of the local. | interpretive_claim | article_julier-locating-design-cultures | — |
+| evd-local-design-culture-004 | units/concept/local-design-culture | 研究介入 | julier-locating-design-cultures | L47 | Local design culture also allows the researcher the possibility of intervention, to be actively engaged within the field, to turn design culture into a practice. | interpretive_claim | article_julier-locating-design-cultures | — |
+| evd-local-design-culture-005 | units/concept/local-design-culture | 研究对象 | julier-locating-design-cultures | L45 | Such locations could be the Parisian fashion system, the Milanese furniture scene, Barcelona’s designscape, Montreal as design city -- at least in their most obvious, spectacular forms. | source_claim | article_julier-locating-design-cultures | — |

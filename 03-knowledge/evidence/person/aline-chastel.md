@@ -1,0 +1,8 @@
+# 证据：aline-chastel
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-aline-chastel-001 | units/person/aline-chastel | 身份 | circuitos-valorizacao-moveis-de-autor | L109 | Essa energia empenhada na prospecção e na valorização fica evidente na atuação de Aline Chastel, especialista em artes decorativas dos anos 1940 e 1970 e uma das principais responsáveis pela comercialização do desi<sub>g</sub>n brasileiro na França. | source_claim | article_circuitos-valorizacao-moveis-de-autor | — |
+| evd-aline-chastel-002 | units/person/aline-chastel | 画廊 | circuitos-valorizacao-moveis-de-autor | L109 | Ela é proprietária da galeria Chastel-Maréchal localizada em Saint Germain de Près região do circuito do luxo na capital francesa. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
+| evd-aline-chastel-003 | units/person/aline-chastel | 2018年展览 | circuitos-valorizacao-moveis-de-autor | L111 | Atenta às movimentações nos leilões, em 2018, a galerista apresentou quase trinta móveis provenientes de coleções particulares brasileiras, seleção que demorou três anos para reunir e contou com a ajuda de antiquaristas e galeristas brasileiros que partilharam suas fontes. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
+| evd-aline-chastel-004 | units/person/aline-chastel | 交易 | circuitos-valorizacao-moveis-de-autor | L115 | As peças brasileiras selecionadas por Chastel foram vendidas para colecionadores ingleses, franceses e suíços, por preços entre 8 e 150 mil euros. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |

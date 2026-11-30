@@ -49,4 +49,6 @@ links: []
 - `influenced_by`（出）：[技术的社会建构（SCOT）](../concept/scot.md)。来源称 ANT 是对 SCOT 等社会建构论「片面性」的回应
 - `part_of`（入）：[产品脚本（product script）](../concept/product-script.md)。来源称脚本概念是在 ANT 框架内发展出的方法工具
 - `influenced_by`（入）：[驯化（domestication）](../concept/domestication.md)。来源称驯化概念旨在把 ANT 与脚本分析往返于生产/消费之间的目标推进到消费与使用领域
+- `influenced_by`（入）：[定位设计文化（设计文化的地理）](../concept/locating-design-cultures.md)。Julier 援引 ANT 说明人与物皆为行动者，故设计文化研究须同时观察人与物的“光泽”（patina）
+- `influenced_by`（入）：[设计的去嵌入（disembedding of design）](../concept/disembedding-of-design.md)。其“人与物皆为行动者、物也有光泽”的论点与 ANT 相呼应
 

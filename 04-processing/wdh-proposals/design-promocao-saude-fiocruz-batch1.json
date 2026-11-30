@@ -1,0 +1,706 @@
+{
+  "batch": "design-promocao-saude-fiocruz-batch1",
+  "source_ids": [
+    "design-promocao-saude-fiocruz"
+  ],
+  "items": [
+    {
+      "slug": "fundacao-oswaldo-cruz",
+      "title_zh": "奥斯瓦尔多·克鲁兹基金会（Oswaldo Cruz Foundation, Fiocruz）",
+      "name_en": "Oswaldo Cruz Foundation, Fiocruz",
+      "type": "institution",
+      "sub_type": "foundation",
+      "aliases": [
+        "Fiocruz",
+        "Fundação Oswaldo Cruz",
+        "Oswaldo Cruz Foundation"
+      ],
+      "location": "巴西里约热内卢曼吉尼奥斯（Manguinhos）",
+      "description_zh": "巴西重要的公共卫生研究机构，前身为 Instituto Soroterápico Federal，园区位于里约热内卢曼吉尼奥斯。1985 年 Sergio Arouca 出任主席后，机构恢复科研与公共卫生政策影响力；1986 年起设立工业设计部门，把实验室家具与设备的自主设计生产纳入其健康促进与创新策略。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "公共卫生研究与教学机构"
+        },
+        {
+          "field": "前身",
+          "value": "Instituto Soroterápico Federal"
+        },
+        {
+          "field": "所在地",
+          "value": "里约热内卢曼吉尼奥斯园区"
+        },
+        {
+          "field": "关键年份",
+          "value": "1985 年 Sergio Arouca 任主席；1986 年起设工业设计部门"
+        }
+      ],
+      "context": "文章以 Fiocruz 的历史建筑与实验室环境为线索，讨论设计、建筑与健康促进的关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对 Fiocruz 的前身、园区、领导层与设计部门设立有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "历史与建筑",
+          "span": "L45",
+          "quote": "Muito antes da utilização do conceito de promoção da saúde, Oswaldo Cruz ergueu o castelo de Manguinhos, unindo beleza e funcionalidade.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "主席",
+          "span": "L70",
+          "quote": "Em 1985 o sanitarista Sergio Arouca assumiu a presidência da Fiocruz.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "设计部门",
+          "span": "L74",
+          "quote": "A criação de um núcleo de design industrial na Fiocruz fez parte da visão ampla de saúde de Sergio Arouca, que lutava pela saúde da população e, como Oswaldo Cruz, buscava igualmente o bem-estar dos cientistas, técnicos e demais trabalhadores que investigavam e contribuíam para a melhoria da saúde pública no mais importante instituto da área no Brasil.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "研究实验室",
+          "span": "L100",
+          "quote": "Para isso concentramos o foco no IOC, que entre as unidades da Fiocruz é a que reúne maior número de laboratórios de pesquisa.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "instituto-oswaldo-cruz",
+      "title_zh": "奥斯瓦尔多·克鲁兹研究所（Instituto Oswaldo Cruz, IOC）",
+      "name_en": "Instituto Oswaldo Cruz, IOC",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "aliases": [
+        "IOC",
+        "Instituto Oswaldo Cruz"
+      ],
+      "location": "巴西里约热内卢曼吉尼奥斯",
+      "description_zh": "Fiocruz 下属研究单位，拥有 Fiocruz 数量最多的研究实验室：2006 年机构图显示 66 个实验室，分布于曼吉尼奥斯园区约 800,000 平方米、二十栋建筑中。2005–2006 年，研究者在其实验室开展五场工作坊，评估实验室环境与健康促进原则的契合度。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "隶属",
+          "value": "Fiocruz"
+        },
+        {
+          "field": "实验室数",
+          "value": "66 个（2006 年机构图）"
+        },
+        {
+          "field": "空间分布",
+          "value": "曼吉尼奥斯园区 20 栋建筑，园区约 800,000 m²"
+        },
+        {
+          "field": "研究活动",
+          "value": "科研、技术开发与创新"
+        }
+      ],
+      "context": "文章把 IOC 作为 Fiocruz 内研究实验室最集中的单位，分析其实验室环境并开展使用者工作坊。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对 IOC 的实验室数量、空间分布与工作坊场次有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "规模",
+          "span": "L100",
+          "quote": "No organograma institucional (IOC, 2006), registram-se 66 laboratórios das mais diversas especialidades, realizando pesquisa, desenvolvimento tecnológico e inovação.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "空间分布",
+          "span": "L100",
+          "quote": "Embora se relacionem por meio dos canais organizacionais do Instituto, eles se encontram fisicamente dispersos em vinte prédios do campus de Manguinhos, que mede cerca de 800.000m², o que pode dificultar o compartilhamento de espaços e equipamentos coletivos.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "定位",
+          "span": "L100",
+          "quote": "Para isso concentramos o foco no IOC, que entre as unidades da Fiocruz é a que reúne maior número de laboratórios de pesquisa.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "研究活动",
+          "span": "L114",
+          "quote": "Assumindo a participação como um princípio central da promoção da saúde, selecionamos resultados obtidos em cinco oficinas de trabalho realizadas em laboratórios de pesquisa do IOC/Fiocruz em 2005 e 2006 (Grossman, Araújo-Jorge, Araújo, 2008a), com a intenção de verificar a percepção dos participantes a respeito da sintonia entre os princípios da saúde enfocados e os laboratórios onde atuam.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/fundacao-oswaldo-cruz",
+          "note": "IOC 是 Fiocruz 的下属研究所"
+        }
+      ]
+    },
+    {
+      "slug": "pavilhao-mourisco",
+      "title_zh": "曼吉尼奥斯城堡（Pavilhão Mourisco）",
+      "name_en": "Pavilhão Mourisco",
+      "type": "building",
+      "sub_type": "other",
+      "aliases": [
+        "Castelo de Manguinhos",
+        "Manguinhos Castle",
+        "Mourisco Pavilion"
+      ],
+      "location": "巴西里约热内卢曼吉尼奥斯",
+      "description_zh": "Fiocruz 曼吉尼奥斯园区的核心建筑，由 Luiz Moraes Júnior 根据 Oswaldo Cruz 的设想于 1905 年设计、1918 年完工。建筑属折衷主义风格并借鉴阿尔罕布拉宫，外部装饰繁复、原实验室内部简洁，以开放式回廊适应巴西气候，并采用钢结构和电气、煤气、电话设施，成为当时技术最先进的建筑之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "建造时间",
+          "value": "1905 年动工，1918 年完工"
+        },
+        {
+          "field": "建筑师",
+          "value": "Luiz Moraes Júnior"
+        },
+        {
+          "field": "风格",
+          "value": "折衷主义，借鉴西班牙-阿拉伯风格与阿尔罕布拉宫"
+        },
+        {
+          "field": "结构与设备",
+          "value": "钢结构、电气、煤气、电话设施"
+        },
+        {
+          "field": "气候适应",
+          "value": "开放式回廊、大铁窗、高天花"
+        }
+      ],
+      "context": "文章将帕维良·莫里斯科视为 Fiocruz 历史中把美与功能、科学与艺术结合的代表建筑。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对建筑的建造年代、建筑师、风格、结构与使用有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "建造",
+          "span": "L45",
+          "quote": "Em 1905 o arquiteto Luiz Moraes Júnior materializou em projeto os esboços idealizados pelo grande sanitarista, e iniciaram-se as obras do Pavilhão Mourisco, encerradas completamente em 1918 (Aragão, 1950; Oliveira, 2003).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "建筑风格",
+          "span": "L49",
+          "quote": "O estilo do Pavilhão Mourisco insere-se no período do ecletismo arquitetônico, e sobressai sua semelhança com o Palácio de Alhambra, que guarda o estilo hispano-árabe dos séculos IX a XIII (Coura, Ferreira, Lobato-Paraense, 2000; Oliveira, 2003), caracterizado pelo geometrismo expresso na configuração dos espaços e nos ornatos em azulejos, grades e estuques, mas principalmente por incluir ótimo conforto ambiental e elevado padrão estético, proporcionando, assim, bem-estar tanto físico quanto espiritual a seus frequentadores.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "气候适应",
+          "span": "L49",
+          "quote": "Relevante adaptação optou por galerias abertas (Figura 1), mais apropriadas ao clima brasileiro, sem os rigorosos invernos europeus que exigiam galerias fechadas (Aragão 1950; Benchimol, 1990).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "内外对比",
+          "span": "L59",
+          "quote": "As partes externas do Castelo de Manguinhos (Figura 2) – fachadas, varandas e torres –, ricamente ornamentadas pelo relevo dos estuques, pela azulejaria multicolorida, pelas madeiras finamente trabalhadas e pela serralheria artística, contrastavam com a simplicidade dos interiores das salas destinadas originalmente aos laboratórios, que foram revestidas por azulejos de cor próxima ao branco e tinta a óleo impermeável, providas de elevado pé direito e com grandes janelas de ferro que garantiam luz e ventilação naturais e também permitiam a visualização do céu e da vegetação frondosa (Figura 3).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "技术",
+          "span": "L59",
+          "quote": "Luiz Moraes Júnior soube aliar técnicas tradicionais às mais modernas da época, como estruturas de aço e instalações elétricas, de gás e de telefonia.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "采光与开口",
+          "span": "L138",
+          "quote": "Na Fiocruz, um dos raros prédios com aberturas generosas para o exterior, varandas e grandes janelas é o Pavilhão Mourisco.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "休憩空间",
+          "span": "L140",
+          "quote": "O último pavimento do Pavilhão Mourisco compreendia, além do terraço com vista panorâmica, um salão para repouso, iluminado por grande clarabóia e com vitrais coloridos, e nove dormitórios, usados regularmente pelos pesquisadores sempre que a jornada se prolongava além do período rotineiro (Aragão, 1950).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "设计史评价",
+          "span": "L156",
+          "quote": "Por fim, falta olhar para o Pavilhão Mourisco, que mesmo vinculado a sua época, à visão de Oswaldo Cruz e ao traço do projetista Luiz Moraes Júnior, é um prédio que nos fascina e nos ensina o diálogo entre a beleza e a funcionalidade, articulando ciência e arte no cotidiano dos trabalhadores de Manguinhos (Araújo-Jorge et al., 2007).",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/fundacao-oswaldo-cruz",
+          "note": "帕维良位于 Fiocruz 曼吉尼奥斯园区，是其核心建筑"
+        }
+      ]
+    },
+    {
+      "slug": "sergio-arouca",
+      "title_zh": "塞尔吉奥·阿罗卡（Sergio Arouca）",
+      "name_en": "Sergio Arouca",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "Sergio Arouca"
+      ],
+      "location": "巴西",
+      "description_zh": "巴西公共卫生学家（sanitarista），1985 年出任 Fiocruz 主席。任内推动机构恢复科研与公共卫生政策影响力，重新接纳军政府时期被解职的十名科学家，创建多个单位，并推动工业设计核心的设立，将设计视为健康促进与机构创新策略。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "公共卫生学家（sanitarista）"
+        },
+        {
+          "field": "任职",
+          "value": "Fiocruz 主席（1985 年起）"
+        },
+        {
+          "field": "政策贡献",
+          "value": "恢复科研、重建内部民主机制、设立工业设计部门"
+        }
+      ],
+      "context": "文章把 Arouca 的 Fiocruz 主席任期视为机构复兴与设计政策起点，并将其健康观与 Oswaldo Cruz 相提并论。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对 Arouca 的任职、机构改革与设计部门设立有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "任职",
+          "span": "L70",
+          "quote": "Em 1985 o sanitarista Sergio Arouca assumiu a presidência da Fiocruz.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "机构复兴",
+          "span": "L70",
+          "quote": "Durante sua gestão – e após longo período de descenso que incluiu a chamada fase do massacre de Manguinhos, em que laboratórios foram fechados, grupos de pesquisa desfeitos e cientistas tiveram cassados seus direitos políticos e acadêmicos – a instituição recuperou o prestígio no campo da pesquisa científica, do desenvolvimento tecnológico e do ensino em saúde pública, colocando-se na vanguarda da formulação e discussão da política de saúde no país.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "评价",
+          "span": "L72",
+          "quote": "Essas e outras realizações permitiram perceber Arouca como “um marco na instituição, arquiteto de uma nova era: inclusiva, social e humana” (Schall, 2005, p.20).",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "设计政策",
+          "span": "L74",
+          "quote": "A criação de um núcleo de design industrial na Fiocruz fez parte da visão ampla de saúde de Sergio Arouca, que lutava pela saúde da população e, como Oswaldo Cruz, buscava igualmente o bem-estar dos cientistas, técnicos e demais trabalhadores que investigavam e contribuíam para a melhoria da saúde pública no mais importante instituto da área no Brasil.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "设计部门缘起",
+          "span": "L80",
+          "quote": "As atividades dessa área começaram em 1986 quando Arouca, em face da precariedade dos laboratórios de pesquisa e da inadequação de seu mobiliário, convidou um designer industrial, o primeiro autor deste artigo, para desenvolver projetos apropriados às funções laboratoriais e que fossem econômicos e de fabricação rápida.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/fundacao-oswaldo-cruz",
+          "note": "1985 年出任 Fiocruz 主席"
+        }
+      ]
+    },
+    {
+      "slug": "nucleo-design-industrial-fiocruz",
+      "title_zh": "Fiocruz 工业设计核心（Núcleo de Design Industrial da Fiocruz）",
+      "name_en": "Núcleo de Design Industrial da Fiocruz",
+      "type": "institution",
+      "sub_type": "design_team",
+      "aliases": [
+        "Núcleo de design industrial da Fiocruz",
+        "Gerência de Produção de Equipamentos",
+        "Serviço de Desenho Industrial"
+      ],
+      "location": "巴西里约热内卢曼吉尼奥斯",
+      "description_zh": "1986 年由 Sergio Arouca 推动、以内部设计师为核心设立的 Fiocruz 工业设计部门；1987 年改组为 Gerência de Produção de Equipamentos，含设计与生产两部门，1992 年转为纯设计并更名 Serviço de Desenho Industrial。至 1990 年已生产约 1,200 张实验台，并完成两百多个产品与视觉传达项目。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1986 年"
+        },
+        {
+          "field": "上级",
+          "value": "Fiocruz"
+        },
+        {
+          "field": "沿革",
+          "value": "1987 年 Gerência de Produção de Equipamentos；1992 年 Serviço de Desenho Industrial"
+        },
+        {
+          "field": "产出",
+          "value": "约 1,200 张实验台、200 多个产品与视觉传达项目"
+        },
+        {
+          "field": "外部咨询",
+          "value": "Gui Bonsiepe"
+        }
+      ],
+      "context": "文章以该部门的历史说明 Fiocruz 如何把工业设计制度化，并将其作为健康促进与创新策略。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对部门的成立、改组、产出与咨询关系有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "设立背景",
+          "span": "L74",
+          "quote": "A criação de um núcleo de design industrial na Fiocruz fez parte da visão ampla de saúde de Sergio Arouca, que lutava pela saúde da população e, como Oswaldo Cruz, buscava igualmente o bem-estar dos cientistas, técnicos e demais trabalhadores que investigavam e contribuíam para a melhoria da saúde pública no mais importante instituto da área no Brasil.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "起始",
+          "span": "L80",
+          "quote": "As atividades dessa área começaram em 1986 quando Arouca, em face da precariedade dos laboratórios de pesquisa e da inadequação de seu mobiliário, convidou um designer industrial, o primeiro autor deste artigo, para desenvolver projetos apropriados às funções laboratoriais e que fossem econômicos e de fabricação rápida.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "组织沿革",
+          "span": "L88",
+          "quote": "Em 1987 o trabalho estruturou-se como Gerência de Produção de Equipamentos e passou a contar com um setor de projetos, que incluía design industrial e comunicação visual, e um setor de produção com marcenaria, serralheria e pintura.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "产出规模",
+          "span": "L88",
+          "quote": "Por exemplo, foram construídas em torno de 1.200 bancadas de laboratório, isto é, mais do que o total de bancadas ali existentes até então (Grossman, 1998).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "更名",
+          "span": "L90",
+          "quote": "Em 1992, dando como concluída a missão inicial, com base nas atividades de projetar e produzir, o setor dedicou-se somente à atividade projetual, passando a denominar-se Serviço de Desenho Industrial.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "设计转向",
+          "span": "L96",
+          "quote": "Após a participação na montagem e reforma de inúmeros laboratórios e com tantos projetos de caráter eminentemente funcional, verificamos a necessidade de pesquisar de forma mais aprofundada elementos que vinham sendo introduzidos de forma gradual, como sistemas de cores, design de iluminação e, principalmente, a atenção aos fatores simbólicos e estéticos que atingem a afetividade das pessoas e podem proporcionar doses de alegria e bem-estar aos usuários dos laboratórios e promover sua saúde.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/fundacao-oswaldo-cruz",
+          "note": "Fiocruz 内部的设计与生产部门"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "person/sergio-arouca",
+          "note": "在 Arouca 的健康观与推动下设立"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "person/gui-bonsieppe",
+          "note": "Gui Bonsiepe 提供在智利、阿根廷设立设计核心及创建 LBDI 的经验咨询"
+        }
+      ]
+    },
+    {
+      "slug": "linha-mobiliario-para-laboratorios",
+      "title_zh": "Fiocruz 实验室家具系列（Linha de Mobiliário para Laboratórios）",
+      "name_en": "Linha de Mobiliário para Laboratórios",
+      "type": "work",
+      "sub_type": "system",
+      "aliases": [
+        "Linha de Mobiliário para Laboratórios",
+        "laboratory furniture line"
+      ],
+      "location": "巴西里约热内卢曼吉尼奥斯",
+      "description_zh": "Fiocruz 工业设计部门为研究实验室开发的家具系列，包括实验台、储物柜和运输车。它针对原有实验台固定、尺寸不当、无法安置电脑等问题，在 Fiocruz 内部生产；到 1990 年建成约 1,200 张实验台，超过此前全部存量。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "实验室家具系统"
+        },
+        {
+          "field": "设计者",
+          "value": "Fiocruz 工业设计核心"
+        },
+        {
+          "field": "年代",
+          "value": "1980 年代至 1990 年代"
+        },
+        {
+          "field": "构成",
+          "value": "实验台、储物柜、运输车"
+        },
+        {
+          "field": "产量",
+          "value": "约 1,200 张实验台（至 1990 年）"
+        }
+      ],
+      "context": "文章把该系列列为 Fiocruz 设计部门最具代表性的项目之一，用以说明设计如何回应实验室的实际功能问题。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对系列的构成、设计背景、生产规模有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "构成",
+          "span": "L90",
+          "quote": "Quanto aos projetos, foram desenvolvidos mais de duzentos entre produtos e comunicação visual, dos quais se destacam a Linha de Mobiliário para Laboratórios (bancadas, armários e carros para transporte), a Linha de Equipamentos de Apoio a Pesquisa (suportes para tubos de ensaio, pipetas e ponteiras, recipientes para autoclave etc.), além da Linha de Equipamentos para Biotérios (gaiolas, racks, viveiros, comedouros, bebedouros etc.).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "产量",
+          "span": "L88",
+          "quote": "Por exemplo, foram construídas em torno de 1.200 bancadas de laboratório, isto é, mais do que o total de bancadas ali existentes até então (Grossman, 1998).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "问题背景",
+          "span": "L82",
+          "quote": "Foi visitada a maior parte dos laboratórios de pesquisa da Fiocruz e constatouse a situação crítica em que todos se encontravam: áreas de circulação repletas de equipamentos; confusa distribuição física dos elementos do laboratório; bancadas fixas, mal dimensionadas e sem funcionalidade para computadores; assentos sem regulagem, muito baixos ou muito altos, boa parte sem estofamento e sem encosto; falta de armários para armazenamento de insumos; e inexistência de carros para transporte de materiais.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "本地生产",
+          "span": "L80",
+          "quote": "Sua demanda incluía a exigência de que a produção do mobiliário fosse feita na própria Fiocruz, devido à escassez de recursos para contratar os serviços de montadoras de laboratórios, que praticavam preços muito elevados, bem como a dificuldade em lidar com processos licitatórios, na época muito burocratizados e morosos (Grossman, 1998).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/nucleo-design-industrial-fiocruz",
+          "note": "由 Fiocruz 工业设计部门设计并组织生产"
+        }
+      ]
+    },
+    {
+      "slug": "oficina-espaco-criacao-e-alegria",
+      "title_zh": "“空间、创造与欢乐”工作坊（Espaço, Criação e Alegria）",
+      "name_en": "Espaço, Criação e Alegria",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": [
+        "Oficina Espaço, Criação e Alegria",
+        "Space, Creation and Happiness workshop"
+      ],
+      "location": "巴西里约热内卢曼吉尼奥斯（IOC/Fiocruz）",
+      "description_zh": "Fiocruz/IOC 开发并改进的参与式工作坊工具，通过绘图、半结构访谈和对环境与物品的情感练习，倾听实验室使用者对工作环境的感知与需求。2005–2006 年在 IOC 实验室开展五场，用于在空间改造前后促进设计者与使用者沟通，并落实健康促进中的参与原则。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "目的",
+          "value": " sensibilização、表达与倾听使用者对健康环境的感知和需求"
+        },
+        {
+          "field": "方法",
+          "value": "绘图、半结构访谈、对环境与物品的情感练习"
+        },
+        {
+          "field": "应用",
+          "value": "IOC 实验室，2005–2006 年共五场"
+        },
+        {
+          "field": "核心原则",
+          "value": "参与（participação）"
+        }
+      ],
+      "context": "文章将该工作坊作为把健康促进的参与原则落实到实验室空间规划与设计中的创新工具。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对工作坊的目的、方法、场次与效果有大量实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "定义",
+          "span": "L19",
+          "quote": "Encontra a estreita relação entre design, arquitetura e promoção da saúde ao longo da história da Fiocruz e apresenta depoimentos colhidos na oficina de trabalho denominada Espaço, Criação e Alegria, instrumento de sensibilização, participação e escuta dos usuários de ambientes laboratoriais, desenvolvido e aperfeiçoado no IOC/ Fiocruz.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "工具性质",
+          "span": "L116",
+          "quote": "A oficina de trabalho Espaço, Criação e Alegria foi idealizada e praticada como instrumento de sensibilização, expressão e registro de percepções e demandas dos usuários de ambientes de saúde.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "方法",
+          "span": "L118",
+          "quote": "Na oficina propõem-se exercícios práticos de sensibilização quanto a aspectos afetivos com o ambiente e os objetos, localização espacial, formas de representação, funções e usos dos objetos.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "调研发现",
+          "span": "L120",
+          "quote": "Numa das práticas da oficina, quando os participantes são solicitados a se manifestar sobre os objetos de que não gostam no ambiente de trabalho, a maior parte deles refere-se àquilo que prejudica as condições ambientais, como equipamentos barulhentos, arcondicionado ineficiente, excesso de objetos e pouco espaço físico.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "绘图分析",
+          "span": "L122",
+          "quote": "Nos desenhos que retratam o ambiente de trabalho nos laboratórios, os computadores aparecem em maior número e, por vezes, em dimensões superiores às das cadeiras, o que demonstra sua valorização; sobre as mesas quase sempre há excesso de objetos pessoais e apetrechos de trabalho, indicando falta de locais adequados para guardá-los; janelas e portas raramente aparecem e quando o fazem não exibem paisagem nem abertura para o exterior, o que reforça a impressão de aprisionamento mencionada por alguns participantes; por fim, as pessoas também são figuras raras, como se fossem invisíveis ou como se aquele lugar não tivesse sido pensado para elas.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "参与者反馈",
+          "span": "L144",
+          "quote": "Questionada sobre o possível auxílio da oficina na tomada de decisões referente ao novo espaço, declarou: “Foi muito positivo, porque reforçou algumas coisas boas que tínhamos no nosso laboratório aqui e queríamos repetir lá, e algumas coisas que não tínhamos aqui, ficamos atentos para ter lá”.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "评价",
+          "span": "L150",
+          "quote": "Ele se destaca na oficina de trabalho Espaço, Criação e Alegria, instrumento inovador e eficaz de sensibilização, circulação de saberes e escuta de demandas dos usuários de ambientes de saúde (Grossman, Araújo-Jorge, Araújo, 2008b).",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/instituto-oswaldo-cruz",
+          "note": "在 IOC 实验室开发、应用并改进"
+        },
+        {
+          "predicate": "operationalizes",
+          "target": "concept/promocao-da-saude",
+          "note": "以参与原则把健康促进落实到实验室环境规划中"
+        }
+      ]
+    },
+    {
+      "slug": "promocao-da-saude",
+      "title_zh": "健康促进（Health Promotion / promoção da saúde）",
+      "name_en": "Health Promotion",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "promoção da saúde",
+        "promoção de saúde",
+        "health promotion"
+      ],
+      "location": "",
+      "description_zh": "公共卫生概念，主张健康不只等于没有疾病，而应作用于生物心理社会决定因素，并通过跨部门行动、公众参与和多学科合作改善生活与工作环境。该术语由 Henry Sigerist 于 1945 年首次使用；1986 年《渥太华宪章》与 1991 年《松兹瓦尔宣言》将其与工作、休闲及环境联系起来。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "首次使用",
+          "value": "Henry Sigerist，1945 年"
+        },
+        {
+          "field": "关键文件",
+          "value": "《渥太华宪章》（1986）、《松兹瓦尔宣言》（1991）"
+        },
+        {
+          "field": "核心原则",
+          "value": "扩展健康概念、个人与集体参与、多学科行动"
+        },
+        {
+          "field": "环境观",
+          "value": "环境与健康相互依存、不可分割"
+        }
+      ],
+      "context": "文章以健康促进的三项原则为分析框架，评估 Fiocruz/IOC 实验室环境是否属于健康促进型环境。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对健康促进的术语起源、定义与原则有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "术语起源",
+          "span": "L33",
+          "quote": "A expressão ‘promoção de saúde’ foi usada pela primeira vez pelo canadense Henry Sigerist em 1945, ao definir quatro tarefas essenciais da medicina – a promoção de saúde, a prevenção de doenças, o tratamento dos doentes e a reabilitação – e ao afirmar que a saúde se promove proporcionando condições de vida decentes, boas condições de trabalho, educação, cultura física e descanso (Pereira, Penteado, Marcelo, 2000).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "定义",
+          "span": "L33",
+          "quote": "Contrária à medicalização do setor, a promoção da saúde supõe uma concepção que não restrinja a saúde à ausência de doença, mas que seja capaz de atuar sobre seus determinantes biopsicossociais.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "渥太华宪章",
+          "span": "L29",
+          "quote": "A Carta de Ottawa (CIPS-I, 1986) inaugura a visão sobre o conceito de saúde pública, incluindo a saúde do trabalhador e seu ambiente de trabalho, e afirma que “mudar os modos de vida, de trabalho e de lazer tem um significativo impacto sobre a saúde.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "三原则",
+          "span": "L37",
+          "quote": "Os princípios para a promoção da saúde que enfocamos referem-se à ampliação do conceito de saúde, à participação individual e coletiva dos atores e ao envolvimento de diferentes disciplinas em empreendimentos que envolvam questões relativas ao ambiente físico.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "整体观",
+          "span": "L102",
+          "quote": "Fere, assim, o princípio que a OMS denomina concepção holística, referente à ampliação do conceito de saúde e defensora de que as iniciativas de promoção se ocupem e fomentem a saúde física, mental, social e espiritual, pressupondo compreensão ampliada de saúde e assumindo que a promoção da saúde envolve toda a população em seu contexto cotidiano (WHO, 1998).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-promocao-saude-fiocruz",
+          "field": "松兹瓦尔宣言",
+          "span": "L31",
+          "quote": "A Declaração de Sundsvall (CIPS-III, 1991) conclama todos a se engajar ativamente na promoção de ambientes mais favoráveis à saúde e aponta que o caminho deve ser trabalhar nesse sentido o ambiente físico, social, econômico ou político.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

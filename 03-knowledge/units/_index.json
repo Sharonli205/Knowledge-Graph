@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1415,
+    "person": 1423,
     "family": 3,
-    "institution": 832,
+    "institution": 837,
     "political_entity": 96,
     "civilization": 15,
     "culture": 135,
     "place": 133,
-    "building": 158,
-    "work": 745,
-    "publication": 382,
-    "archive": 23,
-    "term": 267,
-    "concept": 592,
-    "event": 247,
-    "procedure": 220
+    "building": 163,
+    "work": 747,
+    "publication": 387,
+    "archive": 24,
+    "term": 270,
+    "concept": 609,
+    "event": 248,
+    "procedure": 225
   },
-  "total": 5263,
+  "total": 5315,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -25,6 +25,15 @@
       "sub_type": "manuscript",
       "title": "蓝色古兰经（Blue Qur'an）",
       "name_en": "Blue Qur'an",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "archive/criterio-restauracao-solar-do-unhao.md",
+      "type": "archive",
+      "sub_type": "document",
+      "title": "《乌尼昂庄园修复准则》（Critério proposto para a restauração do “Solar do Unhão”）",
+      "name_en": "Critério proposto para a restauração do “Solar do Unhão”",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -360,6 +369,15 @@
       "name_en": "casa-batllo",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/casa-da-rua-santa-cruz.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "圣克鲁斯街住宅（Casa da Rua Santa Cruz）",
+      "name_en": "Casa da Rua Santa Cruz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/casa-de-vidro.md",
@@ -893,6 +911,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/ladeira-da-misericordia.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "慈悲坡道修复工程（Ladeira da Misericórdia）",
+      "name_en": "Ladeira da Misericórdia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/lambert-field-terminal.md",
       "type": "building",
       "sub_type": "transport",
@@ -1145,6 +1172,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/pavilhao-mourisco.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "曼吉尼奥斯城堡（Pavilhão Mourisco）",
+      "name_en": "Pavilhão Mourisco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/pavillon-de-l-esprit-nouveau.md",
       "type": "building",
       "sub_type": "other",
@@ -1332,6 +1368,24 @@
       "name_en": "sen-no-rikyu-tea-house",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/sesc-fabrica-pompeia.md",
+      "type": "building",
+      "sub_type": "industrial",
+      "title": "Sesc 庞培亚工厂（Sesc Fábrica Pompeia）",
+      "name_en": "Sesc Fábrica Pompeia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/solar-do-unhao.md",
+      "type": "building",
+      "sub_type": "civic",
+      "title": "乌尼昂庄园（Solar do Unhão）",
+      "name_en": "Solar do Unhão",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/sommerfeld-house.md",
@@ -1811,6 +1865,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/academic-writing-norms.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "学术写作规范（客观性与第三人称）（academic writing norms）",
+      "name_en": "academic writing norms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/active-periphery.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2142,6 +2205,15 @@
       "name_en": "art polytechnic",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/artificacao.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "艺术化（artificação）（Artification (artificação)）",
+      "name_en": "Artification (artificação)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/artistic-entrance.md",
@@ -3161,6 +3233,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/design-coordination.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "协同设计（design co-ordination）",
+      "name_en": "Design co-ordination",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/design-culture-as-agency.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3310,6 +3391,15 @@
       "sub_type": "concept",
       "title": "素描（disegno）",
       "name_en": "disegno",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/disembedding-of-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计的去嵌入（disembedding of design）",
+      "name_en": "Disembedding of Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3481,6 +3571,15 @@
       "sub_type": "theory",
       "title": "要素组合（Elementary Composition）",
       "name_en": "Elementary Composition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/embodied-research.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "具身研究（embodied research）",
+      "name_en": "embodied research",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3868,6 +3967,15 @@
       "sub_type": "concept",
       "title": "全球意识（Global Consciousness）",
       "name_en": "Global Consciousness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/global-design-culture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "全球设计文化（global design culture）",
+      "name_en": "Global Design Culture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4466,6 +4574,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/intensive-design-culture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "密集设计文化（intensive design culture）",
+      "name_en": "Intensive Design Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/interdisciplinary-basic-art-course.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4682,11 +4799,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/local-design-culture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "地方设计文化（local design culture）",
+      "name_en": "Local Design Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/localization.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "地方化（localization）",
       "name_en": "localization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/locating-design-cultures.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "定位设计文化（设计文化的地理）（Locating Design Cultures）",
+      "name_en": "Locating Design Cultures",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4741,6 +4876,15 @@
       "sub_type": "concept",
       "title": "机械问题（the machinery question）",
       "name_en": "the machinery question",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/making-to-planning-shift.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "从制作到计划的转变（making-to-planning shift）（Shift from making to planning）",
+      "name_en": "Shift from making to planning",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4916,6 +5060,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/metal-furniture-as-emblem-of-modernity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "金属家具作为现代性象征（metal furniture as emblem of modernity）",
+      "name_en": "metal furniture as emblem of modernity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/mexicanidad.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5011,6 +5164,15 @@
       "sub_type": "principle",
       "title": "现代版中世纪主义（Modern Medievalism）",
       "name_en": "Modern Medievalism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/modernism-as-style.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "作为风格的现代主义（modernism as style）",
+      "name_en": "modernism as style",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5618,6 +5780,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/promocao-da-saude.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "健康促进（Health Promotion / promoção da saúde）",
+      "name_en": "Health Promotion",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/promorph-and-neomorph.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5789,6 +5960,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/relational-design-culture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "关系设计文化（relational design culture）",
+      "name_en": "Relational Design Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/replica-mass.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5805,6 +5985,24 @@
       "name_en": "repose",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/restauracao-como-projeto-de-arquitetura.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "修复作为建筑项目（Restauração como projeto de arquitetura）",
+      "name_en": "Restauração como projeto de arquitetura",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/restauracao-critica.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "批判性修复（Restauração crítica）（Restauração crítica (critical restoration)）",
+      "name_en": "Restauração crítica (critical restoration)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/restoration-as-destruction.md",
@@ -5839,6 +6037,15 @@
       "sub_type": "concept",
       "title": "刚性（rigidity）",
       "name_en": "Rigidity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/rigorous-subjectivity.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "严谨的主体性（rigorous subjectivity）",
+      "name_en": "rigorous subjectivity",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9524,6 +9731,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/modernites-plurielles-1905-1970.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "复数现代性 1905–1970（Modernités Plurielles）（Modernités Plurielles 1905-1970）",
+      "name_en": "Modernités Plurielles 1905-1970",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/moma-1948-low-cost-furniture-competition.md",
       "type": "event",
       "sub_type": "competition",
@@ -11828,6 +12044,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/centre-pompidou.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "蓬皮杜中心（Centre Pompidou）",
+      "name_en": "Centre Pompidou",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/century-guild.md",
       "type": "institution",
       "sub_type": "association",
@@ -13133,6 +13358,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/fundacao-oswaldo-cruz.md",
+      "type": "institution",
+      "sub_type": "foundation",
+      "title": "奥斯瓦尔多·克鲁兹基金会（Oswaldo Cruz Foundation, Fiocruz）",
+      "name_en": "Oswaldo Cruz Foundation, Fiocruz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/furniture-history-society.md",
       "type": "institution",
       "sub_type": "society",
@@ -13655,6 +13889,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/henrion-design-associates.md",
+      "type": "institution",
+      "sub_type": "firm",
+      "title": "亨里昂设计事务所（Henrion Design Associates, HDA）",
+      "name_en": "Henrion Design Associates",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/herat-academy.md",
       "type": "institution",
       "sub_type": "school",
@@ -14056,6 +14299,15 @@
       "sub_type": "school",
       "title": "MASP 当代艺术研究所（Instituto de Arte Contemporânea (IAC) do MASP）",
       "name_en": "Instituto de Arte Contemporânea (IAC) do MASP",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/instituto-oswaldo-cruz.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "奥斯瓦尔多·克鲁兹研究所（Instituto Oswaldo Cruz, IOC）",
+      "name_en": "Instituto Oswaldo Cruz, IOC",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15721,6 +15973,15 @@
       "sub_type": "political_party",
       "title": "纳粹党（nsdap）",
       "name_en": "nsdap",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/nucleo-design-industrial-fiocruz.md",
+      "type": "institution",
+      "sub_type": "design_team",
+      "title": "Fiocruz 工业设计核心（Núcleo de Design Industrial da Fiocruz）",
+      "name_en": "Núcleo de Design Industrial da Fiocruz",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18254,6 +18515,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/alan-parkin.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "艾伦·帕金（Alan Parkin）",
+      "name_en": "Alan Parkin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/alan-turing.md",
       "type": "person",
       "sub_type": "theorist",
@@ -18628,6 +18898,15 @@
       "sub_type": "entrepreneur",
       "title": "阿尔弗雷德·斯隆（alfred-sloan）",
       "name_en": "alfred-sloan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/aline-chastel.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "阿琳·沙斯特尔（Aline Chastel）",
+      "name_en": "Aline Chastel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21296,6 +21575,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/fhk-henrion.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "FHK 亨里昂（F. H. K. Henrion）",
+      "name_en": "F. H. K. Henrion",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/filippo-marinetti.md",
       "type": "person",
       "sub_type": "theorist",
@@ -22228,6 +22516,15 @@
       "sub_type": "engineer",
       "title": "戈特弗里德·瓦格纳（Gottfried Wagener）",
       "name_en": "Gottfried Wagener",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/grace-lees-maffei.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "格蕾丝·李斯-马费伊（Grace Lees-Maffei）",
+      "name_en": "Grace Lees-Maffei",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23956,6 +24253,15 @@
       "sub_type": "political_leader",
       "title": "若昂六世（joao-vi）",
       "name_en": "joao-vi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/joaquim-tenreiro.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "若阿金·滕雷罗（Joaquim Tenreiro）",
+      "name_en": "Joaquim Tenreiro",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27236,6 +27542,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/patricia-phelps-de-cisneros.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "帕特里夏·菲尔普斯·德·西斯内罗斯（Patricia Phelps de Cisneros）",
+      "name_en": "Patricia Phelps de Cisneros",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/paul-beau.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -28055,6 +28370,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/renato-bonelli.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "雷纳托·博内利（Renato Bonelli）",
+      "name_en": "Renato Bonelli",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/rene-magritte.md",
       "type": "person",
       "sub_type": "artist",
@@ -28681,6 +29005,15 @@
       "sub_type": "designer",
       "title": "塞吉·希玛耶夫（sergey-chermayeff）",
       "name_en": "sergey-chermayeff",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/sergio-arouca.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "塞尔吉奥·阿罗卡（Sergio Arouca）",
+      "name_en": "Sergio Arouca",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32915,6 +33248,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/argamassa-armada.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "配筋砂浆预制技术（Argamassa armada）（Argamassa armada (reinforced mortar)）",
+      "name_en": "Argamassa armada (reinforced mortar)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/arkhitekturnoe-postroenie.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -33343,6 +33685,15 @@
       "sub_type": "food_process",
       "title": "奶油分离（cream-separation）",
       "name_en": "cream-separation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/creative-non-fiction-sensory-self.md",
+      "type": "procedure",
+      "sub_type": "other",
+      "title": "创意非虚构写作（书写感官自我）（creative non-fiction writing for the sensory self）",
+      "name_en": "creative non-fiction writing for the sensory self",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34121,11 +34472,29 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/object-handling.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "物件操作（object handling，作为研究方法）",
+      "name_en": "object handling",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/offset-lithography.md",
       "type": "procedure",
       "sub_type": "printing_process",
       "title": "胶版平印（offset-lithography）",
       "name_en": "offset-lithography",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/oficina-espaco-criacao-e-alegria.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "“空间、创造与欢乐”工作坊（Espaço, Criação e Alegria）",
+      "name_en": "Espaço, Criação e Alegria",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34432,6 +34801,15 @@
       "sub_type": "manufacturing_process",
       "title": "脉冲焊接（shotwelding）",
       "name_en": "shotwelding",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/silver-painted-wood-imitation-metal.md",
+      "type": "procedure",
+      "sub_type": "finishing_process",
+      "title": "银漆木材仿金属（silver-painted wood imitating metal）",
+      "name_en": "silver-painted wood imitating metal",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35039,6 +35417,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/art-et-decoration.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《艺术与装饰》（Art et Décoration）",
+      "name_en": "Art et Décoration",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/art-in-production.md",
       "type": "publication",
       "sub_type": "book",
@@ -35260,6 +35647,15 @@
       "sub_type": "periodical",
       "title": "《书籍之窗》（book-window）",
       "name_en": "book-window",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/brazil-modern-2016.md",
+      "type": "publication",
+      "sub_type": "monograph",
+      "title": "《Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture》",
+      "name_en": "Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35611,6 +36007,15 @@
       "sub_type": "book",
       "title": "《设计与遗产：认同与归属的建构》（Design and Heritage: The Construction of Identity and Belonging）",
       "name_en": "Design and Heritage: The Construction of Identity and Belonging",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/design-coordination-and-corporate-image-1967.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《设计协同与企业形象》（Design Coordination and Corporate Image, 1967）",
+      "name_en": "Design Coordination and Corporate Image",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36223,6 +36628,15 @@
       "sub_type": "article",
       "title": "创新思路 推进天台山和合文化研究——基于文献综述的思考（Innovative Approaches to Advancing Tiantai Mountain Hehe Culture Research: Reflections Based on a Literature Review）",
       "name_en": "Innovative Approaches to Advancing Tiantai Mountain Hehe Culture Research: Reflections Based on a Literature Review",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/intorno-all-architettura-moderna.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《论现代建筑》（Intorno all'architettura moderna）",
+      "name_en": "Intorno all'architettura moderna",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37564,6 +37978,15 @@
       "sub_type": "periodical",
       "title": "《世界》（Svijet）",
       "name_en": "Svijet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/systematic-methods-in-design-coordination-1968.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《设计协同的系统方法》（Systematic Methods in Design Co-ordination, 1968）",
+      "name_en": "Systematic Methods in Design Co-ordination",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39170,6 +39593,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/house-style.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "企业版式规范（house style）",
+      "name_en": "House style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/huanghuali.md",
       "type": "term",
       "sub_type": "material_term",
@@ -39629,6 +40061,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/modernos-e-contemporaneos.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "现代派与同时代派（modernos e contemporâneos）",
+      "name_en": "modernos e contemporâneos",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/mon.md",
       "type": "term",
       "sub_type": "other",
@@ -39652,6 +40093,15 @@
       "sub_type": "classification",
       "title": "莫斯特文化（mousterian）",
       "name_en": "mousterian",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/moveis-de-autor.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "作者家具（móveis de autor）（Author furniture / collectible design）",
+      "name_en": "Author furniture / collectible design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41848,6 +42298,15 @@
       "sub_type": "weapon",
       "title": "轻弩炮（carroballista）",
       "name_en": "carroballista",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/casa-modernista-living-room-furniture.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "现代主义房屋客厅家具组（Casa Modernista living-room furniture set）",
+      "name_en": "Casa Modernista living-room furniture set",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -44152,6 +44611,15 @@
       "sub_type": "book_design",
       "title": "《林迪斯法恩福音书》（Lindisfarne Gospels）",
       "name_en": "Lindisfarne Gospels",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/linha-mobiliario-para-laboratorios.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "Fiocruz 实验室家具系列（Linha de Mobiliário para Laboratórios）",
+      "name_en": "Linha de Mobiliário para Laboratórios",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

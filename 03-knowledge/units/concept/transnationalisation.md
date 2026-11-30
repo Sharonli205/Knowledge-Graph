@@ -46,6 +46,7 @@ Julier 用以描述观念、风格、流程、技术与物品在国家之间流�
 - `influenced`（出）：[设计中的民族身份](../concept/national-identity-in-design.md)。跨国流动与民族身份相互依赖、彼此构成
 - `influenced_by`（出）：[全球化（Globalisation）](../concept/globalisation.md)。Julier 将跨国化与全球化并置，以 Sassen 的去国家化微观过程说明二者关联
 - `influenced`（出）：[设计史（学科）（design history）](../concept/design-history.md)。跨国化视角要求设计史超越国族边界、以关系性方式书写
+- `influenced_by`（入）：[关系设计文化（relational design culture）](../concept/relational-design-culture.md)。关系设计文化关注设计与发展跨地点的流动与相互塑造
 
 **与work**
 - `instantiates`（入）：[iPod 播放器](../work/ipod.md)。其部件与设计标识跨越国界流动

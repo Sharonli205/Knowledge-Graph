@@ -6,6 +6,11 @@
       "type": "archive"
     },
     {
+      "id": "archive/criterio-restauracao-solar-do-unhao.md",
+      "label": "《乌尼昂庄园修复准则》（Critério proposto para a restauração do “Solar do Unhão”）",
+      "type": "archive"
+    },
+    {
       "id": "archive/dokladnaya-zapiska-inkhuka-1923.md",
       "label": "《关于VKhUTEMAS状况的报告》（INKhUK，1923）（Report on the State of VKhUTEMAS (INKhUK, 1923)）",
       "type": "archive"
@@ -188,6 +193,11 @@
     {
       "id": "building/casa-batllo.md",
       "label": "卡萨·巴特罗（casa-batllo）",
+      "type": "building"
+    },
+    {
+      "id": "building/casa-da-rua-santa-cruz.md",
+      "label": "圣克鲁斯街住宅（Casa da Rua Santa Cruz）",
       "type": "building"
     },
     {
@@ -486,6 +496,11 @@
       "type": "building"
     },
     {
+      "id": "building/ladeira-da-misericordia.md",
+      "label": "慈悲坡道修复工程（Ladeira da Misericórdia）",
+      "type": "building"
+    },
+    {
       "id": "building/lambert-field-terminal.md",
       "label": "兰伯特机场航站楼（Lambert Field Terminal Building）",
       "type": "building"
@@ -626,6 +641,11 @@
       "type": "building"
     },
     {
+      "id": "building/pavilhao-mourisco.md",
+      "label": "曼吉尼奥斯城堡（Pavilhão Mourisco）",
+      "type": "building"
+    },
+    {
       "id": "building/pavillon-de-l-esprit-nouveau.md",
       "label": "新精神馆（pavillon-de-l-esprit-nouveau）",
       "type": "building"
@@ -728,6 +748,16 @@
     {
       "id": "building/sen-no-rikyu-tea-house.md",
       "label": "千利休茶室（sen-no-rikyu-tea-house）",
+      "type": "building"
+    },
+    {
+      "id": "building/sesc-fabrica-pompeia.md",
+      "label": "Sesc 庞培亚工厂（Sesc Fábrica Pompeia）",
+      "type": "building"
+    },
+    {
+      "id": "building/solar-do-unhao.md",
+      "label": "乌尼昂庄园（Solar do Unhão）",
       "type": "building"
     },
     {
@@ -996,6 +1026,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/academic-writing-norms.md",
+      "label": "学术写作规范（客观性与第三人称）（academic writing norms）",
+      "type": "concept"
+    },
+    {
       "id": "concept/active-periphery.md",
       "label": "能动边缘（Active Periphery）",
       "type": "concept"
@@ -1178,6 +1213,11 @@
     {
       "id": "concept/art-polytechnic.md",
       "label": "艺术综合技术学校（художественный политехникум）（art polytechnic）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/artificacao.md",
+      "label": "艺术化（artificação）（Artification (artificação)）",
       "type": "concept"
     },
     {
@@ -1746,6 +1786,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/design-coordination.md",
+      "label": "协同设计（design co-ordination）",
+      "type": "concept"
+    },
+    {
       "id": "concept/design-culture-as-agency.md",
       "label": "作为能动性的设计文化（Design Culture as Agency）",
       "type": "concept"
@@ -1828,6 +1873,11 @@
     {
       "id": "concept/disegno.md",
       "label": "素描（disegno）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/disembedding-of-design.md",
+      "label": "设计的去嵌入（disembedding of design）",
       "type": "concept"
     },
     {
@@ -1923,6 +1973,11 @@
     {
       "id": "concept/elementary-composition.md",
       "label": "要素组合（Elementary Composition）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/embodied-research.md",
+      "label": "具身研究（embodied research）",
       "type": "concept"
     },
     {
@@ -2138,6 +2193,11 @@
     {
       "id": "concept/global-consciousness.md",
       "label": "全球意识（Global Consciousness）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/global-design-culture.md",
+      "label": "全球设计文化（global design culture）",
       "type": "concept"
     },
     {
@@ -2471,6 +2531,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/intensive-design-culture.md",
+      "label": "密集设计文化（intensive design culture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/interdisciplinary-basic-art-course.md",
       "label": "跨学科基础艺术课程（Interdisciplinary Basic Art Course）",
       "type": "concept"
@@ -2591,8 +2656,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/local-design-culture.md",
+      "label": "地方设计文化（local design culture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/localization.md",
       "label": "地方化（localization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/locating-design-cultures.md",
+      "label": "定位设计文化（设计文化的地理）（Locating Design Cultures）",
       "type": "concept"
     },
     {
@@ -2623,6 +2698,11 @@
     {
       "id": "concept/machinery-question.md",
       "label": "机械问题（the machinery question）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/making-to-planning-shift.md",
+      "label": "从制作到计划的转变（making-to-planning shift）（Shift from making to planning）",
       "type": "concept"
     },
     {
@@ -2721,6 +2801,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/metal-furniture-as-emblem-of-modernity.md",
+      "label": "金属家具作为现代性象征（metal furniture as emblem of modernity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/mexicanidad.md",
       "label": "墨西哥精神（mexicanidad）",
       "type": "concept"
@@ -2773,6 +2858,11 @@
     {
       "id": "concept/modern-medievalism.md",
       "label": "现代版中世纪主义（Modern Medievalism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/modernism-as-style.md",
+      "label": "作为风格的现代主义（modernism as style）",
       "type": "concept"
     },
     {
@@ -3111,6 +3201,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/promocao-da-saude.md",
+      "label": "健康促进（Health Promotion / promoção da saúde）",
+      "type": "concept"
+    },
+    {
       "id": "concept/promorph-and-neomorph.md",
       "label": "原形与新形（promorph / neomorph）（promorph and neomorph）",
       "type": "concept"
@@ -3206,6 +3301,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/relational-design-culture.md",
+      "label": "关系设计文化（relational design culture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/replica-mass.md",
       "label": "复制群（replica-mass）",
       "type": "concept"
@@ -3213,6 +3313,16 @@
     {
       "id": "concept/repose.md",
       "label": "静穆（repose）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/restauracao-como-projeto-de-arquitetura.md",
+      "label": "修复作为建筑项目（Restauração como projeto de arquitetura）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/restauracao-critica.md",
+      "label": "批判性修复（Restauração crítica）（Restauração crítica (critical restoration)）",
       "type": "concept"
     },
     {
@@ -3233,6 +3343,11 @@
     {
       "id": "concept/rigidity.md",
       "label": "刚性（rigidity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/rigorous-subjectivity.md",
+      "label": "严谨的主体性（rigorous subjectivity）",
       "type": "concept"
     },
     {
@@ -5281,6 +5396,11 @@
       "type": "event"
     },
     {
+      "id": "event/modernites-plurielles-1905-1970.md",
+      "label": "复数现代性 1905–1970（Modernités Plurielles）（Modernités Plurielles 1905-1970）",
+      "type": "event"
+    },
+    {
       "id": "event/moma-1948-low-cost-furniture-competition.md",
       "label": "1948年MoMA低成本家具设计国际竞赛（MoMA International Competition for Low-Cost Furniture Design, 1948）",
       "type": "event"
@@ -6561,6 +6681,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/centre-pompidou.md",
+      "label": "蓬皮杜中心（Centre Pompidou）",
+      "type": "institution"
+    },
+    {
       "id": "institution/century-guild.md",
       "label": "世纪行会（century-guild）",
       "type": "institution"
@@ -7286,6 +7411,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/fundacao-oswaldo-cruz.md",
+      "label": "奥斯瓦尔多·克鲁兹基金会（Oswaldo Cruz Foundation, Fiocruz）",
+      "type": "institution"
+    },
+    {
       "id": "institution/furniture-history-society.md",
       "label": "家具史学会（Furniture History Society）",
       "type": "institution"
@@ -7576,6 +7706,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/henrion-design-associates.md",
+      "label": "亨里昂设计事务所（Henrion Design Associates, HDA）",
+      "type": "institution"
+    },
+    {
       "id": "institution/herat-academy.md",
       "label": "赫拉特学院（herat-academy）",
       "type": "institution"
@@ -7798,6 +7933,11 @@
     {
       "id": "institution/instituto-de-arte-contemporanea-masp.md",
       "label": "MASP 当代艺术研究所（Instituto de Arte Contemporânea (IAC) do MASP）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/instituto-oswaldo-cruz.md",
+      "label": "奥斯瓦尔多·克鲁兹研究所（Instituto Oswaldo Cruz, IOC）",
       "type": "institution"
     },
     {
@@ -8723,6 +8863,11 @@
     {
       "id": "institution/nsdap.md",
       "label": "纳粹党（nsdap）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/nucleo-design-industrial-fiocruz.md",
+      "label": "Fiocruz 工业设计核心（Núcleo de Design Industrial da Fiocruz）",
       "type": "institution"
     },
     {
@@ -10131,6 +10276,11 @@
       "type": "person"
     },
     {
+      "id": "person/alan-parkin.md",
+      "label": "艾伦·帕金（Alan Parkin）",
+      "type": "person"
+    },
+    {
       "id": "person/alan-turing.md",
       "label": "艾伦·图灵（alan-turing）",
       "type": "person"
@@ -10338,6 +10488,11 @@
     {
       "id": "person/alfred-sloan.md",
       "label": "阿尔弗雷德·斯隆（alfred-sloan）",
+      "type": "person"
+    },
+    {
+      "id": "person/aline-chastel.md",
+      "label": "阿琳·沙斯特尔（Aline Chastel）",
       "type": "person"
     },
     {
@@ -11821,6 +11976,11 @@
       "type": "person"
     },
     {
+      "id": "person/fhk-henrion.md",
+      "label": "FHK 亨里昂（F. H. K. Henrion）",
+      "type": "person"
+    },
+    {
       "id": "person/filippo-marinetti.md",
       "label": "菲利波·托马索·马里内蒂（filippo-marinetti）",
       "type": "person"
@@ -12338,6 +12498,11 @@
     {
       "id": "person/gottfried-wagener.md",
       "label": "戈特弗里德·瓦格纳（Gottfried Wagener）",
+      "type": "person"
+    },
+    {
+      "id": "person/grace-lees-maffei.md",
+      "label": "格蕾丝·李斯-马费伊（Grace Lees-Maffei）",
       "type": "person"
     },
     {
@@ -13298,6 +13463,11 @@
     {
       "id": "person/joao-vi.md",
       "label": "若昂六世（joao-vi）",
+      "type": "person"
+    },
+    {
+      "id": "person/joaquim-tenreiro.md",
+      "label": "若阿金·滕雷罗（Joaquim Tenreiro）",
       "type": "person"
     },
     {
@@ -15121,6 +15291,11 @@
       "type": "person"
     },
     {
+      "id": "person/patricia-phelps-de-cisneros.md",
+      "label": "帕特里夏·菲尔普斯·德·西斯内罗斯（Patricia Phelps de Cisneros）",
+      "type": "person"
+    },
+    {
       "id": "person/paul-beau.md",
       "label": "保罗·博（paul-beau）",
       "type": "person"
@@ -15576,6 +15751,11 @@
       "type": "person"
     },
     {
+      "id": "person/renato-bonelli.md",
+      "label": "雷纳托·博内利（Renato Bonelli）",
+      "type": "person"
+    },
+    {
       "id": "person/rene-magritte.md",
       "label": "勒内·马格利特（René Magritte）",
       "type": "person"
@@ -15923,6 +16103,11 @@
     {
       "id": "person/sergey-chermayeff.md",
       "label": "塞吉·希玛耶夫（sergey-chermayeff）",
+      "type": "person"
+    },
+    {
+      "id": "person/sergio-arouca.md",
+      "label": "塞尔吉奥·阿罗卡（Sergio Arouca）",
       "type": "person"
     },
     {
@@ -18276,6 +18461,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/argamassa-armada.md",
+      "label": "配筋砂浆预制技术（Argamassa armada）（Argamassa armada (reinforced mortar)）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/arkhitekturnoe-postroenie.md",
       "label": "“建筑构成”课程（Архитектурное построение）（Architectural Construction course）",
       "type": "procedure"
@@ -18513,6 +18703,11 @@
     {
       "id": "procedure/cream-separation.md",
       "label": "奶油分离（cream-separation）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/creative-non-fiction-sensory-self.md",
+      "label": "创意非虚构写作（书写感官自我）（creative non-fiction writing for the sensory self）",
       "type": "procedure"
     },
     {
@@ -18946,8 +19141,18 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/object-handling.md",
+      "label": "物件操作（object handling，作为研究方法）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/offset-lithography.md",
       "label": "胶版平印（offset-lithography）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/oficina-espaco-criacao-e-alegria.md",
+      "label": "“空间、创造与欢乐”工作坊（Espaço, Criação e Alegria）",
       "type": "procedure"
     },
     {
@@ -19118,6 +19323,11 @@
     {
       "id": "procedure/shotwelding.md",
       "label": "脉冲焊接（shotwelding）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/silver-painted-wood-imitation-metal.md",
+      "label": "银漆木材仿金属（silver-painted wood imitating metal）",
       "type": "procedure"
     },
     {
@@ -19456,6 +19666,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/art-et-decoration.md",
+      "label": "《艺术与装饰》（Art et Décoration）",
+      "type": "publication"
+    },
+    {
       "id": "publication/art-in-production.md",
       "label": "《生产中的艺术》（Art in Production）",
       "type": "publication"
@@ -19578,6 +19793,11 @@
     {
       "id": "publication/book-window.md",
       "label": "《书籍之窗》（book-window）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/brazil-modern-2016.md",
+      "label": "《Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture》",
       "type": "publication"
     },
     {
@@ -19773,6 +19993,11 @@
     {
       "id": "publication/design-and-heritage-construction-of-identity-and-belonging.md",
       "label": "《设计与遗产：认同与归属的建构》（Design and Heritage: The Construction of Identity and Belonging）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/design-coordination-and-corporate-image-1967.md",
+      "label": "《设计协同与企业形象》（Design Coordination and Corporate Image, 1967）",
       "type": "publication"
     },
     {
@@ -20113,6 +20338,11 @@
     {
       "id": "publication/innovation-approach-tiantai-hehe-research-2017.md",
       "label": "创新思路 推进天台山和合文化研究——基于文献综述的思考（Innovative Approaches to Advancing Tiantai Mountain Hehe Culture Research: Reflections Based on a Literature Review）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/intorno-all-architettura-moderna.md",
+      "label": "《论现代建筑》（Intorno all'architettura moderna）",
       "type": "publication"
     },
     {
@@ -20858,6 +21088,11 @@
     {
       "id": "publication/svijet.md",
       "label": "《世界》（Svijet）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/systematic-methods-in-design-coordination-1968.md",
+      "label": "《设计协同的系统方法》（Systematic Methods in Design Co-ordination, 1968）",
       "type": "publication"
     },
     {
@@ -21751,6 +21986,11 @@
       "type": "term"
     },
     {
+      "id": "term/house-style.md",
+      "label": "企业版式规范（house style）",
+      "type": "term"
+    },
+    {
       "id": "term/huanghuali.md",
       "label": "黄花梨（huang-hua-li-mu (huanghuali)）",
       "type": "term"
@@ -22006,6 +22246,11 @@
       "type": "term"
     },
     {
+      "id": "term/modernos-e-contemporaneos.md",
+      "label": "现代派与同时代派（modernos e contemporâneos）",
+      "type": "term"
+    },
+    {
       "id": "term/mon.md",
       "label": "家纹（mon）",
       "type": "term"
@@ -22018,6 +22263,11 @@
     {
       "id": "term/mousterian.md",
       "label": "莫斯特文化（mousterian）",
+      "type": "term"
+    },
+    {
+      "id": "term/moveis-de-autor.md",
+      "label": "作者家具（móveis de autor）（Author furniture / collectible design）",
       "type": "term"
     },
     {
@@ -23238,6 +23488,11 @@
     {
       "id": "work/carroballista.md",
       "label": "轻弩炮（carroballista）",
+      "type": "work"
+    },
+    {
+      "id": "work/casa-modernista-living-room-furniture.md",
+      "label": "现代主义房屋客厅家具组（Casa Modernista living-room furniture set）",
       "type": "work"
     },
     {
@@ -24518,6 +24773,11 @@
     {
       "id": "work/lindisfarne-gospels.md",
       "label": "《林迪斯法恩福音书》（Lindisfarne Gospels）",
+      "type": "work"
+    },
+    {
+      "id": "work/linha-mobiliario-para-laboratorios.md",
+      "label": "Fiocruz 实验室家具系列（Linha de Mobiliário para Laboratórios）",
       "type": "work"
     },
     {
@@ -41416,7 +41676,402 @@
       "source": "units/concept/datong-world",
       "target": "units/concept/mohist-harmony",
       "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/casa-modernista-living-room-furniture",
+      "target": "units/person/gregori-warchavchik",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/casa-modernista-living-room-furniture",
+      "target": "units/building/casa-modernista",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/casa-modernista-living-room-furniture",
+      "target": "units/procedure/silver-painted-wood-imitation-metal",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/casa-modernista-living-room-furniture",
+      "target": "units/concept/modernism-as-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/casa-da-rua-santa-cruz",
+      "target": "units/person/gregori-warchavchik",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/casa-da-rua-santa-cruz",
+      "target": "units/concept/modernism-as-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/intorno-all-architettura-moderna",
+      "target": "units/person/gregori-warchavchik",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/art-et-decoration",
+      "target": "units/concept/metal-furniture-as-emblem-of-modernity",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/metal-furniture-as-emblem-of-modernity",
+      "target": "units/work/wassily-chair",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/metal-furniture-as-emblem-of-modernity",
+      "target": "units/work/bar-sous-le-toit",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/procedure/silver-painted-wood-imitation-metal",
+      "target": "units/concept/modernism-as-style",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/building/solar-do-unhao",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/solar-do-unhao",
+      "target": "units/concept/restauracao-critica",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/sesc-fabrica-pompeia",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/sesc-fabrica-pompeia",
+      "target": "units/concept/restauracao-critica",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/ladeira-da-misericordia",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/ladeira-da-misericordia",
+      "target": "units/procedure/argamassa-armada",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/building/ladeira-da-misericordia",
+      "target": "units/concept/restauracao-como-projeto-de-arquitetura",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/restauracao-critica",
+      "target": "units/person/renato-bonelli",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/restauracao-critica",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+      "target": "units/concept/restauracao-critica",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+      "target": "units/building/solar-do-unhao",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+      "target": "units/building/sesc-fabrica-pompeia",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/archive/criterio-restauracao-solar-do-unhao",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/person/renato-bonelli",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/event/modernites-plurielles-1905-1970",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/event/modernites-plurielles-1905-1970",
+      "target": "units/culture/modernism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/modernites-plurielles-1905-1970",
+      "target": "units/concept/artificacao",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/centre-pompidou",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/patricia-phelps-de-cisneros",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/joaquim-tenreiro",
+      "target": "units/person/le-corbusier",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/publication/brazil-modern-2016",
+      "target": "units/culture/modernism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/design-coordination",
+      "target": "units/person/fhk-henrion",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/design-coordination",
+      "target": "units/person/alan-parkin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/person/fhk-henrion",
+      "target": "units/institution/henrion-design-associates",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/alan-parkin",
+      "target": "units/institution/henrion-design-associates",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/henrion-design-associates",
+      "target": "units/concept/design-coordination",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/design-coordination-and-corporate-image-1967",
+      "target": "units/person/fhk-henrion",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/design-coordination-and-corporate-image-1967",
+      "target": "units/person/alan-parkin",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/design-coordination-and-corporate-image-1967",
+      "target": "units/concept/design-coordination",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/systematic-methods-in-design-coordination-1968",
+      "target": "units/person/fhk-henrion",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/systematic-methods-in-design-coordination-1968",
+      "target": "units/person/alan-parkin",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/systematic-methods-in-design-coordination-1968",
+      "target": "units/concept/design-coordination",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/systematic-methods-in-design-coordination-1968",
+      "target": "units/institution/design-and-industries-association",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/concept/making-to-planning-shift",
+      "target": "units/institution/henrion-design-associates",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/making-to-planning-shift",
+      "target": "units/institution/design-research-unit",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/institution/instituto-oswaldo-cruz",
+      "target": "units/institution/fundacao-oswaldo-cruz",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/pavilhao-mourisco",
+      "target": "units/institution/fundacao-oswaldo-cruz",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/sergio-arouca",
+      "target": "units/institution/fundacao-oswaldo-cruz",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/institution/nucleo-design-industrial-fiocruz",
+      "target": "units/institution/fundacao-oswaldo-cruz",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/nucleo-design-industrial-fiocruz",
+      "target": "units/person/sergio-arouca",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/nucleo-design-industrial-fiocruz",
+      "target": "units/person/gui-bonsieppe",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/linha-mobiliario-para-laboratorios",
+      "target": "units/institution/nucleo-design-industrial-fiocruz",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/procedure/oficina-espaco-criacao-e-alegria",
+      "target": "units/institution/instituto-oswaldo-cruz",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/oficina-espaco-criacao-e-alegria",
+      "target": "units/concept/promocao-da-saude",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/concept/locating-design-cultures",
+      "target": "units/concept/design-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/locating-design-cultures",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/locating-design-cultures",
+      "target": "units/concept/actor-network-theory",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/global-design-culture",
+      "target": "units/concept/locating-design-cultures",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/global-design-culture",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/global-design-culture",
+      "target": "units/concept/globalisation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/relational-design-culture",
+      "target": "units/concept/locating-design-cultures",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/relational-design-culture",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/relational-design-culture",
+      "target": "units/concept/transnationalisation",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/intensive-design-culture",
+      "target": "units/concept/locating-design-cultures",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/intensive-design-culture",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/local-design-culture",
+      "target": "units/concept/locating-design-cultures",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/local-design-culture",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/disembedding-of-design",
+      "target": "units/concept/design-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/disembedding-of-design",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/disembedding-of-design",
+      "target": "units/concept/actor-network-theory",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/grace-lees-maffei",
+      "target": "units/concept/rigorous-subjectivity",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/grace-lees-maffei",
+      "target": "units/procedure/object-handling",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/grace-lees-maffei",
+      "target": "units/procedure/creative-non-fiction-sensory-self",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/concept/embodied-research",
+      "target": "units/procedure/object-handling",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/rigorous-subjectivity",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/rigorous-subjectivity",
+      "target": "units/procedure/creative-non-fiction-sensory-self",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/academic-writing-norms",
+      "target": "units/person/grace-lees-maffei",
+      "predicate": "influenced"
     }
   ],
-  "pending_relations": 1564
+  "pending_relations": 1567
 }

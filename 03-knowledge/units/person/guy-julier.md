@@ -44,6 +44,12 @@ links: []
 
 **与concept**
 - `proposer_of`（出）：[设计文化（design culture）](../concept/design-culture.md)。Julier 是本文中设计文化概念的主要阐述者
+- `proposed_by`（入）：[定位设计文化（设计文化的地理）](../concept/locating-design-cultures.md)。Julier 在演讲中提出以四个情境定位设计文化
+- `proposed_by`（入）：[全球设计文化（global design culture）](../concept/global-design-culture.md)。Julier 以品牌竞争与模板扩展界定全球设计文化
+- `proposed_by`（入）：[关系设计文化（relational design culture）](../concept/relational-design-culture.md)。Julier 以跨地点回应与分层说明关系设计文化
+- `proposed_by`（入）：[密集设计文化（intensive design culture）](../concept/intensive-design-culture.md)。Julier 以伦敦设计中心与创意集群政策界定密集设计文化
+- `proposed_by`（入）：[地方设计文化（local design culture）](../concept/local-design-culture.md)。Julier 以近距离阅读与混合方法界定地方设计文化
+- `proposed_by`（入）：[设计的去嵌入（disembedding of design）](../concept/disembedding-of-design.md)。Julier 以商品拜物教与次贷危机论证设计的去嵌入再现
 
 **与term**
 - `proposer_of`（出）：[设计景观（designscape）](../term/designscape.md)。Julier 在价值域中提出“设计景观”这一术语

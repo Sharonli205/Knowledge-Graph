@@ -44,4 +44,5 @@ links: []
 
 **与institution**
 - `member_of`（出）：[乌尔姆造型学院（Hochschule für Gestaltung Ulm）](../institution/hfg-ulm.md)。曾任乌尔姆设计学院教师
+- `influenced_by`（入）：[Fiocruz 工业设计核心（Núcleo de Design Industrial da Fiocruz）](../institution/nucleo-design-industrial-fiocruz.md)。Gui Bonsiepe 提供在智利、阿根廷设立设计核心及创建 LBDI 的经验咨询
 

@@ -1,0 +1,231 @@
+{
+  "batch": "circuitos-valorizacao-moveis-de-autor-batch1",
+  "source_ids": ["circuitos-valorizacao-moveis-de-autor"],
+  "items": [
+    {
+      "slug": "moveis-de-autor",
+      "title_zh": "作者家具（móveis de autor）",
+      "name_en": "Author furniture / collectible design",
+      "type": "term",
+      "sub_type": "classification",
+      "aliases": ["móveis de autor", "mobiliário de autor", "móveis de coleção", "collectible design", "作者家具"],
+      "location": "巴西",
+      "description_zh": "该文用“móvel de autor”“mobiliário colecionável”“design de galeria”等一组流动性称谓，指通过作者身份与作品独特性获得价值、进入艺术界的家具。作者强调这些分类不只是改名，而是进入艺术圈所需的等级化与区分操作。文章把最合法的一端界定为“作者家具/可收藏家具”，即上升至艺术世界的对象。",
+      "description_en": "A fluid set of labels—'móvel de autor', 'mobiliário colecionável', 'design de galeria'—used for furniture valued through authorship and the uniqueness of the work. The author argues these classifications are not mere renaming but operations of hierarchization and distinction required for entry into art circuits.",
+      "body": [
+        {"field": "术语类别", "value": "家具市场与艺术界的分类术语"},
+        {"field": "相关称谓", "value": "móveis de exceção、mobiliário de autor、móveis de coleção、móveis de colecionador、design de galeria、collectible design"},
+        {"field": "核心属性", "value": "作者身份、作品独特性、稀有性"}
+      ],
+      "context": "论文导论与“Polos de um mercado hierarquizado”一节，用这套词汇说明巴西家具如何从实用物变为艺术市场中的收藏品。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该文的核心分析对象即“作者家具/可收藏设计”这一分类及其市场运作。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "相关称谓", "span": "L45", "quote": "“Móveis de exceção”, “mobiliário de autor”, “móveis de coleção”, “móveis de colecionador”, “desi<sub>g</sub>n de galeria”, ou, em inglês, “collectible ”, são alguns dos termos do léxico do setor que visam marcar a excelência.", "scope": "source_claim"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "分类功能", "span": "L45", "quote": "De contornos fluidos, essas classificações não são apenas formas de identificação, elas são operações de hierarquização e distinção imprescindíveis para a entrada nos circuitos artísticos.", "scope": "source_claim"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "定义", "span": "L69", "quote": "O polo mais legítimo, foco deste artigo, é o do “móvel de autor”, “mobiliário colecionável”, objetos que ascendem ao mundo da arte.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "artificacao",
+      "title_zh": "艺术化（artificação）",
+      "name_en": "Artification (artificação)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["artificação", "artification", "艺术化"],
+      "location": "",
+      "description_zh": "Heinich 与 Shapiro（2012）提出的“artificação”概念，指一种活动及其生产者转化为艺术与艺术家的过程。该过程既包含话语性的重新命名与再分类，也包含对象在机构间位移、纳入新的中介与专业知识等具体行动；作者强调它不能只归因于修辞效果或市场承认。",
+      "description_en": "Heinich and Shapiro's (2012) concept of 'artification': the process by which an activity and its producers are transformed into art and artists. It involves both discursive renaming/reclassification and concrete actions such as moving objects between institutions and incorporating new intermediaries and expertise; it is not caused by rhetoric or market recognition alone.",
+      "body": [
+        {"field": "提出者", "value": "Nathalie Heinich、Roberta Shapiro（2012）"},
+        {"field": "构成", "value": "话语性行动（重新命名、再分类）与具体行动（机构间位移、新中介与专业知识）"},
+        {"field": "理论来源", "value": "艺术社会学，对“新兴艺术”的研究"}
+      ],
+      "context": "论文在导论中借该概念搭建分析框架，用来说明巴西家具如何被转化为艺术市场中的收藏对象。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该概念是论文解释巴西家具“进入艺术”的核心理论工具，来源给出明确定义与构成。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "提出者", "span": "L39", "quote": "A transformação de uma atividade em arte e de seus produtores em artistas foi examinada mais recentemente por Heinich e Shapiro (2012) sob o termo de artificação.", "scope": "source_claim"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "定义", "span": "L39", "quote": "A artificação, na definição proposta, é resultado de um conjunto de processos envolvendo tanto ações discursivas, isto é, renomeações e reclassificações, quanto ações concretas, entre as quais, o deslocamento dos objetos entre instituições e a incorporação de novos intermediários e expertises.", "scope": "source_claim"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "理论要点", "span": "L39", "quote": "A passagem à arte, argumentam, não é ocasionada apenas por efeito retórico ou pelo simples reconhecimento do mercado.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "modernites-plurielles-1905-1970",
+      "title_zh": "复数现代性 1905–1970（Modernités Plurielles）",
+      "name_en": "Modernités Plurielles 1905-1970",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Modernités Plurielles 1905-1970", "Modernités Plurielles", "复数现代性"],
+      "location": "巴黎",
+      "description_zh": "2013年蓬皮杜中心举办的“Modernités Plurielles 1905-1970”展览，首次以“世界艺术史”为目标并主张“去中心化”，把巴西现代设计纳入现代艺术全景。巴西设计在此与塔西拉·杜·阿马拉尔、埃利奥·奥iticica等巴西艺术家及建筑照片、模型、图纸并列。该展源于2009年启动的新收藏计划，面向非洲、中东、东南亚和拉丁美洲。",
+      "description_en": "The 2013 Centre Pompidou exhibition 'Modernités Plurielles 1905-1970', which for the first time aimed at a 'world history of art' and a decentering, placing modern Brazilian design within the panorama of modern art alongside Tarsila do Amaral and Hélio Oiticica. It resulted from a new acquisitions programme begun in 2009 targeting Africa, the Middle East, Southeast Asia and Latin America.",
+      "body": [
+        {"field": "时间", "value": "2013"},
+        {"field": "地点", "value": "巴黎蓬皮杜中心"},
+        {"field": "性质", "value": "以“世界艺术史”为纲领的群展"},
+        {"field": "制度背景", "value": "2009年启动的面向非洲、中东、东南亚、拉美的收藏计划"}
+      ],
+      "context": "论文“Circuito das exposições”一节，将其视为把巴西设计纳入世界现代艺术叙事的标志性展览。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅描述该展的目标、制度背景与巴西设计的位置，是国际展览机制的关键案例。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "展览", "span": "L121", "quote": "Uma exposição que inseriu o desi<sub>g</sub>n brasileiro no panorama artístico mundial da arte moderna foi a realizada pelo Centre Pompidou, em 2013, com o título de programático Modernités Plurielles 1905-1970.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "制度背景", "span": "L121", "quote": "Essa pluralidade de artistas, países, objetos e formas estéticas foi resultado de um novo programa de aquisições, iniciado em 2009, que implementou uma política de ação voltada para países da África, Oriente Médio, Sudeste Asiático e América Latina.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "巴西设计的位置", "span": "L121", "quote": "O desi<sub>g</sub>n moderno brasileiro esteve ali representado junto a fotografias, maquetes e plantas de arquitetura moderna, e de alguns dos principais artistas brasileiros, como Tarsila do Amaral e Hélio Oiticica.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/paris", "note": "展览在巴黎蓬皮杜中心举行"},
+        {"predicate": "has_subject", "target": "culture/modernism", "note": "以世界现代艺术史与“复数现代性”为展览主题"},
+        {"predicate": "instantiates", "target": "concept/artificacao", "note": "通过机构展览与收藏计划把巴西设计纳入艺术史叙事，是艺术化的具体操作"}
+      ]
+    },
+    {
+      "slug": "centre-pompidou",
+      "title_zh": "蓬皮杜中心（Centre Pompidou）",
+      "name_en": "Centre Pompidou",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": ["Centre Pompidou", "蓬皮杜中心", "蓬皮杜艺术中心"],
+      "location": "巴黎",
+      "description_zh": "巴黎蓬皮杜中心是巴西作者家具进入国际艺术体制的关键机构。2013年“Modernités Plurielles”展把巴西现代设计纳入世界艺术史叙事，1979年则举办尼迈耶个展“Oscar Niemeyer, architecte”。其永久收藏自2004年接收坎帕纳兄弟的 Favela 与 Vermelha 扶手椅（Edra 捐赠），2009年入藏尼迈耶为《人道报》总部设计的桌与椅，2012年入藏布拉特克1948年椅子原型，2020年入藏 Zanine 的 H 扶手椅等。",
+      "description_en": "The Centre Pompidou in Paris as a key institution for Brazilian author furniture: it hosted the 2013 'Modernités Plurielles' exhibition and a 1979 Niemeyer show, and its permanent collection received Campana brothers' Favela and Vermelha chairs (donated by Edra in 2004), Niemeyer's L'Humanité furniture in 2009, Bratke's 1948 chair prototype in 2012, and Zanine's Poltrona H in 2020.",
+      "body": [
+        {"field": "类型", "value": "公共艺术博物馆"},
+        {"field": "地点", "value": "巴黎"},
+        {"field": "巴西收藏起点", "value": "2004年接收 Campana 兄弟 Favela、Vermelha 扶手椅（Edra 捐赠）"},
+        {"field": "重要展览", "value": "1979 Oscar Niemeyer, architecte；2013 Modernités Plurielles 1905-1970"}
+      ],
+      "context": "论文“Circuito das exposições”与“Os móveis brasileiros nas coleções permanentes”两节，分别讨论其展览与收藏机制。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源用两节篇幅详述该馆的巴西设计展览与入藏路径，是国际机构价值化的核心案例。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "展览", "span": "L121", "quote": "Uma exposição que inseriu o desi<sub>g</sub>n brasileiro no panorama artístico mundial da arte moderna foi a realizada pelo Centre Pompidou, em 2013, com o título de programático Modernités Plurielles 1905-1970.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "永久收藏", "span": "L133", "quote": "No Centre Pompidou, as primeiras peças brasileiras que entraram na coleção permanente de desi n foram as poltronas Favela e a Vermelha dos desi ners contemporâneos Humberto e Fernando Campana.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "永久收藏", "span": "L133", "quote": "Somente em 2009 entraram, de Oscar Niemeyer, na coleção de arquitetura, alguns desenhos e fotografias de edifícios, e na coleção de design, uma mesa e uma poltrona.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "个展", "span": "L125", "quote": "O Centre Pompidou consagrou a Oscar Niemeyer, em 1979, a “Oscar Niemeyer, architecte”, apresentando fotografias de suas principais realizações, desenhos, maquetes e apenas alguns de seus móveis.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/paris", "note": "位于巴黎"}
+      ]
+    },
+    {
+      "slug": "patricia-phelps-de-cisneros",
+      "title_zh": "帕特里夏·菲尔普斯·德·西斯内罗斯",
+      "name_en": "Patricia Phelps de Cisneros",
+      "type": "person",
+      "sub_type": "patron",
+      "aliases": ["Patricia Phelps de Cisneros", "Patrícia Phelps de Cisneros", "Cisneros", "帕特里夏·菲尔普斯·德·西斯内罗斯"],
+      "location": "美国纽约（委内瑞拉裔）",
+      "description_zh": "帕特里夏·菲尔普斯·德·西斯内罗斯是定居美国的委内瑞拉收藏家、MoMA 董事会成员，被视为该馆巴西与拉美艺术价值化的主要推动者。她以项目化姿态推动拉美艺术制度化，资助购藏奥iticica、Lygia Clark、Cildo Meirelles 等艺术家。其资金促成 MoMA 拉美艺术研究所与 Cisneros Travel Fund，后者资助策展人在拉美国家进行考察。",
+      "description_en": "Venezuelan-born collector based in the United States and a MoMA board member, described as the principal agent for valorizing Brazilian artists at the museum. She has pursued a programmatic institutionalization of Latin American art, funding acquisitions of Oiticica, Lygia Clark and Cildo Meirelles; her funds created MoMA's Latin American art institute and the Cisneros Travel Fund for curators' research trips in Latin America.",
+      "body": [
+        {"field": "身份", "value": "收藏家、艺术赞助人"},
+        {"field": "机构角色", "value": "MoMA 董事会成员"},
+        {"field": "国籍/居地", "value": "委内瑞拉裔，定居美国"},
+        {"field": "资助机制", "value": "Cisneros Travel Fund、以她命名的拉美艺术研究所"}
+      ],
+      "context": "论文在讨论 MoMA 巴西家具收藏的购藏来源时，将她作为拉美艺术制度化的关键赞助人。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅说明其在 MoMA 拉美/巴西艺术购藏与制度化中的核心作用。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "身份", "span": "L135", "quote": "Entre eles, a colecionadora Patrícia Phelps de Cisneros, venezuelana radicada nos Estados Unidos, principal agente de valorização de artistas brasileiros junto à instituição (Bueno, 2020).", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "机构角色", "span": "L135", "quote": "Membro do conselho, Cisneros tem assumido uma postura programática de institucionalização da arte latino-americana.", "scope": "source_claim"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "资助机制", "span": "L135", "quote": "Com seus fundos, o MoMa criou o instituto para o estudo da arte da América Latina, que leva seu nome e um fundo dedicado a viagens, o Cisneros Travel Fund, que oferece financiamento para curadores realizarem prospecções em países latino-americanos.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/museum-of-modern-art", "note": "MoMA 董事会成员，推动拉美艺术购藏与制度化"}
+      ]
+    },
+    {
+      "slug": "aline-chastel",
+      "title_zh": "阿琳·沙斯特尔（Aline Chastel）",
+      "name_en": "Aline Chastel",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": ["Aline Chastel", "Chastel", "阿琳·沙斯特尔"],
+      "location": "法国巴黎",
+      "description_zh": "Aline Chastel 是法国装饰艺术专家与画廊主，经营巴黎 Chastel-Maréchal 画廊，被视为巴西设计在法国商业化的主要推动者之一。她起家于圣图安跳蚤市场，1990年代中期开设现代家具画廊；2018年展出近30件来自巴西私人收藏的家具，历时三年搜集，作品以8万至15万欧元售予英国、法国和瑞士收藏家。",
+      "description_en": "French decorative-arts specialist and gallery owner of Chastel-Maréchal in Paris, described as one of the main agents commercializing Brazilian design in France. Trained at the Marché aux Puces de Saint-Ouen, she opened a modern furniture gallery in the mid-1990s; in 2018 she showed nearly thirty pieces from Brazilian private collections, assembled over three years and sold to British, French and Swiss collectors at 80,000-150,000 euros.",
+      "body": [
+        {"field": "身份", "value": "装饰艺术专家、画廊主"},
+        {"field": "画廊", "value": "Chastel-Maréchal（巴黎圣日耳曼德佩）"},
+        {"field": "专业领域", "value": "1940–1970年代装饰艺术、巴西现代家具"},
+        {"field": "2018年展览", "value": "近30件巴西私人收藏家具，历时三年搜集"}
+      ],
+      "context": "论文“O trabalho dos galeristas”一节，以她为例说明画廊如何通过搜寻、认证、展览与国际艺博会推动巴西家具价值化。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专节详述其职业轨迹、画廊策略、展览与交易价格，是画廊中介机制的核心案例。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "身份", "span": "L109", "quote": "Essa energia empenhada na prospecção e na valorização fica evidente na atuação de Aline Chastel, especialista em artes decorativas dos anos 1940 e 1970 e uma das principais responsáveis pela comercialização do desi<sub>g</sub>n brasileiro na França.", "scope": "source_claim"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "画廊", "span": "L109", "quote": "Ela é proprietária da galeria Chastel-Maréchal localizada em Saint Germain de Près região do circuito do luxo na capital francesa.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "2018年展览", "span": "L111", "quote": "Atenta às movimentações nos leilões, em 2018, a galerista apresentou quase trinta móveis provenientes de coleções particulares brasileiras, seleção que demorou três anos para reunir e contou com a ajuda de antiquaristas e galeristas brasileiros que partilharam suas fontes.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "交易", "span": "L115", "quote": "As peças brasileiras selecionadas por Chastel foram vendidas para colecionadores ingleses, franceses e suíços, por preços entre 8 e 150 mil euros.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "joaquim-tenreiro",
+      "title_zh": "若阿金·滕雷罗（Joaquim Tenreiro）",
+      "name_en": "Joaquim Tenreiro",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Joaquim Tenreiro", "Tenreiro", "若阿金·滕雷罗"],
+      "location": "巴西",
+      "description_zh": "若阿金·滕雷罗是巴西现代家具设计师。Artprice 数据显示其2022年公开拍卖成交额为88.2万欧元，位列全球5000名最畅销艺术家第1098位；其家具首场拍卖为2001年一家巴西拍卖行，此后公开成交596次。艺术市场目录称其风格异域、受勒·柯布西耶启发，是巴西设计国际价值化的代表。",
+      "description_en": "Brazilian modern furniture designer. Artprice data put his 2022 public auction turnover at 882,000 euros, ranking 1098th among the world's 5000 best-selling artists; his first furniture auction was held by a Brazilian house in 2001, and his pieces have since appeared 596 times in public sales. Market catalogues describe his exotic style as inspired by Le Corbusier.",
+      "body": [
+        {"field": "身份", "value": "家具设计师"},
+        {"field": "2022年公开拍卖成交额", "value": "88.2万欧元（Artprice）"},
+        {"field": "全球排名", "value": "5000名最畅销艺术家中第1098位"},
+        {"field": "首场拍卖", "value": "2001年，巴西拍卖行"},
+        {"field": "公开成交次数", "value": "596次"}
+      ],
+      "context": "论文导论以 Artprice 数据说明巴西设计师在国际拍卖市场的崛起，并在讨论巴西设计风格时提及他受勒·柯布西耶影响。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出其拍卖成交额、排名、首拍年份与成交次数等多项实质数据，是市场价值化的代表设计师。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "市场数据", "span": "L33", "quote": "Os dados disponíveis no site da Artprice apontam Joaquim Tenreiro e José Zanine Caldas entre os desi ners brasileiros com maior prestígio em vendas públicas, com faturamento em 2022, respectivamente, de 882 e 848 mil euros.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "全球排名", "span": "L33", "quote": "Esses valores os colocam na classificação mundial dos 5000 artistas mais vendidos em leilões, sendo Tenreiro na posição 1098 e Zanine 1144.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "首场拍卖", "span": "L33", "quote": "O registro do primeiro leilão de móveis de Tenreiro é de 2001, realizado por uma casa brasileira.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "成交次数", "span": "L33", "quote": "Desde então, as peças de Tenreiro passaram 596 vezes em vendas públicas e as de Zanine, mais escassas, 218 vezes.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "风格", "span": "L97", "quote": "Do estilo exótico de Joaquim Tenreiro, inspirado em Le Corbusier, às peças artesanais únicas de Zanine Caldas ou aos desenhos refinados e preciosos de Jorge Zalszupin, o desi<sub>g</sub>n brasileiro se caracteriza por um desejo de simbiose entre o savoir-faire local e uma visão estética renovada (Artcurial, 2022, p. 4).", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/le-corbusier", "note": "拍卖目录称其异域风格受勒·柯布西耶启发"}
+      ]
+    },
+    {
+      "slug": "brazil-modern-2016",
+      "title_zh": "《Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture》",
+      "name_en": "Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture",
+      "type": "publication",
+      "sub_type": "monograph",
+      "aliases": ["Brazil Modern", "Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture", "Brazil Modern (2016)"],
+      "location": "纽约",
+      "description_zh": "《Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture》是2016年由 Monacelli（今 Phaidon）出版的英文专著，由画廊主 Zesty Meyers 与策展人 Aric Chen 合作完成。Meyers 资助并作序，Chen 撰写作品分析；出版方称其为“这一未探索的现代主义设计脉络的首部综合指南”，是巴西家具在国际上被“重新发现”的出版事件。",
+      "description_en": "A 2016 English-language monograph published by Monacelli (now Phaidon), produced by gallerist Zesty Meyers and curator Aric Chen. Meyers financed and prefaced it, Chen wrote the analytical text; the publisher presented it as 'the first comprehensive guide to this unexplored vein of modernist design'.",
+      "body": [
+        {"field": "出版年", "value": "2016"},
+        {"field": "出版社", "value": "Monacelli Press（今 Phaidon）"},
+        {"field": "作者/合作者", "value": "Zesty Meyers、Aric Chen"},
+        {"field": "资助与序言", "value": "Zesty Meyers"},
+        {"field": "作品分析", "value": "Aric Chen"}
+      ],
+      "context": "论文在讨论“发现/重新发现”的出版机制时，以此书说明画廊主与策展人如何通过专著在国际上预设品味。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅介绍该书的作者、出版社、资助与“首部综合指南”定位，是国际价值化的出版案例。"},
+      "claims": [
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "出版", "span": "L81", "quote": "Uma ponta dessa cadeia de valorização pode ser vista na publicação de Zesty Meyers e Aric Chen (2016), Brazil Modern: , apresentada em inglês pelos editores como “o primeiro guia abrangente desta veia inexplorada do design modernista”.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "出版社", "span": "L81", "quote": "Lançada em 2016 pela Monacelli, hoje Phaidon, uma das mais importantes editoras de livros de arte, a publicação é fruto da colaboração entre galerista e curador.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "资助与序言", "span": "L81", "quote": "Zesty Meyers, proprietário da R&Company, uma das primeiras galerias a promover móveis brasileiros nos Estados Unidos, foi quem financiou e prefaciou a edição.", "scope": "basic_fact"},
+        {"source_id": "circuitos-valorizacao-moveis-de-autor", "field": "文本分工", "span": "L81", "quote": "Aric Chen, figura influente do meio curatorial do design, ficou responsável pelo texto de análise das obras.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "culture/modernism", "note": "以20世纪巴西现代主义家具为研究对象"}
+      ]
+    }
+  ]
+}

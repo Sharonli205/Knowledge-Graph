@@ -48,11 +48,22 @@ Learning From 章中作为把包豪斯与巴西通俗文化结合、重新定义
 
 **与person**
 - `spouse_of`（入）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。Lina Bo Bardi 为其第二任妻子
+- `influenced`（入）：[雷纳托·博内利（Renato Bonelli）](../person/renato-bonelli.md)。其 1959 年著作被 Bo Bardi 收藏、题记并批注
 
 **与building**
 - `created_by`（入）：[玻璃之家（Casa de Vidro）](../building/casa-de-vidro.md)。丽娜·博·巴尔迪1951年建成的自宅
+- `created_by`（入）：[乌尼昂庄园（Solar do Unhão）](../building/solar-do-unhao.md)。主持 1961–63 年修复与 MAM-BA 改造设计
+- `created_by`（入）：[Sesc 庞培亚工厂（Sesc Fábrica Pompeia）](../building/sesc-fabrica-pompeia.md)。1977 年起主持工厂改造为 Sesc 文化体育中心
+- `created_by`（入）：[慈悲坡道修复工程（Ladeira da Misericórdia）](../building/ladeira-da-misericordia.md)。1987 年主持该项目，Suzuki、Ferraz 合作
 
 **与work**
 - `created_by`（入）：[巴尔迪碗椅（Bardi's Bowl）](../work/bardis-bowl.md)。丽娜为玻璃之家设计的扶手椅
 - `created_by`（入）：[丽娜海蓝宝石项链（Lina Bo Bardi aquamarine necklace）](../work/lina-bo-bardi-aquamarine-necklace.md)。丽娜为自己制作并在1948年舞会佩戴
+
+**与concept**
+- `influenced`（入）：[批判性修复（Restauração crítica）](../concept/restauracao-critica.md)。Bo Bardi 自认其 Solar do Unhão 修复属于该理论潮流
+- `proposed_by`（入）：[修复作为建筑项目（Restauração como projeto de arquitetura）](../concept/restauracao-como-projeto-de-arquitetura.md)。文章将这一修复观归于 Bo Bardi 的理论与实践
+
+**与archive**
+- `authored_by`（入）：[《乌尼昂庄园修复准则》（Critério proposto para a restauração do “Solar do Unhão”）](../archive/criterio-restauracao-solar-do-unhao.md)。1962 年为 Solar do Unhão 修复撰写的准则文件
 

@@ -71,6 +71,7 @@ location: "纽约"
 - `member_of`（入）：[菲利普·约翰逊](../person/philip-johnson.md)。图录名录列其为建筑部主席，并任机器艺术展展览主任
 - `member_of`（入）：[斯图尔特·弗雷德（Stuart Wrede）](../person/stuart-wrede.md)。任建筑与设计部主任，并策划该馆1988年海报展
 - `member_of`（入）：[艾略特·诺伊斯（Eliot F. Noyes）](../person/eliot-noyes.md)。任该馆工业设计部主任
+- `member_of`（入）：[帕特里夏·菲尔普斯·德·西斯内罗斯](../person/patricia-phelps-de-cisneros.md)。MoMA 董事会成员，推动拉美艺术购藏与制度化
 
 **与place**
 - `located_at`（出）：[纽约](../place/new-york.md)。现代艺术博物馆位于纽约

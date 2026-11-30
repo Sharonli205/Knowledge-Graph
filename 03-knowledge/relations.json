@@ -21138,5 +21138,558 @@
     "predicate": "influenced_by",
     "target": "units/concept/mohist-harmony",
     "evidence": "大和世界涵摄墨家兼爱之义"
+  },
+  {
+    "rel_id": "rel-vkh-d967f355e7",
+    "source": "units/work/casa-modernista-living-room-furniture",
+    "predicate": "created_by",
+    "target": "units/person/gregori-warchavchik",
+    "evidence": "来源称沃彻维奇克为 Casa Modernista 客厅设计并生产整套家具"
+  },
+  {
+    "rel_id": "rel-vkh-80240f7a16",
+    "source": "units/work/casa-modernista-living-room-furniture",
+    "predicate": "part_of",
+    "target": "units/building/casa-modernista",
+    "evidence": "该套家具为 Rua Itápolis 现代主义房屋客厅而作"
+  },
+  {
+    "rel_id": "rel-vkh-e1897a6a02",
+    "source": "units/work/casa-modernista-living-room-furniture",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/silver-painted-wood-imitation-metal",
+    "evidence": "木结构表面施银漆，制造金属家具的视觉效果"
+  },
+  {
+    "rel_id": "rel-vkh-96abcc5e14",
+    "source": "units/work/casa-modernista-living-room-furniture",
+    "predicate": "instantiates",
+    "target": "units/concept/modernism-as-style",
+    "evidence": "以形式与表面效果呈现现代性，而非以金属等真实现代材料构造"
+  },
+  {
+    "rel_id": "rel-vkh-558908de05",
+    "source": "units/building/casa-da-rua-santa-cruz",
+    "predicate": "created_by",
+    "target": "units/person/gregori-warchavchik",
+    "evidence": "沃彻维奇克设计建造的圣保罗住宅"
+  },
+  {
+    "rel_id": "rel-vkh-416b111b98",
+    "source": "units/building/casa-da-rua-santa-cruz",
+    "predicate": "instantiates",
+    "target": "units/concept/modernism-as-style",
+    "evidence": "Lira 视其矛盾为巴西现代主义在本地条件下以形式实现的例证"
+  },
+  {
+    "rel_id": "rel-vkh-a59995c539",
+    "source": "units/publication/intorno-all-architettura-moderna",
+    "predicate": "authored_by",
+    "target": "units/person/gregori-warchavchik",
+    "evidence": "沃彻维奇克 1925 年发表的现代建筑宣言文章"
+  },
+  {
+    "rel_id": "rel-vkh-3e94d37ef9",
+    "source": "units/publication/art-et-decoration",
+    "predicate": "has_subject",
+    "target": "units/concept/metal-furniture-as-emblem-of-modernity",
+    "evidence": "该刊是 1920 年代金属家具作为现代性象征这一论战的主要论坛"
+  },
+  {
+    "rel_id": "rel-vkh-f62a58f415",
+    "source": "units/concept/metal-furniture-as-emblem-of-modernity",
+    "predicate": "exemplified_by",
+    "target": "units/work/wassily-chair",
+    "evidence": "Breuer 1925 年全钢管俱乐部椅（后称 Vassily）被来源视为金属家具先例"
+  },
+  {
+    "rel_id": "rel-vkh-ad0e516742",
+    "source": "units/concept/metal-furniture-as-emblem-of-modernity",
+    "predicate": "exemplified_by",
+    "target": "units/work/bar-sous-le-toit",
+    "evidence": "Perriand 1927 年全金属酒吧项目在沙龙中突出，代表金属家具的现代性"
+  },
+  {
+    "rel_id": "rel-vkh-e3b83884aa",
+    "source": "units/procedure/silver-painted-wood-imitation-metal",
+    "predicate": "operationalizes",
+    "target": "units/concept/modernism-as-style",
+    "evidence": "以银漆伪装金属，使木家具获得现代主义外观，体现以风格而非材料技术实现现代性"
+  },
+  {
+    "rel_id": "rel-vkh-80ec67ce1a",
+    "source": "units/building/solar-do-unhao",
+    "predicate": "created_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "主持 1961–63 年修复与 MAM-BA 改造设计"
+  },
+  {
+    "rel_id": "rel-vkh-18d55f6bb4",
+    "source": "units/building/solar-do-unhao",
+    "predicate": "instantiates",
+    "target": "units/concept/restauracao-critica",
+    "evidence": "其修复准则明确以“批判性修复”为方法论"
+  },
+  {
+    "rel_id": "rel-vkh-fd1822adac",
+    "source": "units/building/sesc-fabrica-pompeia",
+    "predicate": "created_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "1977 年起主持工厂改造为 Sesc 文化体育中心"
+  },
+  {
+    "rel_id": "rel-vkh-7945182f88",
+    "source": "units/building/sesc-fabrica-pompeia",
+    "predicate": "instantiates",
+    "target": "units/concept/restauracao-critica",
+    "evidence": "沿用 Solar do Unhão 的修复方法与准则"
+  },
+  {
+    "rel_id": "rel-vkh-762c5394fc",
+    "source": "units/building/ladeira-da-misericordia",
+    "predicate": "created_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "1987 年主持该项目，Suzuki、Ferraz 合作"
+  },
+  {
+    "rel_id": "rel-vkh-30570b812f",
+    "source": "units/building/ladeira-da-misericordia",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/argamassa-armada",
+    "evidence": "以配筋砂浆预制板作为旧建筑的现代扶壁"
+  },
+  {
+    "rel_id": "rel-vkh-e6d613ee4e",
+    "source": "units/building/ladeira-da-misericordia",
+    "predicate": "instantiates",
+    "target": "units/concept/restauracao-como-projeto-de-arquitetura",
+    "evidence": "以当代结构介入历史中心，修复作为建筑设计"
+  },
+  {
+    "rel_id": "rel-vkh-214af92b74",
+    "source": "units/concept/restauracao-critica",
+    "predicate": "influenced_by",
+    "target": "units/person/renato-bonelli",
+    "evidence": "Bonelli 1959 年《Architettura e restauro》被 Bo Bardi 收藏并批注"
+  },
+  {
+    "rel_id": "rel-vkh-8d0a94ffa0",
+    "source": "units/concept/restauracao-critica",
+    "predicate": "influenced",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "Bo Bardi 自认其 Solar do Unhão 修复属于该理论潮流"
+  },
+  {
+    "rel_id": "rel-vkh-6e9b8925e6",
+    "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+    "predicate": "proposed_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "文章将这一修复观归于 Bo Bardi 的理论与实践"
+  },
+  {
+    "rel_id": "rel-vkh-82fe339581",
+    "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+    "predicate": "influenced_by",
+    "target": "units/concept/restauracao-critica",
+    "evidence": "其“修复即设计”以批判性修复为方法论基础"
+  },
+  {
+    "rel_id": "rel-vkh-2c2e3abbdc",
+    "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+    "predicate": "exemplified_by",
+    "target": "units/building/solar-do-unhao",
+    "evidence": "Solar do Unhão 是作者论证该主张的首要案例"
+  },
+  {
+    "rel_id": "rel-vkh-abfbb3b479",
+    "source": "units/concept/restauracao-como-projeto-de-arquitetura",
+    "predicate": "exemplified_by",
+    "target": "units/building/sesc-fabrica-pompeia",
+    "evidence": "Sesc Pompeia 把同一方法扩展到工业遗产"
+  },
+  {
+    "rel_id": "rel-vkh-08aa3232b8",
+    "source": "units/archive/criterio-restauracao-solar-do-unhao",
+    "predicate": "authored_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "1962 年为 Solar do Unhão 修复撰写的准则文件"
+  },
+  {
+    "rel_id": "rel-vkh-387e4c8566",
+    "source": "units/person/renato-bonelli",
+    "predicate": "influenced",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "其 1959 年著作被 Bo Bardi 收藏、题记并批注"
+  },
+  {
+    "rel_id": "rel-vkh-99b287a88d",
+    "source": "units/event/modernites-plurielles-1905-1970",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "展览在巴黎蓬皮杜中心举行"
+  },
+  {
+    "rel_id": "rel-vkh-0011691384",
+    "source": "units/event/modernites-plurielles-1905-1970",
+    "predicate": "has_subject",
+    "target": "units/culture/modernism",
+    "evidence": "以世界现代艺术史与“复数现代性”为展览主题"
+  },
+  {
+    "rel_id": "rel-vkh-888c592bdb",
+    "source": "units/event/modernites-plurielles-1905-1970",
+    "predicate": "instantiates",
+    "target": "units/concept/artificacao",
+    "evidence": "通过机构展览与收藏计划把巴西设计纳入艺术史叙事，是艺术化的具体操作"
+  },
+  {
+    "rel_id": "rel-vkh-4bd32c5b06",
+    "source": "units/institution/centre-pompidou",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "位于巴黎"
+  },
+  {
+    "rel_id": "rel-vkh-ad54225ed3",
+    "source": "units/person/patricia-phelps-de-cisneros",
+    "predicate": "member_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "MoMA 董事会成员，推动拉美艺术购藏与制度化"
+  },
+  {
+    "rel_id": "rel-vkh-6ac4dca0b2",
+    "source": "units/person/joaquim-tenreiro",
+    "predicate": "influenced_by",
+    "target": "units/person/le-corbusier",
+    "evidence": "拍卖目录称其异域风格受勒·柯布西耶启发"
+  },
+  {
+    "rel_id": "rel-vkh-8e97109b97",
+    "source": "units/publication/brazil-modern-2016",
+    "predicate": "has_subject",
+    "target": "units/culture/modernism",
+    "evidence": "以20世纪巴西现代主义家具为研究对象"
+  },
+  {
+    "rel_id": "rel-vkh-5bb1c0f565",
+    "source": "units/concept/design-coordination",
+    "predicate": "proposed_by",
+    "target": "units/person/fhk-henrion",
+    "evidence": "作者称“design co-ordination”术语源自 Henrion 与 Parkin 1967 年的著作（L23）"
+  },
+  {
+    "rel_id": "rel-vkh-5386798950",
+    "source": "units/concept/design-coordination",
+    "predicate": "proposed_by",
+    "target": "units/person/alan-parkin",
+    "evidence": "作者称“design co-ordination”术语源自 Henrion 与 Parkin 1967 年的著作（L23）"
+  },
+  {
+    "rel_id": "rel-vkh-a9739bde71",
+    "source": "units/person/fhk-henrion",
+    "predicate": "leader_of",
+    "target": "units/institution/henrion-design-associates",
+    "evidence": "Henrion 始终主持 HDA 的日常运营，是所有决策的枢纽（L53）"
+  },
+  {
+    "rel_id": "rel-vkh-820f6c139d",
+    "source": "units/person/alan-parkin",
+    "predicate": "member_of",
+    "target": "units/institution/henrion-design-associates",
+    "evidence": "来源称 Parkin 为 Henrion 的雇员（L45、L47）"
+  },
+  {
+    "rel_id": "rel-vkh-694ce487ad",
+    "source": "units/institution/henrion-design-associates",
+    "predicate": "instantiates",
+    "target": "units/concept/design-coordination",
+    "evidence": "HDA 以系统方法处理大规模设计协同项目，是设计协同的机构实例（L45–L51）"
+  },
+  {
+    "rel_id": "rel-vkh-af4c9c0723",
+    "source": "units/publication/design-coordination-and-corporate-image-1967",
+    "predicate": "authored_by",
+    "target": "units/person/fhk-henrion",
+    "evidence": "Henrion 与 Parkin 合著（L83）"
+  },
+  {
+    "rel_id": "rel-vkh-177b10a560",
+    "source": "units/publication/design-coordination-and-corporate-image-1967",
+    "predicate": "authored_by",
+    "target": "units/person/alan-parkin",
+    "evidence": "Henrion 与 Parkin 合著（L83）"
+  },
+  {
+    "rel_id": "rel-vkh-08ff6db759",
+    "source": "units/publication/design-coordination-and-corporate-image-1967",
+    "predicate": "has_subject",
+    "target": "units/concept/design-coordination",
+    "evidence": "书名即“设计协同”，作者称术语由此而来（L23）"
+  },
+  {
+    "rel_id": "rel-vkh-98998e5640",
+    "source": "units/publication/systematic-methods-in-design-coordination-1968",
+    "predicate": "authored_by",
+    "target": "units/person/fhk-henrion",
+    "evidence": "Henrion 与 Parkin 合著（L45、L85）"
+  },
+  {
+    "rel_id": "rel-vkh-b35c4f98ff",
+    "source": "units/publication/systematic-methods-in-design-coordination-1968",
+    "predicate": "authored_by",
+    "target": "units/person/alan-parkin",
+    "evidence": "Henrion 与 Parkin 合著（L45、L85）"
+  },
+  {
+    "rel_id": "rel-vkh-b3c547c3c0",
+    "source": "units/publication/systematic-methods-in-design-coordination-1968",
+    "predicate": "has_subject",
+    "target": "units/concept/design-coordination",
+    "evidence": "文章系统陈述设计协同的方法（L45、L51）"
+  },
+  {
+    "rel_id": "rel-vkh-4f38da98df",
+    "source": "units/publication/systematic-methods-in-design-coordination-1968",
+    "predicate": "published_by",
+    "target": "units/institution/design-and-industries-association",
+    "evidence": "文章发表于设计与产业协会 1967/8 年鉴（L45）"
+  },
+  {
+    "rel_id": "rel-vkh-e5936b999c",
+    "source": "units/concept/making-to-planning-shift",
+    "predicate": "exemplified_by",
+    "target": "units/institution/henrion-design-associates",
+    "evidence": "作者称 Henrion 典型体现了从制作到规划的转变，HDA 的政策以严格计划为营销工具（L59）"
+  },
+  {
+    "rel_id": "rel-vkh-7e7bef171f",
+    "source": "units/concept/making-to-planning-shift",
+    "predicate": "exemplified_by",
+    "target": "units/institution/design-research-unit",
+    "evidence": "Design Research Unit 的 Milner Gray 以手工制作与机器规划之别表述同一转变（L57）"
+  },
+  {
+    "rel_id": "rel-vkh-26740faf64",
+    "source": "units/institution/instituto-oswaldo-cruz",
+    "predicate": "part_of",
+    "target": "units/institution/fundacao-oswaldo-cruz",
+    "evidence": "IOC 是 Fiocruz 的下属研究所"
+  },
+  {
+    "rel_id": "rel-vkh-0cea7a0508",
+    "source": "units/building/pavilhao-mourisco",
+    "predicate": "part_of",
+    "target": "units/institution/fundacao-oswaldo-cruz",
+    "evidence": "帕维良位于 Fiocruz 曼吉尼奥斯园区，是其核心建筑"
+  },
+  {
+    "rel_id": "rel-vkh-67f96ca23f",
+    "source": "units/person/sergio-arouca",
+    "predicate": "leader_of",
+    "target": "units/institution/fundacao-oswaldo-cruz",
+    "evidence": "1985 年出任 Fiocruz 主席"
+  },
+  {
+    "rel_id": "rel-vkh-1707e0d582",
+    "source": "units/institution/nucleo-design-industrial-fiocruz",
+    "predicate": "part_of",
+    "target": "units/institution/fundacao-oswaldo-cruz",
+    "evidence": "Fiocruz 内部的设计与生产部门"
+  },
+  {
+    "rel_id": "rel-vkh-e16b615142",
+    "source": "units/institution/nucleo-design-industrial-fiocruz",
+    "predicate": "influenced_by",
+    "target": "units/person/sergio-arouca",
+    "evidence": "在 Arouca 的健康观与推动下设立"
+  },
+  {
+    "rel_id": "rel-vkh-a34cb06ce4",
+    "source": "units/institution/nucleo-design-industrial-fiocruz",
+    "predicate": "influenced_by",
+    "target": "units/person/gui-bonsieppe",
+    "evidence": "Gui Bonsiepe 提供在智利、阿根廷设立设计核心及创建 LBDI 的经验咨询"
+  },
+  {
+    "rel_id": "rel-vkh-ecf8fc9994",
+    "source": "units/work/linha-mobiliario-para-laboratorios",
+    "predicate": "created_by",
+    "target": "units/institution/nucleo-design-industrial-fiocruz",
+    "evidence": "由 Fiocruz 工业设计部门设计并组织生产"
+  },
+  {
+    "rel_id": "rel-vkh-3314e3c42d",
+    "source": "units/procedure/oficina-espaco-criacao-e-alegria",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/instituto-oswaldo-cruz",
+    "evidence": "在 IOC 实验室开发、应用并改进"
+  },
+  {
+    "rel_id": "rel-vkh-7ccc028541",
+    "source": "units/procedure/oficina-espaco-criacao-e-alegria",
+    "predicate": "operationalizes",
+    "target": "units/concept/promocao-da-saude",
+    "evidence": "以参与原则把健康促进落实到实验室环境规划中"
+  },
+  {
+    "rel_id": "rel-vkh-22f9f0ecc9",
+    "source": "units/concept/locating-design-cultures",
+    "predicate": "part_of",
+    "target": "units/concept/design-culture",
+    "evidence": "定位设计文化是 Julier 设计文化研究纲领中的地理分析框架"
+  },
+  {
+    "rel_id": "rel-vkh-e5b7b73702",
+    "source": "units/concept/locating-design-cultures",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 在演讲中提出以四个情境定位设计文化"
+  },
+  {
+    "rel_id": "rel-vkh-853d4a735d",
+    "source": "units/concept/locating-design-cultures",
+    "predicate": "influenced_by",
+    "target": "units/concept/actor-network-theory",
+    "evidence": "Julier 援引 ANT 说明人与物皆为行动者，故设计文化研究须同时观察人与物的“光泽”（patina）"
+  },
+  {
+    "rel_id": "rel-vkh-24378c0b2b",
+    "source": "units/concept/global-design-culture",
+    "predicate": "part_of",
+    "target": "units/concept/locating-design-cultures",
+    "evidence": "全球设计文化是 Julier 定位设计文化的四个情境之一"
+  },
+  {
+    "rel_id": "rel-vkh-bc7c1fcd34",
+    "source": "units/concept/global-design-culture",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 以品牌竞争与模板扩展界定全球设计文化"
+  },
+  {
+    "rel_id": "rel-vkh-821dd44814",
+    "source": "units/concept/global-design-culture",
+    "predicate": "influenced_by",
+    "target": "units/concept/globalisation",
+    "evidence": "全球设计文化与新自由主义全球化的去地点化想象相绑定"
+  },
+  {
+    "rel_id": "rel-vkh-8d594e463a",
+    "source": "units/concept/relational-design-culture",
+    "predicate": "part_of",
+    "target": "units/concept/locating-design-cultures",
+    "evidence": "关系设计文化是 Julier 定位设计文化的四个情境之一"
+  },
+  {
+    "rel_id": "rel-vkh-484bd5f699",
+    "source": "units/concept/relational-design-culture",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 以跨地点回应与分层说明关系设计文化"
+  },
+  {
+    "rel_id": "rel-vkh-9037297bf0",
+    "source": "units/concept/relational-design-culture",
+    "predicate": "influenced_by",
+    "target": "units/concept/transnationalisation",
+    "evidence": "关系设计文化关注设计与发展跨地点的流动与相互塑造"
+  },
+  {
+    "rel_id": "rel-vkh-2be14bd3af",
+    "source": "units/concept/intensive-design-culture",
+    "predicate": "part_of",
+    "target": "units/concept/locating-design-cultures",
+    "evidence": "密集设计文化是 Julier 定位设计文化的四个情境之一"
+  },
+  {
+    "rel_id": "rel-vkh-a72d808a82",
+    "source": "units/concept/intensive-design-culture",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 以伦敦设计中心与创意集群政策界定密集设计文化"
+  },
+  {
+    "rel_id": "rel-vkh-f167677270",
+    "source": "units/concept/local-design-culture",
+    "predicate": "part_of",
+    "target": "units/concept/locating-design-cultures",
+    "evidence": "地方设计文化是 Julier 定位设计文化的四个情境之一"
+  },
+  {
+    "rel_id": "rel-vkh-44cd134472",
+    "source": "units/concept/local-design-culture",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 以近距离阅读与混合方法界定地方设计文化"
+  },
+  {
+    "rel_id": "rel-vkh-538dae7a76",
+    "source": "units/concept/disembedding-of-design",
+    "predicate": "part_of",
+    "target": "units/concept/design-culture",
+    "evidence": "去嵌入批判是 Julier 设计文化研究纲领的出发点"
+  },
+  {
+    "rel_id": "rel-vkh-c553b95982",
+    "source": "units/concept/disembedding-of-design",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 以商品拜物教与次贷危机论证设计的去嵌入再现"
+  },
+  {
+    "rel_id": "rel-vkh-be67f63977",
+    "source": "units/concept/disembedding-of-design",
+    "predicate": "influenced_by",
+    "target": "units/concept/actor-network-theory",
+    "evidence": "其“人与物皆为行动者、物也有光泽”的论点与 ANT 相呼应"
+  },
+  {
+    "rel_id": "rel-vkh-b1a68ed148",
+    "source": "units/person/grace-lees-maffei",
+    "predicate": "proposer_of",
+    "target": "units/concept/rigorous-subjectivity",
+    "evidence": "与 Kjetil Fallan 共同提出严谨的主体性"
+  },
+  {
+    "rel_id": "rel-vkh-f620f44d58",
+    "source": "units/person/grace-lees-maffei",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/object-handling",
+    "evidence": "以博物馆与档案馆的物件操作作为《The Hand Book》的研究方法"
+  },
+  {
+    "rel_id": "rel-vkh-6ef50727b7",
+    "source": "units/person/grace-lees-maffei",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/creative-non-fiction-sensory-self",
+    "evidence": "以创意非虚构写作承载具身研究的主观与感官经验"
+  },
+  {
+    "rel_id": "rel-vkh-3f8a5d340f",
+    "source": "units/concept/embodied-research",
+    "predicate": "operationalized_by",
+    "target": "units/procedure/object-handling",
+    "evidence": "来源把物件操作作为具身研究在设计史中的具体方法"
+  },
+  {
+    "rel_id": "rel-vkh-298963e07f",
+    "source": "units/concept/rigorous-subjectivity",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "来源将其作为设计史写作应采纳的方法论立场"
+  },
+  {
+    "rel_id": "rel-vkh-2e6f43c373",
+    "source": "units/concept/rigorous-subjectivity",
+    "predicate": "operationalized_by",
+    "target": "units/procedure/creative-non-fiction-sensory-self",
+    "evidence": "作者以创意非虚构写作承载并表达主观的具身研究发现"
+  },
+  {
+    "rel_id": "rel-vkh-18ff5955a6",
+    "source": "units/concept/academic-writing-norms",
+    "predicate": "influenced",
+    "target": "units/person/grace-lees-maffei",
+    "evidence": "来源叙述该规范如何约束其具身研究写作：同事质疑、编辑要求删去第一人称"
   }
 ]

@@ -294,6 +294,36 @@
 - [阿莱西家族（Alessi family）](../../units/family/alessi-family.md) — 证据（意大利设计史学）
 - [意大利设计史学（Italian design historiography）](../../units/concept/italian-design-historiography.md) — 证据（意大利设计史学）
 
+- [协同设计（design co-ordination）](../../units/concept/design-coordination.md) — 证据（设计政策/设计文化/具身研究）
+- [企业版式规范（house style）](../../units/term/house-style.md) — 证据（设计政策/设计文化/具身研究）
+- [FHK 亨里昂（F. H. K. Henrion）](../../units/person/fhk-henrion.md) — 证据（设计政策/设计文化/具身研究）
+- [艾伦·帕金（Alan Parkin）](../../units/person/alan-parkin.md) — 证据（设计政策/设计文化/具身研究）
+- [亨里昂设计事务所（Henrion Design Associates, HDA）](../../units/institution/henrion-design-associates.md) — 证据（设计政策/设计文化/具身研究）
+- [《设计协同与企业形象》（Design Coordination and Corporate Image, 1967）](../../units/publication/design-coordination-and-corporate-image-1967.md) — 证据（设计政策/设计文化/具身研究）
+- [《设计协同的系统方法》（Systematic Methods in Design Co-ordination, 1968）](../../units/publication/systematic-methods-in-design-coordination-1968.md) — 证据（设计政策/设计文化/具身研究）
+- [从制作到计划的转变（making-to-planning shift）（Shift from making to planning）](../../units/concept/making-to-planning-shift.md) — 证据（设计政策/设计文化/具身研究）
+- [定位设计文化（设计文化的地理）（Locating Design Cultures）](../../units/concept/locating-design-cultures.md) — 证据（设计政策/设计文化/具身研究）
+- [全球设计文化（global design culture）](../../units/concept/global-design-culture.md) — 证据（设计政策/设计文化/具身研究）
+- [关系设计文化（relational design culture）](../../units/concept/relational-design-culture.md) — 证据（设计政策/设计文化/具身研究）
+- [密集设计文化（intensive design culture）](../../units/concept/intensive-design-culture.md) — 证据（设计政策/设计文化/具身研究）
+- [地方设计文化（local design culture）](../../units/concept/local-design-culture.md) — 证据（设计政策/设计文化/具身研究）
+- [设计的去嵌入（disembedding of design）](../../units/concept/disembedding-of-design.md) — 证据（设计政策/设计文化/具身研究）
+- [格蕾丝·李斯-马费伊（Grace Lees-Maffei）](../../units/person/grace-lees-maffei.md) — 证据（设计政策/设计文化/具身研究）
+- [具身研究（embodied research）](../../units/concept/embodied-research.md) — 证据（设计政策/设计文化/具身研究）
+- [物件操作（object handling，作为研究方法）](../../units/procedure/object-handling.md) — 证据（设计政策/设计文化/具身研究）
+- [严谨的主体性（rigorous subjectivity）](../../units/concept/rigorous-subjectivity.md) — 证据（设计政策/设计文化/具身研究）
+- [学术写作规范（客观性与第三人称）（academic writing norms）](../../units/concept/academic-writing-norms.md) — 证据（设计政策/设计文化/具身研究）
+- [创意非虚构写作（书写感官自我）（creative non-fiction writing for the sensory self）](../../units/procedure/creative-non-fiction-sensory-self.md) — 证据（设计政策/设计文化/具身研究）
+
+- [奥斯瓦尔多·克鲁兹基金会（Oswaldo Cruz Foundation, Fiocruz）](../../units/institution/fundacao-oswaldo-cruz.md) — 证据（设计介入健康）
+- [奥斯瓦尔多·克鲁兹研究所（Instituto Oswaldo Cruz, IOC）](../../units/institution/instituto-oswaldo-cruz.md) — 证据（设计介入健康）
+- [曼吉尼奥斯城堡（Pavilhão Mourisco）](../../units/building/pavilhao-mourisco.md) — 证据（设计介入健康）
+- [塞尔吉奥·阿罗卡（Sergio Arouca）](../../units/person/sergio-arouca.md) — 证据（设计介入健康）
+- [Fiocruz 工业设计核心（Núcleo de Design Industrial da Fiocruz）](../../units/institution/nucleo-design-industrial-fiocruz.md) — 证据（设计介入健康）
+- [Fiocruz 实验室家具系列（Linha de Mobiliário para Laboratórios）](../../units/work/linha-mobiliario-para-laboratorios.md) — 证据（设计介入健康）
+- [“空间、创造与欢乐”工作坊（Espaço, Criação e Alegria）](../../units/procedure/oficina-espaco-criacao-e-alegria.md) — 证据（设计介入健康）
+- [健康促进（Health Promotion / promoção da saúde）](../../units/concept/promocao-da-saude.md) — 证据（设计介入健康）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

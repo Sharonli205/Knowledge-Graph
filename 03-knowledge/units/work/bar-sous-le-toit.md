@@ -51,3 +51,6 @@ location: "Paris"
 **与place**
 - `located_at`（出）：[巴黎（paris）](../place/paris.md)。位于巴黎她与丈夫的公寓
 
+**与concept**
+- `exemplified_by`（入）：[金属家具作为现代性象征](../concept/metal-furniture-as-emblem-of-modernity.md)。Perriand 1927 年全金属酒吧项目在沙龙中突出，代表金属家具的现代性
+

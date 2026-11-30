@@ -1,0 +1,847 @@
+{
+  "batch": "bo-bardi-experiencia-restauracao-brasil-batch1",
+  "source_ids": [
+    "bo-bardi-experiencia-restauracao-brasil"
+  ],
+  "items": [
+    {
+      "slug": "solar-do-unhao",
+      "title_zh": "乌尼昂庄园（Solar do Unhão）",
+      "name_en": "Solar do Unhão",
+      "type": "building",
+      "sub_type": "civic",
+      "aliases": [
+        "Solar do Unhão",
+        "乌尼昂庄园",
+        "Solar do Unhão complex"
+      ],
+      "location": "Salvador, Bahia, Brazil",
+      "description_zh": "萨尔瓦多海滨的历史庄园建筑群。Lina Bo Bardi 在 1961–63 年主持其修复与适应性改造，将其转为巴伊亚现代艺术博物馆（MAM-BA），1963 年 3 月开馆。她把屋顶群、海军木工传统与海景视为一个整体，主张对现存物给予“最谨慎而严格的尊重”，只替换朽坏材料；新增楼梯作为“当下的印记”，并拒绝复制 Iphan 所期待的殖民色彩。",
+      "description_en": "A historic estate complex on the Salvador waterfront, restored and adapted by Lina Bo Bardi in 1961–63 as the Museum of Modern Art of Bahia, inaugurated in March 1963. Her criteria demanded the strictest respect for what exists, replacing only deteriorated materials, while a new staircase marked the present.",
+      "body": [
+        {
+          "field": "建筑名",
+          "value": "Solar do Unhão"
+        },
+        {
+          "field": "类型",
+          "value": "历史庄园／博物馆"
+        },
+        {
+          "field": "地点",
+          "value": "巴西萨尔瓦多（Bahia）"
+        },
+        {
+          "field": "修复时间",
+          "value": "1961–1963"
+        },
+        {
+          "field": "修复建筑师",
+          "value": "Lina Bo Bardi"
+        },
+        {
+          "field": "现功能",
+          "value": "巴伊亚现代艺术博物馆（MAM-BA）"
+        }
+      ],
+      "context": "文章以 Solar do Unhão 作为 Bo Bardi 修复实践的起点，称其 1962 年准则文件清楚阐明了她的方法原则。",
+      "controversy": "修复中的色彩与细部处理遭 Iphan 技术人员批评；Lúcio Costa 建议给予她全权，Rodrigo Melo Franco de Andrade 也要求以“tacto afinado”对待她。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用多段篇幅讨论其修复年代、方法、空间判断、色彩争议与开馆，是 Bo Bardi 修复实践的核心对象。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "修复与用途",
+          "span": "L143",
+          "quote": "A restauração do Solar do Unhão, em que Lina Bo Bardi projeta a adaptação do espaço para implantação do Museu de Arte Moderna da Bahia (Mamb), em Salvador, é explicada e defendida num documento raro no âmbito da intervenção arquitetônica no Brasil por sua clareza e pela explicitação de seus princípios metodológicos.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "修复年代",
+          "span": "L180",
+          "quote": "Durante a restauração do Solar do Unhão (1961-3), apesar dos enfrentamentos com a direção local do então Dphan, as deferências ao trabalho da arquiteta não são pequenas.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "开馆",
+          "span": "L200",
+          "quote": "o desenvolvimento do projeto de restauração e adaptação do Solar do Unhão para abrigar o Museu de Arte Moderna, inaugurado em março de 1963",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "建筑特征",
+          "span": "L241",
+          "quote": "O Solar do Unhão é caracterizado por Lina Bo Bardi (1962) como documento arquitetônico ligado à expressão da cidade de Salvador.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "建筑特征",
+          "span": "L241",
+          "quote": "Diz que a “massa dos telhados” do edifício principal e dos galpões mais singelos formam um espaço harmonioso, marcante na paisagem à beira-mar da cidade.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "修复准则",
+          "span": "L246",
+          "quote": "tem que ser o mais cauteloso e rigoroso respeito pelo que existe. Conservação do monumento como é, limitando-se o trabalho, a uma substituição de materiais deteriorados, respeitadas todas as características deles",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "设计策略",
+          "span": "L248",
+          "quote": "O projeto propõe, no casarão, a remoção da antiga escada e a construção de uma nova. Essa escada simboliza a intervenção realizada por Lina Bo Bardi, é a marca do presente.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "争议",
+          "span": "L253",
+          "quote": "Parte dessas decisões não agradou aos técnicos do Iphan.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/lina-bo-bardi",
+          "note": "主持 1961–63 年修复与 MAM-BA 改造设计"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/restauracao-critica",
+          "note": "其修复准则明确以“批判性修复”为方法论"
+        }
+      ]
+    },
+    {
+      "slug": "sesc-fabrica-pompeia",
+      "title_zh": "Sesc 庞培亚工厂（Sesc Fábrica Pompeia）",
+      "name_en": "Sesc Fábrica Pompeia",
+      "type": "building",
+      "sub_type": "industrial",
+      "aliases": [
+        "Sesc Fábrica Pompeia",
+        "Sesc Pompeia",
+        "Sesc 庞培亚工厂"
+      ],
+      "location": "São Paulo, Brazil",
+      "description_zh": "圣保罗 Pompéia 区的旧工厂建筑群，Lina Bo Bardi 自 1977 年起将其改造为 Sesc 文化体育中心：1982 年工厂部分启用，1986 年体育部分落成。她把这座采用 Hennebique 混凝土结构的工业建筑视为圣保罗 1920–30 年代工业化的文献，保留基本要素、去除历年附加物，并以新的混凝土体量与“洞穴”开口介入。她强调这里没有“旧”与“新”之分，“一切都是当下”。",
+      "description_en": "A former factory complex in São Paulo's Pompéia district, converted by Lina Bo Bardi from 1977 into a Sesc cultural and sports centre (factory opened 1982, sports wing 1986). She treated the Hennebique concrete structure as a document of São Paulo's industrialization and insisted that there was no old/new divide: everything is present.",
+      "body": [
+        {
+          "field": "建筑名",
+          "value": "Sesc Fábrica Pompeia"
+        },
+        {
+          "field": "类型",
+          "value": "工业建筑／文化中心"
+        },
+        {
+          "field": "地点",
+          "value": "巴西圣保罗（Pompéia）"
+        },
+        {
+          "field": "改造时间",
+          "value": "1977–1986"
+        },
+        {
+          "field": "建筑师",
+          "value": "Lina Bo Bardi"
+        },
+        {
+          "field": "结构",
+          "value": "Hennebique 钢筋混凝土体系"
+        },
+        {
+          "field": "业主",
+          "value": "Sesc"
+        }
+      ],
+      "context": "文章把 Sesc Pompeia 作为 Bo Bardi 将 Solar do Unhão 方法应用于工业遗产的案例，并用以说明她对“旧／新”与时间连续性的态度。",
+      "controversy": "项目动工时工厂尚未列入保护名录；文章认为正是 Bo Bardi 的干预赋予建筑价值，其后该建筑于 2009 年被 Compresp、2015 年被 Iphan 列为遗产。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出改造起止、分期启用、结构体系、修复准则、时间观与后续保护状态，构成多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "改造时间",
+          "span": "L261",
+          "quote": "É seguindo os mesmos princípios que a arquiteta projeta o Museu para o Instituto Butantan, em 1968, e depois o conjunto do Sesc Fábrica Pompeia, em 1977. A cidadela do Sesc tem início em 1977 e é concluída quase dez anos depois. Em 1982 é inaugurada a fábrica e, em 1986, a parte esportiva.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "修复方法",
+          "span": "L271",
+          "quote": "Segundo Bardi, o método e o plano a ser aplicado são os mesmos do Solar do Unhão.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "工业遗产",
+          "span": "L271",
+          "quote": "A novidade é que se trata de um conjunto industrial, testemunho do processo de industrialização que ocorre na cidade de São Paulo entre os anos 1920 e 1930.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "结构",
+          "span": "L271",
+          "quote": "Único porque ela e sua equipe identificam na antiga fábrica a aplicação de um sistema estrutural em concreto denominado Hennebique, que foi um dos primeiros a ser explorado comercialmente em larga escala.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "修复准则",
+          "span": "L285",
+          "quote": "foram conservados os elementos essenciais, que no nosso caso são elementos de documento da industrialização no Brasil, em São Paulo, especialmente no caso da Pompéia, bastante interessantes na estrutura elegante, cujo projeto é inspirado a Manchester e a industrialização inglesa, que começou no século XIX na Europa e no Brasil no século XX.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "时间观",
+          "span": "L293",
+          "quote": "entende que é importante não enfatizar que há um espaço “velho” e um “novo”. Tudo é novo, tudo é presente. “É hoje.” O relevante “é compreender que a vida é uma continuidade”.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "保护状态",
+          "span": "L53",
+          "quote": "Atualmente a obra é tombada pelo Conselho Municipal de Preservação do Patrimônio Histórico de São Paulo (Compresp), em 2009; pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan), em 2015",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/lina-bo-bardi",
+          "note": "1977 年起主持工厂改造为 Sesc 文化体育中心"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/restauracao-critica",
+          "note": "沿用 Solar do Unhão 的修复方法与准则"
+        }
+      ]
+    },
+    {
+      "slug": "ladeira-da-misericordia",
+      "title_zh": "慈悲坡道修复工程（Ladeira da Misericórdia）",
+      "name_en": "Ladeira da Misericórdia",
+      "type": "building",
+      "sub_type": "other",
+      "aliases": [
+        "Ladeira da Misericórdia",
+        "慈悲坡道",
+        "Ladeira da Misericórdia project"
+      ],
+      "location": "Salvador, Bahia, Brazil",
+      "description_zh": "萨尔瓦多历史中心的一段坡道及十八世纪民居群。Lina Bo Bardi 在 1980 年代受聘主持历史中心复兴计划，1987 年开展 Ladeira da Misericórdia 项目；Marcelo Suzuki、Marcelo Ferraz 合作，Lelé（João Filgueiras Lima）负责配筋砂浆与预制结构。她用预制配筋砂浆板作为旧建筑的现代扶壁，使十八世纪民居得以保留并改为社会住宅，新结构以自身的结构与时代明确区别于历史部分。",
+      "description_en": "A slope and ensemble of eighteenth-century houses in Salvador's historic centre, rehabilitated by Lina Bo Bardi in 1987 with Marcelo Suzuki, Marcelo Ferraz and structural specialist Lelé. Prefabricated reinforced-mortar panels act as modern buttresses that keep the old houses standing and convert them into social housing, while declaring their own present-day structure.",
+      "body": [
+        {
+          "field": "项目名",
+          "value": "Ladeira da Misericórdia"
+        },
+        {
+          "field": "类型",
+          "value": "历史城区修复／城市更新"
+        },
+        {
+          "field": "地点",
+          "value": "巴西萨尔瓦多（Bahia）"
+        },
+        {
+          "field": "时间",
+          "value": "1987–1989"
+        },
+        {
+          "field": "建筑师",
+          "value": "Lina Bo Bardi、Marcelo Suzuki、Marcelo Ferraz"
+        },
+        {
+          "field": "结构顾问",
+          "value": "João Filgueiras Lima（Lelé）"
+        },
+        {
+          "field": "技术",
+          "value": "配筋砂浆预制板（argamassa armada）"
+        },
+        {
+          "field": "功能",
+          "value": "历史建筑加固与社会住宅"
+        }
+      ],
+      "context": "文章以该项目说明 Bo Bardi 如何用当代预制结构介入历史中心，并把修复与社会住宅、当地居民的生活联系起来。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出项目年代、合作者、结构技术、修复原则、社会住宅用途与理论意涵，论述集中。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "项目时间",
+          "span": "L305",
+          "quote": "No início da década de 1980, já com mais de 70 anos, Lina Bo Bardi volta à Bahia, convidada a conduzir o plano de requalificação da área central de Salvador. Entre os projetos que ela realiza está o da Ladeira da Misericórdia, de 1987.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "合作者",
+          "span": "L318",
+          "quote": "Nesse projeto colaboram com Lina Bo Bardi os arquitetos Marcelo Suzuki e Marcelo Ferraz, e participa João Filgueiras Lima (Lelé), como especialista em estruturas em argamassa armada e pré-fabricação.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "新结构",
+          "span": "L318",
+          "quote": "O “novo” na Ladeira da Misericórdia está presente na estrutura, na forma de empenas em argamassa armada com uma expressividade simples e elementar, mas marcante.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "结构策略",
+          "span": "L328",
+          "quote": "As placas em argamassa armada, que funcionarão como contrafortes de uma catedral medieval, são o elemento contemporâneo, estruturalmente decisivo, utilizado em estado bruto e que possibilita a permanência dos edifícios antigos.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "修复原则",
+          "span": "L330",
+          "quote": "O que estamos procurando na recuperação do Centro Histórico da Bahia é justamente um marco moderno, respeitando rigorosamente os princípios da restauração histórica tradicional.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "社会功能",
+          "span": "L336",
+          "quote": "cuja exigência principal é a recuperação de casarões do século XVIII para oferecer habitações de interesse social, que abrigarão a população já residente.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "理论意涵",
+          "span": "L336",
+          "quote": "Os contrafortes são, como a cultura popular e o primitivismo, “a fonte pura de um novo começo”.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/lina-bo-bardi",
+          "note": "1987 年主持该项目，Suzuki、Ferraz 合作"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/argamassa-armada",
+          "note": "以配筋砂浆预制板作为旧建筑的现代扶壁"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/restauracao-como-projeto-de-arquitetura",
+          "note": "以当代结构介入历史中心，修复作为建筑设计"
+        }
+      ]
+    },
+    {
+      "slug": "restauracao-critica",
+      "title_zh": "批判性修复（Restauração crítica）",
+      "name_en": "Restauração crítica (critical restoration)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "Restauração crítica",
+        "批判性修复",
+        "critical restoration"
+      ],
+      "location": "",
+      "description_zh": "二战后在意大利发展起来的修复理论，Lina Bo Bardi 明确将其作为 Solar do Unhão 修复的方法论依据，而非浪漫主义、科学或文献学方法。它不排斥文献考证与历史重构，但只把它们当作“方法”而非目的；核心是对纪念碑作为“诗学”的绝对尊重，不把纪念碑制成标本，而是最大限度使其融入现代生活。文章指出，这种理论自觉在当时的巴西 Iphan 传统中并不常见。",
+      "description_en": "A post-Second-World-War Italian restoration theory that Lina Bo Bardi explicitly adopted for the Solar do Unhão, rejecting romantic, scientific and philological methods as ends in themselves. It demands absolute respect for the monument's 'poetics' and seeks to integrate it into modern life rather than embalm it.",
+      "body": [
+        {
+          "field": "名称",
+          "value": "Restauração crítica（批判性修复）"
+        },
+        {
+          "field": "类型",
+          "value": "修复理论"
+        },
+        {
+          "field": "起源",
+          "value": "二战后意大利"
+        },
+        {
+          "field": "代表理论家",
+          "value": "Roberto Pane、Renato Bonelli、Cesare Brandi"
+        },
+        {
+          "field": "Lina 的立场",
+          "value": "公开自认属于批判性修复"
+        },
+        {
+          "field": "在巴西的位置",
+          "value": "与 Iphan 依循 1931 年雅典修复宪章的传统不同"
+        }
+      ],
+      "context": "文章用该理论解释 Bo Bardi 在 Solar do Unhão 准则文件中的方法选择，并讨论其意大利来源与巴西接受语境。",
+      "controversy": "有学者（Simona Salvo）认为 Bo Bardi 的作品无法证明清晰的修复理论归属；作者则认为其藏书批注支持意大利战后修复理论的影响。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对理论内容、方法边界、意大利谱系及其在巴西的罕见性有连续论述。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "方法选择",
+          "span": "L158",
+          "quote": "A arquiteta explica que não utilizará como metodologia para restauração nem o “método romântico”, nem o “científico” ou “filológico”, dado que ambos estavam conceitualmente superados pela “restauração crítica” que, a partir da II Guerra Mundial foi praticada e desenvolvida na Itália.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "原则",
+          "span": "L160",
+          "quote": "não exclui a pesquisa filológica como metodologia, assim como não exclui o estudo duma provável (ou prováveis) reconstitui ção histórica, mas somente como fato de “método” e não como fim.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "原则",
+          "span": "L162",
+          "quote": "O critério da “restauração crítica” tem por base o respeito absoluto por tudo aquilo que o monumento, ou o conjunto representam como “poética” dentro da interpretação moderna da continuidade histórica, procurando não embalsamar o monumento, mas integrá-lo ao máximo na vida moderna.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "巴西语境",
+          "span": "L164",
+          "quote": "A autofiliação de Lina Bo Bardi à teoria da restauração crítica é, como mencionado, um fato incomum no Brasil, na medida em que os arquitetos do Iphan estabeleceram procedimentos técnicos para dar identidade a um determinado conjunto de bens, seguindo sobretudo os preceitos da Carta de Atenas do Restauro, 1931.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "理论谱系",
+          "span": "L164",
+          "quote": "na Itália há alguns teóricos que escrevem sobre a metodologia, dentre os quais os mais conhecidos são Roberto Pane, Renato Bonelli e Cesare Brandi.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "person/renato-bonelli",
+          "note": "Bonelli 1959 年《Architettura e restauro》被 Bo Bardi 收藏并批注"
+        },
+        {
+          "predicate": "influenced",
+          "target": "person/lina-bo-bardi",
+          "note": "Bo Bardi 自认其 Solar do Unhão 修复属于该理论潮流"
+        }
+      ]
+    },
+    {
+      "slug": "restauracao-como-projeto-de-arquitetura",
+      "title_zh": "修复作为建筑项目（Restauração como projeto de arquitetura）",
+      "name_en": "Restauração como projeto de arquitetura",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Restauração como projeto de arquitetura",
+        "修复作为建筑项目",
+        "restoration as architectural design"
+      ],
+      "location": "",
+      "description_zh": "文章的核心论点：Bo Bardi 把修复从保护机构的专门活动转化为建筑师的设计活动与文化行动。她不是在既有建筑上添加风格，而是以修复作为建筑设计，赋予其社会责任与人类学维度；修复因此也是艺术，必须拒绝制造历史赝品，并重建建筑与周围社群的身份联系。",
+      "description_en": "The article's central argument: Bo Bardi turned restoration from a preserve-agency specialty into an architect's design activity and cultural action. Restoration is architectural design, a social and anthropological responsibility, and an art that must refuse historical fakes.",
+      "body": [
+        {
+          "field": "名称",
+          "value": "修复作为建筑项目"
+        },
+        {
+          "field": "类型",
+          "value": "修复原则／主张"
+        },
+        {
+          "field": "提出者",
+          "value": "Lina Bo Bardi（据本文作者阐释）"
+        },
+        {
+          "field": "核心",
+          "value": "修复即建筑设计，而非仅技术干预"
+        },
+        {
+          "field": "伦理",
+          "value": "拒绝历史赝品，面向周围社群"
+        },
+        {
+          "field": "来源判断",
+          "value": "作者认为这是她在巴西建筑文化中的独特贡献"
+        }
+      ],
+      "context": "文章开篇即提出这一论点，并在 Solar do Unhão、Sesc Pompeia 与 Ladeira da Misericórdia 等案例中反复论证。",
+      "controversy": "文章承认 Bo Bardi 不明确交代理论来源、也非严格意义的“修复专家”，因此其归属常被讨论。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以明确命题形式反复陈述该主张，并把它作为全文的分析框架。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "主张",
+          "span": "L31",
+          "quote": "Mais do que qualquer outro profissional de sua geração, a arquiteta introduz no âmbito da cultura arquitetônica brasileira a restauração ou mais precisamente o projeto de restauro como parte da atividade projetual.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "主张",
+          "span": "L31",
+          "quote": "A restauração deixa de ser exclusivamente uma atividade articulada aos órgãos de preservação e passa a ser uma ação cultural do arquiteto, provendo nossas cidades de espaços novos, qualificados e que guardam e atualizam as memórias de tempos passados.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "实践方式",
+          "span": "L237",
+          "quote": "Lina Bo Bardi não explicita suas fontes de informação e os critérios que utiliza. Não é uma teórica, mas como arquiteta se filia à corrente da “restauração crítica”; como arquiteta interpreta a teoria e a aplica de forma única, sem amarras.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "定义",
+          "span": "L239",
+          "quote": "Lina propõe o restauro como projeto de arquitetura, como ato de responsabilidade social em sua dimensão antropológica, valorizando as origens, os desenvolvimentos físico, material e cultural, as características étnicas, costumes sociais e crenças.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "伦理",
+          "span": "L229",
+          "quote": "Considerando que restauro é projeto de arquitetura e é arte, rejeita a perspectiva de fabricar falsos históricos e busca estabelecer ou valorizar a identidade do bem com a comunidade que o cerca.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/lina-bo-bardi",
+          "note": "文章将这一修复观归于 Bo Bardi 的理论与实践"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "concept/restauracao-critica",
+          "note": "其“修复即设计”以批判性修复为方法论基础"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "building/solar-do-unhao",
+          "note": "Solar do Unhão 是作者论证该主张的首要案例"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "building/sesc-fabrica-pompeia",
+          "note": "Sesc Pompeia 把同一方法扩展到工业遗产"
+        }
+      ]
+    },
+    {
+      "slug": "criterio-restauracao-solar-do-unhao",
+      "title_zh": "《乌尼昂庄园修复准则》（Critério proposto para a restauração do “Solar do Unhão”）",
+      "name_en": "Critério proposto para a restauração do “Solar do Unhão”",
+      "type": "archive",
+      "sub_type": "document",
+      "aliases": [
+        "Critério proposto para a restauração do Solar do Unhão",
+        "乌尼昂庄园修复准则",
+        "Solar do Unhão restoration criteria"
+      ],
+      "location": "Arquivo da 7a SR IPHAN, Salvador, Brazil",
+      "description_zh": "Lina Bo Bardi 1962 年撰写的 Solar do Unhão 修复准则，藏于萨尔瓦多 Iphan 第 7 区档案。文章称其为巴西建筑干预领域少见的、清楚阐明方法原则的文献：它先论证庄园的建筑价值与风格和谐，说明不采用浪漫主义、科学或文献学方法，而归入“批判性修复”，并提出对现存物最谨慎严格的尊重、只替换朽坏材料等准则。",
+      "description_en": "Lina Bo Bardi's 1962 restoration criteria for the Solar do Unhão, held in the 7th Regional Office archive of IPHAN in Salvador. The article calls it a rare Brazilian document that explicitly sets out methodological principles, adopting critical restoration and demanding strict respect for existing fabric.",
+      "body": [
+        {
+          "field": "文献名",
+          "value": "Critério proposto para a restauração do “Solar do Unhão”"
+        },
+        {
+          "field": "类型",
+          "value": "修复准则（打字稿）"
+        },
+        {
+          "field": "作者",
+          "value": "Lina Bo Bardi"
+        },
+        {
+          "field": "年代",
+          "value": "1962"
+        },
+        {
+          "field": "藏地",
+          "value": "Arquivo da 7a SR IPHAN, Salvador"
+        },
+        {
+          "field": "修复对象",
+          "value": "Solar do Unhão"
+        }
+      ],
+      "context": "文章把它作为理解 Bo Bardi 修复方法的首要一手文献，并通过它与 Iphan 技术人员的往来文件还原当时的争论。",
+      "controversy": "文件中的色彩与细部决定引发 Iphan 第二区技术人员不满，他们要求补充“文献学性质”的前期研究。",
+      "admission": {
+        "role": "source_document",
+        "reason": "来源对该文件的书目信息、收藏地、内容结构与历史作用有直接陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "书目",
+          "span": "L358",
+          "quote": "BARDI, Lina Bo. Critério proposto para a restauração do “Solar do Unhão”. Arquivo da 7a SR IPHAN, Salvador, 1962.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "文献性质",
+          "span": "L143",
+          "quote": "é explicada e defendida num documento raro no âmbito da intervenção arquitetônica no Brasil por sua clareza e pela explicitação de seus princípios metodológicos",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "内容",
+          "span": "L156",
+          "quote": "Lina Bo Bardi inicia o documento ressaltando a relevância arquitetônica do conjunto do Solar do Unhão e sua harmonia estilística.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "准则",
+          "span": "L246",
+          "quote": "tem que ser o mais cauteloso e rigoroso respeito pelo que existe. Conservação do monumento como é, limitando-se o trabalho, a uma substituição de materiais deteriorados, respeitadas todas as características deles",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "机构争议",
+          "span": "L257",
+          "quote": "Sabe-se que durante o processo os técnicos do Segundo Distrito tentaram inserir alterações no projeto.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/lina-bo-bardi",
+          "note": "1962 年为 Solar do Unhão 修复撰写的准则文件"
+        }
+      ]
+    },
+    {
+      "slug": "renato-bonelli",
+      "title_zh": "雷纳托·博内利（Renato Bonelli）",
+      "name_en": "Renato Bonelli",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": [
+        "Renato Bonelli",
+        "雷纳托·博内利"
+      ],
+      "location": "Italy",
+      "description_zh": "意大利修复理论家，文章将他列为意大利修复方法讨论中最知名的理论家之一，与 Roberto Pane、Cesare Brandi 并列。其《Architettura e restauro》（威尼斯：Neri Pozza，1959）在 Bo Bardi 藏书中被发现，扉页有“Lina Bo Bardi, Milano, Dic. '59”题记，前两章留有她的批注。书中主张超越文献学主义，重新审视 1943–45 年间形成的修复理论。",
+      "description_en": "Italian restoration theorist, named by the article alongside Roberto Pane and Cesare Brandi among Italy's best-known writers on restoration method. His Architettura e restauro (Venice: Neri Pozza, 1959) was found in Bo Bardi's library, inscribed and annotated by her.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "修复理论家"
+        },
+        {
+          "field": "国籍",
+          "value": "意大利"
+        },
+        {
+          "field": "代表作",
+          "value": "Architettura e restauro（1959）"
+        },
+        {
+          "field": "出版",
+          "value": "威尼斯：Neri Pozza"
+        },
+        {
+          "field": "与 Lina 的关系",
+          "value": "藏书、题记与批注"
+        }
+      ],
+      "context": "文章通过 Bo Bardi 藏书中的题记与批注，论证其修复准则与意大利战后修复理论的具体联系。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源给出其理论家身份、代表著作、出版信息以及 Bo Bardi 对其著作的阅读与批注。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "身份",
+          "span": "L164",
+          "quote": "na Itália há alguns teóricos que escrevem sobre a metodologia, dentre os quais os mais conhecidos são Roberto Pane, Renato Bonelli e Cesare Brandi.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "著作",
+          "span": "L198",
+          "quote": "foi encontrado o livro Architettura e restauro, escrito por Renato Bonelli",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "出版",
+          "span": "L198",
+          "quote": "publicado em 1959 pela editora Neri Pozza (Veneza)",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "著作主旨",
+          "span": "L209",
+          "quote": "O livro pretende, como explica Renato Bonelli (1959), revisar as teorias produzidas no final da II Guerra Mundial",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "论点",
+          "span": "L215",
+          "quote": "Bonelli diz que para “realizar a abertura cultural mais ampla possível, deve-se completar a superação do filologismo”.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "与 Lina 的关系",
+          "span": "L215",
+          "quote": "As anotações no livro, feitas por Lina Bo Bardi, estão concentradas nos dois primeiros capítulos: “O restauro como forma de cultura” e “Princípio e Métodos no restauro de monumentos”.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "person/lina-bo-bardi",
+          "note": "其 1959 年著作被 Bo Bardi 收藏、题记并批注"
+        }
+      ]
+    },
+    {
+      "slug": "argamassa-armada",
+      "title_zh": "配筋砂浆预制技术（Argamassa armada）",
+      "name_en": "Argamassa armada (reinforced mortar)",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "aliases": [
+        "Argamassa armada",
+        "配筋砂浆",
+        "ferro cimento",
+        "reinforced mortar"
+      ],
+      "location": "",
+      "description_zh": "由 João Filgueiras Lima（Lelé）当时开发的配筋砂浆（ferro cimento）预制技术，以低成本、高强度、非“模仿修复”的方式介入历史建筑。Bo Bardi 在 Ladeira da Misericórdia 用它制作预制板，作为十八世纪民居的现代扶壁，使旧建筑得以保留；新结构与历史部分在结构和时代上明确区分，用于废墟无法再修复的空隙或新建部分。",
+      "description_en": "A low-cost, high-strength prefabricated reinforced-mortar (ferro cimento) technique then being developed by João Filgueiras Lima (Lelé). At Ladeira da Misericórdia Bo Bardi used precast panels as modern buttresses for eighteenth-century houses, keeping the old fabric standing.",
+      "body": [
+        {
+          "field": "名称",
+          "value": "Argamassa armada（配筋砂浆／ferro cimento）"
+        },
+        {
+          "field": "类型",
+          "value": "建造技术"
+        },
+        {
+          "field": "开发者",
+          "value": "João Filgueiras Lima（Lelé）"
+        },
+        {
+          "field": "应用",
+          "value": "Ladeira da Misericórdia（1987–89）"
+        },
+        {
+          "field": "特点",
+          "value": "低成本、高强度、预制、与历史部分可区分"
+        },
+        {
+          "field": "用途",
+          "value": "旧建筑加固、空隙处新建"
+        }
+      ],
+      "context": "文章把它作为 Bo Bardi 在历史中心修复中解决“低成本、高抵抗、不模仿旧修复”需求的关键技术。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该技术的开发者、性能要求、结构用途、适用范围与设计原则有多条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "技术选择",
+          "span": "L326",
+          "quote": "E foi na tecnologia da argamassa armada ou do ferro cimento, como ela chamava, que estava sendo desenvolvida naquele momento pelo Lelé, pelo João Filgueiras Lima.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "性能要求",
+          "span": "L326",
+          "quote": "encontrar um instrumento, uma metodologia de trabalho, uma forma de intervir que fosse ao mesmo tempo de baixo custo, de alta resistência e que não procurasse macaquear o restauro.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "结构用途",
+          "span": "L328",
+          "quote": "As placas em argamassa armada, que funcionarão como contrafortes de uma catedral medieval, são o elemento contemporâneo, estruturalmente decisivo, utilizado em estado bruto e que possibilita a permanência dos edifícios antigos.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "原则",
+          "span": "L332",
+          "quote": "Será um sistema de pré-moldados, perfeitamente distinto da parte histórica, que será denunciado pela sua estrutura e seu tempo atual. Não vamos mexer em nada, mas vamos mexer em tudo.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "适用范围",
+          "span": "L340",
+          "quote": "Marcelo Suzuki esclarece que a nova tecnologia da argamassa armada deveria ser utilizada em espaços vazios ou em locais em que as ruínas não pudessem mais ser restauradas.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "bo-bardi-experiencia-restauracao-brasil",
+          "field": "用途",
+          "span": "L340",
+          "quote": "A argamassa armada poderia ser empregada para a estabilização do conjunto existente ou para a construção de novas edificações como o Restaurante do Coaty.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "building/ladeira-da-misericordia",
+          "note": "用于制作预制扶壁板与新建部分"
+        }
+      ]
+    }
+  ]
+}

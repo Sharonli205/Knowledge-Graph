@@ -60,6 +60,7 @@ links: []
 - `influenced_by`（入）：[视觉文化（学科）](../concept/visual-culture.md)。视觉文化在1970年代新艺术史中兴起，其开放性也受设计史等领域的推动
 - `influenced_by`（入）：[设计文化的分析模型（Domains of Design Culture）](../concept/design-culture-model.md)。模型试图综合设计史、设计研究与物质文化研究的方法，打破设计史与设计研究之间的僵局
 - `part_of`（入）：[跨国设计史](../concept/transnational-design-history.md)。作为设计史学科内部的一种跨域研究路径
+- `part_of`（入）：[严谨的主体性（rigorous subjectivity）](../concept/rigorous-subjectivity.md)。来源将其作为设计史写作应采纳的方法论立场
 
 **与procedure**
 - `operationalizes`（入）：[口述史（oral history）](../procedure/oral-history.md)。来源把口述史作为设计史获取匿名与近现代经验的研究方法
