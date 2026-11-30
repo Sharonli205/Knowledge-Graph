@@ -1,0 +1,3411 @@
+[
+  {
+    "type": "text",
+    "text": "Wall hangings, by Mildred Constantine and Jack Lenor Larsen",
+    "text_level": 1,
+    "bbox": [
+      63,
+      85,
+      549,
+      131
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Author",
+    "bbox": [
+      63,
+      207,
+      105,
+      220
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Constantine, Mildred",
+    "bbox": [
+      63,
+      222,
+      203,
+      237
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Date",
+    "bbox": [
+      63,
+      256,
+      97,
+      267
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1969",
+    "bbox": [
+      63,
+      270,
+      102,
+      283
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Publisher",
+    "bbox": [
+      63,
+      302,
+      119,
+      315
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      63,
+      318,
+      248,
+      333
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Exhibition URL",
+    "bbox": [
+      63,
+      350,
+      147,
+      363
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "www.moma.org/calendar/exhibitions/1800",
+    "bbox": [
+      63,
+      366,
+      339,
+      381
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art's exhibition history—",
+    "bbox": [
+      63,
+      399,
+      322,
+      412
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "from our founding in 1929 to the present—is",
+    "bbox": [
+      63,
+      414,
+      299,
+      427
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "available online. It includes exhibition catalogues,",
+    "bbox": [
+      63,
+      429,
+      322,
+      442
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "primary documents, installation views, and an",
+    "bbox": [
+      63,
+      446,
+      305,
+      459
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "index of participating artists.",
+    "bbox": [
+      63,
+      461,
+      213,
+      475
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "MoMA",
+    "bbox": [
+      63,
+      777,
+      115,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "© 2017 The Museum of Modern Art",
+    "bbox": [
+      672,
+      777,
+      860,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Wall Hangings",
+    "text_level": 2,
+    "bbox": [
+      296,
+      124,
+      681,
+      178
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "header",
+    "text": "LIBRARY\nMuseum of Modern Art",
+    "bbox": [
+      168,
+      84,
+      307,
+      135
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "footer",
+    "text": "三110",
+    "bbox": [
+      772,
+      969,
+      879,
+      982
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Wall Hangings",
+    "text_level": 2,
+    "bbox": [
+      274,
+      116,
+      622,
+      166
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "by Mildred Constantine and Jack Lenor Larsen",
+    "bbox": [
+      347,
+      497,
+      546,
+      537
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      883,
+      446,
+      929,
+      514
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "aside_text",
+    "text": "from the,\nand,\nme\nrve\no\nwney\nin\nl to\ny",
+    "bbox": [
+      883,
+      127,
+      923,
+      323
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      797,
+      22,
+      929,
+      55
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "footer",
+    "text": "The Museum of Modern Art, New York",
+    "bbox": [
+      265,
+      915,
+      620,
+      933
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "© The Museum of Modern Art, 1969\n11 West 53 Street, New York, New York 10019\nLibrary of Congress Catalogue Card Number 70-77514\nDesigned by Samir el Chorbachi\nComposition by Clarke & Way, Inc.\nPrinted in the U.S.A. by The Meriden Gravure Company\nBound by Sendor Bindery, Inc.",
+    "bbox": [
+      157,
+      503,
+      481,
+      579
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "The authors thank these photographers who kindly supplied photographs for the catalogue: Articapress, Haarlem; George Barrows, New York; Ferdinand Boesch, New York; Z. Makowski, Warsaw; James Mathews, New York; Leonard Sempolinski, Warsaw; Charles Smith, Jacksonville, Florida; Lech Wilczek, Warsaw.",
+    "bbox": [
+      154,
+      588,
+      491,
+      654
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Works are lent by the artists, unless otherwise indicated. A partial listing is given for exhibitions and representation in public collections. Dimensions are in inches, height preceding width; depth is given when applicable. Exhibited at The Museum of Modern Art, New York, February 25 to May 4, 1969.",
+    "bbox": [
+      155,
+      660,
+      511,
+      717
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Cover: Sheila Hicks. Prayer Rug. 1965. Wool; hooked with electric pistol, with braided and wrapped pile, 12' 6\" × 3' 4\". The Museum of Modern Art, New York, gift of Dr. Mittelsten Scheid",
+    "bbox": [
+      155,
+      720,
+      488,
+      765
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Trustees of The Museum of Modern Art",
+    "text_level": 2,
+    "bbox": [
+      541,
+      506,
+      778,
+      522
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Chairman of the Board David Rockefeller\nVice Chairmen Henry Allen Moe\nJohn Hay Whitney\nPresident William S. Paley\nVice Presidents James Thrall Soby\nRalph F. Colin\nGardner Cowles\nMrs. Bliss Parkinson\nTreasurer Willard C. Butcher\nTrustees Walter Bareiss\nHonorary Trustees Robert R. Barker\nAlfred H. Barr, Jr.\\*\nMrs. Robert Woods Bliss\\*\nWilliam A.M. Burden\nIvan Chermayeff\nMrs. W. Murray Crane\\*\nJohn de Menil\nMrs. C. Douglas Dillon\nMrs. Edsel B. Ford\nMrs. Simon Guggenheim\\*\nWallace K. Harrison\\*\nMrs. Walter Hochschild\nJames W. Husted\\*\nPhilip Johnson\nMrs. Albert D. Lasker\nJohn L. Loeb\nBates Lowry\nRanald H. Macdonald\\*\nMrs. G. Macculloch Miller\\*\nMrs. Charles S. Payson\nGifford Phillips\nMrs. John D. Rockefeller 3rd\nNelson A. Rockefeller\nMrs. Wolfgang Schoenborn\nMrs. Bertram Smith\nMrs. Donald B. Straus\nWalter N. Thayer\nEdward M. M. Warburg\\*\nMonroe Wheeler\\*",
+    "bbox": [
+      537,
+      526,
+      845,
+      935
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "footer",
+    "text": "=110",
+    "bbox": [
+      773,
+      969,
+      879,
+      982
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "header",
+    "text": "Archive\nMMA\n882",
+    "bbox": [
+      240,
+      48,
+      340,
+      115
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "In the early phases of almost every culture, basketry, fish traps, and even shelters often shared a common technology with fabric. When true spinning and the loom were developed, weaving proved so efficient that it supplanted such other techniques as knotting, knitting, and plaiting. Weaving has dominated fabric production ever since, up to and including the industrial era.",
+    "bbox": [
+      451,
+      511,
+      816,
+      607
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Early in this century weaving was reassessed in terms of textures derived from its construction and the materials used. Weavers at the Austrian Wienerwerkstätte and particularly the German Bauhaus were fortunately not limited by traditional training. This freedom produced work full of individuality, novel in material and texture. The physical qualities of materials were consciously explored, and light-reflecting and sound-absorbing materials were developed in accordance with industrial needs. Improvisations led the way to more formal, pattern-making compositions, and to early wall hangings. Although conceived with the idea of machine esthetic, the works by Gunta Stölzl, designed in 1924, and Anni Albers, designed in 1927, numbers 1 and 33, reveal the inventiveness and discipline of these Bauhaus artists.",
+    "bbox": [
+      451,
+      605,
+      816,
+      810
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Until the 1950s, exploration and experimentation by handweavers kept pace with developments in architecture and furniture design. Custom work was then adapted to power weaving with such success that the role of the weaver changed. He could either continue as a designer for industry, or pursue the exploration of textiles for non-utilitarian purposes, notably hangings.",
+    "bbox": [
+      451,
+      810,
+      815,
+      906
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "During the last ten years, developments in weaving have caused us to revise our concepts of this craft and to view the work within the context of twentieth-century art. The weavers from eight countries represented in this catalogue are not part of the fabric industry, but of the world of art. They have extended the formal possibilities of fabric, frequently using complex and unusual techniques.",
+    "bbox": [
+      451,
+      906,
+      798,
+      933
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "aside_text",
+    "text": "from the\n, and\n, me\nrve\no\nwney\nin\nI to\ny",
+    "bbox": [
+      883,
+      126,
+      919,
+      321
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      795,
+      21,
+      926,
+      54
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "page_number",
+    "text": "74",
+    "bbox": [
+      886,
+      55,
+      910,
+      68
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "header",
+    "text": "Introduction",
+    "bbox": [
+      456,
+      89,
+      542,
+      104
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "aside_text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      883,
+      445,
+      928,
+      511
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      158,
+      501,
+      518,
+      570
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Only about one half of the works included have been based on conventional weaves, often with tapestry interlocking. These and other ancient techniques, more and more often free of the loom, have been reworked into modern idioms. Of particular interest to weavers have been the virtuoso techniques of pre-Columbian Peru, as can be seen in the shaped linen weaving Little Egypt by Lenore Tawney, number 30, the wrapped and braided pile in the Prayer Rug by Sheila Hicks, cover, and also in the plain weave Detroit by Ed Rossbach, number 22. This last work exploits synthetic materials through scale, and the four-sided selvage finish also used by the Peruvians.",
+    "bbox": [
+      156,
+      569,
+      515,
+      744
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Celibacy, the wool hanging by Walter G. Nottingham, and Cocoons I and II, in sisal and hemp, by Ewa Jaroszynska, illustrate complex uses of the simple technique of crochet. In employing this single-element technique, only one tool is utilized, thereby allowing the individual artist maximum freedom of expression. The techniques of crochet, knitting, and braiding, normally provide pliability; but the materials used here in the Cocoons are stiff rather than pliant. This reinforces the method of construction, defying gravity and providing body and substance to the design, numbers 15 and 16. Where pliable wool is used, as in the example by Nottingham, number 24, three elements interact to respond to gravity as an intrinsic part of the composition.",
+    "bbox": [
+      153,
+      746,
+      512,
+      925
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      541,
+      505,
+      840,
+      520
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Thickness and depth of weave have been explored by two weavers: Wilhelmina Fruytier constructs cotton cord to create interest by massing, and Françoise Grossen controls a difficult material, sisal rope with macramé warp-wrapping technique, numbers 20 and 17. Material alone has been exploited by Susan Weitzman to make a poetic composition in which spun and unspun fleece creates form and tactile quality. She has exploited a principle of spinning which has lain dormant for thousands of years. Her two layers of fragile subtley colored wool give luminous depth to an essentially simple composition, number 37. Variations of texture have been the interest of Zofia Butrymowicz in Black Sun, in which black wool, linen, and cotton threads are combined and relieved only by a sliver of white to produce a compelling image, number 32.",
+    "bbox": [
+      540,
+      520,
+      891,
+      736
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Sculptural effects are achieved in three-dimensional works of two kinds: those which lie flat against the wall and those which hang from the ceiling and are meant to be seen from all sides. In both categories, the work of Magdalena Abakanowicz is particularly impressive. In each of her two pieces form depends on the material used, Abakan 27 and Yellow Abakan each having only one material, sisal. The articulation of forms, monumental scale, and the coarse materials all serve to produce works of commanding presence, numbers 11 and 12. By contrast, Kay Sekimachi's free-hanging three-dimensional Interlace, made from multiple layers of a black monofilament, is sculptural and at the same time suffused with varying degrees of light. The wiry, springy nylon, a",
+    "bbox": [
+      535,
+      736,
+      893,
+      930
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "hyper-industrial material, is woven into a work at once complex and mysterious. Sekimachi is allowing her material to participate in determining the form, number 3. Transparency has been employed in other ways as well. The tapestry slits in Moik Schiele's Rectangles, in which dull and shiny uneven white rectangular areas (cotton, wool, and nylon) are tenuously connected, aid in producing a kinetic effect, number 28. On the other hand, Ed Rossbach's Constructed Color, braided filigree of synthetic raffia, number 21, and Thelma Becherer's open composition in velon, number 4, reveal almost illusionistic qualities of depth, the latter being a poetic fusion of natural and synthetic materials. Those works which utilize transparency as a design element are almost always composed within a neutral color range—black, white, beige, or natural. Where color is used, as for example in Sherri Smith's Volcano no. 10 the latent dimension of a simple waffle weave has been exploded in scale, released from necessity to \"hold together\" as a cloth. The gradation of color reinforces the three-dimensional effect, number 35.",
+    "bbox": [
+      53,
+      509,
+      417,
+      794
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The modern weaver is unlike the modern tapestry designer who uses a painter's palette of strong colors. The weaver generally uses single or muted colors; his interest lies in the potential of construction, for example see numbers 2, 25, and 37. Of particular interest is Sheila Hicks's Evolving Tapestry comprising over three thousand similar elements, which she describes as \"pony tails.\" These modular units are made up of thread—a linear element—but rather than being intermeshed to produce a plane they are massed to create a volume, number 9.",
+    "bbox": [
+      52,
+      794,
+      419,
+      932
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The European work, having grown out of a virile folk art and tapestry tradition, tends to be weighty, finished, and permanent. Bas-relief, used to produce shadows, is a recent innovation. Much time is invested in each piece by craftsmen supported both by an established market and by government stipends. This official support is particularly strong in the East European countries where weaving is considered an art of the people, and has no complications inherent in its understanding or acceptance as does the work of the modern painter or sculptor. The American pieces are more exploratory, tending to be stated more as “sketches” and less often as monumental hangings. Many of the wall hangings in this exhibition utilize new and relatively unexplored materials, but the modern weavers—unlike the modern painters and sculptors—shun technological involvement. They experiment with form, they respond to twentieth-century sculptural and graphic influences, but they are largely indifferent to certain recent developments which might supplement hand tools with machine techniques. This has not yet limited their inventiveness; indeed the works they offer here are products of surprising ingenuity. They reflect the new spirit of the weaver’s art.",
+    "bbox": [
+      443,
+      509,
+      808,
+      825
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "M. C. and J. L. L.",
+    "bbox": [
+      444,
+      835,
+      556,
+      849
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "image",
+    "img_path": "images/c045bd425a44e788fea665fcecb6bf214a3089794e32d38c0b8822799e5eb7f1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      16,
+      18,
+      1000,
+      998
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "image",
+    "img_path": "images/1b49078c0fdfeb3be11b9fa40ea8be5d91a8bd6be7f06e85c37ec4f82cebf5b2.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      269,
+      92,
+      831,
+      673
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Gunta Stölzl (Sharon-Stölzl, Stadler-Stölzl). German, born 1897",
+    "bbox": [
+      266,
+      698,
+      597,
+      726
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Studied at Bauhaus, Weimar, under George Muche; directed weaving section in Dessau. Exhibited throughout Europe, from Bauhaus Ausstellung, Weimar, 1923, to \"50 Jahre Bauhaus,\" Wurttembergischer Kunstverein, Stuttgart, 1968. Represented in collections of Busch-Reisinger Museum, Cambridge, Mass.; Die Neue Sammlung, Munich; Museen für Kunst und Kulturgeschichte der Hansestadt Lübeck; Museum des Kunsthandwerks (Grasse-Museum), Leipzig; Germanisches National-museum, Nuremberg; Gewerbemuseum, Basel; Bauhaus-Archiv, Darmstadt.",
+    "bbox": [
+      265,
+      726,
+      627,
+      878
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "1 Tapestry. 1924. Wool, silk, cotton, and metal thread, 71×44. The Museum of Modern Art, New York, Phyllis B. Lambert Fund",
+    "bbox": [
+      265,
+      889,
+      621,
+      931
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      882,
+      128,
+      912,
+      166
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "and\n, me\nerve",
+    "bbox": [
+      883,
+      178,
+      912,
+      230
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "o\nIwney\nin",
+    "bbox": [
+      882,
+      243,
+      923,
+      281
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "I to y",
+    "bbox": [
+      883,
+      292,
+      907,
+      320
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "ic and which s.\nonal diom.",
+    "bbox": [
+      880,
+      363,
+      926,
+      433
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      880,
+      445,
+      926,
+      510
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "8 leaving,",
+    "bbox": [
+      880,
+      875,
+      919,
+      898
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/5b7e9ec14c8c56581588947c904376df6867b0ee75ea7b7e19319a9fd118f3d0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      286,
+      166,
+      856,
+      569
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Evelyn Anselevicius American, born 1923\nStudied at Black Mountain College, North Carolina;\nInstitute of Design, Chicago. Designer for Cohama Knoll,\n1950s. Has worked in Mexico, India, Bolivia, 1960s.\nPresently working in Mexico.",
+    "bbox": [
+      280,
+      765,
+      633,
+      837
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "2 Third Eye. 1960. Linen and wool; reb weave with knotted pile, $38\\frac{1}{4} \\times 42$ . Lent by Mabel Curtis, St. Louis",
+    "bbox": [
+      279,
+      845,
+      616,
+      877
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Kay Sekimachi American, born 1926\nStudied at California College of Arts and Crafts, Oakland;\nHaystack Mountain School of Crafts, Deer Isle, Maine.\nTeaches at Adult Schools, Berkeley, San Francisco.\nExhibited at school, Philadelphia Museum of Art, 1961;\nVictoria & Albert Museum, London, 1962. Awards from Brooklyn Museum, New York, 1953; St. Paul Gallery, Minnesota, 1953; Richmond Art Center, California, 1960; Oakland Art Museum, California, 1962. Represented in collections of St. Paul Art Center; Oakland Art Museum; San Francisco State College.",
+    "bbox": [
+      56,
+      511,
+      417,
+      665
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "3 Interlace. August 1967. Nylon monofilament; quadruple and tubular weave, $6'4'' \\times 1'2\\frac{1}{4}'' \\times 1'1\\frac{1}{2}''$",
+    "bbox": [
+      56,
+      674,
+      381,
+      705
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/6e6c422271ba8020461f8b00de8452e4dc47b2b26040ccfec67f599ba3267636.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      574,
+      101,
+      767,
+      886
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "o\nIwney\nin",
+    "bbox": [
+      884,
+      248,
+      928,
+      288
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "ic and which s.\nonal diom.",
+    "bbox": [
+      883,
+      373,
+      929,
+      441
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      881,
+      450,
+      929,
+      518
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "page_number",
+    "text": "74",
+    "bbox": [
+      890,
+      62,
+      913,
+      73
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      808,
+      26,
+      926,
+      37
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      799,
+      30,
+      931,
+      62
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "table",
+    "img_path": "images/a76a28041ccbddb5ce203211f1909fbebd89908628c079655d446353f7621b78.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</td><td></td><td></td><td></td><td></td></tr></table>",
+    "bbox": [
+      361,
+      208,
+      736,
+      711
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "footer",
+    "text": "=110",
+    "bbox": [
+      770,
+      970,
+      871,
+      981
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "image",
+    "img_path": "images/1dbd5f2deb07f753657913e93a029d6e4f62bae8c97475895e9c0a7879cf0205.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      295,
+      206,
+      739,
+      591
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Thelma Becherer American, born 1916\nStudied at Manchester College, Indiana; Temple University, Philadelphia; University of Maine, Orono; school, Philadelphia Museum of Art; Penland School of Crafts, North Carolina. Taught at Putney School, Vermont; High Mowing School, Wilton, New Hampshire. Exhibited at Victoria & Albert Museum, London, 1962; The Museum of Modern Art, New York, 1965; Suffolk Museum, Stonybrook, New York, 1964. Represented in collection of The Museum of Modern Art, New York.",
+    "bbox": [
+      291,
+      678,
+      651,
+      817
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "4 Untitled. 1961. Velon, cattails, and seed pods; plain weave, $54\\frac{1}{2} \\times 31\\frac{1}{8}$",
+    "bbox": [
+      291,
+      826,
+      633,
+      857
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "to\nIwney\nin",
+    "bbox": [
+      883,
+      246,
+      926,
+      285
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "ic and which s.\nonal diom.",
+    "bbox": [
+      883,
+      372,
+      929,
+      438
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      881,
+      449,
+      929,
+      515
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      805,
+      25,
+      923,
+      36
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "page_number",
+    "text": "74",
+    "bbox": [
+      887,
+      59,
+      911,
+      72
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "footer",
+    "text": "4a Detail of 4",
+    "bbox": [
+      292,
+      867,
+      393,
+      884
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/c61e6b751eed87a88092c420ae22941c72081b7116fcb6c404a692564632de43.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      124,
+      41,
+      964,
+      970
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/bb165ee7e5c1566bf1ccc7c77ea4e5b405f30b4d004239324608052ec22ba74a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      351,
+      104,
+      809,
+      578
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Wojciech Sadley Polish, born 1932\nStudied at Akademia Sztuk Pieknych (Fine Arts Academy), Warsaw. Exhibited at Biennale Internationale de la Tapisserie, Lausanne, 1962, 1965, 1967; Bienal, São Paulo, 1966; Festival des arts plastiques de la Côte d'Azur, Antibes, 1966; Gallery 9, London, 1966; Konsthall, Lund, 1967.",
+    "bbox": [
+      342,
+      619,
+      700,
+      716
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "5 Sleepless Night. 1966. Wool and linen; tapestry with knotted pile, $9'10^{1/8} \\times 6'6^{3/4}$",
+    "bbox": [
+      342,
+      727,
+      690,
+      757
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Mariette Rousseau-Vermette Canadian, born 1926 Studied at Ecole des Beaux-Arts, Quebec; Oakland College of Arts and Crafts, California; with Dorothy Liebes. Exhibited at Biennale Internationale de la Tapisserie, Lausanne, 1962, 1965, 1967; New Design Gallery, Vancouver, 1964; Université de Sherbrooke, Quebec, 1965. Represented in collections of National Gallery of Canada, Ottawa; Museum of Contemporary Art, Montreal; Vancouver Art Gallery.",
+    "bbox": [
+      342,
+      768,
+      681,
+      893
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "6 Sparks of Glowing Embers (Eclats de Braise). 1966. Wool; tapestry, brushed after weaving, $9'4\\frac{1}{2}'' \\times 6'8\\frac{3}{4}''$",
+    "bbox": [
+      342,
+      903,
+      682,
+      933
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      879,
+      127,
+      910,
+      166
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "and\n, \nme\nerve",
+    "bbox": [
+      879,
+      176,
+      910,
+      229
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "10\nIwney\nain",
+    "bbox": [
+      879,
+      242,
+      921,
+      280
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "I to y",
+    "bbox": [
+      882,
+      291,
+      907,
+      320
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "ic and which",
+    "bbox": [
+      880,
+      368,
+      925,
+      394
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      880,
+      396,
+      919,
+      433
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      879,
+      445,
+      926,
+      510
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "18 leaving,",
+    "bbox": [
+      879,
+      874,
+      919,
+      899
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      803,
+      20,
+      918,
+      30
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/78d1d7a818a820fe91d4fbd4af5af5ceca0135ccd1857295110a13f87c08f794.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      352,
+      98,
+      935,
+      581
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Dolores Dembus Bittleman American, born 1931 Studied at Columbia University, New York; University of Calcutta; with Anni Albers. Fulbright grant for study in Paris, 1953–54. Exhibited at Silvermine College of Art, New Canaan, Conn., 1967; Schenectady Museum, New York, 1967; Bennington College, 1968. Represented in collection of Yale University School of Art and Architecture, New Haven, Conn.",
+    "bbox": [
+      339,
+      729,
+      693,
+      841
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "7 Entrance II. 1964. Wool; plain weave, 6'4\"×6'. The Museum of Modern Art, New York, Philip Johnson Fund",
+    "bbox": [
+      339,
+      850,
+      692,
+      882
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "image",
+    "img_path": "images/127732c451d9a7606c44cc5a7c62425de4f2225fbfa499522b1cc5f88a4a073a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      251,
+      89,
+      837,
+      456
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Sheila Hicks American, born 1934\nStudied at Yale University, New Haven, Conn: Fulbright grant for research on Pre-Incaic cultures. Taught at University of Mexico. Directs l'Atelier des Grands Augustins, Paris. Exhibited at Museum of Contemporary Crafts, New York, 1963; The Museum of Modern Art, New York, 1962, 1967; in Mexico, South America, and Europe, including La Triennale di Milano, 1964; Biennale Internationale de la Tapisserie, Lausanne, 1967. Represented in collections of Columbia Broadcasting System, Inc., New York; Kunstgewerbemuseum, Zurich; The Art Institute of Chicago; Národi Muzeum (National Museum), Prague.",
+    "bbox": [
+      265,
+      696,
+      628,
+      877
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "8 White Letter. 1962. Wool; plain weave, four-side selvage finish, $38 \\times 47\\frac{1}{2}$ . The Museum of Modern Art, New York, gift of Knoll Associates",
+    "bbox": [
+      266,
+      886,
+      603,
+      930
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      880,
+      126,
+      912,
+      164
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      879,
+      444,
+      926,
+      510
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      803,
+      19,
+      919,
+      30
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "image",
+    "img_path": "images/1ace39ca329a95fc046e93b2ccdda8e2465b516648cd4b535f2745d2bee30b0f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      218,
+      86,
+      929,
+      508
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "footer",
+    "text": "9 The Evolving Tapestry. 1968. Linen and silk; wrapped and stitched, two elements, left, He, 32×30×22; right, She, 34½×19½×14",
+    "bbox": [
+      207,
+      871,
+      566,
+      914
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "10 The Principal Wife. 1968. Linen, silk, wool, and synthetics; wrapped, spliced, and grafted, 10 elements, each 15' 9\"",
+    "bbox": [
+      53,
+      508,
+      393,
+      551
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/e6e18b114d024438d9a87884b8715bb195c5c2adfa8fb26b47a65c85fbe51131.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      451,
+      46,
+      923,
+      974
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "to\nwney\nain",
+    "bbox": [
+      880,
+      242,
+      922,
+      281
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/0d29783a2732192c6b65660c6fe6e2f203e1a9bfb71e83b08534f2859c10030a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      374,
+      83,
+      939,
+      467
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Magdalena Abakanowicz Polish, born 1930 Studied at Akademia Sztuk Pieknyck (Fine Arts Academy), Warsaw, where she has been teaching since 1965. Exhibited at Biennale Internationale de la Tapisserie, Lausanne, 1962, 1965, 1967. Awarded gold medal, Bienal, São Paulo, 1966, as well as Polish government prizes. Represented in collections of Muzeum Narodowe (National Museum), Warsaw; Kunsthalle, Mannheim; Museu de Arte Moderna do São Paulo; Kunstindustri-museet, Oslo.",
+    "bbox": [
+      358,
+      708,
+      708,
+      848
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "11 Abakan 27. 1967. Sisal; tapestry with supplementary techniques, $57\\frac{3}{8} \\times 71\\frac{3}{4} \\times 5\\frac{3}{4}$",
+    "bbox": [
+      357,
+      858,
+      713,
+      889
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "footer",
+    "text": "12 Yellow Abakan. 1967–68. Sisal; tapestry, $10'4'' \\times 10' \\times 5'$",
+    "bbox": [
+      357,
+      899,
+      686,
+      928
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "footer",
+    "text": "=1.10",
+    "bbox": [
+      770,
+      970,
+      878,
+      982
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/55d66bc84e42a6e77e70bb3052799c3e207e9e312d3ed318355d4d1732a2d44e.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      22,
+      29,
+      846,
+      977
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "74",
+    "bbox": [
+      883,
+      53,
+      907,
+      66
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      880,
+      126,
+      910,
+      166
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "and\ni\nome\nerve",
+    "bbox": [
+      880,
+      176,
+      912,
+      229
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "10\nIwney\nain",
+    "bbox": [
+      880,
+      242,
+      922,
+      280
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "I to\ny",
+    "bbox": [
+      882,
+      290,
+      907,
+      320
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "ic and which",
+    "bbox": [
+      880,
+      367,
+      926,
+      395
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      880,
+      395,
+      919,
+      434
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      880,
+      445,
+      926,
+      510
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "18\nsaving,",
+    "bbox": [
+      880,
+      874,
+      919,
+      900
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/18492463ecd9e0380ccb7eab0e7aef503f5a257b2e6dadf9373daf00de674a89.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      281,
+      245,
+      786,
+      616
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Annemarie Klingler Swiss, born 1919\nOriginally studied medicine. Studied weaving with Vera Denner, Gunta Stölzl. Exhibited at Galerie Objet, Zurich, 1966; Kunsthaus, Zurich, 1967.",
+    "bbox": [
+      263,
+      814,
+      617,
+      871
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "footer",
+    "text": "=1.0",
+    "bbox": [
+      770,
+      970,
+      879,
+      982
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "footer",
+    "text": "13 Growing out of Black. 1967. Wool on cotton warp; slit tapestry, $32 \\times 32$",
+    "bbox": [
+      260,
+      881,
+      600,
+      911
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "image",
+    "img_path": "images/8f4efd156fc1ffe0db45cb9116eb37657c30a49a4082b24f0be998c3a90c0f90.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      268,
+      131,
+      804,
+      652
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "Olga de Amaral Colombian, born 1932\nStudied at Colegio Mayor de Cundinamarca, Bogotá;\nCranbrook Academy of Art, Bloomfield Hills, Michigan.\nHead of weaving department, Universidad de Los Andes,\nBogotá. Exhibited at Sociedad de Arquitectos, Bogotá,\n1957; Galeria “El Callejon,” Bogotá, 1961; Galeria TAB,\nBogotá, 1966; Museo de Bellas Artes, Caracas, 1966;\nBiennale Internationale de la Tapisserie, Lausanne, 1967.",
+    "bbox": [
+      263,
+      703,
+      621,
+      815
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "14 Orange Weaving. 1966. Wool; double-woven slit tapestry, 39 $^{3/4}$ × 25 $^{7/8}$ . Lent by Jack Lenor Larsen, New York",
+    "bbox": [
+      263,
+      825,
+      599,
+      868
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "to\nowney\nain",
+    "bbox": [
+      879,
+      242,
+      922,
+      281
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "ic and which",
+    "bbox": [
+      880,
+      358,
+      926,
+      396
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      879,
+      396,
+      919,
+      434
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nshe\n,\nd units",
+    "bbox": [
+      879,
+      445,
+      926,
+      511
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "page_number",
+    "text": "74",
+    "bbox": [
+      883,
+      55,
+      907,
+      67
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "image",
+    "img_path": "images/3d133cc8f7d30d451a8d0f02451b1a27a19435f64dc204671bac7e4af126e340.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      350,
+      179,
+      851,
+      657
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "Ewa Jaroszynska Polish, born 1936\nStudied at Katolicki Uniwersytet Lubelski (Catholic University, Lublin); Panstwowa Wyzsza Szkola Sztuk Plastycznyck w Lodzi (Lódz School of Fine Arts).\nExhibited at Zamek Group Gallery, Lublin, 1958;\nWriters Club, Warsaw, 1958.",
+    "bbox": [
+      343,
+      714,
+      671,
+      800
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "15 Cocoons I. 1967. Sisal and hemp; crochet, $27\\frac{1}{2} \\times 19\\frac{3}{4} \\times 11\\frac{1}{2}$ irreg.",
+    "bbox": [
+      342,
+      810,
+      694,
+      839
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "footer",
+    "text": "=1.0",
+    "bbox": [
+      776,
+      969,
+      879,
+      982
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "image",
+    "img_path": "images/37957c75c71b555b764aac2c523bf1a01a2b9d832891f2d06babe97862b265d4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      163,
+      185,
+      749,
+      755
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "16 Cocoons II. 1967. Sisal and hemp; crochet, $29\\frac{1}{2} \\times 24\\frac{5}{8} \\times 4\\frac{7}{8}$ irreg.",
+    "bbox": [
+      158,
+      817,
+      455,
+      849
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      882,
+      126,
+      912,
+      166
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "and\n,\nime\nerve",
+    "bbox": [
+      881,
+      176,
+      913,
+      231
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "10\nawney\nain",
+    "bbox": [
+      879,
+      241,
+      922,
+      281
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "ic and which",
+    "bbox": [
+      882,
+      366,
+      925,
+      395
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      879,
+      395,
+      921,
+      434
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      881,
+      445,
+      925,
+      511
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "image",
+    "img_path": "images/981877407cb5b5970311f2c3b53793b0d7d04bbf94cde44530ead4b3eb9fb5cf.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      167,
+      217,
+      527,
+      822
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Françoise Grossen Swiss, born 1943\nStudied at Gewerbeschule, Kunstgewerbliche Abteilung, Basel; University of California, Los Angeles. Awarded Swiss government fellowship, National Competition for Applied Arts, 1967. Exhibited at Jack Lenor Larsen, Inc., 1968.",
+    "bbox": [
+      578,
+      546,
+      932,
+      630
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "17 Swan. 1967. Sisal rope, macramé knot, 6' 10\" × 3' 10\"",
+    "bbox": [
+      577,
+      642,
+      930,
+      658
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Jagoda Buic Yugoslavian, born 1930\nStudied at Akademija Likovnik Umjetnosti (Academy of Applied Arts), Zagreb; Rome; Vienna. Exhibited at Biennale Internationale de la Tapisserie, Lausanne, 1965, 1967; Expo 67, Montreal; exhibition of Yugoslavian tapestries, London, 1967. Awarded silver medal, La Triennale di Milano, 1954; prize of the city of Zagreb, 1957, 1962; first prize for textile design at the international exhibition for design, Belgrade, 1961; first prize for Yugoslavian wall hangings, Sombor, 1965.",
+    "bbox": [
+      575,
+      670,
+      930,
+      810
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "18 Angel Hunt (l'Ange chasse). 1966. Wool, hemp, and sisal; shaped tapestry weave, 8'8 $^{3/4}$ \"×6'5\". Lent by the artist, courtesy Adria Art Gallery, New York",
+    "bbox": [
+      574,
+      818,
+      917,
+      863
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "image",
+    "img_path": "images/64cd2becbcf67a9d8151b396e5069e972bbba99e795056d8abe4296e3a6f1660.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      29,
+      37,
+      843,
+      979
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      881,
+      126,
+      913,
+      167
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "and\n; \nome\nerve",
+    "bbox": [
+      881,
+      176,
+      913,
+      228
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "to\nawney\nain",
+    "bbox": [
+      881,
+      241,
+      924,
+      280
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "I to\nly",
+    "bbox": [
+      881,
+      290,
+      909,
+      318
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "ic and which s.onal diom.",
+    "bbox": [
+      881,
+      359,
+      927,
+      433
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      879,
+      444,
+      927,
+      510
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "18\neaving,",
+    "bbox": [
+      879,
+      874,
+      919,
+      899
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "image",
+    "img_path": "images/7cc203ae2dfe3b0e4a294d37ea81deb8046e394f49ad88378170c78a0f7ca683.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      168,
+      89,
+      936,
+      475
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "image",
+    "img_path": "images/9d78d00bc45f4468f671a1246a8877dcebd6ab3d2ced2dfcf328b500d948bbf5.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      306,
+      244,
+      705,
+      627
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "Barbara Falkowska Polish, born 1931\nStudied at Akademia Sztuk Pieknych (Fine Arts Academy), Warsaw. Exhibited in China, USA, Europe, including Biennale Internationale de la Tapisserie, Lausanne, 1965.",
+    "bbox": [
+      303,
+      666,
+      644,
+      738
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "19 Ammonites. 1967. Wool and sisal; tapestry, $4^{\\prime}2^{5/8} \\times 8^{\\prime}9^{1/2}$",
+    "bbox": [
+      302,
+      748,
+      601,
+      777
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "19a Detail of Ammonites",
+    "bbox": [
+      303,
+      789,
+      470,
+      804
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      882,
+      449,
+      928,
+      514
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "image",
+    "img_path": "images/7e9e4fb0f1c02b36b4624a44697acfd56fee476b4ed5610e4ae10d45f6f65e83.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      880,
+      531,
+      927,
+      870
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      800,
+      23,
+      930,
+      58
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "page_number",
+    "text": "74",
+    "bbox": [
+      889,
+      58,
+      912,
+      71
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "image",
+    "img_path": "images/9ee0d3e94fbd7dfe2ded90434c32475ca1f730456ee6e1a487dadefb577e2d9f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      261,
+      92,
+      942,
+      726
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "Wilhelmina Fruytier Dutch, born 1915\nSelf-taught. Artistic director of knitting factory de Ploeg, Bergeyk. Exhibited at Exposition universelle et internationale, Brussels, 1968; Stedelijk Museum, Schiedam, 1964; Biennale Internationale de la Tapisserie, Lausanne, 1965, 1967.",
+    "bbox": [
+      252,
+      804,
+      608,
+      890
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "footer",
+    "text": "20 Experience no. 9. September–October 1967. Cotton cord; tapestry with raised areas, $7'$ $10\\frac{1}{8}''$ × $6'$ $8''$ × $10\\frac{1}{2}''$",
+    "bbox": [
+      251,
+      900,
+      594,
+      931
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "footer",
+    "text": "=1.0",
+    "bbox": [
+      775,
+      969,
+      877,
+      981
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "image",
+    "img_path": "images/438dd66f74d664c9a6f1d5be0863372a5ef7132679630f951a30b5aa62945d25.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      221,
+      94,
+      849,
+      733
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "Ed Rossbach American, born 1914",
+    "text_level": 2,
+    "bbox": [
+      218,
+      768,
+      453,
+      783
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "Studied at University of Washington, Seattle; Columbia University, New York; Cranbrook Academy of Art, Bloomfield Hills, Michigan. Teaches at University of California, Berkeley. Exhibited at Museum West, San Francisco, 1965; Museum of Contemporary Crafts, New York, 1968; University Art Collections, Arizona State University, Tempe, 1968.",
+    "bbox": [
+      216,
+      781,
+      564,
+      880
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "21 Constructed Color. 1966. Synthetic raffia; braiding, 5' 11\"×4' 9\". The Museum of Modern Art, New York",
+    "bbox": [
+      216,
+      889,
+      564,
+      917
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      882,
+      127,
+      912,
+      166
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "and\n,\nome\nerve",
+    "bbox": [
+      882,
+      177,
+      915,
+      230
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "10\nawney\nain",
+    "bbox": [
+      881,
+      242,
+      924,
+      281
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "ic and which",
+    "bbox": [
+      882,
+      365,
+      927,
+      395
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      881,
+      396,
+      921,
+      433
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      881,
+      446,
+      927,
+      511
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "18\neaving,",
+    "bbox": [
+      879,
+      874,
+      919,
+      899
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      796,
+      19,
+      927,
+      54
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "page_number",
+    "text": "74",
+    "bbox": [
+      885,
+      55,
+      909,
+      67
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/6445c2aecd55014ca3342362807292959aa091e56de07ab716f0872e696b5ace.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      192,
+      156,
+      892,
+      752
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "22 Detroit. 1968. Polyethylene tubing, polyethylene twine, rayon, and cotton; interweaving, 8'4\"×7'8\"",
+    "bbox": [
+      195,
+      846,
+      529,
+      877
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "footer",
+    "text": "=1.0",
+    "bbox": [
+      776,
+      969,
+      877,
+      981
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "footer",
+    "text": "23 Construction with Newspaper and Plastic. 1968. Polyethylene film, polyethylene twine, and newsprint; interweaving, $30 \\times 40$",
+    "bbox": [
+      195,
+      888,
+      533,
+      931
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "image",
+    "img_path": "images/25a0f3499779810cabc6a88a11013a64244a14e0024adc782e9d8bd2a4e4e865.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      5,
+      21,
+      930,
+      984
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      882,
+      127,
+      912,
+      166
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "and\n,\nime\nerve",
+    "bbox": [
+      882,
+      177,
+      913,
+      230
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "10\nawney\nain",
+    "bbox": [
+      881,
+      242,
+      924,
+      281
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "il to\nly",
+    "bbox": [
+      882,
+      291,
+      907,
+      320
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "ic and which",
+    "bbox": [
+      882,
+      368,
+      927,
+      395
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      881,
+      396,
+      919,
+      434
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe",
+    "bbox": [
+      881,
+      446,
+      904,
+      484
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "d units",
+    "bbox": [
+      881,
+      494,
+      925,
+      510
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "18\neaving,",
+    "bbox": [
+      879,
+      874,
+      919,
+      899
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "table",
+    "img_path": "images/d02d5c9724a1277aafcebabf91af2e972f562eee689805890203d1fa25f6a39c.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td></td><td>1980</td><td>2000</td><td>2010</td><td>2020</td></tr><tr><td>$ ^{1} $</td><td>$4.50</td><td>$4.75</td><td>$4.90</td><td>$5.05</td></tr><tr><td>$ ^{2} $</td><td>$3.60</td><td>$3.80</td><td>$3.95</td><td>$4.10</td></tr><tr><td>$ ^{3} $</td><td>$2.50</td><td>$2.70</td><td>$2.85</td><td>$3.00</td></tr><tr><td>$ ^{4} $</td><td>$1.50</td><td>$1.70</td><td>$1.85</td><td>$2.00</td></tr></table>",
+    "bbox": [
+      129,
+      61,
+      548,
+      881
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "image",
+    "img_path": "images/61d6c71986b182afd2ad993befc5090def8bd1c1b1988048d7f11546f0252292.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      279,
+      319,
+      624,
+      643
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "Walter G. Nottingham American, born 1930 Studied at St. Cloud State College, Minn.; Cranbrook Academy of Art, Bloomfield Hills, Michigan; Haystack School of Crafts, Deer Isle, Maine. Teaches at Wisconsin State University, River Falls. Exhibited at Craftsmen USA, Milwaukee, 1966. Awarded State of Wisconsin Study Grant, 1965; Wisconsin Designer-Craftsmen awards, 1965, 1967; Fall River National Award, Mass., 1967.",
+    "bbox": [
+      274,
+      687,
+      622,
+      813
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "24 Celibacy. 1966–67. Wool; crochet, $7'2^{3/4} \\times 2'10'' \\times 9^{3/4}$",
+    "bbox": [
+      273,
+      823,
+      615,
+      853
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "24a Detail of Celibacy",
+    "bbox": [
+      274,
+      864,
+      427,
+      880
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      794,
+      20,
+      927,
+      54
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "page_number",
+    "text": "74",
+    "bbox": [
+      885,
+      55,
+      909,
+      68
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "image",
+    "img_path": "images/a4a2c2fe3fe2fe7236cb809b3690046f3dbe3e9809106abe8afc975067bb7185.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      294,
+      89,
+      945,
+      502
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "Elsi Giauque Swiss, born 1900\nStudied at Kunstgewerbeschule, Zurich, with Sophie Täuber-Arp, where she now teaches. Exhibited extensively in Switzerland and Exposition Internationale des Arts Décoratifs et Industriels Modernes, Paris, 1925; Exposition Universelle et Internationale, Brussels, 1958; Biennale Internationale de la Tapisserie, Lausanne, 1965, 1967. Represented in collections of theaters, schools, churches, and Kunstgewerbemuseum, Zurich.",
+    "bbox": [
+      288,
+      760,
+      649,
+      886
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "footer",
+    "text": "25 Move and Look. 1967. Wool and nylon; three layers of exposed warp with brocade liner, $7^{\\prime} \\frac{7}{8}'' \\times 6' 8'' \\times 10 \\frac{1}{2}''$",
+    "bbox": [
+      285,
+      896,
+      639,
+      925
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "Mary Walker Phillips American, born 1923\nStudied at Fresno State College; Mills College, Oakland;\nRudolph Schaefer School of Design, San Francisco, Calif.;\nCranbrook Academy of Art, Bloomfield Hills, Michigan.\nTaught at Fresno State College; Cranbrook Academy of\nArt; Haystack Mountain School of Crafts, Deer Isle,\nMaine; Penland School of Crafts, North Carolina.\nExhibited at M. H. de Young Memorial Museum, San\nFrancisco, 1955, 1957; Museum of Contemporary Crafts,\nNew York, 1963, 1964, 1966, 1967; La Triennale di\nMilano, 1964. Represented in collections of Cranbrook\nAcademy of Art Galleries; Museum of Contemporary\nCrafts; St. Paul Gallery, St. Paul, Minn.",
+    "bbox": [
+      58,
+      512,
+      416,
+      693
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "26 Near East. 1964. Linen; knit, $9'2'' \\times 3'9^{1/2}''$ . The Museum of Modern Art, New York",
+    "bbox": [
+      56,
+      703,
+      392,
+      734
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "image",
+    "img_path": "images/8342aa84e6c440e2f326431dffc8fb2c49d5f5a10a6ae6b65d0b70e4c7d01196.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      483,
+      185,
+      852,
+      834
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      886,
+      130,
+      916,
+      171
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "10\nawney\nain",
+    "bbox": [
+      883,
+      246,
+      928,
+      285
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "s\nic and\nwhich\ns.\nonal\ndiom.",
+    "bbox": [
+      883,
+      361,
+      931,
+      439
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nshe\n,\nd units",
+    "bbox": [
+      883,
+      449,
+      931,
+      515
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      800,
+      23,
+      931,
+      58
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "image",
+    "img_path": "images/0d761c713019ba3e86207f78445fdab01ac495986ab332161120a58517f4c800.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      283,
+      91,
+      933,
+      519
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "Herman Scholten Dutch, born 1932\nStudied at Rijksakademie van Beeldende Kunsten,\nAmsterdam. Teaches Akademie voor Industriele Vorm-\ngeving, Eindhoven; Koninklijke Akademie voor Kunst en\nVormgeving, s'Hertogenbosch. Exhibited at Stedelijk,\nAmsterdam, 1959, 1963, 1964, 1966, 1967; Biennale\nInternationale de la Tapisserie, Lausanne, 1965, 1967.",
+    "bbox": [
+      270,
+      793,
+      624,
+      891
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "footer",
+    "text": "=1 1 0",
+    "bbox": [
+      776,
+      969,
+      880,
+      981
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "footer",
+    "text": "27 The Mirror. 1966. Wool and hemp; tapestry, reconstructed after weaving, $7'5'' \\times 8'4^{3/4}''$ . Lent by the Dutch State Collection, The Hague",
+    "bbox": [
+      268,
+      901,
+      608,
+      944
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "image",
+    "img_path": "images/f5fe487439be619517b3e612b2c46da0cd661b48b406d743eb0f5a56a9160aaa.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      179,
+      129,
+      827,
+      712
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "Moik Schiele Swiss, born 1938\nStudied at Kunstgewerbeschule, Zurich, with Elsi Giauque. Exhibited at Kunstmuseum, St. Gallen, 1959; Landesgewerbeamt Baden-Württemberg, Stuttgart, 1963; Landesmuseum, Oldenburg, 1964. Represented in collections of Landesmuseum, Oldenburg; Kunst-gewerbemuseum, Zurich.",
+    "bbox": [
+      164,
+      793,
+      528,
+      891
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "28 Rectangles. 1967. Cotton, wool, and nylon; slit tapestry, $8' \\times 6' 6\\frac{1}{4}$",
+    "bbox": [
+      164,
+      901,
+      483,
+      931
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      882,
+      126,
+      913,
+      165
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "and\n;\nome\nerve",
+    "bbox": [
+      879,
+      177,
+      915,
+      229
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "10\nawney\nain",
+    "bbox": [
+      881,
+      241,
+      924,
+      280
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "ul to\nly",
+    "bbox": [
+      879,
+      291,
+      909,
+      320
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "3\nic and\nwhich\ns.\nonal\ndiom.",
+    "bbox": [
+      881,
+      359,
+      928,
+      434
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nhe\n,\nd units",
+    "bbox": [
+      879,
+      445,
+      928,
+      511
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "68\nsaving,",
+    "bbox": [
+      879,
+      874,
+      919,
+      899
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "table",
+    "img_path": "images/856d2ed23d682bbf36d7c122e36650f5e2efd12f611b85ad484cd6327e790c7a.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td></td><td>1980</td><td>2000</td><td>2010</td><td>2020</td></tr><tr><td>Tireggs</td><td>3.5</td><td>4.0</td><td>4.5</td><td>5.0</td></tr><tr><td>Tireggs</td><td>3.5</td><td>4.0</td><td>4.5</td><td>5.0</td></tr></table>",
+    "bbox": [
+      234,
+      74,
+      447,
+      830
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "Lenore Tawney American, born 1925\nStudied at University of Illinois, Champaign-Urbana; Institute of Design, Chicago; with Marta Taipale, Finland. Exhibited at Kunstgewerbemuseum, Zurich, 1964. Represented in collections of Kunstgewerbemuseum, Zurich; Museum of Contemporary Crafts, New York; Cooper Union Museum, New York.",
+    "bbox": [
+      581,
+      506,
+      932,
+      605
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "29 Little River. 1968. Linen; slit tapestry, $91\\frac{1}{2} \\times 21$ . The Museum of Modern Art, New York",
+    "bbox": [
+      581,
+      615,
+      914,
+      645
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "30 Little Egypt. 1965. Linen and piña; shaped weaving with knotted warp and fringe, $45\\frac{1}{4} \\times 8\\frac{1}{4}$ . Lent by Mrs. Marian Willard Johnson, New York",
+    "bbox": [
+      581,
+      654,
+      936,
+      699
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      882,
+      126,
+      912,
+      167
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "and\n;\nome\nerve",
+    "bbox": [
+      880,
+      176,
+      912,
+      230
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "to\nawney\nain",
+    "bbox": [
+      880,
+      242,
+      922,
+      280
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "image",
+    "img_path": "images/6cccb38ba3fd124662db050abe63946a4406cf17253633ae0f3d6c93f9a091dc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      23,
+      35,
+      946,
+      979
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "s\nic and\nwhich\ns.\nonal\ndiom.",
+    "bbox": [
+      881,
+      357,
+      925,
+      433
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nshe\n,\nd units",
+    "bbox": [
+      880,
+      445,
+      925,
+      510
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      795,
+      19,
+      925,
+      53
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "image",
+    "img_path": "images/2c411b6fc1b08a277283441ae1143a4925e780dbbe66c6dbdc513329c3844656.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      360,
+      135,
+      900,
+      533
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "Jolanta Owidzka Polish, born 1927\nStudied at Akademia Sztuk Pieknych (Fine Arts Academy), Warsaw. Exhibited at Biennale Internationale de la Tapisserie, Lausanne, 1962, 1965; Bienal, São Paulo, 1965. Awarded silver medal at La Triennale di Milano, 1960. Represented in collections of Muzea Narodowe (National Museums), Warsaw, Poznan; Muzeum Historii Włokiennictwa (Museum for History of Textile Industry), Łódz.",
+    "bbox": [
+      353,
+      711,
+      713,
+      836
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "31 Black and White. 1965. Flax, wool, and cotton; tapestry, 7' 10 $^{1/8}$ × 7' 10 $^{1/8}$ \"",
+    "bbox": [
+      351,
+      846,
+      673,
+      877
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "image",
+    "img_path": "images/57fe6ba581dadaa4cc3d433f4e9a2ad8aa6042124c26fe3fc2c7721fda601610.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      245,
+      156,
+      779,
+      709
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Zofia Butrymowicz Polish, born 1904\nStudied at Akademia Sztuk Pieknych (Fine Arts Academy), Warsaw. Exhibited in South America, Europe, including Biennale Internationale de la Tapisserie, Lausanne, 1967. Awarded 1967 grand prize of the Polish government.",
+    "bbox": [
+      227,
+      741,
+      576,
+      827
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "32 Black Sun. 1967. Wool, linen, and cotton; tapestry, $72\\frac{7}{8} \\times 55\\frac{3}{4}$",
+    "bbox": [
+      227,
+      836,
+      573,
+      868
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "rom\nthe\n1,",
+    "bbox": [
+      884,
+      126,
+      912,
+      166
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "and\n;\nome\nerve",
+    "bbox": [
+      881,
+      176,
+      914,
+      230
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "10\nawney\nain",
+    "bbox": [
+      881,
+      241,
+      924,
+      280
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "ic and which",
+    "bbox": [
+      881,
+      358,
+      928,
+      395
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      881,
+      395,
+      921,
+      434
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nthe\n,\nd units",
+    "bbox": [
+      881,
+      445,
+      927,
+      511
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "image",
+    "img_path": "images/5179d40d7528a7375cbd2e3b8ce5378339f557eb41c510d61a39f15a278ba6d0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      388,
+      90,
+      942,
+      602
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "Anni Albers Born Germany",
+    "text_level": 2,
+    "bbox": [
+      385,
+      671,
+      577,
+      684
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "Studied at Bauhaus in Weimar, later worked in Dessau. Taught at Black Mountain College, North Carolina. Lecturer and author of Anni Albers: On Weaving. Exhibited throughout Europe and USA, including The Museum of Modern Art, New York, 1949. Represented in collections of Busch-Reisinger Museum, Cambridge, Mass.; Cranbrook Academy of Art Galleries, Bloomfield Hills, Michigan; Cooper Union Museum, New York; Brooklyn Museum, New York; Currier Gallery of Art, Manchester, New Hampshire.",
+    "bbox": [
+      384,
+      685,
+      744,
+      823
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "33 Wall Hanging III. 1965 (designed in 1927). Silk; double weave, 58×48. The Museum of Modern Art, New York, gift in memory of Greta Daniel",
+    "bbox": [
+      384,
+      834,
+      741,
+      877
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "34 La Luz I. 1945. Linen and metal gimp; satine weave with discontinuous brocade, $18\\frac{3}{4} \\times 31\\frac{1}{4}$ . Lent by Richard Lippold, Locust Valley, New York",
+    "bbox": [
+      382,
+      888,
+      725,
+      932
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "image",
+    "img_path": "images/bbc1ec6df453c0a4b98d7168aa60b536a4bddd3b1f4dc6c9855bfccbf640f8a0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      62,
+      90,
+      840,
+      465
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      807,
+      20,
+      921,
+      30
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "image",
+    "img_path": "images/d4a9affe9ac92edcb4754c6a4df5ad259585b9ab03b3482f312aea59ab8be297.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      121,
+      55,
+      552,
+      825
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "image",
+    "img_path": "images/1085ff7009f72d3796155f98f1fee409f94202386a680a054f7a2bcb76ff93e3.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      322,
+      232,
+      711,
+      606
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "Sherri Smith American, born 1943\nStudied at Stanford University, Palo Alto, California;\nCranbrook Academy of Art, Bloomfield Hills, Michigan.\nAt present a textile designer with Boris Kroll Fabrics,\nNew York.",
+    "bbox": [
+      318,
+      648,
+      660,
+      718
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "35 Volcano no. 10. 1967. Wool; dimensional weave, $6^{\\prime}6^{\\prime \\prime}\\times 3^{\\prime}4^{1 / 8^{\\prime \\prime}}\\times 4^{1 / 4^{\\prime \\prime}}$",
+    "bbox": [
+      317,
+      730,
+      648,
+      759
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "35a Detail of Volcano no. 10",
+    "bbox": [
+      317,
+      770,
+      509,
+      785
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "to\nawney\nain",
+    "bbox": [
+      881,
+      243,
+      924,
+      281
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "s.\nonal\ndiom.",
+    "bbox": [
+      881,
+      397,
+      922,
+      434
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "her\nar\n;he\n,\nd units",
+    "bbox": [
+      880,
+      447,
+      927,
+      512
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      798,
+      20,
+      927,
+      54
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "image",
+    "img_path": "images/7fc6b615eda275acd6d1c79a9aad2b8284341137697c3d3a6e26348f95a131d6.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      377,
+      158,
+      885,
+      651
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "Susan Weitzman American, born 1933\nStudied at Smith College, Northampton, Mass.; New York University, New York; Fashion Institute of Technology, New York; with Alice Adams. Exhibited at Manhattanville College, Purchase, New York, 1965; Greenhouse Gallery, Little Rock, Arkansas, 1966; Museum of Contemporary Crafts, New York, 1966; Media Gallery, Orange, California, 1966. Represented in the collection of J. Walter Thompson Co., New York.",
+    "bbox": [
+      368,
+      698,
+      721,
+      824
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "36 Tapestry for Frances Lynn. 1967. Hand-spun wool; exposed warp with differential of twist, $32^{3/8} \\times 22^{3/8}$ . The Museum of Modern Art, New York",
+    "bbox": [
+      367,
+      834,
+      722,
+      877
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "37 Homage to Lenore Tawney. 1968. Hand-spun wool; two layers of exposed warp with differential of twist, $7' \\times 7'$",
+    "bbox": [
+      365,
+      888,
+      694,
+      931
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "rom the n,",
+    "bbox": [
+      884,
+      126,
+      914,
+      167
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "and\n, some\nerve",
+    "bbox": [
+      882,
+      176,
+      915,
+      231
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "to\nawney\nain\nal to\nly",
+    "bbox": [
+      882,
+      240,
+      925,
+      321
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "s\nic and\nwhich\ns.\nonal\ndiom.",
+    "bbox": [
+      882,
+      358,
+      928,
+      436
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nshe\n,\nd units",
+    "bbox": [
+      882,
+      446,
+      928,
+      512
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "18\neaving,",
+    "bbox": [
+      881,
+      877,
+      920,
+      901
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "Magdalena Abakanowicz 11, 12\nAnni Albers 33, 34\nOlga de Amaral 14\nEvelyn Anselevicius 2\nThelma Becherer 4, 4a\nDolores Dembus Bittleman 7\nJagoda Buic 18\nZofia Butrymowicz 32\nBarbara Falkowska 19, 19a\nWilhelmina Fruytier 20\nElsi Giauque 25\nFrançoise Grossen 17\nSheila Hicks 8, 9, 10, cover\nEwa Jaroszynska 15, 16\nAnnemarie Klingler 13\nWalter G. Nottingham 24, 24a\nJolanta Owidzka 31\nMary Walker Phillips 26\nEd Rossbach 21, 22, 23\nMariette Rousseau-Vermette 6\nWojciech Sadley 5\nMoik Schiele 28\nHerman Scholten 27\nKay Sekimachi 3\nSherri Smith 35, 35a\nGunta Stölzl 1\nLenore Tawney 29, 30\nSusan Weitzman 36, 37",
+    "bbox": [
+      153,
+      502,
+      369,
+      886
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "header",
+    "text": "List of Artists",
+    "bbox": [
+      158,
+      86,
+      250,
+      99
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "image",
+    "img_path": "images/78b599b7ce6fc2099b39d35e738a9c547198bf1c2f369b6a394ea15bba92adec.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      17,
+      27,
+      940,
+      992
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "s\nic and\nwhich\ns.\nonal\ndiom.",
+    "bbox": [
+      881,
+      357,
+      928,
+      434
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "her\nar\nshe\n,\nd units",
+    "bbox": [
+      881,
+      446,
+      928,
+      512
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "image",
+    "img_path": "images/29b4aced3b1e29ee2928b61fdc2bb14567a4761b6539dfbb13ea07a3b052aaa4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "sub_type": "seal",
+    "bbox": [
+      881,
+      528,
+      925,
+      869
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      798,
+      20,
+      928,
+      53
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "image",
+    "img_path": "images/41ce63fdedbd23d36cf499230f3384cbc7c731bbb6d87c984d4b65d50a0bcee8.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      9,
+      998,
+      1000
+    ],
+    "page_idx": 52
+  }
+]
