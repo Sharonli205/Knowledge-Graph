@@ -44,3 +44,6 @@ links: []
 **与person**
 - `has_member`（出）：[库尔特·施维特斯（kurt-schwitters）](../person/kurt-schwitters.md)。施维特斯为 MERZ 的提出者与宣言署名者
 
+**与work**
+- `instantiates`（入）：[梅尔茨建筑（Merzbau）](../work/merzbau.md)。MERZ 是施维特斯的通用媒介，Merzbau 为其建筑构造
+

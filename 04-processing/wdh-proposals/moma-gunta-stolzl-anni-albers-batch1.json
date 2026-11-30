@@ -1,0 +1,455 @@
+{
+  "batch": "moma-gunta-stolzl-anni-albers-batch1",
+  "source_ids": ["moma-gunta-stolzl-anni-albers"],
+  "items": [
+    {
+      "slug": "moma-gunta-stolzl-anni-albers-1990",
+      "title_zh": "1990年MoMA《Gunta Stölzl / Anni Albers》展",
+      "name_en": "Gunta Stölzl, Anni Albers (MoMA, 1990)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Gunta Stölzl, Anni Albers", "Gunta Stölzl / Anni Albers exhibition", "MoMA 1990 Stölzl-Albers 展"],
+      "location": "纽约现代艺术博物馆",
+      "description_zh": "1990年2月15日至7月10日在纽约现代艺术博物馆举办的展览，集中呈现Gunta Stölzl与Anni Albers的纺织设计。展品全部出自MoMA馆藏，约100件两位设计师的织物样品陈列于展柜中。展览说明文字由建筑与设计部策展助理Matilda McQuaid撰写。",
+      "description_en": "",
+      "body": [
+        {"field": "展期", "value": "1990年2月15日–7月10日"},
+        {"field": "地点", "value": "纽约现代艺术博物馆"},
+        {"field": "展品来源", "value": "MoMA馆藏"},
+        {"field": "展品规模", "value": "约100件织物样品另设展柜，未列入清单"},
+        {"field": "说明文字作者", "value": "Matilda McQuaid"}
+      ],
+      "context": "MoMA 1990年展览图录/说明页的开篇与清单部分；正文由Matilda McQuaid撰写，评估两位纺织艺术家在材料、结构与功能上的贡献。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源整份文件即该展览的说明页与展品清单，展期、展品来源与规模均有明确陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "展名与展期",
+          "span": "L1",
+          "quote": "Gunta Stölzl, Anni Albers : the Museum of Modern Art, New York, February 15-July 10, 1990",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "展品规模",
+          "span": "L84",
+          "quote": "Approximately 100 textile samples by both designers are exhibited in the display case and are not listed here.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "策展论述",
+          "span": "L57",
+          "quote": "The textiles in this exhibition were developed for a variety of functions and reflect the designers' responsiveness to the different demands of their time.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/new-york", "note": "1990年2月15日至7月10日在纽约现代艺术博物馆举办"},
+        {"predicate": "has_subject", "target": "person/gunta-stoelzl", "note": "展览主题之一为Gunta Stölzl的纺织设计"},
+        {"predicate": "has_subject", "target": "person/anni-albers", "note": "展览主题之一为Anni Albers的纺织设计"}
+      ]
+    },
+    {
+      "slug": "matilda-mcquaid",
+      "title_zh": "玛蒂尔达·麦奎德（Matilda McQuaid）",
+      "name_en": "Matilda McQuaid",
+      "type": "person",
+      "sub_type": "curator",
+      "aliases": ["Matilda McQuaid", "M. McQ.", "玛蒂尔达·麦奎德"],
+      "location": "",
+      "description_zh": "纽约现代艺术博物馆建筑与设计部策展助理，为1990年Gunta Stölzl与Anni Albers纺织设计展撰写说明文字。文末以致谢形式感谢Anne Dixon、Sheila Hicks与Nicholas Fox Weber对该展览及说明册的帮助。",
+      "description_en": "",
+      "body": [
+        {"field": "职务", "value": "策展助理（Curatorial Assistant）"},
+        {"field": "所属机构", "value": "MoMA建筑与设计部"},
+        {"field": "与本展关系", "value": "撰写1990年Stölzl/Albers展说明文字"}
+      ],
+      "context": "说明文字末尾的作者署名与致谢段落，用于确认展览文本的作者身份与所属部门。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源署名为该展说明文字的作者，并给出其职务与所属部门，具备可指认的实质身份陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "身份",
+          "span": "L59",
+          "quote": "Matilda McQuaid",
+          "scope": "entity_identity_only"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "职务",
+          "span": "L60",
+          "quote": "Curatorial Assistant",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "所属部门",
+          "span": "L61",
+          "quote": "Department of Architecture and Design",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "文本作者与致谢",
+          "span": "L65",
+          "quote": "I would like to thank Anne Dixon of the Department of Architecture and Design for her invaluable assistance on the exhibition; Sheila Hicks for her encouragement and support for this brochure; and Nicholas Fox Weber for his patience in answering many questions about Anni Albers' work.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/moma-department-of-architecture-and-design", "note": "署名标明其为该部策展助理"}
+      ]
+    },
+    {
+      "slug": "warp-and-weft",
+      "title_zh": "经线与纬线（warp and weft）",
+      "name_en": "warp and weft",
+      "type": "term",
+      "sub_type": "technique_term",
+      "aliases": ["warp and weft", "warp", "weft", "经线", "纬线", "经纬"],
+      "location": "",
+      "description_zh": "织物中纵向的经线与横向的纬线，构成织物最基本的编织结构。来源指出，Stölzl与Albers通过显露经纬的强垂直与水平线、常用平纹组织与对比纤维，使这一基础结构本身成为设计表现的对象。",
+      "description_en": "",
+      "body": [
+        {"field": "类别", "value": "织物结构术语"},
+        {"field": "构成", "value": "纵向经线（warp）与横向纬线（weft）"},
+        {"field": "设计意义", "value": "显露经纬的垂直与水平线作为编织表现的核心"}
+      ],
+      "context": "说明文字在概括两位艺术家“让织线重新发声”的主张时，把经纬结构作为其形式语言的基础。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以定义性语句说明经纬是织物的基本结构，并在下一段以其为两位艺术家形式实验的核心，具备两条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "定义",
+          "span": "L43",
+          "quote": "introducing new fibers and finishes and by revealing the fundamental woven structure, or the warp and weft, of the cloth.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "形式表现",
+          "span": "L47",
+          "quote": "They exposed the strong verticals and horizontals of the warp and weft, often simply by using a plain weave and contrasting fibers.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "cellophane",
+      "title_zh": "赛璐玢（cellophane）",
+      "name_en": "cellophane",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["cellophane", "赛璐玢", "玻璃纸"],
+      "location": "",
+      "description_zh": "一种合成材料，在1920至1940年代的纺织实验中被用作新纤维。来源称其与黏胶纤维、金属线等合成材料一道，与传统天然纤维并置以显露材料的本质对比；Albers 1930年的礼堂墙面覆盖物与1944年的透明织物都使用了赛璐玢。",
+      "description_en": "",
+      "body": [
+        {"field": "类别", "value": "合成纤维/材料"},
+        {"field": "纺织用途", "value": "与天然纤维并置，制造反光、吸音或透明效果"},
+        {"field": "代表作品", "value": "Albers 1930年礼堂墙面覆盖物；1944年透明织物"}
+      ],
+      "context": "说明文字在讨论新材料与功能需求时列举赛璐玢，并在Albers两件具体纺织作品中再次提及。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源三次具体陈述其在纺织实验与Albers作品中的使用，满足两条以上实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "材料类别",
+          "span": "L45",
+          "quote": "Synthetics and new fibers such as rayon, cellophane, and metallic thread—widely used now—were combined with traditional natural fibers like jute and linen to reveal the essential and contrasting characteristics of the materials.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "作品应用",
+          "span": "L57",
+          "quote": "A wall covering by Albers, which earned her a Bauhaus diploma in 1930, incorporates cellophane, chenille, and cotton to improve the light-reflecting and sound-absorbing abilities of an auditorium.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "作品应用",
+          "span": "L57",
+          "quote": "weaving together jute and cellophane, Albers created a fabric to harmonize with any modern architectural setting.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "jute",
+      "title_zh": "黄麻（jute）",
+      "name_en": "jute",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["jute", "黄麻"],
+      "location": "",
+      "description_zh": "一种传统天然纤维，在两位艺术家的纺织实验中被用作与合成材料对照的天然材料。来源称合成纤维与黄麻、亚麻等天然纤维结合，以显露材料的本质与对比特性；Albers 1944年的透明织物即以黄麻与赛璐玢织成，以配合现代建筑环境。",
+      "description_en": "",
+      "body": [
+        {"field": "类别", "value": "天然纤维"},
+        {"field": "纺织用途", "value": "与合成纤维并置以显露材料对比"},
+        {"field": "代表作品", "value": "Albers 1944年透明织物（黄麻与赛璐玢）"}
+      ],
+      "context": "说明文字把黄麻列为传统天然纤维，并在Albers 1944年透明织物中作为具体材料再次出现。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源两次具体陈述黄麻在纺织材料对比与Albers作品中的用途，满足两条实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "材料类别",
+          "span": "L45",
+          "quote": "Synthetics and new fibers such as rayon, cellophane, and metallic thread—widely used now—were combined with traditional natural fibers like jute and linen to reveal the essential and contrasting characteristics of the materials.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "作品应用",
+          "span": "L57",
+          "quote": "weaving together jute and cellophane, Albers created a fabric to harmonize with any modern architectural setting.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "functional-textile-design",
+      "title_zh": "功能性织物设计（functional textile design）",
+      "name_en": "functional textile design",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["functional textile design", "功能性织物设计", "织物功能主义"],
+      "location": "",
+      "description_zh": "一种以用途为导向的织物设计观念：织物的表面与质感应反映其功能，并回应不同使用场景的需求。来源以此解释两位艺术家的作品，列举广播扬声器隔膜布、防尘墙面覆盖物、汽车座椅与钢管家具用布等，认为这些织物体现了设计师对时代需求的回应。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "织物的表面与质感反映其功能"},
+        {"field": "应用领域", "value": "广播扬声器、墙面、汽车座椅、钢管家具等"},
+        {"field": "时间语境", "value": "1920至1940年代"}
+      ],
+      "context": "说明文字对展览作品功能的总体概括，是McQuaid解释两位艺术家设计方法的核心论点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以两条独立陈述概括该设计观念及其具体应用，构成可定义的思想整体。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "核心主张",
+          "span": "L45",
+          "quote": "The effect is an extraordinary surface and textural quality in the work by Stölzl and Albers that reflects the function of the fabric.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "时代需求",
+          "span": "L57",
+          "quote": "The textiles in this exhibition were developed for a variety of functions and reflect the designers' responsiveness to the different demands of their time.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "应用领域",
+          "span": "L57",
+          "quote": "They include spanning material for radio speakers, dust-repellent wall coverings, and fabrics for car upholstery and tubular-steel furniture, many incorporating new materials for newly recognized needs.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "operationalized_by", "target": "procedure/systematic-textile-experimentation", "note": "该功能导向通过德绍时期系统化的材料与结构实验来实现"}
+      ]
+    },
+    {
+      "slug": "systematic-textile-experimentation",
+      "title_zh": "系统化纺织实验（systematic textile experimentation）",
+      "name_en": "systematic textile experimentation",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "aliases": ["systematic textile experimentation", "系统化纺织实验", "科学化编织实验"],
+      "location": "",
+      "description_zh": "Stölzl在包豪斯编织工坊推行的工作方法：把魏玛时期直觉性、手工艺取向的编织教学，转变为科学而系统的材料与结构实验。1925年学校迁往德绍并引入现代工业织机后，她与同事以新材料制作工业原型，并量产日用织物。",
+      "description_en": "",
+      "body": [
+        {"field": "推行者", "value": "Gunta Stölzl"},
+        {"field": "时间", "value": "1925年迁德绍后至1930年"},
+        {"field": "方法特征", "value": "科学、系统的材料与结构实验；以工业织机试制原型"},
+        {"field": "产出", "value": "工业原型与日用纺织品量产"}
+      ],
+      "context": "说明文字概括Stölzl自1922年至1930年在包豪斯的教学与工坊实践，强调魏玛与德绍两阶段的转变。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以两条连续陈述说明该方法的转变、实施条件与产出，构成可重复的设计方法描述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "方法转变",
+          "span": "L45",
+          "quote": "As Albers' teacher and colleague at the Bauhaus from 1922 until 1930, Stölzl changed the intuitive and craft-oriented approach of the weaving workshop in Weimar (1919–25) to one that encouraged scientific and systematic experimentation after the school moved to Dessau (1925–32).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "工业原型与量产",
+          "span": "L45",
+          "quote": "With the addition of modern industrial looms at Dessau, Stölzl and her coworkers tested new materials as prototypes for industry and were able to mass-produce textiles for everyday use.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/bauhaus-weaving-workshop", "note": "Stölzl在包豪斯编织工坊推行该系统化实验方法"}
+      ]
+    },
+    {
+      "slug": "textile-experiment-material-structure-color",
+      "title_zh": "材料、结构与色彩的纺织实验",
+      "name_en": "textile experiment in material, structure, and color",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["textile experiment in material, structure, and color", "材料结构色彩实验", "纺织形式实验"],
+      "location": "",
+      "description_zh": "把纺织设计视为在材料、结构与色彩三方面进行的创造性实验，而非再现图像的工艺。来源称两位艺术家拒绝十九世纪以图像为导向的制布传统，转而显露织物结构；其壁挂以微妙色彩与几何形式的平衡，呼应密斯平面图的线性平面与蒙德里安绘画的不对称构图。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "纺织是在材料、结构与色彩上的创造性实验"},
+        {"field": "对照传统", "value": "拒绝十九世纪以图像为导向的制布传统"},
+        {"field": "形式参照", "value": "密斯·凡·德·罗的平面图、蒙德里安的绘画"}
+      ],
+      "context": "说明文字开篇对两位艺术家创作性质的界定，随后以壁挂与照相馆帷幕为例展开。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以开篇定义、壁挂形式分析与具体作品解读三条陈述支撑该创作观念。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "创作性质",
+          "span": "L41",
+          "quote": "are creative experiments in material, structure, and color.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "壁挂形式",
+          "span": "L47",
+          "quote": "In their wall hangings, they employed a careful balance of subtle colors and geometric forms that recall the linear planes in a floor plan by Ludwig Mies van der Rohe, or the asymmetrical configuration in a painting by Piet Mondrian.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "色彩、结构与功能",
+          "span": "L57",
+          "quote": "Stölzl's assimilation of color, structure, and function is seen in her curtain for a photo studio, in which the pattern of the weave resembles a bellows camera.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "contrasting-materials",
+      "title_zh": "对比材料（contrasting materials）",
+      "name_en": "contrasting materials",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["contrasting materials", "对比材料", "材料对比"],
+      "location": "",
+      "description_zh": "一种材料处理观念：把合成纤维与天然纤维并置，使材料各自的本质与对比特性显露出来。来源称两位艺术家把黏胶纤维、赛璐玢、金属线与黄麻、亚麻等结合，以产生特殊的表面与质感；Albers 1944年以黄麻与赛璐玢织成的透明织物被视为精细处理对比材料的代表。",
+      "description_en": "",
+      "body": [
+        {"field": "核心手法", "value": "合成纤维与天然纤维并置"},
+        {"field": "目的", "value": "显露材料的本质与对比特性"},
+        {"field": "代表作品", "value": "Albers 1944年透明织物"}
+      ],
+      "context": "说明文字在材料段落与作品段落两次讨论对比材料，并用1944年透明织物作为例证。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以材料配比陈述与具体作品评价两条独立陈述界定该手法。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "材料配比",
+          "span": "L45",
+          "quote": "Synthetics and new fibers such as rayon, cellophane, and metallic thread—widely used now—were combined with traditional natural fibers like jute and linen to reveal the essential and contrasting characteristics of the materials.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "代表作品",
+          "span": "L57",
+          "quote": "Her delicate handling of contrasting materials is best illustrated by transparent fabric produced in 1944: weaving together jute and cellophane, Albers created a fabric to harmonize with any modern architectural setting.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/textile-experiment-material-structure-color", "note": "材料对比是两位艺术家材料、结构与色彩实验的组成部分"}
+      ]
+    },
+    {
+      "slug": "new-materials-for-new-needs",
+      "title_zh": "为新兴需求引入新材料",
+      "name_en": "new materials for newly recognized needs",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["new materials for newly recognized needs", "新材料回应新需求", "材料创新与需求"],
+      "location": "",
+      "description_zh": "一种材料创新观念：针对新出现的使用需求引入新纤维与新材料，而非沿用既有织物。来源称展览中的织物包括广播扬声器隔膜布、防尘墙面覆盖物、汽车座椅与钢管家具用布，许多都为此类新需求采用了新材料。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "以新材料回应新出现的使用需求"},
+        {"field": "应用举例", "value": "扬声器隔膜布、防尘墙面、汽车座椅、钢管家具"},
+        {"field": "材料举例", "value": "黏胶纤维、赛璐玢、金属线"}
+      ],
+      "context": "说明文字在概括展览作品功能时提出，作为两位艺术家材料选择的动因。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以功能清单与合成材料列举两条独立陈述支撑该材料创新观念。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "核心主张",
+          "span": "L57",
+          "quote": "They include spanning material for radio speakers, dust-repellent wall coverings, and fabrics for car upholstery and tubular-steel furniture, many incorporating new materials for newly recognized needs.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-gunta-stolzl-anni-albers",
+          "field": "材料举例",
+          "span": "L45",
+          "quote": "Synthetics and new fibers such as rayon, cellophane, and metallic thread—widely used now—were combined with traditional natural fibers like jute and linen to reveal the essential and contrasting characteristics of the materials.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/functional-textile-design", "note": "新材料的选择服从于织物功能与时代需求，是功能导向设计的一个维度"}
+      ]
+    }
+  ]
+}

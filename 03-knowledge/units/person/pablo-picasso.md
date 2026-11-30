@@ -48,3 +48,4 @@ location: ""
 
 **与work**
 - `created_by`（入）：[《亚维农的少女》](../work/les-demoiselles-d-avignon.md)。毕加索1906年创作的《亚维农的少女》
+- `created_by`（入）：[《有藤椅的静物》（Still Life with Chair Caning）](../work/still-life-with-chair-caning.md)。毕加索1912年5月完成

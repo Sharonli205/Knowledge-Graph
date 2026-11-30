@@ -44,3 +44,6 @@ location: ""
 
 **与institution**
 - `led_by`（入）：[包豪斯编织工坊](../institution/bauhaus-weaving-workshop.md)。施特尔茨尔1927年获“青年大师”称号并主持编织工坊
+
+**与event**
+- `has_subject`（入）：[1990年MoMA《Gunta Stölzl / Anni Albers》展](../event/moma-gunta-stolzl-anni-albers-1990.md)。展览主题之一为Gunta Stölzl的纺织设计

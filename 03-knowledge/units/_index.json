@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1433,
+    "person": 1450,
     "family": 3,
     "institution": 840,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 136,
+    "culture": 138,
     "place": 135,
-    "building": 168,
-    "work": 747,
-    "publication": 392,
+    "building": 169,
+    "work": 751,
+    "publication": 397,
     "archive": 24,
-    "term": 273,
-    "concept": 623,
-    "event": 253,
-    "procedure": 227
+    "term": 279,
+    "concept": 633,
+    "event": 257,
+    "procedure": 228
   },
-  "total": 5365,
+  "total": 5415,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1712,6 +1712,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/watts-towers.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "瓦茨塔（Watts Towers）",
+      "name_en": "Watts Towers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/werkbund-pavilion-cologne.md",
       "type": "building",
       "sub_type": "exhibition",
@@ -2927,6 +2936,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/contrasting-materials.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "对比材料（contrasting materials）",
+      "name_en": "contrasting materials",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/control-of-the-machine.md",
       "type": "concept",
       "sub_type": "principle",
@@ -2995,6 +3013,15 @@
       "sub_type": "theory",
       "title": "企业演出术（corporaturgy）",
       "name_en": "corporaturgy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/corrective-legacy-of-typeface-classification.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "字体分类的矫正性遗产（corrective legacy）（Corrective legacy of typeface classification）",
+      "name_en": "Corrective legacy of typeface classification",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3980,6 +4007,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/functional-textile-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "功能性织物设计（functional textile design）",
+      "name_en": "functional textile design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/functional-visualization.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4736,6 +4772,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/kinetic-art.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "动力艺术（kinetic art）",
+      "name_en": "Kinetic Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/konstruktsiya.md",
       "type": "concept",
       "sub_type": "principle",
@@ -5411,6 +5456,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/new-materials-for-new-needs.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "为新兴需求引入新材料（new materials for newly recognized needs）",
+      "name_en": "new materials for newly recognized needs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/new-type-artist.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5677,6 +5731,15 @@
       "sub_type": "ideology",
       "title": "德意志和平（Pax Germanica）",
       "name_en": "Pax Germanica",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/perceptual-abstraction.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "知觉抽象（perceptual abstraction）",
+      "name_en": "Perceptual Abstraction",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6401,6 +6464,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/simultaneous-contrast.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "同时对比（simultaneous contrast）",
+      "name_en": "Simultaneous Contrast",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/simultanism.md",
       "type": "concept",
       "sub_type": "theory",
@@ -6779,6 +6851,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/textile-experiment-material-structure-color.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "材料、结构与色彩的纺织实验（textile experiment in material, structure, and color）",
+      "name_en": "textile experiment in material, structure, and color",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/textualizing.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7094,6 +7175,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/typeface-categorization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "字体分类（typeface categorization）",
+      "name_en": "Typeface categorization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/typisierung.md",
       "type": "concept",
       "sub_type": "principle",
@@ -7351,6 +7441,15 @@
       "sub_type": "ideology",
       "title": "侘寂（wabi）",
       "name_en": "wabi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/wall-hangings-as-art.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "壁挂作为艺术（wall hangings as art）",
+      "name_en": "wall hangings as art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8300,6 +8399,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/nouvelle-tendance.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "新倾向（Nouvelle Tendance）",
+      "name_en": "Nouvelle Tendance",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/novecento.md",
       "type": "culture",
       "sub_type": "movement",
@@ -8314,6 +8422,15 @@
       "sub_type": "other",
       "title": "奥尔梅克文化（olmec）",
       "name_en": "olmec",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/optical-art.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "光学艺术（optical art）",
+      "name_en": "Optical Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9956,6 +10073,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/moma-gunta-stolzl-anni-albers-1990.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1990年MoMA《Gunta Stölzl / Anni Albers》展（Gunta Stölzl, Anni Albers (MoMA, 1990)）",
+      "name_en": "Gunta Stölzl, Anni Albers (MoMA, 1990)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/moma-latin-american-design-competition.md",
       "type": "event",
       "sub_type": "competition",
@@ -10640,6 +10766,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/the-art-of-assemblage-exhibition-1961.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "集合艺术展（1961，MoMA）（The Art of Assemblage (exhibition)）",
+      "name_en": "The Art of Assemblage (exhibition)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/the-constructivists-exhibition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -10654,6 +10789,15 @@
       "sub_type": "exhibition",
       "title": "“The Modern Poster”展览（MoMA，1988）（The Modern Poster exhibition, MoMA, 1988）",
       "name_en": "The Modern Poster exhibition, MoMA, 1988",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/the-responsive-eye-1965.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《响应之眼》（1965年MoMA展览）（The Responsive Eye）",
+      "name_en": "The Responsive Eye",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10843,6 +10987,15 @@
       "sub_type": "exhibition",
       "title": "1928年呼捷玛斯展览（VKhUTEMAS Exhibition of 1928）",
       "name_en": "VKhUTEMAS Exhibition of 1928",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/wall-hangings-1969-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "壁挂展（Wall Hangings，1969）（Wall Hangings exhibition, 1969）",
+      "name_en": "Wall Hangings exhibition, 1969",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20090,6 +20243,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/bridget-riley.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "布里奇特·莱利（Bridget Riley）",
+      "name_en": "Bridget Riley",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/brooks-stevens.md",
       "type": "person",
       "sub_type": "designer",
@@ -21121,6 +21283,15 @@
       "sub_type": "architect",
       "title": "埃卡特·穆特修斯（eckart-muthesius）",
       "name_en": "eckart-muthesius",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ed-rossbach.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "埃德·罗斯巴赫（Ed Rossbach）",
+      "name_en": "Ed Rossbach",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23519,6 +23690,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/henry-lewis-bullen.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "亨利·刘易斯·布伦（Henry Lewis Bullen）",
+      "name_en": "Henry Lewis Bullen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/henry-luce.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -24545,6 +24725,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/jean-tinguely.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "让·丁格利（Jean Tinguely）",
+      "name_en": "Jean Tinguely",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jesus-de-la-helguera.md",
       "type": "person",
       "sub_type": "artist",
@@ -25022,6 +25211,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/joseph-cornell.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "约瑟夫·康奈尔（Joseph Cornell）",
+      "name_en": "Joseph Cornell",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/joseph-goebbels.md",
       "type": "person",
       "sub_type": "official",
@@ -25463,6 +25661,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/kay-sekimachi.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "关卷木（Kay Sekimachi）",
+      "name_en": "Kay Sekimachi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/kazimir-malevich.md",
       "type": "person",
       "sub_type": "artist",
@@ -25868,6 +26075,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/lenore-tawney.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "莱诺尔·托尼（Lenore Tawney）",
+      "name_en": "Lenore Tawney",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/leo-marfurt.md",
       "type": "person",
       "sub_type": "designer",
@@ -26201,6 +26417,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/louise-nevelson.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "路易丝·内维尔森（Louise Nevelson）",
+      "name_en": "Louise Nevelson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/lu-xun.md",
       "type": "person",
       "sub_type": "writer",
@@ -26325,6 +26550,15 @@
       "name_en": "m-v-dhurandhar",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/magdalena-abakanowicz.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "玛格达莱娜·阿巴卡诺维奇（Magdalena Abakanowicz）",
+      "name_en": "Magdalena Abakanowicz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/mahadev-govind-ranade.md",
@@ -26692,6 +26926,15 @@
       "sub_type": "designer",
       "title": "马西莫·维涅利（Massimo Vignelli）",
       "name_en": "Massimo Vignelli",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/matilda-mcquaid.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "玛蒂尔达·麦奎德（Matilda McQuaid）",
+      "name_en": "Matilda McQuaid",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27331,6 +27574,15 @@
       "sub_type": "engineer",
       "title": "尼古拉斯·约瑟夫·古诺（nicolas-joseph-cugnot）",
       "name_en": "nicolas-joseph-cugnot",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/nicolete-gray.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "妮科莱特·格雷（Nicolete Gray）",
+      "name_en": "Nicolete Gray",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28739,6 +28991,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/richard-anuszkiewicz.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "理查德·阿努什凯维奇（Richard Anuszkiewicz）",
+      "name_en": "Richard Anuszkiewicz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/richard-arkwright.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -28924,6 +29185,15 @@
       "sub_type": "artist",
       "title": "罗伯特·莫里斯（Robert Morris）",
       "name_en": "Robert Morris",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/robert-rauschenberg.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "罗伯特·劳申伯格（Robert Rauschenberg）",
+      "name_en": "Robert Rauschenberg",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29396,6 +29666,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/sheila-hicks.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "希拉·希克斯（Sheila Hicks）",
+      "name_en": "Sheila Hicks",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/shen-kuo.md",
       "type": "person",
       "sub_type": "official",
@@ -29482,6 +29761,15 @@
       "sub_type": "designer",
       "title": "西蒙·戈特（simon-gate）",
       "name_en": "simon-gate",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/simon-rodia.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "西蒙·罗迪亚（Simon Rodia）",
+      "name_en": "Simon Rodia",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30449,6 +30737,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/victor-vasarely.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "维克多·瓦萨雷利（Victor Vasarely）",
+      "name_en": "Victor Vasarely",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/viktor-balikhin.md",
       "type": "person",
       "sub_type": "educator",
@@ -30922,6 +31219,15 @@
       "sub_type": "artist",
       "title": "威廉·布莱克（William Blake）",
       "name_en": "William Blake",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/william-c-seitz.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "威廉·C. 塞茨（William C. Seitz）",
+      "name_en": "William C. Seitz",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35291,6 +35597,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/systematic-textile-experimentation.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "系统化纺织实验（systematic textile experimentation）",
+      "name_en": "systematic textile experimentation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/tableware-form-rationalization.md",
       "type": "procedure",
       "sub_type": "design_method",
@@ -37424,6 +37739,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/letter-fountain.md",
+      "type": "publication",
+      "sub_type": "reference_work",
+      "title": "《字体泉源》（Letter Fountain）",
+      "name_en": "Letter Fountain",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/letters-from-philadelphia.md",
       "type": "publication",
       "sub_type": "book",
@@ -37991,6 +38315,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/plain-printing-types.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《普通印刷字体》（Plain Printing Types）",
+      "name_en": "Plain Printing Types",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/plans-elevations-sections-and-details-of-the-alhambra.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -38059,6 +38392,15 @@
       "sub_type": "periodical",
       "title": "《海报》（poster-magazine）",
       "name_en": "poster-magazine",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/practical-printing.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《实用印刷》（Practical Printing）",
+      "name_en": "Practical Printing",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38513,6 +38855,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/the-art-of-assemblage-catalog.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《集合艺术》图录（1961）（The Art of Assemblage (catalogue)）",
+      "name_en": "The Art of Assemblage (catalogue)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/the-art-of-decoration.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -38936,6 +39287,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/wall-hangings-1969-catalogue.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《壁挂》图录（Wall Hangings，1969）（Wall Hangings catalogue, 1969）",
+      "name_en": "Wall Hangings catalogue, 1969",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/warenbuch.md",
       "type": "publication",
       "sub_type": "design_manual",
@@ -39287,6 +39647,15 @@
       "confidence": "high"
     },
     {
+      "path": "term/assemblage.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "集合艺术（assemblage）",
+      "name_en": "assemblage",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/aurignacian.md",
       "type": "term",
       "sub_type": "classification",
@@ -39445,6 +39814,15 @@
       "sub_type": "object_type",
       "title": "青瓷（celadon）",
       "name_en": "celadon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/cellophane.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "赛璐玢（cellophane）",
+      "name_en": "cellophane",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40178,6 +40556,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/jute.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "黄麻（jute）",
+      "name_en": "jute",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/kamon.md",
       "type": "term",
       "sub_type": "object_type",
@@ -40507,6 +40894,15 @@
       "sub_type": "classification",
       "title": "现代派与同时代派（modernos e contemporâneos）",
       "name_en": "modernos e contemporâneos",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/moire-pattern.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "莫尔条纹（moiré pattern）",
+      "name_en": "Moiré Pattern",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41474,6 +41870,24 @@
       "confidence": "high"
     },
     {
+      "path": "term/vox-typeface-classification.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "Vox 字体分类体系（Vox system）",
+      "name_en": "Vox system",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/warp-and-weft.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "经线与纬线（warp and weft）",
+      "name_en": "warp and weft",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/white-porcelain.md",
       "type": "term",
       "sub_type": "object_type",
@@ -41598,6 +42012,15 @@
       "name_en": "a4-locomotive",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/abakan-27.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "《阿巴坎 27》（Abakan 27）",
+      "name_en": "Abakan 27",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/abesda.md",
@@ -45416,6 +45839,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/merzbau.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "梅尔茨建筑（Merzbau）",
+      "name_en": "Merzbau",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/mesa-itamaraty.md",
       "type": "work",
       "sub_type": "furniture",
@@ -47072,6 +47504,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/still-life-with-chair-caning.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "《有藤椅的静物》（Still Life with Chair Caning）",
+      "name_en": "Still Life with Chair Caning",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/stirrup.md",
       "type": "work",
       "sub_type": "product",
@@ -47907,6 +48348,15 @@
       "name_en": "volvo-ov4",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/wall-hanging-iii.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "《壁挂 III》（Wall Hanging III）",
+      "name_en": "Wall Hanging III",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/wang-zhen-han-shan-poem-painting.md",

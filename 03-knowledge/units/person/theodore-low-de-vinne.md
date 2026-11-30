@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与publication**
+- `authored_by`（入）：[《普通印刷字体》（Plain Printing Types）](../publication/plain-printing-types.md)。来源称该书为德·文尼1900年出版的字体分类手册

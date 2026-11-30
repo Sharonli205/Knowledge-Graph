@@ -47,3 +47,9 @@ links: []
 **与institution**
 - `member_of`（出）：[黑山学院（Black Mountain College）](../institution/black-mountain-college.md)。1933 年起与 Josef Albers 同在黑山学院任教。
 
+**与work**
+- `created_by`（入）：[《壁挂 III》（Wall Hanging III）](../work/wall-hanging-iii.md)。作品条目第33号署 Anni Albers，1927年设计
+
+**与event**
+- `has_subject`（入）：[1990年MoMA《Gunta Stölzl / Anni Albers》展](../event/moma-gunta-stolzl-anni-albers-1990.md)。展览主题之一为Anni Albers的纺织设计
+

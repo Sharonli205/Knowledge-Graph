@@ -3931,3 +3931,58 @@ sources:
     title_zh: "Architecture without Architects（Rudofsky，MoMA）"
     source_note: "MoMA 1964；英文；含 Markdown + images；非正统建筑/乡土建筑"
     accessed_date: "2026-11-30"
+  constantine-larsen-wall-hangings:
+    kind: "text"
+    path: "02-sources/constantine-larsen-wall-hangings/full.md"
+    original_path: "02-sources/constantine-larsen-wall-hangings/origin.pdf"
+    work_id: "constantine-larsen-wall-hangings"
+    independence_group: "book_constantine-larsen-wall-hangings"
+    bytes: 32391
+    sha256_16: "2116cacbf5853365"
+    title_zh: "Wall Hangings（Constantine & Larsen，MoMA）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；壁挂/织物艺术"
+    accessed_date: "2026-11-30"
+  moma-gunta-stolzl-anni-albers:
+    kind: "text"
+    path: "02-sources/moma-gunta-stolzl-anni-albers/full.md"
+    original_path: "02-sources/moma-gunta-stolzl-anni-albers/origin.pdf"
+    work_id: "moma-gunta-stolzl-anni-albers"
+    independence_group: "book_moma-gunta-stolzl-anni-albers"
+    bytes: 8196
+    sha256_16: "336774614ddb2dad"
+    title_zh: "Gunta Stölzl, Anni Albers（MoMA 1990）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；两位纺织艺术家"
+    accessed_date: "2026-11-30"
+  seitz-the-art-of-assemblage:
+    kind: "text"
+    path: "02-sources/seitz-the-art-of-assemblage/full.md"
+    original_path: "02-sources/seitz-the-art-of-assemblage/origin.pdf"
+    work_id: "seitz-the-art-of-assemblage"
+    independence_group: "book_seitz-the-art-of-assemblage"
+    bytes: 295165
+    sha256_16: "80787b2f982c03d0"
+    title_zh: "The Art of Assemblage（Seitz，MoMA 1961）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；集合艺术"
+    accessed_date: "2026-11-30"
+  seitz-the-responsive-eye:
+    kind: "text"
+    path: "02-sources/seitz-the-responsive-eye/full.md"
+    original_path: "02-sources/seitz-the-responsive-eye/origin.pdf"
+    work_id: "seitz-the-responsive-eye"
+    independence_group: "book_seitz-the-responsive-eye"
+    bytes: 75586
+    sha256_16: "504353e3a923889f"
+    title_zh: "The Responsive Eye（Seitz，MoMA 1965）"
+    source_note: "MoMA 图录；英文；含 Markdown + images；欧普艺术"
+    accessed_date: "2026-11-30"
+  typeface-categorization-systems-typographic-education:
+    kind: "text"
+    path: "02-sources/typeface-categorization-systems-typographic-education/full.md"
+    original_path: "02-sources/typeface-categorization-systems-typographic-education/origin.pdf"
+    work_id: "typeface-categorization-systems-typographic-education"
+    independence_group: "article_typeface-categorization-systems-typographic-education"
+    bytes: 32466
+    sha256_16: "1e101fbe29530f7a"
+    title_zh: "The role of typeface categorization systems in typographic education"
+    source_note: "英文论文；含 Markdown + images；字体分类与印刷教育"
+    accessed_date: "2026-11-30"

@@ -45,3 +45,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与work**
+- `instantiates`（入）：[《有藤椅的静物》（Still Life with Chair Caning）](../work/still-life-with-chair-caning.md)。塞茨称该作开始了拼贴的发展

@@ -1,0 +1,8 @@
+# 证据：watts-towers
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-watts-towers-001 | units/building/watts-towers | 建造者与材料 | seitz-the-art-of-assemblage | L626 | The Watts Towers were built by an Italian tilesetter, Simon Rodia, of steel rods, wire screening and concrete, broken dishes and colored glass, pieces of green Seven-Up, blue milk of magnesia, and other bottles, fragments of mirror, shells, and a variety of stones and other mineral substances. | basic_fact | book_seitz-the-art-of-assemblage | — |
+| evd-watts-towers-002 | units/building/watts-towers | 工时 | seitz-the-art-of-assemblage | L626 | Singlehanded, and without preparatory drawings, scaffolding, or machine equipment, he labored on the Towers for thirty-three years. | basic_fact | book_seitz-the-art-of-assemblage | — |
+| evd-watts-towers-003 | units/building/watts-towers | 形态 | seitz-the-art-of-assemblage | L626 | the three spires ascend in a concentric tracery as logical and weightless in appearance as the last Gothic architecture | source_claim | book_seitz-the-art-of-assemblage | — |
+| evd-watts-towers-004 | units/building/watts-towers | 保存与评价 | seitz-the-art-of-assemblage | L637 | If it were not for the Committee's persistent and dedicated battle against municipal callousness, in fact, the Towers would have been intentionally and completely destroyed in the name of civic improvement. Yet even in the damaged condition which has resulted from neglect and juvenile destructiveness, the Watts Towers are a unique creation of inspiring power and beauty, a masterpiece of assemblage. | source_claim | book_seitz-the-art-of-assemblage | — |

@@ -93,6 +93,8 @@ location: "纽约"
 - `published_by`（入）：[《现代建筑：国际展览》图录](../publication/modern-architecture-international-exhibition-catalog.md)。由纽约现代艺术博物馆于1932年出版
 - `published_by`（入）：[《Road to Victory》展册（MoMA Bulletin, Vol. IX, No. 5–6）](../publication/road-to-victory-bulletin.md)。由纽约现代艺术博物馆出版
 - `published_by`（入）：[无建筑师建筑（书）](../publication/architecture-without-architects-book.md)。1964年由MoMA出版，Doubleday发行
+- `published_by`（入）：[《壁挂》图录（Wall Hangings，1969）](../publication/wall-hangings-1969-catalogue.md)。版权页注明1969年由纽约现代艺术博物馆出版
+- `published_by`（入）：[《集合艺术》图录（1961）](../publication/the-art-of-assemblage-catalog.md)。扉页与版权页均署 The Museum of Modern Art, New York
 
 **与institution**
 - `part_of`（入）：[现代艺术博物馆建筑与设计部](../institution/moma-department-of-architecture-and-design.md)。为现代艺术博物馆下属部门
@@ -102,3 +104,6 @@ location: "纽约"
 
 **与archive**
 - `part_of`（入）：[密斯·凡·德·罗档案馆](../archive/mies-van-der-rohe-archive.md)。MoMA建筑与设计部的下属部门
+
+**与work**
+- `part_of`（入）：[《壁挂 III》（Wall Hanging III）](../work/wall-hanging-iii.md)。著录注明为纽约现代艺术博物馆藏品

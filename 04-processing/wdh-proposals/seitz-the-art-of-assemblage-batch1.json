@@ -1,0 +1,364 @@
+{
+  "batch": "seitz-the-art-of-assemblage-batch1",
+  "source_ids": ["seitz-the-art-of-assemblage"],
+  "items": [
+    {
+      "slug": "assemblage",
+      "title_zh": "集合艺术（assemblage）",
+      "name_en": "assemblage",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["assemblage", "集合艺术"],
+      "location": "",
+      "description_zh": "塞茨为1961年MoMA展览与图录采用的通用术语，指把剪裁或撕碎的纸、报纸剪报、照片、布片、木片、金属碎片、贝壳、石块，乃至刀叉、桌椅、玩偶肢体、汽车挡泥板、钢锅炉、填充鸟兽等固定在一起的作品。它同时指一种把预先成形的材料与物件并置的方法，兼指平面拼贴与三维构造，并被塞茨视为一种态度与观念的复合体。",
+      "description_en": "",
+      "body": [
+        {"field": "术语性质", "value": "通用概念（generic concept），涵盖各种复合艺术与并置方式"},
+        {"field": "语义", "value": "法语与英语中均指“把零件与片段拼合起来”，兼指平面与三维形式"},
+        {"field": "采用", "value": "让·杜布菲（Jean Dubuffet）使用；William C. Seitz 采用为本书与1961年展览的术语"},
+        {"field": "构成要素", "value": "预先成形的自然或人造材料、物件或碎片，并非作为艺术材料而制作"},
+        {"field": "涵盖范围", "value": "拼贴、摄影蒙太奇、装配物、现成物装配等二维与三维形态"}
+      ],
+      "context": "卷首导论给出定义（L41）；注释5（L1058–1064）说明该词由杜布菲使用、为本书与展览采用，并列出 décollage、découpage、photomontage 等二维形态。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "术语定义是来源文的核心命题，卷首与注释两处给出逐字定义，并有明确的采用史与语义说明。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "定义", "span": "L41", "quote": "An “assemblage,” extending the method initiated by the cubist painters, is a work of art made by fastening together cut or torn pieces of paper, clippings from newspapers, photographs, bits of cloth, fragments of wood, metal, or other such materials, shells or stones, or even objects such as knives and forks, chairs and tables, parts of dolls and mannequins, automobile fenders, steel boilers, and stuffed birds and animals.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "语义", "span": "L1060", "quote": "In both French and English “assemblage” denotes “the fitting together of parts and pieces,” and can apply to both flat and three-dimensional forms.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "术语采用", "span": "L1060", "quote": "The term “assemblage,” used by Dubuffet (see page 93), was adopted for this book and exhibition out of necessity, as a generic concept that would include all forms of composite art and modes of juxtaposition.", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "共同特征一", "span": "L126", "quote": "1 They are predominantly assembled rather than painted, drawn, modeled, or carved.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "共同特征二", "span": "L128", "quote": "2 Entirely or in part, their constituent elements are preformed natural or manufactured materials, objects, or fragments not intended as art materials.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "现成物装配", "span": "L130", "quote": "They are \"readymade\" assemblages: portions removed from the everyday environment without alteration, and presented \"on a plane apparently not suited to them\" for a special kind of examination.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "术语的双重含义", "span": "L158", "quote": "has been singled out, with this duality in mind, to denote not only a specific technical procedure and form used in the literary and musical, as well as the plastic, arts, but also a complex of attitudes and ideas.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "the-art-of-assemblage-exhibition-1961",
+      "title_zh": "集合艺术展（1961，MoMA）",
+      "name_en": "The Art of Assemblage (exhibition)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["The Art of Assemblage", "The Art of Assemblage exhibition", "集合艺术展"],
+      "location": "New York",
+      "description_zh": "1961年10月2日至11月12日在纽约现代艺术博物馆首展的集合艺术展，由 William C. Seitz 组织，随后巡展至达拉斯与旧金山。塞茨在书中说明，展览与其图录并非细密的历史或技法综述，而是对“集合艺术的形而上学”的考察。",
+      "description_en": "",
+      "body": [
+        {"field": "首展场馆", "value": "纽约现代艺术博物馆（The Museum of Modern Art, New York）"},
+        {"field": "首展日期", "value": "1961年10月2日—11月12日"},
+        {"field": "巡展一", "value": "达拉斯当代艺术博物馆（The Dallas Museum for Contemporary Arts），1962年1月9日—2月11日"},
+        {"field": "巡展二", "value": "旧金山艺术博物馆（San Francisco Museum of Art），1962年3月5日—4月15日"},
+        {"field": "组织者", "value": "William C. Seitz，MoMA 绘画与雕塑展览部"},
+        {"field": "性质", "value": "与达拉斯、旧金山两馆合作；塞茨称其考察“集合艺术的形而上学”而非历史"}
+      ],
+      "context": "图录扉页的展览日期页（L65–68）与卷首导论（L132）说明展览的场馆、档期、合作机构与自我定位。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "1961年MoMA集合艺术展是来源文所对应的事件，扉页逐字给出三段展期与两座巡展场馆，导论另述其性质。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "首展日期", "span": "L66", "quote": "The Museum of Modern Art, New York Oct. 2 — Nov. 12, 1961", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "达拉斯展期", "span": "L67", "quote": "The Dallas Museum for Contemporary Arts Jan. 9 — Feb. 11, 1962", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "旧金山展期", "span": "L68", "quote": "San Francisco Museum of Art March 5 — April 15, 1962", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "合作机构", "span": "L59", "quote": "in collaboration with The Dallas Museum for Contemporary Arts and the San Francisco Museum of Art", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "展览性质", "span": "L132", "quote": "If anything has been surveyed, it is the metaphysics of assemblage rather than its history.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "首展在纽约现代艺术博物馆，展期1961年10月2日—11月12日"},
+        {"predicate": "has_subject", "target": "term/assemblage", "note": "展览以“集合艺术”为题，并试图界定该术语"}
+      ]
+    },
+    {
+      "slug": "william-c-seitz",
+      "title_zh": "威廉·C. 塞茨（William C. Seitz）",
+      "name_en": "William C. Seitz",
+      "type": "person",
+      "sub_type": "curator",
+      "aliases": ["William C. Seitz", "William Chapin Seitz", "威廉·C. 塞茨", "威廉·塞茨"],
+      "location": "",
+      "description_zh": "纽约现代艺术博物馆绘画与雕塑展览部的副策展人（Associate Curator），1961年集合艺术展的组织者与图录作者。来源以“William C. Seitz”与“Seitz, William Chapin”两种形式署名。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "策展人（curator）"},
+        {"field": "职务", "value": "Associate Curator（副策展人）"},
+        {"field": "所属", "value": "纽约现代艺术博物馆绘画与雕塑展览部（Department of Painting and Sculpture Exhibitions）"},
+        {"field": "全名", "value": "Seitz, William Chapin"}
+      ],
+      "context": "图录扉页署名“by WILLIAM C. SEITZ”（L55），致谢末署“WILLIAM C. SEITZ, Associate Curator / Department of Painting and Sculpture Exhibitions”（L142–144）；版权页编目名作“Seitz, William Chapin”（L7）。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "塞茨是来源文的作者与1961年展览的组织者，扉页与致谢给出其署名、职务与所属部门。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "职务", "span": "L84", "quote": "William C. Seitz, Associate Curator", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "所属部门", "span": "L144", "quote": "Department of Painting and Sculpture Exhibitions", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "全名", "span": "L7", "quote": "Seitz, William Chapin", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "图录署名", "span": "L3", "quote": "By William C. Seitz", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/the-art-of-assemblage-catalog", "note": "图录扉页署“by WILLIAM C. SEITZ”"}
+      ]
+    },
+    {
+      "slug": "the-art-of-assemblage-catalog",
+      "title_zh": "《集合艺术》图录（1961）",
+      "name_en": "The Art of Assemblage (catalogue)",
+      "type": "publication",
+      "sub_type": "catalog",
+      "aliases": ["The Art of Assemblage", "The Art of Assemblage catalogue", "《集合艺术》图录"],
+      "location": "",
+      "description_zh": "塞茨为1961年MoMA集合艺术展编写的图录，由纽约现代艺术博物馆出版、Doubleday 发行，1961年印行。除论文外，书中含展览目录、借展人名单、工作书目与索引；塞茨声明该书与展览并非技法或运动的细密综述。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "William C. Seitz"},
+        {"field": "出版者", "value": "The Museum of Modern Art, New York"},
+        {"field": "发行", "value": "Doubleday and Company, Inc., Garden City, New York"},
+        {"field": "出版年", "value": "1961"},
+        {"field": "LC 卡号", "value": "61-17803"},
+        {"field": "印刷", "value": "Plantin Press, New York；彩色图版由西柏林 Brüder Hartmann 印制"},
+        {"field": "体例", "value": "论文、展览目录、借展人名单、工作书目、索引"}
+      ],
+      "context": "扉页与版权页（L53–73）给出书名、作者、出版者、发行者、LC 卡号、版权与印厂；导论（L132）说明本书并非细密综述。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "图录是来源文本身，扉页与版权页提供完整的书目身份，导论另述其编写范围。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "书名", "span": "L53", "quote": "the Art of Assemblage", "scope": "bibliographic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "作者署名", "span": "L55", "quote": "by WILLIAM C. SEITZ", "scope": "bibliographic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "出版者", "span": "L57", "quote": "THE MUSEUM OF MODERN ART, NEW YORK", "scope": "bibliographic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "发行者", "span": "L63", "quote": "distributed by Doubleday and Company, Inc., Garden City, New York", "scope": "bibliographic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "LC 卡号", "span": "L70", "quote": "Library of Congress Catalogue Card Number 61-17803", "scope": "bibliographic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "版权", "span": "L71", "quote": "© The Museum of Modern Art, 1961", "scope": "bibliographic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "印厂", "span": "L73", "quote": "Printed in the U.S.A. by the Plantin Press, New York", "scope": "bibliographic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "编写范围", "span": "L132", "quote": "Neither the exhibition nor the book is a detailed survey, either of the technique of collage and its expanded forms, or of the movements within which these innovations occurred.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/william-c-seitz", "note": "扉页署“by WILLIAM C. SEITZ”"},
+        {"predicate": "published_by", "target": "institution/museum-of-modern-art", "note": "扉页与版权页均署 The Museum of Modern Art, New York"},
+        {"predicate": "has_subject", "target": "term/assemblage", "note": "书名与全书主题均为集合艺术"}
+      ]
+    },
+    {
+      "slug": "still-life-with-chair-caning",
+      "title_zh": "《有藤椅的静物》（Still Life with Chair Caning）",
+      "name_en": "Still Life with Chair Caning",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": ["Still Life with Chair Caning", "有藤椅的静物"],
+      "location": "",
+      "description_zh": "毕加索1912年5月完成的椭圆形静物，把一块模拟藤编的印刷油布贴到画布上，并以麻绳代替画框。塞茨认为它把“装配物件”的活动引入绘画的方法与题材，既开启了拼贴的发展，也启动了三维集合艺术。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "巴勃罗·毕加索（Pablo Picasso）"},
+        {"field": "年代", "value": "1912年5月"},
+        {"field": "媒材", "value": "油彩、贴印藤编图案的油布、麻绳"},
+        {"field": "形制", "value": "椭圆形"}
+      ],
+      "context": "导论以该作说明拼贴与集合艺术的起点（L149–153）；图注（L147）另记其媒材与尺寸。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该作被塞茨逐字认定为拼贴的开端并同时启动三维集合艺术，是来源文的关键作品例证。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "创作时间与媒材", "span": "L149", "quote": "In May 1912, Picasso finished a small oval still life into which was pasted a fragment of oil cloth that simulated chair caning and around which, in lieu of a frame, he wrapped a length of hemp rope.", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "对绘画方法的影响", "span": "L153", "quote": "initiates the absorption of the activity of assembling objects into the method, as well as the subject matter, of painting.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "绳框的作用", "span": "L153", "quote": "Because of the second innovation, the rope frame, the entire composition is forced into the world of objects", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "与拼贴的关系", "span": "L153", "quote": "began the development of collage,", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "与三维集合的关系", "span": "L153", "quote": "also initiated three-dimensional assemblage", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/pablo-picasso", "note": "毕加索1912年5月完成"},
+        {"predicate": "instantiates", "target": "term/collage", "note": "塞茨称该作开始了拼贴的发展"},
+        {"predicate": "instantiates", "target": "term/assemblage", "note": "塞茨称该作同时启动了三维集合艺术"}
+      ]
+    },
+    {
+      "slug": "merzbau",
+      "title_zh": "梅尔茨建筑（Merzbau）",
+      "name_en": "Merzbau",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": ["Merzbau", "梅尔茨建筑", "Cathedral of Erotic Misery", "Column"],
+      "location": "",
+      "description_zh": "施维特斯在汉诺威住宅内建造的 MERZ 空间构造，被称为“柱”或“色情苦难大教堂”，是三座 MERZ 建筑构造中唯一完成的一座。其内部是木材、纸板、铁片、破家具与画框等构成的三维拼贴；汉诺威原作1943年毁于轰炸，第二座在挪威 Lysaker 于1951年毁于火灾，第三座在英国 Ambleside 仅存部分。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "库尔特·施维特斯（Kurt Schwitters）"},
+        {"field": "首座地点", "value": "汉诺威，施维特斯住宅"},
+        {"field": "别名", "value": "Column；Cathedral of Erotic Misery（色情苦难大教堂）"},
+        {"field": "首座命运", "value": "1943年毁于轰炸"},
+        {"field": "第二座", "value": "挪威 Lysaker（奥斯陆附近），1951年毁于火灾"},
+        {"field": "第三座", "value": "英格兰 Ambleside 的谷仓，仅存部分"}
+      ],
+      "context": "施维特斯专节在介绍 MERZ 时述及三座 MERZ 建筑构造（L464、L469），并引 Kate Steinitz 对其早期形态的描述。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "Merzbau 是来源文详述的集合艺术空间构造，三座建筑的名称、地点与毁损经过均有逐字陈述。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "首座 Merzbau", "span": "L464", "quote": "Three MERZ architectural constructions were his most ambitious undertakings. The first Merzbau, built in Schwitters' home in Hanover and called the Column, or Cathedral of Erotic Misery, was the only one completed.", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "形态", "span": "L464", "quote": "it was a \"three-dimensional collage of wood, cardboard, iron scraps, broken furniture and picture frames.\"", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "三座建筑的命运", "span": "L469", "quote": "The Hanover Merzbau was destroyed by bombs in 1943. Later Schwitters began a second such construction in Lysaker, near Oslo, Norway, which was destroyed by fire in 1951. Portions of a third, begun in a barn in Ambleside, England, are still in existence.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/kurt-schwitters", "note": "施维特斯在汉诺威住宅内建造"},
+        {"predicate": "instantiates", "target": "culture/merz", "note": "MERZ 是施维特斯的通用媒介，Merzbau 为其建筑构造"},
+        {"predicate": "instantiates", "target": "term/assemblage", "note": "塞茨引述其为“三维拼贴”式空间构造"}
+      ]
+    },
+    {
+      "slug": "watts-towers",
+      "title_zh": "瓦茨塔（Watts Towers）",
+      "name_en": "Watts Towers",
+      "type": "building",
+      "sub_type": "other",
+      "aliases": ["Watts Towers", "The Watts Towers", "瓦茨塔"],
+      "location": "",
+      "description_zh": "洛杉矶瓦茨区由意大利瓷砖工西蒙·罗迪亚独力建造的塔群，以钢条、铁丝网、混凝土和碎瓷、彩玻璃、瓶片、镜片、贝壳、石块等构成，前后耗时33年。三座尖塔最高约100英尺，塞茨称其为“集合艺术的杰作”；因保护委员会的抗争，它免于以市政改良之名被拆除。",
+      "description_en": "",
+      "body": [
+        {"field": "建造者", "value": "西蒙·罗迪亚（Simon Rodia）"},
+        {"field": "地点", "value": "洛杉矶瓦茨区（Watts, Los Angeles）"},
+        {"field": "建造", "value": "独力建造33年，至1954年罗迪亚离开"},
+        {"field": "最高塔", "value": "约100英尺"},
+        {"field": "材料", "value": "钢条、铁丝网、混凝土、碎瓷、彩玻璃、七喜与镁乳等瓶、镜片、贝壳、石块及矿物"}
+      ],
+      "context": "《拼贴环境》一节以罗迪亚与瓦茨塔说明无需艺术史知识的直接材料累积（L589），随后详述其材料、建造与保存经过（L626–637）。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "瓦茨塔是来源文用整整一节讨论的集合艺术建筑，材料、工时、形态与保存争议均有逐字陈述。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "建造者与材料", "span": "L626", "quote": "The Watts Towers were built by an Italian tilesetter, Simon Rodia, of steel rods, wire screening and concrete, broken dishes and colored glass, pieces of green Seven-Up, blue milk of magnesia, and other bottles, fragments of mirror, shells, and a variety of stones and other mineral substances.", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "工时", "span": "L626", "quote": "Singlehanded, and without preparatory drawings, scaffolding, or machine equipment, he labored on the Towers for thirty-three years.", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "形态", "span": "L626", "quote": "the three spires ascend in a concentric tracery as logical and weightless in appearance as the last Gothic architecture", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "保存与评价", "span": "L637", "quote": "If it were not for the Committee's persistent and dedicated battle against municipal callousness, in fact, the Towers would have been intentionally and completely destroyed in the name of civic improvement. Yet even in the damaged condition which has resulted from neglect and juvenile destructiveness, the Watts Towers are a unique creation of inspiring power and beauty, a masterpiece of assemblage.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/simon-rodia", "note": "罗迪亚独力建造33年"},
+        {"predicate": "instantiates", "target": "term/assemblage", "note": "塞茨称其为“集合艺术的杰作”"}
+      ]
+    },
+    {
+      "slug": "simon-rodia",
+      "title_zh": "西蒙·罗迪亚（Simon Rodia）",
+      "name_en": "Simon Rodia",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["Simon Rodia", "西蒙·罗迪亚"],
+      "location": "",
+      "description_zh": "居住在洛杉矶瓦茨区的意大利移民瓷砖工，独力建造了瓦茨塔。塞茨强调他未必了解立体主义拼贴、施维特斯的拼贴或超现实物件，其创作直接来自就地材料的累积；他自称无人帮忙、一次做一点，1954年离开洛杉矶。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "意大利移民瓷砖工（tilesetter）"},
+        {"field": "居住地", "value": "洛杉矶瓦茨区"},
+        {"field": "工程", "value": "瓦茨塔，独力建造33年"},
+        {"field": "离开", "value": "1954年离开洛杉矶，迁往北加州"}
+      ],
+      "context": "《拼贴环境》开篇以罗迪亚为例讨论“艺术不必来自艺术”（L589）；材料与工时见 L626，离开与晚景见 L637；罗迪亚自述见 L619。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "罗迪亚是瓦茨塔的建造者，来源文给出其移民瓷砖工身份、独力建造33年、自述与1954年离开等实质陈述。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "身份", "span": "L589", "quote": "For Simon Rodia, an immigrant tilesetter living in Watts, a slum section of Los Angeles, to have constructed his wondrously colorful towers of concrete and scrap (page 77), a knowledge of cubist papiers collés, the collages of Schwitters, or surrealist objects was, to say the least, unnecessary.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "工时", "span": "L626", "quote": "Singlehanded, and without preparatory drawings, scaffolding, or machine equipment, he labored on the Towers for thirty-three years.", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "离开", "span": "L637", "quote": "In 1954, stopping just short of realizing his dream, Rodia left Los Angeles permanently for a secluded life in northern California.", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "自述", "span": "L619", "quote": "I have nobody to help me out. I was a poor man. Had to do a little at a time. Nobody helped me.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "building/watts-towers", "note": "罗迪亚独力建造瓦茨塔33年"}
+      ]
+    },
+    {
+      "slug": "joseph-cornell",
+      "title_zh": "约瑟夫·康奈尔（Joseph Cornell）",
+      "name_en": "Joseph Cornell",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Joseph Cornell", "约瑟夫·康奈尔"],
+      "location": "",
+      "description_zh": "以盒子装配作品闻名的艺术家。塞茨称其盒子是进入迷人宇宙的旅程，同时具有现实世界的实感；它们不是恋物收藏，而是宝库，内藏一位沉默而谨慎的“魔法师”的隐秘。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "装配艺术家"},
+        {"field": "媒介", "value": "盒子（box constructions），内含印刷品、照片与各类物件"}
+      ],
+      "context": "超现实主义一节后附 K. L. McShine 论康奈尔盒子的短文（L554），以连续段落评述其盒子与“宝库”性质。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源文以整段文字评述康奈尔盒子的性质与意义，给出三条以上实质陈述。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "盒子作品", "span": "L554", "quote": "Joseph Cornell's serene and exquisite boxes are journeys into an enchanted universe that also has the reality of this world.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "非恋物收藏", "span": "L554", "quote": "The boxes are not collections of fetishes, but treasuries.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "隐秘性", "span": "L554", "quote": "They contain the hermetic secrets of a silent and discreet Magus, disguised as a game full of delightful humor and playful irony.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "louise-nevelson",
+      "title_zh": "路易丝·内维尔森（Louise Nevelson）",
+      "name_en": "Louise Nevelson",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Louise Nevelson", "路易丝·内维尔森"],
+      "location": "",
+      "description_zh": "雕塑家，塞茨称她为“积习难改的拾得物收藏者”与本能式的装配者。她并不把已经完整、富有表现力的物件直接纳入雕塑，而是把椅背、椅腿、线脚等有形式与历史的木构件分类堆放，再装入镀金隔间；《Royal Tide I》即如一首十八节的诗。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "雕塑家"},
+        {"field": "方法", "value": "以家具与木构件碎片装配，表面镀金"},
+        {"field": "代表作", "value": "Royal Tide I（1960），镀金木材"}
+      ],
+      "context": "《态度与问题》一节以整段介绍内维尔森的收藏习惯、材料与《Royal Tide I》（L875–877）；展览目录另列该作（L1825）。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源文以两段文字详述内维尔森的收藏与装配方法、材料清单及《Royal Tide I》，并有直接评价。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "拾得物收藏", "span": "L875", "quote": "Louise Nevelson is an inveterate collector of found objects.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "选材原则", "span": "L875", "quote": "But she does not incorporate such objects, already complete and expressive, in sculpture.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "装配者身份", "span": "L877", "quote": "What an instinctive, even compulsive, assembler Louise Nevelson is! And her sculptural and poetic judgment is unerring.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "Royal Tide I", "span": "L877", "quote": "Each gilt-sprayed compartment of Royal Tide I is complete, and absolute in its clarity, yet each functions as a unit in a poem of eighteen stanzas.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "robert-rauschenberg",
+      "title_zh": "罗伯特·劳申伯格（Robert Rauschenberg）",
+      "name_en": "Robert Rauschenberg",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Robert Rauschenberg", "罗伯特·劳申伯格"],
+      "location": "",
+      "description_zh": "以“组合绘画”（combine-painting）著称的艺术家。塞茨引其自述“绘画同时关乎艺术与生活，两者都无法被制造”，并借约翰·凯奇的评论说明其组合中的每件东西都是主题，是一种涉及多重性的情境。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "艺术家"},
+        {"field": "相关类型", "value": "组合绘画（combine-painting）"},
+        {"field": "作品", "value": "Talisman（1958），油画、纸、布、木、玻璃等"}
+      ],
+      "context": "《态度与问题》一节引用劳申伯格自述与约翰·凯奇对其组合绘画的评论（L853–860），图注另标《Talisman》为“Combine-painting”（L871）。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源文以整段引文呈现劳申伯格关于绘画与生活关系的自述，并有凯奇对其组合绘画的评述。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "艺术与生活", "span": "L853", "quote": "Painting relates to both art and life. Neither can be made. (I try to act in that gap between the two.)", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "观看习惯", "span": "L855", "quote": "I am trying to check my habits of seeing, to counter them for the sake of greater freshness. I am trying to be unfamiliar with what I'm doing.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "组合绘画的主题（凯奇评述）", "span": "L860", "quote": "There is no more subject in a combine than there is in a page from a newspaper. Each thing that is there is a subject. It is a situation involving multiplicity.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "jean-tinguely",
+      "title_zh": "让·丁格利（Jean Tinguely）",
+      "name_en": "Jean Tinguely",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Jean Tinguely", "让·丁格利"],
+      "location": "",
+      "description_zh": "以动力与自动毁灭装置著称的艺术家，其作品把动力艺术传统与集合艺术结合。1960年3月，他在纽约现代艺术博物馆雕塑园演示《向纽约致敬》：作品由自行车轮、洗碗盆、立式钢琴等构成，自行绘制、演奏，并最终焚毁为废墟。塞茨引其告诫“抵抗那种要固定瞬间、杀死活物的焦虑恐惧”。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "艺术家"},
+        {"field": "代表作", "value": "Homage to New York（1960），自动建造与自动毁灭作品"},
+        {"field": "方法", "value": "动力艺术与集合艺术结合；机械运动、自动毁灭"},
+        {"field": "影响", "value": "塞茨称其新作受劳申伯格与斯坦凯维奇影响"}
+      ],
+      "context": "《态度与问题》一节讨论动态与机械集合时详述丁格利与《向纽约致敬》（L734），图注另记1960年3月17日在MoMA雕塑园的演示（L739）。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源文以整段文字详述丁格利的创作观与《向纽约致敬》的构成、演示与自我毁灭，并有直接引语。"},
+      "claims": [
+        {"source_id": "seitz-the-art-of-assemblage", "field": "创作观", "span": "L734", "quote": "\"Resist the anxious fear to fix the instantaneous, to kill that which is living,\" warns Jean Tinguely, whose most recent work, influenced by Rauschenberg and Stankiewicz, fuses the tradition of kinetic art with that of assemblage.", "scope": "source_claim"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "Homage to New York", "span": "L734", "quote": "Tinguely's \"self-constructing and self-destroying work of art,\" Homage to New York", "scope": "basic_fact"},
+        {"source_id": "seitz-the-art-of-assemblage", "field": "演示过程", "span": "L734", "quote": "vibrated and gyrated, painted pictures, played music, and magnificently but inefficiently sawed, shook, and burned itself to rubble and extinction in the sculpture garden of the Museum of Modern Art.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/robert-rauschenberg", "note": "塞茨称丁格利的新作受劳申伯格与斯坦凯维奇影响"}
+      ]
+    }
+  ]
+}

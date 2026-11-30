@@ -53,3 +53,6 @@ location: ""
 
 **与publication**
 - `created_by`（入）：[《MERZ》杂志](../publication/merz-journal.md)。施维特斯主持该杂志
+
+**与work**
+- `created_by`（入）：[梅尔茨建筑（Merzbau）](../work/merzbau.md)。施维特斯在汉诺威住宅内建造

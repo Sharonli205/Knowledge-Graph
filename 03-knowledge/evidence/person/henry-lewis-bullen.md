@@ -1,0 +1,8 @@
+# 证据：henry-lewis-bullen
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-henry-lewis-bullen-001 | units/person/henry-lewis-bullen | 身份与发表 | typeface-categorization-systems-typographic-education | L23 | with Bullen, Librarian for the American Typefounders, publishing his system between 1911–12 (Bullen 1911–12). | basic_fact | article_typeface-categorization-systems-typographic-education | — |
+| evd-henry-lewis-bullen-002 | units/person/henry-lewis-bullen | 方法 | typeface-categorization-systems-typographic-education | L23 | Rather he introduces an analytical approach for better understanding typefaces as forms, so that once understood, they could be used to better effect (Bullen 1911–12, vol. II no. 3: 173). | source_claim | article_typeface-categorization-systems-typographic-education | — |
+| evd-henry-lewis-bullen-003 | units/person/henry-lewis-bullen | 议程转变 | typeface-categorization-systems-typographic-education | L23 | Here we see a shift in agenda from that of Southward and De Vinne in the explicit intent to improve printing practice through education. | interpretive_claim | article_typeface-categorization-systems-typographic-education | — |
+| evd-henry-lewis-bullen-004 | units/person/henry-lewis-bullen | 类别 | typeface-categorization-systems-typographic-education | L23 | Although defined differently, the basic categories of Bullen’s system differed little however, from the common-usage terminologies of theirs | source_claim | article_typeface-categorization-systems-typographic-education | — |

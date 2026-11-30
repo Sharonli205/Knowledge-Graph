@@ -42,3 +42,8 @@ location: ""
 
 **与person**
 - `uses_procedure`（入）：[威廉·莫里斯](../person/william-morris.md)。莫里斯学习编织并安排织机生产挂毯
+- `uses_procedure`（入）：[玛格达莱娜·阿巴卡诺维奇（Magdalena Abakanowicz）](../person/magdalena-abakanowicz.md)。Abakan 27 被标为 tapestry with supplementary techniques
+- `uses_procedure`（入）：[莱诺尔·托尼（Lenore Tawney）](../person/lenore-tawney.md)。Little River 被著录为 slit tapestry
+
+**与work**
+- `uses_procedure`（入）：[《阿巴坎 27》（Abakan 27）](../work/abakan-27.md)。著录为带补充技法的挂毯

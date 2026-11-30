@@ -72,3 +72,6 @@ location: ""
 
 **与work**
 - `instantiates`（入）：[阿德勒敞篷车](../work/adler-cabriolet.md)。以严谨几何体量处理汽车形式
+
+**与concept**
+- `influenced_by`（入）：[动力艺术（kinetic art）](../concept/kinetic-art.md)。来源称动力艺术是机器时代美学最明显的产物

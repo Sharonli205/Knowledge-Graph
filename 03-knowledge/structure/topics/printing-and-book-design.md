@@ -302,6 +302,15 @@
 - [「民防伪装」展览（Camouflage for Civilian Defense）](../../units/event/camouflage-for-civilian-defense-exhibition.md) — 证据（Road to Victory 展册/图像）
 - [《Road to Victory》展册（MoMA Bulletin, Vol. IX, No. 5–6）（Road to Victory (The Bulletin of the Museum of Modern Art, Vol. IX, No. 5-6)）](../../units/publication/road-to-victory-bulletin.md) — 证据（Road to Victory 展册/图像）
 
+- [Vox 字体分类体系（Vox system）](../../units/term/vox-typeface-classification.md) — 证据（字体分类/印刷教育）
+- [字体分类（typeface categorization）](../../units/concept/typeface-categorization.md) — 证据（字体分类/印刷教育）
+- [妮科莱特·格雷（Nicolete Gray）](../../units/person/nicolete-gray.md) — 证据（字体分类/印刷教育）
+- [亨利·刘易斯·布伦（Henry Lewis Bullen）](../../units/person/henry-lewis-bullen.md) — 证据（字体分类/印刷教育）
+- [《普通印刷字体》（Plain Printing Types）](../../units/publication/plain-printing-types.md) — 证据（字体分类/印刷教育）
+- [《实用印刷》（Practical Printing）](../../units/publication/practical-printing.md) — 证据（字体分类/印刷教育）
+- [《字体泉源》（Letter Fountain）](../../units/publication/letter-fountain.md) — 证据（字体分类/印刷教育）
+- [字体分类的矫正性遗产（corrective legacy）（Corrective legacy of typeface classification）](../../units/concept/corrective-legacy-of-typeface-classification.md) — 证据（字体分类/印刷教育）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

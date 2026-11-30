@@ -1,0 +1,7 @@
+# 证据：wall-hangings-1969-exhibition
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-wall-hangings-1969-exhibition-001 | units/event/wall-hangings-1969-exhibition | 展期与地点 | constantine-larsen-wall-hangings | L51 | Works are lent by the artists, unless otherwise indicated. A partial listing is given for exhibitions and representation in public collections. Dimensions are in inches, height preceding width; depth is given when applicable. Exhibited at The Museum of Modern Art, New York, February 25 to May 4, 1969. | basic_fact | book_constantine-larsen-wall-hangings | — |
+| evd-wall-hangings-1969-exhibition-002 | units/event/wall-hangings-1969-exhibition | 参展范围 | constantine-larsen-wall-hangings | L103 | The weavers from eight countries represented in this catalogue are not part of the fabric industry, but of the world of art. | source_claim | book_constantine-larsen-wall-hangings | — |
+| evd-wall-hangings-1969-exhibition-003 | units/event/wall-hangings-1969-exhibition | 材料取向 | constantine-larsen-wall-hangings | L117 | Many of the wall hangings in this exhibition utilize new and relatively unexplored materials, but the modern weavers—unlike the modern painters and sculptors—shun technological involvement. | source_claim | book_constantine-larsen-wall-hangings | — |

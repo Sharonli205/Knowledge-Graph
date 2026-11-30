@@ -52,3 +52,6 @@ links: []
 **与person**
 - `led_by`（出）：[根塔·斯托尔兹（gunta-stoelzl）](../person/gunta-stoelzl.md)。施特尔茨尔1927年获“青年大师”称号并主持编织工坊
 
+**与procedure**
+- `procedure_used_by`（入）：[系统化纺织实验（systematic textile experimentation）](../procedure/systematic-textile-experimentation.md)。Stölzl在包豪斯编织工坊推行该系统化实验方法
+

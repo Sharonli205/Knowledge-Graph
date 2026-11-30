@@ -63,6 +63,10 @@ location: ""
 - `occurred_at`（入）：[「胜利之路」展览](../event/road-to-victory-exhibition.md)。展览占据现代艺术博物馆整个二层
 - `occurred_at`（入）：[「民防伪装」展览](../event/camouflage-for-civilian-defense-exhibition.md)。在现代艺术博物馆举行
 - `located_at`（入）：[无建筑师建筑（展览）](../event/architecture-without-architects-exhibition.md)。1964年11月至1965年2月在纽约现代艺术博物馆展出
+- `occurred_at`（入）：[壁挂展（Wall Hangings，1969）](../event/wall-hangings-1969-exhibition.md)。图录注明展览在纽约现代艺术博物馆举行
+- `located_at`（入）：[1990年MoMA《Gunta Stölzl / Anni Albers》展](../event/moma-gunta-stolzl-anni-albers-1990.md)。1990年2月15日至7月10日在纽约现代艺术博物馆举办
+- `occurred_at`（入）：[集合艺术展（1961，MoMA）](../event/the-art-of-assemblage-exhibition-1961.md)。首展在纽约现代艺术博物馆，展期1961年10月2日—11月12日
+- `located_at`（入）：[《响应之眼》（1965年MoMA展览）](../event/the-responsive-eye-1965.md)。首展在纽约现代艺术博物馆举行
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司

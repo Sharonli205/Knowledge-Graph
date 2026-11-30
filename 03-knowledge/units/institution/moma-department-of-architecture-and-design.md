@@ -48,4 +48,5 @@ location: "New York"
 
 **与person**
 - `member_of`（入）：[伊丽莎白·莫克（Elizabeth Mock）](../person/elizabeth-mock.md)。1943年起任建筑部代理策展人
+- `member_of`（入）：[玛蒂尔达·麦奎德（Matilda McQuaid）](../person/matilda-mcquaid.md)。署名标明其为该部策展助理
 

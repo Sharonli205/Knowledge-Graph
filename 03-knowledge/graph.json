@@ -941,6 +941,11 @@
       "type": "building"
     },
     {
+      "id": "building/watts-towers.md",
+      "label": "瓦茨塔（Watts Towers）",
+      "type": "building"
+    },
+    {
       "id": "building/werkbund-pavilion-cologne.md",
       "label": "科隆制造联盟展馆（Werkbund Pavilion, Cologne）",
       "type": "building"
@@ -1616,6 +1621,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/contrasting-materials.md",
+      "label": "对比材料（contrasting materials）",
+      "type": "concept"
+    },
+    {
       "id": "concept/control-of-the-machine.md",
       "label": "机械的统制（Control of the Machine）",
       "type": "concept"
@@ -1653,6 +1663,11 @@
     {
       "id": "concept/corporaturgy.md",
       "label": "企业演出术（corporaturgy）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/corrective-legacy-of-typeface-classification.md",
+      "label": "字体分类的矫正性遗产（corrective legacy）（Corrective legacy of typeface classification）",
       "type": "concept"
     },
     {
@@ -2201,6 +2216,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/functional-textile-design.md",
+      "label": "功能性织物设计（functional textile design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/functional-visualization.md",
       "label": "功能可视化（Functional Visualization）",
       "type": "concept"
@@ -2621,6 +2641,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/kinetic-art.md",
+      "label": "动力艺术（kinetic art）",
+      "type": "concept"
+    },
+    {
       "id": "concept/konstruktsiya.md",
       "label": "构成（конструкция）（konstruktsiya (Gan's third discipline)）",
       "type": "concept"
@@ -2996,6 +3021,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/new-materials-for-new-needs.md",
+      "label": "为新兴需求引入新材料（new materials for newly recognized needs）",
+      "type": "concept"
+    },
+    {
       "id": "concept/new-type-artist.md",
       "label": "“新型艺术家”（Artist of the New Type）",
       "type": "concept"
@@ -3143,6 +3173,11 @@
     {
       "id": "concept/pax-germanica.md",
       "label": "德意志和平（Pax Germanica）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/perceptual-abstraction.md",
+      "label": "知觉抽象（perceptual abstraction）",
       "type": "concept"
     },
     {
@@ -3546,6 +3581,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/simultaneous-contrast.md",
+      "label": "同时对比（simultaneous contrast）",
+      "type": "concept"
+    },
+    {
       "id": "concept/simultanism.md",
       "label": "色彩同时性（Simultanism）",
       "type": "concept"
@@ -3756,6 +3796,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/textile-experiment-material-structure-color.md",
+      "label": "材料、结构与色彩的纺织实验（textile experiment in material, structure, and color）",
+      "type": "concept"
+    },
+    {
       "id": "concept/textualizing.md",
       "label": "文本化（textualizing）",
       "type": "concept"
@@ -3931,6 +3976,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/typeface-categorization.md",
+      "label": "字体分类（typeface categorization）",
+      "type": "concept"
+    },
+    {
       "id": "concept/typisierung.md",
       "label": "类型化（typisierung）",
       "type": "concept"
@@ -4073,6 +4123,11 @@
     {
       "id": "concept/wabi.md",
       "label": "侘寂（wabi）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/wall-hangings-as-art.md",
+      "label": "壁挂作为艺术（wall hangings as art）",
       "type": "concept"
     },
     {
@@ -4601,6 +4656,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/nouvelle-tendance.md",
+      "label": "新倾向（Nouvelle Tendance）",
+      "type": "culture"
+    },
+    {
       "id": "culture/novecento.md",
       "label": "20世纪艺术运动（novecento）",
       "type": "culture"
@@ -4608,6 +4668,11 @@
     {
       "id": "culture/olmec.md",
       "label": "奥尔梅克文化（olmec）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/optical-art.md",
+      "label": "光学艺术（optical art）",
       "type": "culture"
     },
     {
@@ -5521,6 +5586,11 @@
       "type": "event"
     },
     {
+      "id": "event/moma-gunta-stolzl-anni-albers-1990.md",
+      "label": "1990年MoMA《Gunta Stölzl / Anni Albers》展（Gunta Stölzl, Anni Albers (MoMA, 1990)）",
+      "type": "event"
+    },
+    {
       "id": "event/moma-latin-american-design-competition.md",
       "label": "1940年拉丁美洲工业设计竞赛（moma-latin-american-design-competition）",
       "type": "event"
@@ -5901,6 +5971,11 @@
       "type": "event"
     },
     {
+      "id": "event/the-art-of-assemblage-exhibition-1961.md",
+      "label": "集合艺术展（1961，MoMA）（The Art of Assemblage (exhibition)）",
+      "type": "event"
+    },
+    {
       "id": "event/the-constructivists-exhibition.md",
       "label": "“构成主义者”展览（The Constructivists (Konstruktivisty)）",
       "type": "event"
@@ -5908,6 +5983,11 @@
     {
       "id": "event/the-modern-poster-exhibition-1988.md",
       "label": "“The Modern Poster”展览（MoMA，1988）（The Modern Poster exhibition, MoMA, 1988）",
+      "type": "event"
+    },
+    {
+      "id": "event/the-responsive-eye-1965.md",
+      "label": "《响应之眼》（1965年MoMA展览）（The Responsive Eye）",
       "type": "event"
     },
     {
@@ -6013,6 +6093,11 @@
     {
       "id": "event/vkhutemas-exhibition-1928.md",
       "label": "1928年呼捷玛斯展览（VKhUTEMAS Exhibition of 1928）",
+      "type": "event"
+    },
+    {
+      "id": "event/wall-hangings-1969-exhibition.md",
+      "label": "壁挂展（Wall Hangings，1969）（Wall Hangings exhibition, 1969）",
       "type": "event"
     },
     {
@@ -11151,6 +11236,11 @@
       "type": "person"
     },
     {
+      "id": "person/bridget-riley.md",
+      "label": "布里奇特·莱利（Bridget Riley）",
+      "type": "person"
+    },
+    {
       "id": "person/brooks-stevens.md",
       "label": "布鲁克斯·史蒂文斯（brooks-stevens）",
       "type": "person"
@@ -11723,6 +11813,11 @@
     {
       "id": "person/eckart-muthesius.md",
       "label": "埃卡特·穆特修斯（eckart-muthesius）",
+      "type": "person"
+    },
+    {
+      "id": "person/ed-rossbach.md",
+      "label": "埃德·罗斯巴赫（Ed Rossbach）",
       "type": "person"
     },
     {
@@ -13056,6 +13151,11 @@
       "type": "person"
     },
     {
+      "id": "person/henry-lewis-bullen.md",
+      "label": "亨利·刘易斯·布伦（Henry Lewis Bullen）",
+      "type": "person"
+    },
+    {
       "id": "person/henry-luce.md",
       "label": "亨利·卢斯（henry-luce）",
       "type": "person"
@@ -13626,6 +13726,11 @@
       "type": "person"
     },
     {
+      "id": "person/jean-tinguely.md",
+      "label": "让·丁格利（Jean Tinguely）",
+      "type": "person"
+    },
+    {
       "id": "person/jesus-de-la-helguera.md",
       "label": "杰斯·埃尔格拉（jesus-de-la-helguera）",
       "type": "person"
@@ -13891,6 +13996,11 @@
       "type": "person"
     },
     {
+      "id": "person/joseph-cornell.md",
+      "label": "约瑟夫·康奈尔（Joseph Cornell）",
+      "type": "person"
+    },
+    {
       "id": "person/joseph-goebbels.md",
       "label": "约瑟夫·戈培尔（joseph-goebbels）",
       "type": "person"
@@ -14136,6 +14246,11 @@
       "type": "person"
     },
     {
+      "id": "person/kay-sekimachi.md",
+      "label": "关卷木（Kay Sekimachi）",
+      "type": "person"
+    },
+    {
       "id": "person/kazimir-malevich.md",
       "label": "卡齐米尔·马勒维奇（kazimir-malevich）",
       "type": "person"
@@ -14361,6 +14476,11 @@
       "type": "person"
     },
     {
+      "id": "person/lenore-tawney.md",
+      "label": "莱诺尔·托尼（Lenore Tawney）",
+      "type": "person"
+    },
+    {
       "id": "person/leo-marfurt.md",
       "label": "里奥·马福特（Leo Marfurt）",
       "type": "person"
@@ -14546,6 +14666,11 @@
       "type": "person"
     },
     {
+      "id": "person/louise-nevelson.md",
+      "label": "路易丝·内维尔森（Louise Nevelson）",
+      "type": "person"
+    },
+    {
       "id": "person/lu-xun.md",
       "label": "鲁迅（lu-xun）",
       "type": "person"
@@ -14613,6 +14738,11 @@
     {
       "id": "person/m-v-dhurandhar.md",
       "label": "莫哈带·维什瓦纳特·杜兰代（m-v-dhurandhar）",
+      "type": "person"
+    },
+    {
+      "id": "person/magdalena-abakanowicz.md",
+      "label": "玛格达莱娜·阿巴卡诺维奇（Magdalena Abakanowicz）",
       "type": "person"
     },
     {
@@ -14818,6 +14948,11 @@
     {
       "id": "person/massimo-vignelli.md",
       "label": "马西莫·维涅利（Massimo Vignelli）",
+      "type": "person"
+    },
+    {
+      "id": "person/matilda-mcquaid.md",
+      "label": "玛蒂尔达·麦奎德（Matilda McQuaid）",
       "type": "person"
     },
     {
@@ -15173,6 +15308,11 @@
     {
       "id": "person/nicolas-joseph-cugnot.md",
       "label": "尼古拉斯·约瑟夫·古诺（nicolas-joseph-cugnot）",
+      "type": "person"
+    },
+    {
+      "id": "person/nicolete-gray.md",
+      "label": "妮科莱特·格雷（Nicolete Gray）",
       "type": "person"
     },
     {
@@ -15956,6 +16096,11 @@
       "type": "person"
     },
     {
+      "id": "person/richard-anuszkiewicz.md",
+      "label": "理查德·阿努什凯维奇（Richard Anuszkiewicz）",
+      "type": "person"
+    },
+    {
       "id": "person/richard-arkwright.md",
       "label": "理查德·阿克莱特（richard-arkwright）",
       "type": "person"
@@ -16058,6 +16203,11 @@
     {
       "id": "person/robert-morris.md",
       "label": "罗伯特·莫里斯（Robert Morris）",
+      "type": "person"
+    },
+    {
+      "id": "person/robert-rauschenberg.md",
+      "label": "罗伯特·劳申伯格（Robert Rauschenberg）",
       "type": "person"
     },
     {
@@ -16321,6 +16471,11 @@
       "type": "person"
     },
     {
+      "id": "person/sheila-hicks.md",
+      "label": "希拉·希克斯（Sheila Hicks）",
+      "type": "person"
+    },
+    {
       "id": "person/shen-kuo.md",
       "label": "沈括（shen-kuo）",
       "type": "person"
@@ -16368,6 +16523,11 @@
     {
       "id": "person/simon-gate.md",
       "label": "西蒙·戈特（simon-gate）",
+      "type": "person"
+    },
+    {
+      "id": "person/simon-rodia.md",
+      "label": "西蒙·罗迪亚（Simon Rodia）",
       "type": "person"
     },
     {
@@ -16906,6 +17066,11 @@
       "type": "person"
     },
     {
+      "id": "person/victor-vasarely.md",
+      "label": "维克多·瓦萨雷利（Victor Vasarely）",
+      "type": "person"
+    },
+    {
       "id": "person/viktor-balikhin.md",
       "label": "维克托·巴利欣（Viktor Balikhin）",
       "type": "person"
@@ -17168,6 +17333,11 @@
     {
       "id": "person/william-blake.md",
       "label": "威廉·布莱克（William Blake）",
+      "type": "person"
+    },
+    {
+      "id": "person/william-c-seitz.md",
+      "label": "威廉·C. 塞茨（William C. Seitz）",
       "type": "person"
     },
     {
@@ -19596,6 +19766,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/systematic-textile-experimentation.md",
+      "label": "系统化纺织实验（systematic textile experimentation）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/tableware-form-rationalization.md",
       "label": "餐具造型合理化（Tableware form rationalization）",
       "type": "procedure"
@@ -20781,6 +20956,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/letter-fountain.md",
+      "label": "《字体泉源》（Letter Fountain）",
+      "type": "publication"
+    },
+    {
       "id": "publication/letters-from-philadelphia.md",
       "label": "《费城来信》（Letters from Philadelphia）",
       "type": "publication"
@@ -21096,6 +21276,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/plain-printing-types.md",
+      "label": "《普通印刷字体》（Plain Printing Types）",
+      "type": "publication"
+    },
+    {
       "id": "publication/plans-elevations-sections-and-details-of-the-alhambra.md",
       "label": "阿尔汉布拉宫的平面、立面、截面与细节（plans-elevations-sections-and-details-of-the-alhambra）",
       "type": "publication"
@@ -21133,6 +21318,11 @@
     {
       "id": "publication/poster-magazine.md",
       "label": "《海报》（poster-magazine）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/practical-printing.md",
+      "label": "《实用印刷》（Practical Printing）",
       "type": "publication"
     },
     {
@@ -21386,6 +21576,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/the-art-of-assemblage-catalog.md",
+      "label": "《集合艺术》图录（1961）（The Art of Assemblage (catalogue)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/the-art-of-decoration.md",
       "label": "装饰艺术（the-art-of-decoration）",
       "type": "publication"
@@ -21621,6 +21816,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/wall-hangings-1969-catalogue.md",
+      "label": "《壁挂》图录（Wall Hangings，1969）（Wall Hangings catalogue, 1969）",
+      "type": "publication"
+    },
+    {
       "id": "publication/warenbuch.md",
       "label": "《商品图录》（Warenbuch）",
       "type": "publication"
@@ -21816,6 +22016,11 @@
       "type": "term"
     },
     {
+      "id": "term/assemblage.md",
+      "label": "集合艺术（assemblage）",
+      "type": "term"
+    },
+    {
       "id": "term/aurignacian.md",
       "label": "奥瑞纳文化（aurignacian）",
       "type": "term"
@@ -21903,6 +22108,11 @@
     {
       "id": "term/celadon.md",
       "label": "青瓷（celadon）",
+      "type": "term"
+    },
+    {
+      "id": "term/cellophane.md",
+      "label": "赛璐玢（cellophane）",
       "type": "term"
     },
     {
@@ -22311,6 +22521,11 @@
       "type": "term"
     },
     {
+      "id": "term/jute.md",
+      "label": "黄麻（jute）",
+      "type": "term"
+    },
+    {
       "id": "term/kamon.md",
       "label": "家纹（kamon）",
       "type": "term"
@@ -22493,6 +22708,11 @@
     {
       "id": "term/modernos-e-contemporaneos.md",
       "label": "现代派与同时代派（modernos e contemporâneos）",
+      "type": "term"
+    },
+    {
+      "id": "term/moire-pattern.md",
+      "label": "莫尔条纹（moiré pattern）",
       "type": "term"
     },
     {
@@ -23031,6 +23251,16 @@
       "type": "term"
     },
     {
+      "id": "term/vox-typeface-classification.md",
+      "label": "Vox 字体分类体系（Vox system）",
+      "type": "term"
+    },
+    {
+      "id": "term/warp-and-weft.md",
+      "label": "经线与纬线（warp and weft）",
+      "type": "term"
+    },
+    {
       "id": "term/white-porcelain.md",
       "label": "白瓷（white porcelain）",
       "type": "term"
@@ -23098,6 +23328,11 @@
     {
       "id": "work/a4-locomotive.md",
       "label": "A4流线型机车（a4-locomotive）",
+      "type": "work"
+    },
+    {
+      "id": "work/abakan-27.md",
+      "label": "《阿巴坎 27》（Abakan 27）",
       "type": "work"
     },
     {
@@ -25221,6 +25456,11 @@
       "type": "work"
     },
     {
+      "id": "work/merzbau.md",
+      "label": "梅尔茨建筑（Merzbau）",
+      "type": "work"
+    },
+    {
       "id": "work/mesa-itamaraty.md",
       "label": "伊塔马拉蒂桌（Mesa Itamaraty）",
       "type": "work"
@@ -26141,6 +26381,11 @@
       "type": "work"
     },
     {
+      "id": "work/still-life-with-chair-caning.md",
+      "label": "《有藤椅的静物》（Still Life with Chair Caning）",
+      "type": "work"
+    },
+    {
       "id": "work/stirrup.md",
       "label": "马镫（stirrup）",
       "type": "work"
@@ -26603,6 +26848,11 @@
     {
       "id": "work/volvo-ov4.md",
       "label": "沃尔沃 ÖV4（volvo-ov4）",
+      "type": "work"
+    },
+    {
+      "id": "work/wall-hanging-iii.md",
+      "label": "《壁挂 III》（Wall Hanging III）",
       "type": "work"
     },
     {
@@ -42681,7 +42931,252 @@
       "source": "units/place/muyu-uray",
       "target": "units/place/andean-region",
       "predicate": "part_of"
+    },
+    {
+      "source": "units/event/wall-hangings-1969-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/wall-hangings-1969-exhibition",
+      "target": "units/concept/wall-hangings-as-art",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/wall-hangings-1969-catalogue",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/wall-hangings-1969-catalogue",
+      "target": "units/concept/wall-hangings-as-art",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/magdalena-abakanowicz",
+      "target": "units/procedure/tapestry-weaving",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/person/lenore-tawney",
+      "target": "units/procedure/tapestry-weaving",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/abakan-27",
+      "target": "units/person/magdalena-abakanowicz",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/abakan-27",
+      "target": "units/procedure/tapestry-weaving",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/abakan-27",
+      "target": "units/concept/wall-hangings-as-art",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/wall-hanging-iii",
+      "target": "units/person/anni-albers",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/wall-hanging-iii",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/wall-hanging-iii",
+      "target": "units/concept/wall-hangings-as-art",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/moma-gunta-stolzl-anni-albers-1990",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/event/moma-gunta-stolzl-anni-albers-1990",
+      "target": "units/person/gunta-stoelzl",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/moma-gunta-stolzl-anni-albers-1990",
+      "target": "units/person/anni-albers",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/matilda-mcquaid",
+      "target": "units/institution/moma-department-of-architecture-and-design",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/concept/functional-textile-design",
+      "target": "units/procedure/systematic-textile-experimentation",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/procedure/systematic-textile-experimentation",
+      "target": "units/institution/bauhaus-weaving-workshop",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/concept/contrasting-materials",
+      "target": "units/concept/textile-experiment-material-structure-color",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/new-materials-for-new-needs",
+      "target": "units/concept/functional-textile-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/the-art-of-assemblage-exhibition-1961",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/the-art-of-assemblage-exhibition-1961",
+      "target": "units/term/assemblage",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/the-art-of-assemblage-catalog",
+      "target": "units/person/william-c-seitz",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/the-art-of-assemblage-catalog",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/the-art-of-assemblage-catalog",
+      "target": "units/term/assemblage",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/still-life-with-chair-caning",
+      "target": "units/person/pablo-picasso",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/still-life-with-chair-caning",
+      "target": "units/term/collage",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/still-life-with-chair-caning",
+      "target": "units/term/assemblage",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/merzbau",
+      "target": "units/person/kurt-schwitters",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/merzbau",
+      "target": "units/culture/merz",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/merzbau",
+      "target": "units/term/assemblage",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/watts-towers",
+      "target": "units/person/simon-rodia",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/watts-towers",
+      "target": "units/term/assemblage",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/jean-tinguely",
+      "target": "units/person/robert-rauschenberg",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/event/the-responsive-eye-1965",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/event/the-responsive-eye-1965",
+      "target": "units/concept/perceptual-abstraction",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/the-responsive-eye-1965",
+      "target": "units/culture/optical-art",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/culture/optical-art",
+      "target": "units/concept/perceptual-abstraction",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/culture/optical-art",
+      "target": "units/concept/simultaneous-contrast",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/victor-vasarely",
+      "target": "units/culture/optical-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/bridget-riley",
+      "target": "units/culture/optical-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/richard-anuszkiewicz",
+      "target": "units/culture/optical-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/concept/kinetic-art",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/nouvelle-tendance",
+      "target": "units/culture/optical-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/nicolete-gray",
+      "target": "units/concept/typeface-categorization",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/plain-printing-types",
+      "target": "units/person/theodore-low-de-vinne",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/plain-printing-types",
+      "target": "units/concept/typeface-categorization",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/practical-printing",
+      "target": "units/concept/typeface-categorization",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/letter-fountain",
+      "target": "units/term/vox-typeface-classification",
+      "predicate": "has_subject"
     }
   ],
-  "pending_relations": 1569
+  "pending_relations": 1575
 }

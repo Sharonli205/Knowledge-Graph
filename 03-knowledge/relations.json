@@ -22195,5 +22195,348 @@
     "predicate": "part_of",
     "target": "units/place/andean-region",
     "evidence": "位于安第斯山区库斯科与马丘比丘之间"
+  },
+  {
+    "rel_id": "rel-vkh-f86de414e4",
+    "source": "units/event/wall-hangings-1969-exhibition",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "图录注明展览在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-8fa6d89a78",
+    "source": "units/event/wall-hangings-1969-exhibition",
+    "predicate": "instantiates",
+    "target": "units/concept/wall-hangings-as-art",
+    "evidence": "展览是作者把壁挂纳入二十世纪艺术语境的实践"
+  },
+  {
+    "rel_id": "rel-vkh-5e4f143c98",
+    "source": "units/publication/wall-hangings-1969-catalogue",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "版权页注明1969年由纽约现代艺术博物馆出版"
+  },
+  {
+    "rel_id": "rel-vkh-9eafa28d60",
+    "source": "units/publication/wall-hangings-1969-catalogue",
+    "predicate": "has_subject",
+    "target": "units/concept/wall-hangings-as-art",
+    "evidence": "图录前言主张把壁挂作为二十世纪艺术来观看"
+  },
+  {
+    "rel_id": "rel-vkh-f2d816a272",
+    "source": "units/person/magdalena-abakanowicz",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/tapestry-weaving",
+    "evidence": "Abakan 27 被标为 tapestry with supplementary techniques"
+  },
+  {
+    "rel_id": "rel-vkh-60064ab2c9",
+    "source": "units/person/lenore-tawney",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/tapestry-weaving",
+    "evidence": "Little River 被著录为 slit tapestry"
+  },
+  {
+    "rel_id": "rel-vkh-0505de9cf7",
+    "source": "units/work/abakan-27",
+    "predicate": "created_by",
+    "target": "units/person/magdalena-abakanowicz",
+    "evidence": "作品条目第11号署 Abakanowicz"
+  },
+  {
+    "rel_id": "rel-vkh-5ed6fa9bb7",
+    "source": "units/work/abakan-27",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/tapestry-weaving",
+    "evidence": "著录为带补充技法的挂毯"
+  },
+  {
+    "rel_id": "rel-vkh-dbd7039fee",
+    "source": "units/work/abakan-27",
+    "predicate": "instantiates",
+    "target": "units/concept/wall-hangings-as-art",
+    "evidence": "以单一材料与雕塑性尺度体现作者所称织物的形式拓展"
+  },
+  {
+    "rel_id": "rel-vkh-590adbf6ba",
+    "source": "units/work/wall-hanging-iii",
+    "predicate": "created_by",
+    "target": "units/person/anni-albers",
+    "evidence": "作品条目第33号署 Anni Albers，1927年设计"
+  },
+  {
+    "rel_id": "rel-vkh-ac3d10c557",
+    "source": "units/work/wall-hanging-iii",
+    "predicate": "part_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "著录注明为纽约现代艺术博物馆藏品"
+  },
+  {
+    "rel_id": "rel-vkh-5663d4051c",
+    "source": "units/work/wall-hanging-iii",
+    "predicate": "instantiates",
+    "target": "units/concept/wall-hangings-as-art",
+    "evidence": "作者以该作说明包豪斯壁挂的创造性与纪律"
+  },
+  {
+    "rel_id": "rel-vkh-bbf23e7756",
+    "source": "units/event/moma-gunta-stolzl-anni-albers-1990",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "1990年2月15日至7月10日在纽约现代艺术博物馆举办"
+  },
+  {
+    "rel_id": "rel-vkh-871e1eff35",
+    "source": "units/event/moma-gunta-stolzl-anni-albers-1990",
+    "predicate": "has_subject",
+    "target": "units/person/gunta-stoelzl",
+    "evidence": "展览主题之一为Gunta Stölzl的纺织设计"
+  },
+  {
+    "rel_id": "rel-vkh-e1e8743a3f",
+    "source": "units/event/moma-gunta-stolzl-anni-albers-1990",
+    "predicate": "has_subject",
+    "target": "units/person/anni-albers",
+    "evidence": "展览主题之一为Anni Albers的纺织设计"
+  },
+  {
+    "rel_id": "rel-vkh-c3b404e24b",
+    "source": "units/person/matilda-mcquaid",
+    "predicate": "member_of",
+    "target": "units/institution/moma-department-of-architecture-and-design",
+    "evidence": "署名标明其为该部策展助理"
+  },
+  {
+    "rel_id": "rel-vkh-b94f5e421b",
+    "source": "units/concept/functional-textile-design",
+    "predicate": "operationalized_by",
+    "target": "units/procedure/systematic-textile-experimentation",
+    "evidence": "该功能导向通过德绍时期系统化的材料与结构实验来实现"
+  },
+  {
+    "rel_id": "rel-vkh-3216669aa8",
+    "source": "units/procedure/systematic-textile-experimentation",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/bauhaus-weaving-workshop",
+    "evidence": "Stölzl在包豪斯编织工坊推行该系统化实验方法"
+  },
+  {
+    "rel_id": "rel-vkh-ccf872a2ce",
+    "source": "units/concept/contrasting-materials",
+    "predicate": "part_of",
+    "target": "units/concept/textile-experiment-material-structure-color",
+    "evidence": "材料对比是两位艺术家材料、结构与色彩实验的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-48f567d123",
+    "source": "units/concept/new-materials-for-new-needs",
+    "predicate": "part_of",
+    "target": "units/concept/functional-textile-design",
+    "evidence": "新材料的选择服从于织物功能与时代需求，是功能导向设计的一个维度"
+  },
+  {
+    "rel_id": "rel-vkh-31f7a53e0c",
+    "source": "units/event/the-art-of-assemblage-exhibition-1961",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "首展在纽约现代艺术博物馆，展期1961年10月2日—11月12日"
+  },
+  {
+    "rel_id": "rel-vkh-15c66559be",
+    "source": "units/event/the-art-of-assemblage-exhibition-1961",
+    "predicate": "has_subject",
+    "target": "units/term/assemblage",
+    "evidence": "展览以“集合艺术”为题，并试图界定该术语"
+  },
+  {
+    "rel_id": "rel-vkh-b18104346f",
+    "source": "units/publication/the-art-of-assemblage-catalog",
+    "predicate": "authored_by",
+    "target": "units/person/william-c-seitz",
+    "evidence": "扉页署“by WILLIAM C. SEITZ”"
+  },
+  {
+    "rel_id": "rel-vkh-61e2500097",
+    "source": "units/publication/the-art-of-assemblage-catalog",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "扉页与版权页均署 The Museum of Modern Art, New York"
+  },
+  {
+    "rel_id": "rel-vkh-53113150f2",
+    "source": "units/publication/the-art-of-assemblage-catalog",
+    "predicate": "has_subject",
+    "target": "units/term/assemblage",
+    "evidence": "书名与全书主题均为集合艺术"
+  },
+  {
+    "rel_id": "rel-vkh-639f677767",
+    "source": "units/work/still-life-with-chair-caning",
+    "predicate": "created_by",
+    "target": "units/person/pablo-picasso",
+    "evidence": "毕加索1912年5月完成"
+  },
+  {
+    "rel_id": "rel-vkh-ab2b4a1643",
+    "source": "units/work/still-life-with-chair-caning",
+    "predicate": "instantiates",
+    "target": "units/term/collage",
+    "evidence": "塞茨称该作开始了拼贴的发展"
+  },
+  {
+    "rel_id": "rel-vkh-abf16c8951",
+    "source": "units/work/still-life-with-chair-caning",
+    "predicate": "instantiates",
+    "target": "units/term/assemblage",
+    "evidence": "塞茨称该作同时启动了三维集合艺术"
+  },
+  {
+    "rel_id": "rel-vkh-2bf2c88fdb",
+    "source": "units/work/merzbau",
+    "predicate": "created_by",
+    "target": "units/person/kurt-schwitters",
+    "evidence": "施维特斯在汉诺威住宅内建造"
+  },
+  {
+    "rel_id": "rel-vkh-7f05beabf5",
+    "source": "units/work/merzbau",
+    "predicate": "instantiates",
+    "target": "units/culture/merz",
+    "evidence": "MERZ 是施维特斯的通用媒介，Merzbau 为其建筑构造"
+  },
+  {
+    "rel_id": "rel-vkh-bf998a9f04",
+    "source": "units/work/merzbau",
+    "predicate": "instantiates",
+    "target": "units/term/assemblage",
+    "evidence": "塞茨引述其为“三维拼贴”式空间构造"
+  },
+  {
+    "rel_id": "rel-vkh-02e2581f92",
+    "source": "units/building/watts-towers",
+    "predicate": "created_by",
+    "target": "units/person/simon-rodia",
+    "evidence": "罗迪亚独力建造33年"
+  },
+  {
+    "rel_id": "rel-vkh-7cae39b8a6",
+    "source": "units/building/watts-towers",
+    "predicate": "instantiates",
+    "target": "units/term/assemblage",
+    "evidence": "塞茨称其为“集合艺术的杰作”"
+  },
+  {
+    "rel_id": "rel-vkh-253389ce56",
+    "source": "units/person/jean-tinguely",
+    "predicate": "influenced_by",
+    "target": "units/person/robert-rauschenberg",
+    "evidence": "塞茨称丁格利的新作受劳申伯格与斯坦凯维奇影响"
+  },
+  {
+    "rel_id": "rel-vkh-9191b6a309",
+    "source": "units/event/the-responsive-eye-1965",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "首展在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-32f9a88e2c",
+    "source": "units/event/the-responsive-eye-1965",
+    "predicate": "has_subject",
+    "target": "units/concept/perceptual-abstraction",
+    "evidence": "展览以知觉抽象为中心原则"
+  },
+  {
+    "rel_id": "rel-vkh-36787c5be8",
+    "source": "units/event/the-responsive-eye-1965",
+    "predicate": "has_subject",
+    "target": "units/culture/optical-art",
+    "evidence": "展览使光学/欧普艺术获得国际命名与传播"
+  },
+  {
+    "rel_id": "rel-vkh-b20079d477",
+    "source": "units/culture/optical-art",
+    "predicate": "part_of",
+    "target": "units/concept/perceptual-abstraction",
+    "evidence": "来源把光学绘画置于知觉抽象的总体倾向之内，同时指出它与色彩意象画的区别"
+  },
+  {
+    "rel_id": "rel-vkh-9ed60dc3f1",
+    "source": "units/culture/optical-art",
+    "predicate": "influenced_by",
+    "target": "units/concept/simultaneous-contrast",
+    "evidence": "来源称光学绘画最强烈的色彩互动发生在互补色并置的同时对比中"
+  },
+  {
+    "rel_id": "rel-vkh-d931c88218",
+    "source": "units/person/victor-vasarely",
+    "predicate": "member_of",
+    "target": "units/culture/optical-art",
+    "evidence": "来源将其列为知觉抽象最著名的两位大师之一，并称其为该画派最直接的源头"
+  },
+  {
+    "rel_id": "rel-vkh-b35bc3c584",
+    "source": "units/person/bridget-riley",
+    "predicate": "member_of",
+    "target": "units/culture/optical-art",
+    "evidence": "来源以其《Current》作为光学绘画产生强烈视知觉效果的例证"
+  },
+  {
+    "rel_id": "rel-vkh-7a0ec33371",
+    "source": "units/person/richard-anuszkiewicz",
+    "predicate": "member_of",
+    "target": "units/culture/optical-art",
+    "evidence": "来源以“Optical painting such as that of Richard Anuszkiewicz”直接将其归入光学绘画"
+  },
+  {
+    "rel_id": "rel-vkh-acd8634047",
+    "source": "units/concept/kinetic-art",
+    "predicate": "influenced_by",
+    "target": "units/concept/machine-aesthetic",
+    "evidence": "来源称动力艺术是机器时代美学最明显的产物"
+  },
+  {
+    "rel_id": "rel-vkh-ac93711482",
+    "source": "units/culture/nouvelle-tendance",
+    "predicate": "part_of",
+    "target": "units/culture/optical-art",
+    "evidence": "来源将其成员列为1965年展览中从事知觉/光学实践的年轻欧洲艺术家"
+  },
+  {
+    "rel_id": "rel-vkh-fc131ee1c7",
+    "source": "units/person/nicolete-gray",
+    "predicate": "influenced",
+    "target": "units/concept/typeface-categorization",
+    "evidence": "迪克森称格雷的广告字体研究为构建更具代表性的字体分类提供了替代视角"
+  },
+  {
+    "rel_id": "rel-vkh-8d37489c8d",
+    "source": "units/publication/plain-printing-types",
+    "predicate": "authored_by",
+    "target": "units/person/theodore-low-de-vinne",
+    "evidence": "来源称该书为德·文尼1900年出版的字体分类手册"
+  },
+  {
+    "rel_id": "rel-vkh-883adf99da",
+    "source": "units/publication/plain-printing-types",
+    "predicate": "has_subject",
+    "target": "units/concept/typeface-categorization",
+    "evidence": "该书以贸易手册形式提供字体分类"
+  },
+  {
+    "rel_id": "rel-vkh-a2545f102e",
+    "source": "units/publication/practical-printing",
+    "predicate": "has_subject",
+    "target": "units/concept/typeface-categorization",
+    "evidence": "该书以贸易手册形式提供字体分类"
+  },
+  {
+    "rel_id": "rel-vkh-542334bd82",
+    "source": "units/publication/letter-fountain",
+    "predicate": "has_subject",
+    "target": "units/term/vox-typeface-classification",
+    "evidence": "该书在原始 Vox 体系上增设扩展以描述当代展示字体"
   }
 ]

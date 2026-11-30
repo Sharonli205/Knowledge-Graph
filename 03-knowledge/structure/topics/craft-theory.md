@@ -162,6 +162,27 @@
 - [装饰中的动物（Animals in Ornament）](../../units/concept/animals-in-ornament.md) — 证据（装饰/建筑/工艺理论）
 - [装饰植物母题的狭窄谱系（The Narrow Repertoire of Ornamental Plant Motifs）](../../units/concept/ornamental-plant-repertoire.md) — 证据（装饰/建筑/工艺理论）
 
+- [壁挂展（Wall Hangings，1969）（Wall Hangings exhibition, 1969）](../../units/event/wall-hangings-1969-exhibition.md) — 证据（织物/壁挂艺术）
+- [《壁挂》图录（Wall Hangings，1969）（Wall Hangings catalogue, 1969）](../../units/publication/wall-hangings-1969-catalogue.md) — 证据（织物/壁挂艺术）
+- [壁挂作为艺术（wall hangings as art）](../../units/concept/wall-hangings-as-art.md) — 证据（织物/壁挂艺术）
+- [玛格达莱娜·阿巴卡诺维奇（Magdalena Abakanowicz）](../../units/person/magdalena-abakanowicz.md) — 证据（织物/壁挂艺术）
+- [希拉·希克斯（Sheila Hicks）](../../units/person/sheila-hicks.md) — 证据（织物/壁挂艺术）
+- [莱诺尔·托尼（Lenore Tawney）](../../units/person/lenore-tawney.md) — 证据（织物/壁挂艺术）
+- [埃德·罗斯巴赫（Ed Rossbach）](../../units/person/ed-rossbach.md) — 证据（织物/壁挂艺术）
+- [关卷木（Kay Sekimachi）](../../units/person/kay-sekimachi.md) — 证据（织物/壁挂艺术）
+- [《阿巴坎 27》（Abakan 27）](../../units/work/abakan-27.md) — 证据（织物/壁挂艺术）
+- [《壁挂 III》（Wall Hanging III）](../../units/work/wall-hanging-iii.md) — 证据（织物/壁挂艺术）
+- [1990年MoMA《Gunta Stölzl / Anni Albers》展（Gunta Stölzl, Anni Albers (MoMA, 1990)）](../../units/event/moma-gunta-stolzl-anni-albers-1990.md) — 证据（织物/壁挂艺术）
+- [玛蒂尔达·麦奎德（Matilda McQuaid）](../../units/person/matilda-mcquaid.md) — 证据（织物/壁挂艺术）
+- [经线与纬线（warp and weft）](../../units/term/warp-and-weft.md) — 证据（织物/壁挂艺术）
+- [赛璐玢（cellophane）](../../units/term/cellophane.md) — 证据（织物/壁挂艺术）
+- [黄麻（jute）](../../units/term/jute.md) — 证据（织物/壁挂艺术）
+- [功能性织物设计（functional textile design）](../../units/concept/functional-textile-design.md) — 证据（织物/壁挂艺术）
+- [系统化纺织实验（systematic textile experimentation）](../../units/procedure/systematic-textile-experimentation.md) — 证据（织物/壁挂艺术）
+- [材料、结构与色彩的纺织实验（textile experiment in material, structure, and color）](../../units/concept/textile-experiment-material-structure-color.md) — 证据（织物/壁挂艺术）
+- [对比材料（contrasting materials）](../../units/concept/contrasting-materials.md) — 证据（织物/壁挂艺术）
+- [为新兴需求引入新材料（new materials for newly recognized needs）](../../units/concept/new-materials-for-new-needs.md) — 证据（织物/壁挂艺术）
+
 ## 边界
 不含具体工艺门类史；不含设计史通论。
 
