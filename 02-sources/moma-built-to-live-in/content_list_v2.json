@@ -1,0 +1,1406 @@
+[
+  {
+    "type": "text",
+    "text": "Built to live in",
+    "text_level": 1,
+    "bbox": [
+      65,
+      86,
+      240,
+      106
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Author",
+    "bbox": [
+      63,
+      184,
+      105,
+      195
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Johnson, Philip, 1906-2005",
+    "bbox": [
+      63,
+      199,
+      245,
+      212
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Date",
+    "bbox": [
+      63,
+      232,
+      95,
+      243
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1931",
+    "bbox": [
+      65,
+      247,
+      100,
+      258
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Publisher",
+    "bbox": [
+      63,
+      280,
+      119,
+      290
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      65,
+      294,
+      248,
+      309
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Exhibition URL",
+    "bbox": [
+      63,
+      327,
+      147,
+      339
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "www.moma.org/calendar/exhibitions/2044",
+    "bbox": [
+      63,
+      343,
+      339,
+      357
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art's exhibition history—",
+    "bbox": [
+      63,
+      375,
+      321,
+      388
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "from our founding in 1929 to the present—is",
+    "bbox": [
+      63,
+      390,
+      297,
+      403
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "available online. It includes exhibition catalogues,",
+    "bbox": [
+      63,
+      406,
+      322,
+      419
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "primary documents, installation views, and an",
+    "bbox": [
+      63,
+      423,
+      305,
+      435
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "index of participating artists.",
+    "bbox": [
+      63,
+      438,
+      213,
+      450
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "MoMA",
+    "bbox": [
+      63,
+      777,
+      115,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "© 2017 The Museum of Modern Art",
+    "bbox": [
+      672,
+      777,
+      860,
+      789
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "from Irslo n caesg maluol",
+    "bbox": [
+      540,
+      92,
+      834,
+      119
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "BUILT TO LIVE IN",
+    "text_level": 1,
+    "bbox": [
+      72,
+      179,
+      639,
+      222
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "header",
+    "text": "15 Hodeu, Architecture, International Exhibition",
+    "bbox": [
+      463,
+      29,
+      963,
+      64
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "chart",
+    "img_path": "images/9f182ed932a27528bb32daf1293ed0a10585f8aae0487d0d2931876ad1842208.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      0,
+      7,
+      1000,
+      1000
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "image",
+    "img_path": "images/f16df9cc4221a74d6890e7531f94f834d123030d41ca458bb284a01684c71cfb.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      7,
+      11,
+      996,
+      995
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "This pamphlet has been prepared for the Museum of Modern Art by Philip Johnson.",
+    "bbox": [
+      184,
+      113,
+      868,
+      166
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Five hundred copies have been printed of which this is No. 270",
+    "bbox": [
+      184,
+      193,
+      763,
+      237
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "BUILT TO LIVE IN",
+    "text_level": 2,
+    "bbox": [
+      156,
+      117,
+      626,
+      152
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "There exists in many countries of the world today a new architecture. Because of its international character, few persons have had the opportunity of viewing the modern style. This statement outlines briefly the history and nature of the movement and explains the need for an exhibition in America of modern architecture.",
+    "bbox": [
+      154,
+      176,
+      833,
+      378
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "footer",
+    "text": "THE MUSEUM OF MODERN ART, NEW YORK, MARCH, 1931",
+    "bbox": [
+      154,
+      848,
+      825,
+      867
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "image",
+    "img_path": "images/599e949226c63e6899d2e3f1c6cf7887ab81a40176fa579d75411c593c92d30d.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Miës van der Rohe, German Pavilion, Barcelona Exposition of 1929"
+    ],
+    "content": "",
+    "bbox": [
+      181,
+      122,
+      857,
+      501
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "image",
+    "img_path": "images/57b1411705e51ad6cf69cfe5ae120d00fc857fc809fda7b263dc61bc2f1ca69b.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Miës van der Rohe,\nhouse with two walls\nof glass, Brünn,\nCzechoslovakia, 1930"
+    ],
+    "content": "",
+    "bbox": [
+      184,
+      632,
+      633,
+      856
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "BUILT TO LIVE IN",
+    "text_level": 2,
+    "bbox": [
+      161,
+      111,
+      518,
+      138
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "\"Can I make this building serve its purpose?\" The architect has asked this question since the beginning of time. Today technical knowledge, new materials and a fresh outlook have made his answer an emphatic \"Yes.\" Progressive architects all over the world have struck out vigorously along new paths.",
+    "bbox": [
+      159,
+      168,
+      832,
+      315
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "As far back as 1851 Joseph Paxton gave the first prophecy of the new style when he built the Crystal Palace, an amazing structure of iron and glass, for the London Exposition. The next half century saw striking advances in the technique of building with iron and steel. The great bridges, railroad stations and factories were regarded first as unheard of feats and then as commonplaces. Meanwhile architecture kept tranquilly to its copy-book tradition of designing in styles borrowed from the past, indifferent to the progress being made in its sister art of engineering.",
+    "bbox": [
+      162,
+      324,
+      834,
+      589
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Nevertheless, at the same time, a few independent men, one of whom was Richardson in America, refused to continue imitating past greatness. Their number gradually increased. At the turn of the century, Berlage in Holland, Behrens in Germany and Perret in France and above all Frank Lloyd Wright in America, made a definite stand for originality. Such progress laid the foundation for a complete revolution in building. The revolution was based on a full realization of the possibilities inherent in the new materials—steel and reinforced concrete. The promise of the Crystal Palace was fulfilled.",
+    "bbox": [
+      164,
+      597,
+      837,
+      862
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "aside_text",
+    "text": "Early\nBeginnings",
+    "bbox": [
+      835,
+      383,
+      917,
+      408
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "aside_text",
+    "text": "A\nRevolution\nin Archi-\ntection",
+    "bbox": [
+      838,
+      656,
+      918,
+      706
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "All the discoveries made by the engineers while architecture had remained stagnant were now at the disposal of the architects. Examples of American grain elevators and factories furnished immediate inspiration. Engineering and architecture were united once more. A new style of architecture had been invented.",
+    "bbox": [
+      173,
+      112,
+      857,
+      257
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Today the style has passed beyond the experimental stage. In almost every civilized country in the world it is reaching its full stride. In America the houses of Frank Lloyd Wright, the skyscrapers of Raymond Hood, the buildings of Howe & Lescaze, the work of Richard J. Neutra in Los Angeles and the Bowman Brothers in Chicago, to name the most outstanding examples, bear witness to the widespread nature of the movement in our country. Le Corbusier is famous as a leader of modern architecture in France. In Germany, to build in any other manner would be an anachronism. Russia has “gone modern.” She has borrowed the energetic planners and builders of Frankfort and has directed them to build fourteen cities in five years! The Dutch have been prominent in the field from the beginning. Moreover, new buildings in Switzerland, Austria, Czechoslovakia, Sweden, Finland and Japan indicate that the style is international in character.",
+    "bbox": [
+      172,
+      268,
+      857,
+      682
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "WHAT IS MODERN ARCHITECTURE?",
+    "text_level": 2,
+    "bbox": [
+      173,
+      713,
+      677,
+      735
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Modern architecture was born and exists in an era of applied science. Modern architecture does not fight the machine age but accepts it. The architect is solving anew the old problems presented by the home, factory, school, railroad station, civic building and church. Heavy",
+    "bbox": [
+      170,
+      746,
+      857,
+      864
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "aside_text",
+    "text": "Activity in America",
+    "bbox": [
+      95,
+      326,
+      170,
+      350
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "aside_text",
+    "text": "Activity Abroad",
+    "bbox": [
+      112,
+      569,
+      170,
+      594
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Left,\nRaymond\nHood,\nMcGraw-Hill\nBuilding, New\nYork, 1931",
+    "bbox": [
+      828,
+      123,
+      946,
+      200
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/188e81cc21a6aa13c3b11f07b4a21630abe709df72ff859d6a6071cf4a7428f4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      160,
+      119,
+      451,
+      580
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/8295708f64025e937445fec646bd888ddc585597e8a2aee1caf77f478b6e17d1.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Right,\nHowe & Lesceaze,\nPhiladelphia\nSaving Fund\nSociety\nBuilding,\nPhiladelphia,\n1931"
+    ],
+    "content": "",
+    "bbox": [
+      535,
+      119,
+      816,
+      580
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "walls of stone or brick with small windows were formerly a necessity. Now steel posts carry the load, converting the outer wall into a mere curtain. This has made possible walls of glass framed with steel, light walls of metal or tile and, in some cases, no walls at all. Flat roofs have become practical.",
+    "bbox": [
+      153,
+      601,
+      823,
+      746
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The building is composed of standardized construction units economically made in mass production. When the units are thus standardized and the houses designed purposely for middle class homes or workers' dwellings, no competitor can enter the field with the modern architect. On the other hand, if the house is custom built for the rich man and the materials are expensive, the cost will be in proportion, but relatively much lower than that of a building done in the old way.",
+    "bbox": [
+      153,
+      749,
+      823,
+      866
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "aside_text",
+    "text": "Mass Production—Low Cost",
+    "bbox": [
+      826,
+      803,
+      900,
+      842
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      181,
+      114,
+      866,
+      231
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Modern architecture is based on planning. The architect builds to keep the plan inviolate. He does not allow a traditional style to interfere with the logic of his original interior arrangement. His facade reflects the plan. The needs of the building determine the exterior and interior design.",
+    "bbox": [
+      183,
+      233,
+      866,
+      379
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "The logic of the new planning reaches beyond the conception of a building as an isolated problem. Numerous buildings are grouped together according to their corporate functions. Communities, like buildings, are planned from the point of view of serving function. Formal gridiron plans, like that of New York, or radial planning, like that of Paris and Washington, D. C., are superseded by planning of streets according to the districts which they connect. The immense waste caused by New York's congestion is estimated by Mr. McAneny, President of the Regional Plan Association, to be as high as \\$1,000,000 a day. A thorough study of functions both of skyscrapers and streets would eliminate such waste.",
+    "bbox": [
+      183,
+      388,
+      866,
+      711
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Since planning is the guiding spirit of the modern architect, his building becomes a flexible instrument. In temperate climates extensive wall areas are made of glass. In cold climates the north walls have small windows. For light and warmth the southern exposure has large windows of double glass. Thick curtains insure privacy and control the light. The window area toward the noisy street side is reduced. Houses in the country may be open on all sides. Sun porches, gardens or gymnasiums utilize the flat roof space. The size and shape of the site is carefully considered. There may be a long thin house on a thin lot or a square house on a square lot.",
+    "bbox": [
+      183,
+      716,
+      868,
+      865
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "aside_text",
+    "text": "The Plan\nIs the Thing",
+    "bbox": [
+      93,
+      268,
+      179,
+      295
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "aside_text",
+    "text": "Planning the City",
+    "bbox": [
+      112,
+      463,
+      179,
+      490
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "aside_text",
+    "text": "Flexibility of Modern Architecture",
+    "bbox": [
+      87,
+      746,
+      179,
+      785
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "image",
+    "img_path": "images/05182c5848ca4e80bc5828529ed91367027553088bf22fd558b517f71310e9c9.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Richard J. Neutra, Private House, Los Angeles, California, 1930"
+    ],
+    "content": "",
+    "bbox": [
+      157,
+      117,
+      817,
+      495
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      154,
+      534,
+      825,
+      680
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "The new style adapts itself to every kind of structure, whether it be a factory, church or home. In every instance, the building will be modern architecture without a single change in principle. It will not be a Greek temple made into a bank, a Gothic church become an office tower, or, worst of all, a “modernistic” hodge-podge of half-hidden construction and fantastic detail.",
+    "bbox": [
+      154,
+      687,
+      826,
+      863
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "aside_text",
+    "text": "A\nNew Style",
+    "bbox": [
+      829,
+      719,
+      901,
+      742
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Beyond the practical advantages, modern architecture is beautiful. For while the modern architect accepts the machine age, he also transcends it. The building can serve every function of structure and utility and at the same time have elegance and refinement of proportion. The architect works consciously to create flat surfaces where he can apply sheets of metal and glass, and panels of wood and marble. Beautiful workmanship of the machine is striven for rather than imitation by the machine of what was originally hand-made ornament. The modern architect builds to reveal beauty of construction, plan and materials.",
+    "bbox": [
+      181,
+      113,
+      866,
+      415
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "AN ARCHITECTURAL EXHIBITION",
+    "text_level": 2,
+    "bbox": [
+      181,
+      456,
+      651,
+      477
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art in New York has followed closely this international activity in architecture. The Museum was founded in the summer of 1929 by a group of American art patrons, principally New Yorkers but including trustees from Boston, Chicago and Washington. They believed the art of our time was not receiving adequate presentation in existing institutions. Since the fall of the same year exhibitions have regularly been held at the Museum's quarters in the Heckscher Building, 730 Fifth Avenue. During the first year of its services approximately 200,000 people have visited the galleries.",
+    "bbox": [
+      181,
+      492,
+      868,
+      766
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Although the Museum has until now exhibited only works of painting and sculpture, it has long felt the need for a comprehensive exhibition of modern architecture. Never in this country or abroad has such an exhibition been held. Obviously, an exhibition is by far the best way of presenting effectively to the public every aspect of the new movement. The hope of developing intelligent criticism and discussion depends upon furnishing the public a knowledge of contemporary accomplishments in the field. Our present limited vision in this respect is caused by the very lack of those examples which the exhibition will supply. An introduction to an integrated and rational mode of building is sorely needed. The stimulation and direction which an exhibition of this type can give to contemporary architectural thought and practice is incalculable. It is desirable that we view and ponder the new mode of building which fits so decidedly into our methods of standardized construction, our economics and our life.",
+    "bbox": [
+      181,
+      774,
+      868,
+      862
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "aside_text",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      86,
+      515,
+      179,
+      553
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "aside_text",
+    "text": "Art in Modern Architecture",
+    "bbox": [
+      111,
+      120,
+      181,
+      173
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "image",
+    "img_path": "images/88e7e599e3dee18ef3a803d4aeb6b09c272304c7ecd631120fb383f37fbe8c36.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Walter Gropius. Bauhaus, Dessau, Germany, 1926"
+    ],
+    "content": "",
+    "bbox": [
+      148,
+      115,
+      810,
+      302
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      143,
+      358,
+      814,
+      721
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "The Exhibition and the Future of Building",
+    "bbox": [
+      816,
+      429,
+      903,
+      481
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "The Trustees of the Museum of Modern Art have appointed a Committee to organize the Exhibition of Modern Architecture to be held in 1932. The Committee has given careful study to the presentation of the Exhibition.",
+    "bbox": [
+      143,
+      739,
+      814,
+      860
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/e93e63c228843401ddfcec6342619dfae769e5c3e9f213b4293e0d93ec201175.jpg",
+    "image_caption": [
+      "City Architect Ernst May and Associates, Civic Housing Development\nRömerstadt, Frankfort-on-Main, Germany, 1925-1929"
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      195,
+      115,
+      870,
+      280
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "THE NATURE OF THE EXHIBITION",
+    "text_level": 2,
+    "bbox": [
+      190,
+      393,
+      794,
+      417
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "There will be two main divisions of the Exhibition:",
+    "bbox": [
+      190,
+      466,
+      699,
+      489
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "1. Models by American and Foreign Architects",
+    "text_level": 2,
+    "bbox": [
+      192,
+      503,
+      793,
+      523
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "A group of the most prominent architects of the world will construct models of the type of building best suited to their individual genius. These men will be chosen as representing the highest artistic achievement in twentieth century architecture. Their models will demonstrate that modern architecture can achieve practical expression in every line of building—home, school, railroad station, apartment house, theatre, department store, civic building, skyscraper, prison and church. The majority of architects will represent America; the others, Germany, France and Holland.",
+    "bbox": [
+      223,
+      536,
+      877,
+      730
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Explanatory plans, elevations and perspectives will be placed on the wall behind each model. Enlarged photographs of actual buildings by these architects will also be shown. Each architect will be invited to write a comment on his respective model. This comment, together with a biographical sketch and a critical survey of his works will appear in a special catalogue.",
+    "bbox": [
+      228,
+      739,
+      877,
+      860
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/9966c2b8c6aa0e3aa20baf0f63ba1fd2b8df280566f91ca5f297522ee7fab1c6.jpg",
+    "image_caption": [
+      "J. J. P. Oud, Workers' Houses, Hook of Holland, Holland, 1924-1926"
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      153,
+      115,
+      814,
+      479
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "II. Solutions to Three American Building Problems",
+    "text_level": 2,
+    "bbox": [
+      151,
+      547,
+      797,
+      568
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "1. CITY BUILDING—MODEL",
+    "text_level": 2,
+    "bbox": [
+      188,
+      583,
+      455,
+      603
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Modern architecture seeks to extend the principles employed so successfully in the well-planned house or office building to organizing groups of buildings which may cover a city block or city section. The single structures of such a group will be planned, not as isolated units, but as dependent parts of a large community. Such a community contains within itself many functions of hotel, business offices, restaurant, theatre, etc. The advantages of this planning are: substitution of short building-to-building communications for round-about and congested street routes, reduced construction expenses by elimination of unnecessarily tall buildings and finally a general economy inherent in large scale undertakings.",
+    "bbox": [
+      188,
+      616,
+      825,
+      860
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/7a4b28eedd94a490461c2fe4e0641dca70adc83db8843c04a4fe4defc0e45610.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Frank Lloyd Wright, Robie House, Near Chicago, 1910"
+    ],
+    "content": "",
+    "bbox": [
+      195,
+      115,
+      868,
+      291
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "2. FACTORY—MODEL",
+    "text_level": 2,
+    "bbox": [
+      226,
+      338,
+      440,
+      357
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Research in factory organization has led to important innovations. The model will show a windowless factory artificially lighted and ventilated.",
+    "bbox": [
+      226,
+      367,
+      871,
+      411
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "3. HOUSING PROJECT FOR MINIMUM WAGE EARNERS—MODEL",
+    "text_level": 2,
+    "bbox": [
+      226,
+      424,
+      846,
+      445
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Housing of minimum wage earners is a subject claiming the attention of the nation. Private enterprise, under existing construction methods, realizes a return of but 2% on capital invested. The state and city governments are faced with the problem of subsidizing this type of building. The model with accompanying reports will propose a solution, taking into account lower construction cost while maintaining a high standard of living conditions.",
+    "bbox": [
+      225,
+      452,
+      871,
+      586
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "The preparation of detailed printed reports will be an important adjunct of this part of the exhibition. A concise, understandable presentation of plans, construction methods and costs will be prepared for easy access to those visiting the Exhibition.",
+    "bbox": [
+      225,
+      590,
+      871,
+      677
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "The art of exhibiting is in itself a province of modern architecture. In view of this fact, one of the most prominent modern architects, Mies van der Rohe of Berlin, has been chosen to plan the installation of the Exhibition. His arrangement of the German exhibits at the Barcelona Exposition in 1929 won him an international reputation. He is a director of the Berlin Building Exposition of 1931.",
+    "bbox": [
+      185,
+      687,
+      871,
+      862
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "aside_text",
+    "text": "Miës van\nder Rohe",
+    "bbox": [
+      115,
+      750,
+      184,
+      775
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "The work of arrangement includes designing bases for the models, tables for the literature, chairs, photograph racks and partition screens of glass and metal.",
+    "bbox": [
+      153,
+      111,
+      822,
+      197
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Though space, of course, prevents the display of any full-sized work of architecture, these incidental fixtures and the furniture will show to some extent in actual objects what has been achieved in modern architecture.",
+    "bbox": [
+      154,
+      205,
+      823,
+      319
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "The date of the Exhibition has been tentatively set for February 15, 1932. The advantages of holding the Exhibition as soon as possible cannot be over-emphasized.",
+    "bbox": [
+      154,
+      327,
+      823,
+      412
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "The Exhibition will remain in New York eight or ten weeks and will then travel to museums in all the principal cities of the country. Judging from the keen interest abroad in new ideas in architecture emanating from America, the unique character and selectivity of the Exhibition will necessitate a European and Japanese itinerary.",
+    "bbox": [
+      154,
+      421,
+      823,
+      567
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "image",
+    "img_path": "images/fdd99a896d0cde0c44951ae5f7c546c345febf8b0eefe989e2de6207a277bd70.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "Le Corbusier,\nHouse on\nLake Geneva,\nSwitzerland,\n1925"
+    ],
+    "content": "",
+    "bbox": [
+      163,
+      593,
+      684,
+      849
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "aside_text",
+    "text": "The Date",
+    "bbox": [
+      826,
+      345,
+      892,
+      358
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "aside_text",
+    "text": "A World-\nwide Exhibition",
+    "bbox": [
+      826,
+      454,
+      918,
+      493
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Board of Trustees of the Museum of Modern Art",
+    "text_level": 1,
+    "bbox": [
+      181,
+      111,
+      739,
+      133
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "A. CONGER GOODYEAR, President, New York",
+    "bbox": [
+      217,
+      149,
+      592,
+      168
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Miss L. P. Bliss, Vice-President, New York",
+    "bbox": [
+      217,
+      173,
+      592,
+      192
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Mrs. John D. Rockefeller, Jr., Treasurer, New York",
+    "bbox": [
+      217,
+      198,
+      686,
+      217
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "SAMUEL A. LEWISOHN, Secretary, New York",
+    "bbox": [
+      217,
+      223,
+      587,
+      241
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "William T. Aldrich, Boston",
+    "bbox": [
+      219,
+      247,
+      471,
+      265
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "JAMES W. BARNEY, New York",
+    "bbox": [
+      219,
+      271,
+      478,
+      288
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "FREDERIC C. BARTLETT, Chicago",
+    "bbox": [
+      219,
+      296,
+      496,
+      315
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "STEPHEN C. CLARK, New York",
+    "bbox": [
+      217,
+      320,
+      484,
+      339
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Mrs. W. Murray Crane, New York",
+    "bbox": [
+      219,
+      345,
+      536,
+      363
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "FRANK CROWNINSHIELD, New York",
+    "bbox": [
+      219,
+      369,
+      521,
+      386
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "CHESTER DALE, New York",
+    "bbox": [
+      219,
+      392,
+      451,
+      411
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "DUNCAN PHILLIPS, Washington",
+    "bbox": [
+      219,
+      418,
+      485,
+      436
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Mrs. Rainey Rogers, New York",
+    "bbox": [
+      219,
+      441,
+      507,
+      460
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Mrs. Charles C. Rumsey, New York",
+    "bbox": [
+      219,
+      466,
+      543,
+      484
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "ARTHUR SACHS, New York",
+    "bbox": [
+      219,
+      490,
+      446,
+      510
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "PAUL J. SACHS, Cambridge",
+    "bbox": [
+      217,
+      515,
+      449,
+      534
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "JOHN T. SPAULDING, Boston",
+    "bbox": [
+      217,
+      539,
+      460,
+      558
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Mrs. Cornelius J. Sullivan, New York",
+    "bbox": [
+      217,
+      563,
+      570,
+      583
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "JOHN HAY WHITNEY, New York",
+    "bbox": [
+      217,
+      587,
+      493,
+      608
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Committee for the Exhibition of Modern Architecture in 1932",
+    "bbox": [
+      178,
+      631,
+      818,
+      676
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "STEPHEN C. CLARK, Chairman",
+    "bbox": [
+      216,
+      692,
+      476,
+      712
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "SAMUEL A. LEWISOHN, Treasurer",
+    "bbox": [
+      216,
+      718,
+      496,
+      736
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Homer H. Johnson",
+    "bbox": [
+      217,
+      742,
+      394,
+      761
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Dr. G. F. Reber",
+    "bbox": [
+      216,
+      766,
+      373,
+      785
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "ALFRED H. BARR, JR., (Director of the Museum of Modern Art)",
+    "bbox": [
+      217,
+      790,
+      738,
+      810
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "PHILIP JOHNSON, Director of the Exhibition",
+    "bbox": [
+      217,
+      815,
+      576,
+      835
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "image",
+    "img_path": "images/cdf17bf43bde99b9fe9e58ea302b63f2b24259d3aa82b264df5d0deb93a7d8f4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      4,
+      1000,
+      1000
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/8fb6b2f73e7d4e90a23ad5462619e9acc499203abd12a19e2d6ec8bbe4924276.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      6,
+      1000,
+      1000
+    ],
+    "page_idx": 20
+  }
+]
