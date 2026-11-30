@@ -1,0 +1,5419 @@
+[
+  {
+    "type": "text",
+    "text": "The responsive eye",
+    "text_level": 2,
+    "bbox": [
+      63,
+      86,
+      314,
+      108
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "By William C. Seitz. The Museum of Modern Art, New York, in collaboration with the City Art Museum of St. Louis [and others",
+    "bbox": [
+      63,
+      112,
+      583,
+      179
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Author",
+    "bbox": [
+      63,
+      255,
+      105,
+      268
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Museum of Modern Art (New York, N.Y.)",
+    "bbox": [
+      63,
+      270,
+      331,
+      285
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Date",
+    "bbox": [
+      63,
+      302,
+      95,
+      315
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1965",
+    "bbox": [
+      65,
+      318,
+      102,
+      332
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Publisher",
+    "bbox": [
+      63,
+      351,
+      117,
+      363
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "[publisher not identified]",
+    "bbox": [
+      63,
+      366,
+      223,
+      381
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Exhibition URL",
+    "bbox": [
+      63,
+      397,
+      144,
+      410
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "www.moma.org/calendar/exhibitions/185",
+    "bbox": [
+      63,
+      415,
+      331,
+      429
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art's exhibition history—from our founding in 1929 to the present—is available online. It includes exhibition catalogues, primary documents, installation views, and an index of participating artists.",
+    "bbox": [
+      63,
+      447,
+      322,
+      524
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "MoMA",
+    "bbox": [
+      63,
+      777,
+      115,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "© 2017 The Museum of Modern Art",
+    "bbox": [
+      672,
+      777,
+      860,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "MoMA\n757\nc.2",
+    "bbox": [
+      24,
+      845,
+      96,
+      905
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Museum of Modern Art",
+    "bbox": [
+      69,
+      80,
+      194,
+      96
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "ARCHIVE",
+    "bbox": [
+      54,
+      104,
+      151,
+      120
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "WHEELER",
+    "bbox": [
+      51,
+      123,
+      167,
+      140
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "header",
+    "text": "LIBRARY",
+    "bbox": [
+      66,
+      39,
+      198,
+      73
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "The Responsive Eye",
+    "text_level": 2,
+    "bbox": [
+      287,
+      398,
+      639,
+      442
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "BY WILLIAM C. SEITZ",
+    "bbox": [
+      290,
+      463,
+      501,
+      486
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "THE MUSEUM OF MODERN ART, NEW YORK",
+    "bbox": [
+      519,
+      596,
+      913,
+      620
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "IN COLLABORATION WITH THE CITY ART MUSEUM OF ST. LOUIS, THE CONTEMPORARY ART COUNCIL",
+    "bbox": [
+      297,
+      817,
+      916,
+      841
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "OF THE SEATTLE ART MUSEUM, THE PASADENA ART MUSEUM AND THE BALTIMORE MUSEUM OF ART",
+    "bbox": [
+      299,
+      845,
+      919,
+      869
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "TRUSTEES OF THE MUSEUM OF MODERN ART",
+    "text_level": 2,
+    "bbox": [
+      369,
+      76,
+      620,
+      93
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "David Rockefeller, Chairman of the Board; Henry Allen Moe, Vice-Chairman; William S. Paley, Vice-Chairman; Mrs. Bliss Parkinson, Vice-Chairman; William A. M. Burden, President; James Thrall Soby, Vice-President; Ralph F. Colin, Vice-President; Gardner Cowles, Vice-President; Walter Bareiss, Alfred H. Barr, Jr., \\*Mrs. Robert Woods Bliss, Willard C. Butcher, \\*Mrs. W. Murray Crane, John de Menil, Rene d'Haroncourt, Mrs. C. Douglas Dillon, Mrs. Edsel B. Ford, \\*Mrs. Simon Guggenheim, Wallace K. Harrison, Mrs. Walter Hochschild, \\*James W. Husted, Philip Johnson, Mrs. Albert D. Lasker, John L. Loeb, Ranald H. Macdonald, Porter A. McCray, \\*Mrs. G. Macculloch Miller, Mrs. Charles S. Payson, \\*Duncan Phillips, Mrs. John D. Rockefeller 3rd, Nelson A. Rockefeller, \\*Paul J. Sachs, Mrs. Wolfgang Schoenborn, Mrs. Donald B. Straus, G. David Thompson, \\*Edward M. M. Warburg, Monroe Wheeler, John Hay Whitney.\n\\* Honorary Trustee",
+    "bbox": [
+      366,
+      93,
+      947,
+      276
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "CITY ART MUSEUM OF ST. LOUIS",
+    "text_level": 2,
+    "bbox": [
+      368,
+      288,
+      577,
+      305
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Board of Control: Henry B. Pflager, President; Roland W. Richards, Vice-President; Louis H. Antoine, Treasurer; H. Reid Derrick, Martha I. Love, The Reverend Paul C. Reinert, S. J., Ethan A. H. Shepley, Jr., Isabel Baer, Robert H. Shoenberg. Advisory Committee: Kenton R. Cravens, Lansing Thoms, J. Lionberger Davis.",
+    "bbox": [
+      365,
+      305,
+      946,
+      376
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "CONTEMPORARY ART COUNCIL OF THE SEATTLE ART MUSEUM",
+    "text_level": 2,
+    "bbox": [
+      363,
+      385,
+      711,
+      403
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "John C. Denman, President; R. Joseph Monsen, Jr., Vice-President; Mrs. Whitney Howland, Secretary; Robert M. Arnold, Treasurer; Morrie J. Alhadess, A. Stewart Ballinger, Mrs. Robert Block, Louis Brechemin, Mrs. Alton Du Flon, Miss Joanna Eckstein, Mrs. Philip Evans, Mrs. Robert Flanagan, Mrs. Sidney Gerber, John Hauberg, Albert S. Kerry, Mrs. Arthur J. Krauss, Mrs. Joseph McCarthy, Mrs. Alfred Perthou, Mrs. Peter Rawn, Sam Rubinstein, Langdon Simon, Mrs. David E. Skinner, Mrs. David Stimson, Mrs. Edward B. Thomas, Mrs. Corydon Wagner, Max Weinstein, Mrs. Bagley Wright.",
+    "bbox": [
+      361,
+      402,
+      942,
+      522
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "PASADENA ART MUSEUM",
+    "text_level": 2,
+    "bbox": [
+      361,
+      531,
+      504,
+      546
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Trustees: Robert A. Rowan, President; Mrs. Lawrence Jeffries, First Vice-President; Mrs. Frances B. McAllister, Second Vice-President; Emrys J. Ross, Secretary; Dana C. Smith, Treasurer; Walter Askin, Mrs. Edward C. Crossett, Mrs. Francis D. Frost, Jr., Stanley L. Hahn, Arthur Hanisch, Mrs. H. Leslie Hoffman, William Janss, Harold S. Jurgensen, Mrs. Anson C. Moore, Coleman Morton, Gifford Phillips, Mrs. Houston B. Rehrig, Mrs. B. J. Ridder, Frederick G. Runyon, Alexander Saunderson, Joel Sheldon, Mrs. Larry D. Slattery, Mrs. Gordon Knight Smith, Jack W. Smock, Willis Stork, Robert Strub, Harold Ullman, Emerson Woelfer, H. Dudley Wright, J. Donald Young. Ex Officio: Mrs. Clark M. Hunter, Mrs. Joseph R. Jones, Mrs. Mason Phelps.",
+    "bbox": [
+      358,
+      548,
+      939,
+      691
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "© The Museum of Modern Art, 1965\n11 West 53 Street,\nNew York, New York 10019\nLibrary of Congress Catalog Card\nNumber 65-16644\nDesigned by Joseph Bourke Del Valle\nPrinted in the U.S.A. by The Case-\nHoyt Corp., Rochester, New York",
+    "bbox": [
+      106,
+      701,
+      341,
+      842
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "THE BALTIMORE MUSEUM OF ART",
+    "text_level": 2,
+    "bbox": [
+      358,
+      694,
+      573,
+      711
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Board of Trustees: Fred I. Archibald, John W. Avirett, 2nd, Edward M. Benesch, Dr. George Boas, J. R. Herbert Boone, R. McLean Campbell, Alexander S. Cochran, George W. Constable, Mrs. W. Bowdoin Davis, Mrs. C. Ellis Ellicott, Jr., Alexander B. Griswold, George B. Hess, Mrs. Arthur U. Hooper, Samuel Hopkins, Mrs. Harold Duane Jacobs, Francis H. Jencks, Dr. Martin Jenkins, Trafford P. Klots, Dr. Mason Lord, Herman Maril, Mrs. William McMillan, Robert G. Merrick, Francis D. Murnaghan, Jr., Mrs. Reuben Oppenheimer, J. G. D. Paul, Arthur Sherwood, Frederick J. Singley, Jr., Mrs. Harry R. Slack, Jr., W. Cameron Slack, Miss Eleanor P. Spencer, Richard Steiner, Dr. Alvin Thalheimer, S. Bonsal White, Jr., Miss Eloise Wilson, Mrs. Harold Holmes Wrenn, Mrs. Alan Wurtzburger. Ex Officio Members: The Honorable Thomas D'Alesandro, III, President of the City Council; The Honorable Theodore R. McKeldin, Mayor; The Honorable Hyman A. Pressman, Comptroller. Honorary Members: Laurence Hall Fowler, Henry E. Treide.",
+    "bbox": [
+      353,
+      711,
+      936,
+      905
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "header",
+    "text": "MoMA 757\nC.2",
+    "bbox": [
+      71,
+      28,
+      250,
+      90
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "ACKNOWLEDGMENTS",
+    "text_level": 2,
+    "bbox": [
+      313,
+      77,
+      517,
+      96
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Although an appropriate title had not yet been determined, The Responsive Eye was announced in November, 1962. Besides showing recent works with a primarily visual emphasis, it was to have documented the development from Impressionism to what came later to be called “optical” art. So rapid was the subsequent proliferation of painting and construction employing perceptual effects however that demands of the present left no time nor gallery space for a retrospective view.",
+    "bbox": [
+      313,
+      94,
+      907,
+      216
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Albers and Vasarely are the best-known masters of perceptual abstraction, and they are represented with a few more works than other exhibitors. This attention does not imply, however, that they are the sole initiators of such a multiform and widely spread tendency. Many artists, from Balla, Malevich, and Mondrian to several of those here exhibited must also be seen as originators of some aspect of perceptualism. The various roots of “optical” and less pointedly ophthalmic painting and construction will be studied in detail in a book scheduled to appear after the exhibition. They branch in several directions, going beyond what we call “art” into graphic design, technology, psychology and other sciences.",
+    "bbox": [
+      315,
+      216,
+      910,
+      398
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Important assistance in ferreting out artists of more than fifteen countries, many of them unknown in the United States when work on the exhibition was begun, was given to us by George Rickey, who opened the files and correspondence for his forthcoming book, Heirs of Constructivism, at a stage when less generous authors would have kept them under lock and key. Madame Denise Rene, whose gallery in Paris was a fortress of geometric art during its lean years, gave her cooperation and expert advice.",
+    "bbox": [
+      318,
+      396,
+      910,
+      516
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "On behalf of the Trustees of The Museum of Modern Art, the City Art Museum of St. Louis, the Contemporary Art Council of the Seattle Art Museum, the Pasadena Art Museum and The Baltimore Museum of Art, it is a pleasure to thank those who worked on the exhibition and the catalogue: Alicia Legg for curatorial assistance, Jennifer Licht for preparing the catalogue and biographical notes, Margaret A. Hargreaves, who handled a long and complex correspondence, and Helen M. Franc for suggesting the final title of the exhibition. The catalogue was designed by Joseph Bourke Del Valle of the Museum's Department of Publications, directed by Francoise Boas. Dorothy H. Dudley, Registrar, supervised the difficult problems of shipping and handling fragile works with her customary skill.",
+    "bbox": [
+      320,
+      515,
+      913,
+      716
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Gratitude is also extended to the artists, collectors, museums and dealers who have lent works; and, for special assistance, to Mrs. Bagley Wright, Mr. and Mrs. Robert C. Scull and Mr. Arnold Glimcher.",
+    "bbox": [
+      323,
+      713,
+      915,
+      777
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "WILLIAM C. SEITZ,\nCurator of Painting and\nSculpture Exhibitions",
+    "bbox": [
+      760,
+      783,
+      918,
+      842
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "image",
+    "img_path": "images/75938a02d7bd14f62972cc02389b316f22eb350ceec880be4964ca50a7567151.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      40,
+      14,
+      977,
+      992
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "1. SEDGELY: Blue and Green Modulation. 1964. Emulsion on composition board, $39^{1/2} \\times 39^{1/2}$ . Howard Wise Gallery, New York",
+    "bbox": [
+      50,
+      504,
+      289,
+      580
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "2. STEELE: Baroque Experiment: Fred Maddox. 1964. Oil on canvas, 60 x 40\". Collection The Hon. Anthony Samuel, London",
+    "bbox": [
+      51,
+      601,
+      292,
+      677
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "3. POHL: PX II/3010—59/64. 1964. Plexiglas, 27 $^{3}/_{4}$ high including base x 16 $^{7}/_{8}$ x 37 $^{7}/_{8}$ \". The Joseph H.Hirshhorn Collection",
+    "bbox": [
+      53,
+      699,
+      294,
+      774
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "4. GRUPPO N: Unstable Perception. 1963. Metal, $17\\frac{7}{8} \\times 18 \\times 3\\frac{1}{2}$ . The Museum of Modern Art, New York, gift of the Olivetti Corporation",
+    "bbox": [
+      56,
+      798,
+      296,
+      873
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "IN A FAMOUS ESSAY written in 1883 about an exhibition of impressionist painting, the poet Jules Laforgue asserted that “the eye of the impressionist is . . . the most advanced eye in human evolution.” Surely we do not believe (nor, one suspects, did Laforgue) that nineteenth-century eyes differ anatomically from those of previous epochs. The history of art provides voluminous evidence, however, that creative visualization has indeed changed from century to century and even from decade to decade. One must agree in general also with the contention that the perception of artists has not changed aimlessly but has evolved. The ideational images of pre-Greek representation gave way to the sculptural forms of antiquity and Renaissance Italy, after which visualization became progressively more optical, approaching a peak by the year of Laforgue’s article—just at the time impressionism was about to be systematized by Seurat, Signac, and other neoimpressionists.",
+    "bbox": [
+      315,
+      73,
+      904,
+      314
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The work of some of the artists represented in this exhibition has been labeled \"optical\" or \"retinal.\" Although these designations are in part correct, one must beware of assumptions as positivistic as those of the 1880s. On the basis of expanded knowledge, our idea of the \"eye\" must be more embracing. We know how hard it is to distinguish between seeing, thinking, feeling, and remembering. We know also that our knowledge of the billions of nerve paths and connections that relay images to the mind is incomplete.",
+    "bbox": [
+      318,
+      311,
+      909,
+      434
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "At the end of the nineteenth century a controversy led by two famous German scientists raged as to whether the phenomenon of simultaneous contrast of colors was physiological, as Ewald Hering contended, or psychological, as Hermann von Helmholtz claimed. \"To this day,\" Harry Asher wrote in 1961, \"it is not known for certain whether the process underlying the effect takes place in the eye or the brain.\"",
+    "bbox": [
+      320,
+      432,
+      911,
+      533
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Back in the eighteenth century George Berkeley asserted that esse is percipi—that the existence of the physical world consists solely in its perceptibility—and Hume found the source of all conceptual thought in sense impressions. Later this view tended to be dismissed as solipsism. Writing on the subject of visual illusions late in the nineteenth century, the psychologist Oswald Külpe called them “subjective perversions of the contents of objective perception.” But now, as Paul Kolers writes in a recent issue of Scientific American, most contemporary investigators regard illusions as “genuine perceptions that do not stand up when their implications are tested” and as “putting in question any belief in ‘objective’ perception.”",
+    "bbox": [
+      323,
+      531,
+      914,
+      713
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The “eye” referred to in our title cannot therefore be assumed to be identical with the anatomical orb or an inert optical instrument. In the light of present knowledge (or, more accurately, in realization of its incompleteness) the “eye” that responds seems almost as difficult to delimit as is the eye of the connoisseur. But, thus qualified, Laforgue’s definition of an impressionist can be borrowed whole for the perceptual artist of 1965: “a modernist painter endowed with an uncommon sensibility of the eye.” Impressionism and neoimpressionism were the peaks to which perceptual art was carried within the limitations of representation. The perceptualism of the present, which barely existed twenty years ago except as a scientific study, is more concentrated than that of impressionism because the establishment of abstract painting has made it permissible for color, tone, line, and shape to operate autonomously.",
+    "bbox": [
+      326,
+      709,
+      917,
+      854
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "page_number",
+    "text": "5",
+    "bbox": [
+      904,
+      889,
+      917,
+      903
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "image",
+    "img_path": "images/3da32e00bb9213c4ace070298225bd553eec90522ea6b93130f2c4ffebd636d1.jpg",
+    "image_caption": [
+      "VASARELY: Kalota. 1963. Oil on canvas, 7' x 6' 8\". Pace Gallery, New York"
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      124,
+      80,
+      947,
+      773
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      308,
+      77,
+      896,
+      162
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "When a critic or curator brings works of art together because of alleged common qualities he should make known the criteria that govern his selection, and the central principle toward which the various works point. The Responsive Eye is concerned not with only one tendency, group, or country but with groups and individuals representing tendencies from over fifteen countries. Before distinguishing one direction from another, however, it is essential to indicate those characteristics that—despite divergences of form, intention, ideology, or personal style—these paintings, reliefs, and constructions have in common.",
+    "bbox": [
+      311,
+      158,
+      899,
+      322
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "PERCEPTUAL ABSTRACTION",
+    "text_level": 2,
+    "bbox": [
+      316,
+      364,
+      508,
+      380
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Stripped of conceptual association, habits, and references to previous experience, perceptual responses would appear to follow innate laws, limited though our understanding of them may be. The eye responds most directly when nonessentials such as freely modulated shape and tone, brush gestures and impasto are absent. These means muffle and distort the purely perceptual effect of lines, areas, and colors.",
+    "bbox": [
+      316,
+      376,
+      903,
+      480
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "All forms of representation, even ideographs, signs, and symbols, also alter or deflect whatever is innate in vision. (Horizontal lines and shapes tend to be avoided by perceptual painters, for example, because they suggest landscape.) The eye needs only the slightest clue to link an abstract shape to some past association with actual objects and space. Every work chosen for this exhibition, therefore, is entirely abstract.",
+    "bbox": [
+      318,
+      476,
+      904,
+      579
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Most often, areas of color or tone in perceptual painting are applied flat and hard edged; reliefs and constructions are fabricated of cleanly cut wood, glass, plastic, or metal. A degree of softening or variation of edging cannot be excluded, however, for it is efficacy, not theory, that governs a choice of means.",
+    "bbox": [
+      319,
+      574,
+      907,
+      659
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "In 1952 Alfred H. Barr, Jr. wrote that the Dutch de Stijl movement was based on three elements: “in form the rectangle; in color the ‘primary’ hues, red, blue and yellow; in composition the asymmetric balance.” By contrast, the vocabulary of perceptual abstraction is broader and differs from Mondrian and his school on all three points. It adds the diagonal, circle, and even more complex curves to the horizontal and vertical. Rectangles, squares, or circles are often used alone, as an entire image, or in concentric or radial arrangements. Uniform or slightly varied over-all patterns of dots, stripes, or lines are also common. The result, to borrow a phrase used by Rudolph Arnheim in reference to impressionism and cubism, “is a homogeneity that may well be termed ‘atonal,’ in that the relation to the underlying structural ‘key’ is given up and replaced by a network of connections between the elements of the composition itself.\" Color in perceptual abstraction is entirely without limitation: with function as the criterion, it varies from the purest hues of the spectrum to grays and unrelieved black and white.",
+    "bbox": [
+      321,
+      654,
+      911,
+      859
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "page_number",
+    "text": "7",
+    "bbox": [
+      901,
+      898,
+      912,
+      912
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      371,
+      84,
+      947,
+      145
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "In sharp contrast with the composition of de Stijl, asymmetry is the exception rather than the rule. This break with the asymmetrical, relational composition so typical of most postcubist abstraction is of supreme importance to perceptual abstraction. Here is an art without relationships—more accurately, an art with a different order of relationships. The asymmetrical dialogues between large and small, above and below, empty and full, or bright and dull that took place across picture surfaces have been ended either by central placement or uniformity. Too much diversity of form impedes perceptual effect. Certain of these works therefore have a stronger family resemblance to mechanical patterns, scientific diagrams, and even to screens and textured surfaces than to relational abstract art.",
+    "bbox": [
+      368,
+      145,
+      946,
+      342
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Asymmetrical balance is sometimes also replaced by a new kind of symmetry. The static classical and Renaissance symmetry in which, as in pedimental sculpture, secondary elements flanked a dominant center of interest, had been anathema to previous abstract painting. With other aims, the new abstraction sometimes employs a quite nonclassical symmetry in which two identical or almost identical elements divide the picture into an equivocal either-or situation, often around an empty center as in Ellsworth Kelly's Green Blue Red. The observer is denied the security of a dominant central motif which, according to what psychologists call “the law of simplicity,” the eye seeks. The division of the picture surface into two equally important foci stimulates a perceptual urge to fuse the two images into one, as with a stereoscopic viewer.",
+    "bbox": [
+      363,
+      343,
+      942,
+      541
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Exaggerated emphasis on centrality and an attempt, which is all but futile, to avoid its tyranny are poles between which perceptual composition oscillates. Dualistic symmetry (as well as the use of homogeneous patterns and dynamic “target” arrangements) suggests that the establishment of situations that activate or frustrate the mind’s tendency to unify and tranquilize is a necessary condition of perceptual art. In certain cases similar elements are simply lined up across the surface, while in the canvases of Gene Davis or Guido Molinari, a focus is evaded by a progression of uniform color stripes that move rhythmically from one side to the other, surreptitiously slipping past the center, which Molinari calls “the point of no return.”",
+    "bbox": [
+      358,
+      543,
+      939,
+      722
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "PERCEPTUAL MOVEMENT",
+    "text_level": 2,
+    "bbox": [
+      358,
+      763,
+      531,
+      779
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "In impressionist painting heightened perception and optical movement in art began together, inseparably commingled. Nonobjective perceptual art arises first of all from immediate sense experience, as impressionism did, but it also draws on a variety of sources in art and science. Freed of representation, it concentrates more sharply, although in a narrower context, the obsession with movement typical of twentieth-century art.",
+    "bbox": [
+      355,
+      782,
+      934,
+      885
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "aside_text",
+    "text": "page 45",
+    "bbox": [
+      284,
+      461,
+      338,
+      480
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 14-15, 12",
+    "bbox": [
+      228,
+      659,
+      333,
+      678
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "page_number",
+    "text": "8",
+    "bbox": [
+      917,
+      913,
+      928,
+      927
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "LUDWIG: Cinematic Painting. 1964. Oil on composition board, $24^{1/8} \\times 48^{1/8}$ . Owned by the artist",
+    "bbox": [
+      66,
+      834,
+      301,
+      889
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Kinetic art—the art of mechanical movement—is the most evident outcome of the machine-age aesthetic trumpeted by Apollinaire and the Italian and Russian futurists. Perceptual and kinetic art have an intertwined development that cannot be totally disentangled; nevertheless perceptual, optical, or “virtual” movement—which always exists in tension with factual immobility—is an experience of a different order. Carefully controlled static images have the power to elicit subjective responses that range from a quiet demand made on the eyes to distinguish almost invisible color and shape differences to arresting combinations that cause vision to react with spasmodic afterimages. The countless possibilities of these mysterious phenomena are almost as difficult to enumerate as their psychological and physiological causes are to determine.",
+    "bbox": [
+      312,
+      84,
+      902,
+      285
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Before the advent of abstract art a picture was a window through which an illusion of the real world could be viewed, and a statue was a replica. Nonobjective painting and sculpture defined a work of art as an independent object as real as a chair or a table. Perceptual abstraction—its existence as an object de-emphasized or nullified by uniform surface treatment, reflective or transparent materials, and a battery of optical devices—exists primarily for its impact on perception rather than for conceptual examination. Ideological focus has moved from the outside world, passed through the work as object, and entered the incompletely explored region area between the cornea and the brain.",
+    "bbox": [
+      314,
+      282,
+      905,
+      444
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "The varied works brought together here because of an historically significant similarity relate quite different means, materials, and aims. Discussion of main directions will be continued below under separate headings. No reference will be made to national, ideological or group alignments, and no effort will be made to place every work or artist under one of the six headings.",
+    "bbox": [
+      317,
+      442,
+      907,
+      544
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "[ TEXT CONTINUED ON PAGE 12 ]",
+    "bbox": [
+      719,
+      541,
+      902,
+      558
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/1d5d6edbf58bb562936794d0476ca678d6bfa062f7597165893d6aabf059b4c6.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      329,
+      625,
+      905,
+      878
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 25, 49",
+    "bbox": [
+      202,
+      227,
+      288,
+      248
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "page_number",
+    "text": "9",
+    "bbox": [
+      899,
+      903,
+      912,
+      916
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/7babfa52700f8a6983dd5c1f3a548c3717ec077d8f43abf3d9b2774967929e09.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "DORAZIO: Construction Eurasia. 1964. Oil on canvas, 68 x 96 $^{1/2}$ \". Marlborough Galleria d'Arte, Rome"
+    ],
+    "content": "",
+    "bbox": [
+      105,
+      245,
+      872,
+      782
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "page_number",
+    "text": "10",
+    "bbox": [
+      910,
+      913,
+      928,
+      926
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Louis: Number 33. 1962. Acrylic on canvas, $87^{1/4} \\times 34^{5/8}$ . Collection Adam and Toby Emmerich, New York",
+    "bbox": [
+      152,
+      251,
+      504,
+      290
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/b1541aaa106a12ba225b410d2b8f30918b556b0ba2dbe60c61e7f462ab1c6c6c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      534,
+      84,
+      908,
+      908
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "I. THE COLOR IMAGE",
+    "text_level": 2,
+    "bbox": [
+      296,
+      76,
+      495,
+      94
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Considering that from Altamira to Albers most paintings have been executed in color (just as all art has been in one way or another “perceptual”), The Color Image is a less than adequate heading. Yet these canvases do belong to one family which has been designated as “new” or “post-painterly” abstraction.",
+    "bbox": [
+      324,
+      96,
+      897,
+      176
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Each of these artists has his unique development and orientation. In the sequence of exhibition and criticism, however, the tendency initiated by Morris Louis and Kenneth Noland has been seen as an outgrowth of the least expressionistic of the New York School painters—Still, Rothko, Reinhardt, Newman, and Gottlieb—and has perhaps also been affected by the late coloristic paintings and collages of Matisse. Among the European pictures only Piero Dorazio's Construction Eurasia seems at home here.",
+    "bbox": [
+      324,
+      176,
+      899,
+      297
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "These large heraldic canvases share a dependence on original and striking color juxtaposition, a reduction of shape-vocabulary to the simplest units and combinations, and what Clement Greenberg calls a “clarity and openness” that minimizes the importance of the frame. Because of the thinly applied or soaked pigment, areas of bare canvas, or the visual destruction of flatness by color contrasts, the picture surface—so important to the abstract expressionists—is dematerialized. The color elements, their forms so diagrammatic as to be unobtrusive, are given maximum freedom of operation in every direction.",
+    "bbox": [
+      326,
+      297,
+      900,
+      458
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/ed30d2712ef80c7e2c532412f1818fc55d1cfc419ea4c4a098f05612b0e55e85.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      331,
+      482,
+      897,
+      911
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 10, 11, 12, 13, 14, 44",
+    "bbox": [
+      127,
+      158,
+      309,
+      178
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "In contrast to painters of the de Stijl or constructivist traditions or to Albers and Vasarely the color imagists are poetic, even romantic in approach. They are antiprogrammatic: their colors are chosen freely and subjectively with at most a passing thought to scientific or theoretical principles. The bold color images arrest the eye immediately, like billboards, but retain interest because of their beauty, live interaction of color, sensations of advancement or recession, lateral movement, spatial radiation, and subtleties of formal adjustment not at first apparent.",
+    "bbox": [
+      332,
+      76,
+      901,
+      217
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "[TEXT CONTINUED ON PAGE 16]",
+    "bbox": [
+      696,
+      225,
+      898,
+      243
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/73ad4ffff87edb403b96c0286cd67b9f2ad9f10720133f10e8606f66a9e0f12d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      340,
+      257,
+      898,
+      787
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "FEELEY: Alniam. 1964. Acrylic on canvas, 60 x 60\". Collection Philip C. Johnson, New York\nLeft: MOLINARI: Mutation: Verte et Rouge. 1964. Acrylic on canvas, 6' 7\" x 8'. East Hampton Gallery, New York",
+    "bbox": [
+      335,
+      821,
+      876,
+      888
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "page_number",
+    "text": "13",
+    "bbox": [
+      882,
+      905,
+      901,
+      918
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/e11f949291a10866a3e71076a43daa0f1345d1cdcd4c667e09e9e22a706093c8.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "DAVIS: Black-Gray Beat. 1964. Acrylic on canvas, 8 x 16'.\nPoindexter Gallery, New York"
+    ],
+    "content": "",
+    "bbox": [
+      0,
+      153,
+      501,
+      763
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "page_number",
+    "text": "15",
+    "bbox": [
+      877,
+      904,
+      896,
+      921
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "II. “INVISIBLE” PAINTING",
+    "text_level": 2,
+    "bbox": [
+      347,
+      81,
+      587,
+      99
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "A disinterested, hurried, or inattentive gallery visitor can easily dismiss these “invisible” works as entirely homogeneous, so slight are the differences in tone and color that distinguish their elements and mark the individuality of each artist. “Quietistic” painting, of which Ad Reinhardt was a pioneer, raises a question posed by Leo Steinberg in a commentary on a series of blue pictures by Paul Brach: “How close to all-one can multiplicity come?”",
+    "bbox": [
+      377,
+      103,
+      952,
+      222
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "It is wrong, perhaps, to show close-valued paintings in crowded exhibitions, for their viability lies at the threshold of invisibility. Each work should be seen in isolation, for a meditative state of mind, proper lighting, and passage of time are absolutely essential to a meaningful response. The eyes must accommodate to the painting as they do to a dimly lit room after having been in sunlight or, conversely, as they accommodate to the transition from darkness to bright light. The eyes and the mind must be prepared gradually to approach the acuity of perception and feeling that was possible in the quiet of the studio, and must slowly follow the experiences of depth or encompassment, appearance or disappearance, unity or multiplicity for which the painter provided the conditions.",
+    "bbox": [
+      380,
+      223,
+      951,
+      284
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "image",
+    "img_path": "images/42e6ba4e5a83dab3e568e3db655b84ef933bbb8cd6b332cc288aa61e31469be8.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      385,
+      356,
+      998,
+      918
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      327,
+      103,
+      902,
+      223
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "It is easy to associate these large paintings with religious and mystical states. The contemplation of nothingness, which they invite while retaining their identity, quickly goes beyond purely visual sensation.",
+    "bbox": [
+      327,
+      225,
+      900,
+      286
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/deffcf09a507c21720797b4e2540d7499c31195171e30cb1661fd98d5b38f3c4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      358,
+      533,
+      915
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "footer",
+    "text": "REINHARDT: Red Painting Number 7. 1952. Oil on canvas, 6' 4\" x 12'. Betty Parsons Gallery, New York",
+    "bbox": [
+      559,
+      840,
+      899,
+      877
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "page_number",
+    "text": "17",
+    "bbox": [
+      877,
+      911,
+      896,
+      925
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "III. \"OPTICAL\" PAINTINGS",
+    "text_level": 2,
+    "bbox": [
+      298,
+      76,
+      542,
+      96
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The tags affixed to art movements and tendencies are seldom precise. Josef Albers objects to the terms “optical” and “retinal” because the responses they denote “are psychological and thus happen behind our retina, where all optics end.” Recent experiments have demonstrated, however, that at least some phases of these effects are physiological and photochemical, and take place in the retina. In any case, recognizing its limitations, one accepts the term “optical” only provisionally.",
+    "bbox": [
+      336,
+      99,
+      908,
+      219
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Optical painting such as that of Richard Anuszkiewicz sets itself off rather sharply from the work of the color imagists, notwithstanding the existence of works at the threshold between the two groups. Whether the optical painters work in oils or the new plastic base water paints, their technique is more precise—in fact it is often immaculate.",
+    "bbox": [
+      336,
+      219,
+      908,
+      299
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "On a sensory level, if not theoretically, they are always conscious of what Albers calls “the discrepancy between physical fact and psychic effect,” a polarity which to him is “the origin of art.” Either at school or in their own studios they have learned that no color, and even no shape, has an invariable identity: that a given mixture of pigment can appear lighter or darker, warmer or cooler, brighter or duller; that a line or a shape can appear long or short, large or small, straight or bent, depending on the elements among which it appears.",
+    "bbox": [
+      333,
+      299,
+      907,
+      438
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Theories of pigment mixtures, color, and light can sometimes be helpful to the optical painter but his essential knowledge, as Albers' famous classes in color and design have shown, comes from experimentation, from perceptual experience. No verbalization, however eloquent, can explain the variability of color tones or the astonishing results of their interaction, for color is the most relational and unpredictable of media.",
+    "bbox": [
+      333,
+      440,
+      907,
+      539
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The most intense and dynamic interaction of color takes place between opposed or complementary hues. As Michel-Eugene Chevreul showed in his book The Principles of Harmony and Contrast of Colors, first published in 1839, such hues as red and green intensify each other when seen together and induce a complementary aura when seen alone. Today, with a vastly expanded and brightened battery of pigments at his disposal, the painter can work with a palette enlarged by another order of perceptually created images, simultaneous contrasts, after-images and other effects, some of them as dynamic as any produced by physical motion. Hard edges can be made to soften, wave, and fluctuate; flat bands can be modeled perceptually to appear like Doric fluting; and, because of periodic fatigue, or “bleaching” of color-sensitive cones in the retina, luminous shapes, purer and more brilliant than the painted shapes that generate them, can be made to appear, disappear and reappear at another location in a rhythmic cycle. From these aggressive confrontations of hues, to smaller and more numerous units that pulsate with faster rhythms, down to a pointillism that neutralizes opposites rather than intensifying them, an uncatalogued range of possibilities can result from simultaneous contrast and fusion.",
+    "bbox": [
+      331,
+      539,
+      907,
+      861
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 6, 19, 21, 25, 26-7, 32, 45, 48-9",
+    "bbox": [
+      124,
+      277,
+      319,
+      317
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "page_number",
+    "text": "18",
+    "bbox": [
+      886,
+      910,
+      904,
+      925
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The potentialities of optical painting can only be suggested here; complementary oppositions are simply its most dramatic manifestation. Albers, indeed, has always avoided them as a hostile attack on the senses. His famous nests of squares are assembled from softer contrasts and analogies in which the median tones interact subtly with the central and outer areas. The addition of the third, mediating color, its appearance delicately modulated by its neighbors into gaseous transparency, produces a more tranquil mode of interaction.",
+    "bbox": [
+      347,
+      72,
+      914,
+      213
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "One wonders why the variability and vital propensities of flat surface colors were harnessed so late in the history of art. There are two reasons: first, the advent of abstract painting was essential to the full liberation of color as an autonomous means; second, extensive experimentation with modern pigments and such materials as colored papers was necessary before a perceptually functional art could develop. Needless to say these properties always existed, even within a more limited range of pigments, but for them to live fully in consciousness both poles of their reality—physical fact and psychic effect—must be presented. Whether in the subtlest modulation of a median gray or the contrast of hypersaturated complementaries, a demonstration of the simultaneity of cause and effect is intrinsic to the function of optical art. Finally, these live phenomena, which can be changed by lighting and can be weak or totally absent in color slides or reproductions will vary in quality and effectiveness from observer to observer because, as Laforgue realized, “there do not exist anywhere in the world two eyes identical as organs or faculties.”",
+    "bbox": [
+      347,
+      213,
+      916,
+      475
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "[TEXT CONTINUED ON PAGE 30]",
+    "bbox": [
+      709,
+      475,
+      913,
+      495
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "LIBERMAN: Exchange. 1952. Oil and enamel on composition board, 21 x 50\". Betty Parsons Gallery, New York",
+    "bbox": [
+      99,
+      803,
+      332,
+      860
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/422750d18a8c7db38d69e1464192edd7186a6eb75a1b69fe8a6bb3c6f2540a76.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      347,
+      539,
+      909,
+      854
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "page_number",
+    "text": "19",
+    "bbox": [
+      897,
+      903,
+      914,
+      918
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/82513c77bb9856df4c175bf5a6a866c4dfda76bff3467924384775dfc3829122.jpg",
+    "image_caption": [
+      "STROUD: Orange Circumvert with Yellow. 1964. Compound emulsion on plywood, $55^{1/8}$ x $60^{1/4}$ . Marlborough-Gerson Gallery, New York"
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      92,
+      86,
+      813,
+      692
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "footer",
+    "text": "Right: ALBERS: Far Off. 1958. Oil on composition board, 30 x 30\". Sidney Janis Gallery, New York",
+    "bbox": [
+      335,
+      851,
+      905,
+      871
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "image",
+    "img_path": "images/46d094bb7d4a1570d191a2396a8a6680db76ab86795050ea250acf29d074c49e.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      269,
+      270,
+      920,
+      864
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "page_number",
+    "text": "21",
+    "bbox": [
+      898,
+      903,
+      917,
+      918
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "image",
+    "img_path": "images/9c239f90def7f597ae9ed7914f72e08c979a0f10d563d906f093a3248707b8e5.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "FEITELSON: Hard-Edge Line Painting. 1964. Oil and enamel on canvas, 60 x 40\". Ankrum Gallery, Los Angeles"
+    ],
+    "content": "",
+    "bbox": [
+      91,
+      79,
+      635,
+      829
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "page_number",
+    "text": "22",
+    "bbox": [
+      879,
+      900,
+      897,
+      914
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "image",
+    "img_path": "images/7caf64ea8176b2711f945cdade2ca057b82fe47da6201b8c0838db519dfc2a58.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      279,
+      86,
+      911,
+      830
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "EQUIPO 57: PA-18. 1959. Oil on canvas, $57^{1/2} \\times 44^{7/8}$ . Collection Herbert C. Bernard, New York",
+    "bbox": [
+      435,
+      888,
+      755,
+      925
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "image",
+    "img_path": "images/de63c04eece558fa4e5cb1410911f017e38aa166b54e288735da4f467f021dda.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      134,
+      108,
+      841,
+      768
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "footer",
+    "text": "STELLA: Line Up. 1962. Oil on canvas, 77 x 77\". The Joseph H. Hirshhorn Collection",
+    "bbox": [
+      231,
+      908,
+      736,
+      927
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "page_number",
+    "text": "24",
+    "bbox": [
+      874,
+      908,
+      894,
+      922
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "chart",
+    "img_path": "images/a183ceac408a52a7ed9559d359a56b00d9c2e532e18bae7f53c8bad5900df497.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [
+      "LIBERMAN: Continuous on Red. 1960. Oil on circular canvas, 80\" diameter. The Museum of Modern Art, New York, gift of Mr. and Mrs. Fernand Leval"
+    ],
+    "bbox": [
+      95,
+      12,
+      956,
+      828
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "VASARELY: Orion MC. 1963. Collage, 6' 10 $^{3/4}$ \" x 6' 6 $^{3/4}$ \". Galerie Denise René, Paris",
+    "bbox": [
+      249,
+      89,
+      746,
+      106
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "The image contains no text. The OCR result \"1\" is a hallucination and does not correspond to any content in the source image. Therefore, the correct OCR output must reflect the absence of any visible text. (no text)",
+    "text_level": 2,
+    "bbox": [
+      86,
+      148,
+      907,
+      912
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "image",
+    "img_path": "images/177826ab97f493fbae2eff165efd00ef00e9532a360477f6b677585aea8a0ad2.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "CUNNINGHAM: Equivocation. 1964. Acrylic on composition board, 26 x 25 $^{1/2}$ \". East Hampton Gallery, New York"
+    ],
+    "content": "",
+    "bbox": [
+      351,
+      165,
+      912,
+      669
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "page_number",
+    "text": "27",
+    "bbox": [
+      896,
+      912,
+      915,
+      927
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "image",
+    "img_path": "images/06babf6090c478a31c5b9d56f22f2e7413530c4980444a81a6b75e845ce4658a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      12,
+      0,
+      855,
+      992
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "image",
+    "img_path": "images/f78c6999de0c5c8a0e0c85f25a3697b050d51462994d077fc7dd641787cf46c9.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      106,
+      79,
+      490,
+      435
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "Above: FANGOR: Multicolored Target Number 17. 1963. Oil on canvas, $41^{5/8}$ x $41^{5/8}''$ . Galerie Lambert, Paris",
+    "bbox": [
+      101,
+      670,
+      407,
+      726
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "Right: CRUZ-DIEZ: Physichromie Number 116. 1964. Transparent plastic on wood panel, $39\\frac{7}{8} \\times 40\\frac{1}{4}$ . Collection Hans Neumann, Caracas",
+    "bbox": [
+      101,
+      743,
+      406,
+      801
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "Left: AGAM: Double Metamorphosis II. 1964. Oil on aluminum, 8' 10\" x 13'. Marlborough-Gerson Gallery, New York",
+    "bbox": [
+      103,
+      817,
+      409,
+      874
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/c217f1f09cdb1c402d635eb3aa1494faed312e2f72ab25a25c01d420be80923c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      426,
+      502,
+      910,
+      863
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "page_number",
+    "text": "29",
+    "bbox": [
+      893,
+      905,
+      912,
+      920
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "IV. BLACK AND WHITE",
+    "text_level": 2,
+    "bbox": [
+      292,
+      82,
+      514,
+      99
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Almost everything that can be stated generally about optical painting in color is also true of black and white, and the opposite is also the case. The primary aim from which both result is not beauty of form, tasteful relationships, nor equilibrium in the old sense but the activation of vision. And color is unnecessary for perceptual ambiguity, variability, and movement.",
+    "bbox": [
+      333,
+      102,
+      902,
+      202
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Images rendered in unrelieved black and white can elicit responses at least as startling, if not as numerous, as oppositions of complementary hues, and many works in which color is introduced owe their live effects to essentially black-white or black-white-gray relationships. No stronger evidence of the new level of visual sensibility and the spontaneous international spread of perceptual abstraction could be presented than the recent and quite unprecedented wave of painting without color.",
+    "bbox": [
+      331,
+      203,
+      902,
+      323
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Two revealing criticisms have been leveled at these works: that they are little more than psychologists' diagrams, and that they resemble projects from classes in graphic design. These objections point out that black-and-white optical painting unites two disciplines formerly outside the fine arts: the research of Gestalt and experimental psychologists that began in the nineteenth century, and the design teaching that began in the German Bauhaus in 1919 and has continued until the present in similar schools in Germany and other countries. It is surely true that psychologists' diagrams (especially the so-called \"geometrical optical illusions\") and the assignments of progressive design teaching are the most noteworthy precursors of the style. The immediate although not the only source for this spreading school is the art of Vasarely. At the second or third remove he has affected painters who were barely aware of his influence.",
+    "bbox": [
+      330,
+      323,
+      902,
+      544
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Large blocks of black and white interact like complementaries and can almost be thought of as colors. But some of the most effective works employ the uniform patterns of many small geometric units that scientists call “periodic structures.” Depending on the size and type of element such patterns can stimulate several responses. If the units are large enough to be clearly separated they relate to each other in a network of connections which the eye, as if seeking for solutions to a puzzle, groups and regroups. By systematically crowding or separating the units, effects of illumination and shade are created as either black or white dominates. Sequential alterations in position, such as a step-by-step rotation of squares in an overall pattern, give an effect of cinematic movement. If, as in certain canvases of Vasarely, a uniform pattern of small circles is changed by replacing some units with ellipses, movement between surface and depth is created, for the ellipses can be perceived either as flat ovals or as progressively tipped disks.",
+    "bbox": [
+      330,
+      544,
+      901,
+      786
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "If the elements in a periodic structure are extremely small or distant from the eye they merge into a single tone. Although without color this is “optical mixture,” the phenomenon on which the pointillist technique of Georges Seurat as well as modern halftone reproduction is based. And it is apparent that some of the most stimulating effects of movement and illumination occur when, because of sequential changes in the spacing or size of units or because of adjustments in viewing position, clear separations begin to merge in a common tone, either light or dark. When these effects appear in certain linear and radial figures, the impression of brightness and pulsation can reach a startling intensity. The eyes seem to be bombarded with pure energy, as they are by Bridget Riley's Current. Even effects of color can result—usually pale pink, gold, or blue. These are increased, Gerald Oster has determined, under the influence of the drugs mescaline and LSD.",
+    "bbox": [
+      328,
+      786,
+      899,
+      867
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 9, 24, 31, 33, 34-5, 36-7",
+    "bbox": [
+      107,
+      300,
+      312,
+      320
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "aside_text",
+    "text": "page 35",
+    "bbox": [
+      255,
+      644,
+      306,
+      663
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "aside_text",
+    "text": "page 33",
+    "bbox": [
+      255,
+      686,
+      306,
+      704
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "aside_text",
+    "text": "page 26",
+    "bbox": [
+      253,
+      766,
+      306,
+      784
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "page_number",
+    "text": "30",
+    "bbox": [
+      879,
+      915,
+      898,
+      928
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      339,
+      69,
+      907,
+      231
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "image",
+    "img_path": "images/ff1b90609ac63d7c06bd16b2ff4d103832422b1cef0d73f877fa6d8c8c702328.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      126,
+      316,
+      316,
+      437
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "ALBERS: JHC II. 1963. Engraving on plastic, 20 x 26\". Collection Mr. and Mrs. James H. Clark, Dallas",
+    "bbox": [
+      101,
+      798,
+      322,
+      855
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "Focal linear perspective was not systematized until early in the fifteenth century, but straight diagonal lines, especially in frescoes representing architecture and in decorative pavements, were already common indications of recession by the Hellenistic period. The spatially reversible geometric patterns in Roman floor mosaics, indeed, are closer to perceptual abstraction in method and effect than almost any other early images. Ambiguous perspective figures such as Schröder's \"reversible staircase\" are among the best known of visual illusions. As is the case when an ellipse is read as a circle tipped into depth, it is difficult to determine whether the appearance of recession brought about by isometric figures is innate in vision or is conditioned by long habits of seeing.",
+    "bbox": [
+      339,
+      232,
+      907,
+      413
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "Both isometric and focal perspective are employed in perceptual abstraction, although the latter must be contradicted or distorted to give ambiguity. Among the best-known examples of isometrics are Albers' engravings in white on black-coated plastic, in which geometric figures simultaneously recede, advance, and remain flat, miraculously twisting straight-edged planes beyond rationalization.",
+    "bbox": [
+      341,
+      412,
+      909,
+      514
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "[TEXT CONTINUED ON PAGE 38]",
+    "bbox": [
+      705,
+      517,
+      907,
+      534
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "image",
+    "img_path": "images/4ab43ca594fdeee0bacdd59cec34691ff66d100ac3ce236c0efe4bc66fc172ad.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      428,
+      577,
+      907,
+      908
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 9, 32",
+    "bbox": [
+      241,
+      112,
+      317,
+      132
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "aside_text",
+    "text": "page 34",
+    "bbox": [
+      262,
+      172,
+      317,
+      192
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "image",
+    "img_path": "images/1debde9c175c483079cc61d16856332c58aeefe0c82015068c80ad5d0cb6879e.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      115,
+      135,
+      881,
+      838
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "image",
+    "img_path": "images/68124bb3e07b43afae0345d16249047c9fc019727cbdd884f560504650166879.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "MAVIGNIER: Concave-Convex Planes. 1963. Oil on canvas, $55^{1/8} \\times 78^{3/4}$ . Owned by the artist"
+    ],
+    "content": "",
+    "bbox": [
+      106,
+      255,
+      910,
+      768
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "Left: TADASKY: A-101. 1964. Oil on canvas, 52 x 52\". The Museum of Modern Art, New York, Larry Aldrich Foundation Fund",
+    "bbox": [
+      97,
+      857,
+      849,
+      875
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "page_number",
+    "text": "33",
+    "bbox": [
+      893,
+      910,
+      913,
+      922
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "RILEY: Current. 1964. Emulsion on composition board, $58^{3/8} \\times 58^{7/8}$ . The Museum of Modern Art, New York, Philip C. Johnson Fund",
+    "bbox": [
+      84,
+      810,
+      851,
+      833
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "page_number",
+    "text": "34",
+    "bbox": [
+      879,
+      910,
+      898,
+      925
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "MORELLET: Screen Painting: 0°, 22°5, 45°, 67°5. 1958. Oil canvas, 55 $^{1/8}$ x 55 $^{1/8}$ \". Galerie Denise René, Paris",
+    "bbox": [
+      203,
+      807,
+      838,
+      825
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "page_number",
+    "text": "35",
+    "bbox": [
+      893,
+      898,
+      912,
+      912
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "image",
+    "img_path": "images/2a3dfeec77e58bc33d77cdafbd8b5b053e731c81d8df6cbaab70afca59d06b58.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      87,
+      303,
+      910,
+      708
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "Left: CELENTANO: Lavender Creed. 1964. Acrylic on canvas, 52 x 96\". Howard Wise Gallery, New York",
+    "bbox": [
+      98,
+      75,
+      446,
+      111
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "Below: BERLEWI: Mechano-Faktur: Construction in Six Squares. 1963. Tempera on board, $26^{3/8} \\times 37^{1/2}$ . Owned by the artist",
+    "bbox": [
+      98,
+      122,
+      456,
+      159
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "Right: STEIN: Optical Variations on Metal Screening. 1964. Metal on wood, $39^{3/8} \\times 39^{3/8}$ . Galerie Denise René, Paris",
+    "bbox": [
+      98,
+      171,
+      439,
+      208
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "image",
+    "img_path": "images/460048da81f15d783c49109ac581d98a68f42d0ef600c30682b862caacb3acb9.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      510,
+      79,
+      910,
+      552
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "image",
+    "img_path": "images/37c697fbf5a1b67c94e4c367dc98c1813cff3b1dd6ff2b98400101c93bac0d4f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      104,
+      594,
+      589,
+      912
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "page_number",
+    "text": "37",
+    "bbox": [
+      896,
+      905,
+      913,
+      918
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "V. MOIRE PATTERN",
+    "text_level": 2,
+    "bbox": [
+      300,
+      72,
+      488,
+      89
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "The most dramatic demonstration of the dynamic potentialities of line structures is known as “moiré,” from the French for watered silk, made by calendering two rolls of finely striated silk face to face, thus embossing one set of lines on the other in a slightly off-parallel relationship. The result is a series of curved patterns, like reflections or wood grain, called “moiré fringes.” These can be seen in motion when looking through the folds of thin curtains or through the overlapped center of an adjustable window screen.",
+    "bbox": [
+      330,
+      92,
+      902,
+      212
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "When two or more sets of parallel lines, concentric circles, or other periodic structures are superimposed, whether by transparency or other means, an orderly set of \"fringes\" is produced that varies according to the types of structures combined. Mysteriously, these fringes can act as a microscope, magnifying the open areas.",
+    "bbox": [
+      330,
+      213,
+      901,
+      293
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "Moiré patterns have been known for many years, but investigation of their immense potentialities is now for the first time being intensively studied by both artists and scientists. The psychological causes of these beautiful and complex perceptual forms are still largely unexplained. To some degree they result from simultaneous contrast and the extension of black-and-white units by overlapping. The most important unitary phenomenon, however, underlies many of the classic visual illusions and is perfectly demonstrated by the work of J. R. Soto. It occurs whenever two lines cross at an angle of about thirty degrees or less: in perception they break at the intersection, widening the smaller angles so that the continuity of both lines is broken. At the same time, if the angle is small enough, its apex clots with black, much as if two wet ink lines had bled into each other. What takes place seems to be a tiny instance of optical mixture. Gerald Oster, the most intensive investigator of moiré patterns, calls attention to the conspicuousness of these intersections: “the lines appear pinched as though two wires had been twisted around each other. The effect is enhanced when the intersection is viewed in red light, diminished in blue light. Evidently the eye is unable to resolve the intersection. When many parallel lines cross, as in the case of two overlapped grids, the eye unconsciously searches the field and ties together these preferred points of intersection.”",
+    "bbox": [
+      327,
+      293,
+      899,
+      637
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 39, 40",
+    "bbox": [
+      231,
+      253,
+      314,
+      272
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "footer",
+    "text": "$33^{7}/_{8} \\times 26 \\times 3^{1}/_{4}''$",
+    "bbox": [
+      669,
+      851,
+      771,
+      868
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "footer",
+    "text": "Right: WILDING: Kinetic Structure 5-63. 1963. Painted wood and glass, $33\\frac{7}{8}$ x 26 x $3\\frac{1}{4}$ . Owned by the artist",
+    "bbox": [
+      261,
+      851,
+      899,
+      868
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "page_number",
+    "text": "39",
+    "bbox": [
+      894,
+      904,
+      913,
+      920
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "Left: YVARAL: Acceleration Number 19, Series B. 1962. Plastic and wood, $23\\frac{7}{8} \\times 24\\frac{3}{8} \\times 3\\frac{1}{8}$ . The Museum of Modern Art, New York, gift of Philip C. Johnson",
+    "bbox": [
+      575,
+      82,
+      931,
+      138
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "image",
+    "img_path": "images/69095d1106a436d21f2668254d9019094c4e885a2416f10d1195cde25a637f91.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      126,
+      85,
+      511,
+      455
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "Below: LEVINSON: Black Moving Planes XIX. 1964. Plexiglas, acetate and paper, 30 x 21 $^{7/8}$ \". Kornblee Gallery, New York",
+    "bbox": [
+      575,
+      149,
+      932,
+      188
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "image",
+    "img_path": "images/9875c21660037f78814e13796a5c3e3fd58bc917c46c8602260999416fdbe0b0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      575,
+      439,
+      929,
+      855
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "page_number",
+    "text": "40",
+    "bbox": [
+      915,
+      896,
+      932,
+      909
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "VI. RELIEFS AND CONSTRUCTIONS",
+    "text_level": 2,
+    "bbox": [
+      284,
+      86,
+      604,
+      107
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Although Picasso was the most important originator of construction as a technique for sculpture, it was the Russian constructivists Tatlin, Gabo, and Pevsner who made it a major direction of abstract art. It is not surprising, therefore, that perceptual constructions evolved out of the constructivist tradition just as, in Europe at least, perceptual painting evolved out of geometric abstraction. Nevertheless an all-important difference in means and intent distinguishes the objects in this exhibition from constructivist sculpture: constructivism directs the mind to structure, architecture, and engineering, whereas these works simply multiply and compound the visual means discussed above. The constructions, as it were, are paintings doubled or squared. Painted shapes and lines are augmented or replaced by shadows and highlights from projections and depressions, multi-planed patterns, and alteration and multiplication by lenses, mirrors, and reflective surfaces.",
+    "bbox": [
+      320,
+      109,
+      890,
+      325
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Although certain works in this exhibition include elements hung from above involving slight internal motion, fully kinetic sculpture is not shown. Perceptual viability, not physical movement, is at issue whether it results from internal variation or change in viewpoint. Nevertheless the most real and important distinction that separates reliefs from paintings is the incorporation of spectator movement. Soto's dynamic \"Vibrations,\" the serrated paintings by Yaakov Agam, and the reliefs in plastic, wood, glass, and metal by Yvaral and other artists would not be alive for an immobile spectator. And for double or multi-planed transparencies, especially those employing the moiré principle, the changes in alignment that result from changes in viewpoint are essential.",
+    "bbox": [
+      317,
+      325,
+      887,
+      504
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "The principles operative in the paintings and reliefs do not alter, moreover, for free-standing volumes, constructions in plastic and metal, and nests of transparencies. This is an art of appearance, not factuality. Like the apparatus of a stage magician these objects do not exist for their true physical form but for their impact on perception.",
+    "bbox": [
+      314,
+      503,
+      884,
+      584
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "The intent of The Responsive Eye, surely clear by now, is to dramatize the power of static forms and colors to stimulate dynamic psychological responses. Is this new modus operandi a means only or is it an end as well?",
+    "bbox": [
+      311,
+      583,
+      881,
+      643
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Many of the younger European artists in the exhibition have shown with the Nouvelle Tendance, an international fraternity of smaller groups initiated by an exhibition held in Zagreb in 1961. Although the members have no common program they share a desire to sweep away the mystery and sacred separateness that was the atmosphere of lyrical and tachist abstract art, striving only to “permit a confrontation with visual situations.” They do not ask that the spectator be a rapt admirer but that he be a partner in reciprocal perceptual experiences. They try to make use of the newest methods and materials that industry has made available, the newest principles established by science, and even of mass production and distribution. They speak of the elements of their works as “information” and their compositional arrangement as “programming.” In the case of the Italians of Gruppo N (recently dissolved) and the Spaniards of Equipo 57, impersonal fabrication is extended to anonymity of authorship and almost to socialism. Yet these artists are not revolutionaries; they aspire to full cooperation with the modern world and are open to almost any application of their creativity.",
+    "bbox": [
+      306,
+      643,
+      879,
+      865
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "aside_text",
+    "text": "pages 40, 42-3, 46-7",
+    "bbox": [
+      167,
+      302,
+      305,
+      320
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "aside_text",
+    "text": "page 28",
+    "bbox": [
+      250,
+      422,
+      302,
+      440
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "page_number",
+    "text": "41",
+    "bbox": [
+      857,
+      906,
+      874,
+      920
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      341,
+      82,
+      914,
+      142
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "By comparison with such aims, which recall those of the Bauhaus at Weimar, the American and English artists and some of the Europeans also are still individualists with a variety of personal approaches—although they too have jettisoned the subjectivity of the abstract-expressionist period. In New York a considerable flurry has been made about a new “cool” abstract dada, related to pop art, which finds value in resignation, emptiness, and meaninglessness. Exaggerated and temporary though this alleged nihilism may be, it is an American counterpart of the less febrile European rejection of romantic idealism and acceptance of a world of automation and computers.",
+    "bbox": [
+      340,
+      143,
+      914,
+      301
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "It is impossible to generalize about individual artists. For many, perceptual abstraction is only a means, one to which they may have given hardly a passing thought. But it can be said without falsification that, seen together, these works inaugurate a new phase in the grammar of art that has already spread among free-brush abstract as well as figurative painters and has had its effect on sculpture too. Every new development merges at its periphery with other tendencies; purity is not necessarily a virtue in art. It is clear also how close to the border of science and technology some of the “hardcore” optical works are, and they remind us at the same time how close to art are some of the images of science.",
+    "bbox": [
+      340,
+      304,
+      913,
+      344
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "image",
+    "img_path": "images/d0c1a2fb0b6ae092f894d3d73d0ecfbfff1fda5f237d5ea51d647aabd371f1cc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      94,
+      588,
+      439,
+      921
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "image",
+    "img_path": "images/c0ab65aa46bdad681ad2a8454906ef87f539d0a5ed9a1c250ea43b3d3055a9fc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      562,
+      592,
+      916,
+      923
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      347,
+      75,
+      914,
+      215
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "The question of the connection of ends to means remains the most fascinating. Can such works, that refer to nothing outside themselves, replace with psychic effectiveness the content that has been abandoned? What are the potentialities of a visual art capable of affecting perception so physically and directly? Can an advanced understanding and application of functional images open a new path from retinal excitation to emotions and ideas?",
+    "bbox": [
+      349,
+      216,
+      914,
+      337
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "image",
+    "img_path": "images/2fbc41ac56f9ae83a36ce39edf9ca2568e2a6dd8b929b42bddc458eea4085c4c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      115,
+      582,
+      497,
+      918
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "1. STEVENSON: Optical Construction Number 2. 1963. Plexiglas, $12^{1/4} \\times 12^{1/4} \\times 12^{1/4}$ . Dwan Gallery, Los Angeles",
+    "bbox": [
+      614,
+      683,
+      918,
+      740
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "2. GERSTNER: Lens Picture. 1962-64. Plastic lens and transparency of concentric circles, 28 x 28\". Staempfli Gallery, New York",
+    "bbox": [
+      614,
+      752,
+      918,
+      809
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "3. LAMIS: Number 46. 1964. Plexiglas, $13^{1/2} \\times 14 \\times 13^{3/4}$ . Collection Mrs. Leroy Lamis, Terre Haute, Indiana",
+    "bbox": [
+      616,
+      814,
+      921,
+      870
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "page_number",
+    "text": "43",
+    "bbox": [
+      901,
+      901,
+      918,
+      915
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "NOLAND: And Again. 1964. Acrylic on canvas, 69 x 69\". Private collection, Seattle",
+    "bbox": [
+      163,
+      707,
+      653,
+      728
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "Right: KELLY: Green Blue Red. 1964. Oil on canvas, 6' 1\" x 8' 4\". Owned by the artist",
+    "bbox": [
+      149,
+      850,
+      670,
+      871
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "image",
+    "img_path": "images/2b22221eef0b862f408021f58470279211ea767c46257447875db4988f229d3d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      233,
+      870,
+      861
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "page_number",
+    "text": "45",
+    "bbox": [
+      900,
+      895,
+      918,
+      908
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "SOBRINO: Unstable Transformation: Juxtaposition, Superposition D. 1962. Plexiglas, 32 $^{3/8}$ x 16 $^{1/8}$ x 16 $^{1/8}$ \". Galerie Denise René, Paris",
+    "bbox": [
+      638,
+      75,
+      908,
+      130
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "image",
+    "img_path": "images/1e888fe71fa047af6b662dbecb14576fd991cbb04684a41f793a30a640b84604.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      69,
+      44,
+      660,
+      923
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "page_number",
+    "text": "46",
+    "bbox": [
+      879,
+      900,
+      897,
+      914
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "MACK: Door of Paradise. 1964. Aluminum on wood, 80 x 40\". Howard Wise Gallery, New York",
+    "bbox": [
+      104,
+      79,
+      372,
+      136
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "image",
+    "img_path": "images/940e907d733bffde27db8901c52ef860f4ab9ac623f4e16cd19f12b9b6825f15.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      420,
+      62,
+      910,
+      938
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "image",
+    "img_path": "images/4e7fc26f3923a4dfcd05b9ebacbf5813645950114c8414ec3dbe3d4ad9d0f7c2.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      877,
+      301,
+      1000,
+      884
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "image",
+    "img_path": "images/878f08d275fb6d4821e36b6bd3e9e7ade67bbd4c16467cafa4f83ed7c91444de.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      93,
+      81,
+      713,
+      423
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "ANUSZKIEWICZ: All Things Do Live in the Three. 1963. Oil on canvas, 217/8 x 357/8\". Collection Mr. and Mrs. Robert M. Benjamin, New York",
+    "bbox": [
+      86,
+      465,
+      655,
+      504
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "footer",
+    "text": "Right: POONS; Nixe's Mate. 1964. Acrylic on canvas, 6' x 9'4\". Collection Mr. and Mrs. Robert C. Scull, New York",
+    "bbox": [
+      477,
+      834,
+      851,
+      871
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "The image contains no text. The OCR result \"4\" is a hallucination and does not correspond to any content in the source image. Therefore, the correct OCR output must reflect the absence of any visible text.\n\n(no text)",
+    "bbox": [
+      0,
+      305,
+      926,
+      867
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "page_number",
+    "text": "49",
+    "bbox": [
+      899,
+      906,
+      918,
+      921
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "The image contains no text. The characters 'A' and 'B' are part of the image, which is a non-textual graphic or symbol. According to the guidelines, since there is no OCR-able text content in the source image, the correct OCR output must reflect the absence of any textual content.\n\n[No text detected]",
+    "bbox": [
+      92,
+      152,
+      461,
+      603
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "table",
+    "img_path": "images/723184343c60aa181de57110914938eaa728d4b6d9d4fb6f74d544db1bddd600.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td></td></tr></table>",
+    "bbox": [
+      594,
+      101,
+      888,
+      338
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "image",
+    "img_path": "images/de6d12c0e60baf46742425a470ec0dae19ceaa2828f17df16ef7872193af62b4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      114,
+      74,
+      491,
+      560
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "1. TOMASELLO: Atmosphère Chromoplastique Number 109. 1963. Painted wood relief, $39^{3/8}$ x $39^{3/8}$ \". Galerie Denise René, Paris",
+    "bbox": [
+      616,
+      79,
+      921,
+      134
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "2. MARI: Dynamic Optical Deformation of a Cube in a Sphere. 1958-63. Transparent polyester resin, 4\" diameter. Owned by the artist",
+    "bbox": [
+      615,
+      142,
+      921,
+      198
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "3. EQUIPO 57: V.25. 1964. Engraving on glass, $47^{1/4}$ x $47^{1/4}$ . Galerie Suzanne Bollag, Zurich",
+    "bbox": [
+      613,
+      206,
+      919,
+      243
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "4. LEBLANC: Mobilo-statique. 1962. Polyvinyl strips on wood, $39^{3/8} \\times 39^{3/8}$ . Owned by the artist",
+    "bbox": [
+      615,
+      251,
+      921,
+      289
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "5. COSTA: Visual Dynamics. 1963. Polyethylene on wood, $39^{3/8} \\times 39^{3/8}$ . Owned by the artist",
+    "bbox": [
+      615,
+      298,
+      919,
+      336
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/2fd0d031e61dc47b9124ba8eaf5adb03c6cad123d9e1fb6425fdced0261b6640.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      419,
+      388,
+      957,
+      915
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "page_number",
+    "text": "51",
+    "bbox": [
+      897,
+      905,
+      915,
+      918
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "SCHEDULE OF THE EXHIBITION",
+    "bbox": [
+      85,
+      82,
+      325,
+      99
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art, New York: February 23-April 25, 1965",
+    "bbox": [
+      85,
+      99,
+      351,
+      135
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "City Art Museum of St. Louis: May 20-June 20, 1965",
+    "bbox": [
+      85,
+      136,
+      351,
+      171
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "Seattle Art Museum: July 15-August 23, 1965",
+    "bbox": [
+      85,
+      174,
+      351,
+      192
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "The Pasadena Art Museum: September 25-November 7, 1965",
+    "bbox": [
+      85,
+      195,
+      351,
+      229
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "The Baltimore Museum of Art: December 14, 1965-January 23, 1966",
+    "bbox": [
+      85,
+      231,
+      351,
+      266
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "LENDERS TO THE EXHIBITION",
+    "text_level": 2,
+    "bbox": [
+      85,
+      305,
+      320,
+      322
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "LENDERS TO THE EXHIBITION\nMarc Adrian, Vienna; Karl Benjamin, Claremont, California; Mr. and Mrs. Robert M. Benjamin, New York; Herbert C. Bernard, New York; Alberto Biasi, Padua; Mr. and Mrs. James H. Clark, Dallas; Mr. and Mrs. William N. Copley, New York; Toni Costa, Padua; Adam and Toby Emmerich, New York; Gunter Fruhtrunk, Paris; Gerhard von Graevenitz, Munich; Lily Greenham, Paris; Frederick Hammersley, Los Angeles; The Joseph H. Hirshhorn Collection, New York; Mr. and Mrs. Edwin Janss, Thousand Oaks, California; Philip Johnson, New York; Ellsworth Kelly, New York; Mrs. Leroy Lamis, Terre Haute, Indiana; Edoardo Landi, Padua; Walter Leblanc, Antwerp; Lynn Leland, New York; Wolfgang Ludwig, Berlin; Enzo Mari, Milan; Almir Mavignier, Ulm; Mr. and Mrs. Edgar B. Miller, Chicago; Roy Moyer, New York; Mr. and Mrs. Hans Neumann, Caracas; Eric H. Olson, Stockholm; Mrs. Bliss Parkinson, New York; Mr. and Mrs. Burton Peskin, Princeton, John G. Powers, New York; Karl Reinhartz, Munich; The Honorable Anthony Samuel, London; Mr. and Mrs. Robert C. Scull, New York; Dr. Maximilian Silbermann, New York, Mr. and Mrs. Sidney L. Solomon, New York; Ludwig Wilding, Augsburg, Walter Zehringer, Munich.",
+    "bbox": [
+      85,
+      310,
+      357,
+      823
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "Calouste Gulbenkian Foundation, London; The Museum of Modern Art, New York; The Larry Aldrich Museum, Ridgefield, Connecticut.",
+    "bbox": [
+      87,
+      825,
+      357,
+      895
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "Amel Gallery, New York; Ankrum Gallery, Los Angeles; Galleria del'Ariete, Milan;",
+    "bbox": [
+      87,
+      897,
+      357,
+      932
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "Bianchini Gallery, New York; Galerie Suzanne Bollag, Zurich; Galleria Cadario, Milan; Galerie Chalette, New York; Cordier & Ekstrom, New York; Dwan Gallery, Los Angeles; East Hampton Gallery, New York; Robert Elkon Gallery, New York; Martha Jackson Gallery, New York; Sidney Janis Gallery, New York; Samuel M. Kootz Gallery, New York; Kornblee Gallery, New York; Galerie Lambert, Paris; Felix Landau Gallery, Los Angeles; Marlborough-Gerson Gallery, New York; The Pace Gallery, New York; Betty Parsons Gallery, New York; Poindexter Gallery, New York; Stephen Radich Gallery, New York; Galerie Denise Rene, Paris; Bertha Schaefer Gallery, New York; Stable Gallery, New York; Staempfli Gallery, New York; Terrain Gallery, New York; Tibor De Nagy Gallery, New York; Howard Wise Gallery, New York.",
+    "bbox": [
+      360,
+      79,
+      631,
+      427
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "CATALOGUE OF THE EXHIBITION",
+    "text_level": 2,
+    "bbox": [
+      362,
+      453,
+      615,
+      470
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "Works marked with an asterisk are illustrated. In dimensions, height precedes width. Wherever discrepancies occur between captions and this catalogue, the information given here is more recent.",
+    "bbox": [
+      362,
+      470,
+      629,
+      557
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "ADRIAN, MARC. Austrian, born Vienna, 1930; lives in Vienna",
+    "bbox": [
+      364,
+      557,
+      629,
+      590
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "1. K 7. 1962. Industrial glass over painted relief, $39^{3/8} \\times 42^{1/8}$ . Owned by the artist AGAM (Yaacov Gipstein). Israeli, born Roshon-le-Zion, 1928; lives in Paris",
+    "bbox": [
+      364,
+      590,
+      631,
+      666
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "2. Five Themes: Polyphonic Composition. 1962-63. Oil on bronze, $5^{3/8} \\times 7\"$ . Collection Mr. and Mrs. Edgar B. Miller, Chicago",
+    "bbox": [
+      382,
+      667,
+      631,
+      734
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "3. Double Metamorphosis II. 1964. Oil on aluminum, 8' 10\" x 13'. Marlborough-Gerson Gallery, New York. Ill. p. 28",
+    "bbox": [
+      365,
+      734,
+      631,
+      788
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "ALBERS, JOSEF. American, born Bottrop, Westphalia, 1888; lives in New Haven, Connecticut",
+    "bbox": [
+      365,
+      793,
+      632,
+      827
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "4. Late Sound. 1957. Oil on composition board, 30 x 30\". Sidney Janis Gallery, New York",
+    "bbox": [
+      382,
+      827,
+      631,
+      877
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "5. Far Off. 1958. Oil on composition board, $29^{3/4} \\times 29^{3/4}$ . Sidney Janis Gallery, New York. Ill. p. 21",
+    "bbox": [
+      365,
+      878,
+      632,
+      930
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "6. JHC I. 1963. Engraving on plastic, $19^{3/8} \\times 26\"$ . Collection Mr. and Mrs. James H. Clark, Dallas, Texas",
+    "bbox": [
+      659,
+      79,
+      906,
+      129
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "7. JHC II. 1963. Engraving on plastic, $19^{1/4} \\times 25^{7/8}$ . Collection Mr. and Mrs. James H. Clark, Dallas, Texas. Ill. p. 31",
+    "bbox": [
+      659,
+      129,
+      906,
+      182
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "8. Long Ago. 1963. Oil on composition board, $39^{3/4} \\times 39^{3/4}$ . Sidney Janis Gallery, New York",
+    "bbox": [
+      660,
+      182,
+      906,
+      233
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "9. Last Year. 1964. Oil on composition board, $39^{5/8} \\times 39^{1/2}$ . Sidney Janis Gallery, New York",
+    "bbox": [
+      659,
+      233,
+      906,
+      283
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "10. White Core. 1964. Oil on composition board, $47^{5/8} \\times 47^{5/8}$ . Sidney Janis Gallery, New York",
+    "bbox": [
+      654,
+      285,
+      907,
+      336
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "11. Wondering. 1964. Oil on composition board, $47^{5/8} \\times 47^{5/8}$ . Sidney Janis Gallery, New York",
+    "bbox": [
+      654,
+      336,
+      907,
+      389
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "ALVIANI, GETULIO. Italian, born Udine, 1939; lives in Udine",
+    "bbox": [
+      640,
+      393,
+      907,
+      427
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "12. LL 36 Q 14x14 inv. 1964. Aluminum, 33 x 33\". Galleria Cadario, Milan.",
+    "bbox": [
+      653,
+      427,
+      906,
+      462
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "ANUSZKIEWICZ, RICHARD J. American, born Erie, Pennsylvania, 1930; lives in Port Washington, New York",
+    "bbox": [
+      640,
+      463,
+      907,
+      514
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "\\* 13. All Things Do Live in the Three. 1963. Acrylic on composition board, $21\\frac{7}{8}$ x $35\\frac{7}{8}$ \". Collection Mr. and Mrs. Robert M. Benjamin, New York. Ill. p. 48",
+    "bbox": [
+      640,
+      514,
+      907,
+      582
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "14. Degree of Vividness. 1964. Acrylic on composition board, 48 x 48\". Sidney Janis Gallery, New York",
+    "bbox": [
+      654,
+      583,
+      907,
+      636
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "AVEDISIAN, EDWARD. American, born Lowell, Massachusetts, 1936; lives in New York",
+    "bbox": [
+      642,
+      640,
+      907,
+      674
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "15. Untitled. 1964. Acrylic on canvas, 55 x 55\". Collection John G. Powers, New York",
+    "bbox": [
+      653,
+      674,
+      909,
+      726
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "BANNARD, WALTER DARBY. American, born New Haven, Connecticut, 1934; lives in Princeton, New Jersey",
+    "bbox": [
+      640,
+      731,
+      910,
+      783
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "16. Green Step. 1963. Oil on canvas, $66^{3/4}$ x $62^{7/8}$ . Tibor De Nagy Gallery, New York",
+    "bbox": [
+      653,
+      781,
+      909,
+      835
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "BECKMANN, HANNES. American, born Stuttgart, 1909; lives in New York",
+    "bbox": [
+      643,
+      840,
+      910,
+      875
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "17. Inca. 1964. Acrylic on composition board, 30 x 30\". East Hampton Gallery, New York",
+    "bbox": [
+      654,
+      875,
+      910,
+      925
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "ref_text",
+    "text": "BELL, LARRY. American, born Chicago, 1939; lives in Los Angeles",
+    "bbox": [
+      94,
+      81,
+      361,
+      115
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "18. Glass Sculpture Number 10. 1964. Metal and glass, 14 x 14 x 14\". Collection Mr. and Mrs. William N. Copley, New York",
+    "bbox": [
+      106,
+      115,
+      361,
+      182
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "BENJAMIN, KARL STANLEY. American, born Chicago, 1925; lives in Claremont, California",
+    "bbox": [
+      94,
+      189,
+      361,
+      223
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "Chicago, 1925; lives in Claremont, California 19. Number 27. 1964. Oil on canvas, $51^{1/4}$ x $38^{1/2}$ . Owned by the artist",
+    "bbox": [
+      94,
+      208,
+      361,
+      259
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "BENKERT, ERNEST. American, born Chicago, 1928; lives in New York",
+    "bbox": [
+      95,
+      263,
+      360,
+      296
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "20. Black and White Op-Tickler. 1964. Acrylic on composition board, 24 x 24\". Martha Jackson Gallery, New York",
+    "bbox": [
+      103,
+      296,
+      360,
+      350
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "BERLEWI, HENRYK. Polish, born Warsaw, 1894; lives in Paris",
+    "bbox": [
+      92,
+      355,
+      360,
+      389
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 21. Mechano-Faktur: Construction in Six Squares. 1963. Tempera on board, $26^{3/8}$ x $37^{1/2}$ . Owned by the artist. Ill. p. 37",
+    "bbox": [
+      94,
+      390,
+      361,
+      442
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "BIASI, ALBERTO. Italian, born Padua, 1937; lives in Padua. (Formerly Gruppo N; see Gruppo N)",
+    "bbox": [
+      92,
+      447,
+      361,
+      497
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "22. Dynamic Vision S 9/2. 1964. Serigraph on plexiglas and composition board, $19^{3/4} \\times 19^{3/4} \\times 3^{5/8}$ . Owned by the artist",
+    "bbox": [
+      103,
+      497,
+      361,
+      566
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "BILL, MAX. Swiss, born Winterthur, 1908; lives in Zurich",
+    "bbox": [
+      92,
+      567,
+      360,
+      601
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "23. Four Colors around White Center. 1961. Oil on canvas, $55^{1/2} \\times 55^{1/2}$ diagonal. Staempfli Gallery, New York",
+    "bbox": [
+      99,
+      601,
+      360,
+      654
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "BRACH, PAUL. American, born New York, 1924; lives in New York",
+    "bbox": [
+      92,
+      660,
+      358,
+      694
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "24. Section Number 1. 1963-64. Oil on canvas, 67 x 67\". Cordier & Ekstrom Gallery, New York",
+    "bbox": [
+      100,
+      693,
+      361,
+      746
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "CASTELLANI, ENRICO. Italian, born Castelmassa (Rovigo), 1930; lives in Milan",
+    "bbox": [
+      92,
+      751,
+      360,
+      784
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "(Rovigo), 1930; lives in Milan\n25. White Surface Number 18. 1964. Acrylic on structured canvas, 71 x 71\". Galleria del'Ariete, Milan",
+    "bbox": [
+      95,
+      773,
+      361,
+      837
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "CELENTANO, FRANCIS. American, born New York, 1928; lives in New York",
+    "bbox": [
+      92,
+      843,
+      361,
+      877
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 26. Lavender Creed. 1964. Acrylic on canvas, 52 x 96\". Howard Wise Gallery, New York. Ill. p. 36",
+    "bbox": [
+      92,
+      878,
+      361,
+      928
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "Costa, Toni. Italian, born Padua, 1935; lives in Padua. (Formerly Gruppo N; see Gruppo N)",
+    "bbox": [
+      372,
+      81,
+      639,
+      116
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 27. Visual Dynamics. 1963. Polyethylene on wood, $39^{3/8} \\times 39^{3/8}$ . Owned by the artist. Ill. p. 51",
+    "bbox": [
+      372,
+      116,
+      639,
+      166
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "CRUZ-DIEZ, CARLOS. Venezuelan, born Caracas, 1923; lives in Paris",
+    "bbox": [
+      372,
+      172,
+      641,
+      206
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 28. Physichromie Number 116. 1964. Transparent plastic on wood panel, $39^{7/8}$ x $40^{1/4}$ . Collection Hans Neumann, Caracas. Ill. p. 29",
+    "bbox": [
+      374,
+      206,
+      639,
+      276
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "CUNNINGHAM, BENJAMIN FRAZIER. American, born Cripple Creek, Colorado, 1904; lives in New York",
+    "bbox": [
+      372,
+      282,
+      639,
+      332
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 29. Equivocation. 1964. Acrylic on composition board, 26 x 25 $^{1/2}$ \". East Hampton Gallery, New York. Ill. p. 27",
+    "bbox": [
+      372,
+      333,
+      639,
+      385
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "DAVIS, GENE. American, born Washington, D.C., 1920; lives in Washington, D.C.",
+    "bbox": [
+      372,
+      390,
+      639,
+      425
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 30. Black-Gray Beat. 1964. Acrylic on canvas, 8 x 16'. Poindexter Gallery, New York. (Exhibited in New York only.) Ill. p. 14",
+    "bbox": [
+      372,
+      425,
+      639,
+      493
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "31. Black Rhythm. 1964. Acrylic on canvas, 8' x 7' 6\". Collection Vincent Melzac, Washington, D.C. (Exhibited outside New York only)",
+    "bbox": [
+      385,
+      497,
+      639,
+      567
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "DE LAP, TONY. American, born Oakland, California, 1927; lives in San Francisco",
+    "bbox": [
+      372,
+      573,
+      639,
+      606
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "32. Magpie. 1963. Metal and canvas, 30 x 30 x $2^{1/4}$ . The Larry Aldrich Museum, Ridgefield, Connecticut",
+    "bbox": [
+      380,
+      607,
+      641,
+      659
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "DEMARCO, HUGO RUDOLFO. Argentine, born Buenos Aires, 1932; lives in Paris",
+    "bbox": [
+      372,
+      664,
+      639,
+      697
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "33. Spatial Dynamism. 1964. Plastic and wood, $45^{3/8} \\times 45^{3/8}$ . Galerie Denise Rene, Paris",
+    "bbox": [
+      380,
+      699,
+      639,
+      750
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "DORAZIO, PIERO. Italian, born Rome, 1927; lives in Rome",
+    "bbox": [
+      372,
+      756,
+      639,
+      788
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "34. Beyond Two Meters. 1964. Oil on canvas, 6' 5\" x 7' 3\". Marlborough-Gerson Gallery, New York",
+    "bbox": [
+      383,
+      790,
+      639,
+      841
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 35. Construction Eurasia. 1964. Oil on canvas, 68 x $96^{1/2}$ \". Marlborough-Gerson Gallery, New York. Ill. p. 10",
+    "bbox": [
+      372,
+      841,
+      639,
+      895
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "Downing, Thomas. American, born Suffolk,",
+    "bbox": [
+      372,
+      910,
+      639,
+      928
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "Virginia, 1928; lives in Washington, D.C.\n36. Pool. 1963. Acrylic on canvas, 54 x 54\".\nStable Gallery, New York",
+    "bbox": [
+      652,
+      82,
+      919,
+      132
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "EQUIPO 57. A Spanish group exhibiting anonymously, comprising Juan Cuenca, Angel Duart, José Duarte, Agustin Ibarrola, Juan Serrano",
+    "bbox": [
+      652,
+      139,
+      922,
+      206
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "★ 37. PA-18. 1959. Oil on canvas, 57 $^{1/2}$ x 44 $^{7/8}$ \". Collection Herbert C. Bernard, New York. Ill. p. 23",
+    "bbox": [
+      654,
+      206,
+      922,
+      258
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 38. V. 25. 1964. Engraving on glass, $47^{1/4}$ x $47^{1/4}$ \" diagonal. Galerie Suzanne Bollag, Zurich. Ill. p. 50",
+    "bbox": [
+      652,
+      258,
+      922,
+      310
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "FANGOR, WOJCIECH. Polish, born Warsaw, 1922; lives in Paris",
+    "bbox": [
+      654,
+      315,
+      919,
+      349
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 39. Multicolored Target Number 17. 1963. Oil on canvas, $41^{5/8}$ x $41^{5/8}$ . Galerie Lambert, Paris. Ill. p. 29",
+    "bbox": [
+      654,
+      350,
+      921,
+      400
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "FEELEY, PAUL. American, born Des Moines, Iowa, 1913; lives in Bennington, Vermont",
+    "bbox": [
+      652,
+      407,
+      919,
+      440
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 40. Alniam. 1964. Acrylic on canvas, 60 x 60\". Collection Philip Johnson, New York. Ill. p. 13",
+    "bbox": [
+      655,
+      442,
+      922,
+      493
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "FEITELSON, LORSER. American, born Savannah, Georgia, 1898; lives in Los Angeles",
+    "bbox": [
+      654,
+      499,
+      922,
+      533
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 41. Hard-Edge Line Painting. 1964. Oil and enamel on canvas, 60 x 40\". Ankrum Gallery, Los Angeles. Ill. p. 22",
+    "bbox": [
+      655,
+      533,
+      922,
+      586
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "FOYSTER, JERRY. American, born Albany, New York, 1932; lives in Brooklyn, New York",
+    "bbox": [
+      655,
+      590,
+      921,
+      624
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "42. Plastic Animation Number 453. 1964. Ink on paper with plastic, 60 x 60\". Bianchini Gallery, New York",
+    "bbox": [
+      657,
+      623,
+      922,
+      676
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "FRUHTRUNK, GÜNTER. German, born Munich, 1923; lives in Paris",
+    "bbox": [
+      654,
+      681,
+      921,
+      714
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "43. Blue out of Orange. 1963. Acrylic on composition board, $33^{1/2} \\times 33^{1/2}$ . Owned by the artist",
+    "bbox": [
+      660,
+      716,
+      921,
+      767
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "FULLER, SUE. American, born Pittsburgh, 1914; lives in New York",
+    "bbox": [
+      652,
+      770,
+      921,
+      803
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "44. String Composition Number 119. 1964. Polypropylene thread in plexiglas, 36 x 36\". Bertha Schaefer Gallery, New York",
+    "bbox": [
+      657,
+      801,
+      922,
+      871
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "GARCIA ROSSI, HORACIO. Argentine, born Buenos Aires, 1929; lives in Vaires-sur-Marne (Seine et Marne), France. (Member of the",
+    "bbox": [
+      652,
+      878,
+      922,
+      931
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "ref_text",
+    "text": "LE PARC, JULIO. Argentine, born Mendoza, 1928; lives in Paris. (Member of the Groupe",
+    "bbox": [
+      365,
+      893,
+      632,
+      927
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "Groupe de Recherche d'Art Visuel)",
+    "bbox": [
+      87,
+      79,
+      298,
+      95
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "45. Interpenetration of Three Colors. 1959. Tempera on wood, $16^{5/8} \\times 33^{1/8}$ . Galerie Denise René, Paris",
+    "bbox": [
+      96,
+      95,
+      353,
+      148
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "GEGO (Gertrude Goldschmidt). Venezuelan, born Hamburg, Germany, 1912; lives in Caracas",
+    "bbox": [
+      87,
+      152,
+      353,
+      186
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "born Hamburg, Germany, 1912; lives in Caracas\n46. Sphere. 1959. Welded iron painted black, 23½\" high. The Museum of Modern Art, New York, Inter-American Fund",
+    "bbox": [
+      89,
+      174,
+      354,
+      256
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "GERSTNER, KARL. Swiss, born Basel, 1930; lives in Basel",
+    "bbox": [
+      87,
+      262,
+      353,
+      296
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 47. Lens Picture. 1962-64. Plastic lens and transparency of concentric circles, 28 x 28\". Staempfli Gallery, New York. Ill. p. 42",
+    "bbox": [
+      87,
+      296,
+      353,
+      363
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "48. Tension Picture. 1962-64. Illuminated plastic and wood, 28 x 28\". Staempfli Gallery, New York",
+    "bbox": [
+      101,
+      365,
+      353,
+      417
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "GOODYEAR, JOHN. American, born Southgate, California, 1930; lives in Lebanon, New Jersey",
+    "bbox": [
+      87,
+      422,
+      353,
+      456
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "California, 1930; lives in Lebanon, New Jersey\n49. Color Block. 1964. Painted wood, 24 x 24\". Amel Gallery, New York",
+    "bbox": [
+      87,
+      440,
+      353,
+      490
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "VON GRAEVENITZ, GERHARD. German, born Schilde, Brandenburg, 1934; lives in Munich",
+    "bbox": [
+      87,
+      496,
+      353,
+      530
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "50. Series 3, Number 12. 1961. Plaster on wood, $23^{5/8} \\times 23^{5/8}$ . Owned by the artist",
+    "bbox": [
+      93,
+      526,
+      353,
+      582
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "GREENHAM, LILY. Austrian and Danish, born Vienna, 1928; lives in Paris",
+    "bbox": [
+      87,
+      587,
+      353,
+      621
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "Vienna, 1928; lives in Paris\n51. Study of Differentiation and Identity in Visual Perception: Three Variations. 1964.\nCollage on wood, each $16\\frac{1}{8} \\times 16\\frac{1}{8}$ \".\nOwned by the artist",
+    "bbox": [
+      87,
+      607,
+      354,
+      691
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "GRUPPO N. An Italian group exhibiting anonymously, located in Padua, disbanded in 1964, comprising Alberto Biasi, Ennio Chiggio, Toni Costa, Edoardo Landi, Manfredo Massironi",
+    "bbox": [
+      85,
+      699,
+      353,
+      784
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "★ 52. Unstable Perception. 1963. Metal, 17 $^{7/8}$ x 18 x 3 $^{1/2}$ \". The Museum of Modern Art, New York, gift of the Olivetti Corporation. Ill. p. 4",
+    "bbox": [
+      87,
+      784,
+      353,
+      854
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "HAMMERSLEY, FREDERICK. American, born Salt Lake City, Utah, 1919; lives in Los Angeles",
+    "bbox": [
+      87,
+      858,
+      353,
+      893
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "Lake City, Utah, 1919; lives in Los Angeles\n53. That, Number 3964. 1964. Oil on canvas, $33^{1/8} \\times 51^{1/8}$ \". Owned by the artist",
+    "bbox": [
+      87,
+      877,
+      353,
+      928
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "HEWITT, FRANCIS RAY. American, born Springfield, Vermont, 1936; lives in Amsterdam",
+    "bbox": [
+      362,
+      79,
+      629,
+      112
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "54. Abe's Box. 1964. Acrylic on canvas, 36 x 36\". Martha Jackson Gallery, New York",
+    "bbox": [
+      373,
+      114,
+      629,
+      164
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "IRWIN, ROBERT. American, born Long Beach, California, 1928; lives in Los Angeles",
+    "bbox": [
+      364,
+      169,
+      628,
+      203
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "55. Untitled. 1963. Oil on canvas, 7' x 6'11\". Collection Mr. and Mrs. Edwin Janss, Thousand Oaks, California",
+    "bbox": [
+      373,
+      203,
+      629,
+      256
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "KELLY, ELLSWORTH. American, born Newburgh, New York, 1923; lives in New York",
+    "bbox": [
+      364,
+      262,
+      629,
+      296
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "★ 56. Green Blue Red. 1964. Oil on canvas, 6' 1\" x 8' 4\". Owned by the artist. Ill. p. 45",
+    "bbox": [
+      365,
+      296,
+      629,
+      348
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "KIDNER, MICHAEL JAMES. British, born Kettering, 1917; lives in London",
+    "bbox": [
+      365,
+      353,
+      631,
+      386
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "57. Orange, Green and Blue. 1964. Oil on canvas, 49 x 60\". Calouste Gulbenkian Foundation, London",
+    "bbox": [
+      375,
+      388,
+      629,
+      439
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "KOMODORE, WILLIAM. American, born Athens, 1932; lives in New York",
+    "bbox": [
+      365,
+      445,
+      629,
+      479
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "58. Vermont. 1964. Acrylic on canvas, 63 x63\". Howard Wise Gallery, New York",
+    "bbox": [
+      373,
+      479,
+      632,
+      514
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LAMIS, LEROY. American, born Eddyville, Iowa, 1925; lives in Terre Haute, Indiana",
+    "bbox": [
+      365,
+      520,
+      629,
+      553
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 59. Number 46. 1964. Plexiglas, $13^{1/2}$ x 14 x $13^{3/4}$ . Collection Mrs. Leroy Lamis, Terre Haute, Indiana. Ill. p. 43",
+    "bbox": [
+      365,
+      554,
+      632,
+      604
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LANDI, EDOARDO. Italian, born San Felice sul Panaro (Modena), 1937; lives in Padua. (Formerly Gruppo N; see Gruppo N)",
+    "bbox": [
+      365,
+      611,
+      631,
+      661
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "60. Dynamic Optical Structure. 1964. Plastic, liquid and wood, 21 x 20 $^{3/4}$ \". Owned by the artist",
+    "bbox": [
+      373,
+      661,
+      632,
+      714
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LEBLANC, WALTER. Belgian, born Antwerp, 1932; lives in Antwerp",
+    "bbox": [
+      365,
+      726,
+      632,
+      760
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 61. Mobilo-statique. 1962. Polyvinyl strips on wood, $39^{3/8} \\times 39^{3/8}$ . Owned by the artist. Ill. p. 51",
+    "bbox": [
+      365,
+      760,
+      632,
+      813
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LELAND, LYNN G. American, born Buffalo, New York, 1937; lives in New York",
+    "bbox": [
+      365,
+      817,
+      631,
+      851
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "New York, 1937; lives in New York\n62. Untitled. 1964. Acrylic on canvas, 47 x 47\". Owned by the artist",
+    "bbox": [
+      367,
+      835,
+      632,
+      888
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "de Recherche d'Art Visuel)",
+    "bbox": [
+      643,
+      79,
+      803,
+      95
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "63. Instability through Movement of the Spectator. 1962-64. Aluminum and wood, $56^{3/4} \\times 36^{5/8} \\times 28^{3/8}$ . Galerie Denise René, Paris",
+    "bbox": [
+      654,
+      95,
+      910,
+      164
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LEVINSON, MON. American, born New York, 1926; lives in New York",
+    "bbox": [
+      643,
+      169,
+      907,
+      203
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 64. Black Moving Planes XIX. 1964. Plexiglas, acetate and paper, 30 x 21 $^{7/8}$ \". Kornblee Gallery, New York. Ill. p. 40",
+    "bbox": [
+      643,
+      203,
+      909,
+      256
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LIBERMAN, ALEXANDER. American, born Kiev, Russia, 1912; lives in New York",
+    "bbox": [
+      642,
+      262,
+      907,
+      296
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 65. Exchange. 1952. Oil and enamel on composition board, 21 x 50\". Betty Parsons Gallery, New York. Ill. p. 19",
+    "bbox": [
+      642,
+      296,
+      909,
+      346
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 66. Continuous on Red. 1960. Oil on circular canvas, 80\" diameter. The Museum of Modern Art, New York, gift of Mr. and Mrs. Fernand Leval. (Exhibited in New York only.) Ill. p. 25",
+    "bbox": [
+      642,
+      346,
+      907,
+      433
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LIPPOLD, RICHARD. American, born Milwaukee,",
+    "bbox": [
+      642,
+      437,
+      906,
+      457
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "Wisconsin, 1915; lives in Locust Valley, New York",
+    "bbox": [
+      642,
+      453,
+      906,
+      490
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "67. The Seed. 1958. Metal wire, $9^{1/2} \\times 5 \\times 5\"$ . Collection Mrs. Bliss Parkinson, New York. (Exhibited in New York only)",
+    "bbox": [
+      651,
+      490,
+      907,
+      560
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LOUIS, MORRIS. American, born Baltimore, Maryland, 1912; died Washington, D.C., 1962",
+    "bbox": [
+      645,
+      564,
+      910,
+      599
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 68. Number 33. 1962. Acrylic on canvas, $87^{1/4} \\times 34^{5/8}$ . Collection Adam and Toby Emmerich, New York. Ill. p. 11",
+    "bbox": [
+      646,
+      599,
+      910,
+      653
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "LUDWIG, WOLFGANG. German, born Mielesdorf, 1923; lives in Berlin",
+    "bbox": [
+      645,
+      661,
+      910,
+      694
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 69. Cinematic Painting. 1964. Oil on composition board, $24^{1/8} \\times 48^{1/8}$ . Owned by the artist. Ill. p. 9",
+    "bbox": [
+      646,
+      696,
+      910,
+      748
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "MACHLIN, SHELDON. American, born New York, 1918; lives in Brooklyn, New York",
+    "bbox": [
+      645,
+      757,
+      910,
+      791
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "York, 1918; lives in Brooklyn, New York\n70. Space Box. 1963. Painted aluminum,\n6 x 17 $^{1/2}$ x 5\". Bertha Schaefer Gallery,\nNew York",
+    "bbox": [
+      645,
+      776,
+      910,
+      844
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "MACK, HEINZ. German, born Lollar, Westphalia, 1931; lives in Düsseldorf. (Member of Group Zero)",
+    "bbox": [
+      643,
+      855,
+      910,
+      908
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 71. Door of Paradise. 1964. Aluminum on",
+    "bbox": [
+      643,
+      908,
+      910,
+      925
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "ref_text",
+    "text": "wood, 80 x 40\". Howard Wise Gallery, New York, Ill. p. 47",
+    "bbox": [
+      130,
+      82,
+      362,
+      118
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "MARI, ENZO. Italian, born Novara, 1932; lives in Milan",
+    "bbox": [
+      94,
+      122,
+      362,
+      156
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "72. Structure Number 725. 1962. Aluminum and wood, $23^{5/8} \\times 23^{5/8} \\times 4''$ . Owned by the artist",
+    "bbox": [
+      105,
+      158,
+      362,
+      208
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 73. Dynamic Optical Deformation of a Cube in a Sphere. 1958-63. Transparent polyester resin, 4\" diameter. Owned by the artist. Ill. p. 50",
+    "bbox": [
+      94,
+      208,
+      363,
+      278
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "MARTIN, AGNES. American, born Maklin, Canada, 1921; lives in New York",
+    "bbox": [
+      94,
+      283,
+      362,
+      316
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "Canada, 1921; lives in New York\n74. The Tree. 1964. Oil and pencil on canvas, 6' x 6'. The Museum of Modern Art, New York, Larry Aldrich Foundation Fund",
+    "bbox": [
+      100,
+      306,
+      363,
+      385
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "MAVIGNIER, ALMIR. Brazilian, born Rio de Janeiro, 1925; lives in Ulm (Donau), Germany",
+    "bbox": [
+      94,
+      393,
+      362,
+      427
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 75. Concave-Convex Planes. 1963. Oil on canvas, $55\\frac{1}{8}$ x $78\\frac{3}{4}''$ . Owned by the artist. Ill. p. 33",
+    "bbox": [
+      94,
+      427,
+      362,
+      479
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "76. Vibration on Red. 1964. Oil on canvas, $55^{5/8} \\times 39^{3/8}$ . Owned by the artist",
+    "bbox": [
+      107,
+      480,
+      360,
+      514
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "McLAUGHLIN, JOHN. American, born Sharon, Massachusetts, 1898; lives in Dana Point, California",
+    "bbox": [
+      94,
+      523,
+      362,
+      573
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "77. Number 7. 1962. Oil on canvas, 48 x 60\". Felix Landau Gallery, Los Angeles",
+    "bbox": [
+      100,
+      567,
+      363,
+      621
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "MIECZKOWSKI, EDWIN. American, born Pittsburgh, 1929; lives in Cleveland, Ohio",
+    "bbox": [
+      94,
+      616,
+      362,
+      650
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "78. Fuseli's Box. 1964. Acrylic on composition board, 24 x 24\". Collection Mr. and Mrs. Burton Peskin, Princeton, New Jersey",
+    "bbox": [
+      103,
+      650,
+      362,
+      720
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "MOLINARI, GUIDO. Canadian, born Montreal, 1933; lives in Montreal",
+    "bbox": [
+      92,
+      728,
+      360,
+      763
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 79. Mutation: Verte et Rouge. 1964. Acrylic on canvas, 6' 7\" x 8'. East Hampton Gallery, New York. Ill. p. 12",
+    "bbox": [
+      94,
+      763,
+      362,
+      815
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "MORELLET, FRANCOIS. French, born Cholet (Maine et Loire), 1926; lives in Cholet. (Member of the Groupe de Recherche d'Art Visuel)",
+    "bbox": [
+      94,
+      825,
+      362,
+      877
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 80. Screen Painting: 0°, 22°5, 45°, 67°5.\n1958. Oil on canvas, 55 $^{1/8}$ x 55 $^{1/8}$ \".\nGalerie Denise René, Paris. Ill. p. 35",
+    "bbox": [
+      94,
+      877,
+      360,
+      928
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "NEAL, REGINALD. American, born Leicester, England, 1909; lives in Lebanon, New Jersey",
+    "bbox": [
+      376,
+      84,
+      642,
+      119
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "England, 1909; lives in Lebanon, New Jersey\n81. Square of Three: Black and Yellow. 1964.\nLithograph and oil on canvas, 32 $^{5/8}$ x 32 $^{5/8}$ \". Amel Gallery, New York",
+    "bbox": [
+      376,
+      105,
+      644,
+      169
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "NOLAND, KENNETH. American, born Asheville, North Carolina, 1924; lives in South Shaftsbury, Vermont",
+    "bbox": [
+      374,
+      176,
+      642,
+      226
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 82. And Again. 1964. Acrylic on canvas, 8' 4\" x 8' 4\" diagonal. Private collection, Seattle. Ill. p. 44",
+    "bbox": [
+      374,
+      226,
+      642,
+      279
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "OLSON, ERIC. Swedish, born Malmö, 1909; lives in Stockholm",
+    "bbox": [
+      374,
+      283,
+      642,
+      316
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "83. Optochromi G.5. 1963-64. Glass with polarization and birefringence sheets, $14^{3/4} \\times 6^{5/8} \\times 3^{3/4}$ including metal base. Owned by the artist",
+    "bbox": [
+      382,
+      318,
+      642,
+      386
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "OSTER, GERALD. American, born Providence, Rhode Island, 1918; lives in New York",
+    "bbox": [
+      374,
+      393,
+      640,
+      426
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "84. Triple Radial. 1964. Serigraph on plastic and paper, and wood, 41 x 43\". Howard Wise Gallery, New York",
+    "bbox": [
+      384,
+      427,
+      642,
+      477
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "PEARSON, HENRY C. American, born Kinston, North Carolina, 1914; lives in New York",
+    "bbox": [
+      376,
+      487,
+      642,
+      522
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "85. Black on White. 1964. Oil on canvas, 6' 6\" x 6' 6\". Stephen Radich Gallery, New York",
+    "bbox": [
+      385,
+      522,
+      642,
+      573
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "PICELJ, IVAN. Yugoslav, born Okucani, 1924; lives in Zagreb",
+    "bbox": [
+      374,
+      582,
+      644,
+      616
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "86. Surface XXXIV. 1964. Painted wood, $39^{3/8} \\times 39^{3/8}$ . Galerie Denise René, Paris",
+    "bbox": [
+      382,
+      616,
+      644,
+      653
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "POHL, ULI. German, born Munich, 1935; lives in Munich",
+    "bbox": [
+      374,
+      659,
+      642,
+      693
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 87. PX II/3010-59/64. 1964. Plexiglas. $27^{3/4}$ \"high including base x $167/8$ x $37/8$ \". The Joseph H. Hirshhorn Collection. Ill. p. 4",
+    "bbox": [
+      374,
+      693,
+      642,
+      763
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "POONS, LARRY. American, born Tokyo, 1937; lives in New York",
+    "bbox": [
+      374,
+      768,
+      642,
+      801
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 88. Nixe's Mate. 1964. Acrylic on canvas, 6' x 9' 4\". Collection Mr. and Mrs. Robert C. Scull, New York. Ill. p. 49",
+    "bbox": [
+      374,
+      801,
+      642,
+      855
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "REINHARDT, AD. American, born Buffalo, New York, 1913; lives in New York",
+    "bbox": [
+      374,
+      860,
+      642,
+      894
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 89. Red Painting Number 7. 1952. Oil on canvas, 6' 4\" x 12'. Betty Parsons Gal-",
+    "bbox": [
+      376,
+      894,
+      642,
+      928
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "lery, New York. (Exhibited in New York only.) Ill. p. 16",
+    "bbox": [
+      692,
+      85,
+      924,
+      119
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "90. Red Painting Number 15. 1952. Oil on canvas, 60 x 80\". Betty Parsons Gallery, New York. (Exhibited outside New York only)",
+    "bbox": [
+      670,
+      119,
+      925,
+      188
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "REINHARTZ, KARL. German, born Herne, Westphalia, 1932; lives in Munich",
+    "bbox": [
+      656,
+      192,
+      925,
+      226
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "91. 64/8. 1964. Painted wood, $31^{1/2} \\times 63''$ . Owned by the artist",
+    "bbox": [
+      658,
+      222,
+      924,
+      262
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "RILEY, BRIDGET. British, born London, 1931; lives in London",
+    "bbox": [
+      656,
+      265,
+      925,
+      299
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "\\* 92. Current. 1964. Emulsion on composition board, $58^{3/8} \\times 587^{7/8}$ . The Museum of Modern Art, New York, Philip C. Johnson Fund. Ill. p. 34",
+    "bbox": [
+      658,
+      300,
+      927,
+      368
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "93. Hesitate. 1964. Emulsion on composition board, $45^{1/2} \\times 45^{3/4}$ . The Larry Aldrich Museum, Ridgefield, Connecticut",
+    "bbox": [
+      670,
+      369,
+      925,
+      420
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "SANDER, LUDWIG. American, born New York, 1906; lives in New York",
+    "bbox": [
+      659,
+      425,
+      925,
+      459
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "94. Chippewa III. 1964. Oil on canvas, 6' 6\" x 6'. Kootz Gallery, New York",
+    "bbox": [
+      672,
+      459,
+      927,
+      493
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "SCHMIDT, ARNOLD. American, born Plainfield, New Jersey, 1930; lives in New York",
+    "bbox": [
+      659,
+      497,
+      927,
+      532
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "95. Atina. 1964. Acrylic on canvas, 48 x48\". Terrain Gallery, New York",
+    "bbox": [
+      664,
+      524,
+      927,
+      567
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "SEDGELY, PETER. British, born 1930; lives in London",
+    "bbox": [
+      658,
+      572,
+      925,
+      604
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "★ 96. Blue and Green Modulation. 1964. Emulsion on composition board, 39 $^{1/2}$ x39 $^{1/2}$ \". Howard Wise Gallery, New York. Ill. p. 4",
+    "bbox": [
+      659,
+      606,
+      927,
+      674
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "SEMPERE, EUSEBIO. Spanish, born Onil, 1924; lives in Madrid",
+    "bbox": [
+      659,
+      677,
+      927,
+      711
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "97. Hanging Screens. 1963. Steel, $26^{5/8} \\times 19^{1/4}$ . Collection Dr. Maximilian Silbermann, New York",
+    "bbox": [
+      667,
+      711,
+      927,
+      763
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "SIHVONEN, OLI. American, born Brooklyn,",
+    "bbox": [
+      659,
+      768,
+      927,
+      787
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "New York, 1931; lives in Taos, New Mexico\n98. Duplex. 1963. Oil on canvas, 56 x 52\".\nStable Gallery, New York",
+    "bbox": [
+      659,
+      787,
+      927,
+      838
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "SKINNER, CLARA. American, born Chicago, 1915; lives in Easthampton, Connecticut",
+    "bbox": [
+      659,
+      844,
+      927,
+      878
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "ref_text",
+    "text": "99. Number 5. 1964. Serigraph on glass and plastic, and wood, 48 x 48\". Collection John G. Powers, New York",
+    "bbox": [
+      670,
+      878,
+      927,
+      930
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "SMITH, LEON POLK. American, born Indian Territory (Oklahoma), 1906; lives in New York 100. C White-Orange. 1964. Oil on canvas, 68 x 60\". Galerie Chalette, New York SOBRINO, FRANCISCO. Spanish, born Guadalajara, 1932; lives in Paris. (Member of the Groupe de Recherche d'Art Visuel)",
+    "bbox": [
+      110,
+      108,
+      379,
+      231
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*101. Unstable Transformation: Juxtaposition, Superposition D. 1962. Plexiglas, $32^{3/8}$ x $16^{1/8}$ x $16^{1/8}$ . Galerie Denise René, Paris. Ill. p. 46",
+    "bbox": [
+      115,
+      231,
+      381,
+      299
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "STANCZAK, JULIAN. American, born Poland, 1928; lives in Cleveland",
+    "bbox": [
+      117,
+      300,
+      382,
+      335
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "102. Ulterior Images. 1962. Acrylic on canvas, $54^{1/2} \\times 73^{1/4}$ . Martha Jackson Gallery, New York",
+    "bbox": [
+      120,
+      335,
+      384,
+      386
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "STEELE, JEFFREY. British, born Cardiff, Wales, 1931; lives in Cardiff",
+    "bbox": [
+      118,
+      389,
+      385,
+      425
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*103. Baroque Experiment: Fred Maddox. 1964. Oil on canvas, 60 x 40\". Collection The Hon. Anthony Samuel, London. Ill. p. 4",
+    "bbox": [
+      118,
+      425,
+      387,
+      493
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "STEIN, JOËL. French, born Boulogne-sur-Mer, 1926; lives in Paris. (Member of the Groupe de Recherche d'Art Visuel)",
+    "bbox": [
+      121,
+      496,
+      387,
+      547
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*104. Optical Variations on Metal Screening.\n1964. Metal on wood, 39 $^{3/8}$ x 39 $^{3/8}$ \".\nGalerie Denise René, Paris. Ill. p. 37",
+    "bbox": [
+      123,
+      547,
+      389,
+      599
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "STELLA, FRANK. American, born Malden, Massachusetts, 1936; lives in New York",
+    "bbox": [
+      123,
+      601,
+      390,
+      636
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*105. Line Up. 1962. Oil on canvas, 6' 5\" x 6' 5\". The Joseph H. Hirshhorn Collection. Ill. p. 24",
+    "bbox": [
+      125,
+      636,
+      392,
+      687
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "STEVENSON, ROBERT. American, born San Diego, California, 1924; lives in Los Angeles",
+    "bbox": [
+      125,
+      690,
+      393,
+      729
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*106. Optical Construction Number 2. 1963. Plexiglas, $12^{1/4} \\times 12^{1/4} \\times 12^{1/4}$ . Dwan Gallery, Los Angeles. Ill. p. 42",
+    "bbox": [
+      126,
+      729,
+      393,
+      778
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "STROUD, PETER ANTHONY. British, born 1921; lives in Bennington, Vermont",
+    "bbox": [
+      126,
+      787,
+      395,
+      822
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*107. Orange Circumvert with Yellow. 1964. Compound emulsion on plywood, $55^{1/8}$ x $60^{1/4}$ . Marlborough-Gerson Gallery, New York. Ill. p. 20",
+    "bbox": [
+      128,
+      821,
+      396,
+      890
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "SUTEJ, MIROSLAV. Yugoslav, born Duga Resa, 1936; lives in Zagreb",
+    "bbox": [
+      129,
+      891,
+      396,
+      930
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "108. Bombardment of the Optic Nerve II. 1963. Oil, $78^{3/4}$ diameter. Owned by the artist",
+    "bbox": [
+      398,
+      101,
+      657,
+      153
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "TADASKY (Tadasuke Kuwayama). Japanese, born Nagoya, 1935; lives in New York",
+    "bbox": [
+      392,
+      156,
+      659,
+      192
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*109. A-101. 1964. Oil on canvas, 52 x 52\". The Museum of Modern Art, New York, Larry Aldrich Foundation Fund. Ill. p. 32",
+    "bbox": [
+      393,
+      191,
+      660,
+      260
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "TOMASELLO, LUIS. Argentine, born La Plata, 1915; lives in Paris",
+    "bbox": [
+      395,
+      262,
+      660,
+      296
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*110. Atmosphère Chromoplastique Number 109. 1963. Painted wood relief, $39^{3/8}$ x $39^{3/8}$ . Galerie Denise René. Ill. p. 50",
+    "bbox": [
+      396,
+      296,
+      662,
+      350
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "TOUSIGNANT, CLAUDE. Canadian, born Montreal, 1932; lives in Montreal",
+    "bbox": [
+      396,
+      353,
+      664,
+      386
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "111. L'Empecheur de Tourner en Rond. 1964. Acrylic on canvas, 72x72\". East Hampton Gallery, New York",
+    "bbox": [
+      403,
+      386,
+      664,
+      436
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "Tsai, Wen-Ying. American, born Amoy, China, 1928; lives in New York",
+    "bbox": [
+      400,
+      441,
+      665,
+      475
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "112. Random Field. 1964. Acrylic on composition board and canvas, 60x78\". Amel Gallery, New York",
+    "bbox": [
+      404,
+      475,
+      665,
+      525
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "UECKER, GÜNTHER. German, born Mecklenburg, 1930; lives in Düsseldorf. (Member of Group Zero)",
+    "bbox": [
+      401,
+      529,
+      668,
+      582
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "113. Moving Light. 1960. Nails on canvas and wood, 47 x 47\". Howard Wise Gallery, New York",
+    "bbox": [
+      406,
+      579,
+      670,
+      633
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "VASARELY, VICTOR DE. French, born Pecs, Hungary, 1908; lives in Arcueil (Seine)",
+    "bbox": [
+      404,
+      636,
+      670,
+      671
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "114. Monastir. 1958. Etched and painted glass, and metal; $31^{1/4} \\times 24^{1/2} \\times 6^{3/8}$ . Collection Mr. and Mrs. Sidney L. Solomon, New York",
+    "bbox": [
+      410,
+      669,
+      671,
+      737
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "115. Torke. 1958. Painted glass and metal, $32^{1/4} \\times 24^{3/8} \\times 6^{3/8}$ . Galerie Denise René, Paris",
+    "bbox": [
+      414,
+      737,
+      673,
+      787
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "116. Betelgeuse I. 1963. Painted metal, $8'2^{3/8}''$ x $8'2^{3/8}''$ x $31^{1/2}''$ . Galerie Denise René, Paris",
+    "bbox": [
+      414,
+      787,
+      675,
+      837
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*117. Kalota. 1963. Oil on canvas, 7' x 6' 8\". Pace Gallery, New York. Ill. p. 6",
+    "bbox": [
+      410,
+      834,
+      675,
+      871
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*118. Orion MC. 1963. Collage, 6' 10 $^{3/4}$ \" x 6' 6 $^{3/4}$ \". Galerie Denise René, Paris. Ill. p. 26",
+    "bbox": [
+      410,
+      869,
+      676,
+      923
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "119. Tlinko I. 1963. Painted metal, 10' x 10'.\nGalerie Denise René, Paris",
+    "bbox": [
+      676,
+      92,
+      935,
+      130
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "WILDING, LUDWIG. German, born Grünstadt, Pfalz, 1927; lives in Westheim, Augsburg",
+    "bbox": [
+      671,
+      131,
+      939,
+      167
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*120. Kinetic Structure 5/63. 1963. Tempera on wood with plastic cord, $33\\frac{7}{8}\\times 26\\times 3\\frac{1}{4}^{\\prime \\prime}$ . Owned by the artist. Ill. p. 39",
+    "bbox": [
+      673,
+      167,
+      940,
+      217
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "YVARAL (Jean Pierre Vasarely). French, born Paris, 1934; lives in Arcueil (Seine). (Member of the Groupe de Recherche d'Art Visuel)",
+    "bbox": [
+      675,
+      221,
+      942,
+      273
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "121. Instability Number 18. 1961. Painted plastic and wood, 20 $^{7/8}$ x 19 $^{7/8}$ x 10\". Collection Roy Moyer, New York",
+    "bbox": [
+      679,
+      271,
+      942,
+      323
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "\\*122. Acceleration Number 19, Series B. 1962. Plastic and wood, $23^{7/8} \\times 24^{3/8} \\times 3^{1/8}$ . The Museum of Modern Art, New York, gift of Philip Johnson. Ill. p. 40",
+    "bbox": [
+      678,
+      323,
+      945,
+      392
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "ZEHRINGER, WALTER. German, born Memmingen, 1940; lives in Munich",
+    "bbox": [
+      679,
+      395,
+      946,
+      429
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "123. Number 2. 1964. Plexiglas and painted plastic, $31^{1/2} \\times 31^{1/2} \\times 2^{3/4}$ . Owned by the artist",
+    "bbox": [
+      685,
+      427,
+      948,
+      479
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "Photograph Credits",
+    "text_level": 2,
+    "bbox": [
+      679,
+      525,
+      800,
+      543
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "Hannes Beckmann, New York, p. 27; Rudolph Burckhardt, New York, pp. 13, 40; Geoffrey Clements, New York, pp. 4 (1), 16, 36, 47; Fotosiegel, Ulm, p. 33; Jurgen Graaff, Berlin, p. 9; Lucien Hervé, Paris, p. 29; Jonathan Holstein, New York, p. 12; Ugo Mulas, Milan, p. 51 (5); O. E. Nelson, New York, pp. 4 (4), 24, 40, 43; Rolf Peterson, New York, pp. 34, 50; David Richards, New Haven, p. 31; Matthias Tarnay, Bennington, Vt., p. 20; Foto F. Tas, Antwerp, p. 51 (4); John Thompson, Los Angeles, p. 42; M. D. Trace, London, p. 4 (2).",
+    "bbox": [
+      682,
+      540,
+      953,
+      747
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "COVER: Background from a detail of Bridget Riley's Current. 1964",
+    "bbox": [
+      690,
+      877,
+      957,
+      918
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "aside_text",
+    "text": "[Unreadable]",
+    "bbox": [
+      975,
+      295,
+      987,
+      357
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "header",
+    "text": "The Museum of Modern Art\n300190234",
+    "bbox": [
+      782,
+      45,
+      927,
+      109
+    ],
+    "page_idx": 59
+  }
+]
