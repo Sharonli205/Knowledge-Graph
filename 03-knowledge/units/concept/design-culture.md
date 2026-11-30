@@ -45,3 +45,10 @@ links: []
 
 **与concept**
 - `influenced_by`（入）：[设计中的民族身份](../concept/national-identity-in-design.md)。地方设计文化的集中被视为地方性物件类型产生的条件
+- `predecessor_of`（入）：[视觉文化（学科）](../concept/visual-culture.md)。Julier 主张以设计文化的概念取代视觉文化，视后者为前身与批判对象
+- `influenced_by`（入）：[设计文化的分析模型（Domains of Design Culture）](../concept/design-culture-model.md)。该框架以设计文化概念为研究对象与基础
+- `part_of`（入）：[作为能动性的设计文化](../concept/design-culture-as-agency.md)。该用法是 Julier 所列设计文化五种含义之一
+- `influenced_by`（入）：[城市设计景观](../concept/urban-designscapes.md)。Julier 称 Bell 与 Jayne 借用的是他自己提出的“design culture”概念；设计景观说在此概念基础上扩展
+
+**与person**
+- `proposer_of`（入）：[盖伊·朱利尔](../person/guy-julier.md)。Julier 是本文中设计文化概念的主要阐述者

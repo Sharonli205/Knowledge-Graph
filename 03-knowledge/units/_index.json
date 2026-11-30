@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1377,
-    "family": 2,
-    "institution": 815,
+    "person": 1382,
+    "family": 3,
+    "institution": 817,
     "political_entity": 96,
     "civilization": 15,
     "culture": 122,
-    "place": 129,
+    "place": 131,
     "building": 136,
-    "work": 696,
-    "publication": 370,
+    "work": 700,
+    "publication": 374,
     "archive": 22,
-    "term": 244,
-    "concept": 525,
-    "event": 240,
+    "term": 249,
+    "concept": 541,
+    "event": 242,
     "procedure": 211
   },
-  "total": 5000,
+  "total": 5041,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1667,6 +1667,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/aesthetic-consent.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "审美同意（aesthetic consent）",
+      "name_en": "aesthetic consent",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/aesthetic-of-cleanliness.md",
       "type": "concept",
       "sub_type": "concept",
@@ -1996,6 +2005,15 @@
       "sub_type": "concept",
       "title": "本真性（authenticity）",
       "name_en": "authenticity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/authorised-heritage-discourse.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "权威遗产话语（AHD）（Authorised Heritage Discourse）",
+      "name_en": "Authorised Heritage Discourse",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2711,6 +2729,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/critical-heritage-studies.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "批判遗产研究（Critical Heritage Studies）",
+      "name_en": "critical heritage studies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/critical-regionalism.md",
       "type": "concept",
       "sub_type": "theory",
@@ -2909,6 +2936,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/design-culture-as-agency.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "作为能动性的设计文化（Design Culture as Agency）",
+      "name_en": "Design Culture as Agency",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-culture-model.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "设计文化的分析模型（Domains of Design Culture）",
+      "name_en": "Domains of Design Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/design-culture.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3051,6 +3096,15 @@
       "name_en": "division-of-labour",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "concept/domestic-advice-literature.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "家政建议文献（Domestic advice literature）",
+      "name_en": "Domestic advice literature",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "concept/domestic-landscape.md",
@@ -3364,6 +3418,15 @@
       "sub_type": "concept",
       "title": "灵活制造（flexible manufacturing）",
       "name_en": "flexible manufacturing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/flexible-specialization.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "弹性专业化（flexible specialization）",
+      "name_en": "flexible specialization",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3746,6 +3809,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/hybridity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "混杂性（hybridity）",
+      "name_en": "hybridity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/imperial-archive.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3872,6 +3944,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/informalization.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "非正式化（Informalization）",
+      "name_en": "Informalization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/information-industries.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3940,6 +4021,15 @@
       "sub_type": "concept",
       "title": "早期伊斯兰的图像态度（Early Islamic Attitudes toward Images）",
       "name_en": "Early Islamic Attitudes toward Images",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/italian-design-historiography.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "意大利设计史学（Italian design historiography）",
+      "name_en": "Italian design historiography",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4059,6 +4149,15 @@
       "name_en": "life-building",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/linea-internazionale.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "国际路线（Linea Internazionale）",
+      "name_en": "Linea Internazionale",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/literalism-in-ornament.md",
@@ -5924,11 +6023,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/transatlantic-domestic-dialogue.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "跨大西洋家居对话（transatlantic domestic dialogue）",
+      "name_en": "transatlantic domestic dialogue",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/transnational-beauty-imagery.md",
       "type": "concept",
       "sub_type": "concept",
       "title": "跨国美容图像（Transnational Beauty Imagery）",
       "name_en": "Transnational Beauty Imagery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/transnational-design-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "跨国设计史（transnational design history）",
+      "name_en": "transnational design history",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6023,6 +6140,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/urban-designscapes.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "城市设计景观（urban designscapes）",
+      "name_en": "urban designscapes",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/useful-work-and-useless-toil.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6064,6 +6190,15 @@
       "sub_type": "concept",
       "title": "实用家具计划（utility-furniture-scheme）",
       "name_en": "utility-furniture-scheme",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/utility-scheme.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "Utility 计划（Utility scheme）",
+      "name_en": "Utility scheme",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6111,6 +6246,15 @@
       "name_en": "Lissitzky's concept of the visual book",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/visual-culture.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "视觉文化（学科）（Visual Culture）",
+      "name_en": "Visual Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/vkhutemas-bauhaus-dual-centres.md",
@@ -8246,6 +8390,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/heritage-debate.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "遗产论战（heritage debate）",
+      "name_en": "heritage debate",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/house-of-german-turkish-friendship-competition.md",
       "type": "event",
       "sub_type": "competition",
@@ -9227,6 +9380,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/tea-and-coffee-piazza.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "茶与咖啡广场（Tea and Coffee Piazza）",
+      "name_en": "Tea and Coffee Piazza",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/tenth-state-exhibition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -9558,6 +9720,15 @@
       "name_en": "The Last Futurist Exhibition of Paintings: 0.10",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "family/alessi-family.md",
+      "type": "family",
+      "sub_type": "kinship",
+      "title": "阿莱西家族（Alessi family）",
+      "name_en": "Alessi family",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "family/didot-family.md",
@@ -10028,6 +10199,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/association-of-critical-heritage-studies.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "批判遗产研究协会（Association of Critical Heritage Studies）",
+      "name_en": "Association of Critical Heritage Studies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/association-of-jewish-commercial-artists.md",
       "type": "institution",
       "sub_type": "association",
@@ -10152,6 +10332,15 @@
       "name_en": "banu-musa",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/barcelona-centre-of-design.md",
+      "type": "institution",
+      "sub_type": "other",
+      "title": "巴塞罗那设计中心（Barcelona Centre of Design）",
+      "name_en": "Barcelona Centre of Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/basel-mission.md",
@@ -17138,6 +17327,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/alberto-alessi.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "阿尔贝托·阿莱西·安吉尼（Alberto Alessi Anghini）",
+      "name_en": "Alberto Alessi Anghini",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/alberto-rosselli.md",
       "type": "person",
       "sub_type": "designer",
@@ -19676,6 +19874,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/emily-post.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "艾米莉·波斯特（Emily Post）",
+      "name_en": "Emily Post",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "person/emma-woffenden.md",
       "type": "person",
       "sub_type": "artist",
@@ -21175,6 +21382,15 @@
       "sub_type": "entrepreneur",
       "title": "古斯塔夫斯·斯威夫特（Gustavus Swift）",
       "name_en": "Gustavus Swift",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/guy-julier.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "盖伊·朱利尔（Guy Julier）",
+      "name_en": "Guy Julier",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24689,6 +24905,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/martha-stewart.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "玛莎·斯图尔特（Martha Stewart）",
+      "name_en": "Martha Stewart",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/martin-luther.md",
       "type": "person",
       "sub_type": "religious_leader",
@@ -26154,6 +26379,15 @@
       "name_en": "Peter Müller-Munk",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/peter-saville.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "彼得·萨维尔（Peter Saville）",
+      "name_en": "Peter Saville",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/peter-the-great.md",
@@ -29756,6 +29990,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/hull.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "赫尔（Hull）",
+      "name_en": "Hull",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/hyde-park.md",
       "type": "place",
       "sub_type": "site",
@@ -29941,6 +30184,15 @@
       "sub_type": "city",
       "title": "龙泉（Longquan）",
       "name_en": "Longquan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/manchester.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "曼彻斯特（Manchester）",
+      "name_en": "Manchester",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33995,6 +34247,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/design-and-heritage-construction-of-identity-and-belonging.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《设计与遗产：认同与归属的建构》（Design and Heritage: The Construction of Identity and Belonging）",
+      "name_en": "Design and Heritage: The Construction of Identity and Belonging",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/deutsche-gewerbekunst.md",
       "type": "publication",
       "sub_type": "pamphlet",
@@ -34229,6 +34490,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/etiquette.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《Etiquette》（礼仪指南）",
+      "name_en": "Etiquette",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/export-craft-reference-materials-1946.md",
       "type": "publication",
       "sub_type": "catalog",
@@ -34362,6 +34632,15 @@
       "name_en": "Gravyura i kniga",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "publication/guide-to-easier-living.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《轻松生活指南》（Guide to Easier Living）",
+      "name_en": "Guide to Easier Living",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "publication/halifax-gazette.md",
@@ -35134,6 +35413,15 @@
       "sub_type": "manifesto",
       "title": "《宣言》（圣埃利亚）（Messaggio）",
       "name_en": "Messaggio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/middle-class-culture-in-the-nineteenth-century.md",
+      "type": "publication",
+      "sub_type": "monograph",
+      "title": "《Middle Class Culture in the Nineteenth Century: America, Australia and Britain》（2003）（Middle-Class Culture in the Nineteenth Century: America, Australia and Britain）",
+      "name_en": "Middle-Class Culture in the Nineteenth Century: America, Australia and Britain",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36974,6 +37262,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/cultura-di-progetto.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "设计规划文化（cultura di progetto）",
+      "name_en": "cultura di progetto",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/cuneiform.md",
       "type": "term",
       "sub_type": "script",
@@ -37024,6 +37321,15 @@
       "sub_type": "script",
       "title": "世俗体（demotic script）",
       "name_en": "demotic script",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/designscape.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "设计景观（designscape）",
+      "name_en": "designscape",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37406,6 +37712,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/intangible-cultural-heritage.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "非物质文化遗产（ICH）（Intangible Cultural Heritage）",
+      "name_en": "Intangible Cultural Heritage",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/intellectual-production.md",
       "type": "term",
       "sub_type": "other",
@@ -37429,6 +37744,15 @@
       "sub_type": "classification",
       "title": "主义（isms）",
       "name_en": "isms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/italianita.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "意大利性（italianità）",
+      "name_en": "italianità",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37510,6 +37834,15 @@
       "sub_type": "object_type",
       "title": "报刊亭／书亭（киоск）（Kiosk (Kiosk)）",
       "name_en": "Kiosk (Kiosk)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/kitchen-diner.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "餐厨一体空间（Kitchen-diner）",
+      "name_en": "Kitchen-diner",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38783,6 +39116,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/abigails-party.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "《阿比盖尔的派对》（Abigail's Party）",
+      "name_en": "Abigail's Party",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/about-two-squares.md",
       "type": "work",
       "sub_type": "book_design",
@@ -39501,6 +39843,15 @@
       "name_en": "black-square",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/blue-fluted-mega.md",
+      "type": "work",
+      "sub_type": "ceramic",
+      "title": "蓝花唐草餐瓷（Blue Fluted Mega）",
+      "name_en": "Blue Fluted Mega",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/blue-lily.md",
@@ -40660,6 +41011,15 @@
       "sub_type": "shelter",
       "title": "家庭防空洞（Family Air-Raid Shelter）",
       "name_en": "Family Air-Raid Shelter",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/family-follows-fiction.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "Family Follows Fiction（产品系列）",
+      "name_en": "Family Follows Fiction",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -44764,6 +45124,15 @@
       "sub_type": "vehicle",
       "title": "威尔士自行车（welbike）",
       "name_en": "welbike",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/wellington-monument.md",
+      "type": "work",
+      "sub_type": "monument",
+      "title": "惠灵顿纪念碑（Wellington Monument）",
+      "name_en": "Wellington Monument",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

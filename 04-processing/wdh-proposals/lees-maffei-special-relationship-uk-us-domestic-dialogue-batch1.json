@@ -1,0 +1,492 @@
+{
+  "batch": "lees-maffei-special-relationship-uk-us-domestic-dialogue-batch1",
+  "source_ids": ["lees-maffei-special-relationship-uk-us-domestic-dialogue"],
+  "items": [
+    {
+      "slug": "transatlantic-domestic-dialogue",
+      "title_zh": "跨大西洋家居对话",
+      "name_en": "transatlantic domestic dialogue",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["transatlantic domestic dialogue", "UK-US transatlantic domestic dialogue", "跨大西洋家居对话"],
+      "location": "",
+      "description_zh": "Lees-Maffei 提出的核心概念：英国与美国的家居建议读物通过出版物长期相互影响、相互构成，形成一个延续数百年的跨大西洋「家居对话」。该对话以英语为共同语言，既包含美国建议文学从英国发展而来的过程，也包含美国化（Americanization/US-ization）对英国的反向影响。作者以 Bhabha 的 hybridity 描述这种殖民者与被殖民者文化交互中的协商，并强调其中存在不平等的权力关系。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Grace Lees-Maffei"},
+        {"field": "范围", "value": "英国—美国"},
+        {"field": "延续时间", "value": "数百年"},
+        {"field": "理论框架", "value": "Bhabha 的 hybridity；注意不平等的权力关系"}
+      ],
+      "context": "导论提出以英美建议文学研究跨国设计史（L11），结论把该互动概括为延续数百年的跨大西洋「家居对话」，并以 hybridity 加以解释（L119、L123）。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源在导论与结论反复界定该对话的内容、方向与理论框架，构成章节的核心论点。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "定义",
+          "span": "L11",
+          "quote": "US domestic advice developed through a transatlantic domestic dialogue with the UK, via published words about how homes should be designed, decorated and inhabited.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "相互构成",
+          "span": "L11",
+          "quote": "This literature, based on English as a shared language, has been mutually informative and mutually constitutive.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "史学论断",
+          "span": "L119",
+          "quote": "An insistence on national borders as borders for understanding domestic advice literature has obscured its role in mediating between nations and the development of a UK-US transatlantic ‘domestic dialogue’ of several centuries standing.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "理论解释",
+          "span": "L123",
+          "quote": "This domestic dialogue has seen the UK and the USA collaborating in the articulation of domestic ideals in a manner indicative of Bhabha's hybridity as occurring in the cultural interactions of the colonizer and colonized.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "concept/hybridity",
+          "note": "以 Bhabha 的 hybridity 作为解释该对话中殖民者与被殖民者文化交互的框架"
+        }
+      ]
+    },
+    {
+      "slug": "domestic-advice-literature",
+      "title_zh": "家居建议文献",
+      "name_en": "domestic advice literature",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["domestic advice literature", "domestic advice books", "家居建议文献", "家政建议读物"],
+      "location": "",
+      "description_zh": "指以礼仪、持家与家居装饰书籍中的文字和图像来呈现社会与物质家庭的文类，面向家庭读者，却不直接表达国族身份。Lees-Maffei 认为这类读物充满关于设计品、空间与服务消费的「real ideals」，会传达国家的倾向与身份，并把小家与国家这个大家联系起来。它既是民族身份形成的工具，也是跨大西洋影响流通的载体。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "礼仪、持家与家居装饰书籍中对社会与物质家庭的文字和图像呈现"},
+        {"field": "读者", "value": "家庭读者"},
+        {"field": "特点", "value": "不直接表达国族身份，却承载关于设计消费的「real ideals」"},
+        {"field": "功能", "value": "把家庭小家与国家大家联系起来，并作为民族身份形成的工具"}
+      ],
+      "context": "导论以该文类作为跨国设计史的案例，给出定义并说明其与国族身份、消费和中介的关系（L11、L15）。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出明确定义，并在导论与结论反复论述其作为民族身份与跨国影响载体的作用。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "定义",
+          "span": "L11",
+          "quote": "domestic advice literature – defined as textual and visual representations of the social and material home in etiquette, homemaking and home decoration books – a body of material intended for domestic readerships which does not explicitly communicate national identity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "内容",
+          "span": "L11",
+          "quote": "Domestic advice books are replete with ‘real ideals’ (Lees-Maffei 2013b) about the consumption of designed goods, spaces and services which communicate national tendencies and identities.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "文类功能",
+          "span": "L15",
+          "quote": "Domestic advice literature constitutes a semantically rich genre of discourse in which the conceptualization and realization of the physical home, its production, consumption and mediation, are bound up with larger homes: the home nation and the nation state.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "hybridity",
+      "title_zh": "混杂性（hybridity）",
+      "name_en": "hybridity",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["hybridity", "cultural hybridity", "混杂性", "杂糅"],
+      "location": "",
+      "description_zh": "后殖民理论中的概念。Bhabha 把它界定为殖民者与被殖民者之间的对话，而非中心与边缘的二元固定关系；Kraidy 进一步把它定义为跨文化与跨国传播实践在不平等权力互动中持续协商的空间。Lees-Maffei 强调，不能把 hybridity 浪漫化为跨文化沟通，因为相关国家常处于不平等权力关系中；混杂文本也嵌入其生产环境与地理所特有的政治。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Homi K. Bhabha（1994）"},
+        {"field": "另一定义", "value": "Marwan Kraidy（2002、2005）：跨文化与跨国传播实践在不平等的权力互动中持续协商的空间"},
+        {"field": "关键限定", "value": "混杂性与支配并不互斥，相关国家常处于不平等权力关系中"},
+        {"field": "文本层面", "value": "混杂文本嵌入其生产环境与地理所特有的政治"}
+      ],
+      "context": "导论以 Bhabha 与 Kraidy 界定 hybridity，并警告不能忽略权力不对称（L7、L9）；讨论 Walsh 的殖民印度研究时再次用它说明混杂文本的政治性（L108）。",
+      "controversy": "作者提醒，把 hybridity 庆祝为跨国或多元文化沟通时，必须承认相关国家之间的不平等权力关系。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出 Bhabha 与 Kraidy 的两种定义，并在两处展开其政治限定，构成实质概念陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "Bhabha 的定义",
+          "span": "L7",
+          "quote": "Homi K. Bhabha’s (1994) postcolonial notion of ‘hybridity’ as a dialogue between colonizer and colonized, rather than a binaristic and inflexible relation of centre and margin.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "Kraidy 的定义",
+          "span": "L7",
+          "quote": "Marwan Kraidy (2002; 2005) has defined ‘hybridity as a space where intercultural and international communication practices are continuously negotiated in interactions of differential power’ (2002: 317).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "权力限定",
+          "span": "L7-L9",
+          "quote": "A tendency to celebrate cultural hybridity as a form of transnational or multicultural communication needs to recognize that the implicated nations are often engaged in unequal power relations.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "文本政治",
+          "span": "L108",
+          "quote": "hybridity is not a practice of collaboration that transcends political specificities; rather hybrid texts embed politics specific to the circumstances and geography of their production.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "transnational-design-history",
+      "title_zh": "跨国设计史",
+      "name_en": "transnational design history",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["transnational design history", "跨国设计史", "跨域设计史"],
+      "location": "",
+      "description_zh": "Lees-Maffei 主张的「第三条路」：设计史不应被民族国家边界束缚，而应考察一个以上国家及其相互关系，以更好揭示设计的历史。她认为设计史学者应更多从事跨国研究、超国家区域研究与比较研究，以反映设计被构想、生产、中介与消费的方式。这种方法允许多元视角，避免把某国影响写成普遍化论断，而是在历史语境中具体分析跨国影响。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Grace Lees-Maffei"},
+        {"field": "定义", "value": "承认设计不受民族国家边界限制，并考察一个以上国家及其相互关系"},
+        {"field": "方法", "value": "跨国研究、超国家区域研究、比较研究"},
+        {"field": "目标", "value": "在历史语境中具体分析跨国影响，避免普遍化论断"}
+      ],
+      "context": "导论提出「第三条路」（L3）并呼吁更多跨国与比较研究（L5）；结论总结其优于默认的国别研究（L125）。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确命名、定义并论证这一研究路径，且在导论与结论重复陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "定义",
+          "span": "L3",
+          "quote": "There is a third way: transnational design history, meaning design history which recognizes that design is not bounded by the borders of nation states, and that it is necessary to examine more than one nation and the relationships between nations to better reveal the histories of design.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "方法主张",
+          "span": "L5",
+          "quote": "design historians should more often undertake the greater work involved in transnational studies, supra-national regional studies (studies of more than one nation within a defined region) and/or comparative studies, in order to better reflect the ways in which design is, and has been, conceived, produced, mediated and consumed.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "史学意义",
+          "span": "L125",
+          "quote": "Transnational design history allows for multiple viewpoints which, rather than leading to universalizing statements about a nation's (in this case the US) influence in the world, instead allow for a specific analysis of transnational influence in historical context",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/design-history",
+          "note": "作为设计史学科内部的一种跨域研究路径"
+        }
+      ]
+    },
+    {
+      "slug": "emily-post",
+      "title_zh": "艾米莉·波斯特",
+      "name_en": "Emily Post",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["Emily Post", "艾米莉·波斯特"],
+      "location": "",
+      "description_zh": "美国礼仪与家居建议作家，被作者称为美国最重要的建议作家。她不断修改《Etiquette》以跟上美国社会的非正式化；其关于节省步行的厨房设计建议受到 Christine Frederick 的影响。后来 Mary 与 Russel Wright 在《Guide to Easier Living》中批评她代表英国式礼仪，不符合 20 世纪中期美国人更轻松、非正式的需求。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国礼仪与家居建议作家"},
+        {"field": "代表作", "value": "Etiquette（1922；1927）"},
+        {"field": "受影响", "value": "Christine Frederick 的节省步行与厨房安排建议"},
+        {"field": "受到批评", "value": "Mary 与 Russel Wright 指其盎格鲁中心、过于正式"}
+      ],
+      "context": "论及美国礼仪的非正式化（L90）、 Christine Frederick 的跨大西洋影响（L73）与英美同时出版（L71）时反复出现。",
+      "controversy": "Mary 与 Russel Wright 认为她不是美国礼仪的裁决者，而是英国式礼仪的鼓吹者，不符合战后美国人更轻松的需求。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源称其为美国最重要的建议作家，并具体陈述其修订策略、受 Frederick 影响及被 Wright 夫妇批评。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "身份",
+          "span": "L90",
+          "quote": "The pre-eminent US advice writer, Emily Post, continually adapted her advice to keep pace with the informalization of US society",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "受到批评",
+          "span": "L90",
+          "quote": "she was later ridiculed by authors of ‘the new hospitality’, Mary and Russel Wright (Wright and Wright 1954 [1950]), who saw her not as the arbiter of US etiquette, but rather as a proselytizer for English manners at odds with the ‘easier’, more informal needs of mid-century US citizens",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "受弗雷德里克影响",
+          "span": "L73",
+          "quote": "Frederick also influenced leading US etiquette writer Emily Post in her recommendations about designing domestic spaces with a view to ‘saving steps’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "跨大西洋出版",
+          "span": "L71",
+          "quote": "many titles – including for example US doyenne of manners Emily Post’s Etiquette (1922; 1927) and British writer Shirley Conran’s Superwoman (1975) – were published more or less simultaneously in the UK and USA",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "author_of",
+          "target": "publication/etiquette",
+          "note": "Emily Post 所著礼仪指南"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "person/christine-frederick",
+          "note": "其节省步行的厨房设计建议受弗雷德里克影响"
+        }
+      ]
+    },
+    {
+      "slug": "etiquette",
+      "title_zh": "《Etiquette》（礼仪指南）",
+      "name_en": "Etiquette",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Etiquette", "Etiquette in Society, in Business, in Politics and at Home", "The Blue Book of Social Usage", "《礼仪指南》"],
+      "location": "New York",
+      "description_zh": "Emily Post 的礼仪指南，1922 年初版，1927 年以《Etiquette, 'The Blue Book of Social Usage'》再版。该书与英国作家 Shirley Conran 的《Superwoman》等书在英美几乎同时出版，体现跨大西洋出版与互文。Post 在每次修订中调整建议；该书后被 Mary 与 Russel Wright 批评为盎格鲁中心、不适合战后美国人的非正式生活。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Emily Post"},
+        {"field": "初版", "value": "1922"},
+        {"field": "修订版", "value": "1927，副题 The Blue Book of Social Usage"},
+        {"field": "出版者", "value": "Funk & Wagnalls（New York）"},
+        {"field": "性质", "value": "美国礼仪指南"}
+      ],
+      "context": "作为英美同时出版与跨大西洋互文的例子（L71），其修订与后续批评见 L90、L123。",
+      "controversy": "Mary 与 Russel Wright 批评其盎格鲁中心，认为不符合 20 世纪中期美国人的非正式需求。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出书名、年代、出版者，并多次论述其跨大西洋出版、修订与被批评的情况。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "书名",
+          "span": "L265",
+          "quote": "Etiquette in Society, in Business, in Politics and at Home",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "出版者",
+          "span": "L265",
+          "quote": "New York: Funk & Wagnalls.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "修订版副题",
+          "span": "L267",
+          "quote": "Etiquette, ‘The Blue Book of Social Usage’",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "跨大西洋出版",
+          "span": "L71",
+          "quote": "many titles – including for example US doyenne of manners Emily Post’s Etiquette (1922; 1927) and British writer Shirley Conran’s Superwoman (1975) – were published more or less simultaneously in the UK and USA",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "修订动因",
+          "span": "L90",
+          "quote": "from the first revision of her book Etiquette which responded to the influence of competing advice writer Lillian Eichler",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "受到批评",
+          "span": "L123",
+          "quote": "the Anglo-centrism of one landmark US advice book (Post 1922; 1927) has been critiqued in another (Wright and Wright 1954 [1950])",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/emily-post",
+          "note": "Emily Post 所著"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/domestic-advice-literature",
+          "note": "属于礼仪与家居建议文类的代表作"
+        }
+      ]
+    },
+    {
+      "slug": "guide-to-easier-living",
+      "title_zh": "《Guide to Easier Living》（轻松生活指南）",
+      "name_en": "Guide to Easier Living",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Guide to Easier Living", "《轻松生活指南》"],
+      "location": "New York",
+      "description_zh": "Mary 与 Russel Wright 合著的家居建议书，1950 年初版、1954 年修订。作者称其为战后美国非正式「美式」家庭待客发展的里程碑，书中建议包括以「Kitchen Buffet」待客、把餐后清理变成晚间娱乐的一部分。该书也批评 Emily Post 的《Etiquette》盎格鲁中心，代表更轻松的美式家居方式。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Mary Wright 与 Russel Wright"},
+        {"field": "初版", "value": "1950"},
+        {"field": "修订版", "value": "1954"},
+        {"field": "出版者", "value": "Simon and Schuster（New York）"},
+        {"field": "主张", "value": "非正式的「美式」家庭待客与轻松生活"}
+      ],
+      "context": "论及 Emily Post 被批评（L90）、战后美式非正式待客（L90）与跨大西洋建议书的互相批评（L123）时出现。",
+      "controversy": "该书把 Emily Post 视为英国式礼仪的鼓吹者，与战后美国人更轻松的需求相悖。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源称其为战后美式非正式待客的里程碑，并具体举出其待客与清理建议及对 Post 的批评。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "书目",
+          "span": "L311",
+          "quote": "Wright, M. and R. Wright. 1954 [1950]. Guide to Easier Living, new revised edition. New York: Simon and Schuster.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "历史地位",
+          "span": "L90",
+          "quote": "The Wrights’ own Guide to Easier Living (1954 [1950]) was a landmark text in the development of informal ‘American’ home entertaining in the post-World War II period.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "待客建议",
+          "span": "L90",
+          "quote": "their recommendations that cleaning up after a meal can be part of the evening’s entertainment",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "对 Post 的批评",
+          "span": "L123",
+          "quote": "the Anglo-centrism of one landmark US advice book (Post 1922; 1927) has been critiqued in another (Wright and Wright 1954 [1950])",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/russel-wright",
+          "note": "与 Mary Wright 合著"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/domestic-advice-literature",
+          "note": "属于家居建议文类，主张非正式的美式待客"
+        }
+      ]
+    },
+    {
+      "slug": "middle-class-culture-in-the-nineteenth-century",
+      "title_zh": "《Middle Class Culture in the Nineteenth Century: America, Australia and Britain》（2003）",
+      "name_en": "Middle-Class Culture in the Nineteenth Century: America, Australia and Britain",
+      "type": "publication",
+      "sub_type": "monograph",
+      "aliases": ["Middle Class Culture in the Nineteenth Century", "Middle-Class Culture in the Nineteenth Century", "《十九世纪中产文化》"],
+      "location": "Basingstoke",
+      "description_zh": "Linda Young 2003 年的跨国研究，比较 19 世纪美国、澳大利亚与英国的中产文化。她认为三国商品的相似性说明存在对特定物品的共同需求，这些物品表达并促成了中产阶级的体面（gentility）价值观与行为。她提出，跨国视野下的国际中产文化既非「英国的」「美国的」也非「澳大利亚的」，而是「大」不列颠的特征；并以桌布为例说明体面文化在全球殖民地的成败。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Linda Young"},
+        {"field": "出版", "value": "2003"},
+        {"field": "出版者", "value": "Palgrave Macmillan（Basingstoke）"},
+        {"field": "比较对象", "value": "美国、澳大利亚、英国"},
+        {"field": "核心概念", "value": "middle-class gentility；「Greater」Britain"}
+      ],
+      "context": "“Broadening Horizons”一节以 Young 的研究说明跨大西洋与殖民语境中的中产消费文化（L102）。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出书目信息，并具体陈述其比较对象、核心论点与桌布案例。"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "书目",
+          "span": "L313",
+          "quote": "Young, L. 2003. Middle-Class Culture in the Nineteenth Century: America, Australia and Britain. Basingstoke: Palgrave Macmillan.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "核心论点",
+          "span": "L102",
+          "quote": "Young regards the similarity of goods in Australia, Britain and the USA as evidence of a ‘demand for certain kinds of items which both enabled and expressed a common pattern of values, behaviours and beliefs: middle-class gentility’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "Greater Britain",
+          "span": "L102",
+          "quote": "In the larger focus of transnationalism, the culture of the international middle class was neither “British”, “American” nor “Australian” but characteristic of “Greater” Britain",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-special-relationship-uk-us-domestic-dialogue",
+          "field": "桌布案例",
+          "span": "L102",
+          "quote": "The absence of a fresh tablecloth on the frontier table would indicate despairing failure in the project to re-create the genteel habitus. Wherever the tablecloth was victorious, the success of genteel culture was proved across the globe",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_subject",
+          "target": "concept/transatlantic-domestic-dialogue",
+          "note": "以英美澳共享的中产消费模式论证跨大西洋文化联系"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "batch": "julier-from-visual-culture-to-design-culture-batch1",
+  "source_ids": ["julier-from-visual-culture-to-design-culture"],
+  "items": [
+    {
+      "slug": "visual-culture",
+      "title_zh": "视觉文化（学科）",
+      "name_en": "Visual Culture",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["visual culture", "视觉文化", "Visual Culture", "视觉文化研究"],
+      "location": "",
+      "description_zh": "视觉文化是1990年代在欧洲与美洲大学中确立的学术领域，其前身可追溯至1970年代的“新艺术史”，并受文化研究、流行文化研究、媒介研究与设计史推动。它把设计连同美术、摄影、电影、电视与广告纳入研究范围，核心关切是观看者与被观看物之间的关系。Julier 认为，这种以图像为中心、以静态对象为主、并把观看者与被观看物二分的取向，使它难以处理当代设计在社会中的文化角色。",
+      "description_en": "",
+      "body": [
+        {"field": "学科确立", "value": "1990年代在欧洲与美洲大学中确立"},
+        {"field": "前身", "value": "1970年代的“新艺术史”，并受文化研究、流行文化研究、媒介研究与设计史推动"},
+        {"field": "研究范围", "value": "设计、美术、摄影、电影、电视、广告等视觉形式"},
+        {"field": "核心问题", "value": "观看者与被观看物之间的关系"},
+        {"field": "主要局限", "value": "图像中心、以静态对象为主、把观看者与被观看物二分"}
+      ],
+      "context": "文章第一节“The Periodization and Scope of Visual Culture”界定视觉文化的学科形成、范围与时期化方式，并在随后各节展开其对设计研究的局限。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅界定视觉文化的学科范围、时期化与对设计研究的局限，并作为全文批判对象"},
+      "claims": [
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "学科确立",
+          "span": "L5",
+          "quote": "The past ten years of academia have seen the establishment of Visual Culture, Material Culture and, most recently, Design Culture as scholarly disciplines.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "学科确立",
+          "span": "L7",
+          "quote": "Visual Culture is now firmly established as an academic discipline in universities across Europe and the Americas.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "研究范围",
+          "span": "L7",
+          "quote": "While differing in their approaches, Visual Culture authors generally include design alongside fine art, photography, film, TV, and advertising within their scope.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "前身",
+          "span": "L7",
+          "quote": "This project was instigated in the 1970s within the then-called “New Art History.”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "核心问题",
+          "span": "L7",
+          "quote": "As the academic discipline of Visual Culture emerged through the 1990s, its central concern was the investigation of the relationship between the viewer and the viewed.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "对设计的局限",
+          "span": "L7",
+          "quote": "Nonetheless, despite this apparent openness, this article contends that the methods of Visual Culture have limited use for developing an understanding of the cultural role of contemporary design in society.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "时期化",
+          "span": "L15",
+          "quote": "One is that the visual has come to be the dominant cognitive and representational form of modernity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "分析单位",
+          "span": "L27",
+          "quote": "The dominant transaction of interest is between singularized object and individual viewer, between produced object and consuming subject.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "观看者位置",
+          "span": "L33",
+          "quote": "This ocularcentricism in Visual Culture studies therefore renders the viewer almost inanimate in relation to the viewed.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "静态对象偏向",
+          "span": "L33",
+          "quote": "Furthermore, to date, the traditional objects of interest to scholars of Visual Culture have predominantly been static forms.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "predecessor_of", "target": "concept/design-culture", "note": "Julier 主张以设计文化的概念取代视觉文化，视后者为前身与批判对象"},
+        {"predicate": "influenced_by", "target": "concept/design-history", "note": "视觉文化在1970年代新艺术史中兴起，其开放性也受设计史等领域的推动"}
+      ]
+    },
+    {
+      "slug": "design-culture-model",
+      "title_zh": "设计文化的分析模型（Domains of Design Culture）",
+      "name_en": "Domains of Design Culture",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["Domains of Design Culture", "设计文化诸领域", "设计文化分析模型", "design culture model"],
+      "location": "",
+      "description_zh": "Julier 在批判视觉文化之后提出的设计文化研究框架。早期版本把设计师、生产与消费三个领域同设计物、图像或空间联系起来；修订版（Diagram 2“Domains of Design Culture”）以价值、流通与实践三个域组织分析，强调设计物应被关系性地置于其他物、过程与系统之中，并使研究兼具分析性与生成性。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Guy Julier"},
+        {"field": "构成域", "value": "价值（Value）、流通（Circulation）、实践（Practice）"},
+        {"field": "早期框架", "value": "设计师、生产、消费三个领域与设计物、图像或空间的关系"},
+        {"field": "目标", "value": "使设计文化研究兼具分析性与生成性"}
+      ],
+      "context": "出自“A Model for Studying Design Culture”一节及 Diagram 2 的说明，作者在批评视觉文化之后提出修订版概念框架。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节及图示提出并逐项解释设计文化的分析框架，是全文的研究模型主张"},
+      "claims": [
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "早期节点框架",
+          "span": "L111",
+          "quote": "I have previously presented Design Culture as engaging the interrelationships of the domains of designers, production, and consumption with the design object, image, or space.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "修订框架",
+          "span": "L122",
+          "quote": "I present diagrammatically, with each element subsequently discussed, a revised conceptual framework for Design Culture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "价值域",
+          "span": "L124",
+          "quote": "The designer's role is in the creation of value.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "流通域",
+          "span": "L126",
+          "quote": "A range of straightforward elements underpin and shape the productive processes of design culture, including available technologies, environmental, and human factors.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "实践域",
+          "span": "L128",
+          "quote": "The engagement of design products, processes, and systems in everyday life is not merely a function of consumer culture in its traditional sense.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "实践与消费",
+          "span": "L128",
+          "quote": "Consumption, therefore, is a part of practice.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "concept/design-culture", "note": "该框架以设计文化概念为研究对象与基础"},
+        {"predicate": "influenced_by", "target": "concept/design-history", "note": "模型试图综合设计史、设计研究与物质文化研究的方法，打破设计史与设计研究之间的僵局"}
+      ]
+    },
+    {
+      "slug": "designscape",
+      "title_zh": "设计景观（designscape）",
+      "name_en": "designscape",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["designscape", "设计景观"],
+      "location": "",
+      "description_zh": "Julier 用来描述设计文化中文化信息网络化再生产的术语。价值创造的关键在于“产品节点”的复制，即文化信息经过一系列平台与时刻的过滤；为这种文化信息的网络化再生产建立多重坐标，便可称为“设计景观”。它属于设计文化分析模型中的价值域。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Guy Julier"},
+        {"field": "所属域", "value": "价值（Value）"},
+        {"field": "相关概念", "value": "产品节点（product nodes）"},
+        {"field": "所指", "value": "文化信息经多重平台与时刻网络化再生产所形成的多重坐标"}
+      ],
+      "context": "出现在“A Model for Studying Design Culture”一节的“Value”段，用于概括设计文化中文化信息的网络化再生产。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以定义句提出“designscape”并说明其与产品节点、价值创造的关系"},
+      "claims": [
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "相关概念",
+          "span": "L124",
+          "quote": "A key feature of this value creation is the reproduction of “product nodes,” whereby cultural information is filtered through a range of platforms and moments.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "定义",
+          "span": "L124",
+          "quote": "The establishment of multiple coordinates for the networked reproduction of this cultural information might be termed a “designscape.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "价值创造",
+          "span": "L124",
+          "quote": "Creative action may indeed originate, position, and differentiate, product forms and “product nodes” to increase value.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "cultura-di-progetto",
+      "title_zh": "设计规划文化（cultura di progetto）",
+      "name_en": "cultura di progetto",
+      "type": "term",
+      "sub_type": "other",
+      "aliases": ["cultura di progetto", "设计规划文化", "设计项目文化"],
+      "location": "",
+      "description_zh": "Julier 引用的意大利语表述，用以说明“设计文化作为过程”的用法。其中“progetto”不仅指设计中的形式赋予，而涵盖执行设计的整体：从与客户构思和协商物件、工作室组织，到设计产出及其实现；并关注界定和框定设计物的、往往为口头的协商系统。",
+      "description_en": "",
+      "body": [
+        {"field": "语言", "value": "意大利语"},
+        {"field": "对应用法", "value": "设计文化作为过程"},
+        {"field": "progetto 的范围", "value": "从构思、与客户协商、工作室组织到产出与实现"},
+        {"field": "关注点", "value": "界定和框定设计物的（常为口头的）协商系统"}
+      ],
+      "context": "出现在“Towards Design Culture”一节“Design Culture as process”段，作者以该意大利语表述说明设计文化的过程性用法。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段解释该意大利语术语的含义及其与设计文化过程用法的关系"},
+      "claims": [
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "术语来源",
+          "span": "L81",
+          "quote": "A close term that throws light on this is the Italian usage of “cultura di progetto.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "progetto 的范围",
+          "span": "L81",
+          "quote": "The word “progetto” implies something broader than simply the form-giving within design, but extends to the totality of carrying out design; for example, from conceiving and negotiating artifacts with clients, to studio organization, to the output of the design and to its realization.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "关注点",
+          "span": "L81",
+          "quote": "Within all these there is an implied interest in the systems of negotiation—often verbal—that conspire to define and frame design artifacts.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "design-culture-as-agency",
+      "title_zh": "作为能动性的设计文化",
+      "name_en": "Design Culture as Agency",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["Design Culture as agency", "设计文化作为能动性", "设计文化的能动性用法"],
+      "location": "",
+      "description_zh": "Julier 归纳的“设计文化”五种用法之一。它把设计文化从组织争取市场位置的态度标记，转为改革设计目标、实践与效果、以带来更直接社会与环境效益的尝试；语境被视为可改变的环境而非既定条件，设计实践因此被要求“encultured”并追求更高的道德立场。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Guy Julier"},
+        {"field": "类型", "value": "设计文化的五种用法之一"},
+        {"field": "目标", "value": "改革设计的目标、实践与效果，带来社会与环境效益"},
+        {"field": "语境观", "value": "语境是可改变的环境，而非既定条件"}
+      ],
+      "context": "出自“Towards Design Culture”一节对“design culture”主要用法的列举，“Design Culture as agency”为该节第五种用法。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以独立段落界定“设计文化作为能动性”的用法、目标与语境观"},
+      "claims": [
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "定义",
+          "span": "L97",
+          "quote": "If the term can be used as an attitudinal marker of an organization to maximize its market position, this may also be appropriated into attempts to reform the aims, practices, and effects of design toward greater and more direct social and environmental benefit.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "语境观",
+          "span": "L97",
+          "quote": "Therefore, it takes context as circumstance but not as a given: the world can be changed through a new kind of design culture.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "道德诉求",
+          "span": "L97",
+          "quote": "But it does imply the notion of a design practice that is “encultured” in the sense that it strives for a higher moral ground.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/design-culture", "note": "该用法是 Julier 所列设计文化五种含义之一"}
+      ]
+    },
+    {
+      "slug": "guy-julier",
+      "title_zh": "盖伊·朱利尔",
+      "name_en": "Guy Julier",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Guy Julier", "盖伊·朱利尔", "朱利尔"],
+      "location": "",
+      "description_zh": "设计史学者，本文《From Visual Culture to Design Culture》的作者。他自述作为设计史学者，主张超越视觉文化、推进 Victor Margolin 关于设计与文化研究的倡议，并把设计文化理解为设计师、生产、消费与设计物、图像或空间之间的关系；他也在文中提出设计文化的分析模型与“设计景观”等术语。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计史学者"},
+        {"field": "著作", "value": "《From Visual Culture to Design Culture》"},
+        {"field": "学术主张", "value": "超越视觉文化，推进设计文化研究"},
+        {"field": "理论贡献", "value": "设计文化的分析模型、“设计景观”术语"}
+      ],
+      "context": "本文作者；文中以第一人称说明其从视觉文化转向设计文化的研究纲领，并在模型一节回顾自己先前提出的设计文化框架。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源为作者本人文章，文中以第一人称陈述其学术身份、研究纲领与理论贡献"},
+      "claims": [
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "研究纲领",
+          "span": "L7",
+          "quote": "In essence, my ambition is to move beyond Visual Culture and consider the conditions of, and the procedures for, Design Culture that take Margolin's proposition a step or two further.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "理论框架",
+          "span": "L111",
+          "quote": "I have previously presented Design Culture as engaging the interrelationships of the domains of designers, production, and consumption with the design object, image, or space.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-from-visual-culture-to-design-culture",
+          "field": "身份",
+          "span": "L111",
+          "quote": "In essence, I was, as an erstwhile design historian and in agreement with Margolin,",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposer_of", "target": "concept/design-culture", "note": "Julier 是本文中设计文化概念的主要阐述者"},
+        {"predicate": "proposer_of", "target": "term/designscape", "note": "Julier 在价值域中提出“设计景观”这一术语"}
+      ]
+    }
+  ]
+}

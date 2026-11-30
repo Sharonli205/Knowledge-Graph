@@ -1,0 +1,7 @@
+# 证据：informalization
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-informalization-001 | units/concept/informalization | 与合理化的区别 | lees-maffei-hospitality-and-home | L44 | Distinct from the solutions produced by followers of Frederick's New Housekeeping, were a range of solutions dependent not upon rationalization, but rather upon the informalization of domestic practices. | source_claim | article_lees-maffei-hospitality-and-home | — |
+| evd-informalization-002 | units/concept/informalization | 待客中的表现 | lees-maffei-hospitality-and-home | L74 | Aspirations to informality are particularly highlighted in the act of home entertaining, which not only requires a considerable effort on the part of the hostess and/or host, but also demands that such effort be concealed or denied, for the avoidance of embarrassment | source_claim | article_lees-maffei-hospitality-and-home | — |
+| evd-informalization-003 | units/concept/informalization | 理论机制 | lees-maffei-hospitality-and-home | L74 | Wouters' argument that informal interactions require more internalized labor for the individual, discussed at the start of this chapter, has a parallel in the extent to which informal patterns of home entertaining have not diminished the work of the hostess and/or host, but rather forced it into hiding, under the pretense of nonchalant ease. | interpretive_claim | article_lees-maffei-hospitality-and-home | — |

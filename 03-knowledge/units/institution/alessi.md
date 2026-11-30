@@ -47,4 +47,15 @@ links: []
 
 **与concept**
 - `instantiates`（出）：[设计师文化](../concept/designer-culture.md)。来源称 Alessi 自觉靠拢“设计师文化”的商业面相
+- `exemplified_by`（入）：[弹性专业化（flexible specialization）](../concept/flexible-specialization.md)。Alessi 的多品种、小批量与中等规模生产被视为弹性专业化的典型
+- `exemplified_by`（入）：[国际路线（Linea Internazionale）](../concept/linea-internazionale.md)。Alessi 的国际设计师团队与海外市场被视为 Linea Internazionale 的例证
+
+**与term**
+- `exemplified_by`（入）：[意大利性（italianità）](../term/italianita.md)。Alessi 以家族、工艺传统与设计史叙事自我呈现为 quintessentially Italian
+
+**与person**
+- `leader_of`（入）：[阿尔贝托·阿莱西·安吉尼（Alberto Alessi Anghini）](../person/alberto-alessi.md)。1970 年起与兄弟 Michele 共同担任总经理
+
+**与work**
+- `created_by`（入）：[Family Follows Fiction（产品系列）](../work/family-follows-fiction.md)。Alessi 推出的塑料产品系列
 

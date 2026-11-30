@@ -916,6 +916,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/aesthetic-consent.md",
+      "label": "审美同意（aesthetic consent）",
+      "type": "concept"
+    },
+    {
       "id": "concept/aesthetic-of-cleanliness.md",
       "label": "清洁美学（aesthetic of cleanliness）",
       "type": "concept"
@@ -1098,6 +1103,11 @@
     {
       "id": "concept/authenticity.md",
       "label": "本真性（authenticity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/authorised-heritage-discourse.md",
+      "label": "权威遗产话语（AHD）（Authorised Heritage Discourse）",
       "type": "concept"
     },
     {
@@ -1496,6 +1506,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/critical-heritage-studies.md",
+      "label": "批判遗产研究（Critical Heritage Studies）",
+      "type": "concept"
+    },
+    {
       "id": "concept/critical-regionalism.md",
       "label": "批判性地域主义（Critical Regionalism）",
       "type": "concept"
@@ -1606,6 +1621,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/design-culture-as-agency.md",
+      "label": "作为能动性的设计文化（Design Culture as Agency）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-culture-model.md",
+      "label": "设计文化的分析模型（Domains of Design Culture）",
+      "type": "concept"
+    },
+    {
       "id": "concept/design-culture.md",
       "label": "设计文化（design culture）",
       "type": "concept"
@@ -1683,6 +1708,11 @@
     {
       "id": "concept/division-of-labour.md",
       "label": "劳动分工（division-of-labour）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/domestic-advice-literature.md",
+      "label": "家政建议文献（Domestic advice literature）",
       "type": "concept"
     },
     {
@@ -1858,6 +1888,11 @@
     {
       "id": "concept/flexible-manufacturing.md",
       "label": "灵活制造（flexible manufacturing）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/flexible-specialization.md",
+      "label": "弹性专业化（flexible specialization）",
       "type": "concept"
     },
     {
@@ -2071,6 +2106,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/hybridity.md",
+      "label": "混杂性（hybridity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/imperial-archive.md",
       "label": "帝国档案（imperial archive）",
       "type": "concept"
@@ -2141,6 +2181,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/informalization.md",
+      "label": "非正式化（Informalization）",
+      "type": "concept"
+    },
+    {
       "id": "concept/information-industries.md",
       "label": "信息产业转向（information industries）",
       "type": "concept"
@@ -2178,6 +2223,11 @@
     {
       "id": "concept/islamic-attitudes-toward-images.md",
       "label": "早期伊斯兰的图像态度（Early Islamic Attitudes toward Images）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/italian-design-historiography.md",
+      "label": "意大利设计史学（Italian design historiography）",
       "type": "concept"
     },
     {
@@ -2243,6 +2293,11 @@
     {
       "id": "concept/life-building.md",
       "label": "生活建设（жизнестроительство）（life-building）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/linea-internazionale.md",
+      "label": "国际路线（Linea Internazionale）",
       "type": "concept"
     },
     {
@@ -3281,8 +3336,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/transatlantic-domestic-dialogue.md",
+      "label": "跨大西洋家居对话（transatlantic domestic dialogue）",
+      "type": "concept"
+    },
+    {
       "id": "concept/transnational-beauty-imagery.md",
       "label": "跨国美容图像（Transnational Beauty Imagery）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/transnational-design-history.md",
+      "label": "跨国设计史（transnational design history）",
       "type": "concept"
     },
     {
@@ -3336,6 +3401,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/urban-designscapes.md",
+      "label": "城市设计景观（urban designscapes）",
+      "type": "concept"
+    },
+    {
       "id": "concept/useful-work-and-useless-toil.md",
       "label": "有用劳动与无用苦役之分（useful work versus useless toil）",
       "type": "concept"
@@ -3361,6 +3431,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/utility-scheme.md",
+      "label": "Utility 计划（Utility scheme）",
+      "type": "concept"
+    },
+    {
       "id": "concept/value-and-values.md",
       "label": "价值与价值观念（value and values）",
       "type": "concept"
@@ -3383,6 +3458,11 @@
     {
       "id": "concept/visual-book.md",
       "label": "利西茨基的“视觉书籍”概念（Lissitzky's concept of the visual book）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/visual-culture.md",
+      "label": "视觉文化（学科）（Visual Culture）",
       "type": "concept"
     },
     {
@@ -4571,6 +4651,11 @@
       "type": "event"
     },
     {
+      "id": "event/heritage-debate.md",
+      "label": "遗产论战（heritage debate）",
+      "type": "event"
+    },
+    {
       "id": "event/house-of-german-turkish-friendship-competition.md",
       "label": "德土友谊之家设计竞赛（1916）（House of German–Turkish Friendship Competition, 1916）",
       "type": "event"
@@ -5116,6 +5201,11 @@
       "type": "event"
     },
     {
+      "id": "event/tea-and-coffee-piazza.md",
+      "label": "茶与咖啡广场（Tea and Coffee Piazza）",
+      "type": "event"
+    },
+    {
       "id": "event/tenth-state-exhibition.md",
       "label": "第十国家展览（Tenth State Exhibition）",
       "type": "event"
@@ -5299,6 +5389,11 @@
       "id": "event/zero-ten-exhibition-1915.md",
       "label": "0.10：最后一届未来主义绘画展（The Last Futurist Exhibition of Paintings: 0.10）",
       "type": "event"
+    },
+    {
+      "id": "family/alessi-family.md",
+      "label": "阿莱西家族（Alessi family）",
+      "type": "family"
     },
     {
       "id": "family/didot-family.md",
@@ -5561,6 +5656,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/association-of-critical-heritage-studies.md",
+      "label": "批判遗产研究协会（Association of Critical Heritage Studies）",
+      "type": "institution"
+    },
+    {
       "id": "institution/association-of-jewish-commercial-artists.md",
       "label": "犹太人商业艺术家联盟（association-of-jewish-commercial-artists）",
       "type": "institution"
@@ -5628,6 +5728,11 @@
     {
       "id": "institution/banu-musa.md",
       "label": "巴努·穆萨兄弟（banu-musa）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/barcelona-centre-of-design.md",
+      "label": "巴塞罗那设计中心（Barcelona Centre of Design）",
       "type": "institution"
     },
     {
@@ -9511,6 +9616,11 @@
       "type": "person"
     },
     {
+      "id": "person/alberto-alessi.md",
+      "label": "阿尔贝托·阿莱西·安吉尼（Alberto Alessi Anghini）",
+      "type": "person"
+    },
+    {
       "id": "person/alberto-rosselli.md",
       "label": "阿尔贝托·罗塞利（Alberto Rosselli）",
       "type": "person"
@@ -10921,6 +11031,11 @@
       "type": "person"
     },
     {
+      "id": "person/emily-post.md",
+      "label": "艾米莉·波斯特（Emily Post）",
+      "type": "person"
+    },
+    {
       "id": "person/emma-woffenden.md",
       "label": "艾玛·沃芬登（Emma Woffenden）",
       "type": "person"
@@ -11753,6 +11868,11 @@
     {
       "id": "person/gustavus-swift.md",
       "label": "古斯塔夫斯·斯威夫特（Gustavus Swift）",
+      "type": "person"
+    },
+    {
+      "id": "person/guy-julier.md",
+      "label": "盖伊·朱利尔（Guy Julier）",
       "type": "person"
     },
     {
@@ -13706,6 +13826,11 @@
       "type": "person"
     },
     {
+      "id": "person/martha-stewart.md",
+      "label": "玛莎·斯图尔特（Martha Stewart）",
+      "type": "person"
+    },
+    {
       "id": "person/martin-luther.md",
       "label": "马丁·路德（Martin Luther）",
       "type": "person"
@@ -14518,6 +14643,11 @@
     {
       "id": "person/peter-muller-munk.md",
       "label": "彼特·穆勒-芒克（Peter Müller-Munk）",
+      "type": "person"
+    },
+    {
+      "id": "person/peter-saville.md",
+      "label": "彼得·萨维尔（Peter Saville）",
       "type": "person"
     },
     {
@@ -16521,6 +16651,11 @@
       "type": "place"
     },
     {
+      "id": "place/hull.md",
+      "label": "赫尔（Hull）",
+      "type": "place"
+    },
+    {
       "id": "place/hyde-park.md",
       "label": "海德公园（hyde-park）",
       "type": "place"
@@ -16623,6 +16758,11 @@
     {
       "id": "place/longquan.md",
       "label": "龙泉（Longquan）",
+      "type": "place"
+    },
+    {
+      "id": "place/manchester.md",
+      "label": "曼彻斯特（Manchester）",
       "type": "place"
     },
     {
@@ -18876,6 +19016,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/design-and-heritage-construction-of-identity-and-belonging.md",
+      "label": "《设计与遗产：认同与归属的建构》（Design and Heritage: The Construction of Identity and Belonging）",
+      "type": "publication"
+    },
+    {
       "id": "publication/deutsche-gewerbekunst.md",
       "label": "《德国实用艺术》（Deutsche Gewerbekunst）",
       "type": "publication"
@@ -19006,6 +19151,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/etiquette.md",
+      "label": "《Etiquette》（礼仪指南）",
+      "type": "publication"
+    },
+    {
       "id": "publication/export-craft-reference-materials-1946.md",
       "label": "《出口工业工艺品参考资料》（1946）（Reference Materials for Industrial Craft Products Suitable for Export (1946)）",
       "type": "publication"
@@ -19078,6 +19228,11 @@
     {
       "id": "publication/graviura-i-kniga.md",
       "label": "《版画与书籍》杂志（Gravyura i kniga）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/guide-to-easier-living.md",
+      "label": "《轻松生活指南》（Guide to Easier Living）",
       "type": "publication"
     },
     {
@@ -19508,6 +19663,11 @@
     {
       "id": "publication/messaggio.md",
       "label": "《宣言》（圣埃利亚）（Messaggio）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/middle-class-culture-in-the-nineteenth-century.md",
+      "label": "《Middle Class Culture in the Nineteenth Century: America, Australia and Britain》（2003）（Middle-Class Culture in the Nineteenth Century: America, Australia and Britain）",
       "type": "publication"
     },
     {
@@ -20531,6 +20691,11 @@
       "type": "term"
     },
     {
+      "id": "term/cultura-di-progetto.md",
+      "label": "设计规划文化（cultura di progetto）",
+      "type": "term"
+    },
+    {
       "id": "term/cuneiform.md",
       "label": "楔形文字（cuneiform）",
       "type": "term"
@@ -20558,6 +20723,11 @@
     {
       "id": "term/demotic-script.md",
       "label": "世俗体（demotic script）",
+      "type": "term"
+    },
+    {
+      "id": "term/designscape.md",
+      "label": "设计景观（designscape）",
       "type": "term"
     },
     {
@@ -20771,6 +20941,11 @@
       "type": "term"
     },
     {
+      "id": "term/intangible-cultural-heritage.md",
+      "label": "非物质文化遗产（ICH）（Intangible Cultural Heritage）",
+      "type": "term"
+    },
+    {
       "id": "term/intellectual-production.md",
       "label": "智力生产（intellectual production）",
       "type": "term"
@@ -20783,6 +20958,11 @@
     {
       "id": "term/isms.md",
       "label": "主义（isms）",
+      "type": "term"
+    },
+    {
+      "id": "term/italianita.md",
+      "label": "意大利性（italianità）",
       "type": "term"
     },
     {
@@ -20828,6 +21008,11 @@
     {
       "id": "term/kiosk.md",
       "label": "报刊亭／书亭（киоск）（Kiosk (Kiosk)）",
+      "type": "term"
+    },
+    {
+      "id": "term/kitchen-diner.md",
+      "label": "餐厨一体空间（Kitchen-diner）",
       "type": "term"
     },
     {
@@ -21536,6 +21721,11 @@
       "type": "work"
     },
     {
+      "id": "work/abigails-party.md",
+      "label": "《阿比盖尔的派对》（Abigail's Party）",
+      "type": "work"
+    },
+    {
       "id": "work/about-two-squares.md",
       "label": "两个正方形的故事（about-two-squares）",
       "type": "work"
@@ -21933,6 +22123,11 @@
     {
       "id": "work/black-square.md",
       "label": "黑方块（black-square）",
+      "type": "work"
+    },
+    {
+      "id": "work/blue-fluted-mega.md",
+      "label": "蓝花唐草餐瓷（Blue Fluted Mega）",
       "type": "work"
     },
     {
@@ -22578,6 +22773,11 @@
     {
       "id": "work/family-air-raid-shelter.md",
       "label": "家庭防空洞（Family Air-Raid Shelter）",
+      "type": "work"
+    },
+    {
+      "id": "work/family-follows-fiction.md",
+      "label": "Family Follows Fiction（产品系列）",
       "type": "work"
     },
     {
@@ -24858,6 +25058,11 @@
     {
       "id": "work/welbike.md",
       "label": "威尔士自行车（welbike）",
+      "type": "work"
+    },
+    {
+      "id": "work/wellington-monument.md",
+      "label": "惠灵顿纪念碑（Wellington Monument）",
       "type": "work"
     },
     {
@@ -38741,7 +38946,172 @@
       "source": "units/building/doges-palace",
       "target": "units/place/venice",
       "predicate": "located_at"
+    },
+    {
+      "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+      "target": "units/concept/critical-heritage-studies",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+      "target": "units/term/intangible-cultural-heritage",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+      "target": "units/concept/authorised-heritage-discourse",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+      "target": "units/concept/design-history",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/association-of-critical-heritage-studies",
+      "target": "units/concept/critical-heritage-studies",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/visual-culture",
+      "target": "units/concept/design-culture",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/visual-culture",
+      "target": "units/concept/design-history",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/design-culture-model",
+      "target": "units/concept/design-culture",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/design-culture-model",
+      "target": "units/concept/design-history",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/design-culture-as-agency",
+      "target": "units/concept/design-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/guy-julier",
+      "target": "units/concept/design-culture",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/guy-julier",
+      "target": "units/term/designscape",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/concept/urban-designscapes",
+      "target": "units/concept/design-culture",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/aesthetic-consent",
+      "target": "units/concept/urban-designscapes",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/barcelona-centre-of-design",
+      "target": "units/place/barcelona",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/place/manchester",
+      "target": "units/institution/manchester-school-of-design",
+      "predicate": "location_of"
+    },
+    {
+      "source": "units/person/emily-post",
+      "target": "units/person/christine-frederick",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/publication/guide-to-easier-living",
+      "target": "units/person/russel-wright",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/guide-to-easier-living",
+      "target": "units/person/emily-post",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/guide-to-easier-living",
+      "target": "units/concept/informalization",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/guide-to-easier-living",
+      "target": "units/concept/domestic-advice-literature",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/term/italianita",
+      "target": "units/institution/alessi",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/alberto-alessi",
+      "target": "units/institution/alessi",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/event/tea-and-coffee-piazza",
+      "target": "units/term/italianita",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/family-follows-fiction",
+      "target": "units/institution/alessi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/flexible-specialization",
+      "target": "units/institution/alessi",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/linea-internazionale",
+      "target": "units/institution/alessi",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/family/alessi-family",
+      "target": "units/person/alberto-alessi",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/concept/transatlantic-domestic-dialogue",
+      "target": "units/concept/hybridity",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/transnational-design-history",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/etiquette",
+      "target": "units/person/emily-post",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/etiquette",
+      "target": "units/concept/domestic-advice-literature",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/middle-class-culture-in-the-nineteenth-century",
+      "target": "units/concept/transatlantic-domestic-dialogue",
+      "predicate": "has_subject"
     }
   ],
-  "pending_relations": 1532
+  "pending_relations": 1535
 }

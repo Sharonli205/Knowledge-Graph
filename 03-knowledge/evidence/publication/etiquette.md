@@ -1,0 +1,10 @@
+# 证据：etiquette
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-etiquette-001 | units/publication/etiquette | 书名 | lees-maffei-special-relationship-uk-us-domestic-dialogue | L265 | Etiquette in Society, in Business, in Politics and at Home | bibliographic_fact | article_lees-maffei-special-relationship-uk-us-domestic-dialogue | — |
+| evd-etiquette-002 | units/publication/etiquette | 出版者 | lees-maffei-special-relationship-uk-us-domestic-dialogue | L265 | New York: Funk & Wagnalls. | bibliographic_fact | article_lees-maffei-special-relationship-uk-us-domestic-dialogue | — |
+| evd-etiquette-003 | units/publication/etiquette | 修订版副题 | lees-maffei-special-relationship-uk-us-domestic-dialogue | L267 | Etiquette, ‘The Blue Book of Social Usage’ | bibliographic_fact | article_lees-maffei-special-relationship-uk-us-domestic-dialogue | — |
+| evd-etiquette-004 | units/publication/etiquette | 跨大西洋出版 | lees-maffei-special-relationship-uk-us-domestic-dialogue | L71 | many titles – including for example US doyenne of manners Emily Post’s Etiquette (1922; 1927) and British writer Shirley Conran’s Superwoman (1975) – were published more or less simultaneously in the UK and USA | bibliographic_fact | article_lees-maffei-special-relationship-uk-us-domestic-dialogue | — |
+| evd-etiquette-005 | units/publication/etiquette | 修订动因 | lees-maffei-special-relationship-uk-us-domestic-dialogue | L90 | from the first revision of her book Etiquette which responded to the influence of competing advice writer Lillian Eichler | source_claim | article_lees-maffei-special-relationship-uk-us-domestic-dialogue | — |
+| evd-etiquette-006 | units/publication/etiquette | 受到批评 | lees-maffei-special-relationship-uk-us-domestic-dialogue | L123 | the Anglo-centrism of one landmark US advice book (Post 1922; 1927) has been critiqued in another (Wright and Wright 1954 [1950]) | source_claim | article_lees-maffei-special-relationship-uk-us-domestic-dialogue | — |

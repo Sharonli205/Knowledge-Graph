@@ -53,3 +53,6 @@ location: "Manchester"
 - `has_member`（出）：[詹姆斯·汤姆森（克利瑟罗）](../person/james-thomson.md)。汤姆森为管理委员会成员与主要资助者
 - `has_member`（出）：[埃德蒙·波特](../person/edmund-potter.md)。波特为管理委员会成员
 
+**与place**
+- `location_of`（入）：[曼彻斯特](../place/manchester.md)。曼彻斯特设计学校位于曼彻斯特
+

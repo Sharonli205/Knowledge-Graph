@@ -1,0 +1,10 @@
+# 证据：design-culture-model
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-design-culture-model-001 | units/concept/design-culture-model | 早期节点框架 | julier-from-visual-culture-to-design-culture | L111 | I have previously presented Design Culture as engaging the interrelationships of the domains of designers, production, and consumption with the design object, image, or space. | source_claim | article_julier-from-visual-culture-to-design-culture | — |
+| evd-design-culture-model-002 | units/concept/design-culture-model | 修订框架 | julier-from-visual-culture-to-design-culture | L122 | I present diagrammatically, with each element subsequently discussed, a revised conceptual framework for Design Culture. | source_claim | article_julier-from-visual-culture-to-design-culture | — |
+| evd-design-culture-model-003 | units/concept/design-culture-model | 价值域 | julier-from-visual-culture-to-design-culture | L124 | The designer's role is in the creation of value. | source_claim | article_julier-from-visual-culture-to-design-culture | — |
+| evd-design-culture-model-004 | units/concept/design-culture-model | 流通域 | julier-from-visual-culture-to-design-culture | L126 | A range of straightforward elements underpin and shape the productive processes of design culture, including available technologies, environmental, and human factors. | source_claim | article_julier-from-visual-culture-to-design-culture | — |
+| evd-design-culture-model-005 | units/concept/design-culture-model | 实践域 | julier-from-visual-culture-to-design-culture | L128 | The engagement of design products, processes, and systems in everyday life is not merely a function of consumer culture in its traditional sense. | interpretive_claim | article_julier-from-visual-culture-to-design-culture | — |
+| evd-design-culture-model-006 | units/concept/design-culture-model | 实践与消费 | julier-from-visual-culture-to-design-culture | L128 | Consumption, therefore, is a part of practice. | source_claim | article_julier-from-visual-culture-to-design-culture | — |

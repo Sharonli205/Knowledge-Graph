@@ -53,3 +53,6 @@ location: ""
 
 **与concept**
 - `influenced_by`（入）：[理性家务（rational household）](../concept/rational-household.md)。弗雷德里克把科学管理引入家庭，著《家务工程》
+
+**与person**
+- `influenced_by`（入）：[艾米莉·波斯特](../person/emily-post.md)。其节省步行的厨房设计建议受弗雷德里克影响

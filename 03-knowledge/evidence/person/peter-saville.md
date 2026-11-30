@@ -1,0 +1,9 @@
+# 证据：peter-saville
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-peter-saville-001 | units/person/peter-saville | 生年与出生地 | julier-urban-designscapes-aesthetic-consent | L142 | Saville was born in 1955 in the affluent Manchester suburb of Hale. | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |
+| evd-peter-saville-002 | units/person/peter-saville | 教育 | julier-urban-designscapes-aesthetic-consent | L142 | He studied graphic design at Manchester Polytechnic (1975–78) where he began to design posters for the recording-label Factory, conceived by Tony Wilson (who 25 years later was a member of The McEnroe Group). | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |
+| evd-peter-saville-003 | units/person/peter-saville | 代表作品 | julier-urban-designscapes-aesthetic-consent | L142 | Saville went on to design some of Factory Records' seminal record sleeves, including Orchestral Manœuvres In The Dark's 'Architecture and Morality' album (1981) and Joy Division's 'Blue Monday' single (1983). | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |
+| evd-peter-saville-004 | units/person/peter-saville | 任命 | julier-urban-designscapes-aesthetic-consent | L128 | In March 2004, Peter Saville was appointed as the ‘Creative Director’ of Manchester. | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |
+| evd-peter-saville-005 | units/person/peter-saville | 任命性质 | julier-urban-designscapes-aesthetic-consent | L130 | Acting as a part-time consultant, this was the first time a British municipality had appointed a senior creative with a broad-ranging and long-term remit (Design Week, 2004). | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |

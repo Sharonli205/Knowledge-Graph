@@ -155,6 +155,15 @@
 - [塔尔博特（Talbot Lago）](../../units/work/talbot-lago.md) — 证据（MoMA 展览/收藏）
 - [MG TC（1948）](../../units/work/mg-tc.md) — 证据（MoMA 展览/收藏）
 
+- [批判遗产研究（Critical Heritage Studies）](../../units/concept/critical-heritage-studies.md) — 证据（遗产/所有权）
+- [权威遗产话语（AHD）（Authorised Heritage Discourse）](../../units/concept/authorised-heritage-discourse.md) — 证据（遗产/所有权）
+- [非物质文化遗产（ICH）（Intangible Cultural Heritage）](../../units/term/intangible-cultural-heritage.md) — 证据（遗产/所有权）
+- [遗产论战（heritage debate）](../../units/event/heritage-debate.md) — 证据（遗产/所有权）
+- [《设计与遗产：认同与归属的建构》（Design and Heritage: The Construction of Identity and Belonging）](../../units/publication/design-and-heritage-construction-of-identity-and-belonging.md) — 证据（遗产/所有权）
+- [批判遗产研究协会（Association of Critical Heritage Studies）](../../units/institution/association-of-critical-heritage-studies.md) — 证据（遗产/所有权）
+- [惠灵顿纪念碑（Wellington Monument）](../../units/work/wellington-monument.md) — 证据（遗产/所有权）
+- [蓝花唐草餐瓷（Blue Fluted Mega）](../../units/work/blue-fluted-mega.md) — 证据（遗产/所有权）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 

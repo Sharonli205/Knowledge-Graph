@@ -19234,5 +19234,236 @@
     "predicate": "located_at",
     "target": "units/place/venice",
     "evidence": "总督府位于威尼斯"
+  },
+  {
+    "rel_id": "rel-vkh-c0d04635da",
+    "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+    "predicate": "has_subject",
+    "target": "units/concept/critical-heritage-studies",
+    "evidence": "该书以批判遗产研究为对话对象，论证设计史方法对遗产研究的贡献"
+  },
+  {
+    "rel_id": "rel-vkh-8fc6a341f3",
+    "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+    "predicate": "has_subject",
+    "target": "units/term/intangible-cultural-heritage",
+    "evidence": "非物质遗产是全书三大核心主题之一"
+  },
+  {
+    "rel_id": "rel-vkh-dcb2d94c30",
+    "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+    "predicate": "has_subject",
+    "target": "units/concept/authorised-heritage-discourse",
+    "evidence": "全书追问遗产定义与所有权，AHD 是其批判框架之一"
+  },
+  {
+    "rel_id": "rel-vkh-5895d8876e",
+    "source": "units/publication/design-and-heritage-construction-of-identity-and-belonging",
+    "predicate": "has_subject",
+    "target": "units/concept/design-history",
+    "evidence": "该书以设计史为 vantage point，连接设计史与遗产研究"
+  },
+  {
+    "rel_id": "rel-vkh-4cb6be60c3",
+    "source": "units/institution/association-of-critical-heritage-studies",
+    "predicate": "instantiates",
+    "target": "units/concept/critical-heritage-studies",
+    "evidence": "该协会的成立会议与宣言是批判遗产研究领域形成的标志"
+  },
+  {
+    "rel_id": "rel-vkh-351ecc35f9",
+    "source": "units/concept/visual-culture",
+    "predicate": "predecessor_of",
+    "target": "units/concept/design-culture",
+    "evidence": "Julier 主张以设计文化的概念取代视觉文化，视后者为前身与批判对象"
+  },
+  {
+    "rel_id": "rel-vkh-d1b8a0dead",
+    "source": "units/concept/visual-culture",
+    "predicate": "influenced_by",
+    "target": "units/concept/design-history",
+    "evidence": "视觉文化在1970年代新艺术史中兴起，其开放性也受设计史等领域的推动"
+  },
+  {
+    "rel_id": "rel-vkh-359b0cecae",
+    "source": "units/concept/design-culture-model",
+    "predicate": "influenced_by",
+    "target": "units/concept/design-culture",
+    "evidence": "该框架以设计文化概念为研究对象与基础"
+  },
+  {
+    "rel_id": "rel-vkh-2f07d8897e",
+    "source": "units/concept/design-culture-model",
+    "predicate": "influenced_by",
+    "target": "units/concept/design-history",
+    "evidence": "模型试图综合设计史、设计研究与物质文化研究的方法，打破设计史与设计研究之间的僵局"
+  },
+  {
+    "rel_id": "rel-vkh-4ed21289a5",
+    "source": "units/concept/design-culture-as-agency",
+    "predicate": "part_of",
+    "target": "units/concept/design-culture",
+    "evidence": "该用法是 Julier 所列设计文化五种含义之一"
+  },
+  {
+    "rel_id": "rel-vkh-89db646e75",
+    "source": "units/person/guy-julier",
+    "predicate": "proposer_of",
+    "target": "units/concept/design-culture",
+    "evidence": "Julier 是本文中设计文化概念的主要阐述者"
+  },
+  {
+    "rel_id": "rel-vkh-28d55e39d7",
+    "source": "units/person/guy-julier",
+    "predicate": "proposer_of",
+    "target": "units/term/designscape",
+    "evidence": "Julier 在价值域中提出“设计景观”这一术语"
+  },
+  {
+    "rel_id": "rel-vkh-c057396ba0",
+    "source": "units/concept/urban-designscapes",
+    "predicate": "influenced_by",
+    "target": "units/concept/design-culture",
+    "evidence": "Julier 称 Bell 与 Jayne 借用的是他自己提出的“design culture”概念；设计景观说在此概念基础上扩展"
+  },
+  {
+    "rel_id": "rel-vkh-6b191de01b",
+    "source": "units/concept/aesthetic-consent",
+    "predicate": "influenced_by",
+    "target": "units/concept/urban-designscapes",
+    "evidence": "审美同意被视为城市设计景观中各种活动所生产的“软品牌”效果"
+  },
+  {
+    "rel_id": "rel-vkh-8a2c7fb6c5",
+    "source": "units/institution/barcelona-centre-of-design",
+    "predicate": "located_at",
+    "target": "units/place/barcelona",
+    "evidence": "巴塞罗那设计中心位于巴塞罗那"
+  },
+  {
+    "rel_id": "rel-vkh-653c4c18d6",
+    "source": "units/place/manchester",
+    "predicate": "location_of",
+    "target": "units/institution/manchester-school-of-design",
+    "evidence": "曼彻斯特设计学校位于曼彻斯特"
+  },
+  {
+    "rel_id": "rel-vkh-2458efb9a5",
+    "source": "units/person/emily-post",
+    "predicate": "influenced_by",
+    "target": "units/person/christine-frederick",
+    "evidence": "其节省步行的厨房设计建议受弗雷德里克影响"
+  },
+  {
+    "rel_id": "rel-vkh-a4d6c75773",
+    "source": "units/publication/guide-to-easier-living",
+    "predicate": "authored_by",
+    "target": "units/person/russel-wright",
+    "evidence": "《轻松生活指南》由拉塞尔与玛丽·赖特合著；此处链接已存在的拉塞尔·赖特条目"
+  },
+  {
+    "rel_id": "rel-vkh-c53437aada",
+    "source": "units/publication/guide-to-easier-living",
+    "predicate": "has_subject",
+    "target": "units/person/emily-post",
+    "evidence": "指南把 Emily Post 所代表的“旧梦”作为批判对象"
+  },
+  {
+    "rel_id": "rel-vkh-b292b77485",
+    "source": "units/publication/guide-to-easier-living",
+    "predicate": "has_subject",
+    "target": "units/concept/informalization",
+    "evidence": "指南以“新待客之道”推行非正式待客，是来源所述非正式化的例证"
+  },
+  {
+    "rel_id": "rel-vkh-aed0033cd5",
+    "source": "units/publication/guide-to-easier-living",
+    "predicate": "has_subject",
+    "target": "units/concept/domestic-advice-literature",
+    "evidence": "属于家居建议文类，主张非正式的美式待客"
+  },
+  {
+    "rel_id": "rel-vkh-2b8e78a9c4",
+    "source": "units/term/italianita",
+    "predicate": "exemplified_by",
+    "target": "units/institution/alessi",
+    "evidence": "Alessi 以家族、工艺传统与设计史叙事自我呈现为 quintessentially Italian"
+  },
+  {
+    "rel_id": "rel-vkh-40e7c058eb",
+    "source": "units/person/alberto-alessi",
+    "predicate": "leader_of",
+    "target": "units/institution/alessi",
+    "evidence": "1970 年起与兄弟 Michele 共同担任总经理"
+  },
+  {
+    "rel_id": "rel-vkh-a1065f79d7",
+    "source": "units/event/tea-and-coffee-piazza",
+    "predicate": "has_subject",
+    "target": "units/term/italianita",
+    "evidence": "项目被描述为明确参照意大利设计现象的起源"
+  },
+  {
+    "rel_id": "rel-vkh-f49ba9e41e",
+    "source": "units/work/family-follows-fiction",
+    "predicate": "created_by",
+    "target": "units/institution/alessi",
+    "evidence": "Alessi 推出的塑料产品系列"
+  },
+  {
+    "rel_id": "rel-vkh-52b56d30a9",
+    "source": "units/concept/flexible-specialization",
+    "predicate": "exemplified_by",
+    "target": "units/institution/alessi",
+    "evidence": "Alessi 的多品种、小批量与中等规模生产被视为弹性专业化的典型"
+  },
+  {
+    "rel_id": "rel-vkh-425db97921",
+    "source": "units/concept/linea-internazionale",
+    "predicate": "exemplified_by",
+    "target": "units/institution/alessi",
+    "evidence": "Alessi 的国际设计师团队与海外市场被视为 Linea Internazionale 的例证"
+  },
+  {
+    "rel_id": "rel-vkh-110eedafea",
+    "source": "units/family/alessi-family",
+    "predicate": "has_member",
+    "target": "units/person/alberto-alessi",
+    "evidence": "Alberto Alessi 为家族企业共同总经理"
+  },
+  {
+    "rel_id": "rel-vkh-90cb93355a",
+    "source": "units/concept/transatlantic-domestic-dialogue",
+    "predicate": "influenced_by",
+    "target": "units/concept/hybridity",
+    "evidence": "以 Bhabha 的 hybridity 作为解释该对话中殖民者与被殖民者文化交互的框架"
+  },
+  {
+    "rel_id": "rel-vkh-40fd34ac30",
+    "source": "units/concept/transnational-design-history",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "作为设计史学科内部的一种跨域研究路径"
+  },
+  {
+    "rel_id": "rel-vkh-bab79d2294",
+    "source": "units/publication/etiquette",
+    "predicate": "authored_by",
+    "target": "units/person/emily-post",
+    "evidence": "Emily Post 所著"
+  },
+  {
+    "rel_id": "rel-vkh-bc119beff4",
+    "source": "units/publication/etiquette",
+    "predicate": "has_subject",
+    "target": "units/concept/domestic-advice-literature",
+    "evidence": "属于礼仪与家居建议文类的代表作"
+  },
+  {
+    "rel_id": "rel-vkh-256c7bdacd",
+    "source": "units/publication/middle-class-culture-in-the-nineteenth-century",
+    "predicate": "has_subject",
+    "target": "units/concept/transatlantic-domestic-dialogue",
+    "evidence": "以英美澳共享的中产消费模式论证跨大西洋文化联系"
   }
 ]

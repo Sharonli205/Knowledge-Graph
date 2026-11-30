@@ -1,0 +1,229 @@
+{
+  "batch": "lees-maffei-hospitality-and-home-batch1",
+  "source_ids": [
+    "lees-maffei-hospitality-and-home"
+  ],
+  "items": [
+    {
+      "slug": "domestic-advice-literature",
+      "title_zh": "家政建议文献",
+      "name_en": "Domestic advice literature",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["domestic advice literature", "家政建议文献", "家庭建议书", "domestic advice books"],
+      "location": "",
+      "description_zh": "家政建议文献是介于社会与个体之间的中介性话语，从宫廷礼仪书、家政手册和食谱发展而来。20世纪它分化为礼仪、持家与家居装饰等专门子类，并在战后因识字率、富裕程度、平装本与消费市场扩张而大量出版。作者把它当作研究家庭待客的重要史料：它记录的不是实际发生的行为，而是顾问与读者共享的可接受、可向往的待客观念。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "介于社会与个体之间的建议话语"},
+        {"field": "源流", "value": "宫廷礼仪书、家政书与食谱"},
+        {"field": "主要子类", "value": "礼仪、持家、家居装饰"},
+        {"field": "史料价值", "value": "提供“真实理想”，而非家庭行为的直接记录"}
+      ],
+      "context": "本章以“家庭待客的文献：家政建议书”一节说明，由于私人家庭实践留下的史料稀少，建议书成为研究历史上待客观念的主要材料。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该类文献有定义、源流、分化与史料价值的实质陈述，并贯穿全章分析"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "史料价值", "span": "L11", "quote": "If information about past homes is hard to find, there is a wealth of information available in books of domestic advice.", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "史料价值", "span": "L11", "quote": "These books offer us insights into the “real ideals” (Lees-Maffei 2013: 51) that readers bought in to when they purchased, and read, them.", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "体裁分化", "span": "L14", "quote": "The genre of domestic advice literature has undergone increasing specialization as those general household guides divided into guides for ladies and for gentlemen, manuals on housewifery and husbandry, books on home decoration, which guide readers in constructing their domestic spaces, and books about home entertaining, which cover cookery, and the creation of a hospitable environment.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "战后扩张", "span": "L16", "quote": "During the postwar period, domestic advice literature expanded across the cultural and literary landscape, aided by increased literacy and affluence, cheaper formats such as paperbacks, increased choice in consumer goods as a result of developments in manufacture, distribution, marketing, advertising and retailing, social developments that created an extended market for advice and cultural developments including lifestyles and the aestheticization of everyday life.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "emily-post",
+      "title_zh": "艾米莉·波斯特",
+      "name_en": "Emily Post",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["Emily Post", "艾米莉·波斯特", "Post"],
+      "location": "",
+      "description_zh": "美国礼仪权威，1922年出版《礼仪蓝皮书》。书中把富贵人家的正式晚宴呈现为主妇几乎无需操劳的场景；作者认为这夸大了主妇的超脱，以凸显有仆役的排场。她所代表的“旧梦”后来成为赖特夫妇《轻松生活指南》批判的对象。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国礼仪作家"},
+        {"field": "代表作", "value": "Etiquette（“Blue Book”），1922"},
+        {"field": "被批评", "value": "被赖特夫妇视为“优雅生活旧梦”的宣扬者"}
+      ],
+      "context": "本章在讨论1920—1930年代正式晚宴与主妇角色时，以波斯特的《礼仪》为典型文本；战后《轻松生活指南》又把她作为需要摆脱的旧规范象征。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其身份、代表著作、书中主张及其被后续作者批判有两条以上实质陈述"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "身份与代表作", "span": "L38", "quote": "Doyenne of American manners, Emily Post, illustrates “The perfect example of a formal dinner table of wealth, luxury and taste” in her “Blue Book” of Etiquette, first published in 1922, noting that it “involves no effort on the part of the hostess of a great house beyond deciding upon the date and the principal guests who are to form the nucleus of the party", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "作者评价", "span": "L38", "quote": "Post here overstates the hostess’s lack of involvement, perhaps to underline the staffed grandeur with which some members of society entertained.", "scope": "interpretive_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "主妇责任", "span": "L38", "quote": "Although the hostess was relatively uninvolved in the overt labor of hospitality, her guests would have held her responsible for every aspect of their experience.", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "后续批评", "span": "L72", "quote": "Subtly preached by that able evangelist Emily Post, the Dear Old Dream dominates writing and merchandising concerned with the home, haunts domestic architecture across the country, and tyrannically rules American family life", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "utility-scheme",
+      "title_zh": "Utility 计划",
+      "name_en": "Utility scheme",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["Utility scheme", "Utility 计划", "实用计划", "Utility furniture"],
+      "location": "",
+      "description_zh": "英国政府在二战期间推行的廉价耐用衣物与家具计划，要求以最少材料制造经济、结实的产品。Utility 家具让不情愿的英国公众接触欧洲大陆现代主义的简洁线条，并被史家视为英国接受简约实用美学的途径。相关配给制延续到1954年。",
+      "description_en": "",
+      "body": [
+        {"field": "推行者", "value": "英国政府"},
+        {"field": "时期", "value": "第二次世界大战期间；配给延续至1954年"},
+        {"field": "目标", "value": "以最少材料制造经济、耐用产品"},
+        {"field": "设计来源", "value": "19世纪设计改革者与大陆现代主义"},
+        {"field": "历史意义", "value": "引介大陆现代主义简洁线条"}
+      ],
+      "context": "本章“第二次世界大战时期的家庭待客”一节把 Utility 计划作为配给经济下家庭物质环境的核心制度，并讨论其对英国公众趣味的长期影响。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该计划的政府性质、材料目标、配给方式与设计史意义有两条以上实质陈述"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "计划目标", "span": "L48", "quote": "The British government’s Utility scheme aimed to provide economical clothing and furniture which used the minimum of materials while also being well made and hardwearing.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "设计影响", "span": "L48", "quote": "Utility furniture introduced a reluctant British buying public to the clean lines of continental modernist design", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "配给方式", "span": "L58", "quote": "Utility furniture, like Utility garments and rationed food, was purchased with rationing coupons.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "设计来源", "span": "L58-L60", "quote": "Utility design was informed both by the design reformers of the nineteenth century and by continental modernism, and it was offered to consumers who had little alternative.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "历史评价", "span": "L60", "quote": "Utility furniture has been seen as a route through which a British public notoriously resistant to continental modernism was persuaded to accept a pared-down practical aesthetic", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "guide-to-easier-living",
+      "title_zh": "《轻松生活指南》",
+      "name_en": "Guide to Easier Living",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Guide to Easier Living", "《轻松生活指南》", "Easier Living"],
+      "location": "",
+      "description_zh": "拉塞尔与玛丽·赖特1950年出版、1954年修订的家务与待客指南，提出“新待客之道”。它批评以英国庄园礼仪和 Emily Post 为代表的“旧梦”，主张简化菜单与服务、让客人参与帮厨。作者指出，这种无雇工的非正式待客并未减少主人劳动，只是把劳动隐藏起来。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Russel Wright、Mary Wright"},
+        {"field": "初版/修订", "value": "1950 / 1954"},
+        {"field": "核心主张", "value": "新待客之道：简化、非正式、客人参与"},
+        {"field": "批判对象", "value": "英国庄园礼仪与 Emily Post 的“旧梦”"}
+      ],
+      "context": "本章把它作为战后无仆家庭“非正式待客”的最清晰范例，并以赖特夫妇的餐桌配置图表说明简化如何减少劳动。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对本书的作者、版本、核心主张、批判对象与历史评价有两条以上实质陈述"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "书目信息", "span": "L70", "quote": "A clear example from the period is American industrial designers Russel and Mary Wright's Guide to Easier Living (1950, revised 1954).", "scope": "bibliographic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "核心判断", "span": "L72", "quote": "They recognized that “we live in a transition period in which there are few established rules” (Wright and Wright 1954: 187).", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "历史评价", "span": "L72", "quote": "The Guide to Easier Living was as important as Russel Wright’s tableware designs in prompting curators Donald Albrecht and Robert Schonfeld to assert in 2001 that “more than their fellow modernists Charles and Ray Eames or George Nelson, the Wrights influenced the postwar home in an all-encompassing way”", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "作者论点", "span": "L74", "quote": "Although the authors would probably deny it, their book shows that, because it is undertaken without hired help, entertaining informally is no less demanding of the hostess and/or host than earlier formal models.", "scope": "interpretive_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "简化方法", "span": "L76", "quote": "This recommendation is followed by a chart in which the eighty-two items carried to and from the table for a conventional setting are compared with the thirty-six pieces needed for the “Cafeteria” setting.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/russel-wright", "note": "《轻松生活指南》由拉塞尔与玛丽·赖特合著；此处链接已存在的拉塞尔·赖特条目"},
+        {"predicate": "has_subject", "target": "person/emily-post", "note": "指南把 Emily Post 所代表的“旧梦”作为批判对象"},
+        {"predicate": "has_subject", "target": "concept/informalization", "note": "指南以“新待客之道”推行非正式待客，是来源所述非正式化的例证"}
+      ]
+    },
+    {
+      "slug": "abigails-party",
+      "title_zh": "《阿比盖尔的派对》",
+      "name_en": "Abigail's Party",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": ["Abigail's Party", "《阿比盖尔的派对》", "Abigail’s Party"],
+      "location": "",
+      "description_zh": "迈克·李1977年创作的戏剧，同年由 BBC《今日戏剧》播出，以即兴方式与演员共同发展。剧作以 Beverly 夫妇的郊区聚会讽刺家庭待客的做作与社会权力关系。评论家 Dennis Potter 批评该剧以中下层趣味为嘲弄对象。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Mike Leigh"},
+        {"field": "首演", "value": "1977年4月/7月，伦敦 Hampstead Theatre"},
+        {"field": "电视播出", "value": "1977年11月，BBC 1 Play for Today"},
+        {"field": "主题", "value": "家庭待客的做作与社会权力关系"}
+      ],
+      "context": "本章以该剧作为1970年代英国媒体再现家庭待客的核心文本，讨论待客如何牵涉阶级趣味与社会权力。",
+      "controversy": "Dennis Potter 在《星期日泰晤士报》批评该剧对中下层趣味的嘲弄暴露了观察者自身的势利。",
+      "admission": {"role": "subject", "reason": "来源对剧作的首演、播出、创作方式、主题与评论争议有两条以上实质陈述"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "首演与播出", "span": "L112", "quote": "The play was first performed at the Hampstead Theatre, London in April and July 1977, and broadcast on television as part of BBC 1 series Play for Today in November of that year.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "创作方式", "span": "L112", "quote": "Leigh’s satire was developed through improvisation with the cast, including his then-wife Alison Steadman who played Beverly.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "主题", "span": "L120", "quote": "The play remains a salient study of the pretensions of domestic hospitality and the ways in which the extension of hospitality engages social power dynamics.", "scope": "interpretive_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "评论争议", "span": "L120", "quote": "Reviewing the play for the Sunday Times, writer Dennis Potter railed against Leigh's snobbery, describing the play as “a prolonged jeer, twitching with genuine hatred, about the dreadful suburban tastes of the dreadful lower middle classes.”", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kitchen-diner",
+      "title_zh": "餐厨一体空间",
+      "name_en": "Kitchen-diner",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["kitchen-diner", "餐厨一体空间", "厨房餐厅合一"],
+      "location": "",
+      "description_zh": "20世纪后期英美住宅中厨房与餐厅合并的空间类型，属于开放平面潮流的一部分。到1970年代末，餐厨一体的流行被视为对维多利亚式分隔房间理想的拒绝，更接近工人阶级的居住经验。它取消了后台厨房与前台待客空间的分离，也使慌乱的主人无处躲避宾客的检视。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "厨房与餐厅合并的住宅空间"},
+        {"field": "兴起", "value": "20世纪后期；1970年代末已普及"},
+        {"field": "空间特征", "value": "取消后台厨房与前台待客区的分离"},
+        {"field": "社会意涵", "value": "拒绝维多利亚式中产理想住宅"}
+      ],
+      "context": "本章在讨论1960—1970年代以建筑设计减轻无仆主妇负担时，把餐厨一体与开放平面作为“前/后台”空间区分瓦解的关键例证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该空间类型的兴起、空间特征、阶级意涵与对主人的影响有两条以上实质陈述"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "空间演变", "span": "L80", "quote": "In subsequent decades, hatches did not disappear through disuse; rather they were incorporated into more ambitious architectural solutions such as the kitchen-diner and open-plan living solutions.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "阶级意涵", "span": "L102", "quote": "The prevalence of the kitchen-diner by the end of the 1970s constituted a rejection of the upper and middle-class Victorian ideal home, in which separate rooms for discrete functions had been enshrined as standard, and resembled much more the experience of working-class Victorians.", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "作者判断", "span": "L104", "quote": "Thus the period witnessed a return to multi-purpose flexible rooms that preceded the Victorian ideal.", "scope": "interpretive_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "对主人的影响", "span": "L138", "quote": "Open plan kitchens, flexible kitchen-dining and living-dining spaces provide no refuge for flurried hosts and hostesses and their domestic messes.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "martha-stewart",
+      "title_zh": "玛莎·斯图尔特",
+      "name_en": "Martha Stewart",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": ["Martha Stewart", "玛莎·斯图尔特"],
+      "location": "",
+      "description_zh": "美国待客与家居生活权威，1982年出版《Entertaining》，此后著述约百种。她以历史与建筑史学位出身，做过模特与华尔街股票交易员，后修复新英格兰住宅并经营餐饮。其公司 MSLO 横跨出版、媒体与商品授权，使她本人与品牌几乎难以区分。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "待客与家居生活作家、企业家"},
+        {"field": "代表作", "value": "Entertaining（1982）"},
+        {"field": "公司", "value": "Martha Stewart Living Omnimedia（MSLO）"},
+        {"field": "影响方式", "value": "出版、电视、广播、商品授权与社交媒体"}
+      ],
+      "context": "本章在“1970—1990年代媒体对家庭与待客的关注”一节，把斯图尔特作为跨媒介、跨平台的家庭待客权威与品牌。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其生平、代表著作、公司结构与品牌效应有两条以上实质陈述"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "身份与代表作", "span": "L128", "quote": "In 1982, Martha Stewart, today seen as the leading authority on matters of hospitality, published Entertaining, the first of what now amounts to around 100 books on home entertaining and decoration.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "生平", "span": "L128", "quote": "With a degree in history and architectural history, Stewart worked as a model and then as a Wall Street stock trader before restoring a house in New England.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "公司结构", "span": "L130", "quote": "Martha Stewart Living Omnimedia (MSLO) spans publishing, media and merchandising activities, which are woven together in a range of tie-in promotions and licensing deals.", "scope": "basic_fact"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "品牌效应", "span": "L130", "quote": "Her magazine, television and radio shows, many product lines, and her extensive use of social media mean that Martha Stewart the woman is almost indistinguishable from Martha Stewart the brand.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "informalization",
+      "title_zh": "非正式化",
+      "name_en": "Informalization",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["informalization", "非正式化", "非正式化理论"],
+      "location": "",
+      "description_zh": "Wouters 提出的概念，指社会互动规范趋向非正式，但要求个体把更多约束内化。作者用它解释战后家庭待客：非正式待客并未减少主妇或主人的劳动，而是把劳动隐藏起来，维持从容自在的表象。它被视为与厨房合理化并列的另一条减轻家务负担的路径。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Wouters"},
+        {"field": "核心机制", "value": "非正式互动要求更多内化劳动"},
+        {"field": "在家庭中的表现", "value": "劳动被隐藏于“从容”表象之下"},
+        {"field": "与合理化关系", "value": "替代性的减轻家务负担路径"}
+      ],
+      "context": "本章以非正式化贯穿战后待客分析：从赖特夫妇的“新待客之道”到开放平面对主人的持续表演要求。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对该理论的主张及其在家庭待客中的表现有两条以上实质陈述"},
+      "claims": [
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "与合理化的区别", "span": "L44", "quote": "Distinct from the solutions produced by followers of Frederick's New Housekeeping, were a range of solutions dependent not upon rationalization, but rather upon the informalization of domestic practices.", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "待客中的表现", "span": "L74", "quote": "Aspirations to informality are particularly highlighted in the act of home entertaining, which not only requires a considerable effort on the part of the hostess and/or host, but also demands that such effort be concealed or denied, for the avoidance of embarrassment", "scope": "source_claim"},
+        {"source_id": "lees-maffei-hospitality-and-home", "field": "理论机制", "span": "L74", "quote": "Wouters' argument that informal interactions require more internalized labor for the individual, discussed at the start of this chapter, has a parallel in the extent to which informal patterns of home entertaining have not diminished the work of the hostess and/or host, but rather forced it into hiding, under the pretense of nonchalant ease.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

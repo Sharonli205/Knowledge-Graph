@@ -1,0 +1,473 @@
+{
+  "batch": "julier-urban-designscapes-aesthetic-consent-batch1",
+  "source_ids": [
+    "julier-urban-designscapes-aesthetic-consent"
+  ],
+  "items": [
+    {
+      "slug": "urban-designscapes",
+      "title_zh": "城市设计景观",
+      "name_en": "urban designscapes",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "urban designscapes",
+        "designscapes",
+        "urban designscape",
+        "城市设计景观"
+      ],
+      "location": "",
+      "description_zh": "Guy Julier 在本文中提出的分析概念，指城市中由设计生产、调节与消费的活动和人工物构成的网络，这些网络生产地方认同。它覆盖品牌设计、建筑、城市规划、活动与展览等多种审美平台，也延伸到设计政策制定与实施、设计推广与组织以及设计商品与环境的供给体系。Julier 认为它比单纯的建筑批评或地方品牌更能解释文化主导的城市更新中公私消费如何连接，以及审美同意如何形成。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Guy Julier（本文，2005 年定稿）"
+        },
+        {
+          "field": "构成",
+          "value": "审美平台（品牌、建筑、规划、活动、展览）＋设计政策与推广的生产过程＋设计商品与环境的消费体系"
+        },
+        {
+          "field": "理论来源",
+          "value": "改编自 Chatterton 与 Holland 的“urban nightscapes”，并参照营销学的“servicescapes”"
+        },
+        {
+          "field": "分析目标",
+          "value": "连接城市更新中的公共与私人消费，解释行动者网络如何生产审美同意"
+        }
+      ],
+      "context": "文章导论与方法部分（L13、L59、L61）界定该术语；结论（L174）重申其分析价值。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用连续段落定义该概念、说明其构成与理论来源，并把它作为全文核心分析工具"
+      },
+      "claims": [
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "定义",
+          "span": "L13",
+          "quote": "In piecing these nodes together, the concept of ‘urban designscapes’ is presented as a term to express the network of activities and artefacts that produce place-identity within cities.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "内涵",
+          "span": "L59",
+          "quote": "The term ‘urban designscapes’ is intended to convey the pervasive and multilevel use of the symbolic capital of design in identifying and differentiating urban agglomerations. Hence it exists through a variety of aesthetic platforms, ranging through brand design, architecture, urban planning, events and exhibitions.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "理论来源",
+          "span": "L61",
+          "quote": "This notion of urban designscapes is adapted in the first instance from Chatterton and Holland (2003) who employ the term ‘urban nightscapes’ in their book of the same name.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "分析价值",
+          "span": "L174",
+          "quote": "By conceptualising urban agglomerations in terms of designscapes, we are able to reach beyond the superficiliaties of branding or built form in our pursuit of an understanding of the role of culture in urban regeneration and identity formation.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "concept/design-culture",
+          "note": "Julier 称 Bell 与 Jayne 借用的是他自己提出的“design culture”概念；设计景观说在此概念基础上扩展"
+        }
+      ]
+    },
+    {
+      "slug": "aesthetic-consent",
+      "title_zh": "审美同意",
+      "name_en": "aesthetic consent",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "aesthetic consent",
+        "审美 consent",
+        "审美同意"
+      ],
+      "location": "",
+      "description_zh": "Guy Julier 用来描述城市设计景观所产生的一种非正式认同机制的术语：设计精英的审美品味经共享理解扩散为更广泛的审美，公民在无需正式品牌运动的情况下予以默认。Julier 以巴塞罗那为例，称其城市品牌不是由外部咨询公司强加，而是从设计景观中演化出的“软品牌”，即审美同意。它区别于自上而下、以清晰可读信息为特征的“硬品牌”（hard-branding）。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Guy Julier（本文）"
+        },
+        {
+          "field": "对应概念",
+          "value": "“soft-brand”（软品牌），相对于 Evans 的“hard-branding”（硬品牌）"
+        },
+        {
+          "field": "典型案例",
+          "value": "巴塞罗那：无大规模地方品牌运动，品牌从设计景观的共享理解中演化"
+        }
+      ],
+      "context": "L55 在引入“urban designscapes”时把“生产审美同意”列为该模型要回答的问题；L122 在巴塞罗那案例中把它等同于“soft-brand”。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确给出该术语的定义、对应关系与巴塞罗那案例，且它是全文标题与论证目标之一"
+      },
+      "claims": [
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "定义问题",
+          "span": "L55",
+          "quote": "A consideration of the term, ‘urban designscapes’ provides a conceptual model for looking at how public and private consumption are connected within the framework of design-led regeneration, how the actor networks of agglomerations produce aesthetic consent and what kind of aesthetic consent this might be.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "与软品牌的关系",
+          "span": "L122",
+          "quote": "It was these various activities that produced a ‘soft-brand’ or, otherwise, ‘aesthetic consent’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "形成机制",
+          "span": "L122",
+          "quote": "If any specific ‘Barcelona brand’ is discernible, then this evolved out of the designscape through a shared understanding.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "concept/urban-designscapes",
+          "note": "审美同意被视为城市设计景观中各种活动所生产的“软品牌”效果"
+        }
+      ]
+    },
+    {
+      "slug": "barcelona-centre-of-design",
+      "title_zh": "巴塞罗那设计中心",
+      "name_en": "Barcelona Centre of Design",
+      "type": "institution",
+      "sub_type": "other",
+      "aliases": [
+        "Barcelona Centre of Design",
+        "Barcelona Centre de Disseny",
+        "BCD",
+        "Barcelona's Design Centre",
+        "巴塞罗那设计中心"
+      ],
+      "location": "西班牙巴塞罗那",
+      "description_zh": "1976 年在巴塞罗那成立的设计中心，宗旨是在工业界推广设计专业。其理事会包括邻里协会、遗产游说团体、储蓄银行、新闻协会以及市议会与地区政府的代表，显示设计推广机构与巴塞罗那商业及公民社会的深度交织。André Ricard 在 1960–70 年代处于该中心设计推广工作的枢纽位置。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1976 年"
+        },
+        {
+          "field": "地点",
+          "value": "西班牙巴塞罗那"
+        },
+        {
+          "field": "性质",
+          "value": "在工业界推广设计专业的设计中心"
+        },
+        {
+          "field": "理事会构成",
+          "value": "邻里协会、遗产游说团体、储蓄银行、新闻协会、市议会、地区政府等代表"
+        }
+      ],
+      "context": "巴塞罗那案例（L81、L83）以 BCD 说明设计推广机构如何嵌入商业与公民社会网络。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源对其成立年代、宗旨与理事会构成有连续陈述，且它是巴塞罗那设计景观中的关键制度节点"
+      },
+      "claims": [
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "成立",
+          "span": "L81",
+          "quote": "Through the 1960s and 1970s, he was at the hub of design promotion and the foundation of Barcelona's Design Centre, BCD, in 1976.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "性质与嵌入",
+          "span": "L83",
+          "quote": "For example, the creation of the Barcelona Centre of Design—a design centre to promote the profession within industry—is noteworthy for its implication into Barcelonese commercial and civil society.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "理事会构成",
+          "span": "L83",
+          "quote": "Its council included representatives of institutions ranging from neighbourhood associations, heritage lobbyists, savings banks, the press association as well as the city council and regional governments.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/barcelona",
+          "note": "巴塞罗那设计中心位于巴塞罗那"
+        }
+      ]
+    },
+    {
+      "slug": "peter-saville",
+      "title_zh": "彼得·萨维尔",
+      "name_en": "Peter Saville",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Peter Saville",
+        "Saville",
+        "彼得·萨维尔"
+      ],
+      "location": "英国曼彻斯特",
+      "description_zh": "英国平面设计师，1955 年生于曼彻斯特富裕的 Hale 郊区，1975–78 年在曼彻斯特理工学院学习平面设计。他为 Factory Records 设计唱片封套，包括 OMD 的《Architecture and Morality》（1981）与 Joy Division 的《Blue Monday》（1983），并因此进入曼彻斯特流行文化的神话。2004 年 3 月被任命为曼彻斯特“创意总监”，来源称这是英国市镇首次任命具有广泛长期职责的高级创意人员。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生年",
+          "value": "1955 年"
+        },
+        {
+          "field": "出生地",
+          "value": "曼彻斯特 Hale"
+        },
+        {
+          "field": "教育",
+          "value": "曼彻斯特理工学院平面设计（1975–78）"
+        },
+        {
+          "field": "代表作品",
+          "value": "Factory Records 唱片封套：OMD《Architecture and Morality》（1981）、Joy Division《Blue Monday》（1983）"
+        },
+        {
+          "field": "任命",
+          "value": "2004 年 3 月任曼彻斯特“创意总监”（Creative Director）"
+        }
+      ],
+      "context": "曼彻斯特案例（L128–L144）以 Saville 的任命说明城市品牌如何借设计师的个人神话获得“态度”与“锐度”。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其生年、出生地、教育、唱片封套作品与 2004 年任命有连续且具体的陈述"
+      },
+      "claims": [
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "生年与出生地",
+          "span": "L142",
+          "quote": "Saville was born in 1955 in the affluent Manchester suburb of Hale.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "教育",
+          "span": "L142",
+          "quote": "He studied graphic design at Manchester Polytechnic (1975–78) where he began to design posters for the recording-label Factory, conceived by Tony Wilson (who 25 years later was a member of The McEnroe Group).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "代表作品",
+          "span": "L142",
+          "quote": "Saville went on to design some of Factory Records' seminal record sleeves, including Orchestral Manœuvres In The Dark's 'Architecture and Morality' album (1981) and Joy Division's 'Blue Monday' single (1983).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "任命",
+          "span": "L128",
+          "quote": "In March 2004, Peter Saville was appointed as the ‘Creative Director’ of Manchester.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "任命性质",
+          "span": "L130",
+          "quote": "Acting as a part-time consultant, this was the first time a British municipality had appointed a senior creative with a broad-ranging and long-term remit (Design Week, 2004).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "manchester",
+      "title_zh": "曼彻斯特",
+      "name_en": "Manchester",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": [
+        "Manchester",
+        "曼彻斯特"
+      ],
+      "location": "英国",
+      "description_zh": "英格兰西北部城市，也是本文三个城市设计景观案例之一。1996 年成立公私合营的 Marketing Manchester，1998 年创建城市品牌并由 Hemisphere 编制《Manchester Primer》；市中心 Northern Quarter 创意集群被官方话语塑造为“Manchesterness”的象征。2004 年 3 月，市议会任命 Peter Saville 为创意总监，把既有设计景观纳入更自觉的官方营销策略。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "国家",
+          "value": "英国"
+        },
+        {
+          "field": "案例定位",
+          "value": "第二个设计景观：比巴塞罗那更自觉、更具计划性地编排地方认同"
+        },
+        {
+          "field": "品牌机构",
+          "value": "Marketing Manchester（1996 年成立）；Hemisphere Marketing and Design 制作品牌"
+        },
+        {
+          "field": "城市品牌",
+          "value": "1998 年创建，综合为《Manchester Primer》"
+        },
+        {
+          "field": "创意集群",
+          "value": "Northern Quarter"
+        },
+        {
+          "field": "创意总监",
+          "value": "Peter Saville（2004 年 3 月任命）"
+        }
+      ],
+      "context": "曼彻斯特案例（L128–L152）展示一个既有设计景观如何被官方品牌策略收编。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对曼彻斯特的品牌机构、品牌创建年份、创意集群与创意总监任命有连续的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "城市品牌创建",
+          "span": "L132",
+          "quote": "A Manchester brand identity had been created in 1998.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "品牌机构",
+          "span": "L132",
+          "quote": "This was commissioned by Marketing Manchester, a private–public partnership established in 1996 to promote the city and create partnerships in securing projects, events and investment.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "创意集群",
+          "span": "L150",
+          "quote": "Manchester's city-centre creative cluster, the Northern Quarter has evolved as both a site of design production and consumption, with its rich network of creative businesses supporting and supported by a designerly leisure infrastructure of bars and cafés (see Wansborough and Mageean, 2000).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "案例判断",
+          "span": "L152",
+          "quote": "Thus, the Manchester case ultimately exhibits an attempt to produce a more programmatically defined identity as a pre-existing designscape is articulated into an officially sanctioned marketing ploy.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "location_of",
+          "target": "institution/manchester-school-of-design",
+          "note": "曼彻斯特设计学校位于曼彻斯特"
+        }
+      ]
+    },
+    {
+      "slug": "hull",
+      "title_zh": "赫尔",
+      "name_en": "Hull",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": [
+        "Hull",
+        "赫尔"
+      ],
+      "location": "英国",
+      "description_zh": "英格兰北部城市，人口约 25 万，1980 年代起因造船与渔业衰败经历严重去工业化，并因形象暗淡而受困。1997 年委托伦敦品牌咨询公司 Wolff Olins 检讨城市形象并制定品牌战略，以“Pioneering Hull”为核心，衍生出 challenging、discovering、creating、innovating、leading 五项品牌价值。1998 年品牌被纳入 CityVision 公私合作体系，并直接促成 Arco National Redistribution Centre 与 The Deep 等建筑项目。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "国家",
+          "value": "英国"
+        },
+        {
+          "field": "人口",
+          "value": "约 250,000"
+        },
+        {
+          "field": "产业背景",
+          "value": "1980 年代起造船与渔业衰退，严重去工业化"
+        },
+        {
+          "field": "品牌顾问",
+          "value": "Wolff Olins（1997 年受委托）"
+        },
+        {
+          "field": "品牌核心",
+          "value": "“Pioneering Hull”，五项价值：challenging、discovering、creating、innovating、leading"
+        },
+        {
+          "field": "实施",
+          "value": "1998 年纳入 CityVision 与地方战略伙伴关系"
+        },
+        {
+          "field": "建筑影响",
+          "value": "Arco National Redistribution Centre（1999 年重新委托建筑）、The Deep（4500 万英镑）"
+        }
+      ],
+      "context": "赫尔案例（L156–L168）是“反向挑战”：在审美资源稀薄之地，以计划性品牌“启动”文化资本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对赫尔的人口、去工业化、品牌委托、品牌价值、实施机制与建筑影响有连续的具体陈述"
+      },
+      "claims": [
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "人口与产业背景",
+          "span": "L158",
+          "quote": "Hull, a northern UK city with a population around 250 000, had suffered severe deindustrialisation from the 1980s with the loss of its shipbuilding and fishing industries and was blighted by its drab reputation in comparison with other UK centres.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "品牌委托",
+          "span": "L158",
+          "quote": "As a result, Wolff Olins were commissioned in 1997 to review Hull's image—then a highly unusual move on the part of a Labour-controlled local authority—which they did by a visual audit of the city and, following this, a brand strategy for the city.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "品牌核心与价值",
+          "span": "L160",
+          "quote": "The resulting brand that Wolff Olins developed stemmed from the notion of ‘Pioneering Hull’, itself partly drawn a recognition of the city’s historical reputation in scientific discovery. From this flowed the five brand values of ‘challenging’, ‘discovering’, ‘creating’, ‘innovating’ and ‘leading’ (Pywell and Scott, 2001).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "实施机制",
+          "span": "L162",
+          "quote": "This brand was taken further into the creation of the city's private–public sector Local Strategic Partnerships in 1998.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-urban-designscapes-aesthetic-consent",
+          "field": "建筑影响",
+          "span": "L166",
+          "quote": "Following a Wolff Olins presentation of its brand strategy to city leaders, architecture was ‘recommissioned’ in 1999 for the Arco National Redistribution Centre in Hull. It went on to win a national Civic Trust Commendation for its design in 2002.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

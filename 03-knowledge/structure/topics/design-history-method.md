@@ -263,6 +263,37 @@
 - [《欲望之物：1750年以来的设计与社会》（Objects of Desire）（Objects of Desire: Design and Society since 1750）](../../units/publication/objects-of-desire.md) — 证据（跨国/中介设计史方法）
 - [文化中介者（cultural intermediaries）](../../units/concept/cultural-intermediaries.md) — 证据（跨国/中介设计史方法）
 
+- [批判遗产研究（Critical Heritage Studies）](../../units/concept/critical-heritage-studies.md) — 证据（设计史/遗产研究）
+- [权威遗产话语（AHD）（Authorised Heritage Discourse）](../../units/concept/authorised-heritage-discourse.md) — 证据（设计史/遗产研究）
+- [非物质文化遗产（ICH）（Intangible Cultural Heritage）](../../units/term/intangible-cultural-heritage.md) — 证据（设计史/遗产研究）
+- [遗产论战（heritage debate）](../../units/event/heritage-debate.md) — 证据（设计史/遗产研究）
+- [《设计与遗产：认同与归属的建构》（Design and Heritage: The Construction of Identity and Belonging）](../../units/publication/design-and-heritage-construction-of-identity-and-belonging.md) — 证据（设计史/遗产研究）
+- [批判遗产研究协会（Association of Critical Heritage Studies）](../../units/institution/association-of-critical-heritage-studies.md) — 证据（设计史/遗产研究）
+- [惠灵顿纪念碑（Wellington Monument）](../../units/work/wellington-monument.md) — 证据（设计史/遗产研究）
+- [蓝花唐草餐瓷（Blue Fluted Mega）](../../units/work/blue-fluted-mega.md) — 证据（设计史/遗产研究）
+
+- [视觉文化（学科）（Visual Culture）](../../units/concept/visual-culture.md) — 证据（设计文化/城市设计景观）
+- [设计文化的分析模型（Domains of Design Culture）](../../units/concept/design-culture-model.md) — 证据（设计文化/城市设计景观）
+- [设计景观（designscape）](../../units/term/designscape.md) — 证据（设计文化/城市设计景观）
+- [设计规划文化（cultura di progetto）](../../units/term/cultura-di-progetto.md) — 证据（设计文化/城市设计景观）
+- [作为能动性的设计文化（Design Culture as Agency）](../../units/concept/design-culture-as-agency.md) — 证据（设计文化/城市设计景观）
+- [盖伊·朱利尔（Guy Julier）](../../units/person/guy-julier.md) — 证据（设计文化/城市设计景观）
+- [城市设计景观（urban designscapes）](../../units/concept/urban-designscapes.md) — 证据（设计文化/城市设计景观）
+- [审美同意（aesthetic consent）](../../units/concept/aesthetic-consent.md) — 证据（设计文化/城市设计景观）
+- [巴塞罗那设计中心（Barcelona Centre of Design）](../../units/institution/barcelona-centre-of-design.md) — 证据（设计文化/城市设计景观）
+- [彼得·萨维尔（Peter Saville）](../../units/person/peter-saville.md) — 证据（设计文化/城市设计景观）
+- [曼彻斯特（Manchester）](../../units/place/manchester.md) — 证据（设计文化/城市设计景观）
+- [赫尔（Hull）](../../units/place/hull.md) — 证据（设计文化/城市设计景观）
+
+- [意大利性（italianità）](../../units/term/italianita.md) — 证据（意大利设计史学）
+- [阿尔贝托·阿莱西·安吉尼（Alberto Alessi Anghini）](../../units/person/alberto-alessi.md) — 证据（意大利设计史学）
+- [茶与咖啡广场（Tea and Coffee Piazza）](../../units/event/tea-and-coffee-piazza.md) — 证据（意大利设计史学）
+- [Family Follows Fiction（产品系列）](../../units/work/family-follows-fiction.md) — 证据（意大利设计史学）
+- [弹性专业化（flexible specialization）](../../units/concept/flexible-specialization.md) — 证据（意大利设计史学）
+- [国际路线（Linea Internazionale）](../../units/concept/linea-internazionale.md) — 证据（意大利设计史学）
+- [阿莱西家族（Alessi family）](../../units/family/alessi-family.md) — 证据（意大利设计史学）
+- [意大利设计史学（Italian design historiography）](../../units/concept/italian-design-historiography.md) — 证据（意大利设计史学）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

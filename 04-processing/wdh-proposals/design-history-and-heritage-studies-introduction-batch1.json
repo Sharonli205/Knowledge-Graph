@@ -1,0 +1,575 @@
+{
+  "batch": "design-history-and-heritage-studies-introduction-batch1",
+  "source_ids": [
+    "design-history-and-heritage-studies-introduction"
+  ],
+  "items": [
+    {
+      "slug": "critical-heritage-studies",
+      "title_zh": "批判遗产研究（Critical Heritage Studies）",
+      "name_en": "critical heritage studies",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "Critical Heritage Studies",
+        "批判遗产研究",
+        "critical heritage studies"
+      ],
+      "location": "",
+      "description_zh": "Harrison（2009a）使用的术语，指 2010 年代由澳大利亚、瑞典与英国研究者对话而形成的遗产研究取向。2012 年哥德堡大学批判遗产研究协会成立会议上散发的初步宣言，主张政治化地质疑既有遗产研究方法、加强与尤其被边缘化和排斥的社群对话，并纳入非西方文化传统。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "遗产研究的批判性取向与领域"
+        },
+        {
+          "field": "术语来源",
+          "value": "Harrison（2009a）使用该词"
+        },
+        {
+          "field": "形成时间",
+          "value": "2010 年代"
+        },
+        {
+          "field": "关键事件",
+          "value": "2012 年瑞典哥德堡大学批判遗产研究协会成立会议散发初步宣言"
+        },
+        {
+          "field": "核心主张",
+          "value": "政治化地质疑既有遗产研究方法，扩大与边缘社群的对话，纳入非西方遗产传统"
+        }
+      ],
+      "context": "导论「Critical Heritage Studies」一节把批判遗产研究作为与设计史平行发展的领域，用以说明两门学科共享的方法论与地缘文化扩展动力。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "导论以专节交代该领域的术语来源、形成时间、2012 年宣言及其主张，是全书论证设计史与遗产研究交集的核心概念"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "形成过程",
+          "span": "L45",
+          "quote": "Critical Heritage Studies, a term used by Harrison (2009a), developed as a field through conversations during the 2010s between researchers working in Australia, Sweden and the UK which resulted in a preliminary manifesto circulated at the launch conference of the Association of Critical Heritage Studies at the University of Gothenberg, Sweden in 2012.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "宣言主张",
+          "span": "L45",
+          "quote": "The manifesto proposed a politicised practice of questioning existing heritage studies methodology, increased dialogue with communities, particularly those that have been marginalised and excluded, and engagement with non-Western cultural heritage traditions.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "学科转向意义",
+          "span": "L43",
+          "quote": "This work shows that much remains to be done in the heritage field to achieve a truly equitable, globally-sensitive heritage practice, and it underpins an important shift from heritage studies to critical heritage studies.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "concept/authorised-heritage-discourse",
+          "note": "来源称对西方化 AHD 的批判推动了从遗产研究转向批判遗产研究"
+        }
+      ]
+    },
+    {
+      "slug": "authorised-heritage-discourse",
+      "title_zh": "权威遗产话语（AHD）",
+      "name_en": "Authorised Heritage Discourse",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "AHD",
+        "Authorised Heritage Discourse",
+        "权威遗产话语"
+      ],
+      "location": "",
+      "description_zh": "Laurajane Smith 在《Uses of Heritage》（2006）中提出并批判的西方化遗产话语，以「突出的普遍价值」为标准。Smith 指其带有欧洲中心与精英主义色彩，联合国教科文组织世界遗产名录因此受到批评；这一话语也成为理解公共展览中王室婚礼服等物的框架。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "全称",
+          "value": "Authorised Heritage Discourse（权威遗产话语）"
+        },
+        {
+          "field": "提出者",
+          "value": "Laurajane Smith（2006）"
+        },
+        {
+          "field": "核心标准",
+          "value": "以「突出的普遍价值」衡量遗产"
+        },
+        {
+          "field": "批判",
+          "value": "被指为欧洲中心与精英主义，并普遍化西方价值"
+        }
+      ],
+      "context": "导论在交代世界遗产名录的批评与批判遗产研究的兴起时引入 AHD，并在讨论 Hendon 的王室婚礼服一章时再次使用该概念。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "AHD 是导论解释世界遗产名录批评与批判遗产研究转向的核心分析概念，来源给出提出者、标准与批判内容"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "对世界遗产名录的批判",
+          "span": "L43",
+          "quote": "UNESCO’s World Heritage List was criticised for operating a Eurocentric and elitist standard of outstanding universal value, in Laurajane Smith’s critique of the Westernised AHD (Smith 2006a: 11).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "普遍化西方价值",
+          "span": "L121",
+          "quote": "Heritage in the global context, as in UNESCO World Heritage Sites which demonstrate outstanding universal value, has been critiqued for universalising Western values (Smith 2006).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "在展览解释中的运用",
+          "span": "L99",
+          "quote": "Hendon asks whether it would be possible to interpret the dress in a public exhibition setting as anything other than a part of the AHD (Smith 2006).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "intangible-cultural-heritage",
+      "title_zh": "非物质文化遗产（ICH）",
+      "name_en": "Intangible Cultural Heritage",
+      "type": "term",
+      "sub_type": "classification",
+      "aliases": [
+        "ICH",
+        "Intangible Cultural Heritage",
+        "非物质文化遗产"
+      ],
+      "location": "",
+      "description_zh": "与有形遗产相对、指在当代生活中仍有持续存在的传统、实践与生活方式。联合国教科文组织 2003 年设立 ICH 名录；Smith（2011）主张「一切遗产都是非物质遗产」，对长期以物为分析中心的设计史构成挑战。导论提出设计正是有形与非物质相遇之处。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "全称",
+          "value": "Intangible Cultural Heritage（非物质文化遗产）"
+        },
+        {
+          "field": "定义",
+          "value": "在当代生活中仍有持续存在的传统、实践与生活方式"
+        },
+        {
+          "field": "名录设立",
+          "value": "联合国教科文组织 2003 年设立 ICH 名录"
+        },
+        {
+          "field": "关键主张",
+          "value": "Smith（2011）称一切遗产都是非物质遗产"
+        },
+        {
+          "field": "与设计的关系",
+          "value": "设计被视为有形与非物质相遇之处"
+        }
+      ],
+      "context": "导论「Tangible/Intangible」一节集中讨论有形与非物质遗产的断层，以及这一区分对以物为中心的设计史意味着什么。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "ICH 是导论三大核心主题之一，来源给出其定义、2003 年名录设立、Smith 的「一切遗产皆非物质」主张及对设计史的意义，信息量充分"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "定义",
+          "span": "L37",
+          "quote": "Organisations engaged with heritage, notably UNESCO, understand it as including both ‘World Heritage’ sites of outstanding universal value, and ICH, meaning traditions with an ongoing presence in contemporary life.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "名录设立与局限",
+          "span": "L43",
+          "quote": "UNESCO’s ICH list, introduced in 2003 (UNESCO 2018) has not succeeded in redressing the inequalities of the World Heritage listing (Smith and Natsuko Akagawa 2009; Akagawa and Smith 2018; Blake and Lixinski 2020).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "对设计史的意义",
+          "span": "L129",
+          "quote": "What does the claim that all heritage is intangible heritage (Smith 2011) mean for design history, which has long privileged objects as the focus of analysis?",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "设计的位置",
+          "span": "L129",
+          "quote": "Our book provides a variety of answers to this question, suggesting that design is where the tangible and intangible meet.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "heritage-debate",
+      "title_zh": "遗产论战（heritage debate）",
+      "name_en": "heritage debate",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "aliases": [
+        "heritage debate",
+        "遗产论战",
+        "遗产辩论"
+      ],
+      "location": "英国",
+      "description_zh": "1980 年代中期围绕遗产之政治化使用而展开的英国论战。Patrick Wright《On Living in an Old Country》（1985）引发，David Lowenthal《The Past is a Foreign Country》同年出版，Robert Hewison《The Heritage Industry》（1987）加以扩展。论战表明遗产与国族认同是回应现代性、工业化与移民而被建构和重塑的。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1985–1987 年"
+        },
+        {
+          "field": "地点",
+          "value": "英国（并论及美国社会）"
+        },
+        {
+          "field": "发起",
+          "value": "Patrick Wright《On Living in an Old Country》（1985）"
+        },
+        {
+          "field": "扩展",
+          "value": "Robert Hewison《The Heritage Industry》（1987）"
+        },
+        {
+          "field": "论点",
+          "value": "遗产与国族认同是被建构、随现代性与移民而重塑的"
+        }
+      ],
+      "context": "导论在追溯遗产研究学科史时，把 1980 年代英国遗产论战列为批判遗产研究的重要前史。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段交代该论战的发起、扩展与核心论点，是遗产研究形成史的关键事件"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "发起",
+          "span": "L41",
+          "quote": "Heritage Studies in the UK has benefitted from a ‘heritage debate’ initiated by Patrick Wright in his On Living in an Old Country (Wright 1985) in the same year that David Lowenthal’s The Past is a Foreign Country appeared (Lowenthal 1985).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "扩展",
+          "span": "L41",
+          "quote": "The debate was extended by Robert Hewison’s The Heritage Industry (1987).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "论点",
+          "span": "L41",
+          "quote": "These critiques of the politicised uses of heritage in contemporary British and US society showed heritage, and national identity, to be constructed and refashioned in response to modernity, progress, industrialisation, deindustrialisation, globalisation, increased mobility and immigration (Harrison 2013).",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "design-and-heritage-construction-of-identity-and-belonging",
+      "title_zh": "《设计与遗产：认同与归属的建构》",
+      "name_en": "Design and Heritage: The Construction of Identity and Belonging",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Design and Heritage",
+        "设计与遗产",
+        "Design and Heritage: The Construction of Identity and Belonging"
+      ],
+      "location": "",
+      "description_zh": "首部从设计史视角系统研究遗产的编著，共十八章，分六部分：纪念物与纪念碑、景观与游客体验设计、工艺与工业设计、纺织与服装、平面/信息设计与字体排印、数字与用户体验设计。全书论证遗产是被设计的，而设计本身也有其遗产，并以此连接设计史与批判遗产研究。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "编著（edited volume）"
+        },
+        {
+          "field": "章数",
+          "value": "十八章"
+        },
+        {
+          "field": "结构",
+          "value": "六部分：纪念物与纪念碑；景观与游客体验设计；工艺与工业设计；纺织与服装；平面、信息设计与字体排印；数字与用户体验设计"
+        },
+        {
+          "field": "核心主张",
+          "value": "遗产是被设计的，设计也有其遗产"
+        },
+        {
+          "field": "学科定位",
+          "value": "首部从设计史视角研究遗产的延伸性著作"
+        }
+      ],
+      "context": "本文即该书的导论；导论概述全书贡献、章节结构与六部分主题，并反复以「遗产如何被设计」为总问题。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该书是本文所属的编著，导论对其章节数、六部分结构、核心主张与学科定位有实质交代"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "学科定位",
+          "span": "L19",
+          "quote": "Design and Heritage: The Construction of Identity and Belonging brings design and heritage, design history and heritage studies, together in the first extended study of heritage from the vantage point of design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "章节规模",
+          "span": "L19",
+          "quote": "Eighteen chapters explore some of the material objects, spaces and places that contribute to our experiences of heritage(s), and the processes and practices that shape them.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "核心主张",
+          "span": "L139",
+          "quote": "This book demonstrates that heritage is designed and design has a heritage.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "总问题",
+          "span": "L11",
+          "quote": "Above all, Design and Heritage shows how heritage is designed.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_subject",
+          "target": "concept/critical-heritage-studies",
+          "note": "该书以批判遗产研究为对话对象，论证设计史方法对遗产研究的贡献"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "term/intangible-cultural-heritage",
+          "note": "非物质遗产是全书三大核心主题之一"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/authorised-heritage-discourse",
+          "note": "全书追问遗产定义与所有权，AHD 是其批判框架之一"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/design-history",
+          "note": "该书以设计史为 vantage point，连接设计史与遗产研究"
+        }
+      ]
+    },
+    {
+      "slug": "association-of-critical-heritage-studies",
+      "title_zh": "批判遗产研究协会",
+      "name_en": "Association of Critical Heritage Studies",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": [
+        "Association of Critical Heritage Studies",
+        "ACHS",
+        "批判遗产研究协会"
+      ],
+      "location": "瑞典哥德堡",
+      "description_zh": "批判遗产研究的学术协会。2012 年在瑞典哥德堡大学举行的成立会议上散发初步宣言，主张政治化地质疑既有遗产研究方法、加强与尤其被边缘化和排斥的社群对话，并纳入非西方文化传统。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "学术协会"
+        },
+        {
+          "field": "成立会议",
+          "value": "2012 年，瑞典哥德堡大学"
+        },
+        {
+          "field": "关键行动",
+          "value": "散发批判遗产研究初步宣言"
+        },
+        {
+          "field": "宣言主张",
+          "value": "质疑既有遗产研究方法，扩大与边缘社群对话，纳入非西方遗产传统"
+        }
+      ],
+      "context": "导论在界定批判遗产研究时，以该协会 2012 年成立会议及其宣言作为该领域形成的标志性事件。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确交代该协会的成立会议时间地点与宣言主张，是批判遗产研究制度化的关键机构"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "成立会议",
+          "span": "L45",
+          "quote": "the launch conference of the Association of Critical Heritage Studies at the University of Gothenberg, Sweden in 2012",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "宣言主张",
+          "span": "L45",
+          "quote": "increased dialogue with communities, particularly those that have been marginalised and excluded, and engagement with non-Western cultural heritage traditions",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/critical-heritage-studies",
+          "note": "该协会的成立会议与宣言是批判遗产研究领域形成的标志"
+        }
+      ]
+    },
+    {
+      "slug": "wellington-monument",
+      "title_zh": "惠灵顿纪念碑",
+      "name_en": "Wellington Monument",
+      "type": "work",
+      "sub_type": "monument",
+      "aliases": [
+        "Wellington Monument",
+        "惠灵顿纪念碑"
+      ],
+      "location": "英国萨默塞特郡",
+      "description_zh": "位于英国萨默塞特郡的纪念碑。2007 年因修缮费用高昂而限制进入后，英国国家信托与当地社群协商，以理解纪念碑在今日对他们的意义。Barbara Wood 据此说明遗产的物质与智识所有权会随时间转移，并容纳偏离原初意图的新意义。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "纪念碑"
+        },
+        {
+          "field": "地点",
+          "value": "英国萨默塞特郡"
+        },
+        {
+          "field": "管理者",
+          "value": "英国国家信托（National Trust, England, Wales & Northern Ireland）"
+        },
+        {
+          "field": "关键事件",
+          "value": "2007 年因修缮昂贵而限制进入，随后与当地社群协商"
+        },
+        {
+          "field": "分析意义",
+          "value": "遗产的物质与智识所有权随时间变化"
+        }
+      ],
+      "context": "导论第一部分「纪念物与纪念碑」以 Barbara Wood 的惠灵顿纪念碑研究为例，说明遗产所有权与意义协商。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续数句交代该纪念碑的地点、管理机构、2007 年事件及其在所有权讨论中的意义，满足两条以上实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "研究对象",
+          "span": "L77",
+          "quote": "In Chapter One, Barbara Wood draws on her experience as a curator working for the National Trust (England, Wales & Northern Ireland) to examine the Wellington Monument in Somerset from a practitioner point of view.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "2007 年事件",
+          "span": "L77",
+          "quote": "Faced with expensive repairs in 2007, and forced to restrict access to the monument, the National Trust consulted with local communities to understand what it means to them today.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "所有权论点",
+          "span": "L79",
+          "quote": "Wood shows how the physical and intellectual ownership of heritage material can change over time, accommodating new meanings that may diverge from its originally intended ones.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "blue-fluted-mega",
+      "title_zh": "蓝花唐草餐瓷（Blue Fluted Mega）",
+      "name_en": "Blue Fluted Mega",
+      "type": "work",
+      "sub_type": "ceramic",
+      "aliases": [
+        "Blue Fluted Mega",
+        "蓝花唐草",
+        "Blå Blomst Mega"
+      ],
+      "location": "丹麦",
+      "description_zh": "丹麦皇家哥本哈根 2000 年推出的餐具设计。它与挪威 Porsgrund 2004 年的 MaxiStrå 高度相似而引发诉讼；两者都把源自 18 世纪德国仿中国瓷的蓝白花草图案放大。此案引出设计遗产、挪用与全球化问题，并涉及早于版权制度的图案来源。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "陶瓷餐具设计"
+        },
+        {
+          "field": "公司",
+          "value": "丹麦皇家哥本哈根（Royal Copenhagen）"
+        },
+        {
+          "field": "年代",
+          "value": "2000 年"
+        },
+        {
+          "field": "图案来源",
+          "value": "放大的蓝白花草图案，源自 18 世纪德国对中国瓷的模仿"
+        },
+        {
+          "field": "争议",
+          "value": "与挪威 Porsgrund 的 MaxiStrå（2004）相似而引发诉讼"
+        }
+      ],
+      "context": "导论第三部分「工艺与工业设计」以该案说明把历史视觉与材料参照设计进产品，是开发遗产附加值的方式，同时牵涉挪用与版权。",
+      "controversy": "与 Porsgrund MaxiStrå 的相似性引发诉讼；来源以此讨论设计遗产、挪用与全球化的边界。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续数句交代该设计的公司、年代、与 MaxiStrå 的诉讼、图案来源及其遗产/挪用意涵，信息充分"
+      },
+      "claims": [
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "诉讼",
+          "span": "L95",
+          "quote": "The resemblance of Norwegian company Porsgrund’s tableware design ‘MaxiStrå’ (2004) to Royal Copenhagen’s ‘Blue Fluted Mega’ (2000) resulted in a lawsuit.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "图案来源",
+          "span": "L95",
+          "quote": "Both designs feature enlarged motifs sourced from the iconic blue-and-white ‘strawflower’ pattern, a signature product of each company based on an eighteenth-century German imitation of Chinese porcelain, which predates copyright (see Antons and Logan 2017, Gillette 2016).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-history-and-heritage-studies-introduction",
+          "field": "理论意涵",
+          "span": "L95",
+          "quote": "This case raises questions about design heritage, appropriation and globalization, as does Carmín Berchiolly in her chapter for this book (see also Labadi and Long 2010).",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

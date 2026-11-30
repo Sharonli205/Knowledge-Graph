@@ -1,0 +1,8 @@
+# 证据：linea-internazionale
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-linea-internazionale-001 | units/concept/linea-internazionale | 定义 | lees-maffei-italianita-and-internationalism | L77 | The famed Linea Italiana of the 1950s has made way for a Linea Internazionale, whose contours are much more difficult to make out. | source_claim | article_lees-maffei-italianita-and-internationalism | — |
+| evd-linea-internazionale-002 | units/concept/linea-internazionale | 史学 | lees-maffei-italianita-and-internationalism | L75 | In 1972 Carl Argan dismissed the notion that design in Italy was purely Italian | source_claim | article_lees-maffei-italianita-and-internationalism | — |
+| evd-linea-internazionale-003 | units/concept/linea-internazionale | 成因 | lees-maffei-italianita-and-internationalism | L77 | Such internationalism rests on Italy's ability to attract celebrated practitioners from across the globe as a result of its post-war success | interpretive_claim | article_lees-maffei-italianita-and-internationalism | — |
+| evd-linea-internazionale-004 | units/concept/linea-internazionale | 问题 | lees-maffei-italianita-and-internationalism | L71 | This internationalism raises the question of whether a kettle designed by an American can be considered an example of Italian design or, more widely, whether nature (birth) or nurture (social context) is dominant in attributing provenance. | interpretive_claim | article_lees-maffei-italianita-and-internationalism | — |

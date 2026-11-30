@@ -1,0 +1,8 @@
+# 证据：manchester
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-manchester-001 | units/place/manchester | 城市品牌创建 | julier-urban-designscapes-aesthetic-consent | L132 | A Manchester brand identity had been created in 1998. | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |
+| evd-manchester-002 | units/place/manchester | 品牌机构 | julier-urban-designscapes-aesthetic-consent | L132 | This was commissioned by Marketing Manchester, a private–public partnership established in 1996 to promote the city and create partnerships in securing projects, events and investment. | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |
+| evd-manchester-003 | units/place/manchester | 创意集群 | julier-urban-designscapes-aesthetic-consent | L150 | Manchester's city-centre creative cluster, the Northern Quarter has evolved as both a site of design production and consumption, with its rich network of creative businesses supporting and supported by a designerly leisure infrastructure of bars and cafés (see Wansborough and Mageean, 2000). | basic_fact | article_julier-urban-designscapes-aesthetic-consent | — |
+| evd-manchester-004 | units/place/manchester | 案例判断 | julier-urban-designscapes-aesthetic-consent | L152 | Thus, the Manchester case ultimately exhibits an attempt to produce a more programmatically defined identity as a pre-existing designscape is articulated into an officially sanctioned marketing ploy. | interpretive_claim | article_julier-urban-designscapes-aesthetic-consent | — |

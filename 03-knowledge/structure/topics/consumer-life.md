@@ -364,6 +364,32 @@
 - [图书馆书柜（Library Book-Case）](../../units/work/library-book-case.md) — 证据（18 世纪英国家具/市场）
 - [瓷器橱（China Case）](../../units/work/china-case.md) — 证据（18 世纪英国家具/市场）
 
+- [家政建议文献（Domestic advice literature）](../../units/concept/domestic-advice-literature.md) — 证据（家庭待客/英美消费对话）
+- [艾米莉·波斯特（Emily Post）](../../units/person/emily-post.md) — 证据（家庭待客/英美消费对话）
+- [Utility 计划（Utility scheme）](../../units/concept/utility-scheme.md) — 证据（家庭待客/英美消费对话）
+- [《轻松生活指南》（Guide to Easier Living）](../../units/publication/guide-to-easier-living.md) — 证据（家庭待客/英美消费对话）
+- [《阿比盖尔的派对》（Abigail's Party）](../../units/work/abigails-party.md) — 证据（家庭待客/英美消费对话）
+- [餐厨一体空间（Kitchen-diner）](../../units/term/kitchen-diner.md) — 证据（家庭待客/英美消费对话）
+- [玛莎·斯图尔特（Martha Stewart）](../../units/person/martha-stewart.md) — 证据（家庭待客/英美消费对话）
+- [非正式化（Informalization）](../../units/concept/informalization.md) — 证据（家庭待客/英美消费对话）
+- [跨大西洋家居对话（transatlantic domestic dialogue）](../../units/concept/transatlantic-domestic-dialogue.md) — 证据（家庭待客/英美消费对话）
+- [家政建议文献（Domestic advice literature）](../../units/concept/domestic-advice-literature.md) — 证据（家庭待客/英美消费对话）
+- [混杂性（hybridity）](../../units/concept/hybridity.md) — 证据（家庭待客/英美消费对话）
+- [跨国设计史（transnational design history）](../../units/concept/transnational-design-history.md) — 证据（家庭待客/英美消费对话）
+- [艾米莉·波斯特（Emily Post）](../../units/person/emily-post.md) — 证据（家庭待客/英美消费对话）
+- [《Etiquette》（礼仪指南）](../../units/publication/etiquette.md) — 证据（家庭待客/英美消费对话）
+- [《轻松生活指南》（Guide to Easier Living）](../../units/publication/guide-to-easier-living.md) — 证据（家庭待客/英美消费对话）
+- [《Middle Class Culture in the Nineteenth Century: America, Australia and Britain》（2003）（Middle-Class Culture in the Nineteenth Century: America, Australia and Britain）](../../units/publication/middle-class-culture-in-the-nineteenth-century.md) — 证据（家庭待客/英美消费对话）
+
+- [意大利性（italianità）](../../units/term/italianita.md) — 证据（Alessi/意大利性）
+- [阿尔贝托·阿莱西·安吉尼（Alberto Alessi Anghini）](../../units/person/alberto-alessi.md) — 证据（Alessi/意大利性）
+- [茶与咖啡广场（Tea and Coffee Piazza）](../../units/event/tea-and-coffee-piazza.md) — 证据（Alessi/意大利性）
+- [Family Follows Fiction（产品系列）](../../units/work/family-follows-fiction.md) — 证据（Alessi/意大利性）
+- [弹性专业化（flexible specialization）](../../units/concept/flexible-specialization.md) — 证据（Alessi/意大利性）
+- [国际路线（Linea Internazionale）](../../units/concept/linea-internazionale.md) — 证据（Alessi/意大利性）
+- [阿莱西家族（Alessi family）](../../units/family/alessi-family.md) — 证据（Alessi/意大利性）
+- [意大利设计史学（Italian design historiography）](../../units/concept/italian-design-historiography.md) — 证据（Alessi/意大利性）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

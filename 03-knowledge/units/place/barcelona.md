@@ -47,3 +47,6 @@ location: ""
 
 **与civilization**
 - `located_at`（出）：[加泰罗尼亚](../place/catalonia.md)。巴塞罗那是加泰罗尼亚复兴的中心
+
+**与institution**
+- `located_at`（入）：[巴塞罗那设计中心](../institution/barcelona-centre-of-design.md)。巴塞罗那设计中心位于巴塞罗那
