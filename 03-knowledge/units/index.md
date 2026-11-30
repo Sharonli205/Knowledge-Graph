@@ -1,25 +1,25 @@
 # 知识元索引
 
-共 5224 条。
+共 5263 条。
 
 | 类型 | 数量 |
 |---|---:|
-| `person` | 1412 |
+| `person` | 1415 |
 | `family` | 3 |
 | `institution` | 832 |
 | `political_entity` | 96 |
 | `civilization` | 15 |
-| `culture` | 134 |
+| `culture` | 135 |
 | `place` | 133 |
 | `building` | 158 |
 | `work` | 745 |
-| `publication` | 380 |
+| `publication` | 382 |
 | `archive` | 23 |
 | `term` | 267 |
-| `concept` | 559 |
+| `concept` | 592 |
 | `event` | 247 |
 | `procedure` | 220 |
-| **合计** | **5224** |
+| **合计** | **5263** |
 
 | 卡片 | 类型 | 子类型 | 标题 | 状态 | 置信 |
 |---|---|---|---|---|---|
@@ -359,6 +359,8 @@
 | [concept/cultured-living.md](concept/cultured-living.md) | `concept` | `concept` | 百元文化生活（100-yen cultured living） | `source_backed` | `medium` |
 | [concept/cutout-plywood-furniture.md](concept/cutout-plywood-furniture.md) | `concept` | `principle` | 胶合板切割家具原则（Cutout-Plywood Furniture） | `source_backed` | `medium` |
 | [concept/daily-life-reform.md](concept/daily-life-reform.md) | `concept` | `ideology` | 日常生活改良（daily life reform） | `source_backed` | `medium` |
+| [concept/daoist-harmony.md](concept/daoist-harmony.md) | `concept` | `concept` | 道家之和（Daoist Harmony） | `source_backed` | `medium` |
+| [concept/datong-world.md](concept/datong-world.md) | `concept` | `concept` | 大同世界（大和世界）（Datong World (Great Harmony)） | `source_backed` | `medium` |
 | [concept/de-industrialization.md](concept/de-industrialization.md) | `concept` | `concept` | 去工业化（de-industrialization） | `source_backed` | `medium` |
 | [concept/decline-of-indian-arts.md](concept/decline-of-indian-arts.md) | `concept` | `other` | 印度工艺在殖民商业下的衰亡（The Decline of Indian Arts under Colonial Commerce） | `source_backed` | `medium` |
 | [concept/decline-through-naturalism.md](concept/decline-through-naturalism.md) | `concept` | `theory` | 自然主义与风格衰落（decline through naturalism） | `source_backed` | `medium` |
@@ -397,6 +399,7 @@
 | [concept/dual-abstraction-principle.md](concept/dual-abstraction-principle.md) | `concept` | `principle` | 基础课程的双重剥离原则（Dual Abstraction Principle） | `source_backed` | `medium` |
 | [concept/dynamic-equilibrium.md](concept/dynamic-equilibrium.md) | `concept` | `concept` | 动态平衡（dynamic equilibrium） | `source_backed` | `medium` |
 | [concept/easel-picture-decorative-relation.md](concept/easel-picture-decorative-relation.md) | `concept` | `theory` | 架上绘画与装饰艺术的关系（easel picture and decorative art）（the relation of the easel picture to decorative art） | `source_backed` | `medium` |
+| [concept/east-asian-consciousness.md](concept/east-asian-consciousness.md) | `concept` | `concept` | 东亚意识（East Asian Consciousness） | `source_backed` | `medium` |
 | [concept/educating-the-masses.md](concept/educating-the-masses.md) | `concept` | `ideology` | 教育大众（Educating the Masses） | `source_backed` | `medium` |
 | [concept/education-not-training.md](concept/education-not-training.md) | `concept` | `concept` | 教育而非训练（education, not training） | `source_backed` | `medium` |
 | [concept/effekt-otalkivaniya.md](concept/effekt-otalkivaniya.md) | `concept` | `theory` | “排斥效应”（Effect of Repulsion (Effekt Otalkivaniya)） | `source_backed` | `medium` |
@@ -421,7 +424,10 @@
 | [concept/favorsky-book-space-time-organism.md](concept/favorsky-book-space-time-organism.md) | `concept` | `theory` | 法沃尔斯基的书籍空间—时间有机体论（Favorsky's concept of the book as a spatial-temporal organism） | `partially_verified` | `high` |
 | [concept/feminist-history.md](concept/feminist-history.md) | `concept` | `concept` | 女性主义史学（feminist history） | `source_backed` | `medium` |
 | [concept/fitness-for-purpose.md](concept/fitness-for-purpose.md) | `concept` | `principle` | 适用性（fitness-for-purpose） | `source_backed` | `medium` |
+| [concept/five-conflicts-crises.md](concept/five-conflicts-crises.md) | `concept` | `concept` | 五大冲突与五大危机（Five Conflicts and Five Crises） | `source_backed` | `medium` |
+| [concept/five-conflicts.md](concept/five-conflicts.md) | `concept` | `concept` | 五大冲突（Five Major Conflicts） | `partially_verified` | `high` |
 | [concept/five-deficiencies-chinese-basic-form-education.md](concept/five-deficiencies-chinese-basic-form-education.md) | `concept` | `theory` | 中国当代建筑基础造型教育的五项不足（Five Deficiencies of Basic Form Education in Contemporary Chinese Architecture） | `source_backed` | `medium` |
+| [concept/five-harmonies.md](concept/five-harmonies.md) | `concept` | `principle` | 五和（和生、和处、和立、和达、和爱）（Five Harmonies） | `partially_verified` | `high` |
 | [concept/five-propaedeutic-training-centres.md](concept/five-propaedeutic-training-centres.md) | `concept` | `theory` | 预科教学五个训练中心（Five Propaedeutic Training Centres） | `source_backed` | `medium` |
 | [concept/five-year-plan.md](concept/five-year-plan.md) | `concept` | `concept` | 五年计划（five-year-plan） | `source_backed` | `medium` |
 | [concept/flexible-manufacturing.md](concept/flexible-manufacturing.md) | `concept` | `concept` | 灵活制造（flexible manufacturing） | `source_backed` | `medium` |
@@ -444,6 +450,7 @@
 | [concept/geometrical-construction.md](concept/geometrical-construction.md) | `concept` | `principle` | 几何建构（geometrical construction） | `source_backed` | `medium` |
 | [concept/gesamtkunstwerk.md](concept/gesamtkunstwerk.md) | `concept` | `concept` | 整体艺术（gesamtkunstwerk） | `source_backed` | `medium` |
 | [concept/gift-commodity-opposition.md](concept/gift-commodity-opposition.md) | `concept` | `concept` | 礼物与商品的对立（gift and commodity opposition） | `source_backed` | `medium` |
+| [concept/global-consciousness.md](concept/global-consciousness.md) | `concept` | `concept` | 全球意识（Global Consciousness） | `source_backed` | `medium` |
 | [concept/global-design-history.md](concept/global-design-history.md) | `concept` | `concept` | 全球设计史（global design history） | `source_backed` | `medium` |
 | [concept/global-renaissance.md](concept/global-renaissance.md) | `concept` | `concept` | 全球文艺复兴（Global Renaissance） | `source_backed` | `medium` |
 | [concept/globalisation.md](concept/globalisation.md) | `concept` | `concept` | 全球化（Globalisation） | `source_backed` | `medium` |
@@ -460,7 +467,29 @@
 | [concept/guddo-dezain.md](concept/guddo-dezain.md) | `concept` | `concept` | 日本「好设计」运动（guddo dezain） | `source_backed` | `medium` |
 | [concept/handle-and-spout-law.md](concept/handle-and-spout-law.md) | `concept` | `principle` | 把手与壶嘴配置定律（law of handle and spout） | `source_backed` | `medium` |
 | [concept/handmade-modernism.md](concept/handmade-modernism.md) | `concept` | `concept` | 手工现代主义（handmade modernism） | `source_backed` | `medium` |
+| [concept/he-tong-debate.md](concept/he-tong-debate.md) | `concept` | `concept` | 和同之辩（Debate on Harmony and Sameness） | `source_backed` | `medium` |
+| [concept/hehe-aesthetics.md](concept/hehe-aesthetics.md) | `concept` | `theory` | 和合美学（Hehe Aesthetics） | `source_backed` | `medium` |
+| [concept/hehe-anthropology.md](concept/hehe-anthropology.md) | `concept` | `theory` | 和合人类学（Hehe Anthropology） | `source_backed` | `medium` |
+| [concept/hehe-century.md](concept/hehe-century.md) | `concept` | `concept` | 和合世纪（Century of Hehe） | `source_backed` | `medium` |
+| [concept/hehe-decision-science.md](concept/hehe-decision-science.md) | `concept` | `theory` | 和合决策学（Hehe Decision Science） | `source_backed` | `medium` |
+| [concept/hehe-economics.md](concept/hehe-economics.md) | `concept` | `theory` | 和合经济学（Hehe Economics） | `source_backed` | `medium` |
+| [concept/hehe-eight-dimensions.md](concept/hehe-eight-dimensions.md) | `concept` | `theory` | 八维和合（Eight Dimensions of Hehe） | `source_backed` | `medium` |
+| [concept/hehe-ethics.md](concept/hehe-ethics.md) | `concept` | `theory` | 和合伦理学（Hehe Ethics） | `source_backed` | `medium` |
+| [concept/hehe-five-meanings.md](concept/hehe-five-meanings.md) | `concept` | `theory` | 和合五义（融突论）（Five Meanings of Hehe） | `partially_verified` | `high` |
+| [concept/hehe-historical-cultural-response.md](concept/hehe-historical-cultural-response.md) | `concept` | `theory` | 唐宋文化挑战的和合回应（Hehe Response to the Tang-Song Cultural Challenge） | `source_backed` | `medium` |
+| [concept/hehe-management.md](concept/hehe-management.md) | `concept` | `theory` | 和合管理学（Hehe Management Studies） | `source_backed` | `medium` |
+| [concept/hehe-natural-science.md](concept/hehe-natural-science.md) | `concept` | `theory` | 和合自然科学（Hehe Natural Science） | `source_backed` | `medium` |
+| [concept/hehe-nine-paths.md](concept/hehe-nine-paths.md) | `concept` | `theory` | 传统和合四类九种道路（Four Types and Nine Paths of Traditional Hehe） | `source_backed` | `medium` |
+| [concept/hehe-principle.md](concept/hehe-principle.md) | `concept` | `principle` | 和合人文精神的原则（Principles of the Hehe Humanistic Spirit） | `source_backed` | `medium` |
+| [concept/hehe-road-21st-century.md](concept/hehe-road-21st-century.md) | `concept` | `theory` | 走向21世纪的和合之路（The Hehe Road into the 21st Century） | `source_backed` | `medium` |
+| [concept/hehe-spirit.md](concept/hehe-spirit.md) | `concept` | `concept` | 和合精神（和合人文精神）（Hehe Spirit） | `partially_verified` | `high` |
+| [concept/hehe-technical-science.md](concept/hehe-technical-science.md) | `concept` | `theory` | 和合技术科学（Hehe Technical Science） | `source_backed` | `medium` |
+| [concept/hehe-thinking.md](concept/hehe-thinking.md) | `concept` | `theory` | 和合思维（Hehe Thinking） | `source_backed` | `medium` |
 | [concept/hehe-three-origins.md](concept/hehe-three-origins.md) | `concept` | `theory` | 和合文化三大源头（Three Major Origins of Hehe Culture） | `source_backed` | `medium` |
+| [concept/hehe-three-worlds.md](concept/hehe-three-worlds.md) | `concept` | `theory` | 和合学三界（生存、意义、可能世界）（Three Worlds of Hehexue） | `partially_verified` | `high` |
+| [concept/hehe-value-measurement.md](concept/hehe-value-measurement.md) | `concept` | `theory` | 价值度量理论（Theory of Value Measurement） | `source_backed` | `medium` |
+| [concept/hehexue-principles-in-use.md](concept/hehexue-principles-in-use.md) | `concept` | `theory` | 和合学原理之用（Application of Hehexue Principles） | `source_backed` | `medium` |
+| [concept/hehexue.md](concept/hehexue.md) | `concept` | `theory` | 和合学（Hehexue (Harmony-Integration Studies)） | `partially_verified` | `high` |
 | [concept/heraldry.md](concept/heraldry.md) | `concept` | `concept` | 纹章（heraldry） | `source_backed` | `medium` |
 | [concept/heroic-approach.md](concept/heroic-approach.md) | `concept` | `concept` | 英雄式路径（Heroic Approach） | `source_backed` | `medium` |
 | [concept/high-level-design-practice.md](concept/high-level-design-practice.md) | `concept` | `concept` | 高层次设计实践（high-level design practice） | `source_backed` | `medium` |
@@ -506,6 +535,7 @@
 | [concept/lamp-of-sacrifice.md](concept/lamp-of-sacrifice.md) | `concept` | `principle` | 牺牲之灯（The Lamp of Sacrifice） | `source_backed` | `medium` |
 | [concept/lamp-of-truth.md](concept/lamp-of-truth.md) | `concept` | `principle` | 真理之灯（The Lamp of Truth） | `source_backed` | `medium` |
 | [concept/language-architecture-composition-analogy.md](concept/language-architecture-composition-analogy.md) | `concept` | `theory` | 语言与建筑构成规律的类比（Analogy between Linguistic and Architectural Composition） | `source_backed` | `medium` |
+| [concept/legalist-harmony.md](concept/legalist-harmony.md) | `concept` | `concept` | 法家有主从之和（Legalist Harmony with Master and Follower） | `source_backed` | `medium` |
 | [concept/less-is-more.md](concept/less-is-more.md) | `concept` | `principle` | 少即是多（Less is More） | `source_backed` | `medium` |
 | [concept/life-building.md](concept/life-building.md) | `concept` | `concept` | 生活建设（жизнестроительство）（life-building） | `partially_verified` | `high` |
 | [concept/linea-internazionale.md](concept/linea-internazionale.md) | `concept` | `theory` | 国际路线（Linea Internazionale） | `source_backed` | `medium` |
@@ -549,6 +579,7 @@
 | [concept/modern-girl.md](concept/modern-girl.md) | `concept` | `concept` | 现代女孩（modern girl／moga）（Modern girl (moga)） | `source_backed` | `medium` |
 | [concept/modern-medievalism.md](concept/modern-medievalism.md) | `concept` | `principle` | 现代版中世纪主义（Modern Medievalism） | `source_backed` | `medium` |
 | [concept/modular-production.md](concept/modular-production.md) | `concept` | `concept` | 模块化生产（modular-production） | `source_backed` | `medium` |
+| [concept/mohist-harmony.md](concept/mohist-harmony.md) | `concept` | `concept` | 墨家兼爱之和（Mohist Harmony of Universal Love） | `source_backed` | `medium` |
 | [concept/moma-canonization-of-the-bauhaus.md](concept/moma-canonization-of-the-bauhaus.md) | `concept` | `concept` | MoMA 对包豪斯的经典化（1938）（MoMA's Canonization of the Bauhaus (1938)） | `source_backed` | `medium` |
 | [concept/mongrel-forms.md](concept/mongrel-forms.md) | `concept` | `concept` | 混合形式（mongrel-forms） | `partially_verified` | `high` |
 | [concept/multiregional-hypothesis.md](concept/multiregional-hypothesis.md) | `concept` | `theory` | 多地区进化理论（multiregional-hypothesis） | `source_backed` | `medium` |
@@ -641,6 +672,8 @@
 | [concept/rigidity.md](concept/rigidity.md) | `concept` | `concept` | 刚性（rigidity） | `source_backed` | `medium` |
 | [concept/robot.md](concept/robot.md) | `concept` | `concept` | 机器人（robot） | `source_backed` | `medium` |
 | [concept/roman-law.md](concept/roman-law.md) | `concept` | `concept` | 罗马法（Roman law） | `source_backed` | `medium` |
+| [concept/rongtu-lun.md](concept/rongtu-lun.md) | `concept` | `theory` | 融突论（Rongtu Theory） | `partially_verified` | `high` |
+| [concept/rongtu-theory.md](concept/rongtu-theory.md) | `concept` | `theory` | 融突论（Rongtu Theory (Integration of Conflict)） | `source_backed` | `medium` |
 | [concept/room-and-furniture.md](concept/room-and-furniture.md) | `concept` | `principle` | 房间与家具一体（room and furniture as one design） | `source_backed` | `medium` |
 | [concept/rule-of-series.md](concept/rule-of-series.md) | `concept` | `concept` | 系列规则（rule of series） | `source_backed` | `medium` |
 | [concept/sachplakat.md](concept/sachplakat.md) | `concept` | `concept` | 实情招贴（sachplakat） | `partially_verified` | `high` |
@@ -852,6 +885,7 @@
 | [culture/mingei.md](culture/mingei.md) | `culture` | `movement` | 民艺（mingei） | `partially_verified` | `high` |
 | [culture/mission-style.md](culture/mission-style.md) | `culture` | `style` | 布道风格（mission-style） | `partially_verified` | `high` |
 | [culture/mochica-culture.md](culture/mochica-culture.md) | `culture` | `tradition` | 莫奇卡文化（Mochica）（Mochica culture） | `source_backed` | `medium` |
+| [culture/modern-new-confucianism.md](culture/modern-new-confucianism.md) | `culture` | `movement` | 现代新儒学（Modern New Confucianism） | `source_backed` | `medium` |
 | [culture/modernism.md](culture/modernism.md) | `culture` | `movement` | 现代主义（modernism） | `source_backed` | `medium` |
 | [culture/modernisme.md](culture/modernisme.md) | `culture` | `style` | 现代主义（加泰罗尼亚）（modernisme） | `source_backed` | `medium` |
 | [culture/moresque-ornament.md](culture/moresque-ornament.md) | `culture` | `style` | 摩尔式装饰（Moresque ornament） | `source_backed` | `medium` |
@@ -2584,6 +2618,7 @@
 | [person/isaias-cabezon.md](person/isaias-cabezon.md) | `person` | `designer` | 以赛亚·卡韦松（Isaías Cabezón） | `source_backed` | `medium` |
 | [person/isambard-kingdom-brunel.md](person/isambard-kingdom-brunel.md) | `person` | `engineer` | 伊桑巴德·金德姆·布鲁内尔（isambard-kingdom-brunel） | `partially_verified` | `high` |
 | [person/isamu-noguchi.md](person/isamu-noguchi.md) | `person` | `artist` | 野口勇（Isamu Noguchi） | `source_backed` | `medium` |
+| [person/ishida-baigan.md](person/ishida-baigan.md) | `person` | `theorist` | 石田梅岩（Ishida Baigan） | `source_backed` | `medium` |
 | [person/ishioka-eiko.md](person/ishioka-eiko.md) | `person` | `designer` | 石冈瑛子（Ishioka Eiko） | `source_backed` | `medium` |
 | [person/italo-balbo.md](person/italo-balbo.md) | `person` | `official` | 伊塔诺·巴尔博（Italo Balbo） | `source_backed` | `medium` |
 | [person/ito-junzo.md](person/ito-junzo.md) | `person` | `designer` | 伊藤顺三（Itō Junzō） | `source_backed` | `medium` |
@@ -3392,6 +3427,7 @@
 | [person/yen-shuilong.md](person/yen-shuilong.md) | `person` | `designer` | 颜水龙（yen-shuilong） | `source_backed` | `medium` |
 | [person/yerachmiel-schechter.md](person/yerachmiel-schechter.md) | `person` | `designer` | 耶拉赫米尔·舍希特尔（Yerachmiel Schechter） | `partially_verified` | `high` |
 | [person/yeshwant-rao-holkar-ii.md](person/yeshwant-rao-holkar-ii.md) | `person` | `patron` | 叶什旺特·饶·霍尔卡尔二世（yeshwant-rao-holkar-ii） | `source_backed` | `medium` |
+| [person/yi-tuixi.md](person/yi-tuixi.md) | `person` | `scholar` | 李退溪（Yi Hwang (Toegye)） | `source_backed` | `medium` |
 | [person/yongzheng.md](person/yongzheng.md) | `person` | `political_leader` | 雍正帝（Yongzheng Emperor） | `source_backed` | `medium` |
 | [person/yoshino-shinji.md](person/yoshino-shinji.md) | `person` | `official` | 吉野信次（yoshino-shinji） | `source_backed` | `medium` |
 | [person/zaha-hadid.md](person/zaha-hadid.md) | `person` | `architect` | 扎哈·哈迪德（Zaha Hadid） | `source_backed` | `medium` |
@@ -3400,6 +3436,7 @@
 | [person/zeng-guofan.md](person/zeng-guofan.md) | `person` | `official` | 曾国藩（zeng-guofan） | `source_backed` | `medium` |
 | [person/zhang-boduan.md](person/zhang-boduan.md) | `person` | `clergy` | 张伯端（Zhang Boduan） | `source_backed` | `medium` |
 | [person/zhang-guangyu.md](person/zhang-guangyu.md) | `person` | `designer` | 张光宇（zhang-guangyu） | `partially_verified` | `high` |
+| [person/zhang-liwen.md](person/zhang-liwen.md) | `person` | `scholar` | 张立文（Zhang Liwen） | `partially_verified` | `high` |
 | [person/zhang-xu.md](person/zhang-xu.md) | `person` | `artist` | 张旭（zhang-xu） | `source_backed` | `medium` |
 | [person/zheng-mantuo.md](person/zheng-mantuo.md) | `person` | `artist` | 郑曼陀（zheng-mantuo） | `source_backed` | `medium` |
 | [person/zheng-zhidao.md](person/zheng-zhidao.md) | `person` | `official` | 郑至道（Zheng Zhidao） | `source_backed` | `medium` |
@@ -3989,6 +4026,7 @@
 | [publication/hanshan-poems-preface.md](publication/hanshan-poems-preface.md) | `publication` | `religious_text` | 寒山子诗集序（Preface to the Collected Poems of Hanshan） | `source_backed` | `medium` |
 | [publication/hanshanzi-poetry-collection.md](publication/hanshanzi-poetry-collection.md) | `publication` | `book` | 《寒山子诗集》（Collected Poems of Hanshanzi） | `source_backed` | `medium` |
 | [publication/harpers-weekly.md](publication/harpers-weekly.md) | `publication` | `periodical` | 哈珀周刊（harpers-weekly） | `partially_verified` | `high` |
+| [publication/hehexue-21st-century-cultural-strategy.md](publication/hehexue-21st-century-cultural-strategy.md) | `publication` | `book` | 和合学：21世纪文化战略的构想（上卷）（Hehexue: A Conception of Cultural Strategy for the 21st Century (Volume One)） | `source_backed` | `medium` |
 | [publication/hints-on-household-taste.md](publication/hints-on-household-taste.md) | `publication` | `monograph` | 《家居品位指导》（hints-on-household-taste） | `partially_verified` | `high` |
 | [publication/histoire-de-l-architecture.md](publication/histoire-de-l-architecture.md) | `publication` | `book` | 《建筑史》（Histoire de l'Architecture） | `source_backed` | `medium` |
 | [publication/historia-general-de-las-cosas-de-nueva-espana.md](publication/historia-general-de-las-cosas-de-nueva-espana.md) | `publication` | `monograph` | 《新西班牙风物通志》（historia-general-de-las-cosas-de-nueva-espana） | `partially_verified` | `high` |
@@ -4230,6 +4268,7 @@
 | [publication/wuzhen-pian.md](publication/wuzhen-pian.md) | `publication` | `religious_text` | 悟真篇（Wuzhen Pian） | `source_backed` | `medium` |
 | [publication/xianqing-oji.md](publication/xianqing-oji.md) | `publication` | `monograph` | 《闲情偶寄》（xianqing-oji） | `partially_verified` | `high` |
 | [publication/xiu-shi-lu.md](publication/xiu-shi-lu.md) | `publication` | `design_manual` | 髹饰录（Xiu Shi Lu (Lacquering)） | `source_backed` | `medium` |
+| [publication/yawen.md](publication/yawen.md) | `publication` | `journal` | 《亚文》（Yawen） | `source_backed` | `medium` |
 | [publication/zapisnaya-knizhka-lefa.md](publication/zapisnaya-knizhka-lefa.md) | `publication` | `series` | 《列夫笔记》（Zapisnaya Knizhka Lefa (LEF Notebook)） | `source_backed` | `medium` |
 | [publication/zenit.md](publication/zenit.md) | `publication` | `journal` | 《顶点》（zenit） | `partially_verified` | `high` |
 | [publication/zig-zag-magazine.md](publication/zig-zag-magazine.md) | `publication` | `periodical` | 蜿蜒（zig-zag-magazine） | `source_backed` | `medium` |

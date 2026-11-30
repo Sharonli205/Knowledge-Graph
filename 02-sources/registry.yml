@@ -3755,3 +3755,47 @@ sources:
     title_zh: "天台山——“和合文化”之源（叶凌君，2008）"
     source_note: "中文学位论文；含 Markdown + images；天台山和合文化之源"
     accessed_date: "2026-11-30"
+  zhang-liwen-hehe-and-east-asian-consciousness-2001:
+    kind: "text"
+    path: "02-sources/zhang-liwen-hehe-and-east-asian-consciousness-2001/full.md"
+    original_path: "02-sources/zhang-liwen-hehe-and-east-asian-consciousness-2001/origin.pdf"
+    work_id: "zhang-liwen-hehe-and-east-asian-consciousness-2001"
+    independence_group: "book_zhang-liwen-hehe-and-east-asian-consciousness-2001"
+    bytes: 554654
+    sha256_16: "2fde53761cc4978c"
+    title_zh: "和合与东亚意识（张立文，2001）"
+    source_note: "中文专著；含 Markdown + images；和合学与东亚意识"
+    accessed_date: "2026-11-30"
+  zhang-liwen-hehexue-vol1:
+    kind: "text"
+    path: "02-sources/zhang-liwen-hehexue-vol1/full.md"
+    original_path: "02-sources/zhang-liwen-hehexue-vol1/origin.pdf"
+    work_id: "zhang-liwen-hehexue-vol1"
+    independence_group: "book_zhang-liwen-hehexue-vol1"
+    bytes: 980612
+    sha256_16: "78dff3a0cc836cd4"
+    title_zh: "和合学（上卷，张立文）"
+    source_note: "中文专著；含 Markdown + images；和合学理论体系"
+    accessed_date: "2026-11-30"
+  zhang-liwen-hehexue-vol2:
+    kind: "text"
+    path: "02-sources/zhang-liwen-hehexue-vol2/full.md"
+    original_path: "02-sources/zhang-liwen-hehexue-vol2/origin.pdf"
+    work_id: "zhang-liwen-hehexue-vol2"
+    independence_group: "book_zhang-liwen-hehexue-vol2"
+    bytes: 961035
+    sha256_16: "2f57a37c50125aab"
+    title_zh: "和合学（下卷，张立文）"
+    source_note: "中文专著；含 Markdown + images；和合学理论体系"
+    accessed_date: "2026-11-30"
+  zhang-liwen-introduction-chinese-hehe-culture:
+    kind: "text"
+    path: "02-sources/zhang-liwen-introduction-chinese-hehe-culture/full.md"
+    original_path: "02-sources/zhang-liwen-introduction-chinese-hehe-culture/origin.pdf"
+    work_id: "zhang-liwen-introduction-chinese-hehe-culture"
+    independence_group: "book_zhang-liwen-introduction-chinese-hehe-culture"
+    bytes: 540605
+    sha256_16: "e92946ca072b6a83"
+    title_zh: "中国和合文化导论（张立文）"
+    source_note: "中文专著；含 Markdown + images；中国和合文化通论"
+    accessed_date: "2026-11-30"

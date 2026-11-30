@@ -20851,5 +20851,292 @@
     "predicate": "instantiates",
     "target": "units/culture/hehe-erxian",
     "evidence": "以和合二仙图式表现和合二仙信仰"
+  },
+  {
+    "rel_id": "rel-vkh-449ba1d509",
+    "source": "units/person/zhang-liwen",
+    "predicate": "proposer_of",
+    "target": "units/concept/hehexue",
+    "evidence": "来源署名为著者，并自述提出和合学"
+  },
+  {
+    "rel_id": "rel-vkh-888db404dc",
+    "source": "units/concept/hehexue",
+    "predicate": "influenced_by",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "来源称和合学以中国文化和合人文精神为根基与反思对象"
+  },
+  {
+    "rel_id": "rel-vkh-9779d413df",
+    "source": "units/concept/hehexue",
+    "predicate": "influenced_by",
+    "target": "units/culture/hehe-culture",
+    "evidence": "和合学以中华和合文化为理论源泉"
+  },
+  {
+    "rel_id": "rel-vkh-327fe017cb",
+    "source": "units/concept/hehexue",
+    "predicate": "influenced_by",
+    "target": "units/concept/five-conflicts",
+    "evidence": "和合学因回应人类五大冲突与危机而提出"
+  },
+  {
+    "rel_id": "rel-vkh-863944a179",
+    "source": "units/concept/five-harmonies",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "五和由和合观念推衍而出，作为化解五大冲突的价值原理"
+  },
+  {
+    "rel_id": "rel-vkh-a8629ba872",
+    "source": "units/concept/five-harmonies",
+    "predicate": "proposed_by",
+    "target": "units/person/zhang-liwen",
+    "evidence": "张立文在本书中提出并解释五和"
+  },
+  {
+    "rel_id": "rel-vkh-56ba55cfe6",
+    "source": "units/concept/five-harmonies",
+    "predicate": "influenced_by",
+    "target": "units/concept/he-tong-debate",
+    "evidence": "和处原理取「和而不同」之义"
+  },
+  {
+    "rel_id": "rel-vkh-0435fa67d3",
+    "source": "units/concept/five-harmonies",
+    "predicate": "influenced_by",
+    "target": "units/concept/mohist-harmony",
+    "evidence": "和爱原理汲取墨家「兼相爱」之义"
+  },
+  {
+    "rel_id": "rel-vkh-0de4694190",
+    "source": "units/concept/hehe-five-meanings",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "五义构成和合论的内在结构方式，是和合学的理论核心之一"
+  },
+  {
+    "rel_id": "rel-vkh-a8713502a8",
+    "source": "units/concept/hehe-three-worlds",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "三界构成和合学的三维立体结构"
+  },
+  {
+    "rel_id": "rel-vkh-8b35c627ac",
+    "source": "units/concept/hehe-spirit",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "和合精神是中华和合文化的核心精神"
+  },
+  {
+    "rel_id": "rel-vkh-a05522f5ed",
+    "source": "units/publication/yawen",
+    "predicate": "created_by",
+    "target": "units/person/zhang-liwen",
+    "evidence": "张立文与溝口雄三、李楠永共同发起创办并任主编"
+  },
+  {
+    "rel_id": "rel-vkh-2d2cb14701",
+    "source": "units/publication/yawen",
+    "predicate": "has_subject",
+    "target": "units/concept/east-asian-consciousness",
+    "evidence": "《亚文》以培养东亚意识、弘扬东亚传统为宗旨"
+  },
+  {
+    "rel_id": "rel-vkh-c295ce61cd",
+    "source": "units/person/ishida-baigan",
+    "predicate": "influenced_by",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "来源将其思想核心归结为和合，并视为东亚和合人文精神的日本例证"
+  },
+  {
+    "rel_id": "rel-vkh-db49e54ed6",
+    "source": "units/person/yi-tuixi",
+    "predicate": "influenced_by",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "来源将其学思动静内外显微的和合观视为东亚和合人文精神的朝鲜例证"
+  },
+  {
+    "rel_id": "rel-vkh-1fba16c007",
+    "source": "units/concept/rongtu-lun",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "融突论是成立和合五义、建构和合学的理论基础"
+  },
+  {
+    "rel_id": "rel-vkh-c5531159b9",
+    "source": "units/concept/hehe-eight-dimensions",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "八维和合是「体」的和合学向「用」展开的结构"
+  },
+  {
+    "rel_id": "rel-vkh-90330aebcc",
+    "source": "units/concept/hehe-principle",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "和合人文精神的原则规范和合学意蕴的展开"
+  },
+  {
+    "rel_id": "rel-vkh-635f9b81cc",
+    "source": "units/concept/hehe-nine-paths",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "四类九种道路是和合学反思传统范畴系统的成果"
+  },
+  {
+    "rel_id": "rel-vkh-25a8f5b008",
+    "source": "units/publication/hehexue-21st-century-cultural-strategy",
+    "predicate": "authored_by",
+    "target": "units/person/zhang-liwen",
+    "evidence": "书名页与CIP均署张立文著"
+  },
+  {
+    "rel_id": "rel-vkh-4cfac6bbc9",
+    "source": "units/concept/hehexue-principles-in-use",
+    "predicate": "influenced_by",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称和合学的理论源泉与精神沃壤是中国文化价值系统中的人文和合精神"
+  },
+  {
+    "rel_id": "rel-vkh-bc866d5fc5",
+    "source": "units/concept/hehe-historical-cultural-response",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源以唐宋回应佛教挑战的历史经验论证和合学的文化转型方案"
+  },
+  {
+    "rel_id": "rel-vkh-c69129ea53",
+    "source": "units/concept/hehe-natural-science",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合自然科学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-2f8539b4a5",
+    "source": "units/concept/hehe-ethics",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合伦理学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-f87982b9ae",
+    "source": "units/concept/hehe-anthropology",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合人类学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-e97f56c58d",
+    "source": "units/concept/hehe-technical-science",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合技术科学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-5a8deb98cc",
+    "source": "units/concept/hehe-economics",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合经济学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-93b9115ec8",
+    "source": "units/concept/hehe-aesthetics",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合美学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-e23e9429c3",
+    "source": "units/concept/hehe-management",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合管理学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-4d7ee73877",
+    "source": "units/concept/hehe-decision-science",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将和合决策学列为和合学原理实践运用的八个领域之一"
+  },
+  {
+    "rel_id": "rel-vkh-cd2ad83191",
+    "source": "units/concept/hehe-value-measurement",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将价值度量理论视为和合学价值观与方法论的逻辑过渡环节"
+  },
+  {
+    "rel_id": "rel-vkh-c102c070e7",
+    "source": "units/concept/hehe-road-21st-century",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue-principles-in-use",
+    "evidence": "来源将走向21世纪的和合之路视为和合学原理的战略延伸与实践归宿"
+  },
+  {
+    "rel_id": "rel-vkh-bf28c1a74d",
+    "source": "units/concept/rongtu-lun",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "融突论是和合学的理论内核"
+  },
+  {
+    "rel_id": "rel-vkh-2ae64d5089",
+    "source": "units/concept/hehe-thinking",
+    "predicate": "part_of",
+    "target": "units/concept/hehexue",
+    "evidence": "和合思维是和合学的思维基础"
+  },
+  {
+    "rel_id": "rel-vkh-0d5fcb06b9",
+    "source": "units/concept/he-tong-debate",
+    "predicate": "part_of",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "和同之辩是儒家对和合精神的具体阐发"
+  },
+  {
+    "rel_id": "rel-vkh-83df8d3f1f",
+    "source": "units/concept/daoist-harmony",
+    "predicate": "part_of",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "道家之和是涵摄于和合精神的诸家形态之一"
+  },
+  {
+    "rel_id": "rel-vkh-6310920800",
+    "source": "units/concept/mohist-harmony",
+    "predicate": "part_of",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "墨家兼爱之和是涵摄于和合精神的诸家形态之一"
+  },
+  {
+    "rel_id": "rel-vkh-c375e71ddb",
+    "source": "units/concept/legalist-harmony",
+    "predicate": "part_of",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "法家之和是涵摄于和合精神的诸家形态之一"
+  },
+  {
+    "rel_id": "rel-vkh-cdf568de28",
+    "source": "units/concept/hehe-century",
+    "predicate": "influenced_by",
+    "target": "units/concept/hehexue",
+    "evidence": "和合世纪判断是和合学对21世纪文化前景的战略预测"
+  },
+  {
+    "rel_id": "rel-vkh-279675f66c",
+    "source": "units/concept/datong-world",
+    "predicate": "influenced_by",
+    "target": "units/concept/hehe-spirit",
+    "evidence": "大和世界理想以和合精神为价值依归"
+  },
+  {
+    "rel_id": "rel-vkh-70986d2d68",
+    "source": "units/concept/datong-world",
+    "predicate": "influenced_by",
+    "target": "units/concept/mohist-harmony",
+    "evidence": "大和世界涵摄墨家兼爱之义"
   }
 ]

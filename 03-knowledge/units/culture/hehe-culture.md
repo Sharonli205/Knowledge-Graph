@@ -46,6 +46,9 @@ links: []
 - `part_of`（入）：[天台山和合文化内涵（两种界说）](../concept/tiantai-hehe-connotation-two-views.md)。天台山和合文化被视为中华和合文化的组成部分
 - `part_of`（入）：[天台宗和合思想](../concept/tiantai-school-hehe-thought.md)。天台宗和合思想是中华和合文化在天台山的典型表现
 - `part_of`（入）：[天台山为和合文化之源](../concept/tiantai-source-of-hehe.md)。作为和合文化起源论述中的核心命题
+- `influenced_by`（入）：[和合学](../concept/hehexue.md)。和合学以中华和合文化为理论源泉
+- `part_of`（入）：[和合精神（和合人文精神）](../concept/hehe-spirit.md)。和合精神是中华和合文化的核心精神
+- `influenced_by`（入）：[和合学原理之用](../concept/hehexue-principles-in-use.md)。来源称和合学的理论源泉与精神沃壤是中国文化价值系统中的人文和合精神
 
 **与culture**
 - `part_of`（入）：[天台山文化](../culture/tiantai-mountain-culture.md)。来源称天台山三教和合思想共同构成天台和合文化的有机整体

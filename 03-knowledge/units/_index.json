@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1412,
+    "person": 1415,
     "family": 3,
     "institution": 832,
     "political_entity": 96,
     "civilization": 15,
-    "culture": 134,
+    "culture": 135,
     "place": 133,
     "building": 158,
     "work": 745,
-    "publication": 380,
+    "publication": 382,
     "archive": 23,
     "term": 267,
-    "concept": 559,
+    "concept": 592,
     "event": 247,
     "procedure": 220
   },
-  "total": 5224,
+  "total": 5263,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -3044,6 +3044,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/daoist-harmony.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "道家之和（Daoist Harmony）",
+      "name_en": "Daoist Harmony",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/datong-world.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "大同世界（大和世界）（Datong World (Great Harmony)）",
+      "name_en": "Datong World (Great Harmony)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/de-industrialization.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3386,6 +3404,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/east-asian-consciousness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "东亚意识（East Asian Consciousness）",
+      "name_en": "East Asian Consciousness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/educating-the-masses.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -3602,6 +3629,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/five-conflicts-crises.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "五大冲突与五大危机（Five Conflicts and Five Crises）",
+      "name_en": "Five Conflicts and Five Crises",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/five-conflicts.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "五大冲突（Five Major Conflicts）",
+      "name_en": "Five Major Conflicts",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "concept/five-deficiencies-chinese-basic-form-education.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3609,6 +3654,15 @@
       "name_en": "Five Deficiencies of Basic Form Education in Contemporary Chinese Architecture",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "concept/five-harmonies.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "五和（和生、和处、和立、和达、和爱）（Five Harmonies）",
+      "name_en": "Five Harmonies",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "concept/five-propaedeutic-training-centres.md",
@@ -3809,6 +3863,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/global-consciousness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "全球意识（Global Consciousness）",
+      "name_en": "Global Consciousness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/global-design-history.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3953,6 +4016,168 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/he-tong-debate.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "和同之辩（Debate on Harmony and Sameness）",
+      "name_en": "Debate on Harmony and Sameness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-aesthetics.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合美学（Hehe Aesthetics）",
+      "name_en": "Hehe Aesthetics",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-anthropology.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合人类学（Hehe Anthropology）",
+      "name_en": "Hehe Anthropology",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-century.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "和合世纪（Century of Hehe）",
+      "name_en": "Century of Hehe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-decision-science.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合决策学（Hehe Decision Science）",
+      "name_en": "Hehe Decision Science",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-economics.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合经济学（Hehe Economics）",
+      "name_en": "Hehe Economics",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-eight-dimensions.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "八维和合（Eight Dimensions of Hehe）",
+      "name_en": "Eight Dimensions of Hehe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-ethics.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合伦理学（Hehe Ethics）",
+      "name_en": "Hehe Ethics",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-five-meanings.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合五义（融突论）（Five Meanings of Hehe）",
+      "name_en": "Five Meanings of Hehe",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "concept/hehe-historical-cultural-response.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "唐宋文化挑战的和合回应（Hehe Response to the Tang-Song Cultural Challenge）",
+      "name_en": "Hehe Response to the Tang-Song Cultural Challenge",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-management.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合管理学（Hehe Management Studies）",
+      "name_en": "Hehe Management Studies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-natural-science.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合自然科学（Hehe Natural Science）",
+      "name_en": "Hehe Natural Science",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-nine-paths.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "传统和合四类九种道路（Four Types and Nine Paths of Traditional Hehe）",
+      "name_en": "Four Types and Nine Paths of Traditional Hehe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-principle.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "和合人文精神的原则（Principles of the Hehe Humanistic Spirit）",
+      "name_en": "Principles of the Hehe Humanistic Spirit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-road-21st-century.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "走向21世纪的和合之路（The Hehe Road into the 21st Century）",
+      "name_en": "The Hehe Road into the 21st Century",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-spirit.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "和合精神（和合人文精神）（Hehe Spirit）",
+      "name_en": "Hehe Spirit",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "concept/hehe-technical-science.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合技术科学（Hehe Technical Science）",
+      "name_en": "Hehe Technical Science",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-thinking.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合思维（Hehe Thinking）",
+      "name_en": "Hehe Thinking",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/hehe-three-origins.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3960,6 +4185,42 @@
       "name_en": "Three Major Origins of Hehe Culture",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-three-worlds.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合学三界（生存、意义、可能世界）（Three Worlds of Hehexue）",
+      "name_en": "Three Worlds of Hehexue",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "concept/hehe-value-measurement.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "价值度量理论（Theory of Value Measurement）",
+      "name_en": "Theory of Value Measurement",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehexue-principles-in-use.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合学原理之用（Application of Hehexue Principles）",
+      "name_en": "Application of Hehexue Principles",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehexue.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "和合学（Hehexue (Harmony-Integration Studies)）",
+      "name_en": "Hehexue (Harmony-Integration Studies)",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "concept/heraldry.md",
@@ -4367,6 +4628,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/legalist-harmony.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "法家有主从之和（Legalist Harmony with Master and Follower）",
+      "name_en": "Legalist Harmony with Master and Follower",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/less-is-more.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4750,6 +5020,15 @@
       "sub_type": "concept",
       "title": "模块化生产（modular-production）",
       "name_en": "modular-production",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/mohist-harmony.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "墨家兼爱之和（Mohist Harmony of Universal Love）",
+      "name_en": "Mohist Harmony of Universal Love",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5578,6 +5857,24 @@
       "sub_type": "concept",
       "title": "罗马法（Roman law）",
       "name_en": "Roman law",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/rongtu-lun.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "融突论（Rongtu Theory）",
+      "name_en": "Rongtu Theory",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "concept/rongtu-theory.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "融突论（Rongtu Theory (Integration of Conflict)）",
+      "name_en": "Rongtu Theory (Integration of Conflict)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7477,6 +7774,15 @@
       "sub_type": "tradition",
       "title": "莫奇卡文化（Mochica）（Mochica culture）",
       "name_en": "Mochica culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/modern-new-confucianism.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "现代新儒学（Modern New Confucianism）",
+      "name_en": "Modern New Confucianism",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23069,6 +23375,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/ishida-baigan.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "石田梅岩（Ishida Baigan）",
+      "name_en": "Ishida Baigan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ishioka-eiko.md",
       "type": "person",
       "sub_type": "designer",
@@ -30341,6 +30656,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/yi-tuixi.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "李退溪（Yi Hwang (Toegye)）",
+      "name_en": "Yi Hwang (Toegye)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/yongzheng.md",
       "type": "person",
       "sub_type": "political_leader",
@@ -30409,6 +30733,15 @@
       "sub_type": "designer",
       "title": "张光宇（zhang-guangyu）",
       "name_en": "zhang-guangyu",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "person/zhang-liwen.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "张立文（Zhang Liwen）",
+      "name_en": "Zhang Liwen",
       "evidence_status": "partially_verified",
       "confidence": "high"
     },
@@ -35714,6 +36047,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/hehexue-21st-century-cultural-strategy.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "和合学：21世纪文化战略的构想（上卷）（Hehexue: A Conception of Cultural Strategy for the 21st Century (Volume One)）",
+      "name_en": "Hehexue: A Conception of Cultural Strategy for the 21st Century (Volume One)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/hints-on-household-taste.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -37879,6 +38221,15 @@
       "sub_type": "design_manual",
       "title": "髹饰录（Xiu Shi Lu (Lacquering)）",
       "name_en": "Xiu Shi Lu (Lacquering)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/yawen.md",
+      "type": "publication",
+      "sub_type": "journal",
+      "title": "《亚文》（Yawen）",
+      "name_en": "Yawen",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

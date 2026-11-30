@@ -1,0 +1,383 @@
+{
+  "batch": "zhang-liwen-hehexue-vol1-batch1",
+  "source_ids": ["zhang-liwen-hehexue-vol1"],
+  "items": [
+    {
+      "slug": "hehexue",
+      "title_zh": "和合学",
+      "name_en": "Hehexue",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["和合学理论", "和合学理论思维体系", "Hehexue"],
+      "location": "",
+      "description_zh": "张立文建构的哲学理论体系，以「和合」为核心话题，研究自然、社会、人际、人自身心灵及不同文明中存在的和合现象，以和合的义理为依归，既涵摄又超越冲突、融合。来源称和合学是中华文化现代转生的人文精神生命智慧，也是回应现代三大挑战、化解人类五大冲突的文化选择，被定位为21世纪文化战略的构想。",
+      "description_en": "A philosophical theory system built by Zhang Liwen around hehe (harmony-convergence), studying hehe phenomena in nature, society, interpersonal relations, the mind and civilizations.",
+      "body": [
+        {"field": "提出者", "value": "张立文"},
+        {"field": "核心话题", "value": "和合"},
+        {"field": "研究对象", "value": "自然、社会、人际、人自身心灵及不同文明中存在的和合现象"},
+        {"field": "理论定位", "value": "21世纪文化战略的构想；中华文化现代转生的人文精神生命智慧"}
+      ],
+      "context": "全书绪论、第二章「和合与和合学」及自序，集中界定和合学的对象、性质与文化定位。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对和合学的定义、研究对象、理论定位与提出者有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "定义", "span": "L1133", "quote": "所谓和合学，是指研究在自然、社会、人际、人自身心灵及不同文明中存在的和合现象，并以和合的义理为依归，以及既涵摄又超越冲突、融合的学问。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "理论定位", "span": "L1033", "quote": "中华文化现代转生的主旨是指中华文化的人文精神，这个人文精神的生命智慧，便是和合学。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "文化选择", "span": "L137", "quote": "回应此三大挑战的最佳、最优化的文化选择，便是和合学。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "文化选择", "span": "L1398", "quote": "中国传统文化的现代化，民族文化的世界化（或称“全球化”），其最佳的文化选择，便是和合学。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/zhang-liwen", "note": "来源署张立文著，并自述提出和合学"},
+        {"predicate": "influenced_by", "target": "concept/hehe-spirit", "note": "来源称和合学是中华文化和合精神的转生而日新"}
+      ]
+    },
+    {
+      "slug": "rongtu-lun",
+      "title_zh": "融突论",
+      "name_en": "Rongtu Theory",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["融突理论", "融合冲突关系理论", "Rongtu Theory"],
+      "location": "",
+      "description_zh": "和合学解释冲突与融合关系的理论，简称「融突论」。来源称和合之真即「融突」关系之真，和合五义都蕴涵融突理论；现代人类面临人与自然、社会、人际、心灵及文明间的五大冲突，其化解之道即冲突融合的更高层次——和合。",
+      "description_en": "The theory of conflict and integration underlying hehexue, also called rongtu theory.",
+      "body": [
+        {"field": "简称", "value": "融突论"},
+        {"field": "核心", "value": "融合与冲突的关系"},
+        {"field": "对应", "value": "和合五义均蕴涵融突理论"},
+        {"field": "应用", "value": "解释并化解人类五大冲突"}
+      ],
+      "context": "第二章「和合之释义」在总结和合五义时提出「融突论」，并在论述五大冲突时反复使用。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对融突论的定义、与和合五义的关系及化解五大冲突的用途有实质陈述"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "定义", "span": "L1127", "quote": "和合五义，都蕴涵着“融突”理论，即关于融合冲突关系的理论。简称“融突论”。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "和合之真", "span": "L1041", "quote": "和合之真，是和合关系之真，即“融突”关系之真。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "应用", "span": "L1075", "quote": "现代人类面临着五大冲突，即人与自然、社会、人际、心灵以及文明间的冲突。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehexue", "note": "融突论是成立和合五义、建构和合学的理论基础"}
+      ]
+    },
+    {
+      "slug": "hehe-five-meanings",
+      "title_zh": "和合五义",
+      "name_en": "Five Meanings of Hehe",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["和合五义", "融突五义", "Five Meanings of Hehe"],
+      "location": "",
+      "description_zh": "和合意蕴的五种规定：差分和生、存相式能、冲突融合、自然选择、烦恼和乐。来源分别以自性生生义、本性形式义、变化超越义、过程真切义、艺术美感义释之，并称此五义即「和合论」的五原理。",
+      "description_en": "The five determinations of hehe: differential co-generation,存相 and 式能, conflict and integration, natural selection, and vexation and harmony-joy.",
+      "body": [
+        {"field": "第一义", "value": "差分和生（自性生生义）"},
+        {"field": "第二义", "value": "存相式能（本性形式义）"},
+        {"field": "第三义", "value": "冲突融合（变化超越义）"},
+        {"field": "第四义", "value": "自然选择（过程真切义）"},
+        {"field": "第五义", "value": "烦恼和乐（艺术美感义）"},
+        {"field": "五原理", "value": "生生原理、变化原理、变化原理、互动原理、中和原理"}
+      ],
+      "context": "第二章「和合之释义」逐节解释差分与和生、存相与式能、冲突与融合、自然与选择、烦恼与和乐，末段总括为和合五义。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以五个小节及总括段落连续界定和合五义"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "五义", "span": "L1041", "quote": "可谓是差分和生之真，存相式能之真，冲突融合之真，自然选择之真和烦恼和乐之真。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "五义释义", "span": "L1041", "quote": "差分和生是和合的自性生生义，存相式能是和合的本性形式义，冲突融合是和合的变化超越义，自然选择是和合的过程真切义，烦恼和乐是和合的艺术美感义。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "五原理", "span": "L1129", "quote": "差分和生的生生原理，存相式能的变化原理，冲突融合的变化原理，自然选择的互动原理，烦恼和乐的中和原理，是“和合论”的五原理。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehexue", "note": "和合五义是「和合论」的基本内涵"}
+      ]
+    },
+    {
+      "slug": "hehe-three-worlds",
+      "title_zh": "和合三界",
+      "name_en": "Three Worlds of Hehexue",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["三界", "和合生存世界", "和合意义世界", "和合可能世界", "Three Worlds"],
+      "location": "",
+      "description_zh": "和合学的总体框架，由「地」和合生存世界、「人」和合意义世界、「天」和合可能世界构成，三界以人为核心和基点。来源称三界分别对应活动变易、价值规范、逻辑建构的和合学，并以「三界六层」的空间结构和「八维四偶」的时间结构展现。",
+      "description_en": "The three-world framework of hehexue: the survival world (earth), the meaning world (human), and the possible world (heaven).",
+      "body": [
+        {"field": "三界", "value": "地—和合生存世界；人—和合意义世界；天—和合可能世界"},
+        {"field": "六层", "value": "境与理、性与命、道与和"},
+        {"field": "结构", "value": "三界六层的空间结构、八维四偶的时间结构"},
+        {"field": "核心", "value": "以人为核心和基点"}
+      ],
+      "context": "第三章「和合学的整体结构」总述三界构想，第七节说明三界六层的立体贯通。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对三界的构成、核心与结构有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "结构", "span": "L1410", "quote": "和合学是巨系统文化结构，它展现为“三界六层”的和合空间结构和“八维四偶”的和合时间结构。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "三界", "span": "L1478", "quote": "“天”、“地”、“人”三才的生存、意义、可能的三极世界，是以人为核心和基点而展开的世界。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "总体框架", "span": "L1482", "quote": "生存世界的活动变易和合学，意义世界的价值规范和合学，可能世界的逻辑建构和合学，构成和合学的总体框架。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehexue", "note": "三界构成和合学基础理论体系结构"}
+      ]
+    },
+    {
+      "slug": "hehe-eight-dimensions",
+      "title_zh": "八维和合",
+      "name_en": "Eight Dimensions of Hehe",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["八维", "八类和合", "和合学八维", "Eight Dimensions"],
+      "location": "",
+      "description_zh": "和合学的八项维度：形上、道德、人文、工具、形下、艺术、社会、目标和合，据以构想八类和合新学科。来源称八维及其四重序偶既纵横贯通又生化流行，是「八维四偶」时间结构的展开。",
+      "description_en": "The eight dimensions of hehexue, each correlated with a new class of hehe disciplines.",
+      "body": [
+        {"field": "八维", "value": "形上和合、道德和合、人文和合、工具和合、形下和合、艺术和合、社会和合、目标和合"},
+        {"field": "学科对应", "value": "和合自然科学、伦理学、人类学、技术科学、经济学、美学、管理学、决策学"},
+        {"field": "结构", "value": "八维四偶；纵横贯通、生化流行"}
+      ],
+      "context": "第三章「新学科分类」依据八维和合提出八类新学科，第七章说明八维四偶的生生流行。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源列出八维名称、学科对应及其贯通流行机制"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "学科构想", "span": "L1550", "quote": "依据和合学理论原理的“八维”和合，构想和合学八类新学科分类系统", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "八维", "span": "L3519", "quote": "和合学的八项维度，即形上和合维，道德和合维，人文和合维，工具和合维，形下和合维，艺术和合维，社会和合维，目标和合维，及其四重序偶，既是纵横贯通的，又是生化流行的。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "科学分类", "span": "L1693", "quote": "和合学新的科学分类，是和合学八维和合的展现。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehexue", "note": "八维和合是「体」的和合学向「用」展开的结构"}
+      ]
+    },
+    {
+      "slug": "five-harmonies",
+      "title_zh": "和合五大原理",
+      "name_en": "Five Principles of Hehe",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["五大原理", "五大中心价值", "五和", "和生和处和立和达和爱", "Five Principles of Hehe"],
+      "location": "",
+      "description_zh": "和合学提出的21世纪五大文化原理，即和生、和处、和立、和达、和爱，用以回应人与自然、社会、人际、心灵及文明间的五大冲突。来源称五者为五大中心价值，是21世纪人类最大的原理和最高的价值。",
+      "description_en": "The five cultural principles of hehexue for the twenty-first century: harmony in life, coexistence, standing, development, and love.",
+      "body": [
+        {"field": "和生原理", "value": "在融突中和生，共生共荣；以「地球村」「太空船」意识为基础"},
+        {"field": "和处原理", "value": "以温、良、恭、俭、让相互和平共处"},
+        {"field": "和立原理", "value": "「己欲立而立人」，尊重各自选择的发展道路"},
+        {"field": "和达原理", "value": "「己欲达而达人」，共同发达"},
+        {"field": "和爱原理", "value": "「泛爱众」「兼相爱」，以共爱为核心"}
+      ],
+      "context": "第二章末提出五大文化原理，第十章「21世纪文化原理」逐条展开。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确列出五大原理名称、次序、内涵与价值定位"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "五大原理", "span": "L1382", "quote": "为此，和合学提出了21世纪的五大文化原理，即五大中心价值，以回应五大冲突。（1）和生原理；（2）和处原理；（3）和立原理；（4）和达原理；（5）和爱原理。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "价值定位", "span": "L4883", "quote": "和生、和处、和立、和达、和爱五大原理，亦即五大中心价值，是21世纪人类最大的原理和最高的价值。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "功能", "span": "L4851", "quote": "人类可通过共识而获得五个中心价值或五大原理，来融突五大冲突。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehexue", "note": "五大原理是和合学回应21世纪人类文化的中心价值"}
+      ]
+    },
+    {
+      "slug": "hehe-spirit",
+      "title_zh": "和合精神",
+      "name_en": "Hehe Spirit",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["和合精神", "和合人文精神", "Hehe Spirit"],
+      "location": "",
+      "description_zh": "来源称和合是中华文化人文精神的精髓和首要价值，和合精神能和谐、化解人类共同面临的五大冲突和危机。和合学三界所体现的和合精神原理，分别为生存和合学的真实性原理、意义和合学的完善性原理、可能和合学的优美性原理。",
+      "description_en": "The hehe spirit, identified as the essence of Chinese humanistic culture and as the principle embodied by the three worlds of hehexue.",
+      "body": [
+        {"field": "地位", "value": "中华文化人文精神的精髓和首要价值"},
+        {"field": "功能", "value": "和谐、化解人类共同面临的五大冲突和危机"},
+        {"field": "三界原理", "value": "生存—真实性；意义—完善性；可能—优美性"}
+      ],
+      "context": "自序与第八章「和合精神的追寻」论述和合精神，第七章说明三界所体现的和合精神原理。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对和合精神的地位、功能及其在三界的原理有实质陈述"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "地位", "span": "L151", "quote": "中国文化的人文精神的精髓——和合精神，可和谐、化解人类所共同面临的五大冲突和危机", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "地位", "span": "L989", "quote": "和合是中国文化人文精神的精髓，是中国文化生命之所在。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "三界原理", "span": "L3449", "quote": "和合学 “三界” 所体现的和合精神原理为：生存和合学的真实性原理，意义和合学的完善性原理，可能和合学的优美性原理。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "hehe-principle",
+      "title_zh": "和合人文精神的原则",
+      "name_en": "Principles of the Hehe Humanistic Spirit",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["和合原则", "和合人文精神五原则", "Principles of Hehe Humanistic Spirit"],
+      "location": "",
+      "description_zh": "来源将生命生生、变化日新、大化流行、对称整合、中和审美列为和合人文精神的原则。和合学的本旨是「和」，即对自然、社会、人际、心灵、文明整体和谐、协调、有序的探索；其意蕴与这些原则相契合。",
+      "description_en": "The five principles of the hehe humanistic spirit: life generation, daily renewal, great transformation, symmetrical integration, and centrality-harmony.",
+      "body": [
+        {"field": "原则", "value": "生命生生、变化日新、大化流行、对称整合、中和审美"},
+        {"field": "本旨", "value": "和；对自然、社会、人际、心灵、文明整体和谐、协调、有序的探索"},
+        {"field": "契合", "value": "和合学意蕴与和合人文精神的原则相契合"}
+      ],
+      "context": "第二章「和合学意蕴」末段总括和合人文精神的原则，「对称与整合」「中和与审美」两节分别展开。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确列举和合人文精神的原则并说明其与和合学本旨的关系"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "原则", "span": "L1129", "quote": "生命生生、变化日新、大化流行、对称整合，中和审美为和合人文精神的原则。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "本旨", "span": "L1243", "quote": "和合学的本旨是和，它是对于自然、社会、人际、心灵、文明的整体和谐、协调、有序的探索", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "契合", "span": "L1271", "quote": "和合学意蕴与和合人文精神的原则相契合，并通过纵横互补律、整体贯通律，而达和合艺术境界。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehexue", "note": "和合人文精神的原则规范和合学意蕴的展开"}
+      ]
+    },
+    {
+      "slug": "hehe-nine-paths",
+      "title_zh": "传统和合四类九种道路",
+      "name_en": "Four Types and Nine Paths of Traditional Hehe",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["四类九种和合道路", "九种和合道路", "传统和合类型", "Nine Paths of Hehe"],
+      "location": "",
+      "description_zh": "和合学反思中国传统哲学范畴系统的和合途径，概括为四大类型、九种道路：一元类型的太极和合，二元类型的阴阳、内外、先后、上下、有无、天人和合，三元类型的三极和合，多元类型的五行和合。来源称基本道路运演不外此四类九种。",
+      "description_en": "A typology of traditional Chinese category systems according to four types and nine paths of hehe.",
+      "body": [
+        {"field": "一元类型", "value": "太极和合道路"},
+        {"field": "二元类型", "value": "阴阳、内外、先后、上下、有无、天人和合六路"},
+        {"field": "三元类型", "value": "三极和合道路"},
+        {"field": "多元类型", "value": "五行和合道路"}
+      ],
+      "context": "第三章「传统和合之类型」反思中国传统哲学范畴系统的和合途径，分四类九种道路叙述。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确给出四类九种道路的总数、分类与各类型名称"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "总述", "span": "L1749", "quote": "反思中国传统哲学范畴系统的和合的途径，大致有四大类型，九种道路。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "二元类型", "span": "L1773", "quote": "对偶范畴互补化生成的道路：", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "三元类型", "span": "L1875", "quote": "三极范畴中介化构成的和合道路：", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "总述", "span": "L1914", "quote": "但其基本道路运演不外上述四类九种和合道路。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehexue", "note": "四类九种道路是和合学反思传统范畴系统的成果"}
+      ]
+    },
+    {
+      "slug": "five-conflicts",
+      "title_zh": "五大冲突",
+      "name_en": "Five Major Conflicts",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["五大冲突和危机", "人类五大冲突", "Five Major Conflicts"],
+      "location": "",
+      "description_zh": "来源概括21世纪人类共同面临的五方面冲突：人与自然（生态危机）、人与社会、人与人、人的心灵以及不同文明之间的冲突。和合学以和生、和处、和立、和达、和爱五大原理回应此五大冲突。",
+      "description_en": "The five major conflicts facing humanity in the twenty-first century: nature, society, interpersonal relations, the mind, and civilizations.",
+      "body": [
+        {"field": "人与自然", "value": "生态危机"},
+        {"field": "人与社会", "value": "民族、种族、战争、贫富差距、恐怖活动等"},
+        {"field": "人与人", "value": "道德沦丧、人际疏离等"},
+        {"field": "人的心灵", "value": "孤独、苦闷、失落等"},
+        {"field": "文明之间", "value": "价值观念、思维方式、宗教信仰差异"}
+      ],
+      "context": "自序、第二章末及第十章开篇反复概括人类21世纪面临的五大冲突，作为和合学的问题起点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次完整列举五大冲突的五个方面及其表现"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "五个方面", "span": "L4497", "quote": "21 世纪人类面临着严峻的挑战和冲突，概而言之，有五个方面，即人与自然、人与社会、人与人、人自身心灵以及不同文明之间的冲突。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "五大冲突", "span": "L91", "quote": "概括起来有五大冲突和危机：一是人与自然冲突及其生态危机。", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "具体表现", "span": "L1380", "quote": "即人与自然的冲突（生态危机）、人与社会的冲突（民族、种族歧视、战争、贫富差距扩大、贩毒卖淫、恐怖活动等），人与人的冲突（道德沦丧、人际疏离等），心灵的冲突（孤独、苦闷、失落等），文明的冲突（各文明之间的价值观念、思维方式、宗教信仰的差异）。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "zhang-liwen",
+      "title_zh": "张立文",
+      "name_en": "Zhang Liwen",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["张立文", "Zhang Liwen"],
+      "location": "中国人民大学",
+      "description_zh": "中国哲学学者，本书《和合学：21世纪文化战略的构想》著者。据再版序自述，他提出「和合学」已17年，并称和合学是为化解亨廷顿「文明冲突论」及人类五大冲突而建构的理论思维体系；自序署「于中国人民大学哲学系」，再版序署「于中国人民大学孔子研究院」。",
+      "description_en": "Chinese philosopher and author of Hehexue: A Conception of Cultural Strategy for the 21st Century.",
+      "body": [
+        {"field": "身份", "value": "中国哲学学者"},
+        {"field": "著作", "value": "《和合学：21世纪文化战略的构想》（上下卷）"},
+        {"field": "任职", "value": "中国人民大学哲学系；中国人民大学孔子研究院"},
+        {"field": "学术贡献", "value": "提出并建构和合学理论思维体系"}
+      ],
+      "context": "本书书名页、再版序与自序提供著者署名、自述与署名机构信息。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有作者署名及自述提出和合学的连续陈述"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "著作", "span": "L17", "quote": "和合学：21世纪文化战略的构想（上下卷）/张立文著.", "scope": "bibliographic_fact"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "学术贡献", "span": "L75", "quote": "我提出“和合学”17年来，年复一年，日复一日", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "任职", "span": "L129", "quote": "于中国人民大学孔子研究院", "scope": "source_claim"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "任职", "span": "L191", "quote": "于中国人民大学哲学系", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposer_of", "target": "concept/hehexue", "note": "来源署名为著者，并自述提出和合学"},
+        {"predicate": "author_of", "target": "publication/hehexue-21st-century-cultural-strategy", "note": "书名页与CIP均署张立文著"}
+      ]
+    },
+    {
+      "slug": "hehexue-21st-century-cultural-strategy",
+      "title_zh": "和合学：21世纪文化战略的构想（上卷）",
+      "name_en": "Hehexue: A Conception of Cultural Strategy for the 21st Century (Volume One)",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["和合学（上卷）", "和合学：21世纪文化战略的构想", "Hehexue (Volume One)"],
+      "location": "北京",
+      "description_zh": "张立文著《和合学：21世纪文化战略的构想》上卷，2006年由中国人民大学出版社出版，ISBN 7-300-07516-9。来源称该书初版十年后脱销，此次再版稍作修改；上卷阐述和合与和合学义理、三界八维结构及八维学科分类。",
+      "description_en": "Volume one of Zhang Liwen's Hehexue, published by Renmin University of China Press in 2006.",
+      "body": [
+        {"field": "著者", "value": "张立文"},
+        {"field": "出版", "value": "北京：中国人民大学出版社，2006"},
+        {"field": "ISBN", "value": "7-300-07516-9"},
+        {"field": "卷次", "value": "上卷"},
+        {"field": "版本", "value": "再版，稍为修改"}
+      ],
+      "context": "书名页、CIP数据、再版序及目录提供该书的著者、出版、版本与内容结构信息。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源书名页与版权页提供完整的书目信息，再版序说明版本情况"
+      },
+      "claims": [
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "卷次", "span": "L5", "quote": "[上卷] 21世纪文化战略的构想", "scope": "bibliographic_fact"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "书名与著者", "span": "L17", "quote": "和合学：21世纪文化战略的构想（上下卷）/张立文著.", "scope": "bibliographic_fact"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "出版", "span": "L19", "quote": "北京：中国人民大学出版社，2006", "scope": "bibliographic_fact"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "ISBN", "span": "L21", "quote": "ISBN 7-300-07516-9", "scope": "bibliographic_fact"},
+        {"source_id": "zhang-liwen-hehexue-vol1", "field": "版本", "span": "L125", "quote": "这次再版，稍为修改。", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/zhang-liwen", "note": "书名页与CIP均署张立文著"}
+      ]
+    }
+  ]
+}

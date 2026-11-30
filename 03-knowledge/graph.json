@@ -1681,6 +1681,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/daoist-harmony.md",
+      "label": "道家之和（Daoist Harmony）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/datong-world.md",
+      "label": "大同世界（大和世界）（Datong World (Great Harmony)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/de-industrialization.md",
       "label": "去工业化（de-industrialization）",
       "type": "concept"
@@ -1871,6 +1881,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/east-asian-consciousness.md",
+      "label": "东亚意识（East Asian Consciousness）",
+      "type": "concept"
+    },
+    {
       "id": "concept/educating-the-masses.md",
       "label": "教育大众（Educating the Masses）",
       "type": "concept"
@@ -1991,8 +2006,23 @@
       "type": "concept"
     },
     {
+      "id": "concept/five-conflicts-crises.md",
+      "label": "五大冲突与五大危机（Five Conflicts and Five Crises）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/five-conflicts.md",
+      "label": "五大冲突（Five Major Conflicts）",
+      "type": "concept"
+    },
+    {
       "id": "concept/five-deficiencies-chinese-basic-form-education.md",
       "label": "中国当代建筑基础造型教育的五项不足（Five Deficiencies of Basic Form Education in Contemporary Chinese Architecture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/five-harmonies.md",
+      "label": "五和（和生、和处、和立、和达、和爱）（Five Harmonies）",
       "type": "concept"
     },
     {
@@ -2106,6 +2136,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/global-consciousness.md",
+      "label": "全球意识（Global Consciousness）",
+      "type": "concept"
+    },
+    {
       "id": "concept/global-design-history.md",
       "label": "全球设计史（global design history）",
       "type": "concept"
@@ -2186,8 +2221,118 @@
       "type": "concept"
     },
     {
+      "id": "concept/he-tong-debate.md",
+      "label": "和同之辩（Debate on Harmony and Sameness）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-aesthetics.md",
+      "label": "和合美学（Hehe Aesthetics）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-anthropology.md",
+      "label": "和合人类学（Hehe Anthropology）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-century.md",
+      "label": "和合世纪（Century of Hehe）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-decision-science.md",
+      "label": "和合决策学（Hehe Decision Science）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-economics.md",
+      "label": "和合经济学（Hehe Economics）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-eight-dimensions.md",
+      "label": "八维和合（Eight Dimensions of Hehe）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-ethics.md",
+      "label": "和合伦理学（Hehe Ethics）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-five-meanings.md",
+      "label": "和合五义（融突论）（Five Meanings of Hehe）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-historical-cultural-response.md",
+      "label": "唐宋文化挑战的和合回应（Hehe Response to the Tang-Song Cultural Challenge）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-management.md",
+      "label": "和合管理学（Hehe Management Studies）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-natural-science.md",
+      "label": "和合自然科学（Hehe Natural Science）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-nine-paths.md",
+      "label": "传统和合四类九种道路（Four Types and Nine Paths of Traditional Hehe）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-principle.md",
+      "label": "和合人文精神的原则（Principles of the Hehe Humanistic Spirit）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-road-21st-century.md",
+      "label": "走向21世纪的和合之路（The Hehe Road into the 21st Century）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-spirit.md",
+      "label": "和合精神（和合人文精神）（Hehe Spirit）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-technical-science.md",
+      "label": "和合技术科学（Hehe Technical Science）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-thinking.md",
+      "label": "和合思维（Hehe Thinking）",
+      "type": "concept"
+    },
+    {
       "id": "concept/hehe-three-origins.md",
       "label": "和合文化三大源头（Three Major Origins of Hehe Culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-three-worlds.md",
+      "label": "和合学三界（生存、意义、可能世界）（Three Worlds of Hehexue）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-value-measurement.md",
+      "label": "价值度量理论（Theory of Value Measurement）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehexue-principles-in-use.md",
+      "label": "和合学原理之用（Application of Hehexue Principles）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehexue.md",
+      "label": "和合学（Hehexue (Harmony-Integration Studies)）",
       "type": "concept"
     },
     {
@@ -2416,6 +2561,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/legalist-harmony.md",
+      "label": "法家有主从之和（Legalist Harmony with Master and Follower）",
+      "type": "concept"
+    },
+    {
       "id": "concept/less-is-more.md",
       "label": "少即是多（Less is More）",
       "type": "concept"
@@ -2628,6 +2778,11 @@
     {
       "id": "concept/modular-production.md",
       "label": "模块化生产（modular-production）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mohist-harmony.md",
+      "label": "墨家兼爱之和（Mohist Harmony of Universal Love）",
       "type": "concept"
     },
     {
@@ -3088,6 +3243,16 @@
     {
       "id": "concept/roman-law.md",
       "label": "罗马法（Roman law）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/rongtu-lun.md",
+      "label": "融突论（Rongtu Theory）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/rongtu-theory.md",
+      "label": "融突论（Rongtu Theory (Integration of Conflict)）",
       "type": "concept"
     },
     {
@@ -4143,6 +4308,11 @@
     {
       "id": "culture/mochica-culture.md",
       "label": "莫奇卡文化（Mochica）（Mochica culture）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/modern-new-confucianism.md",
+      "label": "现代新儒学（Modern New Confucianism）",
       "type": "culture"
     },
     {
@@ -12806,6 +12976,11 @@
       "type": "person"
     },
     {
+      "id": "person/ishida-baigan.md",
+      "label": "石田梅岩（Ishida Baigan）",
+      "type": "person"
+    },
+    {
       "id": "person/ishioka-eiko.md",
       "label": "石冈瑛子（Ishioka Eiko）",
       "type": "person"
@@ -16846,6 +17021,11 @@
       "type": "person"
     },
     {
+      "id": "person/yi-tuixi.md",
+      "label": "李退溪（Yi Hwang (Toegye)）",
+      "type": "person"
+    },
+    {
       "id": "person/yongzheng.md",
       "label": "雍正帝（Yongzheng Emperor）",
       "type": "person"
@@ -16883,6 +17063,11 @@
     {
       "id": "person/zhang-guangyu.md",
       "label": "张光宇（zhang-guangyu）",
+      "type": "person"
+    },
+    {
+      "id": "person/zhang-liwen.md",
+      "label": "张立文（Zhang Liwen）",
       "type": "person"
     },
     {
@@ -19831,6 +20016,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/hehexue-21st-century-cultural-strategy.md",
+      "label": "和合学：21世纪文化战略的构想（上卷）（Hehexue: A Conception of Cultural Strategy for the 21st Century (Volume One)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/hints-on-household-taste.md",
       "label": "《家居品位指导》（hints-on-household-taste）",
       "type": "publication"
@@ -21033,6 +21223,11 @@
     {
       "id": "publication/xiu-shi-lu.md",
       "label": "髹饰录（Xiu Shi Lu (Lacquering)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/yawen.md",
+      "label": "《亚文》（Yawen）",
       "type": "publication"
     },
     {
@@ -41016,7 +41211,212 @@
       "source": "units/work/hehe-erxian-painting-2005",
       "target": "units/culture/hehe-erxian",
       "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/zhang-liwen",
+      "target": "units/concept/hehexue",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/concept/hehexue",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/hehexue",
+      "target": "units/culture/hehe-culture",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/hehexue",
+      "target": "units/concept/five-conflicts",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/five-harmonies",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/five-harmonies",
+      "target": "units/person/zhang-liwen",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/five-harmonies",
+      "target": "units/concept/he-tong-debate",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/five-harmonies",
+      "target": "units/concept/mohist-harmony",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/hehe-five-meanings",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-three-worlds",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-spirit",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/yawen",
+      "target": "units/person/zhang-liwen",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/yawen",
+      "target": "units/concept/east-asian-consciousness",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/ishida-baigan",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/yi-tuixi",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/rongtu-lun",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-eight-dimensions",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-principle",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-nine-paths",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/hehexue-21st-century-cultural-strategy",
+      "target": "units/person/zhang-liwen",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/concept/hehexue-principles-in-use",
+      "target": "units/culture/hehe-culture",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/hehe-historical-cultural-response",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-natural-science",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-ethics",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-anthropology",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-technical-science",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-economics",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-aesthetics",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-management",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-decision-science",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-value-measurement",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-road-21st-century",
+      "target": "units/concept/hehexue-principles-in-use",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/rongtu-lun",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-thinking",
+      "target": "units/concept/hehexue",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/he-tong-debate",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/daoist-harmony",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/mohist-harmony",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/legalist-harmony",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/hehe-century",
+      "target": "units/concept/hehexue",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/datong-world",
+      "target": "units/concept/hehe-spirit",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/datong-world",
+      "target": "units/concept/mohist-harmony",
+      "predicate": "influenced_by"
     }
   ],
-  "pending_relations": 1562
+  "pending_relations": 1564
 }

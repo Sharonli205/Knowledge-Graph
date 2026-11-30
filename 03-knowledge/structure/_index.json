@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 32,
+      "count": 33,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -67,6 +67,10 @@
         {
           "path": "topics/hehe-culture-and-craft.md",
           "title": "和合文化与工艺"
+        },
+        {
+          "path": "topics/hehexue.md",
+          "title": "和合学"
         },
         {
           "path": "topics/islamic-and-middle-east-design.md",
