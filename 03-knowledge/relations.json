@@ -20256,5 +20256,166 @@
     "predicate": "operationalizes",
     "target": "units/term/coated-and-uncoated-paper",
     "evidence": "调查以涂工/非涂工及纸张规格作为逐件登记项目"
+  },
+  {
+    "rel_id": "rel-vkh-482c6048c3",
+    "source": "units/concept/hehe-three-origins",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源将三大源头说置于中华和合文化的整体叙述之中"
+  },
+  {
+    "rel_id": "rel-vkh-5f0270a8f4",
+    "source": "units/culture/tiantai-mountain-culture",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称天台山三教和合思想共同构成天台和合文化的有机整体"
+  },
+  {
+    "rel_id": "rel-vkh-3af216f826",
+    "source": "units/person/hanshan",
+    "predicate": "member_of",
+    "target": "units/culture/hehe-two-immortals-belief",
+    "evidence": "民间将寒山、拾得奉为婚神、喜神"
+  },
+  {
+    "rel_id": "rel-vkh-b834fa90ef",
+    "source": "units/person/shide",
+    "predicate": "member_of",
+    "target": "units/culture/hehe-two-immortals-belief",
+    "evidence": "民间将寒山、拾得奉为婚神、喜神"
+  },
+  {
+    "rel_id": "rel-vkh-6a159a9a2a",
+    "source": "units/culture/hehe-two-immortals-belief",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源将和合二仙信仰置于和合文化浸润下的天台民俗之中"
+  },
+  {
+    "rel_id": "rel-vkh-ef27298cbe",
+    "source": "units/building/guoqing-temple",
+    "predicate": "located_at",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "来源称「天台国清寺」，寺在天台山"
+  },
+  {
+    "rel_id": "rel-vkh-79fcbab8ae",
+    "source": "units/work/openwork-stone-window-hehe-erxian",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "窗心圆形开光透雕和合二仙"
+  },
+  {
+    "rel_id": "rel-vkh-990c70abe8",
+    "source": "units/work/yiai-wulu-stone-door-frame",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "门架左右分刻和仙、合仙，作为整体主题"
+  },
+  {
+    "rel_id": "rel-vkh-278722899a",
+    "source": "units/work/four-immortals-stone-door-components",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "门构件刻和合二仙与刘海戏金蟾四仙"
+  },
+  {
+    "rel_id": "rel-vkh-0f0a75fc2e",
+    "source": "units/work/shallow-relief-blue-stone-hehe-component",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "中窗刻二童嬉戏的和合二仙"
+  },
+  {
+    "rel_id": "rel-vkh-5d258ed08b",
+    "source": "units/work/meiyuan-stone-hehe-door-capital",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "柱头雕江南常见的和合二仙形象"
+  },
+  {
+    "rel_id": "rel-vkh-0f8f81d67e",
+    "source": "units/work/brick-carving-hehe-erxian",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "以荷、盒谐音表现和合二仙"
+  },
+  {
+    "rel_id": "rel-vkh-04b36aa280",
+    "source": "units/work/wooden-bracket-hehe-erxian-early-qing",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "牛腿镂空雕和合二仙"
+  },
+  {
+    "rel_id": "rel-vkh-726fbd6bc5",
+    "source": "units/work/four-immortals-pingtouan-table",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "案面雕和合二仙与刘海戏金蟾"
+  },
+  {
+    "rel_id": "rel-vkh-52c35a3114",
+    "source": "units/work/seven-curve-daybed-four-immortals",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "梅花形遮枕整木透雕四仙人物"
+  },
+  {
+    "rel_id": "rel-vkh-05752e55c4",
+    "source": "units/work/blue-and-white-bowl-han-shan-shi-de",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "被视为和合二仙与刘海戏金蟾的早期形象"
+  },
+  {
+    "rel_id": "rel-vkh-0694c4f3e8",
+    "source": "units/work/famille-rose-hehe-erxian-statuette-wei-hongtai",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "瓷塑为和合二仙造像"
+  },
+  {
+    "rel_id": "rel-vkh-4e7161506a",
+    "source": "units/work/muan-han-shan-shi-de-painting",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "以寒山、拾得二大士为和合二仙人物形象"
+  },
+  {
+    "rel_id": "rel-vkh-f9450f41d7",
+    "source": "units/work/hakuin-han-shan-shi-de-painting",
+    "predicate": "has_subject",
+    "target": "units/culture/hehe-erxian",
+    "evidence": "以寒山、拾得二大士为和合二仙人物形象"
+  },
+  {
+    "rel_id": "rel-vkh-bf4c939988",
+    "source": "units/culture/hanshan-shide-legend",
+    "predicate": "part_of",
+    "target": "units/publication/tiantai-ich-list",
+    "evidence": "列入《天台县非物质文化遗产名录》省级部分（民间文学类）"
+  },
+  {
+    "rel_id": "rel-vkh-2decdf11f3",
+    "source": "units/culture/tiantai-ganqi-jiazhu-craft",
+    "predicate": "part_of",
+    "target": "units/publication/tiantai-ich-list",
+    "evidence": "列入《天台县非物质文化遗产名录》国家级部分（传统技艺类）"
+  },
+  {
+    "rel_id": "rel-vkh-b4885a35e0",
+    "source": "units/culture/jigong-legend",
+    "predicate": "part_of",
+    "target": "units/publication/tiantai-ich-list",
+    "evidence": "列入《天台县非物质文化遗产名录》国家级部分（民间文学类）"
+  },
+  {
+    "rel_id": "rel-vkh-4faa2d6f68",
+    "source": "units/culture/tiantai-yunwu-tea-craft",
+    "predicate": "part_of",
+    "target": "units/publication/tiantai-ich-list",
+    "evidence": "列入《天台县非物质文化遗产名录》省级部分（传统技艺类）"
   }
 ]

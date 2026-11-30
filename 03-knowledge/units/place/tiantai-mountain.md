@@ -1,0 +1,46 @@
+---
+title: "天台山（Tiantai Mountain）"
+name_en: "Tiantai Mountain"
+type: "place"
+sub_type: "site"
+sources:
+  - citation: "《天台和合文化（论文）》，L250"
+    location: "L250"
+    doc_id: "hehe-culture-in-tiantai"
+created: 2026-11-30
+updated:
+  - date: 2026-11-30
+    note: "天台和合文化建卡（hehe-culture-in-tiantai-batch1）"
+aliases: ["天台山", "Tiantai Mountain", "Tiantaishan"]
+status: active
+conflicts: []
+evidence_status: "source_backed"
+confidence: "medium"
+links: []
+---
+
+# 天台山
+
+## 描述
+
+儒释道三教交融的山水与文化胜地，也是寒山隐居、拾得入国清寺、天台宗对外传播的历史现场。来源称其为「茶叶海上丝路」源头之一，有「江南茶祖、日韩茶源」之誉，并以文化与自然高度融合的整体价值申报世界双遗产。
+
+**English:** 未核（蒸馏；待翻译）
+
+## 知识主体
+
+| 字段 | 值 |
+|---|---|
+| 文化地位 | 儒释道三教交融之地 |
+| 茶文化 | 「茶叶海上丝路」源头之一，有「江南茶祖、日韩茶源」之誉 |
+| 申遗 | 以文化与自然高度融合的整体价值申报世界文化与自然双遗产 |
+
+## 来源语境
+
+全书多处提及天台山，既是和合文化三大源头之一，也是寒山、拾得与国清寺故事的所在地。
+
+## 关系
+
+**与building**
+- `location_of`（出）：[国清寺](../building/guoqing-temple.md)。来源称「天台国清寺」，国清寺位于天台山
+

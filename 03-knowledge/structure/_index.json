@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 31,
+      "count": 32,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -63,6 +63,10 @@
         {
           "path": "topics/global-porcelain.md",
           "title": "全球瓷器贸易与跨文化器物"
+        },
+        {
+          "path": "topics/hehe-culture-and-craft.md",
+          "title": "和合文化与工艺"
         },
         {
           "path": "topics/islamic-and-middle-east-design.md",

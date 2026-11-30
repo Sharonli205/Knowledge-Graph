@@ -4,6 +4,7 @@
 工艺知识如何通过材料、工序、身体技艺与理论话语被保存和传递？
 
 ## 构成 Topic
+- [和合文化与工艺](../topics/hehe-culture-and-craft.md)
 - [中国工艺门类与技术](../topics/china-craft-techniques.md)
 - [工艺理论与物质文化](../topics/craft-theory.md)
 - [设计改革与装饰理论](../topics/design-reform.md)
