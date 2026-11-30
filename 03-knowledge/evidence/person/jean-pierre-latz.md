@@ -1,0 +1,8 @@
+# 证据：jean-pierre-latz
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-jean-pierre-latz-001 | units/person/jean-pierre-latz | 身份与生卒 | getty-french-rococo-ebenisterie | L3930 | Attributed to Jean-Pierre Latz (French, ca. 1691–1754, ébéniste privilégié du Roi before May 1741) | basic_fact | book_getty-french-rococo-ebenisterie | — |
+| evd-jean-pierre-latz-002 | units/person/jean-pierre-latz | 风格特征 | getty-french-rococo-ebenisterie | L3964 | Henry Hawley notes that furniture made by Latz is distinguished by being sculptural in form, usually with a rich surface decoration of marquetry and gilt bronze, and exhibits a tendency toward a dominant central field of decoration, clearly set off from the rest of the piece. | source_claim | book_getty-french-rococo-ebenisterie | — |
+| evd-jean-pierre-latz-003 | units/person/jean-pierre-latz | 行会冲突 | getty-french-rococo-ebenisterie | L3966 | Latz held the exclusive rights to his models for gilt bronze mounts until 1749. He produced mounts in his own shop in violation of guild rules, and in 1749 various ornaments and tools were seized by guild authorities. | basic_fact | book_getty-french-rococo-ebenisterie | — |
+| evd-jean-pierre-latz-004 | units/person/jean-pierre-latz | 技艺评价 | getty-french-rococo-ebenisterie | L3981 | he was primarily a marquetry craftsman. It is the exceptional quality of the marquetry that distinguishes his work from that of his peers. | interpretive_claim | book_getty-french-rococo-ebenisterie | — |

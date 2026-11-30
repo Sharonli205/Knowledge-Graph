@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 29,
+      "count": 31,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -23,6 +23,10 @@
         {
           "path": "topics/bauhaus-werkbund.md",
           "title": "包豪斯与德意志制造联盟"
+        },
+        {
+          "path": "topics/brazilian-modern-design.md",
+          "title": "巴西现代设计"
         },
         {
           "path": "topics/china-craft-techniques.md",
@@ -51,6 +55,10 @@
         {
           "path": "topics/exhibitions-empire.md",
           "title": "博览会与帝国展示"
+        },
+        {
+          "path": "topics/french-rococo-furniture.md",
+          "title": "法国洛可可家具"
         },
         {
           "path": "topics/global-porcelain.md",

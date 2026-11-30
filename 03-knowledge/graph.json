@@ -191,6 +191,11 @@
       "type": "building"
     },
     {
+      "id": "building/casa-de-vidro.md",
+      "label": "玻璃之家（Casa de Vidro）",
+      "type": "building"
+    },
+    {
       "id": "building/casa-del-fascio.md",
       "label": "法西斯公寓（casa-del-fascio）",
       "type": "building"
@@ -2581,6 +2586,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/moda-brasileira.md",
+      "label": "巴西时尚（Moda Brasileira）",
+      "type": "concept"
+    },
+    {
       "id": "concept/model-and-series.md",
       "label": "模型与系列（model and series）",
       "type": "concept"
@@ -4543,6 +4553,16 @@
     {
       "id": "event/dependent-houses.md",
       "label": "占领军「Dependent Houses」住宅计划（Dependent Houses (DH) programme）",
+      "type": "event"
+    },
+    {
+      "id": "event/desfile-costumes-antigos-e-modernos-1951.md",
+      "label": "1951 年“古今服装”时装秀（Desfile de Costumes Antigos e Modernos (1951)）",
+      "type": "event"
+    },
+    {
+      "id": "event/desfile-moda-brasileira-1952.md",
+      "label": "1952 年“巴西时尚”时装秀（Desfile \"Moda Brasileira\" (1952)）",
       "type": "event"
     },
     {
@@ -6706,6 +6726,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/ecole-union-centrale-des-arts-decoratifs.md",
+      "label": "中央装饰艺术联盟学校（Ecole de l'Union Centrale des Arts Décoratifs）（Ecole de l'Union Centrale des Arts Decoratifs）",
+      "type": "institution"
+    },
+    {
       "id": "institution/ediciones-estridentistas.md",
       "label": "Estridentistas 出版社（ediciones-estridentistas）",
       "type": "institution"
@@ -7456,6 +7481,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/instituto-de-arte-contemporanea-masp.md",
+      "label": "MASP 当代艺术研究所（Instituto de Arte Contemporânea (IAC) do MASP）",
+      "type": "institution"
+    },
+    {
       "id": "institution/international-harvester-company.md",
       "label": "国际收割机公司（international-harvester-company）",
       "type": "institution"
@@ -7921,6 +7951,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/mac-usp.md",
+      "label": "圣保罗大学当代艺术博物馆（Museu de Arte Contemporânea da Universidade de São Paulo (MAC USP)）",
+      "type": "institution"
+    },
+    {
       "id": "institution/madras-school-of-art.md",
       "label": "马德拉斯艺术学校（madras-school-of-art）",
       "type": "institution"
@@ -7958,6 +7993,11 @@
     {
       "id": "institution/maruni-mokko.md",
       "label": "丸二木工（Maruni Mokkō）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/masp.md",
+      "label": "圣保罗艺术博物馆（Museu de Arte de São Paulo (MASP)）",
       "type": "institution"
     },
     {
@@ -8201,6 +8241,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/museu-de-arte-de-sao-paulo.md",
+      "label": "圣保罗艺术博物馆（Museu de Arte de São Paulo (MASP)）",
+      "type": "institution"
+    },
+    {
       "id": "institution/museum-of-artistic-culture.md",
       "label": "艺术文化博物馆（Museum of Artistic Culture）",
       "type": "institution"
@@ -8378,6 +8423,11 @@
     {
       "id": "institution/obraje.md",
       "label": "奥夫拉赫（obraje）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/oca.md",
+      "label": "Oca（OCA S/A）",
       "type": "institution"
     },
     {
@@ -8821,6 +8871,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/secao-de-costumes-masp.md",
+      "label": "MASP 服装部（Seção de Costumes do MASP）",
+      "type": "institution"
+    },
+    {
       "id": "institution/second-gskhm.md",
       "label": "第二自由国家艺术工作室（Second Free State Art Workshops）",
       "type": "institution"
@@ -9218,6 +9273,11 @@
     {
       "id": "institution/taller-grafica-popular.md",
       "label": "大众图形工作室（taller-grafica-popular）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/tanaka-ikko-archive.md",
+      "label": "田中一光档案（Ikko Tanaka Archive）",
       "type": "institution"
     },
     {
@@ -10391,6 +10451,11 @@
       "type": "person"
     },
     {
+      "id": "person/bernard-ii-van-risenburgh.md",
+      "label": "贝尔纳二世·范·里森伯赫（Bernard II van Risenburgh）",
+      "type": "person"
+    },
+    {
       "id": "person/bernard-leach.md",
       "label": "伯纳德·里奇（bernard-leach）",
       "type": "person"
@@ -10448,6 +10513,11 @@
     {
       "id": "person/boris-schatz.md",
       "label": "鲍里斯·斯科特兹（boris-schatz）",
+      "type": "person"
+    },
+    {
+      "id": "person/bramante-buffoni.md",
+      "label": "布拉曼特·布福尼（Bramante Buffoni）",
       "type": "person"
     },
     {
@@ -11491,6 +11561,11 @@
       "type": "person"
     },
     {
+      "id": "person/francisco-matarazzo-sobrinho.md",
+      "label": "弗朗西斯科·马塔拉佐·索布里尼奥（Francisco Matarazzo Sobrinho）",
+      "type": "person"
+    },
+    {
       "id": "person/franco-albini.md",
       "label": "弗兰克·阿比尼（franco-albini）",
       "type": "person"
@@ -11831,6 +11906,11 @@
       "type": "person"
     },
     {
+      "id": "person/giancarlo-palanti.md",
+      "label": "吉安卡洛·帕兰蒂（Giancarlo Palanti）",
+      "type": "person"
+    },
+    {
       "id": "person/gijs-bakker.md",
       "label": "希斯·巴克（Gijs Bakker）",
       "type": "person"
@@ -11838,6 +11918,11 @@
     {
       "id": "person/gilbert-rohde.md",
       "label": "吉尔伯特·罗德（gilbert-rohde）",
+      "type": "person"
+    },
+    {
+      "id": "person/gillian-wilson.md",
+      "label": "吉莉安·威尔逊（Gillian Wilson）",
       "type": "person"
     },
     {
@@ -11868,6 +11953,11 @@
     {
       "id": "person/giuseppe-pagano.md",
       "label": "朱赛佩·帕加诺（giuseppe-pagano）",
+      "type": "person"
+    },
+    {
+      "id": "person/giuseppe-scapinelli.md",
+      "label": "朱塞佩·斯卡皮内利（Giuseppe Scapinelli）",
       "type": "person"
     },
     {
@@ -12626,6 +12716,11 @@
       "type": "person"
     },
     {
+      "id": "person/j-paul-getty.md",
+      "label": "J. 保罗·盖蒂（J. Paul Getty）",
+      "type": "person"
+    },
+    {
       "id": "person/jac-jongert.md",
       "label": "雅各·琼戈特（Jac Jongert）",
       "type": "person"
@@ -12653,6 +12748,11 @@
     {
       "id": "person/jacques-doucet.md",
       "label": "雅克·杜塞（jacques-doucet）",
+      "type": "person"
+    },
+    {
+      "id": "person/jacques-dubois.md",
+      "label": "雅克·杜布瓦（Jacques Dubois）",
       "type": "person"
     },
     {
@@ -12796,6 +12896,11 @@
       "type": "person"
     },
     {
+      "id": "person/jean-francois-oeben.md",
+      "label": "让-弗朗索瓦·奥本（Jean-François Oeben）",
+      "type": "person"
+    },
+    {
       "id": "person/jean-francois-van-royen.md",
       "label": "让·凡·罗延（jean-francois-van-royen）",
       "type": "person"
@@ -12813,6 +12918,11 @@
     {
       "id": "person/jean-michel-frank.md",
       "label": "让-米歇尔·弗兰克（jean-michel-frank）",
+      "type": "person"
+    },
+    {
+      "id": "person/jean-pierre-latz.md",
+      "label": "让-皮埃尔·拉茨（Jean-Pierre Latz）",
       "type": "person"
     },
     {
@@ -13078,6 +13188,11 @@
     {
       "id": "person/joseph-armand-bombardier.md",
       "label": "约瑟夫-阿曼德·庞巴迪（joseph-armand-bombardier）",
+      "type": "person"
+    },
+    {
+      "id": "person/joseph-baumhauer.md",
+      "label": "约瑟夫·鲍姆豪尔（Joseph Baumhauer）",
       "type": "person"
     },
     {
@@ -14931,6 +15046,11 @@
       "type": "person"
     },
     {
+      "id": "person/pietro-maria-bardi.md",
+      "label": "皮耶特罗·马里亚·巴尔迪（Pietro Maria Bardi）",
+      "type": "person"
+    },
+    {
       "id": "person/pinin-farina.md",
       "label": "平宁·法里纳（Pinin Farina）",
       "type": "person"
@@ -15453,6 +15573,11 @@
     {
       "id": "person/sergey-chermayeff.md",
       "label": "塞吉·希玛耶夫（sergey-chermayeff）",
+      "type": "person"
+    },
+    {
+      "id": "person/sergio-rodrigues.md",
+      "label": "塞尔吉奥·罗德里格斯（Sergio Rodrigues）",
       "type": "person"
     },
     {
@@ -18636,6 +18761,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/tanaka-poster-printing-technique-survey.md",
+      "label": "田中一光海报印刷技法调查（Survey of Printing Techniques for Posters in the Ikko Tanaka Archives）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/tapestry-weaving.md",
       "label": "挂毯编织（tapestry-weaving）",
       "type": "procedure"
@@ -18648,6 +18778,11 @@
     {
       "id": "procedure/tenon-and-mortise.md",
       "label": "榫卯（tenon and mortise）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/thm-py-gc-ms.md",
+      "label": "THM-py/GC-MS 漆面分析（THM-py/GC-MS lacquer analysis）",
       "type": "procedure"
     },
     {
@@ -18763,6 +18898,11 @@
     {
       "id": "procedure/woodcut.md",
       "label": "木版画刻印（woodcut）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/xrf-gilt-bronze-analysis.md",
+      "label": "X 射线荧光光谱鎏金铜饰分析（XRF gilt bronze analysis）",
       "type": "procedure"
     },
     {
@@ -20861,6 +21001,11 @@
       "type": "term"
     },
     {
+      "id": "term/coated-and-uncoated-paper.md",
+      "label": "涂工纸与非涂工纸（Coated and Uncoated Paper）",
+      "type": "term"
+    },
+    {
       "id": "term/collage.md",
       "label": "拼贴（collage）",
       "type": "term"
@@ -20873,6 +21018,11 @@
     {
       "id": "term/constructeurs.md",
       "label": "建设者（constructeurs）",
+      "type": "term"
+    },
+    {
+      "id": "term/crowned-c-mark.md",
+      "label": "加冠 C 印（crowned C mark）",
       "type": "term"
     },
     {
@@ -21166,6 +21316,11 @@
       "type": "term"
     },
     {
+      "id": "term/jacaranda.md",
+      "label": "雅卡兰达木（Jacarandá）",
+      "type": "term"
+    },
+    {
       "id": "term/jade-burial-suit.md",
       "label": "金缕玉衣（Jade burial suit）",
       "type": "term"
@@ -21273,6 +21428,11 @@
     {
       "id": "term/luzon-tea-jar.md",
       "label": "吕宋茶罐（Luzon tea leaf storage jar）",
+      "type": "term"
+    },
+    {
+      "id": "term/marchand-mercier.md",
+      "label": "商人-装饰师（marchand-mercier）",
       "type": "term"
     },
     {
@@ -21501,6 +21661,11 @@
       "type": "term"
     },
     {
+      "id": "term/poster-color-count.md",
+      "label": "色数（Color Count）",
+      "type": "term"
+    },
+    {
       "id": "term/prehistoric.md",
       "label": "史前（prehistoric）",
       "type": "term"
@@ -21508,6 +21673,11 @@
     {
       "id": "term/prikladnichestvo.md",
       "label": "实用装饰主义（прикладничество）（prikladnichestvo (applied-ism)）",
+      "type": "term"
+    },
+    {
+      "id": "term/printing-method-hanshiki.md",
+      "label": "版式（Hanshiki）",
       "type": "term"
     },
     {
@@ -21676,6 +21846,11 @@
       "type": "term"
     },
     {
+      "id": "term/special-color-plates-and-special-printing.md",
+      "label": "特色版与特殊印刷（Special Color Plates and Special Printing）",
+      "type": "term"
+    },
+    {
       "id": "term/sportodezhda.md",
       "label": "运动服（sportodezhda）（sportodezhda (sports clothing)）",
       "type": "term"
@@ -21823,6 +21998,11 @@
     {
       "id": "term/venetian-glass-beads.md",
       "label": "威尼斯玻璃珠（Venetian glass beads）",
+      "type": "term"
+    },
+    {
+      "id": "term/vernis-martin.md",
+      "label": "马丁清漆（vernis Martin）",
       "type": "term"
     },
     {
@@ -22201,6 +22381,11 @@
       "type": "work"
     },
     {
+      "id": "work/bar-sous-le-toit.md",
+      "label": "屋顶酒吧（Bar sous le Toit）",
+      "type": "work"
+    },
+    {
       "id": "work/barcelona-chair.md",
       "label": "巴塞罗那椅（Barcelona Chair）",
       "type": "work"
@@ -22216,8 +22401,18 @@
       "type": "work"
     },
     {
+      "id": "work/bardis-bowl.md",
+      "label": "巴尔迪碗椅（Bardi's Bowl）",
+      "type": "work"
+    },
+    {
       "id": "work/bauhaus-wallpaper.md",
       "label": "包豪斯壁纸（Bauhaus Wallpaper）",
+      "type": "work"
+    },
+    {
+      "id": "work/baumhauer-commode.md",
+      "label": "鲍姆豪尔五斗柜（Baumhauer commode）",
       "type": "work"
     },
     {
@@ -22433,6 +22628,11 @@
     {
       "id": "work/bruynzeel-kitchen.md",
       "label": "布劳恩泽尔厨房（Bruynzeel Kitchen）",
+      "type": "work"
+    },
+    {
+      "id": "work/buffoni-sem-titulo-peixes.md",
+      "label": "无题（鱼）（Sem título (peixes)）",
       "type": "work"
     },
     {
@@ -22661,6 +22861,11 @@
       "type": "work"
     },
     {
+      "id": "work/colecao-moda-brasileira-1952.md",
+      "label": "“巴西时尚”系列（1952）（Coleção \"Moda Brasileira\" (1952)）",
+      "type": "work"
+    },
+    {
       "id": "work/colectivo.md",
       "label": "“集体”公共汽车（colectivo）",
       "type": "work"
@@ -22818,6 +23023,11 @@
     {
       "id": "work/dubo-dubon-dubonnet.md",
       "label": "《杜博·杜邦·杜博内》（Dubo Dubon Dubonnet）",
+      "type": "work"
+    },
+    {
+      "id": "work/dubois-corner-cupboard.md",
+      "label": "杜布瓦转角柜（Dubois corner cupboard）",
       "type": "work"
     },
     {
@@ -23741,6 +23951,11 @@
       "type": "work"
     },
     {
+      "id": "work/lina-bo-bardi-aquamarine-necklace.md",
+      "label": "丽娜海蓝宝石项链（Lina Bo Bardi aquamarine necklace）",
+      "type": "work"
+    },
+    {
       "id": "work/lincoln-continental.md",
       "label": "林肯“大陆”汽车（lincoln-continental）",
       "type": "work"
@@ -23938,6 +24153,11 @@
     {
       "id": "work/merlin-baby-food-poster.md",
       "label": "梅林牌婴儿食品海报（merlin-baby-food-poster）",
+      "type": "work"
+    },
+    {
+      "id": "work/mesa-itamaraty.md",
+      "label": "伊塔马拉蒂桌（Mesa Itamaraty）",
       "type": "work"
     },
     {
@@ -24241,6 +24461,11 @@
       "type": "work"
     },
     {
+      "id": "work/perriand-metal-ball-necklace.md",
+      "label": "佩里安铬铜球项链（Perriand metal-ball necklace）（Charlotte Perriand metal-ball necklace）",
+      "type": "work"
+    },
+    {
       "id": "work/persian-banknotes.md",
       "label": "波斯纸币（persian-banknotes）",
       "type": "work"
@@ -24293,6 +24518,16 @@
     {
       "id": "work/pm36.md",
       "label": "Pm36 流线型机车（Pm36 locomotive）",
+      "type": "work"
+    },
+    {
+      "id": "work/poltrona-do-embaixador.md",
+      "label": "大使扶手椅（Poltrona do Embaixador）",
+      "type": "work"
+    },
+    {
+      "id": "work/poltrona-navona.md",
+      "label": "纳沃纳扶手椅（Poltrona Navona）",
       "type": "work"
     },
     {
@@ -25193,6 +25428,11 @@
     {
       "id": "work/vacuum-cleaner.md",
       "label": "吸尘器（vacuum cleaner）",
+      "type": "work"
+    },
+    {
+      "id": "work/van-risenburgh-long-cabinet.md",
+      "label": "范·里森伯赫长柜（Van Risenburgh long cabinet）",
       "type": "work"
     },
     {
@@ -39701,7 +39941,232 @@
       "source": "units/concept/nature-as-standardization-model",
       "target": "units/procedure/bent-knee",
       "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/person/pietro-maria-bardi",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "spouse_of"
+    },
+    {
+      "source": "units/person/pietro-maria-bardi",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/pietro-maria-bardi",
+      "target": "units/person/le-corbusier",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/pietro-maria-bardi",
+      "target": "units/concept/fascist-corporatist-model",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/pietro-maria-bardi",
+      "target": "units/concept/moda-brasileira",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/institution/museu-de-arte-de-sao-paulo",
+      "target": "units/person/pietro-maria-bardi",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/museu-de-arte-de-sao-paulo",
+      "target": "units/person/pietro-maria-bardi",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/museu-de-arte-de-sao-paulo",
+      "target": "units/institution/instituto-de-arte-contemporanea-masp",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/institution/museu-de-arte-de-sao-paulo",
+      "target": "units/institution/secao-de-costumes-masp",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/institution/instituto-de-arte-contemporanea-masp",
+      "target": "units/person/pietro-maria-bardi",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/instituto-de-arte-contemporanea-masp",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/instituto-de-arte-contemporanea-masp",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/secao-de-costumes-masp",
+      "target": "units/person/pietro-maria-bardi",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/event/desfile-moda-brasileira-1952",
+      "target": "units/concept/moda-brasileira",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/colecao-moda-brasileira-1952",
+      "target": "units/concept/moda-brasileira",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/colecao-moda-brasileira-1952",
+      "target": "units/institution/instituto-de-arte-contemporanea-masp",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/person/bramante-buffoni",
+      "target": "units/institution/isia",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/francisco-matarazzo-sobrinho",
+      "target": "units/work/buffoni-sem-titulo-peixes",
+      "predicate": "patron_of"
+    },
+    {
+      "source": "units/work/buffoni-sem-titulo-peixes",
+      "target": "units/person/bramante-buffoni",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/buffoni-sem-titulo-peixes",
+      "target": "units/institution/mac-usp",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/casa-de-vidro",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/casa-de-vidro",
+      "target": "units/culture/modernism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/bardis-bowl",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/bardis-bowl",
+      "target": "units/building/casa-de-vidro",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/bar-sous-le-toit",
+      "target": "units/person/charlotte-perriand",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/bar-sous-le-toit",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/perriand-metal-ball-necklace",
+      "target": "units/person/charlotte-perriand",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/perriand-metal-ball-necklace",
+      "target": "units/culture/modernism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/lina-bo-bardi-aquamarine-necklace",
+      "target": "units/person/lina-bo-bardi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/ecole-union-centrale-des-arts-decoratifs",
+      "target": "units/person/charlotte-perriand",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/ecole-union-centrale-des-arts-decoratifs",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/sergio-rodrigues",
+      "target": "units/institution/oca",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/mesa-itamaraty",
+      "target": "units/person/sergio-rodrigues",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/poltrona-navona",
+      "target": "units/person/sergio-rodrigues",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/poltrona-do-embaixador",
+      "target": "units/person/sergio-rodrigues",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/person/jean-francois-oeben",
+      "target": "units/person/andre-charles-boulle",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/jean-francois-oeben",
+      "target": "units/culture/boulle-work",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/dubois-corner-cupboard",
+      "target": "units/person/jacques-dubois",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/dubois-corner-cupboard",
+      "target": "units/culture/rococo",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/van-risenburgh-long-cabinet",
+      "target": "units/person/bernard-ii-van-risenburgh",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/van-risenburgh-long-cabinet",
+      "target": "units/culture/rococo",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/baumhauer-commode",
+      "target": "units/person/joseph-baumhauer",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/procedure/tanaka-poster-printing-technique-survey",
+      "target": "units/term/printing-method-hanshiki",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/tanaka-poster-printing-technique-survey",
+      "target": "units/term/poster-color-count",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/tanaka-poster-printing-technique-survey",
+      "target": "units/term/coated-and-uncoated-paper",
+      "predicate": "operationalizes"
     }
   ],
-  "pending_relations": 1541
+  "pending_relations": 1552
 }

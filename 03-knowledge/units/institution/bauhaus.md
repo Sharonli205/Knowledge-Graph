@@ -72,6 +72,7 @@ location: ""
 - `member_of`（入）：[路德维希·希尔施费尔德-马克](../person/ludwig-hirschfeld-mack.md)。1922年在魏玛包豪斯制作反射光构成
 - `member_of`（入）：[特奥·H·巴尔默（Theo H. Ballmer）](../person/theo-h-ballmer.md)。来源称其1928年海报反映其包豪斯训练
 - `member_of`（入）：[玛莉·埃尔曼（Marli Ehrman）](../person/marli-ehrman.md)。曾就读魏玛与德绍包豪斯，并在实验织造工坊工作
+- `influenced_by`（入）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。文章称其时装设计行动受包豪斯理念影响
 
 **与place**
 - `located_at`（出）：[魏玛](../place/weimar.md)。包豪斯1919年在魏玛建校
@@ -114,6 +115,7 @@ location: ""
 - `part_of`（入）：[包豪斯出版社（Bauhausverlag）](../institution/bauhaus-press.md)。包豪斯为出版其活动与理念而设的出版社
 - `part_of`（入）：[包豪斯印刷与版式工坊](../institution/bauhaus-typography-workshop.md)。包豪斯下属印刷与版式工坊
 - `part_of`（入）：[包豪斯乐队](../institution/bauhaus-band.md)。包豪斯成员组成的乐队
+- `influenced_by`（入）：[MASP 当代艺术研究所](../institution/instituto-de-arte-contemporanea-masp.md)。文章称其项目受包豪斯理念启发
 
 **与concept**
 - `exemplified_by`（入）：[艺术与技术的新统一](../concept/art-and-technology-unity.md)。来源称包豪斯以艺术与技术新的统一为办学理念

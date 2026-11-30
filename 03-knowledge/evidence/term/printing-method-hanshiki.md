@@ -1,0 +1,6 @@
+# 证据：printing-method-hanshiki
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-printing-method-hanshiki-001 | units/term/printing-method-hanshiki | 总体分布 | tanaka-ikko-archive-poster-printing-techniques | L73 | まず版式は，調査作品全2,719点のうち，オフセットが2,423点，シルクスクリーンが285点，オフセットとシルクスクリーンの併用が9点，グラビアが2点だった．このうち制作年が特定できる2,551点について年代別に集計したものが表2である． | basic_fact | article_tanaka-ikko-archive-poster-printing-techniques | — |
+| evd-printing-method-hanshiki-002 | units/term/printing-method-hanshiki | 年代趋势与解释 | tanaka-ikko-archive-poster-printing-techniques | L79 | 田中一光のポスター作品の場合，オフセットが約90％と大多数を占める一方，年代が古くなるにつれてシルクスクリーンの比率が高まることが見てとれる．ここで注意しなければならないのは，ポスターといっても必ずしもクライアントに発注されて実際に市中に掲出されたものばかりではなく，ノン・コミッション（自主制作）作品が相当数含まれていることである．それらは展覧会出品等を目的に少部数だけ制作されるもので，1970年代以前にはこうした少部数印刷にはもっぱらシルクスクリーンが使われていた．ノン・コミッション作品自体が1980年代以降制作されなくなるわけではないのだが，シルクスクリーンが激減しているのは，オフセットの表現力の向上がデザイナーたちを惹きつけたのはもちろんのこと，クリエイションギャラリーG8（リクルート，1985年），ギンザ・グラフィック・ギャラリー（大日本印刷，1986年）等，企業のデザイン・ギャラリーが相次いでオープンし，これらの企業が田中をはじめとする著名デザイナーたちの自主制作に協力するケースが増えたことも関係しているだろう． | source_claim | article_tanaka-ikko-archive-poster-printing-techniques | — |

@@ -1,0 +1,10 @@
+# 证据：bramante-buffoni
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bramante-buffoni-001 | units/person/bramante-buffoni | 身份 | buffoni-do-cartaz-ao-mural | L25 | O artista italiano Bramante Buffoni estabeleceu-se no Brasil no início dos anos de 1950, atuando como cenógrafo, pintor, muralista, decorador e artista gráfico. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
+| evd-bramante-buffoni-002 | units/person/bramante-buffoni | 移居巴西 | buffoni-do-cartaz-ao-mural | L118 | Buffoni desembarcou em São Paulo com seu filho Giovanni em maio de 1953. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
+| evd-bramante-buffoni-003 | units/person/bramante-buffoni | 学习 | buffoni-do-cartaz-ao-mural | L25 | ele iniciou seus estudos no Istituto Superiore per L'industrie Artistiche (ISIA), em 1929, onde permaneceu até 1934. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
+| evd-bramante-buffoni-004 | units/person/bramante-buffoni | 创作 | buffoni-do-cartaz-ao-mural | L76 | nos anos de 1940, o artista iniciou sua produção de cartazes publicitários, algo que o traria fama e proporcionaria mais uma via de pesquisa dentro da sua linguagem artística. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
+| evd-bramante-buffoni-005 | units/person/bramante-buffoni | 任教 | buffoni-do-cartaz-ao-mural | L165 | Em 1953, Sambonet retornou a Milão em definitivo, e Buffoni passou a ocupar seu lugar não apenas na produção de cartazes para o MASP, mas também lecionando no IAC em um curso de artes gráficas criado por ocasião de sua chegada. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
+| evd-bramante-buffoni-006 | units/person/bramante-buffoni | 评价 | buffoni-do-cartaz-ao-mural | L302 | É nessa capacidade de adaptar sua linguagem e pesquisas a diferentes suportes que Buffoni expressava sua experiência da modernidade. | interpretive_claim | article_buffoni-do-cartaz-ao-mural | — |

@@ -49,3 +49,7 @@ confidence: "medium"
 本章未出现可用的受控谓词关系；待相关对象建卡后补写。
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与work**
+- `instantiates`（入）：[杜布瓦转角柜](../work/dubois-corner-cupboard.md)。来源称其体现洛可可的最充分绽放
+- `instantiates`（入）：[范·里森伯赫长柜](../work/van-risenburgh-long-cabinet.md)。中央门板的不对称装饰被视为早期极端洛可可

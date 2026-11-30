@@ -1,0 +1,9 @@
+# 证据：bernard-ii-van-risenburgh
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bernard-ii-van-risenburgh-001 | units/person/bernard-ii-van-risenburgh | 身份与生卒 | getty-french-rococo-ebenisterie | L391 | Attributed to Bernard II van Risenburgh (French, after 1696–ca. 1766, master before 1730) | basic_fact | book_getty-french-rococo-ebenisterie | — |
+| evd-bernard-ii-van-risenburgh-002 | units/person/bernard-ii-van-risenburgh | 在藏集中的地位 | getty-french-rococo-ebenisterie | L179 | The pieces by and attributed to Bernard II van Risenburgh, the cabinetmaker who is represented with the largest group of objects in the collection, are ordered by type (cabinets, cartonnier, corner cupboards, commodes, double desk, table, and writing table). | basic_fact | book_getty-french-rococo-ebenisterie | — |
+| evd-bernard-ii-van-risenburgh-003 | units/person/bernard-ii-van-risenburgh | 印记误读 | getty-french-rococo-ebenisterie | L191 | The initials "B.V.R.B" were misread as "B.U.R.B." | basic_fact | book_getty-french-rococo-ebenisterie | — |
+| evd-bernard-ii-van-risenburgh-004 | units/person/bernard-ii-van-risenburgh | 生产模式 | getty-french-rococo-ebenisterie | L872 | The total number of works is small because Van Risenburgh worked specifically at the order of marchands-merciers and not for stock or private commissions. | source_claim | book_getty-french-rococo-ebenisterie | — |
+| evd-bernard-ii-van-risenburgh-005 | units/person/bernard-ii-van-risenburgh | 归属依据 | getty-french-rococo-ebenisterie | L435 | The cabinet is attributed to Bernard II van Risenburgh on the basis of the style of the gilt bronze mounts and the appearance of four mounts of the same model on various pieces of ébénisterie stamped with his initials or firmly attributed to him. | source_claim | book_getty-french-rococo-ebenisterie | — |

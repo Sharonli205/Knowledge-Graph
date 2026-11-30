@@ -44,4 +44,15 @@ Learning From 章中作为把包豪斯与巴西通俗文化结合、重新定义
 
 **与institution**
 - `influenced_by`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。IAC 的活动构想明确受包豪斯及其后续院校影响
+- `founded_by`（入）：[MASP 当代艺术研究所](../institution/instituto-de-arte-contemporanea-masp.md)。由 Lina 主持
+
+**与person**
+- `spouse_of`（入）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。Lina Bo Bardi 为其第二任妻子
+
+**与building**
+- `created_by`（入）：[玻璃之家（Casa de Vidro）](../building/casa-de-vidro.md)。丽娜·博·巴尔迪1951年建成的自宅
+
+**与work**
+- `created_by`（入）：[巴尔迪碗椅（Bardi's Bowl）](../work/bardis-bowl.md)。丽娜为玻璃之家设计的扶手椅
+- `created_by`（入）：[丽娜海蓝宝石项链（Lina Bo Bardi aquamarine necklace）](../work/lina-bo-bardi-aquamarine-necklace.md)。丽娜为自己制作并在1948年舞会佩戴
 

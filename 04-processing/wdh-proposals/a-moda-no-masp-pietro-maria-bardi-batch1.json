@@ -1,0 +1,262 @@
+{
+  "batch": "wdh-d1-moda-masp",
+  "source_ids": ["a-moda-no-masp-pietro-maria-bardi"],
+  "items": [
+    {
+      "slug": "pietro-maria-bardi",
+      "title_zh": "皮耶特罗·马里亚·巴尔迪",
+      "name_en": "Pietro Maria Bardi",
+      "type": "person",
+      "sub_type": "curator",
+      "aliases": ["P. M. Bardi", "Pietro Maria Bardi", "皮耶特罗·马里亚·巴尔迪"],
+      "location": "Brazil",
+      "description_zh": "意大利记者、画廊经营者和艺术商人，1947 年起出任圣保罗艺术博物馆（MASP）馆长直至 1988 年。他把在意大利法西斯时期形成的艺术、工业与民族主义观念带入巴西，并在 MASP 推动设计教育、时装收藏与时装秀。他主张艺术不应分古今高低，博物馆应让艺术直接介入现代生活。",
+      "description_en": "Italian journalist, gallery dealer and art merchant who directed the São Paulo Museum of Art (MASP) from 1947 to 1988, bringing his Italian formation in art, industry and nationalism to Brazilian design and fashion initiatives.",
+      "body": [
+        {"field": "出生", "value": "1900 年，意大利拉斯佩齐亚（La Spezia）"},
+        {"field": "身份", "value": "记者、画廊经营者、艺术商人、博物馆馆长"},
+        {"field": "MASP 馆长任期", "value": "1947–1988"},
+        {"field": "配偶", "value": "Lina Bo Bardi（第二任妻子）"}
+      ],
+      "context": "文章以巴尔迪的意大利经历解释他在 MASP 的时装与设计行动，认为其法西斯时期的国家主义艺术观与博物馆观是理解这些行动的关键。",
+      "controversy": "文章指出巴尔迪在访谈中淡化自己的法西斯经历，但作者认为法西斯国家主义观念对其艺术与博物馆观具有基础性影响。",
+      "admission": {"role": "subject", "reason": "全文核心人物，来源对其生平、观念与 MASP 行动有大量实质陈述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "出生", "span": "L62", "quote": "Pietro Maria Bardi nasceu em 1900, em La Spezia, no norte da Itália.", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "职业经历", "span": "L68", "quote": "Ainda em 1924 mudou-se para a cidade de Milão, onde a partir de 1926 passa a atuar no campo das artes como galerista independente.", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "MASP 行动", "span": "L34", "quote": "Partindo dessa concepção de museu, P. M. Bardi, com o apoio de sua segunda esposa, a arquiteta Lina Bo Bardi, irá realizar no MASP algumas ações bastante relevantes para o campo do design, como a implantação, em 1951, do Instituto de Arte Contemporânea (IAC), e, ainda a partir desse mesmo ano, a criação de uma coleção de indumentária (ou Seção de Costumes, como Bardi preferia chamá-la) e a realização de dois desfiles de moda", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "思想影响", "span": "L58", "quote": "as ideias nacionalistas fascistas foram fundamentais para a sua percepção de mundo, em especial para a sua concepção de arte e museu, bem como para a incorporação da moda ao espaço museológico", "scope": "interpretive_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "时装观", "span": "L454", "quote": "Moda é arte. Arte ao alcance de todos. Arte de comunicação direta na vida. Moda é arte do cotidiano.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "founder_of", "target": "institution/museu-de-arte-de-sao-paulo", "note": "1947 年 MASP 创设后即由其主持"},
+        {"predicate": "leader_of", "target": "institution/museu-de-arte-de-sao-paulo", "note": "任馆长至 1988 年"},
+        {"predicate": "founder_of", "target": "institution/instituto-de-arte-contemporanea-masp", "note": "1951 年与 Lina 共同推动设立 IAC"},
+        {"predicate": "spouse_of", "target": "person/lina-bo-bardi", "note": "Lina Bo Bardi 为其第二任妻子"},
+        {"predicate": "influenced_by", "target": "institution/bauhaus", "note": "文章称其时装设计行动受包豪斯理念影响"},
+        {"predicate": "influenced_by", "target": "person/le-corbusier", "note": "文章称其行动亦受勒·柯布西耶思想影响"},
+        {"predicate": "influenced_by", "target": "concept/fascist-corporatist-model", "note": "法西斯时期艺术、工业与时尚政策构成其观念背景"},
+        {"predicate": "proposer_of", "target": "concept/moda-brasileira", "note": "在 MASP 推动“巴西时尚”构想"}
+      ]
+    },
+    {
+      "slug": "museu-de-arte-de-sao-paulo",
+      "title_zh": "圣保罗艺术博物馆",
+      "name_en": "Museu de Arte de São Paulo (MASP)",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": ["MASP", "Museu de Arte de São Paulo", "圣保罗艺术博物馆"],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1947 年 10 月 4 日在圣保罗创立的艺术博物馆，初期设于《 Diários Associados 》大楼，由 Pietro Maria Bardi 主持。巴尔迪不满足于只陈列欧洲名作，主张博物馆应把艺术、建筑与设计带给公众并推动职业训练。1950 年代起，MASP 在其主持下设立 IAC、组建服装部并举办时装秀。",
+      "description_en": "Art museum founded in São Paulo in October 1947 and directed by Pietro Maria Bardi, who conceived it as an active institution linking art, architecture, design and public education.",
+      "body": [
+        {"field": "创立", "value": "1947 年 10 月 4 日"},
+        {"field": "首任馆长", "value": "Pietro Maria Bardi（至 1988 年）"},
+        {"field": "初期馆址", "value": "圣保罗 Rua Sete de Abril 的 Diários Associados 大楼"},
+        {"field": "创办推动者", "value": "Assis Chateaubriand"}
+      ],
+      "context": "文章以 MASP 为案例，说明巴尔迪“博物馆之外”的博物馆观如何转化为设计教育、时装收藏与商业化的具体行动。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "全文制度核心，来源对其创立、宗旨与时尚行动有持续陈述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "创立", "span": "L122", "quote": "Em 04 de outubro de 1947 foi inaugurado o Museu Arte de São Paulo (MASP), com sede provisória no prédio dos Diários Associados (nome do grupo de comunicação pertencente a Chateaubriand), na Rua Sete de Abril, no centro de São Paulo, e direção de P. M. Bardi – que permaneceria no cargo até 1988", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "博物馆主张", "span": "L28", "quote": "É preciso conceber novos museus, fora dos limites estreitos e de prescrições da museologia tradicional: organismos em atividade, não com o fim estreito de informar, mas de instruir, não uma coleção passiva de coisas, mas uma exposição contínua e uma interpretação de civilização", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "博物馆主张", "span": "L30", "quote": "um museu deveria promover justamente o contrário, a unidade das artes, que, para ele, significaria “participação da arte na sociedade e contribuição para sua sistematização futura”", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "公共职能", "span": "L126", "quote": "O Museu de Arte – como Bardi costumava chamar o MASP – deveria ainda colocar o público em contato com a arte, arquitetura e tendências do design de forma a impulsionar a formação profissional nessas áreas", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "目标分歧", "span": "L128", "quote": "Aos olhos de seu idealizador Assis Chateaubriand, a constituição de um acervo portentoso, repleto de obras consagradas, era a principal meta do MASP, mas, para Bardi, o museu deveria ir além.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/pietro-maria-bardi", "note": "创设后由巴尔迪主持"},
+        {"predicate": "led_by", "target": "person/pietro-maria-bardi", "note": "馆长任期 1947–1988"},
+        {"predicate": "has_part", "target": "institution/instituto-de-arte-contemporanea-masp", "note": "IAC 设于博物馆内"},
+        {"predicate": "has_part", "target": "institution/secao-de-costumes-masp", "note": "服装部为馆内部门"}
+      ]
+    },
+    {
+      "slug": "instituto-de-arte-contemporanea-masp",
+      "title_zh": "MASP 当代艺术研究所",
+      "name_en": "Instituto de Arte Contemporânea (IAC) do MASP",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["IAC", "Instituto de Arte Contemporânea", "MASP 当代艺术研究所"],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1951–1952 年在 MASP 内运作的巴西第一所设计学校，由 Lina Bo Bardi 主持。它试图联合艺术家与工业家，在当代趣味下改进产品设计，并开设模特、织物图案、织造与缝纫等课程。其纺织与服装项目最终发展为 1952 年“巴西时尚”系列。",
+      "description_en": "Brazil's first design school, operating inside MASP in 1951–1952 under Lina Bo Bardi, linking artists and industry and producing the textiles and garments behind the 1952 Brazilian Fashion collection.",
+      "body": [
+        {"field": "成立/运作", "value": "1951–1952"},
+        {"field": "所属", "value": "MASP"},
+        {"field": "主持", "value": "Lina Bo Bardi"},
+        {"field": "定位", "value": "巴西第一所设计学校"}
+      ],
+      "context": "文章把 IAC 视为巴尔迪博物馆计划的设计支柱，并强调其时装项目是该校最成功的商业化设计实践。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对 IAC 的设立、课程、工业合作与时尚产出有实质陈述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "成立", "span": "L128", "quote": "entre 1951-1952 viria a funcionar no museu o IAC, a primeira escola de design do Brasil, dirigida por Lina", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "办学宗旨", "span": "L383", "quote": "O Instituto de Arte contemporânea pretende dar uma unidade às manifestações estéticas da vida hodierna ensinando a modelar, desenhar, compor graficamente, formar tecidos, forjar cerâmicas, vidros, dentro de um espírito de progresso sempre atualizado", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "设计实践", "span": "L385", "quote": "apenas os tecidos foram efetivamente desenvolvidos na escola do museu, transformados em roupas e encaminhados para a comercialização, configurando-se, portanto, no mais bem-sucedido projeto de design realizado na escola do museu", "scope": "interpretive_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "思想来源", "span": "L369", "quote": "o projeto do IAC – do qual o Centro de Estudos da Moda é desdobramento, em especial, a Coleção “Moda Brasileira” –, mesmo que inspirado pelos preceitos da Bauhaus, era fruto também das ações desenvolvidas por Bardi no Brasil a partir de seu contato com as políticas fascistas para a moda e para as artes.", "scope": "interpretive_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "时尚产出", "span": "L269", "quote": "O desfile \"Moda Brasileira\", realizado no MASP em 1952, apresentou uma coleção constituída de 50 peças, cujos tecidos, estampas e modelos foram todos projetados por designers e artistas que atuavam no IAC e parcialmente produzidos nas oficinas ali instaladas.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/museu-de-arte-de-sao-paulo", "note": "设于 MASP 内"},
+        {"predicate": "founded_by", "target": "person/pietro-maria-bardi", "note": "巴尔迪推动设立"},
+        {"predicate": "founded_by", "target": "person/lina-bo-bardi", "note": "由 Lina 主持"},
+        {"predicate": "influenced_by", "target": "institution/bauhaus", "note": "文章称其项目受包豪斯理念启发"}
+      ]
+    },
+    {
+      "slug": "secao-de-costumes-masp",
+      "title_zh": "MASP 服装部",
+      "name_en": "Seção de Costumes do MASP",
+      "type": "institution",
+      "sub_type": "other",
+      "aliases": ["Seção de Costumes", "Secção de Costumes", "MASP 服装部"],
+      "location": "São Paulo, Brazil",
+      "description_zh": "巴尔迪自 1951 年起在 MASP 筹建并命名的服装收藏部门，他更愿意称其为“Seção de Costumes”。该部最初通过向拉美博物馆与圣保罗家庭募集旧衣建立收藏，至 1971 年收入 Rhodia 公司捐赠的 79 件艺术家印花服装。藏品虽少，却被巴尔迪视为未来巴西服饰博物馆的核心。",
+      "description_en": "The costume section Bardi began forming at MASP from 1951, built through donation appeals and enlarged in 1971 by the Rhodia collection of artist-printed garments.",
+      "body": [
+        {"field": "创设", "value": "1951 年起筹建"},
+        {"field": "所属", "value": "MASP"},
+        {"field": "命名偏好", "value": "Bardi 称其为 Seção de Costumes"},
+        {"field": "重要入藏", "value": "1971 年 Rhodia 收藏 79 件印花服装"}
+      ],
+      "context": "文章以服装部的筹建、募捐失败与后续入藏，说明巴尔迪把时尚纳入博物馆的持续意图及其制度困境。",
+      "controversy": "巴尔迪 1976 年接受采访时称“不想在 MASP 设服装部”，与他一贯筹建该部的行动相矛盾。",
+      "admission": {"role": "subject", "reason": "来源对服装部的缘起、募集、入藏与巴尔迪的表述有连续陈述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "创设", "span": "L154", "quote": "se dedicará muy especialmente a los trajes de Sudamérica", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "入藏", "span": "L168", "quote": "em 1971, ocorre a doação de 79 roupas estampadas por artistas plásticos da Coleção Rhodia", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "募捐结果", "span": "L188", "quote": "apesar de toda essa explanação teórica sobre a importância da moda, os apelos de Bardi no tocante às doações para a Seção de Costumes não foram correspondidos.", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "定位", "span": "L190", "quote": "Como o senhor deve imaginar estes vestidos da coleção Rhodia e alguns outros mais antigos que o museu possui deveriam constituir o núcleo de um museu do traje brasileiro, que infelizmente ainda não foi possível formar", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "矛盾表述", "span": "L194", "quote": "não quero ter uma seção de trajes no MASP, não é nossa função", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/museu-de-arte-de-sao-paulo", "note": "馆内服装收藏部门"},
+        {"predicate": "founded_by", "target": "person/pietro-maria-bardi", "note": "自 1951 年起由巴尔迪筹建"}
+      ]
+    },
+    {
+      "slug": "desfile-costumes-antigos-e-modernos-1951",
+      "title_zh": "1951 年“古今服装”时装秀",
+      "name_en": "Desfile de Costumes Antigos e Modernos (1951)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Desfile de Costumes Antigos e Modernos", "1951 年 MASP 时装秀"],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1951 年 3 月 27 日在 MASP 展厅举行的时装秀，分“过去的时尚”“现在的时尚”“未来的时尚”三部分。它借用大都会博物馆与 UFAC 的历史服装、Dior 当季作品以及达利设计的“2045 年服装”，把时装与馆藏艺术品并置。秀后还在里约科帕卡巴纳皇宫酒店加演。",
+      "description_en": "A 27 March 1951 fashion show in MASP's picture gallery, staging historical dress, Dior's current collection and Dalí's Costume of 2045 to bind fashion to art.",
+      "body": [
+        {"field": "时间", "value": "1951 年 3 月 27 日"},
+        {"field": "地点", "value": "MASP 展厅（Pinacoteca）"},
+        {"field": "结构", "value": "Modas do Passado / Presente / Futuro"},
+        {"field": "借展", "value": "Metropolitan Costume Institute、UFAC、Maison Dior"}
+      ],
+      "context": "文章把这场秀视为巴尔迪将时尚纳入博物馆、并以展示策略说服公众“时尚即艺术”的关键事件。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对秀的时间、结构、展品、观众与媒体呈现有详细陈述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "时间", "span": "L200", "quote": "No dia 1º de abril de 1951, a capa do caderno \"Vida Social e Doméstica\" do jornal Folha da Manhã trazia a seguinte manchete", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "结构", "span": "L204", "quote": "o desfile, que foi dividido em três partes: Modas do Passado, na qual foram exibidas peças pertencentes ao acervo do Costume Institute do Metropolitan Museum of Art e da Union Française des Arts du Costume (UFAC) e produzidas nos séculos XVIII e XIX, bem como uma réplica de um traje do século XVI", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "里约加演", "span": "L208", "quote": "Dois dias após a apresentação de São Paulo, o desfile foi também realizado no Golden Room do Copacabana Palace, no Rio de Janeiro", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "策展意图", "span": "L218", "quote": "Ao assumir o \"Museu de Arte\" a incumbência de lançar esse novo empreendimento num tom de elevado gosto, nada mais faz que dar uma demonstração viva desse interesse pela moda que todos os grandes museus modernos – como o Metropolitan de New York – vem ultimamente demonstrando", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "展示策略", "span": "L238", "quote": "Em resumo, mesmo que, para Bardi, a moda estivesse integrada ao universo da arte, para o público em geral tal associação não era tão evidente, assim o desfile seria cuidadosamente estruturado de forma a mostrar na passarela elementos que reforçassem a associação entre moda e arte.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "desfile-moda-brasileira-1952",
+      "title_zh": "1952 年“巴西时尚”时装秀",
+      "name_en": "Desfile \"Moda Brasileira\" (1952)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Desfile Moda Brasileira", "Primeiro desfile de Moda Brasileira", "1952 年巴西时尚秀"],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1952 年 11 月 6 日在 MASP 举行的第二场时装秀，展示完全在馆内设计、以巴西动植物、原住民与非裔文化及民俗为灵感的 50 件服装。服装秀后由 Mappin 百货销售，并由 TV Tupi 转播。巴尔迪后来称这场秀是一场“丑闻”，效果如石子入水后消失。",
+      "description_en": "MASP's 6 November 1952 show of fifty Brazilian-inspired garments designed in-house, sold at Mappin and broadcast by TV Tupi; Bardi later described it as a scandal that quickly faded.",
+      "body": [
+        {"field": "时间", "value": "1952 年 11 月 6 日"},
+        {"field": "地点", "value": "MASP"},
+        {"field": "规模", "value": "50 件服装"},
+        {"field": "销售", "value": "Mappin 百货"},
+        {"field": "转播", "value": "TV Tupi（11 月 7 日）"}
+      ],
+      "context": "文章以这场秀说明巴尔迪从引进法国高级时装转向创造“巴西时尚”的转折，以及该计划在商业与舆论上的有限成功。",
+      "controversy": "巴尔迪对销售成绩的叙述前后矛盾：既称成功，又称是一场“丑闻”和很快消散的涟漪。",
+      "admission": {"role": "subject", "reason": "来源对秀的时间、作品、销售、转播与后续评价有完整陈述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "时间", "span": "L252", "quote": "no ano seguinte, mais precisamente no dia 06 de novembro, o MASP voltaria a sediar um desfile de moda.", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "作品来源", "span": "L252", "quote": "Dessa vez, nada de roupas de museus estrangeiros ou costureiros famosos, apenas peças criadas nas oficinas", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "销售", "span": "L273", "quote": "Os convites não foram vendidos, mas retirados gratuitamente na primeira sobreloja do Mappin, onde as roupas foram comercializadas após a exibição no museu", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "后续评价", "span": "L297", "quote": "ao recordar o desfile, afirma que este foi um escândalo e que a iniciativa teria sido uma \"pedra jogada na água que provocou algumas ondulações na superfície e depois desapareceu\".", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "影响", "span": "L440", "quote": "As mulheres das camadas médias seguiram a imitando os lançamentos da moda de Paris e até da Itália.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "concept/moda-brasileira", "note": "秀以“巴西时尚”为主题"}
+      ]
+    },
+    {
+      "slug": "colecao-moda-brasileira-1952",
+      "title_zh": "“巴西时尚”系列（1952）",
+      "name_en": "Coleção \"Moda Brasileira\" (1952)",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": ["Coleção Moda Brasileira", "Moda Brasileira collection", "巴西时尚系列"],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1952 年为 MASP 时装秀制作的 50 件服装系列，由 IAC 的设计师与艺术家创作，部分在馆内工坊生产，并获得四家巴西纺织企业支持。系列以巴西动植物、原住民与非裔文化及地方风物命名和印花，试图以本地材料与图像建立民族时尚。服装随后在 Mappin 百货出售。",
+      "description_en": "A fifty-piece collection made for MASP's 1952 show, designed by IAC artists with Brazilian motifs and materials, partly produced in the museum workshops and sold at Mappin.",
+      "body": [
+        {"field": "年代", "value": "1952"},
+        {"field": "规模", "value": "50 件"},
+        {"field": "设计团队", "value": "Klara Hartoch、Carybé、Roberto Sambonet、Roberto Burle Marx 等"},
+        {"field": "生产", "value": "MASP 工坊与四家巴西纺织企业"},
+        {"field": "销售", "value": "Mappin 百货"}
+      ],
+      "context": "文章把该系列视为 IAC 最成功的商业化设计项目，也是巴尔迪将国际现代主义经验用于建构巴西民族时尚的集中体现。",
+      "controversy": "系列的实际销售成绩缺乏可靠数据，巴尔迪的说法前后不一，后续也未再重复。",
+      "admission": {"role": "subject", "reason": "来源对系列的规模、设计者、材料、生产、命名、销售与评价有大量实质陈述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "规模与设计", "span": "L269", "quote": "apresentou uma coleção constituída de 50 peças, cujos tecidos, estampas e modelos foram todos projetados por designers e artistas que atuavam no IAC e parcialmente produzidos nas oficinas ali instaladas.", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "设计团队", "span": "L343", "quote": "Trabalharam ainda nas diversas fases dessa coleção os seguintes profissionais: a alemã Klara Hartoch, responsável pelo ateliê de tecelagem do museu, que criou tramas têxteis inspiradas em motivos da cerâmica marajoara e palhas trançadas inspiradas na cestaria indígena; o argentino Carybé (1911-1997), que criou estampas inspiradas no candomblé; o italiano Roberto Sambonet (1924-1995), que desenhou a maior parte da coleção", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "命名", "span": "L363", "quote": "Uma parte das peças apresentadas no desfile será inspirada e receberá nomes de origem indígena (em especial do Tupi-Guarani), como Itapetininga, Caraguatá, Poracás ou Jacaré; outros farão referência a elementos da paisagem e costumes locais, como Praias do Norte, Jangada ou Bala de Coco", "scope": "basic_fact"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "设计观念", "span": "L365", "quote": "Parecia, ao mesmo tempo, seguir-se, assim, um dos principais preceitos do design funcionalista propagado pela Bauhaus, “a ideia de que a forma ideal de qualquer objeto deve ser determinada pela função”", "scope": "interpretive_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "现代主义关联", "span": "L412", "quote": "a Coleção \"Moda Brasileira\" seria exemplo da aproximação com as propostas modernistas", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "instantiates", "target": "concept/moda-brasileira", "note": "系列是“巴西时尚”构想的实体化"},
+        {"predicate": "created_by", "target": "institution/instituto-de-arte-contemporanea-masp", "note": "由 IAC 设计师与艺术家创作"}
+      ]
+    },
+    {
+      "slug": "moda-brasileira",
+      "title_zh": "巴西时尚",
+      "name_en": "Moda Brasileira",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["Moda Brasileira", "Brazilian fashion", "巴西时尚"],
+      "location": "Brazil",
+      "description_zh": "巴尔迪在 MASP 推动的构想：以巴西的气候、地理、身体条件、地方材料与民众文化为基础，建立不依附巴黎高级时装的民族时尚。它借用了意大利法西斯时期“意大利制造”的国家主义时尚政策，又与巴西现代主义“只有民族的才是现代的”命题相呼应。其实践集中体现为 1952 年“巴西时尚”系列，但商业与舆论效果有限。",
+      "description_en": "Bardi's project for a national fashion grounded in Brazilian climate, landscape, materials and popular culture rather than Parisian haute couture, echoing both Italian fascist fashion policy and Brazilian modernism.",
+      "body": [
+        {"field": "倡导者", "value": "Pietro Maria Bardi"},
+        {"field": "核心主张", "value": "时尚应适应本国气候、地理、身体与文化"},
+        {"field": "实践载体", "value": "1952 年 Coleção \"Moda Brasileira\""},
+        {"field": "思想来源", "value": "意大利国家主义时尚政策、巴西现代主义、包豪斯功能主义"}
+      ],
+      "context": "文章的核心论题：巴尔迪把时尚视为民族视觉文化与现代生活的一部分，并试图通过博物馆行动为其建立历史与合法性。",
+      "controversy": "作者认为该构想可能移植自法西斯时期的意大利时尚政策；其实践是否成功、是否被公众接受，来源本身也持保留态度。",
+      "admission": {"role": "subject", "reason": "全文核心观念，来源对其主张、来源、实践与效果有反复论述。"},
+      "claims": [
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "文章论题", "span": "L36", "quote": "Ainda será observado como tais ações foram relevantes para a instituição de uma visualidade e uma história para a moda nacional, que, por sua vez, expressa parte dos ideais propagados pelos artistas modernistas brasileiros.", "scope": "interpretive_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "主张", "span": "L335", "quote": "a moda é relativa às condições específicas de cultura, clima, geografia e ainda, de estrutura anatômica de elementos somáticos e mesmo cor e pele.", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "主张", "span": "L339", "quote": "Uma moda conveniente à nossa paisagem, tão rica de inspirações, conveniente ainda aos modos de viver, de trabalhar, de se divertir (...).", "scope": "source_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "思想来源", "span": "L345", "quote": "O nacionalismo na moda, ou seja, a valorização da produção nacional em detrimento da moda unicamente calcada nas linhas propostas pelos costureiros parisienses, presente nas ações e pensamentos de Bardi, é possivelmente uma transposição para o Brasil de algumas das ideias fascistas em relação à moda.", "scope": "interpretive_claim"},
+        {"source_id": "a-moda-no-masp-pietro-maria-bardi", "field": "现代主义关联", "span": "L410", "quote": "só seremos modernos, se formos nacionais", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/pietro-maria-bardi", "note": "巴尔迪在 MASP 倡导并实践"},
+        {"predicate": "exemplified_by", "target": "work/colecao-moda-brasileira-1952", "note": "1952 年系列为其实体化"}
+      ]
+    }
+  ]
+}

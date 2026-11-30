@@ -215,6 +215,22 @@
 - [卡胡拉–伊塔拉玻璃厂（Karhula-Iittala）](../../units/institution/karhula-iittala.md) — 证据（MoMA 建筑/家具图录）
 - [自然作为标准化的范本（Nature as the Model for Standardization）](../../units/concept/nature-as-standardization-model.md) — 证据（MoMA 建筑/家具图录）
 
+- [贝尔纳二世·范·里森伯赫（Bernard II van Risenburgh）](../../units/person/bernard-ii-van-risenburgh.md) — 证据（Getty 洛可可收藏）
+- [雅克·杜布瓦（Jacques Dubois）](../../units/person/jacques-dubois.md) — 证据（Getty 洛可可收藏）
+- [约瑟夫·鲍姆豪尔（Joseph Baumhauer）](../../units/person/joseph-baumhauer.md) — 证据（Getty 洛可可收藏）
+- [让-皮埃尔·拉茨（Jean-Pierre Latz）](../../units/person/jean-pierre-latz.md) — 证据（Getty 洛可可收藏）
+- [让-弗朗索瓦·奥本（Jean-François Oeben）](../../units/person/jean-francois-oeben.md) — 证据（Getty 洛可可收藏）
+- [吉莉安·威尔逊（Gillian Wilson）](../../units/person/gillian-wilson.md) — 证据（Getty 洛可可收藏）
+- [J. 保罗·盖蒂（J. Paul Getty）](../../units/person/j-paul-getty.md) — 证据（Getty 洛可可收藏）
+- [商人-装饰师（marchand-mercier）](../../units/term/marchand-mercier.md) — 证据（Getty 洛可可收藏）
+- [马丁清漆（vernis Martin）](../../units/term/vernis-martin.md) — 证据（Getty 洛可可收藏）
+- [加冠 C 印（crowned C mark）](../../units/term/crowned-c-mark.md) — 证据（Getty 洛可可收藏）
+- [THM-py/GC-MS 漆面分析（THM-py/GC-MS lacquer analysis）](../../units/procedure/thm-py-gc-ms.md) — 证据（Getty 洛可可收藏）
+- [X 射线荧光光谱鎏金铜饰分析（XRF gilt bronze analysis）](../../units/procedure/xrf-gilt-bronze-analysis.md) — 证据（Getty 洛可可收藏）
+- [杜布瓦转角柜（Dubois corner cupboard）](../../units/work/dubois-corner-cupboard.md) — 证据（Getty 洛可可收藏）
+- [范·里森伯赫长柜（Van Risenburgh long cabinet）](../../units/work/van-risenburgh-long-cabinet.md) — 证据（Getty 洛可可收藏）
+- [鲍姆豪尔五斗柜（Baumhauer commode）](../../units/work/baumhauer-commode.md) — 证据（Getty 洛可可收藏）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 

@@ -1,0 +1,7 @@
+# 证据：lina-bo-bardi-aquamarine-necklace
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-lina-bo-bardi-aquamarine-necklace-001 | units/work/lina-bo-bardi-aquamarine-necklace | 场合与意义 | perriand-bo-bardi-corpos-cadeiras-colares | L105 | O colar de águas marinhas, com o qual compareceu ao baile do Instituto dos Arquitetos em 1948, recém chegada a São Paulo, foi um manifesto de naturalização, de assimilação ao Brasil, ao usar (e enunciar isso) deliberadamente pedras brasileiras e semi-preciosas | source_claim | article_perriand-bo-bardi-corpos-cadeiras-colares | — |
+| evd-lina-bo-bardi-aquamarine-necklace-002 | units/work/lina-bo-bardi-aquamarine-necklace | 社会区分 | perriand-bo-bardi-corpos-cadeiras-colares | L105 | também um modo de se diferenciar das mulheres com as quais convivia socialmente no período de fundação do MASP da rua 7 de abril. | interpretive_claim | article_perriand-bo-bardi-corpos-cadeiras-colares | — |
+| evd-lina-bo-bardi-aquamarine-necklace-003 | units/work/lina-bo-bardi-aquamarine-necklace | 设计纲领 | perriand-bo-bardi-corpos-cadeiras-colares | L105 | O colar de Lina era uma plataforma por um desenho de jóias brasileiras, de bronze, prata, quartzos e berilos, algo fora dos “brilhantões das madames”. | source_claim | article_perriand-bo-bardi-corpos-cadeiras-colares | — |

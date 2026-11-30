@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1385,
+    "person": 1398,
     "family": 3,
-    "institution": 822,
+    "institution": 830,
     "political_entity": 96,
     "civilization": 15,
     "culture": 122,
     "place": 131,
-    "building": 156,
-    "work": 711,
+    "building": 157,
+    "work": 723,
     "publication": 374,
     "archive": 23,
-    "term": 251,
-    "concept": 543,
-    "event": 244,
-    "procedure": 215
+    "term": 259,
+    "concept": 544,
+    "event": 246,
+    "procedure": 218
   },
-  "total": 5091,
+  "total": 5139,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -360,6 +360,15 @@
       "name_en": "casa-batllo",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/casa-de-vidro.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "玻璃之家（Casa de Vidro）",
+      "name_en": "Casa de Vidro",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/casa-del-fascio.md",
@@ -4664,6 +4673,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/moda-brasileira.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "巴西时尚（Moda Brasileira）",
+      "name_en": "Moda Brasileira",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/model-and-series.md",
       "type": "concept",
       "sub_type": "concept",
@@ -8197,6 +8215,24 @@
       "sub_type": "other",
       "title": "占领军「Dependent Houses」住宅计划（Dependent Houses (DH) programme）",
       "name_en": "Dependent Houses (DH) programme",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/desfile-costumes-antigos-e-modernos-1951.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1951 年“古今服装”时装秀（Desfile de Costumes Antigos e Modernos (1951)）",
+      "name_en": "Desfile de Costumes Antigos e Modernos (1951)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/desfile-moda-brasileira-1952.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1952 年“巴西时尚”时装秀（Desfile \"Moda Brasileira\" (1952)）",
+      "name_en": "Desfile \"Moda Brasileira\" (1952)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12089,6 +12125,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/ecole-union-centrale-des-arts-decoratifs.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "中央装饰艺术联盟学校（Ecole de l'Union Centrale des Arts Décoratifs）（Ecole de l'Union Centrale des Arts Decoratifs）",
+      "name_en": "Ecole de l'Union Centrale des Arts Decoratifs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/ediciones-estridentistas.md",
       "type": "institution",
       "sub_type": "publisher",
@@ -13439,6 +13484,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/instituto-de-arte-contemporanea-masp.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "MASP 当代艺术研究所（Instituto de Arte Contemporânea (IAC) do MASP）",
+      "name_en": "Instituto de Arte Contemporânea (IAC) do MASP",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/international-harvester-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -14276,6 +14330,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/mac-usp.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "圣保罗大学当代艺术博物馆（Museu de Arte Contemporânea da Universidade de São Paulo (MAC USP)）",
+      "name_en": "Museu de Arte Contemporânea da Universidade de São Paulo (MAC USP)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/madras-school-of-art.md",
       "type": "institution",
       "sub_type": "school",
@@ -14344,6 +14407,15 @@
       "sub_type": "company",
       "title": "丸二木工（Maruni Mokkō）",
       "name_en": "Maruni Mokkō",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/masp.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "圣保罗艺术博物馆（Museu de Arte de São Paulo (MASP)）",
+      "name_en": "Museu de Arte de São Paulo (MASP)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14780,6 +14852,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/museu-de-arte-de-sao-paulo.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "圣保罗艺术博物馆（Museu de Arte de São Paulo (MASP)）",
+      "name_en": "Museu de Arte de São Paulo (MASP)",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "institution/museum-of-artistic-culture.md",
       "type": "institution",
       "sub_type": "museum",
@@ -15100,6 +15181,15 @@
       "sub_type": "workshop",
       "title": "奥夫拉赫（obraje）",
       "name_en": "obraje",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/oca.md",
+      "type": "institution",
+      "sub_type": "firm",
+      "title": "Oca（OCA S/A）",
+      "name_en": "Oca",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15896,6 +15986,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/secao-de-costumes-masp.md",
+      "type": "institution",
+      "sub_type": "other",
+      "title": "MASP 服装部（Seção de Costumes do MASP）",
+      "name_en": "Seção de Costumes do MASP",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/second-gskhm.md",
       "type": "institution",
       "sub_type": "school",
@@ -16614,6 +16713,15 @@
       "name_en": "taller-grafica-popular",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/tanaka-ikko-archive.md",
+      "type": "institution",
+      "sub_type": "archive",
+      "title": "田中一光档案（Ikko Tanaka Archive）",
+      "name_en": "Ikko Tanaka Archive",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/tass-window.md",
@@ -18722,6 +18830,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/bernard-ii-van-risenburgh.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "贝尔纳二世·范·里森伯赫（Bernard II van Risenburgh）",
+      "name_en": "Bernard II van Risenburgh",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/bernard-leach.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -18826,6 +18943,15 @@
       "sub_type": "artist",
       "title": "鲍里斯·斯科特兹（boris-schatz）",
       "name_en": "boris-schatz",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/bramante-buffoni.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "布拉曼特·布福尼（Bramante Buffoni）",
+      "name_en": "Bramante Buffoni",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20702,6 +20828,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/francisco-matarazzo-sobrinho.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "弗朗西斯科·马塔拉佐·索布里尼奥（Francisco Matarazzo Sobrinho）",
+      "name_en": "Francisco Matarazzo Sobrinho",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/franco-albini.md",
       "type": "person",
       "sub_type": "architect",
@@ -21314,6 +21449,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/giancarlo-palanti.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "吉安卡洛·帕兰蒂（Giancarlo Palanti）",
+      "name_en": "Giancarlo Palanti",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/gijs-bakker.md",
       "type": "person",
       "sub_type": "designer",
@@ -21330,6 +21474,15 @@
       "name_en": "gilbert-rohde",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/gillian-wilson.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "吉莉安·威尔逊（Gillian Wilson）",
+      "name_en": "Gillian Wilson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/gino-boccasile.md",
@@ -21382,6 +21535,15 @@
       "sub_type": "architect",
       "title": "朱赛佩·帕加诺（giuseppe-pagano）",
       "name_en": "giuseppe-pagano",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/giuseppe-scapinelli.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "朱塞佩·斯卡皮内利（Giuseppe Scapinelli）",
+      "name_en": "Giuseppe Scapinelli",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22745,6 +22907,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/j-paul-getty.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "J. 保罗·盖蒂（J. Paul Getty）",
+      "name_en": "J. Paul Getty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jac-jongert.md",
       "type": "person",
       "sub_type": "designer",
@@ -22795,6 +22966,15 @@
       "sub_type": "patron",
       "title": "雅克·杜塞（jacques-doucet）",
       "name_en": "jacques-doucet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/jacques-dubois.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "雅克·杜布瓦（Jacques Dubois）",
+      "name_en": "Jacques Dubois",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23051,6 +23231,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/jean-francois-oeben.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "让-弗朗索瓦·奥本（Jean-François Oeben）",
+      "name_en": "Jean-François Oeben",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jean-francois-van-royen.md",
       "type": "person",
       "sub_type": "official",
@@ -23083,6 +23272,15 @@
       "sub_type": "designer",
       "title": "让-米歇尔·弗兰克（jean-michel-frank）",
       "name_en": "jean-michel-frank",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/jean-pierre-latz.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "让-皮埃尔·拉茨（Jean-Pierre Latz）",
+      "name_en": "Jean-Pierre Latz",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23560,6 +23758,15 @@
       "sub_type": "engineer",
       "title": "约瑟夫-阿曼德·庞巴迪（joseph-armand-bombardier）",
       "name_en": "joseph-armand-bombardier",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/joseph-baumhauer.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "约瑟夫·鲍姆豪尔（Joseph Baumhauer）",
+      "name_en": "Joseph Baumhauer",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26894,6 +27101,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/pietro-maria-bardi.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "皮耶特罗·马里亚·巴尔迪（Pietro Maria Bardi）",
+      "name_en": "Pietro Maria Bardi",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "person/pinin-farina.md",
       "type": "person",
       "sub_type": "designer",
@@ -27835,6 +28051,15 @@
       "sub_type": "designer",
       "title": "塞吉·希玛耶夫（sergey-chermayeff）",
       "name_en": "sergey-chermayeff",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/sergio-rodrigues.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "塞尔吉奥·罗德里格斯（Sergio Rodrigues）",
+      "name_en": "Sergio Rodrigues",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33563,6 +33788,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/tanaka-poster-printing-technique-survey.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "田中一光海报印刷技法调查（Survey of Printing Techniques for Posters in the Ikko Tanaka Archives）",
+      "name_en": "Survey of Printing Techniques for Posters in the Ikko Tanaka Archives",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/tapestry-weaving.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -33586,6 +33820,15 @@
       "sub_type": "craft_technique",
       "title": "榫卯（tenon and mortise）",
       "name_en": "tenon and mortise",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/thm-py-gc-ms.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "THM-py/GC-MS 漆面分析（THM-py/GC-MS lacquer analysis）",
+      "name_en": "THM-py/GC-MS lacquer analysis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33793,6 +34036,15 @@
       "sub_type": "craft_technique",
       "title": "木版画刻印（woodcut）",
       "name_en": "woodcut",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/xrf-gilt-bronze-analysis.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "X 射线荧光光谱鎏金铜饰分析（XRF gilt bronze analysis）",
+      "name_en": "XRF gilt bronze analysis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37568,6 +37820,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/coated-and-uncoated-paper.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "涂工纸与非涂工纸（Coated and Uncoated Paper）",
+      "name_en": "Coated and Uncoated Paper",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/collage.md",
       "type": "term",
       "sub_type": "technique_term",
@@ -37591,6 +37852,15 @@
       "sub_type": "classification",
       "title": "建设者（constructeurs）",
       "name_en": "constructeurs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/crowned-c-mark.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "加冠 C 印（crowned C mark）",
+      "name_en": "crowned C mark",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38117,6 +38387,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/jacaranda.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "雅卡兰达木（Jacarandá）",
+      "name_en": "Jacarandá",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/jade-burial-suit.md",
       "type": "term",
       "sub_type": "object_type",
@@ -38311,6 +38590,15 @@
       "sub_type": "object_type",
       "title": "吕宋茶罐（Luzon tea leaf storage jar）",
       "name_en": "Luzon tea leaf storage jar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/marchand-mercier.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "商人-装饰师（marchand-mercier）",
+      "name_en": "marchand-mercier",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38720,6 +39008,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/poster-color-count.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "色数（Color Count）",
+      "name_en": "Color Count",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/prehistoric.md",
       "type": "term",
       "sub_type": "period",
@@ -38734,6 +39031,15 @@
       "sub_type": "other",
       "title": "实用装饰主义（прикладничество）（prikladnichestvo (applied-ism)）",
       "name_en": "prikladnichestvo (applied-ism)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/printing-method-hanshiki.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "版式（Hanshiki）",
+      "name_en": "Hanshiki",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39035,6 +39341,15 @@
       "confidence": "high"
     },
     {
+      "path": "term/special-color-plates-and-special-printing.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "特色版与特殊印刷（Special Color Plates and Special Printing）",
+      "name_en": "Special Color Plates and Special Printing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/sportodezhda.md",
       "type": "term",
       "sub_type": "object_type",
@@ -39301,6 +39616,15 @@
       "sub_type": "object_type",
       "title": "威尼斯玻璃珠（Venetian glass beads）",
       "name_en": "Venetian glass beads",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/vernis-martin.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "马丁清漆（vernis Martin）",
+      "name_en": "vernis Martin",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39980,6 +40304,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/bar-sous-le-toit.md",
+      "type": "work",
+      "sub_type": "interior",
+      "title": "屋顶酒吧（Bar sous le Toit）",
+      "name_en": "Bar sous le Toit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/barcelona-chair.md",
       "type": "work",
       "sub_type": "furniture",
@@ -40007,11 +40340,29 @@
       "confidence": "medium"
     },
     {
+      "path": "work/bardis-bowl.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "巴尔迪碗椅（Bardi's Bowl）",
+      "name_en": "Bardi's Bowl",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bauhaus-wallpaper.md",
       "type": "work",
       "sub_type": "product",
       "title": "包豪斯壁纸（Bauhaus Wallpaper）",
       "name_en": "Bauhaus Wallpaper",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/baumhauer-commode.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "鲍姆豪尔五斗柜（Baumhauer commode）",
+      "name_en": "Baumhauer commode",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40399,6 +40750,15 @@
       "sub_type": "system",
       "title": "布劳恩泽尔厨房（Bruynzeel Kitchen）",
       "name_en": "Bruynzeel Kitchen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/buffoni-sem-titulo-peixes.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "无题（鱼）（Sem título (peixes)）",
+      "name_en": "Sem título (peixes)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40808,6 +41168,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/colecao-moda-brasileira-1952.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "“巴西时尚”系列（1952）（Coleção \"Moda Brasileira\" (1952)）",
+      "name_en": "Coleção \"Moda Brasileira\" (1952)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/colectivo.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -41092,6 +41461,15 @@
       "sub_type": "poster",
       "title": "《杜博·杜邦·杜博内》（Dubo Dubon Dubonnet）",
       "name_en": "Dubo Dubon Dubonnet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/dubois-corner-cupboard.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "杜布瓦转角柜（Dubois corner cupboard）",
+      "name_en": "Dubois corner cupboard",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42752,6 +43130,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/lina-bo-bardi-aquamarine-necklace.md",
+      "type": "work",
+      "sub_type": "jewelry",
+      "title": "丽娜海蓝宝石项链（Lina Bo Bardi aquamarine necklace）",
+      "name_en": "Lina Bo Bardi aquamarine necklace",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/lincoln-continental.md",
       "type": "work",
       "sub_type": "vehicle",
@@ -43110,6 +43497,15 @@
       "name_en": "merlin-baby-food-poster",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/mesa-itamaraty.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "伊塔马拉蒂桌（Mesa Itamaraty）",
+      "name_en": "Mesa Itamaraty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/messerschmitt-me-262.md",
@@ -43652,6 +44048,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/perriand-metal-ball-necklace.md",
+      "type": "work",
+      "sub_type": "jewelry",
+      "title": "佩里安铬铜球项链（Perriand metal-ball necklace）（Charlotte Perriand metal-ball necklace）",
+      "name_en": "Charlotte Perriand metal-ball necklace",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/persian-banknotes.md",
       "type": "work",
       "sub_type": "graphic",
@@ -43747,6 +44152,24 @@
       "sub_type": "vehicle",
       "title": "Pm36 流线型机车（Pm36 locomotive）",
       "name_en": "Pm36 locomotive",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/poltrona-do-embaixador.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "大使扶手椅（Poltrona do Embaixador）",
+      "name_en": "Poltrona do Embaixador",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/poltrona-navona.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "纳沃纳扶手椅（Poltrona Navona）",
+      "name_en": "Poltrona Navona",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -45367,6 +45790,15 @@
       "sub_type": "machine",
       "title": "吸尘器（vacuum cleaner）",
       "name_en": "vacuum cleaner",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/van-risenburgh-long-cabinet.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "范·里森伯赫长柜（Van Risenburgh long cabinet）",
+      "name_en": "Van Risenburgh long cabinet",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

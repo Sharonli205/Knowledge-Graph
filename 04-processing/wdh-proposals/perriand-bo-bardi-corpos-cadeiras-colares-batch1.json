@@ -1,0 +1,404 @@
+{
+  "batch": "perriand-bo-bardi-corpos-cadeiras-colares-batch1",
+  "source_ids": [
+    "perriand-bo-bardi-corpos-cadeiras-colares"
+  ],
+  "items": [
+    {
+      "slug": "casa-de-vidro",
+      "title_zh": "玻璃之家（Casa de Vidro）",
+      "name_en": "Casa de Vidro",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Casa de Vidro", "玻璃之家", "Lina Bo Bardi House"],
+      "location": "São Paulo（Morumbi）",
+      "description_zh": "丽娜·博·巴尔迪1951年建成的自宅，被她视为由自主性保障的实验场；她在《Habitat》中写道，这栋房子的客户就是建筑师本人。房子并非为任何展览而建，但有迹象表明它可能曾作为工作室或接待 MASP 受邀艺术家的住所。意大利评论界因其设有佣人房而批评它，焦·庞蒂称其中藏着一个“秘密”。",
+      "description_en": "Lina Bo Bardi's own house, completed in 1951, described by her as a laboratory of experimentation underwritten by autonomy; she wrote in Habitat that in this house the client was the architect herself. It was not built for an exhibition, though evidence suggests it may have served as a studio or residence for artists invited by MASP.",
+      "body": [
+        {"field": "建筑名", "value": "Casa de Vidro"},
+        {"field": "类型", "value": "自宅"},
+        {"field": "地点", "value": "圣保罗（Morumbi 街区）"},
+        {"field": "建造时间", "value": "1951年建成"},
+        {"field": "建筑师", "value": "Lina Bo Bardi"},
+        {"field": "功能", "value": "自宅、实验场，可能兼作工作室/艺术家住所"}
+      ],
+      "context": "文章以玻璃之家说明丽娜如何把住宅同时用作现代生活的展示与进入巴西建筑界的通行证。",
+      "controversy": "意大利评论家因佣人房批评该宅；庞蒂将其读作丽娜对巴西仆役劳动的接受，作者则认为那只是欧洲人对佣人空间的不适。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段篇幅讨论其建成、性质、用途与接受，是丽娜建筑实践的核心作品。"
+      },
+      "claims": [
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "建造时间",
+          "span": "L85",
+          "quote": "Em 1951, concluiu a própria casa chamada, como tantas outras, Casa de Vidro",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "性质",
+          "span": "L85",
+          "quote": "seu laboratório de experimentações conferidas pela autonomia – ela escreveu na Habitat que nessa casa o cliente era o próprio arquiteto",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "用途",
+          "span": "L101",
+          "quote": "A Casa de Vidro não foi projetada para nenhuma mostra, mas há indícios de que ela poderia ter sido um ateliê ou uma residência para artistas convidados pelo MASP.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "接受",
+          "span": "L89",
+          "quote": "A Casa de Vidro não foi bem recebida por críticos italianos por ter dependências de empregada.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "图像",
+          "span": "L103",
+          "quote": "Lina está de calças compridas, de relógio, não porta vestidos ou aventais.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/lina-bo-bardi",
+          "note": "丽娜·博·巴尔迪1951年建成的自宅"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "culture/modernism",
+          "note": "来源称其被用作现代居住的范例"
+        }
+      ]
+    },
+    {
+      "slug": "bardis-bowl",
+      "title_zh": "巴尔迪碗椅（Bardi's Bowl）",
+      "name_en": "Bardi's Bowl",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Bardi's Bowl", "Poltrona Bardi's Bowl", "巴尔迪椅", "巴尔迪碗椅"],
+      "location": "",
+      "description_zh": "丽娜·博·巴尔迪为玻璃之家设计的金属与皮革扶手椅。作者认为它与1920至1930年代欧洲家具相联系，同时又与当时圣保罗现代建筑师和家具师的做法对话。其推广影像由演员奥黛特·拉拉出镜，椅子登上美国《Interiors》杂志封面，并以丽娜读书的影像作叠印。",
+      "description_en": "A metal-and-leather armchair designed by Lina Bo Bardi for the Casa de Vidro. The article links it to 1920s-30s European furniture while situating it in dialogue with what modern architects and furniture-makers were doing in São Paulo. Its publicity images featured actress Odete Lara, and the chair appeared on the cover of the US magazine Interiors.",
+      "body": [
+        {"field": "作品名", "value": "Bardi's Bowl"},
+        {"field": "创作者", "value": "Lina Bo Bardi"},
+        {"field": "类型", "value": "扶手椅"},
+        {"field": "材质", "value": "金属、皮革"},
+        {"field": "创作语境", "value": "为玻璃之家设计"},
+        {"field": "图像传播", "value": "奥黛特·拉拉出镜；《Interiors》封面"}
+      ],
+      "context": "文章用这把椅子讨论丽娜如何以身体和影像展示自己的家具设计，并与佩里安的躺椅照片并置。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次具体讨论其设计、材质、与圣保罗现代家具的关系及影像传播，是文章“椅子”主题的核心物件。"
+      },
+      "claims": [
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "创作",
+          "span": "L87",
+          "quote": "E para sua Casa de Vidro projetou a poltrona batizada de Bardi's Bowl.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "材质与定位",
+          "span": "L105",
+          "quote": "ainda que a Bardi's Bowl fosse de metal e couro, numa vinculação com os móveis europeus dos anos 1920 e 1930, mas dialogando com o que arquitetos e moveleiros modernos faziam então em São Paulo.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "推广影像",
+          "span": "L124",
+          "quote": "A divulgação da Bardi's Bowl mostrava uma atriz reconhecidamente bela, Odete Lara, com as pernas cruzadas, elegantemente trajada e calçada, usando jóias e com o rosto ligeiramente virado, de olhos cerrados.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "媒体",
+          "span": "L124",
+          "quote": "A cadeira foi capa da revista norte-americana Interiors e traz duas imagens de Lina, uma como figura e outra como fundo, como marca d'água: nas duas imagens Lina está lendo.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/lina-bo-bardi",
+          "note": "丽娜为玻璃之家设计的扶手椅"
+        },
+        {
+          "predicate": "part_of",
+          "target": "building/casa-de-vidro",
+          "note": "为玻璃之家而设计"
+        }
+      ]
+    },
+    {
+      "slug": "bar-sous-le-toit",
+      "title_zh": "屋顶酒吧（Bar sous le Toit）",
+      "name_en": "Bar sous le Toit",
+      "type": "work",
+      "sub_type": "interior",
+      "aliases": ["Bar sous le Toit", "Bar sous le toit", "屋顶酒吧", "阁楼酒吧"],
+      "location": "Paris",
+      "description_zh": "夏洛特·佩里安1927年在秋季沙龙展出的顶层酒吧室内，含游戏桌，是她与丈夫在巴黎波希米亚一侧的公寓的一部分。作者强调这是一个男性化的环境，却由一位同时是作者、客户和使用者的女性设计；公寓受到报界注意，并被《Révue de la Femme》报道。勒·柯布西耶看到该作品后改变了此前对她的粗鲁拒绝，邀请她参与家具设计。",
+      "description_en": "A rooftop-bar interior with a gaming table, shown by Charlotte Perriand at the 1927 Salon d'Automne and designed for the Paris apartment she shared with her husband. The article stresses that this masculine-coded environment was designed by a woman who was simultaneously author, client and user; the apartment drew press attention and was published in Révue de la Femme.",
+      "body": [
+        {"field": "作品名", "value": "Bar sous le Toit"},
+        {"field": "创作者", "value": "Charlotte Perriand"},
+        {"field": "类型", "value": "室内/酒吧"},
+        {"field": "展出", "value": "1927年秋季沙龙（Salon d'Automne）"},
+        {"field": "地点", "value": "巴黎，佩里安与丈夫的公寓"},
+        {"field": "构成", "value": "酒吧、游戏桌"}
+      ],
+      "context": "文章把它视为佩里安突破既有家庭观念、并由勒·柯布西耶重新发现她的关键作品。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以完整段落分析其展出、性别化空间属性、媒体接受及与柯布西耶的转折关系。"
+      },
+      "claims": [
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "展出",
+          "span": "L49",
+          "quote": "Em 1927 no Salon d'Automne, Charlotte apresentou um Bar sous le Toit",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "性别化空间",
+          "span": "L49",
+          "quote": "era um bar, com mesa de jogo – ambiente masculino – desenhado por uma mulher que era autora, cliente e usuária",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "地点",
+          "span": "L49",
+          "quote": "o bar de mansarda foi desenhado para o apartamento que ela dividia com o marido no lado mais boêmio de Paris",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "媒体接受",
+          "span": "L49",
+          "quote": "O apartamento chamou a atenção da imprensa e foi publicado na Révue de la Femme como um espaço que seduzia por sua coqueteria.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "与柯布西耶",
+          "span": "L53",
+          "quote": "ao visitar o Salon d’automne, Le Corbusier visitou o Bar sous le toit e reconsiderou sua grosseira recepção, convidando-a para desenvolver o desenho de mobiliário que ele preconizava desde o pavilhão Esprit Nouveau de 1925.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/charlotte-perriand",
+          "note": "佩里安1927年展出并设计"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/paris",
+          "note": "位于巴黎她与丈夫的公寓"
+        }
+      ]
+    },
+    {
+      "slug": "perriand-metal-ball-necklace",
+      "title_zh": "佩里安铬铜球项链（Perriand metal-ball necklace）",
+      "name_en": "Charlotte Perriand metal-ball necklace",
+      "type": "work",
+      "sub_type": "jewelry",
+      "aliases": ["colar de bolas de cobre cromado", "佩里安金属球项链", "佩里安项链"],
+      "location": "",
+      "description_zh": "夏洛特·佩里安在1920年代后期让人制作的铬化铜球项链。她同时剪了短发，并把这串项链称为归属20世纪机械时代的象征与挑衅。文章指出她长期佩戴它来塑造现代女性形象，包括在躺椅上的著名照片中，项链成为现代性宣言。",
+      "description_en": "A necklace of chrome-plated copper balls commissioned by Charlotte Perriand in the late 1920s, which she described as a symbol and provocation marking her belonging to the mechanical age of the twentieth century. The article treats it as part of her modern-woman persona and as a manifesto of modernity in her chaise-longue photograph.",
+      "body": [
+        {"field": "作品名", "value": "colar de bolas de cobre cromado"},
+        {"field": "创作者", "value": "Charlotte Perriand（定制）"},
+        {"field": "类型", "value": "项链"},
+        {"field": "材质", "value": "铬化铜球"},
+        {"field": "时间", "value": "1920年代后期"},
+        {"field": "意义", "value": "机械时代现代性的宣言"}
+      ],
+      "context": "文章以佩里安与丽娜各自的项链对照两种现代性宣言：金属工业 versus 巴西半宝石的自然化。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源在佩里安形象塑造与照片分析中反复提到该项链，是文章“项链”主题的核心物件。"
+      },
+      "claims": [
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "制作与自述",
+          "span": "L47",
+          "quote": "Ela cortou os cabelos à la garçonne e mandou fazer um colar de bolas de cobre cromado, “um símbolo e uma provocação que marcava meu pertencimento à época mecânica do século XX” (idem)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "照片中的意义",
+          "span": "L59",
+          "quote": "seu colar-manifesto em bolotas de metal é uma afirmação de modernidade – ela usou essa foto para ilustrar um manifesto ao qual voltaremos",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "与丽娜项链对照",
+          "span": "L105",
+          "quote": "Diferente do colar da jovem Perriand, um manifesto a favor da industrialização e do metal que ela por muitos anos no início de sua carreira usou, com seus cabelos tosados para compor sua imagem de mulher moderna.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/charlotte-perriand",
+          "note": "佩里安定制并长期佩戴"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "culture/modernism",
+          "note": "以金属球项链宣示机械时代的现代性"
+        }
+      ]
+    },
+    {
+      "slug": "lina-bo-bardi-aquamarine-necklace",
+      "title_zh": "丽娜海蓝宝石项链（Lina Bo Bardi aquamarine necklace）",
+      "name_en": "Lina Bo Bardi aquamarine necklace",
+      "type": "work",
+      "sub_type": "jewelry",
+      "aliases": ["colar de águas marinhas", "丽娜海蓝宝石项链", "丽娜项链"],
+      "location": "",
+      "description_zh": "丽娜·博·巴尔迪1948年佩戴出席建筑师协会舞会的海蓝宝石项链，当时她刚到圣保罗不久。作者认为这是一份归化与融入巴西的宣言：她刻意选用巴西的半宝石，并以此区别于 MASP 创建时期社交圈中的女性。文章还称它是一项巴西珠宝设计纲领，用青铜、白银、石英与绿柱石，远离“贵妇的亮钻”。",
+      "description_en": "An aquamarine necklace worn by Lina Bo Bardi to the Architects' Institute ball in 1948, soon after arriving in São Paulo. The article reads it as a manifesto of naturalization and assimilation to Brazil through deliberately Brazilian semiprecious stones, and as a platform for a Brazilian jewelry design using bronze, silver, quartz and beryl.",
+      "body": [
+        {"field": "作品名", "value": "colar de águas marinhas"},
+        {"field": "佩戴者", "value": "Lina Bo Bardi"},
+        {"field": "类型", "value": "项链"},
+        {"field": "场合", "value": "1948年建筑师协会舞会"},
+        {"field": "材质", "value": "海蓝宝石、巴西半宝石"},
+        {"field": "意义", "value": "归化巴西、巴西珠宝设计纲领"}
+      ],
+      "context": "文章把丽娜的项链与佩里安的金属球项链并置，说明两人如何用身体与饰物表述各自的现代性与文化立场。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以完整段落解释其场合、材质选择与文化意义，是文章“项链”主题的另一核心物件。"
+      },
+      "claims": [
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "场合与意义",
+          "span": "L105",
+          "quote": "O colar de águas marinhas, com o qual compareceu ao baile do Instituto dos Arquitetos em 1948, recém chegada a São Paulo, foi um manifesto de naturalização, de assimilação ao Brasil, ao usar (e enunciar isso) deliberadamente pedras brasileiras e semi-preciosas",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "社会区分",
+          "span": "L105",
+          "quote": "também um modo de se diferenciar das mulheres com as quais convivia socialmente no período de fundação do MASP da rua 7 de abril.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "设计纲领",
+          "span": "L105",
+          "quote": "O colar de Lina era uma plataforma por um desenho de jóias brasileiras, de bronze, prata, quartzos e berilos, algo fora dos “brilhantões das madames”.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/lina-bo-bardi",
+          "note": "丽娜为自己制作并在1948年舞会佩戴"
+        }
+      ]
+    },
+    {
+      "slug": "ecole-union-centrale-des-arts-decoratifs",
+      "title_zh": "中央装饰艺术联盟学校（Ecole de l'Union Centrale des Arts Décoratifs）",
+      "name_en": "Ecole de l'Union Centrale des Arts Decoratifs",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Ecole de l'Union Centrale des Arts Decoratifs", "Union Centrale des Arts Décoratifs", "巴黎中央装饰艺术学校"],
+      "location": "Paris",
+      "description_zh": "巴黎的装饰艺术学校。1920年，17岁的夏洛特·佩里安以奖学金生身份进入其四年制课程；来源称它是一所“女性的、女权主义的”学校，校务由女性主持，只有艺术总监亨利·拉潘是男性。这一安排源于1890年前后的改革，当时官方圈子认为女性应在民族应用艺术的复兴中承担角色，学校随后参与了让女性主导奢侈手工艺生产与消费的运动。",
+      "description_en": "A Paris school of decorative arts. In 1920 the seventeen-year-old Charlotte Perriand entered its four-year programme as a scholarship student. The source calls it a feminine and feminist school, run by women except for artistic director Henri Rapin, a arrangement rooted in reforms around 1890 that assigned women a role in regenerating national applied arts.",
+      "body": [
+        {"field": "机构性质", "value": "装饰艺术学校"},
+        {"field": "所在地", "value": "巴黎"},
+        {"field": "学制", "value": "四年制"},
+        {"field": "艺术总监", "value": "Henri Rapin（1873–1939）"},
+        {"field": "改革背景", "value": "1890年前后，官方设想女性在民族应用艺术复兴中的角色"}
+      ],
+      "context": "文章以此校说明佩里安的职业训练如何嵌入19世纪末以来女性与应用艺术、装饰艺术之间的制度性联系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用整段介绍其性别化制度、师资与1890年改革背景，是理解佩里安教育与“现代主义与装饰”关系的关键机构。"
+      },
+      "claims": [
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "入学",
+          "span": "L37",
+          "quote": "Em 1920, com dezessete anos, ela ingressou como bolsista no programa de quatro anos da Ecole de l'Union Centrale des Arts Decoratifs",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "学校性质",
+          "span": "L37",
+          "quote": "uma escola feminina e feminista",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "管理",
+          "span": "L37",
+          "quote": "Quando da passagem de Charlotte pela escola, sua direção estava a cargo de mulheres, exceto pelo diretor artístico, Henri Rapin (1873-1939).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "perriand-bo-bardi-corpos-cadeiras-colares",
+          "field": "改革背景",
+          "span": "L37",
+          "quote": "essa aparente peculiaridade tinha sua origem nas reformulações que a instituição sofreu por volta de 1890, dentre as quais ecoava a visão desenvolvida em círculos oficiais, de que haveria um papel à mulher na regeneração das artes aplicadas nacionais",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "person/charlotte-perriand",
+          "note": "1920年以奖学金生身份入读四年制课程"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/paris",
+          "note": "位于巴黎"
+        }
+      ]
+    }
+  ]
+}

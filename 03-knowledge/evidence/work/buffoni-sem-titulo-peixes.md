@@ -1,0 +1,8 @@
+# 证据：buffoni-sem-titulo-peixes
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-buffoni-sem-titulo-peixes-001 | units/work/buffoni-sem-titulo-peixes | 著录 | buffoni-do-cartaz-ao-mural | L249 | O Museu de Arte Contemporânea da Universidade de São Paulo possui uma obra de Buffoni, registrada como pintura a óleo sobre madeira, sem título (peixes), sem data e medindo 43 x 63,1 cm. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
+| evd-buffoni-sem-titulo-peixes-002 | units/work/buffoni-sem-titulo-peixes | 技法 | buffoni-do-cartaz-ao-mural | L285 | Essas classificações foram dadas pelo efeito que o artista conseguiu ao experimentar uma nova técnica, pintando a madeira com tinta preta e, com essa camada ainda fresca, raspando a superfície da peça para revelar o fundo de madeira e criar as formas e texturas desejadas. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
+| evd-buffoni-sem-titulo-peixes-003 | units/work/buffoni-sem-titulo-peixes | 来源 | buffoni-do-cartaz-ao-mural | L285 | As pesquisas em periódicos de época mostram, no entanto, que a obra do MAC USP possivelmente vem de uma série feita em 1955 e exposta na Galeria Ambiente, em São Paulo. | source_claim | article_buffoni-do-cartaz-ao-mural | — |
+| evd-buffoni-sem-titulo-peixes-004 | units/work/buffoni-sem-titulo-peixes | 流传 | buffoni-do-cartaz-ao-mural | L297 | Buffoni registrou o recebimento de sete mil e duzentos cruzeiros pela venda da obra “branco e preto - Peixes”. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |

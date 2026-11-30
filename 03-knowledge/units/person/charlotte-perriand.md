@@ -57,7 +57,10 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[现代艺术家联盟（UAM）](../institution/uam.md)。贝里安为UAM创始成员之一
+- `has_member`（入）：[中央装饰艺术联盟学校（Ecole de l'Union Centrale des Arts Décoratifs）](../institution/ecole-union-centrale-des-arts-decoratifs.md)。1920年以奖学金生身份入读四年制课程
 
 **与work**
 - `created_by`（入）：[钢管躺椅](../work/lc4-chaise-longue.md)。躺椅由贝里安与勒·柯布西耶、纳雷共同设计
 - `created_by`（入）：[旋转皮革椅](../work/revolving-leather-chair.md)。与勒·柯布西耶、皮埃尔·让纳雷合作设计
+- `created_by`（入）：[屋顶酒吧（Bar sous le Toit）](../work/bar-sous-le-toit.md)。佩里安1927年展出并设计
+- `created_by`（入）：[佩里安铬铜球项链（Perriand metal-ball necklace）](../work/perriand-metal-ball-necklace.md)。佩里安定制并长期佩戴

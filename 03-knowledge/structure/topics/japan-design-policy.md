@@ -195,6 +195,13 @@
 - [东京 1964 奥运图形设计三项方针（Tokyo 1964 Olympic graphic design policy）](../../units/concept/tokyo-1964-design-policy.md) — 证据（1964 东京奥运视觉系统）
 - [山下芳郎（Yamashita Yoshirō）](../../units/person/yamashita-yoshiro.md) — 证据（1964 东京奥运视觉系统）
 
+- [田中一光档案（Ikko Tanaka Archive）](../../units/institution/tanaka-ikko-archive.md) — 证据（田中一光海报技法）
+- [田中一光海报印刷技法调查（Survey of Printing Techniques for Posters in the Ikko Tanaka Archives）](../../units/procedure/tanaka-poster-printing-technique-survey.md) — 证据（田中一光海报技法）
+- [版式（Hanshiki）](../../units/term/printing-method-hanshiki.md) — 证据（田中一光海报技法）
+- [色数（Color Count）](../../units/term/poster-color-count.md) — 证据（田中一光海报技法）
+- [涂工纸与非涂工纸（Coated and Uncoated Paper）](../../units/term/coated-and-uncoated-paper.md) — 证据（田中一光海报技法）
+- [特色版与特殊印刷（Special Color Plates and Special Printing）](../../units/term/special-color-plates-and-special-printing.md) — 证据（田中一光海报技法）
+
 ## 边界
 不含中国/朝鲜工艺；不含日本传统工艺通史。
 

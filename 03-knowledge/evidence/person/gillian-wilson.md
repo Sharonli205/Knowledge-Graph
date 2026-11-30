@@ -1,0 +1,8 @@
+# 证据：gillian-wilson
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-gillian-wilson-001 | units/person/gillian-wilson | 职务与任期 | getty-french-rococo-ebenisterie | L90 | Gillian Wilson, whom Mr. Getty hired as the Museum's decorative arts curator in 1971, actively advised him in this endeavor, carrying his vision forward as she expanded and enriched the collection until her retirement in 2003. | basic_fact | book_getty-french-rococo-ebenisterie | — |
+| evd-gillian-wilson-002 | units/person/gillian-wilson | 收藏与陈列贡献 | getty-french-rococo-ebenisterie | L96 | Gillian, who devoted nearly her entire career to the Getty Museum, was the driving force not only in the growth of the collection but also in conceiving its display, first at the Getty Villa in Malibu, inaugurated in 1974, and then at the Getty Center in Brentwood, for its opening in 1997. | source_claim | book_getty-french-rococo-ebenisterie | — |
+| evd-gillian-wilson-003 | units/person/gillian-wilson | 本书地位 | getty-french-rococo-ebenisterie | L96 | French Rococo Ébénisterie in the J. Paul Getty Museum is a watershed publication also for being the last—and unexpectedly posthumous—that will appear by curator emerita Gillian Wilson. | bibliographic_fact | book_getty-french-rococo-ebenisterie | — |
+| evd-gillian-wilson-004 | units/person/gillian-wilson | 去世与成书 | getty-french-rococo-ebenisterie | L181 | For personal reasons, Gillian Wilson could not continue her work on this collection after the summer of 2013, and she unfortunately died on November 15, 2019, just before the manuscript was delivered to Getty Publications. | basic_fact | book_getty-french-rococo-ebenisterie | — |

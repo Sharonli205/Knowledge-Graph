@@ -1,0 +1,9 @@
+# 证据：moda-brasileira
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-moda-brasileira-001 | units/concept/moda-brasileira | 文章论题 | a-moda-no-masp-pietro-maria-bardi | L36 | Ainda será observado como tais ações foram relevantes para a instituição de uma visualidade e uma história para a moda nacional, que, por sua vez, expressa parte dos ideais propagados pelos artistas modernistas brasileiros. | interpretive_claim | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-moda-brasileira-002 | units/concept/moda-brasileira | 主张 | a-moda-no-masp-pietro-maria-bardi | L335 | a moda é relativa às condições específicas de cultura, clima, geografia e ainda, de estrutura anatômica de elementos somáticos e mesmo cor e pele. | source_claim | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-moda-brasileira-003 | units/concept/moda-brasileira | 主张 | a-moda-no-masp-pietro-maria-bardi | L339 | Uma moda conveniente à nossa paisagem, tão rica de inspirações, conveniente ainda aos modos de viver, de trabalhar, de se divertir (...). | source_claim | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-moda-brasileira-004 | units/concept/moda-brasileira | 思想来源 | a-moda-no-masp-pietro-maria-bardi | L345 | O nacionalismo na moda, ou seja, a valorização da produção nacional em detrimento da moda unicamente calcada nas linhas propostas pelos costureiros parisienses, presente nas ações e pensamentos de Bardi, é possivelmente uma transposição para o Brasil de algumas das ideias fascistas em relação à moda. | interpretive_claim | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-moda-brasileira-005 | units/concept/moda-brasileira | 现代主义关联 | a-moda-no-masp-pietro-maria-bardi | L410 | só seremos modernos, se formos nacionais | source_claim | article_a-moda-no-masp-pietro-maria-bardi | — |

@@ -47,7 +47,11 @@ links: []
 
 **与building**
 - `instantiates`（入）：[法古斯工厂](../building/fagus-factory.md)。常被视为现代运动开端的建筑
+- `instantiates`（入）：[玻璃之家（Casa de Vidro）](../building/casa-de-vidro.md)。来源称其被用作现代居住的范例
 
 **与event**
 - `has_subject`（入）：[杜塞尔多夫进步艺术家大会](../event/dusseldorf-congress-progressive-artists.md)。跨国进步艺术家与抽象建筑运动的会议
+
+**与work**
+- `instantiates`（入）：[佩里安铬铜球项链（Perriand metal-ball necklace）](../work/perriand-metal-ball-necklace.md)。以金属球项链宣示机械时代的现代性
 

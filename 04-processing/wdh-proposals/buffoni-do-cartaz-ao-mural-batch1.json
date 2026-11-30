@@ -1,0 +1,232 @@
+{
+  "batch": "buffoni-do-cartaz-ao-mural-batch1",
+  "source_ids": ["buffoni-do-cartaz-ao-mural"],
+  "items": [
+    {
+      "slug": "bramante-buffoni",
+      "title_zh": "布拉曼特·布福尼",
+      "name_en": "Bramante Buffoni",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Bramante Buffoni", "布拉曼特·布福尼"],
+      "location": "巴西圣保罗",
+      "description_zh": "意大利艺术家，1953年5月与儿子抵达圣保罗，从事舞台设计、绘画、壁画、装饰和平面设计。1940年代起在米兰转向广告海报，先后与 Pirelli 和 Olivetti 合作；1953年后为 MASP 制作海报、在 IAC 教授平面艺术课程，并为圣保罗的 Olivetti 总部等建筑创作装饰面板。作者把他视为在壁画与海报之间自由流动、以多种媒介实践现代性的典型。",
+      "description_en": "Italian artist who settled in São Paulo in May 1953, working as scenographer, painter, muralist, decorator and graphic artist. From the 1940s he produced advertising posters in Milan for Pirelli and Olivetti; in São Paulo he designed posters for MASP, taught graphic arts at the IAC, and made decorative panels for the Olivetti headquarters. The author treats him as a model of a plural practice moving between mural and poster.",
+      "body": [
+        {"field": "身份", "value": "舞台设计师、画家、壁画家、装饰家、平面艺术家"},
+        {"field": "移居巴西", "value": "1953年5月，与儿子 Giovanni 抵达圣保罗"},
+        {"field": "学习", "value": "ISIA（蒙扎），1929–1934"},
+        {"field": "合作企业", "value": "Pirelli、Olivetti"},
+        {"field": "任教", "value": "MASP 的 IAC 平面艺术课程（1953年开设）"}
+      ],
+      "context": "论文以布福尼的轨迹论证应用艺术作为巴西现代性标志，并以其 MAC USP 藏品说明扩大的现代艺术收藏观。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "全文核心人物，来源对其训练、海报与壁画实践有连续陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "身份", "span": "L25", "quote": "O artista italiano Bramante Buffoni estabeleceu-se no Brasil no início dos anos de 1950, atuando como cenógrafo, pintor, muralista, decorador e artista gráfico.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "移居巴西", "span": "L118", "quote": "Buffoni desembarcou em São Paulo com seu filho Giovanni em maio de 1953.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "学习", "span": "L25", "quote": "ele iniciou seus estudos no Istituto Superiore per L'industrie Artistiche (ISIA), em 1929, onde permaneceu até 1934.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "创作", "span": "L76", "quote": "nos anos de 1940, o artista iniciou sua produção de cartazes publicitários, algo que o traria fama e proporcionaria mais uma via de pesquisa dentro da sua linguagem artística.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "任教", "span": "L165", "quote": "Em 1953, Sambonet retornou a Milão em definitivo, e Buffoni passou a ocupar seu lugar não apenas na produção de cartazes para o MASP, mas também lecionando no IAC em um curso de artes gráficas criado por ocasião de sua chegada.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "评价", "span": "L302", "quote": "É nessa capacidade de adaptar sua linguagem e pesquisas a diferentes suportes que Buffoni expressava sua experiência da modernidade.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/isia", "note": "1929–1934 年在 ISIA 学习装饰绘画"}
+      ]
+    },
+    {
+      "slug": "pietro-maria-bardi",
+      "title_zh": "彼得罗·马里亚·巴尔迪",
+      "name_en": "Pietro Maria Bardi",
+      "type": "person",
+      "sub_type": "curator",
+      "aliases": ["Pietro Maria Bardi", "彼得罗·马里亚·巴尔迪"],
+      "location": "巴西圣保罗",
+      "description_zh": "意大利文化代理人，1950年代任圣保罗艺术博物馆（MASP）馆长。1951年创办当代艺术学院（IAC），主张艺术与工业的系统结合；与妻子、建筑师 Lina Bo Bardi 共同推动 MASP 的“工业艺术”展览和《Habitat》杂志。布福尼1953年抵达圣保罗后首先受到他的接待，两人合作延续多年。",
+      "description_en": "Italian cultural agent and director of the São Paulo Museum of Art (MASP) in the 1950s. He founded the Instituto de Arte Contemporânea (IAC) in 1951 to link art and industry, and with his wife, architect Lina Bo Bardi, promoted MASP's industrial-art exhibitions and the magazine Habitat. He welcomed Buffoni on his 1953 arrival, and their collaboration lasted for years.",
+      "body": [
+        {"field": "身份", "value": "MASP 馆长、IAC 创办者"},
+        {"field": "创办 IAC", "value": "1951"},
+        {"field": "配偶", "value": "Lina Bo Bardi"}
+      ],
+      "context": "论文把巴尔迪视为布福尼进入圣保罗平面艺术与教学领域的首要中介。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对其 MASP 职务、IAC 创办及与布福尼的合作有实质陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "身份", "span": "L141", "quote": "O primeiro desses nomes a ser citado pelo artista é o do então diretor do Museu de Arte de São Paulo (MASP), Pietro Maria Bardi.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "创办 IAC", "span": "L143", "quote": "Quando Buffoni chegou no Brasil, Bardi trabalhava com a ideia de artes aplicadas à indústria em seu Instituto de Arte Contemporânea (IAC), fundado em 1951.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "配偶", "span": "L141", "quote": "o círculo tanto de Bardi quanto da arquiteta e sua esposa Lina Bo Bardi era muito próximo de Buffoni", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "合作", "span": "L169", "quote": "A parceria entre Bardi e Buffoni durou ainda longos anos após a chegada do artista no Brasil, com provas constantes da admiração de Bardi pelo artista expressas em textos curatoriais, exposições individuais no Museu e na incorporação de uma série de obras doadas por Buffoni para o acervo do MASP.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "leader_of", "target": "institution/masp", "note": "1950年代任 MASP 馆长"},
+        {"predicate": "spouse_of", "target": "person/lina-bo-bardi", "note": "来源称 Lina Bo Bardi 为其妻子"}
+      ]
+    },
+    {
+      "slug": "giancarlo-palanti",
+      "title_zh": "吉安卡洛·帕兰蒂",
+      "name_en": "Giancarlo Palanti",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Giancarlo Palanti", "吉安卡洛·帕兰蒂"],
+      "location": "巴西圣保罗",
+      "description_zh": "米兰建筑师，1946年起已在圣保罗，负责 Olivetti 在巴西的建筑项目。他把布福尼引入圣保罗的装饰艺术圈，介绍其认识舞台设计师 Aldo Calvo；与 Lina Bo Bardi 一同推动 MASP 1948年的“工业艺术”展览。作者认为他给予布福尼最重要的展示平台之一。",
+      "description_en": "Milanese architect based in São Paulo since 1946 and responsible for Olivetti's architectural projects in Brazil. He introduced Buffoni into São Paulo's decorative-arts circle and to scenographer Aldo Calvo, and with Lina Bo Bardi promoted MASP's 1948 industrial-art exhibitions. The author sees him as giving Buffoni one of his most important showcases.",
+      "body": [
+        {"field": "身份", "value": "建筑师"},
+        {"field": "在圣保罗", "value": "1946年起"},
+        {"field": "负责项目", "value": "Olivetti 在巴西的建筑项目"}
+      ],
+      "context": "论文把帕兰蒂列为布福尼在圣保罗的第二个关键引荐人，连接装饰艺术与建筑界。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对其在圣保罗的经历、引介布福尼及 MASP 展览参与有实质陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "在圣保罗", "span": "L171", "quote": "O arquiteto já estava em São Paulo desde 1946 e gozava de confortável situação como responsável, entre outras coisas, pelos projetos arquitetônicos da Olivetti no país.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "引介", "span": "L175", "quote": "Buffoni foi apresentado por Palanti a Aldo Calvo, cenógrafo, com quem o arquiteto já fazia algumas parcerias", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "MASP", "span": "L143", "quote": "já em seu primeiro ano de vida, em 1948, o MASP promoveu exposições do que se chamou, na época, de “Artes Industriais”, com o incentivo primordial de Lina Bo Bardi e Palanti.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "评价", "span": "L241", "quote": "Embora Palanti certamente tenha sido aquele que deu ao artista uma de suas maiores vitrines – além de seu apoio afetivo, sempre citado por Buffoni –, é com o casal italiano que ele ganhou fluência nesse meio", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "giuseppe-scapinelli",
+      "title_zh": "朱塞佩·斯卡皮内利",
+      "name_en": "Giuseppe Scapinelli",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": ["Giuseppe Scapinelli", "José Scapinelli", "朱塞佩·斯卡皮内利"],
+      "location": "巴西圣保罗",
+      "description_zh": "意大利家具设计师与装饰师（1891–1982），1948年抵巴西。他在圣保罗为当地精英装饰公寓和住宅，1954–1958年间成为布福尼装饰壁画委托的关键中介；其客户群把圣保罗上升中的资产阶级带入布福尼的创作范围，不同于围绕帕兰蒂的意大利人圈子和出入 IAC、MASP 的知识精英。",
+      "description_en": "Italian furniture designer and decorator (1891–1982) who arrived in Brazil in 1948. In São Paulo he decorated apartments and houses for the local elite and, between 1954 and 1958, became a key intermediary for Buffoni's decorative mural commissions; his clientele brought São Paulo's ascendant bourgeoisie into Buffoni's orbit, distinct from Palanti's Italian circle and the intellectual elite of the IAC and MASP.",
+      "body": [
+        {"field": "身份", "value": "家具设计师、装饰师"},
+        {"field": "生卒", "value": "1891–1982"},
+        {"field": "抵巴西", "value": "1948"}
+      ],
+      "context": "论文用斯卡皮内利说明布福尼壁画委托的社会来源与商业网络。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对其身份、在圣保罗的装饰业务及与布福尼壁画委托的关系有实质陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "身份", "span": "L204", "quote": "as revistas de decoração da época mostram outros trabalhos decorativos de Buffoni, feitos em associação com o designer de mobiliário e decorador italiano Giuseppe Scapinelli (1891-1982)", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "抵巴西", "span": "L202", "quote": "Giuseppe Scapinelli nasceu em Modena, na Itália, e chegou ao Brasil em 1948.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "装饰业务", "span": "L206", "quote": "Na Revista Casa e Jardim, Scapinelli apareceu como responsável pela decoração de diversos apartamentos e casas da elite paulista.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "壁画委托", "span": "L212", "quote": "De acordo com as notícias da revista Casa e Jardim, Scapinelli parece ter desempenhado papel fundamental nas encomendas de murais decorativos que Buffoni recebeu entre 1954 e 1958.", "scope": "source_claim"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "客户群", "span": "L212", "quote": "A clientela atendida pelo decorador adicionou uma parcela da sociedade paulista ao campo de atuação de Buffoni, diferente do reduto italiano que rodeava Palanti e dos alunos da elite intelectual paulistana que frequentavam as aulas do IAC e o MASP.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "francisco-matarazzo-sobrinho",
+      "title_zh": "弗朗西斯科·马塔拉佐·索布里尼奥",
+      "name_en": "Francisco Matarazzo Sobrinho",
+      "type": "person",
+      "sub_type": "patron",
+      "aliases": ["Francisco Matarazzo Sobrinho", "Ciccillo Matarazzo", "弗朗西斯科·马塔拉佐·索布里尼奥"],
+      "location": "巴西圣保罗",
+      "description_zh": "意大利工业家，圣保罗文化场域两大势力之一。布福尼1953年经帕兰蒂引荐结识他，并期待参与其1953–1954年组织的展览；其1963年的捐赠构成 MAC USP 初始收藏的核心，布福尼《无题（鱼）》即随此捐赠入藏。",
+      "description_en": "Italian industrialist and one of the two poles of São Paulo's cultural field. Buffoni met him through Palanti in 1953 and hoped to work on the exhibitions he organized in 1953–1954; his 1963 donation formed the core of MAC USP's founding collection, and Buffoni's Untitled (Fish) entered the museum through it.",
+      "body": [
+        {"field": "身份", "value": "工业家、艺术赞助人"},
+        {"field": "别名", "value": "Ciccillo"},
+        {"field": "捐赠", "value": "1963年向 MAC USP 捐赠初始收藏"}
+      ],
+      "context": "论文以马塔拉佐与巴尔迪的竞争说明圣保罗文化场的两派结构，并以其捐赠解释布福尼藏品的来源。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对其工业家身份、与布福尼的接触及1963年捐赠有实质陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "捐赠", "span": "L249", "quote": "A peça entrou para o acervo, junto com outras obras do núcleo inicial do MAC USP, por meio da doação Francisco Matarazzo Sobrinho, em 1963", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "结识", "span": "L251", "quote": "O artista afirmou que havia conhecido o industrial italiano por intermédio de Palanti e relatou como ele o acolhera bem, oferecendo-lhe oportunidades de trabalho.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "文化派系", "span": "L253", "quote": "há duas facções em disputa pelo monopólio cultural da cidade e, isto é, de um lado Matarazzo e os seus, do outro Chateaubriand, Bardi, etc.", "scope": "source_claim"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "展览", "span": "L277", "quote": "de Matarazzo o artista esperava uma oportunidade para trabalhar nas exposições que o industrial organizava entre 1953 e 1954.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "patron_of", "target": "work/buffoni-sem-titulo-peixes", "note": "1963年其捐赠使该作进入 MAC USP 初始收藏"}
+      ]
+    },
+    {
+      "slug": "mac-usp",
+      "title_zh": "圣保罗大学当代艺术博物馆",
+      "name_en": "Museu de Arte Contemporânea da Universidade de São Paulo (MAC USP)",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": ["MAC USP", "Museu de Arte Contemporânea da Universidade de São Paulo", "圣保罗大学当代艺术博物馆"],
+      "location": "巴西圣保罗",
+      "description_zh": "圣保罗大学下属的当代艺术博物馆。馆藏中有布福尼《无题（鱼）》（油彩木板，43×63.1 cm，无日期），该作1963年随弗朗西斯科·马塔拉佐·索布里尼奥的捐赠进入馆藏，属 MAC USP 初始核心；作者以这批应用艺术作品主张对巴西现代艺术收藏作更宽广的理解。",
+      "description_en": "Contemporary art museum of the University of São Paulo. Its collection includes Buffoni's Untitled (Fish) (oil on wood, 43×63.1 cm, undated), which entered in 1963 through Francisco Matarazzo Sobrinho's donation as part of MAC USP's founding nucleus; the author uses such applied-art works to argue for a broader understanding of modern art collecting in Brazil.",
+      "body": [
+        {"field": "隶属", "value": "圣保罗大学"},
+        {"field": "收藏", "value": "布福尼《无题（鱼）》等"},
+        {"field": "入藏", "value": "1963年，马塔拉佐捐赠的初始核心"}
+      ],
+      "context": "论文末节以 MAC USP 藏品重审布福尼及巴西现代艺术中的多媒介实践。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其藏品、入藏来源及收藏史意义有连续陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "收藏", "span": "L249", "quote": "O Museu de Arte Contemporânea da Universidade de São Paulo possui uma obra de Buffoni, registrada como pintura a óleo sobre madeira, sem título (peixes), sem data e medindo 43 x 63,1 cm.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "入藏", "span": "L249", "quote": "A peça entrou para o acervo, junto com outras obras do núcleo inicial do MAC USP, por meio da doação Francisco Matarazzo Sobrinho, em 1963", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "收藏史意义", "span": "L302", "quote": "A presença da obra de Buffoni no acervo do MAC USP é bastante importante para o entendimento da arte moderna no Brasil", "scope": "interpretive_claim"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "收藏史意义", "span": "L304", "quote": "podemos observar que são as obras de artes aplicadas que nos dão uma visão mais ampla e acurada da atuação deles.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "masp",
+      "title_zh": "圣保罗艺术博物馆",
+      "name_en": "Museu de Arte de São Paulo (MASP)",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": ["MASP", "Museu de Arte de São Paulo", "圣保罗艺术博物馆"],
+      "location": "巴西圣保罗",
+      "description_zh": "圣保罗艺术博物馆，1950年代由彼得罗·马里亚·巴尔迪主持。1948年即举办“工业艺术”展览，1950年举办第一届广告沙龙；1954年为坎迪多·波特里纳里展览制作海报，逾500份张贴于城中各处。布福尼在此制作海报，并在其 IAC 教授平面艺术课程。",
+      "description_en": "São Paulo Museum of Art, directed in the 1950s by Pietro Maria Bardi. It held industrial-art exhibitions as early as 1948 and the first advertising salon in 1950; for the 1954 Cândido Portinari exhibition it produced a poster of which more than 500 copies were distributed across the city. Buffoni made posters here and taught graphic arts at its IAC.",
+      "body": [
+        {"field": "馆长", "value": "Pietro Maria Bardi"},
+        {"field": "1948", "value": "举办“工业艺术”展览"},
+        {"field": "1950", "value": "第一届广告沙龙（1º Salão de Propaganda）"}
+      ],
+      "context": "论文把 MASP 视为布福尼平面艺术实践与意大利-圣保罗文化网络的核心机构。",
+      "controversy": "",
+      "admission": {"role": "context", "reason": "来源对其展览、广告沙龙、海报制作及与布福尼的关系有实质陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "馆长", "span": "L141", "quote": "O primeiro desses nomes a ser citado pelo artista é o do então diretor do Museu de Arte de São Paulo (MASP), Pietro Maria Bardi.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "1948", "span": "L143", "quote": "já em seu primeiro ano de vida, em 1948, o MASP promoveu exposições do que se chamou, na época, de “Artes Industriais”, com o incentivo primordial de Lina Bo Bardi e Palanti.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "1950", "span": "L145", "quote": "A primeira delas foi o 1º Salão de Propaganda do MASP, no qual foram expostos cartazes publicitários nacionais e internacionais, distribuídos em categorias como empresas e indústrias, artistas e agências publicitárias.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "海报", "span": "L169", "quote": "Mais de 500 cópias do cartaz desenhado pelo artista foram espalhadas por diversos pontos da cidade, como a Avenida Ipiranga, Rua da Consolação, Praça do Patriarca, entre outros", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "buffoni-sem-titulo-peixes",
+      "title_zh": "无题（鱼）",
+      "name_en": "Sem título (peixes)",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": ["Sem título (peixes)", "Untitled (Fish)", "无题（鱼）"],
+      "location": "巴西圣保罗",
+      "description_zh": "布福尼的无日期油画，油彩绘于木板，43×63.1 cm，现藏圣保罗大学当代艺术博物馆。画面以鱼为题，鱼的主题在其1955–1957年创作中反复出现；技法是在未干的黑漆木板上刮刻，露出木底形成类似“伪版画”或浅浮雕的效果。作品可能出自1955年圣保罗 Ambiente 画廊的系列，并有经第3届圣保罗双年展、马塔拉佐收藏于1963年入藏 MAC USP 的流传线索。",
+      "description_en": "Undated oil painting by Buffoni, oil on wood, 43×63.1 cm, held at MAC USP. Its subject is fish, a motif recurring in his work of 1955–1957; the technique involved painting the wood black and scraping the still-fresh surface to reveal the wood beneath, producing an effect likened to a pseudo-engraving or subtle low relief. The work may come from a series shown at São Paulo's Galeria Ambiente in 1955, with a provenance trace through the 3rd São Paulo Biennial and Matarazzo's collection into MAC USP in 1963.",
+      "body": [
+        {"field": "作者", "value": "Bramante Buffoni"},
+        {"field": "年代", "value": "无日期；可能属1955年系列"},
+        {"field": "材质", "value": "油彩、木板"},
+        {"field": "尺寸", "value": "43 × 63.1 cm"},
+        {"field": "收藏", "value": "MAC USP"},
+        {"field": "入藏", "value": "1963年"}
+      ],
+      "context": "论文以该作连接布福尼的“鱼”系列、第3届双年展与马塔拉佐收藏，作为重审 MAC USP 收藏的个案。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其著录、技法与流传有连续且具体的陈述。"},
+      "claims": [
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "著录", "span": "L249", "quote": "O Museu de Arte Contemporânea da Universidade de São Paulo possui uma obra de Buffoni, registrada como pintura a óleo sobre madeira, sem título (peixes), sem data e medindo 43 x 63,1 cm.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "技法", "span": "L285", "quote": "Essas classificações foram dadas pelo efeito que o artista conseguiu ao experimentar uma nova técnica, pintando a madeira com tinta preta e, com essa camada ainda fresca, raspando a superfície da peça para revelar o fundo de madeira e criar as formas e texturas desejadas.", "scope": "basic_fact"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "来源", "span": "L285", "quote": "As pesquisas em periódicos de época mostram, no entanto, que a obra do MAC USP possivelmente vem de uma série feita em 1955 e exposta na Galeria Ambiente, em São Paulo.", "scope": "source_claim"},
+        {"source_id": "buffoni-do-cartaz-ao-mural", "field": "流传", "span": "L297", "quote": "Buffoni registrou o recebimento de sete mil e duzentos cruzeiros pela venda da obra “branco e preto - Peixes”.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/bramante-buffoni", "note": "布福尼作，无日期油画"},
+        {"predicate": "part_of", "target": "institution/mac-usp", "note": "1963年随马塔拉佐捐赠入藏"}
+      ]
+    }
+  ]
+}

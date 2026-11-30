@@ -42,3 +42,6 @@ location: ""
 
 **与institution**
 - `instantiates`（入）：[穆斯林本土艺术和手工艺学校](../institution/muslim-school-of-indigenous-arts-and-crafts.md)。该校以许可证制度控制工匠与公司
+
+**与person**
+- `influenced_by`（入）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。法西斯时期艺术、工业与时尚政策构成其观念背景

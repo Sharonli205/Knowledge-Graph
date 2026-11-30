@@ -50,3 +50,6 @@ location: ""
 
 **与work**
 - `instantiates`（入）：[布勒立式橱柜](../work/boulle-armoire.md)。形成以他命名的“布勒风格”
+
+**与person**
+- `influenced_by`（入）：[让-弗朗索瓦·奥本](../person/jean-francois-oeben.md)。其花卉镶嵌沿用布勒风格的语汇

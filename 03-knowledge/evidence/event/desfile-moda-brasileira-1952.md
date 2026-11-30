@@ -1,0 +1,9 @@
+# 证据：desfile-moda-brasileira-1952
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-desfile-moda-brasileira-1952-001 | units/event/desfile-moda-brasileira-1952 | 时间 | a-moda-no-masp-pietro-maria-bardi | L252 | no ano seguinte, mais precisamente no dia 06 de novembro, o MASP voltaria a sediar um desfile de moda. | basic_fact | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-desfile-moda-brasileira-1952-002 | units/event/desfile-moda-brasileira-1952 | 作品来源 | a-moda-no-masp-pietro-maria-bardi | L252 | Dessa vez, nada de roupas de museus estrangeiros ou costureiros famosos, apenas peças criadas nas oficinas | basic_fact | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-desfile-moda-brasileira-1952-003 | units/event/desfile-moda-brasileira-1952 | 销售 | a-moda-no-masp-pietro-maria-bardi | L273 | Os convites não foram vendidos, mas retirados gratuitamente na primeira sobreloja do Mappin, onde as roupas foram comercializadas após a exibição no museu | basic_fact | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-desfile-moda-brasileira-1952-004 | units/event/desfile-moda-brasileira-1952 | 后续评价 | a-moda-no-masp-pietro-maria-bardi | L297 | ao recordar o desfile, afirma que este foi um escândalo e que a iniciativa teria sido uma "pedra jogada na água que provocou algumas ondulações na superfície e depois desapareceu". | source_claim | article_a-moda-no-masp-pietro-maria-bardi | — |
+| evd-desfile-moda-brasileira-1952-005 | units/event/desfile-moda-brasileira-1952 | 影响 | a-moda-no-masp-pietro-maria-bardi | L440 | As mulheres das camadas médias seguiram a imitando os lançamentos da moda de Paris e até da Itália. | interpretive_claim | article_a-moda-no-masp-pietro-maria-bardi | — |

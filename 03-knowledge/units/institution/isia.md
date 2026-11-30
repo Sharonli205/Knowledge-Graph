@@ -55,3 +55,4 @@ location: "意大利"
 - `has_member`（出）：[福尔图纳托·德佩罗（fortunato-depero）](../person/fortunato-depero.md)。德佩罗在ISIA任教
 - `has_member`（出）：[马赛罗·尼佐里（marcello-nizzoli）](../person/marcello-nizzoli.md)。尼佐里在ISIA任教
 - `has_member`（入）：[厄多纳多·佩西科（edoardo-persico）](../person/edoardo-persico.md)。佩西科为ISIA教员
+- `member_of`（入）：[布拉曼特·布福尼](../person/bramante-buffoni.md)。1929–1934 年在 ISIA 学习装饰绘画

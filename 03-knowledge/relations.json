@@ -19941,5 +19941,320 @@
     "predicate": "operationalized_by",
     "target": "units/procedure/bent-knee",
     "evidence": "该原则通过 L 形弯木腿的标准部件体系落实"
+  },
+  {
+    "rel_id": "rel-vkh-753f3752af",
+    "source": "units/person/pietro-maria-bardi",
+    "predicate": "spouse_of",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "Lina Bo Bardi 为其第二任妻子"
+  },
+  {
+    "rel_id": "rel-vkh-4b62822f87",
+    "source": "units/person/pietro-maria-bardi",
+    "predicate": "influenced_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "文章称其时装设计行动受包豪斯理念影响"
+  },
+  {
+    "rel_id": "rel-vkh-8c3857ba15",
+    "source": "units/person/pietro-maria-bardi",
+    "predicate": "influenced_by",
+    "target": "units/person/le-corbusier",
+    "evidence": "文章称其行动亦受勒·柯布西耶思想影响"
+  },
+  {
+    "rel_id": "rel-vkh-d51c098580",
+    "source": "units/person/pietro-maria-bardi",
+    "predicate": "influenced_by",
+    "target": "units/concept/fascist-corporatist-model",
+    "evidence": "法西斯时期艺术、工业与时尚政策构成其观念背景"
+  },
+  {
+    "rel_id": "rel-vkh-a999588a2b",
+    "source": "units/person/pietro-maria-bardi",
+    "predicate": "proposer_of",
+    "target": "units/concept/moda-brasileira",
+    "evidence": "在 MASP 推动“巴西时尚”构想"
+  },
+  {
+    "rel_id": "rel-vkh-bc6d12aa6f",
+    "source": "units/institution/museu-de-arte-de-sao-paulo",
+    "predicate": "founded_by",
+    "target": "units/person/pietro-maria-bardi",
+    "evidence": "创设后由巴尔迪主持"
+  },
+  {
+    "rel_id": "rel-vkh-f68bedde37",
+    "source": "units/institution/museu-de-arte-de-sao-paulo",
+    "predicate": "led_by",
+    "target": "units/person/pietro-maria-bardi",
+    "evidence": "馆长任期 1947–1988"
+  },
+  {
+    "rel_id": "rel-vkh-2d39b849d6",
+    "source": "units/institution/museu-de-arte-de-sao-paulo",
+    "predicate": "has_part",
+    "target": "units/institution/instituto-de-arte-contemporanea-masp",
+    "evidence": "IAC 设于博物馆内"
+  },
+  {
+    "rel_id": "rel-vkh-7e7866ac78",
+    "source": "units/institution/museu-de-arte-de-sao-paulo",
+    "predicate": "has_part",
+    "target": "units/institution/secao-de-costumes-masp",
+    "evidence": "服装部为馆内部门"
+  },
+  {
+    "rel_id": "rel-vkh-723c7625d2",
+    "source": "units/institution/instituto-de-arte-contemporanea-masp",
+    "predicate": "founded_by",
+    "target": "units/person/pietro-maria-bardi",
+    "evidence": "巴尔迪推动设立"
+  },
+  {
+    "rel_id": "rel-vkh-d0d84490bd",
+    "source": "units/institution/instituto-de-arte-contemporanea-masp",
+    "predicate": "founded_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "由 Lina 主持"
+  },
+  {
+    "rel_id": "rel-vkh-7e13d0fc2d",
+    "source": "units/institution/instituto-de-arte-contemporanea-masp",
+    "predicate": "influenced_by",
+    "target": "units/institution/bauhaus",
+    "evidence": "文章称其项目受包豪斯理念启发"
+  },
+  {
+    "rel_id": "rel-vkh-7465bf03d5",
+    "source": "units/institution/secao-de-costumes-masp",
+    "predicate": "founded_by",
+    "target": "units/person/pietro-maria-bardi",
+    "evidence": "自 1951 年起由巴尔迪筹建"
+  },
+  {
+    "rel_id": "rel-vkh-023f2bc0f5",
+    "source": "units/event/desfile-moda-brasileira-1952",
+    "predicate": "has_subject",
+    "target": "units/concept/moda-brasileira",
+    "evidence": "秀以“巴西时尚”为主题"
+  },
+  {
+    "rel_id": "rel-vkh-03cc1dfd1e",
+    "source": "units/work/colecao-moda-brasileira-1952",
+    "predicate": "instantiates",
+    "target": "units/concept/moda-brasileira",
+    "evidence": "系列是“巴西时尚”构想的实体化"
+  },
+  {
+    "rel_id": "rel-vkh-3a7752a24e",
+    "source": "units/work/colecao-moda-brasileira-1952",
+    "predicate": "created_by",
+    "target": "units/institution/instituto-de-arte-contemporanea-masp",
+    "evidence": "由 IAC 设计师与艺术家创作"
+  },
+  {
+    "rel_id": "rel-vkh-14502d636d",
+    "source": "units/person/bramante-buffoni",
+    "predicate": "member_of",
+    "target": "units/institution/isia",
+    "evidence": "1929–1934 年在 ISIA 学习装饰绘画"
+  },
+  {
+    "rel_id": "rel-vkh-c7b3e80630",
+    "source": "units/person/francisco-matarazzo-sobrinho",
+    "predicate": "patron_of",
+    "target": "units/work/buffoni-sem-titulo-peixes",
+    "evidence": "1963年其捐赠使该作进入 MAC USP 初始收藏"
+  },
+  {
+    "rel_id": "rel-vkh-7dcfcd4979",
+    "source": "units/work/buffoni-sem-titulo-peixes",
+    "predicate": "created_by",
+    "target": "units/person/bramante-buffoni",
+    "evidence": "布福尼作，无日期油画"
+  },
+  {
+    "rel_id": "rel-vkh-ae542d8eea",
+    "source": "units/work/buffoni-sem-titulo-peixes",
+    "predicate": "part_of",
+    "target": "units/institution/mac-usp",
+    "evidence": "1963年随马塔拉佐捐赠入藏"
+  },
+  {
+    "rel_id": "rel-vkh-463449a20f",
+    "source": "units/building/casa-de-vidro",
+    "predicate": "created_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "丽娜·博·巴尔迪1951年建成的自宅"
+  },
+  {
+    "rel_id": "rel-vkh-7da3c2e1b1",
+    "source": "units/building/casa-de-vidro",
+    "predicate": "instantiates",
+    "target": "units/culture/modernism",
+    "evidence": "来源称其被用作现代居住的范例"
+  },
+  {
+    "rel_id": "rel-vkh-10e56d3bf8",
+    "source": "units/work/bardis-bowl",
+    "predicate": "created_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "丽娜为玻璃之家设计的扶手椅"
+  },
+  {
+    "rel_id": "rel-vkh-b97a7c3abd",
+    "source": "units/work/bardis-bowl",
+    "predicate": "part_of",
+    "target": "units/building/casa-de-vidro",
+    "evidence": "为玻璃之家而设计"
+  },
+  {
+    "rel_id": "rel-vkh-63da440eed",
+    "source": "units/work/bar-sous-le-toit",
+    "predicate": "created_by",
+    "target": "units/person/charlotte-perriand",
+    "evidence": "佩里安1927年展出并设计"
+  },
+  {
+    "rel_id": "rel-vkh-a93db3c7e6",
+    "source": "units/work/bar-sous-le-toit",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "位于巴黎她与丈夫的公寓"
+  },
+  {
+    "rel_id": "rel-vkh-80f315290d",
+    "source": "units/work/perriand-metal-ball-necklace",
+    "predicate": "created_by",
+    "target": "units/person/charlotte-perriand",
+    "evidence": "佩里安定制并长期佩戴"
+  },
+  {
+    "rel_id": "rel-vkh-cebcb361ae",
+    "source": "units/work/perriand-metal-ball-necklace",
+    "predicate": "instantiates",
+    "target": "units/culture/modernism",
+    "evidence": "以金属球项链宣示机械时代的现代性"
+  },
+  {
+    "rel_id": "rel-vkh-993d33619a",
+    "source": "units/work/lina-bo-bardi-aquamarine-necklace",
+    "predicate": "created_by",
+    "target": "units/person/lina-bo-bardi",
+    "evidence": "丽娜为自己制作并在1948年舞会佩戴"
+  },
+  {
+    "rel_id": "rel-vkh-73bcfd2d1c",
+    "source": "units/institution/ecole-union-centrale-des-arts-decoratifs",
+    "predicate": "has_member",
+    "target": "units/person/charlotte-perriand",
+    "evidence": "1920年以奖学金生身份入读四年制课程"
+  },
+  {
+    "rel_id": "rel-vkh-e25f6ab475",
+    "source": "units/institution/ecole-union-centrale-des-arts-decoratifs",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "位于巴黎"
+  },
+  {
+    "rel_id": "rel-vkh-7e5445a16a",
+    "source": "units/person/sergio-rodrigues",
+    "predicate": "member_of",
+    "target": "units/institution/oca",
+    "evidence": "来源称其为里约 OCA S/A 的家具设计者，并在“sua loja”（其店铺）接待 Gouthier"
+  },
+  {
+    "rel_id": "rel-vkh-efa51e0ccc",
+    "source": "units/work/mesa-itamaraty",
+    "predicate": "created_by",
+    "target": "units/person/sergio-rodrigues",
+    "evidence": "桌子由 Sergio Rodrigues 设计制作"
+  },
+  {
+    "rel_id": "rel-vkh-a5b5a7f23a",
+    "source": "units/work/poltrona-navona",
+    "predicate": "created_by",
+    "target": "units/person/sergio-rodrigues",
+    "evidence": "扶手椅与沙发均由 Sergio Rodrigues 设计"
+  },
+  {
+    "rel_id": "rel-vkh-b9480b8aa7",
+    "source": "units/work/poltrona-do-embaixador",
+    "predicate": "created_by",
+    "target": "units/person/sergio-rodrigues",
+    "evidence": "椅子由 Sergio Rodrigues 设计"
+  },
+  {
+    "rel_id": "rel-vkh-355fad3634",
+    "source": "units/person/jean-francois-oeben",
+    "predicate": "influenced_by",
+    "target": "units/person/andre-charles-boulle",
+    "evidence": "来源称 Oeben 追随布勒重新引入自然花卉镶嵌"
+  },
+  {
+    "rel_id": "rel-vkh-e06f838d53",
+    "source": "units/person/jean-francois-oeben",
+    "predicate": "influenced_by",
+    "target": "units/culture/boulle-work",
+    "evidence": "其花卉镶嵌沿用布勒风格的语汇"
+  },
+  {
+    "rel_id": "rel-vkh-0af35fb9a3",
+    "source": "units/work/dubois-corner-cupboard",
+    "predicate": "created_by",
+    "target": "units/person/jacques-dubois",
+    "evidence": "柜背三次打 IDUBOIS 印"
+  },
+  {
+    "rel_id": "rel-vkh-2585cb360c",
+    "source": "units/work/dubois-corner-cupboard",
+    "predicate": "instantiates",
+    "target": "units/culture/rococo",
+    "evidence": "来源称其体现洛可可的最充分绽放"
+  },
+  {
+    "rel_id": "rel-vkh-331fbc8e8e",
+    "source": "units/work/van-risenburgh-long-cabinet",
+    "predicate": "created_by",
+    "target": "units/person/bernard-ii-van-risenburgh",
+    "evidence": "据铜饰风格与同型铜饰归属"
+  },
+  {
+    "rel_id": "rel-vkh-ff6ca38433",
+    "source": "units/work/van-risenburgh-long-cabinet",
+    "predicate": "instantiates",
+    "target": "units/culture/rococo",
+    "evidence": "中央门板的不对称装饰被视为早期极端洛可可"
+  },
+  {
+    "rel_id": "rel-vkh-b45cfd70e2",
+    "source": "units/work/baumhauer-commode",
+    "predicate": "created_by",
+    "target": "units/person/joseph-baumhauer",
+    "evidence": "据同型器物与铜饰模型归属"
+  },
+  {
+    "rel_id": "rel-vkh-11fd58663c",
+    "source": "units/procedure/tanaka-poster-printing-technique-survey",
+    "predicate": "operationalizes",
+    "target": "units/term/printing-method-hanshiki",
+    "evidence": "调查以版式作为逐件登记的基本项目，把版式分类操作化"
+  },
+  {
+    "rel_id": "rel-vkh-a75096e9ca",
+    "source": "units/procedure/tanaka-poster-printing-technique-survey",
+    "predicate": "operationalizes",
+    "target": "units/term/poster-color-count",
+    "evidence": "调查以色数作为逐件统计的维度"
+  },
+  {
+    "rel_id": "rel-vkh-5e7370b239",
+    "source": "units/procedure/tanaka-poster-printing-technique-survey",
+    "predicate": "operationalizes",
+    "target": "units/term/coated-and-uncoated-paper",
+    "evidence": "调查以涂工/非涂工及纸张规格作为逐件登记项目"
   }
 ]
