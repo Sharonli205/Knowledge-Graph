@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1484,
+    "person": 1494,
     "family": 8,
-    "institution": 868,
+    "institution": 871,
     "political_entity": 97,
     "civilization": 16,
-    "culture": 141,
-    "place": 138,
-    "building": 189,
-    "work": 780,
-    "publication": 407,
+    "culture": 143,
+    "place": 139,
+    "building": 204,
+    "work": 782,
+    "publication": 411,
     "archive": 27,
-    "term": 295,
-    "concept": 655,
-    "event": 273,
-    "procedure": 237
+    "term": 298,
+    "concept": 662,
+    "event": 283,
+    "procedure": 239
   },
-  "total": 5615,
+  "total": 5674,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -281,6 +281,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/aalto-house-munkkiniemi.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "阿尔托自宅（蒙基涅米）（Aalto House, Munkkiniemi）",
+      "name_en": "Aalto House, Munkkiniemi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/aeg-turbine-factory.md",
       "type": "building",
       "sub_type": "other",
@@ -304,6 +313,24 @@
       "sub_type": "domestic",
       "title": "阿尔罕布拉宫（Alhambra）",
       "name_en": "Alhambra",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/atelier-elvira.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "埃尔维拉工作室（Atelier Elvira）",
+      "name_en": "Atelier Elvira",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/auditorium-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "礼堂大楼（Auditorium Building）",
+      "name_en": "Auditorium Building",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -713,6 +740,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/finnish-pavilion-paris-1937.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "芬兰馆（1937 年巴黎世界博览会）（Finnish Pavilion, Paris Exposition 1937）",
+      "name_en": "Finnish Pavilion, Paris Exposition 1937",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/ford-river-rouge-complex.md",
       "type": "building",
       "sub_type": "other",
@@ -920,6 +956,24 @@
       "confidence": "medium"
     },
     {
+      "path": "building/home-insurance-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "家庭保险大楼（Home Insurance Building）",
+      "name_en": "Home Insurance Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/hotel-solvay.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "索尔维公馆（Hôtel Solvay）",
+      "name_en": "Hôtel Solvay",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/house-of-tomorrow.md",
       "type": "building",
       "sub_type": "domestic",
@@ -1118,6 +1172,24 @@
       "confidence": "high"
     },
     {
+      "path": "building/maison-du-peuple.md",
+      "type": "building",
+      "sub_type": "civic",
+      "title": "人民之家（Maison du Peuple）",
+      "name_en": "Maison du Peuple",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/marshall-field-wholesale-store.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "马歇尔·菲尔德批发大楼（Marshall Field Wholesale Store）",
+      "name_en": "Marshall Field Wholesale Store",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/masters-houses-dessau.md",
       "type": "building",
       "sub_type": "domestic",
@@ -1181,6 +1253,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/monadnock-block.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "莫纳德诺克大楼（Monadnock Block）",
+      "name_en": "Monadnock Block",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/monument-to-the-third-international.md",
       "type": "building",
       "sub_type": "other",
@@ -1235,6 +1316,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/neue-nationalgalerie-berlin.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "柏林新国家美术馆（Neue Nationalgalerie）（New National Gallery）",
+      "name_en": "New National Gallery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/neue-wache-war-memorial-project.md",
       "type": "building",
       "sub_type": "civic",
@@ -1269,6 +1359,15 @@
       "name_en": "notre-dame-de-paris",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/oakland-museum.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "奥克兰博物馆（Oakland Museum）",
+      "name_en": "Oakland Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/osborne-house-interior.md",
@@ -1604,11 +1703,29 @@
       "confidence": "medium"
     },
     {
+      "path": "building/shigeru-ban-paper-arch.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "坂茂纸拱（Paper Arch）（Shigeru Ban: A Paper Arch）",
+      "name_en": "Shigeru Ban: A Paper Arch",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/solar-do-unhao.md",
       "type": "building",
       "sub_type": "civic",
       "title": "乌尼昂庄园（Solar do Unhão）",
       "name_en": "Solar do Unhão",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/solomon-r-guggenheim-museum.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "所罗门·R·古根海姆博物馆（Solomon R. Guggenheim Museum）",
+      "name_en": "Solomon R. Guggenheim Museum",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1699,6 +1816,15 @@
       "sub_type": "other",
       "title": "新新百货大楼（sun-sun-department-store）",
       "name_en": "sun-sun-department-store",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/tacoma-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "塔科马大楼（Tacoma Building）",
+      "name_en": "Tacoma Building",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1798,6 +1924,15 @@
       "sub_type": "commercial",
       "title": "消费合作社中央联盟大楼（Tsentrosoyuz Building）",
       "name_en": "Tsentrosoyuz Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/turun-sanomat-building.md",
+      "type": "building",
+      "sub_type": "commercial",
+      "title": "图伦日报大楼（图尔库）（Turun-Sanomat Building）",
+      "name_en": "Turun-Sanomat Building",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2491,6 +2626,15 @@
       "sub_type": "concept",
       "title": "艺术制造（art-manufactures）",
       "name_en": "art-manufactures",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/art-nouveau-architecture.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "新艺术运动建筑论（Art Nouveau Architecture: A Brief Episode）",
+      "name_en": "Art Nouveau Architecture: A Brief Episode",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4070,6 +4214,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/expressive-functionalism.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "表现性功能主义（expressive functionalism）",
+      "name_en": "Expressive functionalism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/factory-as-organism.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5087,6 +5240,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/invisible-museum.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "隐形博物馆（Invisible Museum）",
+      "name_en": "Invisible Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/islamic-art.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5726,6 +5888,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/museum-storehouse-to-exhibition-hall.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "博物馆从储藏库到展厅的转变（Museum from Storehouse to Exhibition Hall）",
+      "name_en": "Museum from Storehouse to Exhibition Hall",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/national-identity-in-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5812,6 +5983,15 @@
       "sub_type": "concept",
       "title": "为新兴需求引入新材料（new materials for newly recognized needs）",
       "name_en": "new materials for newly recognized needs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/new-materials-in-useful-objects-1939.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "新材料在实用物品中的应用（1939）（New Materials in Useful Objects (1939)）",
+      "name_en": "New Materials in Useful Objects (1939)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6959,6 +7139,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/spiral-plan-museum.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "螺旋平面博物馆（Spiral Plan Museum）",
+      "name_en": "Spiral Plan Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/spread-of-the-bauhaus-idea.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7009,6 +7198,15 @@
       "sub_type": "ideology",
       "title": "好莱坞明星制（Hollywood star system）",
       "name_en": "Hollywood star system",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/straightforward-industrial-design-and-honest-handicraft.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "直率的工业设计与诚实的手工艺（Straightforward Industrial Design and Honest Handicraft）",
+      "name_en": "Straightforward Industrial Design and Honest Handicraft",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8228,6 +8426,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/chicago-school.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "芝加哥学派（Chicago School）",
+      "name_en": "Chicago School",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/child-labour-textile-print.md",
       "type": "culture",
       "sub_type": "other",
@@ -8737,6 +8944,15 @@
       "sub_type": "style",
       "title": "穆迪哈尔风格（mudejar-style）",
       "name_en": "mudejar-style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/nabis.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "纳比派（The Nabis）",
+      "name_en": "The Nabis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9362,6 +9578,15 @@
       "confidence": "high"
     },
     {
+      "path": "event/anatomically-incorrect.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《Anatomically Incorrect》（身体解剖不正确）",
+      "name_en": "Anatomically Incorrect",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/anschluss-1938.md",
       "type": "event",
       "sub_type": "political_event",
@@ -9380,6 +9605,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/architecture-of-museums-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“博物馆建筑”展览（Architecture of Museums）",
+      "name_en": "Architecture of Museums",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/architecture-without-architects-exhibition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -9389,11 +9623,29 @@
       "confidence": "medium"
     },
     {
+      "path": "event/armin-hofmann-posters-exhibition-1981.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“Armin Hofmann Posters”展览（MoMA，1981）（Armin Hofmann Posters exhibition, MoMA, 1981）",
+      "name_en": "Armin Hofmann Posters exhibition, MoMA, 1981",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/armory-show.md",
       "type": "event",
       "sub_type": "exhibition",
       "title": "1913年军械库展览（armory-show）",
       "name_en": "armory-show",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/art-nouveau-exhibition-1960.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "新艺术运动展（MoMA，1960）（Art Nouveau Exhibition, Museum of Modern Art, 1960）",
+      "name_en": "Art Nouveau Exhibition, Museum of Modern Art, 1960",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10217,11 +10469,29 @@
       "confidence": "medium"
     },
     {
+      "path": "event/home-movies-moma.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《Home Movies》（家庭电影，MoMA 2000）",
+      "name_en": "Home Movies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/house-of-german-turkish-friendship-competition.md",
       "type": "event",
       "sub_type": "competition",
       "title": "德土友谊之家设计竞赛（1916）（House of German–Turkish Friendship Competition, 1916）",
       "name_en": "House of German–Turkish Friendship Competition, 1916",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/how-simple-can-you-get.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《How Simple Can You Get?》（能有多简单？）",
+      "name_en": "How Simple Can You Get?",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10447,6 +10717,15 @@
       "sub_type": "competition",
       "title": "每日工业设计竞赛（Mainichi Industrial Design Competition）",
       "name_en": "Mainichi Industrial Design Competition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/making-choices-2000.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《Making Choices》（MoMA，2000）",
+      "name_en": "Making Choices",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11054,6 +11333,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/rhetoric-of-persuasion.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《The Rhetoric of Persuasion》（说服的修辞）",
+      "name_en": "The Rhetoric of Persuasion",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/road-to-victory-exhibition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -11124,6 +11412,15 @@
       "name_en": "secession-founding-1897",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "event/seeing-double.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "《Seeing Double》（重影）",
+      "name_en": "Seeing Double",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "event/self-strengthening-movement.md",
@@ -11518,6 +11815,15 @@
       "sub_type": "exhibition",
       "title": "“战时实用物品展”（1942）（Useful Objects in Wartime）",
       "name_en": "Useful Objects in Wartime",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/useful-objects-under-ten-dollars-1939.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“十美元以下实用物品”展（1939）（Useful Objects Under Ten Dollars）",
+      "name_en": "Useful Objects Under Ten Dollars",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12427,6 +12733,15 @@
       "sub_type": "school",
       "title": "崇真会（basel-mission）",
       "name_en": "basel-mission",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/basel-school-of-design.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "巴塞尔设计学校（Basel School of Design）",
+      "name_en": "Basel School of Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15955,6 +16270,15 @@
       "sub_type": "school",
       "title": "维也纳应用艺术学校（kunstgewerbeschule-vienna）",
       "name_en": "kunstgewerbeschule-vienna",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/kunsthalle-basel.md",
+      "type": "institution",
+      "sub_type": "gallery",
+      "title": "巴塞尔艺术馆（Kunsthalle Basel）",
+      "name_en": "Kunsthalle Basel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -19559,6 +19883,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/yale-university.md",
+      "type": "institution",
+      "sub_type": "university",
+      "title": "耶鲁大学（Yale University）",
+      "name_en": "Yale University",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/yokosuka-naval-air-technical-arsenal.md",
       "type": "institution",
       "sub_type": "research_institute",
@@ -21944,6 +22277,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/daniel-hudson-burnham.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "丹尼尔·哈德森·伯纳姆（Daniel Hudson Burnham）",
+      "name_en": "Daniel Hudson Burnham",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/daniel-miller.md",
       "type": "person",
       "sub_type": "scholar",
@@ -21958,6 +22300,15 @@
       "sub_type": "archaeologist",
       "title": "丹尼尔·威尔逊（daniel-wilson）",
       "name_en": "daniel-wilson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/dankmar-adler.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "丹克马尔·阿德勒（Dankmar Adler）",
+      "name_en": "Dankmar Adler",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22457,6 +22808,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/elodie-courter.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "埃洛迪·库尔特（Elodie Courter）",
+      "name_en": "Elodie Courter",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/elsie-mcgill.md",
       "type": "person",
       "sub_type": "engineer",
@@ -22509,6 +22869,15 @@
       "name_en": "emil-skoda",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/emile-bernard.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "埃米尔·贝尔纳（Émile Bernard）",
+      "name_en": "Émile Bernard",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/emile-galle.md",
@@ -22669,6 +23038,15 @@
       "sub_type": "artist",
       "title": "埃内斯托·加西亚·卡布拉尔（ernesto-garcia-cabral）",
       "name_en": "ernesto-garcia-cabral",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ernst-haeckel.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "恩斯特·海克尔（Ernst Haeckel）",
+      "name_en": "Ernst Haeckel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25985,6 +26363,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/john-mcandrew.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "约翰·麦克安德鲁（John McAndrew）",
+      "name_en": "John McAndrew",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/john-murray-gibbon.md",
       "type": "person",
       "sub_type": "writer",
@@ -27362,6 +27749,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/loie-fuller.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "洛伊·富勒（Loie Fuller）",
+      "name_en": "Loie Fuller",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/lord-curzon.md",
       "type": "person",
       "sub_type": "official",
@@ -28078,6 +28474,15 @@
       "sub_type": "designer",
       "title": "莫里斯·阿斯卡隆（maurice-ascalon）",
       "name_en": "maurice-ascalon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/maurice-denis.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "莫里斯·德尼（Maurice Denis）",
+      "name_en": "Maurice Denis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30881,6 +31286,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/shigeru-ban.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "坂茂（Shigeru Ban）",
+      "name_en": "Shigeru Ban",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sidney-barnsley.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -32492,6 +32906,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/william-le-baron-jenney.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "威廉·勒巴隆·詹尼（William LeBaron Jenney）",
+      "name_en": "William LeBaron Jenney",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/william-leggo.md",
       "type": "person",
       "sub_type": "engineer",
@@ -34085,6 +34508,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/turku.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "图尔库（Turku）",
+      "name_en": "Turku",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/tyre.md",
       "type": "place",
       "sub_type": "city",
@@ -35471,6 +35903,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/circulating-exhibition-design.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "巡回展陈设计（Circulating Exhibition Design）",
+      "name_en": "Circulating Exhibition Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/clip-knot.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -36425,6 +36866,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/museum-renovation.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "博物馆改造（Museum Renovation）",
+      "name_en": "Museum Renovation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/new-year-picture-woodblock-printing.md",
       "type": "procedure",
       "sub_type": "printing_process",
@@ -37370,6 +37820,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/architecture-and-furniture-aalto-1938.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《建筑与家具：阿尔托》（1938 年 MoMA 图录）（Architecture and Furniture: Aalto）",
+      "name_en": "Architecture and Furniture: Aalto",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/architecture-without-architects-book.md",
       "type": "publication",
       "sub_type": "book",
@@ -37440,6 +37899,15 @@
       "name_en": "Art in Production",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/art-nouveau-1960-catalogue.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《新艺术运动：世纪之交的艺术与设计》（Art Nouveau: Art and Design at the Turn of the Century）",
+      "name_en": "Art Nouveau: Art and Design at the Turn of the Century",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/artisans-du-quebec.md",
@@ -38909,6 +39377,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/kunstformen-der-natur.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《自然的艺术形式》（Kunstformen der Natur）",
+      "name_en": "Kunstformen der Natur",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/l-art-decoratif-d-aujourd-hui.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -39436,6 +39913,15 @@
       "sub_type": "book",
       "title": "《俄国新艺术，1914–1919》（New Art in Russia, 1914–1919）",
       "name_en": "New Art in Russia, 1914–1919",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/new-standards-for-industrial-design.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《工业设计新标准》（New Standards for Industrial Design）",
+      "name_en": "New Standards for Industrial Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41528,6 +42014,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/finnish-birch.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "芬兰桦木（Finnish birch）",
+      "name_en": "Finnish birch",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/first-machine-age.md",
       "type": "term",
       "sub_type": "period",
@@ -42689,6 +43184,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/plywood.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "胶合板（plywood）",
+      "name_en": "Plywood",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/porcelain-room.md",
       "type": "term",
       "sub_type": "object_type",
@@ -42991,6 +43495,15 @@
       "sub_type": "other",
       "title": "皮骨建筑（Skin and Bones Architecture）",
       "name_en": "Skin and Bones Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/skyscraper.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "摩天楼（Skyscraper）",
+      "name_en": "Skyscraper",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43873,6 +44386,15 @@
       "sub_type": "furniture",
       "title": "1922年扶手椅（Armchair, 1922）",
       "name_en": "Armchair, 1922",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/armin-hofmann-posters-poster-1981.md",
+      "type": "work",
+      "sub_type": "poster",
+      "title": "《Armin Hofmann, Posters》海报（1981）（Armin Hofmann, Posters (1981 poster)）",
+      "name_en": "Armin Hofmann, Posters (1981 poster)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -47853,6 +48375,15 @@
       "name_en": "nuremberg-coat-of-arms",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/oceana.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "“Oceana”榛木餐具系列",
+      "name_en": "Oceana",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/official-hat-chair.md",

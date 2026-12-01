@@ -1,0 +1,239 @@
+{
+  "batch": "moma-armin-hofmann-posters-batch1",
+  "source_ids": ["moma-armin-hofmann-posters"],
+  "items": [
+    {
+      "slug": "armin-hofmann-posters-exhibition-1981",
+      "title_zh": "“Armin Hofmann Posters”展览（MoMA，1981）",
+      "name_en": "Armin Hofmann Posters exhibition, MoMA, 1981",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Armin Hofmann Posters", "Armin Hofmann 海报展", "MoMA 1981 霍夫曼海报展"],
+      "location": "纽约",
+      "description_zh": "1981年9月10日至10月25日在纽约现代艺术博物馆举办的 Armin Hofmann 海报展，由设计策展人 J. Stewart Johnson 组织，Kathy Kurland McCoy 与 Bobert Coates 协助。展出作品跨度三十余年，从1950年的 Kreis 48 到1981年专为本次展览设计并在瑞士印制的同名海报。据图录，标有 MoMA 字样的海报属该馆收藏，其余借自艺术家本人。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1981年9月10日–10月25日"},
+        {"field": "地点", "value": "纽约现代艺术博物馆"},
+        {"field": "策展人", "value": "J. Stewart Johnson，设计策展人（Curator of Design）"},
+        {"field": "协助", "value": "Kathy Kurland McCoy、Bobert Coates"},
+        {"field": "展品跨度", "value": "1950–1981，三十余年"},
+        {"field": "展品来源", "value": "部分为 MoMA 馆藏，其余借自艺术家"}
+      ],
+      "context": "源文件即该展的宣传册/图录，卷首标题与图版说明交代展期、地点、策展人及展品构成。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出展览名称、展期、地点、策展人、协助者、作品年代跨度与展品归属，均为可核事实"
+      },
+      "claims": [
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "展期与地点",
+          "span": "L1",
+          "quote": "Armin Hofmann posters : [exhibition] Sept. 10-Oct. 25, 1981, The Museum of Modern Art, New York",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "策展人",
+          "span": "L101",
+          "quote": "Posters by Armin Hofmann was organized by J. Stewart Johnson, Curator of Design, The Museu of Modern Art, New York, with the assistance of Kathy Kurland McCoy and Bobert Coates",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "展品年代跨度",
+          "span": "L39",
+          "quote": "The posters in this exhibition span a period of just over 30 years, from one of the artist's earliest designs, Kreis 48 (1950), to his most recent, Armin Hofmann, Posters (1981), spe cially designed and printed in Switzerland for this show.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "展品归属",
+          "span": "L51",
+          "quote": "The posters marked MoMA are in the of the collection of The Museum of Modern Art; Exhibition all others are on loan from the artist.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "展览在纽约现代艺术博物馆举行"},
+        {"predicate": "has_subject", "target": "person/armin-hofmann", "note": "展览以 Hofmann 的海报为对象"}
+      ]
+    },
+    {
+      "slug": "basel-school-of-design",
+      "title_zh": "巴塞尔设计学校（Basel School of Design）",
+      "name_en": "Basel School of Design",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": ["Basel School of Design", "Basel School of Desian", "巴塞尔设计学校"],
+      "location": "瑞士巴塞尔",
+      "description_zh": "瑞士巴塞尔的设计学校。Armin Hofmann 于1947年设立个人工作室的同一年在此获得教职，此后长期在该校与耶鲁大学同时任教。来源两处拼写不一（“Basel School of Desian”与“Basel School of Design”），引文照录。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "设计学校"},
+        {"field": "所在地", "value": "瑞士巴塞尔"},
+        {"field": "关联人物", "value": "Armin Hofmann"},
+        {"field": "霍夫曼任教起点", "value": "1947年"}
+      ],
+      "context": "见卷首霍夫曼小传：来源以其1947年的教职与长期任教说明他设计师与教师双重生涯的起点。",
+      "controversy": "来源同一段内先写作“Basel School of Desian”，后写作“Basel School of Design”，显系排印/OCR 差异；引文照录，不作改写。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源两处明确提到该校及 Hofmann 的教职，可证明其存在与关联"
+      },
+      "claims": [
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "霍夫曼任教起点",
+          "span": "L37",
+          "quote": "He established his own studio in 1947, and in that same year secured a teaching position at the Basel School of Desian.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "长期教职",
+          "span": "L37",
+          "quote": "Since then he has continued on the faculties of both the Basel School of Design and Yale, while accepting numerous guest lectureships and speaking engagements at universities, schools of design, and professional design organizations here and abroad.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/armin-hofmann", "note": "1947年起在该校任教，并长期留任"}
+      ]
+    },
+    {
+      "slug": "yale-university",
+      "title_zh": "耶鲁大学（Yale University）",
+      "name_en": "Yale University",
+      "type": "institution",
+      "sub_type": "university",
+      "aliases": ["Yale University", "Yale", "耶鲁大学"],
+      "location": "美国",
+      "description_zh": "美国大学。1955年 Hofmann 受邀在费城艺术学院讲学，次年耶鲁大学向他发出类似邀请；此后他长期在巴塞尔设计学校与耶鲁大学同时任教，并接受各地院校与设计组织的客座讲席与演讲邀请。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "大学"},
+        {"field": "国家", "value": "美国"},
+        {"field": "关联人物", "value": "Armin Hofmann"},
+        {"field": "霍夫曼受邀年份", "value": "1956年"}
+      ],
+      "context": "见卷首霍夫曼小传：来源以1956年的邀请与随后的长期教职，说明他与美国设计教育界的密切关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确提到耶鲁大学向 Hofmann 发出邀请及其长期教职，可证明该校与 Hofmann 的关系"
+      },
+      "claims": [
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "邀请讲学",
+          "span": "L37",
+          "quote": "In 1955 he was invited to lecture at the Philadelphia College of Art, and the following year a similar offer was extend ed by Yale University.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "长期教职",
+          "span": "L37",
+          "quote": "Since then he has continued on the faculties of both the Basel School of Design and Yale, while accepting numerous guest lectureships and speaking engagements at universities, schools of design, and professional design organizations here and abroad.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "has_member", "target": "person/armin-hofmann", "note": "1956年受邀讲学，此后长期任教"}
+      ]
+    },
+    {
+      "slug": "kunsthalle-basel",
+      "title_zh": "巴塞尔艺术馆（Kunsthalle Basel）",
+      "name_en": "Kunsthalle Basel",
+      "type": "institution",
+      "sub_type": "gallery",
+      "aliases": ["Kunsthalle Basel", "Kunsthalle", "巴塞尔艺术馆"],
+      "location": "瑞士巴塞尔",
+      "description_zh": "巴塞尔的艺术展览馆，Hofmann 的长期客户之一。来源记，为其设计每张海报只有一周的设计与印制时间；Hofmann 拒绝以直接复制艺术家作品为捷径，而是以艺术家姓名或首字母为基础采用统一手法。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "艺术展览馆"},
+        {"field": "所在地", "value": "瑞士巴塞尔"},
+        {"field": "与霍夫曼的关系", "value": "长期客户"},
+        {"field": "海报制作周期", "value": "每张一周（设计与印制）"}
+      ],
+      "context": "见卷首导言：来源以 Civic Theater、Kunsthalle、Gewerbemuseum 三者为例，说明 Hofmann 与巴塞尔文化机构的长期客户关系，并单独说明 Kunsthalle 海报的一周制作限制与应对手法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确称其为 Hofmann 的长期客户，并给出海报制作周期与设计策略，均为实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "与霍夫曼的客户关系",
+          "span": "L39",
+          "quote": "Many of the works represent long standing and fruitful relationships between designer and client: in particular the Civic Theater, Kunsthalle, and Gewerbemuseum in Basel.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "海报制作周期",
+          "span": "L39",
+          "quote": "Although only one week was available for designing and printing each of the posters for the Kunsthalle",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "设计策略",
+          "span": "L39",
+          "quote": "Hofmann resisted the easy recourse of reproducing artists' works and instead adopted a unified approach based on their names or initials.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "armin-hofmann-posters-poster-1981",
+      "title_zh": "《Armin Hofmann, Posters》海报（1981）",
+      "name_en": "Armin Hofmann, Posters (1981 poster)",
+      "type": "work",
+      "sub_type": "poster",
+      "aliases": ["Armin Hofmann, Posters (1981)", "Armin Hofmann Posters 1981", "1981年霍夫曼海报"],
+      "location": "瑞士",
+      "description_zh": "Hofmann 为1981年 MoMA 同名展览设计的最新海报，专门在瑞士设计并印制，也是该展年代最晚的一件作品。图录记其为展览海报、胶版印刷，尺寸36×24英寸（91.5×61厘米）。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "展览海报"},
+        {"field": "年代", "value": "1981"},
+        {"field": "技法", "value": "胶版印刷（offset lithograph）"},
+        {"field": "尺寸", "value": "36 × 24 英寸（91.5 × 61 厘米）"},
+        {"field": "制作地", "value": "瑞士"}
+      ],
+      "context": "见卷首导言与图录清单：来源以此作标示 Hofmann 海报创作在1981年的最新状态，并说明它是专为本次 MoMA 展览设计印制。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源两处给出该海报的年代、制作地与印制方式、形制与尺寸，可支撑独立作品卡"
+      },
+      "claims": [
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "制作缘由",
+          "span": "L39",
+          "quote": "his most recent, Armin Hofmann, Posters (1981), spe cially designed and printed in Switzerland for this show.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-armin-hofmann-posters",
+          "field": "形制与尺寸",
+          "span": "L99",
+          "quote": "1981 Armin Hofmann, Posters. Exhibition poster. Offset lithograph. Mo 36\" (91.5 cm) x 24\" (61 cm).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/armin-hofmann", "note": "Hofmann 设计，并为本次展览在瑞士印制"}
+      ]
+    }
+  ]
+}

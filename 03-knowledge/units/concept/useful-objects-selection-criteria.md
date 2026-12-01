@@ -51,3 +51,9 @@ links: []
 **与event**
 - `has_subject`（入）：[“战时实用物品展”（1942）](../event/useful-objects-in-wartime-1942.md)。展览沿用功能、材料、工艺、综合四项评选标准
 
+**与person**
+- `proposer_of`（入）：[约翰·麦克安德鲁](../person/john-mcandrew.md)。1939年文章以用途、材料、工艺、审美四项标准表述该选件标准
+
+**与publication**
+- `has_subject`（入）：[《工业设计新标准》](../publication/new-standards-for-industrial-design.md)。系统阐述用途、材料、工艺、审美四项工业设计标准
+

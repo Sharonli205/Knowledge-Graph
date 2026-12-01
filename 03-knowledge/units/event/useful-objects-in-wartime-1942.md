@@ -52,4 +52,5 @@ links: []
 
 **与event**
 - `predecessor_of`（入）：[“五美元以下实用家庭物品”展（1938）](../event/useful-household-objects-under-5-dollars-1938.md)。1938年首展开启年度系列，1942年第五届年度展在其后举办
+- `predecessor_of`（入）：[“十美元以下实用物品”展（1939）](../event/useful-objects-under-ten-dollars-1939.md)。本展为1942年第五届“战时实用物品”展之前的年度展之一
 

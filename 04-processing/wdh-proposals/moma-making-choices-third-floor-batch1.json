@@ -1,0 +1,508 @@
+{
+  "batch": "moma-making-choices-third-floor-batch1",
+  "source_ids": ["moma-making-choices-third-floor"],
+  "items": [
+    {
+      "slug": "making-choices-2000",
+      "title_zh": "《Making Choices》（MoMA，2000）",
+      "name_en": "Making Choices",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Making Choices", "Making Choices: Third Floor", "MoMA Making Choices", "Making Choices（2000年MoMA展览周期）"],
+      "location": "New York",
+      "description_zh": "2000年纽约现代艺术博物馆推出的展览周期，聚焦1920至1960年这一社会政治动荡、艺术辩论活跃的时期。它由二十四个彼此独立的展览组成，全部取自MoMA馆藏；其中既有聚焦单个艺术家或其某一面向的展览，也有考察广泛艺术运动、主题或传统的展览。策展论述称，任何总体综述都会削弱这一时期的本质多样性，因此以并置的多个展览呈现现代艺术的“vital multiplicity”。该周期属于MoMA2000项目。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "2000年"},
+        {"field": "机构", "value": "纽约现代艺术博物馆（MoMA）"},
+        {"field": "结构", "value": "二十四个独立展览组成的周期"},
+        {"field": "时间范围", "value": "1920–1960年"},
+        {"field": "作品来源", "value": "全部取自MoMA馆藏"},
+        {"field": "所属项目", "value": "MoMA2000"}
+      ],
+      "context": "展览手册开篇的总论段落，说明Making Choices的策展框架、展览数量与选择逻辑，并交代其与MoMA2000的关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "本批全部展区文本的总纲，来源对其性质、时间范围、展览数量与策展主张有连续实质陈述。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "性质与时间范围",
+          "span": "L61",
+          "quote": "Making Choices is a cycle of exhibitions that focuses on the years between 1920 and 1960, a period of great social and political turmoil and spirited artistic debate.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "展览数量与来源",
+          "span": "L61",
+          "quote": "No general survey could encompass the art of this period without diminishing its essential variety. Making Choices instead presents twenty-four distinct exhibitions, all of them drawn entirely from the collection of The Museum of Modern Art.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "展览类型",
+          "span": "L61",
+          "quote": "Some concentrate on one artist's achievement or a single aspect of it; others explore broad artistic movements, themes, or traditions.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "策展主张",
+          "span": "L63",
+          "quote": "Modern art is justly celebrated for its spirit of ceaseless invention; these exhibitions aim as well to stress its vital multiplicity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "所属项目",
+          "span": "L43",
+          "quote": "Making Choices is part of MoMA2000, which is made possible by The Starr Foundation.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "由纽约现代艺术博物馆举办"}
+      ]
+    },
+    {
+      "slug": "anatomically-incorrect",
+      "title_zh": "《Anatomically Incorrect》（身体解剖不正确）",
+      "name_en": "Anatomically Incorrect",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Anatomically Incorrect", "Anatomically Incorrect（MoMA 2000）", "《身体解剖不正确》"],
+      "location": "New York",
+      "description_zh": "Making Choices中考察二十世纪艺术里身体变形的展览，重点在1920年代末至1940年代初巴黎超现实主义圈子的“暴力拆解”与情色化扭曲。展览把历史上与超现实主义相关的艺术家与重新演绎该主题的当代作品并置，通过碎片化、拉长、替换与夸张等手法重写自然法则。文中以Hans Bellmer与Cindy Sherman的作品为两个极端，并讨论cadavre exquis（精美尸体）的协作方法。说明文字由Anne Umland与M. Darsie Alexander撰写。",
+      "description_en": "",
+      "body": [
+        {"field": "所属周期", "value": "Making Choices"},
+        {"field": "主题", "value": "身体的变形、碎片与超现实主义"},
+        {"field": "说明文字作者", "value": "Anne Umland、M. Darsie Alexander"},
+        {"field": "关键艺术家", "value": "Hans Bellmer、Joan Miró、Man Ray、Louise Bourgeois、Cindy Sherman"}
+      ],
+      "context": "手册中的展区说明，先概述超现实主义对身体的处理，再以Bellmer与Sherman为两个极端，论证变形图像对正常／异常观念的质疑。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以多个段落连续讨论该展的主题、手法、艺术家与策展论点，具备至少两条独立实质陈述。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "主题与范围",
+          "span": "L73",
+          "quote": "Those created in and around Parisian Surrealism of the late 1920s through early 1940s are distinctive, however, in their violent dismantling and erotically charged distortion of the human form.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "展览构成",
+          "span": "L73",
+          "quote": "This exhibition presents a complex range of bodily deformations found in the work of artists historically associated with Surrealism, punctuated by contemporary artworks that reimagine and update the theme.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "cadavre exquis",
+          "span": "L75",
+          "quote": "The practice of combining dissimilar elements in one composition is captured in the form of the cadavre exquis (exquisite corpse), in which individual artists add separate parts to a single figure drawn on folded paper.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "两个极端",
+          "span": "L85",
+          "quote": "Within this exhibition, Bellmer's and Sherman's works function as extremes.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "策展论点",
+          "span": "L85",
+          "quote": "These attacks on the architecture of the human body participate in a broader assault on political, social, and cultural norms.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "作为MoMA第三层展区之一展出"}
+      ]
+    },
+    {
+      "slug": "shigeru-ban-paper-arch",
+      "title_zh": "坂茂纸拱（Paper Arch）",
+      "name_en": "Shigeru Ban: A Paper Arch",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": ["Paper Arch", "Shigeru Ban: A Paper Arch", "坂茂纸拱", "The Paper Arch"],
+      "location": "New York",
+      "description_zh": "日本建筑师坂茂为MoMA雕塑花园设计的纸拱，高30英尺、跨度87英尺，全部以回收纸建造。结构由八榀桁架与网格壳管组成，把花园变成有巨型格架屋顶的室外房间。纸管通常用作混凝土柱的模板，坂茂只用纸筒本身；他自1980年代中期开始试验纸管，看重其廉价、可回收以及挑战“纸的脆弱”这一成见。该拱延续MoMA自1949年“House in the Garden”系列至1959年Fuller作品的花园建造传统。",
+      "description_en": "",
+      "body": [
+        {"field": "设计者", "value": "坂茂（Shigeru Ban）"},
+        {"field": "高度", "value": "30英尺"},
+        {"field": "跨度", "value": "87英尺"},
+        {"field": "结构", "value": "八榀桁架，以网格壳管支撑"},
+        {"field": "材料", "value": "回收纸管"},
+        {"field": "位置", "value": "MoMA的Abby Aldrich Rockefeller雕塑花园"},
+        {"field": "收录", "value": "Making Choices: Third Floor 展册"}
+      ],
+      "context": "展册中的专文介绍纸拱的尺寸、结构、材料来源与建造方式，并将其置于MoMA雕塑花园历次临时建筑的谱系中。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专文、技术规格与谱系段落连续介绍该构筑物，材料、结构、尺寸与观念均有实质陈述。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "设计者与尺寸",
+          "span": "L98",
+          "quote": "THE PAPER ARCH designed by Japanese architect Shigeru Ban is a thirty-foot-high structure made entirely out of recycled paper.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "跨度与位置",
+          "span": "L98",
+          "quote": "It defies any notion about the fragility and ephemeral qualities of paper, as this medium becomes the primary structural material for the arch that spans eighty-seven feet over the central part of The Abby Aldrich Rockefeller Sculpture Garden.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "结构",
+          "span": "L98",
+          "quote": "Technically Ban's structure is a series of eight trusses braced by grid-shell tubes, but physically he has transformed the Garden into an outdoor room with a monumental trellis or roof proportional to the size of the trees and buildings that surround it.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "材料实验",
+          "span": "L100",
+          "quote": "He began experimenting with paper in the form of tubes during the mid-1980s and chose this medium because it was inexpensive, recyclable, and posed the challenge of paper's perceived weakness.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "花园建造传统",
+          "span": "L110",
+          "quote": "beginning with the first House in the Garden series in 1949 and ending with Three Structures by Buckminster Fuller in 1959.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/shigeru-ban", "note": "坂茂设计并建造"},
+        {"predicate": "located_at", "target": "place/new-york", "note": "位于MoMA的雕塑花园"},
+        {"predicate": "part_of", "target": "institution/museum-of-modern-art", "note": "置于MoMA雕塑花园的展陈项目"}
+      ]
+    },
+    {
+      "slug": "shigeru-ban",
+      "title_zh": "坂茂（Shigeru Ban）",
+      "name_en": "Shigeru Ban",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["Shigeru Ban", "坂茂", "Ban Shigeru"],
+      "location": "Japan",
+      "description_zh": "日本建筑师，以纸管作为主要结构材料进行实验。他自1980年代中期起使用纸管，因材料廉价、可回收，并构成对“纸很脆弱”这一成见的挑战。1995年神户地震后，他以此重建一座被烧毁的教堂并建造临时住宅；其当时最大的纸管结构是2000年汉诺威世博会日本馆。他也为MoMA雕塑花园设计了纸拱。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "日本建筑师"},
+        {"field": "代表材料", "value": "纸管（paper tubes）"},
+        {"field": "材料实验起点", "value": "1980年代中期"},
+        {"field": "人道主义项目", "value": "1995年神户地震后的教堂重建与临时住宅"},
+        {"field": "大型项目", "value": "2000年汉诺威世博会日本馆"},
+        {"field": "MoMA项目", "value": "雕塑花园纸拱（Paper Arch）"}
+      ],
+      "context": "手册在介绍纸拱时，用两段文字交代坂茂的纸管实验起点、材料理由、神户震后项目与汉诺威世博会日本馆，作为纸拱的背景。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其国籍、职业、材料实验、震后项目与代表作品有跨段落的连续实质陈述。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "身份",
+          "span": "L98",
+          "quote": "THE PAPER ARCH designed by Japanese architect Shigeru Ban is a thirty-foot-high structure made entirely out of recycled paper.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "纸管实验",
+          "span": "L100",
+          "quote": "He began experimenting with paper in the form of tubes during the mid-1980s and chose this medium because it was inexpensive, recyclable, and posed the challenge of paper's perceived weakness.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "神户震后项目",
+          "span": "L102",
+          "quote": "As a humanitarian and an architect, Ban felt indirectly responsible for the deaths caused by collapsing buildings. He offered to rebuild a church that had burned down after the earthquake and also to construct temporary housing.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "汉诺威世博会",
+          "span": "L106",
+          "quote": "His largest paper tube structure to date is the Japanese Pavilion for the Hannover Expo 2000.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "building/shigeru-ban-paper-arch", "note": "设计MoMA雕塑花园的纸拱"}
+      ]
+    },
+    {
+      "slug": "home-movies-moma",
+      "title_zh": "《Home Movies》（家庭电影，MoMA 2000）",
+      "name_en": "Home Movies",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Home Movies", "Home Movies (Making Choices)", "《家庭电影》"],
+      "location": "New York",
+      "description_zh": "Making Choices中置于“Modern Living 2”展陈的影片项目，把家庭电影及其在亲密空间中的放映视为1950年代家庭生活与富裕的象征。展场用一台瑞士产8毫米Bolex放映机（约1958年）每小时放映五分钟的循环影片，影片由电影与录像部档案中的艺术家委托制作，每月更换。项目同时在Titus Theater 2举办收藏放映，考察家庭电影作为艺术类型与记录载体，以及动画、剧情片对其性别编码与家庭意识形态的挪用。",
+      "description_en": "",
+      "body": [
+        {"field": "所属周期", "value": "Making Choices"},
+        {"field": "展陈位置", "value": "Modern Living 2"},
+        {"field": "放映设备", "value": "瑞士产8毫米Bolex放映机（约1958年）"},
+        {"field": "放映节奏", "value": "每小时整点，五分钟循环，每月更换"},
+        {"field": "说明文字作者", "value": "Jytte Jensen、Anne Morra"},
+        {"field": "关联放映", "value": "Titus Theater 2 收藏放映（每周两次）"}
+      ],
+      "context": "展册中的专文说明该影片项目如何嵌入Modern Living 2，并梳理家庭电影从16毫米、8毫米到艺术家再使用的历史。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以五段以上文字讨论该项目的展陈方式、影片来源、家庭电影类型史与策展论点。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "展陈与象征",
+          "span": "L156",
+          "quote": "THE HOME MOVIE and its projection in this most intimate setting are emblematic of 1950s domesticity and affluence.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "放映方式",
+          "span": "L156",
+          "quote": "Integrated in the exhibition Modern Living 2, a Swiss-manufactured 8mm Bolex projector (c. 1958) projects a film loop every hour on the hour for a five-minute run.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "类型定义",
+          "span": "L160",
+          "quote": "Whether in the hands of amateurs or professionals, whether designed for private or public consumption, home movies are defined by words pertaining to the intimate sphere: immediacy, familiarity, authenticity, and accessibility.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "技术史",
+          "span": "L164",
+          "quote": "The introduction of 16mm film stock and camera in 1923 provided the amateur filmmaker with the technology to document various domestic events.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "8毫米普及",
+          "span": "L166",
+          "quote": "In 1932, 8mm film and cameras were introduced into the nonprofessional filmmaking market.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "在MoMA展场内放映"}
+      ]
+    },
+    {
+      "slug": "how-simple-can-you-get",
+      "title_zh": "《How Simple Can You Get?》（能有多简单？）",
+      "name_en": "How Simple Can You Get?",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["How Simple Can You Get?", "How Simple Can You Get", "《能有多简单？》"],
+      "location": "New York",
+      "description_zh": "Robert Storr为Making Choices策划的绘画展览，讨论1940年代末至1960年代初绘画的剧烈简化。文中以1950年代一则关于Barnett Newman单线绘画的轶事开篇，随后把Newman、Kelly、Johns、Ryman、Stella，以及法国的Yves Klein、意大利的Piero Manzoni、日本的草间弥生并置，说明这些简化并非统一运动，而是在不同地方平行发生的独立探索。",
+      "description_en": "",
+      "body": [
+        {"field": "所属周期", "value": "Making Choices"},
+        {"field": "说明文字作者", "value": "Robert Storr"},
+        {"field": "主题", "value": "1940–60年代绘画的简化与单色"},
+        {"field": "涉及艺术家", "value": "Newman、Kelly、Johns、Ryman、Stella、Klein、Manzoni、Kusama"}
+      ],
+      "context": "展区专文以Kline与收藏家的轶事切入，论证极简绘画并不简单，并把美国与欧亚的平行实验纳入同一叙事。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以多段文字连续讨论该展的策展框架、作品与跨地域脉络，具备多条独立实质陈述。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "轶事与人物",
+          "span": "L189",
+          "quote": "The painter who spoke was the Abstract Expressionist Franz Kline.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "Newman作品",
+          "span": "L189",
+          "quote": "His narrow, barlike canvas The Wild (1950) is one of the most extreme examples of the kind of stripped-down abstraction that began to emerge in the late 1940s and early 1950s.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "Kelly与形体绘画",
+          "span": "L194",
+          "quote": "Like Newman, Kelly bisected his painting White Plaque: Bridge Arch and Reflection (1952–55) with a \"line,\" but the \"line\" traveling left to right was made of wood, and the two wing-like panels, also wood, had been elegantly curved. This work marked the beginning of shaped canvas or panel abstraction.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "Johns",
+          "span": "L194",
+          "quote": "With its concentric design, richly textured surface, and enigmatic presence Johns's Green Target (1955) announced a new kind of formal detachment, which derived from Dada procedures and ideas and simultaneously heralded Pop art, neo-Dada, and conceptual or systematic art.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "非统一运动",
+          "span": "L196",
+          "quote": "The dramatic simplification of painting in the 1940s, 1950s, and early 1960s was not the product of any coordinated movement, as had been the case with the avant-gardes of the 1910s, 1920s, and 1930s.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "Klein",
+          "span": "L196",
+          "quote": "In France, Yves Klein originated his own neo-Dada approach, of which his mesmerizing, firmament-deep monochromes were the emblem.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "作为MoMA第三层展区之一展出"}
+      ]
+    },
+    {
+      "slug": "seeing-double",
+      "title_zh": "《Seeing Double》（重影）",
+      "name_en": "Seeing Double",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Seeing Double", "Seeing Double（MoMA 2000）", "《重影》"],
+      "location": "New York",
+      "description_zh": "Peter Galassi策划的展览，以“透过一物看另一物”的视觉经验为线索，贯穿二十世纪艺术、建筑与设计。展览把追求完美清晰与理性的一个极端（密斯玻璃建筑、LeWitt墙面绘画、Caro雕塑）与叠合多重影像的另一极端（Atget与Friedlander的橱窗反射、Rauschenberg与Polke的叠印）并置。文中把这一经验追溯到一次大战前立体主义对“绘画作为透明窗户”的五百年传统的终结。",
+      "description_en": "",
+      "body": [
+        {"field": "所属周期", "value": "Making Choices"},
+        {"field": "说明文字作者", "value": "Peter Galassi"},
+        {"field": "主题", "value": "透明、反射与影像叠合"},
+        {"field": "涉及艺术家/建筑师", "value": "Mies van der Rohe、Atget、LeWitt、Caro、Rauschenberg、Polke、Hatoum"},
+        {"field": "未纳入媒介", "value": "电影（因展厅放映条件限制）"}
+      ],
+      "context": "展区专文从密斯玻璃建筑与Atget的橱窗摄影出发，以“两个极端”组织二十世纪艺术中的透明与叠影经验。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以多段文字连续阐述该展的命题、作品谱系与两个极端，具备多条独立实质陈述。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "命题起点",
+          "span": "L350",
+          "quote": "THE SUBLIME CREATIONS of Ludwig Mies van der Rohe depended upon an industry capable of manufacturing the large sheets of glass that form the weightless skin of his buildings and reveal the rational structure within.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "立体主义背景",
+          "span": "L354",
+          "quote": "The invention of Cubism just before World War I closed a 500-year chapter of Western painting, in which the picture had been a reliably transparent window offering an unobstructed view of tangible things.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "展览范围",
+          "span": "L358",
+          "quote": "In twentieth-century art, architecture, and design, the experience of seeing one thing through another is pervasive and highly diverse in the forms it has taken and the ideas it brings to mind; it is part of what draws the line between modern art and the art of the past.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "一个极端",
+          "span": "L360",
+          "quote": "One extreme of the aesthetic continuum is defined by the ideal of perfect clarity and rationality, embodied in Mies's glass architecture, the self-revealing order of Sol LeWitt's wall drawings, and the open structure of Anthony Caro's sculpture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "Hatoum作品",
+          "span": "L366",
+          "quote": "Or consider Mona Hatoum's Silence (1994), a child's crib made of tubular glass, in which the signature material of modernist lucidity is abruptly reimagined as a terrifying embodiment of fragility and sharp-edged threat.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "作为MoMA第三层展区之一展出"},
+        {"predicate": "has_subject", "target": "culture/cubism", "note": "以立体主义的多视点与透明性作为命题起点"}
+      ]
+    },
+    {
+      "slug": "rhetoric-of-persuasion",
+      "title_zh": "《The Rhetoric of Persuasion》（说服的修辞）",
+      "name_en": "The Rhetoric of Persuasion",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["The Rhetoric of Persuasion", "Rhetoric of Persuasion", "《说服的修辞》"],
+      "location": "New York",
+      "description_zh": "Making Choices中关于1930年代政治宣传图像的展览，说明文字由Peter Galassi与Wendy Weitman撰写。展览以斯大林与Henry R. Luce这两个对立人物，以及同时为二者工作的摄影师Margaret Bourke-White为引子，讨论左右各派如何共享一种“说服的修辞”。展品从Rivera的壁画、杂志报纸到墨西哥El Taller de Gráfica Popular的廉价版画，按六组基本主题松散组织。",
+      "description_en": "",
+      "body": [
+        {"field": "所属周期", "value": "Making Choices"},
+        {"field": "主题", "value": "1930年代政治宣传与图像修辞"},
+        {"field": "说明文字作者", "value": "Peter Galassi、Wendy Weitman"},
+        {"field": "结构", "value": "按六个基本主题松散分组"},
+        {"field": "关键人物/机构", "value": "Stalin、Henry R. Luce、Margaret Bourke-White、Diego Rivera、El Taller de Gráfica Popular"}
+      ],
+      "context": "展区专文以Bourke-White同时服务斯大林与Luce的悖论开篇，讨论1930年代各种意识形态如何共用一套图像说服语汇。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以多段文字连续讨论该展的引子、主题分组、展品形态与策展论点。"},
+      "claims": [
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "引子",
+          "span": "L322",
+          "quote": "IT WOULD BE DIFFICULT to imagine two more starkly contrasting figures than Joseph Stalin, dictator of the Soviet Union, and Henry R. Luce, dictator of Time, Inc.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "Bourke-White",
+          "span": "L322",
+          "quote": "Yet in the 1930s the American photographer Margaret Bourke-White worked successfully for both of them.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "图像修辞",
+          "span": "L326",
+          "quote": "In the visual arts, the imperative to engage and convince the largest possible audience spawned a distinctive brand of pictorial rhetoric.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "展览结构",
+          "span": "L332",
+          "quote": "The exhibition is loosely organized into groups of works representing these six fundamental themes.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "展品形态",
+          "span": "L334",
+          "quote": "The imagery of persuasion took a wide range of concrete forms, from huge murals (whose imposing presence is suggested in the exhibition by Diego Rivera's fresco Agrarian Leader Zapata [1931]) to magazines and newspapers for which most of the photographs in the exhibition were intended, to the cheaply produced prints of Mexico's El Taller de Gráfica Popular (People's Printmaking Workshop), which were plastered on walls throughout Mexico City.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-making-choices-third-floor",
+          "field": "策展论点",
+          "span": "L336",
+          "quote": "Despite the diversity—even, on occasion, the mutual antagonism—of the causes that many talented artists of the 1930s sought to serve, their works speak in a common tongue.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "作为MoMA第三层展区之一展出"},
+        {"predicate": "has_subject", "target": "concept/propaganda", "note": "以1930年代政治宣传图像为展览主题"}
+      ]
+    }
+  ]
+}

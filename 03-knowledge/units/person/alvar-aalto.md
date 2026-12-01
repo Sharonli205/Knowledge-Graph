@@ -64,9 +64,16 @@ location: ""
 **与building**
 - `created_by`（入）：[麻省理工学院高年级宿舍（MIT Senior Dormitory）](../building/mit-senior-dormitory.md)。图录列为阿尔瓦·阿尔托设计的麻省理工学院宿舍
 - `created_by`（入）：[维普里市立图书馆](../building/viipuri-municipal-library.md)。来源记为阿尔托设计并建成
+- `created_by`（入）：[芬兰馆（1937 年巴黎世界博览会）](../building/finnish-pavilion-paris-1937.md)。来源记为阿尔托赢得竞赛并设计
+- `created_by`（入）：[图伦日报大楼（图尔库）](../building/turun-sanomat-building.md)。来源记为阿尔托设计并建成
+- `created_by`（入）：[阿尔托自宅（蒙基涅米）](../building/aalto-house-munkkiniemi.md)。来源记为阿尔托设计建造，且本人为业主
 
 **与event**
 - `has_subject`（入）：[阿尔瓦·阿尔托：建筑与家具（1938 年 MoMA 展览）](../event/alvar-aalto-1938-exhibition.md)。展览以阿尔托的建筑与家具为主题
 
 **与concept**
 - `proposed_by`（入）：[自然作为标准化的范本](../concept/nature-as-standardization-model.md)。来源记为阿尔托的标准化主张
+- `proposed_by`（入）：[表现性功能主义（expressive functionalism）](../concept/expressive-functionalism.md)。来源将其表述为阿尔托本人的建筑信条
+
+**与publication**
+- `has_subject`（入）：[《建筑与家具：阿尔托》（1938 年 MoMA 图录）](../publication/architecture-and-furniture-aalto-1938.md)。图录以阿尔托的建筑与家具为主题

@@ -56,6 +56,11 @@ location: ""
 - `located_at`（入）：[湖滨大道860号公寓（860 Lake Shore Drive Apartments）](../building/860-lake-shore-drive-apartments.md)。来源称两座塔楼位于芝加哥密歇根湖畔
 - `located_at`（入）：[伊利诺伊理工学院校园（IIT Campus）](../building/iit-campus.md)。校园位于芝加哥南区
 - `located_at`（入）：[伊利诺伊理工学院图书馆与行政楼](../building/iit-library-and-administration-building.md)。位于芝加哥IIT校园
+- `located_at`（入）：[马歇尔·菲尔德批发大楼](../building/marshall-field-wholesale-store.md)。该楼位于芝加哥
+- `located_at`（入）：[家庭保险大楼](../building/home-insurance-building.md)。该楼位于芝加哥
+- `located_at`（入）：[塔科马大楼](../building/tacoma-building.md)。该楼位于芝加哥
+- `located_at`（入）：[礼堂大楼](../building/auditorium-building.md)。该楼位于芝加哥密歇根大道与范布伦街
+- `located_at`（入）：[莫纳德诺克大楼](../building/monadnock-block.md)。该楼位于芝加哥西杰克逊街
 
 **与event**
 - `occurred_at`（入）：[世界哥伦比亚博览会](../event/world-columbian-exposition-1893.md)。世界哥伦比亚博览会在芝加哥举办

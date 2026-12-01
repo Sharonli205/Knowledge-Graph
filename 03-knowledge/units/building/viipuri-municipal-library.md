@@ -48,3 +48,6 @@ location: "芬兰维普里"
 **与procedure**
 - `uses_procedure`（出）：[弯曲的膝盖（bent-knee）](../procedure/bent-knee.md)。为其配置家具时发展出 L 形弯木腿技术；来源称这是阿尔托自认最重要的家具设计贡献之一
 
+**与concept**
+- `exemplified_by`（入）：[表现性功能主义（expressive functionalism）](../concept/expressive-functionalism.md)。图书馆被称为功能主义者纪律与艺术家想象的综合
+

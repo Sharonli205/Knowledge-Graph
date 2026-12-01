@@ -48,6 +48,8 @@ location: ""
 
 **与building**
 - `created_by`（入）：[塔赛尔公馆](../building/tassel-house.md)。霍塔1893年设计塔赛尔公馆
+- `created_by`（入）：[索尔维公馆](../building/hotel-solvay.md)。Horta 为该住宅建筑师
+- `created_by`（入）：[人民之家](../building/maison-du-peuple.md)。Horta 设计该建筑
 
 **与institution**
 - `member_of`（出）：[自由美学](../institution/la-libre-esthetique.md)。霍塔为自由美学推动的新艺术领袖

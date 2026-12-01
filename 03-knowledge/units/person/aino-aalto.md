@@ -51,3 +51,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[波纹玻璃器皿](../work/bolgeblick.md)。波纹玻璃为艾诺·阿尔托设计
+
+**与building**
+- `created_by`（入）：[阿尔托自宅（蒙基涅米）](../building/aalto-house-munkkiniemi.md)。来源称其建筑师妻子参与设计

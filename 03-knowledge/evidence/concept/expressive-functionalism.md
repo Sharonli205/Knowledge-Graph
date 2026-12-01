@@ -1,0 +1,8 @@
+# 证据：expressive-functionalism
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-expressive-functionalism-001 | units/concept/expressive-functionalism | 功能主义良心与个人感受 | moma-aalto-architecture-and-furniture | L55 | Aalto's designs are the result of the complete reconciliation of a relentless functionalist's conscience with a fresh and personal sensibility. | interpretive_claim | book_moma-aalto-architecture-and-furniture | — |
+| evd-expressive-functionalism-002 | units/concept/expressive-functionalism | 审美表现 | moma-aalto-architecture-and-furniture | L141 | Aalto is no relentless theory-bound functionalist; he feels that a completely rational architecture must be esthetically expressive. His esthetic is not at variance with the demands of function but is, rather, a living part of it. | source_claim | book_moma-aalto-architecture-and-furniture | — |
+| evd-expressive-functionalism-003 | units/concept/expressive-functionalism | 建筑信条 | moma-aalto-architecture-and-furniture | L133 | Aalto's architectural credo stresses the necessity of satisfying the requirements of the people for whom any structure is built. | source_claim | book_moma-aalto-architecture-and-furniture | — |
+| evd-expressive-functionalism-004 | units/concept/expressive-functionalism | 综合判断 | moma-aalto-architecture-and-furniture | L145 | Here in one great design are found the discipline of a true functionalist, the imaginative expression of a vivid and original artist and the integration of both qualities with contemporary industrialized building technique. | interpretive_claim | book_moma-aalto-architecture-and-furniture | — |

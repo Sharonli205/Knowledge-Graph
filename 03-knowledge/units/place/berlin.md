@@ -62,3 +62,4 @@ location: ""
 - `located_at`（入）：[弗里德里希大街办公楼（1919）](../building/friedrichstrasse-office-building-1919.md)。方案位于柏林弗里德里希大街
 - `located_at`（入）：[阿非利加人街市营住宅（Afrikanischestrasse Municipal Housing）](../building/afrikanischestrasse-municipal-housing.md)。位于柏林北缘
 - `located_at`（入）：[新岗哨战争纪念碑方案（Neue Wache War Memorial Project）](../building/neue-wache-war-memorial-project.md)。方案针对柏林菩提树下大街的辛克尔卫兵室
+- `located_at`（入）：[柏林新国家美术馆（Neue Nationalgalerie）](../building/neue-nationalgalerie-berlin.md)。位于柏林，1968年建成

@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与concept**
+- `exemplified_by`（入）：[表现性功能主义（expressive functionalism）](../concept/expressive-functionalism.md)。疗养院被用来展示功能需求与审美表现的统一

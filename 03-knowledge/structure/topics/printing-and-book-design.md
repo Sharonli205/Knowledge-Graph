@@ -324,6 +324,12 @@
 - [小规模叙事（small-scale narratives）](../../units/concept/small-scale-narratives.md) — 证据（瑞士平面设计史）
 - [设计史的学术化（academicization of design history）](../../units/concept/academicization-of-design-history-in-switzerland.md) — 证据（瑞士平面设计史）
 
+- [“Armin Hofmann Posters”展览（MoMA，1981）（Armin Hofmann Posters exhibition, MoMA, 1981）](../../units/event/armin-hofmann-posters-exhibition-1981.md) — 证据（Hofmann 海报）
+- [巴塞尔设计学校（Basel School of Design）](../../units/institution/basel-school-of-design.md) — 证据（Hofmann 海报）
+- [耶鲁大学（Yale University）](../../units/institution/yale-university.md) — 证据（Hofmann 海报）
+- [巴塞尔艺术馆（Kunsthalle Basel）](../../units/institution/kunsthalle-basel.md) — 证据（Hofmann 海报）
+- [《Armin Hofmann, Posters》海报（1981）（Armin Hofmann, Posters (1981 poster)）](../../units/work/armin-hofmann-posters-poster-1981.md) — 证据（Hofmann 海报）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

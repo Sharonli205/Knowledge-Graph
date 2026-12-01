@@ -146,6 +146,11 @@
       "type": "building"
     },
     {
+      "id": "building/aalto-house-munkkiniemi.md",
+      "label": "阿尔托自宅（蒙基涅米）（Aalto House, Munkkiniemi）",
+      "type": "building"
+    },
+    {
       "id": "building/aeg-turbine-factory.md",
       "label": "AEG涡轮机工厂（aeg-turbine-factory）",
       "type": "building"
@@ -158,6 +163,16 @@
     {
       "id": "building/alhambra.md",
       "label": "阿尔罕布拉宫（Alhambra）",
+      "type": "building"
+    },
+    {
+      "id": "building/atelier-elvira.md",
+      "label": "埃尔维拉工作室（Atelier Elvira）",
+      "type": "building"
+    },
+    {
+      "id": "building/auditorium-building.md",
+      "label": "礼堂大楼（Auditorium Building）",
       "type": "building"
     },
     {
@@ -386,6 +401,11 @@
       "type": "building"
     },
     {
+      "id": "building/finnish-pavilion-paris-1937.md",
+      "label": "芬兰馆（1937 年巴黎世界博览会）（Finnish Pavilion, Paris Exposition 1937）",
+      "type": "building"
+    },
+    {
       "id": "building/ford-river-rouge-complex.md",
       "label": "福特红河工厂（ford-river-rouge-complex）",
       "type": "building"
@@ -501,6 +521,16 @@
       "type": "building"
     },
     {
+      "id": "building/home-insurance-building.md",
+      "label": "家庭保险大楼（Home Insurance Building）",
+      "type": "building"
+    },
+    {
+      "id": "building/hotel-solvay.md",
+      "label": "索尔维公馆（Hôtel Solvay）",
+      "type": "building"
+    },
+    {
       "id": "building/house-of-tomorrow.md",
       "label": "“明日住宅”（House of Tomorrow）",
       "type": "building"
@@ -611,6 +641,16 @@
       "type": "building"
     },
     {
+      "id": "building/maison-du-peuple.md",
+      "label": "人民之家（Maison du Peuple）",
+      "type": "building"
+    },
+    {
+      "id": "building/marshall-field-wholesale-store.md",
+      "label": "马歇尔·菲尔德批发大楼（Marshall Field Wholesale Store）",
+      "type": "building"
+    },
+    {
       "id": "building/masters-houses-dessau.md",
       "label": "德绍包豪斯大师住宅群（Masters' Houses, Dessau）",
       "type": "building"
@@ -646,6 +686,11 @@
       "type": "building"
     },
     {
+      "id": "building/monadnock-block.md",
+      "label": "莫纳德诺克大楼（Monadnock Block）",
+      "type": "building"
+    },
+    {
       "id": "building/monument-to-the-third-international.md",
       "label": "第三国际纪念塔（monument-to-the-third-international）",
       "type": "building"
@@ -676,6 +721,11 @@
       "type": "building"
     },
     {
+      "id": "building/neue-nationalgalerie-berlin.md",
+      "label": "柏林新国家美术馆（Neue Nationalgalerie）（New National Gallery）",
+      "type": "building"
+    },
+    {
       "id": "building/neue-wache-war-memorial-project.md",
       "label": "新岗哨战争纪念碑方案（Neue Wache War Memorial Project）",
       "type": "building"
@@ -693,6 +743,11 @@
     {
       "id": "building/notre-dame-de-paris.md",
       "label": "巴黎圣母院（notre-dame-de-paris）",
+      "type": "building"
+    },
+    {
+      "id": "building/oakland-museum.md",
+      "label": "奥克兰博物馆（Oakland Museum）",
       "type": "building"
     },
     {
@@ -881,8 +936,18 @@
       "type": "building"
     },
     {
+      "id": "building/shigeru-ban-paper-arch.md",
+      "label": "坂茂纸拱（Paper Arch）（Shigeru Ban: A Paper Arch）",
+      "type": "building"
+    },
+    {
       "id": "building/solar-do-unhao.md",
       "label": "乌尼昂庄园（Solar do Unhão）",
+      "type": "building"
+    },
+    {
+      "id": "building/solomon-r-guggenheim-museum.md",
+      "label": "所罗门·R·古根海姆博物馆（Solomon R. Guggenheim Museum）",
       "type": "building"
     },
     {
@@ -933,6 +998,11 @@
     {
       "id": "building/sun-sun-department-store.md",
       "label": "新新百货大楼（sun-sun-department-store）",
+      "type": "building"
+    },
+    {
+      "id": "building/tacoma-building.md",
+      "label": "塔科马大楼（Tacoma Building）",
       "type": "building"
     },
     {
@@ -988,6 +1058,11 @@
     {
       "id": "building/tsentrosoyuz-building.md",
       "label": "消费合作社中央联盟大楼（Tsentrosoyuz Building）",
+      "type": "building"
+    },
+    {
+      "id": "building/turun-sanomat-building.md",
+      "label": "图伦日报大楼（图尔库）（Turun-Sanomat Building）",
       "type": "building"
     },
     {
@@ -1373,6 +1448,11 @@
     {
       "id": "concept/art-manufactures.md",
       "label": "艺术制造（art-manufactures）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/art-nouveau-architecture.md",
+      "label": "新艺术运动建筑论（Art Nouveau Architecture: A Brief Episode）",
       "type": "concept"
     },
     {
@@ -2251,6 +2331,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/expressive-functionalism.md",
+      "label": "表现性功能主义（expressive functionalism）",
+      "type": "concept"
+    },
+    {
       "id": "concept/factory-as-organism.md",
       "label": "工厂作为有机体（factory as organism）",
       "type": "concept"
@@ -2816,6 +2901,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/invisible-museum.md",
+      "label": "隐形博物馆（Invisible Museum）",
+      "type": "concept"
+    },
+    {
       "id": "concept/islamic-art.md",
       "label": "伊斯兰艺术（概念问题）（Islamic Art）",
       "type": "concept"
@@ -3171,6 +3261,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/museum-storehouse-to-exhibition-hall.md",
+      "label": "博物馆从储藏库到展厅的转变（Museum from Storehouse to Exhibition Hall）",
+      "type": "concept"
+    },
+    {
       "id": "concept/national-identity-in-design.md",
       "label": "设计中的民族身份（National Identity in Design）",
       "type": "concept"
@@ -3218,6 +3313,11 @@
     {
       "id": "concept/new-materials-for-new-needs.md",
       "label": "为新兴需求引入新材料（new materials for newly recognized needs）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/new-materials-in-useful-objects-1939.md",
+      "label": "新材料在实用物品中的应用（1939）（New Materials in Useful Objects (1939)）",
       "type": "concept"
     },
     {
@@ -3856,6 +3956,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/spiral-plan-museum.md",
+      "label": "螺旋平面博物馆（Spiral Plan Museum）",
+      "type": "concept"
+    },
+    {
       "id": "concept/spread-of-the-bauhaus-idea.md",
       "label": "包豪斯理念的传播（Spread of the Bauhaus Idea）",
       "type": "concept"
@@ -3883,6 +3988,11 @@
     {
       "id": "concept/star-system-hollywoodense.md",
       "label": "好莱坞明星制（Hollywood star system）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/straightforward-industrial-design-and-honest-handicraft.md",
+      "label": "直率的工业设计与诚实的手工艺（Straightforward Industrial Design and Honest Handicraft）",
       "type": "concept"
     },
     {
@@ -4561,6 +4671,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/chicago-school.md",
+      "label": "芝加哥学派（Chicago School）",
+      "type": "culture"
+    },
+    {
       "id": "culture/child-labour-textile-print.md",
       "label": "印花与提花业童工（child labour in textile printing and figure weaving）",
       "type": "culture"
@@ -4843,6 +4958,11 @@
     {
       "id": "culture/mudejar-style.md",
       "label": "穆迪哈尔风格（mudejar-style）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/nabis.md",
+      "label": "纳比派（The Nabis）",
       "type": "culture"
     },
     {
@@ -5191,6 +5311,11 @@
       "type": "event"
     },
     {
+      "id": "event/anatomically-incorrect.md",
+      "label": "《Anatomically Incorrect》（身体解剖不正确）",
+      "type": "event"
+    },
+    {
       "id": "event/anschluss-1938.md",
       "label": "1938年纳粹德国吞并奥地利（anschluss-1938）",
       "type": "event"
@@ -5201,13 +5326,28 @@
       "type": "event"
     },
     {
+      "id": "event/architecture-of-museums-exhibition.md",
+      "label": "“博物馆建筑”展览（Architecture of Museums）",
+      "type": "event"
+    },
+    {
       "id": "event/architecture-without-architects-exhibition.md",
       "label": "无建筑师建筑（展览）（Architecture Without Architects (exhibition)）",
       "type": "event"
     },
     {
+      "id": "event/armin-hofmann-posters-exhibition-1981.md",
+      "label": "“Armin Hofmann Posters”展览（MoMA，1981）（Armin Hofmann Posters exhibition, MoMA, 1981）",
+      "type": "event"
+    },
+    {
       "id": "event/armory-show.md",
       "label": "1913年军械库展览（armory-show）",
+      "type": "event"
+    },
+    {
+      "id": "event/art-nouveau-exhibition-1960.md",
+      "label": "新艺术运动展（MoMA，1960）（Art Nouveau Exhibition, Museum of Modern Art, 1960）",
       "type": "event"
     },
     {
@@ -5666,8 +5806,18 @@
       "type": "event"
     },
     {
+      "id": "event/home-movies-moma.md",
+      "label": "《Home Movies》（家庭电影，MoMA 2000）",
+      "type": "event"
+    },
+    {
       "id": "event/house-of-german-turkish-friendship-competition.md",
       "label": "德土友谊之家设计竞赛（1916）（House of German–Turkish Friendship Competition, 1916）",
+      "type": "event"
+    },
+    {
+      "id": "event/how-simple-can-you-get.md",
+      "label": "《How Simple Can You Get?》（能有多简单？）",
       "type": "event"
     },
     {
@@ -5793,6 +5943,11 @@
     {
       "id": "event/mainichi-industrial-design-competition.md",
       "label": "每日工业设计竞赛（Mainichi Industrial Design Competition）",
+      "type": "event"
+    },
+    {
+      "id": "event/making-choices-2000.md",
+      "label": "《Making Choices》（MoMA，2000）",
       "type": "event"
     },
     {
@@ -6131,6 +6286,11 @@
       "type": "event"
     },
     {
+      "id": "event/rhetoric-of-persuasion.md",
+      "label": "《The Rhetoric of Persuasion》（说服的修辞）",
+      "type": "event"
+    },
+    {
       "id": "event/road-to-victory-exhibition.md",
       "label": "「胜利之路」展览（Road to Victory）",
       "type": "event"
@@ -6168,6 +6328,11 @@
     {
       "id": "event/secession-founding-1897.md",
       "label": "维也纳分离派成立（secession-founding-1897）",
+      "type": "event"
+    },
+    {
+      "id": "event/seeing-double.md",
+      "label": "《Seeing Double》（重影）",
       "type": "event"
     },
     {
@@ -6388,6 +6553,11 @@
     {
       "id": "event/useful-objects-in-wartime-1942.md",
       "label": "“战时实用物品展”（1942）（Useful Objects in Wartime）",
+      "type": "event"
+    },
+    {
+      "id": "event/useful-objects-under-ten-dollars-1939.md",
+      "label": "“十美元以下实用物品”展（1939）（Useful Objects Under Ten Dollars）",
       "type": "event"
     },
     {
@@ -6893,6 +7063,11 @@
     {
       "id": "institution/basel-mission.md",
       "label": "崇真会（basel-mission）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/basel-school-of-design.md",
+      "label": "巴塞尔设计学校（Basel School of Design）",
       "type": "institution"
     },
     {
@@ -8853,6 +9028,11 @@
     {
       "id": "institution/kunstgewerbeschule-vienna.md",
       "label": "维也纳应用艺术学校（kunstgewerbeschule-vienna）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/kunsthalle-basel.md",
+      "label": "巴塞尔艺术馆（Kunsthalle Basel）",
       "type": "institution"
     },
     {
@@ -10856,6 +11036,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/yale-university.md",
+      "label": "耶鲁大学（Yale University）",
+      "type": "institution"
+    },
+    {
       "id": "institution/yokosuka-naval-air-technical-arsenal.md",
       "label": "横须贺海军航空技术厂（yokosuka-naval-air-technical-arsenal）",
       "type": "institution"
@@ -12181,6 +12366,11 @@
       "type": "person"
     },
     {
+      "id": "person/daniel-hudson-burnham.md",
+      "label": "丹尼尔·哈德森·伯纳姆（Daniel Hudson Burnham）",
+      "type": "person"
+    },
+    {
       "id": "person/daniel-miller.md",
       "label": "丹尼尔·米勒（Daniel Miller）",
       "type": "person"
@@ -12188,6 +12378,11 @@
     {
       "id": "person/daniel-wilson.md",
       "label": "丹尼尔·威尔逊（daniel-wilson）",
+      "type": "person"
+    },
+    {
+      "id": "person/dankmar-adler.md",
+      "label": "丹克马尔·阿德勒（Dankmar Adler）",
       "type": "person"
     },
     {
@@ -12466,6 +12661,11 @@
       "type": "person"
     },
     {
+      "id": "person/elodie-courter.md",
+      "label": "埃洛迪·库尔特（Elodie Courter）",
+      "type": "person"
+    },
+    {
       "id": "person/elsie-mcgill.md",
       "label": "埃尔西·麦吉尔（elsie-mcgill）",
       "type": "person"
@@ -12493,6 +12693,11 @@
     {
       "id": "person/emil-skoda.md",
       "label": "艾米·瑞特·凡·斯柯达（emil-skoda）",
+      "type": "person"
+    },
+    {
+      "id": "person/emile-bernard.md",
+      "label": "埃米尔·贝尔纳（Émile Bernard）",
       "type": "person"
     },
     {
@@ -12583,6 +12788,11 @@
     {
       "id": "person/ernesto-garcia-cabral.md",
       "label": "埃内斯托·加西亚·卡布拉尔（ernesto-garcia-cabral）",
+      "type": "person"
+    },
+    {
+      "id": "person/ernst-haeckel.md",
+      "label": "恩斯特·海克尔（Ernst Haeckel）",
       "type": "person"
     },
     {
@@ -14426,6 +14636,11 @@
       "type": "person"
     },
     {
+      "id": "person/john-mcandrew.md",
+      "label": "约翰·麦克安德鲁（John McAndrew）",
+      "type": "person"
+    },
+    {
       "id": "person/john-murray-gibbon.md",
       "label": "约翰·默里·吉本（john-murray-gibbon）",
       "type": "person"
@@ -15191,6 +15406,11 @@
       "type": "person"
     },
     {
+      "id": "person/loie-fuller.md",
+      "label": "洛伊·富勒（Loie Fuller）",
+      "type": "person"
+    },
+    {
       "id": "person/lord-curzon.md",
       "label": "柯曾爵士（lord-curzon）",
       "type": "person"
@@ -15588,6 +15808,11 @@
     {
       "id": "person/maurice-ascalon.md",
       "label": "莫里斯·阿斯卡隆（maurice-ascalon）",
+      "type": "person"
+    },
+    {
+      "id": "person/maurice-denis.md",
+      "label": "莫里斯·德尼（Maurice Denis）",
       "type": "person"
     },
     {
@@ -17146,6 +17371,11 @@
       "type": "person"
     },
     {
+      "id": "person/shigeru-ban.md",
+      "label": "坂茂（Shigeru Ban）",
+      "type": "person"
+    },
+    {
       "id": "person/sidney-barnsley.md",
       "label": "西德尼·巴恩斯利（Sidney Barnsley）",
       "type": "person"
@@ -18041,6 +18271,11 @@
       "type": "person"
     },
     {
+      "id": "person/william-le-baron-jenney.md",
+      "label": "威廉·勒巴隆·詹尼（William LeBaron Jenney）",
+      "type": "person"
+    },
+    {
       "id": "person/william-leggo.md",
       "label": "威廉·莱戈（william-leggo）",
       "type": "person"
@@ -18926,6 +19161,11 @@
       "type": "place"
     },
     {
+      "id": "place/turku.md",
+      "label": "图尔库（Turku）",
+      "type": "place"
+    },
+    {
       "id": "place/tyre.md",
       "label": "提尔（Tyre）",
       "type": "place"
@@ -19696,6 +19936,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/circulating-exhibition-design.md",
+      "label": "巡回展陈设计（Circulating Exhibition Design）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/clip-knot.md",
       "label": "夹缬（clip-knot (jiaxie)）",
       "type": "procedure"
@@ -20226,6 +20471,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/museum-renovation.md",
+      "label": "博物馆改造（Museum Renovation）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/new-year-picture-woodblock-printing.md",
       "label": "年画木版印制（New Year picture woodblock printing）",
       "type": "procedure"
@@ -20751,6 +21001,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/architecture-and-furniture-aalto-1938.md",
+      "label": "《建筑与家具：阿尔托》（1938 年 MoMA 图录）（Architecture and Furniture: Aalto）",
+      "type": "publication"
+    },
+    {
       "id": "publication/architecture-without-architects-book.md",
       "label": "无建筑师建筑（书）（Architecture Without Architects: An Introduction to Non-Pedigreed Architecture）",
       "type": "publication"
@@ -20788,6 +21043,11 @@
     {
       "id": "publication/art-in-production.md",
       "label": "《生产中的艺术》（Art in Production）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/art-nouveau-1960-catalogue.md",
+      "label": "《新艺术运动：世纪之交的艺术与设计》（Art Nouveau: Art and Design at the Turn of the Century）",
       "type": "publication"
     },
     {
@@ -21606,6 +21866,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/kunstformen-der-natur.md",
+      "label": "《自然的艺术形式》（Kunstformen der Natur）",
+      "type": "publication"
+    },
+    {
       "id": "publication/l-art-decoratif-d-aujourd-hui.md",
       "label": "今日装饰艺术（l-art-decoratif-d-aujourd-hui）",
       "type": "publication"
@@ -21898,6 +22163,11 @@
     {
       "id": "publication/new-art-in-russia-1914-1919.md",
       "label": "《俄国新艺术，1914–1919》（New Art in Russia, 1914–1919）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/new-standards-for-industrial-design.md",
+      "label": "《工业设计新标准》（New Standards for Industrial Design）",
       "type": "publication"
     },
     {
@@ -23061,6 +23331,11 @@
       "type": "term"
     },
     {
+      "id": "term/finnish-birch.md",
+      "label": "芬兰桦木（Finnish birch）",
+      "type": "term"
+    },
+    {
       "id": "term/first-machine-age.md",
       "label": "第一机器时代（The First Machine Age）",
       "type": "term"
@@ -23706,6 +23981,11 @@
       "type": "term"
     },
     {
+      "id": "term/plywood.md",
+      "label": "胶合板（plywood）",
+      "type": "term"
+    },
+    {
       "id": "term/porcelain-room.md",
       "label": "瓷室（Porcelain room）",
       "type": "term"
@@ -23873,6 +24153,11 @@
     {
       "id": "term/skin-and-bones-architecture.md",
       "label": "皮骨建筑（Skin and Bones Architecture）",
+      "type": "term"
+    },
+    {
+      "id": "term/skyscraper.md",
+      "label": "摩天楼（Skyscraper）",
       "type": "term"
     },
     {
@@ -24363,6 +24648,11 @@
     {
       "id": "work/armchair-1922.md",
       "label": "1922年扶手椅（Armchair, 1922）",
+      "type": "work"
+    },
+    {
+      "id": "work/armin-hofmann-posters-poster-1981.md",
+      "label": "《Armin Hofmann, Posters》海报（1981）（Armin Hofmann, Posters (1981 poster)）",
       "type": "work"
     },
     {
@@ -26573,6 +26863,11 @@
     {
       "id": "work/nuremberg-coat-of-arms.md",
       "label": "纽伦堡市盾形纹章（nuremberg-coat-of-arms）",
+      "type": "work"
+    },
+    {
+      "id": "work/oceana.md",
+      "label": "“Oceana”榛木餐具系列",
       "type": "work"
     },
     {
@@ -45301,7 +45596,537 @@
       "source": "units/concept/design-and-social-inclusion",
       "target": "units/person/gui-bonsieppe",
       "predicate": "influenced_by"
+    },
+    {
+      "source": "units/building/finnish-pavilion-paris-1937",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/finnish-pavilion-paris-1937",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/finnish-pavilion-paris-1937",
+      "target": "units/concept/expressive-functionalism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/turun-sanomat-building",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/turun-sanomat-building",
+      "target": "units/place/turku",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/turun-sanomat-building",
+      "target": "units/culture/funkis",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/aalto-house-munkkiniemi",
+      "target": "units/person/alvar-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/aalto-house-munkkiniemi",
+      "target": "units/person/aino-aalto",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/architecture-and-furniture-aalto-1938",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/architecture-and-furniture-aalto-1938",
+      "target": "units/person/alvar-aalto",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/architecture-and-furniture-aalto-1938",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/concept/expressive-functionalism",
+      "target": "units/person/alvar-aalto",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/expressive-functionalism",
+      "target": "units/building/paimio-sanatorium",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/expressive-functionalism",
+      "target": "units/building/viipuri-municipal-library",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/event/architecture-of-museums-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/architecture-of-museums-exhibition",
+      "target": "units/concept/museum-storehouse-to-exhibition-hall",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/spiral-plan-museum",
+      "target": "units/person/le-corbusier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/spiral-plan-museum",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/building/solomon-r-guggenheim-museum",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/solomon-r-guggenheim-museum",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/solomon-r-guggenheim-museum",
+      "target": "units/concept/spiral-plan-museum",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/neue-nationalgalerie-berlin",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/neue-nationalgalerie-berlin",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/neue-nationalgalerie-berlin",
+      "target": "units/building/museum-for-a-small-city",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/building/oakland-museum",
+      "target": "units/concept/invisible-museum",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/procedure/museum-renovation",
+      "target": "units/person/carlo-scarpa",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/museum-renovation",
+      "target": "units/person/franco-albini",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/event/armin-hofmann-posters-exhibition-1981",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/armin-hofmann-posters-exhibition-1981",
+      "target": "units/person/armin-hofmann",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/institution/basel-school-of-design",
+      "target": "units/person/armin-hofmann",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/yale-university",
+      "target": "units/person/armin-hofmann",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/work/armin-hofmann-posters-poster-1981",
+      "target": "units/person/armin-hofmann",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/event/art-nouveau-exhibition-1960",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/art-nouveau-exhibition-1960",
+      "target": "units/culture/art-nouveau",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/art-nouveau-1960-catalogue",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/art-nouveau-1960-catalogue",
+      "target": "units/culture/art-nouveau",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/maurice-denis",
+      "target": "units/culture/nabis",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/maurice-denis",
+      "target": "units/person/paul-gauguin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/maurice-denis",
+      "target": "units/culture/symbolism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/nabis",
+      "target": "units/person/pierre-bonnard",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/culture/nabis",
+      "target": "units/person/paul-gauguin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/nabis",
+      "target": "units/culture/symbolism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/publication/kunstformen-der-natur",
+      "target": "units/person/ernst-haeckel",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/building/atelier-elvira",
+      "target": "units/person/august-endell",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/atelier-elvira",
+      "target": "units/culture/art-nouveau",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/hotel-solvay",
+      "target": "units/person/victor-horta",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/hotel-solvay",
+      "target": "units/place/brussels",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/hotel-solvay",
+      "target": "units/culture/art-nouveau",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/maison-du-peuple",
+      "target": "units/person/victor-horta",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/maison-du-peuple",
+      "target": "units/place/brussels",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/maison-du-peuple",
+      "target": "units/culture/art-nouveau",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/emile-bernard",
+      "target": "units/person/paul-gauguin",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/emile-bernard",
+      "target": "units/culture/symbolism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/art-nouveau-architecture",
+      "target": "units/culture/art-nouveau",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/art-nouveau-architecture",
+      "target": "units/building/maison-du-peuple",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-nouveau-architecture",
+      "target": "units/building/atelier-elvira",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-nouveau-architecture",
+      "target": "units/building/tassel-house",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/art-nouveau-architecture",
+      "target": "units/building/paris-metro-entrance",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/dankmar-adler",
+      "target": "units/building/wainwright-building",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/culture/chicago-school",
+      "target": "units/person/louis-sullivan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/chicago-school",
+      "target": "units/person/henry-hobson-richardson",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/building/marshall-field-wholesale-store",
+      "target": "units/person/henry-hobson-richardson",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/marshall-field-wholesale-store",
+      "target": "units/building/auditorium-building",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/building/marshall-field-wholesale-store",
+      "target": "units/building/monadnock-block",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/building/marshall-field-wholesale-store",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/home-insurance-building",
+      "target": "units/person/william-le-baron-jenney",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/home-insurance-building",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/home-insurance-building",
+      "target": "units/term/skyscraper",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/tacoma-building",
+      "target": "units/building/home-insurance-building",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/building/tacoma-building",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/tacoma-building",
+      "target": "units/term/skyscraper",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/auditorium-building",
+      "target": "units/person/dankmar-adler",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/auditorium-building",
+      "target": "units/person/louis-sullivan",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/auditorium-building",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/monadnock-block",
+      "target": "units/person/daniel-hudson-burnham",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/monadnock-block",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/event/making-choices-2000",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/anatomically-incorrect",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/building/shigeru-ban-paper-arch",
+      "target": "units/person/shigeru-ban",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/shigeru-ban-paper-arch",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/shigeru-ban-paper-arch",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/home-movies-moma",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/how-simple-can-you-get",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/seeing-double",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/seeing-double",
+      "target": "units/culture/cubism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/rhetoric-of-persuasion",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/rhetoric-of-persuasion",
+      "target": "units/concept/propaganda",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/useful-objects-under-ten-dollars-1939",
+      "target": "units/event/useful-household-objects-under-5-dollars-1938",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/event/useful-objects-under-ten-dollars-1939",
+      "target": "units/event/useful-objects-in-wartime-1942",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/event/useful-objects-under-ten-dollars-1939",
+      "target": "units/concept/good-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/useful-objects-under-ten-dollars-1939",
+      "target": "units/concept/new-materials-in-useful-objects-1939",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/useful-objects-under-ten-dollars-1939",
+      "target": "units/concept/straightforward-industrial-design-and-honest-handicraft",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/useful-objects-under-ten-dollars-1939",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/person/elodie-courter",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/elodie-courter",
+      "target": "units/institution/moma-department-of-circulating-exhibitions",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/john-mcandrew",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/john-mcandrew",
+      "target": "units/concept/useful-objects-selection-criteria",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/publication/new-standards-for-industrial-design",
+      "target": "units/person/john-mcandrew",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/new-standards-for-industrial-design",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/new-standards-for-industrial-design",
+      "target": "units/concept/useful-objects-selection-criteria",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/new-materials-in-useful-objects-1939",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/straightforward-industrial-design-and-honest-handicraft",
+      "target": "units/person/elodie-courter",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/straightforward-industrial-design-and-honest-handicraft",
+      "target": "units/concept/good-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/circulating-exhibition-design",
+      "target": "units/institution/moma-department-of-circulating-exhibitions",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/circulating-exhibition-design",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/work/oceana",
+      "target": "units/person/russel-wright",
+      "predicate": "created_by"
     }
   ],
-  "pending_relations": 1603
+  "pending_relations": 1614
 }

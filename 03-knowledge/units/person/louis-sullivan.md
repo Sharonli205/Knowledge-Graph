@@ -50,7 +50,11 @@ location: "Chicago, United States"
 **与building**
 - `created_by`（入）：[温赖特大厦](../building/wainwright-building.md)。沙利文设计
 - `created_by`（入）：[卡森·皮里·斯科特百货店](../building/carson-pirie-scott-store.md)。沙利文设计
+- `created_by`（入）：[礼堂大楼](../building/auditorium-building.md)。来源把礼堂大楼列为 Adler & Sullivan 作品
 
 **与publication**
 - `authored_by`（入）：[《建筑中的装饰》](../publication/ornament-in-architecture.md)。沙利文撰写
+
+**与culture**
+- `influenced_by`（入）：[芝加哥学派](../culture/chicago-school.md)。来源称芝加哥学派在沙利文领导下形成，并受其作品鼓舞
 

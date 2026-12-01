@@ -45,3 +45,9 @@ location: "United States"
 **与person**
 - `influenced`（出）：[弗兰克·劳埃德·赖特（frank-lloyd-wright）](../person/frank-lloyd-wright.md)。佩夫斯纳指出赖特的住宅灵感来自理查森的住宅
 
+**与culture**
+- `influenced_by`（入）：[芝加哥学派](../culture/chicago-school.md)。来源称马歇尔·菲尔德批发大楼为年轻芝加哥建筑师提供了规则与简洁的美学训练
+
+**与building**
+- `created_by`（入）：[马歇尔·菲尔德批发大楼](../building/marshall-field-wholesale-store.md)。第 7 号图版说明把该楼归为理查森作品
+

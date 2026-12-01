@@ -51,6 +51,7 @@ location: ""
 
 **与work**
 - `created_by`（入）：[“美国现代风格”晚宴餐具](../work/american-modern-dinnerware.md)。“美国现代风格”晚宴餐具由赖特设计
+- `created_by`（入）：[“Oceana”榛木餐具系列](../work/oceana.md)。图录三处均记“Designed by Russel Wright”
 
 **与publication**
 - `authored_by`（入）：[《轻松生活指南》](../publication/guide-to-easier-living.md)。《轻松生活指南》由拉塞尔与玛丽·赖特合著；此处链接已存在的拉塞尔·赖特条目

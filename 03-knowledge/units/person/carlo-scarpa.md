@@ -43,3 +43,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与procedure**
+- `procedure_used_by`（入）：[博物馆改造（Museum Renovation）](../procedure/museum-renovation.md)。斯卡帕以改造建筑、重组藏品著称

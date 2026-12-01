@@ -47,6 +47,7 @@ location: "布鲁塞尔"
 
 **与concept**
 - `instantiates`（出）：[鞭形线](../concept/whiplash-line.md)。鞭形线贯穿栏杆、楼梯与灯具
+- `exemplified_by`（入）：[新艺术运动建筑论](../concept/art-nouveau-architecture.md)。1893年第一座成熟的新艺术运动建筑
 
 **与person**
 - `created_by`（出）：[维克多·霍塔](../person/victor-horta.md)。霍塔1893年设计塔赛尔公馆

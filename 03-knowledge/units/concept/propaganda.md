@@ -53,3 +53,6 @@ location: ""
 
 **与work**
 - `has_subject`（入）：[我需要你加入美军](../work/i-want-you-for-u-s-army.md)。该海报是战时宣传的典型招募图像
+
+**与event**
+- `has_subject`（入）：[《The Rhetoric of Persuasion》（说服的修辞）](../event/rhetoric-of-persuasion.md)。以1930年代政治宣传图像为展览主题

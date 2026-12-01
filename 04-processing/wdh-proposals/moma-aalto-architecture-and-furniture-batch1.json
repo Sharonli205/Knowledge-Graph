@@ -1,0 +1,248 @@
+{
+  "batch": "moma-aalto-architecture-and-furniture-batch1",
+  "source_ids": ["moma-aalto-architecture-and-furniture"],
+  "items": [
+    {
+      "slug": "finnish-pavilion-paris-1937",
+      "title_zh": "芬兰馆（1937 年巴黎世界博览会）",
+      "name_en": "Finnish Pavilion, Paris Exposition 1937",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": ["Finnish Pavilion", "1937 年巴黎世博会芬兰馆", "芬兰馆"],
+      "location": "法国巴黎",
+      "description_zh": "阿尔托 1936 年赢得竞赛、为 1937 年巴黎世界博览会设计的芬兰馆，位于特罗卡德罗门右侧的显要地段。阿尔托没有建造夸示性的立面，而以一片高大树木作为“芬兰的面孔”，把参观者引入由芬兰木材构筑的露天展廊与庭院，再下行至主展厅。展馆以木材作多样的结构实验：细柱在中段以木条加强抗弯，更细的柱子则用去皮枝条捆扎互撑；图录称它是巴黎最杰出的两三个展馆之一，也是阿尔托最成功的建筑之一。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1937 年巴黎世界博览会"},
+        {"field": "设计竞赛", "value": "1936 年阿尔托赢得设计竞赛"},
+        {"field": "地点", "value": "巴黎特罗卡德罗门右侧"},
+        {"field": "材料", "value": "芬兰木材，展馆与内部展陈大量用木"},
+        {"field": "设计重点", "value": "以内部展陈为主，建筑服从展览目的"}
+      ],
+      "context": "见西蒙·布赖恩斯所撰建筑篇〈THE FINNISH PAVILION AT THE PARIS EXPOSITION〉，是文中与拜米欧疗养院、维普里图书馆并列的三件代表作之一。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅交代其竞赛、选址、空间序列、木构做法与评价"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "竞赛与年代", "span": "L159", "quote": "In 1936, Aalto won a competition for the design of the Finnish Pavilion at the 1937 Paris Exposition.", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "选址", "span": "L161", "quote": "The Finnish Pavilion stood on a very prominent site to the right of the Trocadero Gate.", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "材料运用", "span": "L165", "quote": "Wood is Finland's chief product and Aalto used it freely and in a number of fresh and unusual ways for the Pavilion itself and for the interior exhibits (plates 18-21).", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "评价", "span": "L167", "quote": "But in spite of these obstacles, the Finnish Pavilion is one of Aalto's most successful buildings.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托赢得竞赛并设计"},
+        {"predicate": "located_at", "target": "place/paris", "note": "展馆位于巴黎特罗卡德罗门右侧"},
+        {"predicate": "instantiates", "target": "concept/expressive-functionalism", "note": "以木构逻辑回应展览功能，同时追求个人化的审美表达"}
+      ]
+    },
+    {
+      "slug": "turun-sanomat-building",
+      "title_zh": "图伦日报大楼（图尔库）",
+      "name_en": "Turun-Sanomat Building",
+      "type": "building",
+      "sub_type": "commercial",
+      "aliases": ["Turun-Sanomat", "Turun Sanomat Building", "图伦日报印刷厂"],
+      "location": "芬兰图尔库",
+      "description_zh": "阿尔托 1928—1929 年在图尔库建成的《图伦日报》报社与印刷厂，是钢筋混凝土建筑。图录特别称道容纳印刷机的大厅：粗壮的锥形柱与蘑菇形柱头既是钢筋混凝土构造的自然结果，也生动地表现了这种构造。它被用来说明阿尔托在功能主义方法上的日渐成熟，以及在材料处理上的想象力与分寸。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1928—1929 年"},
+        {"field": "地点", "value": "芬兰图尔库"},
+        {"field": "功能", "value": "报社办公与印刷厂"},
+        {"field": "结构", "value": "钢筋混凝土"},
+        {"field": "特征", "value": "印刷机大厅的锥形柱与蘑菇形柱头"}
+      ],
+      "context": "建筑篇在维普里图书馆项目因教会反对而延宕的段落中，插入阿尔托同期在图尔库的建成项目。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出年代、地点、功能、结构，并对印刷机大厅的形式有具体评述"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "年代与功能", "span": "L123", "quote": "In 1928-1929, the newspaper offices and printing plant of the Turun-Sanomat in Turku were constructed from his designs.", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "功能主义方法", "span": "L123", "quote": "In this reinforced concrete building, particularly in the great room housing the printing presses (plate 1), Aalto demonstrated his growing sureness in the functional approach and his vigorous imagination and tact in the use of materials.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "结构表现", "span": "L123", "quote": "The sturdy tapered piers and mushroom capitals are not only the natural forms resulting from reinforced concrete construction, but are also vividly expressive of it.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托设计并建成"},
+        {"predicate": "located_at", "target": "place/turku", "note": "报社与印刷厂位于图尔库"},
+        {"predicate": "instantiates", "target": "culture/funkis", "note": "来源称其体现阿尔托日渐成熟的功能主义方法"}
+      ]
+    },
+    {
+      "slug": "aalto-house-munkkiniemi",
+      "title_zh": "阿尔托自宅（蒙基涅米）",
+      "name_en": "Aalto House, Munkkiniemi",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": ["Aalto House", "Aalto's House", "阿尔托住宅"],
+      "location": "芬兰赫尔辛基蒙基涅米",
+      "description_zh": "阿尔托 1937 年在赫尔辛基郊外蒙基涅米为自己建造的住宅兼工作室，他是该项目的建筑师兼业主。工作翼与起居室以南侧花园的露台和门廊相隔；面向花园的一翼覆垂直木板，令人想起巴黎的芬兰馆，入口一侧则用灰泥。室内墙面以帆布、纤维织物或天然木材覆盖，结构为砖与钢，楼板为钢筋混凝土。图录称这座住宅清新而不拘形式，反映出阿尔托本人的自发性，并指出他的建筑师妻子参与了设计。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1937 年（书末年表记 1936 年）"},
+        {"field": "地点", "value": "赫尔辛基郊外蒙基涅米（Munkkiniemi）"},
+        {"field": "身份", "value": "阿尔托既是建筑师也是业主"},
+        {"field": "材料", "value": "垂直木板、灰泥、帆布、纤维织物、天然木材、砖、钢、钢筋混凝土"},
+        {"field": "合作者", "value": "建筑师妻子参与设计"}
+      ],
+      "context": "建筑篇在芬兰馆之后介绍阿尔托的自宅，作为其个人生活与建筑观念的直接体现。",
+      "controversy": "正文记该宅建于 1937 年，书末年表则记 1936 年。",
+      "admission": {"role": "subject", "reason": "来源以整段介绍其年代、业主身份、空间组织、材料与设计合作"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "年代与地点", "span": "L169", "quote": "In 1937 Aalto built his own house in Munkkiniemi (Munksnäs), just outside Helsingfors (plates 24 and 25).", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "建筑师兼业主", "span": "L169", "quote": "Perhaps not a major work, it has a special interest as a project for which Aalto was both architect and client.", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "设计合作", "span": "L169", "quote": "In its design he was assisted by his architect wife, who has frequently been his collaborator.", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "性格", "span": "L169", "quote": "The fresh informality of the house reflects Aalto's own spontaneity.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "person/alvar-aalto", "note": "来源记为阿尔托设计建造，且本人为业主"},
+        {"predicate": "created_by", "target": "person/aino-aalto", "note": "来源称其建筑师妻子参与设计"}
+      ]
+    },
+    {
+      "slug": "architecture-and-furniture-aalto-1938",
+      "title_zh": "《建筑与家具：阿尔托》（1938 年 MoMA 图录）",
+      "name_en": "Architecture and Furniture: Aalto",
+      "type": "publication",
+      "sub_type": "catalog",
+      "aliases": ["Architecture and Furniture: Aalto", "Aalto 1938 catalog", "阿尔托 1938 年 MoMA 图录"],
+      "location": "美国纽约",
+      "description_zh": "纽约现代艺术博物馆 1938 年配合阿尔托建筑与家具展出版的图录。全书分建筑与家具两篇：建筑篇由西蒙·布赖恩斯署名，家具篇由 A. 劳伦斯·科赫署名，前言由建筑与工业艺术策展人约翰·麦克安德鲁署名。图录由纽约 Spiral Press 为博物馆理事会印行三千册，其中 1311 册留给博物馆会员。建筑篇称，这次展览是把这位伟大建筑师正式介绍给美国公众。",
+      "description_en": "",
+      "body": [
+        {"field": "出版年", "value": "1938 年"},
+        {"field": "出版者", "value": "The Museum of Modern Art, New York"},
+        {"field": "印刷", "value": "The Spiral Press, New York"},
+        {"field": "印量", "value": "3000 册，其中 1311 册留给博物馆会员"},
+        {"field": "署名", "value": "前言：John McAndrew（建筑与工业艺术策展人）；建筑篇：Simon Breines；家具篇：A. Lawrence Kocher"}
+      ],
+      "context": "该图录即本来源全文，卷首为展览信息与前言，正文分建筑、家具两篇，卷末附阿尔托年表与版权说明。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源本身即该图录，卷首、署名与版权页提供书目事实与编者结构"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "书名", "span": "L1", "quote": "Architecture and furniture: Aalto", "scope": "bibliographic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "印量与印制", "span": "L489", "quote": "Three thousand copies of this catalog have been printed for the Trustees of the Museum of Modern Art at The Spiral Press, New York. Of these, 1311 copies have been reserved for members of the Museum.", "scope": "bibliographic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "前言署名", "span": "L106-L107", "quote": "JOHN McANDREW\nCurator of Architecture and Industrial Art", "scope": "bibliographic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "建筑篇署名", "span": "L173", "quote": "SIMON BREINES", "scope": "bibliographic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "家具篇署名", "span": "L267", "quote": "## A. LAWRENCE KOCHER", "scope": "bibliographic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "展览定位", "span": "L111", "quote": "As it is, the present exhibition of Aalto's work represents the formal introduction of this great architect to the American public.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "published_by", "target": "institution/museum-of-modern-art", "note": "图录由纽约现代艺术博物馆为其阿尔托展出版"},
+        {"predicate": "has_subject", "target": "person/alvar-aalto", "note": "图录以阿尔托的建筑与家具为主题"},
+        {"predicate": "located_at", "target": "place/new-york", "note": "图录在纽约出版印行"}
+      ]
+    },
+    {
+      "slug": "plywood",
+      "title_zh": "胶合板（plywood）",
+      "name_en": "Plywood",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["plywood", "胶合板", "层压胶合板"],
+      "location": "",
+      "description_zh": "图录家具篇所定义的胶合板：把旧材料作结构性改造，由多层木单板以现代合成胶粘合而成，强度来自层间胶合。中间层木纤维与两外层成直角交错；这种交错层压使它可经加热或蒸汽加压弯成曲面，且热湿变化引起的胀缩可忽略，正常条件下不裂不翘。阿尔托椅子的连续靠背与座面所用胶合板可薄至四分之一英寸。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "以现代合成胶粘合多层木单板的结构性材料"},
+        {"field": "结构", "value": "中间层纤维与两外层成直角交错，可叠至四层以上"},
+        {"field": "成形", "value": "经加热或蒸汽以拉伸与压缩弯成曲面"},
+        {"field": "椅用厚度", "value": "连续靠背与座面可薄至四分之一英寸"},
+        {"field": "稳定性", "value": "交错层压使热湿胀缩可忽略，正常条件下不裂不翘"}
+      ],
+      "context": "家具篇在说明阿尔托椅子如何以机器生产获得低价与良好设计时，插入对胶合板材料本身的解说。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以连续数段给出胶合板的定义、层构、弯曲性能与稳定性"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "定义", "span": "L211", "quote": "Plywood is simply a structural reformation of an old material. It consists of layers of wood veneers dependent for their strength on being bound together with modern synthetic cements.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "层构", "span": "L213", "quote": "The fibres in the middle layer of a “three-ply” sample run at right angles to the fibres of the two outer layers.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "弯曲成形", "span": "L215", "quote": "The formation of plywood in layers permits it to be bent into curved shapes by stretching and compression under heat or steam.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "稳定性", "span": "L215", "quote": "Because of the cross-grained lamination, expansion and contraction under changes of heat or humidity become negligible.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "finnish-birch",
+      "title_zh": "芬兰桦木（Finnish birch）",
+      "name_en": "Finnish birch",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["Finnish birch", "birch", "芬兰桦木", "桦木"],
+      "location": "芬兰",
+      "description_zh": "阿尔托最常用的胶合板用材，产自森林覆盖的芬兰。图录称它兼具突出的坚实与硬质表面，又有不寻常的柔韧性，节疤少、胶合力强；芬兰桦木呈淡黄色，偶有类似波纹缎的纹理。图录并说桦木被称为通用胶合板的理想用材。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "森林覆盖的芬兰"},
+        {"field": "性状", "value": "坚实、表面硬、柔韧，节疤少、胶合力强"},
+        {"field": "颜色", "value": "淡黄色，偶有波纹缎状纹理"},
+        {"field": "评价", "value": "被称为通用胶合板的理想用材"}
+      ],
+      "context": "家具篇在定义胶合板之后，说明阿尔托最常用桦木，并列举其材料特性。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段描述芬兰桦木的产地、物理性状、颜色与用途评价"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "产地与用途", "span": "L217", "quote": "The plywood most generally employed by Aalto is birch, a product of heavily forested Finland.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "物理性状", "span": "L217", "quote": "This wood has outstanding qualities of firmness and hard surface combined with unusual pliability.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "加工性状", "span": "L217", "quote": "It has few knots and immense gluing strength.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "颜色", "span": "L217", "quote": "The color of Finnish birch is a pale yellowish shade with occasional markings like watered satin.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "评价", "span": "L217", "quote": "Birch has been called the ideal plywood for general purposes.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "expressive-functionalism",
+      "title_zh": "表现性功能主义（expressive functionalism）",
+      "name_en": "Expressive functionalism",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["expressive functionalism", "表现性功能主义", "审美表现的功能主义"],
+      "location": "",
+      "description_zh": "图录用来概括阿尔托建筑观念的主张：严格的功能主义良心与新鲜的、个人的感受力并不冲突，而应彼此调和。作者强调，阿尔托不是固守理论的功能主义者，他认为完全理性的建筑也必须是审美上富于表现的；这种美学不与功能要求对立，而是功能活的组成部分。同样的说法也用于概括其建筑信条——建筑必须满足使用者的需要。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "功能理性与审美表现在同一建筑中统一"},
+        {"field": "对功能主义的态度", "value": "反对固守理论，主张完全理性的建筑也必须富于审美表现"},
+        {"field": "美学与功能", "value": "美学不是功能的对立面，而是功能的活的组成部分"},
+        {"field": "使用者", "value": "建筑须满足其使用者的需要"}
+      ],
+      "context": "建筑篇在总结拜米欧疗养院与维普里图书馆时反复提出这一判断，并以芬兰馆作为又一例证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源在多处集中陈述阿尔托的功能主义与审美表现相统一的观念"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "功能主义良心与个人感受", "span": "L55", "quote": "Aalto's designs are the result of the complete reconciliation of a relentless functionalist's conscience with a fresh and personal sensibility.", "scope": "interpretive_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "审美表现", "span": "L141", "quote": "Aalto is no relentless theory-bound functionalist; he feels that a completely rational architecture must be esthetically expressive. His esthetic is not at variance with the demands of function but is, rather, a living part of it.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "建筑信条", "span": "L133", "quote": "Aalto's architectural credo stresses the necessity of satisfying the requirements of the people for whom any structure is built.", "scope": "source_claim"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "综合判断", "span": "L145", "quote": "Here in one great design are found the discipline of a true functionalist, the imaginative expression of a vivid and original artist and the integration of both qualities with contemporary industrialized building technique.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/alvar-aalto", "note": "来源将其表述为阿尔托本人的建筑信条"},
+        {"predicate": "exemplified_by", "target": "building/paimio-sanatorium", "note": "疗养院被用来展示功能需求与审美表现的统一"},
+        {"predicate": "exemplified_by", "target": "building/viipuri-municipal-library", "note": "图书馆被称为功能主义者纪律与艺术家想象的综合"},
+        {"predicate": "exemplified_by", "target": "building/finnish-pavilion-paris-1937", "note": "芬兰馆以木构回应急需同时追求个人化表达"}
+      ]
+    },
+    {
+      "slug": "turku",
+      "title_zh": "图尔库（Turku）",
+      "name_en": "Turku",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["Turku", "Åbo", "Abo", "图尔库"],
+      "location": "芬兰",
+      "description_zh": "芬兰的波罗的海港口城市。图录称，战后芬兰建筑活动高涨时，来自西欧的新建筑理念“自然首先”在图尔库扎根；一小群年轻建筑师因接触国际现代建筑会议（CIAM）而开始把新学说引入芬兰，阿尔托与埃里克·布吕格曼走在最前列。图录也记下图尔库小组遇到的阻力：不仅要克服公众的传统偏见，还要面对其他建筑师、尤其是竞赛评委的偏见。",
+      "description_en": "",
+      "body": [
+        {"field": "国家", "value": "芬兰"},
+        {"field": "性质", "value": "波罗的海港口城市"},
+        {"field": "现代建筑地位", "value": "战后西欧新建筑理念在芬兰最早扎根之地"},
+        {"field": "关键人物", "value": "阿尔瓦·阿尔托、埃里克·布吕格曼等年轻建筑师"}
+      ],
+      "context": "建筑篇叙述芬兰现代建筑的兴起时，以图尔库作为新理念传入的起点，随后才转到赫尔辛基与具体项目。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两段说明图尔库在芬兰现代建筑传播中的角色及其小组所受阻力"},
+      "claims": [
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "传播背景", "span": "L115", "quote": "The great surge of building activity in Finland following the War brought with it new architectural ideas and forms from western Europe.", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "CIAM 与先锋", "span": "L115", "quote": "Here, a small group of young architects, stimulated by contact with the Congrès Internationale d'Architecture Moderne (CIAM), began the struggle to introduce the new doctrines to Finland. In the forefront were Alvar Aalto, Erik Bryggman and others.", "scope": "basic_fact"},
+        {"source_id": "moma-aalto-architecture-and-furniture", "field": "阻力", "span": "L117", "quote": "Many obstacles beset the progress of the Turku group. They had to overcome the traditional prejudices not only of the public but also of other architects, particularly those who served on competition juries.", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# 证据：circulating-exhibition-design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-circulating-exhibition-design-001 | units/procedure/circulating-exhibition-design | 数量与运输限制 | moma-useful-objects-under-ten-dollars | L27 | Other limitations were imposed by the organization of the travelling exhibition. Only a little more than a hundred objects could be accommodated. Tables had to be designed which could be easily dismantled and reassembled in other exhibition spaces. All material had to be as light as possible in order to save transportation costs. | source_claim | book_moma-useful-objects-under-ten-dollars | — |
+| evd-circulating-exhibition-design-002 | units/procedure/circulating-exhibition-design | 独立式展具 | moma-useful-objects-under-ten-dollars | L27 | It was discovered through the previous exhibition that few exhibitors could fasten material to walls and therefore freestanding shelves or tables had to be constructed for the tour. | source_claim | book_moma-useful-objects-under-ten-dollars | — |
+| evd-circulating-exhibition-design-003 | units/procedure/circulating-exhibition-design | 展后调整 | moma-useful-objects-under-ten-dollars | L27 | Certain minor changes will be made after the Museum showing to facilitate installation in other exhibitors' galleries but the exhibition will remain substantially the same. | basic_fact | book_moma-useful-objects-under-ten-dollars | — |

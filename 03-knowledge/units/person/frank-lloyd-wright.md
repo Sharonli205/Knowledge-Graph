@@ -58,6 +58,7 @@ location: ""
 - `created_by`（入）：[西塔里埃森（Taliesin West）](../building/taliesin-west.md)。赖特设计，并由其学徒参与建造
 - `created_by`（入）：[约翰逊制蜡公司研究塔（Johnson Wax Research Tower）](../building/johnson-wax-research-tower.md)。图录列为赖特为约翰逊制蜡公司设计的研究实验塔
 - `created_by`（入）：[V. C. 莫里斯商店（V. C. Morris Store）](../building/vc-morris-store.md)。来源称该商店为赖特设计
+- `created_by`（入）：[所罗门·R·古根海姆博物馆（Solomon R. Guggenheim Museum）](../building/solomon-r-guggenheim-museum.md)。赖特设计纽约古根海姆博物馆
 
 **与work**
 - `created_by`（入）：[约翰逊石蜡公司办公大楼室内](../work/johnson-wax-headquarters-interior.md)。赖特为约翰逊石蜡公司设计办公空间与家具
@@ -75,6 +76,7 @@ location: ""
 **与concept**
 - `proposed_by`（入）：[有机建筑](../concept/organic-architecture.md)。观念由赖特在 1910 年导论中提出
 - `influenced_by`（入）：[机械的统制](../concept/control-of-the-machine.md)。赖特的机械乐观论为阿什比提供理论支撑
+- `proposed_by`（入）：[螺旋平面博物馆（Spiral Plan Museum）](../concept/spiral-plan-museum.md)。赖特采用圆形螺旋平面使运动获得形式表达
 
 **与culture**
 - `influenced`（入）：[日本传统建筑](../culture/japanese-traditional-architecture.md)。来源称赖特在1900年前已将日本对自然材料之美与水平大屋顶的尊重作为其作品的根本

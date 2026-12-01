@@ -1,0 +1,9 @@
+# 证据：maison-du-peuple
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-maison-du-peuple-001 | units/building/maison-du-peuple | 建筑史地位 | moma-art-nouveau | L1419 | the largest and the most prominent architectural monument of Art Nouveau is Horta's Maison du Peuple of 1897-99 in Brussels. | source_claim | book_moma-art-nouveau | — |
+| evd-maison-du-peuple-002 | units/building/maison-du-peuple | 功能 | moma-art-nouveau | L1419 | Although not perfectly maintained, this still serves its multiple purposes as the headquarters of the Belgian Socialist Party. | basic_fact | book_moma-art-nouveau | — |
+| evd-maison-du-peuple-003 | units/building/maison-du-peuple | 礼堂结构 | moma-art-nouveau | L1452 | the auditorium (opposite) inside is more successful than the exterior. There the slanting supports, carrying the side galleries at half their height, bend gracefully across the top in curves that are even more structurally expressive and boldly decorative than the metal elements in the Tassel stair-hall. | source_claim | book_moma-art-nouveau | — |
+| evd-maison-du-peuple-004 | units/building/maison-du-peuple | 空间围合 | moma-art-nouveau | L1452 | The actual enclosure of space is handled very simply with what is, in effect, the “curtain-wall,” destined to become such an architectural commonplace sixty years later. | source_claim | book_moma-art-nouveau | — |
+| evd-maison-du-peuple-005 | units/building/maison-du-peuple | 外立面 | moma-art-nouveau | L1454 | If the whole façade is a continuous undulant curve in plan, few curves interrupt the matter-of-fact structural pattern of metal stanchions and girders or the narrow but solid stone-and-brick piers that mark the major subdivisions of the façade. | source_claim | book_moma-art-nouveau | — |

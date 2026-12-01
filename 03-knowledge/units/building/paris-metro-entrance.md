@@ -50,3 +50,6 @@ location: ""
 
 **与person**
 - `created_by`（出）：[赫克托·吉玛德](../person/hector-guimard.md)。吉玛德为地铁公司设计入口
+
+**与concept**
+- `exemplified_by`（入）：[新艺术运动建筑论](../concept/art-nouveau-architecture.md)。Guimard 的 Métro 入口被视为法国新艺术运动建筑代表

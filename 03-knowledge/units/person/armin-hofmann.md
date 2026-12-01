@@ -44,3 +44,13 @@ location: "瑞士"
 ## 关系
 
 （暂无已放行关系。）
+
+**与event**
+- `has_subject`（入）：[“Armin Hofmann Posters”展览（MoMA，1981）](../event/armin-hofmann-posters-exhibition-1981.md)。展览以 Hofmann 的海报为对象
+
+**与institution**
+- `has_member`（入）：[巴塞尔设计学校（Basel School of Design）](../institution/basel-school-of-design.md)。1947年起在该校任教，并长期留任
+- `has_member`（入）：[耶鲁大学（Yale University）](../institution/yale-university.md)。1956年受邀讲学，此后长期任教
+
+**与work**
+- `created_by`（入）：[《Armin Hofmann, Posters》海报（1981）](../work/armin-hofmann-posters-poster-1981.md)。Hofmann 设计，并为本次展览在瑞士印制

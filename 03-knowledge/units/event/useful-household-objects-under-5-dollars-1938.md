@@ -54,4 +54,5 @@ location: "New York"
 
 **与event**
 - `predecessor_of`（出）：[“战时实用物品展”（1942）（Useful Objects in Wartime）](../event/useful-objects-in-wartime-1942.md)。1938年首展开启年度系列，1942年第五届年度展在其后举办
+- `successor_of`（入）：[“十美元以下实用物品”展（1939）](../event/useful-objects-under-ten-dollars-1939.md)。本展是1938年五美元以下实用家庭物品展之后的第二届同类巡回展
 

@@ -1,0 +1,9 @@
+# 证据：john-mcandrew
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-john-mcandrew-001 | units/person/john-mcandrew | 署名与职务 | moma-useful-objects-under-ten-dollars | L60-61 | JOHN MCANDREW Curator of Architecture | basic_fact | book_moma-useful-objects-under-ten-dollars | — |
+| evd-john-mcandrew-002 | units/person/john-mcandrew | 评选立场 | moma-useful-objects-under-ten-dollars | L46 | Our "Useful Objects Under \$10" are not examples of "fine" art, and, in consequence, cannot be appraised in aesthetic terms only. In selecting examples of industrial design for exhibition, we have kept the following criteria in mind: | source_claim | book_moma-useful-objects-under-ten-dollars | — |
+| evd-john-mcandrew-003 | units/person/john-mcandrew | 标准一：用途 | moma-useful-objects-under-ten-dollars | L48 | 1. Suitability to purpose. The object must work well for whatever purpose it was primarily made. Form must follow function. | source_claim | book_moma-useful-objects-under-ten-dollars | — |
+| evd-john-mcandrew-004 | units/person/john-mcandrew | 三项标准不足 | moma-useful-objects-under-ten-dollars | L54 | These three standards are, perhaps, not enough. Any good machine could obtain high rating under such criteria alone. But a well-designed object of industrial art must have something more. After an object has been gauged in the first three standards there remains: | source_claim | book_moma-useful-objects-under-ten-dollars | — |
+| evd-john-mcandrew-005 | units/person/john-mcandrew | 标准四：审美品质 | moma-useful-objects-under-ten-dollars | L56 | 4. Aesthetic quality. This cannot be calculated objectively, as can the others. But because it is intangible it is none the less real. | source_claim | book_moma-useful-objects-under-ten-dollars | — |

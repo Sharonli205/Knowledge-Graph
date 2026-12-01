@@ -1,0 +1,9 @@
+# 证据：neue-nationalgalerie-berlin
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-neue-nationalgalerie-berlin-001 | units/building/neue-nationalgalerie-berlin | 设计原则 | moma-architecture-of-museums | L75 | Mies van der Rohe's museum projects illustrate the consistent application of his architectural principles to exhibition design; paintings as well as sculpture are used as if they were walls and columns defining an open space. | source_claim | book_moma-architecture-of-museums | — |
+| evd-neue-nationalgalerie-berlin-002 | units/building/neue-nationalgalerie-berlin | 方案谱系 | moma-architecture-of-museums | L75 | This concept requires the large uninterrupted space which appears first in his 1942 project, the Museum for a Small City, then in Cullinan Hall built in 1958 in Houston, and finally the recently completed New National Gallery in Berlin. | basic_fact | book_moma-architecture-of-museums | — |
+| evd-neue-nationalgalerie-berlin-003 | units/building/neue-nationalgalerie-berlin | 评价 | moma-architecture-of-museums | L88 | A classically Miesian solution, this large clear-span hall on a podium is one of the most beautiful of Mies' executed projects. | source_claim | book_moma-architecture-of-museums | — |
+| evd-neue-nationalgalerie-berlin-004 | units/building/neue-nationalgalerie-berlin | 结构与尺寸 | moma-architecture-of-museums | L88 | The 196-foot-square steel roof is carried on eight cruciform columns outside the glass walls giving maximum flexibility to the 28-foot-high interior. | basic_fact | book_moma-architecture-of-museums | — |
+| evd-neue-nationalgalerie-berlin-005 | units/building/neue-nationalgalerie-berlin | 名称、地点与建成年代 | moma-architecture-of-museums | L79-81 | New National Gallery Berlin, Germany. 1968 Ludwig Mies van der Rohe | basic_fact | book_moma-architecture-of-museums | — |

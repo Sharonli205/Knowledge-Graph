@@ -63,6 +63,7 @@ location: "纽约"
 - `proposed_by`（入）：[「客户成为赞助人」：企业与政府的现代建筑赞助](../concept/corporate-patronage-of-modern-architecture.md)。命题由MoMA 1957年展览图录导言提出
 - `proposed_by`（入）：[建筑展览作为公共教育（Architecture Exhibition as Public Education）](../concept/architecture-exhibition-as-public-education.md)。册中把举办全面现代建筑展表述为博物馆的长期需要
 - `proposed_by`（入）：[实用物品评选标准](../concept/useful-objects-selection-criteria.md)。年度展最初采用并保持不变
+- `proposed_by`（入）：[新材料在实用物品中的应用（1939）](../concept/new-materials-in-useful-objects-1939.md)。博物馆在1939年展览中明确尝试纳入新材料制品
 
 **与culture**
 - `instantiates`（出）：[国际主义风格](../culture/international-style.md)。现代艺术博物馆1932年举办“国际主义风格展”
@@ -77,6 +78,8 @@ location: "纽约"
 - `member_of`（入）：[爱丽丝·M. 卡森](../person/alice-m-carson.md)。任工业设计部代理主任
 - `member_of`（入）：[小埃德加·考夫曼（Edgar Kaufmann, Jr.）](../person/edgar-kaufmann-jr.md)。以 Director, Good Design 署名于 MoMA 出版的展览图录
 - `member_of`（入）：[特伦斯·赖利（Terence Riley）](../person/terence-riley.md)。图册署其为 MoMA 建筑与设计部首席策展人
+- `member_of`（入）：[埃洛迪·库尔特](../person/elodie-courter.md)。任现代艺术博物馆巡回展览主任
+- `member_of`（入）：[约翰·麦克安德鲁](../person/john-mcandrew.md)。任建筑策展人
 
 **与place**
 - `located_at`（出）：[纽约](../place/new-york.md)。现代艺术博物馆位于纽约
@@ -99,6 +102,9 @@ location: "纽约"
 - `published_by`（入）：[《集合艺术》图录（1961）](../publication/the-art-of-assemblage-catalog.md)。扉页与版权页均署 The Museum of Modern Art, New York
 - `published_by`（入）：[《Objects 1900 and Today》展览图录（1933）](../publication/objects-1900-and-today-catalog.md)。图录由现代艺术博物馆出版
 - `published_by`（入）：[《印度织物与纹样》（Textiles and Ornaments of India，1956）](../publication/textiles-and-ornaments-of-india-1956.md)。由 MoMA 信托人出版
+- `published_by`（入）：[《建筑与家具：阿尔托》（1938 年 MoMA 图录）](../publication/architecture-and-furniture-aalto-1938.md)。图录由纽约现代艺术博物馆为其阿尔托展出版
+- `published_by`（入）：[《新艺术运动：世纪之交的艺术与设计》](../publication/art-nouveau-1960-catalogue.md)。由现代艺术博物馆出版，Doubleday 发行
+- `published_by`（入）：[《工业设计新标准》](../publication/new-standards-for-industrial-design.md)。刊于现代艺术博物馆1939年展览图录
 
 **与institution**
 - `part_of`（入）：[现代艺术博物馆建筑与设计部](../institution/moma-department-of-architecture-and-design.md)。为现代艺术博物馆下属部门
@@ -111,3 +117,9 @@ location: "纽约"
 
 **与work**
 - `part_of`（入）：[《壁挂 III》（Wall Hanging III）](../work/wall-hanging-iii.md)。著录注明为纽约现代艺术博物馆藏品
+
+**与building**
+- `part_of`（入）：[坂茂纸拱（Paper Arch）](../building/shigeru-ban-paper-arch.md)。置于MoMA雕塑花园的展陈项目
+
+**与procedure**
+- `proposed_by`（入）：[巡回展陈设计](../procedure/circulating-exhibition-design.md)。博物馆为1939年巡回展制定并实施

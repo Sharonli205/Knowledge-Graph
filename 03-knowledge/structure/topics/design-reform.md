@@ -303,6 +303,19 @@
 - [如画作为寄生的崇高（Picturesque as Parasitical Sublimity）](../../units/concept/picturesque-as-parasitical-sublimity.md) — 证据（19 世纪装饰/设计改革）
 - [威尼斯总督府（Doge's Palace, Venice）](../../units/building/doges-palace.md) — 证据（19 世纪装饰/设计改革）
 
+- [新艺术运动展（MoMA，1960）（Art Nouveau Exhibition, Museum of Modern Art, 1960）](../../units/event/art-nouveau-exhibition-1960.md) — 证据（新艺术运动）
+- [《新艺术运动：世纪之交的艺术与设计》（Art Nouveau: Art and Design at the Turn of the Century）](../../units/publication/art-nouveau-1960-catalogue.md) — 证据（新艺术运动）
+- [莫里斯·德尼（Maurice Denis）](../../units/person/maurice-denis.md) — 证据（新艺术运动）
+- [纳比派（The Nabis）](../../units/culture/nabis.md) — 证据（新艺术运动）
+- [洛伊·富勒（Loie Fuller）](../../units/person/loie-fuller.md) — 证据（新艺术运动）
+- [恩斯特·海克尔（Ernst Haeckel）](../../units/person/ernst-haeckel.md) — 证据（新艺术运动）
+- [《自然的艺术形式》（Kunstformen der Natur）](../../units/publication/kunstformen-der-natur.md) — 证据（新艺术运动）
+- [埃尔维拉工作室（Atelier Elvira）](../../units/building/atelier-elvira.md) — 证据（新艺术运动）
+- [索尔维公馆（Hôtel Solvay）](../../units/building/hotel-solvay.md) — 证据（新艺术运动）
+- [人民之家（Maison du Peuple）](../../units/building/maison-du-peuple.md) — 证据（新艺术运动）
+- [埃米尔·贝尔纳（Émile Bernard）](../../units/person/emile-bernard.md) — 证据（新艺术运动）
+- [新艺术运动建筑论（Art Nouveau Architecture: A Brief Episode）](../../units/concept/art-nouveau-architecture.md) — 证据（新艺术运动）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

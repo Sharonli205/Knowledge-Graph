@@ -47,6 +47,7 @@ location: ""
 - `has_subject`（入）：[“五美元以下实用家庭物品”展（1938）](../event/useful-household-objects-under-5-dollars-1938.md)。首展以普通消费者可负担的好设计为宗旨，开启年度实用物品展
 - `has_subject`（入）：[1950年“好设计”家居展（Good Design）](../event/good-design-exhibition-1950.md)。展览以“好设计”为题并以其为选件宗旨
 - `has_subject`（入）：[“好设计”芝加哥商品市场展（1950）](../event/good-design-merchandise-mart-1950.md)。展览以 Good Design 为名与选件宗旨
+- `has_subject`（入）：[“十美元以下实用物品”展（1939）](../event/useful-objects-under-ten-dollars-1939.md)。以十美元以下、设计良好的实用物品为选件对象
 
 **与institution**
 - `instantiates`（入）：[工业设计委员会](../institution/council-of-industrial-design.md)。来源称该机构以推广“良好设计”、提升国内趣味为核心任务
@@ -56,3 +57,4 @@ location: ""
 
 **与concept**
 - `influenced_by`（入）：[实用物品评选标准](../concept/useful-objects-selection-criteria.md)。标准把好设计落实为可操作的选件准则
+- `part_of`（入）：[直率的工业设计与诚实的手工艺](../concept/straightforward-industrial-design-and-honest-handicraft.md)。把好设计具体表述为直率工业设计与诚实手工艺

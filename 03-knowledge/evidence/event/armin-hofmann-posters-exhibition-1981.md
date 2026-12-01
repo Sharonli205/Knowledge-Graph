@@ -1,0 +1,8 @@
+# 证据：armin-hofmann-posters-exhibition-1981
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-armin-hofmann-posters-exhibition-1981-001 | units/event/armin-hofmann-posters-exhibition-1981 | 展期与地点 | moma-armin-hofmann-posters | L1 | Armin Hofmann posters : [exhibition] Sept. 10-Oct. 25, 1981, The Museum of Modern Art, New York | basic_fact | book_moma-armin-hofmann-posters | — |
+| evd-armin-hofmann-posters-exhibition-1981-002 | units/event/armin-hofmann-posters-exhibition-1981 | 策展人 | moma-armin-hofmann-posters | L101 | Posters by Armin Hofmann was organized by J. Stewart Johnson, Curator of Design, The Museu of Modern Art, New York, with the assistance of Kathy Kurland McCoy and Bobert Coates | basic_fact | book_moma-armin-hofmann-posters | — |
+| evd-armin-hofmann-posters-exhibition-1981-003 | units/event/armin-hofmann-posters-exhibition-1981 | 展品年代跨度 | moma-armin-hofmann-posters | L39 | The posters in this exhibition span a period of just over 30 years, from one of the artist's earliest designs, Kreis 48 (1950), to his most recent, Armin Hofmann, Posters (1981), spe cially designed and printed in Switzerland for this show. | basic_fact | book_moma-armin-hofmann-posters | — |
+| evd-armin-hofmann-posters-exhibition-1981-004 | units/event/armin-hofmann-posters-exhibition-1981 | 展品归属 | moma-armin-hofmann-posters | L51 | The posters marked MoMA are in the of the collection of The Museum of Modern Art; Exhibition all others are on loan from the artist. | basic_fact | book_moma-armin-hofmann-posters | — |

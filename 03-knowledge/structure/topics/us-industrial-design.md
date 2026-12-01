@@ -206,6 +206,15 @@
 - [德·弗尔设计的哈维兰瓷器（Haviland China）（Haviland China designed by Georges de Feure）](../../units/work/haviland-china-by-georges-de-feure.md) — 证据（MoMA 实用物品/好设计）
 - [马格纳莱特半透明玻璃（Magnalite）](../../units/work/magnalite-translucent-glass.md) — 证据（MoMA 实用物品/好设计）
 
+- [“十美元以下实用物品”展（1939）（Useful Objects Under Ten Dollars）](../../units/event/useful-objects-under-ten-dollars-1939.md) — 证据（十美元以下实用物品）
+- [埃洛迪·库尔特（Elodie Courter）](../../units/person/elodie-courter.md) — 证据（十美元以下实用物品）
+- [约翰·麦克安德鲁（John McAndrew）](../../units/person/john-mcandrew.md) — 证据（十美元以下实用物品）
+- [《工业设计新标准》（New Standards for Industrial Design）](../../units/publication/new-standards-for-industrial-design.md) — 证据（十美元以下实用物品）
+- [新材料在实用物品中的应用（1939）（New Materials in Useful Objects (1939)）](../../units/concept/new-materials-in-useful-objects-1939.md) — 证据（十美元以下实用物品）
+- [直率的工业设计与诚实的手工艺（Straightforward Industrial Design and Honest Handicraft）](../../units/concept/straightforward-industrial-design-and-honest-handicraft.md) — 证据（十美元以下实用物品）
+- [巡回展陈设计（Circulating Exhibition Design）](../../units/procedure/circulating-exhibition-design.md) — 证据（十美元以下实用物品）
+- [“Oceana”榛木餐具系列](../../units/work/oceana.md) — 证据（十美元以下实用物品）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

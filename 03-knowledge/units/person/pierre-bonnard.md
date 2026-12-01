@@ -49,3 +49,6 @@ links: []
 - `influenced`（出）：[亨利·德·图拉索·劳特累克（henri-de-toulouse-lautrec）](../person/henri-de-toulouse-lautrec.md)。《法国香槟》使洛特雷克注意到博纳尔，其后洛特雷克转向海报设计
 - `influenced_by`（出）：[朱尔斯·谢雷特（jules-cheret）](../person/jules-cheret.md)。早期海报的轮廓、色彩与字体受谢雷特启发
 
+**与culture**
+- `has_member`（入）：[纳比派](../culture/nabis.md)。Bonnard 为纳比派成员，绰号“Nabi Japonard”
+

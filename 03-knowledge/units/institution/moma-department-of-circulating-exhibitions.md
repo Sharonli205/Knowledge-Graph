@@ -54,3 +54,9 @@ location: "New York"
 **与institution**
 - `part_of`（出）：[现代艺术博物馆（MoMA）（museum-of-modern-art）](../institution/museum-of-modern-art.md)。现代艺术博物馆下属部门
 
+**与person**
+- `leader_of`（入）：[埃洛迪·库尔特](../person/elodie-courter.md)。以主任身份主管巡回展览工作
+
+**与procedure**
+- `procedure_used_by`（入）：[巡回展陈设计](../procedure/circulating-exhibition-design.md)。该部门组织巡回展时采用此展陈方法
+

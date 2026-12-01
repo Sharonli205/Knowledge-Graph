@@ -47,3 +47,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[魏立艾洛书架](../work/veliero.md)。魏立艾洛书架由阿比尼设计
+
+**与procedure**
+- `procedure_used_by`（入）：[博物馆改造（Museum Renovation）](../procedure/museum-renovation.md)。阿尔比尼以改造建筑、重组藏品著称

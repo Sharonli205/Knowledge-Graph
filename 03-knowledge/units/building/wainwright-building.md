@@ -46,6 +46,7 @@ location: "St Louis, United States"
 
 **与person**
 - `created_by`（出）：[路易斯·沙利文](../person/louis-sullivan.md)。沙利文设计
+- `creator_of`（入）：[丹克马尔·阿德勒](../person/dankmar-adler.md)。美学年表把温赖特大厦列为 Adler & Sullivan 作品
 
 **与concept**
 - `instantiates`（出）：[标准化（standardization）](../concept/standardization.md)。以钢网格的重复单元统一立面开间

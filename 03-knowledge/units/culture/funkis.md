@@ -54,3 +54,6 @@ location: "瑞典"
 - `instantiates`（入）：[Eva椅](../work/eva-chair.md)。Eva椅体现功能主义对舒适与批量生产的追求
 - `instantiates`（入）：[拜米欧41号扶手椅](../work/paimio-chair-41.md)。拜米欧椅体现功能主义家具的有机形式
 - `instantiates`（入）：[PH灯具](../work/ph-lamp.md)。PH灯以工业美学实现社会照明
+
+**与building**
+- `instantiates`（入）：[图伦日报大楼（图尔库）](../building/turun-sanomat-building.md)。来源称其体现阿尔托日渐成熟的功能主义方法

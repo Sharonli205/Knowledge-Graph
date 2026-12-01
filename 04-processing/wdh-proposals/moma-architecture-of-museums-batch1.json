@@ -1,0 +1,670 @@
+{
+  "batch": "moma-architecture-of-museums-batch1",
+  "source_ids": [
+    "moma-architecture-of-museums"
+  ],
+  "items": [
+    {
+      "slug": "architecture-of-museums-exhibition",
+      "title_zh": "“博物馆建筑”展览（Architecture of Museums）",
+      "name_en": "Architecture of Museums",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Architecture of Museums",
+        "Architecture of museums exhibition",
+        "博物馆建筑展",
+        "博物馆建筑（1968年MoMA展）"
+      ],
+      "location": "美国纽约",
+      "description_zh": "1968年9月24日至11月11日在纽约现代艺术博物馆举办的博物馆建筑展，汇集从布雷1783年方案到1960年代新馆的博物馆设计。展览导言以马尔罗的“想象博物馆”为参照，把博物馆视为启蒙时代少数被普遍接受的发明之一；展览本身则考察circulation、采光与展陈装置等功能问题。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "展期",
+          "value": "1968年9月24日–11月11日"
+        },
+        {
+          "field": "地点",
+          "value": "纽约现代艺术博物馆"
+        },
+        {
+          "field": "主题",
+          "value": "博物馆建筑：circulation、采光、展陈装置"
+        },
+        {
+          "field": "理论参照",
+          "value": "安德烈·马尔罗的“想象博物馆”"
+        }
+      ],
+      "context": "该条目即本来源所记录/图录对应的展览本身；导言把两百年来的博物馆设计称为建筑师头脑中的“想象博物馆”之建筑对应物。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源为1968年MoMA博物馆建筑展的图录/展览记录，对展期、地点与展览论题有连续实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L1",
+          "quote": "Architecture of museums : [exhibition], Museum of Modern Art, New York, September 24-November 11, 1968",
+          "field": "展期与地点",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L43",
+          "quote": "This exhibition considers such functional aspects of museum design as circulation, lighting, and installation in solutions which contribute to the broader concept of the museum.",
+          "field": "展览主旨",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L33",
+          "quote": "The “musée imaginaire” assembled by André Malraux from mankind’s universal reservoir of art has an architectural complement.",
+          "field": "理论参照",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L33",
+          "quote": "A gift to modern democracies, museums have remained, through the vicissitudes of their history, one of the few unanimously accepted inventions of the age of enlightenment.",
+          "field": "展览史观",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/new-york",
+          "note": "1968年9月24日至11月11日在纽约现代艺术博物馆举行"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/museum-storehouse-to-exhibition-hall",
+          "note": "展览导言以博物馆从储藏库转向展厅为论述起点"
+        }
+      ]
+    },
+    {
+      "slug": "museum-storehouse-to-exhibition-hall",
+      "title_zh": "博物馆从储藏库到展厅的转变（Museum from Storehouse to Exhibition Hall）",
+      "name_en": "Museum from Storehouse to Exhibition Hall",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Museum from storehouse to exhibition hall",
+        "从储藏库到展厅",
+        "博物馆的储藏库—展厅转变"
+      ],
+      "location": "",
+      "description_zh": "该论点主张博物馆由“储藏库”变为“展厅”的转变并非始于新建馆舍，而是在既有博物馆内部、由策展人撤下越来越多藏品并引入新陈列技术开始。作者把这一转变追溯到19世纪：藏品随欧洲民族国家一同扩张，到世纪末许多博物馆成为外溢的储藏所，并被未来主义者斥为墓地。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "内涵",
+          "value": "博物馆功能从收藏储藏转向公开展陈"
+        },
+        {
+          "field": "发生场所",
+          "value": "既有博物馆内部"
+        },
+        {
+          "field": "推动者",
+          "value": "策展人与建筑师"
+        },
+        {
+          "field": "历史背景",
+          "value": "19世纪藏品扩张与储藏外溢"
+        }
+      ],
+      "context": "导言在讨论博物馆概念变化时提出：艺术家出身的首任馆长们通过创作改变了视觉习惯，转型首先发生在既有馆内。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对这一转变的场所、推动者与历史背景有连续实质论述，是全文的核心论点之一。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L37",
+          "quote": "The transformation of the museum from storehouse to exhibition hall began within existing museums.",
+          "field": "转变场所",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L37",
+          "quote": "Curators removed from view increasingly larger parts of their collections in order to introduce new installation techniques.",
+          "field": "推动方式",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L35",
+          "quote": "By the end of the century the many museums that had been built had become overflowing repositories, eventually to be denounced by artists like the Futurists as cemeteries.",
+          "field": "历史背景",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L35",
+          "quote": "During the nineteenth century, while the domed halls still symbolized the universal patrimony of art, the accumulation of treasure within became a matter of patriotic pride.",
+          "field": "历史背景",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "spiral-plan-museum",
+      "title_zh": "螺旋平面博物馆（Spiral Plan Museum）",
+      "name_en": "Spiral Plan Museum",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Spiral plan",
+        "Spiral circulation",
+        "螺旋平面",
+        "螺旋式circulation"
+      ],
+      "location": "",
+      "description_zh": "螺旋平面是勒·柯布西耶博物馆设计中反复出现的主题，体现他把展览视为预设观众动线的教学式、叙述式序列。赖特与柯布西耶都重视螺旋circulation本身及其教学作用：柯布西耶把方形螺旋压平成可横向扩展的盒子，赖特的圆形螺旋则把运动赋予形式表达。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "内涵",
+          "value": "以螺旋坡道/平面组织单向、预设动线的展陈序列"
+        },
+        {
+          "field": "提出者",
+          "value": "勒·柯布西耶、弗兰克·劳埃德·赖特"
+        },
+        {
+          "field": "代表方案",
+          "value": "世界博物馆（1929）、古根海姆博物馆（1959）"
+        },
+        {
+          "field": "目的",
+          "value": "教学式、叙述式地展开藏品"
+        }
+      ],
+      "context": "导言在讨论柯布西耶与赖特的博物馆构想时，把螺旋平面与“教学式、叙述式序列”联系起来，随后在图版说明中比较两人的方形与圆形螺旋。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对螺旋平面的提出者、教学目的及两位建筑师的不同处理有连续实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L39",
+          "quote": "In addition to his concern for studio-like lighting, a recurrent theme in Le Corbusier's designs is the spiral plan.",
+          "field": "主题",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L39",
+          "quote": "It reflects his notion of exhibitions as didactic, expository sequences which predetermine the viewer's movement.",
+          "field": "内涵",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L90",
+          "quote": "Frank Lloyd Wright and Le Corbusier were interested in the spiral circulation pattern both for its own sake and for the didactic purposes of an exhibition.",
+          "field": "两位建筑师",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L126",
+          "quote": "Conceived in order to exhibit a collection didactically by unfolding it in a one-directional sequence, the solution called for an entrance to the galleries at the top level.",
+          "field": "代表方案",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/le-corbusier",
+          "note": "柯布西耶的博物馆设计反复采用螺旋平面"
+        },
+        {
+          "predicate": "proposed_by",
+          "target": "person/frank-lloyd-wright",
+          "note": "赖特采用圆形螺旋平面使运动获得形式表达"
+        }
+      ]
+    },
+    {
+      "slug": "invisible-museum",
+      "title_zh": "隐形博物馆（Invisible Museum）",
+      "name_en": "Invisible Museum",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Invisible museum",
+        "Underground museum",
+        "隐形博物馆",
+        "地下博物馆"
+      ],
+      "location": "",
+      "description_zh": "隐形博物馆把建筑埋入地下或置于自身的人工景观之下，是空白墙面立方体方案逻辑上的延伸。作者认为它虽不可见，内部空间组织仍属建筑，因而最接近古代地下宝库；奥克兰博物馆以建筑与景观的真正整合成为少数成功案例。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "内涵",
+          "value": "建筑埋入地下或人工景观之下，弱化外观存在"
+        },
+        {
+          "field": "源起",
+          "value": "空白墙面立方体方案的逻辑延伸"
+        },
+        {
+          "field": "代表案例",
+          "value": "奥克兰博物馆（1968）"
+        },
+        {
+          "field": "评价",
+          "value": "最接近古代地下宝库"
+        }
+      ],
+      "context": "导言在讨论“魔盒”式实心立方体之后，指出其逻辑延伸即埋入地下的隐形博物馆；后文图版说明又以奥克兰博物馆与圣洛伦佐主教座堂宝库为例展开。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对隐形博物馆的定义、源起与代表案例有跨段落的连续陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L39",
+          "quote": "A logical extension of these blank-walled schemes is the invisible museum—a building actually buried underground or under its own artificial landscape as in Kevin Roche's museum in Oakland.",
+          "field": "定义与源起",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L223",
+          "quote": "Site limitations and other conditions often suggest that architecture should minimize its presence; in a few cases this has been accomplished with considerable success.",
+          "field": "动因",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L223",
+          "quote": "Thus invisible, the museum, still architectural in its structuring of interior spaces, is the closest approximation to the ancient subterranean treasure house.",
+          "field": "评价",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "building/oakland-museum",
+          "note": "奥克兰博物馆以建筑与景观的整合成为隐形博物馆的成功案例"
+        }
+      ]
+    },
+    {
+      "slug": "solomon-r-guggenheim-museum",
+      "title_zh": "所罗门·R·古根海姆博物馆（Solomon R. Guggenheim Museum）",
+      "name_en": "Solomon R. Guggenheim Museum",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Guggenheim Museum",
+        "Solomon R. Guggenheim Museum",
+        "古根海姆博物馆",
+        "纽约古根海姆"
+      ],
+      "location": "美国纽约",
+      "description_zh": "赖特1959年在纽约建成的古根海姆博物馆，以连续的螺旋坡道环绕一个大型穹顶大厅，放大了密斯与柯布西耶两人的构想。赖特采用圆形螺旋平面，使参观者的运动获得形式表达；该方案可追溯到1925年的Gordon Strong汽车目标方案。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "建成",
+          "value": "1959"
+        },
+        {
+          "field": "地点",
+          "value": "纽约市"
+        },
+        {
+          "field": "建筑师",
+          "value": "弗兰克·劳埃德·赖特"
+        },
+        {
+          "field": "类型",
+          "value": "螺旋坡道博物馆"
+        },
+        {
+          "field": "前身方案",
+          "value": "Gordon Strong Automobile Objective（1925）"
+        }
+      ],
+      "context": "导言以古根海姆为例说明赖特如何把螺旋构想放大；图版说明进一步解释圆形螺旋平面与其混凝土塑造性。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对古根海姆的建造信息、螺旋坡道方案及其在博物馆类型史上的位置有连续实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L39",
+          "quote": "Frank Lloyd Wright amplified both architects' ideas in his Guggenheim Museum by enclosing a large domed hall in a continuous spiral ramp.",
+          "field": "建筑形式",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L90",
+          "quote": "Wright adopted the circular spiral plan as a way of giving movement formal expression.",
+          "field": "平面意图",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L92",
+          "quote": "In this museum Wright returned to a spiral ramp plan first employed in the Gordon Strong Automobile Objective project of 1925.",
+          "field": "方案谱系",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L92",
+          "quote": "The organic form of the ramps takes advantage of the sculptural qualities of reinforced concrete, and if built at a larger scale the difficulties in displaying paintings on its slanting and curved walls would be eliminated.",
+          "field": "材料与展陈",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L84-86",
+          "quote": "Solomon R. Guggenheim Museum\nNew York City. 1959\nFrank Lloyd Wright",
+          "field": "名称、地点与建成年代",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/frank-lloyd-wright",
+          "note": "赖特设计纽约古根海姆博物馆"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/new-york",
+          "note": "位于纽约市，1959年建成"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/spiral-plan-museum",
+          "note": "以连续螺旋坡道实现圆形螺旋平面"
+        }
+      ]
+    },
+    {
+      "slug": "neue-nationalgalerie-berlin",
+      "title_zh": "柏林新国家美术馆（Neue Nationalgalerie）",
+      "name_en": "New National Gallery",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Neue Nationalgalerie",
+        "New National Gallery",
+        "新国家美术馆",
+        "柏林新国家美术馆"
+      ],
+      "location": "德国柏林",
+      "description_zh": "密斯1968年在柏林建成的国家美术馆，是其在1942年“小城市博物馆”方案与1958年休斯敦Cullinan Hall之后，对无隔断大空间的最终实现。196英尺见方的钢屋盖由玻璃墙外八根十字柱支承，使28英尺高的室内获得最大灵活性；临时展厅与藏于花岗岩基座内的常设展厅、雕塑庭院形成对照。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "建成",
+          "value": "1968"
+        },
+        {
+          "field": "地点",
+          "value": "德国柏林"
+        },
+        {
+          "field": "建筑师",
+          "value": "路德维希·密斯·凡·德·罗"
+        },
+        {
+          "field": "屋盖",
+          "value": "196英尺见方钢屋盖，八根十字柱"
+        },
+        {
+          "field": "室内高度",
+          "value": "28英尺"
+        }
+      ],
+      "context": "导言以密斯的博物馆方案说明其建筑原则在展陈设计中的一贯应用；图版说明称其为“典型密斯式方案”，并给出屋盖与柱网数据。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对柏林新国家美术馆的建成信息、结构尺寸及其在密斯博物馆方案序列中的位置有连续实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L75",
+          "quote": "Mies van der Rohe's museum projects illustrate the consistent application of his architectural principles to exhibition design; paintings as well as sculpture are used as if they were walls and columns defining an open space.",
+          "field": "设计原则",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L75",
+          "quote": "This concept requires the large uninterrupted space which appears first in his 1942 project, the Museum for a Small City, then in Cullinan Hall built in 1958 in Houston, and finally the recently completed New National Gallery in Berlin.",
+          "field": "方案谱系",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L88",
+          "quote": "A classically Miesian solution, this large clear-span hall on a podium is one of the most beautiful of Mies' executed projects.",
+          "field": "评价",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L88",
+          "quote": "The 196-foot-square steel roof is carried on eight cruciform columns outside the glass walls giving maximum flexibility to the 28-foot-high interior.",
+          "field": "结构与尺寸",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L79-81",
+          "quote": "New National Gallery\nBerlin, Germany. 1968\nLudwig Mies van der Rohe",
+          "field": "名称、地点与建成年代",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/mies-van-der-rohe",
+          "note": "密斯设计柏林新国家美术馆"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/berlin",
+          "note": "位于柏林，1968年建成"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "building/museum-for-a-small-city",
+          "note": "来源称无隔断大空间首见于1942年“小城市博物馆”方案，终于新国家美术馆"
+        }
+      ]
+    },
+    {
+      "slug": "oakland-museum",
+      "title_zh": "奥克兰博物馆（Oakland Museum）",
+      "name_en": "Oakland Museum",
+      "type": "building",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Oakland Museum",
+        "奥克兰博物馆",
+        "加州奥克兰博物馆"
+      ],
+      "location": "美国加州奥克兰",
+      "description_zh": "凯文·罗奇与约翰·丁克洛事务所1968年在加州奥克兰建成的地区博物馆，把艺术、文化史与自然科学三组藏品分置三层，一层屋顶成为另一层的露台。建筑以庭院、广场与阶梯的大量绿化形成“悬园”般的外观，被作者称为融入景观的“非建筑”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "建成",
+          "value": "1968"
+        },
+        {
+          "field": "地点",
+          "value": "美国加州奥克兰"
+        },
+        {
+          "field": "设计机构",
+          "value": "Kevin Roche, John Dinkeloo, and Associates"
+        },
+        {
+          "field": "藏品",
+          "value": "艺术、文化史、自然科学三组"
+        },
+        {
+          "field": "布局",
+          "value": "三层台地，一层屋顶为另一层露台"
+        }
+      ],
+      "context": "导言把奥克兰博物馆列为建筑埋入自身人工景观的隐形博物馆案例；图版说明则详述其三组藏品与台地布局。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对奥克兰博物馆的建成信息、三层台地布局及其“非建筑”景观特征有连续实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L249",
+          "quote": "Conceived as a regional museum where three separate collections—art, cultural history, and natural sciences—will be combined in one building, this innovative scheme logically divides the exhibits into three tiers arranged so that the roof of one becomes the terrace for another.",
+          "field": "功能与布局",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L249",
+          "quote": "The whole complex has received generous planting along its courts, plazas, and stairways, giving it the aspect of hanging gardens, a non-building that will be the focus of its surroundings.",
+          "field": "景观特征",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L223",
+          "quote": "The Oakland Museum achieves the actual integration of building with landscape, but in other solutions the building is simply buried, either partially or entirely.",
+          "field": "类型意义",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L242-244",
+          "quote": "Oakland Museum\nOakland, California. 1968\nKevin Roche, John Dinkeloo, and Associates",
+          "field": "名称、地点与建成年代",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/invisible-museum",
+          "note": "建筑与景观整合，成为隐形博物馆的代表案例"
+        }
+      ]
+    },
+    {
+      "slug": "museum-renovation",
+      "title_zh": "博物馆改造（Museum Renovation）",
+      "name_en": "Museum Renovation",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "aliases": [
+        "Museum renovation",
+        "Renovation of museums",
+        "博物馆改造",
+        "博物馆建筑改造"
+      ],
+      "location": "",
+      "description_zh": "把既有建筑改造、调整为博物馆用途，是博物馆建筑最早的改动形式，例如1802年于贝尔·罗贝尔为卢浮宫大画廊设计天窗的提案。意大利的卡洛·斯卡帕与弗兰科·阿尔比尼以改造建筑、重组藏品著称；他们用不对称构图、尖锐并置、计算过的间隔与结构外露，制造使对象脱离原时空、从而更强烈可见的异质元素。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "定义",
+          "value": "改造既有结构使之更适合博物馆用途"
+        },
+        {
+          "field": "最早实例",
+          "value": "于贝尔·罗贝尔，卢浮宫大画廊天窗提案（1802）"
+        },
+        {
+          "field": "代表人物",
+          "value": "卡洛·斯卡帕、弗兰科·阿尔比尼"
+        },
+        {
+          "field": "手法",
+          "value": "不对称构图、尖锐并置、计算间隔、结构外露"
+        }
+      ],
+      "context": "导言在“装置与改造”部分把改造列为博物馆建筑最早的修改，并以意大利建筑师的实践说明其展陈效果。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对博物馆改造的起源、代表建筑师与具体手法有连续实质陈述，构成可重复的改造方法。"
+      },
+      "claims": [
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L310",
+          "quote": "Renovation, or adaptation of an existing structure to better suit museum purposes, represented the first modifications in museum architecture, such as Hubert Robert's proposals for skylights in the Grande Galerie of the Louvre in 1802.",
+          "field": "定义与起源",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L310",
+          "quote": "Italian architects, in particular Carlo Scarpa and Franco Albini, are renowned for their renovation of buildings and reorganization of collections.",
+          "field": "代表人物",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L310",
+          "quote": "Their manner of asymmetrical composition, pointed juxtapositions, calculated intervals, and the expression of structure in supports introduce alien elements whose function is to divorce an object from its time and place to make it more intensely visible.",
+          "field": "手法与目的",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "moma-architecture-of-museums",
+          "span": "L308",
+          "quote": "In fact, architects revolutionized museum design from within long before they had a chance to build new museums.",
+          "field": "历史意义",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/carlo-scarpa",
+          "note": "斯卡帕以改造建筑、重组藏品著称"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/franco-albini",
+          "note": "阿尔比尼以改造建筑、重组藏品著称"
+        }
+      ]
+    }
+  ]
+}

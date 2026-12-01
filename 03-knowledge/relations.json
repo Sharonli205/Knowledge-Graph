@@ -24113,5 +24113,747 @@
     "predicate": "influenced_by",
     "target": "units/person/gui-bonsieppe",
     "evidence": "来源称 Bonsiepe 对 Papanek 的批评及其实践构成手工—工业之争的一极"
+  },
+  {
+    "rel_id": "rel-vkh-298e8bfa68",
+    "source": "units/building/finnish-pavilion-paris-1937",
+    "predicate": "created_by",
+    "target": "units/person/alvar-aalto",
+    "evidence": "来源记为阿尔托赢得竞赛并设计"
+  },
+  {
+    "rel_id": "rel-vkh-1f0e37f83e",
+    "source": "units/building/finnish-pavilion-paris-1937",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "展馆位于巴黎特罗卡德罗门右侧"
+  },
+  {
+    "rel_id": "rel-vkh-e3bebfccbe",
+    "source": "units/building/finnish-pavilion-paris-1937",
+    "predicate": "instantiates",
+    "target": "units/concept/expressive-functionalism",
+    "evidence": "以木构逻辑回应展览功能，同时追求个人化的审美表达"
+  },
+  {
+    "rel_id": "rel-vkh-80456bc44f",
+    "source": "units/building/turun-sanomat-building",
+    "predicate": "created_by",
+    "target": "units/person/alvar-aalto",
+    "evidence": "来源记为阿尔托设计并建成"
+  },
+  {
+    "rel_id": "rel-vkh-21c46d9cdf",
+    "source": "units/building/turun-sanomat-building",
+    "predicate": "located_at",
+    "target": "units/place/turku",
+    "evidence": "报社与印刷厂位于图尔库"
+  },
+  {
+    "rel_id": "rel-vkh-ea0df759bb",
+    "source": "units/building/turun-sanomat-building",
+    "predicate": "instantiates",
+    "target": "units/culture/funkis",
+    "evidence": "来源称其体现阿尔托日渐成熟的功能主义方法"
+  },
+  {
+    "rel_id": "rel-vkh-4be5905b43",
+    "source": "units/building/aalto-house-munkkiniemi",
+    "predicate": "created_by",
+    "target": "units/person/alvar-aalto",
+    "evidence": "来源记为阿尔托设计建造，且本人为业主"
+  },
+  {
+    "rel_id": "rel-vkh-d2c372096a",
+    "source": "units/building/aalto-house-munkkiniemi",
+    "predicate": "created_by",
+    "target": "units/person/aino-aalto",
+    "evidence": "来源称其建筑师妻子参与设计"
+  },
+  {
+    "rel_id": "rel-vkh-d3bd8b05ba",
+    "source": "units/publication/architecture-and-furniture-aalto-1938",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "图录由纽约现代艺术博物馆为其阿尔托展出版"
+  },
+  {
+    "rel_id": "rel-vkh-1305a2b36a",
+    "source": "units/publication/architecture-and-furniture-aalto-1938",
+    "predicate": "has_subject",
+    "target": "units/person/alvar-aalto",
+    "evidence": "图录以阿尔托的建筑与家具为主题"
+  },
+  {
+    "rel_id": "rel-vkh-ca7224b685",
+    "source": "units/publication/architecture-and-furniture-aalto-1938",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "图录在纽约出版印行"
+  },
+  {
+    "rel_id": "rel-vkh-d1762006e6",
+    "source": "units/concept/expressive-functionalism",
+    "predicate": "proposed_by",
+    "target": "units/person/alvar-aalto",
+    "evidence": "来源将其表述为阿尔托本人的建筑信条"
+  },
+  {
+    "rel_id": "rel-vkh-3d8a1f226c",
+    "source": "units/concept/expressive-functionalism",
+    "predicate": "exemplified_by",
+    "target": "units/building/paimio-sanatorium",
+    "evidence": "疗养院被用来展示功能需求与审美表现的统一"
+  },
+  {
+    "rel_id": "rel-vkh-ba3cd6aa63",
+    "source": "units/concept/expressive-functionalism",
+    "predicate": "exemplified_by",
+    "target": "units/building/viipuri-municipal-library",
+    "evidence": "图书馆被称为功能主义者纪律与艺术家想象的综合"
+  },
+  {
+    "rel_id": "rel-vkh-9deb0f177c",
+    "source": "units/event/architecture-of-museums-exhibition",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "1968年9月24日至11月11日在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-b7a0e3fe59",
+    "source": "units/event/architecture-of-museums-exhibition",
+    "predicate": "has_subject",
+    "target": "units/concept/museum-storehouse-to-exhibition-hall",
+    "evidence": "展览导言以博物馆从储藏库转向展厅为论述起点"
+  },
+  {
+    "rel_id": "rel-vkh-918287d0f0",
+    "source": "units/concept/spiral-plan-museum",
+    "predicate": "proposed_by",
+    "target": "units/person/le-corbusier",
+    "evidence": "柯布西耶的博物馆设计反复采用螺旋平面"
+  },
+  {
+    "rel_id": "rel-vkh-f5c68e07ef",
+    "source": "units/concept/spiral-plan-museum",
+    "predicate": "proposed_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "赖特采用圆形螺旋平面使运动获得形式表达"
+  },
+  {
+    "rel_id": "rel-vkh-a68f298c4a",
+    "source": "units/building/solomon-r-guggenheim-museum",
+    "predicate": "created_by",
+    "target": "units/person/frank-lloyd-wright",
+    "evidence": "赖特设计纽约古根海姆博物馆"
+  },
+  {
+    "rel_id": "rel-vkh-e09c1262d6",
+    "source": "units/building/solomon-r-guggenheim-museum",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "位于纽约市，1959年建成"
+  },
+  {
+    "rel_id": "rel-vkh-0ee8212e7e",
+    "source": "units/building/solomon-r-guggenheim-museum",
+    "predicate": "instantiates",
+    "target": "units/concept/spiral-plan-museum",
+    "evidence": "以连续螺旋坡道实现圆形螺旋平面"
+  },
+  {
+    "rel_id": "rel-vkh-a1a84a9935",
+    "source": "units/building/neue-nationalgalerie-berlin",
+    "predicate": "created_by",
+    "target": "units/person/mies-van-der-rohe",
+    "evidence": "密斯设计柏林新国家美术馆"
+  },
+  {
+    "rel_id": "rel-vkh-6127db3bae",
+    "source": "units/building/neue-nationalgalerie-berlin",
+    "predicate": "located_at",
+    "target": "units/place/berlin",
+    "evidence": "位于柏林，1968年建成"
+  },
+  {
+    "rel_id": "rel-vkh-7fc913b4ec",
+    "source": "units/building/neue-nationalgalerie-berlin",
+    "predicate": "successor_of",
+    "target": "units/building/museum-for-a-small-city",
+    "evidence": "来源称无隔断大空间首见于1942年“小城市博物馆”方案，终于新国家美术馆"
+  },
+  {
+    "rel_id": "rel-vkh-4e42ddb67e",
+    "source": "units/building/oakland-museum",
+    "predicate": "instantiates",
+    "target": "units/concept/invisible-museum",
+    "evidence": "建筑与景观整合，成为隐形博物馆的代表案例"
+  },
+  {
+    "rel_id": "rel-vkh-fd295608dc",
+    "source": "units/procedure/museum-renovation",
+    "predicate": "procedure_used_by",
+    "target": "units/person/carlo-scarpa",
+    "evidence": "斯卡帕以改造建筑、重组藏品著称"
+  },
+  {
+    "rel_id": "rel-vkh-329841c974",
+    "source": "units/procedure/museum-renovation",
+    "predicate": "procedure_used_by",
+    "target": "units/person/franco-albini",
+    "evidence": "阿尔比尼以改造建筑、重组藏品著称"
+  },
+  {
+    "rel_id": "rel-vkh-431e19c653",
+    "source": "units/event/armin-hofmann-posters-exhibition-1981",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "展览在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-a6db69ffc4",
+    "source": "units/event/armin-hofmann-posters-exhibition-1981",
+    "predicate": "has_subject",
+    "target": "units/person/armin-hofmann",
+    "evidence": "展览以 Hofmann 的海报为对象"
+  },
+  {
+    "rel_id": "rel-vkh-3bd8f4ff32",
+    "source": "units/institution/basel-school-of-design",
+    "predicate": "has_member",
+    "target": "units/person/armin-hofmann",
+    "evidence": "1947年起在该校任教，并长期留任"
+  },
+  {
+    "rel_id": "rel-vkh-87fd9c7b26",
+    "source": "units/institution/yale-university",
+    "predicate": "has_member",
+    "target": "units/person/armin-hofmann",
+    "evidence": "1956年受邀讲学，此后长期任教"
+  },
+  {
+    "rel_id": "rel-vkh-d1aa95c2fb",
+    "source": "units/work/armin-hofmann-posters-poster-1981",
+    "predicate": "created_by",
+    "target": "units/person/armin-hofmann",
+    "evidence": "Hofmann 设计，并为本次展览在瑞士印制"
+  },
+  {
+    "rel_id": "rel-vkh-49a368ff79",
+    "source": "units/event/art-nouveau-exhibition-1960",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "首展在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-95491ce540",
+    "source": "units/event/art-nouveau-exhibition-1960",
+    "predicate": "has_subject",
+    "target": "units/culture/art-nouveau",
+    "evidence": "展览以新艺术运动为对象"
+  },
+  {
+    "rel_id": "rel-vkh-9a8f8d7226",
+    "source": "units/publication/art-nouveau-1960-catalogue",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "由现代艺术博物馆出版，Doubleday 发行"
+  },
+  {
+    "rel_id": "rel-vkh-4b9b2d5062",
+    "source": "units/publication/art-nouveau-1960-catalogue",
+    "predicate": "has_subject",
+    "target": "units/culture/art-nouveau",
+    "evidence": "全书以新艺术运动为研究对象"
+  },
+  {
+    "rel_id": "rel-vkh-0f2ee89961",
+    "source": "units/person/maurice-denis",
+    "predicate": "member_of",
+    "target": "units/culture/nabis",
+    "evidence": "来源称德尼是纳比派最善言辞、最具智识的成员之一"
+  },
+  {
+    "rel_id": "rel-vkh-828072c51c",
+    "source": "units/person/maurice-denis",
+    "predicate": "influenced_by",
+    "target": "units/person/paul-gauguin",
+    "evidence": "德尼的理论被描述为对高更与象征主义作家观念的推演"
+  },
+  {
+    "rel_id": "rel-vkh-f67bb5c233",
+    "source": "units/person/maurice-denis",
+    "predicate": "influenced_by",
+    "target": "units/culture/symbolism",
+    "evidence": "其造型等价物说与象征主义关系密切"
+  },
+  {
+    "rel_id": "rel-vkh-858ab5d57f",
+    "source": "units/culture/nabis",
+    "predicate": "has_member",
+    "target": "units/person/pierre-bonnard",
+    "evidence": "Bonnard 为纳比派成员，绰号“Nabi Japonard”"
+  },
+  {
+    "rel_id": "rel-vkh-4fd3746023",
+    "source": "units/culture/nabis",
+    "predicate": "influenced_by",
+    "target": "units/person/paul-gauguin",
+    "evidence": "纳比派起初刻意追随高更的影响"
+  },
+  {
+    "rel_id": "rel-vkh-dca1936a4a",
+    "source": "units/culture/nabis",
+    "predicate": "influenced_by",
+    "target": "units/culture/symbolism",
+    "evidence": "纳比派与象征主义作家关系密切"
+  },
+  {
+    "rel_id": "rel-vkh-76bde844a4",
+    "source": "units/publication/kunstformen-der-natur",
+    "predicate": "authored_by",
+    "target": "units/person/ernst-haeckel",
+    "evidence": "海克尔为该图册作者"
+  },
+  {
+    "rel_id": "rel-vkh-9b7a9390cd",
+    "source": "units/building/atelier-elvira",
+    "predicate": "created_by",
+    "target": "units/person/august-endell",
+    "evidence": "Endell 设计并建造该工作室"
+  },
+  {
+    "rel_id": "rel-vkh-c6977048e8",
+    "source": "units/building/atelier-elvira",
+    "predicate": "instantiates",
+    "target": "units/culture/art-nouveau",
+    "evidence": "其立面被视为德国新艺术运动最突出的实例"
+  },
+  {
+    "rel_id": "rel-vkh-ed61872908",
+    "source": "units/building/hotel-solvay",
+    "predicate": "created_by",
+    "target": "units/person/victor-horta",
+    "evidence": "Horta 为该住宅建筑师"
+  },
+  {
+    "rel_id": "rel-vkh-f3de2ccaa6",
+    "source": "units/building/hotel-solvay",
+    "predicate": "located_at",
+    "target": "units/place/brussels",
+    "evidence": "位于布鲁塞尔路易斯大道"
+  },
+  {
+    "rel_id": "rel-vkh-450c4709d1",
+    "source": "units/building/hotel-solvay",
+    "predicate": "instantiates",
+    "target": "units/culture/art-nouveau",
+    "evidence": "其室内被视为新艺术运动整体设计原则的典型"
+  },
+  {
+    "rel_id": "rel-vkh-65801202c6",
+    "source": "units/building/maison-du-peuple",
+    "predicate": "created_by",
+    "target": "units/person/victor-horta",
+    "evidence": "Horta 设计该建筑"
+  },
+  {
+    "rel_id": "rel-vkh-33731363fe",
+    "source": "units/building/maison-du-peuple",
+    "predicate": "located_at",
+    "target": "units/place/brussels",
+    "evidence": "位于布鲁塞尔 Place Van de Velde"
+  },
+  {
+    "rel_id": "rel-vkh-818b9dbefa",
+    "source": "units/building/maison-du-peuple",
+    "predicate": "instantiates",
+    "target": "units/culture/art-nouveau",
+    "evidence": "Hitchcock 称其为新艺术运动最大、最突出的建筑纪念碑"
+  },
+  {
+    "rel_id": "rel-vkh-a795103cce",
+    "source": "units/person/emile-bernard",
+    "predicate": "influenced",
+    "target": "units/person/paul-gauguin",
+    "evidence": "来源称贝尔纳的绘画与理论表述给年长的高更留下深刻印象"
+  },
+  {
+    "rel_id": "rel-vkh-58173f5174",
+    "source": "units/person/emile-bernard",
+    "predicate": "influenced_by",
+    "target": "units/culture/symbolism",
+    "evidence": "其风格后来以象征主义之名被归入新艺术运动的重要组成"
+  },
+  {
+    "rel_id": "rel-vkh-79ef1cabed",
+    "source": "units/concept/art-nouveau-architecture",
+    "predicate": "part_of",
+    "target": "units/culture/art-nouveau",
+    "evidence": "该论点是对新艺术运动建筑分支的整体界定"
+  },
+  {
+    "rel_id": "rel-vkh-6491439d93",
+    "source": "units/concept/art-nouveau-architecture",
+    "predicate": "exemplified_by",
+    "target": "units/building/maison-du-peuple",
+    "evidence": "Hitchcock 称其为新艺术运动最大、最突出的建筑纪念碑"
+  },
+  {
+    "rel_id": "rel-vkh-164718e91b",
+    "source": "units/concept/art-nouveau-architecture",
+    "predicate": "exemplified_by",
+    "target": "units/building/atelier-elvira",
+    "evidence": "被视为德国新艺术运动最突出的立面实例"
+  },
+  {
+    "rel_id": "rel-vkh-fc5b27ccb1",
+    "source": "units/concept/art-nouveau-architecture",
+    "predicate": "exemplified_by",
+    "target": "units/building/tassel-house",
+    "evidence": "1893年第一座成熟的新艺术运动建筑"
+  },
+  {
+    "rel_id": "rel-vkh-6f32f88f2e",
+    "source": "units/concept/art-nouveau-architecture",
+    "predicate": "exemplified_by",
+    "target": "units/building/paris-metro-entrance",
+    "evidence": "Guimard 的 Métro 入口被视为法国新艺术运动建筑代表"
+  },
+  {
+    "rel_id": "rel-vkh-82d5aa4bec",
+    "source": "units/person/dankmar-adler",
+    "predicate": "creator_of",
+    "target": "units/building/wainwright-building",
+    "evidence": "美学年表把温赖特大厦列为 Adler & Sullivan 作品"
+  },
+  {
+    "rel_id": "rel-vkh-3be148de1a",
+    "source": "units/culture/chicago-school",
+    "predicate": "influenced_by",
+    "target": "units/person/louis-sullivan",
+    "evidence": "来源称芝加哥学派在沙利文领导下形成，并受其作品鼓舞"
+  },
+  {
+    "rel_id": "rel-vkh-237da79bb7",
+    "source": "units/culture/chicago-school",
+    "predicate": "influenced_by",
+    "target": "units/person/henry-hobson-richardson",
+    "evidence": "来源称马歇尔·菲尔德批发大楼为年轻芝加哥建筑师提供了规则与简洁的美学训练"
+  },
+  {
+    "rel_id": "rel-vkh-e280f71bba",
+    "source": "units/building/marshall-field-wholesale-store",
+    "predicate": "created_by",
+    "target": "units/person/henry-hobson-richardson",
+    "evidence": "第 7 号图版说明把该楼归为理查森作品"
+  },
+  {
+    "rel_id": "rel-vkh-bbb6202f67",
+    "source": "units/building/marshall-field-wholesale-store",
+    "predicate": "predecessor_of",
+    "target": "units/building/auditorium-building",
+    "evidence": "来源称礼堂大楼的砖石承重墙处理明显直接受马歇尔·菲尔德批发大楼影响"
+  },
+  {
+    "rel_id": "rel-vkh-fa1975fe44",
+    "source": "units/building/marshall-field-wholesale-store",
+    "predicate": "predecessor_of",
+    "target": "units/building/monadnock-block",
+    "evidence": "来源称莫纳德诺克大楼的简化砖石设计以其为先例"
+  },
+  {
+    "rel_id": "rel-vkh-c5b8fa0198",
+    "source": "units/building/marshall-field-wholesale-store",
+    "predicate": "located_at",
+    "target": "units/place/chicago",
+    "evidence": "该楼位于芝加哥"
+  },
+  {
+    "rel_id": "rel-vkh-9d9a81d224",
+    "source": "units/building/home-insurance-building",
+    "predicate": "created_by",
+    "target": "units/person/william-le-baron-jenney",
+    "evidence": "来源把该楼归为詹尼作品"
+  },
+  {
+    "rel_id": "rel-vkh-b7fef241f0",
+    "source": "units/building/home-insurance-building",
+    "predicate": "located_at",
+    "target": "units/place/chicago",
+    "evidence": "该楼位于芝加哥"
+  },
+  {
+    "rel_id": "rel-vkh-9e316fd526",
+    "source": "units/building/home-insurance-building",
+    "predicate": "instantiates",
+    "target": "units/term/skyscraper",
+    "evidence": "来源称其通常被视为第一座摩天楼"
+  },
+  {
+    "rel_id": "rel-vkh-4890d637dd",
+    "source": "units/building/tacoma-building",
+    "predicate": "successor_of",
+    "target": "units/building/home-insurance-building",
+    "evidence": "来源称塔科马大楼的骨架比家庭保险大楼更发展"
+  },
+  {
+    "rel_id": "rel-vkh-0e4d1003a9",
+    "source": "units/building/tacoma-building",
+    "predicate": "located_at",
+    "target": "units/place/chicago",
+    "evidence": "该楼位于芝加哥"
+  },
+  {
+    "rel_id": "rel-vkh-51c1aa9f84",
+    "source": "units/building/tacoma-building",
+    "predicate": "instantiates",
+    "target": "units/term/skyscraper",
+    "evidence": "来源称其常被视为第一座真正的摩天楼"
+  },
+  {
+    "rel_id": "rel-vkh-7e47db8ee4",
+    "source": "units/building/auditorium-building",
+    "predicate": "created_by",
+    "target": "units/person/dankmar-adler",
+    "evidence": "来源把礼堂大楼列为 Adler & Sullivan 作品"
+  },
+  {
+    "rel_id": "rel-vkh-378d38193b",
+    "source": "units/building/auditorium-building",
+    "predicate": "created_by",
+    "target": "units/person/louis-sullivan",
+    "evidence": "来源把礼堂大楼列为 Adler & Sullivan 作品"
+  },
+  {
+    "rel_id": "rel-vkh-0688575554",
+    "source": "units/building/auditorium-building",
+    "predicate": "located_at",
+    "target": "units/place/chicago",
+    "evidence": "该楼位于芝加哥密歇根大道与范布伦街"
+  },
+  {
+    "rel_id": "rel-vkh-4d42eed4d1",
+    "source": "units/building/monadnock-block",
+    "predicate": "created_by",
+    "target": "units/person/daniel-hudson-burnham",
+    "evidence": "来源把莫纳德诺克大楼列为 Burnham & Root 作品，伯纳姆为合伙人"
+  },
+  {
+    "rel_id": "rel-vkh-bd532a8c4f",
+    "source": "units/building/monadnock-block",
+    "predicate": "located_at",
+    "target": "units/place/chicago",
+    "evidence": "该楼位于芝加哥西杰克逊街"
+  },
+  {
+    "rel_id": "rel-vkh-526db5ae94",
+    "source": "units/event/making-choices-2000",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "由纽约现代艺术博物馆举办"
+  },
+  {
+    "rel_id": "rel-vkh-5b67c03eb4",
+    "source": "units/event/anatomically-incorrect",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "作为MoMA第三层展区之一展出"
+  },
+  {
+    "rel_id": "rel-vkh-3fe34630a1",
+    "source": "units/building/shigeru-ban-paper-arch",
+    "predicate": "created_by",
+    "target": "units/person/shigeru-ban",
+    "evidence": "坂茂设计并建造"
+  },
+  {
+    "rel_id": "rel-vkh-6476aa6aa8",
+    "source": "units/building/shigeru-ban-paper-arch",
+    "predicate": "located_at",
+    "target": "units/place/new-york",
+    "evidence": "位于MoMA的雕塑花园"
+  },
+  {
+    "rel_id": "rel-vkh-f47ff178da",
+    "source": "units/building/shigeru-ban-paper-arch",
+    "predicate": "part_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "置于MoMA雕塑花园的展陈项目"
+  },
+  {
+    "rel_id": "rel-vkh-78620fcfd1",
+    "source": "units/event/home-movies-moma",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "在MoMA展场内放映"
+  },
+  {
+    "rel_id": "rel-vkh-dec2150bf5",
+    "source": "units/event/how-simple-can-you-get",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "作为MoMA第三层展区之一展出"
+  },
+  {
+    "rel_id": "rel-vkh-3547c5b329",
+    "source": "units/event/seeing-double",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "作为MoMA第三层展区之一展出"
+  },
+  {
+    "rel_id": "rel-vkh-dd0bd5e612",
+    "source": "units/event/seeing-double",
+    "predicate": "has_subject",
+    "target": "units/culture/cubism",
+    "evidence": "以立体主义的多视点与透明性作为命题起点"
+  },
+  {
+    "rel_id": "rel-vkh-25e90eae62",
+    "source": "units/event/rhetoric-of-persuasion",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "作为MoMA第三层展区之一展出"
+  },
+  {
+    "rel_id": "rel-vkh-c284482379",
+    "source": "units/event/rhetoric-of-persuasion",
+    "predicate": "has_subject",
+    "target": "units/concept/propaganda",
+    "evidence": "以1930年代政治宣传图像为展览主题"
+  },
+  {
+    "rel_id": "rel-vkh-484d5b331f",
+    "source": "units/event/useful-objects-under-ten-dollars-1939",
+    "predicate": "successor_of",
+    "target": "units/event/useful-household-objects-under-5-dollars-1938",
+    "evidence": "本展是1938年五美元以下实用家庭物品展之后的第二届同类巡回展"
+  },
+  {
+    "rel_id": "rel-vkh-90021fde53",
+    "source": "units/event/useful-objects-under-ten-dollars-1939",
+    "predicate": "predecessor_of",
+    "target": "units/event/useful-objects-in-wartime-1942",
+    "evidence": "本展为1942年第五届“战时实用物品”展之前的年度展之一"
+  },
+  {
+    "rel_id": "rel-vkh-3f0d140deb",
+    "source": "units/event/useful-objects-under-ten-dollars-1939",
+    "predicate": "has_subject",
+    "target": "units/concept/good-design",
+    "evidence": "以十美元以下、设计良好的实用物品为选件对象"
+  },
+  {
+    "rel_id": "rel-vkh-1b8557c9f6",
+    "source": "units/event/useful-objects-under-ten-dollars-1939",
+    "predicate": "has_subject",
+    "target": "units/concept/new-materials-in-useful-objects-1939",
+    "evidence": "展览明确尝试纳入刚上市的新材料制品"
+  },
+  {
+    "rel_id": "rel-vkh-9f3f60aabe",
+    "source": "units/event/useful-objects-under-ten-dollars-1939",
+    "predicate": "has_subject",
+    "target": "units/concept/straightforward-industrial-design-and-honest-handicraft",
+    "evidence": "说明文字以直率工业设计与诚实手工艺为肯定标准"
+  },
+  {
+    "rel_id": "rel-vkh-1273837794",
+    "source": "units/event/useful-objects-under-ten-dollars-1939",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "现代艺术博物馆在纽约首展，随后巡展"
+  },
+  {
+    "rel_id": "rel-vkh-55d8f28040",
+    "source": "units/person/elodie-courter",
+    "predicate": "member_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "任现代艺术博物馆巡回展览主任"
+  },
+  {
+    "rel_id": "rel-vkh-d6f83d604f",
+    "source": "units/person/elodie-courter",
+    "predicate": "leader_of",
+    "target": "units/institution/moma-department-of-circulating-exhibitions",
+    "evidence": "以主任身份主管巡回展览工作"
+  },
+  {
+    "rel_id": "rel-vkh-b7e8653d2d",
+    "source": "units/person/john-mcandrew",
+    "predicate": "member_of",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "任建筑策展人"
+  },
+  {
+    "rel_id": "rel-vkh-e4842c6c39",
+    "source": "units/person/john-mcandrew",
+    "predicate": "proposer_of",
+    "target": "units/concept/useful-objects-selection-criteria",
+    "evidence": "1939年文章以用途、材料、工艺、审美四项标准表述该选件标准"
+  },
+  {
+    "rel_id": "rel-vkh-def7a8dfcc",
+    "source": "units/publication/new-standards-for-industrial-design",
+    "predicate": "authored_by",
+    "target": "units/person/john-mcandrew",
+    "evidence": "文末署名为约翰·麦克安德鲁"
+  },
+  {
+    "rel_id": "rel-vkh-3f981300f9",
+    "source": "units/publication/new-standards-for-industrial-design",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "刊于现代艺术博物馆1939年展览图录"
+  },
+  {
+    "rel_id": "rel-vkh-c4a6dd4436",
+    "source": "units/publication/new-standards-for-industrial-design",
+    "predicate": "has_subject",
+    "target": "units/concept/useful-objects-selection-criteria",
+    "evidence": "系统阐述用途、材料、工艺、审美四项工业设计标准"
+  },
+  {
+    "rel_id": "rel-vkh-fb0d041bf7",
+    "source": "units/concept/new-materials-in-useful-objects-1939",
+    "predicate": "proposed_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "博物馆在1939年展览中明确尝试纳入新材料制品"
+  },
+  {
+    "rel_id": "rel-vkh-fd1242ec4d",
+    "source": "units/concept/straightforward-industrial-design-and-honest-handicraft",
+    "predicate": "proposed_by",
+    "target": "units/person/elodie-courter",
+    "evidence": "由展览说明署名作者在文中提出"
+  },
+  {
+    "rel_id": "rel-vkh-99510c8538",
+    "source": "units/concept/straightforward-industrial-design-and-honest-handicraft",
+    "predicate": "part_of",
+    "target": "units/concept/good-design",
+    "evidence": "把好设计具体表述为直率工业设计与诚实手工艺"
+  },
+  {
+    "rel_id": "rel-vkh-811ed3b16b",
+    "source": "units/procedure/circulating-exhibition-design",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/moma-department-of-circulating-exhibitions",
+    "evidence": "该部门组织巡回展时采用此展陈方法"
+  },
+  {
+    "rel_id": "rel-vkh-295950d736",
+    "source": "units/procedure/circulating-exhibition-design",
+    "predicate": "proposed_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "博物馆为1939年巡回展制定并实施"
+  },
+  {
+    "rel_id": "rel-vkh-d404daf338",
+    "source": "units/work/oceana",
+    "predicate": "created_by",
+    "target": "units/person/russel-wright",
+    "evidence": "图录三处均记“Designed by Russel Wright”"
   }
 ]

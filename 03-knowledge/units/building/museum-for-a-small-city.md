@@ -45,3 +45,6 @@ links: []
 **与person**
 - `created_by`（出）：[密斯·凡·德·罗（mies-van-der-rohe）](../person/mies-van-der-rohe.md)。密斯设计的小城市博物馆方案
 
+**与building**
+- `successor_of`（入）：[柏林新国家美术馆（Neue Nationalgalerie）](../building/neue-nationalgalerie-berlin.md)。来源称无隔断大空间首见于1942年“小城市博物馆”方案，终于新国家美术馆
+

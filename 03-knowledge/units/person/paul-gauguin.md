@@ -47,3 +47,10 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与person**
+- `influenced_by`（入）：[莫里斯·德尼](../person/maurice-denis.md)。德尼的理论被描述为对高更与象征主义作家观念的推演
+- `influenced`（入）：[埃米尔·贝尔纳](../person/emile-bernard.md)。来源称贝尔纳的绘画与理论表述给年长的高更留下深刻印象
+
+**与culture**
+- `influenced_by`（入）：[纳比派](../culture/nabis.md)。纳比派起初刻意追随高更的影响

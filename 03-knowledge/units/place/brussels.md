@@ -43,6 +43,8 @@ location: ""
 **与building**
 - `located_at`（入）：[塔赛尔公馆](../building/tassel-house.md)。公馆位于布鲁塞尔
 - `located_at`（入）：[斯托克雷特宫](../building/stoclet-palace.md)。宫殿位于布鲁塞尔
+- `located_at`（入）：[索尔维公馆](../building/hotel-solvay.md)。位于布鲁塞尔路易斯大道
+- `located_at`（入）：[人民之家](../building/maison-du-peuple.md)。位于布鲁塞尔 Place Van de Velde
 
 **与political_entity**
 - `located_at`（出）：[比利时](../political_entity/belgium.md)。布鲁塞尔为比利时首都

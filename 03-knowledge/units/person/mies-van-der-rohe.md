@@ -77,6 +77,7 @@ location: ""
 - `created_by`（入）：[新岗哨战争纪念碑方案（Neue Wache War Memorial Project）](../building/neue-wache-war-memorial-project.md)。密斯1930年的新岗哨改造方案
 - `created_by`（入）：[胡贝住宅方案（Hubbe House Project）](../building/hubbe-house-project.md)。密斯1934–35年的未建住宅方案
 - `created_by`（入）：[雷瑟住宅方案（Resor House Project）](../building/resor-house-project.md)。密斯为斯坦利·雷瑟一家设计的住宅方案
+- `created_by`（入）：[柏林新国家美术馆（Neue Nationalgalerie）](../building/neue-nationalgalerie-berlin.md)。密斯设计柏林新国家美术馆
 
 **与concept**
 - `proposed_by`（入）：[少即是多（Less is More）](../concept/less-is-more.md)。约翰逊称此为密斯始终遵循的个人箴言

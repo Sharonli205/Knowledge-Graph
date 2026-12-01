@@ -55,6 +55,7 @@ location: ""
 **与concept**
 - `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。勒·柯布西耶在《走向新建筑》中坚持机器美学的论战
 - `influenced`（入）：[呼捷玛斯对世界现代主义建筑发展的推动](../concept/vkhutemas-influence-on-modernism.md)。来源称柯布西耶的新型城市设想受苏俄前卫建筑启发
+- `proposed_by`（入）：[螺旋平面博物馆（Spiral Plan Museum）](../concept/spiral-plan-museum.md)。柯布西耶的博物馆设计反复采用螺旋平面
 
 **与institution**
 - `member_of`（出）：[现代艺术家联盟（UAM）](../institution/uam.md)。勒·柯布西耶为UAM创始成员之一

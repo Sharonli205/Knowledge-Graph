@@ -46,3 +46,6 @@ location: "Munich, Germany"
 **与person**
 - `influenced_by`（出）：[赫尔曼·奥布里斯特（Hermann Obrist）](../person/hermann-obrist.md)。佩夫斯纳认为奥布里斯特的刺绣很可能为恩德尔提供了更直接的灵感
 
+**与building**
+- `created_by`（入）：[埃尔维拉工作室](../building/atelier-elvira.md)。Endell 设计并建造该工作室
+

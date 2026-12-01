@@ -46,6 +46,7 @@ location: ""
 
 **与event**
 - `has_subject`（入）：[1913年军械库展览](../event/armory-show.md)。军械库展览使立体主义绘画在美国引起哗然
+- `has_subject`（入）：[《Seeing Double》（重影）](../event/seeing-double.md)。以立体主义的多视点与透明性作为命题起点
 
 **与institution**
 - `instantiates`（入）：[布拉格艺术协会](../institution/prague-artistic-workshops.md)。协会把立体主义的切面变成装饰性设备的基本原则

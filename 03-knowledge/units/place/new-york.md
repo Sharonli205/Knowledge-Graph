@@ -77,6 +77,16 @@ location: ""
 - `occurred_at`（入）：[“Objects 1900 and Today”展（1933）](../event/objects-1900-and-today-1933.md)。展览在纽约西53街11号的现代艺术博物馆举行
 - `occurred_at`（入）：[The Un-Private House 展览（1999）](../event/moma-un-private-house-1999.md)。展览在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[1955年“印度织物与纹样”展（Textiles and Ornaments of India）](../event/textiles-and-ornaments-of-india-exhibition-1955.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[“博物馆建筑”展览（Architecture of Museums）](../event/architecture-of-museums-exhibition.md)。1968年9月24日至11月11日在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[“Armin Hofmann Posters”展览（MoMA，1981）](../event/armin-hofmann-posters-exhibition-1981.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[新艺术运动展（MoMA，1960）](../event/art-nouveau-exhibition-1960.md)。首展在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[《Making Choices》（MoMA，2000）](../event/making-choices-2000.md)。由纽约现代艺术博物馆举办
+- `occurred_at`（入）：[《Anatomically Incorrect》（身体解剖不正确）](../event/anatomically-incorrect.md)。作为MoMA第三层展区之一展出
+- `occurred_at`（入）：[《Home Movies》（家庭电影，MoMA 2000）](../event/home-movies-moma.md)。在MoMA展场内放映
+- `occurred_at`（入）：[《How Simple Can You Get?》（能有多简单？）](../event/how-simple-can-you-get.md)。作为MoMA第三层展区之一展出
+- `occurred_at`（入）：[《Seeing Double》（重影）](../event/seeing-double.md)。作为MoMA第三层展区之一展出
+- `occurred_at`（入）：[《The Rhetoric of Persuasion》（说服的修辞）](../event/rhetoric-of-persuasion.md)。作为MoMA第三层展区之一展出
+- `occurred_at`（入）：[“十美元以下实用物品”展（1939）](../event/useful-objects-under-ten-dollars-1939.md)。现代艺术博物馆在纽约首展，随后巡展
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司
@@ -102,6 +112,11 @@ location: ""
 - `located_at`（入）：[乡村塔楼（Country Tower）](../building/country-tower.md)。纽约郊区的公寓塔楼方案
 - `located_at`（入）：[日本展屋](../building/japanese-exhibition-house.md)。1954年夏展出于纽约现代艺术博物馆
 - `located_at`（入）：[日本展屋茶室](../building/japanese-exhibition-house-chashitsu.md)。位于纽约现代艺术博物馆内的展屋中
+- `located_at`（入）：[所罗门·R·古根海姆博物馆（Solomon R. Guggenheim Museum）](../building/solomon-r-guggenheim-museum.md)。位于纽约市，1959年建成
+- `located_at`（入）：[坂茂纸拱（Paper Arch）](../building/shigeru-ban-paper-arch.md)。位于MoMA的雕塑花园
 
 **与place**
 - `located_at`（入）：[日本展屋庭院](../place/japanese-exhibition-house-garden.md)。位于纽约现代艺术博物馆内的展屋庭院
+
+**与publication**
+- `located_at`（入）：[《建筑与家具：阿尔托》（1938 年 MoMA 图录）](../publication/architecture-and-furniture-aalto-1938.md)。图录在纽约出版印行

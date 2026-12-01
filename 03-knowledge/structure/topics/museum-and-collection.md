@@ -419,6 +419,15 @@
 - [“轮胎工艺”摄影系列（Artesanato com pneu photographic series）](../../units/work/artesanato-com-pneu-serie-fotografica.md) — 证据（巴西遗产摄影/社会包容）
 - [设计与社会包容（design and social inclusion）](../../units/concept/design-and-social-inclusion.md) — 证据（巴西遗产摄影/社会包容）
 
+- [《Making Choices》（MoMA，2000）](../../units/event/making-choices-2000.md) — 证据（Making Choices 馆藏展）
+- [《Anatomically Incorrect》（身体解剖不正确）](../../units/event/anatomically-incorrect.md) — 证据（Making Choices 馆藏展）
+- [坂茂纸拱（Paper Arch）（Shigeru Ban: A Paper Arch）](../../units/building/shigeru-ban-paper-arch.md) — 证据（Making Choices 馆藏展）
+- [坂茂（Shigeru Ban）](../../units/person/shigeru-ban.md) — 证据（Making Choices 馆藏展）
+- [《Home Movies》（家庭电影，MoMA 2000）](../../units/event/home-movies-moma.md) — 证据（Making Choices 馆藏展）
+- [《How Simple Can You Get?》（能有多简单？）](../../units/event/how-simple-can-you-get.md) — 证据（Making Choices 馆藏展）
+- [《Seeing Double》（重影）](../../units/event/seeing-double.md) — 证据（Making Choices 馆藏展）
+- [《The Rhetoric of Persuasion》（说服的修辞）](../../units/event/rhetoric-of-persuasion.md) — 证据（Making Choices 馆藏展）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 
