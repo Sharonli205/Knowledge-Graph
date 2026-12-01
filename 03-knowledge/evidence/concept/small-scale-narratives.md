@@ -1,0 +1,7 @@
+# 证据：small-scale-narratives
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-small-scale-narratives-001 | units/concept/small-scale-narratives | 史学主张 | swiss-graphic-design-histories-introduction | L43 | They produced various smallscale narratives that together ofer a more complete, flexible interpretation of the subject than has been the norm in the extant literature, and that question the existing canon of Swiss graphic design in a variety of ways. | source_claim | book_swiss-graphic-design-histories-introduction | — |
+| evd-small-scale-narratives-002 | units/concept/small-scale-narratives | 成果形式 | swiss-graphic-design-histories-introduction | L45 | These small-scale narratives are made public in the present four-volume publication. | source_claim | book_swiss-graphic-design-histories-introduction | — |
+| evd-small-scale-narratives-003 | units/concept/small-scale-narratives | 方法原则 | swiss-graphic-design-histories-introduction | L61 | We aimed to focus on processes, places, ideas, and networks instead of on people and products; and we would engage in artifact-driven case studies instead of monographic research, and on small-scale but in-depth case studies with an approach that was expertise-based instead of institution-based. | source_claim | book_swiss-graphic-design-histories-introduction | — |

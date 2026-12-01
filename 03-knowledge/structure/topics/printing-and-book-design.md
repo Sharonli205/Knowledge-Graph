@@ -311,6 +311,19 @@
 - [《字体泉源》（Letter Fountain）](../../units/publication/letter-fountain.md) — 证据（字体分类/印刷教育）
 - [字体分类的矫正性遗产（corrective legacy）（Corrective legacy of typeface classification）](../../units/concept/corrective-legacy-of-typeface-classification.md) — 证据（字体分类/印刷教育）
 
+- [“Swiss Graphic Design and Typography Revisited”研究项目](../../units/institution/swiss-graphic-design-and-typography-revisited.md) — 证据（瑞士平面设计史）
+- [瑞士平面设计史（Swiss Graphic Design Histories）](../../units/publication/swiss-graphic-design-histories.md) — 证据（瑞士平面设计史）
+- [视觉论证（Visual Arguments）](../../units/publication/visual-arguments.md) — 证据（瑞士平面设计史）
+- [多重声音（Multiple Voices）](../../units/publication/multiple-voices.md) — 证据（瑞士平面设计史）
+- [诱人术语（Tempting Terms）](../../units/publication/tempting-terms.md) — 证据（瑞士平面设计史）
+- [《Mapping Graphic Design History in Switzerland》（瑞士平面设计史测绘）](../../units/publication/mapping-graphic-design-history-in-switzerland.md) — 证据（瑞士平面设计史）
+- [“Mapping Graphic Design History in Switzerland”研讨会（2014）](../../units/event/mapping-graphic-design-history-in-switzerland-symposium-2014.md) — 证据（瑞士平面设计史）
+- [瑞士国家科学基金会（Swiss National Science Foundation）](../../units/institution/swiss-national-science-foundation.md) — 证据（瑞士平面设计史）
+- [伯尔尼艺术学院（Bern University of the Arts HKB）](../../units/institution/bern-university-of-the-arts-hkb.md) — 证据（瑞士平面设计史）
+- [瑞士平面设计与字体排印标签（Swiss Graphic Design and Typography）](../../units/concept/swiss-graphic-design-and-typography-label.md) — 证据（瑞士平面设计史）
+- [小规模叙事（small-scale narratives）](../../units/concept/small-scale-narratives.md) — 证据（瑞士平面设计史）
+- [设计史的学术化（academicization of design history）](../../units/concept/academicization-of-design-history-in-switzerland.md) — 证据（瑞士平面设计史）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

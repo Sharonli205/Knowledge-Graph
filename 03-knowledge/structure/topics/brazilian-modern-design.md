@@ -56,6 +56,15 @@
 - [若阿金·滕雷罗（Joaquim Tenreiro）](../../units/person/joaquim-tenreiro.md) — 证据（巴西现代设计）
 - [《Brazil Modern: The Rediscovery of Twentieth-Century Brazilian Furniture》](../../units/publication/brazil-modern-2016.md) — 证据（巴西现代设计）
 
+- [巴西时尚研究中心（Centro de Estudos da Moda Brasileira）](../../units/institution/centro-de-estudos-da-moda-brasileira.md) — 证据（MASP 巴西现代时尚）
+- [克拉拉·哈托赫（Klara Hartoch）](../../units/person/klara-hartoch.md) — 证据（MASP 巴西现代时尚）
+- [路易莎·桑博内特（Luiza Sambonet）](../../units/person/luiza-sambonet.md) — 证据（MASP 巴西现代时尚）
+- [《Habitat》（Habitat: revista das artes no Brasil）](../../units/publication/habitat-revista.md) — 证据（MASP 巴西现代时尚）
+- [形式橱窗（Vitrine das Formas）](../../units/work/vitrine-das-formas.md) — 证据（MASP 巴西现代时尚）
+- [MASP-Rhodia 收藏（Coleção Masp-Rhodia）](../../units/work/colecao-masp-rhodia.md) — 证据（MASP 巴西现代时尚）
+- [芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）（Weaving Workshop of the Institute of Design, Chicago）](../../units/institution/oficina-de-tecelagem-institute-of-design.md) — 证据（MASP 巴西现代时尚）
+- [阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）](../../units/person/assis-chateaubriand.md) — 证据（MASP 巴西现代时尚）
+
 ## 边界
 20 世纪巴西现代设计（MASP 时尚、Buffoni 壁画、Bo Bardi/Perriand、Sergio Rodrigues）；不含拉美通史（另见 latin-america-design）；不含意大利设计。
 

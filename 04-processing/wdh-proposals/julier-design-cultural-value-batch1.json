@@ -1,0 +1,298 @@
+{
+  "batch": "julier-design-cultural-value-batch1",
+  "source_ids": ["julier-design-cultural-value"],
+  "items": [
+    {
+      "slug": "indecasa",
+      "title_zh": "因德卡萨（Indecasa）",
+      "name_en": "Indecasa",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": ["Indecasa", "因德卡萨", "Barcelonese furniture manufacturer Indecasa"],
+      "location": "巴塞罗那",
+      "description_zh": "巴塞罗那的家具制造商。1960年代末，Joan Casas 为其设计了 Monaco 与 Barcino 椅，其中 Barcino 椅全球销量超过 50 万把；另有 12 家公司（包括 8 家中国公司）生产该设计的仿制品。1980年代法律保护到期后，公司无法以远东厂商的低价生产这些椅子，遂转而依靠自身“知识经济”开发更高端的设计。",
+      "description_en": "A Barcelona furniture manufacturer. Joan Casas designed its Monaco and Barcino chairs in the late 1960s; the Barcino chair has sold over half a million worldwide and is copied by twelve other companies, including eight in China. After legal protection expired in the 1980s, the firm could not match Far Eastern cut-price production and shifted to its own 'knowledge economy' and more upmarket designs.",
+      "body": [
+        {"field": "身份", "value": "巴塞罗那家具制造商"},
+        {"field": "代表产品", "value": "Monaco、Barcino 椅（Joan Casas 设计，1960年代末）"},
+        {"field": "市场处境", "value": "仿制普遍，无法与远东低价竞争，转向知识经济与高端设计"}
+      ],
+      "context": "文章开篇以西班牙设计在海外咖啡馆中的日常存在引出 Indecasa；结尾回到仿制、法律保护到期与知识经济转型。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以 Indecasa 的 Barcino 椅说明西班牙设计的海外影响，并以其仿制与知识经济转型说明设计价值积累，故作为独立主体建卡。"
+      },
+      "claims": [
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "身份与产品",
+          "span": "L7",
+          "quote": "There is a good chance you’ll get to sit on a chair designed in the late-1960s by Joan Casas for the Barcelonese furniture manufacturer Indecasa.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "销量",
+          "span": "L7",
+          "quote": "The Indecasa Barcino chair has sold over half a million worldwide.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "仿制情况",
+          "span": "L7",
+          "quote": "Twelve other companies – including eight in China – produce copies of this design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "市场处境",
+          "span": "L25",
+          "quote": "In any case, the company cannot produce these chairs at the same cutprice levels as manufacturers in the Far East.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "战略转型",
+          "span": "L25",
+          "quote": "Indecasa has therefore had to fall back on its own ‘knowledge economy’ to produce new, more upmarket designs – a typical feature of the developed world.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/barcino-chair", "note": "Indecasa 是 Barcino 椅的制造商。"},
+        {"predicate": "located_at", "target": "place/barcelona", "note": "Indecasa 是巴塞罗那的家具制造商。"}
+      ]
+    },
+    {
+      "slug": "barcino-chair",
+      "title_zh": "巴奇诺椅（Barcino chair）",
+      "name_en": "Indecasa Barcino chair",
+      "type": "work",
+      "sub_type": "furniture",
+      "aliases": ["Barcino chair", "Barcino", "Indecasa Barcino chair", "巴奇诺椅"],
+      "location": "西班牙",
+      "description_zh": "Indecasa 生产的椅子，与 Monaco 椅一同被 Julier 称为当代最无处不在的椅子设计之一。Barcino 椅全球销量超过 50 万把，并有 12 家公司（含 8 家中国公司）生产其仿制品。Julier 认为，1980年代法律保护到期后该椅被大量仿制，正是其良好设计的证明。",
+      "description_en": "A chair manufactured by Indecasa, ranked with the Monaco chair by Julier among the most ubiquitous chair designs of the age. The Barcino has sold over half a million worldwide and is copied by twelve companies, eight of them in China. Julier treats its extensive copying after legal protection expired in the 1980s as testimony to its good design.",
+      "body": [
+        {"field": "类型", "value": "椅子"},
+        {"field": "设计者", "value": "Joan Casas（1960年代末）"},
+        {"field": "制造商", "value": "Indecasa"},
+        {"field": "销量", "value": "全球逾 50 万把"},
+        {"field": "仿制情况", "value": "12 家公司生产仿制品，其中 8 家在中国"}
+      ],
+      "context": "文章开篇以咖啡馆座椅为例说明西班牙设计的海外影响，并在结尾讨论其被仿制与“好设计”的关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以 Barcino 椅为贯穿全文的核心物件，讨论其销量、仿制与设计价值，满足独立建卡条件。"
+      },
+      "claims": [
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "设计评价",
+          "span": "L7",
+          "quote": "Whether the Monaco or the Barcino, or a copy of either, these rank among the most ubiquitous chair designs of our age.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "销量",
+          "span": "L7",
+          "quote": "The Indecasa Barcino chair has sold over half a million worldwide.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "仿制情况",
+          "span": "L7",
+          "quote": "Twelve other companies – including eight in China – produce copies of this design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "设计评价",
+          "span": "L25",
+          "quote": "The fact that the Barcino and Monaco chairs have been so extensively copied, following expiry of their legal protection in the 1980s, is testimony to their good design.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "design-led-urban-regeneration",
+      "title_zh": "设计主导的城市更新（design-led urban regeneration）",
+      "name_en": "design-led urban regeneration",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["design-led urban regeneration", "designled urban regeneration", "设计主导的城市更新", "设计驱动的城市再生"],
+      "location": "",
+      "description_zh": "Julier 所描述的一种城市再生路径：通过公共空间改造与设计介入重塑地方形象与认同，他称其以巴塞罗那为先驱。该模式被世界各地的商学院与城市规划系以加泰罗尼亚为例讲授，并伴随巴塞罗那、瓦伦西亚、马德里、毕尔巴鄂与萨拉戈萨等地的绅士化。Julier 指出，这一过程使市中心街区更受青睐、房价飙升，设计也被挪用为掩盖社会分化的装饰性改造。",
+      "description_en": "A mode of urban regeneration described by Julier, in which public-space renovation and design intervention remake a place's image and identity; he calls Barcelona its pioneer. The model is taught in business schools and planning departments worldwide through the Catalan example, and accompanies gentrification in Barcelona, Valencia, Madrid, Bilbao and Zaragoza. Julier notes that it makes central districts more desirable, drives up property prices and is appropriated as a decorative makeover that obscures social divisions.",
+      "body": [
+        {"field": "描述者", "value": "Guy Julier"},
+        {"field": "先驱案例", "value": "巴塞罗那"},
+        {"field": "机制", "value": "公共空间改造与设计介入"},
+        {"field": "后果", "value": "绅士化、房价上涨、社会分化被装饰性掩盖"}
+      ],
+      "context": "文章第 9–19 行讨论西班牙设计如何参与地方品牌重塑、城市再生与绅士化。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源将设计主导的城市更新作为西班牙设计文化的核心机制之一，并以巴塞罗那为典型案例。"
+      },
+      "claims": [
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "起源",
+          "span": "L13",
+          "quote": "Design-led urban regeneration through the renovation of public spaces was pioneered in Barcelona.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "传播",
+          "span": "L13",
+          "quote": "The idea that a nation or region can therefore consciously redesign itself is now taught in business schools and urban planning departments throughout the world using the example of Catalonia.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "后果",
+          "span": "L17",
+          "quote": "Parts of Barcelona, but also Valencia, Madrid, Bilbao and Zaragoza have all been subject to the process of gentrification.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "机制",
+          "span": "L17",
+          "quote": "Designled urban regeneration has made citycentre barrios increasingly desirable.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "后果",
+          "span": "L19",
+          "quote": "Property prices have consequently rocketed.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "批判",
+          "span": "L19",
+          "quote": "Meanwhile, design is appropriated to become a decorative makeover in order to obscure social divisions.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/aesthetic-consent", "note": "跨文关联：Julier 在相关论述中以“审美同意”概括此类城市更新通过设计景观扩散所生产的软性品牌效果。"}
+      ]
+    },
+    {
+      "slug": "design-as-cultural-practice",
+      "title_zh": "设计作为文化实践（design as cultural practice）",
+      "name_en": "design as cultural practice",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["design as cultural practice", "设计作为文化实践", "设计作为文化实践而非商业事业"],
+      "location": "",
+      "description_zh": "Julier 对西班牙设计持久优势的判断：其力量不在器物，而在于把设计主要理解为一种文化实践，而非商业事业。他同时指出，政治家、商业分析师与社会学家日益主张文化具有经济价值。",
+      "description_en": "Julier's judgement on the enduring strength of Spanish design: it lies not in artefacts but in the ability to conceive design primarily as a cultural practice rather than a commercial enterprise. He adds that politicians, business analysts and sociologists increasingly claim that culture has an economic value.",
+      "body": [
+        {"field": "提出者", "value": "Guy Julier"},
+        {"field": "核心主张", "value": "设计应主要被理解为文化实践而非商业事业"},
+        {"field": "相关判断", "value": "文化日益被主张具有经济价值"}
+      ],
+      "context": "文章结尾对西班牙设计的持久优势作出评价。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源结尾以该判断概括西班牙设计的持久优势，属于作者的核心解释性主张。"
+      },
+      "claims": [
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "核心主张",
+          "span": "L26",
+          "quote": "If Spanish design has one enduring strength, then, this is not in its artefacts.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "核心主张",
+          "span": "L26",
+          "quote": "It is in its ability to conceive design primarily as a cultural practice rather than as a commercial enterprise.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "相关判断",
+          "span": "L26",
+          "quote": "But as politicians, business analysts and sociologists increasingly claim, culture has an economic value.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/guy-julier", "note": "Julier 在本文结尾提出该判断。"}
+      ]
+    },
+    {
+      "slug": "cumulative-design-awareness",
+      "title_zh": "设计意识的累积（cumulative design awareness）",
+      "name_en": "cumulative process of design awareness",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["cumulative process of design awareness", "cumulative design awareness", "设计意识的累积", "设计意识的累积过程"],
+      "location": "",
+      "description_zh": "Julier 用“设计意识的累积过程”解释西班牙更广泛的“知识经济”如何被推动。他认为这一过程已不再局限于巴塞罗那，全国许多中小企业正经历以面向利基市场的新设计产品取代仿制或许可生产的“第二次工业革命”，萨拉戈萨等工业中心也因此为工业设计师提供了立足机会。",
+      "description_en": "Julier uses a 'cumulative process of design awareness' to explain how Spain's wider 'knowledge economy' has been driven and dragged forward. He argues that the process is no longer confined to Barcelona: many small and medium-sized firms are undergoing their own 'second industrial revolution', replacing derivative or licensed outputs with new design products for niche markets, while industrial centres such as Zaragoza offer openings for industrial designers.",
+      "body": [
+        {"field": "提出者", "value": "Guy Julier"},
+        {"field": "作用", "value": "推动西班牙更广泛的“知识经济”"},
+        {"field": "表现", "value": "中小企业以面向利基市场的新设计产品取代仿制或许可生产"},
+        {"field": "地理范围", "value": "不再局限于巴塞罗那，延伸至萨拉戈萨等工业中心"}
+      ],
+      "context": "文章结尾讨论 Indecasa 的转型与西班牙更广泛的知识经济。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源结尾以该过程解释设计意识与西班牙知识经济的关系，属于作者关于价值积累的核心论述。"
+      },
+      "claims": [
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "作用",
+          "span": "L25",
+          "quote": "Indeed, Spain’s wider ‘knowledge economy’ has been driven and dragged in no small part by a cumulative process of design awareness.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "地理范围",
+          "span": "L25",
+          "quote": "This is no longer solely focused on Barcelona as a designer hotspot; it is far more widespread these days.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "表现",
+          "span": "L25",
+          "quote": "For example, many small- and mediumsized firms across the nation are still going through their own ‘second industrial revolution’ wherein new design products destined for niche markets are taking over from previous derivative or licensed outputs.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "julier-design-cultural-value",
+          "field": "工业设计机会",
+          "span": "L25",
+          "quote": "In some of the Spain’s industrial centres, such as Zaragoza, it couldn’t be a better time for industrial designers to get established.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/guy-julier", "note": "Julier 以该表述解释西班牙知识经济与设计意识的关系。"}
+      ]
+    }
+  ]
+}

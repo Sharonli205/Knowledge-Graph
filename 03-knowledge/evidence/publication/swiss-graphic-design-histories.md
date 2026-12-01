@@ -1,0 +1,8 @@
+# 证据：swiss-graphic-design-histories
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-swiss-graphic-design-histories-001 | units/publication/swiss-graphic-design-histories | 成果形式 | swiss-graphic-design-histories-introduction | L45 | These small-scale narratives are made public in the present four-volume publication. | basic_fact | book_swiss-graphic-design-histories-introduction | — |
+| evd-swiss-graphic-design-histories-002 | units/publication/swiss-graphic-design-histories | 成果定位 | swiss-graphic-design-histories-introduction | L71 | Swiss Graphic Design Histories is the main output of more than four years of research. | basic_fact | book_swiss-graphic-design-histories-introduction | — |
+| evd-swiss-graphic-design-histories-003 | units/publication/swiss-graphic-design-histories | 卷次结构 | swiss-graphic-design-histories-introduction | L71 | It is structured in three volumes, besides the present one: Visual Arguments, Multiple Voices, and Tempting Terms. | basic_fact | book_swiss-graphic-design-histories-introduction | — |
+| evd-swiss-graphic-design-histories-004 | units/publication/swiss-graphic-design-histories | 史学目标 | swiss-graphic-design-histories-introduction | L85 | It was our goal with Swiss Graphic Design Histories to create a historiography with sound methodologies from within the discipline in a manner that might guide, but not prescribe, a future trajectory for graphic design and typography in Switzerland. Like every research project, this one might be “finished,” but it is by no means complete. | source_claim | book_swiss-graphic-design-histories-introduction | — |

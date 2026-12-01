@@ -340,6 +340,20 @@
 - [达默宅（Damer House）](../../units/building/damer-house.md) — 证据（设计与建造之间）
 - [古典线脚（建筑字母表）（Classical profiles / the 'alphabet of architecture'）](../../units/concept/classical-profile.md) — 证据（设计与建造之间）
 
+- [因德卡萨（Indecasa）](../../units/institution/indecasa.md) — 证据（设计文化价值/设计制度）
+- [巴奇诺椅（Barcino chair）（Indecasa Barcino chair）](../../units/work/barcino-chair.md) — 证据（设计文化价值/设计制度）
+- [设计主导的城市更新（design-led urban regeneration）](../../units/concept/design-led-urban-regeneration.md) — 证据（设计文化价值/设计制度）
+- [设计作为文化实践（design as cultural practice）](../../units/concept/design-as-cultural-practice.md) — 证据（设计文化价值/设计制度）
+- [设计意识的累积（cumulative design awareness）（cumulative process of design awareness）](../../units/concept/cumulative-design-awareness.md) — 证据（设计文化价值/设计制度）
+- [工业设计师装饰艺术促进协会（ADI-FAD）](../../units/institution/adi-fad.md) — 证据（设计文化价值/设计制度）
+- [若尔迪·普霍尔（Jordi Pujol）](../../units/person/jordi-pujol.md) — 证据（设计文化价值/设计制度）
+- [加泰罗尼亚自治区政府（Generalitat de Catalunya）](../../units/political_entity/generalitat-de-catalunya.md) — 证据（设计文化价值/设计制度）
+- [匈牙利工业设计委员会（Hungarian Council for Industrial Design）](../../units/institution/hungarian-council-for-industrial-design.md) — 证据（设计文化价值/设计制度）
+- [匈牙利设计中心（Hungarian Design Center）](../../units/institution/hungarian-design-center.md) — 证据（设计文化价值/设计制度）
+- [应用艺术家公司（Applied Artists' Company）](../../units/institution/applied-artists-company.md) — 证据（设计文化价值/设计制度）
+- [鲁比克创新基金会（Rubik Innovation Foundation）](../../units/institution/rubik-innovation-foundation.md) — 证据（设计文化价值/设计制度）
+- [V.A.M. 设计中心（V.A.M. Design Center）](../../units/institution/vam-design-center.md) — 证据（设计文化价值/设计制度）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

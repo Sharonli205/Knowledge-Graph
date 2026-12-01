@@ -51,3 +51,6 @@ location: "芝加哥"
 
 **与place**
 - `located_at`（出）：[芝加哥](../place/chicago.md)。芝加哥设计学校设于芝加哥
+
+**与institution**
+- `part_of`（入）：[芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）](../institution/oficina-de-tecelagem-institute-of-design.md)。芝加哥设计学院（原“新包豪斯”）内的织造工坊

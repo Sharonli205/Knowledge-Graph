@@ -48,6 +48,7 @@ links: []
 
 **与institution**
 - `part_of`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。包豪斯校内负责织造与纺织设计的工坊
+- `influenced_by`（入）：[芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）](../institution/oficina-de-tecelagem-institute-of-design.md)。沿用德国包豪斯织造工坊的自由实验与工业生产方针
 
 **与person**
 - `led_by`（出）：[根塔·斯托尔兹（gunta-stoelzl）](../person/gunta-stoelzl.md)。施特尔茨尔1927年获“青年大师”称号并主持编织工坊

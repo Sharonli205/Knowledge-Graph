@@ -13,7 +13,7 @@ updated:
     note: "设计史文献第二波建卡（julier-urban-designscapes-aesthetic-consent-batch1）"
 aliases: ["Barcelona Centre of Design", "Barcelona Centre de Disseny", "BCD", "Barcelona's Design Centre", "巴塞罗那设计中心"]
 status: active
-conflicts: []
+conflicts: ["Julier 2020 来源：1973-07-27 以有限公司成立，1976-02-18 转为 Fundación BCD；与卡内“1976 年成立”并存，待核。"]
 evidence_status: "source_backed"
 confidence: "medium"
 links: []
@@ -45,4 +45,7 @@ location: "西班牙巴塞罗那"
 
 **与place**
 - `located_at`（出）：[巴塞罗那（barcelona）](../place/barcelona.md)。巴塞罗那设计中心位于巴塞罗那
+
+**与person**
+- `influenced`（入）：[若尔迪·普霍尔](../person/jordi-pujol.md)。来源记载其先为 BCD 筹措考察经费，后在自治区政府主席任上安排薪金并推动合作项目，深刻影响 BCD 的存续
 

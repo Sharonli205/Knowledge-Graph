@@ -1,0 +1,681 @@
+{
+  "batch": "questao-moda-moderna-brasileira-masp-batch1",
+  "source_ids": [
+    "questao-moda-moderna-brasileira-masp"
+  ],
+  "merge_notes": [],
+  "items": [
+    {
+      "slug": "centro-de-estudos-da-moda-brasileira",
+      "title_zh": "巴西时尚研究中心（Centro de Estudos da Moda Brasileira）",
+      "name_en": "Centro de Estudos da Moda Brasileira",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "aliases": [
+        "Centro de Estudos da Moda Brasileira",
+        "Centro da Moda Brasileira",
+        "巴西时尚研究中心"
+      ],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1952 年在 IAC-Masp 内设立的时尚教学与推广机构，由 Luiza Sambonet 主持。它把织造课程、模特学校与缝纫工坊集中在一起，并联结 Mappin 百货、纺织企业与师生，筹备了第二场时装秀“巴西时尚”。1953 年与 IAC-Masp 一同关闭。",
+      "description_en": "A fashion teaching and promotion center created inside IAC-Masp in 1952 under Luiza Sambonet, combining the weaving course, a model school and a sewing workshop, and linking Mappin department store and textile mills to stage the 1952 \"Moda Brasileira\" show; closed with IAC-Masp in 1953.",
+      "body": [
+        {
+          "field": "设立",
+          "value": "1952 年，设于 IAC-Masp 内"
+        },
+        {
+          "field": "主持",
+          "value": "Luiza Sambonet"
+        },
+        {
+          "field": "组成",
+          "value": "织造课程（1947 年起已有）、模特学校、缝纫工坊"
+        },
+        {
+          "field": "合作方",
+          "value": "Mappin 百货、若干纺织企业、师生"
+        },
+        {
+          "field": "关闭",
+          "value": "1953 年，随 IAC-Masp 一同结束"
+        }
+      ],
+      "context": "论文将“巴西时尚”研究中心视为 MASP 把博物馆、设计教育与时尚市场连接起来的制度装置，也是其民族时尚计划从单场走秀扩展为常设教学项目的关键。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节叙述其设立、组织与关闭，是理解 MASP 时尚教学制度化的核心机构。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "设立与主持",
+          "span": "L293",
+          "quote": "As atividades foram reunidas no Centro de Estudos da Moda Brasileira, nas dependências do IAC-Masp, sob orientação da professora Luíza Sambonet.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "课程构成",
+          "span": "L293",
+          "quote": "Incluía, além do curso de tecelagem, que existia desde 1947, escola para modelos e oficina de costura.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "刊物记录",
+          "span": "L297",
+          "quote": "dedicado quase que exclusivamente às atividades do Centro de Estudos da Moda Brasileira",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "关闭",
+          "span": "L343",
+          "quote": "em 1953 o Masp encerrou as atividades do IAC-Masp e do Centro de Estudos da Moda Brasileira.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "历史评价",
+          "span": "L365",
+          "quote": "As atividades como curso de modelo, oficinas de costura e estamparia e tecelagem foram agrupadas no chamado Centro de Estudos da Moda Brasileira, coordenado por Luiza Sambonet, de maneira inédita no país até então e décadas antes da formação de cursos superiores para a área no Brasil.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/instituto-de-arte-contemporanea-masp",
+          "note": "中心设于 IAC-Masp 的场所内"
+        },
+        {
+          "predicate": "led_by",
+          "target": "person/luiza-sambonet",
+          "note": "由 Luiza Sambonet 主持"
+        }
+      ]
+    },
+    {
+      "slug": "klara-hartoch",
+      "title_zh": "克拉拉·哈托赫（Klara Hartoch）",
+      "name_en": "Klara Hartoch",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Klara Hartoch",
+        "Clara Hartoch",
+        "克拉拉·哈托赫"
+      ],
+      "location": "São Paulo, Brazil",
+      "description_zh": "IAC-Masp 织造课程教师，负责博物馆内从图样到织物生产的各个环节，并为 1952 年“巴西时尚”系列创作印花与手工拉菲草织物。P. M. Bardi 常把她介绍为 Anni Albers 的学生，以拉近 IAC 与包豪斯的距离，但 Leon 认为这一师承几乎不可能成立。",
+      "description_en": "Weaving teacher at IAC-Masp who supervised production from drawing to fabric and created prints and handmade raffia textiles for the 1952 Brazilian fashion collection; Bardi presented her as Anni Albers's former student, a lineage Leon judged practically impossible.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "织造教师、织物与印花设计者"
+        },
+        {
+          "field": "任职",
+          "value": "IAC-Masp 织造课程教授"
+        },
+        {
+          "field": "师承（有争议）",
+          "value": "Bardi 称其为 Anni Albers 的学生；Leon 认为几乎不可能"
+        }
+      ],
+      "context": "论文用 Klara Hartoch 说明 MASP 如何借包豪斯织造教育的声望建立本地师资，同时揭示这种跨国师承叙事可能被夸大。",
+      "controversy": "P. M. Bardi 惯于将 Hartoch 说成 Anni Albers 的旧学生，以强调 IAC-Masp 与包豪斯的连续性；Ethel Leon 认为从史实看这几乎不可能。",
+      "admission": {
+        "role": "actor",
+        "reason": "来源多次以她说明 IAC-Masp 的织造教学、印花创作与包豪斯师承叙事，是时尚-织物线索的关键行动者。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "师承争议",
+          "span": "L139",
+          "quote": "Ele costumava apresentar a professora de tecelagem Clara Hartoch como ex-aluna de Anni Albers",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "包豪斯叙事",
+          "span": "L139",
+          "quote": "havia a necessidade de P. M. Bardi em aproximar o IAC-Masp da Bauhaus.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "生产职责",
+          "span": "L267",
+          "quote": "E tudo era produzido no museu, desde o desenho até a fabricação dos tecidos, sob orientação de Klara Hartoch, professora do curso de Tecelagem.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "印花创作",
+          "span": "L301",
+          "quote": "As estampas foram criadas por alunos e professores do IAC-Masp, como Burle Marx, Carybé (1911-1947), Gabriella Pascolato (1917-2010) e Klara Hartoch",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "织物",
+          "span": "L303",
+          "quote": "lembram que Klara Hartoch desenvolveu tecidos artesanais em ráfia e Lili Correa de Araujo produziu linhos de inspiração marajoara.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/instituto-de-arte-contemporanea-masp",
+          "note": "任 IAC-Masp 织造课程教授"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "work/colecao-moda-brasileira-1952",
+          "note": "为 1952 年系列创作印花与拉菲草织物"
+        }
+      ]
+    },
+    {
+      "slug": "luiza-sambonet",
+      "title_zh": "路易莎·桑博内特（Luiza Sambonet）",
+      "name_en": "Luiza Sambonet",
+      "type": "person",
+      "sub_type": "designer",
+      "aliases": [
+        "Luiza Sambonet",
+        "Luíza Sambonet",
+        "路易莎·桑博内特"
+      ],
+      "location": "São Paulo, Brazil",
+      "description_zh": "巴西时尚研究中心的主持者，也是 1952 年“巴西时尚”计划的指导人，丈夫 Roberto Sambonet 为该系列设计服装。她与 Lina Bo Bardi、Klara Hartoch 共同推动 MASP 的时装秀，并参与其丈夫以蒙德里安、莫迪利亚尼为母题的实验织物服装创作。",
+      "description_en": "Director of the Centro de Estudos da Moda Brasileira and adviser to the 1952 Brazilian fashion project, working with Lina Bo Bardi and Klara Hartoch on MASP's fashion shows and on her husband Roberto Sambonet's experimental garments.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "时尚项目主持者、设计组织者"
+        },
+        {
+          "field": "任职",
+          "value": "巴西时尚研究中心主持；IAC-Masp 时尚项目指导"
+        },
+        {
+          "field": "配偶",
+          "value": "Roberto Sambonet"
+        }
+      ],
+      "context": "论文把她置于 MASP 民族时尚计划的组织中枢：Bardi 的记忆、IAC 的课程与 1952 年走秀都由她串联。",
+      "controversy": "",
+      "admission": {
+        "role": "actor",
+        "reason": "来源多处说明她主持时尚研究中心、指导时装秀并影响具体服装创作，是计划的实际组织者。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "指导身份",
+          "span": "L267",
+          "quote": "A partir daí decidimos nada menos que criar uma Moda Brasileira, cuja orientadora era Luiza Sambonet, assessorada por seu marido Roberto.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "中心主持",
+          "span": "L293",
+          "quote": "As atividades foram reunidas no Centro de Estudos da Moda Brasileira, nas dependências do IAC-Masp, sob orientação da professora Luíza Sambonet.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "走秀与创作",
+          "span": "L309",
+          "quote": "Luiza Sambonet foi muito importante na realização dos desfiles de moda e sua criação, junto com Lina Bardi e Klara Hartoch, professora de tear do Museu. Foi também decisiva para as criações do marido, entre as quais se encontram vestidos à Mondrian, à Modigliani etc. com tecidos experimentais, de ráfia e algodão, por exemplo.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "历史评价",
+          "span": "L365",
+          "quote": "coordenado por Luiza Sambonet, de maneira inédita no país até então e décadas antes da formação de cursos superiores para a área no Brasil",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/instituto-de-arte-contemporanea-masp",
+          "note": "在 IAC-Masp 内主持时尚项目"
+        },
+        {
+          "predicate": "leader_of",
+          "target": "institution/centro-de-estudos-da-moda-brasileira",
+          "note": "主持巴西时尚研究中心"
+        }
+      ]
+    },
+    {
+      "slug": "habitat-revista",
+      "title_zh": "《Habitat》（Habitat: revista das artes no Brasil）",
+      "name_en": "Habitat: revista das artes no Brasil",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "Habitat",
+        "revista Habitat",
+        "Habitat: revista das artes no Brasil",
+        "《Habitat》"
+      ],
+      "location": "São Paulo, Brazil",
+      "description_zh": "MASP 的主要现代主义刊物，1950 至 1953 年间由 Lina Bo 与 P. M. Bardi 编辑第 1 至 9 期。它既宣传博物馆活动、培养公众，也持续报道织物、时尚与设计教育，第 9 期几乎全部用于巴西时尚研究中心。",
+      "description_en": "MASP's main modernist magazine, edited by Lina Bo and P. M. Bardi from 1950 to 1953; it publicized the museum's activities, cultivated its public, and devoted issue 9 almost entirely to the Centro de Estudos da Moda Brasileira.",
+      "body": [
+        {
+          "field": "性质",
+          "value": "MASP 的主要现代主义刊物"
+        },
+        {
+          "field": "编辑",
+          "value": "Lina Bo Bardi、P. M. Bardi"
+        },
+        {
+          "field": "期数",
+          "value": "1950–1953 年，第 1–9 期"
+        },
+        {
+          "field": "第 9 期",
+          "value": "几乎全部用于巴西时尚研究中心"
+        }
+      ],
+      "context": "论文以《Habitat》为主要史料，通过其文本与图像重建 MASP 的织物、时尚与设计教育活动，并把它视为博物馆“活博物馆”理念的传播工具。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确以《Habitat》为两大核心史料之一，并多处论述其编辑、功能与时尚专号。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "刊物定位",
+          "span": "L7",
+          "quote": "Análise baseada no periódico Habitat, principal órgão modernista do Masp, bem como na revista O Cruzeiro.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "编辑与年代",
+          "span": "L19",
+          "quote": "os exemplares 1 a 9 das revistas Habitat, editados por Lina Bo e P. M. Bardi entre 1950 e 1953",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "时尚报道",
+          "span": "L15",
+          "quote": "Atividades para a promoção de design têxtil e de moda tiveram destaques no período, o que pode ser percebido por meio do acervo do museu, das atividades relacionadas ao ensino e de textos e de imagens publicados na revista Habitat, desde 1950 até 1953",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "第 9 期",
+          "span": "L297",
+          "quote": "dedicado quase que exclusivamente às atividades do Centro de Estudos da Moda Brasileira",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "功能",
+          "span": "L299",
+          "quote": "A Habitat tinha a função de divulgar as atividades do Masp e também colaborar para a formação do público do museu, em estreita relação com o IAC-Masp e com o acervo do Masp.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "published_by",
+          "target": "institution/museu-de-arte-de-sao-paulo",
+          "note": "作为 MASP 的主要现代主义刊物出版"
+        }
+      ]
+    },
+    {
+      "slug": "vitrine-das-formas",
+      "title_zh": "形式橱窗（Vitrine das Formas）",
+      "name_en": "Vitrine das Formas",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Vitrine das Formas",
+        "形式橱窗"
+      ],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1950 年在 MASP 设立的常设展示装置，具教学功能，把日常用品与从古至今的高级设计品并置。P. M. Bardi 在其中放入一台缝纫机，并在论述时装秀时以它说明时尚与日常物同样属于“艺术制作”。",
+      "description_en": "A didactic display installed at MASP in 1950 that juxtaposed everyday objects with sophisticated design from antiquity to the present; Bardi placed a sewing machine in it and used it to argue that fashion belongs to artistic making.",
+      "body": [
+        {
+          "field": "设立",
+          "value": "1950 年，MASP"
+        },
+        {
+          "field": "性质",
+          "value": "常设展示装置，具教学功能"
+        },
+        {
+          "field": "陈列策略",
+          "value": "日常用品与高级设计品并置，自古及今"
+        },
+        {
+          "field": "细节",
+          "value": "P. M. Bardi 放入一台缝纫机"
+        }
+      ],
+      "context": "论文以“形式橱窗”说明 MASP 如何把时尚、日常物与艺术杰作放进同一视觉秩序，为时装秀进入美术馆提供博物馆学依据。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以两段文字说明其设立、陈列逻辑与在时尚论述中的功能，是 MASP 展示制度的具体对象。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "设立与陈列",
+          "span": "L291",
+          "quote": "A “Vitrine das Formas” foi inaugurada em 1950 e dividia as exposições permanentes e as temporárias, com função didática. Misturava peças do dia a dia com peças sofisticadas de design, desde a antiguidade até as da atualidade.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "教学功能",
+          "span": "L291",
+          "quote": "lembra que a vitrine tinha a função de “despertar a atenção dos visitantes para os problemas relacionados com a história das artes incompreensivelmente definidas menores”. Nela, P. M. Bardi também colocou uma máquina de costura.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "与时尚的关系",
+          "span": "L289",
+          "quote": "moda, assim como outros objetos do cotidiano apresentados na “Vitrine das Formas”, estava de fato associada com o fazer artístico",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/museu-de-arte-de-sao-paulo",
+          "note": "设于 MASP 内的常设展示装置"
+        }
+      ]
+    },
+    {
+      "slug": "colecao-masp-rhodia",
+      "title_zh": "MASP-Rhodia 收藏（Coleção Masp-Rhodia）",
+      "name_en": "Coleção Masp-Rhodia",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": [
+        "Coleção Masp-Rhodia",
+        "Masp-Rhodia collection",
+        "MASP-Rhodia 收藏"
+      ],
+      "location": "São Paulo, Brazil",
+      "description_zh": "1972 年由法国 Rhodia 公司捐赠、经 P. M. Bardi 挑选进入 MASP 服装部的 79 件服装收藏。它使服装部藏品达到 158 件，被视为巴西最重要的时尚收藏之一；完整收藏直到 2015 年才首次公开展出。",
+      "description_en": "A collection of 79 garments donated by the French Rhodia company in 1972 and selected by P. M. Bardi for MASP's costume section, bringing it to 158 pieces and regarded as one of Brazil's most important fashion collections; the complete collection was first shown in 2015.",
+      "body": [
+        {
+          "field": "入藏",
+          "value": "1972 年，Rhodia 捐赠"
+        },
+        {
+          "field": "数量",
+          "value": "79 件服装；服装部总计 158 件"
+        },
+        {
+          "field": "挑选",
+          "value": "P. M. Bardi"
+        },
+        {
+          "field": "完整展出",
+          "value": "2015 年，MASP"
+        }
+      ],
+      "context": "论文以该收藏说明 MASP 时尚计划的最终制度遗产：走秀与教学未能持续，但收藏成为巴西时尚史的重要实物基础。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多处交代其入藏年代、件数、挑选者、历史意义与展出，是“博物馆收藏”线索的核心对象。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "入藏",
+          "span": "L123",
+          "quote": "Esse período é o que P. M. Bardi incorpora no acervo do museu brasileiro a coleção Masp-Rhodia, em 1972.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "件数与挑选",
+          "span": "L341",
+          "quote": "Atualmente a seção é formada por 158 peças, das quais 79 trajes são pertencentes à coleção Masp-Rhodia, doada ao museu em 1972, e selecionados por P. M. Bardi. Essa coleção é considerada um dos mais importantes acervos de moda do Brasil.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "历史意义",
+          "span": "L341",
+          "quote": "a empresa francesa mudou o padrão de consumo de fios sintéticos na década de 1960 no Brasil, por meio de desfiles, de editoriais de moda e de publicidade",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "首次完整展出",
+          "span": "L341",
+          "quote": "Essa coleção completa só foi exposta pela primeira vez em 2015",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "2015 年展览",
+          "span": "L125",
+          "quote": "Destaca-se que em 2015 houve no MASP a exibição da “Coleção Masp-Rhodia”.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/secao-de-costumes-masp",
+          "note": "1972 年入藏 MASP 服装部的核心收藏"
+        }
+      ]
+    },
+    {
+      "slug": "oficina-de-tecelagem-institute-of-design",
+      "title_zh": "芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）",
+      "name_en": "Weaving Workshop of the Institute of Design, Chicago",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": [
+        "Oficina de Tecelagem do Institute of Design",
+        "Institute of Design weaving workshop",
+        "芝加哥设计学院织造工坊"
+      ],
+      "location": "Chicago, USA",
+      "description_zh": "芝加哥设计学院（前身“新包豪斯”）内的织造工坊，延续德国包豪斯的自由实验与工业生产导向，但从一开始就把时尚与印花纳入课程。Marli Ehrman 于 1939 至 1946 年主持该工坊，推动塑料等新材料实验；1947 年由 Serge Chermayeff 停办。",
+      "description_en": "The weaving workshop of Chicago's Institute of Design, continuing the Bauhaus emphasis on free experimentation and mass production while incorporating fashion and printed textiles from the outset; directed by Marli Ehrman from 1939 to 1946 and closed by Serge Chermayeff in 1947.",
+      "body": [
+        {
+          "field": "所属",
+          "value": "芝加哥设计学院（Institute of Design）"
+        },
+        {
+          "field": "主任",
+          "value": "Marli Ehrman（1939–1946）"
+        },
+        {
+          "field": "课程特点",
+          "value": "自由实验、面向工业生产；时尚与印花自始纳入"
+        },
+        {
+          "field": "停办",
+          "value": "1947 年，Serge Chermayeff 停办"
+        }
+      ],
+      "context": "论文用该工坊说明包豪斯织造教育如何在美国落地，以及 MASP 所参照的美国设计学校并非只有 Black Mountain College 一例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专段叙述其教学方针、主任更替、材料实验与停办，是“美国学校”线索的制度对象。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "教学方针",
+          "span": "L213",
+          "quote": "focando na produção em massa e design para a indústria. Em contraste com a oficina alemã, moda e estamparia foram incorporados desde o início.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "主任",
+          "span": "L215",
+          "quote": "Marli Ehrman foi convidada para assumir a Oficina de Tecelagem e permaneceu na instituição entre 1939 e 1946.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "停办",
+          "span": "L215",
+          "quote": "A Oficina de Tecelagem foi descontinuada em 1947 por Serge Chermayeff (1900-1996), o sucessor de Moholy-Nagy.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "生产",
+          "span": "L217",
+          "quote": "A Oficina de Tecelagem produz uma grande variedade de tecidos desenvolvidos por teares e quadros, apoiada tanto na teoria quanto na prática, incluindo leituras e escritos sobre padronagens.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "材料实验",
+          "span": "L217",
+          "quote": "também experimenta novos materiais, especialmente plásticos (sob orientação de Marli Ehrman).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "印花",
+          "span": "L217",
+          "quote": "Designs para bens impressos são também estudados e executados, a maioria em serigrafia.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "与 MASP 的同时性",
+          "span": "L219",
+          "quote": "após a morte de Moholy-Nagy, o Institute of Design de Chicago descontinuou a Oficina de Tecelagem, mas até o ano anterior, que coincide com o ano de inauguração do Masp, tecidos, moda e estamparia faziam parte do programa da instituição.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/school-of-design-chicago",
+          "note": "芝加哥设计学院（原“新包豪斯”）内的织造工坊"
+        },
+        {
+          "predicate": "led_by",
+          "target": "person/marli-ehrman",
+          "note": "1939–1946 年主持工坊"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "institution/bauhaus-weaving-workshop",
+          "note": "沿用德国包豪斯织造工坊的自由实验与工业生产方针"
+        }
+      ]
+    },
+    {
+      "slug": "assis-chateaubriand",
+      "title_zh": "阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）",
+      "name_en": "Francisco de Assis Chateaubriand",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "aliases": [
+        "Francisco de Assis Chateaubriand",
+        "Assis Chateaubriand",
+        "Chatô",
+        "阿西斯·沙托布里昂"
+      ],
+      "location": "Brazil",
+      "description_zh": "1892–1968 年的巴西媒体企业家，MASP 的创办人、Diários Associados 报业集团的所有者。他把时装与巴西棉花的推广活动用作其报刊的新闻素材与纺织业广告来源，包括 1952 年在 Jacques Fath 城堡举办的巴黎活动。",
+      "description_en": "Brazilian media entrepreneur (1892–1968), founder of MASP and owner of the Diários Associados press empire, who used fashion and Brazilian cotton events—including the 1952 party at Jacques Fath's château—as news material and a source of textile advertising.",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1892–1968"
+        },
+        {
+          "field": "身份",
+          "value": "媒体企业家、MASP 创办人"
+        },
+        {
+          "field": "机构",
+          "value": "Diários Associados 所有者"
+        },
+        {
+          "field": "时尚活动",
+          "value": "1952 年推动 Jacques Fath 城堡的巴西棉花推广活动"
+        }
+      ],
+      "context": "论文把 Chateaubriand 与巴尔迪夫妇区分开：前者把时尚-棉花活动服务于报刊发行与广告，后者则试图把时尚纳入博物馆与设计教育。",
+      "controversy": "Prado 与 Braga 认为，这些活动与其说是文化计划，不如说是为报纸制造新闻并吸引纺织业广告。",
+      "admission": {
+        "role": "actor",
+        "reason": "来源多处说明其创办 MASP、掌控 Diários Associados 并策划时尚-棉花推广活动，是理解 MASP 时尚计划政治经济背景的关键人物。"
+      },
+      "claims": [
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "身份",
+          "span": "L49",
+          "quote": "Francisco de Assis Chateaubriand (1892-1968), fundador do museu e dono dos Diários Associados",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "Fath 城堡活动",
+          "span": "L331",
+          "quote": "A oportunidade surgiu quando o costureiro francês Jacques Fath propôs que os Diários Associados organizassem em seu castelo parisiense uma festa de arromba para promover na Europa o algodão brasileiro.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "活动逻辑",
+          "span": "L333",
+          "quote": "Chateaubriand foi o idealizador de uma série de eventos que envolviam moda e algodão brasileiros. Esses eventos eram motivadores de reportagens em suas publicações, e atraíam ao mesmo tempo anúncios da indústria têxtil brasileira.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "questao-moda-moderna-brasileira-masp",
+          "field": "动机",
+          "span": "L337",
+          "quote": "o objetivo de Chatô era apenas exibir o algodão brasileiro vestindo belas mulheres; ou simplesmente, criar um fato para notícias nas páginas de seus jornais e revistas, promovendo seus anunciantes.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/museu-de-arte-de-sao-paulo",
+          "note": "MASP 的创办人"
+        }
+      ]
+    }
+  ]
+}

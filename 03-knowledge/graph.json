@@ -1146,6 +1146,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/academicization-of-design-history-in-switzerland.md",
+      "label": "设计史的学术化（academicization of design history）",
+      "type": "concept"
+    },
+    {
       "id": "concept/active-periphery.md",
       "label": "能动边缘（Active Periphery）",
       "type": "concept"
@@ -1876,6 +1881,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/cumulative-design-awareness.md",
+      "label": "设计意识的累积（cumulative design awareness）（cumulative process of design awareness）",
+      "type": "concept"
+    },
+    {
       "id": "concept/cutout-plywood-furniture.md",
       "label": "胶合板切割家具原则（Cutout-Plywood Furniture）",
       "type": "concept"
@@ -1941,6 +1951,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/design-as-cultural-practice.md",
+      "label": "设计作为文化实践（design as cultural practice）",
+      "type": "concept"
+    },
+    {
       "id": "concept/design-as-disguise.md",
       "label": "设计作为伪装与转化（design as disguise）",
       "type": "concept"
@@ -1983,6 +1998,11 @@
     {
       "id": "concept/design-history.md",
       "label": "设计史（学科）（design history）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-led-urban-regeneration.md",
+      "label": "设计主导的城市更新（design-led urban regeneration）",
       "type": "concept"
     },
     {
@@ -3741,6 +3761,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/small-scale-narratives.md",
+      "label": "小规模叙事（small-scale narratives）",
+      "type": "concept"
+    },
+    {
       "id": "concept/social-condenser.md",
       "label": "社会凝聚器（The Social Condenser）",
       "type": "concept"
@@ -3868,6 +3893,11 @@
     {
       "id": "concept/swaraj.md",
       "label": "自治（swaraj）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/swiss-graphic-design-and-typography-label.md",
+      "label": "瑞士平面设计与字体排印标签（Swiss Graphic Design and Typography）",
       "type": "concept"
     },
     {
@@ -5726,6 +5756,11 @@
       "type": "event"
     },
     {
+      "id": "event/mapping-graphic-design-history-in-switzerland-symposium-2014.md",
+      "label": "“Mapping Graphic Design History in Switzerland”研讨会（2014）",
+      "type": "event"
+    },
+    {
       "id": "event/masacre-de-tlatelolco.md",
       "label": "特拉特洛尔科惨案（Tlatelolco Massacre）",
       "type": "event"
@@ -6466,6 +6501,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/adi-fad.md",
+      "label": "工业设计师装饰艺术促进协会（ADI-FAD）",
+      "type": "institution"
+    },
+    {
       "id": "institution/advertising-constructors.md",
       "label": "广告的建造者（advertising-constructors）",
       "type": "institution"
@@ -6578,6 +6618,11 @@
     {
       "id": "institution/ansaldo.md",
       "label": "安萨尔多厂（ansaldo）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/applied-artists-company.md",
+      "label": "应用艺术家公司（Applied Artists' Company）",
       "type": "institution"
     },
     {
@@ -6891,6 +6936,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/bern-university-of-the-arts-hkb.md",
+      "label": "伯尔尼艺术学院（Bern University of the Arts HKB）",
+      "type": "institution"
+    },
+    {
       "id": "institution/bezalel-carpet-weaving-workshop.md",
       "label": "贝扎雷地毯织造工作坊（Bezalel Carpet-Weaving Workshop）",
       "type": "institution"
@@ -7128,6 +7178,11 @@
     {
       "id": "institution/centre-pompidou.md",
       "label": "蓬皮杜中心（Centre Pompidou）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/centro-de-estudos-da-moda-brasileira.md",
+      "label": "巴西时尚研究中心（Centro de Estudos da Moda Brasileira）",
       "type": "institution"
     },
     {
@@ -8251,6 +8306,16 @@
       "type": "institution"
     },
     {
+      "id": "institution/hungarian-council-for-industrial-design.md",
+      "label": "匈牙利工业设计委员会（Hungarian Council for Industrial Design）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/hungarian-design-center.md",
+      "label": "匈牙利设计中心（Hungarian Design Center）",
+      "type": "institution"
+    },
+    {
       "id": "institution/hungarian-quality-work-association.md",
       "label": "匈牙利质量工作协会（hungarian-quality-work-association）",
       "type": "institution"
@@ -8313,6 +8378,11 @@
     {
       "id": "institution/ina-seito.md",
       "label": "伊奈制陶（Ina Seitō）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/indecasa.md",
+      "label": "因德卡萨（Indecasa）",
       "type": "institution"
     },
     {
@@ -9391,6 +9461,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/oficina-de-tecelagem-institute-of-design.md",
+      "label": "芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）（Weaving Workshop of the Institute of Design, Chicago）",
+      "type": "institution"
+    },
+    {
       "id": "institution/ohlange-institute.md",
       "label": "欧兰芝研究所（ohlange-institute）",
       "type": "institution"
@@ -9728,6 +9803,11 @@
     {
       "id": "institution/roycrofters.md",
       "label": "皇家佃农（roycrofters）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/rubik-innovation-foundation.md",
+      "label": "鲁比克创新基金会（Rubik Innovation Foundation）",
       "type": "institution"
     },
     {
@@ -10206,6 +10286,16 @@
       "type": "institution"
     },
     {
+      "id": "institution/swiss-graphic-design-and-typography-revisited.md",
+      "label": "“Swiss Graphic Design and Typography Revisited”研究项目",
+      "type": "institution"
+    },
+    {
+      "id": "institution/swiss-national-science-foundation.md",
+      "label": "瑞士国家科学基金会（Swiss National Science Foundation）",
+      "type": "institution"
+    },
+    {
       "id": "institution/t-eaton-company.md",
       "label": "T.伊顿公司（t-eaton-company）",
       "type": "institution"
@@ -10478,6 +10568,11 @@
     {
       "id": "institution/uruguay-industrial-education-commission.md",
       "label": "高等工业教育委员会（uruguay-industrial-education-commission）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/vam-design-center.md",
+      "label": "V.A.M. 设计中心（V.A.M. Design Center）",
       "type": "institution"
     },
     {
@@ -11328,6 +11423,11 @@
     {
       "id": "person/ashoka.md",
       "label": "阿育王（ashoka）",
+      "type": "person"
+    },
+    {
+      "id": "person/assis-chateaubriand.md",
+      "label": "阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）",
       "type": "person"
     },
     {
@@ -14221,6 +14321,11 @@
       "type": "person"
     },
     {
+      "id": "person/jordi-pujol.md",
+      "label": "若尔迪·普霍尔（Jordi Pujol）",
+      "type": "person"
+    },
+    {
       "id": "person/jose-batlle-ordonez.md",
       "label": "何塞·巴特列·奥多涅斯（jose-batlle-ordonez）",
       "type": "person"
@@ -14651,6 +14756,11 @@
       "type": "person"
     },
     {
+      "id": "person/klara-hartoch.md",
+      "label": "克拉拉·哈托赫（Klara Hartoch）",
+      "type": "person"
+    },
+    {
       "id": "person/knud-v-engelhardt.md",
       "label": "克鲁德·V. 因格哈特（knud-v-engelhardt）",
       "type": "person"
@@ -15053,6 +15163,11 @@
     {
       "id": "person/luis-barragan.md",
       "label": "路易斯·巴拉甘（Luis Barragán）",
+      "type": "person"
+    },
+    {
+      "id": "person/luiza-sambonet.md",
+      "label": "路易莎·桑博内特（Luiza Sambonet）",
       "type": "person"
     },
     {
@@ -18861,6 +18976,11 @@
       "type": "political_entity"
     },
     {
+      "id": "political_entity/generalitat-de-catalunya.md",
+      "label": "加泰罗尼亚自治区政府（Generalitat de Catalunya）",
+      "type": "political_entity"
+    },
+    {
       "id": "political_entity/germany.md",
       "label": "德意志帝国（germany）",
       "type": "political_entity"
@@ -21011,6 +21131,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/habitat-revista.md",
+      "label": "《Habitat》（Habitat: revista das artes no Brasil）",
+      "type": "publication"
+    },
+    {
       "id": "publication/halifax-gazette.md",
       "label": "哈利法克斯公报（halifax-gazette）",
       "type": "publication"
@@ -21421,6 +21546,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/mapping-graphic-design-history-in-switzerland.md",
+      "label": "《Mapping Graphic Design History in Switzerland》（瑞士平面设计史测绘）",
+      "type": "publication"
+    },
+    {
       "id": "publication/martin-fierro.md",
       "label": "《马丁·菲罗》（martin-fierro）",
       "type": "publication"
@@ -21518,6 +21648,11 @@
     {
       "id": "publication/muhit.md",
       "label": "《邻里之间》（muhit）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/multiple-voices.md",
+      "label": "多重声音（Multiple Voices）",
       "type": "publication"
     },
     {
@@ -21921,6 +22056,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/swiss-graphic-design-histories.md",
+      "label": "瑞士平面设计史（Swiss Graphic Design Histories）",
+      "type": "publication"
+    },
+    {
       "id": "publication/systematic-methods-in-design-coordination-1968.md",
       "label": "《设计协同的系统方法》（Systematic Methods in Design Co-ordination, 1968）",
       "type": "publication"
@@ -21948,6 +22088,11 @@
     {
       "id": "publication/technics-and-civilization.md",
       "label": "《技术与文明》（Technics and Civilization）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/tempting-terms.md",
+      "label": "诱人术语（Tempting Terms）",
       "type": "publication"
     },
     {
@@ -22203,6 +22348,11 @@
     {
       "id": "publication/veshch-gegenstand-objet.md",
       "label": "《物品》（Veshch/Gegenstand/Objet）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/visual-arguments.md",
+      "label": "视觉论证（Visual Arguments）",
       "type": "publication"
     },
     {
@@ -24106,6 +24256,11 @@
       "type": "work"
     },
     {
+      "id": "work/barcino-chair.md",
+      "label": "巴奇诺椅（Barcino chair）（Indecasa Barcino chair）",
+      "type": "work"
+    },
+    {
       "id": "work/bardis-bowl.md",
       "label": "巴尔迪碗椅（Bardi's Bowl）",
       "type": "work"
@@ -24583,6 +24738,11 @@
     {
       "id": "work/coldspot-refrigerator.md",
       "label": "冷点冰箱（coldspot-refrigerator）",
+      "type": "work"
+    },
+    {
+      "id": "work/colecao-masp-rhodia.md",
+      "label": "MASP-Rhodia 收藏（Coleção Masp-Rhodia）",
       "type": "work"
     },
     {
@@ -27358,6 +27518,11 @@
     {
       "id": "work/vincennes-pompadour-potpourri-vases.md",
       "label": "蓬巴杜百花香瓶（1755）（Pompadour Pot-pourri Vases）",
+      "type": "work"
+    },
+    {
+      "id": "work/vitrine-das-formas.md",
+      "label": "形式橱窗（Vitrine das Formas）",
       "type": "work"
     },
     {
@@ -44311,7 +44476,162 @@
       "source": "units/concept/un-private-house",
       "target": "units/person/terence-riley",
       "predicate": "proposed_by"
+    },
+    {
+      "source": "units/institution/indecasa",
+      "target": "units/work/barcino-chair",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/institution/indecasa",
+      "target": "units/place/barcelona",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/concept/design-led-urban-regeneration",
+      "target": "units/concept/aesthetic-consent",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/design-as-cultural-practice",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/cumulative-design-awareness",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/institution/adi-fad",
+      "target": "units/institution/fomento-de-las-arts-decorativas",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/adi-fad",
+      "target": "units/place/barcelona",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/jordi-pujol",
+      "target": "units/political_entity/generalitat-de-catalunya",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/jordi-pujol",
+      "target": "units/institution/barcelona-centre-of-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/swiss-graphic-design-histories",
+      "target": "units/institution/swiss-graphic-design-and-typography-revisited",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/visual-arguments",
+      "target": "units/publication/swiss-graphic-design-histories",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/multiple-voices",
+      "target": "units/publication/swiss-graphic-design-histories",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/tempting-terms",
+      "target": "units/publication/swiss-graphic-design-histories",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/mapping-graphic-design-history-in-switzerland",
+      "target": "units/concept/design-history",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/mapping-graphic-design-history-in-switzerland",
+      "target": "units/publication/swiss-graphic-design-histories",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/swiss-graphic-design-and-typography-label",
+      "target": "units/publication/swiss-graphic-design-histories",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/small-scale-narratives",
+      "target": "units/institution/swiss-graphic-design-and-typography-revisited",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/academicization-of-design-history-in-switzerland",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/academicization-of-design-history-in-switzerland",
+      "target": "units/institution/swiss-graphic-design-and-typography-revisited",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/institution/centro-de-estudos-da-moda-brasileira",
+      "target": "units/institution/instituto-de-arte-contemporanea-masp",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/centro-de-estudos-da-moda-brasileira",
+      "target": "units/person/luiza-sambonet",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/person/klara-hartoch",
+      "target": "units/institution/instituto-de-arte-contemporanea-masp",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/klara-hartoch",
+      "target": "units/work/colecao-moda-brasileira-1952",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/luiza-sambonet",
+      "target": "units/institution/instituto-de-arte-contemporanea-masp",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/publication/habitat-revista",
+      "target": "units/institution/museu-de-arte-de-sao-paulo",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/work/vitrine-das-formas",
+      "target": "units/institution/museu-de-arte-de-sao-paulo",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/colecao-masp-rhodia",
+      "target": "units/institution/secao-de-costumes-masp",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/oficina-de-tecelagem-institute-of-design",
+      "target": "units/institution/school-of-design-chicago",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/oficina-de-tecelagem-institute-of-design",
+      "target": "units/person/marli-ehrman",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/oficina-de-tecelagem-institute-of-design",
+      "target": "units/institution/bauhaus-weaving-workshop",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/assis-chateaubriand",
+      "target": "units/institution/museu-de-arte-de-sao-paulo",
+      "predicate": "founder_of"
     }
   ],
-  "pending_relations": 1592
+  "pending_relations": 1593
 }

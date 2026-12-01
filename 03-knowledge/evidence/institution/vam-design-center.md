@@ -1,0 +1,8 @@
+# 证据：vam-design-center
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-vam-design-center-001 | units/institution/vam-design-center | 名称与创办人 | julier-design-institutions-transition-democracy | L103 | More strident, and perhaps more financially successful has been the V.A.M. Design Center. It owes its name to the initials of its principal founder, Miklós Vincze. | basic_fact | article_julier-design-institutions-transition-democracy | — |
+| evd-vam-design-center-002 | units/institution/vam-design-center | 展厅 | julier-design-institutions-transition-democracy | L105 | The V.A.M. Design Center also acts as a showroom for the exhibit of ‘name’ designer furniture such as that by Ettore Sottsass, Ron Arad and Borek Sipek. | basic_fact | article_julier-design-institutions-transition-democracy | — |
+| evd-vam-design-center-003 | units/institution/vam-design-center | 媒体推广 | julier-design-institutions-transition-democracy | L107 | Its activities include the production of a bi-monthly half-hour programme on design, emitted onthe Hungarian TV cable network. | basic_fact | article_julier-design-institutions-transition-democracy | — |
+| evd-vam-design-center-004 | units/institution/vam-design-center | 独立性 | julier-design-institutions-transition-democracy | L111 | However, the bulk of its funding comes from its own entrepreneurial activities. As such it has self-consciously distanced itself from any controlling agent whether it be the Hungarian government or another design institution such as the Hungarian Academy of Applied Arts. | source_claim | article_julier-design-institutions-transition-democracy | — |

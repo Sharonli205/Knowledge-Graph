@@ -44,4 +44,5 @@ links: []
 
 **与institution**
 - `member_of`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。曾就读魏玛与德绍包豪斯，并在实验织造工坊工作
+- `led_by`（入）：[芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）](../institution/oficina-de-tecelagem-institute-of-design.md)。1939–1946 年主持工坊
 

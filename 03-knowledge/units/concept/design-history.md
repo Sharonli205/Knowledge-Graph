@@ -61,6 +61,7 @@ links: []
 - `influenced_by`（入）：[设计文化的分析模型（Domains of Design Culture）](../concept/design-culture-model.md)。模型试图综合设计史、设计研究与物质文化研究的方法，打破设计史与设计研究之间的僵局
 - `part_of`（入）：[跨国设计史](../concept/transnational-design-history.md)。作为设计史学科内部的一种跨域研究路径
 - `part_of`（入）：[严谨的主体性（rigorous subjectivity）](../concept/rigorous-subjectivity.md)。来源将其作为设计史写作应采纳的方法论立场
+- `part_of`（入）：[设计史的学术化（academicization of design history）](../concept/academicization-of-design-history-in-switzerland.md)。该转向是设计史学科在瑞士的发展阶段
 
 **与procedure**
 - `operationalizes`（入）：[口述史（oral history）](../procedure/oral-history.md)。来源把口述史作为设计史获取匿名与近现代经验的研究方法
@@ -80,4 +81,5 @@ links: []
 - `has_subject`（入）：[《设计史杂志》（Journal of Design History）](../publication/journal-of-design-history.md)。该刊以设计史研究为发表对象
 - `has_subject`（入）：[《欲望之物：1750年以来的设计与社会》（Objects of Desire）](../publication/objects-of-desire.md)。该书被视为语境化设计史的代表作
 - `has_subject`（入）：[《设计与遗产：认同与归属的建构》](../publication/design-and-heritage-construction-of-identity-and-belonging.md)。该书以设计史为 vantage point，连接设计史与遗产研究
+- `has_subject`（入）：[《Mapping Graphic Design History in Switzerland》（瑞士平面设计史测绘）](../publication/mapping-graphic-design-history-in-switzerland.md)。该书讨论平面设计史研究的理论与方法
 

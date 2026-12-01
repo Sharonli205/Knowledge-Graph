@@ -23392,5 +23392,222 @@
     "predicate": "proposed_by",
     "target": "units/person/terence-riley",
     "evidence": "由 Terence Riley 在展览图册中提出"
+  },
+  {
+    "rel_id": "rel-vkh-d06738efa1",
+    "source": "units/institution/indecasa",
+    "predicate": "creator_of",
+    "target": "units/work/barcino-chair",
+    "evidence": "Indecasa 是 Barcino 椅的制造商。"
+  },
+  {
+    "rel_id": "rel-vkh-b719b3b4d0",
+    "source": "units/institution/indecasa",
+    "predicate": "located_at",
+    "target": "units/place/barcelona",
+    "evidence": "Indecasa 是巴塞罗那的家具制造商。"
+  },
+  {
+    "rel_id": "rel-vkh-f63cbdf56b",
+    "source": "units/concept/design-led-urban-regeneration",
+    "predicate": "influenced",
+    "target": "units/concept/aesthetic-consent",
+    "evidence": "跨文关联：Julier 在相关论述中以“审美同意”概括此类城市更新通过设计景观扩散所生产的软性品牌效果。"
+  },
+  {
+    "rel_id": "rel-vkh-a299d342fc",
+    "source": "units/concept/design-as-cultural-practice",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 在本文结尾提出该判断。"
+  },
+  {
+    "rel_id": "rel-vkh-f1e3567c65",
+    "source": "units/concept/cumulative-design-awareness",
+    "predicate": "proposed_by",
+    "target": "units/person/guy-julier",
+    "evidence": "Julier 以该表述解释西班牙知识经济与设计意识的关系。"
+  },
+  {
+    "rel_id": "rel-vkh-6c25ac7569",
+    "source": "units/institution/adi-fad",
+    "predicate": "part_of",
+    "target": "units/institution/fomento-de-las-arts-decorativas",
+    "evidence": "来源称设计师团体通过附着于装饰艺术团体而成立 ADI-FAD；该装饰艺术团体即 FAD（Fomento de las Artes Decorativas）"
+  },
+  {
+    "rel_id": "rel-vkh-52627964d0",
+    "source": "units/institution/adi-fad",
+    "predicate": "located_at",
+    "target": "units/place/barcelona",
+    "evidence": "1959 年成立于巴塞罗那"
+  },
+  {
+    "rel_id": "rel-vkh-bf7d9dbc30",
+    "source": "units/person/jordi-pujol",
+    "predicate": "leader_of",
+    "target": "units/political_entity/generalitat-de-catalunya",
+    "evidence": "来源称其出任加泰罗尼亚首个民选自治区政府主席"
+  },
+  {
+    "rel_id": "rel-vkh-0339482d60",
+    "source": "units/person/jordi-pujol",
+    "predicate": "influenced",
+    "target": "units/institution/barcelona-centre-of-design",
+    "evidence": "来源记载其先为 BCD 筹措考察经费，后在自治区政府主席任上安排薪金并推动合作项目，深刻影响 BCD 的存续"
+  },
+  {
+    "rel_id": "rel-vkh-d16b311af7",
+    "source": "units/publication/swiss-graphic-design-histories",
+    "predicate": "created_by",
+    "target": "units/institution/swiss-graphic-design-and-typography-revisited",
+    "evidence": "导论称本书是该项目四年多研究的主要成果"
+  },
+  {
+    "rel_id": "rel-vkh-c4364bf561",
+    "source": "units/publication/visual-arguments",
+    "predicate": "part_of",
+    "target": "units/publication/swiss-graphic-design-histories",
+    "evidence": "导论将 Visual Arguments 列为四卷本之一"
+  },
+  {
+    "rel_id": "rel-vkh-e77e6a1715",
+    "source": "units/publication/multiple-voices",
+    "predicate": "part_of",
+    "target": "units/publication/swiss-graphic-design-histories",
+    "evidence": "导论将 Multiple Voices 列为四卷本之一"
+  },
+  {
+    "rel_id": "rel-vkh-dbed4463fe",
+    "source": "units/publication/tempting-terms",
+    "predicate": "part_of",
+    "target": "units/publication/swiss-graphic-design-histories",
+    "evidence": "导论将 Tempting Terms 列为四卷本之一"
+  },
+  {
+    "rel_id": "rel-vkh-928193c557",
+    "source": "units/publication/mapping-graphic-design-history-in-switzerland",
+    "predicate": "has_subject",
+    "target": "units/concept/design-history",
+    "evidence": "该书讨论平面设计史研究的理论与方法"
+  },
+  {
+    "rel_id": "rel-vkh-52d97264ae",
+    "source": "units/publication/mapping-graphic-design-history-in-switzerland",
+    "predicate": "predecessor_of",
+    "target": "units/publication/swiss-graphic-design-histories",
+    "evidence": "导论称该书为项目的重要基础，项目成果即四卷本"
+  },
+  {
+    "rel_id": "rel-vkh-7703e0a206",
+    "source": "units/concept/swiss-graphic-design-and-typography-label",
+    "predicate": "subject_of",
+    "target": "units/publication/swiss-graphic-design-histories",
+    "evidence": "四卷本以该标签的建构与话语为分析对象"
+  },
+  {
+    "rel_id": "rel-vkh-a04b3ebe9c",
+    "source": "units/concept/small-scale-narratives",
+    "predicate": "exemplified_by",
+    "target": "units/institution/swiss-graphic-design-and-typography-revisited",
+    "evidence": "该项目以“小规模叙事”为研究原则"
+  },
+  {
+    "rel_id": "rel-vkh-2a6ed8e088",
+    "source": "units/concept/academicization-of-design-history-in-switzerland",
+    "predicate": "part_of",
+    "target": "units/concept/design-history",
+    "evidence": "该转向是设计史学科在瑞士的发展阶段"
+  },
+  {
+    "rel_id": "rel-vkh-3e6203c172",
+    "source": "units/concept/academicization-of-design-history-in-switzerland",
+    "predicate": "exemplified_by",
+    "target": "units/institution/swiss-graphic-design-and-typography-revisited",
+    "evidence": "SGDTR 项目被视为该学术化趋势的最大规模实例"
+  },
+  {
+    "rel_id": "rel-vkh-e4f45c6f4e",
+    "source": "units/institution/centro-de-estudos-da-moda-brasileira",
+    "predicate": "part_of",
+    "target": "units/institution/instituto-de-arte-contemporanea-masp",
+    "evidence": "中心设于 IAC-Masp 的场所内"
+  },
+  {
+    "rel_id": "rel-vkh-50327da3cb",
+    "source": "units/institution/centro-de-estudos-da-moda-brasileira",
+    "predicate": "led_by",
+    "target": "units/person/luiza-sambonet",
+    "evidence": "由 Luiza Sambonet 主持"
+  },
+  {
+    "rel_id": "rel-vkh-b8dc65c676",
+    "source": "units/person/klara-hartoch",
+    "predicate": "member_of",
+    "target": "units/institution/instituto-de-arte-contemporanea-masp",
+    "evidence": "任 IAC-Masp 织造课程教授"
+  },
+  {
+    "rel_id": "rel-vkh-fc943789f9",
+    "source": "units/person/klara-hartoch",
+    "predicate": "creator_of",
+    "target": "units/work/colecao-moda-brasileira-1952",
+    "evidence": "为 1952 年系列创作印花与拉菲草织物"
+  },
+  {
+    "rel_id": "rel-vkh-647f36e333",
+    "source": "units/person/luiza-sambonet",
+    "predicate": "member_of",
+    "target": "units/institution/instituto-de-arte-contemporanea-masp",
+    "evidence": "在 IAC-Masp 内主持时尚项目"
+  },
+  {
+    "rel_id": "rel-vkh-007ebd3614",
+    "source": "units/publication/habitat-revista",
+    "predicate": "published_by",
+    "target": "units/institution/museu-de-arte-de-sao-paulo",
+    "evidence": "作为 MASP 的主要现代主义刊物出版"
+  },
+  {
+    "rel_id": "rel-vkh-ec822718f1",
+    "source": "units/work/vitrine-das-formas",
+    "predicate": "part_of",
+    "target": "units/institution/museu-de-arte-de-sao-paulo",
+    "evidence": "设于 MASP 内的常设展示装置"
+  },
+  {
+    "rel_id": "rel-vkh-8f59bd15ee",
+    "source": "units/work/colecao-masp-rhodia",
+    "predicate": "part_of",
+    "target": "units/institution/secao-de-costumes-masp",
+    "evidence": "1972 年入藏 MASP 服装部的核心收藏"
+  },
+  {
+    "rel_id": "rel-vkh-4cf1eafd07",
+    "source": "units/institution/oficina-de-tecelagem-institute-of-design",
+    "predicate": "part_of",
+    "target": "units/institution/school-of-design-chicago",
+    "evidence": "芝加哥设计学院（原“新包豪斯”）内的织造工坊"
+  },
+  {
+    "rel_id": "rel-vkh-2cffb7b87c",
+    "source": "units/institution/oficina-de-tecelagem-institute-of-design",
+    "predicate": "led_by",
+    "target": "units/person/marli-ehrman",
+    "evidence": "1939–1946 年主持工坊"
+  },
+  {
+    "rel_id": "rel-vkh-8378aea342",
+    "source": "units/institution/oficina-de-tecelagem-institute-of-design",
+    "predicate": "influenced_by",
+    "target": "units/institution/bauhaus-weaving-workshop",
+    "evidence": "沿用德国包豪斯织造工坊的自由实验与工业生产方针"
+  },
+  {
+    "rel_id": "rel-vkh-39876c2384",
+    "source": "units/person/assis-chateaubriand",
+    "predicate": "founder_of",
+    "target": "units/institution/museu-de-arte-de-sao-paulo",
+    "evidence": "MASP 的创办人"
   }
 ]

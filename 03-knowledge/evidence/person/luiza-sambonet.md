@@ -1,0 +1,8 @@
+# 证据：luiza-sambonet
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-luiza-sambonet-001 | units/person/luiza-sambonet | 指导身份 | questao-moda-moderna-brasileira-masp | L267 | A partir daí decidimos nada menos que criar uma Moda Brasileira, cuja orientadora era Luiza Sambonet, assessorada por seu marido Roberto. | source_claim | article_questao-moda-moderna-brasileira-masp | — |
+| evd-luiza-sambonet-002 | units/person/luiza-sambonet | 中心主持 | questao-moda-moderna-brasileira-masp | L293 | As atividades foram reunidas no Centro de Estudos da Moda Brasileira, nas dependências do IAC-Masp, sob orientação da professora Luíza Sambonet. | basic_fact | article_questao-moda-moderna-brasileira-masp | — |
+| evd-luiza-sambonet-003 | units/person/luiza-sambonet | 走秀与创作 | questao-moda-moderna-brasileira-masp | L309 | Luiza Sambonet foi muito importante na realização dos desfiles de moda e sua criação, junto com Lina Bardi e Klara Hartoch, professora de tear do Museu. Foi também decisiva para as criações do marido, entre as quais se encontram vestidos à Mondrian, à Modigliani etc. com tecidos experimentais, de ráfia e algodão, por exemplo. | source_claim | article_questao-moda-moderna-brasileira-masp | — |
+| evd-luiza-sambonet-004 | units/person/luiza-sambonet | 历史评价 | questao-moda-moderna-brasileira-masp | L365 | coordenado por Luiza Sambonet, de maneira inédita no país até então e décadas antes da formação de cursos superiores para a área no Brasil | source_claim | article_questao-moda-moderna-brasileira-masp | — |

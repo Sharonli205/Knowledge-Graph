@@ -53,8 +53,15 @@ location: "São Paulo, Brazil"
 **与person**
 - `founded_by`（出）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。创设后由巴尔迪主持
 - `led_by`（出）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。馆长任期 1947–1988
+- `founder_of`（入）：[阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）](../person/assis-chateaubriand.md)。MASP 的创办人
 
 **与institution**
 - `has_part`（出）：[MASP 当代艺术研究所](../institution/instituto-de-arte-contemporanea-masp.md)。IAC 设于博物馆内
 - `has_part`（出）：[MASP 服装部](../institution/secao-de-costumes-masp.md)。服装部为馆内部门
+
+**与publication**
+- `published_by`（入）：[《Habitat》（Habitat: revista das artes no Brasil）](../publication/habitat-revista.md)。作为 MASP 的主要现代主义刊物出版
+
+**与work**
+- `part_of`（入）：[形式橱窗（Vitrine das Formas）](../work/vitrine-das-formas.md)。设于 MASP 内的常设展示装置
 

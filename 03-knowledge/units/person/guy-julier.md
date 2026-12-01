@@ -50,6 +50,8 @@ links: []
 - `proposed_by`（入）：[密集设计文化（intensive design culture）](../concept/intensive-design-culture.md)。Julier 以伦敦设计中心与创意集群政策界定密集设计文化
 - `proposed_by`（入）：[地方设计文化（local design culture）](../concept/local-design-culture.md)。Julier 以近距离阅读与混合方法界定地方设计文化
 - `proposed_by`（入）：[设计的去嵌入（disembedding of design）](../concept/disembedding-of-design.md)。Julier 以商品拜物教与次贷危机论证设计的去嵌入再现
+- `proposed_by`（入）：[设计作为文化实践（design as cultural practice）](../concept/design-as-cultural-practice.md)。Julier 在本文结尾提出该判断。
+- `proposed_by`（入）：[设计意识的累积（cumulative design awareness）](../concept/cumulative-design-awareness.md)。Julier 以该表述解释西班牙知识经济与设计意识的关系。
 
 **与term**
 - `proposer_of`（出）：[设计景观（designscape）](../term/designscape.md)。Julier 在价值域中提出“设计景观”这一术语

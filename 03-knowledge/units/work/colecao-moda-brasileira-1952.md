@@ -54,3 +54,6 @@ location: "São Paulo, Brazil"
 **与institution**
 - `created_by`（出）：[MASP 当代艺术研究所](../institution/instituto-de-arte-contemporanea-masp.md)。由 IAC 设计师与艺术家创作
 
+**与person**
+- `creator_of`（入）：[克拉拉·哈托赫（Klara Hartoch）](../person/klara-hartoch.md)。为 1952 年系列创作印花与拉菲草织物
+

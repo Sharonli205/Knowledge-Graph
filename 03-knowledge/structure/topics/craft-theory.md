@@ -215,6 +215,15 @@
 - [迈森石瓷酒瓶（约 1710–1715）（Meissen Stoneware Wine Bottle）](../../units/work/meissen-bottger-wine-bottle.md) — 证据（装饰艺术材料/技法）
 - [约翰·弗里德里希·伯特格尔（Johann Friedrich Böttger）](../../units/person/johann-friedrich-bottger.md) — 证据（装饰艺术材料/技法）
 
+- [巴西时尚研究中心（Centro de Estudos da Moda Brasileira）](../../units/institution/centro-de-estudos-da-moda-brasileira.md) — 证据（织物/时尚教学）
+- [克拉拉·哈托赫（Klara Hartoch）](../../units/person/klara-hartoch.md) — 证据（织物/时尚教学）
+- [路易莎·桑博内特（Luiza Sambonet）](../../units/person/luiza-sambonet.md) — 证据（织物/时尚教学）
+- [《Habitat》（Habitat: revista das artes no Brasil）](../../units/publication/habitat-revista.md) — 证据（织物/时尚教学）
+- [形式橱窗（Vitrine das Formas）](../../units/work/vitrine-das-formas.md) — 证据（织物/时尚教学）
+- [MASP-Rhodia 收藏（Coleção Masp-Rhodia）](../../units/work/colecao-masp-rhodia.md) — 证据（织物/时尚教学）
+- [芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）（Weaving Workshop of the Institute of Design, Chicago）](../../units/institution/oficina-de-tecelagem-institute-of-design.md) — 证据（织物/时尚教学）
+- [阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）](../../units/person/assis-chateaubriand.md) — 证据（织物/时尚教学）
+
 ## 边界
 不含具体工艺门类史；不含设计史通论。
 

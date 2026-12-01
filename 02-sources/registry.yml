@@ -4107,3 +4107,47 @@ sources:
     title_zh: "The Un-Private House（MoMA，1999）"
     source_note: "MoMA 图录；英文；含 Markdown + images；当代住宅与私密性"
     accessed_date: "2026-12-01"
+  julier-design-cultural-value:
+    kind: "text"
+    path: "02-sources/julier-design-cultural-value/full.md"
+    original_path: "02-sources/julier-design-cultural-value/origin.pdf"
+    work_id: "julier-design-cultural-value"
+    independence_group: "article_julier-design-cultural-value"
+    bytes: 9100
+    sha256_16: "1de573b0c8aab186"
+    title_zh: "Design and the Accumulation of Cultural Value（Guy Julier）"
+    source_note: "英文短论；含 Markdown；设计文化价值积累"
+    accessed_date: "2026-12-01"
+  julier-design-institutions-transition-democracy:
+    kind: "text"
+    path: "02-sources/julier-design-institutions-transition-democracy/full.md"
+    original_path: "02-sources/julier-design-institutions-transition-democracy/origin.pdf"
+    work_id: "julier-design-institutions-transition-democracy"
+    independence_group: "article_julier-design-institutions-transition-democracy"
+    bytes: 39002
+    sha256_16: "83f7f648988e617f"
+    title_zh: "Design Institutions and the Transition to Democracy: Spain and Hungary（Guy Julier）"
+    source_note: "英文论文；含 Markdown；西班牙/匈牙利设计制度与民主转型"
+    accessed_date: "2026-12-01"
+  swiss-graphic-design-histories-introduction:
+    kind: "text"
+    path: "02-sources/swiss-graphic-design-histories-introduction/full.md"
+    original_path: "02-sources/swiss-graphic-design-histories-introduction/origin.pdf"
+    work_id: "swiss-graphic-design-histories-introduction"
+    independence_group: "book_swiss-graphic-design-histories-introduction"
+    bytes: 179772
+    sha256_16: "e830907207957dc9"
+    title_zh: "Swiss Graphic Design Histories（导论）"
+    source_note: "英文论集导论；含 Markdown + images；瑞士平面设计史"
+    accessed_date: "2026-12-01"
+  questao-moda-moderna-brasileira-masp:
+    kind: "text"
+    path: "02-sources/questao-moda-moderna-brasileira-masp/full.md"
+    original_path: "02-sources/questao-moda-moderna-brasileira-masp/origin.pdf"
+    work_id: "questao-moda-moderna-brasileira-masp"
+    independence_group: "article_questao-moda-moderna-brasileira-masp"
+    bytes: 71823
+    sha256_16: "72e617a009f9b94b"
+    title_zh: "A questão da moda moderna brasileira / MASP（Scarpa & Kanamaru）"
+    source_note: "葡萄牙文论文；含 Markdown；巴西现代时尚与 MASP"
+    accessed_date: "2026-12-01"

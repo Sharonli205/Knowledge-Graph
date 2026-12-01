@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与institution**
+- `part_of`（入）：[工业设计师装饰艺术促进协会](../institution/adi-fad.md)。来源称设计师团体通过附着于装饰艺术团体而成立 ADI-FAD；该装饰艺术团体即 FAD（Fomento de las Artes Decorativas）

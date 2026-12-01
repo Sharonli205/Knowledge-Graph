@@ -46,10 +46,13 @@ location: "São Paulo, Brazil"
 **与institution**
 - `part_of`（出）：[圣保罗艺术博物馆](../institution/museu-de-arte-de-sao-paulo.md)。设于 MASP 内
 - `influenced_by`（出）：[包豪斯（bauhaus）](../institution/bauhaus.md)。文章称其项目受包豪斯理念启发
+- `part_of`（入）：[巴西时尚研究中心（Centro de Estudos da Moda Brasileira）](../institution/centro-de-estudos-da-moda-brasileira.md)。中心设于 IAC-Masp 的场所内
 
 **与person**
 - `founded_by`（出）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。巴尔迪推动设立
 - `founded_by`（出）：[丽娜·博·巴尔迪（Lina Bo Bardi）](../person/lina-bo-bardi.md)。由 Lina 主持
+- `member_of`（入）：[克拉拉·哈托赫（Klara Hartoch）](../person/klara-hartoch.md)。任 IAC-Masp 织造课程教授
+- `member_of`（入）：[路易莎·桑博内特（Luiza Sambonet）](../person/luiza-sambonet.md)。在 IAC-Masp 内主持时尚项目
 
 **与work**
 - `created_by`（入）：[“巴西时尚”系列（1952）](../work/colecao-moda-brasileira-1952.md)。由 IAC 设计师与艺术家创作

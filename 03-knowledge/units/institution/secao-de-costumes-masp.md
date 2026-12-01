@@ -53,3 +53,6 @@ location: "São Paulo, Brazil"
 **与person**
 - `founded_by`（出）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。自 1951 年起由巴尔迪筹建
 
+**与work**
+- `part_of`（入）：[MASP-Rhodia 收藏（Coleção Masp-Rhodia）](../work/colecao-masp-rhodia.md)。1972 年入藏 MASP 服装部的核心收藏
+

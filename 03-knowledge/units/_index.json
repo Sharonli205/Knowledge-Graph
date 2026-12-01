@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1463,
+    "person": 1467,
     "family": 4,
-    "institution": 853,
-    "political_entity": 96,
+    "institution": 865,
+    "political_entity": 97,
     "civilization": 16,
     "culture": 140,
     "place": 138,
     "building": 184,
-    "work": 764,
-    "publication": 400,
+    "work": 767,
+    "publication": 406,
     "archive": 25,
     "term": 289,
-    "concept": 646,
-    "event": 269,
+    "concept": 652,
+    "event": 270,
     "procedure": 233
   },
-  "total": 5520,
+  "total": 5553,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -2081,6 +2081,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/academicization-of-design-history-in-switzerland.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计史的学术化（academicization of design history）",
+      "name_en": "academicization of design history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/active-periphery.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3395,6 +3404,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/cumulative-design-awareness.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计意识的累积（cumulative design awareness）（cumulative process of design awareness）",
+      "name_en": "cumulative process of design awareness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cutout-plywood-furniture.md",
       "type": "concept",
       "sub_type": "principle",
@@ -3512,6 +3530,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/design-as-cultural-practice.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计作为文化实践（design as cultural practice）",
+      "name_en": "design as cultural practice",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/design-as-disguise.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3589,6 +3616,15 @@
       "sub_type": "concept",
       "title": "设计史（学科）（design history）",
       "name_en": "design history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-led-urban-regeneration.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计主导的城市更新（design-led urban regeneration）",
+      "name_en": "design-led urban regeneration",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6752,6 +6788,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/small-scale-narratives.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "小规模叙事（small-scale narratives）",
+      "name_en": "small-scale narratives",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/social-condenser.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6984,6 +7029,15 @@
       "name_en": "swaraj",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/swiss-graphic-design-and-typography-label.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "瑞士平面设计与字体排印标签（Swiss Graphic Design and Typography）",
+      "name_en": "Swiss Graphic Design and Typography",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/symbolic-appropriation-of-the-land.md",
@@ -10325,6 +10379,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/mapping-graphic-design-history-in-switzerland-symposium-2014.md",
+      "type": "event",
+      "sub_type": "conference",
+      "title": "“Mapping Graphic Design History in Switzerland”研讨会（2014）",
+      "name_en": "Mapping Graphic Design History in Switzerland",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/masacre-de-tlatelolco.md",
       "type": "event",
       "sub_type": "political_event",
@@ -11657,6 +11720,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/adi-fad.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "工业设计师装饰艺术促进协会（ADI-FAD）",
+      "name_en": "ADI-FAD",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/advertising-constructors.md",
       "type": "institution",
       "sub_type": "studio",
@@ -11860,6 +11932,15 @@
       "sub_type": "company",
       "title": "安萨尔多厂（ansaldo）",
       "name_en": "ansaldo",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/applied-artists-company.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "应用艺术家公司（Applied Artists' Company）",
+      "name_en": "Applied Artists' Company",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12422,6 +12503,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/bern-university-of-the-arts-hkb.md",
+      "type": "institution",
+      "sub_type": "university",
+      "title": "伯尔尼艺术学院（Bern University of the Arts HKB）",
+      "name_en": "Bern University of the Arts HKB",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/bezalel-carpet-weaving-workshop.md",
       "type": "institution",
       "sub_type": "workshop",
@@ -12850,6 +12940,15 @@
       "sub_type": "museum",
       "title": "蓬皮杜中心（Centre Pompidou）",
       "name_en": "Centre Pompidou",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/centro-de-estudos-da-moda-brasileira.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "巴西时尚研究中心（Centro de Estudos da Moda Brasileira）",
+      "name_en": "Centro de Estudos da Moda Brasileira",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14870,6 +14969,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/hungarian-council-for-industrial-design.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "匈牙利工业设计委员会（Hungarian Council for Industrial Design）",
+      "name_en": "Hungarian Council for Industrial Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/hungarian-design-center.md",
+      "type": "institution",
+      "sub_type": "other",
+      "title": "匈牙利设计中心（Hungarian Design Center）",
+      "name_en": "Hungarian Design Center",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/hungarian-quality-work-association.md",
       "type": "institution",
       "sub_type": "association",
@@ -14983,6 +15100,15 @@
       "sub_type": "company",
       "title": "伊奈制陶（Ina Seitō）",
       "name_en": "Ina Seitō",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/indecasa.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "因德卡萨（Indecasa）",
+      "name_en": "Indecasa",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16922,6 +17048,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/oficina-de-tecelagem-institute-of-design.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）（Weaving Workshop of the Institute of Design, Chicago）",
+      "name_en": "Weaving Workshop of the Institute of Design, Chicago",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/ohlange-institute.md",
       "type": "institution",
       "sub_type": "school",
@@ -17530,6 +17665,15 @@
       "sub_type": "workshop",
       "title": "皇家佃农（roycrofters）",
       "name_en": "roycrofters",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/rubik-innovation-foundation.md",
+      "type": "institution",
+      "sub_type": "foundation",
+      "title": "鲁比克创新基金会（Rubik Innovation Foundation）",
+      "name_en": "Rubik Innovation Foundation",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18389,6 +18533,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/swiss-graphic-design-and-typography-revisited.md",
+      "type": "institution",
+      "sub_type": "research_group",
+      "title": "“Swiss Graphic Design and Typography Revisited”研究项目",
+      "name_en": "Swiss Graphic Design and Typography Revisited",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/swiss-national-science-foundation.md",
+      "type": "institution",
+      "sub_type": "foundation",
+      "title": "瑞士国家科学基金会（Swiss National Science Foundation）",
+      "name_en": "Swiss National Science Foundation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/t-eaton-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -18880,6 +19042,15 @@
       "sub_type": "government_agency",
       "title": "高等工业教育委员会（uruguay-industrial-education-commission）",
       "name_en": "uruguay-industrial-education-commission",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/vam-design-center.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "V.A.M. 设计中心（V.A.M. Design Center）",
+      "name_en": "V.A.M. Design Center",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20410,6 +20581,15 @@
       "sub_type": "official",
       "title": "阿育王（ashoka）",
       "name_en": "ashoka",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/assis-chateaubriand.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）",
+      "name_en": "Francisco de Assis Chateaubriand",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25616,6 +25796,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/jordi-pujol.md",
+      "type": "person",
+      "sub_type": "political_leader",
+      "title": "若尔迪·普霍尔（Jordi Pujol）",
+      "name_en": "Jordi Pujol",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jose-batlle-ordonez.md",
       "type": "person",
       "sub_type": "official",
@@ -26390,6 +26579,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/klara-hartoch.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "克拉拉·哈托赫（Klara Hartoch）",
+      "name_en": "Klara Hartoch",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/knud-v-engelhardt.md",
       "type": "person",
       "sub_type": "designer",
@@ -27115,6 +27313,15 @@
       "sub_type": "architect",
       "title": "路易斯·巴拉甘（Luis Barragán）",
       "name_en": "Luis Barragán",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/luiza-sambonet.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "路易莎·桑博内特（Luiza Sambonet）",
+      "name_en": "Luiza Sambonet",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33968,6 +34175,15 @@
       "confidence": "high"
     },
     {
+      "path": "political_entity/generalitat-de-catalunya.md",
+      "type": "political_entity",
+      "sub_type": "other",
+      "title": "加泰罗尼亚自治区政府（Generalitat de Catalunya）",
+      "name_en": "Generalitat de Catalunya",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "political_entity/germany.md",
       "type": "political_entity",
       "sub_type": "other",
@@ -37838,6 +38054,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/habitat-revista.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《Habitat》（Habitat: revista das artes no Brasil）",
+      "name_en": "Habitat: revista das artes no Brasil",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/halifax-gazette.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -38576,6 +38801,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/mapping-graphic-design-history-in-switzerland.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《Mapping Graphic Design History in Switzerland》（瑞士平面设计史测绘）",
+      "name_en": "Mapping Graphic Design History in Switzerland",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/martin-fierro.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -38752,6 +38986,15 @@
       "sub_type": "periodical",
       "title": "《邻里之间》（muhit）",
       "name_en": "muhit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/multiple-voices.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "多重声音（Multiple Voices）",
+      "name_en": "Multiple Voices",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39476,6 +39719,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/swiss-graphic-design-histories.md",
+      "type": "publication",
+      "sub_type": "series",
+      "title": "瑞士平面设计史（Swiss Graphic Design Histories）",
+      "name_en": "Swiss Graphic Design Histories",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/systematic-methods-in-design-coordination-1968.md",
       "type": "publication",
       "sub_type": "article",
@@ -39526,6 +39778,15 @@
       "sub_type": "book",
       "title": "《技术与文明》（Technics and Civilization）",
       "name_en": "Technics and Civilization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/tempting-terms.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "诱人术语（Tempting Terms）",
+      "name_en": "Tempting Terms",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39987,6 +40248,15 @@
       "name_en": "Veshch/Gegenstand/Objet",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/visual-arguments.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "视觉论证（Visual Arguments）",
+      "name_en": "Visual Arguments",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/vkhutemas-architecture-publication.md",
@@ -43409,6 +43679,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/barcino-chair.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "巴奇诺椅（Barcino chair）（Indecasa Barcino chair）",
+      "name_en": "Indecasa Barcino chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bardis-bowl.md",
       "type": "work",
       "sub_type": "furniture",
@@ -44271,6 +44550,15 @@
       "name_en": "coldspot-refrigerator",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/colecao-masp-rhodia.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "MASP-Rhodia 收藏（Coleção Masp-Rhodia）",
+      "name_en": "Coleção Masp-Rhodia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/colecao-moda-brasileira-1952.md",
@@ -49264,6 +49552,15 @@
       "sub_type": "ceramic",
       "title": "蓬巴杜百花香瓶（1755）（Pompadour Pot-pourri Vases）",
       "name_en": "Pompadour Pot-pourri Vases",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/vitrine-das-formas.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "形式橱窗（Vitrine das Formas）",
+      "name_en": "Vitrine das Formas",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

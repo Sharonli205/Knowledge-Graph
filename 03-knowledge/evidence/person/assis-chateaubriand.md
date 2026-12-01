@@ -1,0 +1,8 @@
+# 证据：assis-chateaubriand
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-assis-chateaubriand-001 | units/person/assis-chateaubriand | 身份 | questao-moda-moderna-brasileira-masp | L49 | Francisco de Assis Chateaubriand (1892-1968), fundador do museu e dono dos Diários Associados | basic_fact | article_questao-moda-moderna-brasileira-masp | — |
+| evd-assis-chateaubriand-002 | units/person/assis-chateaubriand | Fath 城堡活动 | questao-moda-moderna-brasileira-masp | L331 | A oportunidade surgiu quando o costureiro francês Jacques Fath propôs que os Diários Associados organizassem em seu castelo parisiense uma festa de arromba para promover na Europa o algodão brasileiro. | basic_fact | article_questao-moda-moderna-brasileira-masp | — |
+| evd-assis-chateaubriand-003 | units/person/assis-chateaubriand | 活动逻辑 | questao-moda-moderna-brasileira-masp | L333 | Chateaubriand foi o idealizador de uma série de eventos que envolviam moda e algodão brasileiros. Esses eventos eram motivadores de reportagens em suas publicações, e atraíam ao mesmo tempo anúncios da indústria têxtil brasileira. | source_claim | article_questao-moda-moderna-brasileira-masp | — |
+| evd-assis-chateaubriand-004 | units/person/assis-chateaubriand | 动机 | questao-moda-moderna-brasileira-masp | L337 | o objetivo de Chatô era apenas exibir o algodão brasileiro vestindo belas mulheres; ou simplesmente, criar um fato para notícias nas páginas de seus jornais e revistas, promovendo seus anunciantes. | interpretive_claim | article_questao-moda-moderna-brasileira-masp | — |

@@ -43,4 +43,5 @@ L55 在引入“urban designscapes”时把“生产审美同意”列为该模�
 
 **与concept**
 - `influenced_by`（出）：[城市设计景观](../concept/urban-designscapes.md)。审美同意被视为城市设计景观中各种活动所生产的“软品牌”效果
+- `influenced`（入）：[设计主导的城市更新（design-led urban regeneration）](../concept/design-led-urban-regeneration.md)。跨文关联：Julier 在相关论述中以“审美同意”概括此类城市更新通过设计景观扩散所生产的软性品牌效果。
 
