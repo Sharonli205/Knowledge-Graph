@@ -1,0 +1,7 @@
+# 证据：david-george-hogarth
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-david-george-hogarth-001 | units/person/david-george-hogarth | 代表作 | thornton-archaeologists-in-print | L279 | D. G. Hogarth chose ‘the Scholar and ‘the Antiquary’ for the titles of two of his popular travelogues, A Wandering Scholar in the Levant (John Murray, 1896) and Accidents of an Antiquary’s Life (Macmillan, 1910). | basic_fact | book_thornton-archaeologists-in-print | — |
+| evd-david-george-hogarth-002 | units/person/david-george-hogarth | 职务 | thornton-archaeologists-in-print | L1103 | His professional life turned in a new direction at the end of 1908, when he was appointed to a prominent (and salaried) university position – Keeper of the Ashmolean Museum in Oxford, nominated by the Trustees as the successor to his friend and colleague Arthur Evans. | basic_fact | book_thornton-archaeologists-in-print | — |
+| evd-david-george-hogarth-003 | units/person/david-george-hogarth | 帝国情报 | thornton-archaeologists-in-print | L1119 | Based in Cairo from 1915, he was tasked with organising the Arab Bureau, bringing in fellow archaeologists and explorers T. E. Lawrence and Gertrude Bell to work there; Hogarth and Lawrence took part in negotiations for the the Arab Revolt. | basic_fact | book_thornton-archaeologists-in-print | — |

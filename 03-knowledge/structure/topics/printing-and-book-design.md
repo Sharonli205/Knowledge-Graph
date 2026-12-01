@@ -341,6 +341,17 @@
 - [奥利维蒂企业形象（Olivetti corporate identity）](../../units/concept/olivetti-corporate-identity.md) — 证据（Olivetti 平面设计）
 - [奥利维蒂“Bs”艺术指导群体（The Bs (Olivetti art directors)）](../../units/term/the-bs.md) — 证据（Olivetti 平面设计）
 
+- [弗林德斯·皮特里（Flinders Petrie）](../../units/person/flinders-petrie.md) — 证据（考古学出版/印刷）
+- [阿米莉亚·爱德华兹（Amelia Edwards）](../../units/person/amelia-edwards.md) — 证据（考古学出版/印刷）
+- [玛丽·布罗德里克（Mary Brodrick）](../../units/person/mary-brodrick.md) — 证据（考古学出版/印刷）
+- [D. G. 霍加斯（David George Hogarth）](../../units/person/david-george-hogarth.md) — 证据（考古学出版/印刷）
+- [伦纳德·伍利（Leonard Woolley）](../../units/person/leonard-woolley.md) — 证据（考古学出版/印刷）
+- [埃及探索基金会（Egypt Exploration Fund）](../../units/institution/egypt-exploration-fund.md) — 证据（考古学出版/印刷）
+- [约翰·默里出版社（John Murray）](../../units/institution/john-murray.md) — 证据（考古学出版/印刷）
+- [企鹅出版社（Penguin Books）](../../units/institution/penguin-books.md) — 证据（考古学出版/印刷）
+- [《迦勒底的吾珥》（Ur of the Chaldees）](../../units/publication/ur-of-the-chaldees.md) — 证据（考古学出版/印刷）
+- [书写铲土（Scripting Spadework）](../../units/concept/scripting-spadework.md) — 证据（考古学出版/印刷）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

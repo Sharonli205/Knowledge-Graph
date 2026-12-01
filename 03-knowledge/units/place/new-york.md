@@ -98,6 +98,7 @@ location: ""
 - `located_at`（入）：[图钉工作室](../institution/push-pin-studios.md)。1954年成立于纽约
 - `located_at`（入）：[ACT UP](../institution/act-up.md)。1987年成立于纽约
 - `located_at`（入）：[匿名社（Société Anonyme）](../institution/societe-anonyme.md)。会址位于纽约东47街19号
+- `located_at`（入）：[巴德研究生中心](../institution/bard-graduate-center.md)。文章称其为纽约的巴德研究生中心
 
 **与work**
 - `located_at`（入）：[“无线城”音乐厅室内](../work/radio-city-music-hall-interior.md)。“无线城”音乐厅位于纽约

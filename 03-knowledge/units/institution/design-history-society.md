@@ -44,4 +44,5 @@ links: []
 
 **与concept**
 - `influenced`（出）：[设计史（学科）（design history）](../concept/design-history.md)。学会成立被描述为英国设计史正式建制化的时刻
+- `influenced`（入）：[设计史从艺术史分离](../concept/design-history-secession-from-art-history.md)。来源称这次分离促成英国设计史学会的成立
 

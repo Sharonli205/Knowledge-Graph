@@ -52,6 +52,10 @@ links: []
 - `proposed_by`（入）：[设计的去嵌入（disembedding of design）](../concept/disembedding-of-design.md)。Julier 以商品拜物教与次贷危机论证设计的去嵌入再现
 - `proposed_by`（入）：[设计作为文化实践（design as cultural practice）](../concept/design-as-cultural-practice.md)。Julier 在本文结尾提出该判断。
 - `proposed_by`（入）：[设计意识的累积（cumulative design awareness）](../concept/cumulative-design-awareness.md)。Julier 以该表述解释西班牙知识经济与设计意识的关系。
+- `proposed_by`（入）：[外在愉悦（可持续产品）](../concept/extrinsic-pleasure.md)。Julier 在本文中区分并界定外在愉悦
+- `proposed_by`（入）：[内在愉悦（可持续产品）](../concept/intrinsic-pleasure.md)。Julier 在本文中提出并讨论内在愉悦
+- `proposed_by`（入）：[关系愉悦](../concept/relational-pleasure.md)。Julier 在本文中提出关系愉悦框架
+- `proposed_by`（入）：[可持续产品的三种类型](../concept/sustainable-product-categories.md)。Julier 在本文中提出该三分类
 
 **与term**
 - `proposer_of`（出）：[设计景观（designscape）](../term/designscape.md)。Julier 在价值域中提出“设计景观”这一术语

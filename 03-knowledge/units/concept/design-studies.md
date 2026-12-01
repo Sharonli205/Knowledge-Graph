@@ -44,3 +44,6 @@ Victor Margolin 在1992年提议的跨学科研究领域，主张以快速变化
 **与concept**
 - `influenced_by`（出）：[技术的社会建构（SCOT）](../concept/scot.md)。来源称该提议与 STS 的跨学科建制化相似，并以 STS 与科技史并存为类比
 
+**与person**
+- `proposer_of`（入）：[维克多·马戈林](../person/victor-margolin.md)。1991 年提出以 design issues 作为比设计史更具包容性的术语，与设计研究的命名相关
+

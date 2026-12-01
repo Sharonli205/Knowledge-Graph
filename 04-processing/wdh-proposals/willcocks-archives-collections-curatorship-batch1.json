@@ -1,0 +1,364 @@
+{
+  "batch": "willcocks-archives-collections-curatorship-batch1",
+  "source_ids": ["willcocks-archives-collections-curatorship"],
+  "items": [
+    {
+      "slug": "basic-design",
+      "title_zh": "基础设计（Basic Design）",
+      "name_en": "Basic Design",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["Basic Design", "Basic Design movement", "基础设计", "基础设计运动"],
+      "location": "英国",
+      "description_zh": "1950 年代英国艺术学院中兴起的教学取向，试图以直觉式的艺术教学建立一套形式化的知识体系。其原则植根于德国包豪斯，把学生的注意力引向材料的操作与理解。在中央工艺美术学校，William Johnstone 主导下的支持者放弃再现与具象，转向抽象形状、色彩、形式、线条、几何以及对材料的关注，意在打破习惯性做法、恢复被学校教育破坏的天真。文章认为该运动对更广的设计界具有重要影响。",
+      "description_en": "",
+      "body": [
+        {"field": "兴起时间", "value": "1950 年代"},
+        {"field": "兴起地点", "value": "英国艺术学院"},
+        {"field": "思想来源", "value": "德国包豪斯"},
+        {"field": "核心关注", "value": "材料、抽象形状、色彩、形式、线条、几何"},
+        {"field": "关键人物", "value": "William Johnstone 等"}
+      ],
+      "context": "文章在 Basic Design Archive Project 案例中，借助 Crippa & Williamson、Westley 等研究界定 Basic Design，并据以论证设计教学对设计实践的长期影响。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "Basic Design 是全文案例的核心对象，来源以多段篇幅界定其起源、原则、教学表现与影响。"
+      },
+      "claims": [
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "起源与定义",
+          "span": "L71",
+          "quote": "Basic Design emerged in the art school of 1950s Britain in an attempt to create a formalised system of knowledge based on an intuitive approach to teaching art.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "包豪斯渊源",
+          "span": "L71",
+          "quote": "The principals of Basic Design were rooted in the German Bauhaus and focussed the student’s attention on the manipulation and understanding of materials.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "中央工艺美术学校的实践",
+          "span": "L73",
+          "quote": "Under Johnstone, proponents of Basic Design at the Central School effectively abandoned representation and figuration, turning instead to abstract shapes, colour, form, line, geometry and a focus on materials.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "教学目标",
+          "span": "L73",
+          "quote": "Their aim was to destabilise habitual practices and recover some of the naivety of those whose creative processes had been destroyed by schooling.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "institution/bauhaus", "note": "来源称 Basic Design 的原则植根于德国包豪斯"}
+      ]
+    },
+    {
+      "slug": "william-johnstone",
+      "title_zh": "威廉·约翰斯通（William Johnstone）",
+      "name_en": "William Johnstone",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": ["William Johnstone", "威廉·约翰斯通", "威廉·约翰斯顿"],
+      "location": "英国",
+      "description_zh": "画家与激进教育者，1947 至 1960 年任中央工艺美术学校校长，是 Basic Design 领域最有影响的教育者之一。他对所谓“儿童艺术”有浓厚兴趣，以包豪斯原则建立教育体系，并借鉴 W. R. Lethaby 的遗产。在其任内，中央工艺美术学校的 Basic Design 支持者放弃再现与具象，转向抽象形式与材料。文章称他鼓励协作式参与而非自上而下的教学，其影响延续到学生与教师的创作及后来的教学实践。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "画家、激进教育者"},
+        {"field": "职务", "value": "中央工艺美术学校校长（1947–1960）"},
+        {"field": "关注", "value": "“儿童艺术”（child art）"},
+        {"field": "领域", "value": "Basic Design 教学"},
+        {"field": "思想来源", "value": "包豪斯原则、W. R. Lethaby"}
+      ],
+      "context": "文章以 Johnstone 任内的中央工艺美术学校档案为案例核心，论证其教学对员工与学生创作的长久影响。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节篇幅介绍其校长任期、教育体系、Basic Design 立场及历史评价。"
+      },
+      "claims": [
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "校长任期",
+          "span": "L69",
+          "quote": "William Johnstone, who was Principal of the School from 1947 - 1960",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "身份与历史地位",
+          "span": "L71",
+          "quote": "William Johnstone, a painter and radical pedagogue with a keen interest in what he called ‘child art’, would go on to be one of the most influential educators in the field of Basic Design.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "教育体系",
+          "span": "L71",
+          "quote": "He developed a system of education built on Bauhaus principals and drawing on the work of William Richard Lethaby",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "学术评价",
+          "span": "L75",
+          "quote": "as largely ‘underappreciated and misunderstood’ in the scholarship of Basic Design.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "leader_of", "target": "institution/central-school-of-arts-and-crafts", "note": "1947–1960 年任该校校长"},
+        {"predicate": "influenced_by", "target": "person/w-r-lethaby", "note": "来源称其教育体系借鉴 Lethaby 的工作"},
+        {"predicate": "influenced_by", "target": "institution/bauhaus", "note": "来源称其教育体系建立在包豪斯原则之上"}
+      ]
+    },
+    {
+      "slug": "central-saint-martins-museum-and-study-collection",
+      "title_zh": "中央圣马丁博物馆与研究收藏（Central Saint Martins Museum & Study Collection）",
+      "name_en": "Central Saint Martins Museum & Study Collection",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": ["Central Saint Martins Museum & Study Collection", "Museum & Study Collection", "中央圣马丁博物馆与研究收藏"],
+      "location": "London, UK",
+      "description_zh": "中央圣马丁（伦敦艺术大学六所学院之一）的艺术与设计教学收藏，以物件与档案讲述学院的历史。馆藏包括 25,000 件物件、5,000 册书籍与期刊，以及逾 100 延米与中央圣马丁及其前身中央工艺美术学校、圣马丁艺术学校相关的档案。该馆 2001 年获得认证；2011 年迁至国王十字的单一校区时，馆员主动保存课程手册、往来信函、教案、考试卡等材料，形成可追溯逾百年的学院档案。",
+      "description_en": "",
+      "body": [
+        {"field": "所属", "value": "中央圣马丁（伦敦艺术大学）"},
+        {"field": "性质", "value": "艺术与设计教学收藏"},
+        {"field": "藏品规模", "value": "25,000 件物件；5,000 册书籍与期刊；100 余延米档案"},
+        {"field": "认证", "value": "2001 年"},
+        {"field": "迁址", "value": "2011 年迁至国王十字"}
+      ],
+      "context": "文章 Background 部分介绍该馆从艺术设计博物馆扩展为学院档案的经过，作为 Archive Project 的制度基础。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用整节介绍其收藏规模、认证、2011 年迁址与档案形成过程，是全文案例的承办机构。"
+      },
+      "claims": [
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "机构性质",
+          "span": "L25",
+          "quote": "Central Saint Martins is one of the six colleges that comprise the University and its Museum & Study Collection is an art and design teaching collection which seeks to tell the story of the College’s rich history through objects and archives.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "馆藏规模",
+          "span": "L25",
+          "quote": "The collection includes 25,000 objects, 5,000 books and journals and over 100 linear metres of archive material relating to Central Saint Martins and its forerunners the Central School of Arts and Crafts and St. Martins School of Art.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "档案的形成",
+          "span": "L31",
+          "quote": "in 2011, following a move from the Southampton Row and Charing Cross Road campuses, both of which had been occupied in excess of a century, to a new single site in Kings Cross, Museum staff made a proactive decision to save material such as course handbooks, correspondence, lesson plans, exam cards and anything else that might represent the College’s history.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "档案范围",
+          "span": "L31",
+          "quote": "The resulting archive dates back more than 100 years and also includes student records, minute books, photographs, degree show catalogues and prospectuses.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/london", "note": "2011 年迁至伦敦国王十字校区"}
+      ]
+    },
+    {
+      "slug": "archive-project",
+      "title_zh": "档案项目（Archive Project）",
+      "name_en": "Archive Project",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["Archive Project", "档案项目", "CSM Archive Project"],
+      "location": "London",
+      "description_zh": "中央圣马丁博物馆与研究收藏与学院 MA Culture, Criticism and Curation 合作、自 2013 年起每年在学年开始时开设的强化教学项目。学生以小组形式处理未编目档案：先接受小组工作、物件处理、档案描述、编目、策展与研究训练，再按 Spectrum 与 ISADG 标准编制条目，随后研究档案背景并在学院橱窗画廊策划展览。项目要求学生“以小组形式在机构项目中模拟并检验策展实践”，并采用整体性评估。",
+      "description_en": "",
+      "body": [
+        {"field": "开设方", "value": "中央圣马丁博物馆与研究收藏；MA Culture, Criticism and Curation"},
+        {"field": "起始", "value": "2013 年"},
+        {"field": "时间", "value": "学年开始"},
+        {"field": "编目标准", "value": "Spectrum、ISADG"},
+        {"field": "产出", "value": "档案条目、研究与橱窗画廊展览"}
+      ],
+      "context": "文章用该模块说明如何在教学设计中让学生安全地处理未编目档案、参与编目与策展，并回应档案的机构权力问题。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节说明其运行方式、训练环节、编目标准与评估方法，构成文章的教学框架。"
+      },
+      "claims": [
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "起始与时间",
+          "span": "L45",
+          "quote": "The Archive Project has been running since 2013 and is scheduled at the start of the academic year, just after the students have arrived.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "项目要求",
+          "span": "L45",
+          "quote": "model and test the curatorial practice of working as a group with a given collection on an institutional project",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "编目环节",
+          "span": "L47",
+          "quote": "the students are introduced to their uncatalogued archive material and work together as a group to make sense of it and provide individual catalogue records in line with the Spectrum and ISADG standards.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "角色模拟",
+          "span": "L55",
+          "quote": "the adoption of roles that mirror those of the archivist, researcher, curator, cultural critic, event organiser and press officer",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "institution/central-saint-martins-museum-and-study-collection", "note": "由该馆每年与 MA Culture, Criticism and Curation 合作开设"}
+      ]
+    },
+    {
+      "slug": "basic-design-archive-project",
+      "title_zh": "基础设计档案项目（Basic Design Archive Project）",
+      "name_en": "Basic Design Archive Project",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": ["Basic Design Archive Project", "基础设计档案项目"],
+      "location": "London",
+      "description_zh": "Archive Project 中以 Basic Design 为切入角度的一次项目实践。其起点是 Cowlishaw、Walters 家族捐赠给博物馆的一箱档案，内含 Nigel Walters 与 William Johnstone 的文件。学生在馆员指导下查阅中央工艺美术学校档案与口述史，梳理 Johnstone 任内的教师与学生，并对作品作视觉分析，追踪 Basic Design 原则的痕迹。最终他们以独立小组的展览设计为模型，在博物馆橱窗画廊呈现展览 Freedom from within the frame。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "以档案为基础的研究与策展项目"},
+        {"field": "起点", "value": "Cowlishaw、Walters 家族捐赠的档案箱"},
+        {"field": "涉及人物", "value": "Nigel Walters、William Johnstone"},
+        {"field": "方法", "value": "档案研究、口述史、作品视觉分析"},
+        {"field": "展览", "value": "Freedom from within the frame"}
+      ],
+      "context": "文章的核心案例，用以证明未编目档案可产生新研究、揭示被遮蔽的历史，并支持设计教学影响设计实践的论点。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源设专节叙述该项目的档案来源、研究方法、视觉分析与展览成果，是全文论证的关键案例。"
+      },
+      "claims": [
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "档案来源",
+          "span": "L69",
+          "quote": "The Basic Design Archive Project was born from a box of archive material donated to the Museum & Study Collection by Charlotte Cowlishaw, Harriet Walters and Chloe Walters.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "档案内容",
+          "span": "L69",
+          "quote": "The box contained documents belonging to their late father Nigel Walters, who taught furniture design at the Central School of Arts and Crafts in the 1950s, and to his colleague, William Johnstone",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "口述史查证",
+          "span": "L77",
+          "quote": "They listened to the Museum’s extensive oral history archive, which often provided a direct link back to the Central School of the 1940s and 1950s.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "视觉分析结论",
+          "span": "L79",
+          "quote": "They found that it was possible to trace the impact of Basic Design principles in the work of almost all of the teaching staff and students identified by the research project.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "展览成果",
+          "span": "L85",
+          "quote": "The resulting exhibition, entitled Freedom from within the frame, showed work from the Museum & Study Collection hung in and around a physical, frame-like structure in the Museum’s Window Gallery, an homage to the Independent Group’s many innovative exhibition designs.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "institution/central-saint-martins-museum-and-study-collection", "note": "项目在博物馆员工指导下进行"},
+        {"predicate": "operationalizes", "target": "concept/basic-design", "note": "学生以 Basic Design 为选定视角审读档案，并在研究与展览中操作其原则"}
+      ]
+    },
+    {
+      "slug": "object-based-learning",
+      "title_zh": "物件导向学习（Object-based Learning）",
+      "name_en": "Object-based Learning",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["Object-based Learning", "object-based learning", "物件导向学习", "物件本位学习"],
+      "location": "英国",
+      "description_zh": "在高等教育中以博物馆物件为核心的教学方法。文章称该馆接手学院档案时，物件导向学习已被引入为教学学科，标志是从传统、按学科划分的展示讲解转向对物件的深度触觉接触与“慢看”环节，让学生追问材料、构造与历史语境。结构化观察、焦点小组与问卷显示，参与者运用沟通、分析、研究、团队合作与观察等可迁移技能；学生也称其有助于处理“麻烦的知识”，带来“更深刻、更难忘的学习体验”。",
+      "description_en": "",
+      "body": [
+        {"field": "场景", "value": "高等教育博物馆与教学收藏"},
+        {"field": "方式", "value": "触觉接触、慢看、小组讨论"},
+        {"field": "工具", "value": "工作纸（worksheets）"},
+        {"field": "成效", "value": "可迁移技能、更深且难忘的学习体验"}
+      ],
+      "context": "文章以此说明博物馆物件如何被重新定位为教学资源，并为此后调动未编目档案的教学方法埋下伏笔。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用整段说明其引入、方法特征与学习成效研究，是文章教学框架的组成部分。"
+      },
+      "claims": [
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "引入",
+          "span": "L33",
+          "quote": "By the time the Museum acquired the College archive headway was already being made in exploring the potential for museum objects in a Higher Education setting with the introduction of object-based learning",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "方法转向",
+          "span": "L33",
+          "quote": "This was marked by a move away from traditional, discipline specific show-and-tell sessions to deeper haptic engagements",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "慢看与追问",
+          "span": "L33",
+          "quote": "with objects and ‘slow looking’ sessions here objects were interrogated for materials, construction and historical context and used as a focal point for exploring student’s own disciplinary lenses or habituated responses",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "学习成效",
+          "span": "L37",
+          "quote": "Extensive research via structured observations, student focus groups and questionnaires revealed that students attending these sessions were using a broad range of transferrable skills, including communication, analysis, research, teamworking and observation.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "willcocks-archives-collections-curatorship",
+          "field": "学生反馈",
+          "span": "L37",
+          "quote": "Students also reported that object-based learning was a useful tool for addressing troublesome knowledge and would lead to ‘a deeper and more memorable learning experience’",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/central-saint-martins-museum-and-study-collection", "note": "该馆在高等教育语境中采用物件导向学习作为教学资源方法"}
+      ]
+    }
+  ]
+}

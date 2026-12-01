@@ -49,3 +49,6 @@ location: ""
 **与institution**
 - `member_of`（出）：[艺术工作者协会](../institution/art-workers-guild.md)。莱斯比为艺术工作者协会创办者之一
 - `member_of`（出）：[中央工艺美术学校](../institution/central-school-of-arts-and-crafts.md)。莱斯比任该校联合校长
+
+**与person**
+- `influenced_by`（入）：[威廉·约翰斯通（William Johnstone）](../person/william-johnstone.md)。来源称其教育体系借鉴 Lethaby 的工作

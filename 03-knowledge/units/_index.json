@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1514,
+    "person": 1526,
     "family": 8,
-    "institution": 875,
+    "institution": 882,
     "political_entity": 97,
     "civilization": 16,
     "culture": 144,
     "place": 141,
     "building": 215,
-    "work": 786,
-    "publication": 417,
-    "archive": 27,
+    "work": 788,
+    "publication": 420,
+    "archive": 28,
     "term": 304,
-    "concept": 670,
-    "event": 285,
-    "procedure": 239
+    "concept": 687,
+    "event": 286,
+    "procedure": 243
   },
-  "total": 5738,
+  "total": 5785,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -169,6 +169,15 @@
       "sub_type": "document",
       "title": "《VKhUTEMAS作为高等学校的建设基础》（1923）（Principles of Constructing VKhUTEMAS as a Higher School (1923)）",
       "name_en": "Principles of Constructing VKhUTEMAS as a Higher School (1923)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "archive/peoples-graphic-design-archive.md",
+      "type": "archive",
+      "sub_type": "other",
+      "title": "人民图形设计档案（The People’s Graphic Design Archive）",
+      "name_en": "The People’s Graphic Design Archive",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2468,6 +2477,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/age-value.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "时代价值（age value）",
+      "name_en": "age value",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/agitation-decorative-textile.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2905,6 +2923,15 @@
       "sub_type": "theory",
       "title": "呼捷玛斯基础课程的超时代性（Basic Curriculum Beyond Its Time）",
       "name_en": "Basic Curriculum Beyond Its Time",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/basic-design.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "基础设计（Basic Design）",
+      "name_en": "Basic Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3800,6 +3827,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/decolonization-of-interior-design-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "室内设计史的去殖民化（decolonization of interior design history）",
+      "name_en": "decolonization of interior design history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/decommoditization.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3940,6 +3976,42 @@
       "sub_type": "theory",
       "title": "设计教育作为技术教育（design education as technical education）",
       "name_en": "design education as technical education",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-history-as-service-subject.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计史作为「服务性」学科（design history as a service subject）",
+      "name_en": "design history as a service subject",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-history-disdain-for-aesthetics.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计史对美学的排斥（disdain for aesthetics in design history）",
+      "name_en": "disdain for aesthetics in design history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-history-secession-from-art-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计史从艺术史分离（secession of design history from art history）",
+      "name_en": "secession of design history from art history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-history-survey-turn.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计史的综述转向（survey turn in design history）",
+      "name_en": "survey turn in design history",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4345,6 +4417,15 @@
       "sub_type": "concept",
       "title": "表现性功能主义（expressive functionalism）",
       "name_en": "Expressive functionalism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/extrinsic-pleasure.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "外在愉悦（可持续产品）（Extrinsic Pleasure）",
+      "name_en": "Extrinsic Pleasure",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5096,6 +5177,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/history-of-design-versus-design-history.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计的历史与设计史（history of design and design history）",
+      "name_en": "history of design and design history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/history-of-things.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5375,6 +5465,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/intrinsic-pleasure.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "内在愉悦（可持续产品）（Intrinsic Pleasure）",
+      "name_en": "Intrinsic Pleasure",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/invisible-museum.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5605,6 +5704,15 @@
       "sub_type": "theory",
       "title": "定位设计文化（设计文化的地理）（Locating Design Cultures）",
       "name_en": "Locating Design Cultures",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/logocentric-bias-in-historical-study.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "史学中的逻各斯中心偏向（logocentric bias in academic study of the past）",
+      "name_en": "logocentric bias in academic study of the past",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6662,6 +6770,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/professionalization-of-interior-design.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "室内设计职业化（professionalization of interior design）",
+      "name_en": "professionalization of interior design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/proletarian-art.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -6851,6 +6968,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/regimes-of-historicity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "历史性体制（regimes of historicity）",
+      "name_en": "regimes of historicity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/regimes-of-value.md",
       "type": "concept",
       "sub_type": "theory",
@@ -6874,6 +7000,15 @@
       "sub_type": "concept",
       "title": "关系设计文化（relational design culture）",
       "name_en": "Relational Design Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/relational-pleasure.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "关系愉悦（Relational Pleasure）",
+      "name_en": "Relational Pleasure",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7063,6 +7198,15 @@
       "sub_type": "theory",
       "title": "技术的社会建构（SCOT）（social construction of technology）",
       "name_en": "social construction of technology",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/scripting-spadework.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "书写铲土（Scripting Spadework）",
+      "name_en": "Scripting Spadework",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7450,6 +7594,15 @@
       "sub_type": "concept",
       "title": "至上主义瓷器（Suprematist porcelain）",
       "name_en": "Suprematist porcelain",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/sustainable-product-categories.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "可持续产品的三种类型（Three Categories of Sustainable Products）",
+      "name_en": "Three Categories of Sustainable Products",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7936,6 +8089,15 @@
       "sub_type": "concept",
       "title": "图格拉（tughra）",
       "name_en": "tughra",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/two-approaches-to-contextual-design-education.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计师语境教育的两种途径（two approaches to the contextual education of designers）",
+      "name_en": "two approaches to the contextual education of designers",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10123,6 +10285,15 @@
       "sub_type": "political_event",
       "title": "殖民地发展法案（colonial-development-act-1929）",
       "name_en": "colonial-development-act-1929",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/coming-of-age-symposium-1983.md",
+      "type": "event",
+      "sub_type": "conference",
+      "title": "“走向成熟”图形设计史研讨会（1983）（Coming of Age Symposium）",
+      "name_en": "Coming of Age Symposium",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12935,6 +13106,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/bard-graduate-center.md",
+      "type": "institution",
+      "sub_type": "university",
+      "title": "巴德研究生中心（Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture）",
+      "name_en": "Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/basel-mission.md",
       "type": "institution",
       "sub_type": "school",
@@ -13588,6 +13768,15 @@
       "sub_type": "association",
       "title": "学徒中央执行委员会（Central Executive Committee of Apprentices）",
       "name_en": "Central Executive Committee of Apprentices",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/central-saint-martins-museum-and-study-collection.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "中央圣马丁博物馆与研究收藏（Central Saint Martins Museum & Study Collection）",
+      "name_en": "Central Saint Martins Museum & Study Collection",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14587,6 +14776,15 @@
       "sub_type": "publisher",
       "title": "蜿蜒出版社（editorial-zig-zag）",
       "name_en": "editorial-zig-zag",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/egypt-exploration-fund.md",
+      "type": "institution",
+      "sub_type": "society",
+      "title": "埃及探索基金会（Egypt Exploration Fund）",
+      "name_en": "Egypt Exploration Fund",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15977,6 +16175,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/international-committee-for-design-history-and-design-studies.md",
+      "type": "institution",
+      "sub_type": "international_organization",
+      "title": "国际设计史与设计研究委员会（International Committee for Design History and Design Studies）",
+      "name_en": "International Committee for Design History and Design Studies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/international-food-design-society.md",
+      "type": "institution",
+      "sub_type": "society",
+      "title": "国际食物设计学会（International Food Design Society）",
+      "name_en": "International Food Design Society",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/international-harvester-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -16270,6 +16486,15 @@
       "sub_type": "company",
       "title": "荷兰恩斯赫德公司（joh-enschede-en-zonen）",
       "name_en": "joh-enschede-en-zonen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/john-murray.md",
+      "type": "institution",
+      "sub_type": "publisher",
+      "title": "约翰·默里出版社（John Murray）",
+      "name_en": "John Murray",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -17980,6 +18205,15 @@
       "sub_type": "company",
       "title": "墨西哥石油公司（pemex）",
       "name_en": "pemex",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/penguin-books.md",
+      "type": "institution",
+      "sub_type": "publisher",
+      "title": "企鹅出版社（Penguin Books）",
+      "name_en": "Penguin Books",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20324,6 +20558,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/agnes-garrett.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "阿格尼斯·加勒特（Agnes Garrett）",
+      "name_en": "Agnes Garrett",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ahiram.md",
       "type": "person",
       "sub_type": "official",
@@ -20869,6 +21112,15 @@
       "sub_type": "artist",
       "title": "阿米蒂·奥泽方（amedee-ozenfant）",
       "name_en": "amedee-ozenfant",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/amelia-edwards.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "阿米莉亚·爱德华兹（Amelia Edwards）",
+      "name_en": "Amelia Edwards",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22034,6 +22286,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/catriona-quinn.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "卡特里奥娜·奎因（Catriona Quinn）",
+      "name_en": "Catriona Quinn",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/cecil-rhodes.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -22646,6 +22907,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/david-george-hogarth.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "D. G. 霍加斯（David George Hogarth）",
+      "name_en": "David George Hogarth",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/david-ohannessian.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -22687,6 +22957,15 @@
       "sub_type": "designer",
       "title": "戴维·W.肯德尔（david-w-kendall）",
       "name_en": "david-w-kendall",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/dianne-harris.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "黛安·哈里斯（Dianne Harris）",
+      "name_en": "Dianne Harris",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22993,6 +23272,15 @@
       "sub_type": "designer",
       "title": "埃格蒙特·阿伦斯（egmont-arens）",
       "name_en": "egmont-arens",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/eileen-gray.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "艾琳·格雷（Eileen Gray）",
+      "name_en": "Eileen Gray",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23661,6 +23949,15 @@
       "name_en": "filippo-tommaso-marinetti",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/flinders-petrie.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "弗林德斯·皮特里（Flinders Petrie）",
+      "name_en": "Flinders Petrie",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/florence-m-rimmington.md",
@@ -27875,6 +28172,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/leonard-woolley.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "伦纳德·伍利（Leonard Woolley）",
+      "name_en": "Leonard Woolley",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/leonardo-da-vinci.md",
       "type": "person",
       "sub_type": "designer",
@@ -28685,6 +28991,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/martha-scotford.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "玛莎·斯科特福德（Martha Scotford）",
+      "name_en": "Martha Scotford",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/martha-stewart.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -28699,6 +29014,15 @@
       "sub_type": "religious_leader",
       "title": "马丁·路德（Martin Luther）",
       "name_en": "Martin Luther",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/mary-brodrick.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "玛丽·布罗德里克（Mary Brodrick）",
+      "name_en": "Mary Brodrick",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32717,6 +33041,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/victor-margolin.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "维克多·马戈林（Victor Margolin）",
+      "name_en": "Victor Margolin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/victor-moscoso.md",
       "type": "person",
       "sub_type": "designer",
@@ -33316,6 +33649,15 @@
       "sub_type": "artist",
       "title": "威廉·荷加斯（William Hogarth）",
       "name_en": "William Hogarth",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/william-johnstone.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "威廉·约翰斯通（William Johnstone）",
+      "name_en": "William Johnstone",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36029,6 +36371,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/archive-project.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "档案项目（Archive Project）",
+      "name_en": "Archive Project",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/argamassa-armada.md",
       "type": "procedure",
       "sub_type": "construction_method",
@@ -36142,6 +36493,15 @@
       "sub_type": "teaching_method",
       "title": "基础部绘画学科体系（Basic Department Painting Disciplines）",
       "name_en": "Basic Department Painting Disciplines",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/basic-design-archive-project.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "基础设计档案项目（Basic Design Archive Project）",
+      "name_en": "Basic Design Archive Project",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37325,6 +37685,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/object-based-learning.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "物件导向学习（Object-based Learning）",
+      "name_en": "Object-based Learning",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/object-handling.md",
       "type": "procedure",
       "sub_type": "research_method",
@@ -37681,6 +38050,15 @@
       "sub_type": "finishing_process",
       "title": "银漆木材仿金属（silver-painted wood imitating metal）",
       "name_en": "silver-painted wood imitating metal",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/south-kensington-system.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "南肯辛顿体系（South Kensington system）",
+      "name_en": "South Kensington system",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41366,11 +41744,29 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/the-senses-in-interior-design.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《室内设计中的感觉》（The Senses in Interior Design）",
+      "name_en": "The Senses in Interior Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/the-social-life-of-things.md",
       "type": "publication",
       "sub_type": "book",
       "title": "《物的社会生命：文化视角下的商品》（The Social Life of Things: Commodities in Cultural Perspective）",
       "name_en": "The Social Life of Things: Commodities in Cultural Perspective",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/the-state-of-design-history.md",
+      "type": "publication",
+      "sub_type": "article",
+      "title": "《设计史的状况》（The State of Design History）",
+      "name_en": "The State of Design History",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41533,6 +41929,15 @@
       "sub_type": "book",
       "title": "给未来者言（unto-this-last）",
       "name_en": "unto-this-last",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/ur-of-the-chaldees.md",
+      "type": "publication",
+      "sub_type": "monograph",
+      "title": "《迦勒底的吾珥》（Ur of the Chaldees）",
+      "name_en": "Ur of the Chaldees",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -45371,6 +45776,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/bicing.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "Bicing（巴塞罗那公共自行车系统）",
+      "name_en": "Bicing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/bifur.md",
       "type": "work",
       "sub_type": "typography",
@@ -47952,6 +48366,15 @@
       "name_en": "kulup-rakisi-label",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/kurt-schwitters-time-chart.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "泰默森的黑板时间线（1961）（Kurt Schwitters on a Time-Chart）",
+      "name_en": "Kurt Schwitters on a Time-Chart",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/kwong-sang-hong-trademark.md",

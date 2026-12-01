@@ -1,0 +1,326 @@
+{
+  "batch": "lees-maffei-huppatz-why-design-history-batch1",
+  "source_ids": ["lees-maffei-huppatz-why-design-history"],
+  "items": [
+    {
+      "slug": "history-of-design-versus-design-history",
+      "title_zh": "设计的历史与设计史",
+      "name_en": "history of design and design history",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "history of design versus design history",
+        "history of design",
+        "design history distinction",
+        "设计的历史与设计史",
+        "设计的历史",
+        "设计史区分"
+      ],
+      "location": "",
+      "description_zh": "沃克（John A. Walker）区分「设计的历史」（history of design）与「设计史」（design history）：前者是设计史学科的研究对象，通常被认为始于工业化使设计与制造分离之时。设计只有在不再只是制作者脑中的观念、而成为设计师与制作者之间可感的沟通工具（草图、蓝图、书信、言语描述、程序、手势或哑剧）时才清晰可见。文章据此指出，设计史主要关注工业时代，并偏重西方工业化国家的产出，对非西方地区的分析不足。",
+      "description_en": "",
+      "body": [
+        {"field": "区分者", "value": "John A. Walker"},
+        {"field": "出处", "value": "Walker 1989"},
+        {"field": "设计的历史起点", "value": "工业化导致设计与制造分离"},
+        {"field": "设计的可见形态", "value": "草图、蓝图、书信、言语描述、程序、手势或哑剧"},
+        {"field": "设计史的偏向", "value": "工业时代；西方工业化国家"}
+      ],
+      "context": "第一节「What is Design History?」在给出整体定义后，用两个区分进一步界定设计史；此为第一个区分。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "文章在界定设计史时以整段篇幅区分「设计的历史」与「设计史」，并据此批评学科的时代与地域偏向，构成一个可独立定义的概念"},
+      "claims": [
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "区分",
+          "span": "L19",
+          "quote": "Walker has usefully distinguished between the history of design and design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "研究对象起点",
+          "span": "L19",
+          "quote": "The history of design, meaning the subject of study within design history, is often considered to begin at the point at which design and manufacture separated as a result of industrialization (Walker, 1989; Huppatz, 2010; Lees-Maffei and Houze, 2010).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "学科偏向",
+          "span": "L19",
+          "quote": "Design history has therefore dwelt primarily upon the industrial era and has, furthermore, dealt primarily with the output of Western, industrialized nations at the expense of an adequate analysis of non-Western regions.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/john-a-walker", "note": "文章称沃克区分了「设计的历史」与「设计史」"},
+        {"predicate": "part_of", "target": "concept/design-history", "note": "该区分是文章界定设计史学科时的两个基本区分之一"}
+      ]
+    },
+    {
+      "slug": "two-approaches-to-contextual-design-education",
+      "title_zh": "设计师语境教育的两种途径",
+      "name_en": "two approaches to the contextual education of designers",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "two approaches to the contextual education of designers",
+        "contextual education of designers",
+        "liberal arts education and discrete design history courses",
+        "设计师语境教育的两种途径",
+        "语境教育",
+        "通识教育与专门设计史课程"
+      ],
+      "location": "",
+      "description_zh": "文章提出设计师语境教育的两种途径。第一种是广博的通识教育：产品设计师可能从电影摄影获得灵感，时装设计师可能从语言学获得灵感，学生可在模块化大学体系中选课或修读广义文化史。第二种是专门的设计史课程，讲授设计史以及设计史的方法与史学；英国1960与1970年两份政府报告要求采用这一途径，推动设计教育从以艺术史为基础的语境课程转向设计史论述。文章指出，英国设计史正源于这种明确的教学需求，但许多学生选择设计恰恰是为了避开人文学科的教学与论文写作。",
+      "description_en": "",
+      "body": [
+        {"field": "途径一", "value": "广博的通识教育（liberal arts education）"},
+        {"field": "途径二", "value": "专门的设计史课程（含方法论与史学史）"},
+        {"field": "政策依据", "value": "英国1960、1970年两份政府报告"},
+        {"field": "教学悖论", "value": "学生为避开人文学科教学而选择设计"}
+      ],
+      "context": "第二节「Design History, the Humanities and Design Education」开篇区分设计师语境教育的两种模式，并讨论英国设计史的教学起源。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "文章以连续段落提出并比较设计师语境教育的两种途径，且与英国政府报告、学生态度相联结，构成独立的教学论概念"},
+      "claims": [
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "途径一",
+          "span": "L49",
+          "quote": "This implies two major ways in which the contextual education of designers can be undertaken. The first is a broad liberal arts education, which embraces the fact that a product designer may be inspired by cinematography and a fashion designer may take inspiration from linguistics.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "途径二",
+          "span": "L65",
+          "quote": "A second approach to the contextual education of designers is through discrete courses in the history of design and the methodology and historiography of design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "政策依据",
+          "span": "L65",
+          "quote": "It is this second approach that was mandated by a pair of UK government reports in 1960 and 1970 (Lees-Maffei, 2009).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "教学悖论",
+          "span": "L65",
+          "quote": "On the contrary, many students who encounter design history as part of their undergraduate education elected to study design, or one of its constituent fields, precisely in order to avoid humanities teaching and the lecture, seminar and essay formats through which it has typically been delivered and assessed.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/design-history", "note": "两种途径是文章讨论设计史在教育中位置的基本框架"}
+      ]
+    },
+    {
+      "slug": "design-history-as-service-subject",
+      "title_zh": "设计史作为「服务性」学科",
+      "name_en": "design history as a service subject",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "design history as a service subject",
+        "service subject",
+        "service subject to standalone discipline",
+        "设计史作为服务性学科",
+        "服务性学科",
+        "从服务科目到独立学科"
+      ],
+      "location": "",
+      "description_zh": "文章在结论中指出，催生设计史的条件同时构成其限制：设计史常被视为「服务性」科目，其价值只按它服务设计教育的程度来衡量，并被过度定位为「教」而非「研」的科目。作者主张在本科与研究生阶段把设计史作为独立学科来发展，以提高设计史家的产出及其对设计课程的贡献。文章把这一走向概括为设计史从服务性科目成长为独立学科。",
+      "description_en": "",
+      "body": [
+        {"field": "结构处境", "value": "被视为服务性学科"},
+        {"field": "价值标准", "value": "服务设计教育的程度"},
+        {"field": "侧重", "value": "教学而非研究"},
+        {"field": "主张", "value": "本科与研究生阶段作为独立学科发展"},
+        {"field": "走向", "value": "从服务科目到独立学科"}
+      ],
+      "context": "第四节「Conclusion: From service industry to discipline」集中讨论设计史的服务性定位及其学科化前景。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该节以整段论证设计史的「服务性」处境、教学与研究失衡及独立学科主张，是全文的核心论点"},
+      "claims": [
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "结构处境",
+          "span": "L113",
+          "quote": "However, the very conditions which brought forth design history have also been a limiting factor, in that design history has often been regarded as a „service‟ subject, meaning that its value has been perceived only in terms of the extent to which it services design education.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "教学与研究失衡",
+          "span": "L113",
+          "quote": "This structural context has also placed undue emphasis on design history as a subject that is taught rather than researched.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "主张",
+          "span": "L113",
+          "quote": "However, there is much to be said for fostering the study of design history as a discrete subject at undergraduate and postgraduate levels, because this will raise the bar not only in the outputs produced by design historians but also in the contributions they make to the design curricula whether directly through their teaching, or indirectly through authoring textbooks and managing educational reform.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "学科走向",
+          "span": "L113",
+          "quote": "And, the European, American, Australian and East Asian snapshots provided above give reason for optimism about the growth of design history from a service subject to a standalone discipline.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/design-history", "note": "服务性定位是文章为设计史学科现状提出的核心判断"},
+        {"predicate": "influenced_by", "target": "concept/two-approaches-to-contextual-design-education", "note": "设计史的服务性定位源于其作为设计教育语境课程的建制路径"}
+      ]
+    },
+    {
+      "slug": "logocentric-bias-in-historical-study",
+      "title_zh": "史学中的逻各斯中心偏向",
+      "name_en": "logocentric bias in academic study of the past",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "logocentric bias in academic study of the past",
+        "logocentric bias",
+        "preference for documentary sources",
+        "史学中的逻各斯中心偏向",
+        "逻各斯中心偏向",
+        "文献史料偏好"
+      ],
+      "location": "",
+      "description_zh": "文章借马戈林（Margolin）之说指出设计史在历史学及整个人文学科中的边缘位置，并注意到社会与文化史家对物质文化的冷淡。除布罗代尔与法国年鉴学派等例外，史家长期对建筑、交通系统、家具、服饰等日常物缺乏兴趣，因为器物分析被认为不及重大事件、人物与观念重要。作者认为，史家迟至今日才转向设计史问题与物质文化证据，或可说明学术史研究中的逻各斯中心偏向，以及对文献史料的相应偏好。",
+      "description_en": "",
+      "body": [
+        {"field": "现象", "value": "设计史在历史学与人文学科中的边缘位置"},
+        {"field": "表现", "value": "史家长期忽视日常物"},
+        {"field": "例外", "value": "布罗代尔与法国年鉴学派"},
+        {"field": "解释", "value": "逻各斯中心偏向与文献史料偏好"}
+      ],
+      "context": "第一节「Design History, History and Material Culture」讨论设计史与主流历史学、物质文化研究的关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "文章以连续两句提出史家忽视日常物的现象，并给出「逻各斯中心偏向」的解释，构成可独立界定的史学概念"},
+      "claims": [
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "史家态度",
+          "span": "L39",
+          "quote": "With the exception of Ferdinand Braudel and others of the French Annales school, historians have, until recently, shown surprisingly little interest in the objects of everyday life – from buildings and transportation systems to furniture and clothing – as the analysis of artefacts is considered of little consequence when compared to significant events, people and ideas.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "解释",
+          "span": "L39",
+          "quote": "The remarkable and lamentable fact that historians are only now developing an interest in design historical questions and turning to material culture as evidence perhaps exemplifies the logocentric bias in academic study of the past and a concomitant preference for documentary sources.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/design-history", "note": "文章把它作为设计史在历史学中边缘位置的背景，设计史以设计物为证据与之形成对照"}
+      ]
+    },
+    {
+      "slug": "international-committee-for-design-history-and-design-studies",
+      "title_zh": "国际设计史与设计研究委员会",
+      "name_en": "International Committee for Design History and Design Studies",
+      "type": "institution",
+      "sub_type": "international_organization",
+      "aliases": [
+        "International Committee for Design History and Design Studies",
+        "ICDHS",
+        "国际设计史与设计研究委员会",
+        "国际设计史与设计研究学会"
+      ],
+      "location": "",
+      "description_zh": "设计史领域的国际学术组织，首届会议于1999年举行。文章把国际学会及其会议的出现，列为过去十余年设计史日益自信、可能形成新学科的标志之一。2012年9月，第八届ICDHS会议在巴西圣保罗召开，本文较早的版本曾在该会议发表。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "国际学术组织"},
+        {"field": "首届会议", "value": "1999年"},
+        {"field": "第八届会议", "value": "2012年9月，巴西圣保罗"},
+        {"field": "与本文关系", "value": "本文较早版本曾在该会议发表"}
+      ],
+      "context": "第一节末尾列举设计史的国际与各国学会，第三节末再次以拉丁美洲的第八届会议说明学科增长。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "文章两处提到该组织的首届与第八届会议，并以之作为设计史国际建制化的证据"},
+      "claims": [
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "首届会议",
+          "span": "L33",
+          "quote": "such as the International Committee for Design History and Design Studies, whose inaugural conference was in 1999",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "第八届会议",
+          "span": "L103",
+          "quote": "Design history is growing in Latin America, as evidenced by the convening, in São Paulo, Brazil, of the 8<sup>th</sup> International Committee for Design History and Design Studies (ICDHS) Conference in September 2012 (at which an earlier version of this article was presented).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/design-history", "note": "该组织及其会议被视为设计史国际建制化与新学科自信的标志"}
+      ]
+    },
+    {
+      "slug": "bard-graduate-center",
+      "title_zh": "巴德研究生中心",
+      "name_en": "Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture",
+      "type": "institution",
+      "sub_type": "university",
+      "aliases": [
+        "Bard Graduate Center",
+        "Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture",
+        "Bard Graduate School",
+        "巴德研究生中心",
+        "巴德装饰艺术、设计与文化研究生中心"
+      ],
+      "location": "New York",
+      "description_zh": "位于纽约的装饰艺术、设计与文化研究生机构，1993年开始开设专门的研究生项目。文章把它列为美国设计史研究生教育的重镇，与帕森斯设计学院—库珀·休伊特国家设计博物馆的硕士项目并列，提供硕士与博士项目。该中心还于2011年推出改版期刊《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》。",
+      "description_en": "",
+      "body": [
+        {"field": "所在地", "value": "纽约"},
+        {"field": "开始研究生项目", "value": "1993年"},
+        {"field": "学位", "value": "硕士、博士"},
+        {"field": "期刊", "value": "West 86th St（2011年改版）"}
+      ],
+      "context": "第一节追溯美国设计史发展时提到其1993年项目，第三节讨论美国研究生教育时再次列为重镇并提到其期刊。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "文章两处论述该机构的研究生项目、学位与期刊，是理解美国设计史高等教育布局的实质对象"},
+      "claims": [
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "研究生项目",
+          "span": "L23",
+          "quote": "New York‟s Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture began offering its specialist graduate programme in 1993.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "学位",
+          "span": "L99",
+          "quote": "At the graduate level, the prominent institutions are Parsons the New School of Design in conjunction with the Cooper-Hewitt National Design Museum, that offers an MA in Design History and Decorative Arts, and the Bard Graduate Center, New York, that offers an MA and a PhD program.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-huppatz-why-design-history",
+          "field": "期刊",
+          "span": "L99-L101",
+          "quote": "Bard Graduate School‟s newly revised journal West 86th St: A Journal of Decorative Arts, Design History, and Material Culture (formerly Studies in the Decorative Arts), launched in\n\n2011",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/new-york", "note": "文章称其为纽约的巴德研究生中心"},
+        {"predicate": "influenced", "target": "concept/design-history", "note": "其研究生项目与改版期刊被视为美国设计史研究新一波兴趣的标志"}
+      ]
+    }
+  ]
+}

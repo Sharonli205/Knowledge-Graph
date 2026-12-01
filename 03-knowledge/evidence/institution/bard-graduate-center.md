@@ -1,0 +1,7 @@
+# 证据：bard-graduate-center
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bard-graduate-center-001 | units/institution/bard-graduate-center | 研究生项目 | lees-maffei-huppatz-why-design-history | L23 | New York‟s Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture began offering its specialist graduate programme in 1993. | basic_fact | article_lees-maffei-huppatz-why-design-history | — |
+| evd-bard-graduate-center-002 | units/institution/bard-graduate-center | 学位 | lees-maffei-huppatz-why-design-history | L99 | At the graduate level, the prominent institutions are Parsons the New School of Design in conjunction with the Cooper-Hewitt National Design Museum, that offers an MA in Design History and Decorative Arts, and the Bard Graduate Center, New York, that offers an MA and a PhD program. | basic_fact | article_lees-maffei-huppatz-why-design-history | — |
+| evd-bard-graduate-center-003 | units/institution/bard-graduate-center | 期刊 | lees-maffei-huppatz-why-design-history | L99-L101 | Bard Graduate School‟s newly revised journal West 86th St: A Journal of Decorative Arts, Design History, and Material Culture (formerly Studies in the Decorative Arts), launched in  2011 | bibliographic_fact | article_lees-maffei-huppatz-why-design-history | — |

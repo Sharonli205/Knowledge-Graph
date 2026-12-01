@@ -49,6 +49,8 @@ links: []
 **与concept**
 - `proposer_of`（出）：[严谨的主体性（rigorous subjectivity）](../concept/rigorous-subjectivity.md)。与 Kjetil Fallan 共同提出严谨的主体性
 - `influenced`（入）：[学术写作规范（客观性与第三人称）](../concept/academic-writing-norms.md)。来源叙述该规范如何约束其具身研究写作：同事质疑、编辑要求删去第一人称
+- `proposed_by`（入）：[设计史对美学的排斥](../concept/design-history-disdain-for-aesthetics.md)。文章作者提出这一关于设计史排斥美学的史学解释
+- `proposed_by`（入）：[设计史的综述转向](../concept/design-history-survey-turn.md)。文章作者以综述文本的集中出版概括设计史近况
 
 **与procedure**
 - `uses_procedure`（出）：[物件操作（object handling，作为研究方法）](../procedure/object-handling.md)。以博物馆与档案馆的物件操作作为《The Hand Book》的研究方法

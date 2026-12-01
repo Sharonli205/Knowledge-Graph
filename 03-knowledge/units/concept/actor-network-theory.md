@@ -51,4 +51,5 @@ links: []
 - `influenced_by`（入）：[驯化（domestication）](../concept/domestication.md)。来源称驯化概念旨在把 ANT 与脚本分析往返于生产/消费之间的目标推进到消费与使用领域
 - `influenced_by`（入）：[定位设计文化（设计文化的地理）](../concept/locating-design-cultures.md)。Julier 援引 ANT 说明人与物皆为行动者，故设计文化研究须同时观察人与物的“光泽”（patina）
 - `influenced_by`（入）：[设计的去嵌入（disembedding of design）](../concept/disembedding-of-design.md)。其“人与物皆为行动者、物也有光泽”的论点与 ANT 相呼应
+- `influenced_by`（入）：[关系愉悦](../concept/relational-pleasure.md)。Julier 借 Molotch 转述的 Latour 科学技术研究进路论证物处于人与物的网络中
 

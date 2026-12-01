@@ -1,0 +1,453 @@
+{
+  "batch": "lees-maffei-design-history-state-of-the-art-batch1",
+  "source_ids": ["lees-maffei-design-history-state-of-the-art"],
+  "items": [
+    {
+      "slug": "design-history-secession-from-art-history",
+      "title_zh": "设计史从艺术史分离",
+      "name_en": "secession of design history from art history",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "secession from art history",
+        "design history's secession from art history",
+        "设计史与艺术史的分野",
+        "设计史脱离艺术史"
+      ],
+      "location": "",
+      "description_zh": "Lees-Maffei 关于设计史与艺术史学科关系的论述。她指出，把设计史视为艺术史分支的看法主要应从建制层面理解：美国的设计史多设于艺术史系，英国等地则多置于设计院校，作为设计实践课程的语境研究。1977 年英国艺术史家学会会议上，设计史作为一个独立研究领域从艺术史中分离出来，并促成设计史学会的成立。作者强调，设计史不可化约为对材料或过程的关注，而是重视理解设计的社会、文化、经济、地理与政治语境。",
+      "description_en": "",
+      "body": [
+        {"field": "关系性质", "value": "设计史从艺术史中分离而成为独立研究领域"},
+        {"field": "关键节点", "value": "1977 年英国艺术史家学会（Association of Art Historians）会议"},
+        {"field": "建制差异", "value": "美国多设于艺术史系；英国等地多设于设计院校"},
+        {"field": "作者判断", "value": "设计史不只是艺术史的子领域"}
+      ],
+      "context": "出自第二节「Out of Art History? The Development of Design History」，该节追溯设计史作为独立领域的形成及其与艺术史的建制关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节篇幅论证设计史如何从艺术史分离，并以此解释该领域的学科取向"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "流行看法",
+          "span": "L51",
+          "quote": "Some people understand design history as an offshoot of art history, or a subfield (Fallan 2010: 4–10).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "作者判断",
+          "span": "L51",
+          "quote": "Given that art and design are not really related activities or outputs—design performs a function that is tangible for the user, whereas art (and design/art and concepetual design) function to invite reflection in the audience—this association is perhaps best understood institutionally.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "建制位置",
+          "span": "L51",
+          "quote": "In the United States, design history is principally studied within departments of art history. In the United Kingdom and elsewhere, though, design history is usually accommodated within design schools, as contextual studies for design-practice programs.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "分离事件",
+          "span": "L51",
+          "quote": "It was in the United Kingdom, at the conference of the Association of Art Historians in 1977, that design history emerged as a discrete field of study in a process of secession from art history (Woodham 2001).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "建制后果",
+          "span": "L51",
+          "quote": "This seccession led to the establishment of the Design History Society in the United Kingdom, as I have described previously (Huppatz and Lees-Maffei 2013).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "学科特征",
+          "span": "L53",
+          "quote": "But, design history is not reducible to an emphasis on materials or processes; rather it emphasizes the range of contexts (social, cultural, economic, geographical, political, etc.) through which design can be understood.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/design-history",
+          "note": "来源把从艺术史分离描述为设计史成为独立研究领域的关键过程"
+        },
+        {
+          "predicate": "influenced",
+          "target": "institution/design-history-society",
+          "note": "来源称这次分离促成英国设计史学会的成立"
+        }
+      ]
+    },
+    {
+      "slug": "design-history-disdain-for-aesthetics",
+      "title_zh": "设计史对美学的排斥",
+      "name_en": "disdain for aesthetics in design history",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "disdain for aesthetics",
+        "design history and aesthetics",
+        "设计史的美学排斥",
+        "设计史与美学"
+      ],
+      "location": "",
+      "description_zh": "Lees-Maffei 提出的史学解释：设计史从艺术史中发展并疏离的过程，可能是该领域排斥美学的原因。设计师出于职业需要关注美学，设计史家则转而考察经济、商业、劳动、社会学与理论语境，并把性别、族裔、年龄等身份标记纳入设计的观念、生产、中介与消费分析。近年设计研究与哲学开始重新接纳美学，但设计史对此几乎保持沉默。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Grace Lees-Maffei"},
+        {"field": "成因", "value": "设计史从艺术史中发展并疏离"},
+        {"field": "表现", "value": "设计史家优先考察社会—经济语境而非美学"},
+        {"field": "近期变化", "value": "设计研究与哲学重新接纳美学，设计史仍少谈"}
+      ],
+      "context": "承接「Out of Art History?」一节，解释设计史脱离艺术史后为何长期忽视美学，并指出近期的美学回归。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段篇幅提出并解释设计史对美学的排斥，兼论近期的美学回归"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "核心解释",
+          "span": "L55",
+          "quote": "Design history’s development out of, and away from, art history is probably at the root of a disdain for aesthetics in the field.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "取向差异",
+          "span": "L55",
+          "quote": "While designers have a professional concern for aesthetics, because beautiful things are more attractive to buyers and users, design historians consider the economic, business, labor, sociological, and theoretical contexts through which design can be understood.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "近期变化",
+          "span": "L55",
+          "quote": "Recent work on aesthetics in design has begun to recoup the notion for design studies and design cultures (Folkmann 2013) and for philosophy (Forsey 2013), while design history remains almost entirely mute on the subject for reasons, I would argue, related to the field’s relation to art history (Lees-Maffei 2014).",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "被拒缘由",
+          "span": "L55",
+          "quote": "An approach to understanding design as principally an aesthetic phenomenon has been regarded by design historians as associated simultaneously with the field’s roots in art history and with the fact that it has been dogged by its association with the active and profitable presentation of design in coffee table, or principally pictorial, books.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/grace-lees-maffei",
+          "note": "文章作者提出这一关于设计史排斥美学的史学解释"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/design-history",
+          "note": "被视为设计史学科取向的一个特征"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "concept/art-history-of-design",
+          "note": "来源把对美学的排斥追溯到设计史的艺术史出身"
+        }
+      ]
+    },
+    {
+      "slug": "design-history-survey-turn",
+      "title_zh": "设计史的综述转向",
+      "name_en": "survey turn in design history",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "survey texts in design history",
+        "design history survey turn",
+        "综述文本",
+        "设计史综述"
+      ],
+      "location": "",
+      "description_zh": "Lees-Maffei 对设计史近十余年出版状况的概括：学科受益于一批综述性文本、文选与大型工具书的涌现。2009—2010 年的文选潮为随后的大型设计史著作准备了市场；出版社对设计图书市场的稳健性有信心，因而推出昂贵的多卷本。她认为这些著作体现了为该领域绘制地图的愿望，也反映其范围、扩张与自信的增长。",
+      "description_en": "",
+      "body": [
+        {"field": "现象", "value": "综述文本、文选与大型工具书集中出版"},
+        {"field": "关键时段", "value": "2009—2010 年文选潮，随后出现大型著作"},
+        {"field": "判断", "value": "反映设计史范围扩大与市场信心"},
+        {"field": "代表出版者", "value": "Bloomsbury"}
+      ],
+      "context": "出自第三节「Surveying Design History」，该节以近期综述文本与文选为线索评估设计史的学科状况。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节篇幅描述并解释设计史近期综述文本与大型工具书的集中出版"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "现象",
+          "span": "L91",
+          "quote": "Now is a particularly good time to reflect on the state of design history because the field has recently benefitted from a stream of survey texts.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "学科判断",
+          "span": "L93",
+          "quote": "Taken together, they show a field sufficiently distinct as to warrant dedicated anthologies and yet thoroughly enmeshed with neighboring fields in freeing and intellectually productive ways.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "市场准备",
+          "span": "L95",
+          "quote": "The flurry of anthologies published in 2009–10 prepared the market and the field for a number of monumental design history texts that followed.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "出版信心",
+          "span": "L95",
+          "quote": "The bibliographic evidence shows that publishers are sufficiently convinced of the robustness of the design-books market to produce major, costly, volumes.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "绘图的愿望",
+          "span": "L95",
+          "quote": "These two titles represent a desire to map the field, which springs from a general sense of its increasing scope, expansiveness, and confidence in the market for academic design books as well as the more popular titles sold to a wider readership.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/grace-lees-maffei",
+          "note": "文章作者以综述文本的集中出版概括设计史近况"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/design-history",
+          "note": "被视为设计史近期发展的一个面相"
+        }
+      ]
+    },
+    {
+      "slug": "the-state-of-design-history",
+      "title_zh": "《设计史的状况》",
+      "name_en": "The State of Design History",
+      "type": "publication",
+      "sub_type": "article",
+      "aliases": [
+        "The State of Design History",
+        "The State of Design History Part I",
+        "The State of Design History Part II",
+        "《设计史的状况》"
+      ],
+      "location": "",
+      "description_zh": "Clive Dilnot 于 1984 年发表的两部分文章，被视为设计史领域界定阶段的标志性文本。第一部分题为「Mapping the Field」，第二部分题为「Problems and Possibilities」，均刊于《Design Issues》。Lees-Maffei 称其为 landmark essay，并引述其主张：设计与设计研究得越多，宽广的语境就越重要；历史对设计的未来具有意义。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Clive Dilnot"},
+        {"field": "发表年份", "value": "1984"},
+        {"field": "载体", "value": "Design Issues"},
+        {"field": "结构", "value": "两部分"},
+        {"field": "第一部分标题", "value": "The State of Design History Part I: Mapping the Field"},
+        {"field": "第二部分标题", "value": "The State of Design History Part II: Problems and Possibilities"}
+      ],
+      "context": "第三节以 2009 年《设计史杂志》特刊对 Dilnot 的致敬为引，回顾其 1984 年文章在领域界定阶段的地位。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源称其为设计史界定阶段的标志性文本，并两次引述其论点"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "领域地位",
+          "span": "L91",
+          "quote": "Clive Dilnot’s landmark essay in two parts, “The State of Design History,” which had been published twenty-five years previously as part of the field’s definitional phase.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "第一部分书目",
+          "span": "L135",
+          "quote": "Dilnot, Clive. 1984a. “The State of Design History Part I: Mapping the Field.” Design Issues 1, no. 1 (Spring): 3–23.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "第二部分书目",
+          "span": "L137",
+          "quote": "Dilnot, Clive. 1984b. “The State of Design History Part II: Problems and Possibilities.” Design Issues 1, no. 2 (Autumn): 3–20.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "核心论点",
+          "span": "L91",
+          "quote": "Dilnot argued that “The more design and designing are studied, the more important a broad context becomes,” meaning that we should focus on social and historical contexts (Dilnot 1984a: 19).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "历史与设计未来",
+          "span": "L111",
+          "quote": "In 1984, Dilnot argued that history is significant to design futures and that an expanded understanding of design is essential for realizing the idea of a designing society (Dilnot 1984b: 20).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/clive-dilnot",
+          "note": "Dilnot 为该文作者"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/design-history",
+          "note": "该文以设计史学科的状况为论述对象"
+        }
+      ]
+    },
+    {
+      "slug": "victor-margolin",
+      "title_zh": "维克多·马戈林",
+      "name_en": "Victor Margolin",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": [
+        "Victor Margolin",
+        "V. Margolin",
+        "维克多·马戈林"
+      ],
+      "location": "",
+      "description_zh": "设计史与设计研究学者。1991 年提出以「design issues」作为比「design history」更具包容性的术语；2015 年出版《World History of Design》，其时间与地理范围在领域内无出其右，被视为对以往设计史教科书西方工业偏重的包容性纠正。他还较早讨论设计研究与食物研究的共同历史。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "设计史与设计研究学者"},
+        {"field": "关键主张", "value": "以 design issues 作为比 design history 更具包容性的术语（1991）"},
+        {"field": "代表著作", "value": "World History of Design（2015，London: Bloomsbury）"},
+        {"field": "研究关联", "value": "设计研究与食物研究"}
+      ],
+      "context": "文章在多处引用 Margolin：讨论设计研究命名、世界设计史的包容性书写，以及食物设计与设计研究的共同历史。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次以实质陈述讨论其术语主张、世界设计史著作与食物研究观点"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "术语主张",
+          "span": "L83",
+          "quote": "While Victor Margolin posited “design issues” as a more inclusive term than “design history” as far back as 1991 (Margolin 1992)",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "世界设计史",
+          "span": "L97",
+          "quote": "The same applies to Margolin’s World History of Design (2015) which is unparalleled in the field for both its temporal and geographic scope.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "著作评价",
+          "span": "L97",
+          "quote": "As the work of one individual, Margolin’s World History of Design necessarily displays the interests and biases of its author, but this synthetic approach is a usefully inclusive corrective to the Western, industrial preoccupation of many previous textbooks of design history.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "食物研究",
+          "span": "L105",
+          "quote": "Margolin provided an early reflection on the relationship between design studies and food studies with reference to a shared history for each, in that some of the earliest tools and technologies (each the products of design) were made for the purpose of obtaining and/or preparing food.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "书目",
+          "span": "L187",
+          "quote": "Margolin, Victor. 2015. World History of Design. London: Bloomsbury.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposer_of",
+          "target": "concept/design-studies",
+          "note": "1991 年提出以 design issues 作为比设计史更具包容性的术语，与设计研究的命名相关"
+        },
+        {
+          "predicate": "influenced",
+          "target": "concept/global-design-history",
+          "note": "其《World History of Design》被视为全球设计史包容性书写的代表"
+        },
+        {
+          "predicate": "influenced",
+          "target": "concept/design-history",
+          "note": "其 design issues 术语主张被视为对设计史边界的一种扩展性回应"
+        }
+      ]
+    },
+    {
+      "slug": "international-food-design-society",
+      "title_zh": "国际食物设计学会",
+      "name_en": "International Food Design Society",
+      "type": "institution",
+      "sub_type": "society",
+      "aliases": [
+        "International Food Design Society",
+        "IFDS",
+        "国际食物设计学会"
+      ],
+      "location": "英国伦敦",
+      "description_zh": "2009 年由 Francesca Zampollo 在伦敦创立的学会，致力于推动食物设计议题。Zampollo 此后召集相关研讨会与会议，并担任《International Journal of Food Design》创刊编辑。Lees-Maffei 把食物设计列为设计史当前新兴方向之一，并称 Zampollo 对食物设计采取宽泛定义，涵盖设计实践、设计史与设计文化。",
+      "description_en": "",
+      "body": [
+        {"field": "成立", "value": "2009 年，伦敦"},
+        {"field": "创立者", "value": "Francesca Zampollo"},
+        {"field": "活动", "value": "召集食物设计研讨会与会议"},
+        {"field": "出版", "value": "创立者担任 International Journal of Food Design 创刊编辑"}
+      ],
+      "context": "第四节「Current Directions in Design History」将食物设计列为设计史当前方向之一，并以该学会的成立为例。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以该学会为例说明食物设计作为设计史新兴方向的建制化"
+      },
+      "claims": [
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "成立",
+          "span": "L105",
+          "quote": "The International Food Design Society was founded in London in 2009 by Francesca Zampollo",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "活动与出版",
+          "span": "L105",
+          "quote": "who has since convened symposia and a conference on the topic and served as founding editor of the International Journal of Food Design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "lees-maffei-design-history-state-of-the-art",
+          "field": "食物设计定义",
+          "span": "L105",
+          "quote": "Zampollo defines food design loosely to incorporate work across design practice, design history, and design culture (Zampollo 2013, 2016).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

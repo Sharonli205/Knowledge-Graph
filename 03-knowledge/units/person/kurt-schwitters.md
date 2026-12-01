@@ -56,3 +56,4 @@ location: ""
 
 **与work**
 - `created_by`（入）：[梅尔茨建筑（Merzbau）](../work/merzbau.md)。施维特斯在汉诺威住宅内建造
+- `has_subject`（入）：[泰默森的黑板时间线（1961）](../work/kurt-schwitters-time-chart.md)。该时间线为关于施维特斯的讲座而作

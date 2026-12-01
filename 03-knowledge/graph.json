@@ -86,6 +86,11 @@
       "type": "archive"
     },
     {
+      "id": "archive/peoples-graphic-design-archive.md",
+      "label": "人民图形设计档案（The People’s Graphic Design Archive）",
+      "type": "archive"
+    },
+    {
       "id": "archive/pineau-drawings-collection.md",
       "label": "皮诺图纸收藏（Pineau Drawings Collection, Musée des Arts Décoratifs）",
       "type": "archive"
@@ -1361,6 +1366,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/age-value.md",
+      "label": "时代价值（age value）",
+      "type": "concept"
+    },
+    {
       "id": "concept/agitation-decorative-textile.md",
       "label": "宣传装饰织物（Agitation-decorative textile）",
       "type": "concept"
@@ -1603,6 +1613,11 @@
     {
       "id": "concept/basic-course-beyond-its-time.md",
       "label": "呼捷玛斯基础课程的超时代性（Basic Curriculum Beyond Its Time）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/basic-design.md",
+      "label": "基础设计（Basic Design）",
       "type": "concept"
     },
     {
@@ -2101,6 +2116,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/decolonization-of-interior-design-history.md",
+      "label": "室内设计史的去殖民化（decolonization of interior design history）",
+      "type": "concept"
+    },
+    {
       "id": "concept/decommoditization.md",
       "label": "去商品化（decommoditization）",
       "type": "concept"
@@ -2178,6 +2198,26 @@
     {
       "id": "concept/design-education-as-technical-education.md",
       "label": "设计教育作为技术教育（design education as technical education）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-history-as-service-subject.md",
+      "label": "设计史作为「服务性」学科（design history as a service subject）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-history-disdain-for-aesthetics.md",
+      "label": "设计史对美学的排斥（disdain for aesthetics in design history）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-history-secession-from-art-history.md",
+      "label": "设计史从艺术史分离（secession of design history from art history）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-history-survey-turn.md",
+      "label": "设计史的综述转向（survey turn in design history）",
       "type": "concept"
     },
     {
@@ -2403,6 +2443,11 @@
     {
       "id": "concept/expressive-functionalism.md",
       "label": "表现性功能主义（expressive functionalism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/extrinsic-pleasure.md",
+      "label": "外在愉悦（可持续产品）（Extrinsic Pleasure）",
       "type": "concept"
     },
     {
@@ -2821,6 +2866,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/history-of-design-versus-design-history.md",
+      "label": "设计的历史与设计史（history of design and design history）",
+      "type": "concept"
+    },
+    {
       "id": "concept/history-of-things.md",
       "label": "物的历史（history of things）",
       "type": "concept"
@@ -2976,6 +3026,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/intrinsic-pleasure.md",
+      "label": "内在愉悦（可持续产品）（Intrinsic Pleasure）",
+      "type": "concept"
+    },
+    {
       "id": "concept/invisible-museum.md",
       "label": "隐形博物馆（Invisible Museum）",
       "type": "concept"
@@ -3103,6 +3158,11 @@
     {
       "id": "concept/locating-design-cultures.md",
       "label": "定位设计文化（设计文化的地理）（Locating Design Cultures）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/logocentric-bias-in-historical-study.md",
+      "label": "史学中的逻各斯中心偏向（logocentric bias in academic study of the past）",
       "type": "concept"
     },
     {
@@ -3691,6 +3751,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/professionalization-of-interior-design.md",
+      "label": "室内设计职业化（professionalization of interior design）",
+      "type": "concept"
+    },
+    {
       "id": "concept/proletarian-art.md",
       "label": "无产阶级艺术（proletarian art）",
       "type": "concept"
@@ -3796,6 +3861,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/regimes-of-historicity.md",
+      "label": "历史性体制（regimes of historicity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/regimes-of-value.md",
       "label": "价值政体（regimes of value）",
       "type": "concept"
@@ -3808,6 +3878,11 @@
     {
       "id": "concept/relational-design-culture.md",
       "label": "关系设计文化（relational design culture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/relational-pleasure.md",
+      "label": "关系愉悦（Relational Pleasure）",
       "type": "concept"
     },
     {
@@ -3913,6 +3988,11 @@
     {
       "id": "concept/scot.md",
       "label": "技术的社会建构（SCOT）（social construction of technology）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/scripting-spadework.md",
+      "label": "书写铲土（Scripting Spadework）",
       "type": "concept"
     },
     {
@@ -4128,6 +4208,11 @@
     {
       "id": "concept/suprematist-porcelain.md",
       "label": "至上主义瓷器（Suprematist porcelain）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/sustainable-product-categories.md",
+      "label": "可持续产品的三种类型（Three Categories of Sustainable Products）",
       "type": "concept"
     },
     {
@@ -4398,6 +4483,11 @@
     {
       "id": "concept/tughra.md",
       "label": "图格拉（tughra）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/two-approaches-to-contextual-design-education.md",
+      "label": "设计师语境教育的两种途径（two approaches to the contextual education of designers）",
       "type": "concept"
     },
     {
@@ -5613,6 +5703,11 @@
     {
       "id": "event/colonial-development-act-1929.md",
       "label": "殖民地发展法案（colonial-development-act-1929）",
+      "type": "event"
+    },
+    {
+      "id": "event/coming-of-age-symposium-1983.md",
+      "label": "“走向成熟”图形设计史研讨会（1983）（Coming of Age Symposium）",
       "type": "event"
     },
     {
@@ -7176,6 +7271,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/bard-graduate-center.md",
+      "label": "巴德研究生中心（Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture）",
+      "type": "institution"
+    },
+    {
       "id": "institution/basel-mission.md",
       "label": "崇真会（basel-mission）",
       "type": "institution"
@@ -7538,6 +7638,11 @@
     {
       "id": "institution/central-executive-committee-of-apprentices.md",
       "label": "学徒中央执行委员会（Central Executive Committee of Apprentices）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/central-saint-martins-museum-and-study-collection.md",
+      "label": "中央圣马丁博物馆与研究收藏（Central Saint Martins Museum & Study Collection）",
       "type": "institution"
     },
     {
@@ -8093,6 +8198,11 @@
     {
       "id": "institution/editorial-zig-zag.md",
       "label": "蜿蜒出版社（editorial-zig-zag）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/egypt-exploration-fund.md",
+      "label": "埃及探索基金会（Egypt Exploration Fund）",
       "type": "institution"
     },
     {
@@ -8866,6 +8976,16 @@
       "type": "institution"
     },
     {
+      "id": "institution/international-committee-for-design-history-and-design-studies.md",
+      "label": "国际设计史与设计研究委员会（International Committee for Design History and Design Studies）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/international-food-design-society.md",
+      "label": "国际食物设计学会（International Food Design Society）",
+      "type": "institution"
+    },
+    {
       "id": "institution/international-harvester-company.md",
       "label": "国际收割机公司（international-harvester-company）",
       "type": "institution"
@@ -9028,6 +9148,11 @@
     {
       "id": "institution/joh-enschede-en-zonen.md",
       "label": "荷兰恩斯赫德公司（joh-enschede-en-zonen）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/john-murray.md",
+      "label": "约翰·默里出版社（John Murray）",
       "type": "institution"
     },
     {
@@ -9978,6 +10103,11 @@
     {
       "id": "institution/pemex.md",
       "label": "墨西哥石油公司（pemex）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/penguin-books.md",
+      "label": "企鹅出版社（Penguin Books）",
       "type": "institution"
     },
     {
@@ -11281,6 +11411,11 @@
       "type": "person"
     },
     {
+      "id": "person/agnes-garrett.md",
+      "label": "阿格尼斯·加勒特（Agnes Garrett）",
+      "type": "person"
+    },
+    {
       "id": "person/ahiram.md",
       "label": "阿希雷姆（ahiram）",
       "type": "person"
@@ -11583,6 +11718,11 @@
     {
       "id": "person/amedee-ozenfant.md",
       "label": "阿米蒂·奥泽方（amedee-ozenfant）",
+      "type": "person"
+    },
+    {
+      "id": "person/amelia-edwards.md",
+      "label": "阿米莉亚·爱德华兹（Amelia Edwards）",
       "type": "person"
     },
     {
@@ -12231,6 +12371,11 @@
       "type": "person"
     },
     {
+      "id": "person/catriona-quinn.md",
+      "label": "卡特里奥娜·奎因（Catriona Quinn）",
+      "type": "person"
+    },
+    {
       "id": "person/cecil-rhodes.md",
       "label": "塞西尔·罗兹（cecil-rhodes）",
       "type": "person"
@@ -12571,6 +12716,11 @@
       "type": "person"
     },
     {
+      "id": "person/david-george-hogarth.md",
+      "label": "D. G. 霍加斯（David George Hogarth）",
+      "type": "person"
+    },
+    {
       "id": "person/david-ohannessian.md",
       "label": "戴维·欧迪安（david-ohannessian）",
       "type": "person"
@@ -12593,6 +12743,11 @@
     {
       "id": "person/david-w-kendall.md",
       "label": "戴维·W.肯德尔（david-w-kendall）",
+      "type": "person"
+    },
+    {
+      "id": "person/dianne-harris.md",
+      "label": "黛安·哈里斯（Dianne Harris）",
       "type": "person"
     },
     {
@@ -12763,6 +12918,11 @@
     {
       "id": "person/egmont-arens.md",
       "label": "埃格蒙特·阿伦斯（egmont-arens）",
+      "type": "person"
+    },
+    {
+      "id": "person/eileen-gray.md",
+      "label": "艾琳·格雷（Eileen Gray）",
       "type": "person"
     },
     {
@@ -13133,6 +13293,11 @@
     {
       "id": "person/filippo-tommaso-marinetti.md",
       "label": "菲利波·托马索·马里内蒂（filippo-tommaso-marinetti）",
+      "type": "person"
+    },
+    {
+      "id": "person/flinders-petrie.md",
+      "label": "弗林德斯·皮特里（Flinders Petrie）",
       "type": "person"
     },
     {
@@ -15476,6 +15641,11 @@
       "type": "person"
     },
     {
+      "id": "person/leonard-woolley.md",
+      "label": "伦纳德·伍利（Leonard Woolley）",
+      "type": "person"
+    },
+    {
       "id": "person/leonardo-da-vinci.md",
       "label": "列奥纳多·达·芬奇（leonardo-da-vinci）",
       "type": "person"
@@ -15926,6 +16096,11 @@
       "type": "person"
     },
     {
+      "id": "person/martha-scotford.md",
+      "label": "玛莎·斯科特福德（Martha Scotford）",
+      "type": "person"
+    },
+    {
       "id": "person/martha-stewart.md",
       "label": "玛莎·斯图尔特（Martha Stewart）",
       "type": "person"
@@ -15933,6 +16108,11 @@
     {
       "id": "person/martin-luther.md",
       "label": "马丁·路德（Martin Luther）",
+      "type": "person"
+    },
+    {
+      "id": "person/mary-brodrick.md",
+      "label": "玛丽·布罗德里克（Mary Brodrick）",
       "type": "person"
     },
     {
@@ -18166,6 +18346,11 @@
       "type": "person"
     },
     {
+      "id": "person/victor-margolin.md",
+      "label": "维克多·马戈林（Victor Margolin）",
+      "type": "person"
+    },
+    {
       "id": "person/victor-moscoso.md",
       "label": "维克多·莫斯科索（Victor Moscoso）",
       "type": "person"
@@ -18498,6 +18683,11 @@
     {
       "id": "person/william-hogarth.md",
       "label": "威廉·荷加斯（William Hogarth）",
+      "type": "person"
+    },
+    {
+      "id": "person/william-johnstone.md",
+      "label": "威廉·约翰斯通（William Johnstone）",
       "type": "person"
     },
     {
@@ -20006,6 +20196,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/archive-project.md",
+      "label": "档案项目（Archive Project）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/argamassa-armada.md",
       "label": "配筋砂浆预制技术（Argamassa armada）（Argamassa armada (reinforced mortar)）",
       "type": "procedure"
@@ -20068,6 +20263,11 @@
     {
       "id": "procedure/basic-department-painting-disciplines.md",
       "label": "基础部绘画学科体系（Basic Department Painting Disciplines）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/basic-design-archive-project.md",
+      "label": "基础设计档案项目（Basic Design Archive Project）",
       "type": "procedure"
     },
     {
@@ -20726,6 +20926,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/object-based-learning.md",
+      "label": "物件导向学习（Object-based Learning）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/object-handling.md",
       "label": "物件操作（object handling，作为研究方法）",
       "type": "procedure"
@@ -20923,6 +21128,11 @@
     {
       "id": "procedure/silver-painted-wood-imitation-metal.md",
       "label": "银漆木材仿金属（silver-painted wood imitating metal）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/south-kensington-system.md",
+      "label": "南肯辛顿体系（South Kensington system）",
       "type": "procedure"
     },
     {
@@ -22971,8 +23181,18 @@
       "type": "publication"
     },
     {
+      "id": "publication/the-senses-in-interior-design.md",
+      "label": "《室内设计中的感觉》（The Senses in Interior Design）",
+      "type": "publication"
+    },
+    {
       "id": "publication/the-social-life-of-things.md",
       "label": "《物的社会生命：文化视角下的商品》（The Social Life of Things: Commodities in Cultural Perspective）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/the-state-of-design-history.md",
+      "label": "《设计史的状况》（The State of Design History）",
       "type": "publication"
     },
     {
@@ -23063,6 +23283,11 @@
     {
       "id": "publication/unto-this-last.md",
       "label": "给未来者言（unto-this-last）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/ur-of-the-chaldees.md",
+      "label": "《迦勒底的吾珥》（Ur of the Chaldees）",
       "type": "publication"
     },
     {
@@ -25196,6 +25421,11 @@
       "type": "work"
     },
     {
+      "id": "work/bicing.md",
+      "label": "Bicing（巴塞罗那公共自行车系统）",
+      "type": "work"
+    },
+    {
       "id": "work/bifur.md",
       "label": "毕弗体（bifur）",
       "type": "work"
@@ -26628,6 +26858,11 @@
     {
       "id": "work/kulup-rakisi-label.md",
       "label": "拉克俱乐部酒标（kulup-rakisi-label）",
+      "type": "work"
+    },
+    {
+      "id": "work/kurt-schwitters-time-chart.md",
+      "label": "泰默森的黑板时间线（1961）（Kurt Schwitters on a Time-Chart）",
       "type": "work"
     },
     {
@@ -46806,6 +47041,241 @@
       "source": "units/concept/olivetti-corporate-identity",
       "target": "units/institution/olivetti",
       "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/kurt-schwitters-time-chart",
+      "target": "units/person/kurt-schwitters",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/extrinsic-pleasure",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/intrinsic-pleasure",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/relational-pleasure",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/relational-pleasure",
+      "target": "units/concept/actor-network-theory",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/sustainable-product-categories",
+      "target": "units/person/guy-julier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/sustainable-product-categories",
+      "target": "units/concept/extrinsic-pleasure",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/bicing",
+      "target": "units/place/barcelona",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/bicing",
+      "target": "units/concept/relational-pleasure",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/design-history-secession-from-art-history",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/design-history-secession-from-art-history",
+      "target": "units/institution/design-history-society",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/design-history-disdain-for-aesthetics",
+      "target": "units/person/grace-lees-maffei",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/design-history-disdain-for-aesthetics",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/design-history-disdain-for-aesthetics",
+      "target": "units/concept/art-history-of-design",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/design-history-survey-turn",
+      "target": "units/person/grace-lees-maffei",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/design-history-survey-turn",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/the-state-of-design-history",
+      "target": "units/person/clive-dilnot",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/the-state-of-design-history",
+      "target": "units/concept/design-history",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/victor-margolin",
+      "target": "units/concept/design-studies",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/victor-margolin",
+      "target": "units/concept/global-design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/victor-margolin",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/history-of-design-versus-design-history",
+      "target": "units/person/john-a-walker",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/history-of-design-versus-design-history",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/two-approaches-to-contextual-design-education",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/design-history-as-service-subject",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/design-history-as-service-subject",
+      "target": "units/concept/two-approaches-to-contextual-design-education",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/logocentric-bias-in-historical-study",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/international-committee-for-design-history-and-design-studies",
+      "target": "units/concept/design-history",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/bard-graduate-center",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/bard-graduate-center",
+      "target": "units/concept/design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/decolonization-of-interior-design-history",
+      "target": "units/concept/professionalization-of-interior-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/person/dianne-harris",
+      "target": "units/concept/decolonization-of-interior-design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/catriona-quinn",
+      "target": "units/concept/decolonization-of-interior-design-history",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/agnes-garrett",
+      "target": "units/concept/professionalization-of-interior-design",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/flinders-petrie",
+      "target": "units/institution/egypt-exploration-fund",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/amelia-edwards",
+      "target": "units/institution/egypt-exploration-fund",
+      "predicate": "founder_of"
+    },
+    {
+      "source": "units/publication/ur-of-the-chaldees",
+      "target": "units/person/leonard-woolley",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/ur-of-the-chaldees",
+      "target": "units/institution/penguin-books",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/concept/basic-design",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/william-johnstone",
+      "target": "units/institution/central-school-of-arts-and-crafts",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/william-johnstone",
+      "target": "units/person/w-r-lethaby",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/william-johnstone",
+      "target": "units/institution/bauhaus",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/central-saint-martins-museum-and-study-collection",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/procedure/archive-project",
+      "target": "units/institution/central-saint-martins-museum-and-study-collection",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/basic-design-archive-project",
+      "target": "units/institution/central-saint-martins-museum-and-study-collection",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/basic-design-archive-project",
+      "target": "units/concept/basic-design",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/object-based-learning",
+      "target": "units/institution/central-saint-martins-museum-and-study-collection",
+      "predicate": "procedure_used_by"
     }
   ],
   "pending_relations": 1621

@@ -45,4 +45,5 @@ links: []
 - `influenced`（出）：[设计史（学科）](../concept/design-history.md)。来源称艺术史（即便新或激进）仍持续影响设计史的发展
 - `part_of`（入）：[英雄式路径（Heroic Approach）](../concept/heroic-approach.md)。来源把英雄式路径列为艺术史式设计史的第二条问题倾向
 - `part_of`（入）：[设计经典（canon）](../concept/design-canon.md)。经典/杰作路径是艺术史式设计史的核心特征
+- `influenced_by`（入）：[设计史对美学的排斥](../concept/design-history-disdain-for-aesthetics.md)。来源把对美学的排斥追溯到设计史的艺术史出身
 

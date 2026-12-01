@@ -46,3 +46,6 @@ links: []
 - `influenced`（出）：[生产—消费—中介范式（PCM paradigm）](../concept/production-consumption-mediation-paradigm.md)。其社会—历史理解呼吁被视为范式所描述的语境化设计史的先声
 - `influenced`（出）：[设计史（学科）（design history）](../concept/design-history.md)。其 1984 年批评推动了对设计史学科对象与方法论的反思
 
+**与publication**
+- `authored_by`（入）：[《设计史的状况》](../publication/the-state-of-design-history.md)。Dilnot 为该文作者
+

@@ -1,0 +1,7 @@
+# 证据：egypt-exploration-fund
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-egypt-exploration-fund-001 | units/institution/egypt-exploration-fund | 成立 | thornton-archaeologists-in-print | L271 | The Egypt Exploration Fund (later Egypt Exploration Society) was established in 1882, through the eforts of the journalist and traveller Amelia Edwards, for the exploration and excavation of ancient sites in Egypt. | basic_fact | book_thornton-archaeologists-in-print | — |
+| evd-egypt-exploration-fund-002 | units/institution/egypt-exploration-fund | 资助 | thornton-archaeologists-in-print | L273 | Flinders Petrie was one of the early EEF excavators, working on the Fund’s behalf between 1883 and 1886, and again from 1896 to 1905. | basic_fact | book_thornton-archaeologists-in-print | — |
+| evd-egypt-exploration-fund-003 | units/institution/egypt-exploration-fund | 作用 | thornton-archaeologists-in-print | L396 | The EEF was critical to archaeology – not only for its work in conserving, excavating and publishing research on Egypt’s monuments and artefacts, but also, significantly, as the means by which several of the early Archaeology and Egyptology students at UCL made a name for themselves through lecturing and publishing. | source_claim | book_thornton-archaeologists-in-print | — |

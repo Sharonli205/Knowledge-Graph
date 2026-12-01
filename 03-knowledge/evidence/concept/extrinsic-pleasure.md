@@ -1,0 +1,8 @@
+# 证据：extrinsic-pleasure
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-extrinsic-pleasure-001 | units/concept/extrinsic-pleasure | 定义 | julier-pleasurable-sustainable-spoons-and-cities | L21 | Thus pleasure exists in having and using, both of which have extrinsic meaning. Such and such is a pleasurable product because it makes us think about a pre-carbon emission world and, in itself, the object affords acting according to the former’s energy systems. | source_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |
+| evd-extrinsic-pleasure-002 | units/concept/extrinsic-pleasure | 定义 | julier-pleasurable-sustainable-spoons-and-cities | L23 | The pleasure, again, is extrinsic. It is for the thought or the satisfaction of knowing that what you own or use is doing the carbon-saving job. | source_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |
+| evd-extrinsic-pleasure-003 | units/concept/extrinsic-pleasure | 鉴赏力前提 | julier-pleasurable-sustainable-spoons-and-cities | L27 | In all three of these categories the pleasure quotient is semantically laden. They require a conoisseurship of sustainability in order to know their effect and experience their affect. | interpretive_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |
+| evd-extrinsic-pleasure-004 | units/concept/extrinsic-pleasure | 与资本主义欲望的关系 | julier-pleasurable-sustainable-spoons-and-cities | L27 | As such it keys in perfectly with the systems of insatiable desire that fuels modern capitalism. I want more green products! | interpretive_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |

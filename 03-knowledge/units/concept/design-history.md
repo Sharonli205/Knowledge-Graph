@@ -62,6 +62,13 @@ links: []
 - `part_of`（入）：[跨国设计史](../concept/transnational-design-history.md)。作为设计史学科内部的一种跨域研究路径
 - `part_of`（入）：[严谨的主体性（rigorous subjectivity）](../concept/rigorous-subjectivity.md)。来源将其作为设计史写作应采纳的方法论立场
 - `part_of`（入）：[设计史的学术化（academicization of design history）](../concept/academicization-of-design-history-in-switzerland.md)。该转向是设计史学科在瑞士的发展阶段
+- `influenced`（入）：[设计史从艺术史分离](../concept/design-history-secession-from-art-history.md)。来源把从艺术史分离描述为设计史成为独立研究领域的关键过程
+- `part_of`（入）：[设计史对美学的排斥](../concept/design-history-disdain-for-aesthetics.md)。被视为设计史学科取向的一个特征
+- `part_of`（入）：[设计史的综述转向](../concept/design-history-survey-turn.md)。被视为设计史近期发展的一个面相
+- `part_of`（入）：[设计的历史与设计史](../concept/history-of-design-versus-design-history.md)。该区分是文章界定设计史学科时的两个基本区分之一
+- `part_of`（入）：[设计师语境教育的两种途径](../concept/two-approaches-to-contextual-design-education.md)。两种途径是文章讨论设计史在教育中位置的基本框架
+- `part_of`（入）：[设计史作为「服务性」学科](../concept/design-history-as-service-subject.md)。服务性定位是文章为设计史学科现状提出的核心判断
+- `part_of`（入）：[史学中的逻各斯中心偏向](../concept/logocentric-bias-in-historical-study.md)。文章把它作为设计史在历史学中边缘位置的背景，设计史以设计物为证据与之形成对照
 
 **与procedure**
 - `operationalizes`（入）：[口述史（oral history）](../procedure/oral-history.md)。来源把口述史作为设计史获取匿名与近现代经验的研究方法
@@ -71,10 +78,13 @@ links: []
 - `influenced`（入）：[约翰·A. 沃克（John A. Walker）](../person/john-a-walker.md)。其方法论回顾为学生与学科提供了系统化的研究路径
 - `influenced`（入）：[托尼·弗莱（Tony Fry）](../person/tony-fry.md)。其话语与中介主张被认为预示了设计史此后的发展
 - `influenced`（入）：[克莱夫·迪尔诺特（Clive Dilnot）](../person/clive-dilnot.md)。其 1984 年批评推动了对设计史学科对象与方法论的反思
+- `influenced`（入）：[维克多·马戈林](../person/victor-margolin.md)。其 design issues 术语主张被视为对设计史边界的一种扩展性回应
 
 **与institution**
 - `influenced`（入）：[家具史学会（Furniture History Society）](../institution/furniture-history-society.md)。来源称学会推动家具史成为设计史伞下学术性最强的领域之一
 - `influenced`（入）：[设计史学会（Design History Society）](../institution/design-history-society.md)。学会成立被描述为英国设计史正式建制化的时刻
+- `part_of`（入）：[国际设计史与设计研究委员会](../institution/international-committee-for-design-history-and-design-studies.md)。该组织及其会议被视为设计史国际建制化与新学科自信的标志
+- `influenced`（入）：[巴德研究生中心](../institution/bard-graduate-center.md)。其研究生项目与改版期刊被视为美国设计史研究新一波兴趣的标志
 
 **与publication**
 - `has_subject`（入）：[《现代设计的先驱者》（Pioneers of Modern Design）](../publication/pioneers-of-modern-design.md)。来源称该书把包豪斯置于从英国到德国的发展顶点，为现代主义设计史提供目的论叙事
@@ -82,4 +92,5 @@ links: []
 - `has_subject`（入）：[《欲望之物：1750年以来的设计与社会》（Objects of Desire）](../publication/objects-of-desire.md)。该书被视为语境化设计史的代表作
 - `has_subject`（入）：[《设计与遗产：认同与归属的建构》](../publication/design-and-heritage-construction-of-identity-and-belonging.md)。该书以设计史为 vantage point，连接设计史与遗产研究
 - `has_subject`（入）：[《Mapping Graphic Design History in Switzerland》（瑞士平面设计史测绘）](../publication/mapping-graphic-design-history-in-switzerland.md)。该书讨论平面设计史研究的理论与方法
+- `has_subject`（入）：[《设计史的状况》](../publication/the-state-of-design-history.md)。该文以设计史学科的状况为论述对象
 

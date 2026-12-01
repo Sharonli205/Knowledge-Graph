@@ -1,0 +1,8 @@
+# 证据：basic-design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-basic-design-001 | units/concept/basic-design | 起源与定义 | willcocks-archives-collections-curatorship | L71 | Basic Design emerged in the art school of 1950s Britain in an attempt to create a formalised system of knowledge based on an intuitive approach to teaching art. | source_claim | article_willcocks-archives-collections-curatorship | — |
+| evd-basic-design-002 | units/concept/basic-design | 包豪斯渊源 | willcocks-archives-collections-curatorship | L71 | The principals of Basic Design were rooted in the German Bauhaus and focussed the student’s attention on the manipulation and understanding of materials. | source_claim | article_willcocks-archives-collections-curatorship | — |
+| evd-basic-design-003 | units/concept/basic-design | 中央工艺美术学校的实践 | willcocks-archives-collections-curatorship | L73 | Under Johnstone, proponents of Basic Design at the Central School effectively abandoned representation and figuration, turning instead to abstract shapes, colour, form, line, geometry and a focus on materials. | source_claim | article_willcocks-archives-collections-curatorship | — |
+| evd-basic-design-004 | units/concept/basic-design | 教学目标 | willcocks-archives-collections-curatorship | L73 | Their aim was to destabilise habitual practices and recover some of the naivety of those whose creative processes had been destroyed by schooling. | interpretive_claim | article_willcocks-archives-collections-curatorship | — |

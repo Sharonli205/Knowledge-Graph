@@ -361,6 +361,55 @@
 - [1983年阿斯彭国际设计会议（International Design Conference in Aspen 1983）](../../units/event/idca-aspen-1983.md) — 证据（数字设计史）
 - [《Communication et Langages》](../../units/publication/communication-et-langages.md) — 证据（数字设计史）
 
+- [玛莎·斯科特福德（Martha Scotford）](../../units/person/martha-scotford.md) — 证据（设计史/档案/职业化）
+- [“走向成熟”图形设计史研讨会（1983）（Coming of Age Symposium）](../../units/event/coming-of-age-symposium-1983.md) — 证据（设计史/档案/职业化）
+- [人民图形设计档案（The People’s Graphic Design Archive）](../../units/archive/peoples-graphic-design-archive.md) — 证据（设计史/档案/职业化）
+- [时代价值（age value）](../../units/concept/age-value.md) — 证据（设计史/档案/职业化）
+- [历史性体制（regimes of historicity）](../../units/concept/regimes-of-historicity.md) — 证据（设计史/档案/职业化）
+- [泰默森的黑板时间线（1961）（Kurt Schwitters on a Time-Chart）](../../units/work/kurt-schwitters-time-chart.md) — 证据（设计史/档案/职业化）
+- [设计史从艺术史分离（secession of design history from art history）](../../units/concept/design-history-secession-from-art-history.md) — 证据（设计史/档案/职业化）
+- [设计史对美学的排斥（disdain for aesthetics in design history）](../../units/concept/design-history-disdain-for-aesthetics.md) — 证据（设计史/档案/职业化）
+- [设计史的综述转向（survey turn in design history）](../../units/concept/design-history-survey-turn.md) — 证据（设计史/档案/职业化）
+- [《设计史的状况》（The State of Design History）](../../units/publication/the-state-of-design-history.md) — 证据（设计史/档案/职业化）
+- [维克多·马戈林（Victor Margolin）](../../units/person/victor-margolin.md) — 证据（设计史/档案/职业化）
+- [国际食物设计学会（International Food Design Society）](../../units/institution/international-food-design-society.md) — 证据（设计史/档案/职业化）
+- [设计的历史与设计史（history of design and design history）](../../units/concept/history-of-design-versus-design-history.md) — 证据（设计史/档案/职业化）
+- [设计师语境教育的两种途径（two approaches to the contextual education of designers）](../../units/concept/two-approaches-to-contextual-design-education.md) — 证据（设计史/档案/职业化）
+- [设计史作为「服务性」学科（design history as a service subject）](../../units/concept/design-history-as-service-subject.md) — 证据（设计史/档案/职业化）
+- [史学中的逻各斯中心偏向（logocentric bias in academic study of the past）](../../units/concept/logocentric-bias-in-historical-study.md) — 证据（设计史/档案/职业化）
+- [国际设计史与设计研究委员会（International Committee for Design History and Design Studies）](../../units/institution/international-committee-for-design-history-and-design-studies.md) — 证据（设计史/档案/职业化）
+- [巴德研究生中心（Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture）](../../units/institution/bard-graduate-center.md) — 证据（设计史/档案/职业化）
+- [室内设计职业化（professionalization of interior design）](../../units/concept/professionalization-of-interior-design.md) — 证据（设计史/档案/职业化）
+- [室内设计史的去殖民化（decolonization of interior design history）](../../units/concept/decolonization-of-interior-design-history.md) — 证据（设计史/档案/职业化）
+- [南肯辛顿体系（South Kensington system）](../../units/procedure/south-kensington-system.md) — 证据（设计史/档案/职业化）
+- [黛安·哈里斯（Dianne Harris）](../../units/person/dianne-harris.md) — 证据（设计史/档案/职业化）
+- [卡特里奥娜·奎因（Catriona Quinn）](../../units/person/catriona-quinn.md) — 证据（设计史/档案/职业化）
+- [阿格尼斯·加勒特（Agnes Garrett）](../../units/person/agnes-garrett.md) — 证据（设计史/档案/职业化）
+- [艾琳·格雷（Eileen Gray）](../../units/person/eileen-gray.md) — 证据（设计史/档案/职业化）
+- [《室内设计中的感觉》（The Senses in Interior Design）](../../units/publication/the-senses-in-interior-design.md) — 证据（设计史/档案/职业化）
+- [弗林德斯·皮特里（Flinders Petrie）](../../units/person/flinders-petrie.md) — 证据（设计史/档案/职业化）
+- [阿米莉亚·爱德华兹（Amelia Edwards）](../../units/person/amelia-edwards.md) — 证据（设计史/档案/职业化）
+- [玛丽·布罗德里克（Mary Brodrick）](../../units/person/mary-brodrick.md) — 证据（设计史/档案/职业化）
+- [D. G. 霍加斯（David George Hogarth）](../../units/person/david-george-hogarth.md) — 证据（设计史/档案/职业化）
+- [伦纳德·伍利（Leonard Woolley）](../../units/person/leonard-woolley.md) — 证据（设计史/档案/职业化）
+- [埃及探索基金会（Egypt Exploration Fund）](../../units/institution/egypt-exploration-fund.md) — 证据（设计史/档案/职业化）
+- [约翰·默里出版社（John Murray）](../../units/institution/john-murray.md) — 证据（设计史/档案/职业化）
+- [企鹅出版社（Penguin Books）](../../units/institution/penguin-books.md) — 证据（设计史/档案/职业化）
+- [《迦勒底的吾珥》（Ur of the Chaldees）](../../units/publication/ur-of-the-chaldees.md) — 证据（设计史/档案/职业化）
+- [书写铲土（Scripting Spadework）](../../units/concept/scripting-spadework.md) — 证据（设计史/档案/职业化）
+- [基础设计（Basic Design）](../../units/concept/basic-design.md) — 证据（设计史/档案/职业化）
+- [威廉·约翰斯通（William Johnstone）](../../units/person/william-johnstone.md) — 证据（设计史/档案/职业化）
+- [中央圣马丁博物馆与研究收藏（Central Saint Martins Museum & Study Collection）](../../units/institution/central-saint-martins-museum-and-study-collection.md) — 证据（设计史/档案/职业化）
+- [档案项目（Archive Project）](../../units/procedure/archive-project.md) — 证据（设计史/档案/职业化）
+- [基础设计档案项目（Basic Design Archive Project）](../../units/procedure/basic-design-archive-project.md) — 证据（设计史/档案/职业化）
+- [物件导向学习（Object-based Learning）](../../units/procedure/object-based-learning.md) — 证据（设计史/档案/职业化）
+
+- [外在愉悦（可持续产品）（Extrinsic Pleasure）](../../units/concept/extrinsic-pleasure.md) — 证据（愉悦与可持续）
+- [内在愉悦（可持续产品）（Intrinsic Pleasure）](../../units/concept/intrinsic-pleasure.md) — 证据（愉悦与可持续）
+- [关系愉悦（Relational Pleasure）](../../units/concept/relational-pleasure.md) — 证据（愉悦与可持续）
+- [可持续产品的三种类型（Three Categories of Sustainable Products）](../../units/concept/sustainable-product-categories.md) — 证据（愉悦与可持续）
+- [Bicing（巴塞罗那公共自行车系统）](../../units/work/bicing.md) — 证据（愉悦与可持续）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

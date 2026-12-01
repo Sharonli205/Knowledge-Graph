@@ -46,3 +46,4 @@ location: ""
 
 **与person**
 - `member_of`（入）：[威廉·理查德·莱斯比](../person/w-r-lethaby.md)。莱斯比任该校联合校长
+- `leader_of`（入）：[威廉·约翰斯通（William Johnstone）](../person/william-johnstone.md)。1947–1960 年任该校校长

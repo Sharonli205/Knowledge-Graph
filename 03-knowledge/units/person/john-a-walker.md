@@ -45,4 +45,5 @@ links: []
 **与concept**
 - `influenced`（出）：[生产—消费—中介范式（PCM paradigm）](../concept/production-consumption-mediation-paradigm.md)。其生产—消费模型是 PCM 范式直接对照与修正的对象
 - `influenced`（出）：[设计史（学科）（design history）](../concept/design-history.md)。其方法论回顾为学生与学科提供了系统化的研究路径
+- `proposed_by`（入）：[设计的历史与设计史](../concept/history-of-design-versus-design-history.md)。文章称沃克区分了「设计的历史」与「设计史」
 

@@ -93,6 +93,7 @@ location: ""
 - `located_at`（入）：[波莫纳玩具](../institution/pomona-toys.md)。公司设于伦敦切尔西
 - `located_at`（入）：[为伦敦设计（Design for London）](../institution/design-for-london.md)。机构设于伦敦，向市长与GLA体系汇报
 - `located_at`（入）：[建筑与城市主义小组（Architecture and Urbanism Unit）](../institution/architecture-and-urbanism-unit.md)。设于大伦敦政府内
+- `located_at`（入）：[中央圣马丁博物馆与研究收藏（Central Saint Martins Museum & Study Collection）](../institution/central-saint-martins-museum-and-study-collection.md)。2011 年迁至伦敦国王十字校区
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

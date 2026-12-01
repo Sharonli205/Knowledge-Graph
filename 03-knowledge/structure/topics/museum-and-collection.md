@@ -428,6 +428,13 @@
 - [《Seeing Double》（重影）](../../units/event/seeing-double.md) — 证据（Making Choices 馆藏展）
 - [《The Rhetoric of Persuasion》（说服的修辞）](../../units/event/rhetoric-of-persuasion.md) — 证据（Making Choices 馆藏展）
 
+- [基础设计（Basic Design）](../../units/concept/basic-design.md) — 证据（档案/收藏/策展）
+- [威廉·约翰斯通（William Johnstone）](../../units/person/william-johnstone.md) — 证据（档案/收藏/策展）
+- [中央圣马丁博物馆与研究收藏（Central Saint Martins Museum & Study Collection）](../../units/institution/central-saint-martins-museum-and-study-collection.md) — 证据（档案/收藏/策展）
+- [档案项目（Archive Project）](../../units/procedure/archive-project.md) — 证据（档案/收藏/策展）
+- [基础设计档案项目（Basic Design Archive Project）](../../units/procedure/basic-design-archive-project.md) — 证据（档案/收藏/策展）
+- [物件导向学习（Object-based Learning）](../../units/procedure/object-based-learning.md) — 证据（档案/收藏/策展）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 

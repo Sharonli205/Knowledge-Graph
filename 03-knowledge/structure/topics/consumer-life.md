@@ -420,6 +420,12 @@
 - [“空间、创造与欢乐”工作坊（Espaço, Criação e Alegria）](../../units/procedure/oficina-espaco-criacao-e-alegria.md) — 证据（Fiocruz 健康设计）
 - [健康促进（Health Promotion / promoção da saúde）](../../units/concept/promocao-da-saude.md) — 证据（Fiocruz 健康设计）
 
+- [外在愉悦（可持续产品）（Extrinsic Pleasure）](../../units/concept/extrinsic-pleasure.md) — 证据（愉悦与可持续消费）
+- [内在愉悦（可持续产品）（Intrinsic Pleasure）](../../units/concept/intrinsic-pleasure.md) — 证据（愉悦与可持续消费）
+- [关系愉悦（Relational Pleasure）](../../units/concept/relational-pleasure.md) — 证据（愉悦与可持续消费）
+- [可持续产品的三种类型（Three Categories of Sustainable Products）](../../units/concept/sustainable-product-categories.md) — 证据（愉悦与可持续消费）
+- [Bicing（巴塞罗那公共自行车系统）](../../units/work/bicing.md) — 证据（愉悦与可持续消费）
+
 ## 边界
 不含生产方式史；不含当代数字消费。
 

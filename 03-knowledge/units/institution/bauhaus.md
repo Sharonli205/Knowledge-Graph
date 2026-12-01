@@ -73,6 +73,7 @@ location: ""
 - `member_of`（入）：[特奥·H·巴尔默（Theo H. Ballmer）](../person/theo-h-ballmer.md)。来源称其1928年海报反映其包豪斯训练
 - `member_of`（入）：[玛莉·埃尔曼（Marli Ehrman）](../person/marli-ehrman.md)。曾就读魏玛与德绍包豪斯，并在实验织造工坊工作
 - `influenced_by`（入）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。文章称其时装设计行动受包豪斯理念影响
+- `influenced_by`（入）：[威廉·约翰斯通（William Johnstone）](../person/william-johnstone.md)。来源称其教育体系建立在包豪斯原则之上
 
 **与place**
 - `located_at`（出）：[魏玛](../place/weimar.md)。包豪斯1919年在魏玛建校
@@ -123,3 +124,4 @@ location: ""
 - `exemplified_by`（入）：[包豪斯与呼捷玛斯的“相交平行线”论](../concept/bauhaus-vkhutemas-parallel-lines-thesis.md)。该论点以包豪斯为比较对象之一
 - `influenced`（入）：[呼捷玛斯的教育遗产](../concept/vkhutemas-educational-legacy.md)。来源称两校互相借鉴，呼捷玛斯的设计思想影响现代主义设计教育
 - `influenced`（入）：[构成主义向包豪斯的迁移](../concept/constructivism-transfer-to-bauhaus.md)。来源称包豪斯在苏联构成主义基础上形成三大构成课程雏形
+- `influenced_by`（入）：[基础设计（Basic Design）](../concept/basic-design.md)。来源称 Basic Design 的原则植根于德国包豪斯

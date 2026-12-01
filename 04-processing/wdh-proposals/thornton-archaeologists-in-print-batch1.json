@@ -1,0 +1,268 @@
+{
+  "batch": "wdh-thornton-archaeologists-in-print-batch1",
+  "source_ids": ["thornton-archaeologists-in-print"],
+  "items": [
+    {
+      "slug": "flinders-petrie",
+      "title_zh": "弗林德斯·皮特里",
+      "name_en": "Flinders Petrie",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "aliases": ["W. M. Flinders Petrie", "William Matthew Flinders Petrie", "Flinders Petrie"],
+      "location": "",
+      "description_zh": "英国埃及学家与考古发掘者。1892 年因阿米莉亚·爱德华兹的遗赠设立的埃及考古学教席而任伦敦大学学院教授；在他的主持下，新的埃及学系吸引了多数为女性的学生。他通过报纸报道、年度展览与连载性出版物建立起公众可见性，1933 年首次乘飞机后接受采访，其形象被用于推介商业航空旅行。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "考古学家、埃及学家"},
+        {"field": "活跃年代", "value": "1880s–1930s"},
+        {"field": "主要领域", "value": "埃及与巴勒斯坦发掘；伦敦大学学院埃及学"},
+        {"field": "代表作", "value": "Ten Years’ Digging in Egypt (1892); Methods and Aims in Archaeology (1904)"}
+      ],
+      "context": "第一章“书写铲土”与第二章“定义考古学家”把皮特里作为公众可见性、大学训练与帝国旅行交织的典型；第四章用报纸数据库统计其 1883–1900 年的媒体曝光。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "桑顿全书以皮特里为考古学家—作者商业化与公众形象的核心个案，来源对其教席、教学与媒体活动有实质陈述。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "身份", "span": "L234", "quote": "In 1892 a bequest from the journalist and travel writer Amelia Edwards established the Edwards Chair in Egyptian Archaeology, implicitly created for William Matthew Flinders Petrie, by then a well-known excavator.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "教育", "span": "L240", "quote": "Under Flinders Petrie’s leadership, the new Egyptology Department also attracted a majority of women students.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "公众形象", "span": "L727", "quote": "Petrie was by this point a famous travelling excavator, and his interview efectively endorsed commercial air travel as the latest development in modern technology and convenience.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "member_of", "target": "institution/egypt-exploration-fund", "note": "1883–1886、1896–1905 年以 EEF 发掘者身份工作"}
+      ]
+    },
+    {
+      "slug": "amelia-edwards",
+      "title_zh": "阿米莉亚·爱德华兹",
+      "name_en": "Amelia Edwards",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["Amelia Ann Blanford Edwards"],
+      "location": "",
+      "description_zh": "英国作家、旅行者与埃及学推动者。1873 年埃及之行后写出旅行记《尼罗河千里行》（1877），该书长期重印并在 20 世纪 30 年代仍被航空旅行宣传引用。她推动建立埃及探索基金会；1892 年去世时遗赠设立伦敦大学学院埃及考古学教席，该职位实际为弗林德斯·皮特里而设。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "作家、旅行者、埃及学赞助人"},
+        {"field": "代表作", "value": "A Thousand Miles Up the Nile (1877); Pharaohs, Fellahs and Explorers (1891)"},
+        {"field": "相关机构", "value": "Egypt Exploration Fund；University College London"}
+      ],
+      "context": "第一章与第三章把爱德华兹置于埃及探索基金会的创立、女性读者的培养与《尼罗河千里行》的长期流通之中。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对爱德华兹的旅行写作、基金会创立与遗赠教席均有实质陈述，是女性考古出版与帝国埃及语境的关键人物。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "代表作", "span": "L396", "quote": "One of the main results of their trip was her travelogue A Thousand Miles Up the Nile. Published in 1877 to positive reviews, it was eventually reprinted many times.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "机构创立", "span": "L396", "quote": "The other significant result of Edwards’ trip was her role in establishing an organisation key to driving British archaeological interest in Egypt: the Egypt Exploration Fund.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "遗赠", "span": "L400", "quote": "When Edwards died in 1892, she left a bequest establishing a Chair in Egyptian archaeology at UCL – a position implicitly designed for Flinders Petrie and to which he was duly appointed.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founder_of", "target": "institution/egypt-exploration-fund", "note": "1880 年发起、1882 年正式成立"}
+      ]
+    },
+    {
+      "slug": "mary-brodrick",
+      "title_zh": "玛丽·布罗德里克",
+      "name_en": "Mary Brodrick",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "aliases": ["Mary Brodrick, Ph.D."],
+      "location": "",
+      "description_zh": "英国埃及学家、讲师与翻译者。1880 年代以不列颠博物馆的讲座建立声誉，1892 年起在伦敦大学学院听考古学课程。1891 年经约翰·默里出版布吕格施《埃及法老史》的节译，并长期修订默里的《埃及手册》，其著作被列入《英国妇女年鉴》的妇女作家书目。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "埃及学家、讲师、翻译者"},
+        {"field": "代表作", "value": "Egypt under the Pharaohs (1891); Outlines of Ancient Egyptian History; Murray’s Handbook to Egypt (9th/10th eds.)"},
+        {"field": "出版关系", "value": "John Murray；Methuen & Co"}
+      ],
+      "context": "第三章“做这件事的女性”与第六章“约翰·默里”以布罗德里克为女性讲师—作者—指南修订者的个案，展示她如何借出版与讲座建立专业权威。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅讨论布罗德里克的讲座、翻译、手册修订与出版收入，材料充分。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "身份", "span": "L390", "quote": "In the late 1880s she built up a reputation for herself as an expert in Egyptology through her lectures at the British Museum, and in 1892 began attending lectures in archaeology at University College London.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "翻译", "span": "L422", "quote": "Mary Brodrick increased her intellectual influence as well, publishing in 1891 through John Murray a condensed and edited English translation of the German Egyptologist Heinrich Brugsch’s Geschichte Aegypten’s unter den Pharaonen, which had first appeared in 1877.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "出版", "span": "L432", "quote": "Brodrick’s Handbook for Murray was listed in the 1899 Englishwoman’s Year-Book as one of the ‘Works of Women Writers, Published 1898’, a list dependent on publishers giving information to the Year-Book editors.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "david-george-hogarth",
+      "title_zh": "D. G. 霍加斯",
+      "name_en": "David George Hogarth",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "aliases": ["D. G. Hogarth", "David George Hogarth"],
+      "location": "",
+      "description_zh": "英国考古学家、地理学者与旅行写作者。著有《黎凡特游学者》（1896）与《古物学家的意外》（1910），1908 年出任牛津阿什莫林博物馆馆长。第一次世界大战期间在开罗组建阿拉伯局，招募考古学家与探险者劳伦斯和格特鲁德·贝尔参与。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "考古学家、地理学者、博物馆馆长"},
+        {"field": "代表作", "value": "A Wandering Scholar in the Levant (1896); Accidents of an Antiquary’s Life (1910)"},
+        {"field": "职务", "value": "Keeper of the Ashmolean Museum (1908–); Arab Bureau, Cairo (1915–)"}
+      ],
+      "context": "第二章、第四章与第七章涉及霍加斯的旅行写作、为《插图伦敦新闻》撰写的系列报道、与麦克米伦的出版关系，以及战时阿拉伯局的情报工作。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以多章篇幅讨论霍加斯的旅行写作、出版谈判、博物馆职位与帝国情报工作，是“印刷中的考古学家”与帝国语境的枢纽人物。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "代表作", "span": "L279", "quote": "D. G. Hogarth chose ‘the Scholar and ‘the Antiquary’ for the titles of two of his popular travelogues, A Wandering Scholar in the Levant (John Murray, 1896) and Accidents of an Antiquary’s Life (Macmillan, 1910).", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "职务", "span": "L1103", "quote": "His professional life turned in a new direction at the end of 1908, when he was appointed to a prominent (and salaried) university position – Keeper of the Ashmolean Museum in Oxford, nominated by the Trustees as the successor to his friend and colleague Arthur Evans.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "帝国情报", "span": "L1119", "quote": "Based in Cairo from 1915, he was tasked with organising the Arab Bureau, bringing in fellow archaeologists and explorers T. E. Lawrence and Gertrude Bell to work there; Hogarth and Lawrence took part in negotiations for the the Arab Revolt.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "leonard-woolley",
+      "title_zh": "伦纳德·伍利",
+      "name_en": "Leonard Woolley",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "aliases": ["Sir Leonard Woolley", "Charles Leonard Woolley"],
+      "location": "",
+      "description_zh": "英国考古学家，以伊拉克乌尔城发掘闻名。其通俗著作《迦勒底的吾珥》（1930）总结七个发掘季的工作；《发掘过去》源自英国广播公司的系列广播，随后在《听众》杂志连载并由 Ernest Benn 出版，1937 年成为企鹅鹈鹕丛书 A4。他通过广播、展览与平装书构成公众考古的传播循环。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "考古学家"},
+        {"field": "代表作", "value": "Ur of the Chaldees (1930); Digging up the Past (1930)"},
+        {"field": "主要发掘", "value": "Ur（伊拉克）；Carchemish；Al Mina"}
+      ],
+      "context": "第二章以伍利 1929–30 年发掘的宣传循环说明广播、展览与出版如何互相强化；第八章讨论其著作的企鹅鹈鹕版与战后读者群。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对伍利的乌尔发掘、广播、展览与平装出版有跨章实质陈述，是公众考古传播的典型。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "著作", "span": "L361", "quote": "A few months later, Ernest Benn published Woolley’s Ur of the Chaldees, the summary of seven seasons’ work at the site, and Woolley was mentioned along with other key experts and cultural figures who had given talks in the BBC’s annual report.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "广播出版", "span": "L363", "quote": "His book of the same title was based on these broadcasts; Ernest Benn published it in November 1930.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "企鹅丛书", "span": "L1125", "quote": "Pelican A4 was Leonard Woolley’s Digging up the Past.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "egypt-exploration-fund",
+      "title_zh": "埃及探索基金会",
+      "name_en": "Egypt Exploration Fund",
+      "type": "institution",
+      "sub_type": "society",
+      "aliases": ["Egypt Exploration Society", "EEF"],
+      "location": "",
+      "description_zh": "1882 年由阿米莉亚·爱德华兹推动成立的埃及考古发掘与出版资助机构，后称埃及探索协会。弗林德斯·皮特里等早期发掘者受其资助；该基金也被视为伦敦大学学院早期考古学与埃及学学生借以讲学、出版而成名的重要渠道。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "考古发掘资助机构/学会"},
+        {"field": "成立", "value": "1882"},
+        {"field": "创立推动者", "value": "Amelia Edwards"},
+        {"field": "主要业务", "value": "埃及遗址发掘、保护与研究出版"}
+      ],
+      "context": "第一章的帝国语境与第二章的考古训练制度均以 EEF 为关键机构；第三章讨论其资助的女性讲师与作者网络。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对 EEF 的成立、资助对象与出版功能有明确陈述，是连接考古学家、帝国语境与公众出版的核心机构。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "成立", "span": "L271", "quote": "The Egypt Exploration Fund (later Egypt Exploration Society) was established in 1882, through the eforts of the journalist and traveller Amelia Edwards, for the exploration and excavation of ancient sites in Egypt.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "资助", "span": "L273", "quote": "Flinders Petrie was one of the early EEF excavators, working on the Fund’s behalf between 1883 and 1886, and again from 1896 to 1905.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "作用", "span": "L396", "quote": "The EEF was critical to archaeology – not only for its work in conserving, excavating and publishing research on Egypt’s monuments and artefacts, but also, significantly, as the means by which several of the early Archaeology and Egyptology students at UCL made a name for themselves through lecturing and publishing.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "john-murray",
+      "title_zh": "约翰·默里出版社",
+      "name_en": "John Murray",
+      "type": "institution",
+      "sub_type": "publisher",
+      "aliases": ["John Murray (publisher)", "Murray’s", "House of Murray"],
+      "location": "London",
+      "description_zh": "1768 年由约翰·默里一世创立的英国出版公司，以旅行指南与考古、旅行书籍著称。1848 年出版莱亚德《尼尼微及其遗存》；1890 年代由玛丽·布罗德里克修订《埃及手册》第九、十版，把埃及与英埃共管的苏丹纳入指南。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "出版社"},
+        {"field": "成立", "value": "1768"},
+        {"field": "主要业务", "value": "旅行指南、考古与旅行书籍出版"},
+        {"field": "关键出版物", "value": "Murray’s Handbooks；Layard, Nineveh and its Remains (1848)"}
+      ],
+      "context": "第二章讨论默里手册与考古旅游，第六章“约翰·默里”以公司档案分析布罗德里克与霍加斯的作者关系，第七章亦以其出版网络为参照。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专章分析约翰·默里的出版档案、手册系列与考古作者关系，材料充分。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "成立", "span": "L884", "quote": "John Murray I founded the business that would become a major publishing house in 1768.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "出版", "span": "L884", "quote": "The two-volume first edition of Layard’s Nineveh and its Remains was released in 1848, followed by an abridged version, A Popular Account of Discoveries at Nineveh, two years later.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "手册修订", "span": "L296", "quote": "Mary Brodrick, one of Flinders Petrie’s Egyptology students at UCL, extensively revised the ninth (1896) and tenth (1900) editions of Murray’s Egypt Handbook, which eventually included Sudan under Anglo-Egyptian administration.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "penguin-books",
+      "title_zh": "企鹅出版社",
+      "name_en": "Penguin Books",
+      "type": "institution",
+      "sub_type": "publisher",
+      "aliases": ["Penguin", "Pelican", "Penguin Books Ltd"],
+      "location": "",
+      "description_zh": "1935 年由艾伦·莱恩在博德利·海德出版社之外创立的平装书出版社，1937 年推出非虚构的鹈鹕丛书。鹈鹕把学者知识以六便士的价格带给广泛读者，伍利的《发掘过去》为 A4；该社成为战后公众考古读物的主要渠道之一。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "出版社"},
+        {"field": "成立", "value": "1935"},
+        {"field": "创立者", "value": "Allen Lane"},
+        {"field": "主要业务", "value": "平装书；Pelican 非虚构丛书"}
+      ],
+      "context": "第八章“企鹅”讨论 1930 年代平装革命、鹈鹕考古书目及其编辑马克斯·马洛温；第五章把本恩六便士文库视为其前身。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专章讨论企鹅/鹈鹕的创立、定价、选书与考古书目，是公众考古出版史的核心机构。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "成立", "span": "L1125", "quote": "In 1935 Allen Lane, Managing Director of The Bodley Head, created one of the most iconic publishing enterprises of the twentieth century: Penguin Books.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "鹈鹕丛书", "span": "L1125", "quote": "Two years later he launched the nonfiction ‘Pelican’ series as a ‘companion’ to his fiction list.", "scope": "basic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "公众教育", "span": "L1143", "quote": "This knowledge, coming direct from eminent scholars and hitherto accessible only to the wealthy, was being laid at their fingertips.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ur-of-the-chaldees",
+      "title_zh": "《迦勒底的吾珥》",
+      "name_en": "Ur of the Chaldees",
+      "type": "publication",
+      "sub_type": "monograph",
+      "aliases": ["Ur of the Chaldees (book)"],
+      "location": "",
+      "description_zh": "伦纳德·伍利总结乌尔城七个发掘季的通俗考古著作，1930 年由 Ernest Benn 出版，售价 7 先令。1937 年作为首批鹈鹕丛书之一由企鹅重印，售价 6 便士，进入更广泛的平装读者群。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Leonard Woolley"},
+        {"field": "出版者", "value": "Ernest Benn（1930）；Penguin/Pelican（1937）"},
+        {"field": "体裁", "value": "通俗考古/发掘记述"},
+        {"field": "主题", "value": "乌尔城七个发掘季"}
+      ],
+      "context": "第二章讨论伍利的发掘宣传循环；第五章以本恩六便士文库与鹈鹕的低价出版说明考古读物如何进入大众市场；第八章详述其鹈鹕版。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对《迦勒底的吾珥》的内容、初版价格与鹈鹕重印有明确书目与流通陈述，是出版史维度的具体作品。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "出版与流通", "span": "L150", "quote": "Leonard Woolley’s Ur of the Chaldees, published in 1930 by Ernest Benn and retailing for 7s, was republished by Penguin as one of the first 10 Pelican titles in 1937, retailing for 6d.", "scope": "bibliographic_fact"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "内容", "span": "L361", "quote": "A few months later, Ernest Benn published Woolley’s Ur of the Chaldees, the summary of seven seasons’ work at the site, and Woolley was mentioned along with other key experts and cultural figures who had given talks in the BBC’s annual report.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/leonard-woolley", "note": "伍利根据乌尔发掘与广播写成"},
+        {"predicate": "published_by", "target": "institution/penguin-books", "note": "1937 年作为首批鹈鹕丛书之一重印，售价 6 便士"}
+      ]
+    },
+    {
+      "slug": "scripting-spadework",
+      "title_zh": "书写铲土",
+      "name_en": "Scripting Spadework",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["scripting spadework"],
+      "location": "",
+      "description_zh": "桑顿用来概括考古学家有意识地把田野经历、方法与异域性包装成可供商业出版和公众消费的叙事。它强调考古学家—作者与商业出版社合作，通过书籍、报纸、展览与广播塑造公众的考古形象；“戏剧性”与“连载性”使考古成为可长期经营的商业题材。",
+      "description_en": "",
+      "body": [
+        {"field": "提出", "value": "Amara Thornton（2018）"},
+        {"field": "领域", "value": "考古史、出版史、公众考古"},
+        {"field": "内涵", "value": "考古经验的商业化文学表演与形象塑造"}
+      ],
+      "context": "第一章提出并界定全书核心分析概念，随后贯穿教育、女性、营销、出版档案与虚构等各章。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该概念是全书标题性的分析框架，来源以定义、机制与案例反复阐述，符合观念类知识元。"},
+      "claims": [
+        {"source_id": "thornton-archaeologists-in-print", "field": "定义", "span": "L106", "quote": "They were committed to bringing the results of their research to the attention of the wider public, where it was – and continues to be – boiled down and built up, cut and recast.", "scope": "interpretive_claim"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "定义", "span": "L106", "quote": "In other words, they were adept at ‘scripting spadework’.", "scope": "interpretive_claim"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "机制", "span": "L110", "quote": "Scripting, with its dramatic, theatrical, Hollywood overtones, references the overt creation of a representation for commercial purposes – an active, continual process of literary performance.", "scope": "interpretive_claim"},
+        {"source_id": "thornton-archaeologists-in-print", "field": "商业性", "span": "L110", "quote": "Thus the scripting of ‘spadework’ – its technologies and knowledges, its foreignness, its seasonality, its seriality, even its illustrations and maps – made it a successful commercial vehicle.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

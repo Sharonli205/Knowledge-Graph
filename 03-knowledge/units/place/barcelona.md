@@ -52,3 +52,6 @@ location: ""
 - `located_at`（入）：[巴塞罗那设计中心](../institution/barcelona-centre-of-design.md)。巴塞罗那设计中心位于巴塞罗那
 - `located_at`（入）：[因德卡萨（Indecasa）](../institution/indecasa.md)。Indecasa 是巴塞罗那的家具制造商。
 - `located_at`（入）：[工业设计师装饰艺术促进协会](../institution/adi-fad.md)。1959 年成立于巴塞罗那
+
+**与work**
+- `located_at`（入）：[Bicing（巴塞罗那公共自行车系统）](../work/bicing.md)。Bicing 是巴塞罗那的城市公共自行车系统

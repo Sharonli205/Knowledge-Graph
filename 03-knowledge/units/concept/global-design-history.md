@@ -42,3 +42,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与person**
+- `influenced`（入）：[维克多·马戈林](../person/victor-margolin.md)。其《World History of Design》被视为全球设计史包容性书写的代表

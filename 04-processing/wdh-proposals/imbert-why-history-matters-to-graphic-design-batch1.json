@@ -1,0 +1,168 @@
+{
+  "batch": "imbert-why-history-matters-to-graphic-design-batch1",
+  "source_ids": ["imbert-why-history-matters-to-graphic-design"],
+  "items": [
+    {
+      "slug": "martha-scotford",
+      "title_zh": "玛莎·斯科特福德",
+      "name_en": "Martha Scotford",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Martha Scotford", "玛莎·斯科特福德"],
+      "location": "",
+      "description_zh": "美国图形设计史学者与教师。1988年，她在北卡罗来纳州立大学带设计学生做了一项项目，把马雅可夫斯基的诗集《为声音而作》按李西茨基1923年的排版思路进行“字体翻译”，最终做成翻译影印本。她在1991年的文章中指出，以（多为男性的）大师为中心的线性“肖像画廊”叙事既有性别与西方中心偏见，也在教学上具有简化倾向。来源把她列为图形设计批判性史学最早的参与者之一。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "图形设计史学者、教师"},
+        {"field": "工作机构", "value": "North Carolina State University（1988年项目所在）"},
+        {"field": "代表项目", "value": "1988年《为声音而作》字体翻译教学项目"},
+        {"field": "代表论点", "value": "批判图形设计史的经典（canon）叙事"}
+      ],
+      "context": "文章在“Recycling the graphic styles of yesteryear”一节以斯科特福德的项目说明学生如何通过字体翻译掌握风格引用；在“How to handle designer heroes?”一节以她1991年的论述开启对大师叙事的批判。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅叙述她的教学项目、史学批判与具体引文，超出单句提及"},
+      "claims": [
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "教学项目", "span": "L124", "quote": "In 1988, amid the prevailing mood of postmodernism, Martha Scotford carried out a project with her design students at North Carolina State University involving a “typographic translation” of Vladimir Mayakovsky’s famous poetry collection Dlia Golosa (For the Voice) as interpreted typographically by El Lissitzky in 1923.", "scope": "basic_fact"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "史学批判", "span": "L137", "quote": "Scotford points out not only its sexist and Western-centric biases, but also its pedagogically reductive nature", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "关于经典", "span": "L137", "quote": "“For students new to the study of graphic design, a canon creates the impression that they need go no further; the best is known, the rest is not worth knowing. This is unfair, dangerous, and shortsighted” (Scotford, 1991).", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "项目教学目标", "span": "L128", "quote": "“Pedagogically, this project served several goals: (1) a vehicle for learning more design and typographic history; (2) a way to appreciate the inventiveness of Lissitzky; (3) a contemporary twist on the methodology of copying the Masters” (ibid., p. 220).", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "coming-of-age-symposium-1983",
+      "title_zh": "“走向成熟”图形设计史研讨会（1983）",
+      "name_en": "Coming of Age Symposium",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": ["Coming of Age Symposium", "First Symposium on the History of Graphic Design", "“走向成熟”研讨会"],
+      "location": "",
+      "description_zh": "1983年4月20–21日在罗切斯特理工学院举行的首届图形设计史研讨会，把（多为美国的）教师与研究者聚集在纽约州北部。来源认为它标志着图形设计史成为被承认的学术领域，也就是该学科作为独立研究领域的诞生。其目标、方法以及与其他学科的关系，此后一直是持续争论的主题。会议成果由霍迪克与雷明顿于1984年编集出版。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1983年4月20–21日"},
+        {"field": "地点", "value": "Rochester Institute of Technology，纽约州北部"},
+        {"field": "性质", "value": "首届图形设计史学术研讨会"},
+        {"field": "文集编者", "value": "Barbara Hodik、Roger Remington（1984）"}
+      ],
+      "context": "文章在讨论图形设计史学科化时，以该研讨会作为学科诞生的标志，并以此说明其后的史学论争。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源明确以该会议为学科诞生的标志，并给出时间、地点、参与者与文集信息，另在参考文献中给出确切会期"},
+      "claims": [
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "学科意义", "span": "L87", "quote": "The 1983 “Coming of Age” Symposium at the Rochester Institute of Technology marked the birth of graphic design history as a recognized field of academic endeavor by bringing (mostly American) teachers and researchers together in upstate New York (Hodik and Remington, 1984).", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "后续论争", "span": "L87", "quote": "Its objectives, methods and connections to other disciplines have been ongoing subjects of debate ever since (de Smet and de Bondt, 2012).", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "书目信息", "span": "L374", "quote": "The First Symposium on the History of Graphic Design: Coming of Age: April 20–21, 1983", "scope": "bibliographic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "peoples-graphic-design-archive",
+      "title_zh": "人民图形设计档案",
+      "name_en": "The People’s Graphic Design Archive",
+      "type": "archive",
+      "sub_type": "other",
+      "aliases": ["The People’s Graphic Design Archive", "People’s Graphic Design Archive", "PGDA", "人民图形设计档案"],
+      "location": "",
+      "description_zh": "由波特兰州立大学教授布里亚·莱维特发起的众包虚拟档案，其原则是“每个人都应决定什么属于图形设计史”。任何人均可上传至少十年前制作的成品、照片、书信、口述史与文本等材料。档案收录粉丝杂志、同志杂志、激进小册子、行李牌、唱片封套，甚至电视动画与片头。来源把它作为把被经典叙事忽略的材料纳入历史的当代教学实践。",
+      "description_en": "",
+      "body": [
+        {"field": "发起人", "value": "Briar Levit（Portland State University 教授）"},
+        {"field": "性质", "value": "众包式虚拟档案"},
+        {"field": "收录原则", "value": "至少十年前制作，人人可上传"},
+        {"field": "收录范围", "value": "成品、照片、书信、口述史、粉丝杂志、广告材料等"}
+      ],
+      "context": "文章在“How to handle designer heroes?”一节以该档案说明学生如何参与历史书写、质疑经典的选择过程，并把研究对象与当下议题联系起来。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源用整段文字说明其发起人、机构、原则、收录范围与教学用法，材料充分"},
+      "claims": [
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "发起人与性质", "span": "L157", "quote": "Briar Levit, a professor at Portland State University, has started up a collaborative database called “The People’s Graphic Design Archive” and encouraged her students to use and enrich it.", "scope": "basic_fact"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "收录原则", "span": "L157", "quote": "This crowdsourced virtual archive is founded on the principle that “everyone should decide what is a part of graphic design’s history”.", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "收录范围", "span": "L157", "quote": "The archive includes fanzines and gay zines, militant pamphlets, luggage tags, album covers, even TV cartoons and title sequences.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "age-value",
+      "title_zh": "时代价值",
+      "name_en": "age value",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["age value", "Age value", "Alterswert", "时代价值"],
+      "location": "",
+      "description_zh": "阿洛伊斯·里格尔在20世纪初《纪念碑的现代崇拜》中提出的美学概念，指对时间在物上留下痕迹的审美吸引。按里格尔，对新形式之“完整”的满足，伴随的是对这份完整性终将消解的期待；因此面对旧建筑，人们被风化、植被等自然痕迹打动，而不欣赏崭新的翻修。来源认为这一理论能命名并解释面对任何旧物（包括记录时尚更替的平面设计品）时的情感，并可在学生身上培养美学上的“去中心化”。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Alois Riegl"},
+        {"field": "出处", "value": "《纪念碑的现代崇拜》（The Modern Cult of Monuments，1903）"},
+        {"field": "领域", "value": "美学、遗产保护"},
+        {"field": "核心", "value": "对时间痕迹与生成—消解循环的审美愉悦"}
+      ],
+      "context": "文章在“Age value”一节用它解释学生接触旧印刷品（明信片、啤酒垫、包装、钞票等）时产生的情感，并把这种情感视为一种美学去中心化训练。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段界定该概念、其提出者与出处、核心命题及其教学意义，并非单句提及"},
+      "claims": [
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "提出者与出处", "span": "L310", "quote": "a concept theorized at the very beginning of the 20th century by Alois Riegl in The Modern Cult of Monuments.", "scope": "basic_fact"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "核心命题", "span": "L310", "quote": "the taste for the new forms of modernity has as its corollary an attraction to the physical marks of the passage of time; satisfaction with the “wholeness” of new human productions goes hand in hand with an expectation of the dissolution of this wholeness.", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "美学原则", "span": "L310", "quote": "“The fundamental aesthetic principle of our time,” according to the Viennese philosopher, lies in “the perception of the necessary cycle of genesis and disappearance” (Riegl, 2013 [1903], p. 77).", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "regimes-of-historicity",
+      "title_zh": "历史性体制",
+      "name_en": "regimes of historicity",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["regimes of historicity", "regime of historicity", "régimes d’historicité", "历史性体制"],
+      "location": "",
+      "description_zh": "由弗朗索瓦·阿尔托提出、经卡特琳·德·斯梅引入图形设计讨论的概念，指社会群体使用共同时间经验的方式。德·斯梅认为图形设计有自己独特的时间关系：书写的长时段、字形形态的相对稳定，与许多印刷品（书除外）的短暂生命并存。来源以此说明艺术学校应把“时间经验”当作创作的构成要素，并帮助学生思考过去、现在与未来如何连在一起。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "François Hartog"},
+        {"field": "引入图形设计", "value": "Catherine de Smet"},
+        {"field": "含义", "value": "社会群体使用共同时间经验的方式"},
+        {"field": "图形设计的时间特征", "value": "书写长时段、字形稳定与印刷品短命并存"}
+      ],
+      "context": "文章在“Regimes of historicity”一节借该概念讨论图形设计与时间的关系，并由此引出对时间线这一教学工具的批判。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段文字界定该术语的提出者、含义、在图形设计中的具体表现与教学用途"},
+      "claims": [
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "术语来源", "span": "L255", "quote": "a term coined by François Hartog to describe the way in which social groups make use of a shared experience of time", "scope": "basic_fact"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "图形设计的时间关系", "span": "L255", "quote": "Graphic design has a particular relationship to time, its own special “regime of historicity”.", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "德·斯梅的表述", "span": "L255", "quote": "“Time is undoubtedly experienced in a particular way in graphic design, between the long duration of writing, the relative stability of letterforms and the short life of plenty of printed productions, aside from books,” writes Catherine de Smet (2017).", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "kurt-schwitters-time-chart",
+      "title_zh": "泰默森的黑板时间线（1961）",
+      "name_en": "Kurt Schwitters on a Time-Chart",
+      "type": "work",
+      "sub_type": "graphic",
+      "aliases": ["Kurt Schwitters on a Time-Chart", "Themerson timeline", "泰默森时间线"],
+      "location": "",
+      "description_zh": "1961年波兰艺术家斯特凡·泰默森在剑桥作关于库尔特·施维特斯的讲座时画在黑板上的时间轴，后发表于英国杂志《Typographica》。他在历史时间轴上方并列画出学生与自己的人生时间轴，标示各人二十岁时相对于历史事件的位置。来源把它视为突破线性、目的论时间线的范例：它让学生意识到自己并非置身事外，而是“卷入”了吞没人生的时间机器。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "Stefan Themerson"},
+        {"field": "年代", "value": "1961"},
+        {"field": "地点", "value": "Cambridge"},
+        {"field": "载体", "value": "黑板绘图，后刊于 Typographica"},
+        {"field": "主题", "value": "Kurt Schwitters"},
+        {"field": "形式", "value": "平行时间轴/带批注的时间线"}
+      ],
+      "context": "文章在“Straight lines and detours”一节以该时间线为例，说明批判性史学如何以分支、绕行的时间表现取代线性进步叙事。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两段文字具体描述该图的绘制场景、构成方式、观众反应与史学意义，材料充分"},
+      "claims": [
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "缘起", "span": "L267", "quote": "One outstanding example that hasn’t lost any of its vivacity over the years dates from 1961, when Polish artist Stefan Themerson was invited to give a lecture on Kurt Schwitters at Cambridge.", "scope": "basic_fact"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "绘制方式与目的", "span": "L274", "quote": "By drawing a timeline on the blackboard (which was later reproduced in the British magazine Typographica), he helped them understand what the world was like fifty years earlier, when Schwitters was twenty, and how he might well have viewed the major events of his day.", "scope": "source_claim"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "构图", "span": "L274", "quote": "The timeline included a number of key dates in the history of Great Britain and modern art, but above it he drew parallel timelines representing the lives of the students and himself, showing where each was at the age of twenty relative to the timeline of history.", "scope": "basic_fact"},
+        {"source_id": "imbert-why-history-matters-to-graphic-design", "field": "观众反应", "span": "L274", "quote": "“They suddenly realized that they were not set apart, not exempt, they suddenly saw themselves involved. Not ‘committed’, just involved in the inescapable machinery of time that is always swallowed up by shifting human lives” (Themerson, 1964).", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/kurt-schwitters", "note": "该时间线为关于施维特斯的讲座而作"}
+      ]
+    }
+  ]
+}
