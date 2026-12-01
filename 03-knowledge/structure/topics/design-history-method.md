@@ -354,6 +354,13 @@
 - [鲁比克创新基金会（Rubik Innovation Foundation）](../../units/institution/rubik-innovation-foundation.md) — 证据（设计文化价值/设计制度）
 - [V.A.M. 设计中心（V.A.M. Design Center）](../../units/institution/vam-design-center.md) — 证据（设计文化价值/设计制度）
 
+- [“多产的十年”（The Prodigious Decades）](../../units/term/prodigious-decade.md) — 证据（数字设计史）
+- [Minitel（法国可视图文网络）](../../units/work/minitel.md) — 证据（数字设计史）
+- [所见即所得（WYSIWYG）](../../units/term/wysiwyg.md) — 证据（数字设计史）
+- [创作与执行之分（créa / exé，Créa / Exé Divide）](../../units/concept/crea-exe-divide.md) — 证据（数字设计史）
+- [1983年阿斯彭国际设计会议（International Design Conference in Aspen 1983）](../../units/event/idca-aspen-1983.md) — 证据（数字设计史）
+- [《Communication et Langages》](../../units/publication/communication-et-langages.md) — 证据（数字设计史）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

@@ -44,3 +44,6 @@ location: "意大利"
 ## 关系
 
 （暂无已放行关系。）
+
+**与institution**
+- `has_member`（入）：[奥利维蒂广告办公室](../institution/olivetti-advertising-office.md)。首位团队负责人，主导销售手册与全球报刊广告；1968年离开

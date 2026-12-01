@@ -196,6 +196,11 @@
       "type": "building"
     },
     {
+      "id": "building/beard-house.md",
+      "label": "比尔德住宅（Beard House）",
+      "type": "building"
+    },
+    {
       "id": "building/bloemenwerf.md",
       "label": "居住的房子（bloemenwerf）",
       "type": "building"
@@ -581,6 +586,11 @@
       "type": "building"
     },
     {
+      "id": "building/jardinette-apartments.md",
+      "label": "雅尔迪内特公寓（Jardinette Apartments）",
+      "type": "building"
+    },
+    {
       "id": "building/johnson-wax-research-tower.md",
       "label": "约翰逊制蜡公司研究塔（Johnson Wax Research Tower）",
       "type": "building"
@@ -588,6 +598,11 @@
     {
       "id": "building/karl-marx-hof.md",
       "label": "卡尔·马克思大院（karl-marx-hof）",
+      "type": "building"
+    },
+    {
+      "id": "building/kaufmann-house.md",
+      "label": "考夫曼住宅（Kaufmann House）",
       "type": "building"
     },
     {
@@ -638,6 +653,11 @@
     {
       "id": "building/lock-tower-no8.md",
       "label": "第 8 号闸门管理塔（Lock No. 8 Control Tower）",
+      "type": "building"
+    },
+    {
+      "id": "building/lovell-house.md",
+      "label": "洛弗尔住宅（Lovell House）",
       "type": "building"
     },
     {
@@ -718,6 +738,11 @@
     {
       "id": "building/nazca-lines.md",
       "label": "纳斯卡线条（Nazca Lines）",
+      "type": "building"
+    },
+    {
+      "id": "building/nesbitt-house.md",
+      "label": "内斯比特住宅（Nesbitt House）",
       "type": "building"
     },
     {
@@ -896,6 +921,11 @@
       "type": "building"
     },
     {
+      "id": "building/san-giorgio-maggiore.md",
+      "label": "圣乔治·马焦雷教堂（San Giorgio Maggiore）",
+      "type": "building"
+    },
+    {
       "id": "building/savoye-house.md",
       "label": "萨伏依别墅（Villa Savoye）",
       "type": "building"
@@ -981,6 +1011,11 @@
       "type": "building"
     },
     {
+      "id": "building/strathmore-apartments.md",
+      "label": "斯特拉斯莫尔公寓（Strathmore Apartments）",
+      "type": "building"
+    },
+    {
       "id": "building/suleymaniye-mosque.md",
       "label": "苏莱曼尼耶清真寺（Süleymaniye Mosque）",
       "type": "building"
@@ -1026,6 +1061,11 @@
       "type": "building"
     },
     {
+      "id": "building/teatro-farnese.md",
+      "label": "法尔内塞剧院（Teatro Farnese）",
+      "type": "building"
+    },
+    {
       "id": "building/templo-mayor-tenochtitlan.md",
       "label": "特诺奇提特兰大神庙（Templo Mayor, Tenochtitlan）",
       "type": "building"
@@ -1053,6 +1093,11 @@
     {
       "id": "building/tower-of-light.md",
       "label": "灯塔（tower-of-light）",
+      "type": "building"
+    },
+    {
+      "id": "building/tremaine-house.md",
+      "label": "特里梅因住宅（Tremaine House）",
       "type": "building"
     },
     {
@@ -1098,6 +1143,16 @@
     {
       "id": "building/vc-morris-store.md",
       "label": "V. C. 莫里斯商店（V. C. Morris Store）",
+      "type": "building"
+    },
+    {
+      "id": "building/vdl-research-house.md",
+      "label": "范德利乌研究住宅（VDL Research House）",
+      "type": "building"
+    },
+    {
+      "id": "building/venice-hospital.md",
+      "label": "威尼斯医院（Venice Hospital）",
       "type": "building"
     },
     {
@@ -1651,6 +1706,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/city-east.md",
+      "label": "城市东区（City East）",
+      "type": "concept"
+    },
+    {
       "id": "concept/civilization.md",
       "label": "文明（civilization）",
       "type": "concept"
@@ -1923,6 +1983,11 @@
     {
       "id": "concept/craft-romanticism.md",
       "label": "手工浪漫主义（craft-romanticism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/crea-exe-divide.md",
+      "label": "创作与执行之分（créa / exé，Créa / Exé Divide）",
       "type": "concept"
     },
     {
@@ -2243,6 +2308,11 @@
     {
       "id": "concept/east-asian-consciousness.md",
       "label": "东亚意识（East Asian Consciousness）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/east-london-green-grid.md",
+      "label": "东伦敦绿网（East London Green Grid）",
       "type": "concept"
     },
     {
@@ -2811,6 +2881,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/incremental-urbanism.md",
+      "label": "增量城市主义（incremental urbanism）",
+      "type": "concept"
+    },
+    {
       "id": "concept/indian-lettering-and-type-design.md",
       "label": "印度字体与字形设计（Indian lettering and type design）",
       "type": "concept"
@@ -3266,6 +3341,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/myth-of-venice.md",
+      "label": "威尼斯神话（Myth of Venice）",
+      "type": "concept"
+    },
+    {
       "id": "concept/national-identity-in-design.md",
       "label": "设计中的民族身份（National Identity in Design）",
       "type": "concept"
@@ -3391,6 +3471,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/olivetti-corporate-identity.md",
+      "label": "奥利维蒂企业形象（Olivetti corporate identity）",
+      "type": "concept"
+    },
+    {
       "id": "concept/operations-research.md",
       "label": "运筹学（operations-research）",
       "type": "concept"
@@ -3403,6 +3488,11 @@
     {
       "id": "concept/organic-architecture.md",
       "label": "有机建筑（Organic Architecture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/organic-classical-modern-paradigms.md",
+      "label": "有机、古典、现代三大范式（Organic, Classical and Modern paradigms）",
       "type": "concept"
     },
     {
@@ -3933,6 +4023,11 @@
     {
       "id": "concept/space-composition-independence.md",
       "label": "空间构成课的独立地位（The Independent Status of the Space-Composition Course）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/space-syntax.md",
+      "label": "空间句法（Space syntax）",
       "type": "concept"
     },
     {
@@ -4648,6 +4743,11 @@
     {
       "id": "culture/bremen-baroque.md",
       "label": "不莱梅的巴洛克（bremen-baroque）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/california-modern.md",
+      "label": "加州现代（California Modern）",
       "type": "culture"
     },
     {
@@ -5821,6 +5921,11 @@
       "type": "event"
     },
     {
+      "id": "event/idca-aspen-1983.md",
+      "label": "1983年阿斯彭国际设计会议（International Design Conference in Aspen 1983）",
+      "type": "event"
+    },
+    {
       "id": "event/indian-industrial-commission-1916.md",
       "label": "印度工业委员会成立（indian-industrial-commission-1916）",
       "type": "event"
@@ -5978,6 +6083,11 @@
     {
       "id": "event/may-fourth-movement.md",
       "label": "五四运动（may-fourth-movement）",
+      "type": "event"
+    },
+    {
+      "id": "event/mayor-100-public-spaces-programme.md",
+      "label": "市长百个公共空间计划（Mayor’s 100 Public Spaces programme）（Mayor's 100 Public Spaces programme）",
       "type": "event"
     },
     {
@@ -6896,6 +7006,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/architecture-and-urbanism-unit.md",
+      "label": "建筑与城市主义小组（Architecture and Urbanism Unit）",
+      "type": "institution"
+    },
+    {
       "id": "institution/architecture-faculty-vkhutemas.md",
       "label": "呼捷玛斯建筑系（Architecture Faculty of Vkhutemas）",
       "type": "institution"
@@ -7768,6 +7883,11 @@
     {
       "id": "institution/design-centre.md",
       "label": "设计中心（design-centre）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/design-for-london.md",
+      "label": "为伦敦设计（Design for London）",
       "type": "institution"
     },
     {
@@ -9756,6 +9876,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/olivetti-advertising-office.md",
+      "label": "奥利维蒂广告办公室（Olivetti Advertising Office）",
+      "type": "institution"
+    },
+    {
       "id": "institution/olivetti.md",
       "label": "奥利维蒂公司（olivetti）",
       "type": "institution"
@@ -10826,6 +10951,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/unidesign.md",
+      "label": "Unidesign 工作室",
+      "type": "institution"
+    },
+    {
       "id": "institution/union-cartelistas-chile.md",
       "label": "智利海报设计师联盟（union-cartelistas-chile）",
       "type": "institution"
@@ -11501,6 +11631,11 @@
       "type": "person"
     },
     {
+      "id": "person/andrea-palladio.md",
+      "label": "安德烈亚·帕拉第奥（Andrea Palladio）",
+      "type": "person"
+    },
+    {
       "id": "person/andrei-burov.md",
       "label": "安德烈·布罗夫（Andrei Burov）",
       "type": "person"
@@ -11543,6 +11678,11 @@
     {
       "id": "person/anna-chave.md",
       "label": "安娜·C. 查韦（Anna C. Chave）",
+      "type": "person"
+    },
+    {
+      "id": "person/anna-monika-jost.md",
+      "label": "安娜·莫妮卡·约斯特（Anna Monika Jost）",
       "type": "person"
     },
     {
@@ -11876,6 +12016,11 @@
       "type": "person"
     },
     {
+      "id": "person/bernardo-buontalenti.md",
+      "label": "贝尔纳多·布翁塔伦蒂（Bernardo Buontalenti）",
+      "type": "person"
+    },
+    {
       "id": "person/bhai-ram-singh.md",
       "label": "拜·朗姆·孙（bhai-ram-singh）",
       "type": "person"
@@ -11883,6 +12028,11 @@
     {
       "id": "person/bi-sheng.md",
       "label": "毕昇（bi-sheng）",
+      "type": "person"
+    },
+    {
+      "id": "person/bill-hillier.md",
+      "label": "比尔·希列尔（Bill Hillier）",
       "type": "person"
     },
     {
@@ -12606,6 +12756,11 @@
       "type": "person"
     },
     {
+      "id": "person/egidio-bonfante.md",
+      "label": "埃吉迪奥·邦凡特（Egidio Bonfante）",
+      "type": "person"
+    },
+    {
       "id": "person/egmont-arens.md",
       "label": "埃格蒙特·阿伦斯（egmont-arens）",
       "type": "person"
@@ -13061,6 +13216,11 @@
       "type": "person"
     },
     {
+      "id": "person/franco-bassi.md",
+      "label": "弗兰科·巴西（Franco Bassi）",
+      "type": "person"
+    },
+    {
       "id": "person/frank-gilbreth.md",
       "label": "弗兰克·吉尔布雷斯（frank-gilbreth）",
       "type": "person"
@@ -13433,6 +13593,11 @@
     {
       "id": "person/giorgio-vasari.md",
       "label": "乔尔乔·瓦萨里（giorgio-vasari）",
+      "type": "person"
+    },
+    {
+      "id": "person/giovanni-battista-aleotti.md",
+      "label": "乔瓦尼·巴蒂斯塔·阿莱奥蒂（Giovanni Battista Aleotti）",
       "type": "person"
     },
     {
@@ -14181,6 +14346,11 @@
       "type": "person"
     },
     {
+      "id": "person/italo-calvino.md",
+      "label": "伊塔洛·卡尔维诺（Italo Calvino）",
+      "type": "person"
+    },
+    {
       "id": "person/ito-junzo.md",
       "label": "伊藤顺三（Itō Junzō）",
       "type": "person"
@@ -14283,6 +14453,11 @@
     {
       "id": "person/jacob-moser.md",
       "label": "雅各布·莫泽（Jacob Moser）",
+      "type": "person"
+    },
+    {
+      "id": "person/jacopo-sansovino.md",
+      "label": "雅各布·桑索维诺（Jacopo Sansovino）",
       "type": "person"
     },
     {
@@ -15061,6 +15236,11 @@
       "type": "person"
     },
     {
+      "id": "person/ken-livingstone.md",
+      "label": "肯·利文斯通（Ken Livingstone）",
+      "type": "person"
+    },
+    {
       "id": "person/ken-price.md",
       "label": "肯·普莱斯（Ken Price）",
       "type": "person"
@@ -15721,6 +15901,11 @@
       "type": "person"
     },
     {
+      "id": "person/mark-brearley.md",
+      "label": "马克·布里尔利（Mark Brearley）",
+      "type": "person"
+    },
+    {
       "id": "person/marli-ehrman.md",
       "label": "玛莉·埃尔曼（Marli Ehrman）",
       "type": "person"
@@ -16128,6 +16313,11 @@
     {
       "id": "person/nicholas-stone.md",
       "label": "尼古拉斯·斯通（Nicholas Stone）",
+      "type": "person"
+    },
+    {
+      "id": "person/nicola-sabbattini.md",
+      "label": "尼科拉·萨巴蒂尼（Nicola Sabbattini）",
       "type": "person"
     },
     {
@@ -16601,6 +16791,11 @@
       "type": "person"
     },
     {
+      "id": "person/peter-bishop.md",
+      "label": "彼得·毕晓普（Peter Bishop）",
+      "type": "person"
+    },
+    {
       "id": "person/peter-bruckmann.md",
       "label": "彼得·布鲁克曼（Peter Bruckmann）",
       "type": "person"
@@ -16931,6 +17126,11 @@
       "type": "person"
     },
     {
+      "id": "person/renzo-zorzi.md",
+      "label": "伦佐·佐尔齐（Renzo Zorzi）",
+      "type": "person"
+    },
+    {
       "id": "person/reza-shah-pahlavi.md",
       "label": "礼萨·汗（reza-shah-pahlavi）",
       "type": "person"
@@ -17003,6 +17203,11 @@
     {
       "id": "person/richard-riemerschmid.md",
       "label": "理查德·瑞莫施密特（richard-riemerschmid）",
+      "type": "person"
+    },
+    {
+      "id": "person/richard-rogers.md",
+      "label": "理查德·罗杰斯（Richard Rogers）",
       "type": "person"
     },
     {
@@ -17151,6 +17356,11 @@
       "type": "person"
     },
     {
+      "id": "person/rudolph-schindler.md",
+      "label": "鲁道夫·辛德勒（Rudolph Schindler）",
+      "type": "person"
+    },
+    {
       "id": "person/rudy-deutsch.md",
       "label": "鲁迪·多伊奇（rudy-deutsch）",
       "type": "person"
@@ -17256,6 +17466,11 @@
       "type": "person"
     },
     {
+      "id": "person/sebastiano-serlio.md",
+      "label": "塞巴斯蒂亚诺·塞利奥（Sebastiano Serlio）",
+      "type": "person"
+    },
+    {
       "id": "person/sedad-eldem.md",
       "label": "萨德·安德姆（sedad-eldem）",
       "type": "person"
@@ -17268,6 +17483,11 @@
     {
       "id": "person/sen-no-rikyu.md",
       "label": "千利休（sen-no-rikyu）",
+      "type": "person"
+    },
+    {
+      "id": "person/serge-libiszewski.md",
+      "label": "塞尔日·利比谢夫斯基（Serge Libiszewski）",
       "type": "person"
     },
     {
@@ -17756,6 +17976,11 @@
       "type": "person"
     },
     {
+      "id": "person/thomas-s-hines.md",
+      "label": "托马斯·S·海因斯（Thomas S. Hines）",
+      "type": "person"
+    },
+    {
       "id": "person/thoreau-macdonald.md",
       "label": "梭罗·麦克唐纳（thoreau-macdonald）",
       "type": "person"
@@ -18068,6 +18293,11 @@
     {
       "id": "person/wally-byam.md",
       "label": "沃利·拜厄姆（wally-byam）",
+      "type": "person"
+    },
+    {
+      "id": "person/walter-ballmer.md",
+      "label": "瓦尔特·巴尔默（Walter Ballmer）",
       "type": "person"
     },
     {
@@ -19011,6 +19241,11 @@
       "type": "place"
     },
     {
+      "id": "place/piazza-san-marco.md",
+      "label": "圣马可广场（Piazza San Marco）",
+      "type": "place"
+    },
+    {
       "id": "place/pisa.md",
       "label": "比萨（pisa）",
       "type": "place"
@@ -19023,6 +19258,11 @@
     {
       "id": "place/prague.md",
       "label": "布拉格（prague）",
+      "type": "place"
+    },
+    {
+      "id": "place/pratolino.md",
+      "label": "普拉托利诺庄园（Pratolino）",
       "type": "place"
     },
     {
@@ -21271,6 +21511,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/communication-et-langages.md",
+      "label": "《Communication et Langages》",
+      "type": "publication"
+    },
+    {
       "id": "publication/complete-commercial-artist.md",
       "label": "《现代商业美术全集》（The Complete Commercial Artist）（The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)）",
       "type": "publication"
@@ -21741,6 +21986,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/invisible-cities.md",
+      "label": "看不见的城市（Invisible Cities）",
+      "type": "publication"
+    },
+    {
       "id": "publication/iran-e-emruz.md",
       "label": "《今日伊朗》（iran-e-emruz）",
       "type": "publication"
@@ -21973,6 +22223,16 @@
     {
       "id": "publication/life-magazine.md",
       "label": "《生活》杂志（Life）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/london-housing-design-guide.md",
+      "label": "伦敦住房设计指南（London Housing Design Guide）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/london-streetscape-design-manual.md",
+      "label": "伦敦街道景观设计手册（London Streetscape Design Manual）",
       "type": "publication"
     },
     {
@@ -22223,6 +22483,11 @@
     {
       "id": "publication/on-a-precise-criterion.md",
       "label": "《论精确的标准……》（On a Precise Criterion...）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/on-automata-making.md",
+      "label": "《自动机制作》（On Automata-Making）",
       "type": "publication"
     },
     {
@@ -22528,6 +22793,11 @@
     {
       "id": "publication/style-and-era.md",
       "label": "《风格与时代》（Style and Epoch）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/survival-through-design.md",
+      "label": "通过设计而生存（Survival Through Design）",
       "type": "publication"
     },
     {
@@ -23141,6 +23411,11 @@
       "type": "term"
     },
     {
+      "id": "term/campo.md",
+      "label": "坎波（Campo）",
+      "type": "term"
+    },
+    {
       "id": "term/capitalis-rustica.md",
       "label": "简写大写字体（capitalis rustica）",
       "type": "term"
@@ -23348,6 +23623,11 @@
     {
       "id": "term/five-orders-of-architecture.md",
       "label": "建筑五柱式（Five Orders of Architecture）",
+      "type": "term"
+    },
+    {
+      "id": "term/flat-wing.md",
+      "label": "侧翼布景（flat wing）",
       "type": "term"
     },
     {
@@ -23961,6 +24241,11 @@
       "type": "term"
     },
     {
+      "id": "term/periaktoi.md",
+      "label": "佩里阿克托伊（periaktoi）",
+      "type": "term"
+    },
+    {
       "id": "term/phoenician-alphabet.md",
       "label": "腓尼基字母（phoenician-alphabet）",
       "type": "term"
@@ -24008,6 +24293,11 @@
     {
       "id": "term/printing-method-hanshiki.md",
       "label": "版式（Hanshiki）",
+      "type": "term"
+    },
+    {
+      "id": "term/prodigious-decade.md",
+      "label": "“多产的十年”（The Prodigious Decades）",
       "type": "term"
     },
     {
@@ -24291,6 +24581,11 @@
       "type": "term"
     },
     {
+      "id": "term/the-bs.md",
+      "label": "奥利维蒂“Bs”艺术指导群体（The Bs (Olivetti art directors)）",
+      "type": "term"
+    },
+    {
       "id": "term/the-lesser-arts.md",
       "label": "小艺术（装饰艺术）（The Lesser Arts）",
       "type": "term"
@@ -24403,6 +24698,11 @@
     {
       "id": "term/white-porcelain.md",
       "label": "白瓷（white porcelain）",
+      "type": "term"
+    },
+    {
+      "id": "term/wysiwyg.md",
+      "label": "所见即所得（WYSIWYG）",
       "type": "term"
     },
     {
@@ -25766,6 +26066,11 @@
       "type": "work"
     },
     {
+      "id": "work/fountain-of-the-owl.md",
+      "label": "猫头鹰喷泉（Fountain of the Owl）",
+      "type": "work"
+    },
+    {
       "id": "work/four-immortals-pingtouan-table.md",
       "label": "四仙木雕平头案（Rectangular Table with Carved Four Immortals）",
       "type": "work"
@@ -26058,6 +26363,11 @@
     {
       "id": "work/huang-tingjian-lianpo-scroll.md",
       "label": "《廉颇蔺相如列传》书法卷（huang-tingjian-lianpo-scroll）",
+      "type": "work"
+    },
+    {
+      "id": "work/hydraulis.md",
+      "label": "水压管风琴（hydraulis）",
       "type": "work"
     },
     {
@@ -26713,6 +27023,11 @@
     {
       "id": "work/mingei-pavilion.md",
       "label": "帝国博览会民艺馆（mingei-pavilion）",
+      "type": "work"
+    },
+    {
+      "id": "work/minitel.md",
+      "label": "Minitel（法国可视图文网络）",
       "type": "work"
     },
     {
@@ -28173,6 +28488,11 @@
     {
       "id": "work/water-mill.md",
       "label": "直轮水磨（water mill）",
+      "type": "work"
+    },
+    {
+      "id": "work/water-organ.md",
+      "label": "水力管风琴（water organ）",
       "type": "work"
     },
     {
@@ -46126,7 +46446,367 @@
       "source": "units/work/oceana",
       "target": "units/person/russel-wright",
       "predicate": "created_by"
+    },
+    {
+      "source": "units/institution/design-for-london",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/design-for-london",
+      "target": "units/person/ken-livingstone",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/institution/design-for-london",
+      "target": "units/person/peter-bishop",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/architecture-and-urbanism-unit",
+      "target": "units/person/ken-livingstone",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/architecture-and-urbanism-unit",
+      "target": "units/person/richard-rogers",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/architecture-and-urbanism-unit",
+      "target": "units/person/mark-brearley",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/architecture-and-urbanism-unit",
+      "target": "units/institution/design-for-london",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/institution/architecture-and-urbanism-unit",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/richard-rogers",
+      "target": "units/institution/design-for-london",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/ken-livingstone",
+      "target": "units/institution/design-for-london",
+      "predicate": "founder_of"
+    },
+    {
+      "source": "units/person/peter-bishop",
+      "target": "units/institution/design-for-london",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/mark-brearley",
+      "target": "units/institution/design-for-london",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/concept/incremental-urbanism",
+      "target": "units/institution/architecture-and-urbanism-unit",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/city-east",
+      "target": "units/institution/architecture-and-urbanism-unit",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/east-london-green-grid",
+      "target": "units/institution/architecture-and-urbanism-unit",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/publication/london-housing-design-guide",
+      "target": "units/institution/design-for-london",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/london-housing-design-guide",
+      "target": "units/institution/design-for-london",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/london-housing-design-guide",
+      "target": "units/place/london",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/london-streetscape-design-manual",
+      "target": "units/institution/architecture-and-urbanism-unit",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/london-streetscape-design-manual",
+      "target": "units/place/london",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/mayor-100-public-spaces-programme",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/building/venice-hospital",
+      "target": "units/person/le-corbusier",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/venice-hospital",
+      "target": "units/place/venice",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/venice-hospital",
+      "target": "units/concept/organic-classical-modern-paradigms",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/invisible-cities",
+      "target": "units/person/italo-calvino",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/invisible-cities",
+      "target": "units/place/venice",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/place/piazza-san-marco",
+      "target": "units/place/venice",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/andrea-palladio",
+      "target": "units/person/le-corbusier",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/building/san-giorgio-maggiore",
+      "target": "units/person/andrea-palladio",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/san-giorgio-maggiore",
+      "target": "units/place/venice",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/person/jacopo-sansovino",
+      "target": "units/concept/myth-of-venice",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/organic-classical-modern-paradigms",
+      "target": "units/building/san-giorgio-maggiore",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/space-syntax",
+      "target": "units/person/bill-hillier",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/person/giovanni-battista-aleotti",
+      "target": "units/person/hero-of-alexandria",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/bernardo-buontalenti",
+      "target": "units/person/giorgio-vasari",
+      "predicate": "student_of"
+    },
+    {
+      "source": "units/building/teatro-farnese",
+      "target": "units/person/giovanni-battista-aleotti",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/term/flat-wing",
+      "target": "units/building/teatro-farnese",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/publication/on-automata-making",
+      "target": "units/person/hero-of-alexandria",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/work/water-organ",
+      "target": "units/person/hero-of-alexandria",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/hydraulis",
+      "target": "units/work/water-organ",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/work/fountain-of-the-owl",
+      "target": "units/person/hero-of-alexandria",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/building/lovell-house",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/lovell-house",
+      "target": "units/culture/international-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/jardinette-apartments",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/jardinette-apartments",
+      "target": "units/culture/international-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/vdl-research-house",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/beard-house",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/strathmore-apartments",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/nesbitt-house",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/nesbitt-house",
+      "target": "units/culture/california-modern",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/kaufmann-house",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/kaufmann-house",
+      "target": "units/person/edgar-kaufmann-jr",
+      "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/building/tremaine-house",
+      "target": "units/person/richard-neutra",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/culture/california-modern",
+      "target": "units/culture/international-style",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/culture/california-modern",
+      "target": "units/building/kaufmann-house",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/culture/california-modern",
+      "target": "units/building/tremaine-house",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/publication/survival-through-design",
+      "target": "units/person/richard-neutra",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/person/rudolph-schindler",
+      "target": "units/person/richard-neutra",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/walter-ballmer",
+      "target": "units/institution/olivetti",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/walter-ballmer",
+      "target": "units/institution/studio-boggeri",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/walter-ballmer",
+      "target": "units/institution/unidesign",
+      "predicate": "founder_of"
+    },
+    {
+      "source": "units/institution/olivetti-advertising-office",
+      "target": "units/institution/olivetti",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/olivetti-advertising-office",
+      "target": "units/concept/olivetti-corporate-identity",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/olivetti-advertising-office",
+      "target": "units/person/walter-ballmer",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/olivetti-advertising-office",
+      "target": "units/person/egidio-bonfante",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/olivetti-advertising-office",
+      "target": "units/person/franco-bassi",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/olivetti-advertising-office",
+      "target": "units/person/anna-monika-jost",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/olivetti-advertising-office",
+      "target": "units/person/giovanni-pintori",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/person/renzo-zorzi",
+      "target": "units/institution/olivetti",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/egidio-bonfante",
+      "target": "units/institution/olivetti",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/franco-bassi",
+      "target": "units/institution/olivetti",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/concept/olivetti-corporate-identity",
+      "target": "units/institution/olivetti",
+      "predicate": "exemplified_by"
     }
   ],
-  "pending_relations": 1614
+  "pending_relations": 1621
 }

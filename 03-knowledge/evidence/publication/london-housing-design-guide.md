@@ -1,0 +1,9 @@
+# 证据：london-housing-design-guide
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-london-housing-design-guide-001 | units/publication/london-housing-design-guide | 地位 | design-for-london-urban-thinking | L1550 | The London Housing Design Guide (LHDG) was arguably the boldest and most influential of all the projects of Design for London (DfL). | interpretive_claim | book_design-for-london-urban-thinking | — |
+| evd-london-housing-design-guide-002 | units/publication/london-housing-design-guide | 标准 | design-for-london-urban-thinking | L1552 | In essence, the LHDG proposed 90 standards that set out a confident vision for housing quality in the capital. | basic_fact | book_design-for-london-urban-thinking | — |
+| evd-london-housing-design-guide-003 | units/publication/london-housing-design-guide | 国家采纳 | design-for-london-urban-thinking | L1552 | These have now been transplanted into national policy through the National Technical Standards published in March 2015. | basic_fact | book_design-for-london-urban-thinking | — |
+| evd-london-housing-design-guide-004 | units/publication/london-housing-design-guide | 临时版效力 | design-for-london-urban-thinking | L1737 | At the time of publication in August 2010, the interim LHDG had no material weight outside LDA developments and projects on mayoral land. | basic_fact | book_design-for-london-urban-thinking | — |
+| evd-london-housing-design-guide-005 | units/publication/london-housing-design-guide | 影响力 | design-for-london-urban-thinking | L1769 | The London mayor’s London Housing Design Guide has arguably been the single most influential piece of design for housing in the capital so far this century. | interpretive_claim | book_design-for-london-urban-thinking | — |

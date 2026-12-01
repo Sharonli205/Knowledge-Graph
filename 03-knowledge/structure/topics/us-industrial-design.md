@@ -215,6 +215,17 @@
 - [巡回展陈设计（Circulating Exhibition Design）](../../units/procedure/circulating-exhibition-design.md) — 证据（十美元以下实用物品）
 - [“Oceana”榛木餐具系列](../../units/work/oceana.md) — 证据（十美元以下实用物品）
 
+- [瓦尔特·巴尔默（Walter Ballmer）](../../units/person/walter-ballmer.md) — 证据（Olivetti 企业形象）
+- [Unidesign 工作室](../../units/institution/unidesign.md) — 证据（Olivetti 企业形象）
+- [奥利维蒂广告办公室（Olivetti Advertising Office）](../../units/institution/olivetti-advertising-office.md) — 证据（Olivetti 企业形象）
+- [伦佐·佐尔齐（Renzo Zorzi）](../../units/person/renzo-zorzi.md) — 证据（Olivetti 企业形象）
+- [埃吉迪奥·邦凡特（Egidio Bonfante）](../../units/person/egidio-bonfante.md) — 证据（Olivetti 企业形象）
+- [弗兰科·巴西（Franco Bassi）](../../units/person/franco-bassi.md) — 证据（Olivetti 企业形象）
+- [安娜·莫妮卡·约斯特（Anna Monika Jost）](../../units/person/anna-monika-jost.md) — 证据（Olivetti 企业形象）
+- [塞尔日·利比谢夫斯基（Serge Libiszewski）](../../units/person/serge-libiszewski.md) — 证据（Olivetti 企业形象）
+- [奥利维蒂企业形象（Olivetti corporate identity）](../../units/concept/olivetti-corporate-identity.md) — 证据（Olivetti 企业形象）
+- [奥利维蒂“Bs”艺术指导群体（The Bs (Olivetti art directors)）](../../units/term/the-bs.md) — 证据（Olivetti 企业形象）
+
 ## 边界
 不含欧洲现代主义的教学制度；不含战后日本/德国的工业设计。
 

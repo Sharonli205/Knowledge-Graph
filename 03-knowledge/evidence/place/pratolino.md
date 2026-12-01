@@ -1,0 +1,9 @@
+# 证据：pratolino
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pratolino-001 | units/place/pratolino | 位置 | renaissance-fun-machines-behind-the-scenes | L3466 | Pratolino is in the foothills of the Apennines, some 10 kilometres north of Florence. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-pratolino-002 | units/place/pratolino | 购得与用途 | renaissance-fun-machines-behind-the-scenes | L3466 | In 1569 Francesco bought the site for a palatial villa to which the court could move in the summer months – a kind of Tuscan Versailles, where he could escape his obligations in the city. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-pratolino-003 | units/place/pratolino | 水源条件 | renaissance-fun-machines-behind-the-scenes | L3466 | With Buontalenti he planned a garden that would be full of water effects to rival the Villa d’Este and the Villa Lante; but unlike the sites of those two gardens, the land at Pratolino was dry. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-pratolino-004 | units/place/pratolino | 自动机与音乐设施 | renaissance-fun-machines-behind-the-scenes | L3472 | There were more than a dozen grottoes, most of which featured theatres of automata. Some of the figures seemed to play musical instruments. Mechanical birds sang their characteristic tunes. There were two water organs. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-pratolino-005 | units/place/pratolino | 水系统控制 | renaissance-fun-machines-behind-the-scenes | L3521 | A survey made in the eighteenth century recorded 172 taps for controlling the supplies to individual fountains or automata. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |

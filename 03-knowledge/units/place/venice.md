@@ -53,3 +53,11 @@ location: ""
 
 **与building**
 - `located_at`（入）：[威尼斯总督府](../building/doges-palace.md)。总督府位于威尼斯
+- `located_at`（入）：[威尼斯医院](../building/venice-hospital.md)。医院选址于威尼斯圣乔贝
+- `located_at`（入）：[圣乔治·马焦雷教堂](../building/san-giorgio-maggiore.md)。位于威尼斯圣乔治岛
+
+**与publication**
+- `has_subject`（入）：[看不见的城市](../publication/invisible-cities.md)。全书以威尼斯为隐含原型
+
+**与place**
+- `located_at`（入）：[圣马可广场](../place/piazza-san-marco.md)。圣马可广场位于威尼斯

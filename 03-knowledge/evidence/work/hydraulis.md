@@ -1,0 +1,8 @@
+# 证据：hydraulis
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-hydraulis-001 | units/work/hydraulis | 名称与发明者 | renaissance-fun-machines-behind-the-scenes | L2996 | The Greek name for the instrument was ύδραυλος or hydraulos, the Latin hydraulus. Modern usage is hydraulis. Both Hero and Vitruvius give descriptions. It was invented by Ctesibios, who lived in the fourth or third century bc. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-hydraulis-002 | units/work/hydraulis | 核心原理 | renaissance-fun-machines-behind-the-scenes | L3000 | Ctesibios solved the problem in a different way. He introduced a method of stabilising the air pressure using water. This was the key feature of the hydraulis, hence its name. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-hydraulis-003 | units/work/hydraulis | 稳压机制 | renaissance-fun-machines-behind-the-scenes | L3009 | The important point is that the water in the tank serves to keep the air at constant pressure. If the air pressure in the bell drops too low the water rises, and if the pressure rises too high the water falls. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-hydraulis-004 | units/work/hydraulis | 考古发现 | renaissance-fun-machines-behind-the-scenes | L3017 | In 1992 a more or less complete hydraulis with 19 bronze pipes was excavated in fragments in the Greek city of Dion near Mount Olympus. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |

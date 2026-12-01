@@ -46,3 +46,6 @@ links: []
 - `member_of`（出）：[现代艺术博物馆（MoMA）（museum-of-modern-art）](../institution/museum-of-modern-art.md)。以 Director, Good Design 署名于 MoMA 出版的展览图录
 - `has_member`（入）：[“好设计”评选委员会（Good Design Selection Committee）](../institution/good-design-selection-committee.md)。Kaufmann 主持并参加两届委员会
 
+**与building**
+- `commissioned_by`（入）：[考夫曼住宅](../building/kaufmann-house.md)。业主为匹兹堡商人 Edgar Kaufmann
+

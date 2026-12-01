@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1494,
+    "person": 1514,
     "family": 8,
-    "institution": 871,
+    "institution": 875,
     "political_entity": 97,
     "civilization": 16,
-    "culture": 143,
-    "place": 139,
-    "building": 204,
-    "work": 782,
-    "publication": 411,
+    "culture": 144,
+    "place": 141,
+    "building": 215,
+    "work": 786,
+    "publication": 417,
     "archive": 27,
-    "term": 298,
-    "concept": 662,
-    "event": 283,
+    "term": 304,
+    "concept": 670,
+    "event": 285,
     "procedure": 239
   },
-  "total": 5674,
+  "total": 5738,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -369,6 +369,15 @@
       "name_en": "bauhaus-building-dessau",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/beard-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "比尔德住宅（Beard House）",
+      "name_en": "Beard House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/bloemenwerf.md",
@@ -1064,6 +1073,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/jardinette-apartments.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "雅尔迪内特公寓（Jardinette Apartments）",
+      "name_en": "Jardinette Apartments",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/johnson-wax-research-tower.md",
       "type": "building",
       "sub_type": "industrial",
@@ -1078,6 +1096,15 @@
       "sub_type": "civic",
       "title": "卡尔·马克思大院（karl-marx-hof）",
       "name_en": "karl-marx-hof",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/kaufmann-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "考夫曼住宅（Kaufmann House）",
+      "name_en": "Kaufmann House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1170,6 +1197,15 @@
       "name_en": "Lock No. 8 Control Tower",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/lovell-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "洛弗尔住宅（Lovell House）",
+      "name_en": "Lovell House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/maison-du-peuple.md",
@@ -1312,6 +1348,15 @@
       "sub_type": "other",
       "title": "纳斯卡线条（Nazca Lines）",
       "name_en": "Nazca Lines",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/nesbitt-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "内斯比特住宅（Nesbitt House）",
+      "name_en": "Nesbitt House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1631,6 +1676,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/san-giorgio-maggiore.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "圣乔治·马焦雷教堂（San Giorgio Maggiore）",
+      "name_en": "San Giorgio Maggiore",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/savoye-house.md",
       "type": "building",
       "sub_type": "domestic",
@@ -1784,6 +1838,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/strathmore-apartments.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "斯特拉斯莫尔公寓（Strathmore Apartments）",
+      "name_en": "Strathmore Apartments",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/suleymaniye-mosque.md",
       "type": "building",
       "sub_type": "religious",
@@ -1865,6 +1928,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/teatro-farnese.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "法尔内塞剧院（Teatro Farnese）",
+      "name_en": "Teatro Farnese",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/templo-mayor-tenochtitlan.md",
       "type": "building",
       "sub_type": "religious",
@@ -1915,6 +1987,15 @@
       "sub_type": "other",
       "title": "灯塔（tower-of-light）",
       "name_en": "tower-of-light",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/tremaine-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "特里梅因住宅（Tremaine House）",
+      "name_en": "Tremaine House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1996,6 +2077,24 @@
       "sub_type": "commercial",
       "title": "V. C. 莫里斯商店（V. C. Morris Store）",
       "name_en": "V. C. Morris Store",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/vdl-research-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "范德利乌研究住宅（VDL Research House）",
+      "name_en": "VDL Research House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/venice-hospital.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "威尼斯医院（Venice Hospital）",
+      "name_en": "Venice Hospital",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2990,6 +3089,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/city-east.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "城市东区（City East）",
+      "name_en": "City East",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/civilization.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3481,6 +3589,15 @@
       "sub_type": "concept",
       "title": "手工浪漫主义（craft-romanticism）",
       "name_en": "craft-romanticism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/crea-exe-divide.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "创作与执行之分（créa / exé，Créa / Exé Divide）",
+      "name_en": "Créa / Exé Divide",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4057,6 +4174,15 @@
       "sub_type": "concept",
       "title": "东亚意识（East Asian Consciousness）",
       "name_en": "East Asian Consciousness",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/east-london-green-grid.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "东伦敦绿网（East London Green Grid）",
+      "name_en": "East London Green Grid",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5078,6 +5204,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/incremental-urbanism.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "增量城市主义（incremental urbanism）",
+      "name_en": "incremental urbanism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/indian-lettering-and-type-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5897,6 +6032,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/myth-of-venice.md",
+      "type": "concept",
+      "sub_type": "ideology",
+      "title": "威尼斯神话（Myth of Venice）",
+      "name_en": "Myth of Venice",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/national-identity-in-design.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6122,6 +6266,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/olivetti-corporate-identity.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "奥利维蒂企业形象（Olivetti corporate identity）",
+      "name_en": "Olivetti corporate identity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/operations-research.md",
       "type": "concept",
       "sub_type": "theory",
@@ -6145,6 +6298,15 @@
       "sub_type": "principle",
       "title": "有机建筑（Organic Architecture）",
       "name_en": "Organic Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/organic-classical-modern-paradigms.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "有机、古典、现代三大范式（Organic, Classical and Modern paradigms）",
+      "name_en": "Organic, Classical and Modern paradigms",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7099,6 +7261,15 @@
       "sub_type": "theory",
       "title": "空间构成课的独立地位（The Independent Status of the Space-Composition Course）",
       "name_en": "The Independent Status of the Space-Composition Course",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/space-syntax.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "空间句法（Space syntax）",
+      "name_en": "Space syntax",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8386,6 +8557,15 @@
       "sub_type": "style",
       "title": "不莱梅的巴洛克（bremen-baroque）",
       "name_en": "bremen-baroque",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/california-modern.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "加州现代（California Modern）",
+      "name_en": "California Modern",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10496,6 +10676,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/idca-aspen-1983.md",
+      "type": "event",
+      "sub_type": "conference",
+      "title": "1983年阿斯彭国际设计会议（International Design Conference in Aspen 1983）",
+      "name_en": "International Design Conference in Aspen 1983",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/indian-industrial-commission-1916.md",
       "type": "event",
       "sub_type": "founding",
@@ -10780,6 +10969,15 @@
       "sub_type": "social_movement",
       "title": "五四运动（may-fourth-movement）",
       "name_en": "may-fourth-movement",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/mayor-100-public-spaces-programme.md",
+      "type": "event",
+      "sub_type": "other",
+      "title": "市长百个公共空间计划（Mayor’s 100 Public Spaces programme）（Mayor's 100 Public Spaces programme）",
+      "name_en": "Mayor's 100 Public Spaces programme",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12431,6 +12629,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/architecture-and-urbanism-unit.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "建筑与城市主义小组（Architecture and Urbanism Unit）",
+      "name_en": "Architecture and Urbanism Unit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/architecture-faculty-vkhutemas.md",
       "type": "institution",
       "sub_type": "school",
@@ -14002,6 +14209,15 @@
       "sub_type": "company",
       "title": "设计中心（design-centre）",
       "name_en": "design-centre",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/design-for-london.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "为伦敦设计（Design for London）",
+      "name_en": "Design for London",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -17579,6 +17795,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/olivetti-advertising-office.md",
+      "type": "institution",
+      "sub_type": "design_team",
+      "title": "奥利维蒂广告办公室（Olivetti Advertising Office）",
+      "name_en": "Olivetti Advertising Office",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/olivetti.md",
       "type": "institution",
       "sub_type": "company",
@@ -19505,6 +19730,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/unidesign.md",
+      "type": "institution",
+      "sub_type": "studio",
+      "title": "Unidesign 工作室",
+      "name_en": "Unidesign",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/union-cartelistas-chile.md",
       "type": "institution",
       "sub_type": "association",
@@ -20720,6 +20954,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/andrea-palladio.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "安德烈亚·帕拉第奥（Andrea Palladio）",
+      "name_en": "Andrea Palladio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/andrei-burov.md",
       "type": "person",
       "sub_type": "architect",
@@ -20797,6 +21040,15 @@
       "sub_type": "scholar",
       "title": "安娜·C. 查韦（Anna C. Chave）",
       "name_en": "Anna C. Chave",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/anna-monika-jost.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "安娜·莫妮卡·约斯特（Anna Monika Jost）",
+      "name_en": "Anna Monika Jost",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21395,6 +21647,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/bernardo-buontalenti.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "贝尔纳多·布翁塔伦蒂（Bernardo Buontalenti）",
+      "name_en": "Bernardo Buontalenti",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/bhai-ram-singh.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -21409,6 +21670,15 @@
       "sub_type": "craftsman",
       "title": "毕昇（bi-sheng）",
       "name_en": "bi-sheng",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/bill-hillier.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "比尔·希列尔（Bill Hillier）",
+      "name_en": "Bill Hillier",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22709,6 +22979,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/egidio-bonfante.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "埃吉迪奥·邦凡特（Egidio Bonfante）",
+      "name_en": "Egidio Bonfante",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/egmont-arens.md",
       "type": "person",
       "sub_type": "designer",
@@ -23528,6 +23807,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/franco-bassi.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "弗兰科·巴西（Franco Bassi）",
+      "name_en": "Franco Bassi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/frank-gilbreth.md",
       "type": "person",
       "sub_type": "engineer",
@@ -24199,6 +24487,15 @@
       "sub_type": "theorist",
       "title": "乔尔乔·瓦萨里（giorgio-vasari）",
       "name_en": "giorgio-vasari",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/giovanni-battista-aleotti.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "乔瓦尼·巴蒂斯塔·阿莱奥蒂（Giovanni Battista Aleotti）",
+      "name_en": "Giovanni Battista Aleotti",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25544,6 +25841,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/italo-calvino.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "伊塔洛·卡尔维诺（Italo Calvino）",
+      "name_en": "Italo Calvino",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ito-junzo.md",
       "type": "person",
       "sub_type": "designer",
@@ -25729,6 +26035,15 @@
       "sub_type": "patron",
       "title": "雅各布·莫泽（Jacob Moser）",
       "name_en": "Jacob Moser",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/jacopo-sansovino.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "雅各布·桑索维诺（Jacopo Sansovino）",
+      "name_en": "Jacopo Sansovino",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27128,6 +27443,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/ken-livingstone.md",
+      "type": "person",
+      "sub_type": "political_leader",
+      "title": "肯·利文斯通（Ken Livingstone）",
+      "name_en": "Ken Livingstone",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/ken-price.md",
       "type": "person",
       "sub_type": "artist",
@@ -28316,6 +28640,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/mark-brearley.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "马克·布里尔利（Mark Brearley）",
+      "name_en": "Mark Brearley",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/marli-ehrman.md",
       "type": "person",
       "sub_type": "designer",
@@ -29050,6 +29383,15 @@
       "sub_type": "craftsman",
       "title": "尼古拉斯·斯通（Nicholas Stone）",
       "name_en": "Nicholas Stone",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/nicola-sabbattini.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "尼科拉·萨巴蒂尼（Nicola Sabbattini）",
+      "name_en": "Nicola Sabbattini",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29900,6 +30242,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/peter-bishop.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "彼得·毕晓普（Peter Bishop）",
+      "name_en": "Peter Bishop",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/peter-bruckmann.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -30494,6 +30845,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/renzo-zorzi.md",
+      "type": "person",
+      "sub_type": "engineer",
+      "title": "伦佐·佐尔齐（Renzo Zorzi）",
+      "name_en": "Renzo Zorzi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/reza-shah-pahlavi.md",
       "type": "person",
       "sub_type": "official",
@@ -30625,6 +30985,15 @@
       "sub_type": "architect",
       "title": "理查德·瑞莫施密特（richard-riemerschmid）",
       "name_en": "richard-riemerschmid",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/richard-rogers.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "理查德·罗杰斯（Richard Rogers）",
+      "name_en": "Richard Rogers",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30890,6 +31259,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/rudolph-schindler.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "鲁道夫·辛德勒（Rudolph Schindler）",
+      "name_en": "Rudolph Schindler",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/rudy-deutsch.md",
       "type": "person",
       "sub_type": "designer",
@@ -31079,6 +31457,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/sebastiano-serlio.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "塞巴斯蒂亚诺·塞利奥（Sebastiano Serlio）",
+      "name_en": "Sebastiano Serlio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sedad-eldem.md",
       "type": "person",
       "sub_type": "architect",
@@ -31104,6 +31491,15 @@
       "name_en": "sen-no-rikyu",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/serge-libiszewski.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "塞尔日·利比谢夫斯基（Serge Libiszewski）",
+      "name_en": "Serge Libiszewski",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/sergei-chekhonin.md",
@@ -31979,6 +32375,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/thomas-s-hines.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "托马斯·S·海因斯（Thomas S. Hines）",
+      "name_en": "Thomas S. Hines",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/thoreau-macdonald.md",
       "type": "person",
       "sub_type": "designer",
@@ -32542,6 +32947,15 @@
       "sub_type": "entrepreneur",
       "title": "沃利·拜厄姆（wally-byam）",
       "name_en": "wally-byam",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/walter-ballmer.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "瓦尔特·巴尔默（Walter Ballmer）",
+      "name_en": "Walter Ballmer",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34238,6 +34652,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/piazza-san-marco.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "圣马可广场（Piazza San Marco）",
+      "name_en": "Piazza San Marco",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/pisa.md",
       "type": "place",
       "sub_type": "city",
@@ -34261,6 +34684,15 @@
       "sub_type": "city",
       "title": "布拉格（prague）",
       "name_en": "prague",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/pratolino.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "普拉托利诺庄园（Pratolino）",
+      "name_en": "Pratolino",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38306,6 +38738,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/communication-et-langages.md",
+      "type": "publication",
+      "sub_type": "journal",
+      "title": "《Communication et Langages》",
+      "name_en": "Communication et Langages",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/complete-commercial-artist.md",
       "type": "publication",
       "sub_type": "series",
@@ -39152,6 +39593,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/invisible-cities.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "看不见的城市（Invisible Cities）",
+      "name_en": "Invisible Cities",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/iran-e-emruz.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -39571,6 +40021,24 @@
       "sub_type": "periodical",
       "title": "《生活》杂志（Life）",
       "name_en": "Life",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/london-housing-design-guide.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "伦敦住房设计指南（London Housing Design Guide）",
+      "name_en": "London Housing Design Guide",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/london-streetscape-design-manual.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "伦敦街道景观设计手册（London Streetscape Design Manual）",
+      "name_en": "London Streetscape Design Manual",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40023,6 +40491,15 @@
       "name_en": "On a Precise Criterion...",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/on-automata-making.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《自动机制作》（On Automata-Making）",
+      "name_en": "On Automata-Making",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/onchi-zuroku.md",
@@ -40572,6 +41049,15 @@
       "name_en": "Style and Epoch",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/survival-through-design.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "通过设计而生存（Survival Through Design）",
+      "name_en": "Survival Through Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/svijet.md",
@@ -41672,6 +42158,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/campo.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "坎波（Campo）",
+      "name_en": "Campo",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/capitalis-rustica.md",
       "type": "term",
       "sub_type": "script",
@@ -42046,6 +42541,15 @@
       "sub_type": "classification",
       "title": "建筑五柱式（Five Orders of Architecture）",
       "name_en": "Five Orders of Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/flat-wing.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "侧翼布景（flat wing）",
+      "name_en": "flat wing",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43148,6 +43652,15 @@
       "confidence": "high"
     },
     {
+      "path": "term/periaktoi.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "佩里阿克托伊（periaktoi）",
+      "name_en": "periaktoi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/phoenician-alphabet.md",
       "type": "term",
       "sub_type": "script",
@@ -43234,6 +43747,15 @@
       "sub_type": "classification",
       "title": "版式（Hanshiki）",
       "name_en": "Hanshiki",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/prodigious-decade.md",
+      "type": "term",
+      "sub_type": "period",
+      "title": "“多产的十年”（The Prodigious Decades）",
+      "name_en": "The Prodigious Decades",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43742,6 +44264,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/the-bs.md",
+      "type": "term",
+      "sub_type": "other",
+      "title": "奥利维蒂“Bs”艺术指导群体（The Bs (Olivetti art directors)）",
+      "name_en": "The Bs (Olivetti art directors)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/the-lesser-arts.md",
       "type": "term",
       "sub_type": "object_type",
@@ -43945,6 +44476,15 @@
       "sub_type": "object_type",
       "title": "白瓷（white porcelain）",
       "name_en": "white porcelain",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/wysiwyg.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "所见即所得（WYSIWYG）",
+      "name_en": "WYSIWYG",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -46397,6 +46937,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/fountain-of-the-owl.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "猫头鹰喷泉（Fountain of the Owl）",
+      "name_en": "Fountain of the Owl",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/four-immortals-pingtouan-table.md",
       "type": "work",
       "sub_type": "furniture",
@@ -46924,6 +47473,15 @@
       "sub_type": "calligraphy",
       "title": "《廉颇蔺相如列传》书法卷（huang-tingjian-lianpo-scroll）",
       "name_en": "huang-tingjian-lianpo-scroll",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/hydraulis.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "水压管风琴（hydraulis）",
+      "name_en": "hydraulis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -48103,6 +48661,15 @@
       "sub_type": "exhibition_design",
       "title": "帝国博览会民艺馆（mingei-pavilion）",
       "name_en": "mingei-pavilion",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/minitel.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "Minitel（法国可视图文网络）",
+      "name_en": "Minitel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -50731,6 +51298,15 @@
       "sub_type": "machine",
       "title": "直轮水磨（water mill）",
       "name_en": "water mill",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/water-organ.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "水力管风琴（water organ）",
+      "name_en": "water organ",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

@@ -24855,5 +24855,509 @@
     "predicate": "created_by",
     "target": "units/person/russel-wright",
     "evidence": "图录三处均记“Designed by Russel Wright”"
+  },
+  {
+    "rel_id": "rel-vkh-3be51290a5",
+    "source": "units/institution/design-for-london",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "机构设于伦敦，向市长与GLA体系汇报"
+  },
+  {
+    "rel_id": "rel-vkh-ffbf6e29ac",
+    "source": "units/institution/design-for-london",
+    "predicate": "influenced_by",
+    "target": "units/person/ken-livingstone",
+    "evidence": "Livingstone 提议合并三支设计团队并支持设立DfL"
+  },
+  {
+    "rel_id": "rel-vkh-2bff1a0068",
+    "source": "units/institution/design-for-london",
+    "predicate": "led_by",
+    "target": "units/person/peter-bishop",
+    "evidence": "Peter Bishop 2006—2011年任DfL主任"
+  },
+  {
+    "rel_id": "rel-vkh-9cb4cd06c5",
+    "source": "units/institution/architecture-and-urbanism-unit",
+    "predicate": "founded_by",
+    "target": "units/person/ken-livingstone",
+    "evidence": "Livingstone 作为市长推动设立并给予政治支持"
+  },
+  {
+    "rel_id": "rel-vkh-6f5ad00e3c",
+    "source": "units/institution/architecture-and-urbanism-unit",
+    "predicate": "founded_by",
+    "target": "units/person/richard-rogers",
+    "evidence": "Rogers 受命调查并组建该小组"
+  },
+  {
+    "rel_id": "rel-vkh-249b16530a",
+    "source": "units/institution/architecture-and-urbanism-unit",
+    "predicate": "led_by",
+    "target": "units/person/mark-brearley",
+    "evidence": "Brearley 任首任负责人"
+  },
+  {
+    "rel_id": "rel-vkh-8914b23f09",
+    "source": "units/institution/architecture-and-urbanism-unit",
+    "predicate": "predecessor_of",
+    "target": "units/institution/design-for-london",
+    "evidence": "2006年A+UU与LDA、TfL设计团队合并为DfL"
+  },
+  {
+    "rel_id": "rel-vkh-20039791a2",
+    "source": "units/institution/architecture-and-urbanism-unit",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "设于大伦敦政府内"
+  },
+  {
+    "rel_id": "rel-vkh-6eacd994e4",
+    "source": "units/person/richard-rogers",
+    "predicate": "member_of",
+    "target": "units/institution/design-for-london",
+    "evidence": "DfL董事会成员并每周投入一天指导团队"
+  },
+  {
+    "rel_id": "rel-vkh-931a1925c3",
+    "source": "units/person/ken-livingstone",
+    "predicate": "founder_of",
+    "target": "units/institution/design-for-london",
+    "evidence": "同意并推动三支设计团队合并为DfL"
+  },
+  {
+    "rel_id": "rel-vkh-ab3fb5846c",
+    "source": "units/person/peter-bishop",
+    "predicate": "member_of",
+    "target": "units/institution/design-for-london",
+    "evidence": "2006—2011年任DfL主任"
+  },
+  {
+    "rel_id": "rel-vkh-e39999b727",
+    "source": "units/person/mark-brearley",
+    "predicate": "member_of",
+    "target": "units/institution/design-for-london",
+    "evidence": "2008—2013年任DfL设计主管"
+  },
+  {
+    "rel_id": "rel-vkh-3d0871e2c4",
+    "source": "units/concept/incremental-urbanism",
+    "predicate": "proposed_by",
+    "target": "units/institution/architecture-and-urbanism-unit",
+    "evidence": "由A+UU发展、DfL延续并系统化的方法"
+  },
+  {
+    "rel_id": "rel-vkh-3fbe24cba8",
+    "source": "units/concept/city-east",
+    "predicate": "proposed_by",
+    "target": "units/institution/architecture-and-urbanism-unit",
+    "evidence": "由A+UU在2000年代初提出并用于与各区协商"
+  },
+  {
+    "rel_id": "rel-vkh-41ec615240",
+    "source": "units/concept/east-london-green-grid",
+    "predicate": "proposed_by",
+    "target": "units/institution/architecture-and-urbanism-unit",
+    "evidence": "由A+UU的Jamie Dean等发展，DfL延续"
+  },
+  {
+    "rel_id": "rel-vkh-efe065dc69",
+    "source": "units/publication/london-housing-design-guide",
+    "predicate": "created_by",
+    "target": "units/institution/design-for-london",
+    "evidence": "由DfL住房团队主导编制"
+  },
+  {
+    "rel_id": "rel-vkh-d4d1c6478c",
+    "source": "units/publication/london-housing-design-guide",
+    "predicate": "published_by",
+    "target": "units/institution/design-for-london",
+    "evidence": "2010年临时版由DfL以伦敦发展局名义出版"
+  },
+  {
+    "rel_id": "rel-vkh-d9a8771521",
+    "source": "units/publication/london-housing-design-guide",
+    "predicate": "has_subject",
+    "target": "units/place/london",
+    "evidence": "适用于伦敦全市新建住房"
+  },
+  {
+    "rel_id": "rel-vkh-4ca97b38eb",
+    "source": "units/publication/london-streetscape-design-manual",
+    "predicate": "created_by",
+    "target": "units/institution/architecture-and-urbanism-unit",
+    "evidence": "A+UU与TfL合作编制"
+  },
+  {
+    "rel_id": "rel-vkh-7a2c1df234",
+    "source": "units/publication/london-streetscape-design-manual",
+    "predicate": "has_subject",
+    "target": "units/place/london",
+    "evidence": "针对伦敦街道与公共空间"
+  },
+  {
+    "rel_id": "rel-vkh-787080d04a",
+    "source": "units/event/mayor-100-public-spaces-programme",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "项目分布于伦敦各自治市"
+  },
+  {
+    "rel_id": "rel-vkh-0b56089f80",
+    "source": "units/building/venice-hospital",
+    "predicate": "created_by",
+    "target": "units/person/le-corbusier",
+    "evidence": "威尼斯医院由勒·柯布西耶设计"
+  },
+  {
+    "rel_id": "rel-vkh-734e17aeec",
+    "source": "units/building/venice-hospital",
+    "predicate": "located_at",
+    "target": "units/place/venice",
+    "evidence": "医院选址于威尼斯圣乔贝"
+  },
+  {
+    "rel_id": "rel-vkh-66bb03f4f7",
+    "source": "units/building/venice-hospital",
+    "predicate": "instantiates",
+    "target": "units/concept/organic-classical-modern-paradigms",
+    "evidence": "书中以该方案代表现代范式"
+  },
+  {
+    "rel_id": "rel-vkh-689b3772b7",
+    "source": "units/publication/invisible-cities",
+    "predicate": "authored_by",
+    "target": "units/person/italo-calvino",
+    "evidence": "《看不见的城市》为卡尔维诺1972年小说"
+  },
+  {
+    "rel_id": "rel-vkh-dd019dd4bc",
+    "source": "units/publication/invisible-cities",
+    "predicate": "has_subject",
+    "target": "units/place/venice",
+    "evidence": "全书以威尼斯为隐含原型"
+  },
+  {
+    "rel_id": "rel-vkh-0bff251369",
+    "source": "units/place/piazza-san-marco",
+    "predicate": "located_at",
+    "target": "units/place/venice",
+    "evidence": "圣马可广场位于威尼斯"
+  },
+  {
+    "rel_id": "rel-vkh-8635b895e4",
+    "source": "units/person/andrea-palladio",
+    "predicate": "influenced",
+    "target": "units/person/le-corbusier",
+    "evidence": "勒·柯布西耶以帕拉第奥为尺度衡量自己的威尼斯医院"
+  },
+  {
+    "rel_id": "rel-vkh-0c05ecd684",
+    "source": "units/building/san-giorgio-maggiore",
+    "predicate": "created_by",
+    "target": "units/person/andrea-palladio",
+    "evidence": "由帕拉第奥设计"
+  },
+  {
+    "rel_id": "rel-vkh-41758d2680",
+    "source": "units/building/san-giorgio-maggiore",
+    "predicate": "located_at",
+    "target": "units/place/venice",
+    "evidence": "位于威尼斯圣乔治岛"
+  },
+  {
+    "rel_id": "rel-vkh-0855f7eafd",
+    "source": "units/person/jacopo-sansovino",
+    "predicate": "influenced_by",
+    "target": "units/concept/myth-of-venice",
+    "evidence": "其广场改造服务于威尼斯共和国神话的塑造"
+  },
+  {
+    "rel_id": "rel-vkh-a98dc89f70",
+    "source": "units/concept/organic-classical-modern-paradigms",
+    "predicate": "exemplified_by",
+    "target": "units/building/san-giorgio-maggiore",
+    "evidence": "圣乔治·马焦雷教堂代表古典范式"
+  },
+  {
+    "rel_id": "rel-vkh-b16c8b7f3a",
+    "source": "units/concept/space-syntax",
+    "predicate": "proposed_by",
+    "target": "units/person/bill-hillier",
+    "evidence": "空间句法主要由比尔·希列尔等人提出"
+  },
+  {
+    "rel_id": "rel-vkh-5f8d754cdb",
+    "source": "units/person/giovanni-battista-aleotti",
+    "predicate": "influenced_by",
+    "target": "units/person/hero-of-alexandria",
+    "evidence": "来源称阿莱奥蒂研读并翻译了希罗的《气体力学》，其舞台机械被认为大量采用希罗式技术"
+  },
+  {
+    "rel_id": "rel-vkh-16edd2ce9d",
+    "source": "units/person/bernardo-buontalenti",
+    "predicate": "student_of",
+    "target": "units/person/giorgio-vasari",
+    "evidence": "来源称布翁塔伦蒂随瓦萨里学习绘画与建筑，瓦萨里在《名人传》中记其早年"
+  },
+  {
+    "rel_id": "rel-vkh-cea8c3867f",
+    "source": "units/building/teatro-farnese",
+    "predicate": "created_by",
+    "target": "units/person/giovanni-battista-aleotti",
+    "evidence": "来源称阿莱奥蒂设计该剧院并为其设计舞台机械"
+  },
+  {
+    "rel_id": "rel-vkh-5d8adca2d5",
+    "source": "units/term/flat-wing",
+    "predicate": "exemplified_by",
+    "target": "units/building/teatro-farnese",
+    "evidence": "来源称法尔内塞剧院舞台两侧各有四组侧翼布景"
+  },
+  {
+    "rel_id": "rel-vkh-aba04edfa5",
+    "source": "units/publication/on-automata-making",
+    "predicate": "authored_by",
+    "target": "units/person/hero-of-alexandria",
+    "evidence": "来源明确将《自动机制作》归为希罗的著作"
+  },
+  {
+    "rel_id": "rel-vkh-b5b087eeda",
+    "source": "units/work/water-organ",
+    "predicate": "influenced_by",
+    "target": "units/person/hero-of-alexandria",
+    "evidence": "来源称文艺复兴水风琴的设计者从希罗与维特鲁威对 hydraulis 的记述中学习"
+  },
+  {
+    "rel_id": "rel-vkh-f602659ce9",
+    "source": "units/work/hydraulis",
+    "predicate": "predecessor_of",
+    "target": "units/work/water-organ",
+    "evidence": "来源称文艺复兴水风琴是 hydraulis 的远代后裔"
+  },
+  {
+    "rel_id": "rel-vkh-ff405a1708",
+    "source": "units/work/fountain-of-the-owl",
+    "predicate": "influenced_by",
+    "target": "units/person/hero-of-alexandria",
+    "evidence": "来源称该喷泉是对希罗《气体力学》第 15 定理的精确复原"
+  },
+  {
+    "rel_id": "rel-vkh-3d6a7b0e4e",
+    "source": "units/building/lovell-house",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "图录记为 Neutra 设计并监造"
+  },
+  {
+    "rel_id": "rel-vkh-3fdf309a20",
+    "source": "units/building/lovell-house",
+    "predicate": "instantiates",
+    "target": "units/culture/international-style",
+    "evidence": "图录称为国际风格在美国成熟的首例"
+  },
+  {
+    "rel_id": "rel-vkh-6393767180",
+    "source": "units/building/jardinette-apartments",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "AGIC 合伙期间主要由 Neutra 设计"
+  },
+  {
+    "rel_id": "rel-vkh-cada6b26eb",
+    "source": "units/building/jardinette-apartments",
+    "predicate": "instantiates",
+    "target": "units/culture/international-style",
+    "evidence": "图录称为美国最早“纯粹”的国际风格实例之一"
+  },
+  {
+    "rel_id": "rel-vkh-e559f29c1e",
+    "source": "units/building/vdl-research-house",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "Neutra 自宅兼工作室，1960年代与 Dion Neutra 重建"
+  },
+  {
+    "rel_id": "rel-vkh-36846b17c4",
+    "source": "units/building/beard-house",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "Neutra 设计的全金属实验住宅"
+  },
+  {
+    "rel_id": "rel-vkh-88e7875031",
+    "source": "units/building/strathmore-apartments",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "Neutra 设计的多户住宅"
+  },
+  {
+    "rel_id": "rel-vkh-33f924af86",
+    "source": "units/building/nesbitt-house",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "Neutra 1942年设计的红木住宅"
+  },
+  {
+    "rel_id": "rel-vkh-6856db0e61",
+    "source": "units/building/nesbitt-house",
+    "predicate": "instantiates",
+    "target": "units/culture/california-modern",
+    "evidence": "图录视为其个人特质与地域语汇的决定性整合"
+  },
+  {
+    "rel_id": "rel-vkh-c0cc097b84",
+    "source": "units/building/kaufmann-house",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "Neutra 设计的棕榈泉住宅"
+  },
+  {
+    "rel_id": "rel-vkh-969c5af10d",
+    "source": "units/building/kaufmann-house",
+    "predicate": "commissioned_by",
+    "target": "units/person/edgar-kaufmann-jr",
+    "evidence": "业主为匹兹堡商人 Edgar Kaufmann"
+  },
+  {
+    "rel_id": "rel-vkh-843fa6c0e3",
+    "source": "units/building/tremaine-house",
+    "predicate": "created_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "Neutra 1948–49年设计的住宅"
+  },
+  {
+    "rel_id": "rel-vkh-0a939cd2c8",
+    "source": "units/culture/california-modern",
+    "predicate": "successor_of",
+    "target": "units/culture/international-style",
+    "evidence": "图录以“从国际风格到加州现代”描述其演变"
+  },
+  {
+    "rel_id": "rel-vkh-403fb864c2",
+    "source": "units/culture/california-modern",
+    "predicate": "exemplified_by",
+    "target": "units/building/kaufmann-house",
+    "evidence": "1940年代结构语汇转向的代表作"
+  },
+  {
+    "rel_id": "rel-vkh-c351a39a48",
+    "source": "units/culture/california-modern",
+    "predicate": "exemplified_by",
+    "target": "units/building/tremaine-house",
+    "evidence": "图录称为三十至五十年代之间的主要过渡建筑"
+  },
+  {
+    "rel_id": "rel-vkh-683ff06044",
+    "source": "units/publication/survival-through-design",
+    "predicate": "authored_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "Neutra 的哲学论集"
+  },
+  {
+    "rel_id": "rel-vkh-8e229b4cb6",
+    "source": "units/person/rudolph-schindler",
+    "predicate": "influenced_by",
+    "target": "units/person/richard-neutra",
+    "evidence": "其1933年 Oliver house 被图录视为对 Neutra 洛弗尔住宅构图的再述"
+  },
+  {
+    "rel_id": "rel-vkh-bf26cc7335",
+    "source": "units/person/walter-ballmer",
+    "predicate": "member_of",
+    "target": "units/institution/olivetti",
+    "evidence": "1956年起任艺术总监约十五年"
+  },
+  {
+    "rel_id": "rel-vkh-52b4bc7236",
+    "source": "units/person/walter-ballmer",
+    "predicate": "member_of",
+    "target": "units/institution/studio-boggeri",
+    "evidence": "1947–1955年在米兰博格瑞工作室工作"
+  },
+  {
+    "rel_id": "rel-vkh-19e5a4d805",
+    "source": "units/person/walter-ballmer",
+    "predicate": "founder_of",
+    "target": "units/institution/unidesign",
+    "evidence": "1971年在米兰创办"
+  },
+  {
+    "rel_id": "rel-vkh-59e79caceb",
+    "source": "units/institution/olivetti-advertising-office",
+    "predicate": "part_of",
+    "target": "units/institution/olivetti",
+    "evidence": "奥利维蒂公司的内部广告部门"
+  },
+  {
+    "rel_id": "rel-vkh-a024da8990",
+    "source": "units/institution/olivetti-advertising-office",
+    "predicate": "instantiates",
+    "target": "units/concept/olivetti-corporate-identity",
+    "evidence": "广告办公室是企业形象战略的起点与核心机构"
+  },
+  {
+    "rel_id": "rel-vkh-13ee8ec161",
+    "source": "units/institution/olivetti-advertising-office",
+    "predicate": "has_member",
+    "target": "units/person/walter-ballmer",
+    "evidence": "艺术指导，主管打字机、复印机与办公家具广告"
+  },
+  {
+    "rel_id": "rel-vkh-a6e50ce748",
+    "source": "units/institution/olivetti-advertising-office",
+    "predicate": "has_member",
+    "target": "units/person/egidio-bonfante",
+    "evidence": "艺术指导，主管交易会、公司展览与销售点"
+  },
+  {
+    "rel_id": "rel-vkh-c9ffb4e8ab",
+    "source": "units/institution/olivetti-advertising-office",
+    "predicate": "has_member",
+    "target": "units/person/franco-bassi",
+    "evidence": "艺术指导，主管财务报表平面设计"
+  },
+  {
+    "rel_id": "rel-vkh-469d78963b",
+    "source": "units/institution/olivetti-advertising-office",
+    "predicate": "has_member",
+    "target": "units/person/anna-monika-jost",
+    "evidence": "助手，1966年设计香港“Olivetti Innovates”展览海报"
+  },
+  {
+    "rel_id": "rel-vkh-9cf46fc743",
+    "source": "units/institution/olivetti-advertising-office",
+    "predicate": "has_member",
+    "target": "units/person/giovanni-pintori",
+    "evidence": "首位团队负责人，主导销售手册与全球报刊广告；1968年离开"
+  },
+  {
+    "rel_id": "rel-vkh-4d6cec822e",
+    "source": "units/person/renzo-zorzi",
+    "predicate": "member_of",
+    "target": "units/institution/olivetti",
+    "evidence": "文化关系、工业设计与广告部门负责人"
+  },
+  {
+    "rel_id": "rel-vkh-b44f8a83b0",
+    "source": "units/person/egidio-bonfante",
+    "predicate": "member_of",
+    "target": "units/institution/olivetti",
+    "evidence": "广告办公室艺术指导"
+  },
+  {
+    "rel_id": "rel-vkh-4cf7d58bd6",
+    "source": "units/person/franco-bassi",
+    "predicate": "member_of",
+    "target": "units/institution/olivetti",
+    "evidence": "广告办公室艺术指导"
+  },
+  {
+    "rel_id": "rel-vkh-b208a70e4b",
+    "source": "units/concept/olivetti-corporate-identity",
+    "predicate": "exemplified_by",
+    "target": "units/institution/olivetti",
+    "evidence": "本书以奥利维蒂的广告、展厅与展览实践说明其企业形象战略"
   }
 ]

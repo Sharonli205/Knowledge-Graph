@@ -1,0 +1,8 @@
+# 证据：periaktoi
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-periaktoi-001 | units/term/periaktoi | 形制 | renaissance-fun-machines-behind-the-scenes | L568 | The periaktos was a triangular prism standing on end that could be turned on a vertical post (Figure 1.14). It had three painted cloths, one on each face, which could be rotated towards the audience as required. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-periaktoi-002 | units/term/periaktoi | 古典用法 | renaissance-fun-machines-behind-the-scenes | L575 | There were, Pollux says, two periaktoi, one at either end of the stage: turning one signalled a move to a nearby place in the same city, while changing both indicated a complete change of locality. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-periaktoi-003 | units/term/periaktoi | 萨巴蒂尼改造 | renaissance-fun-machines-behind-the-scenes | L607 | Sabbattini’s periaktoi are triangular in plan, like their ancient prototypes. But his triangles are isosceles: they have two long sides and one short side. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
+| evd-periaktoi-004 | units/term/periaktoi | 富尔滕巴赫改造 | renaissance-fun-machines-behind-the-scenes | L628 | Notice that there are now spaces between the prisms – unlike in Egnazio Danti’s scheme – through which actors can enter, and machines such as triumphal cars or monsters can be wheeled on stage. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |

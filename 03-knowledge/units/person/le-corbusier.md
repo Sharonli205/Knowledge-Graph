@@ -51,6 +51,7 @@ location: ""
 - `created_by`（入）：[消费合作社中央联盟大楼（Tsentrosoyuz Building）](../building/tsentrosoyuz-building.md)。来源称柯布西耶与科利合作设计该楼
 - `created_by`（入）：[马赛公寓](../building/unite-d-habitation-marseille.md)。来源称马赛公寓为柯布西耶设计
 - `created_by`（入）：[萨伏依别墅（Villa Savoye）](../building/savoye-house.md)。Le Corbusier设计，与Pierre Jeanneret合作
+- `created_by`（入）：[威尼斯医院](../building/venice-hospital.md)。威尼斯医院由勒·柯布西耶设计
 
 **与concept**
 - `proposed_by`（入）：[机器美学](../concept/machine-aesthetic.md)。勒·柯布西耶在《走向新建筑》中坚持机器美学的论战
@@ -70,6 +71,7 @@ location: ""
 - `influenced`（入）：[奥古斯特·绍瓦西](../person/auguste-choisy.md)。其《建筑史》与图解被勒·柯布西耶采用，并影响后者的建筑观
 - `influenced_by`（入）：[皮耶特罗·马里亚·巴尔迪](../person/pietro-maria-bardi.md)。文章称其行动亦受勒·柯布西耶思想影响
 - `influenced_by`（入）：[若阿金·滕雷罗（Joaquim Tenreiro）](../person/joaquim-tenreiro.md)。拍卖目录称其异域风格受勒·柯布西耶启发
+- `influenced`（入）：[安德烈亚·帕拉第奥](../person/andrea-palladio.md)。勒·柯布西耶以帕拉第奥为尺度衡量自己的威尼斯医院
 
 **与work**
 - `created_by`（入）：[旋转皮革椅](../work/revolving-leather-chair.md)。与皮埃尔·让纳雷、夏洛特·贝里安合作设计

@@ -48,3 +48,11 @@ location: ""
 
 **与work**
 - `created_by`（入）：[汽转球](../work/aeolipile.md)。汽转球最初由希罗（亚历山大）设计
+- `influenced_by`（入）：[水力管风琴（water organ）](../work/water-organ.md)。来源称文艺复兴水风琴的设计者从希罗与维特鲁威对 hydraulis 的记述中学习
+- `influenced_by`（入）：[猫头鹰喷泉（Fountain of the Owl）](../work/fountain-of-the-owl.md)。来源称该喷泉是对希罗《气体力学》第 15 定理的精确复原
+
+**与person**
+- `influenced_by`（入）：[乔瓦尼·巴蒂斯塔·阿莱奥蒂](../person/giovanni-battista-aleotti.md)。来源称阿莱奥蒂研读并翻译了希罗的《气体力学》，其舞台机械被认为大量采用希罗式技术
+
+**与publication**
+- `authored_by`（入）：[《自动机制作》（On Automata-Making）](../publication/on-automata-making.md)。来源明确将《自动机制作》归为希罗的著作

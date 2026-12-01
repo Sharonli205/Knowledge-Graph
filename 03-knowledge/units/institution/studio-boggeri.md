@@ -47,6 +47,7 @@ location: ""
 
 **与person**
 - `has_member`（出）：[桑迪·沙文斯基（xanti-schawinsky）](../person/xanti-schawinsky.md)。沙文斯基1933年加入博格瑞工作室
+- `member_of`（入）：[瓦尔特·巴尔默](../person/walter-ballmer.md)。1947–1955年在米兰博格瑞工作室工作
 
 **与concept**
 - `influenced_by`（出）：[新版式（new-typography）](../concept/new-typography.md)。工作室采用瑞士新版式的照片、无衬线与限色手法

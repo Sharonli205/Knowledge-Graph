@@ -47,4 +47,18 @@ links: []
 - `student_of`（出）：[阿道夫·卢斯（adolf-loos）](../person/adolf-loos.md)。1920年代曾随Adolf Loos学习
 - `influenced_by`（出）：[奥托·瓦格纳（otto-wagner）](../person/otto-wagner.md)。自小钦佩Otto Wagner的实验建筑
 - `influenced_by`（出）：[弗兰克·劳埃德·赖特（frank-lloyd-wright）](../person/frank-lloyd-wright.md)。1924年在塔里埃森与赖特相处数月
+- `influenced_by`（入）：[鲁道夫·辛德勒](../person/rudolph-schindler.md)。其1933年 Oliver house 被图录视为对 Neutra 洛弗尔住宅构图的再述
+
+**与building**
+- `created_by`（入）：[洛弗尔住宅](../building/lovell-house.md)。图录记为 Neutra 设计并监造
+- `created_by`（入）：[雅尔迪内特公寓](../building/jardinette-apartments.md)。AGIC 合伙期间主要由 Neutra 设计
+- `created_by`（入）：[范德利乌研究住宅](../building/vdl-research-house.md)。Neutra 自宅兼工作室，1960年代与 Dion Neutra 重建
+- `created_by`（入）：[比尔德住宅](../building/beard-house.md)。Neutra 设计的全金属实验住宅
+- `created_by`（入）：[斯特拉斯莫尔公寓](../building/strathmore-apartments.md)。Neutra 设计的多户住宅
+- `created_by`（入）：[内斯比特住宅](../building/nesbitt-house.md)。Neutra 1942年设计的红木住宅
+- `created_by`（入）：[考夫曼住宅](../building/kaufmann-house.md)。Neutra 设计的棕榈泉住宅
+- `created_by`（入）：[特里梅因住宅](../building/tremaine-house.md)。Neutra 1948–49年设计的住宅
+
+**与publication**
+- `authored_by`（入）：[通过设计而生存](../publication/survival-through-design.md)。Neutra 的哲学论集
 

@@ -63,9 +63,17 @@ location: "意大利"
 - `member_of`（入）：[桑迪·沙文斯基](../person/xanti-schawinsky.md)。沙文斯基管理奥利维蒂广告部门
 - `founder_of`（入）：[阿德里亚诺·奥利维蒂](../person/adriano-olivetti.md)。阿德里亚诺主导奥利维蒂的设计转型
 - `founder_of`（入）：[卡米约·奥利维蒂](../person/camillo-olivetti.md)。奥利维蒂1908年创立该公司
+- `member_of`（入）：[瓦尔特·巴尔默](../person/walter-ballmer.md)。1956年起任艺术总监约十五年
+- `member_of`（入）：[伦佐·佐尔齐](../person/renzo-zorzi.md)。文化关系、工业设计与广告部门负责人
+- `member_of`（入）：[埃吉迪奥·邦凡特](../person/egidio-bonfante.md)。广告办公室艺术指导
+- `member_of`（入）：[弗兰科·巴西](../person/franco-bassi.md)。广告办公室艺术指导
 
 **与political_entity**
 - `located_at`（出）：[意大利](../political_entity/italy.md)。奥利维蒂位于意大利伊夫雷亚
 
 **与institution**
 - `influenced_by`（入）：[国际商业机器公司](../institution/ibm.md)。Noyes仿照奥利维蒂的企业设计纲领向IBM提案
+- `part_of`（入）：[奥利维蒂广告办公室](../institution/olivetti-advertising-office.md)。奥利维蒂公司的内部广告部门
+
+**与concept**
+- `exemplified_by`（入）：[奥利维蒂企业形象](../concept/olivetti-corporate-identity.md)。本书以奥利维蒂的广告、展厅与展览实践说明其企业形象战略

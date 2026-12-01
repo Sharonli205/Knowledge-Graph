@@ -330,6 +330,17 @@
 - [巴塞尔艺术馆（Kunsthalle Basel）](../../units/institution/kunsthalle-basel.md) — 证据（Hofmann 海报）
 - [《Armin Hofmann, Posters》海报（1981）（Armin Hofmann, Posters (1981 poster)）](../../units/work/armin-hofmann-posters-poster-1981.md) — 证据（Hofmann 海报）
 
+- [瓦尔特·巴尔默（Walter Ballmer）](../../units/person/walter-ballmer.md) — 证据（Olivetti 平面设计）
+- [Unidesign 工作室](../../units/institution/unidesign.md) — 证据（Olivetti 平面设计）
+- [奥利维蒂广告办公室（Olivetti Advertising Office）](../../units/institution/olivetti-advertising-office.md) — 证据（Olivetti 平面设计）
+- [伦佐·佐尔齐（Renzo Zorzi）](../../units/person/renzo-zorzi.md) — 证据（Olivetti 平面设计）
+- [埃吉迪奥·邦凡特（Egidio Bonfante）](../../units/person/egidio-bonfante.md) — 证据（Olivetti 平面设计）
+- [弗兰科·巴西（Franco Bassi）](../../units/person/franco-bassi.md) — 证据（Olivetti 平面设计）
+- [安娜·莫妮卡·约斯特（Anna Monika Jost）](../../units/person/anna-monika-jost.md) — 证据（Olivetti 平面设计）
+- [塞尔日·利比谢夫斯基（Serge Libiszewski）](../../units/person/serge-libiszewski.md) — 证据（Olivetti 平面设计）
+- [奥利维蒂企业形象（Olivetti corporate identity）](../../units/concept/olivetti-corporate-identity.md) — 证据（Olivetti 平面设计）
+- [奥利维蒂“Bs”艺术指导群体（The Bs (Olivetti art directors)）](../../units/term/the-bs.md) — 证据（Olivetti 平面设计）
+
 ## 边界
 不含纯文学史；不含当代数字出版。
 

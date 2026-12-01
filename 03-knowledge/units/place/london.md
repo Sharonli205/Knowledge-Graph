@@ -74,6 +74,7 @@ location: ""
 - `occurred_at`（入）：[内森·邓恩中国收藏展](../event/nathan-dunn-chinese-collection.md)。1842年起在伦敦圣乔治广场展出
 - `occurred_at`（入）：[“英国制造”展览](../event/britain-can-make-it.md)。1946年在伦敦举办
 - `occurred_at`（入）：[1912年巴勒斯坦展览与义卖会](../event/palestine-exhibition-and-bazaar-1912.md)。展览在伦敦贝克街Portman Rooms举行
+- `occurred_at`（入）：[市长百个公共空间计划（Mayor’s 100 Public Spaces programme）](../event/mayor-100-public-spaces-programme.md)。项目分布于伦敦各自治市
 
 **与institution**
 - `located_at`（入）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。博物馆设于伦敦南肯辛顿
@@ -90,6 +91,8 @@ location: ""
 - `located_at`（入）：[汤因比馆](../institution/toynbee-hall.md)。位于伦敦东区
 - `located_at`（入）：[伍德沃德与威瑟斯](../institution/woodward-and-withers.md)。工坊设于伦敦诺丁山门约翰街
 - `located_at`（入）：[波莫纳玩具](../institution/pomona-toys.md)。公司设于伦敦切尔西
+- `located_at`（入）：[为伦敦设计（Design for London）](../institution/design-for-london.md)。机构设于伦敦，向市长与GLA体系汇报
+- `located_at`（入）：[建筑与城市主义小组（Architecture and Urbanism Unit）](../institution/architecture-and-urbanism-unit.md)。设于大伦敦政府内
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦
@@ -100,3 +103,7 @@ location: ""
 **与work**
 - `located_at`（入）：[伦敦地铁示意图](../work/london-tube-map.md)。示意图覆盖伦敦整个交通系统
 - `located_at`（入）：[莫利诺执壶](../work/molino-ewer.md)。来源称其现藏伦敦维多利亚与阿尔伯特博物馆
+
+**与publication**
+- `has_subject`（入）：[伦敦住房设计指南（London Housing Design Guide）](../publication/london-housing-design-guide.md)。适用于伦敦全市新建住房
+- `has_subject`（入）：[伦敦街道景观设计手册（London Streetscape Design Manual）](../publication/london-streetscape-design-manual.md)。针对伦敦街道与公共空间

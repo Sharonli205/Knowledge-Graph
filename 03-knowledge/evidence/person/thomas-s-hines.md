@@ -1,0 +1,8 @@
+# 证据：thomas-s-hines
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-thomas-s-hines-001 | units/person/thomas-s-hines | 身份与职务 | richard-neutra-architecture | L81 | Thomas S. Hines, Professor, Department of History and School of Architecture and Urban Planning at the University of California, Los Angeles, where he has been Faculty Advisor to the Neutra Archive established in 1955, has collaborated with me as codirector of the Museum's Neutra exhibition. | basic_fact | book_richard-neutra-architecture | — |
+| evd-thomas-s-hines-002 | units/person/thomas-s-hines | 著作 | richard-neutra-architecture | L81 | Mr. Hines was working on a book called Richard Neutra and the Search for Modern Architecture: a Biography and History, in which he examines Neutra's complex personality and his contribution to the development of a new architecture in a specifically American context. | bibliographic_fact | book_richard-neutra-architecture | — |
+| evd-thomas-s-hines-003 | units/person/thomas-s-hines | 图录贡献 | richard-neutra-architecture | L81 | For this catalog Mr. Hines has provided an extensive chronology of Neutra's life and work. | basic_fact | book_richard-neutra-architecture | — |
+| evd-thomas-s-hines-004 | units/person/thomas-s-hines | 评价 | richard-neutra-architecture | L1309 | His informative comments on the commercial as well as the domestic projects, and on the relevant personal events in Neutra's life, provide an invaluable context in which to reexamine one of the most important architects of the modern movement. | source_claim | book_richard-neutra-architecture | — |

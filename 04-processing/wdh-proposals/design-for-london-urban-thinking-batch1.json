@@ -1,0 +1,1031 @@
+{
+  "batch": "design-for-london-urban-thinking-batch1",
+  "source_ids": [
+    "design-for-london-urban-thinking"
+  ],
+  "items": [
+    {
+      "slug": "design-for-london",
+      "title_zh": "为伦敦设计（Design for London）",
+      "name_en": "Design for London",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Design for London",
+        "DfL",
+        "为伦敦设计",
+        "伦敦设计局"
+      ],
+      "location": "London",
+      "description_zh": "2006年由大伦敦政府（GLA）的建筑与城市主义小组（A+UU）、伦敦发展局（LDA）与伦敦交通局（TfL）的设计团队合并而成的泛伦敦设计机构。它由LDA提供人事与经费，向含GLA、TfL与LDA代表的董事会汇报，在伦敦政府中没有正式法定职权，主要依靠与市长的关系及对其他机构的“软权力”影响项目。2013年随LDA撤销而解散，核心团队并入GLA。来源称其鼎盛期有25人，是伦敦政府历史上最集中的城市设计师群体。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "大伦敦政府体系内的设计机构（government design agency）"
+        },
+        {
+          "field": "成立",
+          "value": "2006年（10月正式启动）"
+        },
+        {
+          "field": "解散",
+          "value": "2013年（随伦敦发展局LDA撤销）"
+        },
+        {
+          "field": "前身",
+          "value": "建筑与城市主义小组（A+UU）"
+        },
+        {
+          "field": "隶属与经费",
+          "value": "由LDA提供薪酬与经费，向GLA/TfL/LDA代表组成的董事会汇报"
+        },
+        {
+          "field": "规模",
+          "value": "鼎盛期约25人"
+        },
+        {
+          "field": "方法",
+          "value": "软权力、跨机构合作、增量城市主义"
+        }
+      ],
+      "context": "第2章专论DfL的成立、方法与2013年解散；导论、第4—7章及结论多次评述其项目与遗产。",
+      "controversy": "来源承认其权力依赖市长政治庇护，2008年市长更替后地位动摇，2013年被无预告解散。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整章篇幅叙述其成立、结构、方法、项目与解散，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "机构设于伦敦，向市长与GLA体系汇报"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "person/ken-livingstone",
+          "note": "Livingstone 提议合并三支设计团队并支持设立DfL"
+        },
+        {
+          "predicate": "led_by",
+          "target": "person/peter-bishop",
+          "note": "Peter Bishop 2006—2011年任DfL主任"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "组织地位",
+          "span": "L319",
+          "quote": "Design for London (DfL) was a design agency that was part of London government but had no formal reporting lines.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "成立",
+          "span": "L607",
+          "quote": "In 2006 the regeneration and urban design teams from the GLA (the A+UU), the LDA and TfL joined to form one new design team, renamed Design for London (DfL).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "前身合并",
+          "span": "L264",
+          "quote": "After several dificult debates, Livingstone proposed merging the A+UU (by then comprising around 10 people) with the design teams from TfL and the LDA, so that we all operated under unified direction as Design for London (DfL).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "规模",
+          "span": "L964",
+          "quote": "At its height, from 2006 to 2011, DfL employed 25 people – the most concentrated group of city designers in the history of London government.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "历史评价",
+          "span": "L932",
+          "quote": "The period in which the A+UU and DfL operated was both exceptional and volatile.",
+          "scope": "interpretive_claim"
+        }
+      ]
+    },
+    {
+      "slug": "architecture-and-urbanism-unit",
+      "title_zh": "建筑与城市主义小组（Architecture and Urbanism Unit）",
+      "name_en": "Architecture and Urbanism Unit",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Architecture and Urbanism Unit",
+        "A+UU",
+        "建筑与城市主义小组"
+      ],
+      "location": "London",
+      "description_zh": "大伦敦政府内设立的设计小组，由市长Ken Livingstone与建筑与城市主义顾问Richard Rogers推动成立，首任负责人为Mark Brearley。2002年底仅有5名成员，无正式法定职权与预算，依靠“捕捉与引导”（catch and steer）与其他机构合作，把设计议题插入TfL、LDA与各区的议程。2006年与LDA、TfL的设计团队合并为Design for London。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "大伦敦政府内的设计小组"
+        },
+        {
+          "field": "成立",
+          "value": "2001年前后（Rogers受命后组建）"
+        },
+        {
+          "field": "首任负责人",
+          "value": "Mark Brearley"
+        },
+        {
+          "field": "规模（2002年底）",
+          "value": "5名成员"
+        },
+        {
+          "field": "存续",
+          "value": "约五年，2006年并入Design for London"
+        },
+        {
+          "field": "方法",
+          "value": "catch and steer；概念性总体规划；做图与铸造短语"
+        }
+      ],
+      "context": "第1章详述其成立背景、方法、首批项目（City East、100 Public Spaces、East London Green Grid、Streetscape Design Manual）与局限。",
+      "controversy": "来源指出其与市长顾问的特殊关系引起同僚猜忌，且缺乏正式权限使项目延续依赖人事。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整章篇幅叙述其创立、人员、方法与项目，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/ken-livingstone",
+          "note": "Livingstone 作为市长推动设立并给予政治支持"
+        },
+        {
+          "predicate": "founded_by",
+          "target": "person/richard-rogers",
+          "note": "Rogers 受命调查并组建该小组"
+        },
+        {
+          "predicate": "led_by",
+          "target": "person/mark-brearley",
+          "note": "Brearley 任首任负责人"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "institution/design-for-london",
+          "note": "2006年A+UU与LDA、TfL设计团队合并为DfL"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "设于大伦敦政府内"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "成立",
+          "span": "L424",
+          "quote": "This led to the creation of the Architecture and Urbanism Unit (A+UU).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "首任负责人",
+          "span": "L426",
+          "quote": "Mark Brearley, a partner at the architecture practice East, was appointed as the first head of the unit.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "人员规模",
+          "span": "L426",
+          "quote": "By the end of 2002 the team employed five staf members: a unit manager from the mayor’s private ofice, an urban design manager, a public space project manager, an architectural assistant and an administrator.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "存续与评价",
+          "span": "L611",
+          "quote": "The A+UU was a small and innovative unit that survived for five years in the formative days of the GLA.",
+          "scope": "source_claim"
+        }
+      ]
+    },
+    {
+      "slug": "richard-rogers",
+      "title_zh": "理查德·罗杰斯（Richard Rogers）",
+      "name_en": "Richard Rogers",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Richard Rogers",
+        "理查德·罗杰斯",
+        "Lord Rogers",
+        "Rogers of Riverside"
+      ],
+      "location": "London",
+      "description_zh": "1939年随父母从法西斯意大利以六岁难民身份到伦敦的英国建筑师。2000—2009年任伦敦市长建筑与城市主义顾问，受Ken Livingstone之邀调查Urban Task Force建议的落实；他同意以顾问而非“城市建筑师”身份任职，把薪水降为1英镑，余额用于组建建筑与城市主义小组（A+UU）。2009年辞去顾问职务。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师；伦敦市长建筑与城市主义顾问（2000—2009）"
+        },
+        {
+          "field": "出生/来英",
+          "value": "生于佛罗伦萨；1939年六岁时随父母作为难民抵伦敦"
+        },
+        {
+          "field": "关键职务",
+          "value": "Urban Task Force 主席；A+UU 推动者；DfL 董事会成员"
+        },
+        {
+          "field": "象征性薪酬",
+          "value": "任市长顾问期间将薪水降为1英镑，余额用于组建设计团队"
+        }
+      ],
+      "context": "本书两篇前言之一由Rogers撰写；第1、2、6、7章多次叙述其顾问角色与影响。",
+      "controversy": "来源称其在Johnson当选后于2009年辞职，DfL失去重要政治支持。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有其署名前言及多处关于顾问任命、A+UU组建与辞职的实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/architecture-and-urbanism-unit",
+          "note": "受命调查并组建A+UU，以1英镑象征性薪酬支持团队"
+        },
+        {
+          "predicate": "member_of",
+          "target": "institution/design-for-london",
+          "note": "DfL董事会成员并每周投入一天指导团队"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "身份",
+          "span": "L274",
+          "quote": "Richard Rogers was architecture and urbanism advisor to the Mayor of London from 2000 to 2009.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "早年",
+          "span": "L240",
+          "quote": "I came to London as a six-year-old refugee, fleeing fascist Italy with my parents in 1939.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "受命",
+          "span": "L424",
+          "quote": "Ken Livingstone asked Richard Rogers to investigate how London could deliver on the recommendations in the Urban Task Force report.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "任职条件",
+          "span": "L424",
+          "quote": "Rogers accepted on condition that he would be an advisor (not city architect) and that the salary would be reduced to one pound with the balance being used to build a design team to support him.",
+          "scope": "basic_fact"
+        }
+      ]
+    },
+    {
+      "slug": "ken-livingstone",
+      "title_zh": "肯·利文斯通（Ken Livingstone）",
+      "name_en": "Ken Livingstone",
+      "type": "person",
+      "sub_type": "political_leader",
+      "aliases": [
+        "Ken Livingstone",
+        "肯·利文斯通",
+        "利文斯通"
+      ],
+      "location": "London",
+      "description_zh": "英国工党政治家，曾任大伦敦议会（GLC）最后一任领袖，2000年当选为首位民选伦敦市长，任职至2008年。任内以伦敦全球城市竞争力、公共交通、住房与环境质量为核心议程，引入Richard Rogers任建筑与城市主义顾问，支持设立A+UU与Design for London。来源称其把2012年奥运申办视为撬动中央政府投资、更新东伦敦的手段。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "伦敦市长（2000—2008）；GLC最后一任领袖"
+        },
+        {
+          "field": "政党",
+          "value": "工党（1999年以独立候选人身份当选市长）"
+        },
+        {
+          "field": "城市议程",
+          "value": "全球城市竞争力、公共交通、紧凑城市、东伦敦更新"
+        },
+        {
+          "field": "设计任命",
+          "value": "任命Richard Rogers为建筑与城市主义顾问，支持设立A+UU与DfL"
+        }
+      ],
+      "context": "本书首篇前言由其署名；导论、第1、2、4、6、7章叙述其市长任内政策与设计机构的关系。",
+      "controversy": "来源称其2008年竞选连任败于Boris Johnson；其奥运与设计议程带有强烈政治计算。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有其署名前言及多处关于市长任期、设计任命与奥运决策的实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "founder_of",
+          "target": "institution/architecture-and-urbanism-unit",
+          "note": "作为市长推动设立A+UU"
+        },
+        {
+          "predicate": "founder_of",
+          "target": "institution/design-for-london",
+          "note": "同意并推动三支设计团队合并为DfL"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "任期",
+          "span": "L232",
+          "quote": "Ken Livingstone was Mayor of London from 2000 to 2008.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "政治履历",
+          "span": "L412",
+          "quote": "Ken Livingstone, the last leader of the GLC, was elected as London’s first mayor in 2000.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "设计任命",
+          "span": "L220",
+          "quote": "I also brought in Richard Rogers as my architectural and urbanism advisor and supported his proposals to set up the Architecture and Urbanism Unit and then Design for London.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "设立DfL",
+          "span": "L228",
+          "quote": "When I set up Design for London, I challenged the team to ‘think about London, what qualities made London unique as a city and how we could make it better’.",
+          "scope": "source_claim"
+        }
+      ]
+    },
+    {
+      "slug": "peter-bishop",
+      "title_zh": "彼得·毕晓普（Peter Bishop）",
+      "name_en": "Peter Bishop",
+      "type": "person",
+      "sub_type": "official",
+      "aliases": [
+        "Peter Bishop",
+        "彼得·毕晓普"
+      ],
+      "location": "London",
+      "description_zh": "规划师，2006年10月起任Design for London主任，任职至2011年。此前任卡姆登自治市（Camden）规划与环境主任，负责国王十字（King's Cross）规划；更早在Tower Hamlets、Haringey、Hammersmith and Fulham从事市中心规划工作25年。来源称其非建筑师出身、来自地方政府的任命表明DfL是政府机构，须把A+UU的提案性工作推进到落地项目。2011年3月离开LDA，加入Allies and Morrison，后任UCL Bartlett城市设计教授。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "规划师；Design for London 主任（2006—2011）"
+        },
+        {
+          "field": "此前职务",
+          "value": "卡姆登自治市规划与环境主任"
+        },
+        {
+          "field": "教育/学术",
+          "value": "UCL Bartlett 建筑学院城市设计教授（离任后）"
+        },
+        {
+          "field": "离任去向",
+          "value": "2011年加入 Allies and Morrison"
+        }
+      ],
+      "context": "第2章叙述其任命与领导风格；第4章以其回忆叙述住房设计指南的推进；第6章叙述其兼任LDA副首席执行官。",
+      "controversy": "来源称其任命令许多人意外，因其并非建筑师出身且来自地方政府。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有贡献者小传及多章关于其任命、领导与决策的实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/design-for-london",
+          "note": "2006—2011年任DfL主任"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "身份",
+          "span": "L188",
+          "quote": "Peter Bishop was Director of Design for London from 2006 to 2011 and is currently Professor of Urban Design at The Bartlett School of Architecture, UCL, and a partner at Bishop and Williams Consultants.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "此前职务",
+          "span": "L607",
+          "quote": "The director of this new team, Peter Bishop, had previously been the Director of Planning and Environment at the London Borough of Camden.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "任命与启动",
+          "span": "L775",
+          "quote": "Bishop was appointed, and Design for London was launched to some fanfare from the design press, in October 2006.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "离任",
+          "span": "L894",
+          "quote": "In March 2011 Peter Bishop left the LDA to join the architects Allies and Morrison.",
+          "scope": "basic_fact"
+        }
+      ]
+    },
+    {
+      "slug": "mark-brearley",
+      "title_zh": "马克·布里尔利（Mark Brearley）",
+      "name_en": "Mark Brearley",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Mark Brearley",
+        "马克·布里尔利"
+      ],
+      "location": "London",
+      "description_zh": "建筑师，2001年加入新成立的建筑与城市主义小组（A+UU）并任首任负责人；2008—2013年任Design for London设计主管（Head of Design）。此前为East事务所合伙人，受Alison与Peter Smithson、Colin Ward等英国城市思想影响，强调街道、日常空间与“就地取材”。来源称其以“做图取胜”（do the drawings, win the argument）与铸造短语的方式推动设计议题。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "建筑师；A+UU首任负责人；DfL设计主管（2008—2013）"
+        },
+        {
+          "field": "此前",
+          "value": "East 事务所合伙人"
+        },
+        {
+          "field": "思想来源",
+          "value": "Alison与Peter Smithson、Colin Ward、Peter Salter、Peter Carl 等"
+        },
+        {
+          "field": "沟通方法",
+          "value": "do the drawings, win the argument；铸造短语"
+        }
+      ],
+      "context": "第1、2章叙述其A+UU与DfL角色；第3、4、6章引用其方法与言论；第7章叙述其短语与叙事策略。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源有贡献者小传及多章关于其职务、思想来源与工作方法的实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/design-for-london",
+          "note": "2008—2013年任DfL设计主管"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "身份",
+          "span": "L190",
+          "quote": "Mark Brearley joined the newly established Architecture and Urbanism Unit in 2001 and was Head of Design for London from 2008 to 2013.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "首任负责人",
+          "span": "L426",
+          "quote": "Mark Brearley, a partner at the architecture practice East, was appointed as the first head of the unit.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "思想来源",
+          "span": "L438",
+          "quote": "Brearley had been influenced by the thinking of British urbanists and architects, most notably Alison and Peter Smithson, and the anarchist social observer Colin Ward.",
+          "scope": "source_claim"
+        }
+      ]
+    },
+    {
+      "slug": "incremental-urbanism",
+      "title_zh": "增量城市主义（incremental urbanism）",
+      "name_en": "incremental urbanism",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "incremental urbanism",
+        "增量城市主义",
+        "big ideas – small actions",
+        "big ideas – small moves",
+        "大想法—小行动"
+      ],
+      "location": "",
+      "description_zh": "A+UU与Design for London的核心工作方法：以宏大而连贯的总体战略设定方向，再通过一系列小尺度、可独立实施、可由不同机构在不同时间出资的项目累积改变。它强调研究、测绘、社区对话与对既有城市肌理的珍视，而非总体总体规划；Dalston的Making Space项目将其概括为“重视现有、培育可能、定义缺失”。来源称该方法适合无权力、无预算的设计团队在复杂的伦敦政府网络中运作，并在2011年后被包装为“good to grow and ready to go”。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出/实践者",
+          "value": "A+UU 与 Design for London"
+        },
+        {
+          "field": "核心主张",
+          "value": "大想法—小行动：总体战略设定方向，小项目累积改变"
+        },
+        {
+          "field": "操作口号",
+          "value": "Value what’s there, nurture the possible, define what’s missing"
+        },
+        {
+          "field": "理论关联",
+          "value": "everyday urbanism、tactical urbanism、Jane Jacobs、Barcelona 公共空间计划"
+        },
+        {
+          "field": "适用条件",
+          "value": "无正式权力与预算、需跨机构合作的设计机构"
+        }
+      ],
+      "context": "第1章以“Big ideas – small actions”“Catch and steer”等小节阐述方法；第2、3章展开其在城镇中心与街道项目中的应用；结论将其列为一般经验。",
+      "controversy": "来源承认该方法依赖政治机会与人事连续性，项目成果常是“可能性的艺术”而非完整规划。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用连续段落定义该方法、列出操作原则并以多个项目说明其应用，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "institution/architecture-and-urbanism-unit",
+          "note": "由A+UU发展、DfL延续并系统化的方法"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "定义",
+          "span": "L1068",
+          "quote": "Incremental urbanism focuses on small-scale interventions that are allied with compelling and overarching strategies.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "累积效果",
+          "span": "L466",
+          "quote": "Individually they had little impact, but collectively they could transform places and lives.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "操作口号",
+          "span": "L1165",
+          "quote": "It established the mantra: ‘Value what’s there, nurture the possible, define what’s missing’ (Figure 3.8).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "适用性",
+          "span": "L2974",
+          "quote": "An incremental, or tactical, approach to shaping the city is more likely to work in an uncertain age.",
+          "scope": "interpretive_claim"
+        }
+      ]
+    },
+    {
+      "slug": "city-east",
+      "title_zh": "城市东区（City East）",
+      "name_en": "City East",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "City East",
+        "城市东区",
+        "东伦敦城市东区"
+      ],
+      "location": "London",
+      "description_zh": "A+UU提出的概念性总体规划与区域品牌，把伦敦泰晤士河门户（Thames Gateway）东部地区作为一个整体来推广。其核心命题是：City East 仅占伦敦面积约3%，却被设定容纳伦敦25%的增长；团队用情景分析与“协商式城市主义”与各区讨论可接受的变化程度。来源称它虽未作为项目继续推进，却为后来东伦敦与皇家码头的更新计划奠定了坚实基础。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "概念性总体规划与区域品牌"
+        },
+        {
+          "field": "提出者",
+          "value": "建筑与城市主义小组（A+UU）"
+        },
+        {
+          "field": "核心数据",
+          "value": "约占伦敦面积3%，被设定容纳伦敦25%的增长"
+        },
+        {
+          "field": "方法",
+          "value": "情景分析、协商式城市主义、非 statutory plan-making"
+        },
+        {
+          "field": "后续",
+          "value": "未作为项目推进；为东伦敦与皇家码头更新奠定基础"
+        }
+      ],
+      "context": "第1章“First projects”节详述City East；第2、6章说明其后续影响（Green Enterprise Zone、皇家码头战略）。",
+      "controversy": "来源称其“既是模糊的又是精确的”品牌操作，且从未成为正式规划项目。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落叙述其命题、方法、数据与后续影响，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "institution/architecture-and-urbanism-unit",
+          "note": "由A+UU在2000年代初提出并用于与各区协商"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "性质",
+          "span": "L512",
+          "quote": "City East was efectively a simple exercise in branding the area that was both vague and precise.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "核心数据",
+          "span": "L512",
+          "quote": "The proposition started with a set of bold statements that City East might only constitute 3 per cent of the area of London but it was set to accommodate 25 per cent of London’s growth (Figure 1.5).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "概念规划",
+          "span": "L456",
+          "quote": "The A+UU’s most significant work was delivered through ‘conceptual masterplanning’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "后续影响",
+          "span": "L817",
+          "quote": "City East was not pursued as a project (it had achieved its purpose), but it did provide a strong foundation for later plans for the regeneration of east London and the Royal Docks.",
+          "scope": "source_claim"
+        }
+      ]
+    },
+    {
+      "slug": "east-london-green-grid",
+      "title_zh": "东伦敦绿网（East London Green Grid）",
+      "name_en": "East London Green Grid",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "East London Green Grid",
+        "ELGG",
+        "东伦敦绿网",
+        "All London Green Grid"
+      ],
+      "location": "London",
+      "description_zh": "A+UU与Design for London推动的区域景观战略，把东伦敦被忽视的河岸、荒地、公地、沼泽与遗忘水道测绘并联结成连续绿色网络，最终连接伦敦城外乡村；Richard Rogers称之为创造“有人居住的景观”（peopled landscapes）。《East London Green Grid Primer》于2006年出版，以六个地方伙伴机构负责实施；2012年并入All London Green Grid并写入伦敦规划。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "区域景观战略/绿色网络规划"
+        },
+        {
+          "field": "推动者",
+          "value": "A+UU（Jamie Dean）、Design for London"
+        },
+        {
+          "field": "关键出版物",
+          "value": "East London Green Grid Primer（2006）"
+        },
+        {
+          "field": "后续",
+          "value": "2012年并入 All London Green Grid，纳入伦敦规划"
+        },
+        {
+          "field": "目标",
+          "value": "连接开放空间、管理洪水风险、缓解热岛、提升生物多样性与步行骑行网络"
+        }
+      ],
+      "context": "第1章首次提出；第5章“The East London Green Grid”节详述其测绘、伙伴机构、Rainham Marshes 案例与Thames Gateway Parklands扩展。",
+      "controversy": "来源称其部分构想可追溯至Unwin与Abercrombie，但1970年代以来伦敦几乎未正式规划新开放空间。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节叙述其概念、方法、出版、伙伴机构与后续制度化，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "institution/architecture-and-urbanism-unit",
+          "note": "由A+UU的Jamie Dean等发展，DfL延续"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "概念",
+          "span": "L542",
+          "quote": "The East London Green Grid (ELGG) developed the ideas of public space at the metropolitan scale and reimagined London as a regional park (Figure 1.9).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "目标",
+          "span": "L2186",
+          "quote": "The East London Green Grid (ELGG) was devised to map these landscapes, join them up, and enhance and manage them so that they might become a ‘dialogue between the city and its countryside’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "出版",
+          "span": "L2206",
+          "quote": "The East London Green Grid Primer was published in 2006.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "制度化",
+          "span": "L2231",
+          "quote": "In March 2012, the ELGG became part of the All London Green Grid and was incorporated into the London Plan.",
+          "scope": "basic_fact"
+        }
+      ]
+    },
+    {
+      "slug": "london-housing-design-guide",
+      "title_zh": "伦敦住房设计指南（London Housing Design Guide）",
+      "name_en": "London Housing Design Guide",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": [
+        "London Housing Design Guide",
+        "LHDG",
+        "伦敦住房设计指南"
+      ],
+      "location": "London",
+      "description_zh": "Design for London主导编制的伦敦住房设计指南，提出90项标准，核心包括最小空间标准、私人户外空间、层高、双朝向与共享交通。2008年7月发布咨询草案，2010年8月发布临时版；后纳入伦敦规划与住房Supplementary Planning Guidance，其最小空间标准于2015年进入英国《Nationally Described Space Standard》。来源称其为DfL最大胆、最具影响力的项目，也是首都本世纪最具影响力的住房设计文件之一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "住房设计标准/设计手册"
+        },
+        {
+          "field": "编制者",
+          "value": "Design for London（项目负责人 Deborah Mathieson、Richa Mukhia）"
+        },
+        {
+          "field": "标准数量",
+          "value": "90项"
+        },
+        {
+          "field": "关键标准",
+          "value": "最小空间、私人户外空间、层高、双朝向、共享交通"
+        },
+        {
+          "field": "版本",
+          "value": "2008年7月咨询草案；2010年8月临时版"
+        },
+        {
+          "field": "制度化",
+          "value": "纳入伦敦规划与住房SPG；空间标准2015年进入NDSS"
+        }
+      ],
+      "context": "第4章以整章篇幅叙述其研究、起草、咨询、政治博弈与影响。",
+      "controversy": "来源承认层高标准由2.6米降至2.5米、双朝向标准被稀释，且后续SPG弱化。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整章篇幅叙述其标准内容、编制过程、政策采纳与影响，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/design-for-london",
+          "note": "由DfL住房团队主导编制"
+        },
+        {
+          "predicate": "published_by",
+          "target": "institution/design-for-london",
+          "note": "2010年临时版由DfL以伦敦发展局名义出版"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "place/london",
+          "note": "适用于伦敦全市新建住房"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "地位",
+          "span": "L1550",
+          "quote": "The London Housing Design Guide (LHDG) was arguably the boldest and most influential of all the projects of Design for London (DfL).",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "标准",
+          "span": "L1552",
+          "quote": "In essence, the LHDG proposed 90 standards that set out a confident vision for housing quality in the capital.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "国家采纳",
+          "span": "L1552",
+          "quote": "These have now been transplanted into national policy through the National Technical Standards published in March 2015.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "临时版效力",
+          "span": "L1737",
+          "quote": "At the time of publication in August 2010, the interim LHDG had no material weight outside LDA developments and projects on mayoral land.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "影响力",
+          "span": "L1769",
+          "quote": "The London mayor’s London Housing Design Guide has arguably been the single most influential piece of design for housing in the capital so far this century.",
+          "scope": "interpretive_claim"
+        }
+      ]
+    },
+    {
+      "slug": "london-streetscape-design-manual",
+      "title_zh": "伦敦街道景观设计手册（London Streetscape Design Manual）",
+      "name_en": "London Streetscape Design Manual",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": [
+        "London Streetscape Design Manual",
+        "Streetscape Design Manual",
+        "伦敦街道景观设计手册"
+      ],
+      "location": "London",
+      "description_zh": "A+UU与伦敦交通局（TfL）合作的街道设计手册，2006年出版。其原则包括：街道是背景而非前景；材料语汇简洁，使用花岗岩路缘与大块铺装；去除多余街道设施；路灯尽量附于建筑。来源称其使用后来成为TfL资本项目拨款的条件，是A+UU首次通过政策而非项目评估影响设计质量的成功，并成为DfL后续工作的模板。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "街道景观设计手册"
+        },
+        {
+          "field": "编制者",
+          "value": "A+UU 与 TfL"
+        },
+        {
+          "field": "出版",
+          "value": "2006年"
+        },
+        {
+          "field": "核心原则",
+          "value": "街道为背景；材料简洁；去除多余设施；路灯附墙；注重构造与收口"
+        },
+        {
+          "field": "制度化",
+          "value": "成为TfL资本项目拨款条件"
+        }
+      ],
+      "context": "第1章“Streetscape Design Manual”节叙述其缘起（Bermondsey步行考察）、原则与制度化；第3章称其为街道维护问题的早期回应。",
+      "controversy": "来源称其缘于一次赴圣诞午餐途中对Bermondsey街道状况的拍照记录。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节叙述其缘起、设计原则、出版与制度化影响，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/architecture-and-urbanism-unit",
+          "note": "A+UU与TfL合作编制"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "place/london",
+          "note": "针对伦敦街道与公共空间"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "项目地位",
+          "span": "L552",
+          "quote": "The final major initiative was the Streetscape Design Manual.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "出版与制度化",
+          "span": "L574",
+          "quote": "The London Streetscape Design Manual was published in 2006, and eventually its use became a condition of TfL funding for capital projects.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "意义",
+          "span": "L574",
+          "quote": "This was the A+UU’s first major success in influencing design quality through policy rather than through project appraisal.",
+          "scope": "source_claim"
+        }
+      ]
+    },
+    {
+      "slug": "mayor-100-public-spaces-programme",
+      "title_zh": "市长百个公共空间计划（Mayor’s 100 Public Spaces programme）",
+      "name_en": "Mayor's 100 Public Spaces programme",
+      "type": "event",
+      "sub_type": "other",
+      "aliases": [
+        "Mayor’s 100 Public Spaces programme",
+        "100 Public Spaces",
+        "Mayor's 100 Public Spaces",
+        "市长百个公共空间计划"
+      ],
+      "location": "London",
+      "description_zh": "A+UU于2004年启动的公共空间计划，受巴塞罗那与哥本哈根经验影响。名称是“大想法”式的品牌：计划从未真正包含100个空间，也没有专门预算，依靠与TfL、LDA和各区合作筹资，并要求投标方承诺长期管理。首批10个空间于2004年确定；DfL时期第三轮扩展至34个新空间，后由“London’s Great Outdoors”承接。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "性质",
+          "value": "市长公共空间计划/项目品牌"
+        },
+        {
+          "field": "启动",
+          "value": "2004年确定首批10个空间"
+        },
+        {
+          "field": "发起者",
+          "value": "建筑与城市主义小组（A+UU）"
+        },
+        {
+          "field": "资金",
+          "value": "无专门预算；依靠TfL、LDA、各区及Section 106等拼合"
+        },
+        {
+          "field": "规模",
+          "value": "名义100个；首批10个，第三轮扩展34个"
+        },
+        {
+          "field": "后续",
+          "value": "由 London’s Great Outdoors / Mayor’s Great Spaces 承接"
+        }
+      ],
+      "context": "第1章首次叙述；第5章“100 Public Spaces”节详述其目标、筹资、首批10个空间与实施结果。",
+      "controversy": "来源承认“100”只是品牌，且因无专门资金与政治连续性，部分方案失败或延误。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节叙述其目标、筹资机制、项目清单与实施结果，属实质陈述。"
+      },
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "项目分布于伦敦各自治市"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "启动与来源",
+          "span": "L532",
+          "quote": "A second initiative, influenced by both Barcelona and Copenhagen, drew on the theme of public space improvements and became the Mayor’s 100 Public Spaces programme (Figure 1.8).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "名称与实际",
+          "span": "L532",
+          "quote": "The title of the programme reflected the philosophy of ‘Big Ideas’. In fact, there were never 100 public spaces in the programme, just a desire to create as many as possible.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "无预算",
+          "span": "L2027",
+          "quote": "There was no funding for the programme, nor were there ever 100 public spaces – the name was simply a brand designed to engender public interest and political support.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "design-for-london-urban-thinking",
+          "field": "扩展",
+          "span": "L2071",
+          "quote": "When the third round of the programme was launched, 34 new spaces (Figure 5.1) had been identified.",
+          "scope": "basic_fact"
+        }
+      ]
+    }
+  ]
+}

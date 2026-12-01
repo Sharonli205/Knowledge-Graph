@@ -1,0 +1,7 @@
+# 证据：idca-aspen-1983
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-idca-aspen-1983-001 | units/event/idca-aspen-1983 | Steve Jobs 发言 | conte-marechal-the-prodigious-decades | L145 | In 1983, Steve Jobs gave a talk at the International Design Conference in Aspen and asked the designers gathered in the audience “How many of you own a personal computer? How many of you have seen one?” | basic_fact | article_conte-marechal-the-prodigious-decades | — |
+| evd-idca-aspen-1983-002 | units/event/idca-aspen-1983 | Grapus 发言 | conte-marechal-the-prodigious-decades | L145 | Invited to the same edition, the members of the French graphic design collective Grapus proposed to take a step aside from the given theme – “The Future Isn’t What It Used to Be” – to explain “without too many specifically American preconceptions” the relationship of graphic design to the French social movement behind it. | basic_fact | article_conte-marechal-the-prodigious-decades | — |
+| evd-idca-aspen-1983-003 | units/event/idca-aspen-1983 | 对照 | conte-marechal-the-prodigious-decades | L147 | The two presentations proposed two different conceptions of the future: one focused on new technologies and the future promise of the computer, the other highly politicized borrowing from a committed and social vision born of the French movements of May 68. | interpretive_claim | article_conte-marechal-the-prodigious-decades | — |

@@ -1,0 +1,8 @@
+# 证据：mayor-100-public-spaces-programme
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mayor-100-public-spaces-programme-001 | units/event/mayor-100-public-spaces-programme | 启动与来源 | design-for-london-urban-thinking | L532 | A second initiative, influenced by both Barcelona and Copenhagen, drew on the theme of public space improvements and became the Mayor’s 100 Public Spaces programme (Figure 1.8). | basic_fact | book_design-for-london-urban-thinking | — |
+| evd-mayor-100-public-spaces-programme-002 | units/event/mayor-100-public-spaces-programme | 名称与实际 | design-for-london-urban-thinking | L532 | The title of the programme reflected the philosophy of ‘Big Ideas’. In fact, there were never 100 public spaces in the programme, just a desire to create as many as possible. | source_claim | book_design-for-london-urban-thinking | — |
+| evd-mayor-100-public-spaces-programme-003 | units/event/mayor-100-public-spaces-programme | 无预算 | design-for-london-urban-thinking | L2027 | There was no funding for the programme, nor were there ever 100 public spaces – the name was simply a brand designed to engender public interest and political support. | source_claim | book_design-for-london-urban-thinking | — |
+| evd-mayor-100-public-spaces-programme-004 | units/event/mayor-100-public-spaces-programme | 扩展 | design-for-london-urban-thinking | L2071 | When the third round of the programme was launched, 34 new spaces (Figure 5.1) had been identified. | basic_fact | book_design-for-london-urban-thinking | — |

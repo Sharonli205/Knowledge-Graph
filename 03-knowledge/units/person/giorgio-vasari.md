@@ -48,3 +48,6 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[素描](../concept/disegno.md)。瓦萨里提出素描（disegno）是绘画、雕塑与建筑三门艺术的共同基础
+
+**与person**
+- `student_of`（入）：[贝尔纳多·布翁塔伦蒂](../person/bernardo-buontalenti.md)。来源称布翁塔伦蒂随瓦萨里学习绘画与建筑，瓦萨里在《名人传》中记其早年

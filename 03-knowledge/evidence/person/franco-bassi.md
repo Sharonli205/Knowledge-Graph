@@ -1,0 +1,8 @@
+# 证据：franco-bassi
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-franco-bassi-001 | units/person/franco-bassi | 团队领导 | barbieri-fornari-walter-ballmer-olivetti | L83 | The other three groups, which in addition to the graphic work for the various departments of the firm are entrusted with the important planning of publicity buildings such as sales rooms or fair and exhibition stands, are directed by Egidio Bonfante, Franco Bassi and Walter Ballmer. | source_claim | book_barbieri-fornari-walter-ballmer-olivetti | — |
+| evd-franco-bassi-002 | units/person/franco-bassi | 分工 | barbieri-fornari-walter-ballmer-olivetti | L87 | Each sub-group had its own field of action: Italo Bellosta was responsible for the graphic design of manuals, Bassi for that of financial statements, Ballmer for the advertising of typewriters, photocopiers and ofice furniture, and Bonfante of trade fairs, company exhibitions and points of sale. | basic_fact | book_barbieri-fornari-walter-ballmer-olivetti | — |
+| evd-franco-bassi-003 | units/person/franco-bassi | 海报设计 | barbieri-fornari-walter-ballmer-olivetti | L87 | Bassi designed advertising posters | basic_fact | book_barbieri-fornari-walter-ballmer-olivetti | — |
+| evd-franco-bassi-004 | units/person/franco-bassi | 协会 | barbieri-fornari-walter-ballmer-olivetti | L89 | the simultaneous admittance of Ballmer and Bassi to AGI (Alliance Graphique Internationale) in 1970 | basic_fact | book_barbieri-fornari-walter-ballmer-olivetti | — |
