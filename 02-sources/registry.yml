@@ -4591,3 +4591,58 @@ sources:
     title_zh: "中华和合文化源头新探"
     source_note: "中文论文；含 Markdown + images；和合文化源头/五行/阴阳/八卦"
     accessed_date: "2026-12-01"
+  geng-guohua-heritage-digitization-review:
+    kind: "text"
+    path: "02-sources/geng-guohua-heritage-digitization-review/full.md"
+    original_path: "02-sources/geng-guohua-heritage-digitization-review/origin.pdf"
+    work_id: "geng-guohua-heritage-digitization-review"
+    independence_group: "article_geng-guohua-heritage-digitization-review"
+    bytes: 82494
+    sha256_16: "647d54a6258f1a4d"
+    title_zh: "文化遗产数字化保护与应用研究综述"
+    source_note: "中文综述；含 Markdown + images；三维扫描/智慧博物馆/知识图谱"
+    accessed_date: "2026-12-01"
+  hou-xilong-digital-humanities-distant-reading:
+    kind: "text"
+    path: "02-sources/hou-xilong-digital-humanities-distant-reading/full.md"
+    original_path: "02-sources/hou-xilong-digital-humanities-distant-reading/origin.pdf"
+    work_id: "hou-xilong-digital-humanities-distant-reading"
+    independence_group: "article_hou-xilong-digital-humanities-distant-reading"
+    bytes: 54271
+    sha256_16: "17b2f553f9df02b8"
+    title_zh: "数字人文视域下文化遗产图像远读可视化调查与分析"
+    source_note: "中文论文；含 Markdown + images；图像远读/可视化"
+    accessed_date: "2026-12-01"
+  liu-fang-collection-centric-knowledge-graph:
+    kind: "text"
+    path: "02-sources/liu-fang-collection-centric-knowledge-graph/full.md"
+    original_path: "02-sources/liu-fang-collection-centric-knowledge-graph/origin.pdf"
+    work_id: "liu-fang-collection-centric-knowledge-graph"
+    independence_group: "article_liu-fang-collection-centric-knowledge-graph"
+    bytes: 25463
+    sha256_16: "6a3919a53680a619"
+    title_zh: "以藏品为核心的知识图谱设计与应用"
+    source_note: "中文论文；含 Markdown + images；藏品知识图谱/建模/技术架构"
+    accessed_date: "2026-12-01"
+  wang-wei-ich-digital-spatiotemporal-visualization:
+    kind: "text"
+    path: "02-sources/wang-wei-ich-digital-spatiotemporal-visualization/full.md"
+    original_path: "02-sources/wang-wei-ich-digital-spatiotemporal-visualization/origin.pdf"
+    work_id: "wang-wei-ich-digital-spatiotemporal-visualization"
+    independence_group: "article_wang-wei-ich-digital-spatiotemporal-visualization"
+    bytes: 42727
+    sha256_16: "d3fb6051f9aa3963"
+    title_zh: "非遗数字资源中基于时空维度的传承可视化研究：以湖口青阳腔为例"
+    source_note: "中文论文；含 Markdown + images；非遗时空可视化"
+    accessed_date: "2026-12-01"
+  xia-lixin-ich-crossmodal-knowledge-graph:
+    kind: "text"
+    path: "02-sources/xia-lixin-ich-crossmodal-knowledge-graph/full.md"
+    original_path: "02-sources/xia-lixin-ich-crossmodal-knowledge-graph/origin.pdf"
+    work_id: "xia-lixin-ich-crossmodal-knowledge-graph"
+    independence_group: "article_xia-lixin-ich-crossmodal-knowledge-graph"
+    bytes: 37667
+    sha256_16: "8f7e309cb292ac3b"
+    title_zh: "基于图文数据的非遗跨模态知识图谱构建方法研究"
+    source_note: "中文论文；含 Markdown + images；非遗跨模态知识图谱"
+    accessed_date: "2026-12-01"

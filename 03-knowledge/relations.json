@@ -26598,5 +26598,208 @@
     "predicate": "influenced",
     "target": "units/concept/wuxing-shuo",
     "evidence": "来源称五行和合思想的形成很可能直接与远古劳动分工有关"
+  },
+  {
+    "rel_id": "rel-vkh-a70c976fc0",
+    "source": "units/institution/northwest-university-cultural-heritage-digitization-center",
+    "predicate": "led_by",
+    "target": "units/person/geng-guohua",
+    "evidence": "来源作者简介称耿国华为该中心主任"
+  },
+  {
+    "rel_id": "rel-vkh-676c968feb",
+    "source": "units/work/automated-cultural-relic-scanner",
+    "predicate": "created_by",
+    "target": "units/institution/northwest-university-cultural-heritage-digitization-center",
+    "evidence": "来源称该中心项目团队在课题支持下研制"
+  },
+  {
+    "rel_id": "rel-vkh-6692ebf611",
+    "source": "units/work/automated-cultural-relic-scanner",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/three-dimensional-scanning",
+    "evidence": "设备以结构光三维扫描仪为核心部件，用于文物外观的几何与纹理采集"
+  },
+  {
+    "rel_id": "rel-vkh-49c0b88530",
+    "source": "units/concept/cultural-relic-knowledge-graph",
+    "predicate": "part_of",
+    "target": "units/concept/smart-museum",
+    "evidence": "来源把文物知识图谱置于智慧博物馆建设的文物组织与展示问题中"
+  },
+  {
+    "rel_id": "rel-vkh-18b2f0622c",
+    "source": "units/procedure/cultural-relic-entity-relation-extraction",
+    "predicate": "operationalizes",
+    "target": "units/concept/cultural-relic-knowledge-graph",
+    "evidence": "系列方法服务于文物知识图谱的实体、关系、对齐与补全构建"
+  },
+  {
+    "rel_id": "rel-vkh-cd9e7e75c2",
+    "source": "units/procedure/craniofacial-reconstruction",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/northwest-university-cultural-heritage-digitization-center",
+    "evidence": "来源称该中心项目组开展颅骨面貌复原研究"
+  },
+  {
+    "rel_id": "rel-vkh-3836b52eae",
+    "source": "units/concept/distant-reading",
+    "predicate": "proposed_by",
+    "target": "units/person/franco-moretti",
+    "evidence": "源文称远读最早由莫莱蒂在《世界文学的猜想》中提出"
+  },
+  {
+    "rel_id": "rel-vkh-3a60e7bcdd",
+    "source": "units/concept/distant-viewing",
+    "predicate": "influenced_by",
+    "target": "units/concept/distant-reading",
+    "evidence": "源文称其参照莫莱蒂远读介入文学研究的观点而提出"
+  },
+  {
+    "rel_id": "rel-vkh-66486c85e0",
+    "source": "units/procedure/open-coding",
+    "predicate": "operationalizes",
+    "target": "units/concept/image-distant-reading-visualization",
+    "evidence": "源文以开放编码细化该框架六个维度的具体构成要素"
+  },
+  {
+    "rel_id": "rel-vkh-e2c69e47f5",
+    "source": "units/concept/image-distant-reading-visualization",
+    "predicate": "influenced_by",
+    "target": "units/concept/distant-reading",
+    "evidence": "源文称远读的思想和方法开始被应用于图像资料的分析与研究"
+  },
+  {
+    "rel_id": "rel-vkh-ef2ce313c4",
+    "source": "units/concept/distant-reading-reading-structure",
+    "predicate": "part_of",
+    "target": "units/concept/image-distant-reading-visualization",
+    "evidence": "源文将其作为远读可视化的阅读路径与结构分析"
+  },
+  {
+    "rel_id": "rel-vkh-504e44546a",
+    "source": "units/concept/distant-close-reading",
+    "predicate": "part_of",
+    "target": "units/concept/image-distant-reading-visualization",
+    "evidence": "源文将远读与细读的结合列为该可视化实践的阅读取向"
+  },
+  {
+    "rel_id": "rel-vkh-bc36a4bdf9",
+    "source": "units/concept/collection-centric-knowledge-graph",
+    "predicate": "operationalized_by",
+    "target": "units/procedure/knowledge-extraction",
+    "evidence": "知识抽取负责收集藏品相关数据，是图谱构建的前置环节"
+  },
+  {
+    "rel_id": "rel-vkh-b4c65f2e2a",
+    "source": "units/concept/collection-centric-knowledge-graph",
+    "predicate": "operationalized_by",
+    "target": "units/procedure/knowledge-fusion",
+    "evidence": "知识融合把不同来源数据在同一图谱模型下重新整合"
+  },
+  {
+    "rel_id": "rel-vkh-4f14af2978",
+    "source": "units/concept/collection-centric-knowledge-graph",
+    "predicate": "exemplified_by",
+    "target": "units/institution/national-museum-of-china",
+    "evidence": "论文以国家博物馆数据资源为案例设计该图谱"
+  },
+  {
+    "rel_id": "rel-vkh-af4b9a7662",
+    "source": "units/procedure/knowledge-extraction",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/national-museum-of-china",
+    "evidence": "论文以该馆各业务系统与第三方数据库为抽取来源"
+  },
+  {
+    "rel_id": "rel-vkh-57586a0898",
+    "source": "units/procedure/knowledge-fusion",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/national-museum-of-china",
+    "evidence": "该馆展览策划中的藏品改名是知识融合的消歧场景"
+  },
+  {
+    "rel_id": "rel-vkh-a91cd56730",
+    "source": "units/term/cidoc-crm",
+    "predicate": "exemplified_by",
+    "target": "units/event/dong-qichang-painting-exhibition-digital-humanities",
+    "evidence": "该项目应用CIDOC CRM数据模型创建明清文人书画本体"
+  },
+  {
+    "rel_id": "rel-vkh-a2f446512c",
+    "source": "units/culture/hukou-qingyang-opera",
+    "predicate": "part_of",
+    "target": "units/culture/qingyang-opera",
+    "evidence": "湖口青阳腔是青阳腔传入湖口后的地方分支"
+  },
+  {
+    "rel_id": "rel-vkh-c6a616c4b6",
+    "source": "units/work/ucinet",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/social-network-analysis",
+    "evidence": "Ucinet 是本文用于社会网络分析的软件工具"
+  },
+  {
+    "rel_id": "rel-vkh-83285edc2e",
+    "source": "units/work/arcgis",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/geographic-information-visualization",
+    "evidence": "ArcGIS 是本文用于地理信息可视化的工具"
+  },
+  {
+    "rel_id": "rel-vkh-ace8eff5a5",
+    "source": "units/concept/ich-crossmodal-kg-schema-layer",
+    "predicate": "part_of",
+    "target": "units/concept/ich-crossmodal-knowledge-graph",
+    "evidence": "模式层是来源所提非遗跨模态知识图谱构建方法的顶层设计部分"
+  },
+  {
+    "rel_id": "rel-vkh-9343829666",
+    "source": "units/procedure/image-text-knowledge-linking",
+    "predicate": "operationalizes",
+    "target": "units/concept/ich-crossmodal-knowledge-graph",
+    "evidence": "图文知识链接是来源所提非遗跨模态知识图谱构建方法的核心环节"
+  },
+  {
+    "rel_id": "rel-vkh-42a1464780",
+    "source": "units/procedure/image-text-knowledge-linking",
+    "predicate": "operationalizes",
+    "target": "units/concept/blip-model",
+    "evidence": "基于 BLIP 模型的路径将孤立图片转换为描述文本，实现「由图到文」链接"
+  },
+  {
+    "rel_id": "rel-vkh-56fc9ce3a8",
+    "source": "units/procedure/image-text-knowledge-linking",
+    "predicate": "operationalizes",
+    "target": "units/concept/clip-model",
+    "evidence": "基于 CLIP 模型的路径完成图文匹配与跨模态语义对齐"
+  },
+  {
+    "rel_id": "rel-vkh-7dba07931c",
+    "source": "units/procedure/ich-image-knowledge-extraction",
+    "predicate": "operationalizes",
+    "target": "units/concept/ich-crossmodal-knowledge-graph",
+    "evidence": "图像知识抽取是来源所提非遗跨模态知识图谱构建的模态抽取环节"
+  },
+  {
+    "rel_id": "rel-vkh-f44e1fccbb",
+    "source": "units/work/chu-opera-crossmodal-knowledge-graph",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/image-text-knowledge-linking",
+    "evidence": "图谱以图文知识链接方法建立文本实体与整体视觉实体的跨模态关系"
+  },
+  {
+    "rel_id": "rel-vkh-f288ceeded",
+    "source": "units/work/chu-opera-crossmodal-knowledge-graph",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/ich-image-knowledge-extraction",
+    "evidence": "图谱以 YOLOv8n、Apriori 等方法抽取图像模态实体与关系"
+  },
+  {
+    "rel_id": "rel-vkh-a8968068ce",
+    "source": "units/work/chu-opera-crossmodal-knowledge-graph",
+    "predicate": "has_subject",
+    "target": "units/culture/chu-opera",
+    "evidence": "图谱以楚剧非遗项目为构建对象"
   }
 ]

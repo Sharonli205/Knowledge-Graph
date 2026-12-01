@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 38,
+      "count": 39,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -59,6 +59,10 @@
         {
           "path": "topics/design-reform.md",
           "title": "设计改革与装饰理论"
+        },
+        {
+          "path": "topics/digital-heritage-knowledge.md",
+          "title": "数字遗产与知识组织"
         },
         {
           "path": "topics/exhibitions-empire.md",

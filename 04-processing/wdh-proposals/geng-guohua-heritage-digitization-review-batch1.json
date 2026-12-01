@@ -1,0 +1,232 @@
+{
+  "batch": "geng-guohua-heritage-digitization-review-batch1",
+  "source_ids": ["geng-guohua-heritage-digitization-review"],
+  "items": [
+    {
+      "slug": "geng-guohua",
+      "title_zh": "耿国华",
+      "name_en": "Geng Guohua",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["耿国华", "Geng Guohua", "GENG Guohua"],
+      "location": "陕西西安",
+      "description_zh": "西北大学二级教授、博士生导师，西北大学文化遗产数字化国家地方联合工程研究中心主任。获国家教学名师、“万人计划”领军人才、国务院政府特殊津贴专家、全国优秀科技工作者等称号。长期从事智能信息处理与模式识别领域的创新性研究，在文化遗产数字化保护、智能信息处理方面取得多项成果。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "西北大学二级教授、博士生导师"},
+        {"field": "职务", "value": "西北大学文化遗产数字化国家地方联合工程研究中心主任"},
+        {"field": "荣誉称号", "value": "国家教学名师、“万人计划”领军人才、国务院政府特殊津贴专家、全国优秀科技工作者"},
+        {"field": "研究领域", "value": "智能信息处理与模式识别；文化遗产数字化保护"}
+      ],
+      "context": "文末作者简介介绍第一作者兼通信作者的学术身份、荣誉称号与研究方向；正文以其为项目组负责人综述文化遗产数字化保护成果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源作者简介对其职称、职务、荣誉与研究领域有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "身份与职务", "span": "L625", "quote": "耿国华，西北大学二级教授，博士生导师，西北大学文化遗产数字化国家地方联合工程研究中心主任。", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "荣誉称号", "span": "L625", "quote": "国家教学名师，“万人计划”领军人才，国务院政府特殊津贴专家，全国优秀科技工作者", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "研究领域", "span": "L625", "quote": "长期从事智能信息处理与模式识别领域的创新性研究。", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "northwest-university-cultural-heritage-digitization-center",
+      "title_zh": "西北大学文化遗产数字化国家地方联合工程研究中心",
+      "name_en": "National and Local Joint Engineering Research Center for Cultural Heritage Digitization, Northwest University",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "aliases": ["西北大学文化遗产数字化国家地方联合工程研究中心", "文化遗产数字化国家地方联合工程研究中心", "National and Local Joint Engineering Research Center for Cultural Heritage Digitization"],
+      "location": "陕西西安",
+      "description_zh": "依托西北大学建立的文化遗产数字化研究机构，主要在三代文物采集建模设备、智慧博物馆建设、陶瓷器文物虚拟复原、古代人物面貌复原以及秦腔的智能媒体融合全息展演等方面展开研究。中心经过多年研究取得系列成果，涵盖文物全自动数字化建模、古人面貌复原与种族识别、文物虚拟修复与复原、智能博物馆建设及戏曲虚拟智能展演。其研制的自动化文物扫描仪已在中国国家博物馆的文物数字化工作中得到实际应用。",
+      "description_en": "",
+      "body": [
+        {"field": "依托单位", "value": "西北大学"},
+        {"field": "研究方向", "value": "三代文物采集建模设备、智慧博物馆建设、陶瓷器文物虚拟复原、古代人物面貌复原、秦腔智能媒体融合全息展演"},
+        {"field": "支持课题", "value": "国家重点研发计划“多样性文物智能采集关键技术研发”"},
+        {"field": "主要成果", "value": "自动化文物扫描仪、智慧博物馆知识图谱、陶瓷文物虚拟复原、古人面貌复原、秦腔全息展演技术"}
+      ],
+      "context": "摘要、引言与结语多次以该中心为项目组主体，概述其研究布局、承担课题与系列成果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其依托单位、研究方向、课题支持与系列成果有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "研究方向", "span": "L9", "quote": "西北大学文化遗产数字化国家地方联合工程研究中心主要在三代文物采集建模设备、智慧博物馆建设、陶瓷器文物虚拟复原、古代人物面貌复原以及秦腔的智能媒体融合全息展演 个方面展开研究。", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "系列成果", "span": "L29", "quote": "西北大学文化遗产数字化国家地方联合工程研究中心经过多年的研究 取得了一系列成果 包括三代文物采集与建模设备 智慧博物馆建设 陶瓷文物的虚拟复原古人面貌复原以及秦腔的智能媒体融合全息展演技术等", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "课题支持", "span": "L39", "quote": "在国家重点研发计划 多样性文物智能采集关键技术研发 课题的支持下 项目团队成功研制了自动化文物扫描仪", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "研究重点", "span": "L323", "quote": "项目组的研究重点包括文物的全自动数字化建模 古人面貌复原与种族识别 文物虚拟修复与复原 智能博物馆建设 以及戏曲的虚拟智能展演等方面", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "led_by", "target": "person/geng-guohua", "note": "来源作者简介称耿国华为该中心主任"}
+      ]
+    },
+    {
+      "slug": "automated-cultural-relic-scanner",
+      "title_zh": "自动化文物扫描仪",
+      "name_en": "Automated heritage scanner",
+      "type": "work",
+      "sub_type": "machine",
+      "aliases": ["自动化文物扫描仪", "自动化扫描仪", "Automated heritage scanner"],
+      "location": "陕西西安",
+      "description_zh": "在国家重点研发计划“多样性文物智能采集关键技术研发”课题支持下研制的文物扫描设备，由结构光三维扫描仪、高分辨率彩色相机、多自由度机械臂与大直径旋转平台组成。文物放置于旋转平台中央固定区域并保持静止，机械臂配备扫描仪与相机同步采集文物表面的几何形状与彩色纹理，以降低对文物的损伤风险。大尺寸文物的外观采集可在数分钟内完成，精度达 0.05 mm，已在中国国家博物馆的文物数字化工作中得到实际应用。",
+      "description_en": "",
+      "body": [
+        {"field": "研制背景", "value": "国家重点研发计划“多样性文物智能采集关键技术研发”课题"},
+        {"field": "组成", "value": "结构光三维扫描仪、高分辨率彩色相机、多自由度机械臂、大直径旋转平台"},
+        {"field": "工作方式", "value": "文物静止于旋转平台中央，机械臂同步采集几何形状与彩色纹理"},
+        {"field": "性能", "value": "大尺寸文物数分钟内完成采集，精度达 0.05 mm"},
+        {"field": "应用", "value": "中国国家博物馆文物数字化工作"}
+      ],
+      "context": "第1.2节“面向文化遗产数字化采集的第三代扫描设备”专述该设备的研制背景、结构、工作方式、性能与应用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其研制背景、组成、工作方式、性能与应用有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "组成", "span": "L39", "quote": "该扫描仪主要由结构光三维扫描仪 高分辨率彩色相机 多自由度机械臂以及大直径旋转平台组成", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "工作方式", "span": "L39", "quote": "文物放置在旋转平台中央的固定区域，整个采集过程中保持静止，降低了对文物可能造成的损伤风险", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "采集能力", "span": "L39", "quote": "机械臂配备结构光三维扫描仪和高分辨率彩色相机 可同步采集文物表面的几何形状与彩色纹理", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "应用", "span": "L39", "quote": "这一成果已被新华社 陕西都市快报 西安晚报等多家媒体广泛报道 并在中国国家博物馆的文物数字化工作中得到了实际应用。", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "created_by", "target": "institution/northwest-university-cultural-heritage-digitization-center", "note": "来源称该中心项目团队在课题支持下研制"},
+        {"predicate": "uses_procedure", "target": "procedure/three-dimensional-scanning", "note": "设备以结构光三维扫描仪为核心部件，用于文物外观的几何与纹理采集"}
+      ]
+    },
+    {
+      "slug": "three-dimensional-scanning",
+      "title_zh": "三维扫描",
+      "name_en": "3D scanning",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": ["三维扫描", "三维扫描方法", "3D scanning", "three-dimensional scanning"],
+      "location": "",
+      "description_zh": "利用光学成像对文物几何形状进行建模的技术手段。由于不同文物材质对光的反射、折射、散射作用不同，文物会表现得不透明、半透明、透明或高光，材质属性类别与三维扫描数据质量密切相关。针对传统扫描设备在文物外观采集中效率低、需大量人工操作的瓶颈，项目团队突破多项关键技术，实现了文物外观几何形态与彩色纹理的全自动数字化采集。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "利用光学成像对文物几何形状建模"},
+        {"field": "技术难点", "value": "材质反射、折射、散射差异导致不透明、半透明、透明、高光等情形"},
+        {"field": "团队进展", "value": "突破多项关键技术，实现几何形态与彩色纹理全自动采集"}
+      ],
+      "context": "第1节以三维扫描为文物数字化建模方法，先综述半透明与互反射表面的扫描研究，再介绍团队的全自动采集设备。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对三维扫描的定义、材质难点与团队方法进展有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "定义", "span": "L35", "quote": "三维扫描是利用光学成像对文物几何形状建模的一种重要手段", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "技术难点", "span": "L35", "quote": "由于不同文物材质对光的反射 折射 散射作用不同 文物表现出不透明 半透明 透明 高光等情况 文物材质属性类别与三维扫描数据质量密切相关", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "团队进展", "span": "L39", "quote": "针对传统扫描设备在文物外观采集过程中效率低、需大量人工操作等瓶颈问题 项目团队突破了多项关键技术 实现了文物外观几何形态与彩色纹理的全自动数字化采集", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "smart-museum",
+      "title_zh": "智慧博物馆",
+      "name_en": "Smart museum",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["智慧博物馆", "智慧博物馆建设", "Smart museum"],
+      "location": "",
+      "description_zh": "在物联网与人工智能技术迅猛发展背景下兴起并推广的博物馆建设方向，旨在克服数字博物馆和虚拟博物馆展陈手段单一、交互形式受限、文物信息挖掘不足等问题。由于文物种类繁多、特征多样、形状各异且语义丰富，构建智慧博物馆面临文物异构表示与高效组织的挑战，需要开发适用于中国文物的知识抽取与知识图谱构建方法。来源并展望智能化的智慧博物馆系统将逐步从单一数字展示转向更沉浸式、个性化的用户体验。",
+      "description_en": "",
+      "body": [
+        {"field": "兴起背景", "value": "物联网与人工智能技术迅猛发展"},
+        {"field": "建设目标", "value": "克服数字博物馆、虚拟博物馆展陈手段单一、交互形式受限、文物信息挖掘不足"},
+        {"field": "核心挑战", "value": "文物异构表示与高效组织"},
+        {"field": "发展趋势", "value": "从单一数字展示转向沉浸式、个性化用户体验"}
+      ],
+      "context": "第2节以智慧博物馆为文物知识图谱构建的应用场景，讨论其建设趋势、文物异构组织挑战与知识图谱技术路径；结语展望其体验转型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对智慧博物馆的兴起、目标、挑战与发展趋势有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "兴起背景", "span": "L47", "quote": "随着物联网和人工智能技术的迅猛发展，智慧博物馆的建设和推广已成为一种趋势", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "核心挑战", "span": "L27", "quote": "由于文物种类繁多 特征多样 形状各异且语义丰富 在构建智慧博物馆的过程中 难免面临文物异构表示与高效组织的挑战", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "发展趋势", "span": "L325", "quote": "智能化的智慧博物馆系统将逐步从单一的数字展示向更加沉浸式 个性化的用户体验转型", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "cultural-relic-knowledge-graph",
+      "title_zh": "文物知识图谱",
+      "name_en": "Cultural relic knowledge graph",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["文物知识图谱", "文物知识图谱构建", "Cultural relic knowledge graph"],
+      "location": "",
+      "description_zh": "面向文物领域构建的知识图谱，通过文物之间的关系形成三元组，以组织多源异构的文物数据并支持文物保护与传承。国外大英博物馆、荷兰国立博物馆和俄罗斯文化遗迹云平台等已在文物领域构建知识图谱，推动资源共享与多语言访问并提升博物馆访问量；国内山西博物院、天津大学等也开展文物知识图谱研究，推动博物馆智慧化发展。构建面临中文构词特殊、文物关键词稀疏、关系复杂多样以及多源异构数据降低实体对齐精度等挑战。",
+      "description_en": "",
+      "body": [
+        {"field": "定义与作用", "value": "利用文物间关系形成三元组，组织多源异构文物数据"},
+        {"field": "国外实践", "value": "大英博物馆、荷兰国立博物馆、俄罗斯文化遗迹云平台"},
+        {"field": "国内实践", "value": "山西博物院、天津大学"},
+        {"field": "主要挑战", "value": "中文构词特殊、关键词稀疏、关系复杂、多源异构致实体对齐精度下降"}
+      ],
+      "context": "第2节讨论智慧博物馆建设中的文物知识图谱：先述知识图谱一般定义与领域应用，再述文物知识图谱的国内外实践与构建挑战。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对文物知识图谱的作用、国内外实践与构建挑战有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "作用", "span": "L55", "quote": "国内外学者积极研究文物知识图谱以支持文物保护与传承", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "国外实践", "span": "L55", "quote": "国外如大英博物馆 荷兰国立博物馆和俄罗斯文化遗迹云平台等已在文物领域构建知识图谱，推动了资源共享与多语言访问，提升了博物馆的访问量", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "国内实践", "span": "L55", "quote": "国内如山西博物院 天津大学等也在文物领域进行知识图谱研究 致力于文物知识的挖掘 组织和服务，推动了博物馆智慧化发展", "scope": "basic_fact"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "主要挑战", "span": "L59", "quote": "文物数据的多源异构性使实体对齐方法的精确度降低，增加了构建知识图谱的难度", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/smart-museum", "note": "来源把文物知识图谱置于智慧博物馆建设的文物组织与展示问题中"}
+      ]
+    },
+    {
+      "slug": "cultural-relic-entity-relation-extraction",
+      "title_zh": "文物实体关系抽取",
+      "name_en": "Cultural relic entity and relation extraction",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": ["文物实体关系抽取", "文物实体抽取", "文物关系抽取", "Cultural relic entity and relation extraction"],
+      "location": "",
+      "description_zh": "项目组围绕文物领域知识图谱构建开展的系列方法研究，覆盖文物实体抽取、关系抽取、实体对齐与知识图谱补全等关键问题。实体抽取采用基于自训练的半监督方法，以应对中文文物实体构词特殊与标注数据不足；关系抽取采用基于词注意力机制的胶囊网络，以缓解文物文本关键词稀疏问题。系列方法还提出基于多特征相似度的实体对齐方法，以及融合实体类型的知识图谱补全方法。",
+      "description_en": "",
+      "body": [
+        {"field": "研究范围", "value": "文物实体抽取、关系抽取、实体对齐、知识图谱补全"},
+        {"field": "实体抽取", "value": "基于自训练的半监督文物实体抽取方法"},
+        {"field": "关系抽取", "value": "基于词注意力机制的胶囊网络文物关系抽取方法"},
+        {"field": "实体对齐", "value": "基于多特征相似度的文物实体对齐方法"},
+        {"field": "图谱补全", "value": "融合实体类型的文物知识图谱补全方法"}
+      ],
+      "context": "第2.2节围绕文物知识图谱构建的三类难题，分述项目组在实体抽取、关系抽取、实体对齐与知识图谱补全上的创新方法。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对文物实体关系抽取的问题定位、方法构成与具体技术有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "研究范围", "span": "L59", "quote": "项目组针对文物领域的知识图谱构建技术开展了深入研究 围绕文物实体抽取 关系抽取 实体对齐以及知识图谱补全等关键问题 提出了一系列创新方法", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "实体抽取", "span": "L63", "quote": "提出一种基于自训练的半监督文物实体抽取方法", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "关系抽取", "span": "L65", "quote": "提出一种基于词注意力机制的胶囊网络文物关系抽取方法", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "实体对齐", "span": "L79", "quote": "提出一种基于多特征相似度的文物实体对齐方法", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "图谱补全", "span": "L81", "quote": "提出一种融合实体类型的 文物知识图谱补全方法", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/cultural-relic-knowledge-graph", "note": "系列方法服务于文物知识图谱的实体、关系、对齐与补全构建"}
+      ]
+    },
+    {
+      "slug": "craniofacial-reconstruction",
+      "title_zh": "颅骨面貌复原",
+      "name_en": "Craniofacial reconstruction",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": ["颅骨面貌复原", "颅面复原", "颅骨面貌复原方法", "Craniofacial reconstruction"],
+      "location": "",
+      "description_zh": "颅面形态信息学的重要研究方向，广泛应用于法医学、人类学、考古学和医学整形等领域。传统颅骨面貌复原依赖解剖学专家或艺术家根据经验手工操作，过程主观且耗时，不同复原者可能得出不同结果。项目组将体质人类学知识作为先验信息，结合统计分析、图像处理技术和深度学习方法，并提出基于区域融合策略与改进生成对抗网络的颅骨面貌复原方法。",
+      "description_en": "",
+      "body": [
+        {"field": "学科定位", "value": "颅面形态信息学的重要方向"},
+        {"field": "应用领域", "value": "法医学、人类学、考古学、医学整形"},
+        {"field": "传统方法局限", "value": "依赖专家或艺术家手工操作，主观且耗时，结果因人而异"},
+        {"field": "团队方法", "value": "体质人类学先验 + 统计分析、图像处理、深度学习；区域融合与改进生成对抗网络"}
+      ],
+      "context": "第4节讨论古人面貌虚拟复原，先述颅骨面貌复原的学科地位与传统方法局限，再述项目组的颅面形态学方法与复原模型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对颅骨面貌复原的学科定位、应用领域、传统局限与团队方法有实质陈述"},
+      "claims": [
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "学科定位", "span": "L196", "quote": "颅骨面貌复原和颅骨身份识别在颅面形态信息学中占据重要地位 广泛应用于法医学 人类学、考古学和医学整形等领域。", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "传统方法局限", "span": "L210", "quote": "传统颅骨面貌复原依赖解剖学专家或艺术家根据经验手工操作 过程主观且耗时 且不同复原者可能得出不同结果", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "团队方法", "span": "L216", "quote": "项目组将体质人类学知识作为先验信息，结合统计分析、图像处理技术和深度学习方法，完善颅面形态信息学的研究内容，满足相关领域的实际应用需求", "scope": "source_claim"},
+        {"source_id": "geng-guohua-heritage-digitization-review", "field": "复原模型", "span": "L240", "quote": "提出了一种基于区域融合策略的颅骨面貌复原方法和一种基于改进生成对抗网络的颅骨面貌复原方法", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/northwest-university-cultural-heritage-digitization-center", "note": "来源称该中心项目组开展颅骨面貌复原研究"}
+      ]
+    }
+  ]
+}

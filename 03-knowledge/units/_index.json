@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1552,
+    "person": 1555,
     "family": 8,
-    "institution": 885,
+    "institution": 887,
     "political_entity": 97,
     "civilization": 16,
-    "culture": 147,
-    "place": 145,
+    "culture": 150,
+    "place": 146,
     "building": 217,
-    "work": 801,
+    "work": 805,
     "publication": 437,
     "archive": 29,
-    "term": 309,
-    "concept": 711,
-    "event": 289,
-    "procedure": 243
+    "term": 310,
+    "concept": 723,
+    "event": 290,
+    "procedure": 254
   },
-  "total": 5886,
+  "total": 5924,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -3026,6 +3026,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/blip-model.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "BLIP模型（BLIP (Bootstrapping Language-Image Pre-training)）",
+      "name_en": "BLIP (Bootstrapping Language-Image Pre-training)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/blitzkrieg.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3224,6 +3233,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/clip-model.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "CLIP模型（CLIP (Contrastive Language-Image Pre-training)）",
+      "name_en": "CLIP (Contrastive Language-Image Pre-training)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cognitive-path-theory.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3256,6 +3274,15 @@
       "sub_type": "concept",
       "title": "收藏（collecting）",
       "name_en": "collecting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/collection-centric-knowledge-graph.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "以藏品为核心的知识图谱（Collection-Centric Knowledge Graph）",
+      "name_en": "Collection-Centric Knowledge Graph",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3773,6 +3800,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/cultural-relic-knowledge-graph.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "文物知识图谱（Cultural relic knowledge graph）",
+      "name_en": "Cultural relic knowledge graph",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/culture.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4183,6 +4219,42 @@
       "sub_type": "concept",
       "title": "设计的去嵌入（disembedding of design）",
       "name_en": "Disembedding of Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/distant-close-reading.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "远读与细读的结合（Combination of Distant and Close Reading）",
+      "name_en": "Combination of Distant and Close Reading",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/distant-reading-reading-structure.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "文化遗产图像远读可视化的阅读结构（Reading Structures of Distant Reading Visualization of Cultural Heritage Images）",
+      "name_en": "Reading Structures of Distant Reading Visualization of Cultural Heritage Images",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/distant-reading.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "远读（Distant Reading）",
+      "name_en": "Distant Reading",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/distant-viewing.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "远距离视图（Distant Viewing）",
+      "name_en": "Distant Viewing",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5380,6 +5452,33 @@
       "sub_type": "concept",
       "title": "混杂性（hybridity）",
       "name_en": "hybridity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/ich-crossmodal-kg-schema-layer.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "非遗跨模态知识图谱模式层（Cross-modal Knowledge Graph Schema Layer for ICH）",
+      "name_en": "Cross-modal Knowledge Graph Schema Layer for ICH",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/ich-crossmodal-knowledge-graph.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "非遗跨模态知识图谱（Intangible Cultural Heritage Cross-modal Knowledge Graph）",
+      "name_en": "Intangible Cultural Heritage Cross-modal Knowledge Graph",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/image-distant-reading-visualization.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "文化遗产图像远读可视化（Distant Reading Visualization of Cultural Heritage Images）",
+      "name_en": "Distant Reading Visualization of Cultural Heritage Images",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7535,6 +7634,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/smart-museum.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "智慧博物馆（Smart museum）",
+      "name_en": "Smart museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/snyder-hanshan-source-text-identification.md",
       "type": "concept",
       "sub_type": "theory",
@@ -9047,6 +9155,15 @@
       "confidence": "high"
     },
     {
+      "path": "culture/chu-opera.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "楚剧（Chu Opera）",
+      "name_en": "Chu Opera",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/colonial-revival.md",
       "type": "culture",
       "sub_type": "style",
@@ -9358,6 +9475,15 @@
       "sub_type": "style",
       "title": "历史折中主义（historicism）",
       "name_en": "historicism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/hukou-qingyang-opera.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "湖口青阳腔（Hukou Qingyang Opera）",
+      "name_en": "Hukou Qingyang Opera",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9826,6 +9952,15 @@
       "sub_type": "style",
       "title": "普克风格（Puuc）（Puuc style）",
       "name_en": "Puuc style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/qingyang-opera.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "青阳腔（Qingyang Opera）",
+      "name_en": "Qingyang Opera",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10645,6 +10780,15 @@
       "sub_type": "exhibition",
       "title": "1918 年家政展览会（Domestic Science Exhibition, 1918）",
       "name_en": "Domestic Science Exhibition, 1918",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/dong-qichang-painting-exhibition-digital-humanities.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“董其昌书画艺术大展”数字人文项目（Dong Qichang Painting and Calligraphy Exhibition Digital Humanities Project）",
+      "name_en": "Dong Qichang Painting and Calligraphy Exhibition Digital Humanities Project",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18074,6 +18218,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/national-museum-of-china.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "中国国家博物馆（National Museum of China）",
+      "name_en": "National Museum of China",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/national-school-of-arts-and-crafts-budapest.md",
       "type": "institution",
       "sub_type": "school",
@@ -18205,6 +18358,15 @@
       "sub_type": "company",
       "title": "下诺夫哥罗德印刷厂（Нижполиграф）（Nizhpoligraf）",
       "name_en": "Nizhpoligraf",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/northwest-university-cultural-heritage-digitization-center.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "西北大学文化遗产数字化国家地方联合工程研究中心（National and Local Joint Engineering Research Center for Cultural Heritage Digitization, Northwest University）",
+      "name_en": "National and Local Joint Engineering Research Center for Cultural Heritage Digitization, Northwest University",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24464,6 +24626,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/franco-moretti.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "弗兰科·莫莱蒂（Franco Moretti）",
+      "name_en": "Franco Moretti",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/frank-gilbreth.md",
       "type": "person",
       "sub_type": "engineer",
@@ -24759,6 +24930,15 @@
       "name_en": "Gary Snyder",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/geng-guohua.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "耿国华（Geng Guohua）",
+      "name_en": "Geng Guohua",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/geoffrey-de-havilland.md",
@@ -28636,6 +28816,15 @@
       "sub_type": "artist",
       "title": "列夫·布鲁尼（Lev Bruni）",
       "name_en": "Lev Bruni",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/lev-manovich.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "列夫·曼诺维奇（Lev Manovich）",
+      "name_en": "Lev Manovich",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35165,6 +35354,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/hukou-county.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "湖口县（Hukou County）",
+      "name_en": "Hukou County",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/hull.md",
       "type": "place",
       "sub_type": "city",
@@ -37433,6 +37631,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/craniofacial-reconstruction.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "颅骨面貌复原（Craniofacial reconstruction）",
+      "name_en": "Craniofacial reconstruction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/cream-separation.md",
       "type": "procedure",
       "sub_type": "food_process",
@@ -37447,6 +37654,15 @@
       "sub_type": "other",
       "title": "创意非虚构写作（书写感官自我）（creative non-fiction writing for the sensory self）",
       "name_en": "creative non-fiction writing for the sensory self",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/cultural-relic-entity-relation-extraction.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "文物实体关系抽取（Cultural relic entity and relation extraction）",
+      "name_en": "Cultural relic entity and relation extraction",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37613,6 +37829,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/geographic-information-visualization.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "地理信息可视化（Geographic Information Visualization）",
+      "name_en": "Geographic Information Visualization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/gesso-work.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -37757,11 +37982,29 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/ich-image-knowledge-extraction.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "非遗图像知识抽取（ICH Image Knowledge Extraction）",
+      "name_en": "ICH Image Knowledge Extraction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/ikat-indian-tie-dye.md",
       "type": "procedure",
       "sub_type": "craft_technique",
       "title": "伊卡特（印度扎经染色）（Ikat (Indian resist-dyeing of yarns)）",
       "name_en": "Ikat (Indian resist-dyeing of yarns)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/image-text-knowledge-linking.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "图文知识链接（Image-Text Knowledge Linking）",
+      "name_en": "Image-Text Knowledge Linking",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37897,6 +38140,24 @@
       "sub_type": "craft_technique",
       "title": "风筝制作（kite making）",
       "name_en": "kite making",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/knowledge-extraction.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "知识抽取（Knowledge Extraction）",
+      "name_en": "Knowledge Extraction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/knowledge-fusion.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "知识融合（Knowledge Fusion）",
+      "name_en": "Knowledge Fusion",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38324,6 +38585,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/open-coding.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "开放编码（Open Coding）",
+      "name_en": "Open Coding",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/open-well-suspended-stone-stair.md",
       "type": "procedure",
       "sub_type": "construction_method",
@@ -38648,6 +38918,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/social-network-analysis.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "社会网络分析法（Social Network Analysis）",
+      "name_en": "Social Network Analysis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/south-kensington-system.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -38801,6 +39080,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/temporal-social-network-gis-visualization.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "基于时间社会网络的地理信息可视化（Geographic Information Visualization Based on Temporal Social Networks）",
+      "name_en": "Geographic Information Visualization Based on Temporal Social Networks",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/tenon-and-mortise.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -38824,6 +39112,15 @@
       "sub_type": "craft_technique",
       "title": "托内特法（Thonet method）",
       "name_en": "Thonet method",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/three-dimensional-scanning.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "三维扫描（3D scanning）",
+      "name_en": "3D scanning",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43409,6 +43706,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/cidoc-crm.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "CIDOC概念参考模型（CIDOC CRM）（CIDOC Conceptual Reference Model）",
+      "name_en": "CIDOC Conceptual Reference Model",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/clay-toy.md",
       "type": "term",
       "sub_type": "object_type",
@@ -46091,6 +46397,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/arcgis.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "ArcGIS",
+      "name_en": "ArcGIS",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/ardabil-carpet.md",
       "type": "work",
       "sub_type": "textile",
@@ -46251,6 +46566,15 @@
       "name_en": "australia-pavilion-new-york-1939",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/automated-cultural-relic-scanner.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "自动化文物扫描仪（Automated heritage scanner）",
+      "name_en": "Automated heritage scanner",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/aztec-sun-stone.md",
@@ -47230,6 +47554,15 @@
       "sub_type": "vehicle",
       "title": "克莱斯勒6（Chrysler Six）",
       "name_en": "Chrysler Six",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/chu-opera-crossmodal-knowledge-graph.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "楚剧跨模态知识图谱（Chu Opera Cross-modal Knowledge Graph）",
+      "name_en": "Chu Opera Cross-modal Knowledge Graph",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -52270,6 +52603,15 @@
       "sub_type": "ceramic",
       "title": "奥贝德彩陶碗（ubaid-bowl）",
       "name_en": "ubaid-bowl",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/ucinet.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "Ucinet",
+      "name_en": "Ucinet",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

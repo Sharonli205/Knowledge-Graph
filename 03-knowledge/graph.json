@@ -1671,6 +1671,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/blip-model.md",
+      "label": "BLIP模型（BLIP (Bootstrapping Language-Image Pre-training)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/blitzkrieg.md",
       "label": "闪电战（blitzkrieg）",
       "type": "concept"
@@ -1781,6 +1786,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/clip-model.md",
+      "label": "CLIP模型（CLIP (Contrastive Language-Image Pre-training)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/cognitive-path-theory.md",
       "label": "认知路径理论（Cognitive Path Theory）",
       "type": "concept"
@@ -1798,6 +1808,11 @@
     {
       "id": "concept/collecting.md",
       "label": "收藏（collecting）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/collection-centric-knowledge-graph.md",
+      "label": "以藏品为核心的知识图谱（Collection-Centric Knowledge Graph）",
       "type": "concept"
     },
     {
@@ -2086,6 +2101,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/cultural-relic-knowledge-graph.md",
+      "label": "文物知识图谱（Cultural relic knowledge graph）",
+      "type": "concept"
+    },
+    {
       "id": "concept/culture.md",
       "label": "文化（culture）",
       "type": "concept"
@@ -2313,6 +2333,26 @@
     {
       "id": "concept/disembedding-of-design.md",
       "label": "设计的去嵌入（disembedding of design）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/distant-close-reading.md",
+      "label": "远读与细读的结合（Combination of Distant and Close Reading）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/distant-reading-reading-structure.md",
+      "label": "文化遗产图像远读可视化的阅读结构（Reading Structures of Distant Reading Visualization of Cultural Heritage Images）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/distant-reading.md",
+      "label": "远读（Distant Reading）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/distant-viewing.md",
+      "label": "远距离视图（Distant Viewing）",
       "type": "concept"
     },
     {
@@ -2978,6 +3018,21 @@
     {
       "id": "concept/hybridity.md",
       "label": "混杂性（hybridity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/ich-crossmodal-kg-schema-layer.md",
+      "label": "非遗跨模态知识图谱模式层（Cross-modal Knowledge Graph Schema Layer for ICH）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/ich-crossmodal-knowledge-graph.md",
+      "label": "非遗跨模态知识图谱（Intangible Cultural Heritage Cross-modal Knowledge Graph）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/image-distant-reading-visualization.md",
+      "label": "文化遗产图像远读可视化（Distant Reading Visualization of Cultural Heritage Images）",
       "type": "concept"
     },
     {
@@ -4176,6 +4231,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/smart-museum.md",
+      "label": "智慧博物馆（Smart museum）",
+      "type": "concept"
+    },
+    {
       "id": "concept/snyder-hanshan-source-text-identification.md",
       "label": "斯奈德寒山诗底本考证（《宋大字本寒山诗集》说）（Identification of Snyder's Han Shan Source Text (the Song Da Zi Ben Thesis)）",
       "type": "concept"
@@ -5016,6 +5076,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/chu-opera.md",
+      "label": "楚剧（Chu Opera）",
+      "type": "culture"
+    },
+    {
       "id": "culture/colonial-revival.md",
       "label": "殖民地复兴风格（Colonial Revival）",
       "type": "culture"
@@ -5188,6 +5253,11 @@
     {
       "id": "culture/historicism.md",
       "label": "历史折中主义（historicism）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/hukou-qingyang-opera.md",
+      "label": "湖口青阳腔（Hukou Qingyang Opera）",
       "type": "culture"
     },
     {
@@ -5448,6 +5518,11 @@
     {
       "id": "culture/puuc-style.md",
       "label": "普克风格（Puuc）（Puuc style）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/qingyang-opera.md",
+      "label": "青阳腔（Qingyang Opera）",
       "type": "culture"
     },
     {
@@ -5903,6 +5978,11 @@
     {
       "id": "event/domestic-science-exhibition-1918.md",
       "label": "1918 年家政展览会（Domestic Science Exhibition, 1918）",
+      "type": "event"
+    },
+    {
+      "id": "event/dong-qichang-painting-exhibition-digital-humanities.md",
+      "label": "“董其昌书画艺术大展”数字人文项目（Dong Qichang Painting and Calligraphy Exhibition Digital Humanities Project）",
       "type": "event"
     },
     {
@@ -10031,6 +10111,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/national-museum-of-china.md",
+      "label": "中国国家博物馆（National Museum of China）",
+      "type": "institution"
+    },
+    {
       "id": "institution/national-school-of-arts-and-crafts-budapest.md",
       "label": "匈牙利国家艺术与手工艺学院（national-school-of-arts-and-crafts-budapest）",
       "type": "institution"
@@ -10103,6 +10188,11 @@
     {
       "id": "institution/nizhpoligraf.md",
       "label": "下诺夫哥罗德印刷厂（Нижполиграф）（Nizhpoligraf）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/northwest-university-cultural-heritage-digitization-center.md",
+      "label": "西北大学文化遗产数字化国家地方联合工程研究中心（National and Local Joint Engineering Research Center for Cultural Heritage Digitization, Northwest University）",
       "type": "institution"
     },
     {
@@ -13581,6 +13671,11 @@
       "type": "person"
     },
     {
+      "id": "person/franco-moretti.md",
+      "label": "弗兰科·莫莱蒂（Franco Moretti）",
+      "type": "person"
+    },
+    {
       "id": "person/frank-gilbreth.md",
       "label": "弗兰克·吉尔布雷斯（frank-gilbreth）",
       "type": "person"
@@ -13743,6 +13838,11 @@
     {
       "id": "person/gary-snyder.md",
       "label": "加里·斯奈德（Gary Snyder）",
+      "type": "person"
+    },
+    {
+      "id": "person/geng-guohua.md",
+      "label": "耿国华（Geng Guohua）",
       "type": "person"
     },
     {
@@ -15898,6 +15998,11 @@
     {
       "id": "person/lev-bruni.md",
       "label": "列夫·布鲁尼（Lev Bruni）",
+      "type": "person"
+    },
+    {
+      "id": "person/lev-manovich.md",
+      "label": "列夫·曼诺维奇（Lev Manovich）",
       "type": "person"
     },
     {
@@ -19526,6 +19631,11 @@
       "type": "place"
     },
     {
+      "id": "place/hukou-county.md",
+      "label": "湖口县（Hukou County）",
+      "type": "place"
+    },
+    {
       "id": "place/hull.md",
       "label": "赫尔（Hull）",
       "type": "place"
@@ -20786,6 +20896,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/craniofacial-reconstruction.md",
+      "label": "颅骨面貌复原（Craniofacial reconstruction）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/cream-separation.md",
       "label": "奶油分离（cream-separation）",
       "type": "procedure"
@@ -20793,6 +20908,11 @@
     {
       "id": "procedure/creative-non-fiction-sensory-self.md",
       "label": "创意非虚构写作（书写感官自我）（creative non-fiction writing for the sensory self）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/cultural-relic-entity-relation-extraction.md",
+      "label": "文物实体关系抽取（Cultural relic entity and relation extraction）",
       "type": "procedure"
     },
     {
@@ -20886,6 +21006,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/geographic-information-visualization.md",
+      "label": "地理信息可视化（Geographic Information Visualization）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/gesso-work.md",
       "label": "石膏装饰工艺（gesso work）",
       "type": "procedure"
@@ -20966,8 +21091,18 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/ich-image-knowledge-extraction.md",
+      "label": "非遗图像知识抽取（ICH Image Knowledge Extraction）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/ikat-indian-tie-dye.md",
       "label": "伊卡特（印度扎经染色）（Ikat (Indian resist-dyeing of yarns)）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/image-text-knowledge-linking.md",
+      "label": "图文知识链接（Image-Text Knowledge Linking）",
       "type": "procedure"
     },
     {
@@ -21043,6 +21178,16 @@
     {
       "id": "procedure/kite-making.md",
       "label": "风筝制作（kite making）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/knowledge-extraction.md",
+      "label": "知识抽取（Knowledge Extraction）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/knowledge-fusion.md",
+      "label": "知识融合（Knowledge Fusion）",
       "type": "procedure"
     },
     {
@@ -21281,6 +21426,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/open-coding.md",
+      "label": "开放编码（Open Coding）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/open-well-suspended-stone-stair.md",
       "label": "敞井悬挑石楼梯（Open-well suspended stone stair）",
       "type": "procedure"
@@ -21461,6 +21611,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/social-network-analysis.md",
+      "label": "社会网络分析法（Social Network Analysis）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/south-kensington-system.md",
       "label": "南肯辛顿体系（South Kensington system）",
       "type": "procedure"
@@ -21546,6 +21701,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/temporal-social-network-gis-visualization.md",
+      "label": "基于时间社会网络的地理信息可视化（Geographic Information Visualization Based on Temporal Social Networks）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/tenon-and-mortise.md",
       "label": "榫卯（tenon and mortise）",
       "type": "procedure"
@@ -21558,6 +21718,11 @@
     {
       "id": "procedure/thonet-method.md",
       "label": "托内特法（Thonet method）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/three-dimensional-scanning.md",
+      "label": "三维扫描（3D scanning）",
       "type": "procedure"
     },
     {
@@ -24106,6 +24271,11 @@
       "type": "term"
     },
     {
+      "id": "term/cidoc-crm.md",
+      "label": "CIDOC概念参考模型（CIDOC CRM）（CIDOC Conceptual Reference Model）",
+      "type": "term"
+    },
+    {
       "id": "term/clay-toy.md",
       "label": "泥玩具（clay toy）",
       "type": "term"
@@ -25596,6 +25766,11 @@
       "type": "work"
     },
     {
+      "id": "work/arcgis.md",
+      "label": "ArcGIS",
+      "type": "work"
+    },
+    {
       "id": "work/ardabil-carpet.md",
       "label": "阿尔达比勒地毯（Ardabil Carpet）",
       "type": "work"
@@ -25683,6 +25858,11 @@
     {
       "id": "work/australia-pavilion-new-york-1939.md",
       "label": "1939年纽约世界博览会澳大利亚馆（australia-pavilion-new-york-1939）",
+      "type": "work"
+    },
+    {
+      "id": "work/automated-cultural-relic-scanner.md",
+      "label": "自动化文物扫描仪（Automated heritage scanner）",
       "type": "work"
     },
     {
@@ -26228,6 +26408,11 @@
     {
       "id": "work/chrysler-six.md",
       "label": "克莱斯勒6（Chrysler Six）",
+      "type": "work"
+    },
+    {
+      "id": "work/chu-opera-crossmodal-knowledge-graph.md",
+      "label": "楚剧跨模态知识图谱（Chu Opera Cross-modal Knowledge Graph）",
       "type": "work"
     },
     {
@@ -29028,6 +29213,11 @@
     {
       "id": "work/ubaid-bowl.md",
       "label": "奥贝德彩陶碗（ubaid-bowl）",
+      "type": "work"
+    },
+    {
+      "id": "work/ucinet.md",
+      "label": "Ucinet",
       "type": "work"
     },
     {
@@ -48431,7 +48621,152 @@
       "source": "units/concept/division-of-labor-collaboration",
       "target": "units/concept/wuxing-shuo",
       "predicate": "influenced"
+    },
+    {
+      "source": "units/institution/northwest-university-cultural-heritage-digitization-center",
+      "target": "units/person/geng-guohua",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/work/automated-cultural-relic-scanner",
+      "target": "units/institution/northwest-university-cultural-heritage-digitization-center",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/automated-cultural-relic-scanner",
+      "target": "units/procedure/three-dimensional-scanning",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/concept/cultural-relic-knowledge-graph",
+      "target": "units/concept/smart-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/cultural-relic-entity-relation-extraction",
+      "target": "units/concept/cultural-relic-knowledge-graph",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/craniofacial-reconstruction",
+      "target": "units/institution/northwest-university-cultural-heritage-digitization-center",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/concept/distant-reading",
+      "target": "units/person/franco-moretti",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/distant-viewing",
+      "target": "units/concept/distant-reading",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/procedure/open-coding",
+      "target": "units/concept/image-distant-reading-visualization",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/concept/image-distant-reading-visualization",
+      "target": "units/concept/distant-reading",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/distant-reading-reading-structure",
+      "target": "units/concept/image-distant-reading-visualization",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/distant-close-reading",
+      "target": "units/concept/image-distant-reading-visualization",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/collection-centric-knowledge-graph",
+      "target": "units/procedure/knowledge-extraction",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/collection-centric-knowledge-graph",
+      "target": "units/procedure/knowledge-fusion",
+      "predicate": "operationalized_by"
+    },
+    {
+      "source": "units/concept/collection-centric-knowledge-graph",
+      "target": "units/institution/national-museum-of-china",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/procedure/knowledge-extraction",
+      "target": "units/institution/national-museum-of-china",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/knowledge-fusion",
+      "target": "units/institution/national-museum-of-china",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/term/cidoc-crm",
+      "target": "units/event/dong-qichang-painting-exhibition-digital-humanities",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/culture/hukou-qingyang-opera",
+      "target": "units/culture/qingyang-opera",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/ucinet",
+      "target": "units/procedure/social-network-analysis",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/arcgis",
+      "target": "units/procedure/geographic-information-visualization",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/concept/ich-crossmodal-kg-schema-layer",
+      "target": "units/concept/ich-crossmodal-knowledge-graph",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/image-text-knowledge-linking",
+      "target": "units/concept/ich-crossmodal-knowledge-graph",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/image-text-knowledge-linking",
+      "target": "units/concept/blip-model",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/image-text-knowledge-linking",
+      "target": "units/concept/clip-model",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/ich-image-knowledge-extraction",
+      "target": "units/concept/ich-crossmodal-knowledge-graph",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/work/chu-opera-crossmodal-knowledge-graph",
+      "target": "units/procedure/image-text-knowledge-linking",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/chu-opera-crossmodal-knowledge-graph",
+      "target": "units/procedure/ich-image-knowledge-extraction",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/chu-opera-crossmodal-knowledge-graph",
+      "target": "units/culture/chu-opera",
+      "predicate": "has_subject"
     }
   ],
-  "pending_relations": 1632
+  "pending_relations": 1633
 }

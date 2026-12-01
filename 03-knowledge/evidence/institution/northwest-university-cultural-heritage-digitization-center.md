@@ -1,0 +1,8 @@
+# 证据：northwest-university-cultural-heritage-digitization-center
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-northwest-university-cultural-heritage-digitization-center-001 | units/institution/northwest-university-cultural-heritage-digitization-center | 研究方向 | geng-guohua-heritage-digitization-review | L9 | 西北大学文化遗产数字化国家地方联合工程研究中心主要在三代文物采集建模设备、智慧博物馆建设、陶瓷器文物虚拟复原、古代人物面貌复原以及秦腔的智能媒体融合全息展演 个方面展开研究。 | basic_fact | article_geng-guohua-heritage-digitization-review | — |
+| evd-northwest-university-cultural-heritage-digitization-center-002 | units/institution/northwest-university-cultural-heritage-digitization-center | 系列成果 | geng-guohua-heritage-digitization-review | L29 | 西北大学文化遗产数字化国家地方联合工程研究中心经过多年的研究 取得了一系列成果 包括三代文物采集与建模设备 智慧博物馆建设 陶瓷文物的虚拟复原古人面貌复原以及秦腔的智能媒体融合全息展演技术等 | basic_fact | article_geng-guohua-heritage-digitization-review | — |
+| evd-northwest-university-cultural-heritage-digitization-center-003 | units/institution/northwest-university-cultural-heritage-digitization-center | 课题支持 | geng-guohua-heritage-digitization-review | L39 | 在国家重点研发计划 多样性文物智能采集关键技术研发 课题的支持下 项目团队成功研制了自动化文物扫描仪 | basic_fact | article_geng-guohua-heritage-digitization-review | — |
+| evd-northwest-university-cultural-heritage-digitization-center-004 | units/institution/northwest-university-cultural-heritage-digitization-center | 研究重点 | geng-guohua-heritage-digitization-review | L323 | 项目组的研究重点包括文物的全自动数字化建模 古人面貌复原与种族识别 文物虚拟修复与复原 智能博物馆建设 以及戏曲的虚拟智能展演等方面 | basic_fact | article_geng-guohua-heritage-digitization-review | — |

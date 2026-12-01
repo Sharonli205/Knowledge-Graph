@@ -1,0 +1,249 @@
+{
+  "batch": "xia-lixin-ich-crossmodal-knowledge-graph-batch1",
+  "source_ids": ["xia-lixin-ich-crossmodal-knowledge-graph"],
+  "items": [
+    {
+      "slug": "ich-crossmodal-knowledge-graph",
+      "title_zh": "非遗跨模态知识图谱",
+      "name_en": "Intangible Cultural Heritage Cross-modal Knowledge Graph",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["非遗跨模态知识图谱", "非物质文化遗产跨模态知识图谱"],
+      "location": "",
+      "description_zh": "夏立新等提出的面向非物质文化遗产图文数字资源的跨模态知识图谱构建方法。来源称其将多模态信息抽取与知识图谱技术结合，对非遗数字资源进行知识重组；构建路径包括模式层设计、面向图像与文本资源的知识抽取，以及多场景驱动的图文知识链接。作者认为，跨模态知识图谱有助于把非遗知识的组织对象从单模态扩展至多模态，实现自动化、多模态化的非遗知识图谱构建。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "夏立新、陈欢、李雪漫、翟姗姗"},
+        {"field": "面向对象", "value": "非遗图文数字资源"},
+        {"field": "构建路径", "value": "模式层设计—图文知识抽取—多场景图文知识链接"},
+        {"field": "实证案例", "value": "楚剧"},
+        {"field": "目标", "value": "非遗知识图谱的自动化构建与多模态化"}
+      ],
+      "context": "论文摘要、引言与问题陈述，界定非遗跨模态知识图谱的提出背景、技术组合与构建目标。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以此为题，对非遗跨模态知识图谱的提出、技术路线与组织价值有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "方法定位", "span": "L7", "quote": "文章提出一种基于图文数据的非遗跨模态知识图谱构建方法。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "技术路线", "span": "L7", "quote": "文章通过结合多模态信息抽取与知识图谱技术对非遗数字资源进行知识重组。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "问题背景", "span": "L39", "quote": "当前非遗知识图谱大多聚焦于文本模态数字资源，对其他模态数字资源组织相对乏力", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "组织价值", "span": "L23", "quote": "使用跨模态知识图谱技术服务于非遗数字资源存储与组织，有助于实现资源共享和协同发展", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ich-crossmodal-kg-schema-layer",
+      "title_zh": "非遗跨模态知识图谱模式层",
+      "name_en": "Cross-modal Knowledge Graph Schema Layer for ICH",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["非遗跨模态知识图谱模式层", "非遗跨模态知识图谱模式"],
+      "location": "",
+      "description_zh": "非遗跨模态知识图谱的顶层模式设计。来源称其从非遗项目的内容与模态两个维度规范实体与关系：内容维度设项目、人物、素材、时间、空间五类实体；模态维度区分文本模态的内容实体、关键词实体与图像模态的整体视觉实体、目标视觉实体。来源认为该模式层使模态类型更多样、实体粒度更具体、图文关系更丰富。",
+      "description_en": "",
+      "body": [
+        {"field": "内容维度实体", "value": "项目、人物、素材、时间、空间"},
+        {"field": "模态维度实体", "value": "内容类实体、关键词实体、整体视觉实体、目标视觉实体"},
+        {"field": "内容维度属性", "value": "项目属性、人物属性、素材属性、时空属性"},
+        {"field": "模态维度属性", "value": "模态类型、文本及图像特征属性"},
+        {"field": "作用", "value": "为「自上而下式」的非遗跨模态知识图谱构建奠定基础"}
+      ],
+      "context": "论文第 3.2 节，专门设计非遗跨模态知识图谱的模式层与实体关系参考表。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对模式层的实体类型、属性与模态扩展有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "内容维度实体", "span": "L55", "quote": "在非遗内容结构方面主要提出项目、人物、素材、时间与空间五项非遗内容维度的实体类型", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "模态维度实体", "span": "L41", "quote": "从非遗项目模态维度分析，文本模态资源包括非遗项目内容实体与非遗文本中频繁出现的关键词实体，图像模态资源依据图像粒度划分为整体视觉实体与目标视觉实体。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "实体属性", "span": "L57", "quote": "非遗项目内容维度的实体属性包括项目编号、项目名称等项目属性，传承人、保护单位等人物属性，代表作品、研究成果等素材属性，项目发布时间、申报地区等时空属性。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "模式层评价", "span": "L66", "quote": "该模式层中模态类型更加多样、实体粒度更加具体、图文关系更加丰富", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/ich-crossmodal-knowledge-graph", "note": "模式层是来源所提非遗跨模态知识图谱构建方法的顶层设计部分"}
+      ]
+    },
+    {
+      "slug": "image-text-knowledge-linking",
+      "title_zh": "图文知识链接",
+      "name_en": "Image-Text Knowledge Linking",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": ["图文知识链接", "图文跨模态知识链接", "跨模态知识链接"],
+      "location": "",
+      "description_zh": "面向非遗图文数字资源的多场景跨模态知识链接方法。来源按用户检索情境提出四条路径：以外部知识扩展图像实体、以 BLIP 模型为孤立图片生成描述文本、以文档版面分析拆解图文复合资源、以 CLIP 模型完成图文匹配。作者称这些方法可适应不同的跨模态检索场景，并丰富非遗图文跨模态关系。",
+      "description_en": "",
+      "body": [
+        {"field": "目标", "value": "建立图文跨模态实体关联"},
+        {"field": "场景一", "value": "已知非遗概念、检索图像资源：基于外部知识扩展图像实体"},
+        {"field": "场景二", "value": "已有图像、检索相关知识：基于 BLIP 模型生成描述文本"},
+        {"field": "场景三", "value": "图文复合模态资源：基于文档分析拆解与关联"},
+        {"field": "场景四", "value": "无背景知识、探索式检索：基于 CLIP 模型完成图文匹配"}
+      ],
+      "context": "论文第 3.4 节，提出多场景驱动下的图文知识链接方法，并分四小节展开。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对四种图文知识链接场景、技术手段与适用条件有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "总体设计", "span": "L91", "quote": "为建立起图文跨模态的实体关联，进一步提高非遗数字资源组织程度，本研究提出以下四种检索场景下的图文知识链接方法。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "场景一", "span": "L91", "quote": "首先，当用户已知特定的非遗概念，拟检索非遗图像模态资源的场景下，采用基于外部知识的方法扩展图像实体。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "外部知识路径", "span": "L95", "quote": "通过三类外部知识可获取图文模态数据间的关系并建立图文知识链接，实现“由文到图”式的图文知识链接，且三类外部知识彼此互补。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "BLIP 路径", "span": "L99", "quote": "并使用关键词抽取算法获取关键内容生成文本实体，实现“由图到文”式的图文知识链接。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "文档分析路径", "span": "L107", "quote": "结合关键词提取算法，能够建立文档资料内的图文跨模态链接", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "CLIP 路径", "span": "L114", "quote": "实现“图文匹配”式的图文知识链接", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/ich-crossmodal-knowledge-graph", "note": "图文知识链接是来源所提非遗跨模态知识图谱构建方法的核心环节"},
+        {"predicate": "operationalizes", "target": "concept/blip-model", "note": "基于 BLIP 模型的路径将孤立图片转换为描述文本，实现「由图到文」链接"},
+        {"predicate": "operationalizes", "target": "concept/clip-model", "note": "基于 CLIP 模型的路径完成图文匹配与跨模态语义对齐"}
+      ]
+    },
+    {
+      "slug": "ich-image-knowledge-extraction",
+      "title_zh": "非遗图像知识抽取",
+      "name_en": "ICH Image Knowledge Extraction",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": ["非遗图像知识抽取", "图像知识抽取", "非遗图像关系抽取"],
+      "location": "",
+      "description_zh": "面向非遗图像数字资源的细粒度知识抽取方法。来源称以目标检测识别图片中的子对象，形成整体视觉实体与目标视觉实体的包含关系，并以 Apriori 算法挖掘目标视觉实体间的共现关联；同时抽取 SIFT、LBP 与 RGB 颜色直方图作为图像属性。作者在楚剧数据上训练 YOLOv8n，报告最佳 mAP50 值为 0.769。",
+      "description_en": "",
+      "body": [
+        {"field": "核心任务", "value": "目标视觉实体抽取、图像关系抽取、图像属性抽取"},
+        {"field": "目标检测", "value": "YOLOv8n，最佳 mAP50 值 0.769"},
+        {"field": "关联规则", "value": "Apriori 算法"},
+        {"field": "图像关系", "value": "相似、共现、包含、位置、视觉语义"},
+        {"field": "图像属性", "value": "尺度不变特征、局部二元模式算子、RGB 颜色直方图"}
+      ],
+      "context": "论文第 3.3.2 节与第 4.2 节实验部分，论述非遗图像知识抽取方案及楚剧数据上的模型效果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对图像实体、关系、属性抽取方法与实验指标有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "目标视觉实体", "span": "L78", "quote": "基于目标检测方法能够获取更加细微粒度的非遗图像知识，这些图像中包含的目标物体能够作为非遗图片数字资源中的最小语义单元", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "抽取示例", "span": "L78", "quote": "例如武生演员往往与旗帜、长枪等要素频繁共现，川剧、安顺地戏等戏剧往往会出现面具要素", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "包含关系", "span": "L80", "quote": "本研究使用目标检测算法识别图像中的子对象，形成整体视觉实体与部分视觉实体间的包含关系", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "共现关系", "span": "L80", "quote": "采用Apriori算法挖掘图片子对象间的共现关联关系", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "图像属性", "span": "L82", "quote": "本研究选取尺度不变特征、局部二元模式算子与RGB颜色直方图作为图像属性", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "模型效果", "span": "L146", "quote": "模型最佳mAP50值达0.769", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/ich-crossmodal-knowledge-graph", "note": "图像知识抽取是来源所提非遗跨模态知识图谱构建的模态抽取环节"}
+      ]
+    },
+    {
+      "slug": "chu-opera",
+      "title_zh": "楚剧",
+      "name_en": "Chu Opera",
+      "type": "culture",
+      "sub_type": "tradition",
+      "aliases": ["楚剧", "楚剧非遗项目", "Chu Opera"],
+      "location": "湖北",
+      "description_zh": "国家级传统戏剧类非物质文化遗产项目，本文的实证对象。来源称其数字资源涵盖图文声像多种模态，实验数据取自《中国戏曲志·湖北卷·楚剧志》、中国非遗项目名录、湖北省图书馆楚剧特色资源库、维基戏曲百科与 Google 图片搜索引擎。来源统计楚剧文本资料 71745 字符、图像资料 3448 项，并列举《双教子》《四下河南》等剧目及角色、演员关系。",
+      "description_en": "",
+      "body": [
+        {"field": "类别", "value": "国家级传统戏剧类非物质文化遗产项目"},
+        {"field": "地域", "value": "湖北"},
+        {"field": "主要数据源", "value": "《中国戏曲志·湖北卷·楚剧志》、中国非遗项目名录、湖北省图书馆楚剧特色资源库、维基戏曲百科、Google 图片搜索引擎"},
+        {"field": "文本资料", "value": "71745 字符"},
+        {"field": "图像资料", "value": "3448 项"},
+        {"field": "代表剧目", "value": "《双教子》《四下河南》"},
+        {"field": "相关角色", "value": "春梅"}
+      ],
+      "context": "论文第 4 节实证研究，以楚剧为对象构建跨模态知识图谱并展示子图内容。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以楚剧为实证对象，对其非遗类别、数据规模与剧目角色关系有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "非遗身份", "span": "L130", "quote": "本研究选取国家级传统戏剧类非遗项目楚剧作为实证对象", "scope": "basic_fact"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "数据来源", "span": "L130", "quote": "本研究选用《中国戏曲志·湖北卷·楚剧志》（下文简称“楚剧志”）、中国非遗项目名录、湖北省图书馆楚剧特色资源库数据、维基戏曲百科、Google图片搜索引擎等数据源", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "数据规模", "span": "L130", "quote": "其中共计包含楚剧非遗文本资料71745字符，楚剧非遗图像资料3448项。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "剧目与角色", "span": "L152", "quote": "如“双教子”这一剧目中，吴月兰既是该剧的编剧，也是该剧的导演；夏家珍与刘素琴都饰演过“春梅”这一角色；“四下河南”剧目使用“迓腔”中的“悲迓腔”的唱腔。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "chu-opera-crossmodal-knowledge-graph",
+      "title_zh": "楚剧跨模态知识图谱",
+      "name_en": "Chu Opera Cross-modal Knowledge Graph",
+      "type": "work",
+      "sub_type": "system",
+      "aliases": ["楚剧跨模态知识图谱", "楚剧非遗项目跨模态知识图谱"],
+      "location": "",
+      "description_zh": "以楚剧非遗项目为对象构建的跨模态知识图谱。来源称其分别抽取文本模态实体与关系、图像模态整体视觉与目标视觉实体，再以文档分析、BLIP 与 CLIP 等图文知识链接方法建立跨模态关系；图谱使用 Neo4j 存储与可视化，共含节点 5712 个、关系 27763 条，文本节点与图片节点共同呈现图文模态资源。",
+      "description_en": "",
+      "body": [
+        {"field": "构建对象", "value": "楚剧非遗项目"},
+        {"field": "构建方法", "value": "图文模态知识抽取 + 多场景图文知识链接"},
+        {"field": "存储与可视化", "value": "Neo4j 数据库"},
+        {"field": "规模", "value": "节点 5712 个，关系 27763 条"},
+        {"field": "节点类型", "value": "文本节点、图片节点"}
+      ],
+      "context": "论文第 4.2 至 4.3 节，描述楚剧跨模态知识图谱的构建流程、存储与可视化结果。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对楚剧跨模态知识图谱的构建流程、存储工具与图谱规模有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "构建结果", "span": "L136", "quote": "最终得到包含多种模态信息的楚剧非遗项目跨模态知识图谱", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "存储与可视化", "span": "L150", "quote": "本研究使用Neo4j数据库实现楚剧非遗项目跨模态知识图谱的知识存储及可视化。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "图谱规模", "span": "L150", "quote": "其中共包含节点5712个，关系27763条。", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "图文呈现", "span": "L152", "quote": "图文模态的资源一并呈现在一个图谱网络结构中", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/image-text-knowledge-linking", "note": "图谱以图文知识链接方法建立文本实体与整体视觉实体的跨模态关系"},
+        {"predicate": "uses_procedure", "target": "procedure/ich-image-knowledge-extraction", "note": "图谱以 YOLOv8n、Apriori 等方法抽取图像模态实体与关系"},
+        {"predicate": "has_subject", "target": "culture/chu-opera", "note": "图谱以楚剧非遗项目为构建对象"}
+      ]
+    },
+    {
+      "slug": "blip-model",
+      "title_zh": "BLIP模型",
+      "name_en": "BLIP (Bootstrapping Language-Image Pre-training)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["BLIP", "BLIP模型", "引导语言图像预训练模型"],
+      "location": "",
+      "description_zh": "BLIP（Bootstrapping Language-Image Pre-training，引导语言图像预训练模型）。来源称其将孤立非遗图片的图文知识链接转换为视觉语言理解与生成任务，通过图像文本对比学习、图文匹配与语言建模三部分处理图像、文本及图文对。作者评价其成本低、速度快、无需额外知识，但语义理解程度有限、生成文本较为抽象笼统。",
+      "description_en": "",
+      "body": [
+        {"field": "全称", "value": "Bootstrapping Language-Image Pre-training"},
+        {"field": "中文名", "value": "引导语言图像预训练模型"},
+        {"field": "三层结构", "value": "图像文本对比学习、图文匹配、语言建模"},
+        {"field": "用途", "value": "为无背景信息的非遗图片生成描述文本"},
+        {"field": "优点", "value": "成本低、速度快、无需额外知识"},
+        {"field": "缺点", "value": "语义理解程度有限、生成文本较为抽象笼统"}
+      ],
+      "context": "论文第 3.4.2 节，用于解决孤立非遗图片的「由图到文」知识链接问题。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对 BLIP 模型的任务转换、结构组成与优缺点有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "任务转换", "span": "L99", "quote": "本研究使用 BLIP 模型(Bootstrapping Language-Im⁃age Pre-training，引导语言图像预训练模型）将面向这类数据的图文知识链接任务转换为视觉语言理解与生成任务", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "模型结构", "span": "L101", "quote": "BLIP模型包含三层模型结构用于处理视觉语言理解与生成任务，具体划分为图像文本对比学习、图文匹配与语言建模三方面", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "优缺点", "span": "L101", "quote": "使用该方法建立图文知识链接的优点在于成本低、速度快、无需额外知识等，该方法的缺点表现为语义理解程度有限、生成文本较为抽象笼统。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "clip-model",
+      "title_zh": "CLIP模型",
+      "name_en": "CLIP (Contrastive Language-Image Pre-training)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["CLIP", "CLIP模型", "基于对比的语言图像预训练模型"],
+      "location": "",
+      "description_zh": "CLIP（Contrastive Language-Image Pre-training，基于对比的语言图像预训练模型）。来源称其为面向「图像-文本」对训练的图文双塔预训练模型，将图文特征映射至同一语义空间，以特征相似度完成跨模态语义对齐与图文匹配。作者在楚剧图谱构建中先用 ResNet50 对图片节点分类，再以 CLIP 生成预定义类标签描述，并建议以自建图文对微调提升准确率。",
+      "description_en": "",
+      "body": [
+        {"field": "全称", "value": "Contrastive Language-Image Pre-training"},
+        {"field": "中文名", "value": "基于对比的语言图像预训练模型"},
+        {"field": "模型类型", "value": "图文双塔预训练模型"},
+        {"field": "核心机制", "value": "图文特征映射至同一语义空间并计算相似度"},
+        {"field": "图谱应用", "value": "ResNet50 分类 + 预定义类标签描述生成"},
+        {"field": "优化方式", "value": "自建图文数据对微调"}
+      ],
+      "context": "论文第 3.4.4 节，用于无额外信息的非遗图像资源图文匹配与跨模态语义对齐。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对 CLIP 模型的双塔结构、语义对齐机制与图谱应用方式有连续实质陈述"},
+      "claims": [
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "模型定义", "span": "L114", "quote": "本研究使用CLIP模型(Contrastive Language-Image Pre-training，基于对比的语言图像预训练模型）实现跨模态语义对齐", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "语义对齐机制", "span": "L114", "quote": "将图文特征映射至同一语义空间中，获得N×N的图文特征方阵，通过计算不同模态特征在共同语义空间中的相似度", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "知识链接应用", "span": "L118", "quote": "首先利用ResNet50网络对待匹配的图片节点先进行分类，得到图片节点对应的实体类型", "scope": "source_claim"},
+        {"source_id": "xia-lixin-ich-crossmodal-knowledge-graph", "field": "领域适配", "span": "L118", "quote": "通用知识可直接采取零样本分类的预训练模型进行图文知识链接，而领域知识则可通过补充专有知识的图文数据对进行微调。", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

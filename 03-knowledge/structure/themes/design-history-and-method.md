@@ -4,6 +4,7 @@
 设计史如何被建构为一门学科？它使用哪些史学、物质文化与分析技术？
 
 ## 构成 Topic
+- [数字遗产与知识组织](../topics/digital-heritage-knowledge.md)
 - [设计史方法](../topics/design-history-method.md)
 
 ## 边界

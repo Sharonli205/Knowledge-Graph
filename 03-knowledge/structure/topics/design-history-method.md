@@ -410,6 +410,45 @@
 - [可持续产品的三种类型（Three Categories of Sustainable Products）](../../units/concept/sustainable-product-categories.md) — 证据（愉悦与可持续）
 - [Bicing（巴塞罗那公共自行车系统）](../../units/work/bicing.md) — 证据（愉悦与可持续）
 
+- [耿国华（Geng Guohua）](../../units/person/geng-guohua.md) — 证据（数字人文方法）
+- [西北大学文化遗产数字化国家地方联合工程研究中心（National and Local Joint Engineering Research Center for Cultural Heritage Digitization, Northwest University）](../../units/institution/northwest-university-cultural-heritage-digitization-center.md) — 证据（数字人文方法）
+- [自动化文物扫描仪（Automated heritage scanner）](../../units/work/automated-cultural-relic-scanner.md) — 证据（数字人文方法）
+- [三维扫描（3D scanning）](../../units/procedure/three-dimensional-scanning.md) — 证据（数字人文方法）
+- [智慧博物馆（Smart museum）](../../units/concept/smart-museum.md) — 证据（数字人文方法）
+- [文物知识图谱（Cultural relic knowledge graph）](../../units/concept/cultural-relic-knowledge-graph.md) — 证据（数字人文方法）
+- [文物实体关系抽取（Cultural relic entity and relation extraction）](../../units/procedure/cultural-relic-entity-relation-extraction.md) — 证据（数字人文方法）
+- [颅骨面貌复原（Craniofacial reconstruction）](../../units/procedure/craniofacial-reconstruction.md) — 证据（数字人文方法）
+- [弗兰科·莫莱蒂（Franco Moretti）](../../units/person/franco-moretti.md) — 证据（数字人文方法）
+- [列夫·曼诺维奇（Lev Manovich）](../../units/person/lev-manovich.md) — 证据（数字人文方法）
+- [远读（Distant Reading）](../../units/concept/distant-reading.md) — 证据（数字人文方法）
+- [远距离视图（Distant Viewing）](../../units/concept/distant-viewing.md) — 证据（数字人文方法）
+- [开放编码（Open Coding）](../../units/procedure/open-coding.md) — 证据（数字人文方法）
+- [文化遗产图像远读可视化（Distant Reading Visualization of Cultural Heritage Images）](../../units/concept/image-distant-reading-visualization.md) — 证据（数字人文方法）
+- [文化遗产图像远读可视化的阅读结构（Reading Structures of Distant Reading Visualization of Cultural Heritage Images）](../../units/concept/distant-reading-reading-structure.md) — 证据（数字人文方法）
+- [远读与细读的结合（Combination of Distant and Close Reading）](../../units/concept/distant-close-reading.md) — 证据（数字人文方法）
+- [中国国家博物馆（National Museum of China）](../../units/institution/national-museum-of-china.md) — 证据（数字人文方法）
+- [以藏品为核心的知识图谱（Collection-Centric Knowledge Graph）](../../units/concept/collection-centric-knowledge-graph.md) — 证据（数字人文方法）
+- [知识抽取（Knowledge Extraction）](../../units/procedure/knowledge-extraction.md) — 证据（数字人文方法）
+- [知识融合（Knowledge Fusion）](../../units/procedure/knowledge-fusion.md) — 证据（数字人文方法）
+- [CIDOC概念参考模型（CIDOC CRM）（CIDOC Conceptual Reference Model）](../../units/term/cidoc-crm.md) — 证据（数字人文方法）
+- [“董其昌书画艺术大展”数字人文项目（Dong Qichang Painting and Calligraphy Exhibition Digital Humanities Project）](../../units/event/dong-qichang-painting-exhibition-digital-humanities.md) — 证据（数字人文方法）
+- [青阳腔（Qingyang Opera）](../../units/culture/qingyang-opera.md) — 证据（数字人文方法）
+- [湖口青阳腔（Hukou Qingyang Opera）](../../units/culture/hukou-qingyang-opera.md) — 证据（数字人文方法）
+- [湖口县（Hukou County）](../../units/place/hukou-county.md) — 证据（数字人文方法）
+- [社会网络分析法（Social Network Analysis）](../../units/procedure/social-network-analysis.md) — 证据（数字人文方法）
+- [地理信息可视化（Geographic Information Visualization）](../../units/procedure/geographic-information-visualization.md) — 证据（数字人文方法）
+- [基于时间社会网络的地理信息可视化（Geographic Information Visualization Based on Temporal Social Networks）](../../units/procedure/temporal-social-network-gis-visualization.md) — 证据（数字人文方法）
+- [Ucinet](../../units/work/ucinet.md) — 证据（数字人文方法）
+- [ArcGIS](../../units/work/arcgis.md) — 证据（数字人文方法）
+- [非遗跨模态知识图谱（Intangible Cultural Heritage Cross-modal Knowledge Graph）](../../units/concept/ich-crossmodal-knowledge-graph.md) — 证据（数字人文方法）
+- [非遗跨模态知识图谱模式层（Cross-modal Knowledge Graph Schema Layer for ICH）](../../units/concept/ich-crossmodal-kg-schema-layer.md) — 证据（数字人文方法）
+- [图文知识链接（Image-Text Knowledge Linking）](../../units/procedure/image-text-knowledge-linking.md) — 证据（数字人文方法）
+- [非遗图像知识抽取（ICH Image Knowledge Extraction）](../../units/procedure/ich-image-knowledge-extraction.md) — 证据（数字人文方法）
+- [楚剧（Chu Opera）](../../units/culture/chu-opera.md) — 证据（数字人文方法）
+- [楚剧跨模态知识图谱（Chu Opera Cross-modal Knowledge Graph）](../../units/work/chu-opera-crossmodal-knowledge-graph.md) — 证据（数字人文方法）
+- [BLIP模型（BLIP (Bootstrapping Language-Image Pre-training)）](../../units/concept/blip-model.md) — 证据（数字人文方法）
+- [CLIP模型（CLIP (Contrastive Language-Image Pre-training)）](../../units/concept/clip-model.md) — 证据（数字人文方法）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 
