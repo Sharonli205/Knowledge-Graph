@@ -89,6 +89,49 @@
 - [《寒山子诗集》（Collected Poems of Hanshanzi）](../../units/publication/hanshanzi-poetry-collection.md) — 证据（和合文化第一波）
 - [《和合二仙图》（徐庆平、张立文）（Painting of the Two Immortals of Harmony (2005)）](../../units/work/hehe-erxian-painting-2005.md) — 证据（和合文化第一波）
 
+- [禅门散圣（Chanmen Sansheng (Wandering Saints of Chan)）](../../units/term/chanmen-sansheng.md) — 证据（和合二仙图像/和合神/源头）
+- [散圣图（Sansheng Tu (Paintings of Wandering Saints)）](../../units/term/sansheng-tu.md) — 证据（和合二仙图像/和合神/源头）
+- [寒拾图像的标识物（展卷持帚/捧盒持荷）（Iconic Attributes in Hanshan and Shide Imagery）](../../units/concept/hanshi-image-markers.md) — 证据（和合二仙图像/和合神/源头）
+- [颜辉《和合刘海蟾》（Yan Hui, Hehe and Liu Haichan）](../../units/work/yan-hui-hehe-liuhaichan.md) — 证据（和合二仙图像/和合神/源头）
+- [商喜《四仙拱寿图》（Shang Xi, Four Immortals Offering Birthday Wishes）](../../units/work/shang-xi-sixian-gongshou.md) — 证据（和合二仙图像/和合神/源头）
+- [王问《寒山拾得与旺财金蟾图》（Wang Wen, Hanshan, Shide and the Wealth Toad）](../../units/work/wang-wen-hanshan-shide-caishen.md) — 证据（和合二仙图像/和合神/源头）
+- [景德镇青花和合二仙纹饰（景泰至万历）（Jingdezhen Blue-and-White Hehe Erxian Wares）](../../units/term/jingdezhen-qinghua-hehe-erxian-wares.md) — 证据（和合二仙图像/和合神/源头）
+- [摩睺罗（执荷童子）（Mohoura (Lotus-Holding Child Figurines)）](../../units/term/mohoura.md) — 证据（和合二仙图像/和合神/源头）
+- [仿李公麟《寒山拾得图》（After Li Gonglin, Hanshan and Shide）](../../units/work/fang-li-gonglin-hanshan-shide.md) — 证据（和合二仙图像/和合神/源头）
+- [因陀罗《禅机图短简寒山拾得图》（Yintuoluo, Chanji Album: Hanshan and Shide）](../../units/work/yintuoluo-chanji-hanshan-shide.md) — 证据（和合二仙图像/和合神/源头）
+- [夏荊山（Xia Jing Shan）](../../units/person/xia-jingshan.md) — 证据（和合二仙图像/和合神/源头）
+- [夏荊山〈寒山拾得〉（2011，中國國家博物館藏）（Xia Jing Shan, Hanshan and Shide (2011)）](../../units/work/xia-jingshan-hanshan-shide-painting-2011.md) — 证据（和合二仙图像/和合神/源头）
+- [梁楷（Liang Kai）](../../units/person/liang-kai.md) — 证据（和合二仙图像/和合神/源头）
+- [梁楷〈潑墨仙人〉（Liang Kai, Immortal in Splashed Ink）](../../units/work/liang-kai-pomo-xianren.md) — 证据（和合二仙图像/和合神/源头）
+- [傳顏輝〈寒山拾得圖〉對幅（Attributed to Yan Hui, Hanshan and Shide）](../../units/work/yan-hui-hanshan-shide-painting.md) — 证据（和合二仙图像/和合神/源头）
+- [傳商喜〈四仙拱壽圖〉（Attributed to Shang Xi, Four Immortals Offering Longevity）](../../units/work/shang-xi-four-immortals-birthday-painting.md) — 证据（和合二仙图像/和合神/源头）
+- [減筆（減筆描）（Jianbi (subtraction brushwork)）](../../units/term/jian-bi.md) — 证据（和合二仙图像/和合神/源头）
+- [禪畫（Zen painting）](../../units/concept/chan-painting.md) — 证据（和合二仙图像/和合神/源头）
+- [寒山拾得图像类型与图像学特征（Typology and Iconography of Hanshan-Shide Images）](../../units/concept/hanshan-shide-image-typology.md) — 证据（和合二仙图像/和合神/源头）
+- [寒山拾得形象的历史演变（Historical Evolution of the Hanshan-Shide Image）](../../units/concept/hanshan-shide-image-evolution.md) — 证据（和合二仙图像/和合神/源头）
+- [逸品画风（Yipin Painting Style）](../../units/concept/yipin-painting-style.md) — 证据（和合二仙图像/和合神/源头）
+- [寒山拾得图像的禅宗美学意象（Zen Aesthetic Imagery of Hanshan-Shide Images）](../../units/concept/zen-aesthetics-hanshan-shide.md) — 证据（和合二仙图像/和合神/源头）
+- [传南宋梁楷《寒山拾得图》（Liang Kai, Hanshan and Shide (attributed, Southern Song)）](../../units/work/liangkai-hanshan-shide-painting.md) — 证据（和合二仙图像/和合神/源头）
+- [元因陀罗《寒山拾得图》（Yintuoluo, Hanshan and Shide (Yuan dynasty)）](../../units/work/yintuoluo-hanshan-shide-painting.md) — 证据（和合二仙图像/和合神/源头）
+- [元人佚名《四睡图》（Anonymous Yuan, Four Sleepers (Sishi tu)）](../../units/work/sishi-tu-yuan.md) — 证据（和合二仙图像/和合神/源头）
+- [贯休（Guanxiu）](../../units/person/guanxiu.md) — 证据（和合二仙图像/和合神/源头）
+- [河图洛书（He Tu and Luo Shu (Yellow River Diagram and Luo River Chart)）](../../units/concept/hetu-luoshu.md) — 证据（和合二仙图像/和合神/源头）
+- [五行说（Theory of the Five Elements (Wuxing)）](../../units/concept/wuxing-shuo.md) — 证据（和合二仙图像/和合神/源头）
+- [阴阳说（Theory of Yin and Yang）](../../units/concept/yinyang-shuo.md) — 证据（和合二仙图像/和合神/源头）
+- [伏羲八卦说（Fuxi's Eight Trigrams (Bagua)）](../../units/concept/fuxi-bagua.md) — 证据（和合二仙图像/和合神/源头）
+- [和实生物（史伯）（He Shi Sheng Wu (Harmony Generates Things)）](../../units/concept/he-shi-sheng-wu.md) — 证据（和合二仙图像/和合神/源头）
+- [中华和合思想体系（Chinese Hehe Thought System）](../../units/concept/hehe-thought-system.md) — 证据（和合二仙图像/和合神/源头）
+- [分工协作（和合文化社会根源）（Division of Labour and Collaboration）](../../units/concept/division-of-labor-collaboration.md) — 证据（和合二仙图像/和合神/源头）
+- [义乌桥头遗址（Yiwu Qiaotou Site）](../../units/place/yiwu-qiaotou-site.md) — 证据（和合二仙图像/和合神/源头）
+- [冼夫人（Madame Xian）](../../units/person/xian-furen.md) — 证据（和合二仙图像/和合神/源头）
+- [冯宝（Feng Bao）](../../units/person/feng-bao.md) — 证据（和合二仙图像/和合神/源头）
+- [路遥（Lu Yao）](../../units/person/lu-yao.md) — 证据（和合二仙图像/和合神/源头）
+- [马力（Ma Li）](../../units/person/ma-li.md) — 证据（和合二仙图像/和合神/源头）
+- [和合宝卷（Hehe Baojuan）](../../units/publication/hehe-baojuan.md) — 证据（和合二仙图像/和合神/源头）
+- [朱珪（Zhu Gui）](../../units/person/zhu-gui.md) — 证据（和合二仙图像/和合神/源头）
+- [朱珪毁福州和合淫祠（Zhu Gui's Destruction of Hehe Shrines in Fuzhou）](../../units/event/zhu-gui-destroys-hehe-shrines.md) — 证据（和合二仙图像/和合神/源头）
+- [和合神身份的四类划分与神圣—凡俗转换（Four-fold Classification and Sacred-Mundane Transformation of Hehe Deity Identities）](../../units/concept/hehe-deity-four-types.md) — 证据（和合二仙图像/和合神/源头）
+
 ## 边界
 天台和合文化、和合二仙图像、石雕/木雕/窗格/门架、博物馆藏品、非遗名录；不含中国民间宗教通史；不含一般中国工艺通史（另见 china-craft-techniques）。
 

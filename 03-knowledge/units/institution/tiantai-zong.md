@@ -54,3 +54,6 @@ location: "天台山"
 **与place**
 - `located_at`（出）：[天台山（Tiantai Mountain）](../place/tiantai-mountain.md)。来源称天台宗以天台为基础展开
 
+**与institution**
+- `influenced_by`（入）：[日本天台宗](../institution/japanese-tiantai.md)。来源称最澄至国清寺学习天台教义后回国创建日本天台宗
+

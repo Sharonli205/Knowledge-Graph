@@ -1,0 +1,261 @@
+{
+  "batch": "lin-yunrou-tiantai-record-gaze-representation-batch1",
+  "source_ids": ["lin-yunrou-tiantai-record-gaze-representation"],
+  "items": [
+    {
+      "slug": "sun-chuo",
+      "title_zh": "孫綽（Sun Chuo）",
+      "name_en": "Sun Chuo",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["孫綽", "孙绰", "孫興公", "Sun Chuo"],
+      "location": "",
+      "description_zh": "東晉文人，字興公，太原郡中都縣（今山西省平遙縣西南）人。所作〈遊天台山賦〉為晉賦名篇，但他並未親赴天台山，而是觀圖神遊、以虛構遊記形式成篇；此賦後來成為歷代文人認識與想像天台山的重要來源。",
+      "description_en": "",
+      "body": [
+        {"field": "朝代", "value": "東晉"},
+        {"field": "字", "value": "興公"},
+        {"field": "生卒", "value": "314-371"},
+        {"field": "籍貫", "value": "太原郡中都縣（今山西省平遙縣西南）"},
+        {"field": "代表作品", "value": "〈遊天台山賦〉"},
+        {"field": "與天台山", "value": "未曾親歷，觀圖神遊而作賦"}
+      ],
+      "context": "第三節（一）專論孫綽〈遊天台山賦〉，辨析其未親赴天台山而以虛構遊記形式成篇，仍成為後世天台山記憶重要來源的過程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "來源對孫綽籍貫、生卒、官職與〈遊天台山賦〉創作有實質陳述，且為全文反覆論及的核心作者。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "身份", "span": "L75", "quote": "孫綽（314-371），字興公，太原郡中都縣（今山西省平遙縣西南）人。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "著作", "span": "L75", "quote": "〈遊天台山賦〉為其在永嘉太守卸任前所作", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "與天台山", "span": "L75", "quote": "這篇賦雖題為「遊天台山」，事實上孫綽並未親赴台山", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "影響", "span": "L75", "quote": "〈遊天台山賦〉雖非孫綽親歷之作，但文中描繪的天台山記憶，卻成為後世歷代文人對於天台山認識與想像的重要來源。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "creator_of", "target": "work/you-tiantai-shan-fu", "note": "來源稱〈遊天台山賦〉為孫綽在永嘉太守卸任前所作，是晉賦名篇"}
+      ]
+    },
+    {
+      "slug": "xu-lingfu",
+      "title_zh": "徐靈府（Xu Lingfu）",
+      "name_en": "Xu Lingfu",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": ["徐靈府", "徐灵府", "默希子", "Xu Lingfu"],
+      "location": "",
+      "description_zh": "唐代道士，號「默希子」，活躍於武宗時期（840-846）。憲宗元和十年（815）移居天台山，隱居雲蓋峯虎頭巖石室修煉十餘年，約於寶曆元年（825）撰成《天台山記》，記述其親歷所見與典籍所載的天台山。",
+      "description_en": "",
+      "body": [
+        {"field": "朝代", "value": "唐代"},
+        {"field": "身份", "value": "道士"},
+        {"field": "號", "value": "默希子"},
+        {"field": "活躍時期", "value": "唐武宗時期（840-846）"},
+        {"field": "隱居", "value": "憲宗元和十年（815）移居天台山，隱居雲蓋峯虎頭巖石室十餘年"},
+        {"field": "著作", "value": "《天台山記》"}
+      ],
+      "context": "第二節述唐代天台山文獻時介紹徐靈府生平與《天台山記》成書；第三節（二）分析其親歷與記憶交織的書寫。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "來源對其道士身份、隱居天台山經過與《天台山記》撰作有連續實質陳述。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "身份", "span": "L59", "quote": "徐靈府為唐代道士，號「默希子」，活躍於武宗時期（840-846）。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "隱居", "span": "L59", "quote": "憲宗元和十年（815）移居天台山，隱居雲蓋峯虎頭巖石室中，以修煉自樂，凡十餘年。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "著作", "span": "L59", "quote": "《天台山記》約脫稿於寶曆元年（825）", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "書寫性質", "span": "L121", "quote": "乃是徐靈府在天台山中親歷所見，加上典籍記載", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/xu-lingfu-tiantai-shan-ji", "note": "來源稱《天台山記》約脫稿於寶曆元年（825），為徐靈府所撰"}
+      ]
+    },
+    {
+      "slug": "xu-lingfu-tiantai-shan-ji",
+      "title_zh": "天台山記（徐靈府）",
+      "name_en": "Tiantai Shanji (Record of Mount Tiantai)",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["《天台山記》", "天台山记", "Tiantai Shanji", "Record of Mount Tiantai"],
+      "location": "",
+      "description_zh": "唐代道士徐靈府所撰《天台山記》一卷，記載天台山的勝景、寺觀、典故、史蹟，約脫稿於寶曆元年（825）。今可見日本國會圖書館藏抄本，並收入《大正藏》第51冊。來源認為此書雜揉前人記憶與親歷見聞，其所述又成為後世認識天台山的根據。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "徐靈府"},
+        {"field": "卷數", "value": "一卷"},
+        {"field": "成書", "value": "約寶曆元年（825）"},
+        {"field": "內容", "value": "天台山勝景、寺觀、典故、史蹟"},
+        {"field": "版本", "value": "日本國會圖書館藏抄本；收入《大正藏》第51冊"}
+      ],
+      "context": "第二節列為唐代天台山文獻並述其內容；第三節（二）專節分析其親歷、比附與記憶層累。",
+      "controversy": "來源指出徐靈府雖親歷天台山，但其記載亦有不少來自前人紀錄，並曾將山中勝景逕自比附為孫綽〈遊天台山賦〉所描述的地點。",
+      "admission": {"role": "subject", "reason": "來源對該書卷數、成書年代、內容、版本與書寫性質均有實質陳述，且為全文核心文本之一。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "書名卷數", "span": "L29", "quote": "〔唐〕徐靈府，《天台山記》一卷。", "scope": "bibliographic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "版本", "span": "L29", "quote": "今可見日本國會圖書館藏抄本，並收入《大正藏》第51冊。", "scope": "bibliographic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "內容", "span": "L59", "quote": "徐靈府《天台山記》記載了天台山上的勝景、寺觀、典故、史蹟。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "書寫性質", "span": "L159", "quote": "徐靈府卻逕自比附山中勝景為孫綽描述之地點，說明孫綽之賦亦已成天台山文化記憶的代表，並為後世理解認識天台山的依據。", "scope": "interpretive_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "影響", "span": "L161", "quote": "徐靈府在雜揉記憶與親歷之後，撰成《天台山記》，其中所述之天台山記憶，又再成為後世認識天台山的根據。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "place/tiantai-mountain", "note": "全書記述天台山勝景、寺觀、典故與史蹟"},
+        {"predicate": "has_subject", "target": "concept/tiantai-religious-cultural-memory", "note": "來源以此書說明親歷與記憶雜揉後再現天台山宗教文化記憶的過程"}
+      ]
+    },
+    {
+      "slug": "cheng-xun",
+      "title_zh": "成尋（Jōjin）",
+      "name_en": "Jōjin",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": ["成尋", "成寻", "善慧大師", "Jōjin", "Jojin"],
+      "location": "",
+      "description_zh": "日本入宋僧（1011-1081），俗姓藤原，七歲入京都岩倉大雲寺剃髮受戒，精通天台顯密二法。曾任比叡山延曆寺總持院阿闍梨，延久四年（1072）攜徒搭宋人商船西渡，巡禮天台山、五臺山，撰《參天台五臺山記》；後留宋譯經，1081年示寂，葬於天台山國清寺。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1011-1081"},
+        {"field": "俗姓", "value": "藤原"},
+        {"field": "身份", "value": "日本天台宗比叡山延曆寺總持院阿闍梨、入宋僧"},
+        {"field": "入宋", "value": "延久四年（1072）攜徒搭宋人商船西渡，巡禮天台山、五臺山"},
+        {"field": "卒葬", "value": "宋元豐四年（1081）示寂，葬於天台山國清寺"},
+        {"field": "著作", "value": "《參天台五臺山記》"}
+      ],
+      "context": "第三節（三）專論成尋《參天台五臺山記》，述其生平、入宋行程及在天台山所見佛教事蹟。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "來源對成尋生平、職銜、入宋行程、著作與卒葬有連續實質陳述，為本節核心人物。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "身份", "span": "L165", "quote": "《參天台五臺山記》八卷，又稱《善惠大師賜紫成尋記》，日本入宋僧成尋（1011-1081）所撰。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "早年", "span": "L165", "quote": "成尋俗姓藤原，七歲入京都岩倉大雲寺，從族兄文慶剃髮受戒", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "職銜", "span": "L165", "quote": "天喜元年（1053）任日本天台宗比叡山延曆寺總持院阿闍梨", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "入宋", "span": "L165", "quote": "延久四年（1072）三月，以六十餘歲高壽，攜徒搭乘宋人商船西渡，巡禮天台山、五臺山諸剎", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "駐留", "span": "L169", "quote": "五月十三日登上天台山，居於國清寺十方教院；八月六日離開天台山轉赴京城開封，共計在天台山停留近三個月", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "卒葬", "span": "L165", "quote": "宋元豐四年（1081）示寂，享年七十一歲，葬於天台山國清寺。", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/san-tendai-godai-san-ki", "note": "來源稱《參天台五臺山記》八卷為成尋所撰"}
+      ]
+    },
+    {
+      "slug": "san-tendai-godai-san-ki",
+      "title_zh": "參天台五臺山記（San Tendai Godai Sanki）",
+      "name_en": "San Tendai Godai Sanki",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["《參天台五臺山記》", "参天台五台山记", "《善惠大師賜紫成尋記》", "San Tendai Godai Sanki"],
+      "location": "",
+      "description_zh": "日本入宋僧成尋所撰巡禮日記，八卷，全部以漢文撰寫，記延久四年（1072）三月十五日至1074年六月十二日約一年三個月行程，共464篇日記。來源稱其史料價值不亞於圓仁《入唐求法巡禮行記》，並認為成尋入宋前已透過文獻建構對天台山的想像。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "成尋"},
+        {"field": "卷數", "value": "八卷"},
+        {"field": "別名", "value": "《善惠大師賜紫成尋記》"},
+        {"field": "記錄時間", "value": "延久四年（1072）三月十五日至1074年六月十二日"},
+        {"field": "日記數", "value": "464篇"},
+        {"field": "語言", "value": "漢文"},
+        {"field": "傳本", "value": "京都東福寺藏古抄本"}
+      ],
+      "context": "第三節（三）以之為成尋入宋巡禮天台山、五臺山的核心紀錄，並分析其史料價值與書寫取向。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "來源對該書卷數、別名、記錄時間、日記數、語言、傳本與史料價值均有實質陳述。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "記錄", "span": "L167", "quote": "《參天台五臺山記》是成尋入宋巡禮天台山與五臺山之紀錄，自延久四年（1072）三月十五日，至延久四年（1074）六月十二日，計一年又三個月中，共有464篇日記。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "史料價值", "span": "L167", "quote": "這部日記的史料價值，不亞於入唐僧圓仁的《入唐求法巡禮行記》", "scope": "source_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "語言", "span": "L167", "quote": "《參天台五臺山記》八卷全部用漢文撰寫", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "傳本", "span": "L167", "quote": "此書有京都東福寺所藏古抄本", "scope": "bibliographic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "書寫取向", "span": "L199", "quote": "成尋在天台山的行記，幾乎均以佛教事蹟為主。", "scope": "source_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "行前認識", "span": "L195", "quote": "作為朝聖者的成尋，在入宋赴天台山前，已透過觀看諸多文獻記載，加上前人的經歷記憶，建構想像天台山的樣貌。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "place/tiantai-mountain", "note": "日記記錄成尋入宋巡禮天台山與五臺山的行程"}
+      ]
+    },
+    {
+      "slug": "youxi-chuandeng",
+      "title_zh": "幽溪傳燈（Youxi Chuandeng）",
+      "name_en": "Youxi Chuandeng",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": ["幽溪傳燈", "幽溪传灯", "釋傳燈", "無盡", "幽溪大師", "Youxi Chuandeng"],
+      "location": "",
+      "description_zh": "明代天台宗僧人（1554-1628），俗姓葉，號無盡，世稱幽溪大師，浙江衢州人。萬曆十五年（1587）居幽溪高明寺，重建頹敗寺宇，使其成為弘傳台教中心，被譽為明代台宗中興之關鍵；親自考察天台山史蹟、蒐羅文獻，編成《天台山方外志》，另撰《幽溪別志》。",
+      "description_en": "",
+      "body": [
+        {"field": "生卒", "value": "1554-1628"},
+        {"field": "俗姓", "value": "葉"},
+        {"field": "號", "value": "無盡"},
+        {"field": "籍貫", "value": "浙江衢州"},
+        {"field": "住持", "value": "幽溪高明寺"},
+        {"field": "著作", "value": "《天台山方外志》、《幽溪別志》"}
+      ],
+      "context": "第二節述《天台山方外志》編纂者生平與其復興高明寺、弘傳台教的貢獻；第四節分析其編志動機與序文。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "來源對傳燈生卒、法號、籍貫、住持、重建寺院、著作與歷史地位有連續實質陳述。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "身份", "span": "L63", "quote": "幽溪傳燈（1554-1628），俗姓葉，號無盡，世稱幽溪大師，浙江衢州人。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "住持", "span": "L63", "quote": "萬曆十五年（1587）卜居幽溪高明寺。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "重建寺院", "span": "L63", "quote": "當時高明寺已頹敗不堪，在他的奔走下，得以重建", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "歷史地位", "span": "L63", "quote": "并成為弘傳台教之中心，被譽明代台宗中興之關鍵", "scope": "source_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "編志", "span": "L63", "quote": "親自考察天台山的史蹟，蒐羅歷代相關傳說與文獻記載，編成《天台山方外志》。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "別著", "span": "L63", "quote": "傳燈另編撰《幽溪別志》", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/tiantai-shan-fangwai-zhi", "note": "來源稱傳燈親自考察史蹟、蒐羅文獻，編成《天台山方外志》"}
+      ]
+    },
+    {
+      "slug": "tiantai-shan-fangwai-zhi",
+      "title_zh": "天台山方外志（Tiantai Shan Fangwai Zhi）",
+      "name_en": "Tiantai Shan Fangwai Zhi",
+      "type": "publication",
+      "sub_type": "reference_work",
+      "aliases": ["《天台山方外志》", "天台山方外志", "Tiantai Shan Fangwai Zhi", "The Chorography of Mt. Tiantai"],
+      "location": "",
+      "description_zh": "明代幽溪傳燈編撰的天台山志，三十卷，創修於萬曆廿九年（1601）、成書於萬曆卅一年（1603），全書分二十門，大抵記釋家事為多。來源稱其為明代以前天台山發展的紀錄彙要，並視之為了瞭解明代天台宗復興的重要文獻。",
+      "description_en": "",
+      "body": [
+        {"field": "編者", "value": "釋傳燈（幽溪傳燈）"},
+        {"field": "卷數", "value": "三十卷"},
+        {"field": "成書", "value": "創修萬曆廿九年（1601），成書萬曆卅一年（1603）"},
+        {"field": "門類", "value": "二十門，大抵記釋家事為多"},
+        {"field": "版本", "value": "明萬曆幽溪講堂刻本；光緒二十年佛隴真覺寺藏板重印本"}
+      ],
+      "context": "第二節詳述其編纂過程、門類與版本；第四節以五篇序文分析明代文人的天台山印象及其文化記憶的受容與傳播。",
+      "controversy": "來源引《四庫全書總目提要》指出此書出自釋家之手、述梵蹟者為多，與專志山川者體例稍殊，故別題曰《方外志》。",
+      "admission": {"role": "subject", "reason": "來源對該志編者、卷數、成書年代、門類、版本與文獻價值有大量實質陳述，為第四節核心文本。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "書名卷數", "span": "L45", "quote": "〔明〕釋傳燈，《天台山方外志》三十卷。", "scope": "bibliographic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "成書", "span": "L61", "quote": "《天台山方外志》創修於萬曆廿九年（1601），成書於萬曆卅一年（1603）。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "門類", "span": "L61", "quote": "全書分二十門：山名考、山源考、山體考、形勝考、山寺考、聖僧考、祖師考、台教考、高僧考、神仙考、隱士考、神明考、金湯考、盛典考、靈異考、塔廟考、古蹟考、碑刻考、異產考、文章考，大抵記釋家事為多。", "scope": "basic_fact"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "文獻評價", "span": "L61", "quote": "《四庫全書總目提要》載《天台山方外志》云：「天台山自孫綽作賦以來，登臨題詠，翰墨流傳，已多見於地志。", "scope": "source_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "文獻地位", "span": "L67", "quote": "對於天台文化的歷史而言，《天台山方外志》可說是明代以前天台山發展的紀錄彙要", "scope": "source_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "研究價值", "span": "L277", "quote": "《天台山方外志》的撰成，清楚地展現了天台山文化記憶保存與重構的歷程，也因此成為瞭解明代天台宗復興的重要文獻。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "place/tiantai-mountain", "note": "全志以天台山山名、山源、形勝、寺觀、人物、古蹟等為記述對象"}
+      ]
+    },
+    {
+      "slug": "tiantai-religious-cultural-memory",
+      "title_zh": "天台山宗教文化記憶（Religious Cultural Memory of Mount Tiantai）",
+      "name_en": "Religious Cultural Memory of Mount Tiantai",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["天台山宗教文化記憶", "天台山文化記憶", "宗教文化記憶", "Religious Cultural Memory of Mount Tiantai"],
+      "location": "",
+      "description_zh": "來源提出的分析概念：天台山不只是單純的空間與地理位置，而是承載諸多歷史記憶的景觀、文化、思想與信仰形象。歷代文人透過詩文、圖像與行旅不斷凝視、觀看這些文化記憶，再經親歷與書寫加以再現，使「天台山」成為東亞文化意象。",
+      "description_en": "",
+      "body": [
+        {"field": "內涵", "value": "承載歷史記憶的景觀、文化、思想與信仰形象，非單純地理空間"},
+        {"field": "媒介", "value": "歷代文人詩文傳頌、圖像描繪與行旅書寫"},
+        {"field": "機制", "value": "凝視觀看文化記憶，再透過親歷與書寫加以再現"},
+        {"field": "功能", "value": "指導後人觀看、體驗與呈現天台山的「標的」與「方法」"}
+      ],
+      "context": "第五節餘論總結全文，提出天台山記憶的形塑與建構，並以凝視、觀看與再現說明名勝古蹟的文化再生產。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "來源在結論中明確界定天台山宗教文化記憶的內涵、媒介與凝視再現機制，並以此統攝全文四個行記個案。"},
+      "claims": [
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "內涵", "span": "L281", "quote": "「天台山」此一名詞，並不僅是代表單純的空間與地理位置，而是具有承載著諸多歷史記憶構成的景觀、文化、思想、信仰形象。", "scope": "source_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "媒介", "span": "L277", "quote": "天台山文化記憶的建構，乃是透過歷代文人詩文的傳頌，以及行旅的書寫的記載", "scope": "source_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "凝視", "span": "L285", "quote": "而人們便透過不斷凝視觀看文化記憶，來理解名勝古跡，再透過親歷與書寫，以期能再現這些文化記憶。", "scope": "interpretive_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "再生產", "span": "L285", "quote": "名勝古蹟固然最好有歷史的根源，但更重要的關鍵來自文化再生產的活動與紀念的行為。", "scope": "interpretive_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "再現", "span": "L287", "quote": "無論探訪山水、閱讀詩文，亦或是欣賞繪畫，行遊者將自身投入實地，與神遊者將自身投入想像，皆是透過觀看與經歷，再現名為「天台山」的宗教文化記憶。", "scope": "interpretive_claim"},
+        {"source_id": "lin-yunrou-tiantai-record-gaze-representation", "field": "功能", "span": "L287", "quote": "天台山記憶，不僅是被觀看與經歷的對象，也是一種標的與方法，指導世人開展對於天台山的想像與再現，進而再將天台山塑造成別具意義的東亞文化意象。", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

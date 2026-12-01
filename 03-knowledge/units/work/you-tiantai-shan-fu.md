@@ -45,3 +45,6 @@ links: []
 **与concept**
 - `has_subject`（出）：[天台山的文化意义](../concept/tiantai-mountain-cultural-significance.md)。来源以该赋说明天台山山水神秀的文化意义
 
+**与person**
+- `creator_of`（入）：[孫綽（Sun Chuo）](../person/sun-chuo.md)。來源稱〈遊天台山賦〉為孫綽在永嘉太守卸任前所作，是晉賦名篇
+

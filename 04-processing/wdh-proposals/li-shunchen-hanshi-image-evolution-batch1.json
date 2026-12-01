@@ -1,0 +1,300 @@
+{
+  "batch": "li-shunchen-hanshi-image-evolution-batch1",
+  "source_ids": ["li-shunchen-hanshi-image-evolution"],
+  "items": [
+    {
+      "slug": "chanmen-sansheng",
+      "title_zh": "禅门散圣",
+      "name_en": "Chanmen Sansheng (Wandering Saints of Chan)",
+      "type": "term",
+      "sub_type": "role",
+      "aliases": ["禅门散圣", "散圣", "散圣谱系"],
+      "location": "",
+      "description_zh": "佛教禅门对一类不循律仪、外散内圣的应化高僧的称谓。其名或昉自《庄子》「散木」，在儒家称「散人」、道家称「散仙」、佛家则为「散圣」。散圣无修无证、无师无嗣，不同于授法传衣的正统高僧；寒山、拾得至迟南宋已被视为「禅门散圣」的代表。",
+      "description_en": "",
+      "body": [
+        {"field": "名称来源", "value": "或昉自《庄子·人间世》的「散木」"},
+        {"field": "儒家对应", "value": "散人"},
+        {"field": "道家对应", "value": "散仙"},
+        {"field": "佛家对应", "value": "散圣"},
+        {"field": "特征", "value": "外散内圣；无修无证，无师无嗣"},
+        {"field": "代表", "value": "寒山、拾得（至迟南宋）"}
+      ],
+      "context": "第二节「佛门散圣」论伪闾丘胤序与宋元寒拾形象的塑造，引《宋高僧传》《景德传灯录》《天圣广灯录》等说明寒拾被纳入散圣谱系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对「散圣」的名称来源、外散内圣特征及其与寒拾的关系有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "定义", "span": "L56", "quote": "禅门散圣则“外散内圣”：外表不循律仪，肆逸无羁，或饮酒啖肉，或放浪形骸，或佯狂疯癫；内则通达神理，道行高深，多具“应化圣贤”之格", "scope": "source_claim"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "名称来源", "span": "L56", "quote": "“散圣”之名，或昉自《庄子·人间世》中的“散木”。", "scope": "source_claim"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "谱系", "span": "L54", "quote": "李遵勖（988—1038）所编《天圣广灯录》更称：“达者，目为散圣，如佛图澄、寒山、拾得者。”", "scope": "bibliographic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "特征", "span": "L56", "quote": "散圣无修无证，无师无嗣，殊不类授法传衣、聚徒阐化的正统高僧，实非佛门之“正员”", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "sansheng-tu",
+      "title_zh": "散圣图",
+      "name_en": "Sansheng Tu (Paintings of Wandering Saints)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["散圣图", "散圣画轴", "禅机散圣图", "散圣题赞"],
+      "location": "",
+      "description_zh": "宋元画坛以「散圣」为题材的绘画类型。单以「散圣图」命名者，就有南唐陆晃《散圣图》、释智融《散圣画轴》、牧溪法常《禅机散圣图》等。这些画作多已不传，题材依据可能是禅林僧传、灯史所载散圣传记；散圣图与散圣题赞同为宋元丛林风尚。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "以散圣为题材的绘画类型"},
+        {"field": "代表画作", "value": "陆晃《散圣图》、释智融《散圣画轴》、牧溪法常《禅机散圣图》"},
+        {"field": "存佚", "value": "皆未见流传"},
+        {"field": "题材来源", "value": "可能依据禅林僧传、灯史所书散圣传记"}
+      ],
+      "context": "第二节「佛门散圣」述宋元散圣图的创作风尚，指出散圣图与散圣题赞共同推涨散圣声名的传播。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对散圣图的命名、代表画作、存佚与题材来源有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "代表画作", "span": "L60", "quote": "据各种画史文献记载，单以“散圣图”命名的画作，就有南唐陆晃的《散圣图》、释智融（1114—1193）的《散圣画轴》、牧溪法常（1207—1291）的《禅机散圣图》等。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "存佚与依据", "span": "L60", "quote": "这些画作皆未见流传，它们依据的可能就是禅林僧传、灯史所书诸散圣的传记。", "scope": "source_claim"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "画坛地位", "span": "L60", "quote": "“散圣图”是宋元画坛创作的热门题材，“散圣题赞”也是当时丛林书写的风尚。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "exemplified_by", "target": "work/yintuoluo-chanji-hanshan-shide", "note": "宋元寒拾图是散圣图中数量最多的一种，因陀罗此作即属之"}
+      ]
+    },
+    {
+      "slug": "hanshi-image-markers",
+      "title_zh": "寒拾图像的标识物（展卷持帚/捧盒持荷）",
+      "name_en": "Iconic Attributes in Hanshan and Shide Imagery",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["寒拾图像标识物", "展卷持帚", "捧盒持荷", "寒山展卷、拾得持帚", "寒山捧盒，拾得执荷"],
+      "location": "",
+      "description_zh": "指图像中用以标识寒拾身份与寓意的固定持物和细节。作者引罗时进说，「寒山展卷、拾得持帚」是寒拾作为禅门散圣时的最经典形象；被刻画成和合二仙时，则变为「寒山捧盒，拾得执荷」。标识物若发生明显变化，便意味着人物的文化属性或精神内涵发生变异。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "图像中标识人物身份、寓意且相对稳定的持物与细节"},
+        {"field": "散圣时期标识", "value": "寒山展卷、拾得持帚"},
+        {"field": "和合二仙时期标识", "value": "寒山捧盒、拾得执荷"},
+        {"field": "功能", "value": "使接受者迅速判断人物身份并知晓寓意"},
+        {"field": "变化含义", "value": "标识物明显变化意味着人物文化属性或精神内涵发生变异"}
+      ],
+      "context": "第四节「展卷持帚」「捧盒持荷」专论寒拾图像人物标识物的寓意，比较散圣时期与和合二仙时期的经典持物。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对标识物的定义、功能、寒拾前后期标识及变化含义有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "标识物定义", "span": "L158", "quote": "古今中外的神祇一般都有特定的“标识物”，像关羽“青龙偃月刀”，吕洞宾的“纯阳剑”，铁拐李的“葫芦”，刘海蟾的“金蟾”等。", "scope": "source_claim"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "标识物功能与变化含义", "span": "L158", "quote": "另一方面，这种“标识物”一般比较稳定，艺人只要刻画得足够明晰，便可以随意增饰、移植相关故事；倘若“标识物”发生了明显的变化，便意味着人物的文化属性或精神内涵发生了变异。", "scope": "source_claim"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "散圣时期标识", "span": "L160", "quote": "罗时进以为：“寒山展卷、拾得持帚”是寒拾图像中“最经典形象”。", "scope": "source_claim"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "和合二仙时期标识", "span": "L160", "quote": "而当他们被刻画成“和合二仙”时，这一形象就变成了“寒山捧盒，拾得执荷”。", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "yan-hui-hehe-liuhaichan",
+      "title_zh": "颜辉《和合刘海蟾》",
+      "name_en": "Yan Hui, Hehe and Liu Haichan",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": ["和合刘海蟾", "颜辉和合刘海蟾", "Hehe and Liu Haichan"],
+      "location": "",
+      "description_zh": "清嘉庆《秘殿珠林三编》著录的一轴纸本设色画，款「至正壬辰蜡月秋月老人颜辉写」。画中刘海蟾戏钱、三足蟾相随，寒山、拾得并肩立，丰干背立回顾。此画原为明正统间王谦所藏，后归内府，今未见存；作者据款年与颜辉生卒不合、内府释画中人物有「以今范古」之嫌，疑其为明人伪作。",
+      "description_en": "",
+      "body": [
+        {"field": "著录", "value": "清嘉庆年间编定的《秘殿珠林三编》"},
+        {"field": "材质", "value": "纸本设色，纵三尺六寸三分，横一尺六寸四分"},
+        {"field": "款识", "value": "至正壬辰蜡月秋月老人颜辉写"},
+        {"field": "画面内容", "value": "刘海蟾戏钱、三足蟾相随，寒山、拾得并肩立，丰干背立回顾"},
+        {"field": "旧藏", "value": "明正统间王谦所藏，后归内府"},
+        {"field": "存佚", "value": "今未见存"},
+        {"field": "真伪", "value": "作者疑为明人伪作"}
+      ],
+      "context": "第三节论明清道教与民间文化背景中的寒拾形象，引《秘殿珠林三编》著录的《和合刘海蟾》作为寒拾与道教神仙同图的早期材料，并辨析其真伪。",
+      "controversy": "作者认为内府臣工把画中另外三人鉴定为寒山、拾得、丰干存在「以今范古」之嫌，因为寒山、拾得直至雍正年间才被正式敕封为「和合二圣」；又以「至正壬辰」与颜辉生卒不合，疑此图为明人伪作。",
+      "admission": {"role": "subject", "reason": "来源对《和合刘海蟾》的著录、材质、款识、画面内容、旧藏、存佚与真伪有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "著录文献", "span": "L99", "quote": "目前所见最早关于寒拾被称为“和合二仙”的记载，是编定于清嘉庆年间的《秘殿珠林三编》中的一则材料：", "scope": "bibliographic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "材质与画面", "span": "L101", "quote": "元颜辉画《和合刘海蟾》一轴。纸本，纵三尺六寸三分，横一尺六寸四分，设色。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "画面内容", "span": "L101", "quote": "画海蟾戏钱，三足蟾跳随之，寒山、拾得并肩立，丰干背立回顾。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "款识", "span": "L101", "quote": "款“至正壬辰蜡月秋月老人颜辉写”。", "scope": "bibliographic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "存佚", "span": "L103", "quote": "此画原为明正统间王谦所藏，后归内府，今未见存，盖不复存于天壤之间", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "真伪", "span": "L103", "quote": "这种判断存在“以今范古”之嫌，因为寒山、拾得直至雍正年间才被正式敕封为“和合二圣”。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "画中寒山与拾得并肩立"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "画中寒山与拾得并肩立"},
+        {"predicate": "has_subject", "target": "person/fenggan", "note": "画中丰干背立回顾"}
+      ]
+    },
+    {
+      "slug": "shang-xi-sixian-gongshou",
+      "title_zh": "商喜《四仙拱寿图》",
+      "name_en": "Shang Xi, Four Immortals Offering Birthday Wishes",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": ["四仙拱寿图", "商喜四仙拱寿图", "Four Immortals Offering Birthday Wishes"],
+      "location": "",
+      "description_zh": "明宣德年间宫廷画师商喜所作。一般认为画中四仙为刘海蟾、铁拐李、拾得、寒山；寒拾被塑造成仙道模样，凌波渡海，与道教二仙隔空对话，拱望南极仙翁。作者视之为道教因素渗入寒拾形象演塑的确证。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "宣德年间宫廷画师商喜"},
+        {"field": "四仙", "value": "刘海蟾、铁拐李、拾得、寒山"},
+        {"field": "画面", "value": "寒拾作仙道模样，凌波渡海，与道教二仙隔空对话，拱望南极仙翁"},
+        {"field": "意义", "value": "道教因素渗入寒拾形象演塑的确证"}
+      ],
+      "context": "第三节述明前中期寒拾图的明显变异，以商喜《四仙拱寿图》为道教因素渗入寒拾形象的确证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对《四仙拱寿图》的作者、四仙身份、画面构图及其意义有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "作者与画面", "span": "L105", "quote": "宣德年间宫廷画师商喜有《四仙拱寿图》（图11），一般认为，这四神仙者：右一为刘海蟾，右二为铁拐李，左一为拾得，左二为寒山；寒拾被塑造成仙道的模样，凌波渡海，与道教二仙隔空对话，拱望南极仙翁。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "图像意义", "span": "L105", "quote": "这是道教因素渗入寒拾形象演塑的确证。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "画中左二为寒山"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "画中左一为拾得"}
+      ]
+    },
+    {
+      "slug": "wang-wen-hanshan-shide-caishen",
+      "title_zh": "王问《寒山拾得与旺财金蟾图》",
+      "name_en": "Wang Wen, Hanshan, Shide and the Wealth Toad",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": ["寒山拾得与旺财金蟾图", "王问寒山拾得与旺财金蟾图", "Hanshan, Shide and the Wealth Toad"],
+      "location": "",
+      "description_zh": "明嘉靖年间王问（1497—1576）所作，描绘寒山、拾得与三足金蟾嬉戏互动。作者指出「旺财金蟾」原是刘海蟾的标识物，王问将其移植到寒拾身上，观念应源自民间，寄予「福禄财寿喜」的希冀，表明寒拾神格悄然变化。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "王问（1497—1576）"},
+        {"field": "年代", "value": "明嘉靖年间"},
+        {"field": "题材", "value": "寒山、拾得与三足金蟾嬉戏互动"},
+        {"field": "标识物移植", "value": "旺财金蟾原为刘海蟾的标识物，被移植至寒拾身上"},
+        {"field": "寓意", "value": "福禄财寿喜"}
+      ],
+      "context": "第三节述明前中期寒拾形象的变异，以王问此图说明刘海蟾的旺财金蟾被移植到寒拾身上，寒拾神格发生变化。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对《寒山拾得与旺财金蟾图》的作者、年代、题材、标识物移植与寓意有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "作者与题材", "span": "L105", "quote": "而至嘉靖年间，王问（1497—1576）作有《寒山拾得与旺财金蟾图》，生动地呈现了寒拾与三足金蟾嬉戏互动的情景", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "标识物移植与寓意", "span": "L105", "quote": "“旺财金蟾”原是与刘海蟾的人物标识物，王问将它移植至寒拾身上，这种观念应是源自民间，寄予了人们对“福禄财寿喜”的希冀", "scope": "source_claim"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "神格变化", "span": "L105", "quote": "这表明了寒拾的神格悄然发生了变化。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "画中寒拾与三足金蟾嬉戏互动"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "画中寒拾与三足金蟾嬉戏互动"},
+        {"predicate": "instantiates", "target": "concept/hanshi-image-markers", "note": "旺财金蟾作为标识物被移植到寒拾身上，体现标识物变化与神格变异的关系"}
+      ]
+    },
+    {
+      "slug": "jingdezhen-qinghua-hehe-erxian-wares",
+      "title_zh": "景德镇青花和合二仙纹饰（景泰至万历）",
+      "name_en": "Jingdezhen Blue-and-White Hehe Erxian Wares",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["景德镇青花和合二仙纹饰", "景泰青花和合二仙", "成化青花和合二仙", "万历青花和合二仙"],
+      "location": "景德镇",
+      "description_zh": "景泰至万历年间景德镇民窑烧制的一系列青花瓷像，构图、人物与衍述故事基本一致，今人普遍视为「和合二仙纹饰」，二仙即寒山、拾得。作者辨析其一人展卷合乎宋元「寒山展卷」经典，另一人「持禾」而非「持帚」却是后世和合二仙图必备元素；若确为寒拾，则为从禅门散圣到和合二仙的过渡形态。",
+      "description_en": "",
+      "body": [
+        {"field": "年代", "value": "景泰至万历年间"},
+        {"field": "窑口", "value": "景德镇民窑"},
+        {"field": "纹饰", "value": "青花和合二仙，二仙即寒山、拾得"},
+        {"field": "形象细节", "value": "相貌寝陋、衣衫不整、散发跣足；一人展卷，一人持禾"},
+        {"field": "图像地位", "value": "寒拾形象从禅门散圣到和合二仙的过渡形态"}
+      ],
+      "context": "第三节述明中期寒拾形象的过渡形态，辨析景泰至万历景德镇民窑青花瓷像为何不能算经典和合二仙图像。",
+      "controversy": "作者指出这些瓷像一人「持禾」而非「持帚」，与后世和合二仙图必备元素相合，却不同于宋元寒拾图；若画中二人果为寒山、拾得，则只能视为过渡形态。",
+      "admission": {"role": "subject", "reason": "来源对该批青花瓷像的年代、窑口、构图、形象细节与过渡形态地位有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "年代与性质", "span": "L113", "quote": "景泰至万历年间，景德镇民窑制作出一系列的青花瓷像，除因器形和窑变而产生的细微差别之外，构图、人物、衍述的故事基本一致，今人普遍认为它们就是“和合二仙纹饰”，且“二仙”即寒山、拾得。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "形象细节", "span": "L113", "quote": "一方面，像中二人相貌寝陋，衣衫不整，散发跣足，一人展卷，合乎宋元寒拾图中“寒山展卷”的经典形象；而另一方面，一人“持禾”而非“持帚”的细节，却是后来 “和合二仙” 图中必备元素。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "图像地位", "span": "L113", "quote": "设若此二人果为寒山、拾得，那么这些瓷像应是寒拾形象从 “禅门散圣” 到 “和合二仙” 的过渡形态。", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "mohoura",
+      "title_zh": "摩睺罗（执荷童子）",
+      "name_en": "Mohoura (Lotus-Holding Child Figurines)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["摩睺罗", "执荷童子", "摩睺罗孩儿"],
+      "location": "",
+      "description_zh": "宋代七夕节物与玩具。北宋以来中原七夕盛行「折荷」「持荷」习俗，孩童效仿释迦之子罗睺罗，「衣荷叶半臂，手持荷叶」；民间艺人据此在陶瓷、玉器上制作执荷童子玩具，号摩睺罗。其形象活泼可爱，颇似后来和合二仙图中「拾得执荷」。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "七夕节物与执荷童子玩具"},
+        {"field": "时代与地域", "value": "北宋以来中原"},
+        {"field": "习俗来源", "value": "七夕折荷、持荷，孩童效仿释迦之子罗睺罗"},
+        {"field": "材质", "value": "陶瓷、玉器"},
+        {"field": "形象关联", "value": "颇似后来和合二仙图中拾得执荷"}
+      ],
+      "context": "第四节推测「拾得持荷」的来源，引《东京梦华录》《武林旧事》所述摩睺罗，说明执荷童子与和合二仙执荷形象的相似。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对摩睺罗的习俗来源、材质、称名与形象关联有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "习俗来源", "span": "L177", "quote": "据孟元老《东京梦华录》、周密《武林旧事》等文献记载，北宋以来中原“七夕节”盛行“折荷”“持荷”的习俗，孩童效仿释迦之子罗睺罗，“衣荷叶半臂，手持荷叶”。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "材质与称名", "span": "L177", "quote": "民间艺人据此在陶瓷、玉器上制作成了很多“执荷童子”的玩具，号摩睺罗。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "形象关联", "span": "L177", "quote": "这些“执荷童子”皆活泼可爱，憨态可掬，颇类似于后来“和合二仙”图像中“拾得执荷”的形象。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "fang-li-gonglin-hanshan-shide",
+      "title_zh": "仿李公麟《寒山拾得图》",
+      "name_en": "After Li Gonglin, Hanshan and Shide",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": ["仿李公麟寒山拾得图", "传仿李公麟《寒山拾得图》", "After Li Gonglin Hanshan and Shide"],
+      "location": "",
+      "description_zh": "传为仿李公麟风格、目前所见较早的寒拾图。画中寒山拄杖立于前，面目和蔼、笑容憨厚；拾得藏于寒山背后，露出顽皮狡黠的笑容；二人衣衫素朴整洁、头发齐整，用李公麟白描笔法，画面细腻工整。",
+      "description_en": "",
+      "body": [
+        {"field": "风格", "value": "传为仿李公麟风格，用白描笔法"},
+        {"field": "时代地位", "value": "目前所见较早的寒拾图"},
+        {"field": "画面", "value": "寒山拄杖立于前，拾得藏于寒山背后"},
+        {"field": "形象", "value": "衣衫素朴整洁、头发齐整，笑容憨厚与顽皮狡黠相对"},
+        {"field": "画风", "value": "细腻、工整"}
+      ],
+      "context": "第二节述宋元寒拾图形貌各异，以此图说明李公麟白描风格下细腻工整的寒拾形象。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对仿李公麟《寒山拾得图》的风格、时代地位、画面人物与笔法有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "风格与地位", "span": "L62", "quote": "例如，传为仿李公麟风格的《寒山拾得图》（图4），是目前所见较早的寒拾图。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "画面与笔法", "span": "L62", "quote": "画中寒山拄杖立于前，面目和蔼，笑容憨厚，拾得藏于寒山背后，似乎受了他人的“捉骂打趁”，露出略带顽皮、狡黠的笑容；两人衣衫素朴整洁，头发齐整，再加上用的是李公麟白描笔法，整个画面显得细腻、工整。", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "画中寒山拄杖立于前"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "画中拾得藏于寒山背后"},
+        {"predicate": "instantiates", "target": "term/chanmen-sansheng", "note": "宋元寒拾图为禅门散圣形象的代表性图像"}
+      ]
+    },
+    {
+      "slug": "yintuoluo-chanji-hanshan-shide",
+      "title_zh": "因陀罗《禅机图短简寒山拾得图》",
+      "name_en": "Yintuoluo, Chanji Album: Hanshan and Shide",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": ["禅机图短简寒山拾得图", "因陀罗寒山拾得图", "Yintuoluo Hanshan and Shide"],
+      "location": "",
+      "description_zh": "元人因陀罗所作，画中寒拾蓬头跣足，坐于古树下相对痴笑，似嬉戏玩耍，又像在商榷新诗。楚石梵琦题赞「寒山拾得两头陀，或赋新诗或唱歌。试问丰干何处去，无言无语笑呵呵」，点出二人脱略尘缘、放任逍遥的风致。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "元人因陀罗"},
+        {"field": "画面", "value": "寒拾蓬头跣足，坐于古树下相对痴笑"},
+        {"field": "题赞", "value": "楚石梵琦题赞「寒山拾得两头陀……」"},
+        {"field": "风致", "value": "脱略尘缘、放任逍遥"}
+      ],
+      "context": "第二节述宋元寒拾图的不同面貌，引因陀罗此作及楚石梵琦题赞说明寒拾脱略尘缘、放任逍遥的风致。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对因陀罗《禅机图短简寒山拾得图》的作者、画面、题赞与风致有连续实质陈述"},
+      "claims": [
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "作者与画面", "span": "L64", "quote": "元人因陀罗的《禅机图短简寒山拾得图》（图7），画中寒拾蓬头跣足，坐于古树下，相对痴笑，似嬉戏玩耍，又像在商榷新诗。", "scope": "basic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "题赞", "span": "L64", "quote": "楚石梵琦题赞曰：“寒山拾得两头陀，或赋新诗或唱歌。试问丰干何处去，无言无语笑呵呵。”", "scope": "bibliographic_fact"},
+        {"source_id": "li-shunchen-hanshi-image-evolution", "field": "风致", "span": "L64", "quote": "点出了他们脱略尘缘、放任逍遥的风致。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "画中寒拾相对痴笑"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "画中寒拾相对痴笑"},
+        {"predicate": "instantiates", "target": "term/chanmen-sansheng", "note": "蓬头跣足、相对痴笑的寒拾形象体现禅门散圣风貌"}
+      ]
+    }
+  ]
+}

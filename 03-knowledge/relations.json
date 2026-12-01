@@ -26073,5 +26073,530 @@
     "predicate": "part_of",
     "target": "units/culture/hehe-culture",
     "evidence": "该四类划分把和合神身份史纳入中华和合文化的整体论述"
+  },
+  {
+    "rel_id": "rel-vkh-f28be40ce8",
+    "source": "units/term/sansheng-tu",
+    "predicate": "exemplified_by",
+    "target": "units/work/yintuoluo-chanji-hanshan-shide",
+    "evidence": "宋元寒拾图是散圣图中数量最多的一种，因陀罗此作即属之"
+  },
+  {
+    "rel_id": "rel-vkh-d57487f37b",
+    "source": "units/work/yan-hui-hehe-liuhaichan",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中寒山与拾得并肩立"
+  },
+  {
+    "rel_id": "rel-vkh-929071ed5e",
+    "source": "units/work/yan-hui-hehe-liuhaichan",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中寒山与拾得并肩立"
+  },
+  {
+    "rel_id": "rel-vkh-99dd7e57b7",
+    "source": "units/work/yan-hui-hehe-liuhaichan",
+    "predicate": "has_subject",
+    "target": "units/person/fenggan",
+    "evidence": "画中丰干背立回顾"
+  },
+  {
+    "rel_id": "rel-vkh-810f6bb420",
+    "source": "units/work/shang-xi-sixian-gongshou",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中左二为寒山"
+  },
+  {
+    "rel_id": "rel-vkh-683d48a52f",
+    "source": "units/work/shang-xi-sixian-gongshou",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中左一为拾得"
+  },
+  {
+    "rel_id": "rel-vkh-2303957904",
+    "source": "units/work/wang-wen-hanshan-shide-caishen",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中寒拾与三足金蟾嬉戏互动"
+  },
+  {
+    "rel_id": "rel-vkh-df645b97d1",
+    "source": "units/work/wang-wen-hanshan-shide-caishen",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中寒拾与三足金蟾嬉戏互动"
+  },
+  {
+    "rel_id": "rel-vkh-146205b987",
+    "source": "units/work/wang-wen-hanshan-shide-caishen",
+    "predicate": "instantiates",
+    "target": "units/concept/hanshi-image-markers",
+    "evidence": "旺财金蟾作为标识物被移植到寒拾身上，体现标识物变化与神格变异的关系"
+  },
+  {
+    "rel_id": "rel-vkh-449d542738",
+    "source": "units/work/fang-li-gonglin-hanshan-shide",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中寒山拄杖立于前"
+  },
+  {
+    "rel_id": "rel-vkh-8001974c9a",
+    "source": "units/work/fang-li-gonglin-hanshan-shide",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中拾得藏于寒山背后"
+  },
+  {
+    "rel_id": "rel-vkh-65c2288cd2",
+    "source": "units/work/fang-li-gonglin-hanshan-shide",
+    "predicate": "instantiates",
+    "target": "units/term/chanmen-sansheng",
+    "evidence": "宋元寒拾图为禅门散圣形象的代表性图像"
+  },
+  {
+    "rel_id": "rel-vkh-923c9c5589",
+    "source": "units/work/yintuoluo-chanji-hanshan-shide",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中寒拾相对痴笑"
+  },
+  {
+    "rel_id": "rel-vkh-890c567465",
+    "source": "units/work/yintuoluo-chanji-hanshan-shide",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中寒拾相对痴笑"
+  },
+  {
+    "rel_id": "rel-vkh-07ad061704",
+    "source": "units/work/yintuoluo-chanji-hanshan-shide",
+    "predicate": "instantiates",
+    "target": "units/term/chanmen-sansheng",
+    "evidence": "蓬头跣足、相对痴笑的寒拾形象体现禅门散圣风貌"
+  },
+  {
+    "rel_id": "rel-vkh-1936c16605",
+    "source": "units/person/sun-chuo",
+    "predicate": "creator_of",
+    "target": "units/work/you-tiantai-shan-fu",
+    "evidence": "來源稱〈遊天台山賦〉為孫綽在永嘉太守卸任前所作，是晉賦名篇"
+  },
+  {
+    "rel_id": "rel-vkh-d57f200458",
+    "source": "units/person/xu-lingfu",
+    "predicate": "author_of",
+    "target": "units/publication/xu-lingfu-tiantai-shan-ji",
+    "evidence": "來源稱《天台山記》約脫稿於寶曆元年（825），為徐靈府所撰"
+  },
+  {
+    "rel_id": "rel-vkh-1354a26f49",
+    "source": "units/publication/xu-lingfu-tiantai-shan-ji",
+    "predicate": "has_subject",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "全書記述天台山勝景、寺觀、典故與史蹟"
+  },
+  {
+    "rel_id": "rel-vkh-81a07575e3",
+    "source": "units/publication/xu-lingfu-tiantai-shan-ji",
+    "predicate": "has_subject",
+    "target": "units/concept/tiantai-religious-cultural-memory",
+    "evidence": "來源以此書說明親歷與記憶雜揉後再現天台山宗教文化記憶的過程"
+  },
+  {
+    "rel_id": "rel-vkh-0ddeb3964a",
+    "source": "units/person/cheng-xun",
+    "predicate": "author_of",
+    "target": "units/publication/san-tendai-godai-san-ki",
+    "evidence": "來源稱《參天台五臺山記》八卷為成尋所撰"
+  },
+  {
+    "rel_id": "rel-vkh-baf7a90371",
+    "source": "units/publication/san-tendai-godai-san-ki",
+    "predicate": "has_subject",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "日記記錄成尋入宋巡禮天台山與五臺山的行程"
+  },
+  {
+    "rel_id": "rel-vkh-2cabe44d95",
+    "source": "units/person/youxi-chuandeng",
+    "predicate": "author_of",
+    "target": "units/publication/tiantai-shan-fangwai-zhi",
+    "evidence": "來源稱傳燈親自考察史蹟、蒐羅文獻，編成《天台山方外志》"
+  },
+  {
+    "rel_id": "rel-vkh-53445de1e7",
+    "source": "units/publication/tiantai-shan-fangwai-zhi",
+    "predicate": "has_subject",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "全志以天台山山名、山源、形勝、寺觀、人物、古蹟等為記述對象"
+  },
+  {
+    "rel_id": "rel-vkh-96c9e38443",
+    "source": "units/building/enryakuji",
+    "predicate": "created_by",
+    "target": "units/person/saicho",
+    "evidence": "来源称最澄805年回国后在比叡山建立延历寺"
+  },
+  {
+    "rel_id": "rel-vkh-9dc7459714",
+    "source": "units/building/enryakuji",
+    "predicate": "located_at",
+    "target": "units/place/mount-hiei",
+    "evidence": "来源称延历寺建址位于日本京都的比叡山"
+  },
+  {
+    "rel_id": "rel-vkh-dc3aa168d3",
+    "source": "units/building/enryakuji",
+    "predicate": "instantiates",
+    "target": "units/concept/sixiang-model",
+    "evidence": "来源称延历寺选址同样参考了中国模式的「四象」学说"
+  },
+  {
+    "rel_id": "rel-vkh-603c7831c9",
+    "source": "units/person/saicho",
+    "predicate": "member_of",
+    "target": "units/institution/japanese-tiantai",
+    "evidence": "来源以最澄为日本天台宗的开创者"
+  },
+  {
+    "rel_id": "rel-vkh-3c8a93d8db",
+    "source": "units/institution/japanese-tiantai",
+    "predicate": "founded_by",
+    "target": "units/person/saicho",
+    "evidence": "来源称最澄创建了日本天台宗"
+  },
+  {
+    "rel_id": "rel-vkh-c078a0d201",
+    "source": "units/institution/japanese-tiantai",
+    "predicate": "located_at",
+    "target": "units/place/mount-hiei",
+    "evidence": "来源称日本天台宗以比叡山延历寺为中心"
+  },
+  {
+    "rel_id": "rel-vkh-c701d5c051",
+    "source": "units/institution/japanese-tiantai",
+    "predicate": "influenced_by",
+    "target": "units/institution/tiantai-zong",
+    "evidence": "来源称最澄至国清寺学习天台教义后回国创建日本天台宗"
+  },
+  {
+    "rel_id": "rel-vkh-da0e645c2d",
+    "source": "units/event/huichang-persecution",
+    "predicate": "occurred_at",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "来源称国清寺在天台山，会昌法难中国清寺遭劫"
+  },
+  {
+    "rel_id": "rel-vkh-f1c0a62547",
+    "source": "units/event/enryakuji-burning-1571",
+    "predicate": "occurred_at",
+    "target": "units/place/mount-hiei",
+    "evidence": "来源称织田信长火烧比叡山延历寺"
+  },
+  {
+    "rel_id": "rel-vkh-1aa8b2a06c",
+    "source": "units/place/yule-garden",
+    "predicate": "part_of",
+    "target": "units/building/guoqing-temple",
+    "evidence": "来源称鱼乐园位于国清寺西南角，是国清寺的构图中心"
+  },
+  {
+    "rel_id": "rel-vkh-4a0bd1ae82",
+    "source": "units/place/yule-garden",
+    "predicate": "located_at",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "来源称国清寺位于天台山，鱼乐园在国清寺内"
+  },
+  {
+    "rel_id": "rel-vkh-a49d5a7663",
+    "source": "units/concept/sixiang-model",
+    "predicate": "exemplified_by",
+    "target": "units/building/guoqing-temple",
+    "evidence": "来源称国清寺三面环山、一面开敞，遵循风水原理，属四象模式"
+  },
+  {
+    "rel_id": "rel-vkh-c7d27fb610",
+    "source": "units/person/xia-jingshan",
+    "predicate": "influenced_by",
+    "target": "units/person/liang-kai",
+    "evidence": "图像风格承袭南宋梁楷减笔描，强调行笔快速、多侧锋"
+  },
+  {
+    "rel_id": "rel-vkh-c00efd0d28",
+    "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+    "predicate": "created_by",
+    "target": "units/person/xia-jingshan",
+    "evidence": "夏荊山 2011 年所作"
+  },
+  {
+    "rel_id": "rel-vkh-a4df1a527f",
+    "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中人物之一为寒山"
+  },
+  {
+    "rel_id": "rel-vkh-c7ee544347",
+    "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中人物之一为拾得"
+  },
+  {
+    "rel_id": "rel-vkh-7451480042",
+    "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+    "predicate": "instantiates",
+    "target": "units/term/jian-bi",
+    "evidence": "以减笔描绘技巧表现禅画意境"
+  },
+  {
+    "rel_id": "rel-vkh-411153c0ff",
+    "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+    "predicate": "instantiates",
+    "target": "units/concept/chan-painting",
+    "evidence": "以笔墨线条表现禅思意境的禅画作品"
+  },
+  {
+    "rel_id": "rel-vkh-0643a66231",
+    "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+    "predicate": "influenced_by",
+    "target": "units/work/yan-hui-hanshan-shide-painting",
+    "evidence": "右側拾得僧人造型与传元代颜辉〈寒山拾得图〉具有感染力，被视为文化相承案例"
+  },
+  {
+    "rel_id": "rel-vkh-547d56c162",
+    "source": "units/work/liang-kai-pomo-xianren",
+    "predicate": "created_by",
+    "target": "units/person/liang-kai",
+    "evidence": "南宋梁楷所作"
+  },
+  {
+    "rel_id": "rel-vkh-e80224d2ab",
+    "source": "units/work/liang-kai-pomo-xianren",
+    "predicate": "instantiates",
+    "target": "units/concept/chan-painting",
+    "evidence": "用笔与空间布局展现禅画意趣"
+  },
+  {
+    "rel_id": "rel-vkh-8758cbc8cd",
+    "source": "units/work/yan-hui-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中人物之一为寒山"
+  },
+  {
+    "rel_id": "rel-vkh-c620eada8f",
+    "source": "units/work/yan-hui-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中人物之一为拾得"
+  },
+  {
+    "rel_id": "rel-vkh-415fa13d38",
+    "source": "units/work/shang-xi-four-immortals-birthday-painting",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中寒山手握纸卷、足踏蕉叶浮于海中"
+  },
+  {
+    "rel_id": "rel-vkh-6b5738a9e1",
+    "source": "units/work/shang-xi-four-immortals-birthday-painting",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中拾得足踏一帚浮于海而行"
+  },
+  {
+    "rel_id": "rel-vkh-ef7f8f32fc",
+    "source": "units/concept/hanshan-shide-image-typology",
+    "predicate": "exemplified_by",
+    "target": "units/work/guanxiu-hanshan-shide-painting",
+    "evidence": "贯休《寒山拾得图》左持卷、右置帚，直接奠定「寒山展卷、拾得持帚」的经典图式"
+  },
+  {
+    "rel_id": "rel-vkh-53bc6628d8",
+    "source": "units/concept/hanshan-shide-image-evolution",
+    "predicate": "influenced_by",
+    "target": "units/concept/zen-aesthetics-hanshan-shide",
+    "evidence": "来源称图像演变过程以禅宗思想对美学观念的影响为主要线索"
+  },
+  {
+    "rel_id": "rel-vkh-bb062e5d4f",
+    "source": "units/concept/hanshan-shide-image-evolution",
+    "predicate": "influenced_by",
+    "target": "units/culture/hehe-two-immortals-belief",
+    "evidence": "明清阶段图像被赋予和合二仙身份，与民间和合信仰相结合"
+  },
+  {
+    "rel_id": "rel-vkh-194b747c47",
+    "source": "units/concept/yipin-painting-style",
+    "predicate": "exemplified_by",
+    "target": "units/work/guanxiu-hanshan-shide-painting",
+    "evidence": "来源称传贯休《寒山拾得图》用笔粗率大胆、轮廓结构简略，属早期逸品风格"
+  },
+  {
+    "rel_id": "rel-vkh-cb8905b1b7",
+    "source": "units/work/liangkai-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中人物之一为寒山"
+  },
+  {
+    "rel_id": "rel-vkh-b9a333cd51",
+    "source": "units/work/liangkai-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中人物之一为拾得"
+  },
+  {
+    "rel_id": "rel-vkh-7b9be99a05",
+    "source": "units/work/liangkai-hanshan-shide-painting",
+    "predicate": "instantiates",
+    "target": "units/concept/yipin-painting-style",
+    "evidence": "泼墨横扫、浓墨点睛，属逸品风格的禅画"
+  },
+  {
+    "rel_id": "rel-vkh-27353a7497",
+    "source": "units/work/liangkai-hanshan-shide-painting",
+    "predicate": "instantiates",
+    "target": "units/concept/hanshan-shide-image-typology",
+    "evidence": "体现「蓬头大笑」的图像学特征"
+  },
+  {
+    "rel_id": "rel-vkh-2c575f1cdf",
+    "source": "units/work/yintuoluo-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中人物之一为寒山"
+  },
+  {
+    "rel_id": "rel-vkh-83451125d6",
+    "source": "units/work/yintuoluo-hanshan-shide-painting",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中人物之一为拾得"
+  },
+  {
+    "rel_id": "rel-vkh-da90a8bcbd",
+    "source": "units/work/yintuoluo-hanshan-shide-painting",
+    "predicate": "instantiates",
+    "target": "units/concept/yipin-painting-style",
+    "evidence": "来源称其为典型的逸品粗野风格"
+  },
+  {
+    "rel_id": "rel-vkh-5b3f5cf06b",
+    "source": "units/work/yintuoluo-hanshan-shide-painting",
+    "predicate": "instantiates",
+    "target": "units/concept/hanshan-shide-image-typology",
+    "evidence": "体现「蓬头大笑」的图像学特征"
+  },
+  {
+    "rel_id": "rel-vkh-b5728058ad",
+    "source": "units/work/sishi-tu-yuan",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "画中酣睡者之一为寒山"
+  },
+  {
+    "rel_id": "rel-vkh-fab8d97ce9",
+    "source": "units/work/sishi-tu-yuan",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "画中酣睡者之一为拾得"
+  },
+  {
+    "rel_id": "rel-vkh-b4d6bf1554",
+    "source": "units/work/sishi-tu-yuan",
+    "predicate": "has_subject",
+    "target": "units/person/fenggan",
+    "evidence": "画中酣睡者之一为丰干"
+  },
+  {
+    "rel_id": "rel-vkh-a564fa4673",
+    "source": "units/work/sishi-tu-yuan",
+    "predicate": "instantiates",
+    "target": "units/concept/hanshan-shide-image-typology",
+    "evidence": "「寒山拾得丰干老虎四睡图」类型的实例，体现「睡」的图像学特征"
+  },
+  {
+    "rel_id": "rel-vkh-607175a546",
+    "source": "units/person/guanxiu",
+    "predicate": "creator_of",
+    "target": "units/work/guanxiu-hanshan-shide-painting",
+    "evidence": "传贯休《应真高僧卷·寒山拾得》奠定寒山展卷、拾得持帚的经典图式"
+  },
+  {
+    "rel_id": "rel-vkh-eaa432dac0",
+    "source": "units/concept/hetu-luoshu",
+    "predicate": "influenced",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称河图、洛书蕴含阴阳和合、五行和合思想，是迄今有案可稽的中华和合文化之源"
+  },
+  {
+    "rel_id": "rel-vkh-d610f4c894",
+    "source": "units/concept/hetu-luoshu",
+    "predicate": "influenced",
+    "target": "units/concept/fuxi-bagua",
+    "evidence": "来源称伏羲依据河图图点画成八卦，夏禹依据洛书治理天下"
+  },
+  {
+    "rel_id": "rel-vkh-ab4fe54668",
+    "source": "units/concept/wuxing-shuo",
+    "predicate": "influenced",
+    "target": "units/concept/he-shi-sheng-wu",
+    "evidence": "来源称史伯综合箕子的五行说与《周易》的阴阳思想，提出和实生物"
+  },
+  {
+    "rel_id": "rel-vkh-75b4e4f87b",
+    "source": "units/concept/yinyang-shuo",
+    "predicate": "influenced",
+    "target": "units/concept/he-shi-sheng-wu",
+    "evidence": "来源称史伯综合《周易》的阴阳思想与箕子的五行说，提出和实生物"
+  },
+  {
+    "rel_id": "rel-vkh-e4f35e5bf8",
+    "source": "units/concept/fuxi-bagua",
+    "predicate": "influenced",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称八卦的阴阳爻表明阴阳和合思想可推至伏羲时代"
+  },
+  {
+    "rel_id": "rel-vkh-1af0b30005",
+    "source": "units/concept/he-shi-sheng-wu",
+    "predicate": "part_of",
+    "target": "units/concept/hehe-thought-system",
+    "evidence": "来源称和实生物是中华和合思想体系的本源论，是派生其他思想的基础"
+  },
+  {
+    "rel_id": "rel-vkh-d7a722a4bd",
+    "source": "units/concept/he-shi-sheng-wu",
+    "predicate": "influenced",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称和实生物是中华和合文化的本源论"
+  },
+  {
+    "rel_id": "rel-vkh-de1f6d5421",
+    "source": "units/concept/hehe-thought-system",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称中华和合文化就是以和合思想体系为主要内容的文化"
+  },
+  {
+    "rel_id": "rel-vkh-ac26c8dab3",
+    "source": "units/concept/division-of-labor-collaboration",
+    "predicate": "influenced",
+    "target": "units/culture/hehe-culture",
+    "evidence": "来源称群体劳动中的分工协作是和合文化产生的社会根源"
+  },
+  {
+    "rel_id": "rel-vkh-bb021719d3",
+    "source": "units/concept/division-of-labor-collaboration",
+    "predicate": "influenced",
+    "target": "units/concept/wuxing-shuo",
+    "evidence": "来源称五行和合思想的形成很可能直接与远古劳动分工有关"
   }
 ]

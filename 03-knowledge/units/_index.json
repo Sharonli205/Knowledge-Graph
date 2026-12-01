@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1544,
+    "person": 1552,
     "family": 8,
-    "institution": 884,
+    "institution": 885,
     "political_entity": 97,
     "civilization": 16,
     "culture": 147,
-    "place": 142,
-    "building": 216,
-    "work": 789,
-    "publication": 434,
+    "place": 145,
+    "building": 217,
+    "work": 801,
+    "publication": 437,
     "archive": 29,
-    "term": 304,
-    "concept": 696,
-    "event": 287,
+    "term": 309,
+    "concept": 711,
+    "event": 289,
     "procedure": 243
   },
-  "total": 5836,
+  "total": 5886,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -747,6 +747,15 @@
       "name_en": "eiffel-tower",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/enryakuji.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "延历寺（Enryakuji）",
+      "name_en": "Enryakuji",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/fagus-factory.md",
@@ -3080,6 +3089,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/chan-painting.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "禪畫（Zen painting）",
+      "name_en": "Zen painting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/change-in-kind-not-degree.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4178,6 +4196,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/division-of-labor-collaboration.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "分工协作（和合文化社会根源）（Division of Labour and Collaboration）",
+      "name_en": "Division of Labour and Collaboration",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/division-of-labour.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4736,6 +4763,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/fuxi-bagua.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "伏羲八卦说（Fuxi's Eight Trigrams (Bagua)）",
+      "name_en": "Fuxi's Eight Trigrams (Bagua)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/gadget.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4979,6 +5015,42 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/hanshan-shide-image-evolution.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "寒山拾得形象的历史演变（Historical Evolution of the Hanshan-Shide Image）",
+      "name_en": "Historical Evolution of the Hanshan-Shide Image",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hanshan-shide-image-typology.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "寒山拾得图像类型与图像学特征（Typology and Iconography of Hanshan-Shide Images）",
+      "name_en": "Typology and Iconography of Hanshan-Shide Images",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hanshi-image-markers.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "寒拾图像的标识物（展卷持帚/捧盒持荷）（Iconic Attributes in Hanshan and Shide Imagery）",
+      "name_en": "Iconic Attributes in Hanshan and Shide Imagery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/he-shi-sheng-wu.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "和实生物（史伯）（He Shi Sheng Wu (Harmony Generates Things)）",
+      "name_en": "He Shi Sheng Wu (Harmony Generates Things)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/he-tong-debate.md",
       "type": "concept",
       "sub_type": "concept",
@@ -5150,6 +5222,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/hehe-thought-system.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "中华和合思想体系（Chinese Hehe Thought System）",
+      "name_en": "Chinese Hehe Thought System",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/hehe-three-origins.md",
       "type": "concept",
       "sub_type": "theory",
@@ -5209,6 +5290,15 @@
       "sub_type": "concept",
       "title": "英雄式路径（Heroic Approach）",
       "name_en": "Heroic Approach",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hetu-luoshu.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "河图洛书（He Tu and Luo Shu (Yellow River Diagram and Luo River Chart)）",
+      "name_en": "He Tu and Luo Shu (Yellow River Diagram and Luo River Chart)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7418,6 +7508,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/sixiang-model.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "四象模式（Four Symbols Model (Feng Shui Site Selection)）",
+      "name_en": "Four Symbols Model (Feng Shui Site Selection)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/skill.md",
       "type": "concept",
       "sub_type": "principle",
@@ -8030,6 +8129,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/tiantai-religious-cultural-memory.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "天台山宗教文化記憶（Religious Cultural Memory of Mount Tiantai）",
+      "name_en": "Religious Cultural Memory of Mount Tiantai",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/tiantai-school-hehe-thought.md",
       "type": "concept",
       "sub_type": "theory",
@@ -8597,6 +8705,33 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/wuxing-shuo.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "五行说（Theory of the Five Elements (Wuxing)）",
+      "name_en": "Theory of the Five Elements (Wuxing)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/yinyang-shuo.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "阴阳说（Theory of Yin and Yang）",
+      "name_en": "Theory of Yin and Yang",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/yipin-painting-style.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "逸品画风（Yipin Painting Style）",
+      "name_en": "Yipin Painting Style",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/yiti-liangyi-sancengmian.md",
       "type": "concept",
       "sub_type": "theory",
@@ -8611,6 +8746,15 @@
       "sub_type": "concept",
       "title": "幽玄（Yūgen）",
       "name_en": "Yūgen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/zen-aesthetics-hanshan-shide.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "寒山拾得图像的禅宗美学意象（Zen Aesthetic Imagery of Hanshan-Shide Images）",
+      "name_en": "Zen Aesthetic Imagery of Hanshan-Shide Images",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10550,6 +10694,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/enryakuji-burning-1571.md",
+      "type": "event",
+      "sub_type": "military_event",
+      "title": "织田信长火烧延历寺（1571 Burning of Enryakuji）",
+      "name_en": "1571 Burning of Enryakuji",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/erste-russische-kunstausstellung-1922.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -10969,6 +11122,15 @@
       "sub_type": "exhibition",
       "title": "《How Simple Can You Get?》（能有多简单？）",
       "name_en": "How Simple Can You Get?",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/huichang-persecution.md",
+      "type": "event",
+      "sub_type": "political_event",
+      "title": "会昌法难（Great Anti-Buddhist Persecution of Huichang）",
+      "name_en": "Great Anti-Buddhist Persecution of Huichang",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16567,6 +16729,15 @@
       "sub_type": "association",
       "title": "日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)）",
       "name_en": "Japan Tourist Bureau (JTB)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/japanese-tiantai.md",
+      "type": "institution",
+      "sub_type": "religious_community",
+      "title": "日本天台宗（Japanese Tiantai School）",
+      "name_en": "Japanese Tiantai School",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22691,6 +22862,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/cheng-xun.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "成尋（Jōjin）",
+      "name_en": "Jōjin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/christine-frederick.md",
       "type": "person",
       "sub_type": "theorist",
@@ -25180,6 +25360,15 @@
       "sub_type": "clergy",
       "title": "灌頂（章安灌頂）（Guanding (Zhang'an Guanding)）",
       "name_en": "Guanding (Zhang'an Guanding)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/guanxiu.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "贯休（Guanxiu）",
+      "name_en": "Guanxiu",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28501,6 +28690,15 @@
       "sub_type": "theorist",
       "title": "李渔（li-yu）",
       "name_en": "li-yu",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/liang-kai.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "梁楷（Liang Kai）",
+      "name_en": "Liang Kai",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31916,6 +32114,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/saicho.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "最澄（Saicho）",
+      "name_en": "Saicho",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sakakura-junzo.md",
       "type": "person",
       "sub_type": "architect",
@@ -32551,6 +32758,15 @@
       "sub_type": "political_leader",
       "title": "阿卜杜勒·哈密德二世（sultan-abdul-hamid-ii）",
       "name_en": "sultan-abdul-hamid-ii",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/sun-chuo.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "孫綽（Sun Chuo）",
+      "name_en": "Sun Chuo",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34094,6 +34310,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/xia-jingshan.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "夏荊山（Xia Jing Shan）",
+      "name_en": "Xia Jing Shan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/xian-furen.md",
       "type": "person",
       "sub_type": "political_leader",
@@ -34110,6 +34335,15 @@
       "name_en": "xie-zhiguang",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/xu-lingfu.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "徐靈府（Xu Lingfu）",
+      "name_en": "Xu Lingfu",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/xu-yongqing.md",
@@ -34315,6 +34549,15 @@
       "sub_type": "official",
       "title": "吉野信次（yoshino-shinji）",
       "name_en": "yoshino-shinji",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/youxi-chuandeng.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "幽溪傳燈（Youxi Chuandeng）",
+      "name_en": "Youxi Chuandeng",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35192,6 +35435,15 @@
       "confidence": "medium"
     },
     {
+      "path": "place/mount-hiei.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "比叡山（Mount Hiei）",
+      "name_en": "Mount Hiei",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/muyu-uray.md",
       "type": "place",
       "sub_type": "site",
@@ -35714,11 +35966,29 @@
       "confidence": "medium"
     },
     {
+      "path": "place/yiwu-qiaotou-site.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "义乌桥头遗址（Yiwu Qiaotou Site）",
+      "name_en": "Yiwu Qiaotou Site",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/yixing.md",
       "type": "place",
       "sub_type": "city",
       "title": "宜兴（Yixing）",
       "name_en": "Yixing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/yule-garden.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "鱼乐园（Yule Garden (Guoqing Temple)）",
+      "name_en": "Yule Garden (Guoqing Temple)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41654,6 +41924,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/san-tendai-godai-san-ki.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "參天台五臺山記（San Tendai Godai Sanki）",
+      "name_en": "San Tendai Godai Sanki",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/seiyojijo.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -42311,6 +42590,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/tiantai-shan-fangwai-zhi.md",
+      "type": "publication",
+      "sub_type": "reference_work",
+      "title": "天台山方外志（Tiantai Shan Fangwai Zhi）",
+      "name_en": "Tiantai Shan Fangwai Zhi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/tokyo-1964-design-guide-sheets.md",
       "type": "publication",
       "sub_type": "design_manual",
@@ -42649,6 +42937,15 @@
       "sub_type": "design_manual",
       "title": "髹饰录（Xiu Shi Lu (Lacquering)）",
       "name_en": "Xiu Shi Lu (Lacquering)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/xu-lingfu-tiantai-shan-ji.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "天台山記（徐靈府）（Tiantai Shanji (Record of Mount Tiantai)）",
+      "name_en": "Tiantai Shanji (Record of Mount Tiantai)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43054,6 +43351,15 @@
       "sub_type": "material_term",
       "title": "赛璐玢（cellophane）",
       "name_en": "cellophane",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/chanmen-sansheng.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "禅门散圣（Chanmen Sansheng (Wandering Saints of Chan)）",
+      "name_en": "Chanmen Sansheng (Wandering Saints of Chan)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43859,6 +44165,24 @@
       "confidence": "medium"
     },
     {
+      "path": "term/jian-bi.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "減筆（減筆描）（Jianbi (subtraction brushwork)）",
+      "name_en": "Jianbi (subtraction brushwork)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/jingdezhen-qinghua-hehe-erxian-wares.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "景德镇青花和合二仙纹饰（景泰至万历）（Jingdezhen Blue-and-White Hehe Erxian Wares）",
+      "name_en": "Jingdezhen Blue-and-White Hehe Erxian Wares",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/jomon-culture.md",
       "type": "term",
       "sub_type": "classification",
@@ -44215,6 +44539,15 @@
       "sub_type": "classification",
       "title": "现代派与同时代派（modernos e contemporâneos）",
       "name_en": "modernos e contemporâneos",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/mohoura.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "摩睺罗（执荷童子）（Mohoura (Lotus-Holding Child Figurines)）",
+      "name_en": "Mohoura (Lotus-Holding Child Figurines)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -44746,6 +45079,15 @@
       "sub_type": "other",
       "title": "客观性（Sachlichkeit）",
       "name_en": "Sachlichkeit",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/sansheng-tu.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "散圣图（Sansheng Tu (Paintings of Wandering Saints)）",
+      "name_en": "Sansheng Tu (Paintings of Wandering Saints)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -47621,6 +47963,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/fang-li-gonglin-hanshan-shide.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "仿李公麟《寒山拾得图》（After Li Gonglin, Hanshan and Shide）",
+      "name_en": "After Li Gonglin, Hanshan and Shide",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/fat-gustav.md",
       "type": "work",
       "sub_type": "weapon",
@@ -49012,6 +49363,24 @@
       "sub_type": "graphic",
       "title": "李维·斯特劳斯牛仔裤商标（levi-strauss-trademark）",
       "name_en": "levi-strauss-trademark",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/liang-kai-pomo-xianren.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "梁楷〈潑墨仙人〉（Liang Kai, Immortal in Splashed Ink）",
+      "name_en": "Liang Kai, Immortal in Splashed Ink",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/liangkai-hanshan-shide-painting.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "传南宋梁楷《寒山拾得图》（Liang Kai, Hanshan and Shide (attributed, Southern Song)）",
+      "name_en": "Liang Kai, Hanshan and Shide (attributed, Southern Song)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -50924,6 +51293,24 @@
       "confidence": "medium"
     },
     {
+      "path": "work/shang-xi-four-immortals-birthday-painting.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "傳商喜〈四仙拱壽圖〉（Attributed to Shang Xi, Four Immortals Offering Longevity）",
+      "name_en": "Attributed to Shang Xi, Four Immortals Offering Longevity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/shang-xi-sixian-gongshou.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "商喜《四仙拱寿图》（Shang Xi, Four Immortals Offering Birthday Wishes）",
+      "name_en": "Shang Xi, Four Immortals Offering Birthday Wishes",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/sharkskin-commode.md",
       "type": "work",
       "sub_type": "furniture",
@@ -51028,6 +51415,15 @@
       "sub_type": "product",
       "title": "辛特拉咖啡壶（sintrax-coffee-pot）",
       "name_en": "sintrax-coffee-pot",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/sishi-tu-yuan.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "元人佚名《四睡图》（Anonymous Yuan, Four Sleepers (Sishi tu)）",
+      "name_en": "Anonymous Yuan, Four Sleepers (Sishi tu)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -52121,6 +52517,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/wang-wen-hanshan-shide-caishen.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "王问《寒山拾得与旺财金蟾图》（Wang Wen, Hanshan, Shide and the Wealth Toad）",
+      "name_en": "Wang Wen, Hanshan, Shide and the Wealth Toad",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/wang-zhen-han-shan-poem-painting.md",
       "type": "work",
       "sub_type": "painting",
@@ -52391,6 +52796,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/xia-jingshan-hanshan-shide-painting-2011.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "夏荊山〈寒山拾得〉（2011，中國國家博物館藏）（Xia Jing Shan, Hanshan and Shide (2011)）",
+      "name_en": "Xia Jing Shan, Hanshan and Shide (2011)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/xie-zhiguang-my-dear-cigarettes-ad.md",
       "type": "work",
       "sub_type": "poster",
@@ -52409,6 +52823,24 @@
       "confidence": "medium"
     },
     {
+      "path": "work/yan-hui-hanshan-shide-painting.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "傳顏輝〈寒山拾得圖〉對幅（Attributed to Yan Hui, Hanshan and Shide）",
+      "name_en": "Attributed to Yan Hui, Hanshan and Shide",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/yan-hui-hehe-liuhaichan.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "颜辉《和合刘海蟾》（Yan Hui, Hehe and Liu Haichan）",
+      "name_en": "Yan Hui, Hehe and Liu Haichan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/yatagan-sword.md",
       "type": "work",
       "sub_type": "metalwork",
@@ -52423,6 +52855,24 @@
       "sub_type": "artifact",
       "title": "“亦爱吾庐”石刻门架（\"Also Love My Cottage\" Stone Door Frame）",
       "name_en": "\"Also Love My Cottage\" Stone Door Frame",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/yintuoluo-chanji-hanshan-shide.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "因陀罗《禅机图短简寒山拾得图》（Yintuoluo, Chanji Album: Hanshan and Shide）",
+      "name_en": "Yintuoluo, Chanji Album: Hanshan and Shide",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/yintuoluo-hanshan-shide-painting.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "元因陀罗《寒山拾得图》（Yintuoluo, Hanshan and Shide (Yuan dynasty)）",
+      "name_en": "Yintuoluo, Hanshan and Shide (Yuan dynasty)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

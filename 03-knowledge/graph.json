@@ -406,6 +406,11 @@
       "type": "building"
     },
     {
+      "id": "building/enryakuji.md",
+      "label": "延历寺（Enryakuji）",
+      "type": "building"
+    },
+    {
       "id": "building/fagus-factory.md",
       "label": "法古斯工厂（Fagus Factory）",
       "type": "building"
@@ -1701,6 +1706,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/chan-painting.md",
+      "label": "禪畫（Zen painting）",
+      "type": "concept"
+    },
+    {
       "id": "concept/change-in-kind-not-degree.md",
       "label": "种类的变化而非程度的变化（change in kind not a change of degree）（Change in Kind, Not a Change of Degree）",
       "type": "concept"
@@ -2311,6 +2321,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/division-of-labor-collaboration.md",
+      "label": "分工协作（和合文化社会根源）（Division of Labour and Collaboration）",
+      "type": "concept"
+    },
+    {
       "id": "concept/division-of-labour.md",
       "label": "劳动分工（division-of-labour）",
       "type": "concept"
@@ -2621,6 +2636,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/fuxi-bagua.md",
+      "label": "伏羲八卦说（Fuxi's Eight Trigrams (Bagua)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/gadget.md",
       "label": "小工具／玩意儿（gadget）",
       "type": "concept"
@@ -2756,6 +2776,26 @@
       "type": "concept"
     },
     {
+      "id": "concept/hanshan-shide-image-evolution.md",
+      "label": "寒山拾得形象的历史演变（Historical Evolution of the Hanshan-Shide Image）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hanshan-shide-image-typology.md",
+      "label": "寒山拾得图像类型与图像学特征（Typology and Iconography of Hanshan-Shide Images）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hanshi-image-markers.md",
+      "label": "寒拾图像的标识物（展卷持帚/捧盒持荷）（Iconic Attributes in Hanshan and Shide Imagery）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/he-shi-sheng-wu.md",
+      "label": "和实生物（史伯）（He Shi Sheng Wu (Harmony Generates Things)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/he-tong-debate.md",
       "label": "和同之辩（Debate on Harmony and Sameness）",
       "type": "concept"
@@ -2851,6 +2891,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/hehe-thought-system.md",
+      "label": "中华和合思想体系（Chinese Hehe Thought System）",
+      "type": "concept"
+    },
+    {
       "id": "concept/hehe-three-origins.md",
       "label": "和合文化三大源头（Three Major Origins of Hehe Culture）",
       "type": "concept"
@@ -2883,6 +2928,11 @@
     {
       "id": "concept/heroic-approach.md",
       "label": "英雄式路径（Heroic Approach）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hetu-luoshu.md",
+      "label": "河图洛书（He Tu and Luo Shu (Yellow River Diagram and Luo River Chart)）",
       "type": "concept"
     },
     {
@@ -4111,6 +4161,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/sixiang-model.md",
+      "label": "四象模式（Four Symbols Model (Feng Shui Site Selection)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/skill.md",
       "label": "技艺（skill）",
       "type": "concept"
@@ -4451,6 +4506,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/tiantai-religious-cultural-memory.md",
+      "label": "天台山宗教文化記憶（Religious Cultural Memory of Mount Tiantai）",
+      "type": "concept"
+    },
+    {
       "id": "concept/tiantai-school-hehe-thought.md",
       "label": "天台宗和合思想（Hehe Thought of the Tiantai School）",
       "type": "concept"
@@ -4766,6 +4826,21 @@
       "type": "concept"
     },
     {
+      "id": "concept/wuxing-shuo.md",
+      "label": "五行说（Theory of the Five Elements (Wuxing)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/yinyang-shuo.md",
+      "label": "阴阳说（Theory of Yin and Yang）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/yipin-painting-style.md",
+      "label": "逸品画风（Yipin Painting Style）",
+      "type": "concept"
+    },
+    {
       "id": "concept/yiti-liangyi-sancengmian.md",
       "label": "一体两翼三个层面（One Body, Two Wings, Three Levels）",
       "type": "concept"
@@ -4773,6 +4848,11 @@
     {
       "id": "concept/yugen.md",
       "label": "幽玄（Yūgen）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/zen-aesthetics-hanshan-shide.md",
+      "label": "寒山拾得图像的禅宗美学意象（Zen Aesthetic Imagery of Hanshan-Shide Images）",
       "type": "concept"
     },
     {
@@ -5851,6 +5931,11 @@
       "type": "event"
     },
     {
+      "id": "event/enryakuji-burning-1571.md",
+      "label": "织田信长火烧延历寺（1571 Burning of Enryakuji）",
+      "type": "event"
+    },
+    {
       "id": "event/erste-russische-kunstausstellung-1922.md",
       "label": "首届俄国艺术展（Erste Russische Kunstausstellung, Berlin 1922）（Erste Russische Kunstausstellung (First Russian Art Exhibition, Berlin 1922)）",
       "type": "event"
@@ -6083,6 +6168,11 @@
     {
       "id": "event/how-simple-can-you-get.md",
       "label": "《How Simple Can You Get?》（能有多简单？）",
+      "type": "event"
+    },
+    {
+      "id": "event/huichang-persecution.md",
+      "label": "会昌法难（Great Anti-Buddhist Persecution of Huichang）",
       "type": "event"
     },
     {
@@ -9193,6 +9283,11 @@
     {
       "id": "institution/japan-tourist-bureau.md",
       "label": "日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/japanese-tiantai.md",
+      "label": "日本天台宗（Japanese Tiantai School）",
       "type": "institution"
     },
     {
@@ -12596,6 +12691,11 @@
       "type": "person"
     },
     {
+      "id": "person/cheng-xun.md",
+      "label": "成尋（Jōjin）",
+      "type": "person"
+    },
+    {
       "id": "person/christine-frederick.md",
       "label": "克里斯汀·弗雷德里克（christine-frederick）",
       "type": "person"
@@ -13978,6 +14078,11 @@
     {
       "id": "person/guanding.md",
       "label": "灌頂（章安灌頂）（Guanding (Zhang'an Guanding)）",
+      "type": "person"
+    },
+    {
+      "id": "person/guanxiu.md",
+      "label": "贯休（Guanxiu）",
       "type": "person"
     },
     {
@@ -15823,6 +15928,11 @@
     {
       "id": "person/li-yu.md",
       "label": "李渔（li-yu）",
+      "type": "person"
+    },
+    {
+      "id": "person/liang-kai.md",
+      "label": "梁楷（Liang Kai）",
       "type": "person"
     },
     {
@@ -17721,6 +17831,11 @@
       "type": "person"
     },
     {
+      "id": "person/saicho.md",
+      "label": "最澄（Saicho）",
+      "type": "person"
+    },
+    {
       "id": "person/sakakura-junzo.md",
       "label": "坂仓准三（sakakura-junzo）",
       "type": "person"
@@ -18073,6 +18188,11 @@
     {
       "id": "person/sultan-abdul-hamid-ii.md",
       "label": "阿卜杜勒·哈密德二世（sultan-abdul-hamid-ii）",
+      "type": "person"
+    },
+    {
+      "id": "person/sun-chuo.md",
+      "label": "孫綽（Sun Chuo）",
       "type": "person"
     },
     {
@@ -18931,6 +19051,11 @@
       "type": "person"
     },
     {
+      "id": "person/xia-jingshan.md",
+      "label": "夏荊山（Xia Jing Shan）",
+      "type": "person"
+    },
+    {
       "id": "person/xian-furen.md",
       "label": "冼夫人（Madame Xian）",
       "type": "person"
@@ -18938,6 +19063,11 @@
     {
       "id": "person/xie-zhiguang.md",
       "label": "谢之光（xie-zhiguang）",
+      "type": "person"
+    },
+    {
+      "id": "person/xu-lingfu.md",
+      "label": "徐靈府（Xu Lingfu）",
       "type": "person"
     },
     {
@@ -19053,6 +19183,11 @@
     {
       "id": "person/yoshino-shinji.md",
       "label": "吉野信次（yoshino-shinji）",
+      "type": "person"
+    },
+    {
+      "id": "person/youxi-chuandeng.md",
+      "label": "幽溪傳燈（Youxi Chuandeng）",
       "type": "person"
     },
     {
@@ -19541,6 +19676,11 @@
       "type": "place"
     },
     {
+      "id": "place/mount-hiei.md",
+      "label": "比叡山（Mount Hiei）",
+      "type": "place"
+    },
+    {
       "id": "place/muyu-uray.md",
       "label": "穆尤-乌赖圆形剧场群（Muyu-uray）",
       "type": "place"
@@ -19831,8 +19971,18 @@
       "type": "place"
     },
     {
+      "id": "place/yiwu-qiaotou-site.md",
+      "label": "义乌桥头遗址（Yiwu Qiaotou Site）",
+      "type": "place"
+    },
+    {
       "id": "place/yixing.md",
       "label": "宜兴（Yixing）",
+      "type": "place"
+    },
+    {
+      "id": "place/yule-garden.md",
+      "label": "鱼乐园（Yule Garden (Guoqing Temple)）",
       "type": "place"
     },
     {
@@ -23131,6 +23281,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/san-tendai-godai-san-ki.md",
+      "label": "參天台五臺山記（San Tendai Godai Sanki）",
+      "type": "publication"
+    },
+    {
       "id": "publication/seiyojijo.md",
       "label": "西洋事情（seiyojijo）",
       "type": "publication"
@@ -23496,6 +23651,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/tiantai-shan-fangwai-zhi.md",
+      "label": "天台山方外志（Tiantai Shan Fangwai Zhi）",
+      "type": "publication"
+    },
+    {
       "id": "publication/tokyo-1964-design-guide-sheets.md",
       "label": "东京 1964 奥运设计指南（Design Guide Sheets）（Design Guide Sheets, Tokyo 1964）",
       "type": "publication"
@@ -23683,6 +23843,11 @@
     {
       "id": "publication/xiu-shi-lu.md",
       "label": "髹饰录（Xiu Shi Lu (Lacquering)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/xu-lingfu-tiantai-shan-ji.md",
+      "label": "天台山記（徐靈府）（Tiantai Shanji (Record of Mount Tiantai)）",
       "type": "publication"
     },
     {
@@ -23908,6 +24073,11 @@
     {
       "id": "term/cellophane.md",
       "label": "赛璐玢（cellophane）",
+      "type": "term"
+    },
+    {
+      "id": "term/chanmen-sansheng.md",
+      "label": "禅门散圣（Chanmen Sansheng (Wandering Saints of Chan)）",
       "type": "term"
     },
     {
@@ -24356,6 +24526,16 @@
       "type": "term"
     },
     {
+      "id": "term/jian-bi.md",
+      "label": "減筆（減筆描）（Jianbi (subtraction brushwork)）",
+      "type": "term"
+    },
+    {
+      "id": "term/jingdezhen-qinghua-hehe-erxian-wares.md",
+      "label": "景德镇青花和合二仙纹饰（景泰至万历）（Jingdezhen Blue-and-White Hehe Erxian Wares）",
+      "type": "term"
+    },
+    {
       "id": "term/jomon-culture.md",
       "label": "绳文文化（jomon-culture）",
       "type": "term"
@@ -24553,6 +24733,11 @@
     {
       "id": "term/modernos-e-contemporaneos.md",
       "label": "现代派与同时代派（modernos e contemporâneos）",
+      "type": "term"
+    },
+    {
+      "id": "term/mohoura.md",
+      "label": "摩睺罗（执荷童子）（Mohoura (Lotus-Holding Child Figurines)）",
       "type": "term"
     },
     {
@@ -24848,6 +25033,11 @@
     {
       "id": "term/sachlichkeit.md",
       "label": "客观性（Sachlichkeit）",
+      "type": "term"
+    },
+    {
+      "id": "term/sansheng-tu.md",
+      "label": "散圣图（Sansheng Tu (Paintings of Wandering Saints)）",
       "type": "term"
     },
     {
@@ -26446,6 +26636,11 @@
       "type": "work"
     },
     {
+      "id": "work/fang-li-gonglin-hanshan-shide.md",
+      "label": "仿李公麟《寒山拾得图》（After Li Gonglin, Hanshan and Shide）",
+      "type": "work"
+    },
+    {
       "id": "work/fat-gustav.md",
       "label": "胖子古斯塔夫（fat-gustav）",
       "type": "work"
@@ -27218,6 +27413,16 @@
     {
       "id": "work/levi-strauss-trademark.md",
       "label": "李维·斯特劳斯牛仔裤商标（levi-strauss-trademark）",
+      "type": "work"
+    },
+    {
+      "id": "work/liang-kai-pomo-xianren.md",
+      "label": "梁楷〈潑墨仙人〉（Liang Kai, Immortal in Splashed Ink）",
+      "type": "work"
+    },
+    {
+      "id": "work/liangkai-hanshan-shide-painting.md",
+      "label": "传南宋梁楷《寒山拾得图》（Liang Kai, Hanshan and Shide (attributed, Southern Song)）",
       "type": "work"
     },
     {
@@ -28281,6 +28486,16 @@
       "type": "work"
     },
     {
+      "id": "work/shang-xi-four-immortals-birthday-painting.md",
+      "label": "傳商喜〈四仙拱壽圖〉（Attributed to Shang Xi, Four Immortals Offering Longevity）",
+      "type": "work"
+    },
+    {
+      "id": "work/shang-xi-sixian-gongshou.md",
+      "label": "商喜《四仙拱寿图》（Shang Xi, Four Immortals Offering Birthday Wishes）",
+      "type": "work"
+    },
+    {
       "id": "work/sharkskin-commode.md",
       "label": "鲨鱼皮五斗橱（sharkskin-commode）",
       "type": "work"
@@ -28338,6 +28553,11 @@
     {
       "id": "work/sintrax-coffee-pot.md",
       "label": "辛特拉咖啡壶（sintrax-coffee-pot）",
+      "type": "work"
+    },
+    {
+      "id": "work/sishi-tu-yuan.md",
+      "label": "元人佚名《四睡图》（Anonymous Yuan, Four Sleepers (Sishi tu)）",
       "type": "work"
     },
     {
@@ -28946,6 +29166,11 @@
       "type": "work"
     },
     {
+      "id": "work/wang-wen-hanshan-shide-caishen.md",
+      "label": "王问《寒山拾得与旺财金蟾图》（Wang Wen, Hanshan, Shide and the Wealth Toad）",
+      "type": "work"
+    },
+    {
       "id": "work/wang-zhen-han-shan-poem-painting.md",
       "label": "王震《寒山诗意图》（Wang Zhen, Han Shan with Poem, color on paper）",
       "type": "work"
@@ -29096,6 +29321,11 @@
       "type": "work"
     },
     {
+      "id": "work/xia-jingshan-hanshan-shide-painting-2011.md",
+      "label": "夏荊山〈寒山拾得〉（2011，中國國家博物館藏）（Xia Jing Shan, Hanshan and Shide (2011)）",
+      "type": "work"
+    },
+    {
       "id": "work/xie-zhiguang-my-dear-cigarettes-ad.md",
       "label": "谢之光“美丽牌香烟”广告（xie-zhiguang-my-dear-cigarettes-ad）",
       "type": "work"
@@ -29106,6 +29336,16 @@
       "type": "work"
     },
     {
+      "id": "work/yan-hui-hanshan-shide-painting.md",
+      "label": "傳顏輝〈寒山拾得圖〉對幅（Attributed to Yan Hui, Hanshan and Shide）",
+      "type": "work"
+    },
+    {
+      "id": "work/yan-hui-hehe-liuhaichan.md",
+      "label": "颜辉《和合刘海蟾》（Yan Hui, Hehe and Liu Haichan）",
+      "type": "work"
+    },
+    {
       "id": "work/yatagan-sword.md",
       "label": "亚塔安弯刀（yatagan-sword）",
       "type": "work"
@@ -29113,6 +29353,16 @@
     {
       "id": "work/yiai-wulu-stone-door-frame.md",
       "label": "“亦爱吾庐”石刻门架（\"Also Love My Cottage\" Stone Door Frame）",
+      "type": "work"
+    },
+    {
+      "id": "work/yintuoluo-chanji-hanshan-shide.md",
+      "label": "因陀罗《禅机图短简寒山拾得图》（Yintuoluo, Chanji Album: Hanshan and Shide）",
+      "type": "work"
+    },
+    {
+      "id": "work/yintuoluo-hanshan-shide-painting.md",
+      "label": "元因陀罗《寒山拾得图》（Yintuoluo, Hanshan and Shide (Yuan dynasty)）",
       "type": "work"
     },
     {
@@ -47806,7 +48056,382 @@
       "source": "units/concept/hehe-deity-four-types",
       "target": "units/culture/hehe-culture",
       "predicate": "part_of"
+    },
+    {
+      "source": "units/term/sansheng-tu",
+      "target": "units/work/yintuoluo-chanji-hanshan-shide",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/yan-hui-hehe-liuhaichan",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/yan-hui-hehe-liuhaichan",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/yan-hui-hehe-liuhaichan",
+      "target": "units/person/fenggan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/shang-xi-sixian-gongshou",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/shang-xi-sixian-gongshou",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/wang-wen-hanshan-shide-caishen",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/wang-wen-hanshan-shide-caishen",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/wang-wen-hanshan-shide-caishen",
+      "target": "units/concept/hanshi-image-markers",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/fang-li-gonglin-hanshan-shide",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/fang-li-gonglin-hanshan-shide",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/fang-li-gonglin-hanshan-shide",
+      "target": "units/term/chanmen-sansheng",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/yintuoluo-chanji-hanshan-shide",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/yintuoluo-chanji-hanshan-shide",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/yintuoluo-chanji-hanshan-shide",
+      "target": "units/term/chanmen-sansheng",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/sun-chuo",
+      "target": "units/work/you-tiantai-shan-fu",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/xu-lingfu",
+      "target": "units/publication/xu-lingfu-tiantai-shan-ji",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/publication/xu-lingfu-tiantai-shan-ji",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/xu-lingfu-tiantai-shan-ji",
+      "target": "units/concept/tiantai-religious-cultural-memory",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/cheng-xun",
+      "target": "units/publication/san-tendai-godai-san-ki",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/publication/san-tendai-godai-san-ki",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/youxi-chuandeng",
+      "target": "units/publication/tiantai-shan-fangwai-zhi",
+      "predicate": "author_of"
+    },
+    {
+      "source": "units/publication/tiantai-shan-fangwai-zhi",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/building/enryakuji",
+      "target": "units/person/saicho",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/enryakuji",
+      "target": "units/place/mount-hiei",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/enryakuji",
+      "target": "units/concept/sixiang-model",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/saicho",
+      "target": "units/institution/japanese-tiantai",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/institution/japanese-tiantai",
+      "target": "units/person/saicho",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/japanese-tiantai",
+      "target": "units/place/mount-hiei",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/japanese-tiantai",
+      "target": "units/institution/tiantai-zong",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/event/huichang-persecution",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/enryakuji-burning-1571",
+      "target": "units/place/mount-hiei",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/place/yule-garden",
+      "target": "units/building/guoqing-temple",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/place/yule-garden",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/concept/sixiang-model",
+      "target": "units/building/guoqing-temple",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/person/xia-jingshan",
+      "target": "units/person/liang-kai",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+      "target": "units/person/xia-jingshan",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+      "target": "units/term/jian-bi",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+      "target": "units/concept/chan-painting",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/xia-jingshan-hanshan-shide-painting-2011",
+      "target": "units/work/yan-hui-hanshan-shide-painting",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/liang-kai-pomo-xianren",
+      "target": "units/person/liang-kai",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/liang-kai-pomo-xianren",
+      "target": "units/concept/chan-painting",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/yan-hui-hanshan-shide-painting",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/yan-hui-hanshan-shide-painting",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/shang-xi-four-immortals-birthday-painting",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/shang-xi-four-immortals-birthday-painting",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/hanshan-shide-image-typology",
+      "target": "units/work/guanxiu-hanshan-shide-painting",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/hanshan-shide-image-evolution",
+      "target": "units/concept/zen-aesthetics-hanshan-shide",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/hanshan-shide-image-evolution",
+      "target": "units/culture/hehe-two-immortals-belief",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/yipin-painting-style",
+      "target": "units/work/guanxiu-hanshan-shide-painting",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/work/liangkai-hanshan-shide-painting",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/liangkai-hanshan-shide-painting",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/liangkai-hanshan-shide-painting",
+      "target": "units/concept/yipin-painting-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/liangkai-hanshan-shide-painting",
+      "target": "units/concept/hanshan-shide-image-typology",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/yintuoluo-hanshan-shide-painting",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/yintuoluo-hanshan-shide-painting",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/yintuoluo-hanshan-shide-painting",
+      "target": "units/concept/yipin-painting-style",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/yintuoluo-hanshan-shide-painting",
+      "target": "units/concept/hanshan-shide-image-typology",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/sishi-tu-yuan",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/sishi-tu-yuan",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/sishi-tu-yuan",
+      "target": "units/person/fenggan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/sishi-tu-yuan",
+      "target": "units/concept/hanshan-shide-image-typology",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/guanxiu",
+      "target": "units/work/guanxiu-hanshan-shide-painting",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/concept/hetu-luoshu",
+      "target": "units/culture/hehe-culture",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/hetu-luoshu",
+      "target": "units/concept/fuxi-bagua",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/wuxing-shuo",
+      "target": "units/concept/he-shi-sheng-wu",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/yinyang-shuo",
+      "target": "units/concept/he-shi-sheng-wu",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/fuxi-bagua",
+      "target": "units/culture/hehe-culture",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/he-shi-sheng-wu",
+      "target": "units/concept/hehe-thought-system",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/he-shi-sheng-wu",
+      "target": "units/culture/hehe-culture",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/hehe-thought-system",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/division-of-labor-collaboration",
+      "target": "units/culture/hehe-culture",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/division-of-labor-collaboration",
+      "target": "units/concept/wuxing-shuo",
+      "predicate": "influenced"
     }
   ],
-  "pending_relations": 1627
+  "pending_relations": 1632
 }

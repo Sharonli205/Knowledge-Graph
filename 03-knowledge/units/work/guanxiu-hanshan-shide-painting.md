@@ -45,4 +45,9 @@ links: []
 **与person**
 - `has_subject`（出）：[寒山（Hanshan）](../person/hanshan.md)。画中人物之一为寒山
 - `has_subject`（出）：[拾得（Shide）](../person/shide.md)。画中人物之一为拾得
+- `creator_of`（入）：[贯休](../person/guanxiu.md)。传贯休《应真高僧卷·寒山拾得》奠定寒山展卷、拾得持帚的经典图式
+
+**与concept**
+- `exemplified_by`（入）：[寒山拾得图像类型与图像学特征](../concept/hanshan-shide-image-typology.md)。贯休《寒山拾得图》左持卷、右置帚，直接奠定「寒山展卷、拾得持帚」的经典图式
+- `exemplified_by`（入）：[逸品画风](../concept/yipin-painting-style.md)。来源称传贯休《寒山拾得图》用笔粗率大胆、轮廓结构简略，属早期逸品风格
 

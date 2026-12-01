@@ -1,25 +1,25 @@
 # 知识元索引
 
-共 5836 条。
+共 5886 条。
 
 | 类型 | 数量 |
 |---|---:|
-| `person` | 1544 |
+| `person` | 1552 |
 | `family` | 8 |
-| `institution` | 884 |
+| `institution` | 885 |
 | `political_entity` | 97 |
 | `civilization` | 16 |
 | `culture` | 147 |
-| `place` | 142 |
-| `building` | 216 |
-| `work` | 789 |
-| `publication` | 434 |
+| `place` | 145 |
+| `building` | 217 |
+| `work` | 801 |
+| `publication` | 437 |
 | `archive` | 29 |
-| `term` | 304 |
-| `concept` | 696 |
-| `event` | 287 |
+| `term` | 309 |
+| `concept` | 711 |
+| `event` | 289 |
 | `procedure` | 243 |
-| **合计** | **5836** |
+| **合计** | **5886** |
 
 | 卡片 | 类型 | 子类型 | 标题 | 状态 | 置信 |
 |---|---|---|---|---|---|
@@ -104,6 +104,7 @@
 | [building/edificio-bacardi.md](building/edificio-bacardi.md) | `building` | `other` | 百加得大厦（edificio-bacardi） | `source_backed` | `medium` |
 | [building/edificio-lopez-serrano.md](building/edificio-lopez-serrano.md) | `building` | `other` | 洛佩兹塞拉诺大厦（edificio-lopez-serrano） | `source_backed` | `medium` |
 | [building/eiffel-tower.md](building/eiffel-tower.md) | `building` | `other` | 埃菲尔铁塔（eiffel-tower） | `partially_verified` | `high` |
+| [building/enryakuji.md](building/enryakuji.md) | `building` | `religious` | 延历寺（Enryakuji） | `source_backed` | `medium` |
 | [building/fagus-factory.md](building/fagus-factory.md) | `building` | `industrial` | 法古斯工厂（Fagus Factory） | `partially_verified` | `high` |
 | [building/fallingwater.md](building/fallingwater.md) | `building` | `domestic` | 流水别墅（Falling Water） | `source_backed` | `medium` |
 | [building/farnsworth-house.md](building/farnsworth-house.md) | `building` | `domestic` | 范斯沃斯住宅（Farnsworth House） | `partially_verified` | `high` |
@@ -363,6 +364,7 @@
 | [concept/brown-atlantis.md](concept/brown-atlantis.md) | `concept` | `theory` | 棕色亚特兰蒂斯（Brown Atlantis） | `source_backed` | `medium` |
 | [concept/bunka-jyutaku.md](concept/bunka-jyutaku.md) | `concept` | `concept` | 文化住宅（Bunka jyutaku (culture house)） | `source_backed` | `medium` |
 | [concept/calico-craze.md](concept/calico-craze.md) | `concept` | `concept` | 印花棉布热（calico craze） | `source_backed` | `medium` |
+| [concept/chan-painting.md](concept/chan-painting.md) | `concept` | `concept` | 禪畫（Zen painting） | `source_backed` | `medium` |
 | [concept/change-in-kind-not-degree.md](concept/change-in-kind-not-degree.md) | `concept` | `concept` | 种类的变化而非程度的变化（change in kind not a change of degree）（Change in Kind, Not a Change of Degree） | `source_backed` | `medium` |
 | [concept/changefulness.md](concept/changefulness.md) | `concept` | `concept` | 变化性（changefulness） | `source_backed` | `medium` |
 | [concept/chinese-architectural-education-soviet-transplant.md](concept/chinese-architectural-education-soviet-transplant.md) | `concept` | `concept` | 中国建筑教育的苏联模式移植（Soviet transplant in Chinese architectural education） | `source_backed` | `medium` |
@@ -485,6 +487,7 @@
 | [concept/disegno.md](concept/disegno.md) | `concept` | `concept` | 素描（disegno） | `source_backed` | `medium` |
 | [concept/disembedding-of-design.md](concept/disembedding-of-design.md) | `concept` | `concept` | 设计的去嵌入（disembedding of design） | `source_backed` | `medium` |
 | [concept/diti-tiantai.md](concept/diti-tiantai.md) | `concept` | `concept` | 敵體（天台圓教觀念）（Diti (Tiantai perfect-teaching concept)） | `source_backed` | `medium` |
+| [concept/division-of-labor-collaboration.md](concept/division-of-labor-collaboration.md) | `concept` | `theory` | 分工协作（和合文化社会根源）（Division of Labour and Collaboration） | `source_backed` | `medium` |
 | [concept/division-of-labour.md](concept/division-of-labour.md) | `concept` | `principle` | 劳动分工（division-of-labour） | `source_backed` | `medium` |
 | [concept/domestic-advice-literature.md](concept/domestic-advice-literature.md) | `concept` | `concept` | 家政建议文献（Domestic advice literature） | `partially_verified` | `high` |
 | [concept/domestic-landscape.md](concept/domestic-landscape.md) | `concept` | `concept` | 家庭景观（domestic landscape） | `source_backed` | `medium` |
@@ -547,6 +550,7 @@
 | [concept/from-representation-to-construction.md](concept/from-representation-to-construction.md) | `concept` | `concept` | 从再现到构成（from representation to construction） | `partially_verified` | `high` |
 | [concept/functional-textile-design.md](concept/functional-textile-design.md) | `concept` | `concept` | 功能性织物设计（functional textile design） | `source_backed` | `medium` |
 | [concept/functional-visualization.md](concept/functional-visualization.md) | `concept` | `concept` | 功能可视化（Functional Visualization） | `partially_verified` | `high` |
+| [concept/fuxi-bagua.md](concept/fuxi-bagua.md) | `concept` | `theory` | 伏羲八卦说（Fuxi's Eight Trigrams (Bagua)） | `source_backed` | `medium` |
 | [concept/gadget.md](concept/gadget.md) | `concept` | `concept` | 小工具／玩意儿（gadget） | `source_backed` | `medium` |
 | [concept/gender-differentiation-in-design.md](concept/gender-differentiation-in-design.md) | `concept` | `concept` | 设计中的性别分化（gender differentiation in design） | `source_backed` | `medium` |
 | [concept/general-art-disciplines.md](concept/general-art-disciplines.md) | `concept` | `concept` | 共同艺术课程（Общехудожественные дисциплины）（General Art Disciplines） | `source_backed` | `medium` |
@@ -574,6 +578,10 @@
 | [concept/handle-and-spout-law.md](concept/handle-and-spout-law.md) | `concept` | `principle` | 把手与壶嘴配置定律（law of handle and spout） | `source_backed` | `medium` |
 | [concept/handmade-modernism.md](concept/handmade-modernism.md) | `concept` | `concept` | 手工现代主义（handmade modernism） | `source_backed` | `medium` |
 | [concept/hanshan-poem-image-system.md](concept/hanshan-poem-image-system.md) | `concept` | `concept` | 寒山诗意象体系（Hanshan poem image system） | `source_backed` | `medium` |
+| [concept/hanshan-shide-image-evolution.md](concept/hanshan-shide-image-evolution.md) | `concept` | `theory` | 寒山拾得形象的历史演变（Historical Evolution of the Hanshan-Shide Image） | `source_backed` | `medium` |
+| [concept/hanshan-shide-image-typology.md](concept/hanshan-shide-image-typology.md) | `concept` | `concept` | 寒山拾得图像类型与图像学特征（Typology and Iconography of Hanshan-Shide Images） | `source_backed` | `medium` |
+| [concept/hanshi-image-markers.md](concept/hanshi-image-markers.md) | `concept` | `concept` | 寒拾图像的标识物（展卷持帚/捧盒持荷）（Iconic Attributes in Hanshan and Shide Imagery） | `source_backed` | `medium` |
+| [concept/he-shi-sheng-wu.md](concept/he-shi-sheng-wu.md) | `concept` | `principle` | 和实生物（史伯）（He Shi Sheng Wu (Harmony Generates Things)） | `source_backed` | `medium` |
 | [concept/he-tong-debate.md](concept/he-tong-debate.md) | `concept` | `concept` | 和同之辩（Debate on Harmony and Sameness） | `source_backed` | `medium` |
 | [concept/hehe-aesthetics.md](concept/hehe-aesthetics.md) | `concept` | `theory` | 和合美学（Hehe Aesthetics） | `source_backed` | `medium` |
 | [concept/hehe-anthropology.md](concept/hehe-anthropology.md) | `concept` | `theory` | 和合人类学（Hehe Anthropology） | `source_backed` | `medium` |
@@ -593,6 +601,7 @@
 | [concept/hehe-spirit.md](concept/hehe-spirit.md) | `concept` | `concept` | 和合精神（和合人文精神）（Hehe Spirit） | `partially_verified` | `high` |
 | [concept/hehe-technical-science.md](concept/hehe-technical-science.md) | `concept` | `theory` | 和合技术科学（Hehe Technical Science） | `source_backed` | `medium` |
 | [concept/hehe-thinking.md](concept/hehe-thinking.md) | `concept` | `theory` | 和合思维（Hehe Thinking） | `source_backed` | `medium` |
+| [concept/hehe-thought-system.md](concept/hehe-thought-system.md) | `concept` | `theory` | 中华和合思想体系（Chinese Hehe Thought System） | `source_backed` | `medium` |
 | [concept/hehe-three-origins.md](concept/hehe-three-origins.md) | `concept` | `theory` | 和合文化三大源头（Three Major Origins of Hehe Culture） | `source_backed` | `medium` |
 | [concept/hehe-three-worlds.md](concept/hehe-three-worlds.md) | `concept` | `theory` | 和合学三界（生存、意义、可能世界）（Three Worlds of Hehexue） | `partially_verified` | `high` |
 | [concept/hehe-value-measurement.md](concept/hehe-value-measurement.md) | `concept` | `theory` | 价值度量理论（Theory of Value Measurement） | `source_backed` | `medium` |
@@ -600,6 +609,7 @@
 | [concept/hehexue.md](concept/hehexue.md) | `concept` | `theory` | 和合学（Hehexue (Harmony-Integration Studies)） | `partially_verified` | `high` |
 | [concept/heraldry.md](concept/heraldry.md) | `concept` | `concept` | 纹章（heraldry） | `source_backed` | `medium` |
 | [concept/heroic-approach.md](concept/heroic-approach.md) | `concept` | `concept` | 英雄式路径（Heroic Approach） | `source_backed` | `medium` |
+| [concept/hetu-luoshu.md](concept/hetu-luoshu.md) | `concept` | `concept` | 河图洛书（He Tu and Luo Shu (Yellow River Diagram and Luo River Chart)） | `source_backed` | `medium` |
 | [concept/high-level-design-practice.md](concept/high-level-design-practice.md) | `concept` | `concept` | 高层次设计实践（high-level design practice） | `source_backed` | `medium` |
 | [concept/history-of-design-versus-design-history.md](concept/history-of-design-versus-design-history.md) | `concept` | `concept` | 设计的历史与设计史（history of design and design history） | `source_backed` | `medium` |
 | [concept/history-of-things.md](concept/history-of-things.md) | `concept` | `concept` | 物的历史（history of things） | `source_backed` | `medium` |
@@ -845,6 +855,7 @@
 | [concept/simultaneous-contrast.md](concept/simultaneous-contrast.md) | `concept` | `theory` | 同时对比（simultaneous contrast） | `source_backed` | `medium` |
 | [concept/simultanism.md](concept/simultanism.md) | `concept` | `theory` | 色彩同时性（Simultanism） | `source_backed` | `medium` |
 | [concept/singularization.md](concept/singularization.md) | `concept` | `concept` | 单数化（singularization） | `source_backed` | `medium` |
+| [concept/sixiang-model.md](concept/sixiang-model.md) | `concept` | `theory` | 四象模式（Four Symbols Model (Feng Shui Site Selection)） | `source_backed` | `medium` |
 | [concept/skill.md](concept/skill.md) | `concept` | `principle` | 技艺（skill） | `source_backed` | `medium` |
 | [concept/small-scale-narratives.md](concept/small-scale-narratives.md) | `concept` | `principle` | 小规模叙事（small-scale narratives） | `source_backed` | `medium` |
 | [concept/snyder-hanshan-source-text-identification.md](concept/snyder-hanshan-source-text-identification.md) | `concept` | `theory` | 斯奈德寒山诗底本考证（《宋大字本寒山诗集》说）（Identification of Snyder's Han Shan Source Text (the Song Da Zi Ben Thesis)） | `source_backed` | `medium` |
@@ -913,6 +924,7 @@
 | [concept/tiantai-hehe-status-four-views.md](concept/tiantai-hehe-status-four-views.md) | `concept` | `theory` | 天台山和合文化地位四说（Four Views on the Status of Tiantai Mountain Hehe Culture） | `source_backed` | `medium` |
 | [concept/tiantai-hehexue.md](concept/tiantai-hehexue.md) | `concept` | `theory` | 天台山文化「和合学」（Tiantai Mountain Culture Hehexue） | `source_backed` | `medium` |
 | [concept/tiantai-mountain-cultural-significance.md](concept/tiantai-mountain-cultural-significance.md) | `concept` | `theory` | 天台山的文化意义（Cultural Significance of Tiantai Mountain） | `source_backed` | `medium` |
+| [concept/tiantai-religious-cultural-memory.md](concept/tiantai-religious-cultural-memory.md) | `concept` | `concept` | 天台山宗教文化記憶（Religious Cultural Memory of Mount Tiantai） | `source_backed` | `medium` |
 | [concept/tiantai-school-hehe-thought.md](concept/tiantai-school-hehe-thought.md) | `concept` | `theory` | 天台宗和合思想（Hehe Thought of the Tiantai School） | `source_backed` | `medium` |
 | [concept/tiantai-source-of-hehe.md](concept/tiantai-source-of-hehe.md) | `concept` | `theory` | 天台山为和合文化之源（Tiantai Mountain as the Source of Hehe Culture） | `source_backed` | `medium` |
 | [concept/tokyo-1964-design-policy.md](concept/tokyo-1964-design-policy.md) | `concept` | `principle` | 东京 1964 奥运图形设计三项方针（Tokyo 1964 Olympic graphic design policy） | `source_backed` | `medium` |
@@ -976,8 +988,12 @@
 | [concept/world-center-periphery.md](concept/world-center-periphery.md) | `concept` | `concept` | 世界中心与边缘（world-center-periphery） | `source_backed` | `medium` |
 | [concept/writing-system.md](concept/writing-system.md) | `concept` | `concept` | 书写系统（writing-system） | `source_backed` | `medium` |
 | [concept/wuqing-youxing.md](concept/wuqing-youxing.md) | `concept` | `theory` | 无情有性（Insentient Beings Have Buddha-nature） | `source_backed` | `medium` |
+| [concept/wuxing-shuo.md](concept/wuxing-shuo.md) | `concept` | `theory` | 五行说（Theory of the Five Elements (Wuxing)） | `source_backed` | `medium` |
+| [concept/yinyang-shuo.md](concept/yinyang-shuo.md) | `concept` | `theory` | 阴阳说（Theory of Yin and Yang） | `source_backed` | `medium` |
+| [concept/yipin-painting-style.md](concept/yipin-painting-style.md) | `concept` | `concept` | 逸品画风（Yipin Painting Style） | `source_backed` | `medium` |
 | [concept/yiti-liangyi-sancengmian.md](concept/yiti-liangyi-sancengmian.md) | `concept` | `theory` | 一体两翼三个层面（One Body, Two Wings, Three Levels） | `source_backed` | `medium` |
 | [concept/yugen.md](concept/yugen.md) | `concept` | `concept` | 幽玄（Yūgen） | `source_backed` | `medium` |
+| [concept/zen-aesthetics-hanshan-shide.md](concept/zen-aesthetics-hanshan-shide.md) | `concept` | `theory` | 寒山拾得图像的禅宗美学意象（Zen Aesthetic Imagery of Hanshan-Shide Images） | `source_backed` | `medium` |
 | [concept/zhisheng-jidao.md](concept/zhisheng-jidao.md) | `concept` | `principle` | 治生即道（Managing Livelihood Is the Way） | `source_backed` | `medium` |
 | [concept/zionist-graphics.md](concept/zionist-graphics.md) | `concept` | `concept` | 犹太复国主义图形（zionist-graphics） | `source_backed` | `medium` |
 | [culture/7-arts.md](culture/7-arts.md) | `culture` | `movement` | 7艺术（7-arts） | `source_backed` | `medium` |
@@ -1193,6 +1209,7 @@
 | [event/dunedin-frozen-meat-shipment-1882.md](event/dunedin-frozen-meat-shipment-1882.md) | `event` | `technological_event` | 达尼丁号冻肉首航（dunedin-frozen-meat-shipment-1882） | `source_backed` | `medium` |
 | [event/dusseldorf-congress-progressive-artists.md](event/dusseldorf-congress-progressive-artists.md) | `event` | `conference` | 杜塞尔多夫进步艺术家大会（Düsseldorf Congress of Progressive Artists） | `source_backed` | `medium` |
 | [event/el-arte-en-la-vida-diaria.md](event/el-arte-en-la-vida-diaria.md) | `event` | `exhibition` | 《日常生活中的艺术》展（El Arte en la Vida Diaria） | `source_backed` | `medium` |
+| [event/enryakuji-burning-1571.md](event/enryakuji-burning-1571.md) | `event` | `military_event` | 织田信长火烧延历寺（1571 Burning of Enryakuji） | `source_backed` | `medium` |
 | [event/erste-russische-kunstausstellung-1922.md](event/erste-russische-kunstausstellung-1922.md) | `event` | `exhibition` | 首届俄国艺术展（Erste Russische Kunstausstellung, Berlin 1922）（Erste Russische Kunstausstellung (First Russian Art Exhibition, Berlin 1922)） | `source_backed` | `medium` |
 | [event/exhibition-of-new-style-1902.md](event/exhibition-of-new-style-1902.md) | `event` | `exhibition` | “新风格”建筑与艺术工业展览（1902—1903）（Exhibition of Architecture and Art Industry of the 'New Style' (1902-1903)） | `source_backed` | `medium` |
 | [event/exposicao-do-estado-novo.md](event/exposicao-do-estado-novo.md) | `event` | `exhibition` | 新国家展览（exposicao-do-estado-novo） | `source_backed` | `medium` |
@@ -1240,6 +1257,7 @@
 | [event/home-movies-moma.md](event/home-movies-moma.md) | `event` | `exhibition` | 《Home Movies》（家庭电影，MoMA 2000） | `source_backed` | `medium` |
 | [event/house-of-german-turkish-friendship-competition.md](event/house-of-german-turkish-friendship-competition.md) | `event` | `competition` | 德土友谊之家设计竞赛（1916）（House of German–Turkish Friendship Competition, 1916） | `source_backed` | `medium` |
 | [event/how-simple-can-you-get.md](event/how-simple-can-you-get.md) | `event` | `exhibition` | 《How Simple Can You Get?》（能有多简单？） | `source_backed` | `medium` |
+| [event/huichang-persecution.md](event/huichang-persecution.md) | `event` | `political_event` | 会昌法难（Great Anti-Buddhist Persecution of Huichang） | `source_backed` | `medium` |
 | [event/idca-aspen-1983.md](event/idca-aspen-1983.md) | `event` | `conference` | 1983年阿斯彭国际设计会议（International Design Conference in Aspen 1983） | `source_backed` | `medium` |
 | [event/indian-industrial-commission-1916.md](event/indian-industrial-commission-1916.md) | `event` | `founding` | 印度工业委员会成立（indian-industrial-commission-1916） | `source_backed` | `medium` |
 | [event/inkhuk-discussion-cuckold-1922.md](event/inkhuk-discussion-cuckold-1922.md) | `event` | `conference` | 1922 年 INKhUK《慷慨的乌龟》讨论会（INKhUK Discussion of The Magnanimous Cuckold） | `source_backed` | `medium` |
@@ -1862,6 +1880,7 @@
 | [institution/japan-design-committee.md](institution/japan-design-committee.md) | `institution` | `association` | 日本设计委员会（Japan Design Committee） | `source_backed` | `medium` |
 | [institution/japan-industrial-design-association.md](institution/japan-industrial-design-association.md) | `institution` | `association` | 日本工业设计师协会（JIDA）（Japan Industrial Design Association (JIDA)） | `source_backed` | `medium` |
 | [institution/japan-tourist-bureau.md](institution/japan-tourist-bureau.md) | `institution` | `association` | 日本旅行局（Japan Tourist Bureau, JTB）（Japan Tourist Bureau (JTB)） | `source_backed` | `medium` |
+| [institution/japanese-tiantai.md](institution/japanese-tiantai.md) | `institution` | `religious_community` | 日本天台宗（Japanese Tiantai School） | `source_backed` | `medium` |
 | [institution/jay-engineering-works.md](institution/jay-engineering-works.md) | `institution` | `company` | 杰工程工坊（Jay Engineering Works） | `source_backed` | `medium` |
 | [institution/jewish-national-fund.md](institution/jewish-national-fund.md) | `institution` | `foundation` | 犹太国家基金会（jewish-national-fund） | `source_backed` | `medium` |
 | [institution/jiangnan-manufacturing-bureau.md](institution/jiangnan-manufacturing-bureau.md) | `institution` | `government_agency` | 江南制造局（jiangnan-manufacturing-bureau） | `source_backed` | `medium` |
@@ -2542,6 +2561,7 @@
 | [person/charlotte-perriand.md](person/charlotte-perriand.md) | `person` | `designer` | 夏洛特·贝里安（charlotte-perriand） | `partially_verified` | `high` |
 | [person/chen-shih-hsiang.md](person/chen-shih-hsiang.md) | `person` | `scholar` | 陈世骧（Chen Shih-hsiang） | `source_backed` | `medium` |
 | [person/chen-zhifo.md](person/chen-zhifo.md) | `person` | `designer` | 陈之佛（chen-zhifo） | `source_backed` | `medium` |
+| [person/cheng-xun.md](person/cheng-xun.md) | `person` | `clergy` | 成尋（Jōjin） | `source_backed` | `medium` |
 | [person/christine-frederick.md](person/christine-frederick.md) | `person` | `theorist` | 克里斯汀·弗雷德里克（christine-frederick） | `source_backed` | `medium` |
 | [person/christophe-plantin.md](person/christophe-plantin.md) | `person` | `publisher` | 克里斯托弗·普拉丁（Christophe Plantin） | `source_backed` | `medium` |
 | [person/christopher-dresser.md](person/christopher-dresser.md) | `person` | `designer` | 克里斯托弗·德雷瑟（christopher-dresser） | `partially_verified` | `high` |
@@ -2819,6 +2839,7 @@
 | [person/gu-huan.md](person/gu-huan.md) | `person` | `scholar` | 顾欢（Gu Huan） | `partially_verified` | `high` |
 | [person/guan-weinong.md](person/guan-weinong.md) | `person` | `designer` | 关伟农（guan-weinong） | `source_backed` | `medium` |
 | [person/guanding.md](person/guanding.md) | `person` | `clergy` | 灌頂（章安灌頂）（Guanding (Zhang'an Guanding)） | `source_backed` | `medium` |
+| [person/guanxiu.md](person/guanxiu.md) | `person` | `artist` | 贯休（Guanxiu） | `source_backed` | `medium` |
 | [person/guedes-muniz.md](person/guedes-muniz.md) | `person` | `engineer` | 安东尼奥·盖德斯·穆尼斯（guedes-muniz） | `source_backed` | `medium` |
 | [person/gui-bonsieppe.md](person/gui-bonsieppe.md) | `person` | `designer` | 圭·邦西佩（Gui Bonsieppe） | `source_backed` | `medium` |
 | [person/guido-marangoni.md](person/guido-marangoni.md) | `person` | `publisher` | 吉都·马瑞高尼（Guido Marangoni） | `source_backed` | `medium` |
@@ -3188,6 +3209,7 @@
 | [person/li-hua.md](person/li-hua.md) | `person` | `artist` | 李桦（li-hua） | `source_backed` | `medium` |
 | [person/li-shutong.md](person/li-shutong.md) | `person` | `educator` | 李叔同（li-shutong） | `source_backed` | `medium` |
 | [person/li-yu.md](person/li-yu.md) | `person` | `theorist` | 李渔（li-yu） | `source_backed` | `medium` |
+| [person/liang-kai.md](person/liang-kai.md) | `person` | `artist` | 梁楷（Liang Kai） | `source_backed` | `medium` |
 | [person/lilly-reich.md](person/lilly-reich.md) | `person` | `architect` | 莉莉·莱许（lilly-reich） | `source_backed` | `medium` |
 | [person/limbourg-brothers.md](person/limbourg-brothers.md) | `person` | `artist` | 林堡兄弟（limbourg-brothers） | `source_backed` | `medium` |
 | [person/lin-fengmian.md](person/lin-fengmian.md) | `person` | `artist` | 林风眠（lin-fengmian） | `source_backed` | `medium` |
@@ -3567,6 +3589,7 @@
 | [person/s-balaram.md](person/s-balaram.md) | `person` | `scholar` | S. 巴拉拉姆（S. Balaram） | `source_backed` | `medium` |
 | [person/s-f-nadel.md](person/s-f-nadel.md) | `person` | `theorist` | S.F.纳德尔（s-f-nadel） | `source_backed` | `medium` |
 | [person/sah-kulu.md](person/sah-kulu.md) | `person` | `artist` | 沙阿·库鲁（sah-kulu） | `source_backed` | `medium` |
+| [person/saicho.md](person/saicho.md) | `person` | `clergy` | 最澄（Saicho） | `source_backed` | `medium` |
 | [person/sakakura-junzo.md](person/sakakura-junzo.md) | `person` | `architect` | 坂仓准三（sakakura-junzo） | `source_backed` | `medium` |
 | [person/samir-amin.md](person/samir-amin.md) | `person` | `theorist` | 萨米尔·阿明（samir-amin） | `source_backed` | `medium` |
 | [person/samuel-colt.md](person/samuel-colt.md) | `person` | `inventor` | 萨缪尔·柯尔特（Samuel Colt） | `source_backed` | `medium` |
@@ -3638,6 +3661,7 @@
 | [person/sugiura-hisui.md](person/sugiura-hisui.md) | `person` | `designer` | 杉浦非水（sugiura-hisui） | `partially_verified` | `high` |
 | [person/suleiman-the-magnificent.md](person/suleiman-the-magnificent.md) | `person` | `patron` | 苏莱曼大帝（suleiman-the-magnificent） | `source_backed` | `medium` |
 | [person/sultan-abdul-hamid-ii.md](person/sultan-abdul-hamid-ii.md) | `person` | `political_leader` | 阿卜杜勒·哈密德二世（sultan-abdul-hamid-ii） | `source_backed` | `medium` |
+| [person/sun-chuo.md](person/sun-chuo.md) | `person` | `writer` | 孫綽（Sun Chuo） | `source_backed` | `medium` |
 | [person/sun-yat-sen.md](person/sun-yat-sen.md) | `person` | `political_leader` | 孙中山（sun-yat-sen） | `source_backed` | `medium` |
 | [person/susan-kare.md](person/susan-kare.md) | `person` | `designer` | 苏珊·凯尔（Susan Kare） | `source_backed` | `medium` |
 | [person/susanna-heron.md](person/susanna-heron.md) | `person` | `artist` | 苏珊娜·赫伦（Susanna Heron） | `source_backed` | `medium` |
@@ -3809,8 +3833,10 @@
 | [person/wu-youlu.md](person/wu-youlu.md) | `person` | `artist` | 吴友如（wu-youlu） | `source_backed` | `medium` |
 | [person/xanti-schawinsky.md](person/xanti-schawinsky.md) | `person` | `designer` | 桑迪·沙文斯基（xanti-schawinsky） | `partially_verified` | `high` |
 | [person/xavier-guerrero.md](person/xavier-guerrero.md) | `person` | `artist` | 泽维尔·格雷罗（xavier-guerrero） | `source_backed` | `medium` |
+| [person/xia-jingshan.md](person/xia-jingshan.md) | `person` | `artist` | 夏荊山（Xia Jing Shan） | `source_backed` | `medium` |
 | [person/xian-furen.md](person/xian-furen.md) | `person` | `political_leader` | 冼夫人（Madame Xian） | `source_backed` | `medium` |
 | [person/xie-zhiguang.md](person/xie-zhiguang.md) | `person` | `artist` | 谢之光（xie-zhiguang） | `partially_verified` | `high` |
+| [person/xu-lingfu.md](person/xu-lingfu.md) | `person` | `clergy` | 徐靈府（Xu Lingfu） | `source_backed` | `medium` |
 | [person/xu-yongqing.md](person/xu-yongqing.md) | `person` | `artist` | 徐咏青（xu-yongqing） | `source_backed` | `medium` |
 | [person/yaakov-stark.md](person/yaakov-stark.md) | `person` | `designer` | 斯塔科（Ya'akov Stark） | `source_backed` | `medium` |
 | [person/yabe-sue.md](person/yabe-sue.md) | `person` | `designer` | 矢部季（Yabe Sue） | `source_backed` | `medium` |
@@ -3834,6 +3860,7 @@
 | [person/yi-tuixi.md](person/yi-tuixi.md) | `person` | `scholar` | 李退溪（Yi Hwang (Toegye)） | `source_backed` | `medium` |
 | [person/yongzheng.md](person/yongzheng.md) | `person` | `political_leader` | 雍正帝（Yongzheng Emperor） | `source_backed` | `medium` |
 | [person/yoshino-shinji.md](person/yoshino-shinji.md) | `person` | `official` | 吉野信次（yoshino-shinji） | `source_backed` | `medium` |
+| [person/youxi-chuandeng.md](person/youxi-chuandeng.md) | `person` | `clergy` | 幽溪傳燈（Youxi Chuandeng） | `source_backed` | `medium` |
 | [person/zaha-hadid.md](person/zaha-hadid.md) | `person` | `architect` | 扎哈·哈迪德（Zaha Hadid） | `source_backed` | `medium` |
 | [person/zdenek-rossmann.md](person/zdenek-rossmann.md) | `person` | `designer` | 登涅克·罗斯曼（Zdeněk Rossmann） | `source_backed` | `medium` |
 | [person/zeev-raban.md](person/zeev-raban.md) | `person` | `designer` | 泽埃夫·拉班（zeev-raban） | `source_backed` | `medium` |
@@ -3931,6 +3958,7 @@
 | [place/monte-alban.md](place/monte-alban.md) | `place` | `site` | 阿尔班山（monte-alban） | `source_backed` | `medium` |
 | [place/montreal.md](place/montreal.md) | `place` | `city` | 蒙特利尔（montreal） | `source_backed` | `medium` |
 | [place/moscow.md](place/moscow.md) | `place` | `city` | 莫斯科（moscow） | `source_backed` | `medium` |
+| [place/mount-hiei.md](place/mount-hiei.md) | `place` | `site` | 比叡山（Mount Hiei） | `source_backed` | `medium` |
 | [place/muyu-uray.md](place/muyu-uray.md) | `place` | `site` | 穆尤-乌赖圆形剧场群（Muyu-uray） | `source_backed` | `medium` |
 | [place/nancy.md](place/nancy.md) | `place` | `city` | 南锡（nancy） | `source_backed` | `medium` |
 | [place/nanjing.md](place/nanjing.md) | `place` | `city` | 南京（Nanjing） | `source_backed` | `medium` |
@@ -3989,7 +4017,9 @@
 | [place/xochicalco.md](place/xochicalco.md) | `place` | `site` | 霍奇卡尔科（Xochicalco） | `source_backed` | `medium` |
 | [place/yangzhou.md](place/yangzhou.md) | `place` | `city` | 扬州（Yangzhou） | `source_backed` | `medium` |
 | [place/yanshen-town.md](place/yanshen-town.md) | `place` | `city` | 颜神镇（Yanshen Town） | `source_backed` | `medium` |
+| [place/yiwu-qiaotou-site.md](place/yiwu-qiaotou-site.md) | `place` | `site` | 义乌桥头遗址（Yiwu Qiaotou Site） | `source_backed` | `medium` |
 | [place/yixing.md](place/yixing.md) | `place` | `city` | 宜兴（Yixing） | `source_backed` | `medium` |
+| [place/yule-garden.md](place/yule-garden.md) | `place` | `site` | 鱼乐园（Yule Garden (Guoqing Temple)） | `source_backed` | `medium` |
 | [place/zlin.md](place/zlin.md) | `place` | `city` | 兹林（zlin） | `source_backed` | `medium` |
 | [place/zurich.md](place/zurich.md) | `place` | `city` | 苏黎世（zurich） | `partially_verified` | `high` |
 | [political_entity/abbasid-caliphate.md](political_entity/abbasid-caliphate.md) | `political_entity` | `theocracy` | 阿拔斯王朝（Abbasid Caliphate） | `source_backed` | `medium` |
@@ -4649,6 +4679,7 @@
 | [publication/rotofoto.md](publication/rotofoto.md) | `publication` | `periodical` | 《罗托图像》（Rotofoto） | `source_backed` | `medium` |
 | [publication/ruz-al-yusuf.md](publication/ruz-al-yusuf.md) | `publication` | `periodical` | 《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf） | `source_backed` | `medium` |
 | [publication/sadok-sudei.md](publication/sadok-sudei.md) | `publication` | `book` | 《审判者之园》（Садок судей）（Sadok sudei） | `source_backed` | `medium` |
+| [publication/san-tendai-godai-san-ki.md](publication/san-tendai-godai-san-ki.md) | `publication` | `book` | 參天台五臺山記（San Tendai Godai Sanki） | `source_backed` | `medium` |
 | [publication/seiyojijo.md](publication/seiyojijo.md) | `publication` | `monograph` | 西洋事情（seiyojijo） | `source_backed` | `medium` |
 | [publication/semana-ilustrada.md](publication/semana-ilustrada.md) | `publication` | `periodical` | 图画周刊（semana-ilustrada） | `source_backed` | `medium` |
 | [publication/seven-lamps-of-architecture.md](publication/seven-lamps-of-architecture.md) | `publication` | `book` | 《建筑七灯》（The Seven Lamps of Architecture） | `source_backed` | `medium` |
@@ -4722,6 +4753,7 @@
 | [publication/thonet-catalogue.md](publication/thonet-catalogue.md) | `publication` | `catalog` | 索耐特产品目录（thonet-catalogue） | `source_backed` | `medium` |
 | [publication/tiangong-kaiwu.md](publication/tiangong-kaiwu.md) | `publication` | `reference_work` | 天工开物（Tiangong Kaiwu (Exploitation of the Works of Nature)） | `source_backed` | `medium` |
 | [publication/tiantai-ich-list.md](publication/tiantai-ich-list.md) | `publication` | `reference_work` | 天台县非物质文化遗产名录（Tiantai County Intangible Cultural Heritage List） | `source_backed` | `medium` |
+| [publication/tiantai-shan-fangwai-zhi.md](publication/tiantai-shan-fangwai-zhi.md) | `publication` | `reference_work` | 天台山方外志（Tiantai Shan Fangwai Zhi） | `source_backed` | `medium` |
 | [publication/tokyo-1964-design-guide-sheets.md](publication/tokyo-1964-design-guide-sheets.md) | `publication` | `design_manual` | 东京 1964 奥运设计指南（Design Guide Sheets）（Design Guide Sheets, Tokyo 1964） | `source_backed` | `medium` |
 | [publication/tokyo-puck.md](publication/tokyo-puck.md) | `publication` | `periodical` | 《东京小精灵》（Tokyo Puck） | `source_backed` | `medium` |
 | [publication/tuan-goucheng.md](publication/tuan-goucheng.md) | `publication` | `textbook` | 《图案过程》（tuan-goucheng） | `source_backed` | `medium` |
@@ -4760,6 +4792,7 @@
 | [publication/wuzhen-pian.md](publication/wuzhen-pian.md) | `publication` | `religious_text` | 悟真篇（Wuzhen Pian） | `source_backed` | `medium` |
 | [publication/xianqing-oji.md](publication/xianqing-oji.md) | `publication` | `monograph` | 《闲情偶寄》（xianqing-oji） | `partially_verified` | `high` |
 | [publication/xiu-shi-lu.md](publication/xiu-shi-lu.md) | `publication` | `design_manual` | 髹饰录（Xiu Shi Lu (Lacquering)） | `source_backed` | `medium` |
+| [publication/xu-lingfu-tiantai-shan-ji.md](publication/xu-lingfu-tiantai-shan-ji.md) | `publication` | `book` | 天台山記（徐靈府）（Tiantai Shanji (Record of Mount Tiantai)） | `source_backed` | `medium` |
 | [publication/yawen.md](publication/yawen.md) | `publication` | `journal` | 《亚文》（Yawen） | `source_backed` | `medium` |
 | [publication/zapisnaya-knizhka-lefa.md](publication/zapisnaya-knizhka-lefa.md) | `publication` | `series` | 《列夫笔记》（Zapisnaya Knizhka Lefa (LEF Notebook)） | `source_backed` | `medium` |
 | [publication/zenit.md](publication/zenit.md) | `publication` | `journal` | 《顶点》（zenit） | `partially_verified` | `high` |
@@ -4805,6 +4838,7 @@
 | [term/carolingian-minuscule.md](term/carolingian-minuscule.md) | `term` | `calligraphic_style` | 卡洛林小草书体（carolingian-minuscule） | `source_backed` | `medium` |
 | [term/celadon.md](term/celadon.md) | `term` | `object_type` | 青瓷（celadon） | `source_backed` | `medium` |
 | [term/cellophane.md](term/cellophane.md) | `term` | `material_term` | 赛璐玢（cellophane） | `source_backed` | `medium` |
+| [term/chanmen-sansheng.md](term/chanmen-sansheng.md) | `term` | `role` | 禅门散圣（Chanmen Sansheng (Wandering Saints of Chan)） | `source_backed` | `medium` |
 | [term/cheap-and-bad.md](term/cheap-and-bad.md) | `term` | `other` | 「廉价而劣质」（cheap and bad） | `source_backed` | `medium` |
 | [term/chinese-furniture-six-categories.md](term/chinese-furniture-six-categories.md) | `term` | `classification` | 中国传统家具六大类（six categories of traditional Chinese furniture） | `source_backed` | `medium` |
 | [term/chinoiserie.md](term/chinoiserie.md) | `term` | `other` | 中国风（chinoiserie） | `source_backed` | `medium` |
@@ -4894,6 +4928,8 @@
 | [term/ivory-ball.md](term/ivory-ball.md) | `term` | `object_type` | 象牙球（镂空套球）（ivory ball (multi-cased ball)） | `source_backed` | `medium` |
 | [term/jacaranda.md](term/jacaranda.md) | `term` | `material_term` | 雅卡兰达木（Jacarandá） | `source_backed` | `medium` |
 | [term/jade-burial-suit.md](term/jade-burial-suit.md) | `term` | `object_type` | 金缕玉衣（Jade burial suit） | `source_backed` | `medium` |
+| [term/jian-bi.md](term/jian-bi.md) | `term` | `technique_term` | 減筆（減筆描）（Jianbi (subtraction brushwork)） | `source_backed` | `medium` |
+| [term/jingdezhen-qinghua-hehe-erxian-wares.md](term/jingdezhen-qinghua-hehe-erxian-wares.md) | `term` | `object_type` | 景德镇青花和合二仙纹饰（景泰至万历）（Jingdezhen Blue-and-White Hehe Erxian Wares） | `source_backed` | `medium` |
 | [term/jomon-culture.md](term/jomon-culture.md) | `term` | `classification` | 绳文文化（jomon-culture） | `source_backed` | `medium` |
 | [term/jute.md](term/jute.md) | `term` | `material_term` | 黄麻（jute） | `source_backed` | `medium` |
 | [term/kamon.md](term/kamon.md) | `term` | `object_type` | 家纹（kamon） | `source_backed` | `medium` |
@@ -4934,6 +4970,7 @@
 | [term/minoan.md](term/minoan.md) | `term` | `classification` | 米诺斯文明（minoan） | `source_backed` | `medium` |
 | [term/miss-shiseido.md](term/miss-shiseido.md) | `term` | `role` | 资生堂小姐（Miss Shiseido） | `source_backed` | `medium` |
 | [term/modernos-e-contemporaneos.md](term/modernos-e-contemporaneos.md) | `term` | `classification` | 现代派与同时代派（modernos e contemporâneos） | `source_backed` | `medium` |
+| [term/mohoura.md](term/mohoura.md) | `term` | `object_type` | 摩睺罗（执荷童子）（Mohoura (Lotus-Holding Child Figurines)） | `source_backed` | `medium` |
 | [term/moire-pattern.md](term/moire-pattern.md) | `term` | `other` | 莫尔条纹（moiré pattern） | `source_backed` | `medium` |
 | [term/mon.md](term/mon.md) | `term` | `other` | 家纹（mon） | `source_backed` | `medium` |
 | [term/monpe.md](term/monpe.md) | `term` | `object_type` | 股引（monpe） | `source_backed` | `medium` |
@@ -4993,6 +5030,7 @@
 | [term/romain-du-roi.md](term/romain-du-roi.md) | `term` | `typeface` | 皇家罗马字体（romain-du-roi） | `source_backed` | `medium` |
 | [term/rubi.md](term/rubi.md) | `term` | `typographic_term` | 注音假名（rubi／furigana）（Rubi (furigana)） | `source_backed` | `medium` |
 | [term/sachlichkeit.md](term/sachlichkeit.md) | `term` | `other` | 客观性（Sachlichkeit） | `source_backed` | `medium` |
+| [term/sansheng-tu.md](term/sansheng-tu.md) | `term` | `object_type` | 散圣图（Sansheng Tu (Paintings of Wandering Saints)） | `source_backed` | `medium` |
 | [term/satin.md](term/satin.md) | `term` | `material_term` | 缎（satin） | `source_backed` | `medium` |
 | [term/satsuma-ware.md](term/satsuma-ware.md) | `term` | `object_type` | 萨摩烧（Satsuma ware） | `source_backed` | `medium` |
 | [term/science-industries.md](term/science-industries.md) | `term` | `other` | 科学工业（science-industries） | `source_backed` | `medium` |
@@ -5312,6 +5350,7 @@
 | [work/famille-rose-hehe-erxian-statuette-wei-hongtai.md](work/famille-rose-hehe-erxian-statuette-wei-hongtai.md) | `work` | `sculpture` | 粉彩和合二仙瓷塑（魏洪泰造）（Famille Rose Porcelain Statuette of Hehe Erxian (Wei Hongtai)） | `source_backed` | `medium` |
 | [work/family-air-raid-shelter.md](work/family-air-raid-shelter.md) | `work` | `shelter` | 家庭防空洞（Family Air-Raid Shelter） | `source_backed` | `medium` |
 | [work/family-follows-fiction.md](work/family-follows-fiction.md) | `work` | `product` | Family Follows Fiction（产品系列） | `source_backed` | `medium` |
+| [work/fang-li-gonglin-hanshan-shide.md](work/fang-li-gonglin-hanshan-shide.md) | `work` | `painting` | 仿李公麟《寒山拾得图》（After Li Gonglin, Hanshan and Shide） | `source_backed` | `medium` |
 | [work/fat-gustav.md](work/fat-gustav.md) | `work` | `weapon` | 胖子古斯塔夫（fat-gustav） | `partially_verified` | `high` |
 | [work/faust-lydia-thompson.md](work/faust-lydia-thompson.md) | `work` | `poster` | 《浮士德！莉迪亚·汤普森》（Faust! Lydia Thompson） | `source_backed` | `medium` |
 | [work/fenton-buchanan-maori-carved-chair.md](work/fenton-buchanan-maori-carved-chair.md) | `work` | `furniture` | 芬顿与布坎南毛利雕刻椅（fenton-buchanan-maori-carved-chair） | `partially_verified` | `high` |
@@ -5467,6 +5506,8 @@
 | [work/les-demoiselles-d-avignon.md](work/les-demoiselles-d-avignon.md) | `work` | `painting` | 《亚维农的少女》（les-demoiselles-d-avignon） | `partially_verified` | `high` |
 | [work/letatlin.md](work/letatlin.md) | `work` | `vehicle` | 列塔特林（Letatlin） | `partially_verified` | `high` |
 | [work/levi-strauss-trademark.md](work/levi-strauss-trademark.md) | `work` | `graphic` | 李维·斯特劳斯牛仔裤商标（levi-strauss-trademark） | `source_backed` | `medium` |
+| [work/liang-kai-pomo-xianren.md](work/liang-kai-pomo-xianren.md) | `work` | `painting` | 梁楷〈潑墨仙人〉（Liang Kai, Immortal in Splashed Ink） | `source_backed` | `medium` |
+| [work/liangkai-hanshan-shide-painting.md](work/liangkai-hanshan-shide-painting.md) | `work` | `painting` | 传南宋梁楷《寒山拾得图》（Liang Kai, Hanshan and Shide (attributed, Southern Song)） | `source_backed` | `medium` |
 | [work/libelli.md](work/libelli.md) | `work` | `poster` | 罗马海报（libelli） | `partially_verified` | `high` |
 | [work/liberty-ship.md](work/liberty-ship.md) | `work` | `vehicle` | 自由轮（Liberty Ship） | `source_backed` | `medium` |
 | [work/library-book-case.md](work/library-book-case.md) | `work` | `furniture` | 图书馆书柜（Library Book-Case） | `source_backed` | `medium` |
@@ -5679,6 +5720,8 @@
 | [work/seven-curve-daybed-four-immortals.md](work/seven-curve-daybed-four-immortals.md) | `work` | `furniture` | 四仙一根藤花梨木七弯凉床（Seven-Curve Rosewood Daybed with Four Immortals） | `source_backed` | `medium` |
 | [work/shaker-ladder-back-chair.md](work/shaker-ladder-back-chair.md) | `work` | `furniture` | 震颤派梯式靠背椅（shaker-ladder-back-chair） | `partially_verified` | `high` |
 | [work/shallow-relief-blue-stone-hehe-component.md](work/shallow-relief-blue-stone-hehe-component.md) | `work` | `artifact` | 浅浮雕和合二仙青石构件（Shallow-Relief Blue-Stone Component with Hehe Erxian） | `source_backed` | `medium` |
+| [work/shang-xi-four-immortals-birthday-painting.md](work/shang-xi-four-immortals-birthday-painting.md) | `work` | `painting` | 傳商喜〈四仙拱壽圖〉（Attributed to Shang Xi, Four Immortals Offering Longevity） | `source_backed` | `medium` |
+| [work/shang-xi-sixian-gongshou.md](work/shang-xi-sixian-gongshou.md) | `work` | `painting` | 商喜《四仙拱寿图》（Shang Xi, Four Immortals Offering Birthday Wishes） | `source_backed` | `medium` |
 | [work/sharkskin-commode.md](work/sharkskin-commode.md) | `work` | `furniture` | 鲨鱼皮五斗橱（sharkskin-commode） | `source_backed` | `medium` |
 | [work/sharp-dyne-33.md](work/sharp-dyne-33.md) | `work` | `product` | 夏普-达因33收音机（sharp-dyne-33） | `source_backed` | `medium` |
 | [work/shazi-pen-box.md](work/shazi-pen-box.md) | `work` | `metalwork` | 沙兹金属笔盒（shazi-pen-box） | `partially_verified` | `high` |
@@ -5691,6 +5734,7 @@
 | [work/simuwu-dafangding.md](work/simuwu-dafangding.md) | `work` | `metalwork` | 司母戊大方鼎（Simuwu Dafangding (Grand Simuwu Quadripod)） | `source_backed` | `medium` |
 | [work/singer-sewing-machine.md](work/singer-sewing-machine.md) | `work` | `product` | 辛格缝纫机（singer-sewing-machine） | `partially_verified` | `high` |
 | [work/sintrax-coffee-pot.md](work/sintrax-coffee-pot.md) | `work` | `product` | 辛特拉咖啡壶（sintrax-coffee-pot） | `source_backed` | `medium` |
+| [work/sishi-tu-yuan.md](work/sishi-tu-yuan.md) | `work` | `painting` | 元人佚名《四睡图》（Anonymous Yuan, Four Sleepers (Sishi tu)） | `source_backed` | `medium` |
 | [work/sistema-integrado-prefabricacao-auto-construcao-moveis.md](work/sistema-integrado-prefabricacao-auto-construcao-moveis.md) | `work` | `system` | 家具预制与自建集成系统（Sistema integrado de pré-fabricação e auto-construção de móveis） | `source_backed` | `medium` |
 | [work/sitzmachine.md](work/sitzmachine.md) | `work` | `furniture` | “坐的机器”（sitzmachine） | `partially_verified` | `high` |
 | [work/six-kings-fresco.md](work/six-kings-fresco.md) | `work` | `painting` | 六王图（Six Kings Fresco） | `source_backed` | `medium` |
@@ -5812,6 +5856,7 @@
 | [work/volkswagen-beetle.md](work/volkswagen-beetle.md) | `work` | `vehicle` | 大众甲壳虫（Volkswagen Beetle） | `source_backed` | `medium` |
 | [work/volvo-ov4.md](work/volvo-ov4.md) | `work` | `vehicle` | 沃尔沃 ÖV4（volvo-ov4） | `partially_verified` | `high` |
 | [work/wall-hanging-iii.md](work/wall-hanging-iii.md) | `work` | `textile` | 《壁挂 III》（Wall Hanging III） | `source_backed` | `medium` |
+| [work/wang-wen-hanshan-shide-caishen.md](work/wang-wen-hanshan-shide-caishen.md) | `work` | `painting` | 王问《寒山拾得与旺财金蟾图》（Wang Wen, Hanshan, Shide and the Wealth Toad） | `source_backed` | `medium` |
 | [work/wang-zhen-han-shan-poem-painting.md](work/wang-zhen-han-shan-poem-painting.md) | `work` | `painting` | 王震《寒山诗意图》（Wang Zhen, Han Shan with Poem, color on paper） | `source_backed` | `medium` |
 | [work/wang-zhen-revolving-typecase.md](work/wang-zhen-revolving-typecase.md) | `work` | `machine` | 王祯转轮排字盘（wang-zhen-revolving-typecase） | `partially_verified` | `high` |
 | [work/ward-clock.md](work/ward-clock.md) | `work` | `furniture` | 沃德高身钟（Ward Tall Case Clock） | `source_backed` | `medium` |
@@ -5842,10 +5887,15 @@
 | [work/wrens-city-churches-title-page.md](work/wrens-city-churches-title-page.md) | `work` | `graphic` | 《雷恩市教堂》扉页（wrens-city-churches-title-page） | `partially_verified` | `high` |
 | [work/wright-flyer.md](work/wright-flyer.md) | `work` | `vehicle` | 莱特兄弟第一架动力飞机（wright-flyer） | `source_backed` | `medium` |
 | [work/writing-ball.md](work/writing-ball.md) | `work` | `product` | 写作球（writing-ball） | `source_backed` | `medium` |
+| [work/xia-jingshan-hanshan-shide-painting-2011.md](work/xia-jingshan-hanshan-shide-painting-2011.md) | `work` | `painting` | 夏荊山〈寒山拾得〉（2011，中國國家博物館藏）（Xia Jing Shan, Hanshan and Shide (2011)） | `source_backed` | `medium` |
 | [work/xie-zhiguang-my-dear-cigarettes-ad.md](work/xie-zhiguang-my-dear-cigarettes-ad.md) | `work` | `poster` | 谢之光“美丽牌香烟”广告（xie-zhiguang-my-dear-cigarettes-ad） | `source_backed` | `medium` |
 | [work/yale-cylinder-lock.md](work/yale-cylinder-lock.md) | `work` | `product` | 耶鲁圆柱锁（Yale cylinder lock） | `source_backed` | `medium` |
+| [work/yan-hui-hanshan-shide-painting.md](work/yan-hui-hanshan-shide-painting.md) | `work` | `painting` | 傳顏輝〈寒山拾得圖〉對幅（Attributed to Yan Hui, Hanshan and Shide） | `source_backed` | `medium` |
+| [work/yan-hui-hehe-liuhaichan.md](work/yan-hui-hehe-liuhaichan.md) | `work` | `painting` | 颜辉《和合刘海蟾》（Yan Hui, Hehe and Liu Haichan） | `source_backed` | `medium` |
 | [work/yatagan-sword.md](work/yatagan-sword.md) | `work` | `metalwork` | 亚塔安弯刀（yatagan-sword） | `source_backed` | `medium` |
 | [work/yiai-wulu-stone-door-frame.md](work/yiai-wulu-stone-door-frame.md) | `work` | `artifact` | “亦爱吾庐”石刻门架（"Also Love My Cottage" Stone Door Frame） | `source_backed` | `medium` |
+| [work/yintuoluo-chanji-hanshan-shide.md](work/yintuoluo-chanji-hanshan-shide.md) | `work` | `painting` | 因陀罗《禅机图短简寒山拾得图》（Yintuoluo, Chanji Album: Hanshan and Shide） | `source_backed` | `medium` |
+| [work/yintuoluo-hanshan-shide-painting.md](work/yintuoluo-hanshan-shide-painting.md) | `work` | `painting` | 元因陀罗《寒山拾得图》（Yintuoluo, Hanshan and Shide (Yuan dynasty)） | `source_backed` | `medium` |
 | [work/yokohama-e.md](work/yokohama-e.md) | `work` | `graphic` | 横滨绘（yokohama-e） | `partially_verified` | `high` |
 | [work/yokosuka-mxy-7.md](work/yokosuka-mxy-7.md) | `work` | `vehicle` | MXY-7樱花特攻机（yokosuka-mxy-7） | `source_backed` | `medium` |
 | [work/you-tiantai-shan-fu.md](work/you-tiantai-shan-fu.md) | `work` | `other` | 游天台山赋（Rhapsody on Mount Tiantai） | `source_backed` | `medium` |

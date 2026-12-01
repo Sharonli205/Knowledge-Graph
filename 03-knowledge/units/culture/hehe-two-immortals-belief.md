@@ -51,3 +51,6 @@ location: "天台山地区"
 - `member_of`（入）：[拾得](../person/shide.md)。民间将寒山、拾得奉为婚神、喜神
 - `influenced`（入）：[雍正帝](../person/yongzheng.md)。来源称和合二仙成为江南传统艺术题材不得不归功于康熙、雍正二帝，雍正敕封使和合神变为和合二圣
 
+**与concept**
+- `influenced_by`（入）：[寒山拾得形象的历史演变](../concept/hanshan-shide-image-evolution.md)。明清阶段图像被赋予和合二仙身份，与民间和合信仰相结合
+

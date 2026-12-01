@@ -51,7 +51,14 @@ links: []
 **与publication**
 - `has_subject`（入）：[创新思路 推进天台山和合文化研究——基于文献综述的思考](../publication/innovation-approach-tiantai-hehe-research-2017.md)。本文以天台山文化及其和合研究为综述对象
 - `located_at`（入）：[国清寺本《寒山诗集》](../publication/guoqing-temple-edition.md)。国清寺本刊于天台山国清寺
+- `has_subject`（入）：[天台山記（徐靈府）](../publication/xu-lingfu-tiantai-shan-ji.md)。全書記述天台山勝景、寺觀、典故與史蹟
+- `has_subject`（入）：[參天台五臺山記（San Tendai Godai Sanki）](../publication/san-tendai-godai-san-ki.md)。日記記錄成尋入宋巡禮天台山與五臺山的行程
+- `has_subject`（入）：[天台山方外志（Tiantai Shan Fangwai Zhi）](../publication/tiantai-shan-fangwai-zhi.md)。全志以天台山山名、山源、形勝、寺觀、人物、古蹟等為記述對象
 
 **与place**
 - `part_of`（入）：[赤城山](../place/chicheng-mountain.md)。天台县境内的名山，属广义天台山脉
+- `located_at`（入）：[鱼乐园](../place/yule-garden.md)。来源称国清寺位于天台山，鱼乐园在国清寺内
+
+**与event**
+- `occurred_at`（入）：[会昌法难](../event/huichang-persecution.md)。来源称国清寺在天台山，会昌法难中国清寺遭劫
 

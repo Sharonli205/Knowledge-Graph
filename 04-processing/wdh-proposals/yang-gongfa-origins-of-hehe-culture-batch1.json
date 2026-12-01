@@ -1,0 +1,278 @@
+{
+  "batch": "yang-gongfa-origins-of-hehe-culture-batch1",
+  "source_ids": ["yang-gongfa-origins-of-hehe-culture"],
+  "items": [
+    {
+      "slug": "hetu-luoshu",
+      "title_zh": "河图洛书",
+      "name_en": "He Tu and Luo Shu (Yellow River Diagram and Luo River Chart)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["河图", "洛书", "河图洛书", "He Tu", "Luo Shu", "Hetu Luoshu"],
+      "location": "",
+      "description_zh": "河图、洛书是来源所论中华和合思想的「终极」源头。来源称伏羲为部落盟主时，龙马从黄河浮出，背上有十个图点花纹，后人称为河图；大禹治水时神龟从洛水浮出，背上有图案，后人称为洛书。来源认为二者以黑白点、奇偶数表示五方与九宫，蕴含阴阳和合、五行和合思想，是迄今有案可稽的和合文化之源。",
+      "description_en": "",
+      "body": [
+        {"field": "河图", "value": "龙马负图出于黄河，背有十个图点花纹，伏羲据以画八卦"},
+        {"field": "洛书", "value": "神龟负书出于洛水，背有图案，夏禹据以治理天下"},
+        {"field": "数", "value": "一至五为生数，六至十为成数；一六、二七、三八、四九、五十分别对应北、南、东、西、中五方"},
+        {"field": "空间图式", "value": "河图偶数移至四维，奇数标示五方，五方加四维构成九宫"},
+        {"field": "文献", "value": "来源称春秋时已无人见过，今本经蔡元定入蜀寻得，由朱熹附于《周易本义》"},
+        {"field": "思想内涵", "value": "阴阳和合、五行和合"}
+      ],
+      "context": "第一节「和合文化的思想之源」第（四）小节「“河图”“洛书”说」以河图、洛书为阴阳和合与五行和合思想之源，并论证其为和合文化的终极源头。",
+      "controversy": "河图、洛书的真伪与来源历来有争议。来源称春秋时期已没有人见过河图、洛书，今本系朱熹弟子蔡元定入蜀寻得后附于《周易本义》，其可靠性尚待考证。",
+      "admission": {"role": "subject", "reason": "来源以专门小节论述河图、洛书的由来、数理结构、思想内涵及其作为和合文化源头的地位，并有连续实质陈述"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "河图由来", "span": "L54", "quote": "相传伏羲为部落盟主时，看见一匹龙马从黄河浮出，它的背上有十个图点花纹，后人称为“河图”（见图2），伏羲依据这些图点画成八卦，流传数千年。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "洛书由来", "span": "L54", "quote": "大禹治水，巡查至洛水时，发现一只神龟从河水中浮出，其背上也有一幅图案，后人称为“洛书”（见图3），夏禹据此治理天下。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "经典依据", "span": "L54", "quote": "至此，我们应明白伏羲作八卦的依据是河图，夏禹治理天下的依据是洛书，正所谓“河出图，洛出书，圣人则之”", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "失而复得", "span": "L62", "quote": "据说，朱熹的弟子蔡元定曾入蜀找到了河图、洛书，并交给了老师，朱熹便将它们附在了《周易本义》里（见图2、图 3）", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "黑白点与五方", "span": "L70", "quote": "在河图（图2）中的这些黑白点很像绳结，绳结的不同数量，表示不同的空间方位：一个白点表示“北”、两个黑点表示“南”、三个白点表示“东”、四个黑点表示“西”、五个白点则居“中”。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "洛书与九宫", "span": "L70", "quote": "洛书（图3）其实是河图（图2）的延伸发展，也就是说，把河图上的偶数（黑点）移到东北、东南、西北和西南的位置，构成四维；留下的奇数（白点）依然标示五方，五方加上四维，就构成了九宫（传说禹据此把天下划分为九州）。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "源头地位", "span": "L76", "quote": "我们则从中解读出了其中蕴含的阴阳和合、五行和合思想，进而推论出河图、洛书是阴阳和合、五行和合思想之源，因而是迄今有案可稽的和合文化之源。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "culture/hehe-culture", "note": "来源称河图、洛书蕴含阴阳和合、五行和合思想，是迄今有案可稽的中华和合文化之源"},
+        {"predicate": "influenced", "target": "concept/fuxi-bagua", "note": "来源称伏羲依据河图图点画成八卦，夏禹依据洛书治理天下"}
+      ]
+    },
+    {
+      "slug": "wuxing-shuo",
+      "title_zh": "五行说",
+      "name_en": "Theory of the Five Elements (Wuxing)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["五行", "五行说", "五行和合", "Five Elements", "Wuxing"],
+      "location": "",
+      "description_zh": "五行说指以水、火、木、金、土五种基本元素解释万物生成的思想。来源称其最早见于《尚书》，《洪范》以五行与五味对应说明五行和合衍生百物，《吕氏春秋》则把五行说之源推至黄帝时代。来源同时列出梁启超、刘节、庞朴等关于五行说起源时间的分歧，认为此事尚难定谳。",
+      "description_en": "",
+      "body": [
+        {"field": "最早文献", "value": "《尚书》，来源认为《尚书》是五行和合思想探源的始点"},
+        {"field": "具体说明", "value": "《洪范》列水、火、木、金、土五行及其润下、炎上、曲直、从革、稼穑之性"},
+        {"field": "五味对应", "value": "润下作咸、炎上作苦、曲直作酸、从革作辛、稼穑作甘"},
+        {"field": "黄帝说", "value": "《吕氏春秋》及《史记》将五行说之源推至黄帝时代"},
+        {"field": "起源争议", "value": "梁启超、刘节主张不早于商周或战国之末；庞朴认为五行说流行于整个先秦时期"},
+        {"field": "思想内涵", "value": "五行和合衍生百物"}
+      ],
+      "context": "第一节第（一）小节「“五行”说」追溯五行和合思想的文献源头，并罗列古今学者对五行说起源时间的争论。",
+      "controversy": "五行说究竟始于何时，来源明确称「目前尚属见仁见智，一时难以定谳」：一说源于黄帝时代，一说在殷商末季，一说始于《吕氏春秋》，一说流行于整个先秦时期。",
+      "admission": {"role": "subject", "reason": "来源以专门小节梳理五行说的最早文献、经典文句、黄帝说与近代学者的起源争论，有连续实质陈述"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "最早文献", "span": "L27", "quote": "“五行”说最早见于《尚书》，因此《尚书》应是五行和合思想探源的始点。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "洪范五行", "span": "L27", "quote": "《洪范》有对“五行”的具体说明，并且开始将其与“五味”对应起来：“五行：一曰水，二曰火，三曰木，四曰金，五曰土。水曰润下，火曰炎上，木曰曲直，金曰从革，土爰稼穑。润下作咸，炎上作苦，曲直作酸，从革作辛，稼穑作甘。”", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "五味衍生", "span": "L27", "quote": "在这里，箕子举例说明了五行和合如何衍生咸、苦、酸、辣、甜“五味”。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "黄帝说", "span": "L29", "quote": "《吕氏春秋》更把“五行”说之源推至黄帝时代", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "梁启超说", "span": "L31", "quote": "梁启超在《阴阳五行说之来历》一文中谈道：春秋战国以前，所谓阴阳五行，其语希见，其义平淡。且二字从未合为一谈。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "庞朴说", "span": "L33", "quote": "庞朴对梁启超师徒的观点则不以为然，他把“五行”说的流行扩及整个先秦时期。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "起源未定", "span": "L33", "quote": "总之，“五行”说究竟始于何时，目前尚属见仁见智，一时难以定谳。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/he-shi-sheng-wu", "note": "来源称史伯综合箕子的五行说与《周易》的阴阳思想，提出和实生物"}
+      ]
+    },
+    {
+      "slug": "yinyang-shuo",
+      "title_zh": "阴阳说",
+      "name_en": "Theory of Yin and Yang",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["阴阳", "阴阳说", "阴阳和合", "Yin and Yang"],
+      "location": "",
+      "description_zh": "阴阳说指以阴阳二气的消长交合解释事物变化的思想。来源称阴阳本义为日光的向背，最早比较系统阐述阴阳和合的是《周易》，泰卦以上坤下乾象征阴阳二气交汇平衡而「泰」。来源又引老子「万物负阴而抱阳，冲气以为和」与「一阴一阳之谓道」，并认为史伯最早把阴阳和合与五行和合融为一体。",
+      "description_en": "",
+      "body": [
+        {"field": "本义", "value": "日光向背，向日为阳，背日为阴"},
+        {"field": "字义", "value": "阴为水之南、山之北；阳为山南水北"},
+        {"field": "最早系统文献", "value": "《周易》，阴阳二字尚未联成「阴阳」范畴"},
+        {"field": "和合机制", "value": "阳气上升、阴气下沉，交汇平衡即「和合」为「泰」"},
+        {"field": "核心命题", "value": "一阴一阳之谓道；万物负阴而抱阳，冲气以为和"},
+        {"field": "融合", "value": "史伯最早把五行和合与阴阳和合融为一体"}
+      ],
+      "context": "第一节第（二）小节「“阴阳”说」追溯阴阳的和合含义，并以泰卦说明阴阳二气交汇平衡的和合状态。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以专门小节论述阴阳的本义、字义、《周易》中的阴阳和合观念与泰卦机制，有连续实质陈述"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "本义", "span": "L37", "quote": "阴阳最初的意思是指日光的向背，向日为“阳”，背日为“阴”。", "scope": "basic_fact"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "字义", "span": "L37", "quote": "据《说文解字》解释，阴的本义是“水之南，山之北”；阳的本义则是“山南水北”", "scope": "basic_fact"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "最早系统文献", "span": "L37", "quote": "最早比较系统阐述“阴阳和合”思想的文献是《周易》", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "和合机制", "span": "L39", "quote": "阴与阳的这种和合过程，存在于万事万物的变化和发展中，用老子的话说，就是“万物负阴而抱阳，冲气以为和”", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "核心命题", "span": "L39", "quote": "阴阳和合，衍生万物，这是《周易》的一个核心思想，正所谓“一阴一阳之谓道”", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "与五行融合", "span": "L41", "quote": "我们认为，史伯最早把“五行和合”与“阴阳和合”融为一体，提炼出“和实生物”的观点，以此解释百物成因，相较于《黄帝内经》的类似解释要早300多年。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/he-shi-sheng-wu", "note": "来源称史伯综合《周易》的阴阳思想与箕子的五行说，提出和实生物"}
+      ]
+    },
+    {
+      "slug": "fuxi-bagua",
+      "title_zh": "伏羲八卦说",
+      "name_en": "Fuxi's Eight Trigrams (Bagua)",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["伏羲八卦", "八卦", "伏羲画八卦", "Bagua", "Eight Trigrams"],
+      "location": "",
+      "description_zh": "伏羲八卦说指八卦为伏羲所创、阴阳和合思想可追溯至伏羲时代的说法。来源引《周易》「始作八卦」的记载，并以2014年义乌桥头遗址出土的彩陶卦象为考古证据，认为其与伏羲八卦相符。来源随后又指出伏羲作八卦有所本，河图才是更早的源头。",
+      "description_en": "",
+      "body": [
+        {"field": "创制者", "value": "伏羲（包牺氏）"},
+        {"field": "经典依据", "value": "《周易》「古者包牺氏之王天下也……于是始作八卦」"},
+        {"field": "基本单位", "value": "爻，分阳爻与阴爻，分别表示阳气与阴气"},
+        {"field": "考古证据", "value": "义乌桥头遗址陶罐上的卦象，近似「豫」卦，上震下坤"},
+        {"field": "年代", "value": "桥头遗址彩陶距今约9000年，与伏羲时代大致相当"},
+        {"field": "作者结论", "value": "阴阳和合思想源于伏羲时代，但八卦仍非终极源头"}
+      ],
+      "context": "第一节第（三）小节「伏羲“八卦”说」以文献与考古发现互证，将阴阳和合思想之源推至伏羲时代，随后又自我否定并转向河图、洛书。",
+      "controversy": "来源先据《周易》与桥头遗址陶罐卦象推断阴阳和合思想源于伏羲时代，旋即否定这一推断，称「八卦」还不是阴阳和合思想的终极源头，因为伏羲作八卦也是有所本的。",
+      "admission": {"role": "subject", "reason": "来源以专门小节论证八卦为伏羲所作、阴阳和合思想源于伏羲时代，并引入桥头遗址考古证据与自我修正，有连续实质陈述"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "始作八卦", "span": "L49", "quote": "众所周知，《周易》的核心内容是八卦，而八卦乃伏羲所作，“古者包牺氏（伏羲）之王天下也，仰则观象于天，俯则观法于地，观鸟兽之文与地之宜，近取诸身，远取诸物，于是始作八卦”", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "阴阳爻", "span": "L49", "quote": "八卦的最基本的单位是爻，爻有阴阳两类，阳爻表示阳气，阴爻表示阴气，由此我们可以将阴阳和合思想之源推至伏羲时代。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "考古发现", "span": "L49", "quote": "2014年浙江省义乌市城西街道桥头遗址的发现就大开了我们的眼界，为我们探源和合思想提供了极为珍贵而有力的证据。", "scope": "basic_fact"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "彩陶年代", "span": "L49", "quote": "这里出土的彩陶是距今9 000年前的新石器时代早期的遗物（这一时间与伏羲时代大致相当）。", "scope": "basic_fact"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "陶罐卦象", "span": "L49", "quote": "其中一个陶罐上有一幅卦象，很像“豫”卦，上卦为“震”，由两根阴爻和一根阳爻构成；下卦为“坤”，由三根阴爻构成", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "推断", "span": "L49", "quote": "如此看来，阴阳和合思想应是源于伏羲时代。", "scope": "interpretive_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "自我修正", "span": "L54", "quote": "一个简单的事实是，伏羲作八卦也是有所本的。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "culture/hehe-culture", "note": "来源称八卦的阴阳爻表明阴阳和合思想可推至伏羲时代"}
+      ]
+    },
+    {
+      "slug": "he-shi-sheng-wu",
+      "title_zh": "和实生物（史伯）",
+      "name_en": "He Shi Sheng Wu (Harmony Generates Things)",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["和实生物", "和实生物说", "Harmony Generates Things"],
+      "location": "",
+      "description_zh": "和实生物是西周末年史伯提出的和合文化本源论。来源称史伯综合箕子的五行说与《周易》的阴阳思想，以「土与金、木、水、火杂，以成百物」说明五行和合衍生百物，并以阴阳失调解释地震。来源认为这是最早把五行和合与阴阳和合融为一体的表述，比《黄帝内经》的类似解释早300多年。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "史伯，西周末年"},
+        {"field": "思想来源", "value": "商末箕子的五行说与《周易》的阴阳思想"},
+        {"field": "核心命题", "value": "「故先王以土与金、木、水、火杂，以成百物」"},
+        {"field": "应用", "value": "以「阳伏而不能出，阴迫而不能烝」解释地震"},
+        {"field": "地位", "value": "和合文化的本源论，派生其他和合思想的基础"},
+        {"field": "年代", "value": "比《黄帝内经》的类似解释早300多年"}
+      ],
+      "context": "第一节导论部分指出「和实生物」是史伯综合五行说与阴阳思想提出的本源论，是追溯中华和合文化源头的关键。",
+      "controversy": "来源称《黄帝内经》通常被认为最早融合五行与阴阳，但作者认为其作者身份与成书年代均有争议，并主张史伯的融合早于《黄帝内经》300多年。",
+      "admission": {"role": "subject", "reason": "来源对和实生物的提出者、思想来源、核心命题、地震解释及其在和合文化中的本源论地位有连续实质陈述"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "提出者与来源", "span": "L23", "quote": "“和实生物”是西周末年史伯提出的和合文化本源论，是他在综合商末思想家箕子的“五行”说和《周易》的“阴阳”思想基础上提出的。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "核心命题", "span": "L23", "quote": "“故先王以土与金、木、水、火杂，以成百物”", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "地震解释", "span": "L23", "quote": "他也以阴阳失调来解释地震产生的原因：“阳伏而不能出，阴迫而不能烝，于是有地震。”", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "实质内涵", "span": "L23", "quote": "在这里，史伯提出了阴阳五行和合衍生百物的思想，这是史伯所提“和实生物”本源论的实质内涵。", "scope": "interpretive_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "探源意义", "span": "L23", "quote": "探明了阴阳五行说的源头，也就搞清了中华和合文化的总源头。", "scope": "interpretive_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "年代比较", "span": "L41", "quote": "我们认为，史伯最早把“五行和合”与“阴阳和合”融为一体，提炼出“和实生物”的观点，以此解释百物成因，相较于《黄帝内经》的类似解释要早300多年。", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "concept/hehe-thought-system", "note": "来源称和实生物是中华和合思想体系的本源论，是派生其他思想的基础"},
+        {"predicate": "influenced", "target": "culture/hehe-culture", "note": "来源称和实生物是中华和合文化的本源论"}
+      ]
+    },
+    {
+      "slug": "hehe-thought-system",
+      "title_zh": "中华和合思想体系",
+      "name_en": "Chinese Hehe Thought System",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["和合思想体系", "中华和合思想体系", "和合文化思想体系", "Hehe thought system"],
+      "location": "",
+      "description_zh": "中华和合思想体系是春秋战国时期基本形成的和合思想整体。来源称当时百家争鸣，形成儒、道、墨、法等流派多元并存的和合文化生态，并构建了涵盖本源论、宇宙观、价值观、思维方式、社会观、国际观、文明观与社会理想八个方面的体系。来源以「和实生物」为该体系的本源论，以「和合二圣」为符号象征。",
+      "description_en": "",
+      "body": [
+        {"field": "形成时期", "value": "春秋战国，中华文化的轴心时期"},
+        {"field": "流派生态", "value": "儒、道、墨、法、兵、农、阴阳、名、杂家多元并存，史称「百家争鸣」"},
+        {"field": "本源论", "value": "和实生物"},
+        {"field": "宇宙观", "value": "天人合一"},
+        {"field": "价值观", "value": "和为贵"},
+        {"field": "思维方式", "value": "允执厥中"},
+        {"field": "社会观", "value": "和而不同"},
+        {"field": "国际观", "value": "协和万邦"},
+        {"field": "文明观", "value": "并行不悖"},
+        {"field": "社会理想", "value": "天下大同"},
+        {"field": "符号象征", "value": "和合二圣"}
+      ],
+      "context": "第一节导论以春秋战国为和合文化基本形成期，概述八个方面的和合思想体系，并指出和实生物是该体系的本源论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅论述和合思想体系的形成时期、百家生态、八个方面及其本源论与符号象征，有连续实质陈述"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "形成时期", "span": "L21", "quote": "春秋战国是中华文化的轴心时期，也是和合文化的基本形成时期。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "流派生态", "span": "L21", "quote": "在这一时期，不仅形成了儒、道、墨、法、兵、农、阴阳、名和杂家等流派多元并存的和合文化生态（史称“百家争鸣”）", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "八个方面", "span": "L21", "quote": "以上8个方面，比较全面地回答了万物起源问题，以及如何看待和处理人与自然、人与人、国与国之间等一系列问题，构建了一个关于自然和人类社会的和合思想体系", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "文化定位", "span": "L21", "quote": "中华和合文化就是以和合思想体系为主要内容，以“和合二圣”为符号象征的文化。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "本源论地位", "span": "L21", "quote": "其中的“和实生物”作为和合文化的本源论，是派生和合文化其他思想的基础。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "culture/hehe-culture", "note": "来源称中华和合文化就是以和合思想体系为主要内容的文化"}
+      ]
+    },
+    {
+      "slug": "division-of-labor-collaboration",
+      "title_zh": "分工协作（和合文化社会根源）",
+      "name_en": "Division of Labour and Collaboration",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["分工协作", "分工与协作", "和合文化的社会根源", "Division of labour and collaboration"],
+      "location": "",
+      "description_zh": "分工协作是来源所论和合文化的社会根源。来源依唯物史观主张，群体劳动中的分工协作关系是生产关系的重要组成部分，也是和合文化形成的社会基础；有分工就需合作，有合作就会产生和合思想。来源并举男耕女织、井田制集体劳动与现代市场经济的分工协作加以说明，并认为五行和合思想的形成很可能与远古劳动分工有关。",
+      "description_en": "",
+      "body": [
+        {"field": "社会根源", "value": "群体劳动中的分工协作关系"},
+        {"field": "机制", "value": "有分工必有合作，有合作必产生和合思想"},
+        {"field": "自然分工", "value": "男主外、女主内；男耕女织"},
+        {"field": "古代集体劳动", "value": "井田制下的集体劳动，《诗经》描绘分工合作场景"},
+        {"field": "与五行的关联", "value": "五行或即治水、管火、伐木、冶金、耕作五种远古分工"},
+        {"field": "现代形态", "value": "市场经济的社会分工与差异化共生"}
+      ],
+      "context": "第二节「和合文化的社会根源」以唯物史观论证分工协作是和合文化产生的社会基础，并以男耕女织、井田制与市场经济为例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅论证分工协作作为和合文化社会根源的理论依据、历史形态与五行关联，有连续实质陈述"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "劳动与文化", "span": "L80", "quote": "劳动不仅创造了物质财富，而且创造了人们的生活，也塑造了文化。", "scope": "interpretive_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "社会基础", "span": "L80", "quote": "尤其是在群体劳动过程中，人们的分工协作关系是生产关系的重要组成部分，也是和合文化形成的社会基础。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "双向关系", "span": "L80", "quote": "而倡导不同个体和平共处、合作互助的和合文化，既是在群体劳动过程中形成的，也是实现群体劳动目的所需的。", "scope": "interpretive_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "分工与合作", "span": "L82", "quote": "只要存在分工，就必然需要一定的合作；有合作关系，必然会产生一定的和合思想。", "scope": "interpretive_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "发生推断", "span": "L82", "quote": "如果考虑到劳动创造了人类，有群体劳动就有分工协作，我们甚至可以更加大胆地推断：和合思想应在那时就出现了，或者说，和合思想与人类社会同时出现。", "scope": "interpretive_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "男耕女织", "span": "L84", "quote": "也就是说，男耕女织是我国历史上最主要的劳动分工和劳动关系，也是夫妇和合的重要经济基础。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "五行与分工", "span": "L88", "quote": "有学者认为，五行其实就是远古最基本的五种分工，包括治水、管火、伐木、冶金、耕作（土）", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "culture/hehe-culture", "note": "来源称群体劳动中的分工协作是和合文化产生的社会根源"},
+        {"predicate": "influenced", "target": "concept/wuxing-shuo", "note": "来源称五行和合思想的形成很可能直接与远古劳动分工有关"}
+      ]
+    },
+    {
+      "slug": "yiwu-qiaotou-site",
+      "title_zh": "义乌桥头遗址",
+      "name_en": "Yiwu Qiaotou Site",
+      "type": "place",
+      "sub_type": "site",
+      "aliases": ["桥头遗址", "义乌桥头遗址", "Qiaotou site"],
+      "location": "浙江省义乌市城西街道",
+      "description_zh": "义乌桥头遗址是位于浙江省义乌市城西街道的新石器时代早期遗址，2014年发现。来源称遗址出土距今约9000年的彩陶，其中一个陶罐上的卦象近似「豫」卦，上卦为震、下卦为坤，与伏羲八卦的卦象一致，为阴阳和合思想源于伏羲时代提供了考古证据。",
+      "description_en": "",
+      "body": [
+        {"field": "位置", "value": "浙江省义乌市城西街道"},
+        {"field": "发现时间", "value": "2014年"},
+        {"field": "年代", "value": "距今约9000年，新石器时代早期"},
+        {"field": "出土物", "value": "彩陶，其中一个陶罐上绘有卦象"},
+        {"field": "卦象", "value": "近似「豫」卦，上卦震（两阴爻一阳爻），下卦坤（三阴爻）"},
+        {"field": "学术意义", "value": "与《周易》「始作八卦」记载相印证，指向伏羲或伏羲时代"}
+      ],
+      "context": "第一节第（三）小节以2014年义乌桥头遗址的彩陶卦象作为探源和合思想的考古证据。",
+      "controversy": "来源据该遗址推断阴阳和合思想源于伏羲时代，但随后又否定八卦为终极源头，认为伏羲作八卦仍有所本。",
+      "admission": {"role": "subject", "reason": "来源对桥头遗址的发现时间、地点、年代、出土彩陶及其卦象有连续实质陈述，并以此作为和合思想探源的考古证据"},
+      "claims": [
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "发现与意义", "span": "L49", "quote": "2014年浙江省义乌市城西街道桥头遗址的发现就大开了我们的眼界，为我们探源和合思想提供了极为珍贵而有力的证据。", "scope": "basic_fact"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "年代", "span": "L49", "quote": "这里出土的彩陶是距今9 000年前的新石器时代早期的遗物（这一时间与伏羲时代大致相当）。", "scope": "basic_fact"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "陶罐卦象", "span": "L49", "quote": "其中一个陶罐上有一幅卦象，很像“豫”卦，上卦为“震”，由两根阴爻和一根阳爻构成；下卦为“坤”，由三根阴爻构成", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "与文献印证", "span": "L49", "quote": "与《周易》记载的“始作八卦”所指一致，都指向伏羲或者伏羲时代。", "scope": "source_claim"},
+        {"source_id": "yang-gongfa-origins-of-hehe-culture", "field": "推断", "span": "L49", "quote": "如此看来，阴阳和合思想应是源于伏羲时代。", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

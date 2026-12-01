@@ -68,6 +68,17 @@ location: "天台寒石山"
 **与work**
 - `has_subject`（入）：[五代贯休《寒山拾得图》](../work/guanxiu-hanshan-shide-painting.md)。画中人物之一为寒山
 - `has_subject`（入）：[《和合二仙图》（徐庆平、张立文）](../work/hehe-erxian-painting-2005.md)。画中持荷花的「和圣」
+- `has_subject`（入）：[颜辉《和合刘海蟾》](../work/yan-hui-hehe-liuhaichan.md)。画中寒山与拾得并肩立
+- `has_subject`（入）：[商喜《四仙拱寿图》](../work/shang-xi-sixian-gongshou.md)。画中左二为寒山
+- `has_subject`（入）：[王问《寒山拾得与旺财金蟾图》](../work/wang-wen-hanshan-shide-caishen.md)。画中寒拾与三足金蟾嬉戏互动
+- `has_subject`（入）：[仿李公麟《寒山拾得图》](../work/fang-li-gonglin-hanshan-shide.md)。画中寒山拄杖立于前
+- `has_subject`（入）：[因陀罗《禅机图短简寒山拾得图》](../work/yintuoluo-chanji-hanshan-shide.md)。画中寒拾相对痴笑
+- `has_subject`（入）：[夏荊山〈寒山拾得〉（2011，中國國家博物館藏）](../work/xia-jingshan-hanshan-shide-painting-2011.md)。画中人物之一为寒山
+- `has_subject`（入）：[傳顏輝〈寒山拾得圖〉對幅](../work/yan-hui-hanshan-shide-painting.md)。画中人物之一为寒山
+- `has_subject`（入）：[傳商喜〈四仙拱壽圖〉](../work/shang-xi-four-immortals-birthday-painting.md)。画中寒山手握纸卷、足踏蕉叶浮于海中
+- `has_subject`（入）：[传南宋梁楷《寒山拾得图》](../work/liangkai-hanshan-shide-painting.md)。画中人物之一为寒山
+- `has_subject`（入）：[元因陀罗《寒山拾得图》](../work/yintuoluo-hanshan-shide-painting.md)。画中人物之一为寒山
+- `has_subject`（入）：[元人佚名《四睡图》](../work/sishi-tu-yuan.md)。画中酣睡者之一为寒山
 
 **与event**
 - `has_subject`（入）：[雍正敕封寒山拾得为「和合二圣」](../event/yongzheng-canonization-hehe-two-saints.md)。敕封对象之一，受封「和圣」

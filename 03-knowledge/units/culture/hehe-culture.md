@@ -50,6 +50,11 @@ links: []
 - `part_of`（入）：[和合精神（和合人文精神）](../concept/hehe-spirit.md)。和合精神是中华和合文化的核心精神
 - `influenced_by`（入）：[和合学原理之用](../concept/hehexue-principles-in-use.md)。来源称和合学的理论源泉与精神沃壤是中国文化价值系统中的人文和合精神
 - `part_of`（入）：[和合神身份的四类划分与神圣—凡俗转换](../concept/hehe-deity-four-types.md)。该四类划分把和合神身份史纳入中华和合文化的整体论述
+- `influenced`（入）：[河图洛书](../concept/hetu-luoshu.md)。来源称河图、洛书蕴含阴阳和合、五行和合思想，是迄今有案可稽的中华和合文化之源
+- `influenced`（入）：[伏羲八卦说](../concept/fuxi-bagua.md)。来源称八卦的阴阳爻表明阴阳和合思想可推至伏羲时代
+- `influenced`（入）：[和实生物（史伯）](../concept/he-shi-sheng-wu.md)。来源称和实生物是中华和合文化的本源论
+- `part_of`（入）：[中华和合思想体系](../concept/hehe-thought-system.md)。来源称中华和合文化就是以和合思想体系为主要内容的文化
+- `influenced`（入）：[分工协作（和合文化社会根源）](../concept/division-of-labor-collaboration.md)。来源称群体劳动中的分工协作是和合文化产生的社会根源
 
 **与culture**
 - `part_of`（入）：[天台山文化](../culture/tiantai-mountain-culture.md)。来源称天台山三教和合思想共同构成天台和合文化的有机整体

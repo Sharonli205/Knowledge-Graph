@@ -59,3 +59,7 @@ location: "天台山國清寺"
 - `has_subject`（入）：[朝鲜合编本《寒山子诗集》](../publication/chaoxian-hebianben-hanshanzi.md)。合编本收录《丰干、拾得录诗》
 - `has_subject`（入）：[松广寺本《天台隐士寒山拾得诗集》](../publication/songgwangsa-hanshan-shide-poems.md)。该集收《丰干禅师录》并诗
 
+**与work**
+- `has_subject`（入）：[颜辉《和合刘海蟾》](../work/yan-hui-hehe-liuhaichan.md)。画中丰干背立回顾
+- `has_subject`（入）：[元人佚名《四睡图》](../work/sishi-tu-yuan.md)。画中酣睡者之一为丰干
+

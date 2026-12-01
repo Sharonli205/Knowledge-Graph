@@ -44,4 +44,8 @@ location: "天台山"
 
 **与place**
 - `located_at`（出）：[天台山](../place/tiantai-mountain.md)。来源称「天台国清寺」，寺在天台山
+- `part_of`（入）：[鱼乐园](../place/yule-garden.md)。来源称鱼乐园位于国清寺西南角，是国清寺的构图中心
+
+**与concept**
+- `exemplified_by`（入）：[四象模式](../concept/sixiang-model.md)。来源称国清寺三面环山、一面开敞，遵循风水原理，属四象模式
 
