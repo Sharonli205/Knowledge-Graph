@@ -31,6 +31,11 @@
       "type": "archive"
     },
     {
+      "id": "archive/farmer-family-letters.md",
+      "label": "法默家族书信（Farmer family letters）",
+      "type": "archive"
+    },
+    {
       "id": "archive/general-resolution-on-state-of-vkhutemas-1926.md",
       "label": "《关于呼捷玛斯状态的一般决议》（General Resolution on the State of VKhUTEMAS (1926)）",
       "type": "archive"
@@ -123,6 +128,11 @@
     {
       "id": "archive/vkhutemas-constructivist-declaration-1923.md",
       "label": "1923年 VKhUTEMAS 构成主义者宣言（Constructivist Declaration on VKhUTEMAS (1923)）",
+      "type": "archive"
+    },
+    {
+      "id": "archive/william-gamul-farmer-letter-book.md",
+      "label": "威廉·加穆尔·法默书信簿（William Gamul Farmer letter book）",
       "type": "archive"
     },
     {
@@ -421,6 +431,11 @@
       "type": "building"
     },
     {
+      "id": "building/golesti-manor.md",
+      "label": "戈莱什蒂庄园（Golești Manor）",
+      "type": "building"
+    },
+    {
       "id": "building/gostrakh-apartment-building.md",
       "label": "国家保险局住宅楼（Gostrakh apartment building）",
       "type": "building"
@@ -513,6 +528,11 @@
     {
       "id": "building/iit-library-and-administration-building.md",
       "label": "伊利诺伊理工学院图书馆与行政楼（IIT Library and Administration Building）",
+      "type": "building"
+    },
+    {
+      "id": "building/iron-palace-eyemba.md",
+      "label": "埃延巴铁宫（Iron Palace of King Eyemba）",
       "type": "building"
     },
     {
@@ -666,6 +686,11 @@
       "type": "building"
     },
     {
+      "id": "building/nonsuch-park.md",
+      "label": "纳索奇庄园（Nonsuch Park）",
+      "type": "building"
+    },
+    {
       "id": "building/notre-dame-de-paris.md",
       "label": "巴黎圣母院（notre-dame-de-paris）",
       "type": "building"
@@ -673,6 +698,11 @@
     {
       "id": "building/osborne-house-interior.md",
       "label": "奥斯本庄园官方接待处装饰（osborne-house-interior）",
+      "type": "building"
+    },
+    {
+      "id": "building/osterley-park.md",
+      "label": "奥斯特利庄园（Osterley Park）",
       "type": "building"
     },
     {
@@ -873,6 +903,11 @@
     {
       "id": "building/steiner-house.md",
       "label": "施泰纳住宅（Steiner House）",
+      "type": "building"
+    },
+    {
+      "id": "building/stenton.md",
+      "label": "斯坦顿庄园（Stenton）",
       "type": "building"
     },
     {
@@ -1948,6 +1983,11 @@
     {
       "id": "concept/democracy-of-art.md",
       "label": "艺术的民主（人民的艺术）（Democracy of Art）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/design-and-social-inclusion.md",
+      "label": "设计与社会包容（design and social inclusion）",
       "type": "concept"
     },
     {
@@ -3971,6 +4011,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/textiles-as-ritual-and-symbol.md",
+      "label": "织物与服饰的仪式—象征体系（Textiles as ritual and symbolic system）",
+      "type": "concept"
+    },
+    {
       "id": "concept/textualizing.md",
       "label": "文本化（textualizing）",
       "type": "concept"
@@ -4246,6 +4291,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/village-and-court-textile-traditions.md",
+      "label": "印度纺织的村落传统与宫廷传统（Village and court traditions in Indian textiles）",
+      "type": "concept"
+    },
+    {
       "id": "concept/visual-book.md",
       "label": "利西茨基的“视觉书籍”概念（Lissitzky's concept of the visual book）",
       "type": "concept"
@@ -4473,6 +4523,11 @@
     {
       "id": "culture/blue-blouse.md",
       "label": "蓝衬衫（Синяя блуза）（Blue Blouse）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/boston-japanning-tradition.md",
+      "label": "波士顿日本漆家具传统（Boston Japanning Tradition）",
       "type": "culture"
     },
     {
@@ -5781,6 +5836,11 @@
       "type": "event"
     },
     {
+      "id": "event/met-japanned-furniture-exhibition-1933.md",
+      "label": "1933年大都会博物馆殖民地北美日本漆家具展（Exhibition of Colonial North American Japanned Furniture, 1933）",
+      "type": "event"
+    },
+    {
       "id": "event/mexican-revolution.md",
       "label": "墨西哥革命（mexican-revolution）",
       "type": "event"
@@ -6101,6 +6161,11 @@
       "type": "event"
     },
     {
+      "id": "event/scindia-camp-hostage.md",
+      "label": "法默在辛迪亚营地的人质事件（Farmer's hostage episode in Scindia's camp）",
+      "type": "event"
+    },
+    {
       "id": "event/secession-founding-1897.md",
       "label": "维也纳分离派成立（secession-founding-1897）",
       "type": "event"
@@ -6218,6 +6283,11 @@
     {
       "id": "event/tenth-state-exhibition.md",
       "label": "第十国家展览（Tenth State Exhibition）",
+      "type": "event"
+    },
+    {
+      "id": "event/textiles-and-ornaments-of-india-exhibition-1955.md",
+      "label": "1955年“印度织物与纹样”展（Textiles and Ornaments of India）（Textiles and Ornaments of India (MoMA exhibition, 1955)）",
       "type": "event"
     },
     {
@@ -6441,13 +6511,33 @@
       "type": "family"
     },
     {
+      "id": "family/child-family.md",
+      "label": "柴尔德家族（Child family）",
+      "type": "family"
+    },
+    {
       "id": "family/didot-family.md",
       "label": "迪多家族（didot-family）",
       "type": "family"
     },
     {
+      "id": "family/farmer-family.md",
+      "label": "法默家族（Farmer family）",
+      "type": "family"
+    },
+    {
       "id": "family/medici-family.md",
       "label": "梅蒂奇家族（Medici family）",
+      "type": "family"
+    },
+    {
+      "id": "family/pignatelli-family.md",
+      "label": "皮尼亚泰利家族（Pignatelli family）",
+      "type": "family"
+    },
+    {
+      "id": "family/spens-family.md",
+      "label": "斯彭斯家族（Spens family）",
       "type": "family"
     },
     {
@@ -7186,6 +7276,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/centro-nacional-de-referencia-cultural.md",
+      "label": "国家文化参照中心（Centro Nacional de Referência Cultural）",
+      "type": "institution"
+    },
+    {
       "id": "institution/century-guild.md",
       "label": "世纪行会（century-guild）",
       "type": "institution"
@@ -7203,6 +7298,11 @@
     {
       "id": "institution/chiba-university.md",
       "label": "千叶大学（Chiba University）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/child-and-co.md",
+      "label": "柴尔德银行（Child & Co.）",
       "type": "institution"
     },
     {
@@ -8483,6 +8583,11 @@
     {
       "id": "institution/interno.md",
       "label": "Interno 设计公司",
+      "type": "institution"
+    },
+    {
+      "id": "institution/iphan.md",
+      "label": "巴西国家历史与艺术遗产研究所（Instituto do Patrimônio Histórico e Artístico Nacional）",
       "type": "institution"
     },
     {
@@ -11136,6 +11241,11 @@
       "type": "person"
     },
     {
+      "id": "person/aloisio-magalhaes.md",
+      "label": "阿洛伊西奥·马加良斯（Aloísio Magalhães）",
+      "type": "person"
+    },
+    {
       "id": "person/alphonse-chapanis.md",
       "label": "阿尔方斯·查帕尼斯（Alphonse Chapanis）",
       "type": "person"
@@ -12361,6 +12471,11 @@
       "type": "person"
     },
     {
+      "id": "person/elvira-de-almeida-alqueres.md",
+      "label": "埃尔维拉·德·阿尔梅达·阿尔克雷斯（Elvira de Almeida Alquéres）",
+      "type": "person"
+    },
+    {
       "id": "person/emery-walker.md",
       "label": "艾莫瑞·沃克（emery-walker）",
       "type": "person"
@@ -12683,6 +12798,11 @@
     {
       "id": "person/francis-bacon.md",
       "label": "弗朗西斯·培根（francis-bacon）",
+      "type": "person"
+    },
+    {
+      "id": "person/francis-child-elder.md",
+      "label": "弗朗西斯·柴尔德（老）（Francis Child the elder）",
       "type": "person"
     },
     {
@@ -13446,6 +13566,11 @@
       "type": "person"
     },
     {
+      "id": "person/hasegawa-fujihiro.md",
+      "label": "长谷川藤广（Hasegawa Fujihiro）",
+      "type": "person"
+    },
+    {
       "id": "person/hashiguchi-goyo.md",
       "label": "桥口五叶（hashiguchi-goyo）",
       "type": "person"
@@ -14176,6 +14301,11 @@
       "type": "person"
     },
     {
+      "id": "person/johan-maurits-nassau-siegen.md",
+      "label": "约翰·毛里茨（拿骚-锡根伯爵）（Johan Maurits, Count of Nassau-Siegen）",
+      "type": "person"
+    },
+    {
       "id": "person/johann-friedrich-bottger.md",
       "label": "约翰·弗里德里希·伯特格尔（Johann Friedrich Böttger）",
       "type": "person"
@@ -14273,6 +14403,11 @@
     {
       "id": "person/john-heskett.md",
       "label": "约翰·赫斯克特（John Heskett）",
+      "type": "person"
+    },
+    {
+      "id": "person/john-irwin.md",
+      "label": "约翰·欧文（John Irwin）",
       "type": "person"
     },
     {
@@ -14461,6 +14596,11 @@
       "type": "person"
     },
     {
+      "id": "person/joseph-sherburne.md",
+      "label": "约瑟夫·舍伯恩（Joseph Sherburne）",
+      "type": "person"
+    },
+    {
       "id": "person/joseph-sinel.md",
       "label": "约瑟夫·西奈尔（Joseph Sinel）",
       "type": "person"
@@ -14588,6 +14728,11 @@
     {
       "id": "person/kamal-behzad.md",
       "label": "卡马尔·博扎德（kamal-behzad）",
+      "type": "person"
+    },
+    {
+      "id": "person/kamei-korenori.md",
+      "label": "龟井兹矩（Kamei Korenori）",
       "type": "person"
     },
     {
@@ -15286,6 +15431,11 @@
       "type": "person"
     },
     {
+      "id": "person/margaret-farmer.md",
+      "label": "玛格丽特·法默（Margaret Farmer）",
+      "type": "person"
+    },
+    {
       "id": "person/margaret-macdonald.md",
       "label": "玛格丽特·麦克唐纳（margaret-macdonald）",
       "type": "person"
@@ -15388,6 +15538,11 @@
     {
       "id": "person/mary-phillips.md",
       "label": "玛丽·菲利普斯（mary-phillips）",
+      "type": "person"
+    },
+    {
+      "id": "person/mary-somerset-duchess-of-beaufort.md",
+      "label": "玛丽·萨默塞特（博福特公爵夫人）（Mary Somerset, Duchess of Beaufort）",
       "type": "person"
     },
     {
@@ -16171,6 +16326,11 @@
       "type": "person"
     },
     {
+      "id": "person/pedro-lobo.md",
+      "label": "佩德罗·洛博（Pedro Lobo）",
+      "type": "person"
+    },
+    {
       "id": "person/pedro-ocharte.md",
       "label": "佩德罗·欧恰特（Pedro Ocharte）",
       "type": "person"
@@ -16403,6 +16563,11 @@
     {
       "id": "person/prosper-ricard.md",
       "label": "普罗斯佩·里卡尔（prosper-ricard）",
+      "type": "person"
+    },
+    {
+      "id": "person/pupul-jayakar.md",
+      "label": "普普尔·贾亚卡尔（Pupul Jayakar）",
       "type": "person"
     },
     {
@@ -16646,8 +16811,18 @@
       "type": "person"
     },
     {
+      "id": "person/robert-child-1674.md",
+      "label": "罗伯特·柴尔德爵士（Sir Robert Child）",
+      "type": "person"
+    },
+    {
       "id": "person/robert-coupland-harding.md",
       "label": "罗伯特·库普兰·哈丁（robert-coupland-harding）",
+      "type": "person"
+    },
+    {
+      "id": "person/robert-davis.md",
+      "label": "罗伯特·戴维斯（Robert Davis）",
       "type": "person"
     },
     {
@@ -16798,6 +16973,11 @@
     {
       "id": "person/samuel-colt.md",
       "label": "萨缪尔·柯尔特（Samuel Colt）",
+      "type": "person"
+    },
+    {
+      "id": "person/samuel-farmer.md",
+      "label": "塞缪尔·法默（Samuel Farmer）",
       "type": "person"
     },
     {
@@ -17331,6 +17511,11 @@
       "type": "person"
     },
     {
+      "id": "person/thomas-johnston.md",
+      "label": "托马斯·约翰斯顿（Thomas Johnston）",
+      "type": "person"
+    },
+    {
       "id": "person/thomas-nast.md",
       "label": "托马斯·纳斯特（thomas-nast）",
       "type": "person"
@@ -17838,6 +18023,11 @@
     {
       "id": "person/william-dyce.md",
       "label": "威廉·戴斯（william-dyce）",
+      "type": "person"
+    },
+    {
+      "id": "person/william-gamul-farmer.md",
+      "label": "威廉·加穆尔·法默（William Gamul Farmer）",
       "type": "person"
     },
     {
@@ -19301,6 +19491,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/american-japanning-technique.md",
+      "label": "美式日本漆技法（American Japanning Technique）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/american-system-of-manufacture.md",
       "label": "美国制造系统（american-system-of-manufacture）",
       "type": "procedure"
@@ -19681,6 +19876,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/gilt-paper-wrapped-gold-thread.md",
+      "label": "纸胎贴金捻线（Gilt-paper-wrapped gold thread）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/glass-blowing.md",
       "label": "玻璃吹制技术（glass-blowing）",
       "type": "procedure"
@@ -19748,6 +19948,11 @@
     {
       "id": "procedure/huizhou-woodcarving.md",
       "label": "徽州木雕（Huizhou woodcarving）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/ikat-indian-tie-dye.md",
+      "label": "伊卡特（印度扎经染色）（Ikat (Indian resist-dyeing of yarns)）",
       "type": "procedure"
     },
     {
@@ -19993,6 +20198,11 @@
     {
       "id": "procedure/molded-plywood.md",
       "label": "模压胶合板（molded-plywood）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/mordant-dyeing-indian-cotton.md",
+      "label": "媒染染色（印度棉布）（Mordant dyeing (Indian cotton)）",
       "type": "procedure"
     },
     {
@@ -22106,6 +22316,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/textiles-and-ornaments-of-india-1956.md",
+      "label": "《印度织物与纹样》（Textiles and Ornaments of India，1956）（Textiles and Ornaments of India: A Selection of Designs (1956)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/tezisy-lef.md",
       "label": "《提纲》（Tezisy）",
       "type": "publication"
@@ -22766,6 +22981,16 @@
       "type": "term"
     },
     {
+      "id": "term/dacca-muslin.md",
+      "label": "达卡细平布（mulmul khas）（Dacca muslin (mulmul khas)）",
+      "type": "term"
+    },
+    {
+      "id": "term/daimyo.md",
+      "label": "大名（Daimyo）",
+      "type": "term"
+    },
+    {
       "id": "term/damascus-steel.md",
       "label": "大马士革钢（damascus-steel）",
       "type": "term"
@@ -23051,6 +23276,11 @@
       "type": "term"
     },
     {
+      "id": "term/imperial-knights.md",
+      "label": "帝国骑士（Imperial Knights）",
+      "type": "term"
+    },
+    {
       "id": "term/intangible-cultural-heritage.md",
       "label": "非物质文化遗产（ICH）（Intangible Cultural Heritage）",
       "type": "term"
@@ -23203,6 +23433,11 @@
     {
       "id": "term/luzon-tea-jar.md",
       "label": "吕宋茶罐（Luzon tea leaf storage jar）",
+      "type": "term"
+    },
+    {
+      "id": "term/mahogany.md",
+      "label": "桃花心木（Mahogany）",
       "type": "term"
     },
     {
@@ -23468,6 +23703,11 @@
     {
       "id": "term/plant-ash-glass.md",
       "label": "植物灰玻璃（plant ash glass）",
+      "type": "term"
+    },
+    {
+      "id": "term/porcelain-room.md",
+      "label": "瓷室（Porcelain room）",
       "type": "term"
     },
     {
@@ -23753,6 +23993,11 @@
     {
       "id": "term/taohuawu-new-year-picture.md",
       "label": "桃花坞年画（Taohuawu New Year picture）",
+      "type": "term"
+    },
+    {
+      "id": "term/temple-cloth.md",
+      "label": "寺庙布（temple cloth）",
       "type": "term"
     },
     {
@@ -24128,6 +24373,11 @@
     {
       "id": "work/arpad-railcar.md",
       "label": "Árpád 铁路车（Árpád railcar）",
+      "type": "work"
+    },
+    {
+      "id": "work/artesanato-com-pneu-serie-fotografica.md",
+      "label": "“轮胎工艺”摄影系列（Artesanato com pneu photographic series）",
       "type": "work"
     },
     {
@@ -24661,8 +24911,28 @@
       "type": "work"
     },
     {
+      "id": "work/charlecote-ebony-ivory-furniture.md",
+      "label": "查莱科特庄园乌木象牙镶嵌家具组（Charlecote Park ebony and ivory furniture suite）",
+      "type": "work"
+    },
+    {
       "id": "work/chavin-lanzon.md",
       "label": "查文朗松石（Lanzón, Chavín de Huántar）",
+      "type": "work"
+    },
+    {
+      "id": "work/chiavari-embroidery.md",
+      "label": "基亚瓦里花卉鸟兽纹刺绣（Chiavari embroidery）",
+      "type": "work"
+    },
+    {
+      "id": "work/child-dinner-service.md",
+      "label": "柴尔德家族纹章餐瓷（Child Dinner Service）",
+      "type": "work"
+    },
+    {
+      "id": "work/child-lacquer-screen.md",
+      "label": "柴尔德家族漆屏风（Child Lacquer Screen）",
       "type": "work"
     },
     {
@@ -25238,6 +25508,11 @@
     {
       "id": "work/french-commode-table.md",
       "label": "法式多屉柜桌（French Commode Table）",
+      "type": "work"
+    },
+    {
+      "id": "work/fress-embroidery-lisbon.md",
+      "label": "里斯本 FRESS 花卉鸟兽纹刺绣（欧洲仿制）（FRESS flower, bird, and animal embroidery）",
       "type": "work"
     },
     {
@@ -26341,6 +26616,11 @@
       "type": "work"
     },
     {
+      "id": "work/osterley-east-indiaman.md",
+      "label": "奥斯特利号东印度商船（Osterley (East Indiaman)）",
+      "type": "work"
+    },
+    {
       "id": "work/outboard-propeller.md",
       "label": "舷外螺旋桨（第41号展品）（Outboard Propeller (No. 41)）",
       "type": "work"
@@ -26383,6 +26663,11 @@
     {
       "id": "work/paloma-ensangrentada.md",
       "label": "浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）",
+      "type": "work"
+    },
+    {
+      "id": "work/panel-with-flowers-birds-and-animals-mma-i.md",
+      "label": "花卉鸟兽纹刺绣面板（MMA I）（Panel with Flowers, Birds, and Animals (MMA I)）",
       "type": "work"
     },
     {
@@ -26458,6 +26743,11 @@
     {
       "id": "work/phonola-radio.md",
       "label": "弗诺拉收音机（phonola-radio）",
+      "type": "work"
+    },
+    {
+      "id": "work/pickman-japanned-furniture.md",
+      "label": "皮克曼家族日本漆家具组（Pickman Japanned Furniture Suite）",
       "type": "work"
     },
     {
@@ -26806,6 +27096,11 @@
       "type": "work"
     },
     {
+      "id": "work/saikyoji-embroidery.md",
+      "label": "西教寺花卉鸟兽纹刺绣（Saikyōji flower, bird, and animal embroidery）",
+      "type": "work"
+    },
+    {
       "id": "work/salome-illustration.md",
       "label": "《莎乐美》插图（salome-illustration）",
       "type": "work"
@@ -26943,6 +27238,11 @@
     {
       "id": "work/sintrax-coffee-pot.md",
       "label": "辛特拉咖啡壶（sintrax-coffee-pot）",
+      "type": "work"
+    },
+    {
+      "id": "work/sistema-integrado-prefabricacao-auto-construcao-moveis.md",
+      "label": "家具预制与自建集成系统（Sistema integrado de pré-fabricação e auto-construção de móveis）",
       "type": "work"
     },
     {
@@ -27556,6 +27856,11 @@
       "type": "work"
     },
     {
+      "id": "work/ward-clock.md",
+      "label": "沃德高身钟（Ward Tall Case Clock）",
+      "type": "work"
+    },
+    {
       "id": "work/wassily-chair.md",
       "label": "瓦西里椅（wassily-chair）",
       "type": "work"
@@ -27608,6 +27913,11 @@
     {
       "id": "work/wellington-monument.md",
       "label": "惠灵顿纪念碑（Wellington Monument）",
+      "type": "work"
+    },
+    {
+      "id": "work/wentworth-panel-mma-iii.md",
+      "label": "花卉鸟兽纹刺绣面板（MMA III，Wentworth 捐赠）（Panel with Flowers, Birds, and Animals (MMA III)）",
       "type": "work"
     },
     {
@@ -44631,7 +44941,367 @@
       "source": "units/person/assis-chateaubriand",
       "target": "units/institution/museu-de-arte-de-sao-paulo",
       "predicate": "founder_of"
+    },
+    {
+      "source": "units/person/william-gamul-farmer",
+      "target": "units/institution/east-india-company",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/william-gamul-farmer",
+      "target": "units/family/farmer-family",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/william-gamul-farmer",
+      "target": "units/person/samuel-farmer",
+      "predicate": "sibling_of"
+    },
+    {
+      "source": "units/person/william-gamul-farmer",
+      "target": "units/person/margaret-farmer",
+      "predicate": "child_of"
+    },
+    {
+      "source": "units/person/samuel-farmer",
+      "target": "units/family/farmer-family",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/samuel-farmer",
+      "target": "units/institution/east-india-company",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/samuel-farmer",
+      "target": "units/building/nonsuch-park",
+      "predicate": "patron_of"
+    },
+    {
+      "source": "units/person/margaret-farmer",
+      "target": "units/person/samuel-farmer",
+      "predicate": "parent_of"
+    },
+    {
+      "source": "units/person/margaret-farmer",
+      "target": "units/family/farmer-family",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/archive/farmer-family-letters",
+      "target": "units/person/william-gamul-farmer",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/archive/farmer-family-letters",
+      "target": "units/person/samuel-farmer",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/archive/farmer-family-letters",
+      "target": "units/person/margaret-farmer",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/archive/william-gamul-farmer-letter-book",
+      "target": "units/person/william-gamul-farmer",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/event/scindia-camp-hostage",
+      "target": "units/person/william-gamul-farmer",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/building/osterley-park",
+      "target": "units/work/child-dinner-service",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/building/osterley-park",
+      "target": "units/work/child-lacquer-screen",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/family/child-family",
+      "target": "units/person/francis-child-elder",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/family/child-family",
+      "target": "units/person/robert-child-1674",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/person/francis-child-elder",
+      "target": "units/institution/east-india-company",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/francis-child-elder",
+      "target": "units/institution/child-and-co",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/francis-child-elder",
+      "target": "units/person/robert-child-1674",
+      "predicate": "parent_of"
+    },
+    {
+      "source": "units/person/robert-child-1674",
+      "target": "units/institution/east-india-company",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/robert-child-1674",
+      "target": "units/institution/child-and-co",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/work/osterley-east-indiaman",
+      "target": "units/institution/east-india-company",
+      "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/work/child-dinner-service",
+      "target": "units/person/robert-child-1674",
+      "predicate": "commissioned_by"
+    },
+    {
+      "source": "units/work/child-dinner-service",
+      "target": "units/concept/heraldry",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/child-dinner-service",
+      "target": "units/procedure/overglaze-decoration",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/child-lacquer-screen",
+      "target": "units/concept/heraldry",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/child-lacquer-screen",
+      "target": "units/procedure/lacquer-work",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/building/stenton",
+      "target": "units/place/philadelphia",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/panel-with-flowers-birds-and-animals-mma-i",
+      "target": "units/place/guangzhou",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/panel-with-flowers-birds-and-animals-mma-i",
+      "target": "units/term/yue-embroidery",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/panel-with-flowers-birds-and-animals-mma-i",
+      "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/wentworth-panel-mma-iii",
+      "target": "units/place/guangzhou",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/wentworth-panel-mma-iii",
+      "target": "units/term/yue-embroidery",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/wentworth-panel-mma-iii",
+      "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/saikyoji-embroidery",
+      "target": "units/place/guangzhou",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/saikyoji-embroidery",
+      "target": "units/term/yue-embroidery",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/saikyoji-embroidery",
+      "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/chiavari-embroidery",
+      "target": "units/place/guangzhou",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/work/chiavari-embroidery",
+      "target": "units/term/yue-embroidery",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/chiavari-embroidery",
+      "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/fress-embroidery-lisbon",
+      "target": "units/culture/chinoiserie",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/event/textiles-and-ornaments-of-india-exhibition-1955",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/textiles-and-ornaments-of-india-exhibition-1955",
+      "target": "units/culture/indian-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/textiles-and-ornaments-of-india-1956",
+      "target": "units/person/pupul-jayakar",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/textiles-and-ornaments-of-india-1956",
+      "target": "units/person/john-irwin",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/textiles-and-ornaments-of-india-1956",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/textiles-and-ornaments-of-india-1956",
+      "target": "units/culture/indian-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/village-and-court-textile-traditions",
+      "target": "units/person/pupul-jayakar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/textiles-as-ritual-and-symbol",
+      "target": "units/person/pupul-jayakar",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/person/thomas-johnston",
+      "target": "units/culture/boston-japanning-tradition",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/thomas-johnston",
+      "target": "units/work/ward-clock",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/thomas-johnston",
+      "target": "units/work/pickman-japanned-furniture",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/thomas-johnston",
+      "target": "units/culture/chinoiserie",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/robert-davis",
+      "target": "units/culture/boston-japanning-tradition",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/culture/boston-japanning-tradition",
+      "target": "units/work/pickman-japanned-furniture",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/culture/boston-japanning-tradition",
+      "target": "units/culture/chinoiserie",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/pickman-japanned-furniture",
+      "target": "units/culture/chinoiserie",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/ward-clock",
+      "target": "units/procedure/american-japanning-technique",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/ward-clock",
+      "target": "units/culture/chinoiserie",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/joseph-sherburne",
+      "target": "units/culture/chinoiserie",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/aloisio-magalhaes",
+      "target": "units/institution/iphan",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/aloisio-magalhaes",
+      "target": "units/institution/centro-nacional-de-referencia-cultural",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/pedro-lobo",
+      "target": "units/institution/centro-nacional-de-referencia-cultural",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/sistema-integrado-prefabricacao-auto-construcao-moveis",
+      "target": "units/person/elvira-de-almeida-alqueres",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/artesanato-com-pneu-serie-fotografica",
+      "target": "units/person/pedro-lobo",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/artesanato-com-pneu-serie-fotografica",
+      "target": "units/institution/centro-nacional-de-referencia-cultural",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/design-and-social-inclusion",
+      "target": "units/institution/centro-nacional-de-referencia-cultural",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/design-and-social-inclusion",
+      "target": "units/work/sistema-integrado-prefabricacao-auto-construcao-moveis",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/design-and-social-inclusion",
+      "target": "units/person/victor-papanek",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/design-and-social-inclusion",
+      "target": "units/person/gui-bonsieppe",
+      "predicate": "influenced_by"
     }
   ],
-  "pending_relations": 1593
+  "pending_relations": 1603
 }

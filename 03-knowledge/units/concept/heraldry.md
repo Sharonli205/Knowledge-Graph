@@ -49,3 +49,7 @@ confidence: "medium"
 
 **与concept**
 - `influenced_by`（入）：[装饰与纹章中的动物形式（animal forms in decoration and heraldry）](../concept/animal-forms-in-decoration.md)。以中世纪纹章动物传统为讨论对象与设计资源
+
+**与work**
+- `instantiates`（入）：[柴尔德家族纹章餐瓷](../work/child-dinner-service.md)。以家族纹章装饰餐具，标示家族身份与继承声望
+- `instantiates`（入）：[柴尔德家族漆屏风](../work/child-lacquer-screen.md)。屏风顶部饰柴尔德家族纹章，作为家族身份标志

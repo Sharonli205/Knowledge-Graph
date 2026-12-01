@@ -65,6 +65,15 @@
 - [芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）（Weaving Workshop of the Institute of Design, Chicago）](../../units/institution/oficina-de-tecelagem-institute-of-design.md) — 证据（MASP 巴西现代时尚）
 - [阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）](../../units/person/assis-chateaubriand.md) — 证据（MASP 巴西现代时尚）
 
+- [阿洛伊西奥·马加良斯（Aloísio Magalhães）](../../units/person/aloisio-magalhaes.md) — 证据（设计与社会包容）
+- [巴西国家历史与艺术遗产研究所（Instituto do Patrimônio Histórico e Artístico Nacional）](../../units/institution/iphan.md) — 证据（设计与社会包容）
+- [国家文化参照中心（Centro Nacional de Referência Cultural）](../../units/institution/centro-nacional-de-referencia-cultural.md) — 证据（设计与社会包容）
+- [佩德罗·洛博（Pedro Lobo）](../../units/person/pedro-lobo.md) — 证据（设计与社会包容）
+- [埃尔维拉·德·阿尔梅达·阿尔克雷斯（Elvira de Almeida Alquéres）](../../units/person/elvira-de-almeida-alqueres.md) — 证据（设计与社会包容）
+- [家具预制与自建集成系统（Sistema integrado de pré-fabricação e auto-construção de móveis）](../../units/work/sistema-integrado-prefabricacao-auto-construcao-moveis.md) — 证据（设计与社会包容）
+- [“轮胎工艺”摄影系列（Artesanato com pneu photographic series）](../../units/work/artesanato-com-pneu-serie-fotografica.md) — 证据（设计与社会包容）
+- [设计与社会包容（design and social inclusion）](../../units/concept/design-and-social-inclusion.md) — 证据（设计与社会包容）
+
 ## 边界
 20 世纪巴西现代设计（MASP 时尚、Buffoni 壁画、Bo Bardi/Perriand、Sergio Rodrigues）；不含拉美通史（另见 latin-america-design）；不含意大利设计。
 

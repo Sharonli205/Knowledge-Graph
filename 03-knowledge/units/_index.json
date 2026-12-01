@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1467,
-    "family": 4,
-    "institution": 865,
+    "person": 1484,
+    "family": 8,
+    "institution": 868,
     "political_entity": 97,
     "civilization": 16,
-    "culture": 140,
+    "culture": 141,
     "place": 138,
-    "building": 184,
-    "work": 767,
-    "publication": 406,
-    "archive": 25,
-    "term": 289,
-    "concept": 652,
-    "event": 270,
-    "procedure": 233
+    "building": 189,
+    "work": 780,
+    "publication": 407,
+    "archive": 27,
+    "term": 295,
+    "concept": 655,
+    "event": 273,
+    "procedure": 237
   },
-  "total": 5553,
+  "total": 5615,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -72,6 +72,15 @@
       "name_en": "An Exposition of the Fundamental Elements of the Material Design for La Nuit (Earth on End)",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "archive/farmer-family-letters.md",
+      "type": "archive",
+      "sub_type": "manuscript",
+      "title": "法默家族书信（Farmer family letters）",
+      "name_en": "Farmer family letters",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "archive/general-resolution-on-state-of-vkhutemas-1926.md",
@@ -241,6 +250,15 @@
       "sub_type": "document",
       "title": "1923年 VKhUTEMAS 构成主义者宣言（Constructivist Declaration on VKhUTEMAS (1923)）",
       "name_en": "Constructivist Declaration on VKhUTEMAS (1923)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "archive/william-gamul-farmer-letter-book.md",
+      "type": "archive",
+      "sub_type": "manuscript",
+      "title": "威廉·加穆尔·法默书信簿（William Gamul Farmer letter book）",
+      "name_en": "William Gamul Farmer letter book",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -776,6 +794,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/golesti-manor.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "戈莱什蒂庄园（Golești Manor）",
+      "name_en": "Golești Manor",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/gostrakh-apartment-building.md",
       "type": "building",
       "sub_type": "domestic",
@@ -943,6 +970,15 @@
       "sub_type": "educational",
       "title": "伊利诺伊理工学院图书馆与行政楼（IIT Library and Administration Building）",
       "name_en": "IIT Library and Administration Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/iron-palace-eyemba.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "埃延巴铁宫（Iron Palace of King Eyemba）",
+      "name_en": "Iron Palace of King Eyemba",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1217,6 +1253,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/nonsuch-park.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "纳索奇庄园（Nonsuch Park）",
+      "name_en": "Nonsuch Park",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/notre-dame-de-paris.md",
       "type": "building",
       "sub_type": "other",
@@ -1231,6 +1276,15 @@
       "sub_type": "other",
       "title": "奥斯本庄园官方接待处装饰（osborne-house-interior）",
       "name_en": "osborne-house-interior",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/osterley-park.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "奥斯特利庄园（Osterley Park）",
+      "name_en": "Osterley Park",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1591,6 +1645,15 @@
       "sub_type": "domestic",
       "title": "施泰纳住宅（Steiner House）",
       "name_en": "Steiner House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/stenton.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "斯坦顿庄园（Stenton）",
+      "name_en": "Stenton",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3526,6 +3589,15 @@
       "sub_type": "principle",
       "title": "艺术的民主（人民的艺术）（Democracy of Art）",
       "name_en": "Democracy of Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/design-and-social-inclusion.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "设计与社会包容（design and social inclusion）",
+      "name_en": "design and social inclusion",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7166,6 +7238,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/textiles-as-ritual-and-symbol.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "织物与服饰的仪式—象征体系（Textiles as ritual and symbolic system）",
+      "name_en": "Textiles as ritual and symbolic system",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/textualizing.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7661,6 +7742,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/village-and-court-textile-traditions.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "印度纺织的村落传统与宫廷传统（Village and court traditions in Indian textiles）",
+      "name_en": "Village and court traditions in Indian textiles",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/visual-book.md",
       "type": "concept",
       "sub_type": "theory",
@@ -8071,6 +8161,15 @@
       "sub_type": "movement",
       "title": "蓝衬衫（Синяя блуза）（Blue Blouse）",
       "name_en": "Blue Blouse",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/boston-japanning-tradition.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "波士顿日本漆家具传统（Boston Japanning Tradition）",
+      "name_en": "Boston Japanning Tradition",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10424,6 +10523,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/met-japanned-furniture-exhibition-1933.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1933年大都会博物馆殖民地北美日本漆家具展（Exhibition of Colonial North American Japanned Furniture, 1933）",
+      "name_en": "Exhibition of Colonial North American Japanned Furniture, 1933",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/mexican-revolution.md",
       "type": "event",
       "sub_type": "revolution",
@@ -11000,6 +11108,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/scindia-camp-hostage.md",
+      "type": "event",
+      "sub_type": "military_event",
+      "title": "法默在辛迪亚营地的人质事件（Farmer's hostage episode in Scindia's camp）",
+      "name_en": "Farmer's hostage episode in Scindia's camp",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/secession-founding-1897.md",
       "type": "event",
       "sub_type": "founding",
@@ -11212,6 +11329,15 @@
       "sub_type": "exhibition",
       "title": "第十国家展览（Tenth State Exhibition）",
       "name_en": "Tenth State Exhibition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/textiles-and-ornaments-of-india-exhibition-1955.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1955年“印度织物与纹样”展（Textiles and Ornaments of India）（Textiles and Ornaments of India (MoMA exhibition, 1955)）",
+      "name_en": "Textiles and Ornaments of India (MoMA exhibition, 1955)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11612,6 +11738,15 @@
       "confidence": "medium"
     },
     {
+      "path": "family/child-family.md",
+      "type": "family",
+      "sub_type": "kinship",
+      "title": "柴尔德家族（Child family）",
+      "name_en": "Child family",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "family/didot-family.md",
       "type": "family",
       "sub_type": "lineage",
@@ -11621,11 +11756,38 @@
       "confidence": "medium"
     },
     {
+      "path": "family/farmer-family.md",
+      "type": "family",
+      "sub_type": "kinship",
+      "title": "法默家族（Farmer family）",
+      "name_en": "Farmer family",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "family/medici-family.md",
       "type": "family",
       "sub_type": "lineage",
       "title": "梅蒂奇家族（Medici family）",
       "name_en": "Medici family",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "family/pignatelli-family.md",
+      "type": "family",
+      "sub_type": "lineage",
+      "title": "皮尼亚泰利家族（Pignatelli family）",
+      "name_en": "Pignatelli family",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "family/spens-family.md",
+      "type": "family",
+      "sub_type": "lineage",
+      "title": "斯彭斯家族（Spens family）",
+      "name_en": "Spens family",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12953,6 +13115,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/centro-nacional-de-referencia-cultural.md",
+      "type": "institution",
+      "sub_type": "research_institute",
+      "title": "国家文化参照中心（Centro Nacional de Referência Cultural）",
+      "name_en": "Centro Nacional de Referência Cultural",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/century-guild.md",
       "type": "institution",
       "sub_type": "association",
@@ -12985,6 +13156,15 @@
       "sub_type": "university",
       "title": "千叶大学（Chiba University）",
       "name_en": "Chiba University",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/child-and-co.md",
+      "type": "institution",
+      "sub_type": "firm",
+      "title": "柴尔德银行（Child & Co.）",
+      "name_en": "Child & Co.",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15289,6 +15469,15 @@
       "sub_type": "company",
       "title": "Interno 设计公司",
       "name_en": "Interno",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/iphan.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "巴西国家历史与艺术遗产研究所（Instituto do Patrimônio Histórico e Artístico Nacional）",
+      "name_en": "Instituto do Patrimônio Histórico e Artístico Nacional",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20063,6 +20252,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/aloisio-magalhaes.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "阿洛伊西奥·马加良斯（Aloísio Magalhães）",
+      "name_en": "Aloísio Magalhães",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/alphonse-chapanis.md",
       "type": "person",
       "sub_type": "scholar",
@@ -22268,6 +22466,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/elvira-de-almeida-alqueres.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "埃尔维拉·德·阿尔梅达·阿尔克雷斯（Elvira de Almeida Alquéres）",
+      "name_en": "Elvira de Almeida Alquéres",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/emery-walker.md",
       "type": "person",
       "sub_type": "designer",
@@ -22849,6 +23056,15 @@
       "sub_type": "theorist",
       "title": "弗朗西斯·培根（francis-bacon）",
       "name_en": "francis-bacon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/francis-child-elder.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "弗朗西斯·柴尔德（老）（Francis Child the elder）",
+      "name_en": "Francis Child the elder",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24221,6 +24437,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/hasegawa-fujihiro.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "长谷川藤广（Hasegawa Fujihiro）",
+      "name_en": "Hasegawa Fujihiro",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/hashiguchi-goyo.md",
       "type": "person",
       "sub_type": "artist",
@@ -25535,6 +25760,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/johan-maurits-nassau-siegen.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "约翰·毛里茨（拿骚-锡根伯爵）（Johan Maurits, Count of Nassau-Siegen）",
+      "name_en": "Johan Maurits, Count of Nassau-Siegen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/johann-friedrich-bottger.md",
       "type": "person",
       "sub_type": "designer",
@@ -25711,6 +25945,15 @@
       "sub_type": "theorist",
       "title": "约翰·赫斯克特（John Heskett）",
       "name_en": "John Heskett",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/john-irwin.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "约翰·欧文（John Irwin）",
+      "name_en": "John Irwin",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26048,6 +26291,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/joseph-sherburne.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "约瑟夫·舍伯恩（Joseph Sherburne）",
+      "name_en": "Joseph Sherburne",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/joseph-sinel.md",
       "type": "person",
       "sub_type": "designer",
@@ -26278,6 +26530,15 @@
       "sub_type": "artist",
       "title": "卡马尔·博扎德（kamal-behzad）",
       "name_en": "kamal-behzad",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/kamei-korenori.md",
+      "type": "person",
+      "sub_type": "political_leader",
+      "title": "龟井兹矩（Kamei Korenori）",
+      "name_en": "Kamei Korenori",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27533,6 +27794,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/margaret-farmer.md",
+      "type": "person",
+      "sub_type": "other",
+      "title": "玛格丽特·法默（Margaret Farmer）",
+      "name_en": "Margaret Farmer",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/margaret-macdonald.md",
       "type": "person",
       "sub_type": "artist",
@@ -27718,6 +27988,15 @@
       "sub_type": "educator",
       "title": "玛丽·菲利普斯（mary-phillips）",
       "name_en": "mary-phillips",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/mary-somerset-duchess-of-beaufort.md",
+      "type": "person",
+      "sub_type": "other",
+      "title": "玛丽·萨默塞特（博福特公爵夫人）（Mary Somerset, Duchess of Beaufort）",
+      "name_en": "Mary Somerset, Duchess of Beaufort",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29126,6 +29405,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/pedro-lobo.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "佩德罗·洛博（Pedro Lobo）",
+      "name_en": "Pedro Lobo",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/pedro-ocharte.md",
       "type": "person",
       "sub_type": "publisher",
@@ -29547,6 +29835,15 @@
       "name_en": "prosper-ricard",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/pupul-jayakar.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "普普尔·贾亚卡尔（Pupul Jayakar）",
+      "name_en": "Pupul Jayakar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/qian-juntao.md",
@@ -29981,11 +30278,29 @@
       "confidence": "medium"
     },
     {
+      "path": "person/robert-child-1674.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "罗伯特·柴尔德爵士（Sir Robert Child）",
+      "name_en": "Sir Robert Child",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/robert-coupland-harding.md",
       "type": "person",
       "sub_type": "theorist",
       "title": "罗伯特·库普兰·哈丁（robert-coupland-harding）",
       "name_en": "robert-coupland-harding",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/robert-davis.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "罗伯特·戴维斯（Robert Davis）",
+      "name_en": "Robert Davis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30256,6 +30571,15 @@
       "sub_type": "inventor",
       "title": "萨缪尔·柯尔特（Samuel Colt）",
       "name_en": "Samuel Colt",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/samuel-farmer.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "塞缪尔·法默（Samuel Farmer）",
+      "name_en": "Samuel Farmer",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31214,6 +31538,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/thomas-johnston.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "托马斯·约翰斯顿（Thomas Johnston）",
+      "name_en": "Thomas Johnston",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/thomas-nast.md",
       "type": "person",
       "sub_type": "artist",
@@ -32130,6 +32463,15 @@
       "name_en": "william-dyce",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/william-gamul-farmer.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "威廉·加穆尔·法默（William Gamul Farmer）",
+      "name_en": "William Gamul Farmer",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/william-hesketh-lever.md",
@@ -34760,6 +35102,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/american-japanning-technique.md",
+      "type": "procedure",
+      "sub_type": "finishing_process",
+      "title": "美式日本漆技法（American Japanning Technique）",
+      "name_en": "American Japanning Technique",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/american-system-of-manufacture.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -35444,6 +35795,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/gilt-paper-wrapped-gold-thread.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "纸胎贴金捻线（Gilt-paper-wrapped gold thread）",
+      "name_en": "Gilt-paper-wrapped gold thread",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/glass-blowing.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -35566,6 +35926,15 @@
       "sub_type": "craft_technique",
       "title": "徽州木雕（Huizhou woodcarving）",
       "name_en": "Huizhou woodcarving",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/ikat-indian-tie-dye.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "伊卡特（印度扎经染色）（Ikat (Indian resist-dyeing of yarns)）",
+      "name_en": "Ikat (Indian resist-dyeing of yarns)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -36007,6 +36376,15 @@
       "sub_type": "manufacturing_process",
       "title": "模压胶合板（molded-plywood）",
       "name_en": "molded-plywood",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/mordant-dyeing-indian-cotton.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "媒染染色（印度棉布）（Mordant dyeing (Indian cotton)）",
+      "name_en": "Mordant dyeing (Indian cotton)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39809,6 +40187,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/textiles-and-ornaments-of-india-1956.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《印度织物与纹样》（Textiles and Ornaments of India，1956）（Textiles and Ornaments of India: A Selection of Designs (1956)）",
+      "name_en": "Textiles and Ornaments of India: A Selection of Designs (1956)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/tezisy-lef.md",
       "type": "publication",
       "sub_type": "article",
@@ -40997,6 +41384,24 @@
       "confidence": "medium"
     },
     {
+      "path": "term/dacca-muslin.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "达卡细平布（mulmul khas）（Dacca muslin (mulmul khas)）",
+      "name_en": "Dacca muslin (mulmul khas)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/daimyo.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "大名（Daimyo）",
+      "name_en": "Daimyo",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/damascus-steel.md",
       "type": "term",
       "sub_type": "material_term",
@@ -41510,6 +41915,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/imperial-knights.md",
+      "type": "term",
+      "sub_type": "role",
+      "title": "帝国骑士（Imperial Knights）",
+      "name_en": "Imperial Knights",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/intangible-cultural-heritage.md",
       "type": "term",
       "sub_type": "classification",
@@ -41785,6 +42199,15 @@
       "sub_type": "object_type",
       "title": "吕宋茶罐（Luzon tea leaf storage jar）",
       "name_en": "Luzon tea leaf storage jar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/mahogany.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "桃花心木（Mahogany）",
+      "name_en": "Mahogany",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42262,6 +42685,15 @@
       "sub_type": "material_term",
       "title": "植物灰玻璃（plant ash glass）",
       "name_en": "plant ash glass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/porcelain-room.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "瓷室（Porcelain room）",
+      "name_en": "Porcelain room",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42775,6 +43207,15 @@
       "sub_type": "object_type",
       "title": "桃花坞年画（Taohuawu New Year picture）",
       "name_en": "Taohuawu New Year picture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/temple-cloth.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "寺庙布（temple cloth）",
+      "name_en": "Temple cloth",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43452,6 +43893,15 @@
       "name_en": "Árpád railcar",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/artesanato-com-pneu-serie-fotografica.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "“轮胎工艺”摄影系列（Artesanato com pneu photographic series）",
+      "name_en": "Artesanato com pneu photographic series",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/asama-maru.md",
@@ -44408,11 +44858,47 @@
       "confidence": "high"
     },
     {
+      "path": "work/charlecote-ebony-ivory-furniture.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "查莱科特庄园乌木象牙镶嵌家具组（Charlecote Park ebony and ivory furniture suite）",
+      "name_en": "Charlecote Park ebony and ivory furniture suite",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/chavin-lanzon.md",
       "type": "work",
       "sub_type": "sculpture",
       "title": "查文朗松石（Lanzón, Chavín de Huántar）",
       "name_en": "Lanzón, Chavín de Huántar",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/chiavari-embroidery.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "基亚瓦里花卉鸟兽纹刺绣（Chiavari embroidery）",
+      "name_en": "Chiavari embroidery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/child-dinner-service.md",
+      "type": "work",
+      "sub_type": "ceramic",
+      "title": "柴尔德家族纹章餐瓷（Child Dinner Service）",
+      "name_en": "Child Dinner Service",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/child-lacquer-screen.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "柴尔德家族漆屏风（Child Lacquer Screen）",
+      "name_en": "Child Lacquer Screen",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -45448,6 +45934,15 @@
       "sub_type": "furniture",
       "title": "法式多屉柜桌（French Commode Table）",
       "name_en": "French Commode Table",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/fress-embroidery-lisbon.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "里斯本 FRESS 花卉鸟兽纹刺绣（欧洲仿制）（FRESS flower, bird, and animal embroidery）",
+      "name_en": "FRESS flower, bird, and animal embroidery",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -47432,6 +47927,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/osterley-east-indiaman.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "奥斯特利号东印度商船（Osterley (East Indiaman)）",
+      "name_en": "Osterley (East Indiaman)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/outboard-propeller.md",
       "type": "work",
       "sub_type": "machine",
@@ -47509,6 +48013,15 @@
       "sub_type": "graphic",
       "title": "浴血和平鸽（被刺刀刺穿的鸽子）（Blood-stained Dove Pierced by a Bayonet）",
       "name_en": "Blood-stained Dove Pierced by a Bayonet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/panel-with-flowers-birds-and-animals-mma-i.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "花卉鸟兽纹刺绣面板（MMA I）（Panel with Flowers, Birds, and Animals (MMA I)）",
+      "name_en": "Panel with Flowers, Birds, and Animals (MMA I)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -47644,6 +48157,15 @@
       "sub_type": "product",
       "title": "弗诺拉收音机（phonola-radio）",
       "name_en": "phonola-radio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/pickman-japanned-furniture.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "皮克曼家族日本漆家具组（Pickman Japanned Furniture Suite）",
+      "name_en": "Pickman Japanned Furniture Suite",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -48269,6 +48791,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/saikyoji-embroidery.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "西教寺花卉鸟兽纹刺绣（Saikyōji flower, bird, and animal embroidery）",
+      "name_en": "Saikyōji flower, bird, and animal embroidery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/salome-illustration.md",
       "type": "work",
       "sub_type": "graphic",
@@ -48517,6 +49048,15 @@
       "sub_type": "product",
       "title": "辛特拉咖啡壶（sintrax-coffee-pot）",
       "name_en": "sintrax-coffee-pot",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/sistema-integrado-prefabricacao-auto-construcao-moveis.md",
+      "type": "work",
+      "sub_type": "system",
+      "title": "家具预制与自建集成系统（Sistema integrado de pré-fabricação e auto-construção de móveis）",
+      "name_en": "Sistema integrado de pré-fabricação e auto-construção de móveis",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -49619,6 +50159,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/ward-clock.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "沃德高身钟（Ward Tall Case Clock）",
+      "name_en": "Ward Tall Case Clock",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/wassily-chair.md",
       "type": "work",
       "sub_type": "furniture",
@@ -49714,6 +50263,15 @@
       "sub_type": "monument",
       "title": "惠灵顿纪念碑（Wellington Monument）",
       "name_en": "Wellington Monument",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/wentworth-panel-mma-iii.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "花卉鸟兽纹刺绣面板（MMA III，Wentworth 捐赠）（Panel with Flowers, Birds, and Animals (MMA III)）",
+      "name_en": "Panel with Flowers, Birds, and Animals (MMA III)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

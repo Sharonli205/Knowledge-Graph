@@ -46,3 +46,6 @@ links: []
 - `member_of`（出）：[乌尔姆造型学院（Hochschule für Gestaltung Ulm）](../institution/hfg-ulm.md)。曾任乌尔姆设计学院教师
 - `influenced_by`（入）：[Fiocruz 工业设计核心（Núcleo de Design Industrial da Fiocruz）](../institution/nucleo-design-industrial-fiocruz.md)。Gui Bonsiepe 提供在智利、阿根廷设立设计核心及创建 LBDI 的经验咨询
 
+**与concept**
+- `influenced_by`（入）：[设计与社会包容](../concept/design-and-social-inclusion.md)。来源称 Bonsiepe 对 Papanek 的批评及其实践构成手工—工业之争的一极
+

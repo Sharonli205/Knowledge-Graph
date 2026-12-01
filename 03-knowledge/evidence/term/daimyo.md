@@ -1,0 +1,9 @@
+# 证据：daimyo
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-daimyo-001 | units/term/daimyo | 城堡类比 | stobart-global-goods-country-house | L1310 | In early modern Japan, there were no country houses exactly equivalent to those in Europe, but the regional castle is a close approximation. | source_claim | book_stobart-global-goods-country-house | — |
+| evd-daimyo-002 | units/term/daimyo | 制度形成 | stobart-global-goods-country-house | L1310 | The quasi-feudal system established by Shogun Tokugawa Ieyasu (1543–1616) in 1603 was comprised of daimyo (lords) who swore fealty to him, the shogun being the largest and most powerful daimyo. | basic_fact | book_stobart-global-goods-country-house | — |
+| evd-daimyo-003 | units/term/daimyo | 领地资格 | stobart-global-goods-country-house | L1312 | In fact, to be a daimyo, one had to receive at least 10,000 koku (approximately 1.8 million litres) in tax rice from one’s lands. | basic_fact | book_stobart-global-goods-country-house | — |
+| evd-daimyo-004 | units/term/daimyo | 城堡即乡绅宅邸 | stobart-global-goods-country-house | L1316 | Since the daimyo kept houses in the shogunal capital, where they spent time each year and maintained their families, their home castles were effectively country houses, especially as generations were born and raised in Edo before ever seeing their ancestral homes. | source_claim | book_stobart-global-goods-country-house | — |
+| evd-daimyo-005 | units/term/daimyo | 货物可及性 | stobart-global-goods-country-house | L1316 | Sankin kōtai also meant that even the smallest, most remote daimyo had access to the same goods as the richest ones because nearly all luxury goods, imported or otherwise, were available in Edo. | source_claim | book_stobart-global-goods-country-house | — |

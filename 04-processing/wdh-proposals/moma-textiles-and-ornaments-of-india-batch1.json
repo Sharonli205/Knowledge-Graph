@@ -1,0 +1,294 @@
+{
+  "batch": "moma-textiles-and-ornaments-of-india-batch1",
+  "source_ids": ["moma-textiles-and-ornaments-of-india"],
+  "items": [
+    {
+      "slug": "textiles-and-ornaments-of-india-exhibition-1955",
+      "title_zh": "1955年“印度织物与纹样”展（Textiles and Ornaments of India）",
+      "name_en": "Textiles and Ornaments of India (MoMA exhibition, 1955)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Textiles and Ornaments of India", "印度织物与纹样展", "1955年印度织物与纹样展"],
+      "location": "New York",
+      "description_zh": "现代艺术博物馆1955年春夏季举办的印度织物与纹样展，由 Monroe Wheeler 主持，参观者达303,000人。展览由 Alexander Girard 设计为想象中的集市：十二根镀金方柱环绕五十英尺水池，展品倒映在尽端的镜墙中，四周悬挂纱丽、丝绸、扎染头巾、锦缎与克什米尔披肩。MoMA 青年理事会还在礼堂组织六场“The Living Arts of India”演出，包括 Ali Akbar Khan、Shanta Rao 的亮相与 Satyajit Ray 影片的美国首映。",
+      "description_en": "",
+      "body": [
+        {"field": "时间", "value": "1955年春夏季"},
+        {"field": "地点", "value": "纽约现代艺术博物馆"},
+        {"field": "参观规模", "value": "303,000人"},
+        {"field": "展览主持", "value": "Monroe Wheeler"},
+        {"field": "展陈设计", "value": "Alexander Girard，设计为想象中的集市"}
+      ],
+      "context": "图录前言、致谢与导言共同说明展览的缘起、规模、展陈方式及配套演出。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该展有明确时间、地点、主持者与参观人数，是本图录所记录的核心展览事件"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "展览与规模", "span": "L40", "quote": "This volume—a picture book with interpretive essays—surveys the magnificent achievement of the artisans of India in the design and execution of textiles and ornaments of many kinds. It is based on an exhibition assembled at the Museum of Modern Art in New York, under the direction of Monroe Wheeler, during the spring and summer of 1955, where it was seen by 303,000 visitors.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "时间与机构", "span": "L159", "quote": "This publication—a picture book with interpretive essays—is based on an exhibition held at the Museum of Modern Art in the spring and summer of 1955.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "展陈设计", "span": "L179", "quote": "The presentation devised and installed by Alexander Girard was given the form of an imaginary bazaar or market place. Twelve square gilt columns were set around a fifty-foot pool of water and reflected in a wall of mirror at one end.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "配套演出", "span": "L181", "quote": "prompted the Museum's Junior Council to present in the auditorium a series of six evening performances called The Living Arts of India, consisting of the first appearance in America of the Indian musicians, Ali Akbar Khan (sarod), Chattur Lal (tabla); the classical dancer, Shanta Rao", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "展览在纽约现代艺术博物馆举行"},
+        {"predicate": "has_subject", "target": "culture/indian-ornament", "note": "展览以印度织物与装饰艺术为主题"}
+      ]
+    },
+    {
+      "slug": "textiles-and-ornaments-of-india-1956",
+      "title_zh": "《印度织物与纹样》（Textiles and Ornaments of India，1956）",
+      "name_en": "Textiles and Ornaments of India: A Selection of Designs (1956)",
+      "type": "publication",
+      "sub_type": "catalog",
+      "aliases": ["Textiles and Ornaments of India", "Textiles and Ornaments of India: A Selection of Designs", "印度织物与纹样图录"],
+      "location": "New York",
+      "description_zh": "现代艺术博物馆1955年印度织物与纹样展的图录，1956年2月出版。由 Monroe Wheeler 编辑并撰写前言，Pupul Jayakar 与 John Irwin 分别撰写《Indian Fabrics in Indian Life》和《Indian Textiles in Historical Perspective》，John Irwin 另编《Selected Bibliography of Indian Textiles》。全书由 Norman Ives 设计，Case, Lockwood and Brainard 为 MoMA 信托人印制。",
+      "description_en": "",
+      "body": [
+        {"field": "编者", "value": "Monroe Wheeler（并撰前言）"},
+        {"field": "撰文", "value": "Pupul Jayakar、John Irwin"},
+        {"field": "设计", "value": "Norman Ives"},
+        {"field": "出版时间", "value": "1956年2月"},
+        {"field": "出版者", "value": "现代艺术博物馆信托人"},
+        {"field": "性质", "value": "图文并重的展览图录"}
+      ],
+      "context": "书名页与版权页交代编者、撰文者、设计与印制信息；正文收录展览致谢、两篇长文、图版与纺织文献目录。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该书是本次展览的正式图录，具明确书名、编者、撰文者与出版信息"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "编者与撰文", "span": "L3", "quote": "Edited, with a foreword, by Monroe Wheeler, texts by Pupul Jayakar and John Irwin", "scope": "bibliographic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "书籍性质", "span": "L40", "quote": "This volume—a picture book with interpretive essays—surveys the magnificent achievement of the artisans of India in the design and execution of textiles and ornaments of many kinds.", "scope": "bibliographic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "设计与印制", "span": "L1520", "quote": "This book has been designed by Norman Ives and printed in February 1956 for the Trustees of the Museum of Modern Art by Case, Lockwood and Brainard, Hartford, Connecticut.", "scope": "bibliographic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "文献附录", "span": "L149", "quote": "Selected Bibliography of Indian Textiles by John Irwin 91", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/pupul-jayakar", "note": "撰写《Indian Fabrics in Indian Life》一文"},
+        {"predicate": "authored_by", "target": "person/john-irwin", "note": "撰写《Indian Textiles in Historical Perspective》并编文献目录"},
+        {"predicate": "published_by", "target": "institution/museum-of-modern-art", "note": "由 MoMA 信托人出版"},
+        {"predicate": "has_subject", "target": "culture/indian-ornament", "note": "图录以印度织物与装饰艺术为对象"}
+      ]
+    },
+    {
+      "slug": "pupul-jayakar",
+      "title_zh": "普普尔·贾亚卡尔（Pupul Jayakar）",
+      "name_en": "Pupul Jayakar",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["Pupul Jayakar", "普普尔·贾亚卡尔", "Mrs. Pupul Jayakar"],
+      "location": "Bombay",
+      "description_zh": "孟买的印度织物设计专家，为1955年 MoMA 印度织物与纹样展图录撰写《Indian Fabrics in Indian Life》。她是全印手工艺委员会（All India Handicrafts Board）派驻该展的特别代表，其建议被策展方称为具有不可估量的价值。她还据5世纪迦梨陀娑《Ritusamhara》改写了图录中的组诗《The Seasons》。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "印度织物设计专家"},
+        {"field": "驻地", "value": "孟买"},
+        {"field": "图录文章", "value": "Indian Fabrics in Indian Life"},
+        {"field": "展览职务", "value": "全印手工艺委员会特别代表（Special Deputy）"},
+        {"field": "其他文本", "value": "The Seasons（据迦梨陀娑《Ritusamhara》改写）"}
+      ],
+      "context": "图录由 Monroe Wheeler 编辑，贾亚卡尔与 John Irwin 分撰两篇长文；致谢说明她以全印手工艺委员会特别代表身份参与展览。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "她是图录主要撰文者与展览的印度手工艺顾问，来源有身份、职务与著述的实质陈述"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "身份与撰文", "span": "L42", "quote": "The texts by Pupul Jayakar of Bombay, a specialist in Indian textile design, and by John Irwin, Assistant Keeper of the Oriental Collections of the Victoria and Albert Museum in London, describe the fascinating historical and social background from which this extraordinary work has emerged.", "scope": "bibliographic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "展览职务", "span": "L130", "quote": "Mrs. Pupul Jayakar, Special Deputy of the All India Handicrafts Board to the exhibition, provided counsel of inestimable value.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "组诗改写", "span": "L251", "quote": "After Rinisamhara of Kalidàs, 5th century, A.D. by Pupul Jayakar, with acknowledgments to Ranjit. S. Pandit", "scope": "bibliographic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "john-irwin",
+      "title_zh": "约翰·欧文（John Irwin）",
+      "name_en": "John Irwin",
+      "type": "person",
+      "sub_type": "curator",
+      "aliases": ["John Irwin", "约翰·欧文"],
+      "location": "London",
+      "description_zh": "伦敦维多利亚与阿尔伯特博物馆东方藏品部助理管理员（Assistant Keeper），为1955年 MoMA 印度织物与纹样展图录撰写《Indian Textiles in Historical Perspective》，并编纂《Selected Bibliography of Indian Textiles》。他主张印度纺织史须置于两千余年的生产优势中理解，织机意象也见于印度诗歌传统。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "维多利亚与阿尔伯特博物馆东方藏品部助理管理员"},
+        {"field": "图录文章", "value": "Indian Textiles in Historical Perspective"},
+        {"field": "文献工作", "value": "Selected Bibliography of Indian Textiles"},
+        {"field": "论述重点", "value": "印度纺织的历史视角"}
+      ],
+      "context": "图录致谢称他任职于维多利亚与阿尔伯特博物馆印度部并为本书撰稿；他的文章以罗马记载、考古材料与 caste 组织解释印度纺织的长期优势。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "他是图录两篇长文之一的作者与文献目录编纂者，来源有身份、机构与著述的实质陈述"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "身份与撰文", "span": "L42", "quote": "The texts by Pupul Jayakar of Bombay, a specialist in Indian textile design, and by John Irwin, Assistant Keeper of the Oriental Collections of the Victoria and Albert Museum in London, describe the fascinating historical and social background from which this extraordinary work has emerged.", "scope": "bibliographic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "任职部门", "span": "L130", "quote": "and to John Irwin, Assistant Keeper of the Indian Section, for his contribution to this book", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "文献目录", "span": "L1350", "quote": "Selected Bibliography of Indian Textiles", "scope": "bibliographic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "历史论述", "span": "L374", "quote": "For two thousand years or more, Indian history has been closely bound up with her pre-eminence as a producer of textiles. Imagery of the loom is a feature of her poetic tradition.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "village-and-court-textile-traditions",
+      "title_zh": "印度纺织的村落传统与宫廷传统",
+      "name_en": "Village and court traditions in Indian textiles",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["village and court traditions", "村落传统与宫廷传统", "two channels of craft expression"],
+      "location": "India",
+      "description_zh": "贾亚卡尔把印度纺织设计分为两条并行的表达渠道：一条面向宫廷赞助者，像镜子一样反映其文化模式与精微品味，以线条和清晰的重点为特征；另一条根植于村落与仪式，以体量、深度色彩和结构性观念为基础。她认为前者随赞助者品味退化而失去形式清晰度，后者则承载村社与游牧的仪式记忆。两者长期共存，构成印度织物设计的结构。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "Pupul Jayakar"},
+        {"field": "两条渠道", "value": "宫廷的表面与线条传统；村落的结构与体量传统"},
+        {"field": "形式对比", "value": "宫廷如大理石镶嵌的清晰重点；村落如红砂岩浮雕的体量"},
+        {"field": "历史判断", "value": "赞助者品味退化会导致工艺形式失去清晰度"}
+      ],
+      "context": "《Indian Fabrics in Indian Life》以村落与宫廷两条脉络解释印度织物设计的分化，并把二者追溯到雅利安入侵后的社会结构。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "这是来源中以多个段落反复论证的纺织设计分析框架，足以构成独立观念"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "两条脉络", "span": "L318", "quote": "Two channels of craft expression developed from the start. The one was concerned with surface treatment reflecting as in a mirror the prevailing culture patterns of the patrons and responding to every sophistication and rare elegance. The other was structural in concept, rooted in the earth, reflecting the familiar forms of the unchanging village unit, the romance and emotional background of nomadic tribes, the rituals that bound man with invisible chains to his ancestors.", "scope": "interpretive_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "村落传统", "span": "L322", "quote": "The village textile tradition, rooted in custom and ritual, was based on a deep comprehension of the nature of mass and volume in which depth of color was a vital dimension.", "scope": "interpretive_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "宫廷传统", "span": "L334", "quote": "If the inspiration of the village cloths was a concept of mass and volume, these court fabrics were expressions of an exquisite and highly cultivated knowledge of line.", "scope": "interpretive_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "赞助与形式", "span": "L316", "quote": "So long as the patrons were men of exceptional sensitivity, the forms that emerged bore evidence of this, but as the taste of the master degenerated, the vision of the craftsman dimmed, and clarity of form disappeared.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/pupul-jayakar", "note": "该二分框架出自贾亚卡尔的《Indian Fabrics in Indian Life》"}
+      ]
+    },
+    {
+      "slug": "textiles-as-ritual-and-symbol",
+      "title_zh": "织物与服饰的仪式—象征体系",
+      "name_en": "Textiles as ritual and symbolic system",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["textiles as ritual", "织物作为仪式", "服饰的象征体系"],
+      "location": "India",
+      "description_zh": "贾亚卡尔与 Wheeler 均强调，印度织物很少关乎时尚或个人独特性，而是人生仪式与社会宗教秩序的一部分；审美感总与象征意义合一，每一种颜色、织纹或印花都对穿着者有所指。宗教仪式延伸至家户日常，因而没有一件衣物是完全世俗的。",
+      "description_en": "",
+      "body": [
+        {"field": "核心主张", "value": "织物是仪式生活的一部分，而非时尚"},
+        {"field": "符号性", "value": "每种颜色、织纹与印花都承载含义"},
+        {"field": "范围", "value": "从寺庙仪式延伸至家户日常"},
+        {"field": "推论", "value": "没有一件衣物完全世俗"}
+      ],
+      "context": "贾亚卡尔在文章开篇提出织物应置于社会与仪式背景中理解；Wheeler 在前言中把同一判断扩展到印度装饰艺术整体。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该主张在来源中由两位作者从多个段落反复陈述，构成可独立解释的纺织—仪式观念"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "非时尚性", "span": "L263", "quote": "For in India, textiles have rarely been concerned with fashion or individual separateness and uniqueness; rather, garments have always been only one part of a complex ritual of life, one aspect of a preordained milieu in which man is born, grows to stature, and dies.", "scope": "interpretive_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "审美与象征合一", "span": "L175", "quote": "The great characteristic of Indian fine arts is that, in spite of virtuosity, the esthetic sense is always merged with the symbolic meaning.", "scope": "interpretive_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "纹样的含义", "span": "L175", "quote": "As in the traditional dances where every gesture is equivalent to a word or a concept of myth or faith, every color, every woven or printed pattern, every necklace, bracelet or tinkling anklet means something to the wearer.", "scope": "interpretive_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "无衣物世俗", "span": "L332", "quote": "Religious ritual did not confine itself to the place of worship; it extended to and enfolded the daily life of the householder. No garment ever was completely secular.", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/pupul-jayakar", "note": "贾亚卡尔在《Indian Fabrics in Indian Life》中系统陈述该观点"}
+      ]
+    },
+    {
+      "slug": "ikat-indian-tie-dye",
+      "title_zh": "伊卡特（印度扎经染色）",
+      "name_en": "Ikat (Indian resist-dyeing of yarns)",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["ikat", "ikat-technique", "伊卡特", "扎经染色"],
+      "location": "India",
+      "description_zh": "一种在织造前对经线或经纬线分别扎染的防染工艺：按设计在纱线上量距染色，织造时花纹随织程显现。Irwin 指出，尽管文献通用爪哇语 ikat，就亚洲而言印度很可能是该技术的源头。古吉拉特 patola 婚庆纱丽、奥里萨棉披肩与德干 telia rumal 都是著名例子，传统纹样多为几何格纹、菱形与锯齿。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "织前扎染，tie-dye 的变体"},
+        {"field": "染色对象", "value": "经线与／或纬线"},
+        {"field": "主要产地", "value": "古吉拉特、奥里萨、德干"},
+        {"field": "典型产品", "value": "patola 婚庆纱丽、奥里萨棉披肩、telia rumal"},
+        {"field": "传统纹样", "value": "格纹、菱形、锯齿"}
+      ],
+      "context": "Irwin 在《Indian Textiles in Historical Perspective》中把 ikat 列为 tie-dye 的一种，并说明其织前染纱原理、印度起源说与地域类型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该技法的定义、原理、产地与典型产品，足以独立建卡"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "定义", "span": "L362", "quote": "IKAT, a variant of tie-dyeing in which, before the cloth is woven, portions of the individual threads are colored at carefully measured distances, so that as the weaving proceeds the final design appears.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "原理与起源", "span": "L423", "quote": "The so-called ikat-technique is another kind of tie-dye. (The widespread use in textile literature of the Javanese word ikat must not be allowed to conceal the fact that, as far as Asia is concerned, India is probably the source of the technique.) In the making of these cloths, the warp and weft threads are dyed separately by the tie-dye process before weaving.", "scope": "source_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "地域类型", "span": "L423", "quote": "Ikats are made in several parts of India; besides the well-known patola marriage saris of Gujarat, notable examples are the cotton shawls of Orissa and telia rumals of the Deccan.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "传统图案", "span": "L423", "quote": "Traditional patterns are geometrical in kind: trellis-work, lozenges, chevrons—the special effect being the subtle merging of adjoining colors.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "mordant-dyeing-indian-cotton",
+      "title_zh": "媒染染色（印度棉布）",
+      "name_en": "Mordant dyeing (Indian cotton)",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["mordant-dyeing", "mordant dyeing", "媒染", "媒染染色"],
+      "location": "India",
+      "description_zh": "以化学媒染剂使染料固着并显色的染色工艺：纹样以媒染剂施于布面，再浸入染液以获得目标颜色。Mohenjo-Daro 出土的茜草染棉布残片表明，五千年前印度已掌握棉织与媒染；直到17世纪，印度人仍独掌棉布染色化学，使染料渗入纤维而非仅附着表面。",
+      "description_en": "",
+      "body": [
+        {"field": "定义", "value": "以媒染剂使染料在纤维上显色的化学染色法"},
+        {"field": "考古证据", "value": "Mohenjo-Daro 茜草染棉布残片，约五千年前"},
+        {"field": "技术优势", "value": "至17世纪仍独掌棉染化学"},
+        {"field": "染色特征", "value": "染料渗入纤维，而非仅施于表面"}
+      ],
+      "context": "图录的技术术语表给出定义；Jayakar 与 Irwin 分别以考古材料和化学史说明印度棉染的特殊性。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该工艺的定义、考古年代与技术特征，足以独立建卡"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "定义", "span": "L358", "quote": "MORDANT-DYEING, in which the design is applied to the cloth in chemicals which, when immersed in other chemicals, bring out the desired color.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "考古证据", "span": "L275", "quote": "A fragment of a madder-dyed cotton cloth has been found at Mohenjo-Daro, establishing knowledge of cotton weaving and of the fabulous process of mordant dyeing five thousand years ago.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "技术优势", "span": "L380", "quote": "Until as late as the seventeenth century A.D., the Indians alone had mastered the complicated chemistry of cotton-dyeing, involving proper permeation of the fibres, as distinct from the mere application of pigments to the surface.", "scope": "source_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "染色观", "span": "L322", "quote": "A superlative knowledge of color chemistry and of the rich resources of madder dyeing gave to India's colored cloths a quality of growth and maturing, in which the colors ripened in the sun.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dacca-muslin",
+      "title_zh": "达卡细平布（mulmul khas）",
+      "name_en": "Dacca muslin (mulmul khas)",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["mulmul khas", "King's muslin", "bafthawa", "shabna", "达卡细平布", "达卡薄棉布"],
+      "location": "Dacca, Bengal",
+      "description_zh": "孟加拉达卡出产的极细手织棉布，被称为 mulmul khas 或“国王的细平布”，并有 bafthawa（织出的空气）与 shabna（晨露）等名。其最精者薄到据称浸湿铺在草地上会变得看不见；罗马帝国时期，这类印度细平布以 nebula、venti textiles（织出的风）等名流行。",
+      "description_en": "",
+      "body": [
+        {"field": "产地", "value": "达卡（Dacca），孟加拉"},
+        {"field": "别名", "value": "mulmul khas、King's muslin、bafthawa（woven air）、shabna（morning dew）"},
+        {"field": "特征", "value": "极细、半透明的手织棉布"},
+        {"field": "罗马名称", "value": "nebula、venti textiles（woven winds）"},
+        {"field": "工艺", "value": "手织棉布"}
+      ],
+      "context": "Jayakar 以达卡细平布说明东海岸织造带在19世纪末以前的工艺高度；Irwin 则追溯其在罗马世界的流通与名称。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该词指称一种有明确产地、别名、细度特征与历史流通的织物类型，来源有多次实质陈述"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "名称", "span": "L312", "quote": "Those from Dacca were known as mulmul khas or King's muslin-and bore names like bafthawa—woven air, and shabna—morning dew.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "工艺水平", "span": "L312", "quote": "Right up to the end of the nineteenth century cotton hand weaves were produced in parts of this area, the like of which have not been seen in the world.", "scope": "source_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "细度", "span": "L334", "quote": "Heavy gold cloth was often used for end pieces on the rarest muslins which were of such inconceivable fineness that they were said to become invisible when moistened and laid on the grass.", "scope": "source_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "罗马流通", "span": "L374", "quote": "In Nero's reign, delicately translucent Indian muslins were fashionable in Rome under such names as nebula and venti textiles (woven winds), the latter exactly translating the technical name of a special type of muslin woven in Bengal up to the modern period.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "temple-cloth",
+      "title_zh": "寺庙布（temple cloth）",
+      "name_en": "Temple cloth",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["temple cloth", "temple cloths", "temple hanging", "寺庙布", "寺庙挂布"],
+      "location": "South India; Gujarat; Rajasthan",
+      "description_zh": "印度南部、古吉拉特与拉贾斯坦等地为寺庙仪式制作的叙事性织物，延续壁画传统，绘绣《罗摩衍那》《摩诃婆罗多》与往世书神话。它们悬挂于内殿墙面，也装饰节庆时载神像出巡的木制庙车；制作延续到20世纪初。",
+      "description_en": "",
+      "body": [
+        {"field": "功能", "value": "寺庙仪式与神像出巡"},
+        {"field": "题材", "value": "罗摩衍那、摩诃婆罗多、往世书神话"},
+        {"field": "形式来源", "value": "壁画／壁画传统的延伸"},
+        {"field": "地域", "value": "南印度、古吉拉特、拉贾斯坦"},
+        {"field": "下限", "value": "约20世纪初"}
+      ],
+      "context": "Jayakar 把寺庙布列为村落宗教传统的最高表现之一；图录图版又给出南印度手绘与印刷的实例。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该词指称一类有明确功能、题材、地域与历史下限的织物，来源有定义性段落与图版实例"},
+      "claims": [
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "定义与功能", "span": "L332", "quote": "Among the richest expressions of this tradition were the temple cloths made in many centers in South India, Gujarat and Rajasthan until the beginning of the twentieth century. These temple cloths were an extension of the fresco or mural tradition. They illustrated episodes from the Ramayana, Mahabharata and the Puranic legends and myths. Temple cloths were hung on the walls of inner shrines and decorated the wooden temple cars of the god when he was taken out in procession.", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "宗教语境", "span": "L332", "quote": "Religious tradition was the very core of village textile design. Temples claimed for their rituals the finest creations of the craftsmen. Only the perfect-without-blemish could be offered to the godhead.", "scope": "source_claim"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "实例一", "span": "L859", "quote": "Cotton temple hanging; hand-painted in dye colors with illustrations from the Ramayana. Design in dark red, black and ochre, with central figures in ink blue", "scope": "basic_fact"},
+        {"source_id": "moma-textiles-and-ornaments-of-india", "field": "实例二", "span": "L844", "quote": "This page, above: Detail of temple hanging. Printed cotton South India, 19th century Victoria and Albert Museum, London", "scope": "basic_fact"}
+      ],
+      "relations": []
+    }
+  ]
+}

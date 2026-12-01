@@ -46,3 +46,4 @@ location: ""
 
 **与work**
 - `uses_procedure`（入）：[蛋壳漆艺花瓶](../work/eggshell-lacquer-vase.md)。花瓶以漆艺结合碎蛋壳镶嵌
+- `uses_procedure`（入）：[柴尔德家族漆屏风](../work/child-lacquer-screen.md)。以漆层涂饰木材/皮革，并施金、银、红彩与纹章装饰

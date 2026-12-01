@@ -50,3 +50,6 @@ location: ""
 
 **与work**
 - `located_at`（入）：[本岑银茶壶](../work/bentzon-teapot.md)。茶壶制作于费城
+
+**与building**
+- `located_at`（入）：[斯坦顿庄园](../building/stenton.md)。来源称斯坦顿位于费城以北约5英里

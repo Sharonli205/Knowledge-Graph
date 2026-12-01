@@ -1,0 +1,9 @@
+# 证据：robert-child-1674
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-robert-child-1674-001 | units/person/robert-child-1674 | 公司生涯 | osterley-east-india-company-indian-ocean | L107 | Francis’s eldest son Robert became and Member of Parliament in 1710. He was elected as a Director of the EIC in 1710 and was repeatedly elected in this post with hardly a break until 1720. | basic_fact | article_osterley-east-india-company-indian-ocean | — |
+| evd-robert-child-1674-002 | units/person/robert-child-1674 | 封爵 | osterley-east-india-company-indian-ocean | L122 | In April 1714 Robert was elected Director and deputy Chairman. In the same year he was also knighted by King George I. | basic_fact | article_osterley-east-india-company-indian-ocean | — |
+| evd-robert-child-1674-003 | units/person/robert-child-1674 | 董事长 | osterley-east-india-company-indian-ocean | L126 | The following April he was elected Director of EIC and Deputy Chairman, and went on to be Elected Director and Chairman for the year April 1715-1716. | basic_fact | article_osterley-east-india-company-indian-ocean | — |
+| evd-robert-child-1674-004 | units/person/robert-child-1674 | 艺术社团 | osterley-east-india-company-indian-ocean | L103 | Robert Child was one of an exclusive group of twenty members of St Luke's Club along with Christopher Wren the younger (1632-1723), the surgeon and anatomist William Cowper (1666-1709), and the painter Hugh Howard (1675-1737). | basic_fact | article_osterley-east-india-company-indian-ocean | — |
+| evd-robert-child-1674-005 | units/person/robert-child-1674 | 银行 | osterley-east-india-company-indian-ocean | L111 | Three years after his appointment to the Court of EIC (1713) Robert took over the Child & Co. bank and became an Alderman of the City of London. | basic_fact | article_osterley-east-india-company-indian-ocean | — |

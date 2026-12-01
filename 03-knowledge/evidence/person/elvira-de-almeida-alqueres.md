@@ -1,0 +1,9 @@
+# 证据：elvira-de-almeida-alqueres
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-elvira-de-almeida-alqueres-001 | units/person/elvira-de-almeida-alqueres | 历史地位 | costa-design-fotografia-inclusao-social | L39 | Elvira de Almeida Alquéres está entre os “redescobertos” desta virada histórica dos últimos anos. | source_claim | article_costa-design-fotografia-inclusao-social | — |
+| evd-elvira-de-almeida-alqueres-002 | units/person/elvira-de-almeida-alqueres | 活动起点 | costa-design-fotografia-inclusao-social | L41 | Sua atuação se origina no início dos anos 1970, quando ainda estava na graduação. | basic_fact | article_costa-design-fotografia-inclusao-social | — |
+| evd-elvira-de-almeida-alqueres-003 | units/person/elvira-de-almeida-alqueres | 代表成果 | costa-design-fotografia-inclusao-social | L43 | Nesse contexto Alquéres elaborou o Sistema integrado de pré-fabricação e auto-construção de móveis, destinado a racionalizar a produção de camas, armários, mesas e cadeiras, visando economizar recursos financeiros e materiais. | basic_fact | article_costa-design-fotografia-inclusao-social | — |
+| evd-elvira-de-almeida-alqueres-004 | units/person/elvira-de-almeida-alqueres | 设计理念 | costa-design-fotografia-inclusao-social | L43 | o sistema apresentado por Alquéres buscava a autonomia do proprietário, que poderia produzir seus próprios móveis em sistema de cooperativa, de acordo com o movimento “do-it-yourself” | source_claim | article_costa-design-fotografia-inclusao-social | — |
+| evd-elvira-de-almeida-alqueres-005 | units/person/elvira-de-almeida-alqueres | 教育 | costa-design-fotografia-inclusao-social | L45 | Almeida era graduanda em design na Fundação Armando Alvares Penteado (Faap) | basic_fact | article_costa-design-fotografia-inclusao-social | — |

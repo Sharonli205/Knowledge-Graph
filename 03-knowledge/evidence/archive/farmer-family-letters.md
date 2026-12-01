@@ -1,0 +1,8 @@
+# 证据：farmer-family-letters
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-farmer-family-letters-001 | units/archive/farmer-family-letters | 保存 | farmer-william-gamul-farmer-in-india | L18 | The family letters were preserved in a dispatch box held in the family mansion at Nonsuch Park in Surrey, passed on to my father at the sale of the house in 1937. | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
+| evd-farmer-family-letters-002 | units/archive/farmer-family-letters | 数量 | farmer-william-gamul-farmer-in-india | L18 | The collection consists in all of thirty-six letters, most of which I have now transcribed, sometimes with difficulty and in need of help. | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
+| evd-farmer-family-letters-003 | units/archive/farmer-family-letters | 年代与收信人 | farmer-william-gamul-farmer-in-india | L20 | Almost all the surviving letters from England were written in the 1770s. Of the thirteen sent from India by William himself, two (to his father) were dated 1763 and 1774; the rest were addressed to his brother Sam, between 1789 and 1795. | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
+| evd-farmer-family-letters-004 | units/archive/farmer-family-letters | 史料价值 | farmer-william-gamul-farmer-in-india | L9 | The family letters alone offer insights into the private and social workings that underpinned the imperial and mercantile enterprise of the East India Company (EIC). | source_claim | article_farmer-william-gamul-farmer-in-india | — |

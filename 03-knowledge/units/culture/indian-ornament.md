@@ -44,7 +44,9 @@ location: "印度"
 
 **与publication**
 - `subject_of`（出）：[《装饰法则》（the-grammar-of-ornament）](../publication/the-grammar-of-ornament.md)。印度装饰见第49–55号图版及印度章
+- `has_subject`（入）：[《印度织物与纹样》（Textiles and Ornaments of India，1956）](../publication/textiles-and-ornaments-of-india-1956.md)。图录以印度织物与装饰艺术为对象
 
 **与event**
 - `exemplified_by`（出）：[万国工业博览会（great-exhibition-1851）](../event/great-exhibition-1851.md)。印度装饰的图版材料来自1851年博览会印度藏品
+- `has_subject`（入）：[1955年“印度织物与纹样”展（Textiles and Ornaments of India）](../event/textiles-and-ornaments-of-india-exhibition-1955.md)。展览以印度织物与装饰艺术为主题
 

@@ -48,3 +48,6 @@ location: "景德镇"
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `uses_procedure`（入）：[柴尔德家族纹章餐瓷](../work/child-dinner-service.md)。粉蓝地留白后施透明釉，再以红绿釉上彩描绘

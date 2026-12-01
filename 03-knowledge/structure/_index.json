@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 36,
+      "count": 37,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -39,6 +39,10 @@
         {
           "path": "topics/consumer-life.md",
           "title": "消费、广告与电气化生活"
+        },
+        {
+          "path": "topics/country-house-and-global-trade.md",
+          "title": "乡绅宅邸与全球货物"
         },
         {
           "path": "topics/craft-theory.md",

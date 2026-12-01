@@ -45,3 +45,9 @@ location: "广东"
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `instantiates`（入）：[花卉鸟兽纹刺绣面板（MMA I）](../work/panel-with-flowers-birds-and-animals-mma-i.md)。具粤绣繁密纹样、浓艳色彩与大量金线等特征
+- `instantiates`（入）：[花卉鸟兽纹刺绣面板（MMA III，Wentworth 捐赠）](../work/wentworth-panel-mma-iii.md)。属同一类广州外销绣品，具粤绣特征
+- `instantiates`（入）：[西教寺花卉鸟兽纹刺绣](../work/saikyoji-embroidery.md)。属同一类广州外销绣品，具粤绣特征
+- `instantiates`（入）：[基亚瓦里花卉鸟兽纹刺绣](../work/chiavari-embroidery.md)。工艺特征与粤绣几乎完全吻合

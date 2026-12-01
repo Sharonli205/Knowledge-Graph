@@ -48,3 +48,6 @@ links: []
 **与person**
 - `influenced_by`（出）：[R. 巴克敏斯特·富勒（r-buckminster-fuller）](../person/r-buckminster-fuller.md)。其设计社会责任的立场受富勒影响
 
+**与concept**
+- `influenced_by`（入）：[设计与社会包容](../concept/design-and-social-inclusion.md)。来源称 Papanek《Design for the Real World》彻底改变了设计议程，并推动第三世界设计讨论
+

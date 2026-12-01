@@ -76,6 +76,7 @@ location: ""
 - `occurred_at`（入）：[“密斯在柏林”展览（Mies in Berlin）](../event/mies-in-berlin-exhibition.md)。2001年在纽约现代艺术博物馆举行
 - `occurred_at`（入）：[“Objects 1900 and Today”展（1933）](../event/objects-1900-and-today-1933.md)。展览在纽约西53街11号的现代艺术博物馆举行
 - `occurred_at`（入）：[The Un-Private House 展览（1999）](../event/moma-un-private-house-1999.md)。展览在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[1955年“印度织物与纹样”展（Textiles and Ornaments of India）](../event/textiles-and-ornaments-of-india-exhibition-1955.md)。展览在纽约现代艺术博物馆举行
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司

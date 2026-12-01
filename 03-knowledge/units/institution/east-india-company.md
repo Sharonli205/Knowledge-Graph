@@ -49,3 +49,12 @@ location: ""
 
 **与political_entity**
 - `located_at`（出）：[印度](../political_entity/india.md)。东印度公司侵占孟加拉并统治印度
+
+**与person**
+- `member_of`（入）：[威廉·加穆尔·法默](../person/william-gamul-farmer.md)。1763 年起以 writer 身份受雇于东印度公司
+- `member_of`（入）：[塞缪尔·法默](../person/samuel-farmer.md)。来源称其出席公司理事会辩论，表明他是东印度公司 proprieter
+- `leader_of`（入）：[弗朗西斯·柴尔德（老）](../person/francis-child-elder.md)。1698年当选东印度公司董事，任职至1701年，1711年再任
+- `leader_of`（入）：[罗伯特·柴尔德爵士](../person/robert-child-1674.md)。1710–1720年任董事，1714年副董事长，1715–1716年董事长
+
+**与work**
+- `commissioned_by`（入）：[奥斯特利号东印度商船](../work/osterley-east-indiaman.md)。按东印度公司招标规格建造，并由公司租用航行

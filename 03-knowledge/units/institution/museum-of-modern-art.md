@@ -98,6 +98,7 @@ location: "纽约"
 - `published_by`（入）：[《壁挂》图录（Wall Hangings，1969）](../publication/wall-hangings-1969-catalogue.md)。版权页注明1969年由纽约现代艺术博物馆出版
 - `published_by`（入）：[《集合艺术》图录（1961）](../publication/the-art-of-assemblage-catalog.md)。扉页与版权页均署 The Museum of Modern Art, New York
 - `published_by`（入）：[《Objects 1900 and Today》展览图录（1933）](../publication/objects-1900-and-today-catalog.md)。图录由现代艺术博物馆出版
+- `published_by`（入）：[《印度织物与纹样》（Textiles and Ornaments of India，1956）](../publication/textiles-and-ornaments-of-india-1956.md)。由 MoMA 信托人出版
 
 **与institution**
 - `part_of`（入）：[现代艺术博物馆建筑与设计部](../institution/moma-department-of-architecture-and-design.md)。为现代艺术博物馆下属部门

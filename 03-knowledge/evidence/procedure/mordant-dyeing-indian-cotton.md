@@ -1,0 +1,8 @@
+# 证据：mordant-dyeing-indian-cotton
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mordant-dyeing-indian-cotton-001 | units/procedure/mordant-dyeing-indian-cotton | 定义 | moma-textiles-and-ornaments-of-india | L358 | MORDANT-DYEING, in which the design is applied to the cloth in chemicals which, when immersed in other chemicals, bring out the desired color. | basic_fact | book_moma-textiles-and-ornaments-of-india | — |
+| evd-mordant-dyeing-indian-cotton-002 | units/procedure/mordant-dyeing-indian-cotton | 考古证据 | moma-textiles-and-ornaments-of-india | L275 | A fragment of a madder-dyed cotton cloth has been found at Mohenjo-Daro, establishing knowledge of cotton weaving and of the fabulous process of mordant dyeing five thousand years ago. | basic_fact | book_moma-textiles-and-ornaments-of-india | — |
+| evd-mordant-dyeing-indian-cotton-003 | units/procedure/mordant-dyeing-indian-cotton | 技术优势 | moma-textiles-and-ornaments-of-india | L380 | Until as late as the seventeenth century A.D., the Indians alone had mastered the complicated chemistry of cotton-dyeing, involving proper permeation of the fibres, as distinct from the mere application of pigments to the surface. | source_claim | book_moma-textiles-and-ornaments-of-india | — |
+| evd-mordant-dyeing-indian-cotton-004 | units/procedure/mordant-dyeing-indian-cotton | 染色观 | moma-textiles-and-ornaments-of-india | L322 | A superlative knowledge of color chemistry and of the rich resources of madder dyeing gave to India's colored cloths a quality of growth and maturing, in which the colors ripened in the sun. | source_claim | book_moma-textiles-and-ornaments-of-india | — |

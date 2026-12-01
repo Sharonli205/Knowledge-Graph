@@ -23609,5 +23609,509 @@
     "predicate": "founder_of",
     "target": "units/institution/museu-de-arte-de-sao-paulo",
     "evidence": "MASP 的创办人"
+  },
+  {
+    "rel_id": "rel-vkh-7cfd6c9a9b",
+    "source": "units/person/william-gamul-farmer",
+    "predicate": "member_of",
+    "target": "units/institution/east-india-company",
+    "evidence": "1763 年起以 writer 身份受雇于东印度公司"
+  },
+  {
+    "rel_id": "rel-vkh-c5fb73dced",
+    "source": "units/person/william-gamul-farmer",
+    "predicate": "member_of",
+    "target": "units/family/farmer-family",
+    "evidence": "乔治·法默之子，法默家族成员"
+  },
+  {
+    "rel_id": "rel-vkh-38831f17c5",
+    "source": "units/person/william-gamul-farmer",
+    "predicate": "sibling_of",
+    "target": "units/person/samuel-farmer",
+    "evidence": "塞缪尔之兄"
+  },
+  {
+    "rel_id": "rel-vkh-61307c8c33",
+    "source": "units/person/william-gamul-farmer",
+    "predicate": "child_of",
+    "target": "units/person/margaret-farmer",
+    "evidence": "玛格丽特·法默之子"
+  },
+  {
+    "rel_id": "rel-vkh-faa9c6750e",
+    "source": "units/person/samuel-farmer",
+    "predicate": "member_of",
+    "target": "units/family/farmer-family",
+    "evidence": "乔治·法默之子，法默家族成员"
+  },
+  {
+    "rel_id": "rel-vkh-297e4a49d1",
+    "source": "units/person/samuel-farmer",
+    "predicate": "member_of",
+    "target": "units/institution/east-india-company",
+    "evidence": "来源称其出席公司理事会辩论，表明他是东印度公司 proprieter"
+  },
+  {
+    "rel_id": "rel-vkh-dd6f8dea6d",
+    "source": "units/person/samuel-farmer",
+    "predicate": "patron_of",
+    "target": "units/building/nonsuch-park",
+    "evidence": "购得 Nonsuch 庄园后委托 Jeffrey Wyatt 以都铎-哥特风格改建宅邸"
+  },
+  {
+    "rel_id": "rel-vkh-b24f6c6790",
+    "source": "units/person/margaret-farmer",
+    "predicate": "parent_of",
+    "target": "units/person/samuel-farmer",
+    "evidence": "塞缪尔之母"
+  },
+  {
+    "rel_id": "rel-vkh-062c31ef31",
+    "source": "units/person/margaret-farmer",
+    "predicate": "member_of",
+    "target": "units/family/farmer-family",
+    "evidence": "乔治·法默之妻，法默家族成员"
+  },
+  {
+    "rel_id": "rel-vkh-df0ba12423",
+    "source": "units/archive/farmer-family-letters",
+    "predicate": "authored_by",
+    "target": "units/person/william-gamul-farmer",
+    "evidence": "其中十三封发自印度的信作者"
+  },
+  {
+    "rel_id": "rel-vkh-ace7235610",
+    "source": "units/archive/farmer-family-letters",
+    "predicate": "authored_by",
+    "target": "units/person/samuel-farmer",
+    "evidence": "1772–1777 年间十二封信的作者"
+  },
+  {
+    "rel_id": "rel-vkh-0347eedaf5",
+    "source": "units/archive/farmer-family-letters",
+    "predicate": "authored_by",
+    "target": "units/person/margaret-farmer",
+    "evidence": "1775–1777 年间五封信的作者"
+  },
+  {
+    "rel_id": "rel-vkh-56f23b227c",
+    "source": "units/archive/william-gamul-farmer-letter-book",
+    "predicate": "authored_by",
+    "target": "units/person/william-gamul-farmer",
+    "evidence": "书信簿所收信件均为法默本人所写"
+  },
+  {
+    "rel_id": "rel-vkh-ccea051b43",
+    "source": "units/event/scindia-camp-hostage",
+    "predicate": "has_subject",
+    "target": "units/person/william-gamul-farmer",
+    "evidence": "事件的主角与人质之一"
+  },
+  {
+    "rel_id": "rel-vkh-16b5e5c659",
+    "source": "units/building/osterley-park",
+    "predicate": "has_part",
+    "target": "units/work/child-dinner-service",
+    "evidence": "柴尔德纹章餐瓷藏于奥斯特利庄园"
+  },
+  {
+    "rel_id": "rel-vkh-d7602154a9",
+    "source": "units/building/osterley-park",
+    "predicate": "has_part",
+    "target": "units/work/child-lacquer-screen",
+    "evidence": "柴尔德家族漆屏风为奥斯特利庄园室内陈设"
+  },
+  {
+    "rel_id": "rel-vkh-71522fdbc4",
+    "source": "units/family/child-family",
+    "predicate": "has_member",
+    "target": "units/person/francis-child-elder",
+    "evidence": "老弗朗西斯·柴尔德为家族第一代东印度公司董事"
+  },
+  {
+    "rel_id": "rel-vkh-527185e97a",
+    "source": "units/family/child-family",
+    "predicate": "has_member",
+    "target": "units/person/robert-child-1674",
+    "evidence": "罗伯特·柴尔德爵士为家族第二代东印度公司董事长"
+  },
+  {
+    "rel_id": "rel-vkh-da42676cff",
+    "source": "units/person/francis-child-elder",
+    "predicate": "leader_of",
+    "target": "units/institution/east-india-company",
+    "evidence": "1698年当选东印度公司董事，任职至1701年，1711年再任"
+  },
+  {
+    "rel_id": "rel-vkh-a01eee1f32",
+    "source": "units/person/francis-child-elder",
+    "predicate": "leader_of",
+    "target": "units/institution/child-and-co",
+    "evidence": "经婚姻与继承取得Blanchard and Wheeler业务，成为Child & Co.银行的核心人物"
+  },
+  {
+    "rel_id": "rel-vkh-1ca1038f53",
+    "source": "units/person/francis-child-elder",
+    "predicate": "parent_of",
+    "target": "units/person/robert-child-1674",
+    "evidence": "罗伯特·柴尔德爵士为其长子"
+  },
+  {
+    "rel_id": "rel-vkh-4dee920a1f",
+    "source": "units/person/robert-child-1674",
+    "predicate": "leader_of",
+    "target": "units/institution/east-india-company",
+    "evidence": "1710–1720年任董事，1714年副董事长，1715–1716年董事长"
+  },
+  {
+    "rel_id": "rel-vkh-b4c4f01e7f",
+    "source": "units/person/robert-child-1674",
+    "predicate": "leader_of",
+    "target": "units/institution/child-and-co",
+    "evidence": "1713年接手Child & Co.银行"
+  },
+  {
+    "rel_id": "rel-vkh-09bfaa9f39",
+    "source": "units/work/osterley-east-indiaman",
+    "predicate": "commissioned_by",
+    "target": "units/institution/east-india-company",
+    "evidence": "按东印度公司招标规格建造，并由公司租用航行"
+  },
+  {
+    "rel_id": "rel-vkh-ae75895450",
+    "source": "units/work/child-dinner-service",
+    "predicate": "commissioned_by",
+    "target": "units/person/robert-child-1674",
+    "evidence": "据风格推测由老弗朗西斯的长子、东印度公司董事长罗伯特·柴尔德订购"
+  },
+  {
+    "rel_id": "rel-vkh-47cc122851",
+    "source": "units/work/child-dinner-service",
+    "predicate": "instantiates",
+    "target": "units/concept/heraldry",
+    "evidence": "以家族纹章装饰餐具，标示家族身份与继承声望"
+  },
+  {
+    "rel_id": "rel-vkh-d7a5b78ce3",
+    "source": "units/work/child-dinner-service",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/overglaze-decoration",
+    "evidence": "粉蓝地留白后施透明釉，再以红绿釉上彩描绘"
+  },
+  {
+    "rel_id": "rel-vkh-68410c2536",
+    "source": "units/work/child-lacquer-screen",
+    "predicate": "instantiates",
+    "target": "units/concept/heraldry",
+    "evidence": "屏风顶部饰柴尔德家族纹章，作为家族身份标志"
+  },
+  {
+    "rel_id": "rel-vkh-fabfa1077a",
+    "source": "units/work/child-lacquer-screen",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/lacquer-work",
+    "evidence": "以漆层涂饰木材/皮革，并施金、银、红彩与纹章装饰"
+  },
+  {
+    "rel_id": "rel-vkh-ba9efea478",
+    "source": "units/building/stenton",
+    "predicate": "located_at",
+    "target": "units/place/philadelphia",
+    "evidence": "来源称斯坦顿位于费城以北约5英里"
+  },
+  {
+    "rel_id": "rel-vkh-08a6a57f61",
+    "source": "units/work/panel-with-flowers-birds-and-animals-mma-i",
+    "predicate": "located_at",
+    "target": "units/place/guangzhou",
+    "evidence": "作者判定此类外销绣品均制于广州"
+  },
+  {
+    "rel_id": "rel-vkh-ec9ba20e52",
+    "source": "units/work/panel-with-flowers-birds-and-animals-mma-i",
+    "predicate": "instantiates",
+    "target": "units/term/yue-embroidery",
+    "evidence": "具粤绣繁密纹样、浓艳色彩与大量金线等特征"
+  },
+  {
+    "rel_id": "rel-vkh-96b2c75403",
+    "source": "units/work/panel-with-flowers-birds-and-animals-mma-i",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+    "evidence": "金线为纸胎贴金、Z 向绕丝芯的金属线工艺"
+  },
+  {
+    "rel_id": "rel-vkh-37b682d2c7",
+    "source": "units/work/wentworth-panel-mma-iii",
+    "predicate": "located_at",
+    "target": "units/place/guangzhou",
+    "evidence": "作者判定此类外销绣品均制于广州"
+  },
+  {
+    "rel_id": "rel-vkh-15c6d316fa",
+    "source": "units/work/wentworth-panel-mma-iii",
+    "predicate": "instantiates",
+    "target": "units/term/yue-embroidery",
+    "evidence": "属同一类广州外销绣品，具粤绣特征"
+  },
+  {
+    "rel_id": "rel-vkh-c940a8943e",
+    "source": "units/work/wentworth-panel-mma-iii",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+    "evidence": "金线为纸胎贴金、Z 向绕丝芯的金属线工艺"
+  },
+  {
+    "rel_id": "rel-vkh-aed8f78cb4",
+    "source": "units/work/saikyoji-embroidery",
+    "predicate": "located_at",
+    "target": "units/place/guangzhou",
+    "evidence": "作者判定此类外销绣品均制于广州"
+  },
+  {
+    "rel_id": "rel-vkh-75dc532710",
+    "source": "units/work/saikyoji-embroidery",
+    "predicate": "instantiates",
+    "target": "units/term/yue-embroidery",
+    "evidence": "属同一类广州外销绣品，具粤绣特征"
+  },
+  {
+    "rel_id": "rel-vkh-335237120d",
+    "source": "units/work/saikyoji-embroidery",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+    "evidence": "金线为纸胎贴金、Z 向绕丝芯的金属线工艺"
+  },
+  {
+    "rel_id": "rel-vkh-c755bda343",
+    "source": "units/work/chiavari-embroidery",
+    "predicate": "located_at",
+    "target": "units/place/guangzhou",
+    "evidence": "作者判定其与日本组、大都会藏品同制于广州（现藏地为意大利基亚瓦里）"
+  },
+  {
+    "rel_id": "rel-vkh-6101f402ef",
+    "source": "units/work/chiavari-embroidery",
+    "predicate": "instantiates",
+    "target": "units/term/yue-embroidery",
+    "evidence": "工艺特征与粤绣几乎完全吻合"
+  },
+  {
+    "rel_id": "rel-vkh-1f6c1bc37e",
+    "source": "units/work/chiavari-embroidery",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/gilt-paper-wrapped-gold-thread",
+    "evidence": "材质与技法同中国外销绣品一致"
+  },
+  {
+    "rel_id": "rel-vkh-6e6e1f1239",
+    "source": "units/work/fress-embroidery-lisbon",
+    "predicate": "influenced_by",
+    "target": "units/culture/chinoiserie",
+    "evidence": "猴纹带腰带与垂饰，近西方中国风图像"
+  },
+  {
+    "rel_id": "rel-vkh-8849f55ec4",
+    "source": "units/event/textiles-and-ornaments-of-india-exhibition-1955",
+    "predicate": "occurred_at",
+    "target": "units/place/new-york",
+    "evidence": "展览在纽约现代艺术博物馆举行"
+  },
+  {
+    "rel_id": "rel-vkh-2550bcad4c",
+    "source": "units/event/textiles-and-ornaments-of-india-exhibition-1955",
+    "predicate": "has_subject",
+    "target": "units/culture/indian-ornament",
+    "evidence": "展览以印度织物与装饰艺术为主题"
+  },
+  {
+    "rel_id": "rel-vkh-1cef7d1bad",
+    "source": "units/publication/textiles-and-ornaments-of-india-1956",
+    "predicate": "authored_by",
+    "target": "units/person/pupul-jayakar",
+    "evidence": "撰写《Indian Fabrics in Indian Life》一文"
+  },
+  {
+    "rel_id": "rel-vkh-62746f3549",
+    "source": "units/publication/textiles-and-ornaments-of-india-1956",
+    "predicate": "authored_by",
+    "target": "units/person/john-irwin",
+    "evidence": "撰写《Indian Textiles in Historical Perspective》并编文献目录"
+  },
+  {
+    "rel_id": "rel-vkh-0b88444f9d",
+    "source": "units/publication/textiles-and-ornaments-of-india-1956",
+    "predicate": "published_by",
+    "target": "units/institution/museum-of-modern-art",
+    "evidence": "由 MoMA 信托人出版"
+  },
+  {
+    "rel_id": "rel-vkh-4c586f8d1f",
+    "source": "units/publication/textiles-and-ornaments-of-india-1956",
+    "predicate": "has_subject",
+    "target": "units/culture/indian-ornament",
+    "evidence": "图录以印度织物与装饰艺术为对象"
+  },
+  {
+    "rel_id": "rel-vkh-c9882a361e",
+    "source": "units/concept/village-and-court-textile-traditions",
+    "predicate": "proposed_by",
+    "target": "units/person/pupul-jayakar",
+    "evidence": "该二分框架出自贾亚卡尔的《Indian Fabrics in Indian Life》"
+  },
+  {
+    "rel_id": "rel-vkh-f183c06380",
+    "source": "units/concept/textiles-as-ritual-and-symbol",
+    "predicate": "proposed_by",
+    "target": "units/person/pupul-jayakar",
+    "evidence": "贾亚卡尔在《Indian Fabrics in Indian Life》中系统陈述该观点"
+  },
+  {
+    "rel_id": "rel-vkh-ee51e0041d",
+    "source": "units/person/thomas-johnston",
+    "predicate": "member_of",
+    "target": "units/culture/boston-japanning-tradition",
+    "evidence": "波士顿日本漆工匠群体中的核心人物"
+  },
+  {
+    "rel_id": "rel-vkh-d47a4a6f2c",
+    "source": "units/person/thomas-johnston",
+    "predicate": "creator_of",
+    "target": "units/work/ward-clock",
+    "evidence": "Ward 钟的漆面与装饰归于其作坊"
+  },
+  {
+    "rel_id": "rel-vkh-cfcdf03fdc",
+    "source": "units/person/thomas-johnston",
+    "predicate": "creator_of",
+    "target": "units/work/pickman-japanned-furniture",
+    "evidence": "来源据风格、赞助网络与签名证据将 Pickman 成套家具与其工坊相联系"
+  },
+  {
+    "rel_id": "rel-vkh-024fa39071",
+    "source": "units/person/thomas-johnston",
+    "predicate": "influenced_by",
+    "target": "units/culture/chinoiserie",
+    "evidence": "其设计融合欧洲图式与来自亚洲商品的图案"
+  },
+  {
+    "rel_id": "rel-vkh-927c57a7ce",
+    "source": "units/person/robert-davis",
+    "predicate": "member_of",
+    "target": "units/culture/boston-japanning-tradition",
+    "evidence": "波士顿日本漆工匠群体的成员"
+  },
+  {
+    "rel_id": "rel-vkh-8f73e51e0a",
+    "source": "units/culture/boston-japanning-tradition",
+    "predicate": "exemplified_by",
+    "target": "units/work/pickman-japanned-furniture",
+    "evidence": "Pickman 成套家具是该传统的代表性实例"
+  },
+  {
+    "rel_id": "rel-vkh-90d52e99ce",
+    "source": "units/culture/boston-japanning-tradition",
+    "predicate": "influenced_by",
+    "target": "units/culture/chinoiserie",
+    "evidence": "受亚洲漆器与欧洲中国风趣味影响"
+  },
+  {
+    "rel_id": "rel-vkh-0850fd8134",
+    "source": "units/work/pickman-japanned-furniture",
+    "predicate": "instantiates",
+    "target": "units/culture/chinoiserie",
+    "evidence": "漆饰以亚洲人物、鸟兽与建筑母题构成中国风场景"
+  },
+  {
+    "rel_id": "rel-vkh-58390c738a",
+    "source": "units/work/ward-clock",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/american-japanning-technique",
+    "evidence": "实例展示玳瑁地、gesso 浮雕与贴金工序"
+  },
+  {
+    "rel_id": "rel-vkh-dc9b5b8217",
+    "source": "units/work/ward-clock",
+    "predicate": "instantiates",
+    "target": "units/culture/chinoiserie",
+    "evidence": "画面融合亚洲母题与欧洲印刷传统"
+  },
+  {
+    "rel_id": "rel-vkh-ea60da2cd3",
+    "source": "units/person/joseph-sherburne",
+    "predicate": "influenced_by",
+    "target": "units/culture/chinoiserie",
+    "evidence": "其收藏与肖像中的印度式 banyan 显示对亚洲设计的偏好"
+  },
+  {
+    "rel_id": "rel-vkh-bcf5512c85",
+    "source": "units/person/aloisio-magalhaes",
+    "predicate": "leader_of",
+    "target": "units/institution/iphan",
+    "evidence": "来源称 Magalhães 出任 Iphan 所长，是机构政策转向的具体标志"
+  },
+  {
+    "rel_id": "rel-vkh-1d7a20367a",
+    "source": "units/person/aloisio-magalhaes",
+    "predicate": "leader_of",
+    "target": "units/institution/centro-nacional-de-referencia-cultural",
+    "evidence": "来源称 CNRC 由设计师 Aloísio Magalhães 协调"
+  },
+  {
+    "rel_id": "rel-vkh-506d292b14",
+    "source": "units/person/pedro-lobo",
+    "predicate": "member_of",
+    "target": "units/institution/centro-nacional-de-referencia-cultural",
+    "evidence": "来源称 Lobo 受 Magalhães 聘用，负责 CNRC 的主要摄影记录工作"
+  },
+  {
+    "rel_id": "rel-vkh-1b6b413850",
+    "source": "units/work/sistema-integrado-prefabricacao-auto-construcao-moveis",
+    "predicate": "created_by",
+    "target": "units/person/elvira-de-almeida-alqueres",
+    "evidence": "来源称该系统由 Elvira de Almeida Alquéres 在1970年代初提出并出版"
+  },
+  {
+    "rel_id": "rel-vkh-dc2ddcb2a0",
+    "source": "units/work/artesanato-com-pneu-serie-fotografica",
+    "predicate": "created_by",
+    "target": "units/person/pedro-lobo",
+    "evidence": "来源称该系列由 Pedro Lobo 在 CNRC 拍摄"
+  },
+  {
+    "rel_id": "rel-vkh-9e67f2feb3",
+    "source": "units/work/artesanato-com-pneu-serie-fotografica",
+    "predicate": "part_of",
+    "target": "units/institution/centro-nacional-de-referencia-cultural",
+    "evidence": "来源称该系列属于 CNRC 的摄影档案（Fundo CNRC）"
+  },
+  {
+    "rel_id": "rel-vkh-9e9e954080",
+    "source": "units/concept/design-and-social-inclusion",
+    "predicate": "exemplified_by",
+    "target": "units/institution/centro-nacional-de-referencia-cultural",
+    "evidence": "来源把 CNRC 的设计—遗产实践视为设计与社会包容议程在巴西的制度化体现"
+  },
+  {
+    "rel_id": "rel-vkh-cdbfa36330",
+    "source": "units/concept/design-and-social-inclusion",
+    "predicate": "exemplified_by",
+    "target": "units/work/sistema-integrado-prefabricacao-auto-construcao-moveis",
+    "evidence": "来源把 Alquéres 的家具系统视为国家中介的社会包容设计案例"
+  },
+  {
+    "rel_id": "rel-vkh-3d83585faf",
+    "source": "units/concept/design-and-social-inclusion",
+    "predicate": "influenced_by",
+    "target": "units/person/victor-papanek",
+    "evidence": "来源称 Papanek《Design for the Real World》彻底改变了设计议程，并推动第三世界设计讨论"
+  },
+  {
+    "rel_id": "rel-vkh-bf3eb9b70a",
+    "source": "units/concept/design-and-social-inclusion",
+    "predicate": "influenced_by",
+    "target": "units/person/gui-bonsieppe",
+    "evidence": "来源称 Bonsiepe 对 Papanek 的批评及其实践构成手工—工业之争的一极"
   }
 ]
