@@ -50,3 +50,6 @@ links: []
 - `has_subject`（出）：[实用物品评选标准](../concept/useful-objects-selection-criteria.md)。展览沿用功能、材料、工艺、综合四项评选标准
 - `exemplified_by`（入）：[战时材料替代](../concept/wartime-material-substitution.md)。1942年展览按替代政策排除金属与多数塑料
 
+**与event**
+- `predecessor_of`（入）：[“五美元以下实用家庭物品”展（1938）](../event/useful-household-objects-under-5-dollars-1938.md)。1938年首展开启年度系列，1942年第五届年度展在其后举办
+

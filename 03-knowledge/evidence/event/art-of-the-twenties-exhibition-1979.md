@@ -1,0 +1,10 @@
+# 证据：art-of-the-twenties-exhibition-1979
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-art-of-the-twenties-exhibition-1979-001 | units/event/art-of-the-twenties-exhibition-1979 | 年份 | moma-art-of-the-twenties | L7 | Date 1979 | bibliographic_fact | book_moma-art-of-the-twenties | — |
+| evd-art-of-the-twenties-exhibition-1979-002 | units/event/art-of-the-twenties-exhibition-1979 | 图录编者 | moma-art-of-the-twenties | L47 | Edited by William S. Lieberman | bibliographic_fact | book_moma-art-of-the-twenties | — |
+| evd-art-of-the-twenties-exhibition-1979-003 | units/event/art-of-the-twenties-exhibition-1979 | 展览契机 | moma-art-of-the-twenties | L89 | On the occasion of its 50th Anniversary Year, it seems appropriate that The Museum of Modern Art celebrate the wealth and cohesiveness of its collections. | basic_fact | book_moma-art-of-the-twenties | — |
+| evd-art-of-the-twenties-exhibition-1979-004 | units/event/art-of-the-twenties-exhibition-1979 | 展品来源 | moma-art-of-the-twenties | L91 | What is extraordinary, however, is that its contents can be chosen exclusively from the collections of the Museum. | basic_fact | book_moma-art-of-the-twenties | — |
+| evd-art-of-the-twenties-exhibition-1979-005 | units/event/art-of-the-twenties-exhibition-1979 | 展览定位 | moma-art-of-the-twenties | L121 | "Art of the Twenties" is a tribute to Mr. Barr and to his vision, definition, and creation of the Museum's curatorial departments and their collections. | source_claim | book_moma-art-of-the-twenties | — |
+| evd-art-of-the-twenties-exhibition-1979-006 | units/event/art-of-the-twenties-exhibition-1979 | 规模 | moma-art-of-the-twenties | L123 | Today, “Art of the Twenties” could have twice filled the four exhibition floors of the present museum, and in the organization of the exhibition, the chief problem has been one of reduction. | basic_fact | book_moma-art-of-the-twenties | — |

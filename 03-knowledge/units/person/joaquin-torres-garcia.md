@@ -50,3 +50,4 @@ location: ""
 
 **与institution**
 - `founder_of`（出）：[建筑艺术协会](../institution/asociacion-arte-constructivo.md)。托雷斯-加西亚1934年创立建筑艺术协会
+- `founded_by`（入）：[圆与方（Cercle et Carré）](../institution/cercle-et-carre.md)。与 Michel Seuphor 共同发起

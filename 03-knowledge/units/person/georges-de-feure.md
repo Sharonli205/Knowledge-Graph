@@ -47,3 +47,6 @@ location: "法国巴黎"
 - `influenced_by`（出）：[尤金·格拉谢特（eugene-grasset）](../person/eugene-grasset.md)。来源称德·弗赫受格拉谢特作品影响。
 - `influenced_by`（出）：[奥博利·比亚兹莱（aubrey-beardsley）](../person/aubrey-beardsley.md)。来源称德·弗赫受比亚兹莱作品影响。
 
+**与work**
+- `created_by`（入）：[德·弗尔设计的哈维兰瓷器（Haviland China）](../work/haviland-china-by-georges-de-feure.md)。盘子与茶杯均由乔治·德·弗尔为哈维兰设计
+

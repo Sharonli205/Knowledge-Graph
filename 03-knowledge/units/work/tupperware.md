@@ -46,3 +46,6 @@ location: "United States"
 **与concept**
 - `instantiates`（出）：[大众消费（mass consumption）](../concept/mass-consumption.md)。以廉价耐用的塑料容器进入大众家庭消费
 
+**与person**
+- `creator_of`（入）：[厄尔·西拉斯·塔珀](../person/earl-silas-tupper.md)。塔珀以聚乙烯设计并制造带气密盖的储物容器系列
+

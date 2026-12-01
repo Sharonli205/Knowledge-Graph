@@ -46,6 +46,7 @@ links: []
 
 **与concept**
 - `influenced_by`（出）：[优秀设计（good-design）](../concept/good-design.md)。标准把好设计落实为可操作的选件准则
+- `successor_of`（入）：[“好设计”选件标准（Good Design selection criteria）](../concept/good-design-selection-criteria.md)。延续1938年以来的实用物品年度评选，改以当年新款及外观、性能为标准
 
 **与event**
 - `has_subject`（入）：[“战时实用物品展”（1942）](../event/useful-objects-in-wartime-1942.md)。展览沿用功能、材料、工艺、综合四项评选标准

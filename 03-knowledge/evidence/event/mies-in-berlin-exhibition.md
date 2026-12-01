@@ -1,0 +1,8 @@
+# 证据：mies-in-berlin-exhibition
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-mies-in-berlin-exhibition-001 | units/event/mies-in-berlin-exhibition | 展览意图 | moma-mies-in-berlin | L191 | Mies in Berlin looks afresh at the architect's German career on its own terms. | source_claim | book_moma-mies-in-berlin | — |
+| evd-mies-in-berlin-exhibition-002 | units/event/mies-in-berlin-exhibition | 同期展览 | moma-mies-in-berlin | L191 | A concurrent exhibition, Mies in America—organized by the Canadian Centre for Architecture and on view at the Whitney Museum of American Art—takes up the architect's North American work. | basic_fact | book_moma-mies-in-berlin | — |
+| evd-mies-in-berlin-exhibition-003 | units/event/mies-in-berlin-exhibition | 历史语境 | moma-mies-in-berlin | L199 | This exhibition situates Mies's German work in a series of overlapping contexts that defined his architectural ambitions and practices from the moment of his first emigration, from the provincial city in which he was born (Aachen, in the old Prussian Rhineland) to Berlin, in 1905, where he remained until the steady eclipse of avant-garde culture under National Socialist Germany led finally to his emigration to the United States in 1938. | source_claim | book_moma-mies-in-berlin | — |
+| evd-mies-in-berlin-exhibition-004 | units/event/mies-in-berlin-exhibition | 移居美国 | moma-mies-in-berlin | L185 | In 1938, after three decades of architectural practice in Berlin, Ludwig Mies van der Rohe left Germany to start his career anew in the United States. | basic_fact | book_moma-mies-in-berlin | — |

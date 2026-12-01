@@ -60,6 +60,7 @@ location: ""
 **与event**
 - `occurred_at`（入）：[世界哥伦比亚博览会](../event/world-columbian-exposition-1893.md)。世界哥伦比亚博览会在芝加哥举办
 - `occurred_at`（入）：[世纪进程展](../event/century-of-progress-exposition.md)。世纪进程展在芝加哥举办
+- `occurred_at`（入）：[“好设计”芝加哥商品市场展（1950）](../event/good-design-merchandise-mart-1950.md)。在芝加哥 Merchandise Mart 举行
 
 **与institution**
 - `located_at`（入）：[西尔斯·罗巴克公司](../institution/sears-roebuck-and-co.md)。西尔斯·罗巴克公司设在芝加哥
@@ -72,3 +73,4 @@ location: ""
 - `located_at`（入）：[联合牲畜围场（Union Stock Yards）](../institution/union-stock-yards.md)。围场位于芝加哥，连接各铁路与包装厂
 - `located_at`（入）：[伊利诺伊理工学院设计学院](../institution/institute-of-design-iit.md)。学院位于芝加哥
 - `located_at`（入）：[鲍曼兄弟（Bowman Brothers）](../institution/bowman-brothers.md)。事务所以芝加哥为基地
+- `located_at`（入）：[芝加哥商品市场（The Merchandise Mart）](../institution/merchandise-mart-chicago.md)。位于芝加哥

@@ -48,3 +48,4 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[二十世纪团体](../institution/twentieth-century-group.md)。希玛耶夫1930年参与成立二十世纪团体
+- `has_member`（入）：[“好设计”评选委员会（Good Design Selection Committee）](../institution/good-design-selection-committee.md)。Chermayeff 为夏季新委员会成员

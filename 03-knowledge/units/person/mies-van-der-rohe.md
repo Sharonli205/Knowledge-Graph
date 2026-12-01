@@ -71,6 +71,12 @@ location: ""
 - `created_by`（入）：[伊利诺伊理工学院校园（IIT Campus）](../building/iit-campus.md)。密斯设计的伊利诺伊理工学院校园
 - `created_by`（入）：[伊利诺伊理工学院图书馆与行政楼](../building/iit-library-and-administration-building.md)。密斯设计的图书馆与行政楼
 - `created_by`（入）：[小城市博物馆（Museum for a Small City）](../building/museum-for-a-small-city.md)。密斯设计的小城市博物馆方案
+- `created_by`（入）：[阿非利加人街市营住宅（Afrikanischestrasse Municipal Housing）](../building/afrikanischestrasse-municipal-housing.md)。密斯设计的柏林市营住宅
+- `created_by`（入）：[沃尔夫住宅（Wolf House）](../building/wolf-house.md)。密斯为埃里希·沃尔夫设计的住宅
+- `created_by`（入）：[混凝土乡村住宅方案（Concrete Country House Project）](../building/concrete-country-house-project.md)。密斯1923年的未建住宅方案
+- `created_by`（入）：[新岗哨战争纪念碑方案（Neue Wache War Memorial Project）](../building/neue-wache-war-memorial-project.md)。密斯1930年的新岗哨改造方案
+- `created_by`（入）：[胡贝住宅方案（Hubbe House Project）](../building/hubbe-house-project.md)。密斯1934–35年的未建住宅方案
+- `created_by`（入）：[雷瑟住宅方案（Resor House Project）](../building/resor-house-project.md)。密斯为斯坦利·雷瑟一家设计的住宅方案
 
 **与concept**
 - `proposed_by`（入）：[少即是多（Less is More）](../concept/less-is-more.md)。约翰逊称此为密斯始终遵循的个人箴言
@@ -80,3 +86,6 @@ location: ""
 
 **与person**
 - `influenced`（入）：[卡尔·弗里德里希·申克尔（Karl Friedrich Schinkel）](../person/karl-friedrich-schinkel.md)。申克尔的比例感与母题影响密斯早年设计
+
+**与event**
+- `has_subject`（入）：[“密斯在柏林”展览（Mies in Berlin）](../event/mies-in-berlin-exhibition.md)。展览重新审视密斯的德国职业生涯

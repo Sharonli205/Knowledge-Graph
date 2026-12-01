@@ -41,3 +41,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与concept**
+- `influenced_by`（入）：[以自然模仿为自然（Imitation of Nature Mistaken for the Natural）](../concept/imitation-of-nature-mistaken-for-natural.md)。论文把原始主义与日本主义列为装饰家转向自然要素的特别影响

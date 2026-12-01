@@ -53,4 +53,13 @@ location: "New York"
 
 **与publication**
 - `authored_by`（入）：[《Built to Live In》（为居住而建）](../publication/built-to-live-in.md)。册子由菲利普·约翰逊为现代艺术博物馆撰写
+- `authored_by`（入）：[《Objects 1900 and Today》展览图录（1933）](../publication/objects-1900-and-today-catalog.md)。图录正文论文署名菲利普·约翰逊
+
+**与event**
+- `has_subject`（入）：[“Objects: 1900”展（1933）](../event/objects-1900-1933-exhibition.md)。Philip Johnson 策划该展并并置装饰与实用两种设计态度
+
+**与concept**
+- `proposed_by`（入）：[装饰艺术的自主性（Autonomy of the Decorative Arts）](../concept/decorative-arts-autonomy.md)。命题由约翰逊在展览导言与论文中提出
+- `proposed_by`（入）：[万物皆艺术（Art in Everything）](../concept/art-in-everything.md)。由约翰逊在论文中作为运动理想提出
+- `proposed_by`（入）：[以自然模仿为自然（Imitation of Nature Mistaken for the Natural）](../concept/imitation-of-nature-mistaken-for-natural.md)。论断由约翰逊在展览论文中提出
 

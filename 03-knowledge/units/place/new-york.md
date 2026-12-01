@@ -67,6 +67,15 @@ location: ""
 - `located_at`（入）：[1990年MoMA《Gunta Stölzl / Anni Albers》展](../event/moma-gunta-stolzl-anni-albers-1990.md)。1990年2月15日至7月10日在纽约现代艺术博物馆举办
 - `occurred_at`（入）：[集合艺术展（1961，MoMA）](../event/the-art-of-assemblage-exhibition-1961.md)。首展在纽约现代艺术博物馆，展期1961年10月2日—11月12日
 - `located_at`（入）：[《响应之眼》（1965年MoMA展览）](../event/the-responsive-eye-1965.md)。首展在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[“五美元以下实用家庭物品”展（1938）](../event/useful-household-objects-under-5-dollars-1938.md)。首展在纽约举行，另巡展七座城市
+- `occurred_at`（入）：[“Objects: 1900”展（1933）](../event/objects-1900-1933-exhibition.md)。在现代艺术博物馆展出
+- `occurred_at`（入）：[“二十年代的艺术”展（1979，MoMA）](../event/art-of-the-twenties-exhibition-1979.md)。展览在现代艺术博物馆举行
+- `occurred_at`（入）：[国际戏剧博览会（1926，纽约）](../event/international-theatre-exposition-1926.md)。展览在纽约斯坦威大楼举行
+- `occurred_at`（入）：[机器时代博览会（1927，纽约）](../event/machine-age-exposition-1927.md)。展览在纽约举行
+- `occurred_at`（入）：[1950年“好设计”家居展（Good Design）](../event/good-design-exhibition-1950.md)。在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[“密斯在柏林”展览（Mies in Berlin）](../event/mies-in-berlin-exhibition.md)。2001年在纽约现代艺术博物馆举行
+- `occurred_at`（入）：[“Objects 1900 and Today”展（1933）](../event/objects-1900-and-today-1933.md)。展览在纽约西53街11号的现代艺术博物馆举行
+- `occurred_at`（入）：[The Un-Private House 展览（1999）](../event/moma-un-private-house-1999.md)。展览在纽约现代艺术博物馆举行
 
 **与institution**
 - `located_at`（入）：[卡尔金斯 & 霍尔登广告公司](../institution/calkins-and-holden.md)。卡尔金斯&霍尔登为纽约的广告公司
@@ -77,6 +86,7 @@ location: ""
 - `located_at`（入）：[联邦艺术项目](../institution/federal-art-project.md)。主工作室在纽约
 - `located_at`（入）：[图钉工作室](../institution/push-pin-studios.md)。1954年成立于纽约
 - `located_at`（入）：[ACT UP](../institution/act-up.md)。1987年成立于纽约
+- `located_at`（入）：[匿名社（Société Anonyme）](../institution/societe-anonyme.md)。会址位于纽约东47街19号
 
 **与work**
 - `located_at`（入）：[“无线城”音乐厅室内](../work/radio-city-music-hall-interior.md)。“无线城”音乐厅位于纽约
@@ -89,3 +99,8 @@ location: ""
 - `located_at`（入）：[麦格劳-希尔大厦（McGraw-Hill Building）](../building/mcgraw-hill-building.md)。位于纽约西42街
 - `located_at`（入）：[Chrystie-Forsyth 住房项目（Chrystie-Forsyth Housing Development）](../building/chrystie-forsyth-housing-development.md)。位于纽约曼哈顿桥附近
 - `located_at`（入）：[乡村塔楼（Country Tower）](../building/country-tower.md)。纽约郊区的公寓塔楼方案
+- `located_at`（入）：[日本展屋](../building/japanese-exhibition-house.md)。1954年夏展出于纽约现代艺术博物馆
+- `located_at`（入）：[日本展屋茶室](../building/japanese-exhibition-house-chashitsu.md)。位于纽约现代艺术博物馆内的展屋中
+
+**与place**
+- `located_at`（入）：[日本展屋庭院](../place/japanese-exhibition-house-garden.md)。位于纽约现代艺术博物馆内的展屋庭院

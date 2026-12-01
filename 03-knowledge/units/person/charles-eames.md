@@ -70,6 +70,7 @@ location: ""
 - `created_by`（入）：[有机设计扶手椅（萨里宁与伊姆斯）](../work/organic-design-armchair.md)。与萨里宁共同设计
 - `created_by`（入）：[有机设计组合沙发单元（萨里宁与伊姆斯）](../work/organic-design-sectional-sofa.md)。与萨里宁共同设计
 - `created_by`（入）：[萨里宁与伊姆斯单元柜家具（18英寸模数系统）](../work/saarinen-eames-unit-furniture.md)。与萨里宁共同设计
+- `created_by`（入）：[“好设计”展陈设计（Ray & Charles Eames）](../work/good-design-exhibition-design.md)。Charles Eames 为展陈设计者之一
 
 **与publication**
 - `authored_by`（入）：[《印度报告》（The India Report）](../publication/the-india-report.md)。伊姆斯为报告主要作者与考察者

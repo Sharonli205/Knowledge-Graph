@@ -75,3 +75,6 @@ location: ""
 **与concept**
 - `proposed_by`（入）：[有机建筑](../concept/organic-architecture.md)。观念由赖特在 1910 年导论中提出
 - `influenced_by`（入）：[机械的统制](../concept/control-of-the-machine.md)。赖特的机械乐观论为阿什比提供理论支撑
+
+**与culture**
+- `influenced`（入）：[日本传统建筑](../culture/japanese-traditional-architecture.md)。来源称赖特在1900年前已将日本对自然材料之美与水平大屋顶的尊重作为其作品的根本

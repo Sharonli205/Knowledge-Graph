@@ -1,0 +1,7 @@
+# 证据：neue-wache-war-memorial-project
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-neue-wache-war-memorial-project-001 | units/building/neue-wache-war-memorial-project | 任务与草图 | moma-mies-in-berlin | L283 | In preparation for his 1930 bid for a commission to transform the interior of a Schinkel guardhouse on Berlin's Unter den Linden into a World War I memorial, Mies made numerous sketches exploring nearly every formal and experiential effect that could be derived from the limited set of design elements he had to work with. | basic_fact | book_moma-mies-in-berlin | — |
+| evd-neue-wache-war-memorial-project-002 | units/building/neue-wache-war-memorial-project | 精神性 | moma-mies-in-berlin | L283 | These sketches for the Neue Wache War Memorial Project reveal Mies's concern with an architecture that could serve as a medium for spiritual communion, even in a secularized modern context. | source_claim | book_moma-mies-in-berlin | — |
+| evd-neue-wache-war-memorial-project-003 | units/building/neue-wache-war-memorial-project | 传统与当代 | moma-mies-in-berlin | L285 | revealing the extent to which a continuously evolving creative engagement with tradition lay at the very heart of his research into the nature—and the possibilities and limitations—of the modern condition. | source_claim | book_moma-mies-in-berlin | — |

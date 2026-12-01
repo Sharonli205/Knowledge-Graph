@@ -75,6 +75,8 @@ location: "纽约"
 - `member_of`（入）：[艾略特·诺伊斯（Eliot F. Noyes）](../person/eliot-noyes.md)。任该馆工业设计部主任
 - `member_of`（入）：[帕特里夏·菲尔普斯·德·西斯内罗斯](../person/patricia-phelps-de-cisneros.md)。MoMA 董事会成员，推动拉美艺术购藏与制度化
 - `member_of`（入）：[爱丽丝·M. 卡森](../person/alice-m-carson.md)。任工业设计部代理主任
+- `member_of`（入）：[小埃德加·考夫曼（Edgar Kaufmann, Jr.）](../person/edgar-kaufmann-jr.md)。以 Director, Good Design 署名于 MoMA 出版的展览图录
+- `member_of`（入）：[特伦斯·赖利（Terence Riley）](../person/terence-riley.md)。图册署其为 MoMA 建筑与设计部首席策展人
 
 **与place**
 - `located_at`（出）：[纽约](../place/new-york.md)。现代艺术博物馆位于纽约
@@ -95,6 +97,7 @@ location: "纽约"
 - `published_by`（入）：[无建筑师建筑（书）](../publication/architecture-without-architects-book.md)。1964年由MoMA出版，Doubleday发行
 - `published_by`（入）：[《壁挂》图录（Wall Hangings，1969）](../publication/wall-hangings-1969-catalogue.md)。版权页注明1969年由纽约现代艺术博物馆出版
 - `published_by`（入）：[《集合艺术》图录（1961）](../publication/the-art-of-assemblage-catalog.md)。扉页与版权页均署 The Museum of Modern Art, New York
+- `published_by`（入）：[《Objects 1900 and Today》展览图录（1933）](../publication/objects-1900-and-today-catalog.md)。图录由现代艺术博物馆出版
 
 **与institution**
 - `part_of`（入）：[现代艺术博物馆建筑与设计部](../institution/moma-department-of-architecture-and-design.md)。为现代艺术博物馆下属部门

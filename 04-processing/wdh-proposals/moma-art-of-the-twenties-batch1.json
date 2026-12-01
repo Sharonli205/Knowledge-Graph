@@ -1,0 +1,307 @@
+{
+  "batch": "moma-art-of-the-twenties-batch1",
+  "source_ids": ["moma-art-of-the-twenties"],
+  "items": [
+    {
+      "slug": "art-of-the-twenties-exhibition-1979",
+      "title_zh": "“二十年代的艺术”展（1979，MoMA）",
+      "name_en": "Art of the Twenties",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Art of the Twenties", "二十年代的艺术", "art-of-the-twenties-exhibition-1979", "Art of the Twenties (1979 exhibition)"],
+      "location": "New York",
+      "description_zh": "纽约现代艺术博物馆为建馆五十周年举办的馆藏展，1979年开幕，展品全部选自该馆自身收藏。展览聚焦1920年代，图录由 William S. Lieberman 编辑，按“城市”“机器”“假镜”“被改造的世界”“圆与方”“现代风格”六章展开。策展上的主要难题是删减：展品之多足以填满当时馆舍的四层展厅两倍。",
+      "description_en": "",
+      "body": [
+        {"field": "年份", "value": "1979"},
+        {"field": "地点", "value": "纽约现代艺术博物馆"},
+        {"field": "图录编者", "value": "William S. Lieberman"},
+        {"field": "展品来源", "value": "现代艺术博物馆馆藏"},
+        {"field": "章节", "value": "城市、机器、假镜、被改造的世界、圆与方、现代风格"}
+      ],
+      "context": "源文件即该展图录，卷首导言交代展览缘起、馆藏限定与章节结构。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "具有明确的主办机构、周年契机、馆藏限定与六章结构，是图录所记录的核心展览事件"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "年份", "span": "L7", "quote": "Date 1979", "scope": "bibliographic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "图录编者", "span": "L47", "quote": "Edited by William S. Lieberman", "scope": "bibliographic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "展览契机", "span": "L89", "quote": "On the occasion of its 50th Anniversary Year, it seems appropriate that The Museum of Modern Art celebrate the wealth and cohesiveness of its collections.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "展品来源", "span": "L91", "quote": "What is extraordinary, however, is that its contents can be chosen exclusively from the collections of the Museum.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "展览定位", "span": "L121", "quote": "\"Art of the Twenties\" is a tribute to Mr. Barr and to his vision, definition, and creation of the Museum's curatorial departments and their collections.", "scope": "source_claim"},
+        {"source_id": "moma-art-of-the-twenties", "field": "规模", "span": "L123", "quote": "Today, “Art of the Twenties” could have twice filled the four exhibition floors of the present museum, and in the organization of the exhibition, the chief problem has been one of reduction.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "展览在现代艺术博物馆举行"},
+        {"predicate": "instantiates", "target": "culture/modernism", "note": "图录以馆藏呈现1920年代现代主义艺术"}
+      ]
+    },
+    {
+      "slug": "societe-anonyme",
+      "title_zh": "匿名社（Société Anonyme）",
+      "name_en": "Société Anonyme",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": ["Société Anonyme", "The Société Anonyme", "匿名社", "societe-anonyme", "Société Anonyme: Museum of Modern Art 1920"],
+      "location": "New York",
+      "description_zh": "1920年4月29日由 Katherine S. Dreier、Marcel Duchamp 与 Man Ray 在纽约东47街19号创立，自称“1920年的现代艺术博物馆”。其首展展出 Duchamp、Picabia、Man Ray、Stella、Brancusi 等人的作品；1923年第25回展举办康定斯基在美国的首次个展。1926年11月至1927年1月，它组织布鲁克林博物馆的国际现代艺术展，展出来自23个国家的307件作品。",
+      "description_en": "",
+      "body": [
+        {"field": "创立日期", "value": "1920年4月29日"},
+        {"field": "创立者", "value": "Katherine S. Dreier、Marcel Duchamp、Man Ray"},
+        {"field": "地址", "value": "纽约东47街19号"},
+        {"field": "性质", "value": "以“1920年的现代艺术博物馆”为名的艺术团体"}
+      ],
+      "context": "编年史在1920年纽约条目下记其创立与首展，其后数年条目续记其展览活动。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源明确记载其创立者、地址、首展与多次展览活动，是1920年代美国现代艺术传播的关键机构"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "名称", "span": "L199", "quote": "The Société Anonyme: Museum of Modern Art 1920", "scope": "entity_identity_only"},
+        {"source_id": "moma-art-of-the-twenties", "field": "创立", "span": "L199", "quote": "on April 29 by Katherine S. Dreier, Duchamp,and Man Ray at 19 East 47th Street", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "首展", "span": "L199", "quote": "first exhibition shows the work of Duchamp, Ribemont-Dessaignes, Picabia, Man Ray, Morton Schamberg", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "第25回展", "span": "L215", "quote": "For its 25th exhibition, the Société Anonyme shows the work of Kandinsky—his first one-man show in the United States.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "国际现代艺术展", "span": "L289", "quote": "The International Exhibition of Modern Art at the Brooklyn Museum, organized by the Société Anonyme, with 307 works from 23 countries.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/marcel-duchamp", "note": "与 Dreier、Man Ray 共同创立"},
+        {"predicate": "founded_by", "target": "person/man-ray", "note": "与 Dreier、Duchamp 共同创立"},
+        {"predicate": "located_at", "target": "place/new-york", "note": "会址位于纽约东47街19号"}
+      ]
+    },
+    {
+      "slug": "the-little-review",
+      "title_zh": "《小评论》（The Little Review）",
+      "name_en": "The Little Review",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": ["The Little Review", "Little Review", "小评论", "the-little-review"],
+      "location": "New York",
+      "description_zh": "1914年起在芝加哥与纽约出版、后由 Margaret Anderson 与 Jane Heap 在巴黎续办的文学艺术杂志。1920年代它刊出24幅布朗库西雕塑图版，在纽约第五大道66号开设画廊，以“艺术中的新运动”为宗旨，并组织1926年国际戏剧博览会与1927年“机器时代博览会”。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "文学艺术杂志"},
+        {"field": "主办者", "value": "Margaret Anderson、Jane Heap"},
+        {"field": "出版地沿革", "value": "芝加哥、纽约，后迁巴黎"},
+        {"field": "画廊", "value": "Little Review Gallery，纽约第五大道66号"}
+      ],
+      "context": "编年史多条记载其编辑、画廊、展览组织与专号，是贯穿1920年代跨大西洋先锋派的期刊节点。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源记载其编辑者、出版地变迁、画廊、专号及所组织的两次展览，具有连续的机构性陈述"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "编辑与出版地", "span": "L207", "quote": "Margaret Anderson and Jane Heap begin publishing The Little Review from Paris (published since 1914 from Chicago and New York).", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "布朗库西图版", "span": "L203", "quote": "In the fall, The Little Review presents a portfolio of 24 reproductions of the sculpture of Brancusi.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "画廊", "span": "L291", "quote": "In its winter issue, The Little Review announces the opening of The Little Review Gallery at its offices at 66 Fifth Avenue.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "画廊宗旨", "span": "L291", "quote": "It is dedicated to “the new movements in the arts” and exhibits artists such as van Doesburg, Léger, Brancusi, Gabo, and Pevsner.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "组织展览", "span": "L295", "quote": "The “Machine-Age Exposition,” May 16–28, organized by The Little Review, exhibits machines and industrial products with photography, painting, sculpture, and architecture.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "culture/modernism", "note": "画廊明确以“艺术中的新运动”为宗旨"}
+      ]
+    },
+    {
+      "slug": "film-und-foto-1929",
+      "title_zh": "“电影与摄影”国际展（Film und Foto，1929）",
+      "name_en": "Film und Foto",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Film und Foto", "电影与摄影", "film-und-foto-1929", "Internationale Ausstellung Film und Foto"],
+      "location": "Stuttgart",
+      "description_zh": "1929年5月18日至7月7日在斯图加特举办的国际电影、摄影与摄影蒙太奇展览，由德意志制造联盟组织，是同类展览中的首个国际展。俄国部分由 El Lissitzky 设计，展出爱森斯坦、罗琴科与克卢齐斯的照片和剧照；《Foto-auge/Oeil/Photo Eye》以76幅图版记录该展。",
+      "description_en": "",
+      "body": [
+        {"field": "展期", "value": "1929年5月18日至7月7日"},
+        {"field": "地点", "value": "斯图加特"},
+        {"field": "组织者", "value": "德意志制造联盟（Deutsche Werkbund）"},
+        {"field": "俄国部分设计", "value": "El Lissitzky"},
+        {"field": "文献记录", "value": "Foto-auge/Oeil/Photo Eye，76幅图版"}
+      ],
+      "context": "编年史1929年斯图加特条目，列于“Film und Foto”国际展之下并说明其组织者、俄国部分与图录。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源记载其展期、组织者、策展分工与文献图录，是1920年代末摄影与电影跨媒介展示的关键事件"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "展期与性质", "span": "L297", "quote": "May 18-July 7. “Film und Foto,” the first international exhibition of film, photography, and photomontage, organized by the Deutsche Werkbund.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "俄国部分", "span": "L297", "quote": "The Russian section is designed by Lissitzky and includes photographs and stills by Sergei Eisenstein, Rodchenko, and Gustav Klutsis.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "文献图录", "span": "L297", "quote": "Foto-auge/Oeil/Photo Eye documents the exhibition with 76 plates.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/stuttgart", "note": "展览在斯图加特举行"}
+      ]
+    },
+    {
+      "slug": "international-theatre-exposition-1926",
+      "title_zh": "国际戏剧博览会（1926，纽约）",
+      "name_en": "International Theatre Exposition",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["International Theatre Exposition", "国际戏剧博览会", "international-theatre-exposition-1926"],
+      "location": "New York",
+      "description_zh": "1926年2月27日至3月15日在纽约斯坦威大楼举办的国际戏剧博览会，由 Frederick Kiesler 与《小评论》的 Jane Heap 组织。该展使 Kiesler 留在美国；《小评论》冬季号专号报道此展。",
+      "description_en": "",
+      "body": [
+        {"field": "展期", "value": "1926年2月27日至3月15日"},
+        {"field": "地点", "value": "纽约斯坦威大楼"},
+        {"field": "组织者", "value": "Frederick Kiesler、Jane Heap"},
+        {"field": "关联刊物", "value": "《小评论》冬季号专号"}
+      ],
+      "context": "编年史1926年纽约条目，记其展期、场地、组织者及对 Kiesler 居留美国的影响。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源记载其展期、场地、组织者与专号报道，是1920年代戏剧与展览设计交流的具体事件"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "展期与组织", "span": "L291", "quote": "February 27-March 15. The “International Theatre Exposition,” Steinway Building, organized by Kiesler and Jane Heap of The Little Review.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "后续影响", "span": "L291", "quote": "The occasion brought Kiesler to the United States, where he remained.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "刊物专号", "span": "L291", "quote": "The Little Review’s winter issue is devoted to the event.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "展览在纽约斯坦威大楼举行"}
+      ]
+    },
+    {
+      "slug": "cercle-et-carre",
+      "title_zh": "圆与方（Cercle et Carré）",
+      "name_en": "Cercle et Carré",
+      "type": "institution",
+      "sub_type": "association",
+      "aliases": ["Cercle et Carré", "圆与方", "cercle-et-carre", "Circle and Square"],
+      "location": "",
+      "description_zh": "由 Michel Seuphor 与 Joaquín Torres-García 发起、1929年已举行预备会议的抽象艺术团体。它在3至6月出版三期同名杂志，4月在 Galerie 23 办展；第二期杂志刊载展览目录与蒙德里安文章，展览汇集46位艺术家，涵盖抽象、达达、未来主义、包豪斯与构成主义。",
+      "description_en": "",
+      "body": [
+        {"field": "发起人", "value": "Michel Seuphor、Joaquín Torres-García"},
+        {"field": "预备会议", "value": "1929年"},
+        {"field": "刊物", "value": "《Cercle et Carré》，共三期"},
+        {"field": "展览", "value": "Galerie 23，46位艺术家"}
+      ],
+      "context": "编年史1930年巴黎条目，记其成立背景、刊物出版、展览与成员构成。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源记载其发起人、预备会议、同名杂志、展览地点与参展规模，是可识别的艺术团体"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "成立与刊物", "span": "L299", "quote": "The group Cercle et Carré, founded by Michel Seuphor and Joaquín Torres-García, for which preliminary meetings had taken place in 1929, publishes three issues of its magazine, Cercle et Carré, from March through June.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "展览", "span": "L301", "quote": "In April, members of Cercle et Carré exhibit at Galerie 23.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "刊物内容", "span": "L301", "quote": "The second issue of Cercle et Carré includes catalog of the exhibition and a text by Mondrian, “L’Art réaliste et l’art superréaliste.”", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "参展规模", "span": "L301", "quote": "The exhibition includes 46 artists representing major abstract directions, Dadaism, Futurism, the Bauhaus, and Constructivism.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "founded_by", "target": "person/joaquin-torres-garcia", "note": "与 Michel Seuphor 共同发起"},
+        {"predicate": "instantiates", "target": "culture/abstract-art", "note": "展览汇集46位抽象方向艺术家"}
+      ]
+    },
+    {
+      "slug": "machine-age-exposition-1927",
+      "title_zh": "机器时代博览会（1927，纽约）",
+      "name_en": "Machine-Age Exposition",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Machine-Age Exposition", "机器时代博览会", "machine-age-exposition-1927"],
+      "location": "New York",
+      "description_zh": "1927年5月16日至28日由《小评论》在纽约组织的展览，把机器与工业产品同摄影、绘画、雕塑和建筑并置。参展者包括 Archipenko、Man Ray、Lipchitz、Zadkine、Demuth、van Doesburg、Pevsner、Gabo、Arp 等，图录刊于《小评论》。",
+      "description_en": "",
+      "body": [
+        {"field": "展期", "value": "1927年5月16日至28日"},
+        {"field": "组织者", "value": "《小评论》（The Little Review）"},
+        {"field": "内容", "value": "机器与工业产品，并置摄影、绘画、雕塑与建筑"},
+        {"field": "图录", "value": "刊于《小评论》"}
+      ],
+      "context": "编年史1927年纽约条目，记其展期、组织者、跨媒介构成与图录去向。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源记载其展期、组织者、参展者与图录，是1920年代机器美学与展览实践的具体事件"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "展期与内容", "span": "L295", "quote": "The “Machine-Age Exposition,” May 16–28, organized by The Little Review, exhibits machines and industrial products with photography, painting, sculpture, and architecture.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "参展者", "span": "L295", "quote": "Artists included are Archipenko, Man Ray, Lipchitz, Zadkine, Demuth, van Doesburg, Pevsner, Gabo, and Arp.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "图录", "span": "L295", "quote": "The catalog appears in The Little Review.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/new-york", "note": "展览在纽约举行"},
+        {"predicate": "instantiates", "target": "concept/machine-aesthetic", "note": "将机器与工业产品作为展览主体，与艺术并置"}
+      ]
+    },
+    {
+      "slug": "eugene-atget",
+      "title_zh": "欧仁·阿杰（Eugène Atget）",
+      "name_en": "Eugène Atget",
+      "type": "person",
+      "sub_type": "photographer",
+      "aliases": ["Eugène Atget", "Eugene Atget", "欧仁·阿杰", "阿杰", "eugene-atget"],
+      "location": "Paris",
+      "description_zh": "法国摄影师（1857–1927），1920年代被超现实主义者“发现”，被图录称为巴黎及其近郊的伟大诗人。现代艺术博物馆藏有其数千幅照片；Man Ray 将其照片介绍给超现实主义群体，数幅刊于《超现实主义革命》第7期，而他坚持匿名发表。1929年11至12月，E. Weyhe 在纽约举办其在美国的首次摄影展。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "法国摄影师"},
+        {"field": "生卒", "value": "1857–1927"},
+        {"field": "活动地", "value": "巴黎及其近郊"},
+        {"field": "收藏", "value": "现代艺术博物馆藏数千幅照片"}
+      ],
+      "context": "“城市”章导言以阿杰为巴黎的伟大记录者，编年史另记其照片进入超现实主义圈子的经过与在美国的首次个展。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对其摄影地位、作品进入超现实主义网络、匿名发表态度与在美国的首展均有实质陈述"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "身份", "span": "L1180", "quote": "ATGET, Eugène. French, 1857–1927", "scope": "bibliographic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "历史地位", "span": "L349", "quote": "But it is Atget, discovered by the Surrealists in the 1920s, who remains the great poet of Paris and its environs.", "scope": "source_claim"},
+        {"source_id": "moma-art-of-the-twenties", "field": "馆藏规模", "span": "L349", "quote": "The Museum owns several thousand of his photographs.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "进入超现实主义网络", "span": "L289", "quote": "The photographs of Atget are introduced to the Surrealist group by Man Ray; several are reproduced in La Révolution surréaliste, no. 7 (frontispiece and pp. 6 and 28).", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "匿名发表", "span": "L289", "quote": "Atget insists that they be reproduced anonymously.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "美国首展", "span": "L333", "quote": "E. Weyhe presents the first exhibition in the United States of the photographs of Atget.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "berenice-abbott",
+      "title_zh": "贝雷妮丝·阿博特（Berenice Abbott）",
+      "name_en": "Berenice Abbott",
+      "type": "person",
+      "sub_type": "photographer",
+      "aliases": ["Berenice Abbott", "贝雷妮丝·阿博特", "阿博特", "berenice-abbott"],
+      "location": "Paris",
+      "description_zh": "美国摄影师。1921年赴巴黎学习雕塑，后成为 Man Ray 的助手，并在其工作室结识 Eugène Atget 及其照片。1926年前后在 Le Sacre du Printemps 画廊首次展出摄影作品，1929年从巴黎返美。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国摄影师"},
+        {"field": "经历", "value": "1921年赴巴黎学雕塑，后任 Man Ray 助手"},
+        {"field": "首次摄影个展", "value": "Le Sacre du Printemps 画廊"}
+      ],
+      "context": "编年史1921、1923、1925、1926与1929年条目连续记载其在巴黎的学习、任职、交游与展览经历。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源连续记载其赴巴黎、任 Man Ray 助手、结识阿杰、首次摄影个展与返美，具有可辨识的生平线索"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "赴巴黎", "span": "L201", "quote": "Berenice Abbott arrives in Paris to study sculpture.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "任 Man Ray 助手", "span": "L207", "quote": "Berenice Abbott becomes Man Ray&#x27;s assistant.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "结识阿杰", "span": "L259", "quote": "Berenice Abbott makes the acquaintance of Eugène Atget and his photographs at Man Ray’s studio.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "首次摄影个展", "span": "L289", "quote": "Berenice Abbott has her first exhibition of photographs at the gallery Le Sacre du Printemps.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "返美", "span": "L297", "quote": "Berenice Abbott returns from Paris.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "man-ray",
+      "title_zh": "曼·雷（Man Ray）",
+      "name_en": "Man Ray",
+      "type": "person",
+      "sub_type": "photographer",
+      "aliases": ["Man Ray", "曼·雷", "曼雷", "man-ray"],
+      "location": "Paris",
+      "description_zh": "美国艺术家与摄影师（1890–1976），长期居巴黎，参与纽约达达。1920年与 Dreier、Duchamp 共同创立匿名社；发展出实物投影照片（rayograms）；将阿杰照片引入超现实主义群体；与 Duchamp 合拍《贫血电影》，并入选1929年“电影与摄影”展美国部分。其1919年作品以喷笔与机械制图工具消除手工痕迹。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "美国艺术家、摄影师"},
+        {"field": "生卒", "value": "1890–1976"},
+        {"field": "居留", "value": "巴黎"},
+        {"field": "技术", "value": "rayogram（实物投影照片）"},
+        {"field": "团体", "value": "匿名社创立者之一"}
+      ],
+      "context": "编年史与“机器”章导言多次记载其团体活动、摄影技术、电影合作与展览参与。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源记载其匿名社创立、纽约达达出版、rayogram 技术、阿杰照片引介、电影合作与展览参与，陈述密集"},
+      "claims": [
+        {"source_id": "moma-art-of-the-twenties", "field": "身份", "span": "L1455", "quote": "MAN RAY. American, 1890–1976. Lived in Paris", "scope": "bibliographic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "创立匿名社", "span": "L199", "quote": "on April 29 by Katherine S. Dreier, Duchamp,and Man Ray at 19 East 47th Street", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "纽约达达", "span": "L201", "quote": "Man Ray and Duchamp publish single issue of New York Dada.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "rayogram", "span": "L207", "quote": "Man Ray develops his rayograms, independently of Moholy-Nagy", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "引介阿杰", "span": "L289", "quote": "The photographs of Atget are introduced to the Surrealist group by Man Ray", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "电影合作", "span": "L291", "quote": "Duchamp and Man Ray make film Anemic Cinema.", "scope": "basic_fact"},
+        {"source_id": "moma-art-of-the-twenties", "field": "去手工化", "span": "L500", "quote": "Using airbrush and mechanical-drawing instruments, Man Ray attempts to remove any trace of manual dexterity.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "founder_of", "target": "institution/societe-anonyme", "note": "与 Dreier、Duchamp 共同创立匿名社"},
+        {"predicate": "member_of", "target": "culture/dada", "note": "与 Duchamp 出版《纽约达达》单期"}
+      ]
+    }
+  ]
+}

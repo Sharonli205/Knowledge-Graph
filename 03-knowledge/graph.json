@@ -141,6 +141,11 @@
       "type": "building"
     },
     {
+      "id": "building/afrikanischestrasse-municipal-housing.md",
+      "label": "阿非利加人街市营住宅（Afrikanischestrasse Municipal Housing）",
+      "type": "building"
+    },
+    {
       "id": "building/alhambra.md",
       "label": "阿尔罕布拉宫（Alhambra）",
       "type": "building"
@@ -268,6 +273,11 @@
     {
       "id": "building/clifton-suspension-bridge.md",
       "label": "克里夫顿吊桥（clifton-suspension-bridge）",
+      "type": "building"
+    },
+    {
+      "id": "building/concrete-country-house-project.md",
+      "label": "混凝土乡村住宅方案（Concrete Country House Project）",
       "type": "building"
     },
     {
@@ -486,6 +496,11 @@
       "type": "building"
     },
     {
+      "id": "building/hubbe-house-project.md",
+      "label": "胡贝住宅方案（Hubbe House Project）",
+      "type": "building"
+    },
+    {
       "id": "building/igloo.md",
       "label": "冰屋（igloo）",
       "type": "building"
@@ -503,6 +518,16 @@
     {
       "id": "building/istanbul-hilton.md",
       "label": "伊斯坦布尔希尔顿酒店（Istanbul Hilton）",
+      "type": "building"
+    },
+    {
+      "id": "building/japanese-exhibition-house-chashitsu.md",
+      "label": "日本展屋茶室（Chashitsu of the Japanese Exhibition House）",
+      "type": "building"
+    },
+    {
+      "id": "building/japanese-exhibition-house.md",
+      "label": "日本展屋（Japanese Exhibition House）",
       "type": "building"
     },
     {
@@ -631,6 +656,11 @@
       "type": "building"
     },
     {
+      "id": "building/neue-wache-war-memorial-project.md",
+      "label": "新岗哨战争纪念碑方案（Neue Wache War Memorial Project）",
+      "type": "building"
+    },
+    {
       "id": "building/nikolaev-student-commune.md",
       "label": "尼古拉耶夫学生公社宿舍（莫斯科）（Nikolaev student commune dormitory）",
       "type": "building"
@@ -743,6 +773,11 @@
     {
       "id": "building/red-house.md",
       "label": "红屋（red-house）",
+      "type": "building"
+    },
+    {
+      "id": "building/resor-house-project.md",
+      "label": "雷瑟住宅方案（Resor House Project）",
       "type": "building"
     },
     {
@@ -993,6 +1028,11 @@
     {
       "id": "building/witkiewicz-house-zakopane.md",
       "label": "维特凯维奇扎科帕内住宅（Witkiewicz House, Zakopane）",
+      "type": "building"
+    },
+    {
+      "id": "building/wolf-house.md",
+      "label": "沃尔夫住宅（Wolf House）",
       "type": "building"
     },
     {
@@ -1281,6 +1321,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/art-in-everything.md",
+      "label": "万物皆艺术（Art in Everything）",
+      "type": "concept"
+    },
+    {
       "id": "concept/art-knowledge.md",
       "label": "艺术知识（art-knowledge）",
       "type": "concept"
@@ -1478,6 +1523,11 @@
     {
       "id": "concept/chromo-civilization.md",
       "label": "多彩文明（chromo-civilization）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/city-crown.md",
+      "label": "城市王冠（Stadtkrone）（City Crown (Stadtkrone)）",
       "type": "concept"
     },
     {
@@ -1876,6 +1926,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/decorative-arts-autonomy.md",
+      "label": "装饰艺术的自主性（Autonomy of the Decorative Arts）",
+      "type": "concept"
+    },
+    {
       "id": "concept/deficiencies-of-style.md",
       "label": "风格的缺陷（deficiencies of style）",
       "type": "concept"
@@ -2156,6 +2211,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/family-transformation-postwar.md",
+      "label": "战后家庭结构转型（Family Transformation）（Postwar Family Transformation）",
+      "type": "concept"
+    },
+    {
       "id": "concept/fascist-corporatist-model.md",
       "label": "法西斯社团主义模式（fascist-corporatist-model）",
       "type": "concept"
@@ -2343,6 +2403,11 @@
     {
       "id": "concept/globalisation.md",
       "label": "全球化（Globalisation）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/good-design-selection-criteria.md",
+      "label": "“好设计”选件标准（Good Design selection criteria）",
       "type": "concept"
     },
     {
@@ -2551,6 +2616,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/home-as-workplace.md",
+      "label": "住宅中的工作回归（Work at Home）",
+      "type": "concept"
+    },
+    {
       "id": "concept/honesty-of-materials-and-construction.md",
       "label": "材料与构造的诚实（Honesty of Materials and Construction）",
       "type": "concept"
@@ -2568,6 +2638,11 @@
     {
       "id": "concept/hybridity.md",
       "label": "混杂性（hybridity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/imitation-of-nature-mistaken-for-natural.md",
+      "label": "以自然模仿为自然（Imitation of Nature Mistaken for the Natural）",
       "type": "concept"
     },
     {
@@ -3331,6 +3406,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/privacy-electronic-media.md",
+      "label": "电子媒体时代的私密性（Privacy）（Privacy in the Electronic Age）",
+      "type": "concept"
+    },
+    {
       "id": "concept/problem-of-survival.md",
       "label": "遗存问题（problem of survival）",
       "type": "concept"
@@ -4051,6 +4131,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/un-private-house.md",
+      "label": "非私密住宅（The Un-Private House）",
+      "type": "concept"
+    },
+    {
       "id": "concept/unintentional-beauty.md",
       "label": "无意的美（功能的副产品）（Unintentional Beauty）",
       "type": "concept"
@@ -4586,6 +4671,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/japanese-traditional-architecture.md",
+      "label": "日本传统建筑（Traditional Japanese Architecture）",
+      "type": "culture"
+    },
+    {
       "id": "culture/japonisme.md",
       "label": "日本风（japonisme）",
       "type": "culture"
@@ -4698,6 +4788,11 @@
     {
       "id": "culture/new-mingei.md",
       "label": "新兴民艺（new-mingei）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/new-tradition.md",
+      "label": "新传统（New Tradition）（The New Tradition）",
       "type": "culture"
     },
     {
@@ -5031,6 +5126,11 @@
       "type": "event"
     },
     {
+      "id": "event/art-of-the-twenties-exhibition-1979.md",
+      "label": "“二十年代的艺术”展（1979，MoMA）（Art of the Twenties）",
+      "type": "event"
+    },
+    {
       "id": "event/assassination-of-franz-ferdinand.md",
       "label": "萨拉热窝刺杀（assassination-of-franz-ferdinand）",
       "type": "event"
@@ -5331,6 +5431,11 @@
       "type": "event"
     },
     {
+      "id": "event/film-und-foto-1929.md",
+      "label": "“电影与摄影”国际展（Film und Foto，1929）",
+      "type": "event"
+    },
+    {
       "id": "event/first-academic-conference-dermetfak.md",
       "label": "木金加工系第一次学术会议（1926年秋）（First academic conference of the Dermetfak (1926)）",
       "type": "event"
@@ -5408,6 +5513,16 @@
     {
       "id": "event/goglobal-ghana-2009.md",
       "label": "GoGlobal 加纳 2009（GoGlobal Ghana 2009）",
+      "type": "event"
+    },
+    {
+      "id": "event/good-design-exhibition-1950.md",
+      "label": "1950年“好设计”家居展（Good Design）（Good Design (1950)）",
+      "type": "event"
+    },
+    {
+      "id": "event/good-design-merchandise-mart-1950.md",
+      "label": "“好设计”芝加哥商品市场展（1950）（Good Design at the Merchandise Mart）",
       "type": "event"
     },
     {
@@ -5496,6 +5611,11 @@
       "type": "event"
     },
     {
+      "id": "event/international-theatre-exposition-1926.md",
+      "label": "国际戏剧博览会（1926，纽约）（International Theatre Exposition）",
+      "type": "event"
+    },
+    {
       "id": "event/into-the-heart-of-africa.md",
       "label": "《深入非洲之心》展（Into the Heart of Africa）",
       "type": "event"
@@ -5576,6 +5696,11 @@
       "type": "event"
     },
     {
+      "id": "event/machine-age-exposition-1927.md",
+      "label": "机器时代博览会（1927，纽约）（Machine-Age Exposition）",
+      "type": "event"
+    },
+    {
       "id": "event/machine-art-exhibition.md",
       "label": "“机器艺术展”（machine-art-exhibition）",
       "type": "event"
@@ -5626,6 +5751,11 @@
       "type": "event"
     },
     {
+      "id": "event/mies-in-berlin-exhibition.md",
+      "label": "“密斯在柏林”展览（Mies in Berlin）",
+      "type": "event"
+    },
+    {
       "id": "event/mitsukoshi-department-store-declaration.md",
       "label": "三越百货店宣言（Mitsukoshi Department Store Declaration）",
       "type": "event"
@@ -5663,6 +5793,11 @@
     {
       "id": "event/moma-typography-competition-1933.md",
       "label": "MoMA 1933年排版竞赛（MoMA Typography Competition, 1933）",
+      "type": "event"
+    },
+    {
+      "id": "event/moma-un-private-house-1999.md",
+      "label": "The Un-Private House 展览（1999）",
       "type": "event"
     },
     {
@@ -5748,6 +5883,16 @@
     {
       "id": "event/noten-exhibition.md",
       "label": "诺滕展（noten-exhibition）",
+      "type": "event"
+    },
+    {
+      "id": "event/objects-1900-1933-exhibition.md",
+      "label": "“Objects: 1900”展（1933）",
+      "type": "event"
+    },
+    {
+      "id": "event/objects-1900-and-today-1933.md",
+      "label": "“Objects 1900 and Today”展（1933）",
       "type": "event"
     },
     {
@@ -6128,6 +6273,11 @@
     {
       "id": "event/turner-prize.md",
       "label": "特纳奖（Turner Prize）",
+      "type": "event"
+    },
+    {
+      "id": "event/useful-household-objects-under-5-dollars-1938.md",
+      "label": "“五美元以下实用家庭物品”展（1938）（Useful Household Objects under $5.00）",
       "type": "event"
     },
     {
@@ -6991,6 +7141,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/cercle-et-carre.md",
+      "label": "圆与方（Cercle et Carré）",
+      "type": "institution"
+    },
+    {
       "id": "institution/chiba-university.md",
       "label": "千叶大学（Chiba University）",
       "type": "institution"
@@ -7843,6 +7998,11 @@
     {
       "id": "institution/goedoello-colony.md",
       "label": "葛德乐艺术家聚居地（goedoello-colony）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/good-design-selection-committee.md",
+      "label": "“好设计”评选委员会（Good Design Selection Committee）",
       "type": "institution"
     },
     {
@@ -8808,6 +8968,11 @@
     {
       "id": "institution/memphis.md",
       "label": "孟菲斯（设计团体）（Memphis）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/merchandise-mart-chicago.md",
+      "label": "芝加哥商品市场（The Merchandise Mart）（The Merchandise Mart, Chicago）",
       "type": "institution"
     },
     {
@@ -9846,6 +10011,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/societe-anonyme.md",
+      "label": "匿名社（Société Anonyme）",
+      "type": "institution"
+    },
+    {
       "id": "institution/societe-des-artistes-decorateurs.md",
       "label": "艺术家装饰协会（societe-des-artistes-decorateurs）",
       "type": "institution"
@@ -10726,6 +10896,11 @@
       "type": "person"
     },
     {
+      "id": "person/alexander-girard.md",
+      "label": "亚历山大·吉拉德（Alexander Girard）",
+      "type": "person"
+    },
+    {
       "id": "person/alexander-graham-bell.md",
       "label": "亚历山大·格拉汉姆·贝尔（alexander-graham-bell）",
       "type": "person"
@@ -11278,6 +11453,11 @@
     {
       "id": "person/benvenuto-cellini.md",
       "label": "本韦努托·塞里尼（benvenuto-cellini）",
+      "type": "person"
+    },
+    {
+      "id": "person/berenice-abbott.md",
+      "label": "贝雷妮丝·阿博特（Berenice Abbott）",
       "type": "person"
     },
     {
@@ -11931,6 +12111,11 @@
       "type": "person"
     },
     {
+      "id": "person/earl-silas-tupper.md",
+      "label": "厄尔·西拉斯·塔珀（Earl Silas Tupper）",
+      "type": "person"
+    },
+    {
       "id": "person/eckart-muthesius.md",
       "label": "埃卡特·穆特修斯（eckart-muthesius）",
       "type": "person"
@@ -11938,6 +12123,11 @@
     {
       "id": "person/ed-rossbach.md",
       "label": "埃德·罗斯巴赫（Ed Rossbach）",
+      "type": "person"
+    },
+    {
+      "id": "person/edgar-kaufmann-jr.md",
+      "label": "小埃德加·考夫曼（Edgar Kaufmann, Jr.）",
       "type": "person"
     },
     {
@@ -12238,6 +12428,11 @@
     {
       "id": "person/ettore-sottsass.md",
       "label": "埃托雷·索特萨斯（Ettore Sottsass）",
+      "type": "person"
+    },
+    {
+      "id": "person/eugene-atget.md",
+      "label": "欧仁·阿杰（Eugène Atget）",
       "type": "person"
     },
     {
@@ -14261,6 +14456,11 @@
       "type": "person"
     },
     {
+      "id": "person/junzo-yoshimura.md",
+      "label": "吉村顺三（Junzo Yoshimura）",
+      "type": "person"
+    },
+    {
       "id": "person/jurgensen-thomsen.md",
       "label": "克里斯蒂安斯泰恩森·托姆森（jurgensen-thomsen）",
       "type": "person"
@@ -14888,6 +15088,11 @@
     {
       "id": "person/malaquias-montoya.md",
       "label": "马拉基亚斯·蒙托亚（Malaquías Montoya）",
+      "type": "person"
+    },
+    {
+      "id": "person/man-ray.md",
+      "label": "曼·雷（Man Ray）",
       "type": "person"
     },
     {
@@ -16926,6 +17131,11 @@
       "type": "person"
     },
     {
+      "id": "person/terence-riley.md",
+      "label": "特伦斯·赖利（Terence Riley）",
+      "type": "person"
+    },
+    {
       "id": "person/teresa-zarnower.md",
       "label": "特蕾莎·阿诺尔（teresa-zarnower）",
       "type": "person"
@@ -18083,6 +18293,11 @@
     {
       "id": "place/jaipur.md",
       "label": "斋浦尔（jaipur）",
+      "type": "place"
+    },
+    {
+      "id": "place/japanese-exhibition-house-garden.md",
+      "label": "日本展屋庭院（Garden of the Japanese Exhibition House）",
       "type": "place"
     },
     {
@@ -21381,6 +21596,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/objects-1900-and-today-catalog.md",
+      "label": "《Objects 1900 and Today》展览图录（1933）（Objects 1900 and Today: An Exhibition of Decorative and Useful Objects Contrasting Two Periods of Design）",
+      "type": "publication"
+    },
+    {
       "id": "publication/objects-of-desire.md",
       "label": "《欲望之物：1750年以来的设计与社会》（Objects of Desire）（Objects of Desire: Design and Society since 1750）",
       "type": "publication"
@@ -21828,6 +22048,11 @@
     {
       "id": "publication/the-language-of-post-modern-architecture.md",
       "label": "《后现代建筑语言》（The Language of Post-Modern Architecture）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/the-little-review.md",
+      "label": "《小评论》（The Little Review）",
       "type": "publication"
     },
     {
@@ -23238,6 +23463,11 @@
     {
       "id": "term/shogyo-bijutsu.md",
       "label": "商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）",
+      "type": "term"
+    },
+    {
+      "id": "term/shoinzukori.md",
+      "label": "书院造（Shoinzukori）",
       "type": "term"
     },
     {
@@ -24906,6 +25136,11 @@
       "type": "work"
     },
     {
+      "id": "work/good-design-exhibition-design.md",
+      "label": "“好设计”展陈设计（Ray & Charles Eames）（Good Design exhibition design）",
+      "type": "work"
+    },
+    {
       "id": "work/gothic-chair.md",
       "label": "哥特式椅子（Gothic Chair）",
       "type": "work"
@@ -24998,6 +25233,11 @@
     {
       "id": "work/have-you-enrolled-as-a-volunteer.md",
       "label": "你参加志愿军了吗？（have-you-enrolled-as-a-volunteer）",
+      "type": "work"
+    },
+    {
+      "id": "work/haviland-china-by-georges-de-feure.md",
+      "label": "德·弗尔设计的哈维兰瓷器（Haviland China）（Haviland China designed by Georges de Feure）",
       "type": "work"
     },
     {
@@ -25426,6 +25666,11 @@
       "type": "work"
     },
     {
+      "id": "work/lego-building-bricks.md",
+      "label": "乐高积木（LEGO Building Bricks）",
+      "type": "work"
+    },
+    {
       "id": "work/lenin-mausoleum-sarcophagus.md",
       "label": "列宁墓石棺（Sarcophagus for the Lenin Mausoleum）",
       "type": "work"
@@ -25583,6 +25828,11 @@
     {
       "id": "work/m4-sherman.md",
       "label": "M4舍曼坦克（m4-sherman）",
+      "type": "work"
+    },
+    {
+      "id": "work/magnalite-translucent-glass.md",
+      "label": "马格纳莱特半透明玻璃（Magnalite）",
       "type": "work"
     },
     {
@@ -26131,6 +26381,11 @@
       "type": "work"
     },
     {
+      "id": "work/post-it-note.md",
+      "label": "便利贴（Post-it Note）",
+      "type": "work"
+    },
+    {
       "id": "work/postpet.md",
       "label": "PostPet",
       "type": "work"
@@ -26218,6 +26473,11 @@
     {
       "id": "work/quipu.md",
       "label": "印加结绳记事（quipu）",
+      "type": "work"
+    },
+    {
+      "id": "work/racing-wheelchair.md",
+      "label": "竞速轮椅（Racing Wheelchair）",
       "type": "work"
     },
     {
@@ -43621,7 +43881,437 @@
       "source": "units/procedure/glass-recycling",
       "target": "units/institution/pella-glass-workshop",
       "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/event/useful-household-objects-under-5-dollars-1938",
+      "target": "units/concept/good-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/useful-household-objects-under-5-dollars-1938",
+      "target": "units/concept/standardization",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/useful-household-objects-under-5-dollars-1938",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/useful-household-objects-under-5-dollars-1938",
+      "target": "units/event/useful-objects-in-wartime-1942",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/person/philip-johnson",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/concept/machine-versus-handicraft",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/event/machine-art-exhibition",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/person/earl-silas-tupper",
+      "target": "units/work/tupperware",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/work/lego-building-bricks",
+      "target": "units/concept/designed-childhood",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/racing-wheelchair",
+      "target": "units/concept/user-centred-design",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/racing-wheelchair",
+      "target": "units/institution/moma-design-collection",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/post-it-note",
+      "target": "units/institution/moma-design-collection",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/art-of-the-twenties-exhibition-1979",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/art-of-the-twenties-exhibition-1979",
+      "target": "units/culture/modernism",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/societe-anonyme",
+      "target": "units/person/marcel-duchamp",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/societe-anonyme",
+      "target": "units/person/man-ray",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/societe-anonyme",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/publication/the-little-review",
+      "target": "units/culture/modernism",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/film-und-foto-1929",
+      "target": "units/place/stuttgart",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/international-theatre-exposition-1926",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/institution/cercle-et-carre",
+      "target": "units/person/joaquin-torres-garcia",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/cercle-et-carre",
+      "target": "units/culture/abstract-art",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/machine-age-exposition-1927",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/machine-age-exposition-1927",
+      "target": "units/concept/machine-aesthetic",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/person/man-ray",
+      "target": "units/culture/dada",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/event/good-design-exhibition-1950",
+      "target": "units/concept/good-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/good-design-exhibition-1950",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/good-design-exhibition-1950",
+      "target": "units/concept/good-design-selection-criteria",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/good-design-merchandise-mart-1950",
+      "target": "units/place/chicago",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/good-design-merchandise-mart-1950",
+      "target": "units/concept/good-design",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/good-design-merchandise-mart-1950",
+      "target": "units/event/good-design-exhibition-1950",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/institution/merchandise-mart-chicago",
+      "target": "units/place/chicago",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/good-design-selection-committee",
+      "target": "units/person/edgar-kaufmann-jr",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/good-design-selection-committee",
+      "target": "units/person/alexander-girard",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/institution/good-design-selection-committee",
+      "target": "units/person/sergey-chermayeff",
+      "predicate": "has_member"
+    },
+    {
+      "source": "units/person/edgar-kaufmann-jr",
+      "target": "units/institution/good-design-selection-committee",
+      "predicate": "leader_of"
+    },
+    {
+      "source": "units/person/edgar-kaufmann-jr",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/work/good-design-exhibition-design",
+      "target": "units/person/ray-eames",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/good-design-exhibition-design",
+      "target": "units/person/charles-eames",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/good-design-selection-criteria",
+      "target": "units/concept/useful-objects-selection-criteria",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/building/japanese-exhibition-house",
+      "target": "units/person/junzo-yoshimura",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/japanese-exhibition-house",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/japanese-exhibition-house",
+      "target": "units/term/shoinzukori",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/japanese-exhibition-house",
+      "target": "units/culture/japanese-traditional-architecture",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/place/japanese-exhibition-house-garden",
+      "target": "units/building/japanese-exhibition-house",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/place/japanese-exhibition-house-garden",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/japanese-exhibition-house-chashitsu",
+      "target": "units/building/japanese-exhibition-house",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/japanese-exhibition-house-chashitsu",
+      "target": "units/place/new-york",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/culture/japanese-traditional-architecture",
+      "target": "units/person/frank-lloyd-wright",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/building/afrikanischestrasse-municipal-housing",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/afrikanischestrasse-municipal-housing",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/wolf-house",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/concrete-country-house-project",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/concrete-country-house-project",
+      "target": "units/building/wolf-house",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/building/neue-wache-war-memorial-project",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/neue-wache-war-memorial-project",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/hubbe-house-project",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/hubbe-house-project",
+      "target": "units/building/resor-house-project",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/building/resor-house-project",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/concept/city-crown",
+      "target": "units/culture/expressionism",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/city-crown",
+      "target": "units/event/weissenhof-siedlung",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/event/mies-in-berlin-exhibition",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/mies-in-berlin-exhibition",
+      "target": "units/person/mies-van-der-rohe",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/culture/jugendstil",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/concept/decorative-arts-autonomy",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/objects-1900-and-today-1933",
+      "target": "units/concept/modern-architecture",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/objects-1900-and-today-catalog",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "published_by"
+    },
+    {
+      "source": "units/publication/objects-1900-and-today-catalog",
+      "target": "units/person/philip-johnson",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/objects-1900-and-today-catalog",
+      "target": "units/culture/jugendstil",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/decorative-arts-autonomy",
+      "target": "units/person/philip-johnson",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/decorative-arts-autonomy",
+      "target": "units/concept/modern-architecture",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/new-tradition",
+      "target": "units/culture/jugendstil",
+      "predicate": "successor_of"
+    },
+    {
+      "source": "units/concept/art-in-everything",
+      "target": "units/culture/arts-and-crafts-movement",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/art-in-everything",
+      "target": "units/person/philip-johnson",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/imitation-of-nature-mistaken-for-natural",
+      "target": "units/person/philip-johnson",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/imitation-of-nature-mistaken-for-natural",
+      "target": "units/culture/japonisme",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/haviland-china-by-georges-de-feure",
+      "target": "units/person/georges-de-feure",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/event/moma-un-private-house-1999",
+      "target": "units/place/new-york",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/moma-un-private-house-1999",
+      "target": "units/concept/un-private-house",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/moma-un-private-house-1999",
+      "target": "units/concept/privacy-electronic-media",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/moma-un-private-house-1999",
+      "target": "units/concept/home-as-workplace",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/moma-un-private-house-1999",
+      "target": "units/concept/family-transformation-postwar",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/terence-riley",
+      "target": "units/institution/museum-of-modern-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/concept/un-private-house",
+      "target": "units/person/terence-riley",
+      "predicate": "proposed_by"
     }
   ],
-  "pending_relations": 1585
+  "pending_relations": 1592
 }

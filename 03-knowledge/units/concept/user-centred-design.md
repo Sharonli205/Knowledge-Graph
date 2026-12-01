@@ -47,3 +47,6 @@ links: []
 **与concept**
 - `influenced_by`（出）：[价值与价值观念](../concept/value-and-values.md)。用户中心设计被界定为把价值观念引入技术评估的操作概念
 
+**与work**
+- `instantiates`（入）：[竞速轮椅](../work/racing-wheelchair.md)。按残障运动员个体尺寸与竞速需要定制，形式服从使用者
+

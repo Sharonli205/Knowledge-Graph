@@ -75,3 +75,6 @@ location: ""
 
 **与concept**
 - `influenced_by`（入）：[动力艺术（kinetic art）](../concept/kinetic-art.md)。来源称动力艺术是机器时代美学最明显的产物
+
+**与event**
+- `instantiates`（入）：[机器时代博览会（1927，纽约）](../event/machine-age-exposition-1927.md)。将机器与工业产品作为展览主体，与艺术并置

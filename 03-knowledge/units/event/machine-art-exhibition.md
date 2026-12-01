@@ -47,3 +47,6 @@ location: ""
 - `subject_of`（入）：[无意的美（功能的副产品）](../concept/unintentional-beauty.md)。该展的选件逻辑包含展示无设计师参与的工业制品之美
 - `subject_of`（入）：[工业与文化的分离](../concept/industry-culture-divorce.md)。图录把机器艺术展表述为在审美上同化机器、弥合工业与文化裂痕的举措
 - `subject_of`（入）：[机器艺术与纯艺术的独立](../concept/machine-art-and-fine-art.md)。该展以区分机器艺术与纯艺术、同时展示二者影响为策展论点
+
+**与event**
+- `predecessor_of`（入）：[“Objects: 1900”展（1933）](../event/objects-1900-1933-exhibition.md)。1933年首个设计展先于1934年机器艺术展

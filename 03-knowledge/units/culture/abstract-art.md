@@ -42,3 +42,6 @@ links: []
 ## 关系
 
 （暂无已放行关系。）
+
+**与institution**
+- `instantiates`（入）：[圆与方（Cercle et Carré）](../institution/cercle-et-carre.md)。展览汇集46位抽象方向艺术家

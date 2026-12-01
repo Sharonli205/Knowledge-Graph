@@ -48,3 +48,6 @@ location: ""
 
 **与work**
 - `created_by`（入）：[《L.H.O.O.Q.》](../work/l-h-o-o-q.md)。杜尚1919年重新加工《蒙娜丽莎》明信片
+
+**与institution**
+- `founded_by`（入）：[匿名社（Société Anonyme）](../institution/societe-anonyme.md)。与 Dreier、Man Ray 共同创立

@@ -45,3 +45,6 @@ links: []
 **与concept**
 - `part_of`（出）：[设计分化与社会再现（differentiation in design）](../concept/differentiation-in-design.md)。儿童与成人物品的区分是设计分化社会范畴的一环
 
+**与work**
+- `instantiates`（入）：[乐高积木](../work/lego-building-bricks.md)。以模块化积木把游戏设计为儿童发现与学习的过程
+

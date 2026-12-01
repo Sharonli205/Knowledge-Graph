@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1455,
+    "person": 1463,
     "family": 4,
-    "institution": 849,
+    "institution": 853,
     "political_entity": 96,
     "civilization": 16,
-    "culture": 138,
-    "place": 137,
-    "building": 176,
-    "work": 758,
-    "publication": 398,
+    "culture": 140,
+    "place": 138,
+    "building": 184,
+    "work": 764,
+    "publication": 400,
     "archive": 25,
-    "term": 288,
-    "concept": 637,
-    "event": 258,
+    "term": 289,
+    "concept": 646,
+    "event": 269,
     "procedure": 233
   },
-  "total": 5468,
+  "total": 5520,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -272,6 +272,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/afrikanischestrasse-municipal-housing.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "阿非利加人街市营住宅（Afrikanischestrasse Municipal Housing）",
+      "name_en": "Afrikanischestrasse Municipal Housing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/alhambra.md",
       "type": "building",
       "sub_type": "domestic",
@@ -504,6 +513,15 @@
       "name_en": "clifton-suspension-bridge",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/concrete-country-house-project.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "混凝土乡村住宅方案（Concrete Country House Project）",
+      "name_en": "Concrete Country House Project",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/country-tower.md",
@@ -893,6 +911,15 @@
       "confidence": "high"
     },
     {
+      "path": "building/hubbe-house-project.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "胡贝住宅方案（Hubbe House Project）",
+      "name_en": "Hubbe House Project",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/igloo.md",
       "type": "building",
       "sub_type": "other",
@@ -925,6 +952,24 @@
       "sub_type": "commercial",
       "title": "伊斯坦布尔希尔顿酒店（Istanbul Hilton）",
       "name_en": "Istanbul Hilton",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/japanese-exhibition-house-chashitsu.md",
+      "type": "building",
+      "sub_type": "other",
+      "title": "日本展屋茶室（Chashitsu of the Japanese Exhibition House）",
+      "name_en": "Chashitsu of the Japanese Exhibition House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/japanese-exhibition-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "日本展屋（Japanese Exhibition House）",
+      "name_en": "Japanese Exhibition House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1154,6 +1199,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/neue-wache-war-memorial-project.md",
+      "type": "building",
+      "sub_type": "civic",
+      "title": "新岗哨战争纪念碑方案（Neue Wache War Memorial Project）",
+      "name_en": "Neue Wache War Memorial Project",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/nikolaev-student-commune.md",
       "type": "building",
       "sub_type": "domestic",
@@ -1359,6 +1413,15 @@
       "name_en": "red-house",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/resor-house-project.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "雷瑟住宅方案（Resor House Project）",
+      "name_en": "Resor House Project",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/robbie-house.md",
@@ -1809,6 +1872,15 @@
       "name_en": "Witkiewicz House, Zakopane",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/wolf-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "沃尔夫住宅（Wolf House）",
+      "name_en": "Wolf House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/yalman-evi.md",
@@ -2324,6 +2396,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/art-in-everything.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "万物皆艺术（Art in Everything）",
+      "name_en": "Art in Everything",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/art-knowledge.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2680,6 +2761,15 @@
       "sub_type": "concept",
       "title": "多彩文明（chromo-civilization）",
       "name_en": "chromo-civilization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/city-crown.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "城市王冠（Stadtkrone）（City Crown (Stadtkrone)）",
+      "name_en": "City Crown (Stadtkrone)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3395,6 +3485,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/decorative-arts-autonomy.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "装饰艺术的自主性（Autonomy of the Decorative Arts）",
+      "name_en": "Autonomy of the Decorative Arts",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/deficiencies-of-style.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3899,6 +3998,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/family-transformation-postwar.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "战后家庭结构转型（Family Transformation）（Postwar Family Transformation）",
+      "name_en": "Postwar Family Transformation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/fascist-corporatist-model.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4237,6 +4345,15 @@
       "sub_type": "concept",
       "title": "全球化（Globalisation）",
       "name_en": "Globalisation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/good-design-selection-criteria.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "“好设计”选件标准（Good Design selection criteria）",
+      "name_en": "Good Design selection criteria",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4610,6 +4727,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/home-as-workplace.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "住宅中的工作回归（Work at Home）",
+      "name_en": "Work at Home",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/honesty-of-materials-and-construction.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4642,6 +4768,15 @@
       "sub_type": "concept",
       "title": "混杂性（hybridity）",
       "name_en": "hybridity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/imitation-of-nature-mistaken-for-natural.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "以自然模仿为自然（Imitation of Nature Mistaken for the Natural）",
+      "name_en": "Imitation of Nature Mistaken for the Natural",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6014,6 +6149,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/privacy-electronic-media.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "电子媒体时代的私密性（Privacy）（Privacy in the Electronic Age）",
+      "name_en": "Privacy in the Electronic Age",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/problem-of-survival.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7310,6 +7454,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/un-private-house.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "非私密住宅（The Un-Private House）",
+      "name_en": "The Un-Private House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/unintentional-beauty.md",
       "type": "concept",
       "sub_type": "principle",
@@ -8273,6 +8426,15 @@
       "confidence": "high"
     },
     {
+      "path": "culture/japanese-traditional-architecture.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "日本传统建筑（Traditional Japanese Architecture）",
+      "name_en": "Traditional Japanese Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/japonisme.md",
       "type": "culture",
       "sub_type": "style",
@@ -8476,6 +8638,15 @@
       "sub_type": "movement",
       "title": "新兴民艺（new-mingei）",
       "name_en": "new-mingei",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "culture/new-tradition.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "新传统（New Tradition）（The New Tradition）",
+      "name_en": "The New Tradition",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9074,6 +9245,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/art-of-the-twenties-exhibition-1979.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“二十年代的艺术”展（1979，MoMA）（Art of the Twenties）",
+      "name_en": "Art of the Twenties",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/assassination-of-franz-ferdinand.md",
       "type": "event",
       "sub_type": "political_event",
@@ -9614,6 +9794,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/film-und-foto-1929.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“电影与摄影”国际展（Film und Foto，1929）",
+      "name_en": "Film und Foto",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/first-academic-conference-dermetfak.md",
       "type": "event",
       "sub_type": "conference",
@@ -9754,6 +9943,24 @@
       "sub_type": "other",
       "title": "GoGlobal 加纳 2009（GoGlobal Ghana 2009）",
       "name_en": "GoGlobal Ghana 2009",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/good-design-exhibition-1950.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1950年“好设计”家居展（Good Design）（Good Design (1950)）",
+      "name_en": "Good Design (1950)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/good-design-merchandise-mart-1950.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“好设计”芝加哥商品市场展（1950）（Good Design at the Merchandise Mart）",
+      "name_en": "Good Design at the Merchandise Mart",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -9911,6 +10118,15 @@
       "confidence": "high"
     },
     {
+      "path": "event/international-theatre-exposition-1926.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "国际戏剧博览会（1926，纽约）（International Theatre Exposition）",
+      "name_en": "International Theatre Exposition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/into-the-heart-of-africa.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -10055,6 +10271,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/machine-age-exposition-1927.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "机器时代博览会（1927，纽约）（Machine-Age Exposition）",
+      "name_en": "Machine-Age Exposition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/machine-art-exhibition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -10145,6 +10370,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/mies-in-berlin-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“密斯在柏林”展览（Mies in Berlin）",
+      "name_en": "Mies in Berlin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/mitsukoshi-department-store-declaration.md",
       "type": "event",
       "sub_type": "other",
@@ -10213,6 +10447,15 @@
       "sub_type": "competition",
       "title": "MoMA 1933年排版竞赛（MoMA Typography Competition, 1933）",
       "name_en": "MoMA Typography Competition, 1933",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/moma-un-private-house-1999.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "The Un-Private House 展览（1999）",
+      "name_en": "The Un-Private House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10366,6 +10609,24 @@
       "sub_type": "exhibition",
       "title": "诺滕展（noten-exhibition）",
       "name_en": "noten-exhibition",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
+      "path": "event/objects-1900-1933-exhibition.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“Objects: 1900”展（1933）",
+      "name_en": "Objects: 1900",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/objects-1900-and-today-1933.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“Objects 1900 and Today”展（1933）",
+      "name_en": "Objects 1900 and Today",
       "evidence_status": "partially_verified",
       "confidence": "high"
     },
@@ -11050,6 +11311,15 @@
       "sub_type": "competition",
       "title": "特纳奖（Turner Prize）",
       "name_en": "Turner Prize",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/useful-household-objects-under-5-dollars-1938.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "“五美元以下实用家庭物品”展（1938）（Useful Household Objects under $5.00）",
+      "name_en": "Useful Household Objects under $5.00",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12602,6 +12872,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/cercle-et-carre.md",
+      "type": "institution",
+      "sub_type": "association",
+      "title": "圆与方（Cercle et Carré）",
+      "name_en": "Cercle et Carré",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/chiba-university.md",
       "type": "institution",
       "sub_type": "university",
@@ -14137,6 +14416,15 @@
       "sub_type": "workshop",
       "title": "葛德乐艺术家聚居地（goedoello-colony）",
       "name_en": "goedoello-colony",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/good-design-selection-committee.md",
+      "type": "institution",
+      "sub_type": "exhibition_organizer",
+      "title": "“好设计”评选委员会（Good Design Selection Committee）",
+      "name_en": "Good Design Selection Committee",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15874,6 +16162,15 @@
       "sub_type": "design_team",
       "title": "孟菲斯（设计团体）（Memphis）",
       "name_en": "Memphis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/merchandise-mart-chicago.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "芝加哥商品市场（The Merchandise Mart）（The Merchandise Mart, Chicago）",
+      "name_en": "The Merchandise Mart, Chicago",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -17741,6 +18038,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/societe-anonyme.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "匿名社（Société Anonyme）",
+      "name_en": "Société Anonyme",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/societe-des-artistes-decorateurs.md",
       "type": "institution",
       "sub_type": "association",
@@ -19325,6 +19631,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/alexander-girard.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "亚历山大·吉拉德（Alexander Girard）",
+      "name_en": "Alexander Girard",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/alexander-graham-bell.md",
       "type": "person",
       "sub_type": "engineer",
@@ -20320,6 +20635,15 @@
       "sub_type": "craftsman",
       "title": "本韦努托·塞里尼（benvenuto-cellini）",
       "name_en": "benvenuto-cellini",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/berenice-abbott.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "贝雷妮丝·阿博特（Berenice Abbott）",
+      "name_en": "Berenice Abbott",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -21494,6 +21818,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/earl-silas-tupper.md",
+      "type": "person",
+      "sub_type": "inventor",
+      "title": "厄尔·西拉斯·塔珀（Earl Silas Tupper）",
+      "name_en": "Earl Silas Tupper",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/eckart-muthesius.md",
       "type": "person",
       "sub_type": "architect",
@@ -21508,6 +21841,15 @@
       "sub_type": "artist",
       "title": "埃德·罗斯巴赫（Ed Rossbach）",
       "name_en": "Ed Rossbach",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/edgar-kaufmann-jr.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "小埃德加·考夫曼（Edgar Kaufmann, Jr.）",
+      "name_en": "Edgar Kaufmann, Jr.",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22048,6 +22390,15 @@
       "sub_type": "designer",
       "title": "埃托雷·索特萨斯（Ettore Sottsass）",
       "name_en": "Ettore Sottsass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/eugene-atget.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "欧仁·阿杰（Eugène Atget）",
+      "name_en": "Eugène Atget",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25688,6 +26039,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/junzo-yoshimura.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "吉村顺三（Junzo Yoshimura）",
+      "name_en": "Junzo Yoshimura",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/jurgensen-thomsen.md",
       "type": "person",
       "sub_type": "archaeologist",
@@ -26818,6 +27178,15 @@
       "sub_type": "artist",
       "title": "马拉基亚斯·蒙托亚（Malaquías Montoya）",
       "name_en": "Malaquías Montoya",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/man-ray.md",
+      "type": "person",
+      "sub_type": "photographer",
+      "title": "曼·雷（Man Ray）",
+      "name_en": "Man Ray",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30485,6 +30854,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/terence-riley.md",
+      "type": "person",
+      "sub_type": "curator",
+      "title": "特伦斯·赖利（Terence Riley）",
+      "name_en": "Terence Riley",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/teresa-zarnower.md",
       "type": "person",
       "sub_type": "designer",
@@ -32569,6 +32947,15 @@
       "sub_type": "city",
       "title": "斋浦尔（jaipur）",
       "name_en": "jaipur",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/japanese-exhibition-house-garden.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "日本展屋庭院（Garden of the Japanese Exhibition House）",
+      "name_en": "Garden of the Japanese Exhibition House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38504,6 +38891,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/objects-1900-and-today-catalog.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《Objects 1900 and Today》展览图录（1933）（Objects 1900 and Today: An Exhibition of Decorative and Useful Objects Contrasting Two Periods of Design）",
+      "name_en": "Objects 1900 and Today: An Exhibition of Decorative and Useful Objects Contrasting Two Periods of Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/objects-of-desire.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -39310,6 +39706,15 @@
       "sub_type": "book",
       "title": "《后现代建筑语言》（The Language of Post-Modern Architecture）",
       "name_en": "The Language of Post-Modern Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/the-little-review.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《小评论》（The Little Review）",
+      "name_en": "The Little Review",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41848,6 +42253,15 @@
       "sub_type": "other",
       "title": "商业美术（shōgyō bijutsu）（Shōgyō bijutsu (commercial art)）",
       "name_en": "Shōgyō bijutsu (commercial art)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/shoinzukori.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "书院造（Shoinzukori）",
+      "name_en": "Shoinzukori",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -44849,6 +45263,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/good-design-exhibition-design.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "“好设计”展陈设计（Ray & Charles Eames）（Good Design exhibition design）",
+      "name_en": "Good Design exhibition design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/gothic-chair.md",
       "type": "work",
       "sub_type": "furniture",
@@ -45018,6 +45441,15 @@
       "name_en": "have-you-enrolled-as-a-volunteer",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/haviland-china-by-georges-de-feure.md",
+      "type": "work",
+      "sub_type": "ceramic",
+      "title": "德·弗尔设计的哈维兰瓷器（Haviland China）（Haviland China designed by Georges de Feure）",
+      "name_en": "Haviland China designed by Georges de Feure",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/hawker-hurricane.md",
@@ -45785,6 +46217,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/lego-building-bricks.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "乐高积木（LEGO Building Bricks）",
+      "name_en": "LEGO Building Bricks",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/lenin-mausoleum-sarcophagus.md",
       "type": "work",
       "sub_type": "artifact",
@@ -46069,6 +46510,15 @@
       "sub_type": "vehicle",
       "title": "M4舍曼坦克（m4-sherman）",
       "name_en": "m4-sherman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/magnalite-translucent-glass.md",
+      "type": "work",
+      "sub_type": "glass",
+      "title": "马格纳莱特半透明玻璃（Magnalite）",
+      "name_en": "Magnalite",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -47054,6 +47504,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/post-it-note.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "便利贴（Post-it Note）",
+      "name_en": "Post-it Note",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/postpet.md",
       "type": "work",
       "sub_type": "system",
@@ -47212,6 +47671,15 @@
       "sub_type": "artifact",
       "title": "印加结绳记事（quipu）",
       "name_en": "quipu",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/racing-wheelchair.md",
+      "type": "work",
+      "sub_type": "product",
+      "title": "竞速轮椅（Racing Wheelchair）",
+      "name_en": "Racing Wheelchair",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

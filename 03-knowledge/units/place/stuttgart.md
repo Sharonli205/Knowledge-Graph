@@ -42,3 +42,4 @@ location: ""
 
 **与event**
 - `occurred_at`（入）：[魏森霍夫国际建筑展](../event/weissenhof-siedlung.md)。1927年展览在斯图加特举办
+- `occurred_at`（入）：[“电影与摄影”国际展（Film und Foto，1929）](../event/film-und-foto-1929.md)。展览在斯图加特举行

@@ -1,0 +1,7 @@
+# 证据：good-design-selection-committee
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-good-design-selection-committee-001 | units/institution/good-design-selection-committee | 首届委员会 | moma-good-design-home-furnishings | L43 | Last winter, Meyric R. Rogers, Curator of Decorative and Industrial Arts at the Art Institute of Chicago, and Alexander Girard, the young architect who had recently directed the Detroit Institute of Arts' first and very successful show of modern home furnishings, joined me to form the first Good Design Selection Committee. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-selection-committee-002 | units/institution/good-design-selection-committee | 夏季新委员会 | moma-good-design-home-furnishings | L47 | For the Summer Market Serge Chermayeff, Director of the Institute of Design of Illinois Institute of Technology, and Berthold Strauss, one of Philadelphia's most forward-looking manufacturers, served with me on a new Selection Committee. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-selection-committee-003 | units/institution/good-design-selection-committee | 选件来源 | moma-good-design-home-furnishings | L43 | The selections were made from the great national home furnishings wholesale markets held in Chicago twice yearly. | basic_fact | book_moma-good-design-home-furnishings | — |

@@ -54,7 +54,11 @@ links: []
 - `part_of`（入）：[以规划为本（Planning as the Basis of Modern Architecture）](../concept/planning-primacy.md)。规划原则是册中现代建筑定义的组成部分
 - `part_of`（入）：[展览设计作为现代建筑（Exhibition Design as a Province of Modern Architecture）](../concept/exhibition-design-as-architecture.md)。册中称展示艺术本身属于现代建筑的一个领域
 - `part_of`（入）：[气候与基地响应式设计（Climate- and Site-Responsive Design）](../concept/climate-site-responsive-design.md)。册中将气候与基地适应列为现代建筑规划原则的延伸
+- `influenced_by`（入）：[装饰艺术的自主性（Autonomy of the Decorative Arts）](../concept/decorative-arts-autonomy.md)。命题以今日工业设计遵循现代建筑原则为前提
 
 **与procedure**
 - `operationalizes`（入）：[建筑模型展示法（Architectural Model Exhibition）](../procedure/architectural-model-exhibition.md)。以模型证明现代建筑可适用于一切建筑类型
+
+**与event**
+- `has_subject`（入）：[“Objects 1900 and Today”展（1933）](../event/objects-1900-and-today-1933.md)。导言称今日工业设计遵循现代建筑的同一原则
 

@@ -55,4 +55,6 @@ Drexler 在图录前言中把伊姆斯家具定位为该收藏的范例，并借
 - `part_of`（入）：[伊姆斯模压塑料壳椅（1950）](../work/eames-molded-plastic-shell-chair-1950.md)。图录列为设计收藏所藏伊姆斯家具之一
 - `part_of`（入）：[“躺椅”（La Chaise，1948）](../work/la-chaise-1948.md)。图录列为设计收藏所藏伊姆斯作品之一
 - `part_of`（入）：[伊姆斯加垫塑料壳扶手椅（1971）](../work/eames-padded-plastic-armchair-1971.md)。图录编目列为设计收藏所藏伊姆斯家具之一
+- `part_of`（入）：[竞速轮椅](../work/racing-wheelchair.md)。1986年制、设计师捐赠，作为实用物品收入设计收藏
+- `part_of`（入）：[便利贴](../work/post-it-note.md)。馆藏原初方形黄色便笺，收入设计收藏
 

@@ -53,3 +53,6 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[诸艺术主义](../publication/die-kunstismen.md)。书中设 EXPRESSIONISMUS 词条与图版
+
+**与concept**
+- `influenced_by`（入）：[城市王冠（Stadtkrone）](../concept/city-crown.md)。画册称“城市王冠”为表现主义理想

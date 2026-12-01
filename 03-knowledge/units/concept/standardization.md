@@ -69,3 +69,6 @@ location: ""
 
 **与concept**
 - `influenced_by`（入）：[最低工资者住房（Housing for Minimum Wage Earners）](../concept/minimum-wage-housing.md)。册中认为标准化构件与批量生产使现代建筑师得以进入工人住宅领域
+
+**与event**
+- `instantiates`（入）：[“五美元以下实用家庭物品”展（1938）](../event/useful-household-objects-under-5-dollars-1938.md)。系列以标准化实现好设计的普遍可得

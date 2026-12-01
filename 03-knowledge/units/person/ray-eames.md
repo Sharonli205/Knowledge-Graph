@@ -47,3 +47,6 @@ links: []
 **与publication**
 - `authored_by`（入）：[《印度报告》（The India Report）](../publication/the-india-report.md)。雷·伊姆斯为共同作者与考察者
 
+**与work**
+- `created_by`（入）：[“好设计”展陈设计（Ray & Charles Eames）](../work/good-design-exhibition-design.md)。Ray Eames 为展陈设计者之一
+

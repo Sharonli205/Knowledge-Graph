@@ -1,0 +1,11 @@
+# 证据：good-design-merchandise-mart-1950
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-good-design-merchandise-mart-1950-001 | units/event/good-design-merchandise-mart-1950 | 选件来源 | moma-good-design-home-furnishings | L43 | The selections were made from the great national home furnishings wholesale markets held in Chicago twice yearly. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-merchandise-mart-1950-002 | units/event/good-design-merchandise-mart-1950 | 展陈方式 | moma-good-design-home-furnishings | L43 | The articles chosen were placed on display in a large space donated by The Merchandise Mart, Chicago, amid settings brilliantly designed by Ray and Charles Eames, who came from Los Angeles especially for this. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-merchandise-mart-1950-003 | units/event/good-design-merchandise-mart-1950 | 借展艺术品 | moma-good-design-home-furnishings | L43 | The exhibition was embellished by important works of art which the Art Institute of Chicago loaned for the occasion. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-merchandise-mart-1950-004 | units/event/good-design-merchandise-mart-1950 | 全年陈列 | moma-good-design-home-furnishings | L45 | The exhibition remains on view in The Merchandise Mart, Chicago, throughout the year. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-merchandise-mart-1950-005 | units/event/good-design-merchandise-mart-1950 | 向公众开放 | moma-good-design-home-furnishings | L45 | After market weeks it is open to the public who visit The Mart on guided tours. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-merchandise-mart-1950-006 | units/event/good-design-merchandise-mart-1950 | 夏季扩充 | moma-good-design-home-furnishings | L47 | Good Design doubled in size. | basic_fact | book_moma-good-design-home-furnishings | — |
+| evd-good-design-merchandise-mart-1950-007 | units/event/good-design-merchandise-mart-1950 | 启动意义 | moma-good-design-home-furnishings | L43 | Good Design thus was launched at the core of American commerce. | source_claim | book_moma-good-design-home-furnishings | — |

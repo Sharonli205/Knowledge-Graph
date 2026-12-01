@@ -98,3 +98,4 @@ location: ""
 - `part_of`（入）：[艺术不可教，只能教方法（art cannot be taught）](../concept/art-cannot-be-taught.md)。属于工艺美术运动对艺术教育目的与方法的反思
 - `part_of`（入）：[艺术的社会功能（social function of art）](../concept/social-function-of-art.md)。属于工艺美术运动将艺术与社会生活联系起来的理论
 - `part_of`（入）：[现代经济条件与美感（modern conditions and the sense of beauty）](../concept/modern-conditions-and-sense-of-beauty.md)。属于工艺美术运动内部的社会主义与艺术改革论述
+- `part_of`（入）：[万物皆艺术（Art in Everything）](../concept/art-in-everything.md)。该理想是艺术与手工艺运动的纲领性口号

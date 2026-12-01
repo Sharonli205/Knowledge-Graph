@@ -44,3 +44,6 @@ links: []
 **与person**
 - `proposed_by`（出）：[小阿尔弗雷德·H.巴瑞（alfred-h-barr-jr）](../person/alfred-h-barr-jr.md)。巴瑞在〈机器艺术史〉中提出这一对立
 
+**与event**
+- `instantiates`（入）：[“Objects: 1900”展（1933）](../event/objects-1900-1933-exhibition.md)。展览以莫里斯手工艺、新艺术自然形式对照机器时代的现代设计
+

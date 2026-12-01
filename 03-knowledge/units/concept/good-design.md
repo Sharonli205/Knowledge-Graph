@@ -44,6 +44,9 @@ location: ""
 - `has_subject`（入）：[戈雷尔报告](../event/gorrell-report.md)。报告力推并鼓励优秀设计
 - `has_subject`（入）：[“战时实用物品展”（1942）](../event/useful-objects-in-wartime-1942.md)。年度展以“readily available and of good design”为选件宗旨
 - `instantiates`（入）：[“什么是好设计？”巡回展](../event/what-is-good-design-traveling-exhibition.md)。以按材料、功能、工艺分组的展品示范好设计要素
+- `has_subject`（入）：[“五美元以下实用家庭物品”展（1938）](../event/useful-household-objects-under-5-dollars-1938.md)。首展以普通消费者可负担的好设计为宗旨，开启年度实用物品展
+- `has_subject`（入）：[1950年“好设计”家居展（Good Design）](../event/good-design-exhibition-1950.md)。展览以“好设计”为题并以其为选件宗旨
+- `has_subject`（入）：[“好设计”芝加哥商品市场展（1950）](../event/good-design-merchandise-mart-1950.md)。展览以 Good Design 为名与选件宗旨
 
 **与institution**
 - `instantiates`（入）：[工业设计委员会](../institution/council-of-industrial-design.md)。来源称该机构以推广“良好设计”、提升国内趣味为核心任务

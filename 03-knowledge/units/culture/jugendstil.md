@@ -42,3 +42,10 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《青年》](../publication/jugend.md)。杂志成为青年风格得名之源
+- `has_subject`（入）：[《Objects 1900 and Today》展览图录（1933）](../publication/objects-1900-and-today-catalog.md)。图录以1900年新艺术／青年风格为对照的一极
+
+**与event**
+- `has_subject`（入）：[“Objects 1900 and Today”展（1933）](../event/objects-1900-and-today-1933.md)。1900年一方的展品即新艺术／青年风格装饰物
+
+**与culture**
+- `successor_of`（入）：[新传统（New Tradition）](../culture/new-tradition.md)。青年风格短命后，欧陆设计转入更传统的新传统阶段

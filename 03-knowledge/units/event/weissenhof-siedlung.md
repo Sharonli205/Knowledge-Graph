@@ -47,3 +47,6 @@ location: "斯图加特"
 
 **与place**
 - `occurred_at`（出）：[斯图加特](../place/stuttgart.md)。1927年展览在斯图加特举办
+
+**与concept**
+- `exemplified_by`（入）：[城市王冠（Stadtkrone）](../concept/city-crown.md)。密斯1927年斯图加特住宅展自宅以城市王冠为视觉与社会焦点
