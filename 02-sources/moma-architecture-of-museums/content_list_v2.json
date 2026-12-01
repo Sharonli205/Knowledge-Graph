@@ -1,0 +1,1733 @@
+[
+  {
+    "type": "text",
+    "text": "Architecture of museums : [exhibition], Museum of Modern Art, New York, September 24-November 11, 1968",
+    "text_level": 1,
+    "bbox": [
+      63,
+      85,
+      556,
+      157
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Date",
+    "bbox": [
+      63,
+      232,
+      97,
+      244
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1968",
+    "bbox": [
+      63,
+      247,
+      102,
+      260
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Publisher",
+    "bbox": [
+      63,
+      280,
+      119,
+      290
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      63,
+      294,
+      248,
+      309
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Exhibition URL",
+    "bbox": [
+      63,
+      327,
+      147,
+      339
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "www.moma.org/calendar/exhibitions/2612",
+    "bbox": [
+      63,
+      343,
+      339,
+      357
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art's exhibition history—",
+    "bbox": [
+      63,
+      375,
+      322,
+      388
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "from our founding in 1929 to the present—is",
+    "bbox": [
+      63,
+      391,
+      300,
+      404
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "available online. It includes exhibition catalogues,",
+    "bbox": [
+      63,
+      407,
+      322,
+      420
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "primary documents, installation views, and an",
+    "bbox": [
+      63,
+      423,
+      305,
+      435
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "index of participating artists.",
+    "bbox": [
+      63,
+      439,
+      213,
+      451
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "MoMA",
+    "bbox": [
+      63,
+      777,
+      115,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "© 2017 The Museum of Modern Art",
+    "bbox": [
+      672,
+      777,
+      860,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "chart",
+    "img_path": "images/35991f4585196fd27e5c489da109d8756b7d809aa3b6aef09f8debe0a6b725fb.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      0,
+      9,
+      1000,
+      985
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "chart",
+    "img_path": "images/e9270b4657da13e58cfb8790112ba977682fe483ebb4da85f951caa2193e46dd.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      0,
+      4,
+      996,
+      998
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Architecture of Museums",
+    "text_level": 2,
+    "bbox": [
+      346,
+      110,
+      656,
+      141
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "footer",
+    "text": "The Museum of Modern Art, New York. September 24—November 11, 1968",
+    "bbox": [
+      234,
+      882,
+      779,
+      903
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "footer",
+    "text": "LIBRARY\nMuseum of Modern Art",
+    "bbox": [
+      795,
+      861,
+      952,
+      937
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Architecture of Museums",
+    "bbox": [
+      109,
+      94,
+      307,
+      113
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "The “musée imaginaire” assembled by André Malraux from mankind’s universal reservoir of art has an architectural complement. It is the imaginary museum that has existed in the ideas and designs of architects for two centuries, ever since the museum’s inception as a public institution. A gift to modern democracies, museums have remained, through the vicissitudes of their history, one of the few unanimously accepted inventions of the age of enlightenment.",
+    "bbox": [
+      397,
+      94,
+      885,
+      264
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "The revolutionary minds of the eighteenth century saw in the idea of the museum a worthy successor to the churches they sought to abolish. The museum the French architect Etienne Boullée projected in 1783, with a “temple of fame for statues of great men” at its center, is in idea and form a secular pantheon. Indeed, that Roman monument became as much the prototype for the interiors of classicists’ museums as did Greek temple fronts for their otherwise plain exteriors. During the nineteenth century, while the domed halls still symbolized the universal patrimony of art, the accumulation of treasure within became a matter of patriotic pride. Collections grew at the same rate as did the European nations, and were extended in scope to the most remote cultures and distant past. By the end of the century the many museums that had been built had become overflowing repositories, eventually to be denounced by artists like the Futurists as cemeteries.",
+    "bbox": [
+      397,
+      264,
+      890,
+      600
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Artists, who had been the first museum directors, were also responsible for changes in the concept of the museum, less through critique than through their work and the alteration it effected in visual habits. The transformation of the museum from storehouse to exhibition hall began within existing museums. Curators removed from view increasingly larger parts of their collections in order to introduce new installation techniques. Developed in exhibitions outside museum walls, these innovations resulted from a revolution in architecture itself. Among those architects whose work contributed to new techniques, none has applied his architectural concepts more consistently to exhibition design than Mies van der Rohe. His installations obviate the need for intermediary architectural elements, since the exhibits are made integral parts of the composition. Mies collected paintings but Le Corbusier was",
+    "bbox": [
+      397,
+      600,
+      885,
+      919
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "header",
+    "text": "Archives\nMRMA\n867",
+    "bbox": [
+      143,
+      14,
+      276,
+      60
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "header",
+    "text": "10.22 68",
+    "bbox": [
+      729,
+      22,
+      833,
+      51
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "himself a painter who projected museums throughout his life. In addition to his concern for studio-like lighting, a recurrent theme in Le Corbusier's designs is the spiral plan. It reflects his notion of exhibitions as didactic, expository sequences which predetermine the viewer's movement. Frank Lloyd Wright amplified both architects' ideas in his Guggenheim Museum by enclosing a large domed hall in a continuous spiral ramp. Most contemporary projects are variations that elaborate one or another aspect of the masters' exemplary solutions. Le Corbusier's \"magic box\" is perhaps the most appropriate term for all those museums which exploit, like their classicist antecedents, the solid cubic forms suggested by the introverted building type. A logical extension of these blank-walled schemes is the invisible museum—a building actually buried underground or under its own artificial landscape as in Kevin Roche's museum in Oakland. The many levels of its terraces seem symbolic of the number of functions the museum has assumed today, of which the improvement brought to its urban environment is not the least.",
+    "bbox": [
+      408,
+      91,
+      892,
+      491
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "The educational role which the age of enlightenment intended for the museum has not only been revived but increased to an unforeseeable extent. Yet despite these new tasks, the museum can never deny its original function of housing art. Even the most rebellious contemporary work, if it survives the judgment of time, will become a treasure. Architecture that acknowledges this fundamental nature of the museum can arrive at solutions unattainable by accommodations based exclusively on temporary and often undefinable functions. This is why some of the most successful new museums have been established in renovated European castles and palaces.",
+    "bbox": [
+      410,
+      491,
+      889,
+      722
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "This exhibition considers such functional aspects of museum design as circulation, lighting, and installation in solutions which contribute to the broader concept of the museum. In addition to their architectural excellence, the examples chosen suggest an ambience congenial to the immanent values of the collection and to the contemplative moments of the viewer.",
+    "bbox": [
+      410,
+      722,
+      894,
+      850
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "footer",
+    "text": "Ludwig Glaeser",
+    "bbox": [
+      416,
+      894,
+      536,
+      913
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Museum at whose center is a\ntemple of fame\nProject 1783\nEtienne Louis Boullée (1728–1799)",
+    "bbox": [
+      110,
+      110,
+      328,
+      184
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Museum\nProject 1800\nKarl Friedrich Schinkel (1781–1841)",
+    "bbox": [
+      112,
+      212,
+      336,
+      265
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Glyptothek\nMunich, Germany. 1816–1830\nLeo von Klenze (1784–1864)",
+    "bbox": [
+      112,
+      296,
+      292,
+      350
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Altes Museum\nBerlin, Germany. 1823–1830\nKarl Friedrich Schinkel",
+    "bbox": [
+      110,
+      379,
+      289,
+      433
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Museum, Orianda Castle\nCrimea. Project 1838\nKarl Friedrich Schinkel",
+    "bbox": [
+      110,
+      460,
+      269,
+      516
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Museum for a Small City Project 1942\nLudwig Mies van der Rohe",
+    "bbox": [
+      110,
+      664,
+      279,
+      718
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Cullinan Hall, Museum of Fine Arts\nHouston, Texas. 1958\nLudwig Mies van der Rohe",
+    "bbox": [
+      110,
+      745,
+      328,
+      801
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Etienne Louis Boullée's 1783 design for a museum, as visonary as most of his other schemes, projected contemporary ideas and aspirations on a monumental scale. The first museums actually built that embody these ideas, the Glyptothek in Munich and the Altes Museum in Berlin, follow Boullée's square symmetrical plan organized around interior courts and circular domed halls. Modern architects have frequently been inspired by their neoclassical predecessors' work, such as Schinkel's project for Orianda, a summer residence for the Czars in the Crimea, where the museum is incorporated into the podium of a temple.",
+    "bbox": [
+      382,
+      112,
+      619,
+      452
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Mies van der Rohe's museum projects illustrate the consistent application of his architectural principles to exhibition design; paintings as well as sculpture are used as if they were walls and columns defining an open space. This concept requires the large uninterrupted space which appears first in his 1942 project, the Museum for a Small City, then in Cullinan Hall built in 1958 in Houston, and finally the recently completed New National Gallery in Berlin.",
+    "bbox": [
+      378,
+      665,
+      619,
+      897
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "image",
+    "img_path": "images/846a07aa1b2a64f32ac45f6de52876220fe279bae455550382ba6b43e3b6d2b7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      132,
+      123,
+      896,
+      897
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "New National Gallery\nBerlin, Germany. 1968\nLudwig Mies van der Rohe\n(preceding page)",
+    "bbox": [
+      112,
+      112,
+      278,
+      184
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Solomon R. Guggenheim Museum\nNew York City. 1959\nFrank Lloyd Wright",
+    "bbox": [
+      110,
+      660,
+      321,
+      713
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "A classically Miesian solution, this large clear-span hall on a podium is one of the most beautiful of Mies' executed projects. The 196-foot-square steel roof is carried on eight cruciform columns outside the glass walls giving maximum flexibility to the 28-foot-high interior. This open hall for temporary exhibitions contrasts with the permanent galleries and the adjoining sculpture court, both concealed within a massive granite podium.",
+    "bbox": [
+      380,
+      113,
+      621,
+      345
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Frank Lloyd Wright and Le Corbusier were interested in the spiral circulation pattern both for its own sake and for the didactic purposes of an exhibition. Whereas Le Corbusier developed a square spiral plan for his museums primarily as a convenient exhibition scheme and then as a readily expandable building type, Wright adopted the circular spiral plan as a way of giving movement formal expression.",
+    "bbox": [
+      378,
+      388,
+      613,
+      603
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "In this museum Wright returned to a spiral ramp plan first employed in the Gordon Strong Automobile Objective project of 1925. It produces an exhilarating interior space through which the visitor is literally transported. The organic form of the ramps takes advantage of the sculptural qualities of reinforced concrete, and if built at a larger scale the difficulties in displaying paintings on its slanting and curved walls would be eliminated.",
+    "bbox": [
+      376,
+      664,
+      615,
+      894
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "image",
+    "img_path": "images/602c32a4768020e76f54ac08e3aef3e58566acbda61c7eb993f9004df2272fa8.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      657,
+      120,
+      890,
+      350
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "image",
+    "img_path": "images/bd08b44d0ef6557990ed9f1bd086b0d179dd751c6504005a4a25354a49d06949.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      650,
+      667,
+      885,
+      897
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "The World Museum\nof the Mundaneum\nGeneva, Switzerland. Project 1929\nLe Corbusier",
+    "bbox": [
+      127,
+      120,
+      339,
+      192
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Museum of Contemporary Art\nParis, France. Project 1931\nLe Corbusier",
+    "bbox": [
+      125,
+      219,
+      312,
+      273
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Musée à croissance illimitée\nPhilippeville, Algeria. Project 1939\nLe Corbusier",
+    "bbox": [
+      125,
+      304,
+      339,
+      356
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Museum, Cultural Center\nAhmedabad, India. 1954\nLe Corbusier",
+    "bbox": [
+      127,
+      393,
+      283,
+      448
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The National Museum of Western Art Tokyo, Japan. 1959 Le Corbusier",
+    "bbox": [
+      125,
+      468,
+      264,
+      539
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "International Art Center\nErlenbach near Frankfurt/Main.\nProject 1963\nLe Corbusier",
+    "bbox": [
+      125,
+      561,
+      323,
+      632
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Centre Le Corbusier\nZurich, Switzerland. 1967\nLe Corbusier",
+    "bbox": [
+      125,
+      668,
+      285,
+      721
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Le Corbusier's first square spiral scheme, the World Museum, was similar to Wright's circular plan in that the spiral was expressed three dimensionally—in this case a pyramid. Conceived in order to exhibit a collection didactically by unfolding it in a one-directional sequence, the solution called for an entrance to the galleries at the top level. In later spiral schemes, however, Le Corbusier flattened the spiral into a box, which made it laterally extensible.",
+    "bbox": [
+      395,
+      120,
+      634,
+      355
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "This small exhibition hall, built after Le Corbusier's death, is a variation on a theme which appeared in a number of his designs for pavilions. The modular two-story steel frame building is sheltered under a roof made up of two angular steel canopies.",
+    "bbox": [
+      395,
+      668,
+      631,
+      795
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/4cc539895f5aa6fd30c97a9662596b1f9a6d08fb62ef00eff303b4341c00e656.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      666,
+      123,
+      897,
+      352
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/62c9e90f6aac16a2d79e7fde4087eec148e856dc33858c821083621a84bb1fce.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      666,
+      673,
+      899,
+      900
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The primary requirement of most museums is blank wall space. Skylights are preferable to windows which produce glare, and artificial light allows both to be eliminated if desired. Throughout most of the century, modern architects have been attracted to the resultant solid cubic form. In most examples, galleries are organized around a central interior space, often an atrium or light well, reminiscent of Palladian schemes. To stress the geometry of the form, architects have sometimes raised the cubic volume off the ground. Le Corbusier called attention to the symbolism of the box as a “boîte aux miracles” in a sketch for his Tokyo museum complex. Many recent variations on the theme of the magic box, however, have sought more complicated geometric configurations by either breaking open the single box or by clustering boxes in groups.",
+    "bbox": [
+      378,
+      108,
+      618,
+      536
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Museum of Modern Art, Annex\nKamakura, Japan. 1966\nJunzo Sakakura",
+    "bbox": [
+      106,
+      661,
+      298,
+      714
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Designed as an annex to a museum the small box-like pavilion is an elegantly detailed steel framed structure in the tradition of Mies van der Rohe. Where it projects into the water, corners are set back and walled in glass.",
+    "bbox": [
+      378,
+      664,
+      606,
+      789
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "image",
+    "img_path": "images/d0a453303afc62a5b8ff532ae9160d0014100552b3d09ce9320f295f3aea09c3.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      655,
+      667,
+      890,
+      897
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Munson-Williams-Proctor Institute\nUtica, New York. 1960\nPhilip Johnson",
+    "bbox": [
+      125,
+      113,
+      338,
+      167
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Richard Kaselowsky-Haus\nBielefeld, Germany. 1968\nPhilip Johnson",
+    "bbox": [
+      127,
+      388,
+      291,
+      442
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Whitney Museum of American Art\nNew York, 1966\nMarcel Breuer and Hamilton Smith",
+    "bbox": [
+      127,
+      471,
+      341,
+      527
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Vertical Museum\n(Adolf Loos Museum)\nVienna, Austria, Project 1966\nKarl Mang and Eva Mang-Frimmel",
+    "bbox": [
+      129,
+      555,
+      338,
+      629
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Everson Museum of Art\nSyracuse, New York. 1968\nI. M. Pei and Associates",
+    "bbox": [
+      127,
+      669,
+      290,
+      723
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "A solid cubic volume is suspended from four intersecting beams carried on exterior columns. Galleries within open onto a two-story-high skylit court.",
+    "bbox": [
+      392,
+      113,
+      618,
+      202
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Projecting and receding cantilevered cubic volumes with blank façades create a variety of forms and spaces. Yet the plan is surprisingly simple: four two-story-high units connected by bridges surround a large independently roofed sculpture court.",
+    "bbox": [
+      393,
+      667,
+      625,
+      795
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/f60bd020a9c3d6824b6cdd166721bd3064cc8f606baedd5950dfbc387f9cb4e5.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      666,
+      115,
+      891,
+      343
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/962a2d8bc5b99746c3515a0b8b629579aa4e067f45c25ba11dc65288423f1148.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      663,
+      670,
+      891,
+      900
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Pavilion for Antique Toys\nPrinceton, New Jersey. 1968\nPeter D. Eisenman",
+    "bbox": [
+      109,
+      108,
+      287,
+      162
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Nature and Science Museum\nUnion County, N.J. Project 1966\nMichael Graves",
+    "bbox": [
+      109,
+      200,
+      312,
+      253
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Newark Museum Extension\nNewark, New Jersey. Under design\nMichael Graves",
+    "bbox": [
+      107,
+      290,
+      328,
+      344
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "National Museum of Anthropology\nMexico D.F. 1964\nP. Ramirez Vasquez, R. Mijares Al-\ncerreca, and J. Campuzano Fernandez",
+    "bbox": [
+      104,
+      382,
+      346,
+      454
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "A series of boxes arranged around a large court forms a sequence of volumes, indoor and outdoor spaces, paced according to the organization of the collection. The circulation scheme brings visitors out into the courtyard after they have seen each anthropological unit.",
+    "bbox": [
+      375,
+      385,
+      609,
+      529
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "image",
+    "img_path": "images/3cb5e38c6159b5d170752f48cb819ea0a5eee0a559037f2014020cc46b6ebdcc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      651,
+      390,
+      888,
+      620
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Israel Museum\nJerusalem, Israel. 1965\nAlfred Mansfeld and Dora Gad",
+    "bbox": [
+      102,
+      661,
+      295,
+      714
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Modern Art Museum\nCaracas, Venezuela. Project 1955\nOscar Niemeyer",
+    "bbox": [
+      102,
+      754,
+      315,
+      808
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Joseph H. Hirshhorn Museum\nWashington, D.C. Project 1967\nSkidmore, Owings, and Merrill:",
+    "bbox": [
+      101,
+      845,
+      295,
+      899
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Museum of the Treasury,\nSan Lorenzo Cathedral\nGenoa, Italy. 1956\nFranco Albini",
+    "bbox": [
+      125,
+      389,
+      280,
+      460
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Silkeborg Museum\nSilkeborg, Norway. Project 1963\nJörn Utzon",
+    "bbox": [
+      128,
+      669,
+      326,
+      722
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Underground Art Gallery\nNew Canaan, Connecticut. 1966\nPhilip Johnson",
+    "bbox": [
+      128,
+      744,
+      324,
+      799
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "The Shrine of the Book (The D. S. and R. H. Gottesman Center for Rare Manuscripts)\nJerusalem, Israel. 1965\nFrederick Kiesler and Armand Bartos",
+    "bbox": [
+      128,
+      818,
+      358,
+      907
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Site limitations and other conditions often suggest that architecture should minimize its presence; in a few cases this has been accomplished with considerable success. The Oakland Museum achieves the actual integration of building with landscape, but in other solutions the building is simply buried, either partially or entirely. Thus invisible, the museum, still architectural in its structuring of interior spaces, is the closest approximation to the ancient subterranean treasure house.",
+    "bbox": [
+      390,
+      114,
+      622,
+      362
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "In order to place the collection of a cathedral's treasury as close as possible to the church, the architect sunk the structure entirely below the ground in the adjoining courtyard. Resembling a series of ancient tholoid tombs, this museum offers a rich succession of spaces and volumes almost impossible to capture by photograph.",
+    "bbox": [
+      391,
+      389,
+      627,
+      567
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/549c6eb9f5fdde6a5e4b2fb196dea0dc984fb032db0e66393beb0853da984128.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      662,
+      390,
+      888,
+      620
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Gallo-Roman Lapidary\nBuzenol-Montauban, Belgium. 1960\nConstantin L.-Brodzki",
+    "bbox": [
+      97,
+      109,
+      323,
+      163
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Louisiana Museum\nHumlebaek near Copenhagen,\nDenmark. 1958\nJørgen Bo and Vilhelm Wohlert",
+    "bbox": [
+      97,
+      189,
+      292,
+      263
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Albright-Knox Art Gallery\nBuffalo, New York. 1962\nSkidmore, Owings, and Merrill: Gordon Bunshaft, Senior Partner in Charge of Design",
+    "bbox": [
+      97,
+      383,
+      325,
+      476
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Oakland Museum\nOakland, California. 1968\nKevin Roche, John Dinkeloo, and Associates\n(opposite page)",
+    "bbox": [
+      95,
+      662,
+      305,
+      752
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "The galleries and the sculpture court onto which they open are contained within a podium that supports at one end a glass-walled auditorium. This solution provides a gallery area equal in size to the adjoining neoclassical museum, without competing with it.",
+    "bbox": [
+      367,
+      386,
+      604,
+      513
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Conceived as a regional museum where three separate collections—art, cultural history, and natural sciences—will be combined in one building, this innovative scheme logically divides the exhibits into three tiers arranged so that the roof of one becomes the terrace for another. The whole complex has received generous planting along its courts, plazas, and stairways, giving it the aspect of hanging gardens, a non-building that will be the focus of its surroundings.",
+    "bbox": [
+      364,
+      664,
+      606,
+      898
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/2d800b1570457b80553c89ddaf830ffb7d9c4161987621c595f9768763af4b09.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      643,
+      391,
+      879,
+      622
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/790dfb2a1bc76fc42a801e16ef8de1e4a65e0747f406aeb6ff607b1a616b2689.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      637,
+      670,
+      876,
+      902
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/785d083eb83e2bd51858b8ced9257398d5ff64eb2118aca7d3445025241d39a7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      132,
+      385,
+      899,
+      898
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/28ea712297c36c027050a42679c8dee055a430928079543d36486d024f52d4a1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      99,
+      112,
+      880,
+      895
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Sonsbeek Sculpture Pavilion\nArnhem, Holland. 1967\nAldo van Eyck",
+    "bbox": [
+      125,
+      399,
+      304,
+      455
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Wilhelm Lehmbruck Museum\nDuisburg, Germany. 1964\nManfred Lehmbruck\n(opposite page)",
+    "bbox": [
+      129,
+      667,
+      309,
+      741
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Few museums can provide adequate space for sculpture, and the traditional outdoor architectural setting remains the most suitable exhibition environment. The architectural settings include terraced gardens, walled courts or open-ended pavilions.",
+    "bbox": [
+      389,
+      110,
+      626,
+      256
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Freestanding walls of concrete block covered by a glass-paneled roof channel outdoor spaces into narrow passageways for small pieces of sculpture, opening into wider niches for larger ones.",
+    "bbox": [
+      390,
+      398,
+      618,
+      508
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Designed by the son of the sculptor, the museum is less an actual building than a sculpture garden with a roof floating over it. Solid curved walls of concrete conceal an interior sunk below grade to achieve a variety of levels for the placement of sculpture. Light is introduced around edges and through openings in the roof plane, the largest over a glass enclosed atrium.",
+    "bbox": [
+      393,
+      664,
+      626,
+      863
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "image",
+    "img_path": "images/e92d1ab5f641dcfb5e8b25d10c9a07bbd6361af4bce044c0bfd66771bb669088.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      663,
+      401,
+      891,
+      629
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "image",
+    "img_path": "images/0d9384061cdb9f749b5d335d8bcc77d8592d12d832d54177596cbb684af63450.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      663,
+      664,
+      896,
+      898
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Sonsbeek Sculpture Pavilion\nArnhem, Holland. 1954 (Reconstructed 1965, in the garden of the Kröller-Müller Museum, Otterlo)\nGerrit Rietveld",
+    "bbox": [
+      102,
+      104,
+      328,
+      193
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Museum of Modern Art, Sculpture Garden\nNew York City. 1952–1954, 1964\nPhilip Johnson",
+    "bbox": [
+      102,
+      225,
+      315,
+      300
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Art Museum\nBaghdad, Iraq. Project 1958\nAlvar Aalto",
+    "bbox": [
+      101,
+      334,
+      285,
+      388
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Walker Art Center\nMinneapolis, Minnesota. Under design\nEdward Larrabee Barnes",
+    "bbox": [
+      99,
+      424,
+      297,
+      497
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Air Force Museum\nWright-Patterson Air Force Base near Dayton, Ohio. Project 1964\nKevin Roche, John Dinkeloo, and Associates",
+    "bbox": [
+      99,
+      532,
+      310,
+      622
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Di Tella Foundation Museum\nPunta del Este, Uruguay. Project 1961\nAmancio Williams",
+    "bbox": [
+      98,
+      657,
+      334,
+      713
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "High concrete umbrellas, three groups of four, shade terraces and a sunken court for sculptures, as well as a row of galleries. The main platform, accessible by a long ramp, roofs additional facilities on the lower level.",
+    "bbox": [
+      369,
+      662,
+      601,
+      788
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "image",
+    "img_path": "images/1381175aaa435922939603051b825b1377f2252672445fb1dae2fd0bf0041e95.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      648,
+      665,
+      883,
+      899
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Installations and Renovations",
+    "bbox": [
+      127,
+      110,
+      343,
+      131
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Modern architects have had greater opportunity than curators to experiment with installation techniques in exhibitions outside museums, and to arrive at more effective display methods. They have increased flexibility within museums by introducing movable partitions and have set new standards for hanging paintings by treating them as part of an entire composition. They have redesigned the pedestals for sculpture and created a new awareness of space and its relationship to sculpture. Finally, architects have employed modern techniques to design efficient containers so that the enclosed objects could be presented to the viewer well illuminated and without obstruction. In fact, architects revolutionized museum design from within long before they had a chance to build new museums.",
+    "bbox": [
+      414,
+      108,
+      899,
+      382
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Renovation, or adaptation of an existing structure to better suit museum purposes, represented the first modifications in museum architecture, such as Hubert Robert's proposals for skylights in the Grande Galerie of the Louvre in 1802. Even today some of the best renovations have been done for old houses, castles, and museums. Italian architects, in particular Carlo Scarpa and Franco Albini, are renowned for their renovation of buildings and reorganization of collections. Their manner of asymmetrical composition, pointed juxtapositions, calculated intervals, and the expression of structure in supports introduce alien elements whose function is to divorce an object from its time and place to make it more intensely visible.",
+    "bbox": [
+      416,
+      393,
+      901,
+      627
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "footer",
+    "text": "(Lighting systems and installation methods shown in the exhibition are drawn from many museums listed previously and on the following page.)",
+    "bbox": [
+      419,
+      836,
+      903,
+      902
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Nouveau Musée des Beaux Arts\ndu Havre\nLe Havre, France. 1958\nGuy Lagneau, Raymond Audigier,\nMichel Weill, and Jean Dimitrijevic",
+    "bbox": [
+      99,
+      108,
+      319,
+      199
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Palazzo Abbatellis\nPalermo, Sicily. 1954\nCarlo Scarpa",
+    "bbox": [
+      650,
+      113,
+      786,
+      167
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Peace Memorial Museum\nHiroshima City, Japan. 1955\nKenzo Tange, Takashi Asada, and Sachio Otani",
+    "bbox": [
+      99,
+      225,
+      316,
+      298
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Reuchlinhaus\nPforzheim, Germany. 1961\nManfred Lehmbruck",
+    "bbox": [
+      376,
+      108,
+      544,
+      164
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Museo Correr\nVenice, Italy. 1953–1961\nCarlo Scarpa\n(opposite page)",
+    "bbox": [
+      649,
+      231,
+      804,
+      305
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Museum of Modern Art\nRio de Janeiro, Brazil. 1957\nAffonso Eduardo Reidy",
+    "bbox": [
+      99,
+      327,
+      274,
+      381
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Biennale Pavilion for Finland,\nNorway, and Sweden\nVenice, Italy. 1962\nSverre Fehn",
+    "bbox": [
+      97,
+      408,
+      285,
+      480
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Castelvecchio\nVerona, Italy. 1958–1961\nCarlo Scarpa",
+    "bbox": [
+      647,
+      332,
+      804,
+      388
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Ernst Barlach Haus\nHamburg, Germany. 1962\nWerner Kallmorgen",
+    "bbox": [
+      375,
+      228,
+      539,
+      282
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Yale University Art Gallery\nNew Haven, Connecticut. 1953\nLouis I. Kahn",
+    "bbox": [
+      94,
+      509,
+      290,
+      563
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Gallery of Modern Art\nTurin, Italy. 1959\nCarlo Bassi and Goffredi Boschetti",
+    "bbox": [
+      96,
+      592,
+      316,
+      648
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Palazzo Bianco\nGenoa, Italy. 1950–1951\nFranco Albini and Caterina Marcenaro",
+    "bbox": [
+      647,
+      413,
+      887,
+      469
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Okayama Museum\nOkayama City, Japan. 1962\nKunio Mayakawa and Associates",
+    "bbox": [
+      373,
+      327,
+      582,
+      384
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Palazzo Rosso\nGenoa, Italy. 1953–1961\nFranco Albini",
+    "bbox": [
+      644,
+      515,
+      797,
+      570
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Gallery of Canova's Casts\nPossagno, Italy. 1956–1957\nCarlo Scarpa",
+    "bbox": [
+      373,
+      410,
+      546,
+      466
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The Kimball Art Museum\nFort Worth, Texas. Under design\nLouis I. Kahn",
+    "bbox": [
+      94,
+      760,
+      300,
+      816
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Brücke Museum\nWest Berlin, Germany. 1968\nWerner Düttmann",
+    "bbox": [
+      92,
+      845,
+      270,
+      899
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Museum of Architecture\nEl Escorial, Spain. 1963\nJavier Feduchi",
+    "bbox": [
+      371,
+      512,
+      526,
+      565
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Prague Castle Gallery\nPrague, Czechoslovakia. 1965\nFr. Cubr and J. Hruby",
+    "bbox": [
+      644,
+      599,
+      833,
+      654
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Maeght Foundation\nSt. Paul-de-Vence, France. 1964\nSert, Jackson, and Gourley",
+    "bbox": [
+      96,
+      677,
+      300,
+      731
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Municipal Archeological Museum\nBergamo, Italy. 1960\nSandro Angelini",
+    "bbox": [
+      370,
+      595,
+      582,
+      651
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Historisches Museum\nHannover, Germany. 1966\nDieter Oesterlen",
+    "bbox": [
+      642,
+      683,
+      809,
+      738
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Cabinet of Prints and Drawings, Uffizi\nFlorence, Italy. 1958\nEduardo Detti and Carlo Scarpa",
+    "bbox": [
+      370,
+      680,
+      608,
+      734
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Wasa Dockyard Museum\nStockholm, Sweden. 1961\nHans Akerblad and Bjorn Howander",
+    "bbox": [
+      370,
+      763,
+      597,
+      819
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "National Pinacoteca\nBologna, Italy, 1955–1957\nLeone Pancaldi",
+    "bbox": [
+      642,
+      766,
+      807,
+      821
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Kestner Museum\nHannover, Germany. 1961\nWerner Dierschke",
+    "bbox": [
+      370,
+      846,
+      533,
+      902
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/643b19f267b2ac5a8a46557ea8574fba42e1d9a26f23874894cf0c43d53265a1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      318,
+      119,
+      896,
+      886
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "Acknowledgments",
+    "text_level": 2,
+    "bbox": [
+      104,
+      113,
+      209,
+      128
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "The director of the exhibition gratefully acknowledges the generous advice and assistance of museum directors, curators, and the many architects too numerous to list. Also deeply appreciated is the initial research assistance of Marie Louis Pinkney, the invaluable editorial assistance of Suzanne Stephens, and the collaboration of Emilio Ambasz on the catalogue.",
+    "bbox": [
+      102,
+      155,
+      344,
+      319
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Trustees of The Museum of Modern Art",
+    "bbox": [
+      375,
+      423,
+      594,
+      439
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "David Rockefeller, Chairman of the Board; Henry Allen Moe, John Hay Whitney, and Mrs. Bliss Parkinson, Vice Chairmen; William S. Paley, President; James Thrall Soby, Ralph F. Colin, and Gardner Cowles, Vice Presidents; Willard C. Butcher, Treasurer; Walter Bareiss, Robert R. Barker, Alfred H. Barr, Jr.\\* , Mrs. Robert Woods Bliss\\*, William A. M. Burden, Ivan Chermayeff, Mrs. W. Murray Crane\\*, John de Menil, Mrs. C. Douglas Dillon, Mrs. Edsel B. Ford, Mrs. Simon Guggenheim\\*, Wallace K. Harrison\\*, Mrs. Walter Hochschild, James W. Husted\\*, Philip Johnson, Mrs. Albert D. Lasker, John L. Loeb, Ranald H. Macdonald\\*, Mrs. G. Macculloch Miller\\*, Mrs. Charles S. Payson, Gifford Phillips, Mrs. John D. Rockefeller 3rd, Nelson A. Rockefeller, Mrs. Wolfgang Schoenborn, Mrs. Bertram Smith, Mrs. Donald B. Straus, Walter N. Thayer, Edward M. M. Warburg\\*, Monroe Wheeler\\*\n\\*Honorary Trustee",
+    "bbox": [
+      372,
+      465,
+      612,
+      818
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Photograph Credits",
+    "text_level": 2,
+    "bbox": [
+      648,
+      423,
+      759,
+      443
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Albright-Knox Art Gallery: Ezra Stoller Associates; New National Gallery: Hedrich-Blessing, Reinhard Friedrich; Centre Le Corbusier: Jurg Gasser; Everson Museum of Art: George Cserna; Solomon R. Guggenheim Museum: Courtesy the museum; Museum of Modern Art, Annex, Kamakura: Y. Futagawa; Wilhelm Lehmbruck Museum: Bernd Kirtz; National Museum of Anthropology, Mexico: George Cserna; Museo Correr: Foto Cacco; Munson-Williams-Proctor Institute: Louis Checkman; Museum of the Treasury, San Lorenzo Cathedral: Paolo Monti; Yale University Art Gallery: Lionel Freedman",
+    "bbox": [
+      648,
+      468,
+      887,
+      691
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "page_footnote",
+    "text": "© 1968, The Museum of Modern Art\n11 West 53 Street, New York, N. Y. 10019\nLibrary of Congress Catalogue Card\nNumber 68-17129\nPoster/ catalogue format designed by\nEmilio Ambasz\nType set by Volk & Huxley Inc.\nPrinted in the U.S.A. by Colorcraft\nLithographers Inc.",
+    "bbox": [
+      643,
+      775,
+      872,
+      910
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "image",
+    "img_path": "images/8551fec04e22569d34a73ffe3f451accc239b2e0310beb5b712d79c7784e1db4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      25,
+      0,
+      996,
+      993
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "image",
+    "img_path": "images/a3403e7845e5b6071f2d01203816bdd5d2e9481c8da7e18f264e4c164ffc8d84.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      11,
+      998,
+      987
+    ],
+    "page_idx": 24
+  }
+]
