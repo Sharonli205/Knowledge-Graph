@@ -53,3 +53,9 @@ links: []
 **与institution**
 - `founder_of`（出）：[天台宗](../institution/tiantai-zong.md)。来源称智者大师在融合南北学术传统基础上创立佛教天台宗
 
+**与person**
+- `student_of`（入）：[灌頂（章安灌頂）](../person/guanding.md)。來源稱灌頂青年時代即師事智顗，常隨奉侍
+
+**与publication**
+- `has_subject`（入）：[《國清百錄》](../publication/guoqing-bailu.md)。來源稱本書收錄以智顗為主的諸多文書
+

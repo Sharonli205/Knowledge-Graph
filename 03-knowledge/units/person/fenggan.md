@@ -56,4 +56,6 @@ location: "天台山國清寺"
 **与publication**
 - `has_subject`（入）：[寒山子诗集序](../publication/hanshan-poems-preface.md)。序文以丰干为弥陀转世
 - `has_subject`（入）：[拾得錄](../publication/shide-record.md)。〈拾得录〉记拾得为丰干禅师游松径时所拾
+- `has_subject`（入）：[朝鲜合编本《寒山子诗集》](../publication/chaoxian-hebianben-hanshanzi.md)。合编本收录《丰干、拾得录诗》
+- `has_subject`（入）：[松广寺本《天台隐士寒山拾得诗集》](../publication/songgwangsa-hanshan-shide-poems.md)。该集收《丰干禅师录》并诗
 

@@ -50,3 +50,7 @@ links: []
 
 **与event**
 - `has_subject`（入）：[雍正敕封寒山拾得为「和合二圣」](../event/yongzheng-canonization-hehe-two-saints.md)。敕封确立了「和合二圣」合称
+- `has_subject`（入）：[朱珪毁福州和合淫祠](../event/zhu-gui-destroys-hehe-shrines.md)。所毁祠额称“和合二圣”，但作者推断未必指寒山、拾得
+
+**与publication**
+- `has_subject`（入）：[和合宝卷](../publication/hehe-baojuan.md)。宝卷把和合二仙设为路遥、马力的原型，二人后成为和合二仙的化身

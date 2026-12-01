@@ -121,6 +121,11 @@
       "type": "archive"
     },
     {
+      "id": "archive/snyder-hanshan-translation-manuscript.md",
+      "label": "斯奈德译寒山诗手稿（Snyder's Han Shan Translation Manuscript）",
+      "type": "archive"
+    },
+    {
       "id": "archive/sushchnost-distsiplin.md",
       "label": "《学科的本质》（Sushchnost distsiplin）",
       "type": "archive"
@@ -178,6 +183,11 @@
     {
       "id": "building/auditorium-building.md",
       "label": "礼堂大楼（Auditorium Building）",
+      "type": "building"
+    },
+    {
+      "id": "building/ayuwangsi.md",
+      "label": "阿育王寺（Ayuwang Temple (King Ashoka Temple)）",
       "type": "building"
     },
     {
@@ -2296,6 +2306,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/diti-tiantai.md",
+      "label": "敵體（天台圓教觀念）（Diti (Tiantai perfect-teaching concept)）",
+      "type": "concept"
+    },
+    {
       "id": "concept/division-of-labour.md",
       "label": "劳动分工（division-of-labour）",
       "type": "concept"
@@ -2736,6 +2751,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/hanshan-poem-image-system.md",
+      "label": "寒山诗意象体系（Hanshan poem image system）",
+      "type": "concept"
+    },
+    {
       "id": "concept/he-tong-debate.md",
       "label": "和同之辩（Debate on Harmony and Sameness）",
       "type": "concept"
@@ -2758,6 +2778,11 @@
     {
       "id": "concept/hehe-decision-science.md",
       "label": "和合决策学（Hehe Decision Science）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/hehe-deity-four-types.md",
+      "label": "和合神身份的四类划分与神圣—凡俗转换（Four-fold Classification and Sacred-Mundane Transformation of Hehe Deity Identities）",
       "type": "concept"
     },
     {
@@ -3141,6 +3166,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/literary-domestication.md",
+      "label": "文学他国化（Literary domestication）",
+      "type": "concept"
+    },
+    {
       "id": "concept/literati-aesthetic.md",
       "label": "文人美学（literati-aesthetic）",
       "type": "concept"
@@ -3388,6 +3418,11 @@
     {
       "id": "concept/mongrel-forms.md",
       "label": "混合形式（mongrel-forms）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/mono-no-aware.md",
+      "label": "物哀（Mono no aware）",
       "type": "concept"
     },
     {
@@ -4031,6 +4066,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/sheng-sheng-aesthetics.md",
+      "label": "生生美学（生生论诗学）（Sheng-sheng aesthetics）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/sheng-sheng-teqi.md",
+      "label": "生生特性（Sheng-sheng character）",
+      "type": "concept"
+    },
+    {
       "id": "concept/shopping.md",
       "label": "购物（shopping）",
       "type": "concept"
@@ -4073,6 +4118,11 @@
     {
       "id": "concept/small-scale-narratives.md",
       "label": "小规模叙事（small-scale narratives）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/snyder-hanshan-source-text-identification.md",
+      "label": "斯奈德寒山诗底本考证（《宋大字本寒山诗集》说）（Identification of Snyder's Han Shan Source Text (the Song Da Zi Ben Thesis)）",
       "type": "concept"
     },
     {
@@ -4721,6 +4771,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/yugen.md",
+      "label": "幽玄（Yūgen）",
+      "type": "concept"
+    },
+    {
       "id": "concept/zhisheng-jidao.md",
       "label": "治生即道（Managing Livelihood Is the Way）",
       "type": "concept"
@@ -4871,6 +4926,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/chinese-short-poem.md",
+      "label": "中国小诗（Chinese short poem）",
+      "type": "culture"
+    },
+    {
       "id": "culture/chinoiserie.md",
       "label": "中国风（chinoiserie）",
       "type": "culture"
@@ -4996,6 +5056,11 @@
       "type": "culture"
     },
     {
+      "id": "culture/gozan-literature.md",
+      "label": "五山汉文学（Gozan literature）",
+      "type": "culture"
+    },
+    {
       "id": "culture/greek-ornament.md",
       "label": "希腊装饰（Greek ornament）",
       "type": "culture"
@@ -5058,6 +5123,11 @@
     {
       "id": "culture/international-style.md",
       "label": "国际主义风格（international-style）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/japanese-haiku.md",
+      "label": "日本俳句（Japanese haiku）",
       "type": "culture"
     },
     {
@@ -6878,6 +6948,11 @@
     {
       "id": "event/zero-ten-exhibition-1915.md",
       "label": "0.10：最后一届未来主义绘画展（The Last Futurist Exhibition of Paintings: 0.10）",
+      "type": "event"
+    },
+    {
+      "id": "event/zhu-gui-destroys-hehe-shrines.md",
+      "label": "朱珪毁福州和合淫祠（Zhu Gui's Destruction of Hehe Shrines in Fuzhou）",
       "type": "event"
     },
     {
@@ -9221,6 +9296,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/kent-state-university-libraries.md",
+      "label": "肯特州立大学图书馆（Kent State University Libraries）",
+      "type": "institution"
+    },
+    {
       "id": "institution/kiriu-kosho-kaisha.md",
       "label": "起立工商会社（Kiriū Kōshō Kaisha）",
       "type": "institution"
@@ -11071,6 +11151,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/uc-berkeley-east-asian-library.md",
+      "label": "加州大学伯克利分校东亚图书馆（UC Berkeley East Asian Library）",
+      "type": "institution"
+    },
+    {
       "id": "institution/ufficio-governativo-delle-arte-applicate-indigene.md",
       "label": "本土应用艺术政府办公室（ufficio-governativo-delle-arte-applicate-indigene）",
       "type": "institution"
@@ -12501,6 +12586,11 @@
       "type": "person"
     },
     {
+      "id": "person/chen-shih-hsiang.md",
+      "label": "陈世骧（Chen Shih-hsiang）",
+      "type": "person"
+    },
+    {
       "id": "person/chen-zhifo.md",
       "label": "陈之佛（chen-zhifo）",
       "type": "person"
@@ -13231,6 +13321,11 @@
       "type": "person"
     },
     {
+      "id": "person/feng-bao.md",
+      "label": "冯宝（Feng Bao）",
+      "type": "person"
+    },
+    {
       "id": "person/feng-guifen.md",
       "label": "冯桂芬（feng-guifen）",
       "type": "person"
@@ -13546,6 +13641,11 @@
       "type": "person"
     },
     {
+      "id": "person/gary-snyder.md",
+      "label": "加里·斯奈德（Gary Snyder）",
+      "type": "person"
+    },
+    {
       "id": "person/geoffrey-de-havilland.md",
       "label": "杰弗里·德·哈维兰（geoffrey-de-havilland）",
       "type": "person"
@@ -13663,6 +13763,11 @@
     {
       "id": "person/georges-eugene-haussmann.md",
       "label": "乔治-欧仁·奥斯曼（georges-eugene-haussmann）",
+      "type": "person"
+    },
+    {
+      "id": "person/georges-margoulies.md",
+      "label": "马古礼（Georges Margouliès）",
       "type": "person"
     },
     {
@@ -13868,6 +13973,11 @@
     {
       "id": "person/guan-weinong.md",
       "label": "关伟农（guan-weinong）",
+      "type": "person"
+    },
+    {
+      "id": "person/guanding.md",
+      "label": "灌頂（章安灌頂）（Guanding (Zhang'an Guanding)）",
       "type": "person"
     },
     {
@@ -14638,6 +14748,11 @@
     {
       "id": "person/jacques-emile-ruhlmann.md",
       "label": "雅克-埃米尔·鲁尔曼（jacques-emile-ruhlmann）",
+      "type": "person"
+    },
+    {
+      "id": "person/jacques-pimpaneau.md",
+      "label": "班文干（Jacques Pimpaneau）",
       "type": "person"
     },
     {
@@ -15831,6 +15946,11 @@
       "type": "person"
     },
     {
+      "id": "person/lu-yao.md",
+      "label": "路遥（Lu Yao）",
+      "type": "person"
+    },
+    {
       "id": "person/lucas-cranach.md",
       "label": "老卢卡斯·克拉纳赫（lucas-cranach）",
       "type": "person"
@@ -15898,6 +16018,11 @@
     {
       "id": "person/m-v-dhurandhar.md",
       "label": "莫哈带·维什瓦纳特·杜兰代（m-v-dhurandhar）",
+      "type": "person"
+    },
+    {
+      "id": "person/ma-li.md",
+      "label": "马力（Ma Li）",
       "type": "person"
     },
     {
@@ -16111,6 +16236,11 @@
       "type": "person"
     },
     {
+      "id": "person/martin-melkonian.md",
+      "label": "马尔丹·梅尔柯尼安（Martin Melkonian）",
+      "type": "person"
+    },
+    {
       "id": "person/mary-brodrick.md",
       "label": "玛丽·布罗德里克（Mary Brodrick）",
       "type": "person"
@@ -16153,6 +16283,11 @@
     {
       "id": "person/matsumoto-kenichi.md",
       "label": "松本健一（matsumoto-kenichi）",
+      "type": "person"
+    },
+    {
+      "id": "person/matsuo-basho.md",
+      "label": "松尾芭蕉（Matsuo Bashō）",
       "type": "person"
     },
     {
@@ -16821,6 +16956,11 @@
       "type": "person"
     },
     {
+      "id": "person/patrick-carre.md",
+      "label": "帕特里克·卡雷（Patrick Carré）",
+      "type": "person"
+    },
+    {
       "id": "person/paul-beau.md",
       "label": "保罗·博（paul-beau）",
       "type": "person"
@@ -16828,6 +16968,11 @@
     {
       "id": "person/paul-cezanne.md",
       "label": "保罗·塞尚（paul-cezanne）",
+      "type": "person"
+    },
+    {
+      "id": "person/paul-demieville.md",
+      "label": "戴密微（Paul Demiéville）",
       "type": "person"
     },
     {
@@ -17776,6 +17921,11 @@
       "type": "person"
     },
     {
+      "id": "person/shimada-kan.md",
+      "label": "岛田翰（Shimada Kan）",
+      "type": "person"
+    },
+    {
       "id": "person/sidney-barnsley.md",
       "label": "西德尼·巴恩斯利（Sidney Barnsley）",
       "type": "person"
@@ -18576,6 +18726,11 @@
       "type": "person"
     },
     {
+      "id": "person/wenyan.md",
+      "label": "文偃（雲門文偃）（Wenyan (Yunmen Wenyan)）",
+      "type": "person"
+    },
+    {
       "id": "person/werner-siemens.md",
       "label": "维纳·西门子（werner-siemens）",
       "type": "person"
@@ -18776,6 +18931,11 @@
       "type": "person"
     },
     {
+      "id": "person/xian-furen.md",
+      "label": "冼夫人（Madame Xian）",
+      "type": "person"
+    },
+    {
       "id": "person/xie-zhiguang.md",
       "label": "谢之光（xie-zhiguang）",
       "type": "person"
@@ -18911,6 +19071,11 @@
       "type": "person"
     },
     {
+      "id": "person/zeng-fanren.md",
+      "label": "曾繁仁（Zeng Fanren）",
+      "type": "person"
+    },
+    {
       "id": "person/zeng-guofan.md",
       "label": "曾国藩（zeng-guofan）",
       "type": "person"
@@ -18958,6 +19123,16 @@
     {
       "id": "person/zhou-muqiao.md",
       "label": "周慕桥（zhou-muqiao）",
+      "type": "person"
+    },
+    {
+      "id": "person/zhou-zuoren.md",
+      "label": "周作人（Zhou Zuoren）",
+      "type": "person"
+    },
+    {
+      "id": "person/zhu-gui.md",
+      "label": "朱珪（Zhu Gui）",
       "type": "person"
     },
     {
@@ -19453,6 +19628,11 @@
     {
       "id": "place/pratolino.md",
       "label": "普拉托利诺庄园（Pratolino）",
+      "type": "place"
+    },
+    {
+      "id": "place/putuoshan.md",
+      "label": "普陀山（Mount Putuo）",
       "type": "place"
     },
     {
@@ -21656,6 +21836,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/canxiazi-poet-wanderer-hanshan.md",
+      "label": "《餐霞子：诗人、流浪者寒山》（Canxiazi: The Poet and Wanderer Hanshan）",
+      "type": "publication"
+    },
+    {
       "id": "publication/caras-y-caretas.md",
       "label": "面孔和面具（caras-y-caretas）",
       "type": "publication"
@@ -21683,6 +21868,11 @@
     {
       "id": "publication/champ-fleury.md",
       "label": "《鲜花遍野》（champ-fleury）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/chaoxian-hebianben-hanshanzi.md",
+      "label": "朝鲜合编本《寒山子诗集》（Korean Combined Edition of the Collected Poems of Hanshanzi）",
       "type": "publication"
     },
     {
@@ -21906,6 +22096,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/donggao-temple-edition.md",
+      "label": "东皋寺本《寒山集》（Donggao Temple Edition of the Hanshan Collection）",
+      "type": "publication"
+    },
+    {
       "id": "publication/el-album-mexicano.md",
       "label": "墨西哥专辑（el-album-mexicano）",
       "type": "publication"
@@ -22016,6 +22211,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/futian-magazine.md",
+      "label": "《福田》佛教月志（Futian Buddhist Monthly）",
+      "type": "publication"
+    },
+    {
       "id": "publication/gazeta-futuristov.md",
       "label": "《未来主义者报》（Gazeta Futuristov (Newspaper of the Futurists)）",
       "type": "publication"
@@ -22056,6 +22256,16 @@
       "type": "publication"
     },
     {
+      "id": "publication/guoqing-bailu.md",
+      "label": "《國清百錄》（Guoqing Bailu）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/guoqing-temple-edition.md",
+      "label": "国清寺本《寒山诗集》（Guoqing Temple Edition of the Hanshan Poems）",
+      "type": "publication"
+    },
+    {
       "id": "publication/habitat-revista.md",
       "label": "《Habitat》（Habitat: revista das artes no Brasil）",
       "type": "publication"
@@ -22083,6 +22293,11 @@
     {
       "id": "publication/harpers-weekly.md",
       "label": "哈珀周刊（harpers-weekly）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/hehe-baojuan.md",
+      "label": "和合宝卷（Hehe Baojuan）",
       "type": "publication"
     },
     {
@@ -22233,6 +22448,11 @@
     {
       "id": "publication/izvestiia-asnova.md",
       "label": "《新建筑师协会通报》（Izvestiia ASNOVA）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/japan-zhengzhong-edition.md",
+      "label": "日本正中本《寒山子诗集》（Japanese Shochu Edition of the Collected Poems of Hanshanzi）",
       "type": "publication"
     },
     {
@@ -22876,6 +23096,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/riprap-and-cold-mountain-poems.md",
+      "label": "《砌石与寒山诗》（Riprap and Cold Mountain Poems）",
+      "type": "publication"
+    },
+    {
       "id": "publication/ritm-i-sintaksis.md",
       "label": "《节奏与句法》（Rhythm and Syntax）",
       "type": "publication"
@@ -22941,6 +23166,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/shinbi-shoin-hanshan-poems.md",
+      "label": "《寒山诗集 丰干拾得诗附》（审美书院本）（Hanshan Shi Ji, with Poems by Fenggan and Shide (Shinbi Shoin edition)）",
+      "type": "publication"
+    },
+    {
       "id": "publication/shirakaba.md",
       "label": "《白桦》（shirakaba）",
       "type": "publication"
@@ -22983,6 +23213,21 @@
     {
       "id": "publication/social.md",
       "label": "《社交》（social）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/song-dazi-ben-hanshan-shi-ji.md",
+      "label": "《宋大字本寒山诗集 永和本萨天锡逸诗》（民友社本）（Song Da Zi Ben Hanshan Shi Ji / Yonghe Ben Sa Tianxi Yi Shi (Minyusha edition)）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/songben-hanshanzi-poetry-collection.md",
+      "label": "宋本《寒山子诗集》（汲古阁旧藏本）（Song Edition of the Collected Poems of Hanshanzi）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/songgwangsa-hanshan-shide-poems.md",
+      "label": "松广寺本《天台隐士寒山拾得诗集》（Songgwangsa Edition of the Poems of Hanshan and Shide）",
       "type": "publication"
     },
     {
@@ -23418,6 +23663,11 @@
     {
       "id": "publication/wujing-zongyao.md",
       "label": "《武经总要》（wujing-zongyao）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/wuwohuishen-edition.md",
+      "label": "无我慧身本《寒山诗集》（Wuwo Huishen Edition of the Hanshan Poems）",
       "type": "publication"
     },
     {
@@ -27053,6 +27303,11 @@
     {
       "id": "work/long-max.md",
       "label": "长马克斯（long-max）",
+      "type": "work"
+    },
+    {
+      "id": "work/longjishan-yeyuan-tingjing.md",
+      "label": "《龍濟山野猿聽經》（The Ape of Longji Mountain Hears the Sutra）",
       "type": "work"
     },
     {
@@ -47276,7 +47531,282 @@
       "source": "units/procedure/object-based-learning",
       "target": "units/institution/central-saint-martins-museum-and-study-collection",
       "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/person/martin-melkonian",
+      "target": "units/person/hanshan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/publication/canxiazi-poet-wanderer-hanshan",
+      "target": "units/person/patrick-carre",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/canxiazi-poet-wanderer-hanshan",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/gary-snyder",
+      "target": "units/person/hanshan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/gary-snyder",
+      "target": "units/publication/riprap-and-cold-mountain-poems",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/gary-snyder",
+      "target": "units/culture/american-cold-mountain-craze",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/gary-snyder",
+      "target": "units/person/chen-shih-hsiang",
+      "predicate": "student_of"
+    },
+    {
+      "source": "units/person/gary-snyder",
+      "target": "units/culture/american-cold-mountain-craze",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/publication/riprap-and-cold-mountain-poems",
+      "target": "units/person/gary-snyder",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/riprap-and-cold-mountain-poems",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/riprap-and-cold-mountain-poems",
+      "target": "units/concept/hanshan-poem-image-system",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/riprap-and-cold-mountain-poems",
+      "target": "units/concept/sheng-sheng-teqi",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/sheng-sheng-teqi",
+      "target": "units/publication/hanshanzi-poetry-collection",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/sheng-sheng-aesthetics",
+      "target": "units/person/zeng-fanren",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/sheng-sheng-aesthetics",
+      "target": "units/concept/sheng-sheng-teqi",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/hanshan-poem-image-system",
+      "target": "units/publication/hanshanzi-poetry-collection",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/hanshan-poem-image-system",
+      "target": "units/concept/sheng-sheng-teqi",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/songben-hanshanzi-poetry-collection",
+      "target": "units/person/hanshan",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/guoqing-temple-edition",
+      "target": "units/person/hanshan",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/guoqing-temple-edition",
+      "target": "units/publication/donggao-temple-edition",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/publication/guoqing-temple-edition",
+      "target": "units/publication/chaoxian-hebianben-hanshanzi",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/publication/guoqing-temple-edition",
+      "target": "units/place/tiantai-mountain",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/publication/donggao-temple-edition",
+      "target": "units/publication/wuwohuishen-edition",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/publication/donggao-temple-edition",
+      "target": "units/person/hanshan",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/wuwohuishen-edition",
+      "target": "units/person/hanshan",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/chaoxian-hebianben-hanshanzi",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/chaoxian-hebianben-hanshanzi",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/chaoxian-hebianben-hanshanzi",
+      "target": "units/person/fenggan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/songgwangsa-hanshan-shide-poems",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/songgwangsa-hanshan-shide-poems",
+      "target": "units/person/shide",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/songgwangsa-hanshan-shide-poems",
+      "target": "units/person/fenggan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-zhengzhong-edition",
+      "target": "units/person/hanshan",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/archive/snyder-hanshan-translation-manuscript",
+      "target": "units/institution/kent-state-university-libraries",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/publication/song-dazi-ben-hanshan-shi-ji",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/shinbi-shoin-hanshan-poems",
+      "target": "units/person/hanshan",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/culture/japanese-haiku",
+      "target": "units/person/hanshan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/japanese-haiku",
+      "target": "units/culture/chinese-short-poem",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/culture/chinese-short-poem",
+      "target": "units/person/rabindranath-tagore",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/matsuo-basho",
+      "target": "units/person/hanshan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/matsuo-basho",
+      "target": "units/culture/japanese-haiku",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/mono-no-aware",
+      "target": "units/person/matsuo-basho",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/yugen",
+      "target": "units/person/matsuo-basho",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/culture/gozan-literature",
+      "target": "units/person/hanshan",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/zhou-zuoren",
+      "target": "units/culture/chinese-short-poem",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/guanding",
+      "target": "units/person/zhiyi-dashi",
+      "predicate": "student_of"
+    },
+    {
+      "source": "units/publication/guoqing-bailu",
+      "target": "units/person/guanding",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/publication/guoqing-bailu",
+      "target": "units/person/zhiyi-dashi",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/xian-furen",
+      "target": "units/person/feng-bao",
+      "predicate": "spouse_of"
+    },
+    {
+      "source": "units/publication/hehe-baojuan",
+      "target": "units/person/lu-yao",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/hehe-baojuan",
+      "target": "units/person/ma-li",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/hehe-baojuan",
+      "target": "units/term/hehe-two-saints",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/zhu-gui-destroys-hehe-shrines",
+      "target": "units/person/zhu-gui",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/zhu-gui-destroys-hehe-shrines",
+      "target": "units/place/fuzhou",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/zhu-gui-destroys-hehe-shrines",
+      "target": "units/term/hehe-two-saints",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/hehe-deity-four-types",
+      "target": "units/culture/hehe-culture",
+      "predicate": "part_of"
     }
   ],
-  "pending_relations": 1621
+  "pending_relations": 1627
 }

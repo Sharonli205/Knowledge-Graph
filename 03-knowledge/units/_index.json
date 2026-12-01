@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1526,
+    "person": 1544,
     "family": 8,
-    "institution": 882,
+    "institution": 884,
     "political_entity": 97,
     "civilization": 16,
-    "culture": 144,
-    "place": 141,
-    "building": 215,
-    "work": 788,
-    "publication": 420,
-    "archive": 28,
+    "culture": 147,
+    "place": 142,
+    "building": 216,
+    "work": 789,
+    "publication": 434,
+    "archive": 29,
     "term": 304,
-    "concept": 687,
-    "event": 286,
+    "concept": 696,
+    "event": 287,
     "procedure": 243
   },
-  "total": 5785,
+  "total": 5836,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -236,6 +236,15 @@
       "confidence": "high"
     },
     {
+      "path": "archive/snyder-hanshan-translation-manuscript.md",
+      "type": "archive",
+      "sub_type": "manuscript",
+      "title": "斯奈德译寒山诗手稿（Snyder's Han Shan Translation Manuscript）",
+      "name_en": "Snyder's Han Shan Translation Manuscript",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "archive/sushchnost-distsiplin.md",
       "type": "archive",
       "sub_type": "manuscript",
@@ -340,6 +349,15 @@
       "sub_type": "commercial",
       "title": "礼堂大楼（Auditorium Building）",
       "name_en": "Auditorium Building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/ayuwangsi.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "阿育王寺（Ayuwang Temple (King Ashoka Temple)）",
+      "name_en": "Ayuwang Temple (King Ashoka Temple)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4151,6 +4169,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/diti-tiantai.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "敵體（天台圓教觀念）（Diti (Tiantai perfect-teaching concept)）",
+      "name_en": "Diti (Tiantai perfect-teaching concept)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/division-of-labour.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4943,6 +4970,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/hanshan-poem-image-system.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "寒山诗意象体系（Hanshan poem image system）",
+      "name_en": "Hanshan poem image system",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/he-tong-debate.md",
       "type": "concept",
       "sub_type": "concept",
@@ -4984,6 +5020,15 @@
       "sub_type": "theory",
       "title": "和合决策学（Hehe Decision Science）",
       "name_en": "Hehe Decision Science",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/hehe-deity-four-types.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "和合神身份的四类划分与神圣—凡俗转换（Four-fold Classification and Sacred-Mundane Transformation of Hehe Deity Identities）",
+      "name_en": "Four-fold Classification and Sacred-Mundane Transformation of Hehe Deity Identities",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5672,6 +5717,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/literary-domestication.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "文学他国化（Literary domestication）",
+      "name_en": "Literary domestication",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/literati-aesthetic.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6120,6 +6174,15 @@
       "name_en": "mongrel-forms",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "concept/mono-no-aware.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "物哀（Mono no aware）",
+      "name_en": "Mono no aware",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "concept/multiregional-hypothesis.md",
@@ -7274,6 +7337,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/sheng-sheng-aesthetics.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "生生美学（生生论诗学）（Sheng-sheng aesthetics）",
+      "name_en": "Sheng-sheng aesthetics",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/sheng-sheng-teqi.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "生生特性（Sheng-sheng character）",
+      "name_en": "Sheng-sheng character",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/shopping.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7351,6 +7432,15 @@
       "sub_type": "principle",
       "title": "小规模叙事（small-scale narratives）",
       "name_en": "small-scale narratives",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/snyder-hanshan-source-text-identification.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "斯奈德寒山诗底本考证（《宋大字本寒山诗集》说）（Identification of Snyder's Han Shan Source Text (the Song Da Zi Ben Thesis)）",
+      "name_en": "Identification of Snyder's Han Shan Source Text (the Song Da Zi Ben Thesis)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8516,6 +8606,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/yugen.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "幽玄（Yūgen）",
+      "name_en": "Yūgen",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/zhisheng-jidao.md",
       "type": "concept",
       "sub_type": "principle",
@@ -8786,6 +8885,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/chinese-short-poem.md",
+      "type": "culture",
+      "sub_type": "movement",
+      "title": "中国小诗（Chinese short poem）",
+      "name_en": "Chinese short poem",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/chinoiserie.md",
       "type": "culture",
       "sub_type": "style",
@@ -9011,6 +9119,15 @@
       "confidence": "high"
     },
     {
+      "path": "culture/gozan-literature.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "五山汉文学（Gozan literature）",
+      "name_en": "Gozan literature",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/greek-ornament.md",
       "type": "culture",
       "sub_type": "style",
@@ -9126,6 +9243,15 @@
       "name_en": "international-style",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "culture/japanese-haiku.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "日本俳句（Japanese haiku）",
+      "name_en": "Japanese haiku",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "culture/japanese-traditional-architecture.md",
@@ -12402,6 +12528,15 @@
       "name_en": "The Last Futurist Exhibition of Paintings: 0.10",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "event/zhu-gui-destroys-hehe-shrines.md",
+      "type": "event",
+      "sub_type": "political_event",
+      "title": "朱珪毁福州和合淫祠（Zhu Gui's Destruction of Hehe Shrines in Fuzhou）",
+      "name_en": "Zhu Gui's Destruction of Hehe Shrines in Fuzhou",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "family/alessi-family.md",
@@ -16616,6 +16751,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/kent-state-university-libraries.md",
+      "type": "institution",
+      "sub_type": "library",
+      "title": "肯特州立大学图书馆（Kent State University Libraries）",
+      "name_en": "Kent State University Libraries",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/kiriu-kosho-kaisha.md",
       "type": "institution",
       "sub_type": "company",
@@ -19946,6 +20090,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/uc-berkeley-east-asian-library.md",
+      "type": "institution",
+      "sub_type": "library",
+      "title": "加州大学伯克利分校东亚图书馆（UC Berkeley East Asian Library）",
+      "name_en": "UC Berkeley East Asian Library",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/ufficio-governativo-delle-arte-applicate-indigene.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -22520,6 +22673,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/chen-shih-hsiang.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "陈世骧（Chen Shih-hsiang）",
+      "name_en": "Chen Shih-hsiang",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/chen-zhifo.md",
       "type": "person",
       "sub_type": "designer",
@@ -23834,6 +23996,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/feng-bao.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "冯宝（Feng Bao）",
+      "name_en": "Feng Bao",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/feng-guifen.md",
       "type": "person",
       "sub_type": "official",
@@ -24401,6 +24572,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/gary-snyder.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "加里·斯奈德（Gary Snyder）",
+      "name_en": "Gary Snyder",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
+    },
+    {
       "path": "person/geoffrey-de-havilland.md",
       "type": "person",
       "sub_type": "engineer",
@@ -24615,6 +24795,15 @@
       "name_en": "georges-eugene-haussmann",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/georges-margoulies.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "马古礼（Georges Margouliès）",
+      "name_en": "Georges Margouliès",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/georgii-stenberg.md",
@@ -24982,6 +25171,15 @@
       "sub_type": "designer",
       "title": "关伟农（guan-weinong）",
       "name_en": "guan-weinong",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/guanding.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "灌頂（章安灌頂）（Guanding (Zhang'an Guanding)）",
+      "name_en": "Guanding (Zhang'an Guanding)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26368,6 +26566,15 @@
       "sub_type": "designer",
       "title": "雅克-埃米尔·鲁尔曼（jacques-emile-ruhlmann）",
       "name_en": "jacques-emile-ruhlmann",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/jacques-pimpaneau.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "班文干（Jacques Pimpaneau）",
+      "name_en": "Jacques Pimpaneau",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28514,6 +28721,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/lu-yao.md",
+      "type": "person",
+      "sub_type": "other",
+      "title": "路遥（Lu Yao）",
+      "name_en": "Lu Yao",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/lucas-cranach.md",
       "type": "person",
       "sub_type": "artist",
@@ -28638,6 +28854,15 @@
       "name_en": "m-v-dhurandhar",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/ma-li.md",
+      "type": "person",
+      "sub_type": "other",
+      "title": "马力（Ma Li）",
+      "name_en": "Ma Li",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/magdalena-abakanowicz.md",
@@ -29018,6 +29243,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/martin-melkonian.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "马尔丹·梅尔柯尼安（Martin Melkonian）",
+      "name_en": "Martin Melkonian",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/mary-brodrick.md",
       "type": "person",
       "sub_type": "archaeologist",
@@ -29095,6 +29329,15 @@
       "sub_type": "craftsman",
       "title": "松本健一（matsumoto-kenichi）",
       "name_en": "matsumoto-kenichi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/matsuo-basho.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "松尾芭蕉（Matsuo Bashō）",
+      "name_en": "Matsuo Bashō",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -30296,6 +30539,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/patrick-carre.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "帕特里克·卡雷（Patrick Carré）",
+      "name_en": "Patrick Carré",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/paul-beau.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -30310,6 +30562,15 @@
       "sub_type": "artist",
       "title": "保罗·塞尚（paul-cezanne）",
       "name_en": "paul-cezanne",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/paul-demieville.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "戴密微（Paul Demiéville）",
+      "name_en": "Paul Demiéville",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32015,6 +32276,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/shimada-kan.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "岛田翰（Shimada Kan）",
+      "name_en": "Shimada Kan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/sidney-barnsley.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -33455,6 +33725,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/wenyan.md",
+      "type": "person",
+      "sub_type": "clergy",
+      "title": "文偃（雲門文偃）（Wenyan (Yunmen Wenyan)）",
+      "name_en": "Wenyan (Yunmen Wenyan)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/werner-siemens.md",
       "type": "person",
       "sub_type": "engineer",
@@ -33815,6 +34094,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/xian-furen.md",
+      "type": "person",
+      "sub_type": "political_leader",
+      "title": "冼夫人（Madame Xian）",
+      "name_en": "Madame Xian",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/xie-zhiguang.md",
       "type": "person",
       "sub_type": "artist",
@@ -34058,6 +34346,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/zeng-fanren.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "曾繁仁（Zeng Fanren）",
+      "name_en": "Zeng Fanren",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/zeng-guofan.md",
       "type": "person",
       "sub_type": "official",
@@ -34146,6 +34443,24 @@
       "name_en": "zhou-muqiao",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/zhou-zuoren.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "周作人（Zhou Zuoren）",
+      "name_en": "Zhou Zuoren",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/zhu-gui.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "朱珪（Zhu Gui）",
+      "name_en": "Zhu Gui",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "place/alexandria.md",
@@ -35035,6 +35350,15 @@
       "sub_type": "site",
       "title": "普拉托利诺庄园（Pratolino）",
       "name_en": "Pratolino",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/putuoshan.md",
+      "type": "place",
+      "sub_type": "site",
+      "title": "普陀山（Mount Putuo）",
+      "name_en": "Mount Putuo",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38999,6 +39323,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/canxiazi-poet-wanderer-hanshan.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《餐霞子：诗人、流浪者寒山》（Canxiazi: The Poet and Wanderer Hanshan）",
+      "name_en": "Canxiazi: The Poet and Wanderer Hanshan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/caras-y-caretas.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -39049,6 +39382,15 @@
       "sub_type": "design_manual",
       "title": "《鲜花遍野》（champ-fleury）",
       "name_en": "champ-fleury",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/chaoxian-hebianben-hanshanzi.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "朝鲜合编本《寒山子诗集》（Korean Combined Edition of the Collected Poems of Hanshanzi）",
+      "name_en": "Korean Combined Edition of the Collected Poems of Hanshanzi",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39449,6 +39791,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/donggao-temple-edition.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "东皋寺本《寒山集》（Donggao Temple Edition of the Hanshan Collection）",
+      "name_en": "Donggao Temple Edition of the Hanshan Collection",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/el-album-mexicano.md",
       "type": "publication",
       "sub_type": "album",
@@ -39647,6 +39998,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/futian-magazine.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《福田》佛教月志（Futian Buddhist Monthly）",
+      "name_en": "Futian Buddhist Monthly",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/gazeta-futuristov.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -39719,6 +40079,24 @@
       "confidence": "high"
     },
     {
+      "path": "publication/guoqing-bailu.md",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "title": "《國清百錄》（Guoqing Bailu）",
+      "name_en": "Guoqing Bailu",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/guoqing-temple-edition.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "国清寺本《寒山诗集》（Guoqing Temple Edition of the Hanshan Poems）",
+      "name_en": "Guoqing Temple Edition of the Hanshan Poems",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/habitat-revista.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -39771,6 +40149,15 @@
       "name_en": "harpers-weekly",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/hehe-baojuan.md",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "title": "和合宝卷（Hehe Baojuan）",
+      "name_en": "Hehe Baojuan",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/hehexue-21st-century-cultural-strategy.md",
@@ -40039,6 +40426,15 @@
       "sub_type": "journal",
       "title": "《新建筑师协会通报》（Izvestiia ASNOVA）",
       "name_en": "Izvestiia ASNOVA",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/japan-zhengzhong-edition.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "日本正中本《寒山子诗集》（Japanese Shochu Edition of the Collected Poems of Hanshanzi）",
+      "name_en": "Japanese Shochu Edition of the Collected Poems of Hanshanzi",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41195,6 +41591,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/riprap-and-cold-mountain-poems.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《砌石与寒山诗》（Riprap and Cold Mountain Poems）",
+      "name_en": "Riprap and Cold Mountain Poems",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/ritm-i-sintaksis.md",
       "type": "publication",
       "sub_type": "article",
@@ -41312,6 +41717,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/shinbi-shoin-hanshan-poems.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《寒山诗集 丰干拾得诗附》（审美书院本）（Hanshan Shi Ji, with Poems by Fenggan and Shide (Shinbi Shoin edition)）",
+      "name_en": "Hanshan Shi Ji, with Poems by Fenggan and Shide (Shinbi Shoin edition)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/shirakaba.md",
       "type": "publication",
       "sub_type": "periodical",
@@ -41391,6 +41805,33 @@
       "name_en": "social",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/song-dazi-ben-hanshan-shi-ji.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《宋大字本寒山诗集 永和本萨天锡逸诗》（民友社本）（Song Da Zi Ben Hanshan Shi Ji / Yonghe Ben Sa Tianxi Yi Shi (Minyusha edition)）",
+      "name_en": "Song Da Zi Ben Hanshan Shi Ji / Yonghe Ben Sa Tianxi Yi Shi (Minyusha edition)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/songben-hanshanzi-poetry-collection.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "宋本《寒山子诗集》（汲古阁旧藏本）（Song Edition of the Collected Poems of Hanshanzi）",
+      "name_en": "Song Edition of the Collected Poems of Hanshanzi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/songgwangsa-hanshan-shide-poems.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "松广寺本《天台隐士寒山拾得诗集》（Songgwangsa Edition of the Poems of Hanshan and Shide）",
+      "name_en": "Songgwangsa Edition of the Poems of Hanshan and Shide",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/sovremennaya-arkhitektura.md",
@@ -42172,6 +42613,15 @@
       "sub_type": "monograph",
       "title": "《武经总要》（wujing-zongyao）",
       "name_en": "wujing-zongyao",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/wuwohuishen-edition.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "无我慧身本《寒山诗集》（Wuwo Huishen Edition of the Hanshan Poems）",
+      "name_en": "Wuwo Huishen Edition of the Hanshan Poems",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -48717,6 +49167,15 @@
       "name_en": "long-max",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/longjishan-yeyuan-tingjing.md",
+      "type": "work",
+      "sub_type": "other",
+      "title": "《龍濟山野猿聽經》（The Ape of Longji Mountain Hears the Sutra）",
+      "name_en": "The Ape of Longji Mountain Hears the Sutra",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/lota.md",

@@ -4,6 +4,7 @@
 器物、材料与图像如何跨地域流动，并在流动中被重新定义？
 
 ## 构成 Topic
+- [寒山传播与图像](../topics/hanshan-transmission-and-image.md)
 - [乡绅宅邸与全球货物](../topics/country-house-and-global-trade.md)
 - [mediterranean-glass](../topics/mediterranean-glass.md)
 - [古代美洲](../topics/ancient-americas.md)

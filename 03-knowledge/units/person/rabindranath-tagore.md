@@ -44,3 +44,6 @@ Corresponding With 章中作为 Kala Bhavan 的创办者与跨国网络核心。
 **与institution**
 - `founder_of`（出）：[卡拉巴万（Kala Bhavan）](../institution/kala-bhavan.md)。1919年在圣蒂尼克坦创办 Kala Bhavan
 
+**与culture**
+- `influenced_by`（入）：[中国小诗](../culture/chinese-short-poem.md)。泰戈尔《飞鸟集》等小诗成为小诗的重要影响来源
+

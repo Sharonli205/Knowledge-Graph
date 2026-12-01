@@ -1,0 +1,239 @@
+{
+  "batch": "wang-shunyi-hanshan-poems-japanese-haiku-batch1",
+  "source_ids": ["wang-shunyi-hanshan-poems-japanese-haiku"],
+  "items": [
+    {
+      "slug": "japanese-haiku",
+      "title_zh": "日本俳句",
+      "name_en": "Japanese haiku",
+      "type": "culture",
+      "sub_type": "tradition",
+      "aliases": ["俳句", "日本俳句", "haiku", "Japanese haiku", "俳諧"],
+      "location": "日本",
+      "description_zh": "日本短小诗体，由连歌的发句发展而来，山崎宗鉴最早将发句独立成俳句，江户时期松尾芭蕉将其推向全盛。来源称寒山诗与禅宗思想传入日本后对俳句的发展产生深远影响，使其形成物哀与幽玄的审美特征。20世纪20年代，俳句又经周作人译介等途径影响中国小诗，构成中日诗歌的循环流传。",
+      "description_en": "",
+      "body": [
+        {"field": "起源", "value": "由日本连歌的发句发展而来"},
+        {"field": "定型", "value": "山崎宗鉴最早将发句独立为俳句，被称为「俳句之祖」"},
+        {"field": "全盛", "value": "江户时期松尾芭蕉，称「俳圣」"},
+        {"field": "传入中国", "value": "最早可追溯至18世纪后半叶"}
+      ],
+      "context": "第一节述寒山诗与禅宗对俳句的影响，第二节述俳句经周作人、泰戈尔等对中国小诗的回流。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对俳句的起源、定型、全盛、传入中国及审美特征有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "起源", "span": "L35", "quote": "日本俳句这一形式是由日本连歌的发句发展而来的。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "定型", "span": "L35", "quote": "而最早将发句独立出来成为俳句的便是“俳句之祖”山崎宗鉴", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "全盛", "span": "L37", "quote": "将俳句推进全盛时期的则是江户时期的松尾芭蕉，因此松尾芭蕉也被称为“俳圣”。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "传入中国", "span": "L75", "quote": "俳句从日本传入中国，最早可追溯至18世纪后半叶", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/hanshan", "note": "来源称寒山诗与禅宗思想对日本俳句的发展产生深远影响"},
+        {"predicate": "influenced", "target": "culture/chinese-short-poem", "note": "20世纪20年代俳句经译介影响中国小诗的写作方式"}
+      ]
+    },
+    {
+      "slug": "chinese-short-poem",
+      "title_zh": "中国小诗",
+      "name_en": "Chinese short poem",
+      "type": "culture",
+      "sub_type": "movement",
+      "aliases": ["小诗", "中国小诗", "Chinese short poem", "Chinese short poetry"],
+      "location": "中国",
+      "description_zh": "20世纪20年代在中国文坛风靡一时的短诗体，受日本俳句与泰戈尔小诗（尤其《飞鸟集》）的双重影响。其形式短小精悍、余情袅袅，善于捕捉一瞬间的姿态与体悟，并依靠留白表达情感。来源将其视为寒山诗经日本俳句、再由日本回到中国的环形影响过程的完成环节。",
+      "description_en": "",
+      "body": [
+        {"field": "兴起时间", "value": "20世纪20年代"},
+        {"field": "形式特征", "value": "短小精悍、余情袅袅"},
+        {"field": "影响来源", "value": "日本俳句与泰戈尔小诗"},
+        {"field": "思想主题", "value": "与俳句不同，带有「反封建」主题与个人主体意识"}
+      ],
+      "context": "第二节述日本俳句对中国小诗的影响，第三节将其纳入「寒山诗—日本俳句—中国小诗」的循环式流传框架。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对小诗的兴起、形式特征、影响来源及思想主题有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "兴起", "span": "L61", "quote": "20世纪20年代，小诗在中国文坛上风靡一时。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "形式特征", "span": "L91", "quote": "受俳句的影响，20世纪20年代，小诗在整体上也显示出“短小精悍”“余情袅袅”的特征。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "受俳句影响", "span": "L107", "quote": "在第二次文学影响中，日本俳句简洁的篇幅、含蓄蕴藉的审美风格、摄影式的画面捕捉都为中国小诗的写作方式指出了一条道路。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "回流意义", "span": "L87", "quote": "中国近代小诗对日本俳句的学习和继承实质上是补全了禅宗与寒山诗由中国走向日本，再由日本回到中国的环形影响过程。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "culture/japanese-haiku", "note": "俳句的简洁篇幅、含蓄风格与画面捕捉为小诗写作指出道路"},
+        {"predicate": "influenced_by", "target": "person/rabindranath-tagore", "note": "泰戈尔《飞鸟集》等小诗成为小诗的重要影响来源"}
+      ]
+    },
+    {
+      "slug": "matsuo-basho",
+      "title_zh": "松尾芭蕉",
+      "name_en": "Matsuo Bashō",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["松尾芭蕉", "芭蕉", "芭蕉翁", "Matsuo Bashō", "Matsuo Basho"],
+      "location": "日本",
+      "description_zh": "江户时期俳人，被称「俳圣」，将俳句推向全盛。他师从临济宗妙心寺派佛顶和尚，对禅宗思想有深入学习；在《〈虚栗〉跋》中以「李杜尝心酒，寒山啜法粥」总结自己的创作来源，兼取李白、杜甫与寒山。其俳句以物哀与幽玄为特征，来源认为寒山诗对其创作有明显影响。",
+      "description_en": "",
+      "body": [
+        {"field": "时代", "value": "江户时期"},
+        {"field": "身份", "value": "俳人，称「俳圣」"},
+        {"field": "师承", "value": "临济宗妙心寺派佛顶和尚"},
+        {"field": "创作来源自述", "value": "「李杜尝心酒，寒山啜法粥」"}
+      ],
+      "context": "第一节（一）（二）述芭蕉以禅入俳，并以其《〈虚栗〉跋》与「古池」句说明寒山诗及禅宗的影响。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对芭蕉的时代、身份、师承、创作自述及俳句特征有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "身份", "span": "L37", "quote": "将俳句推进全盛时期的则是江户时期的松尾芭蕉，因此松尾芭蕉也被称为“俳圣”。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "师承", "span": "L37", "quote": "松尾芭蕉在临济宗妙心寺派佛顶和尚的教诲下对禅宗思想有深入的学习，使得俳句这一诗歌体裁进一步与佛教融合在一起。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "创作来源自述", "span": "L37", "quote": "松尾芭蕉在《〈虚栗〉跋》中以“李杜尝心酒，寒山啜法粥”", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "创作来源", "span": "L37", "quote": "总结自己的创作来源，认为自己的创作灵感既来自李白、杜甫，也有效仿寒山写作的佛法意境。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "名句", "span": "L53", "quote": "如名句“古池旁，青蛙一跃遁水音”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/hanshan", "note": "芭蕉自述创作兼有效仿寒山的佛法意境"},
+        {"predicate": "influenced", "target": "culture/japanese-haiku", "note": "芭蕉将俳句推进全盛时期，奠定其独特风格"}
+      ]
+    },
+    {
+      "slug": "mono-no-aware",
+      "title_zh": "物哀",
+      "name_en": "Mono no aware",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["物哀", "もののあはれ", "Mono no aware", "mono no aware"],
+      "location": "日本",
+      "description_zh": "日本传统审美情结，与佛教「无常」观相通，将事物无可避免的衰亡作为审美对象来咀嚼观照。来源认为日本多地震、多海啸的地理环境培养了人们的不安全感与物哀情绪，而寒山诗的无常思想与日本对物哀的偏爱不谋而合。松尾芭蕉俳句擅长借自然物象抒发清苦悲愁，带有极强的物哀色彩。",
+      "description_en": "",
+      "body": [
+        {"field": "性质", "value": "日本传统审美情结"},
+        {"field": "思想基础", "value": "佛教「无常」观"},
+        {"field": "审美方式", "value": "将事物无可避免的衰亡作为审美对象咀嚼观照"},
+        {"field": "形成背景", "value": "岛国资源匮乏、多地震海啸带来的不安全感"}
+      ],
+      "context": "第一节（二）「俳句对禅宗的吸收与发挥：『物哀』与『幽玄』」专论物哀的形成与俳句中的表现。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对物哀的思想基础、审美方式与形成背景有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "形成背景", "span": "L47", "quote": "日本多地震、多海啸等自然灾害的现实情况则更容易刺激人们对生命、死亡的思考，这种遗传下来的不安全感和佛教中的“无常”产生共鸣，培养了日本传统审美中的“物哀”情结。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "审美方式", "span": "L49", "quote": "进而能融入日本的物哀美学——将事物无可避免的衰亡作为审美对象来咀嚼观照。", "scope": "interpretive_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "与寒山诗契合", "span": "L25", "quote": "其“自悟自性”“无证无修”的禅宗思想与日本对“侘寂”“无常”“物哀”意味的偏爱不谋而合", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "person/matsuo-basho", "note": "芭蕉俳句擅长借自然物象抒发清苦悲愁，带有极强的物哀色彩"}
+      ]
+    },
+    {
+      "slug": "yugen",
+      "title_zh": "幽玄",
+      "name_en": "Yūgen",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["幽玄", "ゆうげん", "Yūgen", "Yugen"],
+      "location": "日本",
+      "description_zh": "源自中国佛教「般若幽玄、微妙难测」与道家「玄之又玄」的概念，在日语中衍化为一种深邃奥妙、玄幻侘寂的美。松尾芭蕉以「古池旁，青蛙一跃遁水音」营造幽玄意境，来源认为这种幽玄是禅宗与寒山诗追求「无我」、引导心灵参悟的方法论的嬗变。",
+      "description_en": "",
+      "body": [
+        {"field": "中国渊源", "value": "佛教「般若幽玄、微妙难测」与道家「玄之又玄」"},
+        {"field": "日语含义", "value": "深邃奥妙、玄幻侘寂的美"},
+        {"field": "俳句例证", "value": "松尾芭蕉「古池旁，青蛙一跃遁水音」"},
+        {"field": "思想来源", "value": "禅宗与寒山诗追求「无我」的参悟方法"}
+      ],
+      "context": "第一节（二）以「古池」句说明芭蕉如何以幽玄意境比拟难以言说的佛法，并追溯其禅宗渊源。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对幽玄的词源、日语含义、俳句例证与思想来源有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "词源与含义", "span": "L53", "quote": "中国佛教提出“般若幽玄、微妙难测”，道家也有类似“玄之又玄”的概念，形容一种不清晰、难以准确把握、难以准确预测的情形。在日语中，这个词则是在此基础上衍化出了一种深邃奥妙、玄幻侘寂的美。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "俳句例证", "span": "L53", "quote": "如名句“古池旁，青蛙一跃遁水音”", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "思想来源", "span": "L55", "quote": "芭蕉俳句中的这种“幽玄”，其实是禅宗和寒山诗追求“无我”，引导自身用心灵进行参悟的方法论的嬗变。", "scope": "interpretive_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "源头论断", "span": "L123", "quote": "假如忽视禅宗和寒山诗被传入日本并被武士阶层所提倡的文化背景，那俳句中的“幽玄”“人禅合一”的思想便找不到源头", "scope": "interpretive_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "person/matsuo-basho", "note": "芭蕉以幽玄意境作为其俳句的整体境界"}
+      ]
+    },
+    {
+      "slug": "gozan-literature",
+      "title_zh": "五山汉文学",
+      "name_en": "Gozan literature",
+      "type": "culture",
+      "sub_type": "tradition",
+      "aliases": ["五山汉文学", "五山文学", "Gozan literature", "Gozan bungaku"],
+      "location": "日本",
+      "description_zh": "镰仓时期随中国禅宗东传而兴起的日本汉文学，以北条时赖、北条时宗皈依禅宗为政治背景，被称为日本汉文学顶峰之一。五山禅僧多具深厚汉文化修养，虎关师炼、中岩圆月、绝海中津、义堂周信、一休宗纯等人的诗作中均可见寒山身影。寒山在五山文化中的影响还蔓延到绘画领域。",
+      "description_en": "",
+      "body": [
+        {"field": "兴起时期", "value": "镰仓时期"},
+        {"field": "政治背景", "value": "北条时赖、北条时宗皈依禅宗"},
+        {"field": "地位", "value": "日本汉文学顶峰之一"},
+        {"field": "代表诗人", "value": "虎关师炼、中岩圆月、绝海中津、义堂周信、一休宗纯"}
+      ],
+      "context": "第一节述中国禅宗东传与五山汉文学的兴起，并列举五山僧诗中涉及寒山的作品。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对五山汉文学的兴起背景、地位与寒山接受有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "兴起背景", "span": "L29", "quote": "在这种政治背景下，北条时赖、北条时宗都皈依禅宗，进而诞生了日本汉文学顶峰之一的“五山汉文学”。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "接受寒山", "span": "L31", "quote": "在对中国文学的吸收中，五山文学同样关注到了以禅入诗的寒山。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "寒山诗作", "span": "L31", "quote": "虎关师炼《寒山拈笔》、中岩圆月《寒山拾得》、绝海中津《山居十五首次禅月韵》、义堂周信《题树下寒拾戏岳云登兄》、一休宗纯《寒山拾得》等诗作之中均能看见寒山的身影。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "绘画影响", "span": "L33", "quote": "寒山在五山文化的影响力甚至蔓延到了绘画领域。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/hanshan", "note": "五山文学关注以禅入诗的寒山，多首诗作以寒山为题"}
+      ]
+    },
+    {
+      "slug": "zhou-zuoren",
+      "title_zh": "周作人",
+      "name_en": "Zhou Zuoren",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["周作人", "周启明", "Zhou Zuoren", "Zhou Qiming"],
+      "location": "中国",
+      "description_zh": "中国现代作家、翻译家，留日期间对俳句产生浓厚兴趣。1921—1923年翻译100多首短诗和俳句，采用「舍形似求神似」的方法，以白话句法和叹词、语气词保留俳句的神韵与节奏。其译介使俳句在诗人群体中获得广泛关注，并推动了20世纪20年代中国小诗的兴起。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "作家、翻译家"},
+        {"field": "俳句翻译", "value": "1921—1923年翻译100多首短诗和俳句"},
+        {"field": "翻译方法", "value": "舍形似求神似，以白话与叹词、语气词保留神韵"},
+        {"field": "影响", "value": "推动俳句在中国诗人群体中传播，促进小诗兴起"}
+      ],
+      "context": "第二节（二）（三）述周作人译介俳句的方法、例证及其对小诗兴起的作用。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对周作人的俳句翻译时间、数量、方法与影响有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "俳句翻译", "span": "L77", "quote": "1921—1923年，周作人翻译了100多首短诗和俳句", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "翻译方法", "span": "L77", "quote": "他在翻译工作中采用了“舍形似求神似”的方法，让诗歌尽可能地贴近中文汉字的发声节奏。", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "译例", "span": "L77", "quote": "周作人译为“和我来游戏罢，没有母亲的雀儿”", "scope": "basic_fact"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "传播影响", "span": "L67", "quote": "在周作人的翻译下，俳句在诗人群体中获得了广泛的关注。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "culture/chinese-short-poem", "note": "周作人的俳句译介推动俳句传播并促进小诗兴起"}
+      ]
+    },
+    {
+      "slug": "literary-domestication",
+      "title_zh": "文学他国化",
+      "name_en": "Literary domestication",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["文学他国化", "他国化", "Literary domestication", "literary appropriation"],
+      "location": "",
+      "description_zh": "比较文学流传学中的概念，指一国文学传播到他国后，经文化过滤、译介与接受，其文化规则和文学话语已在根本上被接受国同化，成为他国文学与文化的一部分。来源以直线式与循环式两种影响路径，解释寒山诗经日本俳句再到中国小诗的流传与变异过程。",
+      "description_en": "",
+      "body": [
+        {"field": "所属领域", "value": "比较文学流传学"},
+        {"field": "核心含义", "value": "传播国文学经文化过滤、译介、接受后被接受国同化"},
+        {"field": "影响路径", "value": "直线式影响与循环式影响"},
+        {"field": "案例", "value": "寒山诗—日本俳句—中国小诗"}
+      ],
+      "context": "第三节以流传学的直线式与循环式影响两种框架，解释寒山诗、日本俳句与中国小诗的他国化过程。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源对文学他国化的定义、影响路径与案例有实质陈述"},
+      "claims": [
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "直线式影响", "span": "L103", "quote": "流传学中的直线式影响就是“一对一”的单线式直接影响。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "定义", "span": "L103", "quote": "即在传播到他国后，经过文化过滤、译介、接受之后，传播国文学本身的文化规则和文学话语已经在根本上被接受国所同化，成为他国文学和文化的一部分", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "本土转变", "span": "L105", "quote": "虽然寒山诗对日本俳句产生了巨大的影响，但是日本俳句并没有因为寒山诗的影响失去自己的风格，而是在吸收他国文化的同时实现了本土性的转变，展现出了极强的民族色彩。", "scope": "source_claim"},
+        {"source_id": "wang-shunyi-hanshan-poems-japanese-haiku", "field": "循环式影响", "span": "L113", "quote": "如果将“从寒山诗到日本俳句”与“从日本俳句到中国小诗”两个阶段结合在一起，则可将这一过程看作“从中国到日本再回到中国”的循环式影响。", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

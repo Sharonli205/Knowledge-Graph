@@ -49,6 +49,7 @@ links: []
 - `influenced_by`（入）：[和合学](../concept/hehexue.md)。和合学以中华和合文化为理论源泉
 - `part_of`（入）：[和合精神（和合人文精神）](../concept/hehe-spirit.md)。和合精神是中华和合文化的核心精神
 - `influenced_by`（入）：[和合学原理之用](../concept/hehexue-principles-in-use.md)。来源称和合学的理论源泉与精神沃壤是中国文化价值系统中的人文和合精神
+- `part_of`（入）：[和合神身份的四类划分与神圣—凡俗转换](../concept/hehe-deity-four-types.md)。该四类划分把和合神身份史纳入中华和合文化的整体论述
 
 **与culture**
 - `part_of`（入）：[天台山文化](../culture/tiantai-mountain-culture.md)。来源称天台山三教和合思想共同构成天台和合文化的有机整体

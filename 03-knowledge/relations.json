@@ -25688,5 +25688,390 @@
     "predicate": "procedure_used_by",
     "target": "units/institution/central-saint-martins-museum-and-study-collection",
     "evidence": "该馆在高等教育语境中采用物件导向学习作为教学资源方法"
+  },
+  {
+    "rel_id": "rel-vkh-c99b5ef6d4",
+    "source": "units/person/martin-melkonian",
+    "predicate": "influenced_by",
+    "target": "units/person/hanshan",
+    "evidence": "来源称在《寒山》中寒山是作者文学创作灵感的源泉，作者并引其为人生旅途的「同伴」"
+  },
+  {
+    "rel_id": "rel-vkh-3eb590bc69",
+    "source": "units/publication/canxiazi-poet-wanderer-hanshan",
+    "predicate": "authored_by",
+    "target": "units/person/patrick-carre",
+    "evidence": "帕特里克·卡雷为该书译者"
+  },
+  {
+    "rel_id": "rel-vkh-15bb0e8e51",
+    "source": "units/publication/canxiazi-poet-wanderer-hanshan",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "该书为寒山诗的法语全译与阐释集"
+  },
+  {
+    "rel_id": "rel-vkh-5f713cb909",
+    "source": "units/person/gary-snyder",
+    "predicate": "influenced_by",
+    "target": "units/person/hanshan",
+    "evidence": "以寒山其人其诗的隐居生活为精神资源，并选译其诗"
+  },
+  {
+    "rel_id": "rel-vkh-248fae5fd5",
+    "source": "units/person/gary-snyder",
+    "predicate": "creator_of",
+    "target": "units/publication/riprap-and-cold-mountain-poems",
+    "evidence": "英译寒山诗并结集为《砌石与寒山诗》"
+  },
+  {
+    "rel_id": "rel-vkh-d1c9bfde3f",
+    "source": "units/person/gary-snyder",
+    "predicate": "influenced",
+    "target": "units/culture/american-cold-mountain-craze",
+    "evidence": "创造性翻译促成「寒山热」在美国的兴起"
+  },
+  {
+    "rel_id": "rel-vkh-2ac755c9ef",
+    "source": "units/person/gary-snyder",
+    "predicate": "student_of",
+    "target": "units/person/chen-shih-hsiang",
+    "evidence": "在陈世骧的中国文学研讨班与指导下翻译寒山诗"
+  },
+  {
+    "rel_id": "rel-vkh-899b91e693",
+    "source": "units/person/gary-snyder",
+    "predicate": "member_of",
+    "target": "units/culture/american-cold-mountain-craze",
+    "evidence": "以寒山诗英译推动美国「寒山热」"
+  },
+  {
+    "rel_id": "rel-vkh-cff1ec4af9",
+    "source": "units/publication/riprap-and-cold-mountain-poems",
+    "predicate": "authored_by",
+    "target": "units/person/gary-snyder",
+    "evidence": "斯奈德英译寒山诗并命名为《砌石与寒山诗》"
+  },
+  {
+    "rel_id": "rel-vkh-9338453a0e",
+    "source": "units/publication/riprap-and-cold-mountain-poems",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "诗集选译寒山诗"
+  },
+  {
+    "rel_id": "rel-vkh-2badbd1330",
+    "source": "units/publication/riprap-and-cold-mountain-poems",
+    "predicate": "has_subject",
+    "target": "units/concept/hanshan-poem-image-system",
+    "evidence": "译诗呈现寒山诗的水、云、山石、松林意象体系"
+  },
+  {
+    "rel_id": "rel-vkh-9630589503",
+    "source": "units/publication/riprap-and-cold-mountain-poems",
+    "predicate": "has_subject",
+    "target": "units/concept/sheng-sheng-teqi",
+    "evidence": "来源称斯译展现寒山诗中的生生内蕴"
+  },
+  {
+    "rel_id": "rel-vkh-f29c22085d",
+    "source": "units/concept/sheng-sheng-teqi",
+    "predicate": "subject_of",
+    "target": "units/publication/hanshanzi-poetry-collection",
+    "evidence": "来源认为寒山诗具有生生特性，是意象表达与直觉思维的体现"
+  },
+  {
+    "rel_id": "rel-vkh-4eeb98951b",
+    "source": "units/concept/sheng-sheng-aesthetics",
+    "predicate": "proposed_by",
+    "target": "units/person/zeng-fanren",
+    "evidence": "曾繁仁在《唐诗：生生论诗学的集中呈现》中提出生生论诗学"
+  },
+  {
+    "rel_id": "rel-vkh-ad30307a3b",
+    "source": "units/concept/sheng-sheng-aesthetics",
+    "predicate": "influenced_by",
+    "target": "units/concept/sheng-sheng-teqi",
+    "evidence": "来源称生生美学深植于中国传统哲学中的生生不息之生发逻辑"
+  },
+  {
+    "rel_id": "rel-vkh-870dacebca",
+    "source": "units/concept/hanshan-poem-image-system",
+    "predicate": "subject_of",
+    "target": "units/publication/hanshanzi-poetry-collection",
+    "evidence": "《寒山子诗集》所收寒山诗是意象体系的文本载体"
+  },
+  {
+    "rel_id": "rel-vkh-226c448966",
+    "source": "units/concept/hanshan-poem-image-system",
+    "predicate": "influenced",
+    "target": "units/concept/sheng-sheng-teqi",
+    "evidence": "来源称寒山诗的生生特性是意象表达的结果"
+  },
+  {
+    "rel_id": "rel-vkh-c2ac87722a",
+    "source": "units/publication/songben-hanshanzi-poetry-collection",
+    "predicate": "authored_by",
+    "target": "units/person/hanshan",
+    "evidence": "此宋本所收寒山诗以寒山为作者"
+  },
+  {
+    "rel_id": "rel-vkh-86a5f9f67b",
+    "source": "units/publication/guoqing-temple-edition",
+    "predicate": "authored_by",
+    "target": "units/person/hanshan",
+    "evidence": "国清寺本收录寒山诗，以寒山为作者"
+  },
+  {
+    "rel_id": "rel-vkh-73aea823e8",
+    "source": "units/publication/guoqing-temple-edition",
+    "predicate": "predecessor_of",
+    "target": "units/publication/donggao-temple-edition",
+    "evidence": "东皋寺释无隐重刊国清寺本"
+  },
+  {
+    "rel_id": "rel-vkh-1894019959",
+    "source": "units/publication/guoqing-temple-edition",
+    "predicate": "predecessor_of",
+    "target": "units/publication/chaoxian-hebianben-hanshanzi",
+    "evidence": "来源称朝鲜合编本源出国清寺本"
+  },
+  {
+    "rel_id": "rel-vkh-1e180a5977",
+    "source": "units/publication/guoqing-temple-edition",
+    "predicate": "located_at",
+    "target": "units/place/tiantai-mountain",
+    "evidence": "国清寺本刊于天台山国清寺"
+  },
+  {
+    "rel_id": "rel-vkh-d85d6aa3b4",
+    "source": "units/publication/donggao-temple-edition",
+    "predicate": "predecessor_of",
+    "target": "units/publication/wuwohuishen-edition",
+    "evidence": "释无我慧身觅得寒山序诗一首补刻入东皋寺本"
+  },
+  {
+    "rel_id": "rel-vkh-046ac0816b",
+    "source": "units/publication/donggao-temple-edition",
+    "predicate": "authored_by",
+    "target": "units/person/hanshan",
+    "evidence": "东皋寺本所收寒山诗以寒山为作者"
+  },
+  {
+    "rel_id": "rel-vkh-f36ba54328",
+    "source": "units/publication/wuwohuishen-edition",
+    "predicate": "authored_by",
+    "target": "units/person/hanshan",
+    "evidence": "无我慧身本所收寒山诗以寒山为作者"
+  },
+  {
+    "rel_id": "rel-vkh-46ef67801f",
+    "source": "units/publication/chaoxian-hebianben-hanshanzi",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "合编本收录《寒山诗》一卷"
+  },
+  {
+    "rel_id": "rel-vkh-30659b4083",
+    "source": "units/publication/chaoxian-hebianben-hanshanzi",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "合编本收录《丰干、拾得录诗》"
+  },
+  {
+    "rel_id": "rel-vkh-63cd61749f",
+    "source": "units/publication/chaoxian-hebianben-hanshanzi",
+    "predicate": "has_subject",
+    "target": "units/person/fenggan",
+    "evidence": "合编本收录《丰干、拾得录诗》"
+  },
+  {
+    "rel_id": "rel-vkh-150bad32f4",
+    "source": "units/publication/songgwangsa-hanshan-shide-poems",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "该集收寒山诗313首"
+  },
+  {
+    "rel_id": "rel-vkh-cf09e72b71",
+    "source": "units/publication/songgwangsa-hanshan-shide-poems",
+    "predicate": "has_subject",
+    "target": "units/person/shide",
+    "evidence": "该集收《拾得录》及诗59首"
+  },
+  {
+    "rel_id": "rel-vkh-d31c1dec06",
+    "source": "units/publication/songgwangsa-hanshan-shide-poems",
+    "predicate": "has_subject",
+    "target": "units/person/fenggan",
+    "evidence": "该集收《丰干禅师录》并诗"
+  },
+  {
+    "rel_id": "rel-vkh-cb3867d3d8",
+    "source": "units/publication/japan-zhengzhong-edition",
+    "predicate": "authored_by",
+    "target": "units/person/hanshan",
+    "evidence": "正中本所收寒山诗以寒山为作者"
+  },
+  {
+    "rel_id": "rel-vkh-373302d7fe",
+    "source": "units/archive/snyder-hanshan-translation-manuscript",
+    "predicate": "part_of",
+    "target": "units/institution/kent-state-university-libraries",
+    "evidence": "手稿现藏于该校图书馆特藏和档案部"
+  },
+  {
+    "rel_id": "rel-vkh-322377bf78",
+    "source": "units/publication/song-dazi-ben-hanshan-shi-ji",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "诗集为寒山诗作的版本"
+  },
+  {
+    "rel_id": "rel-vkh-e66f8dc9dc",
+    "source": "units/publication/shinbi-shoin-hanshan-poems",
+    "predicate": "has_subject",
+    "target": "units/person/hanshan",
+    "evidence": "诗集为寒山诗作的另一版本"
+  },
+  {
+    "rel_id": "rel-vkh-f36fe007ec",
+    "source": "units/culture/japanese-haiku",
+    "predicate": "influenced_by",
+    "target": "units/person/hanshan",
+    "evidence": "来源称寒山诗与禅宗思想对日本俳句的发展产生深远影响"
+  },
+  {
+    "rel_id": "rel-vkh-9b00a4fac2",
+    "source": "units/culture/japanese-haiku",
+    "predicate": "influenced",
+    "target": "units/culture/chinese-short-poem",
+    "evidence": "20世纪20年代俳句经译介影响中国小诗的写作方式"
+  },
+  {
+    "rel_id": "rel-vkh-55a8ded26e",
+    "source": "units/culture/chinese-short-poem",
+    "predicate": "influenced_by",
+    "target": "units/person/rabindranath-tagore",
+    "evidence": "泰戈尔《飞鸟集》等小诗成为小诗的重要影响来源"
+  },
+  {
+    "rel_id": "rel-vkh-d6b3f3f12b",
+    "source": "units/person/matsuo-basho",
+    "predicate": "influenced_by",
+    "target": "units/person/hanshan",
+    "evidence": "芭蕉自述创作兼有效仿寒山的佛法意境"
+  },
+  {
+    "rel_id": "rel-vkh-c7db4e85b0",
+    "source": "units/person/matsuo-basho",
+    "predicate": "influenced",
+    "target": "units/culture/japanese-haiku",
+    "evidence": "芭蕉将俳句推进全盛时期，奠定其独特风格"
+  },
+  {
+    "rel_id": "rel-vkh-167828dbae",
+    "source": "units/concept/mono-no-aware",
+    "predicate": "influenced",
+    "target": "units/person/matsuo-basho",
+    "evidence": "芭蕉俳句擅长借自然物象抒发清苦悲愁，带有极强的物哀色彩"
+  },
+  {
+    "rel_id": "rel-vkh-aae5f7f930",
+    "source": "units/concept/yugen",
+    "predicate": "influenced",
+    "target": "units/person/matsuo-basho",
+    "evidence": "芭蕉以幽玄意境作为其俳句的整体境界"
+  },
+  {
+    "rel_id": "rel-vkh-b79070c80a",
+    "source": "units/culture/gozan-literature",
+    "predicate": "influenced_by",
+    "target": "units/person/hanshan",
+    "evidence": "五山文学关注以禅入诗的寒山，多首诗作以寒山为题"
+  },
+  {
+    "rel_id": "rel-vkh-85e7eefbf3",
+    "source": "units/person/zhou-zuoren",
+    "predicate": "influenced",
+    "target": "units/culture/chinese-short-poem",
+    "evidence": "周作人的俳句译介推动俳句传播并促进小诗兴起"
+  },
+  {
+    "rel_id": "rel-vkh-1e71b404b9",
+    "source": "units/person/guanding",
+    "predicate": "student_of",
+    "target": "units/person/zhiyi-dashi",
+    "evidence": "來源稱灌頂青年時代即師事智顗，常隨奉侍"
+  },
+  {
+    "rel_id": "rel-vkh-813faf9e23",
+    "source": "units/publication/guoqing-bailu",
+    "predicate": "created_by",
+    "target": "units/person/guanding",
+    "evidence": "來源稱此書由灌頂續成"
+  },
+  {
+    "rel_id": "rel-vkh-640e518097",
+    "source": "units/publication/guoqing-bailu",
+    "predicate": "has_subject",
+    "target": "units/person/zhiyi-dashi",
+    "evidence": "來源稱本書收錄以智顗為主的諸多文書"
+  },
+  {
+    "rel_id": "rel-vkh-dd2b33e11d",
+    "source": "units/person/xian-furen",
+    "predicate": "spouse_of",
+    "target": "units/person/feng-bao",
+    "evidence": "来源称冼夫人后与高凉太守冯宝结为夫妻，二人同被尊为和合神"
+  },
+  {
+    "rel_id": "rel-vkh-84a1efc8ae",
+    "source": "units/publication/hehe-baojuan",
+    "predicate": "has_subject",
+    "target": "units/person/lu-yao",
+    "evidence": "《和合宝卷》以路遥为和合二仙的凡间化身之一敷演故事"
+  },
+  {
+    "rel_id": "rel-vkh-9e1a15c777",
+    "source": "units/publication/hehe-baojuan",
+    "predicate": "has_subject",
+    "target": "units/person/ma-li",
+    "evidence": "《和合宝卷》以马力为和合二仙的凡间化身之一敷演故事"
+  },
+  {
+    "rel_id": "rel-vkh-58872e2fc0",
+    "source": "units/publication/hehe-baojuan",
+    "predicate": "has_subject",
+    "target": "units/term/hehe-two-saints",
+    "evidence": "宝卷把和合二仙设为路遥、马力的原型，二人后成为和合二仙的化身"
+  },
+  {
+    "rel_id": "rel-vkh-4c8905ad01",
+    "source": "units/event/zhu-gui-destroys-hehe-shrines",
+    "predicate": "has_subject",
+    "target": "units/person/zhu-gui",
+    "evidence": "朱珪时任福建粮道，主持毁福州和合诸淫祠"
+  },
+  {
+    "rel_id": "rel-vkh-9cc2ce857f",
+    "source": "units/event/zhu-gui-destroys-hehe-shrines",
+    "predicate": "occurred_at",
+    "target": "units/place/fuzhou",
+    "evidence": "史料称“毁福州和合诸淫祠”，事件发生于福州"
+  },
+  {
+    "rel_id": "rel-vkh-1c7039476e",
+    "source": "units/event/zhu-gui-destroys-hehe-shrines",
+    "predicate": "has_subject",
+    "target": "units/term/hehe-two-saints",
+    "evidence": "所毁祠额称“和合二圣”，但作者推断未必指寒山、拾得"
+  },
+  {
+    "rel_id": "rel-vkh-a1c2a0a354",
+    "source": "units/concept/hehe-deity-four-types",
+    "predicate": "part_of",
+    "target": "units/culture/hehe-culture",
+    "evidence": "该四类划分把和合神身份史纳入中华和合文化的整体论述"
   }
 ]

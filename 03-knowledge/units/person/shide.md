@@ -52,6 +52,8 @@ location: "国清寺"
 **与publication**
 - `has_subject`（入）：[寒山子诗集序](../publication/hanshan-poems-preface.md)。序文以拾得为普贤再来
 - `has_subject`（入）：[拾得錄](../publication/shide-record.md)。〈拾得录〉为拾得传记，述其身世与普贤转世异迹
+- `has_subject`（入）：[朝鲜合编本《寒山子诗集》](../publication/chaoxian-hebianben-hanshanzi.md)。合编本收录《丰干、拾得录诗》
+- `has_subject`（入）：[松广寺本《天台隐士寒山拾得诗集》](../publication/songgwangsa-hanshan-shide-poems.md)。该集收《拾得录》及诗59首
 
 **与work**
 - `has_subject`（入）：[五代贯休《寒山拾得图》](../work/guanxiu-hanshan-shide-painting.md)。画中人物之一为拾得

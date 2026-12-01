@@ -52,3 +52,7 @@ links: []
 **与culture**
 - `has_subject`（出）：[天台山文化（Tiantai Mountain culture）](../culture/tiantai-mountain-culture.md)。诗作以天台山寒岩隐逸生活为主要题材
 
+**与concept**
+- `subject_of`（入）：[生生特性](../concept/sheng-sheng-teqi.md)。来源认为寒山诗具有生生特性，是意象表达与直觉思维的体现
+- `subject_of`（入）：[寒山诗意象体系](../concept/hanshan-poem-image-system.md)。《寒山子诗集》所收寒山诗是意象体系的文本载体
+

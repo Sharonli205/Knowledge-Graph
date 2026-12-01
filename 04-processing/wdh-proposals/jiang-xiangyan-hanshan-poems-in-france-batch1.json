@@ -1,0 +1,204 @@
+{
+  "batch": "jiang-xiangyan-hanshan-poems-in-france-batch1",
+  "source_ids": ["jiang-xiangyan-hanshan-poems-in-france"],
+  "items": [
+    {
+      "slug": "georges-margoulies",
+      "title_zh": "马古礼",
+      "name_en": "Georges Margouliès",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["马古礼", "Georges Margouliès", "Margouliès"],
+      "location": "法国",
+      "description_zh": "法国汉学家、前中国传教士。1951年出版专著《中国文学史：诗歌》，在第十七章「唐代：古典主义的准备」讨论初唐诗歌形式探索时着重探讨寒山及其诗歌，认为寒山诗的巨大魅力与独特价值在于表达的极度简洁，用语近似闲聊而自有艺术。来源称这是西方最早对寒山及其诗歌比较深入的研究。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "法国汉学家、前中国传教士"},
+        {"field": "代表作", "value": "《中国文学史：诗歌》（1951）"},
+        {"field": "研究重点", "value": "寒山诗的形式探索与语言简洁"},
+        {"field": "学术地位", "value": "来源称其为西方最早较深入研究寒山者"}
+      ],
+      "context": "第一节述法国学者早于韦利关注寒山，引马古礼1951年专著说明其对寒山诗的最早研究。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对马古礼的身份、专著及其寒山诗研究有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "代表作", "span": "L17", "quote": "前中国传教士马古礼（GeorgesMargouliès）1951年的专著《中国文学史：诗歌》第十七章“唐代：古典主义的准备”论及初唐时期诗人对诗歌形式的探索时，着重探讨了寒山及其诗歌。", "scope": "bibliographic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "研究重点", "span": "L17", "quote": "马古礼认为，寒山诗歌的巨大魅力和独特价值，在于表达的极度简洁。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "研究重点", "span": "L17", "quote": "他的诗歌用语近似闲聊，而其中自有艺术，是一种自信的、完成的艺术", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "学术地位", "span": "L17", "quote": "这是至今所见西方最早对寒山及其诗歌比较深入的研究。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "哲学阐释", "span": "L29", "quote": "哲学在寒山的诗中占据了最为重要的位置，佛家子弟寒山通过诗歌创作传达了在许多方面与道家思想相通的哲学思想，具有普遍的意义", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "生活画面", "span": "L59", "quote": "马古礼认为，通过诗歌作品，寒山不仅表现为一名佛教的沉思者，同时也是一名观察者，他描绘了一幅简单、天真、自然和完美的生活画面。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "paul-demieville",
+      "title_zh": "戴密微",
+      "name_en": "Paul Demiéville",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["戴密微", "Paul Demiéville", "Demiéville"],
+      "location": "法国",
+      "description_zh": "20世纪法国汉学大师、敦煌学专家，唐代佛教文学在法国的发现者与研究者。1970年发表论文《禅与中国诗歌》，考察汉代至宋代禅宗与中国诗歌的关系，指出佛教常为西方汉学家所忽略，并将僧人所作、具有语录性质的诗称为「禅诗」，认为王梵志和寒山发展了这类诗。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "法国汉学家、敦煌学家"},
+        {"field": "研究领域", "value": "敦煌学、唐代佛教文学"},
+        {"field": "关键论文", "value": "《禅与中国诗歌》（1970）"},
+        {"field": "学术贡献", "value": "提出「禅诗」类别"}
+      ],
+      "context": "第一节述20世纪70年代法国汉学寒山研究的进展，以戴密微1970年论文《禅与中国诗歌》为核心。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对戴密微的汉学身份、1970年论文及其「禅诗」论说有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "身份", "span": "L19", "quote": "20世纪法国汉学大师戴密微是敦煌学专家，也是唐代佛教文学的法国发现者和研究者。", "scope": "basic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "关键论文", "span": "L19", "quote": "1970年，戴密微发表“禅与中国诗歌”（LeTch’anetlapoésiechinoise），文中指出，佛教通常为西方汉学家所忽略，因为他们往往更注重阐明禅在绘画上的美学意义。", "scope": "bibliographic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "研究领域", "span": "L19", "quote": "戴密微考察自汉代至宋代禅宗与中国诗歌的关系，认为一些僧人的诗歌作品堪列入唐诗的不朽之作。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "宗教思想", "span": "L19", "quote": "在这些诗歌作品中，宗教思想表现为佛教和道教的融合。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "学术贡献", "span": "L19", "quote": "戴密微将僧人诗人所作、具有语录性质的诗称为“禅诗”，指出王梵志和寒山发展了这类诗，使它们更为接近中国诗歌传统的主体：抒情诗", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "jacques-pimpaneau",
+      "title_zh": "班文干",
+      "name_en": "Jacques Pimpaneau",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["班文干", "Jacques Pimpaneau", "Pimpaneau"],
+      "location": "法国",
+      "description_zh": "法国汉学家，寒山诗的第一位法国译者。1975年出版选译集《达摩的流浪汉：寒山廿五首诗》，选译25首寒山诗；1985年为卡雷《餐霞子》作序，称其为寒山诗第一部西文全译集，并在序中称寒山是现代性的一名创造者。他认为寒山诗是摆脱逻各斯、抵达理性所不及之处的语言。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "法国汉学家"},
+        {"field": "译介", "value": "1975年《达摩的流浪汉：寒山廿五首诗》"},
+        {"field": "译者地位", "value": "寒山诗第一位法国译者"},
+        {"field": "序跋", "value": "为卡雷《餐霞子》作序"}
+      ],
+      "context": "第一节述70年代中期寒山诗以更直接方式进入法国读者视野，班文干为首位法国译者；第二节、第三节引其序言论述寒山诗的哲学与文学意义。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对班文干的译者身份、1975年选译本及序言论说有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "译者地位", "span": "L21", "quote": "寒山诗的第一位法国译者是法国汉学家班文干（JacquesPimpaneau）。", "scope": "basic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "译介", "span": "L21", "quote": "1975年，班文干出版寒山诗选译集《达摩的流浪汉：寒山廿五首诗》", "scope": "bibliographic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "译介", "span": "L21", "quote": "选译了25首寒山诗。", "scope": "basic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "现代性", "span": "L25", "quote": "寒山诗最早的法国译者、法国汉学家班文干在帕特里克·卡雷《餐霞子：诗人、流浪者寒山》一书的序言中指出，寒山是现代性的一名创造者", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "诗与逻各斯", "span": "L29", "quote": "班文干认为，对寒山而言，诗歌不再是单纯的美学上的训练，而是摆脱了逻各斯的唯一一种语言，能到达理性所到不了的地方。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "读者意义", "span": "L31", "quote": "班文干在帕特里克·卡雷该书的序言中认为，寒山对于西方读者的意义，跨越语言的界限，跨越文学史及其规则，在于他表达了、并继续表达着一种只有诗歌才能够向读者传达的追求：一种对彻底精神自由的追求", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "生活意义", "span": "L59", "quote": "班文干认为，对西方人来说，寒山为西方引入了中国的山水风景，一种看待宇宙的全新视野，一种与众不同的生活方式。", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "patrick-carre",
+      "title_zh": "帕特里克·卡雷",
+      "name_en": "Patrick Carré",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["帕特里克·卡雷", "Patrick Carré", "Carré"],
+      "location": "法国",
+      "description_zh": "法国汉学家、寒山诗法语全译者。其译释集《餐霞子：诗人、流浪者寒山》于1985年出版。来源称他重点关注寒山诗语言，认为其语言虽简洁却如谜一般几乎不可解释，其「真实」正在于如一切文学语言般虚假；他并指出寒山作为精神流浪者的流浪思想，有助于放松被滞重精神压垮的西方人的心灵。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "法国汉学家、寒山诗法语全译者"},
+        {"field": "代表译释", "value": "《餐霞子：诗人、流浪者寒山》"},
+        {"field": "语言观", "value": "寒山诗语言如谜、几乎不可解释"},
+        {"field": "读者意义", "value": "流浪思想可放松西方人的心灵"}
+      ],
+      "context": "第一节述卡雷1985年全译集出版；第二节引其论寒山诗对西方读者的意义；第三节点评其对寒山诗语言的阐释。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对卡雷的全译者身份、语言阐释及读者意义论说有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "身份", "span": "L39", "quote": "寒山诗的诗歌语言是其诗的法语全译者帕特里克·卡雷重点关注和探讨的内容之一。", "scope": "basic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "语言观", "span": "L39", "quote": "在帕特里克·卡雷看来，寒山诗语言尽管简洁，却犹如一个谜（énigme），几乎不可解释（inexplicable）", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "语言观", "span": "L39", "quote": "寒山诗语言的真实正在于它如一切文学语言一般虚假。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "解读方法", "span": "L39", "quote": "为解读寒山诗，需要准备所有的辞典、诗集、史书，以及一颗忘记了一切、以便全然投入的空心", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "反诗", "span": "L39", "quote": "寒山玩弄着他所借用和引用的词句，无情地将其与丑陋而平庸的真实相混合，即“诗”应该被废止", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "读者意义", "span": "L31", "quote": "帕特里克·卡雷在其寒山诗译释集《餐霞子：诗人、流浪者寒山》中指出，寒山诗对西方读者的意义在于，作为一个精神流浪者，寒山的流浪思想有助于放松被滞重精神压垮的西方人的心灵。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/canxiazi-poet-wanderer-hanshan", "note": "来源称卡雷1985年出版寒山311首诗的法语全译集《餐霞子：诗人、流浪者寒山》"}
+      ]
+    },
+    {
+      "slug": "martin-melkonian",
+      "title_zh": "马尔丹·梅尔柯尼安",
+      "name_en": "Martin Melkonian",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["马尔丹·梅尔柯尼安", "Martin Melkonian", "Melkonian"],
+      "location": "法国",
+      "description_zh": "法国作家。1981年以自由体诗翻译一组寒山诗，以「山顶之天」为题发表于《通道》杂志；1982年结集为《寒山》出版，并于1995、1996年再版。来源认为其翻译更接近改写或重新创作，兼有诗意想象与哲学沉思；他视寒山及其生活态度为一种「姿态」「处境」，并称寒山是人生旅途中的「同伴」。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "法国作家"},
+        {"field": "译作", "value": "《寒山》（1982）"},
+        {"field": "初刊", "value": "1981年《通道》杂志「山顶之天」"},
+        {"field": "再版", "value": "1995、1996年"}
+      ],
+      "context": "第一、三节述梅尔柯尼安1981—1982年的翻译与《寒山》的出版、再版，及其对寒山生活态度与人生哲学的阐释。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对梅尔柯尼安的翻译、出版、再版及其寒山阐释有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "初刊", "span": "L21", "quote": "1981年，法国作家马尔丹·梅尔柯尼安（MartinMelkonian）以自由体诗的形式，翻译了一组寒山诗", "scope": "basic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "译作", "span": "L21", "quote": "1982年，这些诗结集，以《寒山》为书名出版", "scope": "bibliographic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "译作", "span": "L57", "quote": "马尔丹·梅尔柯尼安的《寒山》（1982）对寒山诗的翻译与其说是一种“翻译”，不如说是一种改写或者重新创作。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "再版", "span": "L57", "quote": "马尔丹·梅尔柯尼安的《寒山》亦受到法国读者欢迎，分别于1995年和1996年再版。", "scope": "basic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "生活态度", "span": "L59", "quote": "马尔丹·梅尔柯尼安认为寒山及其生活态度，是一种“姿态”，一种“处境”", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "生活态度", "span": "L59", "quote": "作者认为，“禅诗”诗人寒山隐居于“寒山”之中，以山中的植物和果子为食。", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "人生同伴", "span": "L59", "quote": "寒山是人生旅途（lamarche）中的一名“同伴”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/hanshan", "note": "来源称在《寒山》中寒山是作者文学创作灵感的源泉，作者并引其为人生旅途的「同伴」"}
+      ]
+    },
+    {
+      "slug": "canxiazi-poet-wanderer-hanshan",
+      "title_zh": "《餐霞子：诗人、流浪者寒山》",
+      "name_en": "Canxiazi: The Poet and Wanderer Hanshan",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["餐霞子：诗人、流浪者寒山", "餐霞子", "Canxiazi"],
+      "location": "",
+      "description_zh": "帕特里克·卡雷1985年出版的法语寒山诗全译集，收寒山诗311首。班文干为本书作序，称其为寒山诗第一部西文全译集；来源评价它是迄今最全面、最完善的寒山诗法译与阐释集。",
+      "description_en": "",
+      "body": [
+        {"field": "译者", "value": "帕特里克·卡雷"},
+        {"field": "出版年", "value": "1985"},
+        {"field": "收诗", "value": "311首"},
+        {"field": "序作者", "value": "班文干"},
+        {"field": "地位", "value": "寒山诗第一部西文全译集"}
+      ],
+      "context": "第一节述1985年寒山诗法语全译集的出版，及其书目地位与学界评价。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该书的译者、出版年、收诗数、序作者与书目地位有连续实质陈述"
+      },
+      "claims": [
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "出版信息", "span": "L21", "quote": "1985年，法国汉学家帕特里克·卡雷（PatrickCarré）出版了寒山 311首诗的法语全译集《餐霞子：诗人、流浪者寒山》", "scope": "bibliographic_fact"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "地位", "span": "L21", "quote": "在序言中，班文干称这是寒山诗的第一部西文全译集", "scope": "source_claim"},
+        {"source_id": "jiang-xiangyan-hanshan-poems-in-france", "field": "评价", "span": "L21", "quote": "这也是迄今最为全面和完善的寒山诗法译和阐释集。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/patrick-carre", "note": "帕特里克·卡雷为该书译者"},
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "该书为寒山诗的法语全译与阐释集"}
+      ]
+    }
+  ]
+}

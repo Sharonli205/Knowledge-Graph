@@ -1,0 +1,629 @@
+{
+  "batch": "futian-magazine-198-batch1",
+  "source_ids": [
+    "futian-magazine-198"
+  ],
+  "items": [
+    {
+      "slug": "futian-magazine",
+      "title_zh": "《福田》佛教月志",
+      "name_en": "Futian Buddhist Monthly",
+      "type": "publication",
+      "sub_type": "periodical",
+      "aliases": [
+        "福田雜誌",
+        "福田",
+        "佛教月誌"
+      ],
+      "location": "台南市",
+      "description_zh": "台灣出版的佛教期刊，第198期卷末署中華民國九十一年三月十五日出版，發行人為雲庵，社址在台南市忠義路二段38巷8號。該期目錄列有〈佛門即是空門〉、〈如意珠——天台思維方式之一法修發〉、〈天台智顗及其時代〉、〈雲門禪與當代社會道德的重建（三）〉、〈論明代無名氏佛教劇——《龍濟山野猿聽經》〉等文章，並設「九十一年十一月份會務報告」專欄。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "刊期",
+          "value": "第198期"
+        },
+        {
+          "field": "出版日期",
+          "value": "中華民國九十一年三月十五日"
+        },
+        {
+          "field": "發行人",
+          "value": "雲庵"
+        },
+        {
+          "field": "社址",
+          "value": "台南市70019忠義路二段38巷8號"
+        },
+        {
+          "field": "登記字號",
+          "value": "行政院新聞局局版臺省誌字第991號"
+        },
+        {
+          "field": "性質",
+          "value": "贈閱佛教期刊"
+        }
+      ],
+      "context": "本檔即《福田》佛教月志第198期，卷末版權頁與目錄提供了刊名、出版日期、發行人、社址及本期篇目等書目資訊。",
+      "controversy": "卷末所署出版日期為中華民國九十一年三月十五日，但正文〈佛門即是空門〉文末署「二〇〇二年十一月二十七日於基隆市」，同期會務報告又標為「九十一年十一月份」，卷末出版時間與正文所見時間不一致。",
+      "admission": {
+        "role": "subject",
+        "reason": "來源卷末版權頁與目錄對刊名、出版日期、發行人、社址、登記字號及欄目有完整書目陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "出版日期",
+          "span": "L842",
+          "quote": "中華民國九十一年三月十五日出版",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "發行人",
+          "span": "L845",
+          "quote": "■發行人：雲庵",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "社址",
+          "span": "L849",
+          "quote": "■社 址：台南市70019忠義路二段38巷8號",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "登記字號",
+          "span": "L857",
+          "quote": "行政院新聞局登記局版臺省誌字第991號",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "欄目",
+          "span": "L67",
+          "quote": "● 九十一年十一月份會務報告",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "guanding",
+      "title_zh": "灌頂（章安灌頂）",
+      "name_en": "Guanding (Zhang'an Guanding)",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": [
+        "灌頂",
+        "章安灌頂",
+        "Guanding"
+      ],
+      "location": "",
+      "description_zh": "隋代天台宗僧人，智顗弟子。來源稱其青年時代即師事智顗，常隨奉侍，智顗以三大部為首的著作大多由他聽記編集；智顗入滅後，他又撰成《隋天台智者大師別傳》，並續成《國清百錄》。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "朝代",
+          "value": "隋"
+        },
+        {
+          "field": "身份",
+          "value": "天台宗僧人"
+        },
+        {
+          "field": "師承",
+          "value": "智顗"
+        },
+        {
+          "field": "主要編撰",
+          "value": "《隋天台智者大師別傳》《國清百錄》"
+        }
+      ],
+      "context": "〈天台智顗及其時代〉第二節比較灌頂《別傳》與道宣《續高僧傳》中的智顗傳，並述及灌頂編集智顗著作與續成《國清百錄》的經過。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "來源對其師承智顗、聽記編集智顗著作及撰寫《別傳》、續成《國清百錄》有實質陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "師承與編集",
+          "span": "L312",
+          "quote": "灌頂從青年時代就師事智顎，常隨奉侍，以三大部爲首的智顎的著作，大多是由他聽記編集",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "別傳",
+          "span": "L312",
+          "quote": "更且於智顎入滅後，致立於樹立天台教團，成於其筆的《別傳》諸傳中之白眉，最受重視。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "國清百錄",
+          "span": "L331",
+          "quote": "爾後灌頂「覽其草本續更撰次諸經方法等，合得一百條」，故名「國清百錄」，由此看來，本書編集功績一半應歸於智寂。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "student_of",
+          "target": "person/zhiyi-dashi",
+          "note": "來源稱灌頂青年時代即師事智顗，常隨奉侍"
+        }
+      ]
+    },
+    {
+      "slug": "guoqing-bailu",
+      "title_zh": "《國清百錄》",
+      "name_en": "Guoqing Bailu",
+      "type": "publication",
+      "sub_type": "religious_text",
+      "aliases": [
+        "國清百錄",
+        "国清百录",
+        "Guoqing Bailu"
+      ],
+      "location": "",
+      "description_zh": "灌頂編纂的四卷天台文獻集，收錄以智顗為主的諸多文書。來源稱此書初由沙門智寂編集，智寂去世後由灌頂續成，題名「國清百錄」，實際收一百零四條，細分約一三〇篇文書。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "卷數",
+          "value": "四卷"
+        },
+        {
+          "field": "編纂者",
+          "value": "灌頂"
+        },
+        {
+          "field": "初編者",
+          "value": "智寂"
+        },
+        {
+          "field": "條數",
+          "value": "一百零四條"
+        },
+        {
+          "field": "文書數",
+          "value": "約一三〇篇"
+        }
+      ],
+      "context": "〈天台智顗及其時代〉第三節專論《國清百錄》，考述其編集經過、卷數、條數、文書數與所收文書的時代分布。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "來源對其卷數、編纂者、條數、文書數及所收文書有具體書目陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "卷數與編纂",
+          "span": "L331",
+          "quote": "在研究有關智顗傳記的著作時，超過前述二書珍貴的根本資料是灌頂編纂的《國清百錄》四卷。",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "條數",
+          "span": "L331",
+          "quote": "本書雖題名為「國清百錄」，實際上收了一百零四條",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "文書數",
+          "span": "L331",
+          "quote": "由於一條之中也包含數篇文書，故細分的話，總計是一三〇篇文書。",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "入滅後文書",
+          "span": "L331",
+          "quote": "又，此中智顗入滅後的文書有二十七篇，在世的有一〇三篇。",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/guanding",
+          "note": "來源稱此書由灌頂續成"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "person/zhiyi-dashi",
+          "note": "來源稱本書收錄以智顗為主的諸多文書"
+        }
+      ]
+    },
+    {
+      "slug": "wenyan",
+      "title_zh": "文偃（雲門文偃）",
+      "name_en": "Wenyan (Yunmen Wenyan)",
+      "type": "person",
+      "sub_type": "clergy",
+      "aliases": [
+        "文偃",
+        "文偃禪師",
+        "雲門祖師",
+        "雲門文偃"
+      ],
+      "location": "",
+      "description_zh": "雲門宗祖師。來源依《指月錄》稱其俗姓張，嘉興人，幼時隨志澄律師出家，後因「己事未明」往參陳睦州，扣門三日而得悟。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "雲門宗祖師"
+        },
+        {
+          "field": "俗姓",
+          "value": "張"
+        },
+        {
+          "field": "籍貫",
+          "value": "嘉興"
+        },
+        {
+          "field": "出家師",
+          "value": "志澄律師"
+        },
+        {
+          "field": "悟道師承",
+          "value": "陳睦州"
+        }
+      ],
+      "context": "〈雲門禪與當代社會道德的重建（三）〉開篇述文偃禪師的出身、出家與向陳睦州悟道的因緣，作為討論雲門禪理趣的鋪墊。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "來源對其籍貫、出家師承、悟道動機與扣門因緣有實質陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "籍貫與悟道",
+          "span": "L409",
+          "quote": "雲門祖師文偃禪師，是從陳睦州大禪師悟道的。依據《指月錄》的記載，他俗姓張，嘉興人。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "出家",
+          "span": "L409",
+          "quote": "幼時和一位精研律部且守律的志澄律師出家，志澄律師守律非常嚴格，有律方有教",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "資質",
+          "span": "L411",
+          "quote": "《指月錄》是這樣記載文偃祖師的：「敏質生知，慧辯天縱」。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "悟道動機",
+          "span": "L415",
+          "quote": "他的動機是「以己事未明，往參睦州」。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "longjishan-yeyuan-tingjing",
+      "title_zh": "《龍濟山野猿聽經》",
+      "name_en": "The Ape of Longji Mountain Hears the Sutra",
+      "type": "work",
+      "sub_type": "other",
+      "aliases": [
+        "龍濟山野猿聽經",
+        "野猿聽經",
+        "Longjishan Yeyuan Tingjing"
+      ],
+      "location": "",
+      "description_zh": "明代無名氏佛教雜劇。來源稱其本事見於李昌祺《剪燈餘話》之〈野猿聽經〉，劇中演士人余舜夫、袁遜皆為千載玄猿所化，主題表現知識分子經國濟民理想的幻滅。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "劇種",
+          "value": "明代雜劇"
+        },
+        {
+          "field": "作者",
+          "value": "無名氏"
+        },
+        {
+          "field": "本事",
+          "value": "李昌祺《剪燈餘話·野猿聽經》"
+        },
+        {
+          "field": "主要人物",
+          "value": "余舜夫、袁遜、修公禪師"
+        },
+        {
+          "field": "主題",
+          "value": "士人經國濟民理想的幻滅"
+        }
+      ],
+      "context": "〈論明代無名氏佛教劇——《龍濟山野猿聽經》〉一文考證該劇本事、斷代、情節與主題，並分析劇中由儒入佛的思想障礙。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "來源對該劇的本事來源、明代斷代、情節梗概與主題有實質陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "本事",
+          "span": "L503",
+          "quote": "此劇本事，見於明人李昌祺《剪燈餘話》之《野猿聽經》。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "斷代",
+          "span": "L503",
+          "quote": "此劇第三折有「明宗胡人」等語，當是明人作品無疑。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "情節",
+          "span": "L505",
+          "quote": "情節略云：第一折：士人余舜夫爲樵夫，打柴來到龍濟山普光寺，與此寺長老修公禪師閑話。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "人物構成",
+          "span": "L505",
+          "quote": "而余舜夫、袁遜，實際上都是那千載玄猿所化。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "主題",
+          "span": "L507",
+          "quote": "此戲之主題，乃是表現知識分子經國濟民思想之幻滅，反映當時社會政治之黑暗。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "diti-tiantai",
+      "title_zh": "敵體（天台圓教觀念）",
+      "name_en": "Diti (Tiantai perfect-teaching concept)",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "敵體",
+        "圓教敵體",
+        "Diti"
+      ],
+      "location": "",
+      "description_zh": "雲庵依天台圓教「十界互具」闡釋的觀念：佛界乃至地獄九界互具，六道法界是生死苦報身，四聖法界是涅槃淨化身，如雪山同時有毒性草與妙藥王，故稱圓教敵體。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "宗派",
+          "value": "天台圓教"
+        },
+        {
+          "field": "核心命題",
+          "value": "十界互具"
+        },
+        {
+          "field": "譬喻",
+          "value": "雪山毒草與妙藥王"
+        },
+        {
+          "field": "對應",
+          "value": "六道法界／四聖法界"
+        }
+      ],
+      "context": "〈敵體〉一文以《大般涅槃經》迦葉菩薩與世尊問答為引，末節依天台圓教十界互具義闡釋「敵體」觀念。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "來源對敵體觀念的理論基礎、定義與一心具法界之義有實質陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "理論基礎",
+          "span": "L608",
+          "quote": "依天台圓教理論，十界互具，一界具有其他九法界，則佛界具有菩薩以下乃至地獄九界，以此類推，則人法界亦有二乘、菩薩、佛等九法界",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "敵體定義",
+          "span": "L608",
+          "quote": "六道法界是生死、是苦報身，如雪山之毒草，四聖法界是淨化身、是涅槃，如雪山之妙藥王。此即圓教敵體觀念。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "一心具法界",
+          "span": "L610",
+          "quote": "心有六道法界，即是八萬四千塵勞，心有四聖法界，即有八萬四千法藏諸波羅蜜。",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "putuoshan",
+      "title_zh": "普陀山",
+      "name_en": "Mount Putuo",
+      "type": "place",
+      "sub_type": "site",
+      "aliases": [
+        "普陀山",
+        "南海普陀",
+        "海天佛國",
+        "Mount Putuo"
+      ],
+      "location": "浙江省舟山群島",
+      "description_zh": "中國佛教四大名山之一、觀世音菩薩道場，位於杭州灣以東的舟山群島蓮花洋，面積約十八平方公里。來源稱其觀音道場始於唐代日僧慧鍔留像，歷代屢遭毀壞，一九六六年文革中再遭破壞，一九七九年開始全面修復。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "地位",
+          "value": "中國佛教四大名山之一、觀音道場"
+        },
+        {
+          "field": "位置",
+          "value": "杭州灣以東舟山群島蓮花洋"
+        },
+        {
+          "field": "面積",
+          "value": "約十八平方公里"
+        },
+        {
+          "field": "主祀",
+          "value": "觀世音菩薩"
+        },
+        {
+          "field": "三大紀念日",
+          "value": "農曆二月十九、六月十九、九月十九"
+        }
+      ],
+      "context": "〈悲願之旅（二）〉之五記述作者朝禮普陀山的行程，先述普陀山的觀音道場源流、地理位置與歷代興廢，再逐一記述梵音洞、法雨寺、普濟寺等聖蹟。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "來源對其佛教地位、地理位置、面積、開山傳說、歷代興廢與觀音紀念日有實質陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "開山傳說",
+          "span": "L682",
+          "quote": "普陀山觀音道場創建於唐代，日僧慧鐡從五台山請得觀音聖像回國，途經普陀山海面時觸礁受阻，於潮音洞登岸，留佛像於民宅中供養，稱「不肯去觀音院」，觀音道場從此開始。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "位置與地位",
+          "span": "L684",
+          "quote": "普陀山位在杭州灣以東的舟山群島的蓮花洋，是我國四大佛教聖地之一",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "面積",
+          "span": "L684",
+          "quote": "面積只有十八平方公里，卻擁有如雷的名氣和地位",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "近代修復",
+          "span": "L686",
+          "quote": "一九六六年因文化大革命普陀山再次遭受嚴重破壞，宗教活動再度被迫停止，一九七九年才開始對普陀山進行全面的修復，才又恢復宗教佛事活動。",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "觀音紀念日",
+          "span": "L686",
+          "quote": "普陀山在每年農曆二月十九、六月十九、九月十九三大觀音紀念日，遊客、香客充滿了普陀山，香煙繚繞，成了佛國世界。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ayuwangsi",
+      "title_zh": "阿育王寺",
+      "name_en": "Ayuwang Temple (King Ashoka Temple)",
+      "type": "building",
+      "sub_type": "religious",
+      "aliases": [
+        "阿育王寺",
+        "阿育王山廣利禪寺",
+        "Ayuwang Temple"
+      ],
+      "location": "浙江省寧波市",
+      "description_zh": "位於寧波的佛教寺院，來源稱建於西晉太康三年，以供奉釋迦牟尼佛頂真身舍利的舍利寶塔聞名。唐代鑒真第三次東渡遇險後，曾被寧波府官船接回寺中休息。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "始建",
+          "value": "西晉太康三年"
+        },
+        {
+          "field": "位置",
+          "value": "寧波"
+        },
+        {
+          "field": "開山祖師",
+          "value": "慧達（劉薩訶）"
+        },
+        {
+          "field": "供奉",
+          "value": "佛頂真身舍利"
+        },
+        {
+          "field": "重要事件",
+          "value": "鑒真第三次東渡遇險後至此休息"
+        }
+      ],
+      "context": "〈悲願之旅（二）〉之四寧波一節記述作者參訪阿育王寺、頂禮佛頂真身舍利的經過，並述及寺院沿革與鑒真東渡的關聯。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "來源對其始建年代、舍利寶塔、開山傳說、鑒真事蹟與文物保存有實質陳述"
+      },
+      "claims": [
+        {
+          "source_id": "futian-magazine-198",
+          "field": "始建與舍利塔",
+          "span": "L668",
+          "quote": "阿育王寺，建於西晉太康三年，至今已有一千七百多年的歷史，名聲遠近皆知，是由於它有一座舉世矚目的舍利寶塔。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "舍利塔傳說",
+          "span": "L668",
+          "quote": "據佛教傳記記載，印度阿育王造了八萬四千座寶塔，內貯佛陀的真身舍利，分布世界各地，凡遇「八吉祥六殊勝地」就派神護送安放一座寶塔。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "開山",
+          "span": "L668",
+          "quote": "西晉太康年間，有獵戶劉薩訶（開山祖師慧達）在病中夢梵僧指授，遍求舍利寶塔，行至會稽鄧山，忽聞地下有鐘磬之聲，他即誠心祈禱，越三日，果見舍利寶塔從地下湧出",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "鑒真",
+          "span": "L672",
+          "quote": "在唐天寶年間，鑒真和尚第三次東渡日本弘揚律法，海上遇險，被寧波府官船接回阿育王寺休息，直到第四次東渡才離",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "futian-magazine-198",
+          "field": "文物保存",
+          "span": "L670",
+          "quote": "阿育王寺至今還較完整保存著珍貴的古代建築和歷代碑碣、石刻以及經藏古籍等文物。",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

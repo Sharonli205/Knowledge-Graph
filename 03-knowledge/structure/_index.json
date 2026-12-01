@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 37,
+      "count": 38,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -71,6 +71,10 @@
         {
           "path": "topics/global-porcelain.md",
           "title": "全球瓷器贸易与跨文化器物"
+        },
+        {
+          "path": "topics/hanshan-transmission-and-image.md",
+          "title": "寒山传播与图像"
         },
         {
           "path": "topics/hehe-culture-and-craft.md",

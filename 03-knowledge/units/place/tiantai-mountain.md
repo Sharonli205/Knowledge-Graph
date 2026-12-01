@@ -50,6 +50,7 @@ links: []
 
 **与publication**
 - `has_subject`（入）：[创新思路 推进天台山和合文化研究——基于文献综述的思考](../publication/innovation-approach-tiantai-hehe-research-2017.md)。本文以天台山文化及其和合研究为综述对象
+- `located_at`（入）：[国清寺本《寒山诗集》](../publication/guoqing-temple-edition.md)。国清寺本刊于天台山国清寺
 
 **与place**
 - `part_of`（入）：[赤城山](../place/chicheng-mountain.md)。天台县境内的名山，属广义天台山脉

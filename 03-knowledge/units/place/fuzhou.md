@@ -45,3 +45,6 @@ location: "中国福建"
 ## 关系
 
 （暂无已放行关系。）
+
+**与event**
+- `occurred_at`（入）：[朱珪毁福州和合淫祠](../event/zhu-gui-destroys-hehe-shrines.md)。史料称“毁福州和合诸淫祠”，事件发生于福州

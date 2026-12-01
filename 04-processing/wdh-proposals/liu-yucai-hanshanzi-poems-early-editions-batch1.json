@@ -1,0 +1,264 @@
+{
+  "batch": "liu-yucai-hanshanzi-poems-early-editions-batch1",
+  "source_ids": ["liu-yucai-hanshanzi-poems-early-editions"],
+  "items": [
+    {
+      "slug": "songben-hanshanzi-poetry-collection",
+      "title_zh": "宋本《寒山子诗集》（汲古阁旧藏本）",
+      "name_en": "Song Edition of the Collected Poems of Hanshanzi",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["宋本寒山子诗集", "宋本《寒山子诗集》", "汲古阁旧藏宋本", "四部丛刊影印宋本"],
+      "location": "中国国家图书馆",
+      "description_zh": "现存《寒山子诗集》早期刊本中最著名的一种，即《四部丛刊》影印之宋本。原为明毛晋汲古阁旧藏，后经清宫天禄琳琅、近人周叔弢递藏，今存中国国家图书馆。版式为半叶十一行、行十八字。周叔弢题识以字体审定为南宋初杭州雕本；傅增湘推断为宋南渡初刻本，并曾与日本宫内厅书陵部藏本比勘，此本溢出寒山诗四首、拾得诗五首，另改订三百余字。",
+      "description_en": "",
+      "body": [
+        {"field": "版本", "value": "《四部丛刊》影印之宋本《寒山子诗集》"},
+        {"field": "递藏", "value": "明毛晋汲古阁→清宫天禄琳琅→周叔弢→中国国家图书馆"},
+        {"field": "行款", "value": "半叶十一行，行十八字"},
+        {"field": "刊刻年代", "value": "南宋初（周叔弢、傅增湘推断）"}
+      ],
+      "context": "第一节“宋元刊本遗存”述宋本《寒山子诗集》的递藏、行款、题识与傅增湘比勘。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅述该宋本的递藏、行款、题识与比勘，是版本源流的核心对象"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "版本地位", "span": "L19", "quote": "在寒山诗现存早期刊本中，当以《四部丛刊》影印之宋本《寒山子诗集》最为著名。", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "递藏", "span": "L19", "quote": "此本原为明毛晋汲古阁旧藏，后经清宫天禄琳琅、近人周叔弢递藏，今存中国国家图书馆。", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "行款", "span": "L19", "quote": "版式为半叶十一行，行十八字，字体方整。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "刊刻年代", "span": "L19", "quote": "此本原书楮墨精雅, 其刊印地无可考, 以字体审之, 当是南宋初杭州雕本。", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "比勘", "span": "L19", "quote": "傅氏曾与日本宫内厅书陵部藏本比勘，此本溢出寒山诗四首，拾得诗五首，另改订三百余字。", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/hanshan", "note": "此宋本所收寒山诗以寒山为作者"}
+      ]
+    },
+    {
+      "slug": "guoqing-temple-edition",
+      "title_zh": "国清寺本《寒山诗集》",
+      "name_en": "Guoqing Temple Edition of the Hanshan Poems",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["国清寺本", "国清寺刊本", "志南刊本", "国清寺本寒山诗集"],
+      "location": "天台山国清寺",
+      "description_zh": "南宋淳熙十六年（1189）国清寺释志南刊行的寒山、丰干、拾得诗合集，并撰《三隐集》记；诗卷末有“按三隐诗，山中旧本如此，不复校正”云云之跋语。国清寺本及其衍生的东皋寺本、无我慧身本，是宋诸本中流传最广、影响最大的一系。",
+      "description_en": "",
+      "body": [
+        {"field": "刊行者", "value": "国清寺释志南"},
+        {"field": "刊行年", "value": "南宋淳熙十六年（1189）"},
+        {"field": "收录", "value": "寒山、丰干、拾得诗"},
+        {"field": "附", "value": "释志南《三隐集》记及跋语"}
+      ],
+      "context": "第一节述宋诸本流传，以国清寺本及其衍生东皋寺本、无我慧身本流传最广。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源将国清寺本列为宋诸本中影响最大的源头性刊本，并述其刊行者、记与跋语"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "刊行", "span": "L21", "quote": "南宋淳熙十六年（1189），国清寺释志南刊行寒山、丰干、拾得诗", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "三隐集记", "span": "L21", "quote": "并撰“《三隐集》记”，诗卷末有跋语云：“按三隐诗，山中旧本如此，不复校正，博古君子，两眼如月，政要观雪中芭蕉画耳。”", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "流传地位", "span": "L21", "quote": "寒山诗有宋诸本之中，又以国清寺本及衍生的东皋寺本、无我慧身本流传最广，影响最大。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/hanshan", "note": "国清寺本收录寒山诗，以寒山为作者"},
+        {"predicate": "predecessor_of", "target": "publication/donggao-temple-edition", "note": "东皋寺释无隐重刊国清寺本"},
+        {"predicate": "predecessor_of", "target": "publication/chaoxian-hebianben-hanshanzi", "note": "来源称朝鲜合编本源出国清寺本"},
+        {"predicate": "located_at", "target": "place/tiantai-mountain", "note": "国清寺本刊于天台山国清寺"}
+      ]
+    },
+    {
+      "slug": "donggao-temple-edition",
+      "title_zh": "东皋寺本《寒山集》",
+      "name_en": "Donggao Temple Edition of the Hanshan Collection",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["东皋寺本", "东皋寺重刊本", "东皋寺寒山集"],
+      "location": "四明东皋寺",
+      "description_zh": "东皋寺释无隐重刊国清寺本的版本，释可明参与雠校并撰跋，尾题“屠维赤奋若（己丑）陬月上澣”，前人定为南宋绍定二年（1229）。其后释无我慧身觅得寒山序诗一首，补刻入此本。近年段晓春据东皋寺建于宋淳祐中的记载，主张“屠维赤奋若”当为元至元二十六年（1289），对绍定二年说提出异议。",
+      "description_en": "",
+      "body": [
+        {"field": "重刊者", "value": "东皋寺释无隐"},
+        {"field": "雠校", "value": "释可明"},
+        {"field": "尾题", "value": "屠维赤奋若（己丑）陬月上澣"},
+        {"field": "前人断代", "value": "南宋绍定二年（1229）"},
+        {"field": "异议", "value": "段晓春主元至元二十六年（1289）"}
+      ],
+      "context": "第一节述国清寺本系统三刻，东皋寺本为其中第二刻，并及段晓春的断代异议。",
+      "controversy": "段晓春认为释可明跋语“屠维赤奋若”当为元至元二十六年（1289），据东皋寺建于宋淳祐中，质疑“绍定二年东皋寺本”之说不成立；作者认为其质疑尚不足以推翻国清寺本系统三刻的结论。",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅述东皋寺本的重刊、雠校、尾题、断代与异议，是版本谱系的关键一环"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "重刊", "span": "L21", "quote": "东皋寺释无隐重刊国清寺本，释可明参与雠校，撰有跋语记述其事，尾题“屠维赤奋若（己丑）陬月上澣”，前人定为南宋绍定二年（1229）。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "递补", "span": "L21", "quote": "其后，释无我慧身又觅得寒山序诗一首，遂补刻入“东皋寺本”。", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "断代异议", "span": "L25", "quote": "近年段晓春对此提出异议，认为释可明跋语“屠维赤奋若”当为元至元二十六年（1289）。", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "异议依据", "span": "L25", "quote": "其主要依据是元袁桷《延祐四明志》和明李贤等敕撰《明一统志》均记载“东皋寺”建于宋淳祐中，时间晚于绍定二年，故不当有绍定二年之“东皋寺本”", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "successor_of", "target": "publication/guoqing-temple-edition", "note": "东皋寺释无隐重刊国清寺本"},
+        {"predicate": "predecessor_of", "target": "publication/wuwohuishen-edition", "note": "释无我慧身觅得寒山序诗一首补刻入东皋寺本"},
+        {"predicate": "authored_by", "target": "person/hanshan", "note": "东皋寺本所收寒山诗以寒山为作者"}
+      ]
+    },
+    {
+      "slug": "wuwohuishen-edition",
+      "title_zh": "无我慧身本《寒山诗集》",
+      "name_en": "Wuwo Huishen Edition of the Hanshan Poems",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["无我慧身本", "宫内厅书陵部藏本", "无我慧身本寒山诗集"],
+      "location": "日本宫内厅书陵部",
+      "description_zh": "日本宫内厅书陵部所藏《寒山诗集》，为国清寺本系统的三刻，也是现存唯一的国清寺系统传本。卷首录寒山序诗，半叶六行、行十二字，诗末有“观音比丘无我慧身”跋语；正文半叶八行、行十四字。其书体式仍国清寺本旧第，字大如钱，玄、贞、朗、胤、恒、殷避宋讳缺笔，被称为该系统现存最善之本。原为日本姬路藩河合元升旧藏，钤有“庆福院”等印。",
+      "description_en": "",
+      "body": [
+        {"field": "藏地", "value": "日本宫内厅书陵部"},
+        {"field": "系统", "value": "国清寺本三刻"},
+        {"field": "行款", "value": "序诗半叶六行、行十二字；正文半叶八行、行十四字"},
+        {"field": "特征", "value": "避宋讳缺笔，字大如钱"},
+        {"field": "旧藏", "value": "日本姬路藩河合元升"}
+      ],
+      "context": "第一节详述无我慧身本的藏地、行款、题跋、钤印与影写刊刻。",
+      "controversy": "无我慧身本三刻刊年有南宋绍定二年与元至元二十六年（1289）两说；段晓春并疑“无我慧身本”或系文字理解有误，存否在疑似之间。",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅详述该本的藏地、行款、跋语、钤印与影写刊刻，是现存国清寺系统的唯一传本"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "藏地", "span": "L21", "quote": "日本宫内厅书陵部所藏即此“无我慧身本”《寒山诗集》，这也是现存唯一的国清寺系统传本。", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "卷首序诗", "span": "L23", "quote": "“无我慧身本”卷首录寒山序诗，半叶六行，行十二字。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "跋语", "span": "L23", "quote": "曩阅东皋寺《寒山集》，缺此一篇，适获圣制古文，命工刊梓，以全其璧。观音比丘无我慧身敬书。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "行款", "span": "L23", "quote": "正文录寒山、丰干、拾得诗，半叶八行，行十四字。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "版本特征", "span": "L23", "quote": "虽然是国清寺本系统的三刻，但体式仍其旧第，字大如钱，清劲悦目，玄、贞、朗、胤、恒、殷避宋讳缺笔，堪称该系统现存最善之本。", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "递藏", "span": "L23", "quote": "钤有“庆福院”、“无范”、“畼春堂图书翰”、“霞亭珍赏”、“植邨书屋”诸印，另附署名“苞”的题跋，原为日本姬路藩河合元升旧藏。", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "影写", "span": "L23", "quote": "近人杨守敬、缪荃孙、傅增湘曾予以影写著录，张钧衡《择是居丛书》即据影写本刊刻。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "岛田翰校订", "span": "L23", "quote": "日本明治三十八年（1905），岛田翰亦据此本校订，题作《宋本寒山诗集》，与《永和本萨天锡逸诗》合并排印。", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "successor_of", "target": "publication/donggao-temple-edition", "note": "释无我慧身补刻入东皋寺本，此本为国清寺系统三刻"},
+        {"predicate": "authored_by", "target": "person/hanshan", "note": "无我慧身本所收寒山诗以寒山为作者"}
+      ]
+    },
+    {
+      "slug": "chaoxian-hebianben-hanshanzi",
+      "title_zh": "朝鲜合编本《寒山子诗集》",
+      "name_en": "Korean Combined Edition of the Collected Poems of Hanshanzi",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["朝鲜覆刻元本", "合编本寒山子诗集", "朝鲜合编本"],
+      "location": "韩国精神文化研究院",
+      "description_zh": "朝鲜半岛流传的寒山诗与宋僧怀深《慈受深和尚拟寒山诗》合编本。今存以韩国精神文化研究院藏朝鲜覆刻元本为最早，含《寒山诗》《丰干、拾得录诗》《慈受深和尚拟寒山诗》各一卷，半叶十行、行十六字，版心题“三隐”。卷末有“杭州钱塘门里车桥南大街郭宅纸铺印行”题记；据载此本源出国清寺本，元贞丙申（1296）郭氏重刊、大德辛丑（1301）释可立募众再刊，朝鲜白光勋又于甲戌（1574）据大德本覆刻。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "寒山诗与《慈受深和尚拟寒山诗》合编本"},
+        {"field": "最早藏本", "value": "韩国精神文化研究院藏朝鲜覆刻元本"},
+        {"field": "组成", "value": "《寒山诗》《丰干、拾得录诗》《慈受深和尚拟寒山诗》各一卷"},
+        {"field": "行款", "value": "半叶十行，行十六字，版心题“三隐”"},
+        {"field": "刊刻", "value": "元贞丙申（1296）郭氏重刊，大德辛丑（1301）释可立再刊"},
+        {"field": "覆刻", "value": "朝鲜白光勋甲戌（1574）据大德本覆刻"}
+      ],
+      "context": "第二节“高丽、朝鲜刊本之承传”述朝鲜合编本的组成、行款、刊记与白光勋覆刻。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以两段篇幅述该合编本的组成、行款、刊记、重刊与朝鲜覆刻，是高丽朝鲜刊本的核心对象"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "合编", "span": "L53", "quote": "《寒山子诗集》在朝鲜半岛流传有序，并形成独特的寒山诗与宋僧怀深拟寒山诗合编本。", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "最早藏本", "span": "L55", "quote": "今存“合编本”《寒山子诗集》以韩国精神文化研究院藏朝鲜覆刻元本为最早。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "组成", "span": "L55", "quote": "此本包括《寒山诗》、《丰干、拾得录诗》、《慈受深和尚拟寒山诗》各一卷。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "行款", "span": "L55", "quote": "半叶十行，行十六字，四周单边，上下黑鱼尾，版心题“三隐”。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "题记", "span": "L55", "quote": "卷末记有“杭州钱塘门里车桥南大街郭宅纸铺印行”字样", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "重刊", "span": "L63", "quote": "此本源出国清寺本，元贞丙申（1296）郭●重刊", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "再刊覆刻", "span": "L63", "quote": "大德辛丑（1301）释可立募众再刊，朝鲜时期玉峰又据大德本覆刻。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "跋文", "span": "L63", "quote": "书末附有朝鲜白光勋（号玉峰，1537－1582）跋文", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "successor_of", "target": "publication/guoqing-temple-edition", "note": "来源称朝鲜合编本源出国清寺本"},
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "合编本收录《寒山诗》一卷"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "合编本收录《丰干、拾得录诗》"},
+        {"predicate": "has_subject", "target": "person/fenggan", "note": "合编本收录《丰干、拾得录诗》"}
+      ]
+    },
+    {
+      "slug": "songgwangsa-hanshan-shide-poems",
+      "title_zh": "松广寺本《天台隐士寒山拾得诗集》",
+      "name_en": "Songgwangsa Edition of the Poems of Hanshan and Shide",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["天台隐士寒山拾得诗集", "松广寺本", "高丽高宗41年刊本"],
+      "location": "韩国全罗南道顺天市松广寺",
+      "description_zh": "韩国全罗南道顺天市松广寺近年新发现的《天台隐士寒山拾得诗集》。卷首绘寒山与丰干、拾得座谈图，榜题五言偈语；收寒山诗313首（五言287首）、《丰干禅师录》并诗、《拾得录》及诗59首。卷末题“甲寅岁分司大藏都监彫造”，分司大藏都监为高丽时期负责《大藏经》雕造的机构；学界据字体与李奎报《东国李相国集》酷似，判为高丽高宗41年（1254）刊本。",
+      "description_en": "",
+      "body": [
+        {"field": "发现地", "value": "韩国全罗南道顺天市松广寺"},
+        {"field": "收诗", "value": "寒山313首（五言287首）、拾得59首"},
+        {"field": "刊记", "value": "甲寅岁分司大藏都监彫造"},
+        {"field": "断代", "value": "高丽高宗41年（1254）"}
+      ],
+      "context": "第二节末述松广寺新发现的《天台隐士寒山拾得诗集》及其刊记与断代。",
+      "controversy": "岛田翰所言朴景亮刻高丽覆宋本今已不见，其确否不得而知；松广寺本与岛田翰所言本的关系，作者称因无缘目验尚不敢论定。",
+      "admission": {"role": "subject", "reason": "来源以整段篇幅述该集的发现地、卷首图、收诗、刊记与断代，是高丽刊本的重要新证"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "发现", "span": "L75", "quote": "在韩国全罗南道顺天市松广寺，近年新发现一部《天台隐士寒山拾得诗集》", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "卷首图", "span": "L75", "quote": "此集卷首绘寒山与丰干、拾得座谈图画，榜题五言偈语", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "收诗", "span": "L75", "quote": "总计收录 313 首，其中五言诗 287 首", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "刊记", "span": "L75", "quote": "该集卷末题有“甲寅岁分司大藏都监彫造”字样", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "雕造机构", "span": "L75", "quote": "分司大藏都监为高丽时期负责《大藏经》雕造的机构", "scope": "basic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "断代", "span": "L75", "quote": "甲寅岁当即高丽高宗41年（1254），正值高丽藏造作完成之时，而此集的字体形式与分司大藏都监同期刊行的李奎报《东国李相国集》酷似，故可判为分司大藏都监高丽高宗41年（1254）刊本。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "has_subject", "target": "person/hanshan", "note": "该集收寒山诗313首"},
+        {"predicate": "has_subject", "target": "person/shide", "note": "该集收《拾得录》及诗59首"},
+        {"predicate": "has_subject", "target": "person/fenggan", "note": "该集收《丰干禅师录》并诗"}
+      ]
+    },
+    {
+      "slug": "japan-zhengzhong-edition",
+      "title_zh": "日本正中本《寒山子诗集》",
+      "name_en": "Japanese Shochu Edition of the Collected Poems of Hanshanzi",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["正中本", "正中二年本", "大谷大学藏本", "正中年间刊本"],
+      "location": "京都大谷大学",
+      "description_zh": "日本现存最早的《寒山子诗集》刊本，刊于正中二年（1325，元泰定二年）。仅有孤本传世，原为石井光雄所藏，昭和三十三年（1958）曾影印，原本今藏京都大谷大学。半叶八行、行十七字，左右双边，单鱼尾；卷终题“正中岁次旃蒙赤奋若冬十月下澣禅尼宗泽捨仁聊以刊之”。日本元和、宽永、正保、延享数次刊刻，学界承袭岛田翰之说归为宋宝祐三年（1255）本系统；但今存正中本并无承袭宝祐本的记载，宝祐本信息实来源于宽永刊本。",
+      "description_en": "",
+      "body": [
+        {"field": "刊刻", "value": "正中二年（1325，元泰定二年）"},
+        {"field": "传本", "value": "孤本，今藏京都大谷大学"},
+        {"field": "行款", "value": "半叶八行，行十七字，左右双边，单鱼尾"},
+        {"field": "卷终题记", "value": "正中岁次旃蒙赤奋若冬十月下澣禅尼宗泽捨仁"},
+        {"field": "谱系", "value": "学界归为宋宝祐三年（1255）本系统"}
+      ],
+      "context": "第三节“日本正中本及相关刊本”述正中本的传本、行款与日本刊刻谱系。",
+      "controversy": "学界承袭岛田翰之说将日本元和、宽永等本归为宋宝祐三年（1255）本系统，但今存正中本并无承袭宝祐本的记载，宝祐本信息实来源于宽永刊本。",
+      "admission": {"role": "subject", "reason": "来源以整节篇幅述正中本的刊刻、传本、行款与日本刊刻谱系，是日本刊本的核心对象"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "刊刻年代", "span": "L81", "quote": "日本《寒山子诗集》刊本，当以正中二年（1325，元泰定二年）本为最早。", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "传本", "span": "L81", "quote": "此本仅有孤本传世，原为石井光雄氏所藏，日本昭和三十三年（1958）曾影印，原本今藏京都大谷大学。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "行款", "span": "L81", "quote": "半叶八行，行十七字，左右双边，单鱼尾。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "卷终题记", "span": "L81", "quote": "卷终题曰“正中岁次旃蒙赤奋若冬十月下澣禅尼宗泽捨仁聊以刊之”。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "谱系", "span": "L81", "quote": "正中本之外，日本又有元和、宽永、正保、延享数次刊刻，学界承袭岛田翰之说，均归为宋宝祐三年（1255）本系统。", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "质疑", "span": "L81", "quote": "实际今存正中本并无承袭宝祐本的记载，有关宝祐本的信息来源于宽永刊本。", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/hanshan", "note": "正中本所收寒山诗以寒山为作者"}
+      ]
+    },
+    {
+      "slug": "shimada-kan",
+      "title_zh": "岛田翰",
+      "name_en": "Shimada Kan",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["島田翰", "岛田翰", "Shimada Kan"],
+      "location": "日本",
+      "description_zh": "日本学者。明治三十八年（1905）据日本宫内厅书陵部藏无我慧身本校订《寒山子诗集》，题作《宋本寒山诗集》，与《永和本萨天锡逸诗》合并排印。撰《刻宋本寒山诗集序》，记有朴景亮刻高丽覆宋本及建阳慎独斋明正德丙子本。曾与缪荃孙判无我慧身本为国清寺本三刻，刊于南宋绍定二年。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "日本学者"},
+        {"field": "校订", "value": "明治三十八年（1905）校订《宋本寒山诗集》"},
+        {"field": "序文", "value": "《刻宋本寒山诗集序》"},
+        {"field": "判年", "value": "与缪荃孙判无我慧身本为国清寺本三刻"}
+      ],
+      "context": "第一、三节多处引及岛田翰的校订、判年与《刻宋本寒山诗集序》。",
+      "controversy": "",
+      "admission": {"role": "actor", "reason": "来源述其校订无我慧身本、判年及撰序记载高丽覆宋本与建阳本，是版本谱系重建的关键行动者"},
+      "claims": [
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "校订", "span": "L23", "quote": "日本明治三十八年（1905），岛田翰亦据此本校订，题作《宋本寒山诗集》，与《永和本萨天锡逸诗》合并排印。", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "判年", "span": "L25", "quote": "无我慧身本《寒山诗集》经岛田翰、缪荃孙判为国清寺本三刻，刊于南宋绍定二年，遂成定论", "scope": "source_claim"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "序文记载", "span": "L71", "quote": "岛田翰《刻宋本寒山诗集序》云尚有朴景亮刻高丽覆宋本", "scope": "bibliographic_fact"},
+        {"source_id": "liu-yucai-hanshanzi-poems-early-editions", "field": "序文记载", "span": "L81", "quote": "岛田翰《刻宋本寒山诗集序》尚记有建阳慎独斋本，为明正德丙子刊刻，次序与宝祐本同，而版貌紧缩，字字欹仄", "scope": "bibliographic_fact"}
+      ],
+      "relations": []
+    }
+  ]
+}

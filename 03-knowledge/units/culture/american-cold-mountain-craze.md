@@ -46,6 +46,7 @@ location: "美国"
 
 **与person**
 - `influenced_by`（出）：[寒山（Hanshan）](../person/hanshan.md)。以寒山其人其诗为精神源头
+- `influenced`（入）：[加里·斯奈德](../person/gary-snyder.md)。创造性翻译促成「寒山热」在美国的兴起
 
 **与culture**
 - `part_of`（出）：[和合文化（Hehe culture）](../culture/hehe-culture.md)。寒山诗海外传播，扩大和合文化的世界影响

@@ -1,0 +1,417 @@
+{
+  "batch": "liu-yanfen-snyder-hanshan-poems-sheng-sheng-batch1",
+  "source_ids": ["liu-yanfen-snyder-hanshan-poems-sheng-sheng"],
+  "items": [
+    {
+      "slug": "gary-snyder",
+      "title_zh": "加里·斯奈德",
+      "name_en": "Gary Snyder",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": ["加里·斯奈德", "Gary Snyder", "斯奈德", "史耐德"],
+      "location": "美国",
+      "description_zh": "20世纪美国诗人、散文家、翻译家。受东方哲学影响，在加州大学伯克利分校师从汉学家陈世骧时首次接触寒山诗，后对寒山诗进行创造性英译，促成「寒山热」在美国的兴起。其翻译将寒山诗的幽冷意象激活为充满生命张力的野性之境，并把「天人合一」转化为人与自然的平等对话；来源概括其生态观为从「醉于山」到「醉于野」的现代性转化。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "诗人、散文家、翻译家"},
+        {"field": "国别", "value": "美国"},
+        {"field": "时代", "value": "20世纪"},
+        {"field": "师承", "value": "陈世骧（加州大学伯克利分校）"},
+        {"field": "翻译对象", "value": "寒山诗"},
+        {"field": "生态观念", "value": "从「醉于山」到「醉于野」"}
+      ],
+      "context": "第一节述其文化机缘与翻译动机，第二节述其生态意识的现代性转化与翻译策略。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其身份、师承、寒山诗翻译实践与生态观念有连续实质陈述，是全文的核心行动者"
+      },
+      "claims": [
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "身份",
+          "span": "L21",
+          "quote": "加里·斯奈德（Gary Snyder）是20世纪以来美国著名诗人、散文家、翻译家",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "师承",
+          "span": "L43",
+          "quote": "他曾在加州大学伯克利分校师从著名汉学家陈世骧，正是在后者的课堂上首次接触到寒山诗",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "翻译实践",
+          "span": "L21",
+          "quote": "斯奈德于 世纪 年代对寒山诗进行了创造性翻译，并将其中的生态意识进行巧妙转换，从而促成了“寒山热”在美国的兴起。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "生态观念",
+          "span": "L45",
+          "quote": "这种从“醉于山”到“醉于野”的现代性转化，既延续了寒山诗物我合一的东方生态智慧，也体现了译者在西方社会文化背景下对生态野性的再发现。",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "翻译策略",
+          "span": "L49",
+          "quote": "斯奈德通过第一人称“I”的反复加入，使隐逸者寒山成为现代个体的理想投射。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced_by",
+          "target": "person/hanshan",
+          "note": "以寒山其人其诗的隐居生活为精神资源，并选译其诗"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "publication/riprap-and-cold-mountain-poems",
+          "note": "英译寒山诗并结集为《砌石与寒山诗》"
+        },
+        {
+          "predicate": "influenced",
+          "target": "culture/american-cold-mountain-craze",
+          "note": "创造性翻译促成「寒山热」在美国的兴起"
+        }
+      ]
+    },
+    {
+      "slug": "zeng-fanren",
+      "title_zh": "曾繁仁",
+      "name_en": "Zeng Fanren",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": ["曾繁仁", "Zeng Fanren"],
+      "location": "",
+      "description_zh": "来源引述的学者，提出「生生论诗学」并将其界定为唐代诗学在有限意象中生成无限意境的审美风尚。来源又称其多次以禅宗顿悟的「刹那间生命领悟或生命颤动」解释「境外之境」，并借道家「畸人」「散木」阐发幽暗处的生命哲学。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "学者"},
+        {"field": "提出概念", "value": "生生论诗学、生生美学"},
+        {"field": "相关论文", "value": "《唐诗：生生论诗学的集中呈现》"}
+      ],
+      "context": "第三、四节引其生生论诗学与生生美学，作为分析斯奈德译寒山诗的理论依据。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其诗学命题、禅宗顿悟解释与道家残生论述有多次实质引述，并非单句提及"
+      },
+      "claims": [
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "学术贡献",
+          "span": "L65",
+          "quote": "“生生论诗学”是曾繁仁在《唐诗：生生论诗学的集中呈现》一文中提出来的",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "禅宗观",
+          "span": "L71",
+          "quote": "曾繁仁也多次提到禅宗顿悟是“刹那间生命领悟或生命颤动”，是产生“境外之境”的关键",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "道家观",
+          "span": "L69",
+          "quote": "曾繁仁指出的那样：道家美学中常以“畸人”“散木”来表现生存智慧",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "诗学判断",
+          "span": "L71",
+          "quote": "唐代“意境论诗学”是“生生论诗学”走向成熟的标志",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposer_of",
+          "target": "concept/sheng-sheng-aesthetics",
+          "note": "在《唐诗：生生论诗学的集中呈现》中提出生生论诗学"
+        }
+      ]
+    },
+    {
+      "slug": "riprap-and-cold-mountain-poems",
+      "title_zh": "《砌石与寒山诗》",
+      "name_en": "Riprap and Cold Mountain Poems",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["砌石与寒山诗", "Riprap and Cold Mountain Poems", "Riprap & Cold Mountain Poems"],
+      "location": "",
+      "description_zh": "斯奈德的诗集，来源称其将诗集命名为《砌石与寒山诗》，并以「每块岩石都是一个词语」表达岩石与词语互喻的诗学。集中选译寒山诗，侧重能融合自然与个体生命、展现生命活泼状态的隐逸诗、道教诗与佛禅诗，是斯奈德英译寒山诗的主要载体。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "加里·斯奈德"},
+        {"field": "类型", "value": "诗集（含寒山诗英译）"},
+        {"field": "选译侧重", "value": "隐逸诗、道教诗、佛禅诗"},
+        {"field": "诗学表述", "value": "每块岩石都是一个词语"}
+      ],
+      "context": "第一节末述其命名与诗学表述，第二节述其选译范围与意象呈现。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该诗集的命名、选译范围与诗学表述有实质陈述，是斯译寒山诗的结集形态"
+      },
+      "claims": [
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "诗集命名",
+          "span": "L37",
+          "quote": "作为诗人的斯奈德将自己的诗集命名为《砌石与寒山诗》",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "选译范围",
+          "span": "L27",
+          "quote": "斯奈德并未选择自叙、风俗类作品，而是有意识地选择能融合自然与个体生命、展现生命活泼泼状态的隐逸诗、道教诗与佛禅诗",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "诗学表述",
+          "span": "L37",
+          "quote": "每块岩石都是一个词语",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "意象内容",
+          "span": "L29",
+          "quote": "在斯奈德所选择翻译的寒山诗中，“水”“云”“天”“月”“山”“岩”“石”“松”“林”等意象反复出现",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/gary-snyder",
+          "note": "斯奈德英译寒山诗并命名为《砌石与寒山诗》"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "person/hanshan",
+          "note": "诗集选译寒山诗"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/hanshan-poem-image-system",
+          "note": "译诗呈现寒山诗的水、云、山石、松林意象体系"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/sheng-sheng-teqi",
+          "note": "来源称斯译展现寒山诗中的生生内蕴"
+        }
+      ]
+    },
+    {
+      "slug": "sheng-sheng-teqi",
+      "title_zh": "生生特性",
+      "name_en": "Sheng-sheng character",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["生生特性", "生生", "sheng-sheng character"],
+      "location": "",
+      "description_zh": "来源用以概括中国传统思想中整体思维、动态观念与不断创生取向的概念。其哲学本源被追溯至《易经》「生生不息」、《庄子》生成论以及道家以物观道、佛禅以色悟空的思维方式；来源认为寒山诗的生生特性是意象表达与直觉思维的体现，并经翻译在跨文化语境中再生。",
+      "description_en": "",
+      "body": [
+        {"field": "内涵", "value": "整体思维、动态观念、不断创生"},
+        {"field": "哲学来源", "value": "《易经》「生生不息」、《庄子》生成论、道家与佛禅"},
+        {"field": "在寒山诗中的体现", "value": "意象表达与直觉思维"}
+      ],
+      "context": "第一节末界定「生生」与「生生特性」，并以此解释寒山诗意象的生成性与跨文化再生。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该概念有明确定义、哲学溯源与在寒山诗中的具体表现，是全文的核心分析概念"
+      },
+      "claims": [
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "定义",
+          "span": "L39",
+          "quote": "所谓生生特性指的是中国传统思想中所秉持的整体思维、动态观念和不断创生的思想",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "哲学来源",
+          "span": "L39",
+          "quote": "所谓“生生”，即宇宙本体之道不断生成、循环、演化的动力机制，其本源可追溯至《易经》“生生不息”与《庄子》“道之为物，惟恍惟惚”的生成论思想",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "寒山诗体现",
+          "span": "L39",
+          "quote": "寒山诗具有的生生特性，是意象表达的结果和直觉思维的体现",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "跨文化再生",
+          "span": "L77",
+          "quote": "凸显出寒山诗超越时空的生生特性",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "subject_of",
+          "target": "publication/hanshanzi-poetry-collection",
+          "note": "来源认为寒山诗具有生生特性，是意象表达与直觉思维的体现"
+        }
+      ]
+    },
+    {
+      "slug": "sheng-sheng-aesthetics",
+      "title_zh": "生生美学（生生论诗学）",
+      "name_en": "Sheng-sheng aesthetics",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["生生美学", "生生论诗学", "sheng-sheng aesthetics"],
+      "location": "",
+      "description_zh": "曾繁仁提出并使用的美学命题，来源称其为「具有中国形态的生态美学」，强调人与自然生命的生成性、互感性与精神通透性。其「生生论诗学」把唐代诗学概括为不仅描摹自然、更在有限意象中生成无限意境的审美风尚，并以意境论诗学为最高形态。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "曾繁仁"},
+        {"field": "性质", "value": "具有中国形态的生态美学"},
+        {"field": "核心特征", "value": "生成性、互感性、精神通透性"},
+        {"field": "诗学命题", "value": "生生论诗学"},
+        {"field": "最高形态", "value": "意境论诗学"}
+      ],
+      "context": "第一、三、四节以生生美学与生态诗学对照，说明其分析中国古典诗歌意境的适切性。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对其学科定位、诗学内涵与最高形态有连续界定，是解释斯译寒山诗的理论框架"
+      },
+      "claims": [
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "学科定位",
+          "span": "L71",
+          "quote": "“生生美学是具有中国形态的生态美学”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "诗学内涵",
+          "span": "L65",
+          "quote": "“生生论诗学”是曾繁仁在《唐诗：生生论诗学的集中呈现》一文中提出来的，指的是唐代诗学所具有的不仅追求自然的描摹，而且重视在有限的意象中生成无限意境的审美风尚",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "最高形态",
+          "span": "L71",
+          "quote": "唐代“意境论诗学”是“生生论诗学”走向成熟的标志，而“意境论诗学”也正是“生生论诗学”的最高形态",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "翻译评价",
+          "span": "L57",
+          "quote": "从自在到自为，正是文化生态领域生生美学精神的体现。",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/zeng-fanren",
+          "note": "曾繁仁在《唐诗：生生论诗学的集中呈现》中提出生生论诗学"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "concept/sheng-sheng-teqi",
+          "note": "来源称生生美学深植于中国传统哲学中的生生不息之生发逻辑"
+        }
+      ]
+    },
+    {
+      "slug": "hanshan-poem-image-system",
+      "title_zh": "寒山诗意象体系",
+      "name_en": "Hanshan poem image system",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["寒山诗意象体系", "生生意象", "寒山诗意象"],
+      "location": "",
+      "description_zh": "来源对寒山诗意象的三分建构：水、云、天、月等自然意象，山、岩、石等居所意象，松、林等中介意象。三类意象交互融合成呼吸流动的有机生命系统，使自然意象从「再现性」功能转为「生成性」功能，成为生生之美转化的源头活水。",
+      "description_en": "",
+      "body": [
+        {"field": "自然意象", "value": "水、云、天、月"},
+        {"field": "居所意象", "value": "山、岩、石"},
+        {"field": "中介意象", "value": "松、林"},
+        {"field": "结构特征", "value": "动态共生、物我互融"},
+        {"field": "功能", "value": "由再现性转为生成性"}
+      ],
+      "context": "第一节「生生之源」具体分析寒山诗三类意象及其动态共生关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对意象分类、各类意象特征与整体生成机制有连续实质分析，是「生生之源」的核心对象"
+      },
+      "claims": [
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "意象分类",
+          "span": "L29",
+          "quote": "在斯奈德所选择翻译的寒山诗中，“水”“云”“天”“月”“山”“岩”“石”“松”“林”等意象反复出现，可大体分为自然意象、居所意象及中介意象三类",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "居所意象",
+          "span": "L33",
+          "quote": "“山”“岩”“石”等构成了这 首寒山诗中独特的居所意象",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "中介意象",
+          "span": "L35",
+          "quote": "“松”“林”恰处于动态与静态之间，作为中介意象承担着连接其他两类意象、调和生命节奏的作用。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "意象功能",
+          "span": "L37",
+          "quote": "寒山诗中的自然意象已超越了传统描写自然的“再现性”功能而转变为一种富有禅意的“生成性”功能。",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "liu-yanfen-snyder-hanshan-poems-sheng-sheng",
+          "field": "宇宙关联",
+          "span": "L39",
+          "quote": "寒山诗在意象的构建中实现了对宇宙与生命动态关系的感知与表达",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "subject_of",
+          "target": "publication/hanshanzi-poetry-collection",
+          "note": "《寒山子诗集》所收寒山诗是意象体系的文本载体"
+        },
+        {
+          "predicate": "influenced",
+          "target": "concept/sheng-sheng-teqi",
+          "note": "来源称寒山诗的生生特性是意象表达的结果"
+        }
+      ]
+    }
+  ]
+}
