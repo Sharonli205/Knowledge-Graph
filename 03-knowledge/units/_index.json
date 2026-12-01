@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1450,
-    "family": 3,
-    "institution": 840,
+    "person": 1455,
+    "family": 4,
+    "institution": 849,
     "political_entity": 96,
-    "civilization": 15,
+    "civilization": 16,
     "culture": 138,
-    "place": 135,
-    "building": 169,
-    "work": 751,
-    "publication": 397,
-    "archive": 24,
-    "term": 279,
-    "concept": 633,
-    "event": 257,
-    "procedure": 228
+    "place": 137,
+    "building": 176,
+    "work": 758,
+    "publication": 398,
+    "archive": 25,
+    "term": 288,
+    "concept": 637,
+    "event": 258,
+    "procedure": 233
   },
-  "total": 5415,
+  "total": 5468,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -160,6 +160,15 @@
       "sub_type": "document",
       "title": "《VKhUTEMAS作为高等学校的建设基础》（1923）（Principles of Constructing VKhUTEMAS as a Higher School (1923)）",
       "name_en": "Principles of Constructing VKhUTEMAS as a Higher School (1923)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "archive/pineau-drawings-collection.md",
+      "type": "archive",
+      "sub_type": "document",
+      "title": "皮诺图纸收藏（Pineau Drawings Collection, Musée des Arts Décoratifs）",
+      "name_en": "Pineau Drawings Collection, Musée des Arts Décoratifs",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -470,6 +479,24 @@
       "confidence": "medium"
     },
     {
+      "path": "building/church-of-the-light.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "光之教堂（Church of the Light）",
+      "name_en": "Church of the Light",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/church-on-the-water.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "水之教堂（Church on the Water）",
+      "name_en": "Church on the Water",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/clifton-suspension-bridge.md",
       "type": "building",
       "sub_type": "other",
@@ -511,6 +538,15 @@
       "sub_type": "domestic",
       "title": "总统阿莱曼城市中心（Centro Urbano Presidente Alemán）",
       "name_en": "Centro Urbano Presidente Alemán",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/damer-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "达默宅（Damer House）",
+      "name_en": "Damer House",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -920,6 +956,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/koshino-house.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "小篠邸（Koshino House and Studio）",
+      "name_en": "Koshino House and Studio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/la-villette-slaughterhouse.md",
       "type": "building",
       "sub_type": "industrial",
@@ -1280,6 +1325,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/queens-house-greenwich.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "王后之家（格林尼治）（Queen's House, Greenwich）",
+      "name_en": "Queen's House, Greenwich",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/qusayr-amrah.md",
       "type": "building",
       "sub_type": "domestic",
@@ -1332,6 +1386,15 @@
       "name_en": "rouen-cathedral",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "building/row-house-sumiyoshi.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "住吉的长屋（Row House (Azuma Residence), Sumiyoshi）",
+      "name_en": "Row House (Azuma Residence), Sumiyoshi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "building/sacsahuaman.md",
@@ -1712,6 +1775,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/water-temple.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "本福寺水御堂（Water Temple (Hompukuji)）",
+      "name_en": "Water Temple (Hompukuji)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/watts-towers.md",
       "type": "building",
       "sub_type": "other",
@@ -1798,6 +1870,15 @@
       "sub_type": "other",
       "title": "欧洲（europe）",
       "name_en": "europe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "civilization/garamantes.md",
+      "type": "civilization",
+      "sub_type": "other",
+      "title": "加拉曼特人（Garamantes）",
+      "name_en": "Garamantes",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2131,6 +2212,15 @@
       "sub_type": "concept",
       "title": "拟古、掩藏与乌托邦意象（archaic, suppressive and Utopian）（archaic, suppressive and Utopian imagery）",
       "name_en": "archaic, suppressive and Utopian imagery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/architecture-and-place-ando.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "建筑与场所（安藤忠雄）（Architecture and Place (Ando)）",
+      "name_en": "Architecture and Place (Ando)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2630,6 +2720,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/classical-profile.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "古典线脚（建筑字母表）（Classical profiles / the 'alphabet of architecture'）",
+      "name_en": "Classical profiles / the 'alphabet of architecture'",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/cleanlining.md",
       "type": "concept",
       "sub_type": "concept",
@@ -2725,6 +2824,15 @@
       "sub_type": "concept",
       "title": "商品化（commoditization）",
       "name_en": "commoditization",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/commodity-branding-primary-glass.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "主要玻璃工业中的商品品牌化（commodity branding）（commodity branding in the primary glass industry）",
+      "name_en": "commodity branding in the primary glass industry",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7130,6 +7238,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/transparent-logic.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "透明逻辑（Transparent Logic）",
+      "name_en": "Transparent Logic",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/transwar-design.md",
       "type": "concept",
       "sub_type": "theory",
@@ -10595,6 +10712,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/serce-limani-shipwreck.md",
+      "type": "event",
+      "sub_type": "economic_event",
+      "title": "塞尔切·利马尼沉船（Serçe Limanı shipwreck）",
+      "name_en": "Serçe Limanı shipwreck",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/seven-seven-ban.md",
       "type": "event",
       "sub_type": "political_event",
@@ -11167,6 +11293,15 @@
       "sub_type": "lineage",
       "title": "梅蒂奇家族（Medici family）",
       "name_en": "Medici family",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "family/townesend-family.md",
+      "type": "family",
+      "sub_type": "lineage",
+      "title": "汤森德家族（Townesend family）",
+      "name_en": "Townesend family",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11932,6 +12067,15 @@
       "sub_type": "company",
       "title": "英国广播公司（BBC）（bbc）",
       "name_en": "bbc",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/beauvais-manufactory.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "博韦挂毯厂（Beauvais Manufactory）",
+      "name_en": "Beauvais Manufactory",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -13768,6 +13912,15 @@
       "sub_type": "school",
       "title": "福州船政学堂（fuzhou-naval-school）",
       "name_en": "fuzhou-naval-school",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/galleria-dei-lavori.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "硬石工坊（Galleria de' Lavori）",
+      "name_en": "Galleria de' Lavori",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16463,6 +16616,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/office-of-works.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "国王工程局（Office of Works (Office of the King's Works)）",
+      "name_en": "Office of Works (Office of the King's Works)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/ohlange-institute.md",
       "type": "institution",
       "sub_type": "school",
@@ -16630,6 +16792,15 @@
       "sub_type": "company",
       "title": "皮尔斯肥皂公司（pears-soap）",
       "name_en": "pears-soap",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/pella-glass-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "佩拉玻璃作坊（Pella，约旦）（Pella glass workshop）",
+      "name_en": "Pella glass workshop",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -17152,6 +17323,24 @@
       "sub_type": "company",
       "title": "萨沃亚-马尔凯蒂（savoia-marchetti）",
       "name_en": "savoia-marchetti",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/savonnerie-manufactory.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "萨伏纳里地毯厂（Savonnerie Manufactory）",
+      "name_en": "Savonnerie Manufactory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/saxon-oberbauamt.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "萨克森高级建筑局（Electoral Saxon Oberbauamt）",
+      "name_en": "Electoral Saxon Oberbauamt",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18038,6 +18227,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/thessaloniki-glass-workshop.md",
+      "type": "institution",
+      "sub_type": "workshop",
+      "title": "塞萨洛尼基玻璃作坊（44 Vasileos Irakleiou 街）（Thessaloniki glass workshop at 44 Vasileos Irakleiou Street）",
+      "name_en": "Thessaloniki glass workshop at 44 Vasileos Irakleiou Street",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/thonet.md",
       "type": "institution",
       "sub_type": "company",
@@ -18223,6 +18421,15 @@
       "sub_type": "research_institute",
       "title": "电信研究所（tre）",
       "name_en": "tre",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/trinity-college-dublin.md",
+      "type": "institution",
+      "sub_type": "university",
+      "title": "都柏林三一学院（Trinity College Dublin）",
+      "name_en": "Trinity College Dublin",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18450,6 +18657,15 @@
       "name_en": "vienna-secession",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/vincennes-manufactory.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "万塞讷瓷厂（Vincennes Manufactory）",
+      "name_en": "Vincennes Manufactory",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/vitebsk-art-institute.md",
@@ -24131,6 +24347,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/inigo-jones.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "伊尼戈·琼斯（Inigo Jones）",
+      "name_en": "Inigo Jones",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/isaias-cabezon.md",
       "type": "person",
       "sub_type": "designer",
@@ -24775,6 +25000,15 @@
       "sub_type": "designer",
       "title": "乔·科伦坡（Joe Colombo）",
       "name_en": "Joe Colombo",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/johann-friedrich-bottger.md",
+      "type": "person",
+      "sub_type": "designer",
+      "title": "约翰·弗里德里希·伯特格尔（Johann Friedrich Böttger）",
+      "name_en": "Johann Friedrich Böttger",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27551,6 +27785,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/nicholas-stone.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "尼古拉斯·斯通（Nicholas Stone）",
+      "name_en": "Nicholas Stone",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/nicolai-diulgheroff.md",
       "type": "person",
       "sub_type": "designer",
@@ -27574,6 +27817,15 @@
       "sub_type": "engineer",
       "title": "尼古拉斯·约瑟夫·古诺（nicolas-joseph-cugnot）",
       "name_en": "nicolas-joseph-cugnot",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/nicolas-pineau.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "尼古拉·皮诺（Nicolas Pineau）",
+      "name_en": "Nicolas Pineau",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -29007,6 +29259,15 @@
       "name_en": "richard-arkwright",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/richard-castle.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "理查德·卡斯尔（Richard Castle）",
+      "name_en": "Richard Castle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/richard-f-bach.md",
@@ -32654,6 +32915,15 @@
       "confidence": "high"
     },
     {
+      "path": "place/ramla.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "拉姆拉（Ramla）",
+      "name_en": "Ramla",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/rome.md",
       "type": "place",
       "sub_type": "city",
@@ -32875,6 +33145,15 @@
       "sub_type": "site",
       "title": "图拉（托尔特克都城）（Tula）",
       "name_en": "Tula",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/tyre.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "提尔（Tyre）",
+      "name_en": "Tyre",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33887,6 +34166,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/ando-reinforced-concrete-fabrication.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "安藤忠雄的清水混凝土浇筑工艺（Ando's Reinforced Concrete Fabrication）",
+      "name_en": "Ando's Reinforced Concrete Fabrication",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/anthropometric-data.md",
       "type": "procedure",
       "sub_type": "design_method",
@@ -34310,6 +34598,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/competitive-tendering.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "竞争性招标（Competitive tendering）",
+      "name_en": "Competitive tendering",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/continuous-production-practice.md",
       "type": "procedure",
       "sub_type": "teaching_method",
@@ -34549,6 +34846,15 @@
       "sub_type": "craft_technique",
       "title": "玻璃吹制技术（glass-blowing）",
       "name_en": "glass-blowing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/glass-recycling.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "玻璃回收（glass recycling）",
+      "name_en": "glass recycling",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35021,6 +35327,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/measured-contract.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "计量合同（Measured contract (measure and value)）",
+      "name_en": "Measured contract (measure and value)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/meatpacking-disassembly-line.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -35181,6 +35496,15 @@
       "name_en": "oil-color-lithography",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "procedure/open-well-suspended-stone-stair.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "敞井悬挑石楼梯（Open-well suspended stone stair）",
+      "name_en": "Open-well suspended stone stair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "procedure/oral-history.md",
@@ -37080,6 +37404,15 @@
       "name_en": "gentleman-and-cabinet-makers-director",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/getty-decorative-arts-summary-catalogue.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "《Getty 装饰艺术藏品图录》（Decorative Arts: An Illustrated Summary Catalogue of the Collections of the J. Paul Getty Museum）",
+      "name_en": "Decorative Arts: An Illustrated Summary Catalogue of the Collections of the J. Paul Getty Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/grammar-of-the-bengali-language.md",
@@ -40061,11 +40394,29 @@
       "confidence": "medium"
     },
     {
+      "path": "term/early-christian-glass-gems.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "早期基督教玻璃宝石（early Christian glass gems）",
+      "name_en": "early Christian glass gems",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/egyptian-lotus-ornament.md",
       "type": "term",
       "sub_type": "object_type",
       "title": "埃及莲花纹样（Egyptian lotus ornament）",
       "name_en": "Egyptian lotus ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/emerald-green-glass.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "祖母绿玻璃（emerald green glass）",
+      "name_en": "emerald green glass",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40201,6 +40552,15 @@
       "sub_type": "object_type",
       "title": "金银器（gold and silver ware）",
       "name_en": "gold and silver ware",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/gold-glass.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "金玻璃（gold-glass）",
+      "name_en": "gold-glass",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40372,6 +40732,15 @@
       "sub_type": "script",
       "title": "埃及象形文字（hieroglyphs）",
       "name_en": "hieroglyphs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/himt.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "HIMT 玻璃（高铁锰钛玻璃）（HIMT glass）",
+      "name_en": "HIMT glass",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40925,6 +41294,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/mounted-oriental-porcelain.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "镶嵌东方瓷器（Mounted Oriental Porcelain）",
+      "name_en": "Mounted Oriental Porcelain",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/mousterian.md",
       "type": "term",
       "sub_type": "classification",
@@ -41186,11 +41564,29 @@
       "confidence": "medium"
     },
     {
+      "path": "term/pietre-dure.md",
+      "type": "term",
+      "sub_type": "technique_term",
+      "title": "硬石镶嵌（pietre dure）",
+      "name_en": "Pietre dure",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/pishtaq.md",
       "type": "term",
       "sub_type": "object_type",
       "title": "皮什塔克（Pishtaq）",
       "name_en": "Pishtaq",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/plant-ash-glass.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "植物灰玻璃（plant ash glass）",
+      "name_en": "plant ash glass",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41407,6 +41803,24 @@
       "sub_type": "classification",
       "title": "节令玩具（seasonal toys）",
       "name_en": "seasonal toys",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/serie-2-1.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "2.1 系列玻璃（série 2.1）（série 2.1 glass）",
+      "name_en": "série 2.1 glass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/serie-3-2.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "3.2 系列玻璃（série 3.2）（série 3.2 glass）",
+      "name_en": "série 3.2 glass",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -42905,6 +43319,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/boulle-coffers-on-stands.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "布勒双联箱柜（约 1684–1689）（Two Coffers on Stands）",
+      "name_en": "Two Coffers on Stands",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/box-with-the-sound-of-its-own-making.md",
       "type": "work",
       "sub_type": "sculpture",
@@ -43945,6 +44368,15 @@
       "sub_type": "furniture",
       "title": "大象椅（elephant-chair）",
       "name_en": "elephant-chair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/emperor-of-china-tapestries.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "《中国皇帝的故事》挂毯组（The Story of the Emperor of China Tapestries）",
+      "name_en": "The Story of the Emperor of China Tapestries",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -45794,6 +46226,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/meissen-bottger-wine-bottle.md",
+      "type": "work",
+      "sub_type": "ceramic",
+      "title": "迈森石瓷酒瓶（约 1710–1715）（Meissen Stoneware Wine Bottle）",
+      "name_en": "Meissen Stoneware Wine Bottle",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/meiyuan-stone-hehe-door-capital.md",
       "type": "work",
       "sub_type": "artifact",
@@ -46469,6 +46910,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/pietre-dure-portrait-clement-viii.md",
+      "type": "work",
+      "sub_type": "artifact",
+      "title": "教皇克雷芒八世硬石肖像（Portrait of Pope Clement VIII (Ippolito Aldobrandini)）",
+      "name_en": "Portrait of Pope Clement VIII (Ippolito Aldobrandini)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/pioneer-oil-mill.md",
       "type": "work",
       "sub_type": "machine",
@@ -47104,6 +47554,15 @@
       "sub_type": "vehicle",
       "title": "萨沃亚-马尔凯蒂 S-55（savoia-marchetti-s55）",
       "name_en": "savoia-marchetti-s55",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/savonnerie-carpet-1680.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "萨伏纳里地毯（1680 年，路易十四）（Savonnerie Carpet for Louis XIV (1680)）",
+      "name_en": "Savonnerie Carpet for Louis XIV (1680)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -48269,6 +48728,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/venetian-goblet-1500.md",
+      "type": "work",
+      "sub_type": "glass",
+      "title": "威尼斯高脚杯（约 1500）（Venetian Goblet (c. 1500)）",
+      "name_en": "Venetian Goblet (c. 1500)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/venezuela-pavilion-1939.md",
       "type": "work",
       "sub_type": "exhibition_design",
@@ -48319,6 +48787,15 @@
       "sub_type": "ceramic",
       "title": "胜利之皿（Victory Ware）",
       "name_en": "Victory Ware",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/vincennes-pompadour-potpourri-vases.md",
+      "type": "work",
+      "sub_type": "ceramic",
+      "title": "蓬巴杜百花香瓶（1755）（Pompadour Pot-pourri Vases）",
+      "name_en": "Pompadour Pot-pourri Vases",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

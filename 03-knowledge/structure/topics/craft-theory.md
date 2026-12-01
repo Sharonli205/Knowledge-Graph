@@ -183,6 +183,38 @@
 - [对比材料（contrasting materials）](../../units/concept/contrasting-materials.md) — 证据（织物/壁挂艺术）
 - [为新兴需求引入新材料（new materials for newly recognized needs）](../../units/concept/new-materials-for-new-needs.md) — 证据（织物/壁挂艺术）
 
+- [伊尼戈·琼斯（Inigo Jones）](../../units/person/inigo-jones.md) — 证据（1600–1800 建造与工艺）
+- [尼古拉斯·斯通（Nicholas Stone）](../../units/person/nicholas-stone.md) — 证据（1600–1800 建造与工艺）
+- [王后之家（格林尼治）（Queen's House, Greenwich）](../../units/building/queens-house-greenwich.md) — 证据（1600–1800 建造与工艺）
+- [敞井悬挑石楼梯（Open-well suspended stone stair）](../../units/procedure/open-well-suspended-stone-stair.md) — 证据（1600–1800 建造与工艺）
+- [汤森德家族（Townesend family）](../../units/family/townesend-family.md) — 证据（1600–1800 建造与工艺）
+- [尼古拉·皮诺（Nicolas Pineau）](../../units/person/nicolas-pineau.md) — 证据（1600–1800 建造与工艺）
+- [皮诺图纸收藏（Pineau Drawings Collection, Musée des Arts Décoratifs）](../../units/archive/pineau-drawings-collection.md) — 证据（1600–1800 建造与工艺）
+- [理查德·卡斯尔（Richard Castle）](../../units/person/richard-castle.md) — 证据（1600–1800 建造与工艺）
+- [都柏林三一学院（Trinity College Dublin）](../../units/institution/trinity-college-dublin.md) — 证据（1600–1800 建造与工艺）
+- [计量合同（Measured contract (measure and value)）](../../units/procedure/measured-contract.md) — 证据（1600–1800 建造与工艺）
+- [竞争性招标（Competitive tendering）](../../units/procedure/competitive-tendering.md) — 证据（1600–1800 建造与工艺）
+- [萨克森高级建筑局（Electoral Saxon Oberbauamt）](../../units/institution/saxon-oberbauamt.md) — 证据（1600–1800 建造与工艺）
+- [国王工程局（Office of Works (Office of the King's Works)）](../../units/institution/office-of-works.md) — 证据（1600–1800 建造与工艺）
+- [达默宅（Damer House）](../../units/building/damer-house.md) — 证据（1600–1800 建造与工艺）
+- [古典线脚（建筑字母表）（Classical profiles / the 'alphabet of architecture'）](../../units/concept/classical-profile.md) — 证据（1600–1800 建造与工艺）
+
+- [《Getty 装饰艺术藏品图录》（Decorative Arts: An Illustrated Summary Catalogue of the Collections of the J. Paul Getty Museum）](../../units/publication/getty-decorative-arts-summary-catalogue.md) — 证据（装饰艺术材料/技法）
+- [萨伏纳里地毯厂（Savonnerie Manufactory）](../../units/institution/savonnerie-manufactory.md) — 证据（装饰艺术材料/技法）
+- [博韦挂毯厂（Beauvais Manufactory）](../../units/institution/beauvais-manufactory.md) — 证据（装饰艺术材料/技法）
+- [万塞讷瓷厂（Vincennes Manufactory）](../../units/institution/vincennes-manufactory.md) — 证据（装饰艺术材料/技法）
+- [硬石工坊（Galleria de' Lavori）](../../units/institution/galleria-dei-lavori.md) — 证据（装饰艺术材料/技法）
+- [镶嵌东方瓷器（Mounted Oriental Porcelain）](../../units/term/mounted-oriental-porcelain.md) — 证据（装饰艺术材料/技法）
+- [硬石镶嵌（pietre dure）](../../units/term/pietre-dure.md) — 证据（装饰艺术材料/技法）
+- [萨伏纳里地毯（1680 年，路易十四）（Savonnerie Carpet for Louis XIV (1680)）](../../units/work/savonnerie-carpet-1680.md) — 证据（装饰艺术材料/技法）
+- [布勒双联箱柜（约 1684–1689）（Two Coffers on Stands）](../../units/work/boulle-coffers-on-stands.md) — 证据（装饰艺术材料/技法）
+- [《中国皇帝的故事》挂毯组（The Story of the Emperor of China Tapestries）](../../units/work/emperor-of-china-tapestries.md) — 证据（装饰艺术材料/技法）
+- [蓬巴杜百花香瓶（1755）（Pompadour Pot-pourri Vases）](../../units/work/vincennes-pompadour-potpourri-vases.md) — 证据（装饰艺术材料/技法）
+- [教皇克雷芒八世硬石肖像（Portrait of Pope Clement VIII (Ippolito Aldobrandini)）](../../units/work/pietre-dure-portrait-clement-viii.md) — 证据（装饰艺术材料/技法）
+- [威尼斯高脚杯（约 1500）（Venetian Goblet (c. 1500)）](../../units/work/venetian-goblet-1500.md) — 证据（装饰艺术材料/技法）
+- [迈森石瓷酒瓶（约 1710–1715）（Meissen Stoneware Wine Bottle）](../../units/work/meissen-bottger-wine-bottle.md) — 证据（装饰艺术材料/技法）
+- [约翰·弗里德里希·伯特格尔（Johann Friedrich Böttger）](../../units/person/johann-friedrich-bottger.md) — 证据（装饰艺术材料/技法）
+
 ## 边界
 不含具体工艺门类史；不含设计史通论。
 

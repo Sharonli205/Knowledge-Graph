@@ -1,0 +1,8 @@
+# 证据：saxon-oberbauamt
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-saxon-oberbauamt-001 | units/institution/saxon-oberbauamt | 性质与职能 | between-design-and-making | L2456 | The Electoral Saxon Oberbauamt, the supreme building department, equivalent to the Office of Works in Britain, was the leading organisation for the training and continuing education of building specialists and architects, besides a crafts training or an academic education. | basic_fact | book_between-design-and-making | — |
+| evd-saxon-oberbauamt-002 | units/institution/saxon-oberbauamt | 雇主角色 | between-design-and-making | L2456 | The Oberbauamt was one of the main employers for building professionals, working to satisfy the enormous demand for representative and efficient architecture on the part of the Saxon rulers. | basic_fact | book_between-design-and-making | — |
+| evd-saxon-oberbauamt-003 | units/institution/saxon-oberbauamt | 人员规模 | between-design-and-making | L2493 | The Electoral Saxon state directory, Königlich-Polnischer und Churfürstlich Sächsischer Hoffund Staats-Calender – Royal Polish and Electoral Saxon Court and State Calendar – which was published for the first time in 1728, registered 59 people working at the building authority in that year (Fig. 5.6). | basic_fact | book_between-design-and-making | — |
+| evd-saxon-oberbauamt-004 | units/institution/saxon-oberbauamt | 规章 | between-design-and-making | L2510 | A set of regulations from 7 February 1718 lay out the internal organisation of the Saxon building department. | basic_fact | book_between-design-and-making | — |

@@ -1,0 +1,424 @@
+{
+  "batch": "things-that-travelled-mediterranean-glass-batch1",
+  "source_ids": ["things-that-travelled-mediterranean-glass"],
+  "items": [
+    {
+      "slug": "himt",
+      "title_zh": "HIMT 玻璃（高铁锰钛玻璃）",
+      "name_en": "HIMT glass",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["HIMT", "HIMT glass", "high iron manganese titanium glass", "高铁锰钛玻璃"],
+      "location": "",
+      "description_zh": "HIMT（high iron, manganese and titanium）是公元4–5世纪广泛流通的一种钠钙玻璃成分群，以高铁、锰、钛和低钙为特征。作者认为它由埃及主要玻璃作坊生产，并通过添加含锰铁矿把玻璃有意染成黄绿色，以便与黎凡特蓝绿色玻璃区分。",
+      "description_en": "",
+      "body": [
+        {"field": "全称", "value": "high iron, manganese and titanium glass"},
+        {"field": "类型", "value": "钠钙玻璃成分群（泡碱助熔）"},
+        {"field": "盛行年代", "value": "公元4–5世纪，约4世纪中期至7世纪"},
+        {"field": "主要特征", "value": "高铁、高锰、高钛、高钠、低钙；典型黄绿色调"},
+        {"field": "推定产地", "value": "埃及，尼罗河三角洲至北西奈海岸砂"},
+        {"field": "亚组", "value": "HIMTa 与 HIMTb"}
+      ],
+      "context": "第8章以新元素与同位素数据重新界定 HIMT，并讨论其颜色是否构成主要玻璃工业中的商品品牌。",
+      "controversy": "HIMT 长期与 série 2.1、HIMT 2 等成分混用；本文主张把 HIMT sensu stricto 与 série 2.1、série 3.2 区分开。",
+      "admission": {"role": "subject", "reason": "整章以 HIMT 的成分、产地、年代与流通为研究对象，并有明确的定义与多条实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "定义与年代", "span": "L2040", "quote": "HIMT glass is a well-recognised and widespread glass compositional group, dating to the fourth–fifth centuries CE", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "外观特征", "span": "L2042", "quote": "HIMT difers in appearance from most Roman glass of the first to third centuries, and also from the later primary products of the furnaces of the Levantine coastal plain, in that it typically has yellow-greenish tint, as opposed to the blue-green of Levantine glass.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "着色意图", "span": "L2036", "quote": "HIMT glass is considered to have been deliberately tinted yellow-green by the primary glass makers to distinguish it from the green-blue glass of the Levant.", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "产地", "span": "L2174", "quote": "the majority of Roman and later natron glass was made in two regions: Egypt and the coastal plain of present-day Israel", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "品牌化解释", "span": "L2199", "quote": "The glassworkers branded their product by inducing a yellow tint, so that it could be recognised by the consumers of primary glass, who were the craftsmen who blew the vessels.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "serie-3-2",
+      "title_zh": "3.2 系列玻璃（série 3.2）",
+      "name_en": "série 3.2 glass",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["série 3.2", "serie 3.2", "Foy série 3.2", "3.2 系列玻璃"],
+      "location": "",
+      "description_zh": "3.2 系列（série 3.2）是 Foy 等（2003）命名的晚古期锰脱色玻璃成分，几乎不含锑，主要见于5世纪前后的遗址。它在西地中海、意大利、巴尔干和下多瑙河地区以玻璃块、器皿和马赛克镶嵌料形式流通，产地更可能为埃及而非叙利亚-巴勒斯坦。",
+      "description_en": "",
+      "body": [
+        {"field": "命名", "value": "Foy 等（2003）"},
+        {"field": "类型", "value": "晚古期锰脱色钠钙玻璃成分"},
+        {"field": "主要时期", "value": "约5世纪，延续至6世纪"},
+        {"field": "特征", "value": "锰脱色、几乎不含锑、低铝低钙"},
+        {"field": "产地", "value": "更可能为埃及；早期认为叙利亚-巴勒斯坦"}
+      ],
+      "context": "第3章以保加利亚下多瑙河地区样品讨论该成分的分布机制；第9、12、14章亦在意大利与上埃及识别出同一成分。",
+      "controversy": "产地由早期设想的叙利亚-巴勒斯坦 Belus 砂转向埃及，但尚无明确生产窑址。",
+      "admission": {"role": "subject", "reason": "第3章以 série 3.2 为分析核心，并有多条关于其成分、年代、分布与产地的实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "成分识别", "span": "L935", "quote": "It is characterised by manganese decolouration and virtually absent antimony, and is recognised here as série 3.2 of Foy et al. (2003).", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "年代与分布", "span": "L2445", "quote": "It is a relatively rare Mn-decoloured composition, which, when identified, is recorded in Late Antique assemblages dated mainly around the fifth century CE.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "流通范围", "span": "L1007", "quote": "Three sites from north-eastern Italy – Aquileia, Classe and Padova, provide evidence that série 3.2 glass composition was in circulation in this region during the fifth and the sixth century CE", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "产地判断", "span": "L2483", "quote": "série 3.2 composition, originally considered as a Syro-Palestinian provenance, has a slightly diferent isotope signal with respect to the others groups and this suggests the exploitation of diferent sand sources, probably of Egyptian provenance, although diferent from those of HIMT glass.", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "产地结论", "span": "L3555", "quote": "We therefore consider it at present more likely to be of Egyptian rather than Syro-Palestinian origin", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "serie-2-1",
+      "title_zh": "2.1 系列玻璃（série 2.1）",
+      "name_en": "série 2.1 glass",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["série 2.1", "serie 2.1", "Foy série 2.1", "HLIMT", "2.1 系列玻璃"],
+      "location": "",
+      "description_zh": "2.1 系列（série 2.1，亦称 HLIMT）是6世纪前后西欧法兰克/墨洛温/盎格鲁-撒克逊语境中常见的玻璃成分。作者认为其锑含量升高来自对既有玻璃（尤其锑乳浊马赛克镶嵌料）的再熔，且埃及为主要产地。",
+      "description_en": "",
+      "body": [
+        {"field": "别名", "value": "HLIMT（Ceglia 等 2015）"},
+        {"field": "类型", "value": "晚古期钠钙玻璃成分"},
+        {"field": "主要时期", "value": "6世纪"},
+        {"field": "特征", "value": "高铁、较低钛、高钙；含再熔引入的锑"},
+        {"field": "产地", "value": "埃及（作者推定）"}
+      ],
+      "context": "第3章讨论 série 2.1 与 série 3.2 的关系及再熔机制；第8章把它与 HIMT 明确区分；第9、12章在意大利与上埃及识别出该成分。",
+      "controversy": "与 série 3.2 的界限及是否属于同一“Foy 2”大类仍有争议。",
+      "admission": {"role": "subject", "reason": "该成分在多个章节中作为独立分析对象反复出现，并有关于其年代、分布、产地与再熔机制的实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "定义与别名", "span": "L2055", "quote": "A second group that has frequently been conflated with HIMT in the past is série 2.1 of Foy et al (2003), also termed HLIMT by Ceglia et al. (2015).", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "分布与年代", "span": "L2055", "quote": "This group is widely found in western Europe in Frankish/ Merovingian/Anglo-Saxon contexts and seems to be firmly situated in the sixth century, according to Cholakova et al. (2016).", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "与3.2的关系", "span": "L1015", "quote": "The recently suggested association of the Mn-decolourised glass série 3.2 with the generally later glass group known as série 2.1 on the basis of the similarities in their geochemical characteristics", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "再熔机制", "span": "L1021", "quote": "re-melting of Sb-opacified mosaic glass tesserae is a more probable source of antimony oxide which re-appeared in série 2.1", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "产地", "span": "L3557", "quote": "it is apparently entirely absent from the Levant, which together with its earlier emergence in Egypt than elsewhere indicates that it was indeed produced in Egypt", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "plant-ash-glass",
+      "title_zh": "植物灰玻璃（plant ash glass）",
+      "name_en": "plant ash glass",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["plant ash glass", "plant-ash glass", "植物灰玻璃", "草木灰玻璃"],
+      "location": "",
+      "description_zh": "植物灰玻璃以植物灰而非泡碱作为助熔剂，成分比泡碱玻璃更多变，是伊斯兰时期近东的重要玻璃类型。拉姆拉（Ramla）8–12世纪的样品被分为 P-1（推罗型）、P-3（尼沙布尔无色型）和 P-4（尼沙布尔着色型），对应东地中海与美索不达米亚/伊朗的区域类型。",
+      "description_en": "",
+      "body": [
+        {"field": "助熔剂", "value": "植物灰"},
+        {"field": "主要时期", "value": "伊斯兰时期，约8世纪末起"},
+        {"field": "区域类型", "value": "Eastern Mediterranean、Mesopotamian Type 1、Mesopotamian Type 2"},
+        {"field": "代表分组", "value": "P-1 推罗型；P-3 尼沙布尔无色型；P-4 尼沙布尔着色型"}
+      ],
+      "context": "第11章以拉姆拉54件植物灰玻璃样品建立伊斯兰时期植物灰玻璃的成分框架，并讨论其供应模式。",
+      "controversy": "植物灰玻璃的生产组织长期不清楚；本文支持提尔型玻璃以玻璃块集中供应、美索不达米亚型以成品器皿长距离贸易的混合模型。",
+      "admission": {"role": "subject", "reason": "第11章整章以植物灰玻璃的成分、分组、年代与贸易为研究对象，并有多条定义性陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "成分特征", "span": "L3056", "quote": "Plant ash glass is more complex, characterised by the silica source and also the plant ash, which is much more compositionally variable than natron.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "拉姆拉分组", "span": "L2823", "quote": "The results identified three main compositional groups: P-1, corresponding to glass from Tyre; P-3 and P-4, corresponding to Mesopotamian/Iranian types most closely matching Nishapur Colourless and Nishapur Coloured, respectively.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "年代", "span": "L3172", "quote": "Plant ash glass appeared from the late eighth century CE and rapidly became the dominant technology.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "区域类型", "span": "L3065", "quote": "It is suggested here that the glass from the eastern Mediterranean used a similar plant ash type, distinguished by its high lime content.", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "与泡碱玻璃交替", "span": "L3122", "quote": "This period is the last in which natron glass is present in significant quantities and the first where plant ash glass is present", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "gold-glass",
+      "title_zh": "金玻璃（gold-glass）",
+      "name_en": "gold-glass",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["gold-glass", "gold glass", "gold-glasses", "fondi d'oro", "金玻璃"],
+      "location": "",
+      "description_zh": "金玻璃（gold-glass）指以金箔或金叶夹在玻璃层间、或施于表面并加以保护的玻璃工艺，年代从公元前4世纪延续到古典晚期。古典晚期的金玻璃多为器底或壁饰，总数仅五百余件，常见于罗马地下墓穴，作为墓穴封口的 signacula。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "以金箔/金叶装饰的玻璃工艺与器物"},
+        {"field": "年代跨度", "value": "公元前4世纪至公元5世纪"},
+        {"field": "古典晚期数量", "value": "略多于500件"},
+        {"field": "主要出土地点", "value": "罗马地下墓穴（作为 signacula）"}
+      ],
+      "context": "第2章综述金玻璃从古典时期到古典晚期的技术类型与分布；第15章以牛津阿什莫林博物馆 Wilshere 藏品分析其脱色剂与再熔。",
+      "controversy": "部分金玻璃器物的功能仍有争议；第15章作者认为相当一部分是为葬宴定制的。",
+      "admission": {"role": "subject", "reason": "第2章以金玻璃为整章研究对象，第15章亦以金玻璃藏品分析为主题，并有定义、年代与数量等实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "研究范围", "span": "L611", "quote": "The chapter introduces the preliminary stage of a wide-ranging research into gold-glasses, the aim of which is to investigate diferent techniques combining gold and glass in Greek and Roman times.", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "数量", "span": "L639", "quote": "In total, just over 500 objects of gold-glass from Late Antiquity are currently reported to exist", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "制作原理", "span": "L4196", "quote": "Gold-glass in both the Ashmolean and the British Museum collections was intentionally decoloured, thereby counteracting the iron in the sand used in the primary production of glass, which imparts a bluish-green hue; the resulting raw glass is more or less colourless.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "出土地点", "span": "L766", "quote": "They were mostly found set in plaster as signacula of the loculi in the catacombs, which is still the most prolific find spot.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "再熔分组", "span": "L4180", "quote": "while Group 3 contains glass evidently recycled from Groups 1 and 2, Group 3X is notably variable in composition and surely represents a diferent workshop practice.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "early-christian-glass-gems",
+      "title_zh": "早期基督教玻璃宝石（early Christian glass gems）",
+      "name_en": "early Christian glass gems",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["glass gems", "early Christian glass gems", "玻璃宝石", "早期基督教玻璃宝石"],
+      "location": "北希腊与君士坦丁堡",
+      "description_zh": "早期基督教玻璃宝石是公元6世纪前后北希腊与君士坦丁堡出现的大型祖母绿色玻璃镶嵌件，最大约7×4×0.5厘米。它们仿制半宝石，用于装饰金属或木质器物；塞萨洛尼基的 44 Vasileos Irakleiou 街玻璃作坊被认定为至少一类宝石的生产地。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "大型玻璃镶嵌件，仿半宝石"},
+        {"field": "尺寸", "value": "最大约7×4×0.5厘米；长宽比约2:1"},
+        {"field": "颜色", "value": "以深绿色/祖母绿色为主，亦有蓝、红"},
+        {"field": "推定生产地", "value": "塞萨洛尼基 44 Vasileos Irakleiou 街作坊"},
+        {"field": "分布", "value": "北希腊七处遗址与君士坦丁堡港口"}
+      ],
+      "context": "第1章以新发现的六处北希腊早期基督教遗址及君士坦丁堡 Yenikapı 港口出土的玻璃宝石为对象，讨论其生产、分布与象征意义。",
+      "controversy": "宝石是否确由塞萨洛尼基作坊生产尚无成品/废料直接对应，作者依据同层出土与形制相似作推断。",
+      "admission": {"role": "subject", "reason": "第1章整章以该类玻璃宝石为研究对象，并有多条关于尺寸、分布、材质与生产的实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "发现与尺寸", "span": "L387", "quote": "Only recently discovered and otherwise unknown, these large-size (7 × 4 × 0.5 cm) emerald green glass gems deriving from six early Christian excavations in northern Greece and a harbour site in Constantinople, will be presented.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "作坊出土", "span": "L395", "quote": "Among the glass-working refuse were also a few oblong, dark green gems, they are relatively large and quite unusual.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "比例", "span": "L404", "quote": "A comparative examination of the examples under study indicates that the oblong gems have a length–width ratio of 2:1", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "分布", "span": "L408", "quote": "Seven early Christian sites yielded the inlay gems discussed here; five from basilicas, and one each from a secular building and a port.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "材质与仿制", "span": "L506", "quote": "Gems were made of transparent or translucent glass, depending on the thickness of the object, which would have created a far closer resemblance to actual semi-precious stones.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "emerald-green-glass",
+      "title_zh": "祖母绿玻璃（emerald green glass）",
+      "name_en": "emerald green glass",
+      "type": "term",
+      "sub_type": "material_term",
+      "aliases": ["emerald green glass", "emerald green", "祖母绿玻璃", "翠绿玻璃"],
+      "location": "",
+      "description_zh": "祖母绿玻璃是公元1世纪前几十年流行的一种罗马玻璃颜色，约在1世纪末退出通用。与同期多数玻璃不同，它是在泡碱玻璃中加入植物灰制成；该颜色大量用于某些铸造器型，却几乎不用于肋纹碗等常见器型。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "罗马玻璃颜色/成分变体"},
+        {"field": "流行时期", "value": "公元1世纪前几十年至1世纪末"},
+        {"field": "助熔剂", "value": "以泡碱为主，另加植物灰"},
+        {"field": "器型偏好", "value": "常见于铸造餐具，罕见或不用于肋纹碗（Isings 3、17）等"}
+      ],
+      "context": "第5章以祖母绿玻璃为切入点讨论罗马早期玻璃工业中颜色、器型与作坊组织的关系；第14章亦在亚得里亚北部识别出含植物灰的祖母绿样品。",
+      "controversy": "植物灰是作为助熔剂还是着色添加剂进入配方，以及着色发生在主要生产还是次级作坊，仍有争议。",
+      "admission": {"role": "subject", "reason": "第5章整章以祖母绿玻璃的成分与器型选择为主题，并有多条实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "成分特殊性", "span": "L1348", "quote": "Within the early Imperial glass vessel repertoire, emerald green vessels form an unusual compositional and typological group. Unlike most of the glass of the late Hellenistic and Roman period, emerald green glass was produced with the addition of plant ashes.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "流行年代", "span": "L1385", "quote": "Emerald green is a Roman glass colour appearing in the first decades of the first century CE and going out of general use by the last quarter of that century.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "器型缺省", "span": "L1387", "quote": "He noted (with one possible rare exception) that emerald green was not used to make the hugely popular and widespread monochrome non-blown ribbed bowls (Isings form 3).", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "作坊问题", "span": "L1428", "quote": "no workshop producing the forms that appear to be preferentially produced in emerald green (such as Isings form 2 and 22) has been identified.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "tyre",
+      "title_zh": "提尔（Tyre）",
+      "name_en": "Tyre",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["Tyre", "推罗", "提尔", "Tyre, Lebanon"],
+      "location": "黎巴嫩南部海岸",
+      "description_zh": "提尔（Tyre）是黎凡特沿海的玻璃生产中心，10–11世纪的4座窑炉合计单次烧成能力估计达79吨，产品以玻璃块形式出口。其玻璃成分与拉姆拉 P-1 组吻合，文献还记载985年前后提尔以轮切玻璃著称。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "黎凡特沿海城市与玻璃生产中心"},
+        {"field": "玻璃生产年代", "value": "至少10–11世纪，可能更早"},
+        {"field": "窑炉规模", "value": "4座窑炉，单次合计约79吨"},
+        {"field": "产品", "value": "以玻璃块出口为主，兼有轮切玻璃器"}
+      ],
+      "context": "第11章以提尔作为拉姆拉植物灰玻璃 P-1 组的比对产地，并援引窑炉规模、沉船与文献证据讨论集中供应模式。",
+      "controversy": "提尔本地窑址与部分玻璃成分的对应仍有不确定性；Freestone 对 Serçe Limanı 沉船玻璃与提尔的联系持保留态度。",
+      "admission": {"role": "subject", "reason": "提尔在第11章中作为具体生产中心反复出现，并有窑炉规模、产品与文献记载等实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "窑炉与年代", "span": "L3130", "quote": "Four furnaces have been excavated, dating to the tenth–eleventh century CE (Jennings et al. 2001), although the dating of the P-1 vessels suggest other furnaces were operating over a longer period of time.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "生产规模", "span": "L3130", "quote": "Estimated capacities of the furnaces suggested a combined single firing of 79 tonnes, which would equate to approximately 1/2 million 150g vessels (Aldsworth et al. 2002).", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "文献记载", "span": "L3158", "quote": "Al-Muqaddasi, writing around 985 CE, reports Tyre as a glass-working centre specialising in wheel-cut glass", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "供应模式", "span": "L3136", "quote": "The weight of evidence strongly suggests that the supply of the majority of glass within Ramla followed a centralised production model in which chunk glass was traded from Tyre and shaped into vessels at Ramla.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "ramla",
+      "title_zh": "拉姆拉（Ramla）",
+      "name_en": "Ramla",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": ["Ramla", "Ramleh", "拉姆拉"],
+      "location": "巴勒斯坦内陆，耶路撒冷以西约40公里",
+      "description_zh": "拉姆拉（Ramla）是715年由哈里发苏莱曼建立的 Jund Filastin 新首府，位于连接大马士革与福斯塔特、海岸与耶路撒冷的十字路口。8–12世纪的玻璃组合显示，植物灰玻璃自8世纪末出现并迅速占主导，其中 P-1 提尔型玻璃以玻璃块进口、在当地成型。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "伊斯兰时期区域首府与玻璃消费城市"},
+        {"field": "建立", "value": "约715年，哈里发苏莱曼"},
+        {"field": "玻璃研究", "value": "7处遗址、95件样品（54件植物灰玻璃）"},
+        {"field": "供应模式", "value": "P-1 提尔型以玻璃块进口；P-3/P-4 以成品器皿长距离贸易"}
+      ],
+      "context": "第11章以拉姆拉七个遗址的8–12世纪玻璃样品研究伊斯兰时期植物灰玻璃的供应与贸易。",
+      "controversy": "不同遗址的样品量不均，部分年代区间样本很少，作者对长期趋势持谨慎态度。",
+      "admission": {"role": "subject", "reason": "拉姆拉是第11章的核心遗址，并有建城、年代、样品与供应模式等多条实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "建城", "span": "L2990", "quote": "Ramla was founded as the new regional capital of Jund Filastin in c.715 CE by Caliph Sulayman (r. 715–717 CE), son of Caliph Al-Malik, while he was provincial governor", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "城市地位", "span": "L2990", "quote": "Ramla was unique in being the only city in Palestine founded by Muslims and the first city founded in the region for 350 years", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "9世纪玻璃构成", "span": "L3122", "quote": "In the ninth century CE plant ash glass dominates, with 12 samples of P-1 glass, five samples of P-3 and six of P-4.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "供应来源", "span": "L3130", "quote": "The plant ash vessels analysed from Ramla demonstrate glass supply to be dominated by a single compositional type matching that made at Tyre.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "garamantes",
+      "title_zh": "加拉曼特人（Garamantes）",
+      "name_en": "Garamantes",
+      "type": "civilization",
+      "sub_type": "other",
+      "aliases": ["Garamantes", "Garamantian civilisation", "加拉曼特人", "加拉曼特文明"],
+      "location": "撒哈拉费赞（Fazzan），今利比亚西南部",
+      "description_zh": "加拉曼特人（Garamantes）是撒哈拉费赞（Fazzan）绿洲地区的古代文明，以 foggaras 灌溉系统和跨撒哈拉贸易著称，古典加拉曼特时期约为公元1–400年。罗马玻璃器经约1000公里的沙漠路线运抵其首都贾尔马（Jarma），费赞已发现近2000件玻璃器残片。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "撒哈拉绿洲古代文明"},
+        {"field": "核心时期", "value": "古典加拉曼特时期，约公元1–400年"},
+        {"field": "中心", "value": "贾尔马/加拉马（Jarma/Garama）"},
+        {"field": "罗马玻璃", "value": "近2000件残片，经跨撒哈拉路线输入"}
+      ],
+      "context": "第7章以费赞的罗马玻璃器为案例，讨论跨撒哈拉贸易、物的传记与价值转换。",
+      "controversy": "罗马玻璃进入费赞的具体路线与中间商结构仍不确定；作者强调路线是变动而非固定的。",
+      "admission": {"role": "subject", "reason": "第7章以加拉曼特人及其费赞社会为背景主体，并有文明性质、时期、贸易路线与玻璃数量等多条实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "文明性质", "span": "L1809", "quote": "they present the story of an ethnically and probably culturally diverse oasis-based civilisation, which made use of advanced irrigation technology (foggaras).", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "核心时期", "span": "L1809", "quote": "The most extensive pre-Islamic evidence for urban concentration and broader connectivity in Fazzan dates to the Classic Garamantian period", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "玻璃数量", "span": "L1819", "quote": "Almost 2,000 fragments of vessel glass were found in Fazzan, the majority dating to between the first and fourth centuries CE, though vessel glass dating to as early as the first century BCE has been found.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "运输距离", "span": "L1860", "quote": "The journey from the Mediterranean ports of Oea and Lepcis Magna to Jarma was c.1,000 km, a 30-day trek across dificult terrain.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "thessaloniki-glass-workshop",
+      "title_zh": "塞萨洛尼基玻璃作坊（44 Vasileos Irakleiou 街）",
+      "name_en": "Thessaloniki glass workshop at 44 Vasileos Irakleiou Street",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["Vasileos Irakleiou 44 glass workshop", "Thessaloniki glass workshop", "塞萨洛尼基玻璃作坊"],
+      "location": "希腊塞萨洛尼基",
+      "description_zh": "塞萨洛尼基 44 Vasileos Irakleiou 街玻璃作坊是公元6世纪后期的一座次级玻璃作坊，由50枚小面额铜币（多为查士丁尼一世时期）确定年代。作坊主要生产带柄高足杯、灯以及可能的瓶/壶，并在废弃物中发现大型深绿色玻璃宝石，因而被推断也生产这类宝石。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "早期基督教次级玻璃作坊"},
+        {"field": "地点", "value": "塞萨洛尼基 44 Vasileos Irakleiou 街"},
+        {"field": "活跃期", "value": "6世纪后期"},
+        {"field": "产品", "value": "带柄高足杯、灯、瓶/壶，可能包括大型玻璃宝石"}
+      ],
+      "context": "第1章以该作坊的发掘与出土物确定塞萨洛尼基为早期基督教玻璃宝石的至少一类生产地，并讨论其区域流通。",
+      "controversy": "宝石生产仍属推断：未发现明确未完成或变形的宝石，科学分析计划于2017年进行。",
+      "admission": {"role": "subject", "reason": "该作坊是第1章生产地论证的核心，并有年代、产品与出土物等多条实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "作坊数量", "span": "L395", "quote": "In the large and prosperous eastern Mediterranean port of Thessaloniki four early Christian secondary glass workshops are archaeologically attested.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "年代判定", "span": "L395", "quote": "The period of operation of the workshop is defined by a hoard of 50 small-denomination bronze coins, most of them of Justinian I (r. 527–65) and one of Tiberius II (r. 574– 82), all of them struck in Thessaloniki’s mint", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "产品", "span": "L395", "quote": "The workshop was operating in the late sixth century, mostly producing stemmed beakers, some of which bear stamped letters and ligatures/numerals, as well as stemmed lamps and probably some forms of flasks or bottles.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "宝石生产推断", "span": "L397", "quote": "the fact that they were found within a glass workshop, among deformed vessels and other glass-working refuse, makes it probable that this type of gem was produced here as well.", "scope": "source_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "pella-glass-workshop",
+      "title_zh": "佩拉玻璃作坊（Pella，约旦）",
+      "name_en": "Pella glass workshop",
+      "type": "institution",
+      "sub_type": "workshop",
+      "aliases": ["Pella glass workshop", "Pella Area XXXII glass workshop", "佩拉玻璃作坊"],
+      "location": "约旦北部的佩拉（Pella of the Decapolis）",
+      "description_zh": "佩拉（Pella）XXXII 区的次级玻璃作坊属公元6世纪末至7世纪初，2005–2013年由悉尼大学发掘。其窑炉以改造的 tannur 为基础，带环形封闭烟道和瓦片穹顶，与已知西方或黎凡特玻璃窑不同，引发如何识别黎凡特次级玻璃窑的问题。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "晚古期次级玻璃作坊"},
+        {"field": "地点", "value": "约旦佩拉（Pella of the Decapolis）XXXII 区"},
+        {"field": "时期", "value": "6世纪末至7世纪初，约659年地震后废弃"},
+        {"field": "窑炉特征", "value": "改造的 tannur，带环形封闭烟道与瓦片穹顶"}
+      ],
+      "context": "第10章报告佩拉 XXXII 区四室玻璃作坊的窑炉结构，并讨论其与黎凡特/西方已知玻璃窑的差异。",
+      "controversy": "窑炉缺乏玻璃化迹象，作者对它们是否直接用于吹制玻璃保持开放，提出可能是熔融、退火或着色窑的替代解释。",
+      "admission": {"role": "subject", "reason": "第10章整章以佩拉作坊的窑炉与出土物为研究对象，并有多条关于年代、结构与功能的实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "发现与年代", "span": "L2615", "quote": "have uncovered a secondary glass workshop of the late sixth or early seventh century CE.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "黎凡特背景", "span": "L2619", "quote": "For the period between the first century BCE and the early ninth century CE, at least 15 other secondary glass workshops have already been published in the Levant.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "窑炉结构", "span": "L2662", "quote": "At Pella, the basic format was a shallow pit cut into a floor, into which a disk of pure clay was set. Onto this was placed a slightly smaller open-topped beehive oven with finished rim, made with a distinctive chaf and quartz rich clay.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "技术意义", "span": "L2751", "quote": "Pella’s kilns are modifications of a very ancient hot-working technology, used for millennia in the very regions where glass vessel-making first developed.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "glass-recycling",
+      "title_zh": "玻璃回收（glass recycling）",
+      "name_en": "glass recycling",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": ["glass recycling", "cullet recycling", "玻璃回收", "碎玻璃回炉"],
+      "location": "",
+      "description_zh": "玻璃回收指把既有玻璃器或碎片重新熔入新器生产的做法；本文用锑和铜作为回收指示元素，追踪罗马不列颠及晚古期玻璃的流动。研究显示不列颠从罗马时期起就长期依赖回收，5世纪仍有新玻璃输入；晚古期 2.1 系列玻璃的锑升高也被解释为混合碎玻璃再熔的结果。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "玻璃再熔/碎玻璃利用工序"},
+        {"field": "指示元素", "value": "锑（Sb）、铜（Cu）"},
+        {"field": "主要证据", "value": "不列颠1903件玻璃数据库；晚古期成分锑含量"},
+        {"field": "机制", "value": "把既有器皿/碎片与生玻璃混合再熔"}
+      ],
+      "context": "第3、8、13、15章分别从成分、品牌、不列颠数据库与金玻璃角度讨论玻璃回收。",
+      "controversy": "“回收”定义宽窄不一；本文区分把完整器物加入生产与仅添加少量熟料助熔两种情况。",
+      "admission": {"role": "subject", "reason": "第13章以玻璃回收为整章主题，其他章节亦反复讨论其机制与识别标志，有多条实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "定义", "span": "L3739", "quote": "It should be noted that the term ‘recycling’ here is used in the broadest sense, meaning the addition of previously complete objects into vessel production.", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "不列颠数据", "span": "L3789", "quote": "By the fifth century CE, this jumps to 60 per cent of the colourless assemblage (n = 59) considered here.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "研究意义", "span": "L3828", "quote": "the circulation of glass in Roman and early Anglo-Saxon England, can be a vital tool for analysing how connected Britain, or specific areas of England, were to the wider Roman and Mediterranean worlds.", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "晚古期再熔", "span": "L1021", "quote": "re-melting of Sb-opacified mosaic glass tesserae is a more probable source of antimony oxide which re-appeared in série 2.1", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "金玻璃分组", "span": "L4180", "quote": "while Group 3 contains glass evidently recycled from Groups 1 and 2, Group 3X is notably variable in composition and surely represents a diferent workshop practice.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "procedure_used_by", "target": "institution/pella-glass-workshop", "note": "佩拉作坊房间1发现成堆玻璃块、碎玻璃与废品，明显准备回炉"}
+      ]
+    },
+    {
+      "slug": "commodity-branding-primary-glass",
+      "title_zh": "主要玻璃工业中的商品品牌化（commodity branding）",
+      "name_en": "commodity branding in the primary glass industry",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": ["commodity branding", "product branding of raw glass", "商品品牌化", "玻璃品牌化"],
+      "location": "",
+      "description_zh": "主要玻璃工业中的商品品牌化，指主要生产者用颜色等可识别特征标示原料玻璃品质与来源，以在远距离贸易中建立信任。本文以 HIMT 的黄绿色调为例，认为这是埃及生产者有意加锰铁造成的品牌信号；戴克里先《最高价格敕令》也显示无色亚历山大玻璃与绿色犹太玻璃存在价格与识别差异。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "远距离贸易中的产品识别机制"},
+        {"field": "案例", "value": "HIMT 黄绿色调"},
+        {"field": "机制", "value": "颜色作为原料玻璃来源与工作性能的可识别信号"},
+        {"field": "历史证据", "value": "戴克里先《最高价格敕令》（301年）"}
+      ],
+      "context": "第8章在解释 HIMT 着色动因时提出“commodity branding”概念，并援引古代价格敕令与品牌研究。",
+      "controversy": "这是作者的解释模型，而非直接史料证明；作者也承认需要进一步研究消费者对黄绿色玻璃的接受度。",
+      "admission": {"role": "subject", "reason": "第8章以整节讨论主要玻璃工业中的商品品牌化，并给出定义、案例与历史证据"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "定义性主张", "span": "L2170", "quote": "the purpose of the HIMT colour modification is likely to have been for product recognition or commodity brand ing, a signal to the consumer that they could trust that this yellow-green glass had certain properties that diferentiated it from green-blue glass, and that in some respects made it more desirable.", "scope": "interpretive_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "历史证据", "span": "L2176", "quote": "The emperor Diocletian’s Edict of Maximum Prices (301 CE) makes it clear that the distinction between colourless Alexandrian glass and green Judaean glass was recognised in the fourth century and indicates that to purchase a pound of raw Alexandrian glass would cost almost twice as much as a pound of Judaean glass", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "品牌机制", "span": "L2178", "quote": "Branding allowed a trust in product quality to be established along the supply chain between the producer, the consumer and the merchants or middlemen who linked them.", "scope": "source_claim"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "着色作为品牌", "span": "L2199", "quote": "The glassworkers branded their product by inducing a yellow tint, so that it could be recognised by the consumers of primary glass, who were the craftsmen who blew the vessels.", "scope": "interpretive_claim"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "serce-limani-shipwreck",
+      "title_zh": "塞尔切·利马尼沉船（Serçe Limanı shipwreck）",
+      "name_en": "Serçe Limanı shipwreck",
+      "type": "event",
+      "sub_type": "economic_event",
+      "aliases": ["Serçe Limanı", "Serce Limani shipwreck", "塞尔切·利马尼沉船"],
+      "location": "土耳其海岸附近",
+      "description_zh": "塞尔切·利马尼（Serçe Limanı）沉船约沉没于1025年，可能自黎凡特满载启航，在土耳其海岸失事。其货物包括一吨碎玻璃和两吨生玻璃块，说明法蒂玛时期大量玻璃以块状从黎凡特运往拜占庭帝国；部分玻璃成分与提尔相关。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "玻璃贸易沉船"},
+        {"field": "年代", "value": "约1025年"},
+        {"field": "货物", "value": "约1吨碎玻璃、2吨生玻璃块"},
+        {"field": "意义", "value": "证明黎凡特至拜占庭的块状玻璃贸易"}
+      ],
+      "context": "第11章援引该沉船作为伊斯兰时期玻璃以块状长距离贸易的考古证据。",
+      "controversy": "部分玻璃与提尔的成分对应并非定论；Freestone 对联系持保留态度，认为由于 Mg、Na、Ca 差异，提尔来源尚不确定。",
+      "admission": {"role": "subject", "reason": "该沉船在第11章作为关键贸易证据被具体描述，并有年代、货物与意义等多条实质陈述"},
+      "claims": [
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "航行与失事", "span": "L3132", "quote": "This ship was thought to have been sailing from the Levant with a full cargo-hold before it subsequently floundered of the coast of Turkey.", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "货物构成", "span": "L3132", "quote": "A portion of the cargo consisted of one tonne of cullet (broken glass) and two tonnes of raw chunk glass (Bass 2009).", "scope": "basic_fact"},
+        {"source_id": "things-that-travelled-mediterranean-glass", "field": "贸易意义", "span": "L3132", "quote": "this wreck demonstrates the transport of large quantities of glass as chunks from the Levant to the Byzantine empire during the Fatimid period.", "scope": "source_claim"}
+      ],
+      "relations": []
+    }
+  ]
+}

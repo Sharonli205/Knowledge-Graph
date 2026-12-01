@@ -1,0 +1,9 @@
+# 证据：glass-recycling
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-glass-recycling-001 | units/procedure/glass-recycling | 定义 | things-that-travelled-mediterranean-glass | L3739 | It should be noted that the term ‘recycling’ here is used in the broadest sense, meaning the addition of previously complete objects into vessel production. | source_claim | book_things-that-travelled-mediterranean-glass | — |
+| evd-glass-recycling-002 | units/procedure/glass-recycling | 不列颠数据 | things-that-travelled-mediterranean-glass | L3789 | By the fifth century CE, this jumps to 60 per cent of the colourless assemblage (n = 59) considered here. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-glass-recycling-003 | units/procedure/glass-recycling | 研究意义 | things-that-travelled-mediterranean-glass | L3828 | the circulation of glass in Roman and early Anglo-Saxon England, can be a vital tool for analysing how connected Britain, or specific areas of England, were to the wider Roman and Mediterranean worlds. | source_claim | book_things-that-travelled-mediterranean-glass | — |
+| evd-glass-recycling-004 | units/procedure/glass-recycling | 晚古期再熔 | things-that-travelled-mediterranean-glass | L1021 | re-melting of Sb-opacified mosaic glass tesserae is a more probable source of antimony oxide which re-appeared in série 2.1 | source_claim | book_things-that-travelled-mediterranean-glass | — |
+| evd-glass-recycling-005 | units/procedure/glass-recycling | 金玻璃分组 | things-that-travelled-mediterranean-glass | L4180 | while Group 3 contains glass evidently recycled from Groups 1 and 2, Group 3X is notably variable in composition and surely represents a diferent workshop practice. | source_claim | book_things-that-travelled-mediterranean-glass | — |

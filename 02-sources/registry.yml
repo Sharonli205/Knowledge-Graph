@@ -3986,3 +3986,47 @@ sources:
     title_zh: "The role of typeface categorization systems in typographic education"
     source_note: "英文论文；含 Markdown + images；字体分类与印刷教育"
     accessed_date: "2026-11-30"
+  between-design-and-making:
+    kind: "text"
+    path: "02-sources/between-design-and-making/full.md"
+    original_path: "02-sources/between-design-and-making/origin.pdf"
+    work_id: "between-design-and-making"
+    independence_group: "book_between-design-and-making"
+    bytes: 764859
+    sha256_16: "f5b31069ecffbccb"
+    title_zh: "Between Design and Making: Architecture and Craftsmanship, 1600–1800"
+    source_note: "英文论集；含 Markdown + images；设计与建造/工艺之间"
+    accessed_date: "2026-12-01"
+  frampton-tadao-ando:
+    kind: "text"
+    path: "02-sources/frampton-tadao-ando/full.md"
+    original_path: "02-sources/frampton-tadao-ando/origin.pdf"
+    work_id: "frampton-tadao-ando"
+    independence_group: "book_frampton-tadao-ando"
+    bytes: 75288
+    sha256_16: "179221de589c383d"
+    title_zh: "Tadao Ando（Kenneth Frampton）"
+    source_note: "英文专著；含 Markdown + images；安藤忠雄建筑"
+    accessed_date: "2026-12-01"
+  getty-decorative-arts-summary-catalogue:
+    kind: "text"
+    path: "02-sources/getty-decorative-arts-summary-catalogue/full.md"
+    original_path: "02-sources/getty-decorative-arts-summary-catalogue/origin.pdf"
+    work_id: "getty-decorative-arts-summary-catalogue"
+    independence_group: "book_getty-decorative-arts-summary-catalogue"
+    bytes: 578102
+    sha256_16: "e45d1ad6ab37b5ee"
+    title_zh: "Decorative Arts: An Illustrated Summary Catalogue of the Collections of the J. Paul Getty Museum"
+    source_note: "英文馆藏总目；含 Markdown + images；装饰艺术"
+    accessed_date: "2026-12-01"
+  things-that-travelled-mediterranean-glass:
+    kind: "text"
+    path: "02-sources/things-that-travelled-mediterranean-glass/full.md"
+    original_path: "02-sources/things-that-travelled-mediterranean-glass/origin.pdf"
+    work_id: "things-that-travelled-mediterranean-glass"
+    independence_group: "book_things-that-travelled-mediterranean-glass"
+    bytes: 934738
+    sha256_16: "a2874b9a223b055a"
+    title_zh: "Things that Travelled: Mediterranean Glass in the First Millennium AD"
+    source_note: "英文论集；含 Markdown + images；地中海玻璃流通"
+    accessed_date: "2026-12-01"

@@ -1,0 +1,9 @@
+# 证据：gold-glass
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-gold-glass-001 | units/term/gold-glass | 研究范围 | things-that-travelled-mediterranean-glass | L611 | The chapter introduces the preliminary stage of a wide-ranging research into gold-glasses, the aim of which is to investigate diferent techniques combining gold and glass in Greek and Roman times. | source_claim | book_things-that-travelled-mediterranean-glass | — |
+| evd-gold-glass-002 | units/term/gold-glass | 数量 | things-that-travelled-mediterranean-glass | L639 | In total, just over 500 objects of gold-glass from Late Antiquity are currently reported to exist | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-gold-glass-003 | units/term/gold-glass | 制作原理 | things-that-travelled-mediterranean-glass | L4196 | Gold-glass in both the Ashmolean and the British Museum collections was intentionally decoloured, thereby counteracting the iron in the sand used in the primary production of glass, which imparts a bluish-green hue; the resulting raw glass is more or less colourless. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-gold-glass-004 | units/term/gold-glass | 出土地点 | things-that-travelled-mediterranean-glass | L766 | They were mostly found set in plaster as signacula of the loculi in the catacombs, which is still the most prolific find spot. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-gold-glass-005 | units/term/gold-glass | 再熔分组 | things-that-travelled-mediterranean-glass | L4180 | while Group 3 contains glass evidently recycled from Groups 1 and 2, Group 3X is notably variable in composition and surely represents a diferent workshop practice. | source_claim | book_things-that-travelled-mediterranean-glass | — |

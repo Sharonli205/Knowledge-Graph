@@ -51,6 +51,7 @@ location: ""
 
 **与work**
 - `created_by`（入）：[布勒立式橱柜](../work/boulle-armoire.md)。布勒为凡尔赛宫制作的立式橱柜，以黄铜、玳瑁、象牙与龟甲镶嵌
+- `created_by`（入）：[布勒双联箱柜（约 1684–1689）](../work/boulle-coffers-on-stands.md)。来源将这对箱柜归为布勒之作
 
 **与person**
 - `influenced_by`（入）：[让-弗朗索瓦·奥本](../person/jean-francois-oeben.md)。来源称 Oeben 追随布勒重新引入自然花卉镶嵌

@@ -1,0 +1,7 @@
+# 证据：koshino-house
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-koshino-house-001 | units/building/koshino-house | 构成 | frampton-tadao-ando | L312 | Two parallel concrete volumes, linked by an underground corridor, comprise the living quarters of this house on a sloping site in a resort town above Ōsaka. | basic_fact | book_frampton-tadao-ando | — |
+| evd-koshino-house-002 | units/building/koshino-house | 光缝 | frampton-tadao-ando | L155 | However, sunlight enters more precipitously into this house from above, through a narrow slot cut into the roof at its junction with the wall. From this aperture a single interrupted shaft of light descends to run its ever-changing luminous course across the adjacent concrete wall that runs the full length of the living room. | basic_fact | book_frampton-tadao-ando | — |
+| evd-koshino-house-003 | units/building/koshino-house | 光的观念 | frampton-tadao-ando | L147 | As he was to write of the Koshino House, completed in the pinewoods of Ashiya in 1981: "Light is a mediator between space and form. Light changes expressions with time. I believe that the architectural materials do not end with wood or concrete that have tangible forms, but go beyond to include light and wind which appeal to our senses." | source_claim | book_frampton-tadao-ando | — |

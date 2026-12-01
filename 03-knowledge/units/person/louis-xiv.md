@@ -44,3 +44,6 @@ location: "法国"
 **与building**
 - `patron_of`（出）：[凡尔赛宫](../building/palace-of-versailles.md)。凡尔赛宫及其镜厅在路易十四治下营建
 
+**与work**
+- `commissioned_by`（入）：[萨伏纳里地毯（1680 年，路易十四）](../work/savonnerie-carpet-1680.md)。来源称 1680 年 5 月 3 日交付卢浮宫皇家家具库，为路易十四
+

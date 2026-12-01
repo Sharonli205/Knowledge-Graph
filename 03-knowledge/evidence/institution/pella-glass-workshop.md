@@ -1,0 +1,8 @@
+# 证据：pella-glass-workshop
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pella-glass-workshop-001 | units/institution/pella-glass-workshop | 发现与年代 | things-that-travelled-mediterranean-glass | L2615 | have uncovered a secondary glass workshop of the late sixth or early seventh century CE. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-pella-glass-workshop-002 | units/institution/pella-glass-workshop | 黎凡特背景 | things-that-travelled-mediterranean-glass | L2619 | For the period between the first century BCE and the early ninth century CE, at least 15 other secondary glass workshops have already been published in the Levant. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-pella-glass-workshop-003 | units/institution/pella-glass-workshop | 窑炉结构 | things-that-travelled-mediterranean-glass | L2662 | At Pella, the basic format was a shallow pit cut into a floor, into which a disk of pure clay was set. Onto this was placed a slightly smaller open-topped beehive oven with finished rim, made with a distinctive chaf and quartz rich clay. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-pella-glass-workshop-004 | units/institution/pella-glass-workshop | 技术意义 | things-that-travelled-mediterranean-glass | L2751 | Pella’s kilns are modifications of a very ancient hot-working technology, used for millennia in the very regions where glass vessel-making first developed. | interpretive_claim | book_things-that-travelled-mediterranean-glass | — |

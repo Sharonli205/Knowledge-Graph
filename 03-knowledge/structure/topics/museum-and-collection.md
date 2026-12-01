@@ -341,6 +341,22 @@
 - [动力艺术（kinetic art）](../../units/concept/kinetic-art.md) — 证据（MoMA 展览/图录）
 - [新倾向（Nouvelle Tendance）](../../units/culture/nouvelle-tendance.md) — 证据（MoMA 展览/图录）
 
+- [《Getty 装饰艺术藏品图录》（Decorative Arts: An Illustrated Summary Catalogue of the Collections of the J. Paul Getty Museum）](../../units/publication/getty-decorative-arts-summary-catalogue.md) — 证据（Getty 装饰艺术藏品）
+- [萨伏纳里地毯厂（Savonnerie Manufactory）](../../units/institution/savonnerie-manufactory.md) — 证据（Getty 装饰艺术藏品）
+- [博韦挂毯厂（Beauvais Manufactory）](../../units/institution/beauvais-manufactory.md) — 证据（Getty 装饰艺术藏品）
+- [万塞讷瓷厂（Vincennes Manufactory）](../../units/institution/vincennes-manufactory.md) — 证据（Getty 装饰艺术藏品）
+- [硬石工坊（Galleria de' Lavori）](../../units/institution/galleria-dei-lavori.md) — 证据（Getty 装饰艺术藏品）
+- [镶嵌东方瓷器（Mounted Oriental Porcelain）](../../units/term/mounted-oriental-porcelain.md) — 证据（Getty 装饰艺术藏品）
+- [硬石镶嵌（pietre dure）](../../units/term/pietre-dure.md) — 证据（Getty 装饰艺术藏品）
+- [萨伏纳里地毯（1680 年，路易十四）（Savonnerie Carpet for Louis XIV (1680)）](../../units/work/savonnerie-carpet-1680.md) — 证据（Getty 装饰艺术藏品）
+- [布勒双联箱柜（约 1684–1689）（Two Coffers on Stands）](../../units/work/boulle-coffers-on-stands.md) — 证据（Getty 装饰艺术藏品）
+- [《中国皇帝的故事》挂毯组（The Story of the Emperor of China Tapestries）](../../units/work/emperor-of-china-tapestries.md) — 证据（Getty 装饰艺术藏品）
+- [蓬巴杜百花香瓶（1755）（Pompadour Pot-pourri Vases）](../../units/work/vincennes-pompadour-potpourri-vases.md) — 证据（Getty 装饰艺术藏品）
+- [教皇克雷芒八世硬石肖像（Portrait of Pope Clement VIII (Ippolito Aldobrandini)）](../../units/work/pietre-dure-portrait-clement-viii.md) — 证据（Getty 装饰艺术藏品）
+- [威尼斯高脚杯（约 1500）（Venetian Goblet (c. 1500)）](../../units/work/venetian-goblet-1500.md) — 证据（Getty 装饰艺术藏品）
+- [迈森石瓷酒瓶（约 1710–1715）（Meissen Stoneware Wine Bottle）](../../units/work/meissen-bottger-wine-bottle.md) — 证据（Getty 装饰艺术藏品）
+- [约翰·弗里德里希·伯特格尔（Johann Friedrich Böttger）](../../units/person/johann-friedrich-bottger.md) — 证据（Getty 装饰艺术藏品）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 

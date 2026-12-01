@@ -45,3 +45,17 @@ location: "日本"
 ## 关系
 
 （暂无已放行关系。）
+
+**与building**
+- `created_by`（入）：[光之教堂](../building/church-of-the-light.md)。安藤忠雄设计，1987–89 年建成于茨木
+- `created_by`（入）：[小篠邸](../building/koshino-house.md)。安藤忠雄设计，住宅 1981 年建成、工作室 1984 年加建
+- `created_by`（入）：[水之教堂](../building/church-on-the-water.md)。安藤忠雄设计，1988 年建成于 Tomamu
+- `created_by`（入）：[本福寺水御堂](../building/water-temple.md)。安藤忠雄设计，1989–91 年建造
+- `created_by`（入）：[住吉的长屋](../building/row-house-sumiyoshi.md)。安藤忠雄改建设计，1976 年建成
+
+**与procedure**
+- `proposed_by`（入）：[安藤忠雄的清水混凝土浇筑工艺](../procedure/ando-reinforced-concrete-fabrication.md)。该套浇筑与模板工艺为安藤忠雄所采用并具其个人方法特征
+
+**与concept**
+- `proposed_by`（入）：[透明逻辑](../concept/transparent-logic.md)。安藤在《Beyond Horizons in Architecture》中提出
+- `proposed_by`（入）：[建筑与场所（安藤忠雄）](../concept/architecture-and-place-ando.md)。安藤在《Beyond Horizons in Architecture》的“Place”一节中提出

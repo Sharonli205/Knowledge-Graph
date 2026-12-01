@@ -1,0 +1,1186 @@
+{
+  "batch": "between-design-and-making-batch1",
+  "source_ids": [
+    "between-design-and-making"
+  ],
+  "items": [
+    {
+      "slug": "inigo-jones",
+      "title_zh": "伊尼戈·琼斯",
+      "name_en": "Inigo Jones",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Inigo Jones",
+        "伊尼戈·琼斯",
+        "琼斯"
+      ],
+      "location": "London",
+      "description_zh": "1573–1652年的英国宫廷建筑师与舞台设计师。1608年前后转向建筑，早年受训为画家与细木匠，1613–14年随阿伦德尔伯爵游历意大利，研读帕拉第奥并实地考察威尼斯仁慈修道院的椭圆楼梯。1615年10月任国王工程总管（Surveyor of the King's Works）。来源强调他熟悉建筑理论却缺乏石作施工经验，其在格林尼治王后之家的悬挑石楼梯须依赖石匠尼古拉斯·斯通的技术。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1573–1652"
+        },
+        {
+          "field": "身份",
+          "value": "宫廷建筑师、舞台设计师；1615年起任国王工程总管"
+        },
+        {
+          "field": "早期训练",
+          "value": "画家与细木匠"
+        },
+        {
+          "field": "意大利游历",
+          "value": "1613–14年，随阿伦德尔伯爵"
+        }
+      ],
+      "context": "第一章讨论1630年代敞井悬挑石楼梯的起源，以琼斯与斯通的合作为核心。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、职业训练、任职时间、意大利考察与在具体建筑工程中的角色，属实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "身份与任职",
+          "span": "L909",
+          "quote": "The open-well suspended stone stair owes its origins in Britain to the royal architect and stage designer Inigo Jones (1573–1652), who studied Palladio’s famous oval stair at the Convento della Carità in Venice during a visit in August 1614, and became Surveyor of the King’s Works in October the following year.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "训练背景",
+          "span": "L919",
+          "quote": "Jones had trained as a painter and joiner and had travelled in Italy sometime between 1597 and 1603, but though he was keenly interested in Renaissance design and its sources in Antiquity he knew little about masonry construction when he began his architectural studies.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "技术局限",
+          "span": "L1012",
+          "quote": "Jones knew how to design a building and by this date he knew a great deal about the theory of architecture but he had no hands-on experience of making a stone staircase of this kind stand up.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "leader_of",
+          "target": "institution/office-of-works",
+          "note": "1615年10月起任国王工程总管，为工程局首长"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "building/queens-house-greenwich",
+          "note": "1616年起设计格林尼治王后之家，1632–35年完成建筑外壳"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "nicholas-stone",
+      "title_zh": "尼古拉斯·斯通",
+      "name_en": "Nicholas Stone",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": [
+        "Nicholas Stone",
+        "尼古拉斯·斯通",
+        "斯通"
+      ],
+      "location": "London",
+      "description_zh": "约1587–1647年的英国石匠、雕塑家与建筑师，早年在阿姆斯特丹随亨德里克·德凯泽学艺。1616年起断续供职于国王工程局，1619–22年任白厅宴会厅的总石匠，1632年10月出任王室总石匠。来源认为他是1630年代敞井悬挑石楼梯的关键技术创新者：以踢面底部企口咬合踏步的做法不见于帕拉第奥与斯卡莫齐，可确证出自斯通；他还在北安普敦郡柯比府独立建造了同类楼梯。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "约1587–1647"
+        },
+        {
+          "field": "身份",
+          "value": "石匠、雕塑家、建筑师；1632年任王室总石匠"
+        },
+        {
+          "field": "师承",
+          "value": "阿姆斯特丹 Hendrick de Keyser"
+        },
+        {
+          "field": "任职",
+          "value": "国王工程局；1626年温莎城堡总石匠"
+        }
+      ],
+      "context": "第一章以斯通在柯比府与格林尼治的楼梯为据，论证其在琼斯设计落地中的技术作用。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源详述其职业身份、师承、任职、具体作品与技术贡献，足以立传。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "身份与任职",
+          "span": "L913",
+          "quote": "They could not have been built without the close involvement of Jones’s colleague in the Office of Works, the mason, sculptor and architect, Nicholas Stone (c.1587–1647).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "头衔",
+          "span": "L1010",
+          "quote": "On his appointment, the title of the post was changed to master mason and Architect, the first time that the word ‘architect’ had been so used in England, implying that, at Windsor, Stone had a role in building design which was not allowed to him elsewhere.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "技术贡献",
+          "span": "L988",
+          "quote": "Both stone stairs at the Queen’s House have a method of joining the steps in rebates at the bottoms of the risers, which is not found in suspended stone stairs by Palladio and Scamozzi (see Figs 1.8b and 1.10). This important innovation can be attributed with confidence to Nicholas Stone.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "member_of",
+          "target": "institution/office-of-works",
+          "note": "1616年起断续供职于国王工程局，1632年任王室总石匠"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/open-well-suspended-stone-stair",
+          "note": "在格林尼治与柯比府建造敞井悬挑石楼梯，并改进踏步企口咬合"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "queens-house-greenwich",
+      "title_zh": "王后之家（格林尼治）",
+      "name_en": "Queen's House, Greenwich",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": [
+        "Queen's House",
+        "Queen’s House",
+        "The Queen's House, Greenwich",
+        "王后之家",
+        "格林尼治王后之家"
+      ],
+      "location": "Greenwich, London",
+      "description_zh": "格林尼治宫苑内的王家别墅，1616–18年为丹麦王后安妮动工，1632–35年为亨丽埃塔·玛丽亚王后完成建筑外壳。建筑横跨一条公共道路，呈桥式双翼布局。其两座悬挑石楼梯——南楼梯与北翼的“郁金香楼梯”（Tulip Stair）——在当时的英国均无先例，是琼斯与斯通合作的产物；郁金香楼梯以锻铁卷叶栏杆著称。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "地点",
+          "value": "格林尼治宫苑"
+        },
+        {
+          "field": "第一阶段",
+          "value": "1616–18年，为丹麦王后安妮"
+        },
+        {
+          "field": "第二阶段",
+          "value": "1632–35年，为亨丽埃塔·玛丽亚王后"
+        },
+        {
+          "field": "平面",
+          "value": "桥式双翼，横跨公共道路"
+        },
+        {
+          "field": "楼梯",
+          "value": "南楼梯与郁金香楼梯（悬挑石楼梯）"
+        }
+      ],
+      "context": "第一章以该建筑的两座楼梯为中心，讨论建筑设计与石作技术的交界。",
+      "controversy": "南楼梯曾被误认为18或19世纪重建，作者据石作与磨损证据主张其为1630年代原构。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出建造分期、赞助人、平面特征、楼梯类型与保存状况的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "楼梯身份",
+          "span": "L909",
+          "quote": "It is well known that Palladio’s stair was the source for Jones’s celebrated round stair, or ‘Tulip Stair’, at the Queen’s House, Greenwich Palace.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "建造分期",
+          "span": "L909",
+          "quote": "But though Jones planned this stair when work started on the basement and ground floor of the villa in 1616–18, for Queen Anne of Denmark (who died in 1619), it was not built until the second phase of work, when the architectural shell was completed, from 1632 to 1635, for Queen Henrietta Maria.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "历史地位",
+          "span": "L913",
+          "quote": "Both suspended stone stairs at the Queen’s House – so essential to the functioning of Jones’s unusual bridge-villa, flanking both sides of a public road – were unprecedented structures in Britain at that time.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/inigo-jones",
+          "note": "琼斯设计，1616年动工，1632–35年完成外壳"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/open-well-suspended-stone-stair",
+          "note": "南楼梯与郁金香楼梯均为敞井悬挑石楼梯"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "open-well-suspended-stone-stair",
+      "title_zh": "敞井悬挑石楼梯",
+      "name_en": "Open-well suspended stone stair",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "aliases": [
+        "open-well suspended stone stair",
+        "open-well suspended stair",
+        "suspended stone stair",
+        "敞井悬挑石楼梯",
+        "悬挑石楼梯"
+      ],
+      "location": "",
+      "description_zh": "17世纪英国发展出的一种石楼梯做法：踏步不置于拱券之上，而是彼此咬合并插入楼梯墙，形成自承重结构；踏步端部外露为“敞边”（open string），底面常挖成凹槽以减重并增加光影；中央井道使光线自上而下。法国称之为“l'escalier à l'anglaise”。来源将其视为1630年代琼斯与斯通合作的产物，并称这一类型在18世纪及19世纪初的古典复兴建筑中流行于英国与爱尔兰。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "结构",
+          "value": "踏步自承重、彼此咬合、插入楼梯墙"
+        },
+        {
+          "field": "视觉特征",
+          "value": "敞边、挖底、中央采光井"
+        },
+        {
+          "field": "栏杆",
+          "value": "通常为锻铁"
+        },
+        {
+          "field": "法国名称",
+          "value": "l’escalier à l’anglaise"
+        }
+      ],
+      "context": "第一章的技术核心：区分“如何建造”与“如何设计”，说明工匠知识构成建筑类型创新的基础。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用整节界定该楼梯类型的结构、受力、外观与传播，属可重复的建造方法。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "结构原理",
+          "span": "L915",
+          "quote": "One is its naked structural form. The treads of the stair are not carried on vaults, as in many contemporary French and Italian examples, but form a self-supporting structure.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "受力方式",
+          "span": "L915",
+          "quote": "Each tread interlocks with the one below while being held in place by the staircase wall, which resists the rotation of the treads from the downward pressure of the cumulative weight above.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "栏杆",
+          "span": "L915",
+          "quote": "The balustrade is typically in wrought iron, consisting of posts, scrollwork balusters, or a combination of the two.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "building/queens-house-greenwich",
+          "note": "王后之家南楼梯与郁金香楼梯采用此法"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/nicholas-stone",
+          "note": "斯通在柯比府与格林尼治建造并改进该类型"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "townesend-family",
+      "title_zh": "汤森德家族",
+      "name_en": "Townesend family",
+      "type": "family",
+      "sub_type": "lineage",
+      "aliases": [
+        "Townesend family",
+        "Townesends",
+        "Townesend",
+        "汤森德家族"
+      ],
+      "location": "Oxford",
+      "description_zh": "17世纪末至18世纪活跃于牛津的石匠-建筑师世家。奠基人约翰·汤森德（1648–1728）出身劳工之子，师从巴塞洛缪·皮斯利，后成为牛津自由市民并于1720–21年任市长；其子威廉（1676–1739）继承家业，1699年赴法国，据称掌握城内“所有最好的采石场”。家族四代经营采石、承包、雕刻与设计，参与牛津多座学院与大学建筑。来源将其视为“工匠的默会技艺、承包商的经营能力与设计者的创造能动性”在家族企业中汇合的典型。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "活跃期",
+          "value": "17世纪末–18世纪"
+        },
+        {
+          "field": "地点",
+          "value": "牛津"
+        },
+        {
+          "field": "奠基人",
+          "value": "John Townesend（1648–1728）"
+        },
+        {
+          "field": "世代",
+          "value": "四代：John、William、John II、另一John（卒1784）"
+        },
+        {
+          "field": "业务",
+          "value": "采石、石作承包、雕刻、建筑设计"
+        }
+      ],
+      "context": "第二章以家族档案重构18世纪牛津的建筑生产组织。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确以家族为叙述单位，给出四代成员、职业传承、采石与承包业务及代表性工程的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "家族起源",
+          "span": "L1372",
+          "quote": "John Townesend (1648–1728), the founder of the family dynasty, was the son of a labourer and was apprenticed to Bartholomew Peisley (1620–1692), builder of the Senior Common Room at St John’s College in 1673–6, and from 1687 to 1694 one of the suppliers of stone to Sir Christopher Wren’s St Paul’s Cathedral, as it rose from the ashes of the Great Fire of London.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "世代传承",
+          "span": "L1379",
+          "quote": "Four generations of Townesends worked in Oxford: John; his son William (1676–1739), who went to France as a young man in 1699, presumably with a view to receiving an architectural education, and succeeded his father in the business; William’s son John II (1709–46); and another John, who died in 1784.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "家族档案",
+          "span": "L1383",
+          "quote": "William Townesend’s papers, probably the best surviving archive of any English mason-architect of the eighteenth century, were acquired, together with those of other members of the family, by Oxford University’s Bodleian Library in 2012.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "历史意义",
+          "span": "L1461",
+          "quote": "The tacit skills of the artisan, the managerial skills of the contractor, and the creative agency of the designer naturally coalesced in enterprising families keen to get ahead in the building trade.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "nicolas-pineau",
+      "title_zh": "尼古拉·皮诺",
+      "name_en": "Nicolas Pineau",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": [
+        "Nicolas Pineau",
+        "尼古拉·皮诺",
+        "皮诺"
+      ],
+      "location": "Paris",
+      "description_zh": "1684–1754年的法国木石雕刻家。1716年应彼得大帝之邀赴圣彼得堡工作，1728年返回巴黎，在洛可可风格形成中扮演重要角色。来源以其工作室及后裔留下、今藏巴黎装饰艺术博物馆的450余件图纸为核心，论证图纸并非固定信息的载体，而是赞助人、建筑师、合作者与雕版师之间长期、多阶段协商的媒介。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "1684–1754"
+        },
+        {
+          "field": "身份",
+          "value": "木石雕刻家、装饰设计师"
+        },
+        {
+          "field": "圣彼得堡",
+          "value": "1716年应彼得大帝邀请前往"
+        },
+        {
+          "field": "巴黎",
+          "value": "1728年返回，参与洛可可风格形成"
+        }
+      ],
+      "context": "第三章以皮诺图纸讨论绘图符号、色彩与标注如何在工匠与建筑师之间传递信息。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、职业、跨国经历、风格地位及图纸实践，属实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "身份与经历",
+          "span": "L1659",
+          "quote": "Pineau was an important French sculptor of wood and stone in the first half of the eighteenth century, who worked in St Petersburg, having been invited by Peter the Great in 1716. Upon his return to Paris in 1728, he played a major role in the development of the new manner, commonly called the Rococo style.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "图纸收藏",
+          "span": "L1659",
+          "quote": "This chapter will focus on a unique collection of drawings in the Musée des Arts Décoratifs in Paris, made up of over 450 works by Nicolas Pineau (1684–1754), members of his studio and his descendants.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "绘图的协作性",
+          "span": "L1809",
+          "quote": "Close examination of the drawings in the Pineau collection has shown that, although they bring up an illusion of unity of time, space and action, in reality they often are proof of processes that take place over the course of days, months and even years; of discussions with various participants, in the same place or separated by time and space, of individual and collective trial and error, and of progressive decisionmaking processes.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "archive/pineau-drawings-collection",
+          "note": "其工作室与后裔留下的450余件图纸构成该收藏主体"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "pineau-drawings-collection",
+      "title_zh": "皮诺图纸收藏",
+      "name_en": "Pineau Drawings Collection, Musée des Arts Décoratifs",
+      "type": "archive",
+      "sub_type": "document",
+      "aliases": [
+        "Pineau collection",
+        "Pineau drawings",
+        "皮诺图纸收藏",
+        "皮诺图纸"
+      ],
+      "location": "Paris",
+      "description_zh": "巴黎装饰艺术博物馆所藏尼古拉·皮诺及其工作室、后裔的图纸集合，逾450件，涵盖石雕、木作、家具、银器与出版项目。多数经皮诺家族传承，19世纪下半叶由昂古莱姆的策展人埃米尔·比亚斯购得；1908年由一批赞助人购赠博物馆。另有约130件经比亚斯—伯德利旧藏，今藏圣彼得堡冬宫博物馆。2021年起博物馆启动系统修复与研究计划。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "收藏地",
+          "value": "巴黎装饰艺术博物馆（Musée des Arts Décoratifs）"
+        },
+        {
+          "field": "数量",
+          "value": "逾450件"
+        },
+        {
+          "field": "来源",
+          "value": "皮诺家族旧藏，经 Émile Biais 递藏；1908年入藏"
+        },
+        {
+          "field": "分藏",
+          "value": "约130件在圣彼得堡冬宫博物馆"
+        },
+        {
+          "field": "内容",
+          "value": "石雕、木作、家具、银器、出版项目图纸"
+        }
+      ],
+      "context": "第三章的史料基础；作者以“次要图纸”重建创作过程与工匠协作。",
+      "controversy": "部分图纸的归属与功能（展示图、工作图或雕版底稿）仍有争议。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出收藏地、数量、递藏经过、分藏与内容范围，属文献实体的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "递藏",
+          "span": "L1663",
+          "quote": "The majority of the collection of Pineau drawings in the Musée des Arts Décoratifs in Paris were passed down through his family and acquired from them by Émile Biais, a curator and historian from Angoulême, during the second half of the nineteenth century.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "分藏",
+          "span": "L1663",
+          "quote": "A second substantial group of about 130 drawings, also originating from Émile Biais’s collection via Alfred Beurdeley, is now held by the Hermitage Museum in St Petersburg.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "内容与规模",
+          "span": "L1665",
+          "quote": "The Musée des Arts Décoratifs’ collection contains more than 450 drawings, ranging in size and subject matter, from depictions of sculpture in stone, in timber, furniture, silverware, and editorial projects.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/nicolas-pineau",
+          "note": "主体为皮诺及其工作室、后裔所作"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "richard-castle",
+      "title_zh": "理查德·卡斯尔",
+      "name_en": "Richard Castle",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": [
+        "Richard Castle",
+        "Richard Cassels",
+        "理查德·卡斯尔",
+        "卡斯尔"
+      ],
+      "location": "Dublin",
+      "description_zh": "约1691–1751年的爱尔兰帕拉第奥建筑师，“爱尔兰最多产的帕拉第奥建筑师”。据其自述，1720年代初自汉堡经欧洲大陆，约1725年抵伦敦，约1728年赴爱尔兰。1734年至1751年任都柏林三一学院首席建筑师，设计印刷所、新餐厅与钟楼，并在学院引入竞争性招标与计量合同等管理制度。来源还追溯其家族与萨克森德累斯顿及萨克森高级建筑局的可能联系。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "生卒",
+          "value": "约1691–1751"
+        },
+        {
+          "field": "身份",
+          "value": "建筑师"
+        },
+        {
+          "field": "赴爱尔兰",
+          "value": "约1728年"
+        },
+        {
+          "field": "三一学院",
+          "value": "1734–1751年任首席建筑师"
+        },
+        {
+          "field": "代表工程",
+          "value": "印刷所（1734–37）、新餐厅、钟楼"
+        }
+      ],
+      "context": "第四、五章分别从三一学院账目与萨克森建筑局背景讨论其管理实践与训练来源。",
+      "controversy": "其早年训练与家族出身长期不明；来源提出与萨克森高级建筑局有关的假说，但明言无直接证据。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其生卒、迁徙、任职、作品与管理方法，属实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "三一学院任职",
+          "span": "L2015",
+          "quote": "Between 1734 and his death in 1751 Richard Castle (c.1691–1751) acted as the chief architect for Trinity College Dublin, overseeing a wide range of building works during this period.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "代表工程",
+          "span": "L2015",
+          "quote": "In addition to surveying the repair of older structures and overseeing more ad hoc works like the Tennis Court or the canal in College Park, Castle – who had only arrived in Ireland five years earlier, by way of continental Europe and Britain – designed the Printing House (1734–7), a new Dining Hall (c.1740–4, repaired 1748, rebuilt 1760s) and the Bell Tower or ‘Steeple’ (c.1740–6, demolished 1792) as it was known, as well as unexecuted designs for a new entrance front to the college (Fig. 4.1).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "迁徙路线",
+          "span": "L2454",
+          "quote": "We know from Castle’s own writings that he travelled from the port of Hamburg through continental Europe in the early 1720s, arriving in London sometime around 1725 and from there made his way to Ireland, about 1728.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "管理实践",
+          "span": "L2567",
+          "quote": "On the other hand, his meticulous workshop practice and building organisation, with the employment of various measurers, the minute control of materials, the certification of costs and the involvement in the assessment of bills, might indicate that he was familiar with bureaucratic structures, too.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/measured-contract",
+          "note": "在三一学院与Powerscourt采用计量合同"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/competitive-tendering",
+          "note": "在印刷所工程引入竞争性招标"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "trinity-college-dublin",
+      "title_zh": "都柏林三一学院",
+      "name_en": "Trinity College Dublin",
+      "type": "institution",
+      "sub_type": "university",
+      "aliases": [
+        "Trinity College Dublin",
+        "TCD",
+        "University of Dublin",
+        "都柏林三一学院",
+        "三一学院"
+      ],
+      "location": "Dublin",
+      "description_zh": "都柏林的爱尔兰大学学院。1730–40年代在理查德·卡塞尔主持下进行大规模营建与维修：卡塞尔1734–51年任首席建筑师，1737–46年间为80余项维修账单签核，远多于前任托马斯·伯格的15项记录。学院档案（muniments）保存了招标书、估算、计量与付款记录，成为研究18世纪建筑管理的关键史料。1758年新餐厅因相邻厨房地基施工发生坍塌，1759年整栋拆除。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "大学"
+        },
+        {
+          "field": "地点",
+          "value": "都柏林"
+        },
+        {
+          "field": "首席建筑师",
+          "value": "Richard Castle（1734–1751）"
+        },
+        {
+          "field": "关键史料",
+          "value": "学院档案（muniments）：招标、估算、计量与账单"
+        },
+        {
+          "field": "重大事故",
+          "value": "1758年新餐厅坍塌，1759年拆除"
+        }
+      ],
+      "context": "第四章以学院财务档案重建18世纪建筑管理的日常运作。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出机构类型、地点、营建管理、档案与建筑事故的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "首席建筑师",
+          "span": "L2015",
+          "quote": "Between 1734 and his death in 1751 Richard Castle (c.1691–1751) acted as the chief architect for Trinity College Dublin, overseeing a wide range of building works during this period.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "工程分类",
+          "span": "L2025",
+          "quote": "At Trinity College, Richard Castle was responsible for coordinating a diverse range of building tasks, both ‘ordinary’, or maintenance of existing works, and ‘extraordinary’, work on new buildings.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "新餐厅坍塌",
+          "span": "L2081",
+          "quote": "A more catastrophic collapse occurred in 1758 during work on the foundations of a new kitchen adjoining the Hall, and the entire building had to be removed by John Semple, George Darley and George Stewart in 1759.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "档案价值",
+          "span": "L2030",
+          "quote": "The muniments also show the degree of coordination and monitoring the workforce required, not just master craftsmen and major building contractors, but smaller scale operators and labour on sundry works.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/measured-contract",
+          "note": "18世纪学院工程主要采用计量合同"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/competitive-tendering",
+          "note": "印刷所工程由各工种分别投标"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "measured-contract",
+      "title_zh": "计量合同",
+      "name_en": "Measured contract (measure and value)",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "aliases": [
+        "measured contract",
+        "measure and value",
+        "working by the measure",
+        "计量合同",
+        "按量计价"
+      ],
+      "location": "",
+      "description_zh": "18世纪英国与爱尔兰建筑中按各工种分别订立、以单位或件计价（unit or piece-rates）并事后计量的合同形式。来源引经济史家朱迪·斯蒂芬森称其为“以最少监督将风险最小化并保证质量的先进管理工具”；并引雷恩对按日、按量、包干三种方式的比较，认为“按量”最佳但须有可靠的计量员。该制度在18世纪末发展为“measure and value”体系。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "建筑合同与计价制度"
+        },
+        {
+          "field": "计价",
+          "value": "按单位或件计价的单价"
+        },
+        {
+          "field": "关键角色",
+          "value": "计量员（measurer）"
+        },
+        {
+          "field": "后期形态",
+          "value": "measure and value system"
+        }
+      ],
+      "context": "第四章“风险管理：计量合同”一节，讨论合同如何替代部分图纸与现场监督。",
+      "controversy": "来源指出该制度依赖计量员的专业与诚信，实践中常因缺乏规范而失准。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源用整节界定其定义、运作、优点与缺陷，属可重复的制度化做法。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "管理功能",
+          "span": "L2066",
+          "quote": "At the same time Castle’s use of the measured contract not only gave the architect more control over the project, it also served, according to the economic historian Judy Stephenson, as an ‘advanced management tool to minimise risk and assure quality, with a minimum of monitoring’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "合同形式",
+          "span": "L2073",
+          "quote": "This form of contract, or way of working – which Castle also employed at Powerscourt, County Wicklow, in this period – was essentially a separate agreement, made with each trade, which specified set unit or piece-rates for individual tasks, and sometimes the supply of materials.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "雷恩的评价",
+          "span": "L2075",
+          "quote": "If by measure it gives me light on every particular, and tells me what I am to provide.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "制度演变",
+          "span": "L2089",
+          "quote": "A more formalised version of the measured contract or basis of calculating costs evolved towards the end of the eighteenth century, known as the measure and value system.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/richard-castle",
+          "note": "在三一学院与Powerscourt工程中采用"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/trinity-college-dublin",
+          "note": "18世纪学院工程的主要合同形式"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "competitive-tendering",
+      "title_zh": "竞争性招标",
+      "name_en": "Competitive tendering",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "aliases": [
+        "competitive tendering",
+        "competitive contracting",
+        "竞争性招标",
+        "竞标"
+      ],
+      "location": "",
+      "description_zh": "由不同工种或承包商分别提交计价估算、相互竞标以取得建筑合同的做法。来源称理查德·卡塞尔1733–34年在三一学院印刷所工程中引入该制度，此前学院并无如此严格的管理结构；该做法此前由雷恩在圣保罗大教堂更大规模地使用，后为国王工程局采用，通常授予最低报价者。来源认为它不仅为客户争取最佳价格，也提升工程质量并加强建筑师或监工的控制。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "发包与采购制度"
+        },
+        {
+          "field": "做法",
+          "value": "分工种提交计价估算，择低价发包"
+        },
+        {
+          "field": "引入者（三一学院）",
+          "value": "Richard Castle，1733–34年印刷所工程"
+        },
+        {
+          "field": "先例",
+          "value": "Wren 在圣保罗大教堂；国王工程局"
+        }
+      ],
+      "context": "第四章“成本控制：竞争性招标”一节，讨论建筑师如何以市场机制控制造价与质量。",
+      "controversy": "来源指出价格未必是唯一决定因素，卡塞尔对承包商的任命仍受既有人际关系影响。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源界定其操作流程、引入时间、先例与效果，属可重复的发包做法。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "引入与做法",
+          "span": "L2044",
+          "quote": "At the Printing House (Fig. 4.4) Richard Castle instigated a more rigorous management structure than had previously been in place at the college, and introduced a system of competitive contracting, whereby different trades or contractors tendered costed estimates, vying against each other to win the building contract.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "先例",
+          "span": "L2044",
+          "quote": "This competitive process, which had been utilised on a larger scale by Wren at St Paul’s Cathedral, and later by the Office of Works, involved individual trades, who submitted their tenders or ‘proposals’ for work, which was then let to the lowest bidder.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "效果",
+          "span": "L2044",
+          "quote": "This not only ensured the best price for the client, it promoted higher quality work and increased control for the architect or overseer.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/richard-castle",
+          "note": "1733–34年在三一学院印刷所工程引入"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/trinity-college-dublin",
+          "note": "印刷所工程由木作、砖石、石作等工种分别投标"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "saxon-oberbauamt",
+      "title_zh": "萨克森高级建筑局",
+      "name_en": "Electoral Saxon Oberbauamt",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Oberbauamt",
+        "Electoral Saxon Oberbauamt",
+        "Saxon Oberbauamt",
+        "萨克森高级建筑局",
+        "萨克森建筑局"
+      ],
+      "location": "Dresden",
+      "description_zh": "萨克森选侯国的最高建筑主管部门，职能相当于英国的国王工程局，是建筑专家与建筑师培养和继续教育的主要机构。其组织带有官僚层级，但训练具有实务与工艺导向；来源称其为神圣罗马帝国范围内早期近代宫廷建筑管理的典范。1728年官署名录登记59人，包括总监督、5名参事、1名国家建筑师、3名Conducteur及各类工匠。1718年2月7日的规章规定了内部组织与审批流程。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "选侯国建筑主管部门"
+        },
+        {
+          "field": "地点",
+          "value": "德累斯顿"
+        },
+        {
+          "field": "首长",
+          "value": "General-Intendant der Civil und Militär-Gebäude"
+        },
+        {
+          "field": "人员（1728）",
+          "value": "59人"
+        },
+        {
+          "field": "规章",
+          "value": "1718年2月7日"
+        }
+      ],
+      "context": "第五章以该机构重构理查德·卡塞尔可能的建筑训练背景，并比较欧洲建筑行政。",
+      "controversy": "卡塞尔是否确曾在此受训，来源明言尚无直接证据。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出机构性质、职能、层级、人员规模与规章，属实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "性质与职能",
+          "span": "L2456",
+          "quote": "The Electoral Saxon Oberbauamt, the supreme building department, equivalent to the Office of Works in Britain, was the leading organisation for the training and continuing education of building specialists and architects, besides a crafts training or an academic education.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "雇主角色",
+          "span": "L2456",
+          "quote": "The Oberbauamt was one of the main employers for building professionals, working to satisfy the enormous demand for representative and efficient architecture on the part of the Saxon rulers.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "人员规模",
+          "span": "L2493",
+          "quote": "The Electoral Saxon state directory, Königlich-Polnischer und Churfürstlich Sächsischer Hoffund Staats-Calender – Royal Polish and Electoral Saxon Court and State Calendar – which was published for the first time in 1728, registered 59 people working at the building authority in that year (Fig. 5.6).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "规章",
+          "span": "L2510",
+          "quote": "A set of regulations from 7 February 1718 lay out the internal organisation of the Saxon building department.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "office-of-works",
+      "title_zh": "国王工程局",
+      "name_en": "Office of Works (Office of the King's Works)",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Office of Works",
+        "Office of the King's Works",
+        "Royal Works",
+        "国王工程局",
+        "王室工程局"
+      ],
+      "location": "London",
+      "description_zh": "英国王室的建筑主管部门，负责维护王室既有建筑并承建国王或大臣委托的新工程。尼古拉斯·斯通1616年起断续供职于此，1632年出任王室总石匠；伊尼戈·琼斯1615年任国王工程总管。1715年重组后，1718–1782年间“几乎所有重要的英国建筑师都在皇家工程局任职”。其董事会由总管、审计官、总石匠与总木匠组成，工匠可参与会议；工程局职员须精通测量、绘图、制平面与立面。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "王室建筑主管部门"
+        },
+        {
+          "field": "地点",
+          "value": "伦敦"
+        },
+        {
+          "field": "首长",
+          "value": "Surveyor-General of Works（国王工程总管）"
+        },
+        {
+          "field": "1715年重组",
+          "value": "总管年薪500英镑，1726年增至900英镑"
+        },
+        {
+          "field": "董事会",
+          "value": "总管、审计官、总石匠、总木匠"
+        }
+      ],
+      "context": "第一、四、五章均以其为英国建筑行政与工匠晋升的参照系。",
+      "controversy": "来源提到该局曾受低效与腐败指控，且部分职位任命基于政治裙带。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出机构职能、首长、重组、董事会构成与职员要求，属实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "斯通任职",
+          "span": "L1006",
+          "quote": "Nicholas Stone had worked intermittently in the Office of the King’s Works (the royal building department) since 1616, when he was summoned to help with the fitting out of the Chapel Royal and chapel closet at Holyrood Palace in Edinburgh, because no-one could be found locally to do the work.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "建筑师任职规模",
+          "span": "L2508",
+          "quote": "Between 1718 and 1782 almost every English architect of importance held a post in the Royal Works",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "工匠参与",
+          "span": "L2508",
+          "quote": "In contrast, the board meetings of the Office of Works were attended by master craftsmen.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "职员要求",
+          "span": "L2518",
+          "quote": "They were, for instance, required to be ‘well skilled in all kinds of admeasurements, in drawing, making planns of the palaces, taking elevations, and competently versed in all parts of architecture’.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "led_by",
+          "target": "person/inigo-jones",
+          "note": "琼斯1615年10月起任国王工程总管"
+        },
+        {
+          "predicate": "has_member",
+          "target": "person/nicholas-stone",
+          "note": "斯通1616年起断续供职，1632年任王室总石匠"
+        }
+      ],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "damer-house",
+      "title_zh": "达默宅",
+      "name_en": "Damer House",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": [
+        "Damer House",
+        "达默宅",
+        "罗斯克雷亚达默宅"
+      ],
+      "location": "Roscrea, County Tipperary",
+      "description_zh": "爱尔兰蒂珀雷里郡罗斯克雷亚镇中心、建于13世纪城堡墙内的18世纪早期前帕拉第奥式宅邸，九开间、三层半地下室。2020–23年爱尔兰公共工程局（OPW）实施为期三年的修复。墙体为当地砂岩乱石砌筑，窗楣与窗框用砂岩雕饰。修复揭示：窗洞尺寸几乎各不相同，部分拱心石被削窄以塞入过窄的开口，上层窗洞过宽则以木楔补缝；这些迹象指向施工监督不足与分阶段施工。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "地点",
+          "value": "罗斯克雷亚，蒂珀雷里郡"
+        },
+        {
+          "field": "类型",
+          "value": "18世纪早期前帕拉第奥宅邸"
+        },
+        {
+          "field": "形制",
+          "value": "九开间、三层、半地下室"
+        },
+        {
+          "field": "墙体",
+          "value": "当地砂岩乱石砌筑"
+        },
+        {
+          "field": "修复",
+          "value": "OPW，2020–2023年"
+        }
+      ],
+      "context": "第六章以修复中的构造证据讨论“概念与建造之间”的落差及工匠的临场应变。",
+      "controversy": "建造年代与是否完工无确切文献；作者据构造证据推测曾中途停工或更换工匠班组。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出地点、年代、形制、材料、修复过程与构造缺陷的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "地点与年代",
+          "span": "L2962",
+          "quote": "In April 2023, the Office of Public Works (OPW) completed a three-year programme of repair to Damer House, an early eighteenth-century pre-Palladian house sited within the walls of a thirteenth-century castle, in the centre of the town of Roscrea, County Tipperary.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "墙体材料",
+          "span": "L2983",
+          "quote": "The walls are constructed of coursed rubble, in this case locally sourced sandstone, over a stone plinth, with a stone cornice under the eaves of a hipped roof with a centre valley.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "工匠手迹",
+          "span": "L3004",
+          "quote": "The OPW masons saw evidence of five separate hands in the working of the decorated stonework of the windows.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "施工应变",
+          "span": "L3016",
+          "quote": "When the damaged stonework was removed from the ground floor level, it was found that some keystones had been narrowed, behind the face, to allow the lintels to fit in behind.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [],
+      "source": "between-design-and-making"
+    },
+    {
+      "slug": "classical-profile",
+      "title_zh": "古典线脚（建筑字母表）",
+      "name_en": "Classical profiles / the 'alphabet of architecture'",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "classical profiles",
+        "profiles",
+        "alphabet of architecture",
+        "古典线脚",
+        "线脚",
+        "建筑字母表"
+      ],
+      "location": "",
+      "description_zh": "古典建筑中以线脚（mouldings/profiles）的断面、组合与装饰构成建筑语言的基本要素。来源引索恩称“线脚与装饰的艺术”对建筑完美至关重要，伟大的艺术家之心在此最可见；引里乌称线脚是“建筑字母表”，不通其分布与组合便无从精通。钱伯斯仅列八种“规则”线脚（ovolo、talon、cyma、cavetto、torus、astragal、scotia、fillet）。来源强调线脚既是建筑师的规范领域，也存在工匠自己的术语体系（如 baguette、boudin），显示工匠知识的相对独立。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "核心",
+          "value": "线脚断面、组合与装饰"
+        },
+        {
+          "field": "八种规则线脚",
+          "value": "ovolo, talon, cyma, cavetto, torus, astragal, scotia, fillet"
+        },
+        {
+          "field": "工匠术语",
+          "value": "baguette（astragale）、boudin（petit tore）等"
+        },
+        {
+          "field": "理论来源",
+          "value": "Soane、Riou、Chambers、Daviler、Izzo"
+        }
+      ],
+      "context": "第八章以线脚为切口，讨论古典规范在建筑师、工匠与赞助人之间的传递与偏离。",
+      "controversy": "来源指出古典“规则”本身来自古代实例的“无限多样”，理论家各取所需，故“正确”并无共识。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整章界定线脚的理论地位、规范、术语与工匠独立性，属需多个术语说明的观念整体。"
+      },
+      "claims": [
+        {
+          "source_id": "between-design-and-making",
+          "field": "理论地位",
+          "span": "L3541",
+          "quote": "‘The art of profiling and enriching the different assemblages of mouldings’, he wrote, ‘although now much neglected, is of the highest importance to the perfection of architecture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "规范数量",
+          "span": "L3563",
+          "quote": "Chambers enumerated only eight ‘regular’ mouldings: ovolo, talon, cyma, cavetto, torus, astragal, scotia and fillet.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "工匠术语独立",
+          "span": "L3608",
+          "quote": "And independence of expertise on the part of artisans is suggested by Daviler’s list of workmen’s own terms for profiles, different to those of architects – baguette for astragale, boudin for petit tore, and so on.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "between-design-and-making",
+          "field": "归属",
+          "span": "L3608",
+          "quote": "when he says that profiles must be determined by the architect and never left to the craftsmen.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [],
+      "source": "between-design-and-making"
+    }
+  ]
+}

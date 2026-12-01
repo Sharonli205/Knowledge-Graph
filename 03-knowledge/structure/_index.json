@@ -2,7 +2,7 @@
   "version": 1,
   "layers": {
     "topics": {
-      "count": 34,
+      "count": 36,
       "nodes": [
         {
           "path": "topics/africa-colonial-design.md",
@@ -11,6 +11,10 @@
         {
           "path": "topics/ancient-americas.md",
           "title": "古代美洲"
+        },
+        {
+          "path": "topics/architecture-and-place.md",
+          "title": "建筑与场所"
         },
         {
           "path": "topics/art-deco-france.md",
@@ -91,6 +95,10 @@
         {
           "path": "topics/material-culture-theory.md",
           "title": "物质文化理论"
+        },
+        {
+          "path": "topics/mediterranean-glass.md",
+          "title": "地中海玻璃与物质流通"
         },
         {
           "path": "topics/moma-exhibitions.md",

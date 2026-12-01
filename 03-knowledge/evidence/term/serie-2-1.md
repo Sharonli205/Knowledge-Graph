@@ -1,0 +1,9 @@
+# 证据：serie-2-1
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-serie-2-1-001 | units/term/serie-2-1 | 定义与别名 | things-that-travelled-mediterranean-glass | L2055 | A second group that has frequently been conflated with HIMT in the past is série 2.1 of Foy et al (2003), also termed HLIMT by Ceglia et al. (2015). | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-serie-2-1-002 | units/term/serie-2-1 | 分布与年代 | things-that-travelled-mediterranean-glass | L2055 | This group is widely found in western Europe in Frankish/ Merovingian/Anglo-Saxon contexts and seems to be firmly situated in the sixth century, according to Cholakova et al. (2016). | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-serie-2-1-003 | units/term/serie-2-1 | 与3.2的关系 | things-that-travelled-mediterranean-glass | L1015 | The recently suggested association of the Mn-decolourised glass série 3.2 with the generally later glass group known as série 2.1 on the basis of the similarities in their geochemical characteristics | source_claim | book_things-that-travelled-mediterranean-glass | — |
+| evd-serie-2-1-004 | units/term/serie-2-1 | 再熔机制 | things-that-travelled-mediterranean-glass | L1021 | re-melting of Sb-opacified mosaic glass tesserae is a more probable source of antimony oxide which re-appeared in série 2.1 | source_claim | book_things-that-travelled-mediterranean-glass | — |
+| evd-serie-2-1-005 | units/term/serie-2-1 | 产地 | things-that-travelled-mediterranean-glass | L3557 | it is apparently entirely absent from the Levant, which together with its earlier emergence in Egypt than elsewhere indicates that it was indeed produced in Egypt | source_claim | book_things-that-travelled-mediterranean-glass | — |

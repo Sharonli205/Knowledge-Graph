@@ -44,3 +44,9 @@ location: "Meissen"
 ## 关系
 
 （暂无已放行关系。）
+
+**与work**
+- `created_by`（入）：[迈森石瓷酒瓶（约 1710–1715）](../work/meissen-bottger-wine-bottle.md)。来源称该瓶为迈森厂约 1710–1715 年制品
+
+**与person**
+- `member_of`（入）：[约翰·弗里德里希·伯特格尔](../person/johann-friedrich-bottger.md)。目录称其为迈森炼金术士与设计师，并将其作品列入迈森厂

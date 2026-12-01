@@ -1,0 +1,7 @@
+# 证据：architecture-and-place-ando
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-architecture-and-place-ando-001 | units/concept/architecture-and-place-ando | 场所与景观 | frampton-tadao-ando | L617 | The presence of architecture—regardless of its self-contained character—inevitably creates a new landscape. This implies the necessity of discovering the architecture which the site itself is seeking. | source_claim | book_frampton-tadao-ando | — |
+| evd-architecture-and-place-ando-002 | units/concept/architecture-and-place-ando | 实例 | frampton-tadao-ando | L619 | The Time's Building, situated on the Takase River in Kyōto, originated out of the involvement its place offered with the delicate current of the nearby river. | source_claim | book_frampton-tadao-ando | — |
+| evd-architecture-and-place-ando-003 | units/concept/architecture-and-place-ando | 抽象化 | frampton-tadao-ando | L621 | I compose the architecture by seeking an essential logic inherent in the place. The architectural pursuit implies a responsibility to find and draw out a site's formal characteristics, along with its cultural traditions, climate, and natural environmental features, the city structure that forms its backdrop, and the living patterns and age-old customs that people will carry into the future. Without sentimentality, I aspire to transform place through architecture to the level of the abstract and universal. | source_claim | book_frampton-tadao-ando | — |

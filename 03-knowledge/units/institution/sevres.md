@@ -46,3 +46,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与institution**
+- `predecessor_of`（入）：[万塞讷瓷厂](../institution/vincennes-manufactory.md)。目录记 1755 年的 Vincennes 器物于 1756 年由 Sèvres 厂售出，两厂前后相承

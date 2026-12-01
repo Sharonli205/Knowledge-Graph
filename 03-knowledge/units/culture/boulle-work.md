@@ -50,6 +50,7 @@ location: ""
 
 **与work**
 - `instantiates`（入）：[布勒立式橱柜](../work/boulle-armoire.md)。形成以他命名的“布勒风格”
+- `instantiates`（入）：[布勒双联箱柜（约 1684–1689）](../work/boulle-coffers-on-stands.md)。箱柜以玳瑁、兽角、白镴、黄铜等镶嵌并配鎏金铜饰，属布勒式家具
 
 **与person**
 - `influenced_by`（入）：[让-弗朗索瓦·奥本](../person/jean-francois-oeben.md)。其花卉镶嵌沿用布勒风格的语汇

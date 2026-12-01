@@ -324,6 +324,22 @@
 - [“空间、创造与欢乐”工作坊（Espaço, Criação e Alegria）](../../units/procedure/oficina-espaco-criacao-e-alegria.md) — 证据（设计介入健康）
 - [健康促进（Health Promotion / promoção da saúde）](../../units/concept/promocao-da-saude.md) — 证据（设计介入健康）
 
+- [伊尼戈·琼斯（Inigo Jones）](../../units/person/inigo-jones.md) — 证据（设计与建造之间）
+- [尼古拉斯·斯通（Nicholas Stone）](../../units/person/nicholas-stone.md) — 证据（设计与建造之间）
+- [王后之家（格林尼治）（Queen's House, Greenwich）](../../units/building/queens-house-greenwich.md) — 证据（设计与建造之间）
+- [敞井悬挑石楼梯（Open-well suspended stone stair）](../../units/procedure/open-well-suspended-stone-stair.md) — 证据（设计与建造之间）
+- [汤森德家族（Townesend family）](../../units/family/townesend-family.md) — 证据（设计与建造之间）
+- [尼古拉·皮诺（Nicolas Pineau）](../../units/person/nicolas-pineau.md) — 证据（设计与建造之间）
+- [皮诺图纸收藏（Pineau Drawings Collection, Musée des Arts Décoratifs）](../../units/archive/pineau-drawings-collection.md) — 证据（设计与建造之间）
+- [理查德·卡斯尔（Richard Castle）](../../units/person/richard-castle.md) — 证据（设计与建造之间）
+- [都柏林三一学院（Trinity College Dublin）](../../units/institution/trinity-college-dublin.md) — 证据（设计与建造之间）
+- [计量合同（Measured contract (measure and value)）](../../units/procedure/measured-contract.md) — 证据（设计与建造之间）
+- [竞争性招标（Competitive tendering）](../../units/procedure/competitive-tendering.md) — 证据（设计与建造之间）
+- [萨克森高级建筑局（Electoral Saxon Oberbauamt）](../../units/institution/saxon-oberbauamt.md) — 证据（设计与建造之间）
+- [国王工程局（Office of Works (Office of the King's Works)）](../../units/institution/office-of-works.md) — 证据（设计与建造之间）
+- [达默宅（Damer House）](../../units/building/damer-house.md) — 证据（设计与建造之间）
+- [古典线脚（建筑字母表）（Classical profiles / the 'alphabet of architecture'）](../../units/concept/classical-profile.md) — 证据（设计与建造之间）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

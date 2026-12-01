@@ -4,6 +4,7 @@
 现代主义如何被不同国家用作工业竞争、国族形象与社会改革的工具？
 
 ## 构成 Topic
+- [architecture-and-place](../topics/architecture-and-place.md)
 - [巴西现代设计](../topics/brazilian-modern-design.md)
 - [包豪斯与德意志制造联盟](../topics/bauhaus-werkbund.md)
 - [荷兰风格派与 De Stijl](../topics/de-stijl.md)

@@ -1,0 +1,8 @@
+# 证据：emerald-green-glass
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-emerald-green-glass-001 | units/term/emerald-green-glass | 成分特殊性 | things-that-travelled-mediterranean-glass | L1348 | Within the early Imperial glass vessel repertoire, emerald green vessels form an unusual compositional and typological group. Unlike most of the glass of the late Hellenistic and Roman period, emerald green glass was produced with the addition of plant ashes. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-emerald-green-glass-002 | units/term/emerald-green-glass | 流行年代 | things-that-travelled-mediterranean-glass | L1385 | Emerald green is a Roman glass colour appearing in the first decades of the first century CE and going out of general use by the last quarter of that century. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-emerald-green-glass-003 | units/term/emerald-green-glass | 器型缺省 | things-that-travelled-mediterranean-glass | L1387 | He noted (with one possible rare exception) that emerald green was not used to make the hugely popular and widespread monochrome non-blown ribbed bowls (Isings form 3). | basic_fact | book_things-that-travelled-mediterranean-glass | — |
+| evd-emerald-green-glass-004 | units/term/emerald-green-glass | 作坊问题 | things-that-travelled-mediterranean-glass | L1428 | no workshop producing the forms that appear to be preferentially produced in emerald green (such as Isings form 2 and 22) has been identified. | source_claim | book_things-that-travelled-mediterranean-glass | — |
