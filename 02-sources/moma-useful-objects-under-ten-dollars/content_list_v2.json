@@ -1,0 +1,2448 @@
+[
+  {
+    "type": "text",
+    "text": "Useful objects under ten dollars : an exhibition of well-designed utensils, and fabrics made of glass, wood, metal, catalin, shellflex, lucite, plexiglass, pyrex, etc., December 7, 1939-January 7, 1940, The Museum of Modern Art",
+    "bbox": [
+      62,
+      86,
+      574,
+      229
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Date 1939",
+    "bbox": [
+      63,
+      304,
+      102,
+      332
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Publisher\nThe Museum of Modern Art",
+    "bbox": [
+      63,
+      350,
+      248,
+      382
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Exhibition URL\nwww.moma.org/calendar/exhibitions/2788",
+    "bbox": [
+      63,
+      397,
+      339,
+      429
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art's exhibition history—from our founding in 1929 to the present—is available online. It includes exhibition catalogues, primary documents, installation views, and an index of participating artists.",
+    "bbox": [
+      63,
+      447,
+      324,
+      524
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "MoMA",
+    "bbox": [
+      63,
+      777,
+      115,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "© 2017 The Museum of Modern Art",
+    "bbox": [
+      672,
+      777,
+      860,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      97,
+      103,
+      558,
+      141
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "11 WEST 53RD STREET, NEW YORK",
+    "bbox": [
+      97,
+      145,
+      434,
+      165
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Useful Objects Under Ten Dollars",
+    "bbox": [
+      98,
+      375,
+      757,
+      431
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "AN EXHIBITION OF WELL-DESIGNED UTENSILS, ACCESSORIES, AND FABRICS MADE OF GLASS, WOOD, METAL, CATALIN, SHELLFLEX, LUCITE, PLEXIGLAS, PYREX, ETC.",
+    "bbox": [
+      95,
+      438,
+      756,
+      556
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "page_number",
+    "text": "945",
+    "bbox": [
+      883,
+      74,
+      920,
+      91
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "footer",
+    "text": "DECEMBER 7, 1939\n-JANUARY 7, 1940",
+    "bbox": [
+      497,
+      809,
+      759,
+      865
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "header",
+    "text": "Archive\nMoMA\n93",
+    "bbox": [
+      51,
+      44,
+      120,
+      104
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "header",
+    "text": "2/24/79",
+    "bbox": [
+      503,
+      33,
+      563,
+      63
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "footer",
+    "text": "The Museum of Modern Art Library",
+    "bbox": [
+      366,
+      870,
+      669,
+      904
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Notes on the Exhibition",
+    "text_level": 2,
+    "bbox": [
+      138,
+      95,
+      515,
+      128
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "This circulating exhibition is the second one of its kind to be assembled by the Museum. The previous collection of useful household objects, limited in price to five dollars, was shown in seven other cities after its New York debut in October, 1938; the subscribing institutions included an art association, three colleges, two large department stores and a small specialty shop handling furniture, pottery, textiles, metalware and glass. Enthusiastic comment attended the exhibition wherever it was shown: exhibitors requested a like collection another year; visitors purchased many of the objects shown from lenders and local distributors in their cities; the lenders, including retailers, wholesalers and manufacturers, received gratifying requests from all over the country and several wholesalers found enough attendant business in the provinces to establish new retail outlets in other sections of the country. Many manufacturers, whose merchandise had not been included in the exhibition, wrote the Museum asking that their products be considered another year.",
+    "bbox": [
+      133,
+      140,
+      491,
+      653
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "A month ago it was decided that a second exhibition should be held at the Museum, later to go on tour. It was felt that the Museum showing should be arranged before Christmas. Those of us who have scouted the shops and wholesalers assembling material for the show wish to disclaim any pretensions to completeness; many omissions will doubtless come to visitors' minds. The exhibition represents only a very small group of many well-designed useful objects—a sort of sampling of what is available today.",
+    "bbox": [
+      129,
+      653,
+      486,
+      818
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      509,
+      143,
+      866,
+      225
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Other limitations were imposed by the organization of the travelling exhibition. Only a little more than a hundred objects could be accommodated. Tables had to be designed which could be easily dismantled and reassembled in other exhibition spaces. All material had to be as light as possible in order to save transportation costs. It was discovered through the previous exhibition that few exhibitors could fasten material to walls and therefore freestanding shelves or tables had to be constructed for the tour. Certain minor changes will be made after the Museum showing to facilitate installation in other exhibitors' galleries but the exhibition will remain substantially the same.",
+    "bbox": [
+      508,
+      225,
+      864,
+      553
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "We have made a definite attempt to include objects manufactured of new materials only recently placed on the market: the clear plastics lucite and plexiglas, both of which resemble glass but like their relative, cellophane, have the advantage of being pliable and unbreakable; $^{1}$ the flexible, translucent plastic called shellflex available in myriad pastels has been made into plates, bowls, drinking vessels, flower pots, scrap baskets; cellophane cloth for window curtains and cellophane mats for table use; fiberglass made of glass threads and used for curtains and upholstery is waterproof, nearly impervious to stains and threatens to wear a century; koro-web, a treated fabric, also waterproof and stain-resistant. Except for the three fabrics mentioned above, we have omitted textiles from this exhibition in the hope of assembling a comprehensive selection of modern fabrics for a later exhibition.",
+    "bbox": [
+      502,
+      553,
+      861,
+      821
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "page_footnote",
+    "text": "$^{1}$ These plastics also have the interesting characteristic of transmitting light through curved or straight bars of the material. A rod of plexiglas or lucite placed at a concealed light source will show a point of light at the opposite end of the rod. In this way these materials have already become useful in medical and dental instruments.",
+    "bbox": [
+      127,
+      825,
+      859,
+      887
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "page_number",
+    "text": "3",
+    "bbox": [
+      841,
+      898,
+      855,
+      914
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      142,
+      93,
+      505,
+      254
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "There is a noticeable lack of good design in certain fields—to mention but two: we could discover no outstanding clocks under ten dollars and no new table lamps which were not spoiled by frivolous decorations and poor handling of materials, or were not frankly imitative of Greek urns, Colonial candlesticks or gas lamps. Kitchen utensils, because they are in general so much better designed than other kinds of objects, offered so many choices that we decided to limit our selection to a few of special interest.",
+    "bbox": [
+      142,
+      254,
+      503,
+      497
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "This year, American glassware has made new strides, relying on beauty of shape, color and even the effect of textures gained by blowing bubbles within the vessel, or forming heavy, thick pieces which glisten and sparkle unlike thinner glassware. There are fewer gold rims, etched grapes and roses and even painted cartoons on bar glasses. Swedish glass remains preeminent, however, and what is left of Czecho-slovakian stock runs a close second. There is noticeably more pottery and china which, too, relies on beauty of shape, color and surface treatment rather than applied pattern of either geometric design or the perennial flora and fauna. Wooden bowls and trays have assumed new forms: some almost as thin as paper are elegant and graceful; others inspired by undersea plant and animal forms take on new abstract biomorphic shapes which may be compared to images seen in modern sculpture and painting of recent years.",
+    "bbox": [
+      142,
+      499,
+      505,
+      682
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      521,
+      94,
+      886,
+      356
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "In general it may be fair to conclude that modern design has begun to assume its rightful place in the industrial arts. \"Streamlining\" $^{2}$ still continues to invade the household particularly in radios and electrical appliances such as toasters, grills and percolators; and although cheap applied ornaments, ranging from the inevitable scottie and sealyham to fabulous gardens, still appear on an endless variety of objects, there are many fine examples of straightforward industrial design and honest handicraft which deserve exhibition in galleries devoted to \"the arts\" of today.",
+    "bbox": [
+      521,
+      358,
+      888,
+      641
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "ELODIE COURTER\nDirector of Circulating Exhibition",
+    "bbox": [
+      644,
+      647,
+      886,
+      681
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "New Standards for Industrial Design",
+    "text_level": 2,
+    "bbox": [
+      142,
+      713,
+      767,
+      751
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Amateurs who discourse on art are fond of drawing different frontiers between \"fine\" and \"applied\" art, or of proclaiming sententiously that there is no difference between them. The terms are convenient and generally well understood. \"Fine\" art is that in which the intention of the artist is primarily aesthetic; this intention is usually conscious.",
+    "bbox": [
+      142,
+      758,
+      507,
+      838
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      523,
+      758,
+      886,
+      838
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "page_footnote",
+    "text": "$^{2}$ Cf. The Museum of Modern Art Bulletin article: “Modernistic and Streamlined,” by J. McAndrew, no. 6, vol 5, December, 1938.",
+    "bbox": [
+      142,
+      844,
+      888,
+      874
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "page_number",
+    "text": "4",
+    "bbox": [
+      144,
+      882,
+      161,
+      896
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "\"Applied\" art is that in which the intention of the artist is to make handsome an object which is primarily a useful one. Between these are a few disputable border provinces and patches of no-man's land: Japanese sword-guards, mediaeval foliate capitals, Cellini's cope-button, Picasso's tapestries; but these need not confuse the obvious differences.",
+    "bbox": [
+      129,
+      100,
+      486,
+      280
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Our \"Useful Objects Under \\$10\" are not examples of \"fine\" art, and, in consequence, cannot be appraised in aesthetic terms only. In selecting examples of industrial design for exhibition, we have kept the following criteria in mind:",
+    "bbox": [
+      127,
+      283,
+      484,
+      403
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "1. Suitability to purpose. The object must work well for whatever purpose it was primarily made. Form must follow function.",
+    "bbox": [
+      145,
+      404,
+      482,
+      484
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "2. Suitability to material. One kind of handling is suitable for wood, another for steel, quite another for glass. These must be sympathetically respected in the design.",
+    "bbox": [
+      144,
+      486,
+      481,
+      586
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "3. Suitability to process of manufacture. An object shaped by machinery on a powerlathe must take a form suitable to that process; it will be quite different from another object which has been made by hand, even though the purpose of the object and the material of which it is made be the same.",
+    "bbox": [
+      142,
+      586,
+      479,
+      748
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "These three standards are, perhaps, not enough. Any good machine could obtain high rating under such criteria alone. But a well-designed object of industrial art must have something more. After an object has been gauged in the first three standards there remains:",
+    "bbox": [
+      120,
+      749,
+      477,
+      831
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      504,
+      106,
+      859,
+      164
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "4. Aesthetic quality. This cannot be calculated objectively, as can the others. But because it is intangible it is none the less real. In industrial design it is closely related to the first three; in some ways it grows out of them. It is not just trimming as it is in many fields of \"applied\" art — like printed fabrics or painted china. It is rather the dramatizing of some quality or qualities inherent in the object. For example, form need not follow function in pedestrian fashion; a good designer can vivify a functional form into one aesthetically gratifying. Or, secondly, respect for material need not be passive; a good designer can dramatize the ductility of a transparent plastic or adapt his forms to enhance the natural beauty of the grain-pattern of wood. He can make a virtue of machine production, to obtain handsome precision or sleek surfaces possible only in machine finish. Thirdly, he will not be hampered by the stringent demands of use or manufacture. Fulfilling them, he may yet go beyond them in inventing well-proportioned forms enhanced by pleasant surfaces, colors and so forth.",
+    "bbox": [
+      517,
+      167,
+      859,
+      733
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "\"The true artist knows how far to go too far\" (Cocteau: Le Coq et l'Arlequin).",
+    "bbox": [
+      495,
+      735,
+      852,
+      775
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "JOHN MCANDREW\nCurator of Architecture",
+    "bbox": [
+      682,
+      800,
+      850,
+      835
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "page_number",
+    "text": "5",
+    "bbox": [
+      834,
+      893,
+      848,
+      908
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "image",
+    "img_path": "images/bd3e914f303921138873f628e157e92017cf60897f2c74d35cb1773fca586cf4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      3,
+      11,
+      998,
+      997
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "page_number",
+    "text": "[NO TEXT]",
+    "bbox": [
+      959,
+      266,
+      981,
+      340
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "page_number",
+    "text": "↓",
+    "bbox": [
+      958,
+      662,
+      979,
+      734
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Catalog",
+    "text_level": 2,
+    "bbox": [
+      136,
+      99,
+      275,
+      140
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "NOTE: Items have been classified according to materials. New materials are indicated by italics; trade names in quotation marks. Addresses of the shops listed may be found in the New York Telephone Directory.",
+    "bbox": [
+      129,
+      148,
+      486,
+      225
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Plastics",
+    "text_level": 2,
+    "bbox": [
+      133,
+      244,
+      216,
+      266
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "1. Lucite hair brush. \\$6.95\nManufactured by Shorehan, New York.\nRetailed at Saks-Fifth Avenue.",
+    "bbox": [
+      131,
+      275,
+      405,
+      322
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "2. Lucite comb. \\$1.00\nManufactured by Kent, London.\nRetailed at Saks-Fifth Avenue.",
+    "bbox": [
+      131,
+      326,
+      358,
+      373
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "3. \"New Dawn\" Lucite military brush. \\$5.00 Manufactured by Hughes-Autograf Brush Company, New York.\nRetailed at Pennsylvania Drug Company.",
+    "bbox": [
+      131,
+      379,
+      484,
+      442
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "4. Lucite towel rack with glass shelf. \\$5.95\nManufactured by Display Fashions, Los Angeles.\nDesigned by Ted Swedlow.\nRetailed at B. Altman & Co.",
+    "bbox": [
+      131,
+      447,
+      470,
+      508
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "5. Lucite fur ring, \\$1.39\nManufactured by Joseph H. Meyer Bros., New York.\nRetailed at Bloomingdale Bros., Inc.",
+    "bbox": [
+      131,
+      514,
+      484,
+      561
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "6. Lucite coat hanger. \\$1.95\nManufactured by Joseph H. Meyer Bros., New York.\nRetailed at Lewis and Conger.",
+    "bbox": [
+      131,
+      567,
+      484,
+      614
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "7. Lucite napkin ring. \\$1.50\nManufactured by Swedlow-Lehman, Inc., New York.\nRetailed at Pitt Petri.",
+    "bbox": [
+      131,
+      618,
+      484,
+      665
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "8. Lucite food cover. \\$3.00\nDesigned and manufactured by Swedlow-Lehman, Inc., New York.\nRetailed at Pitt Petri.",
+    "bbox": [
+      131,
+      671,
+      484,
+      733
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "9. Plexiglas fork. \\$1.50\nManufactured by Croasdale & deAngelis, Philadelphia.\nLent by Rohm & Haas, Philadelphia, Manufacturers of Plexiglas.\nRetailed at Tulsa Lee Barker.",
+    "bbox": [
+      131,
+      739,
+      486,
+      829
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "10. Plexiglas flat bowl. \\$6.00\nManufactured by Croasdale & deAngelis, Philadelphia.",
+    "bbox": [
+      131,
+      835,
+      484,
+      882
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Lent by Rohm & Haas, Philadelphia, Manufacturers of Plexiglas.\nRetailed at Tulsa Lee Barker.",
+    "bbox": [
+      504,
+      99,
+      859,
+      146
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "11. Plexiglas sandwich server. \\$3.00\nManufactured by Croasdale & deAngelis, Philadelphia.\nLent by Rohm & Haas, Philadelphia, Manufacturers of Plexiglas.\nRetailed at Tulsa Lee Barker, Hammacher Schlemmer.",
+    "bbox": [
+      504,
+      155,
+      859,
+      260
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "12. Plexiglas salad set. \\$5.00\nManufactured by Croasdale & deAngelis, Philadelphia.\nLent by Rohm & Haas, Philadelphia, Manufacturers of Plexiglas.\nRetailed at Tulsa Lee Barker.",
+    "bbox": [
+      504,
+      268,
+      859,
+      360
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "13. Shellflex vase. \\$5.00\nMade for Lenart Import, Ltd., New York.\nRetailed at Rena Rosenthal and Bergdorf Goodman.",
+    "bbox": [
+      504,
+      366,
+      857,
+      414
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "14. Shellflex highball tumbler or vase. \\$1.50\nMade for Lenart Import, Ltd., New York.\nRetailed at Rena Rosenthal and Bergdorf Goodman.",
+    "bbox": [
+      504,
+      423,
+      857,
+      470
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "15. Shellflex finger-bowl and plate. \\$1.00 each Made for Lenart Import, Ltd., New York. Retailed at Rena Rosenthal and Bergdorf Goodman.",
+    "bbox": [
+      506,
+      478,
+      857,
+      526
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "16. Shellflex lampshade. \\$8.50\nMade for Lenart Import, Ltd., New York.\nRetailed at Rena Rosenthal and Bergdorf Goodman.",
+    "bbox": [
+      506,
+      533,
+      857,
+      580
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "17. Shellflex scrap basket. \\$10.00\nMade for Lenart Import, Ltd., New York.\nRetailed at Rena Rosenthal and Bergdorf Goodman.",
+    "bbox": [
+      506,
+      587,
+      857,
+      636
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "18. Transparent plastic canister. Set of four, \\$1.83 Manufactured by Kamenstein, Maspeth, L. I. Retailed at R. H. Macy & Co. and other shops.",
+    "bbox": [
+      504,
+      643,
+      852,
+      692
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "19. Transparent plastic spice container. \\$.10 F. W. Woolworth Co.",
+    "bbox": [
+      504,
+      699,
+      819,
+      731
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "20. \"King Cole\" plastic muddlers. \\$6.00 a dozen Retailed at Lewis and Conger.",
+    "bbox": [
+      504,
+      740,
+      846,
+      772
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "21. \"Dumbbell\" plastic salt and pepper shaker. \\$1.00 Manufactured by F. A. Sernau, New York. Retailed at Lewis and Conger.",
+    "bbox": [
+      504,
+      780,
+      857,
+      829
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "22. Plastic salt and pepper shakers. Pair, \\$1.00 Manufactured by F. A. Sernau, New York. Retailed at Lewis and Conger.",
+    "bbox": [
+      504,
+      835,
+      834,
+      884
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "page_number",
+    "text": "7",
+    "bbox": [
+      841,
+      890,
+      855,
+      904
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Plastics—Cont.",
+    "text_level": 2,
+    "bbox": [
+      144,
+      96,
+      310,
+      117
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "23. Catalin poker chips. Set, \\$2.50\nMade in France for Pattberg Novelty Corp.,\nNew York.\nRetailed at B. Altman & Co.",
+    "bbox": [
+      142,
+      127,
+      500,
+      188
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "24. Catalin dominos. Set, \\$3.50\nMade in France for Pattberg Novelty Corp.,\nNew York.\nRetailed at B. Altman & Co.",
+    "bbox": [
+      142,
+      191,
+      499,
+      254
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "25. Catalin dice. Pair, \\$.20\nManufactured by Pattberg Novelty Corp., New York.\nRetailed at B. Altman & Co.",
+    "bbox": [
+      142,
+      257,
+      497,
+      304
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "26. Catalin backgammon men. Set, \\$1.50 Manufactured by Pattberg Novelty Corp., New York. Retailed at B. Altman & Co.",
+    "bbox": [
+      142,
+      307,
+      497,
+      355
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "27. \"Safetyware\" plates and tumblers. \\$05-\\$20 F. W. Woolworth Company.",
+    "bbox": [
+      140,
+      356,
+      489,
+      390
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Glass",
+    "text_level": 2,
+    "bbox": [
+      140,
+      424,
+      201,
+      444
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "28. \"Chimney\" highball glass. \\$.75\nManufactured by the Blenko Glass Co., Milton,\nW. Va.\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      138,
+      454,
+      497,
+      517
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "29. Tumbler. \\$.50\nManufactured by the Blenko Glass Co., Milton,\nW. Va.\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      138,
+      520,
+      495,
+      583
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "30. Heavy base glass. Large—\\$.75. Small—\\$.60 Manufactured by the Blenko Glass Co., Milton, W. Va.",
+    "bbox": [
+      138,
+      585,
+      495,
+      630
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Retailed at Southern Highlanders, Inc.",
+    "bbox": [
+      138,
+      630,
+      409,
+      647
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "31. Heavy base cocktail glass. \\$.59\nRetailed at Bloomingdale Bros., Inc.",
+    "bbox": [
+      137,
+      650,
+      394,
+      683
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "32. Rounded base glass tumbler. \\$1.19 a dozen Retailed at Bloomingdale Bros., Inc.",
+    "bbox": [
+      137,
+      684,
+      473,
+      717
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "33. Rounded base fruit juice glass. \\$1.19 a dozen Retailed at Bloomingdale Bros., Inc.",
+    "bbox": [
+      137,
+      720,
+      480,
+      754
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "34. Cylindrical glass. \\$3.00 a dozen\nMade for Lenart Import, Ltd., New York.\nRetailed at Gerard.",
+    "bbox": [
+      135,
+      756,
+      435,
+      803
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "35. Hemispherical tumbler and liqueur glass.\n\\$.05 each",
+    "bbox": [
+      135,
+      806,
+      460,
+      836
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "S. H. Kress & Company.",
+    "bbox": [
+      135,
+      836,
+      312,
+      854
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "36. Thin glass tumbler. \\$6.50 a dozen\nRetailed at Carole Stupell, Ltd.",
+    "bbox": [
+      135,
+      855,
+      409,
+      890
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "37. Highball glass in cork holder. Complete, \\$.75\nRetailed at Carole Stupell, Ltd.",
+    "bbox": [
+      513,
+      98,
+      862,
+      132
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "38. Heavy base tumbler. \\$.10 F. W. Woolworth Company.",
+    "bbox": [
+      513,
+      136,
+      734,
+      170
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "39. Green glass tumbler. \\$3.60 a dozen Manufactured by Alsterfors, Sweden. Retailed at B. Altman & Co.",
+    "bbox": [
+      513,
+      175,
+      793,
+      222
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "40. Green liqueur glass. \\$7.75 a dozen Manufactured by Orrefors, Sweden.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      511,
+      228,
+      842,
+      291
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "41. Green decanter. \\$10.00\nManufactured by Orrefors, Sweden.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      511,
+      295,
+      842,
+      359
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "42. Crystal decanter. \\$5.50\nManufactured by Orrefors, Sweden.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      511,
+      362,
+      842,
+      426
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "43. Perfume bottle. \\$2.75\nManufactured by Orrefors, Sweden.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      511,
+      429,
+      840,
+      493
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "44. Gold flecked glass bottle. \\$5.00\nMade in Italy for Lenart Import, Ltd., New York.\nRetailed at Bergdorf Goodman.",
+    "bbox": [
+      510,
+      496,
+      868,
+      545
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "45. Green pitcher. \\$2.50\nManufactured by the Blenko Glass Co., Milton,\nW. Va.",
+    "bbox": [
+      510,
+      548,
+      868,
+      592
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Retailed at Pitt Petri, Inc.",
+    "bbox": [
+      510,
+      592,
+      700,
+      610
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "46. Cocktail shaker. \\$3.71\nManufactured by A. H. Heisey & Company, New York.",
+    "bbox": [
+      510,
+      615,
+      868,
+      661
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Retailed at R. H. Macy & Co.",
+    "bbox": [
+      510,
+      659,
+      725,
+      677
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "47. Martini mixer. \\$1.86\nManufactured by Dunbar Glass Corp., Dunbar, W. Va.",
+    "bbox": [
+      508,
+      682,
+      868,
+      726
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Retailed at R. H. Macy & Co.",
+    "bbox": [
+      508,
+      726,
+      723,
+      745
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "48. Sepia ash tray. \\$ .85\nManufactured by Orrefors, Sweden.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      508,
+      748,
+      839,
+      812
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "49. Sepia pipebowl. \\$4.50\nManufactured by Orrefors, Sweden.\nDesigned by Edward Hald.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      506,
+      815,
+      839,
+      894
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "page_number",
+    "text": "8",
+    "bbox": [
+      135,
+      901,
+      151,
+      916
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "50. Crystal ash tray. \\$3.85\nManufactured by Orrefors, Sweden.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      137,
+      98,
+      459,
+      161
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "51. Crystal dish. \\$8.25\nManufactured by Orrefors, Sweden.\nImported by Van Dugteren, New York.\nRetailed at Saks-Fifth Avenue and other shops.",
+    "bbox": [
+      137,
+      169,
+      459,
+      231
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "52. Ash tray—pipe holder—flower bowl. \\$2.00 Designed and manufactured by Pitt Petri. Retailed at Pitt Petri, Inc., and other shops.",
+    "bbox": [
+      137,
+      240,
+      457,
+      286
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "53. Semi-circular \"log tube\" flower holders.\nPair, \\$1.41\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      137,
+      295,
+      429,
+      341
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "54. Reverse curve glass \"log tube\" flower holders.\n\\$.74 each\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      137,
+      350,
+      469,
+      398
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "55. Crystal paper weights. Cube and triangular prisms. \\$2.50 each\nDesigned and manufactured by Pitt Petri.\nRetailed at Pitt Petri, Inc.",
+    "bbox": [
+      137,
+      405,
+      482,
+      468
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "56. Rectangular green vase. \\$1.50\nManufactured by Blenko Glass Co., Milton, W. Va.\nRetailed at James McCutcheon & Co.",
+    "bbox": [
+      137,
+      476,
+      482,
+      521
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "57. White bubbly glass vase. \\$2.50\nImported from France.\nRetailed at James McCutcheon & Co.",
+    "bbox": [
+      139,
+      531,
+      395,
+      578
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "58. Crystal demi-tasse cup and saucer.\n\\$10.50 a dozen\nImported from Hungary by Weil-Freeman, New York.\nRetailed at W. & J. Sloane.",
+    "bbox": [
+      139,
+      586,
+      482,
+      662
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "59. Mayonnaise set. \\$1.17\nManufactured by Cambridge Glass Co.\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      139,
+      670,
+      404,
+      717
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "60. Luncheon plate. \\$.79\nManufactured by Fostoria Glass Co.\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      139,
+      725,
+      388,
+      772
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "61. Oval crystal platter. \\$4.50\nRetailed at Carole Stupell, Ltd.",
+    "bbox": [
+      139,
+      780,
+      355,
+      814
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "62. Double cruet. \\$7.50\nRetailed at Carole Stupell, Ltd.",
+    "bbox": [
+      139,
+      820,
+      355,
+      854
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "63. Crystal napkin ring. \\$ .65\nRetailed at W. & J. Sloane.",
+    "bbox": [
+      137,
+      861,
+      346,
+      893
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "64. Pyrex glass saucepan. \\$1.99\nManufactured by Corning Glass Works, Corning,\nN. Y.\nRetailed at Bloomingdale Bros., Inc.",
+    "bbox": [
+      496,
+      96,
+      842,
+      158
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "China and Pottery",
+    "bbox": [
+      498,
+      203,
+      687,
+      228
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "65. Celadon rice bowl and cover. \\$.50\nMade in China for Pitt Petri.\nRetailed at Pitt Petri.",
+    "bbox": [
+      496,
+      234,
+      761,
+      282
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "66. Celadon pottery. Soup bowl and saucer. \\$1.88 Manufactured by Josiah Wedgwood & Sons, England.\nRetailed at R. H. Macy & Co. and other shops.",
+    "bbox": [
+      496,
+      288,
+      844,
+      350
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "67. \"Pareek Prince\" china.\nLuncheon plate. \\$.37\nDemi-tasse cup and saucer. \\$.29\nFruit dish. \\$.19\nManufactured by Johnson Bros., England.\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      496,
+      356,
+      786,
+      448
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "68. \"Greta White\" Royal Epiag china.\nLuncheon plate. \\$.69 Butter plate. \\$.39\nManufactured in Czecho-slovakia for Macy.\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      496,
+      454,
+      807,
+      515
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "69. China plates. \\$2.25 and \\$5.25 a dozen Manufactured by Cavitt-Shaw, East Palestine, Ohio. Retailed at Carole Stupell, Ltd. and other shops.",
+    "bbox": [
+      496,
+      521,
+      842,
+      569
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "70. \"American Modern\" pottery.\nDinner plates. \\$6.60 a dozen\nTea plates. \\$5.40 a dozen\nSoup bowls. \\$4.80 a dozen\nManufactured for Wright Accessories, Inc.,\nNew York.\nDesigned by Russel Wright.\nRetailed at B. Altman & Co. and Modernage.",
+    "bbox": [
+      496,
+      575,
+      809,
+      696
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "71. \"American Modern\" teapot. \\$1.75\nManufactured for Wright Accessories, Inc.,\nNew York.\nDesigned by Russel Wright.\nRetailed at B. Altman & Co.",
+    "bbox": [
+      498,
+      701,
+      807,
+      778
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "72. \"La Mirada\" crackle-glass pottery platter. \\$9.00 Retailed at Carole Stupell, Ltd.",
+    "bbox": [
+      498,
+      784,
+      844,
+      817
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "73. \"Corneilson\" pottery chop plate. \\$1.50 Retailed at Southern Highlanders, Inc.",
+    "bbox": [
+      500,
+      823,
+      795,
+      855
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "74. Orange pottery plate. \\$.60\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      498,
+      861,
+      761,
+      894
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "page_number",
+    "text": "194",
+    "bbox": [
+      966,
+      60,
+      1000,
+      78
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "page_number",
+    "text": "9",
+    "bbox": [
+      828,
+      900,
+      842,
+      913
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "China and Pottery—Cont.",
+    "text_level": 2,
+    "bbox": [
+      149,
+      93,
+      422,
+      117
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "75. \"Jugtown\" pottery plate. \\$.75\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      148,
+      124,
+      420,
+      157
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "76. Demi-tasse cup and saucer. Pottery. \\$ .50\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      148,
+      161,
+      469,
+      193
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "77. \"Jugtown\" pottery beer mug. \\$.60\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      148,
+      198,
+      425,
+      230
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "78. Pottery bowl. \\$.50\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      148,
+      234,
+      420,
+      267
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "79. Earthenware casseroles. \\$ .35–\\$.70\nImported by Bazar Francais, New York.\nRetailed at Bazar Francais.",
+    "bbox": [
+      146,
+      271,
+      431,
+      318
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "80. White pottery bowl. \\$.05 F. W. Woolworth Company.",
+    "bbox": [
+      146,
+      323,
+      360,
+      356
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "81. Baking dishes. \\$ .10-\\$ .20\nF. W. Woolworth Company.",
+    "bbox": [
+      146,
+      359,
+      354,
+      393
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "82. Clay ash tray. \\$.36\nRetailed at Eimer & Amend.",
+    "bbox": [
+      144,
+      396,
+      349,
+      428
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "83. Cylindrical vases. \\$1.75 and \\$2.75\nManufactured by Lenox, Inc., Trenton, N. J.\nRetailed at James McCreery and other stores.",
+    "bbox": [
+      144,
+      431,
+      464,
+      480
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "84. China cigarette box. \\$3.00\nManufactured by Lenox, Inc., Trenton, N. J.\nRetailed at Carole Stupell, Ltd.",
+    "bbox": [
+      144,
+      481,
+      462,
+      530
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "85. Turquoise and yellow pottery ash trays. \\$1.50\nImported from Lachenal, France.\nRetailed at Carole Stupell, Ltd.",
+    "bbox": [
+      142,
+      533,
+      502,
+      581
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Wood and Natural Materials",
+    "text_level": 2,
+    "bbox": [
+      142,
+      607,
+      427,
+      629
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "86. \"Oceana\" hazelwood serving tray. \\$5.64\nManufactured by Klise for Wright Accessories, Inc.,\nNew York.\nDesigned by Russel Wright.\nRetailed at R. H. Macy & Co. and other shops.",
+    "bbox": [
+      142,
+      638,
+      499,
+      716
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "87. \"Oceana\" covered hazelwood bowl. \\$6.11 Manufactured by Klise for Wright Accessories, Inc., New York.\nDesigned by Russel Wright.\nRetailed at R. H. Macy & Co. and other shops.",
+    "bbox": [
+      142,
+      719,
+      499,
+      797
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "88. \"Oceana\" hazelwood serving tray. \\$4.50\nManufactured by Klise for Wright Accessories, Inc.,\nNew York.\nDesigned by Russel Wright.\nRetailed at James McCreery & Co. and other shops.",
+    "bbox": [
+      140,
+      801,
+      500,
+      879
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "89. Leather and ponyskin cigarette box. \\$10.00 Manufactured by Frolich Leathercraft, New York. Designed by Mary Wright. Retailed at Bergdorf Goodman.",
+    "bbox": [
+      519,
+      96,
+      873,
+      158
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "90. Screentop leather ash tray. \\$5.00\nManufactured by Charles A. Schieren Company,\nNew York.\nDesigned by Raymond F. Allen.\nRetailed at department stores.",
+    "bbox": [
+      517,
+      162,
+      877,
+      239
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "91. Leather cigarette lighter. \\$4.00\nManufactured by Charles A. Schieren Company,\nNew York.\nDesigned by Raymond F. Allen.\nRetailed at department stores.",
+    "bbox": [
+      517,
+      243,
+      877,
+      321
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "92. Florentine solid leather cigarette boxes.\n\\$3.50 and \\$5.00\nImported from Italy by Lenart Import, Ltd.,\nNew York.\nRetailed at Gerard.",
+    "bbox": [
+      517,
+      325,
+      846,
+      402
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "93. Bread basket. \\$.30\nImported from Mexico by Fred Leighton, New York.\nRetailed at Fred Leighton.",
+    "bbox": [
+      515,
+      408,
+      875,
+      455
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "94. Palm leaf broom. \\$.50\nImported from Mexico by Fred Leighton, New York.\nRetailed at Fred Leighton.",
+    "bbox": [
+      515,
+      459,
+      877,
+      506
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "95. \"Witchcraft\" broom. \\$1.00\nMade at Berea College, Kentucky.\nRetailed at Southern Highlanders, Inc.",
+    "bbox": [
+      515,
+      512,
+      789,
+      559
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "96. Chinese straw table mats. \\$ .10-\\$ .25\nRetailed at Gunn & Latchford and other shops.",
+    "bbox": [
+      515,
+      563,
+      848,
+      596
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "97. Reed table mat. \\$.50\nImported from Mexico by Fred Leighton, New York.\nRetailed at Fred Leighton.",
+    "bbox": [
+      515,
+      600,
+      873,
+      647
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "98. Reed table mat. \\$.50\nImported from Mexico by Fred Leighton, New York.\nRetailed at Fred Leighton.",
+    "bbox": [
+      513,
+      651,
+      873,
+      698
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "99. Reed floor mat (called \"petate\" in Mexico). \\$2.50 Imported from Mexico by Fred Leighton, New York. Retailed at Fred Leighton.",
+    "bbox": [
+      513,
+      701,
+      873,
+      750
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "100. Mexican mahogany tray. \\$7.50\nDesigned and made by James Prestini.\nRetailed by James Prestini, 179 E. Deerpath,\nLake Forest, Ill.",
+    "bbox": [
+      513,
+      754,
+      873,
+      814
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "101. African mahogany salad bowl. \\$10.00\nDesigned and made by James Prestini.\nRetailed by James Prestini, 179 E. Deerpath,\nLake Forest, Ill.",
+    "bbox": [
+      513,
+      820,
+      873,
+      881
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "page_number",
+    "text": "10",
+    "bbox": [
+      142,
+      883,
+      166,
+      898
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "102. Cherry fork and spoon set. \\$3.50\nDesigned and made by James Prestini.\nRetailed by James Prestini, 179 E. Deerpath,\nLake Forest, Ill.",
+    "bbox": [
+      133,
+      86,
+      494,
+      149
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "103. Walnut platter. \\$4.50\nDesigned and made by James Prestini.\nRetailed by James Prestini, 179 E. Deerpath,\nLake Forest, Ill.",
+    "bbox": [
+      135,
+      154,
+      494,
+      215
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "104. Polish zelany topal tray. \\$6.00\nDesigned and made by James Prestini.\nRetailed by James Prestini, 179 E. Deerpath,\nLake Forest, Ill.",
+    "bbox": [
+      135,
+      221,
+      494,
+      283
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Metals",
+    "text_level": 2,
+    "bbox": [
+      137,
+      334,
+      216,
+      355
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "105. Kensingtonware canape plate. \\$3.75\nManufactured by Kensington, Inc.,\nNew Kensington, Pa.\nDesigned by Lurelle Guild.\nRetailed at department stores.",
+    "bbox": [
+      135,
+      364,
+      426,
+      441
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "106. Kensingtonware julep tumbler. \\$2.50\nManufactured by Kensington, Inc.,\nNew Kensington, Pa.\nDesigned by Lurelle Guild.\nRetailed at department stores.",
+    "bbox": [
+      137,
+      446,
+      434,
+      522
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "107. Kensingtonware individual ash trays and matchboxes. Set for four, \\$5.00\nManufactured by Kensington, Inc., New Kensington, Pa.\nDesigned by Lurelle Guild.\nRetailed at department stores.",
+    "bbox": [
+      135,
+      527,
+      494,
+      618
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "108. Kensingtonware mug. \\$2.75\nManufactured by Kensington, Inc., New Kensington, Pa.\nDesigned by Lurelle Guild.\nRetailed at department stores.",
+    "bbox": [
+      137,
+      624,
+      494,
+      700
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "109. \"Lectrolite Glo-lite\" flameless cigarette lighter.\n\\$1.25\nRetailed at Pennsylvania Drug Company.",
+    "bbox": [
+      137,
+      704,
+      492,
+      753
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "110. \"Squareboy\" cigarette lighter. Silver plated.\n\\$7.50\nManufactured by Dunhill.\nRetailed at Alfred Dunhill of London, Inc.",
+    "bbox": [
+      135,
+      757,
+      494,
+      820
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "111. Copper mould. \\$2.50\nImported by Bazar Francais, New York.\nRetailed at Bazar Francais.",
+    "bbox": [
+      135,
+      825,
+      424,
+      872
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "112. Copper casserole. \\$7.25\nImported by Bazar Francais, New York.\nRetailed at Bazar Francais.",
+    "bbox": [
+      509,
+      86,
+      796,
+      133
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "113. Cork and aluminum table mat. \\$.10\nRetailed at S. H. Kress & Co.",
+    "bbox": [
+      509,
+      139,
+      805,
+      171
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "114. Platene pitcher. \\$7.50\nDesigned and manufactured by Russel Wright.\nRetailed at Lord & Taylor.",
+    "bbox": [
+      509,
+      177,
+      836,
+      226
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "115. Platene bowl. \\$4.00\nDesigned and manufactured by Russel Wright.\nRetailed at Lord & Taylor.",
+    "bbox": [
+      509,
+      232,
+      836,
+      280
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "116. \"Universal\" chromium plated thermos bottle.\n\\$4.25\nManufactured by Landers, Frary & Clark, New Britain, Conn.\nRetailed at B. Altman & Co. and other shops.",
+    "bbox": [
+      509,
+      284,
+      866,
+      362
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "117. Trouser or skirt hanger. \\$.69 Manufactured by Knape & Vogt. Retailed at R. H. Macy & Co.",
+    "bbox": [
+      509,
+      368,
+      756,
+      415
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "118. Folding tie rack. \\$3.71 Manufactured by Knape & Vogt. Retailed at R. H. Macy & Co.",
+    "bbox": [
+      510,
+      422,
+      745,
+      469
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "119. Chrome soap dish. \\$.59\nF. W. Woolworth Company.",
+    "bbox": [
+      510,
+      475,
+      719,
+      508
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "120. Jigger. \\$.10\nS. H. Kress & Company.",
+    "bbox": [
+      510,
+      513,
+      686,
+      547
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "121. Utility basket. \\$.10\nManufactured by the Carpenter Metal Products Co.,\nCleveland, Ohio.\nF. W. Woolworth Company.",
+    "bbox": [
+      509,
+      553,
+      869,
+      615
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "122. \"Devil\" ice tongs. \\$ .94 Manufactured by Napier. Retailed at R. H. Macy & Co.",
+    "bbox": [
+      510,
+      621,
+      725,
+      668
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "123. Stainless steel clam knife. \\$1.25 Manufactured by R. Murphy. Retailed at Lewis and Conger.",
+    "bbox": [
+      510,
+      674,
+      776,
+      722
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "124. Fruit knife and fork. Catalin and stainless steel.\n\\$.94 each\nManufactured by Northampton Cutlery Company,\nNorthampton, Mass.\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      509,
+      728,
+      869,
+      804
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "125. Kitchen knives and fork. Catalin and stainless steel. Five-piece set, \\$2.79\nManufactured by Goodell Company, Antrim, N. H. Retailed at R. H. Macy & Co.",
+    "bbox": [
+      509,
+      810,
+      871,
+      873
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "page_number",
+    "text": "11",
+    "bbox": [
+      846,
+      878,
+      869,
+      894
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Metals—Cont.",
+    "text_level": 2,
+    "bbox": [
+      151,
+      100,
+      310,
+      122
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "126. \"Nemco\" expanded metal scrap basket. \\$2.10 Manufactured by F. H. Lawson Co.\nRetailed at James McCreery & Co. and other stores.",
+    "bbox": [
+      149,
+      130,
+      510,
+      176
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "127. \"Sanette\" scrap basket. \\$1.25\nManufactured by Master Metal Products, Inc.\nRetailed at James McCreery & Co. and other stores.",
+    "bbox": [
+      149,
+      182,
+      509,
+      229
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "128. \"Beco Ware\" bread box. \\$5.17\nManufactured by Bellaire Enamel Company,\nBellaire, Ohio.\nRetailed at R. H. Macy & Co.",
+    "bbox": [
+      149,
+      234,
+      509,
+      294
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "129. \"Benduro\" glass and chrome picture frame.\n\\$3.95\nDesigned by Paul A. Lobel.\nRetailed at Pennsylvania Drug Company.",
+    "bbox": [
+      149,
+      298,
+      507,
+      360
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "130. \"Braquette\" adjustable picture frame, lumilite finish. \\$1.00\nDesigned by Nathan George Horwitt.\nDepartment stores and gift shops.",
+    "bbox": [
+      149,
+      364,
+      505,
+      426
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "131. \"Leviton\" adjustable bed lamp. \\$10.00\nManufactured by Lafayette Lighting Equipment Company.\nRetailed at Lewis & Conger.",
+    "bbox": [
+      149,
+      429,
+      505,
+      492
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "132. Photographer's lamp, chromium shade. \\$1.80\nRetailed at the Walters Electric Co.",
+    "bbox": [
+      149,
+      495,
+      505,
+      528
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "133. Photographer's lamp, bell-shaped chromium shade. \\$1.50\nRetailed at the Walters Electric Co.",
+    "bbox": [
+      147,
+      531,
+      505,
+      581
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Fabrics",
+    "text_level": 2,
+    "bbox": [
+      147,
+      632,
+      228,
+      652
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "134. \"Moravian\" rug. \\$8.35\nManufactured by Klearflax Linen Rug Co.\nRetailed at R. H. Macy & Co., John Wanamaker.",
+    "bbox": [
+      147,
+      662,
+      490,
+      709
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "135. \"Asiacraft\" wool rug. \\$6.15\nManufactured by Klearflax Linen Rug Co.\nRetailed at R. H. Macy & Co., Lord & Taylor, John Wanamaker.",
+    "bbox": [
+      147,
+      712,
+      503,
+      775
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "136. Fiberglas net. \\$2.60 a yard\nGlass yarn manufactured by the Owens-Corning\nFiberglas Corporation.\nFabric made for J. H. Thorp & Co., New York.\nRetailed at W. & J. Sloane and other department\nstores.",
+    "bbox": [
+      145,
+      778,
+      503,
+      867
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "137. \"Koro-Web\". \\$1.55 a yard\nFabric Korosealed by B. S. Goodrich for Joseph A.\nKaplan, Inc., New York.\nRetailed at Bloomingdale Bros., Inc.",
+    "bbox": [
+      523,
+      103,
+      881,
+      165
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "138. Cellophane cloth. \\$2.25 a yard\nManufactured for J. H. Thorp & Co., New York.\nRetailed at W. & J. Sloane and other department stores.",
+    "bbox": [
+      521,
+      175,
+      864,
+      235
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "139. Linen and silver metal thread table mat. \\$3.50\nRetailed at Carole Stupell, Ltd.",
+    "bbox": [
+      521,
+      247,
+      881,
+      278
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "140. Cellophane table mats. Set of 9, \\$2.50 Manufactured by Joseph Brandt & Bros., Inc., New York.\nRetailed at James McCutcheon & Co.",
+    "bbox": [
+      521,
+      288,
+      848,
+      350
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "141. Cellophane fabrics. \\$1.50-\\$3.50 a yard\nManufactured by Joseph Brandt & Bros., Inc., New York.\nMay be ordered from J. H. Thorp & Co., Maxwell & Co., F. Schumacher & Co., Johnson & Faulkner, through Ann Hatfield and other decorators.",
+    "bbox": [
+      520,
+      360,
+      879,
+      451
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Miscellaneous",
+    "text_level": 2,
+    "bbox": [
+      521,
+      505,
+      658,
+      527
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "142. Lacquer soup bowl with cover. \\$1.00 Imported and retailed by Gunn & Latchford.",
+    "bbox": [
+      518,
+      538,
+      832,
+      571
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "143. Vitreosil ash trays. \\$1.65 and \\$2.15 Imported from England by Eimer & Amend. Retailed at Eimer & Amend.",
+    "bbox": [
+      518,
+      581,
+      830,
+      627
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "144. Fused silica cigarette tray.\nRetailed at Eimer & Amend.",
+    "bbox": [
+      518,
+      637,
+      737,
+      670
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "145. Bone lemon fork. \\$.10\nImported from France.\nF. W. Woolworth Company.",
+    "bbox": [
+      518,
+      681,
+      720,
+      729
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "146. Fountain pen and holder. \\$1.75\nManufactured by Esterbrook Steel Pen Mfg. Co.,\nCamden, N. J.\nRetailed at Radio Center Stationery Company, Inc.",
+    "bbox": [
+      516,
+      738,
+      875,
+      801
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "147. Westclox handbag watch, bakelite case. \\$2.95 Manufactured by Western Clock Company. Designed by De Vaulchier and Blow. Retailed at department stores.",
+    "bbox": [
+      516,
+      810,
+      875,
+      872
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "page_number",
+    "text": "12",
+    "bbox": [
+      147,
+      873,
+      171,
+      889
+    ],
+    "page_idx": 12
+  }
+]
