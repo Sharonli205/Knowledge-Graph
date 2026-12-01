@@ -1,0 +1,4087 @@
+[
+  {
+    "type": "text",
+    "text": "Objects 1900 and today : an exhibition of decorative and useful objects contrasting two periods of design",
+    "text_level": 1,
+    "bbox": [
+      63,
+      85,
+      579,
+      157
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Date",
+    "bbox": [
+      63,
+      232,
+      97,
+      244
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1933",
+    "bbox": [
+      63,
+      247,
+      102,
+      260
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Publisher",
+    "bbox": [
+      63,
+      280,
+      119,
+      290
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art",
+    "bbox": [
+      63,
+      294,
+      248,
+      309
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "Exhibition URL",
+    "bbox": [
+      63,
+      327,
+      147,
+      339
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "www.moma.org/calendar/exhibitions/1789",
+    "bbox": [
+      63,
+      343,
+      339,
+      357
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "The Museum of Modern Art's exhibition history—",
+    "bbox": [
+      63,
+      375,
+      322,
+      388
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "from our founding in 1929 to the present—is",
+    "bbox": [
+      63,
+      391,
+      300,
+      404
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "available online. It includes exhibition catalogues,",
+    "bbox": [
+      63,
+      407,
+      322,
+      420
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "primary documents, installation views, and an",
+    "bbox": [
+      63,
+      423,
+      305,
+      435
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "index of participating artists.",
+    "bbox": [
+      63,
+      439,
+      213,
+      451
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "MoMA",
+    "bbox": [
+      63,
+      777,
+      115,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "footer",
+    "text": "© 2017 The Museum of Modern Art",
+    "bbox": [
+      672,
+      777,
+      860,
+      790
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1900 AND TODAY",
+    "text_level": 1,
+    "bbox": [
+      443,
+      243,
+      867,
+      288
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "AN EXHIBITION OF",
+    "bbox": [
+      441,
+      401,
+      868,
+      427
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "DECORATIVE AND USEFUL",
+    "bbox": [
+      441,
+      436,
+      870,
+      464
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "OBJECTS CONTRASTING",
+    "bbox": [
+      441,
+      472,
+      868,
+      500
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "TWO PERIODS OF DESIGN",
+    "bbox": [
+      441,
+      507,
+      868,
+      535
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "THE MUSEUM OF MODERN ART\n11 WEST 53RD STREET, NEW YORK",
+    "bbox": [
+      216,
+      829,
+      871,
+      900
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "header",
+    "text": "OBJECTS",
+    "bbox": [
+      219,
+      182,
+      435,
+      226
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "image",
+    "img_path": "images/e5b84f601513177cac11783edd97cf6edb93fc932b1d0f6ef6bf4a5ca92ee55a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      2,
+      1,
+      1000,
+      996
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "EXHIBITION",
+    "bbox": [
+      236,
+      226,
+      351,
+      244
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "OBJECTS 1900 AND TODAY",
+    "bbox": [
+      237,
+      253,
+      476,
+      274
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "April 3 to May 1, 1933",
+    "bbox": [
+      237,
+      297,
+      476,
+      318
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "This exhibition of decorative and useful objects is arranged with the purpose of contrasting the design, and the attitude toward design, of two modern periods. One is not necessarily better than the other. If it appears so, it is because we lack historical perspective on contemporary design, and have a falsely conditioned perspective on that of 1900.",
+    "bbox": [
+      234,
+      385,
+      810,
+      494
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Separated by scarcely thirty years the two periods, each with a consistent and characteristic discipline, have totally different points of view.",
+    "bbox": [
+      234,
+      501,
+      800,
+      551
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "In 1900 the Decorative Arts (L'Art Nouveau, Jugendstil) had a style independent of the architecture of their day, based on imitation of natural forms and lines which curve, diverge and converge.",
+    "bbox": [
+      234,
+      559,
+      832,
+      624
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Today industrial design is functionally motivated and follows the same principles as modern architecture: machine-like simplicity, smoothness of surface, avoidance of ornament.",
+    "bbox": [
+      234,
+      632,
+      812,
+      696
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Perhaps no thirty years have witnessed a greater change in the aspect of objects and motivation in their design.",
+    "bbox": [
+      234,
+      705,
+      829,
+      740
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Philip Johnson",
+    "bbox": [
+      643,
+      764,
+      802,
+      783
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "There is appended an article from Creative Art, April 1933, on the period of 1900, and a check list of objects exhibited, with comments.",
+    "bbox": [
+      233,
+      866,
+      862,
+      915
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "YACOT CHA OOGI STOGLRO",
+    "bbox": [
+      583,
+      247,
+      825,
+      277
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "8001, 5 vol. of 6 LTR",
+    "bbox": [
+      585,
+      290,
+      823,
+      322
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "al aroedo Artoes han otrimoned to multifoldo and\n\"pland od valtantino to oerong sat dri begnets\naoltoq strahon out to , spiced brated shuttits adt han\nti ti, andro ed and turted tlllssoon on at an\n-ocetog lindoraid thou on censond at ti or sroegs\n-dou vicalet a ond han mplead vtercongson no ovit\n2001 to sade no otroogung bonodith",
+    "bbox": [
+      262,
+      380,
+      828,
+      494
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": ",abusing our old age of 18 years to be expected. calligenib alretzene and has experience a day ago only to state 20079 villers over",
+    "bbox": [
+      264,
+      496,
+      826,
+      551
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "(Litagamal, unacual ruk's) work overwood and 0081 at that to be aationous out to subarqobut olyte a bed dolder soell has seen lettens to sitratai no band ,ye convenience and growth ,over",
+    "bbox": [
+      241,
+      554,
+      826,
+      624
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "How be overly on the world is quite interesting yet?\nThe following study can also be able to know\n-blown, \"comfort to secure room,\" who is still one of them\n\"comfort to work",
+    "bbox": [
+      255,
+      626,
+      826,
+      693
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Theorem 1.2. (A) Let $\\mathcal{O}(\\mathbb{R})$ be a finite set of $\\mathbb{R}$ -scales, so we define the limit of $\\mathcal{O}(\\mathbb{R})$ is a finite set of $\\mathbb{R}$ -scales.",
+    "bbox": [
+      245,
+      698,
+      826,
+      744
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "moudot qillard",
+    "bbox": [
+      269,
+      755,
+      431,
+      783
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": ",0001 Irs#d ,7th pr###o ##t ###r## an bobnogg at c##t -ldno a##do to ##ll #sdo a bus ,0001 to b#### edr no",
+    "bbox": [
+      218,
+      858,
+      829,
+      914
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "header",
+    "text": "Archive\nMoMA\n27",
+    "bbox": [
+      176,
+      85,
+      259,
+      184
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "OBJECTS 1900 AND TODAY",
+    "bbox": [
+      204,
+      199,
+      449,
+      218
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "by Philip Johnson",
+    "bbox": [
+      202,
+      232,
+      397,
+      250
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Most of us today can remember the curved and flower-covered bric-a-brac of the period of 1900. In most houses there are still a few such pieces,-perhaps a Tiffany glass lampshade, a bud vase, or a bronze lady whose billowing skirts received calling cards. These objects are now regarded with fashionable horror.",
+    "bbox": [
+      208,
+      262,
+      842,
+      434
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Such shudders are, however, unjustified. It is only that the proper perspective on the period is lacking. The style has been judged on the basis of the poorest examples rather than on the best. We have all seen dull Gothic and ugly Francois I but we do not condemn these periods. The style in the decorative arts in 1900 - the Jugendstil, or as it is called in French (and English!) Art Nouveau - is one that merits revaluation.",
+    "bbox": [
+      213,
+      436,
+      847,
+      662
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "The essence of the style whether in painting or the decorative arts lies in the double curving lines which approach and diverge, often ending in a whiplash swirl. Usually these lines also were imitative of natural forms: waves, plants, or flowers.",
+    "bbox": [
+      220,
+      666,
+      844,
+      809
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Contrast of the decorative objects of this period with those of modern design does much to clarify both types. The exhibition of Objects 1900 and Today at the Museum of Modern Art has been arranged to illustrate this contrast. Both periods considered themselves modern and",
+    "bbox": [
+      225,
+      807,
+      844,
+      947
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "YAGOT CHA DOG STOLSO\nSOMENOT QALIAT",
+    "bbox": [
+      600,
+      185,
+      839,
+      249
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "-TOPO! has DOVZRO and YODMOROT are yaher as to took\nwooded 700m of .0001 to holtzq and to cntis-e-oftd betoveco\nceauy zidw-sate at the baltoy of 1000. It was your\nsessin vam?TT a sccnteq,seesieb ooue a tlltun otve\naunwolffd oodre vall essoid e to ,seaw and a ,cousdeng\njia##r##s w ##l l## ## #### ###",
+    "bbox": [
+      232,
+      244,
+      832,
+      426
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "you at #1 \"beifteuters, \"noomoi, one atabbude thou\ned? \"anlsoni at boltoq and no ovitrocaioq wagery and teat\nanigemxo reetooic sat to stand and no bongut need and elvra\nhis oldred llsh neen llis grad at \"sod and no need yetter\ned? abottoq news smaboon for ob en and 2 dicomert viny\nto \"litrabengly\" and - COG at arm outrebooed sat at elvra\nat - uowonk rya (1deilcna# han) donnyt at bolton at #1 an\n- oouyunivon stixem tade and",
+    "bbox": [
+      222,
+      414,
+      824,
+      655
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "ad to yutating at sndroo altya ad to beoseae ad?\ndois nealii naryno bidroo ad to sell arte ovitanooch\nlizvo dealqidw a ut hithno nofo, egtevils bas dosotogou\ntansot inturan to ovitestmi stow olae anil wodr yllneu\ncauila apwa itan siw one maly alveu dim hortog alst to asto do avicnboab and to tenued\nsept srod yltalo of dum neob miseb stcom to oodit\nmurevil and to vabel han 0002 srocto to moftidaxo sat\nnoe alst statervilt of begnette noed and 98 m rubom to\nban atobor savioemont borbifano shoroe and .tess",
+    "bbox": [
+      218,
+      647,
+      812,
+      800
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      212,
+      785,
+      804,
+      962
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "entirely free from tradition. The Jugendstil was based",
+    "bbox": [
+      197,
+      155,
+      802,
+      172
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "on the curved and the linear. Modern work is based on",
+    "bbox": [
+      197,
+      185,
+      791,
+      200
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "neither. The style of 1900 took its motifs from nature.",
+    "bbox": [
+      197,
+      213,
+      809,
+      229
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Modern work finds its inspiration in the machine. The",
+    "bbox": [
+      197,
+      242,
+      791,
+      258
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Jugendstil can be called fundamentally a style of orna-",
+    "bbox": [
+      197,
+      270,
+      800,
+      288
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "ment. The basis of the modern style is lack of orna-",
+    "bbox": [
+      197,
+      300,
+      779,
+      317
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "ment.",
+    "bbox": [
+      199,
+      332,
+      256,
+      346
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The factors, historical and aesthetic, which enter",
+    "bbox": [
+      231,
+      358,
+      779,
+      374
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "into the design of objects today are too involved to be",
+    "bbox": [
+      200,
+      388,
+      802,
+      404
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "treated in a short article. The style of 1900, however,",
+    "bbox": [
+      200,
+      417,
+      809,
+      432
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "is now far enough removed in time to enable us to ana-",
+    "bbox": [
+      200,
+      446,
+      791,
+      461
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "lyze its origins.",
+    "bbox": [
+      200,
+      474,
+      388,
+      491
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The strongest impetus toward the Jugendstil was the",
+    "bbox": [
+      232,
+      503,
+      791,
+      519
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Arts and Crafts movement in England under the leadership",
+    "bbox": [
+      200,
+      531,
+      814,
+      547
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "of William Morris. The movement was a reaction against",
+    "bbox": [
+      200,
+      559,
+      803,
+      576
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "unordered eclecticism and the growing drabness of machine-",
+    "bbox": [
+      200,
+      589,
+      833,
+      605
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "made traditional ornament. The ideal of \"Art in Every-",
+    "bbox": [
+      200,
+      618,
+      802,
+      634
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "thing\" was coupled with the belief that beauty could be",
+    "bbox": [
+      200,
+      647,
+      803,
+      663
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "revived only by reviving the handicraft tradition. But",
+    "bbox": [
+      200,
+      676,
+      802,
+      691
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "the movement instead of leading toward a new system of",
+    "bbox": [
+      200,
+      705,
+      791,
+      721
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "design looked back to the mediaeval for inspiration.",
+    "bbox": [
+      200,
+      735,
+      768,
+      751
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "The Arts and Crafts movement stimulated a search for",
+    "bbox": [
+      232,
+      763,
+      802,
+      779
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "the modern, but the actual principles of design came",
+    "bbox": [
+      202,
+      793,
+      771,
+      808
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "rather from painting. In trying to escape the Gothic",
+    "bbox": [
+      200,
+      822,
+      782,
+      838
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "and Baroque traditions the design followed the popular",
+    "bbox": [
+      200,
+      851,
+      791,
+      866
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "trend in contemporary painting. Primitivism and Jap-",
+    "bbox": [
+      202,
+      880,
+      782,
+      896
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "onisme were the especial influences. As Gauguin had",
+    "bbox": [
+      202,
+      908,
+      783,
+      926
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "page_number",
+    "text": "2-",
+    "bbox": [
+      732,
+      82,
+      750,
+      95
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "beand and ittubcend off. Anlithet not set viclizins\nno band of the man. One and his boyinc off no\nwimn port stiles and door odes to elite out. 1000\nout. calsom out at hocctgust as well now mench\n- come to elite a vittentment and one and isleghen\n- come to find at bafte wach on to beed out. 100",
+    "bbox": [
+      259,
+      140,
+      849,
+      345
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "the desire of the people has been done to be completed at the end of the farm, but one thing is not best. The farm is good to be done. A woman who is at home was on or a friend of help at home. There are no",
+    "bbox": [
+      252,
+      344,
+      843,
+      490
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "and are it's best and best of the men's old\nof the whole and better, but the men's old have\nthan a little woman is the mother and. She has been\nto consider her with her home. The women\nwas all in to do this? I were in their home\nand from the man, she was the father, and she has\nwith some friends and she is at least to the boy's\nto consider her a brother and her to be above. She has\na significant lot of interest and of some boys, who\nnot women a butless that he took out and get\nand much to be affected by him, who had\npointed and space of interest. She has not\nwomen but\nwithout any other, but they are supposed but\nsuch as being in the first place of the people at home\nand clums of a successful location and one retired to the south seas to find inspiration in the",
+    "bbox": [
+      242,
+      488,
+      840,
+      930
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      200,
+      127,
+      771,
+      142
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "primitive, the decorators sought the fundamentals of",
+    "bbox": [
+      198,
+      156,
+      771,
+      172
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "design in the forms of nature, especially the primitive",
+    "bbox": [
+      200,
+      184,
+      801,
+      201
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "forms of animal life such as polyps and mussels.",
+    "bbox": [
+      200,
+      214,
+      727,
+      229
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Imitation of nature was mistaken for the natural.",
+    "bbox": [
+      231,
+      243,
+      768,
+      258
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Designers unable to invent abstract forms relied on",
+    "bbox": [
+      200,
+      272,
+      760,
+      286
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "those of nature. Only the great designers of the",
+    "bbox": [
+      200,
+      301,
+      737,
+      316
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Jugendstil succeeded in freeing the curvilinear quality",
+    "bbox": [
+      200,
+      330,
+      803,
+      346
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "of the style from the realistic representation of",
+    "bbox": [
+      200,
+      358,
+      737,
+      374
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "natural forms.",
+    "bbox": [
+      200,
+      388,
+      354,
+      403
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "The influence of the French Japonisme was even more",
+    "bbox": [
+      230,
+      417,
+      792,
+      432
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "direct. The prints of Hokusai and Hiroshige had a strong",
+    "bbox": [
+      200,
+      446,
+      825,
+      460
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "effect on painting in the middle of the last century.",
+    "bbox": [
+      200,
+      475,
+      778,
+      490
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Men like Degas, Whistler and Van Gogh learned from them",
+    "bbox": [
+      198,
+      503,
+      803,
+      518
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "a new sense of placement and spatial relations. But",
+    "bbox": [
+      200,
+      531,
+      769,
+      547
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "what the designers of the period got directly or indi-",
+    "bbox": [
+      200,
+      561,
+      790,
+      576
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "rectly was the quality of linearity. The tangential",
+    "bbox": [
+      200,
+      589,
+      769,
+      605
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "curves, the sinuouscontinuity of line of the Japanses",
+    "bbox": [
+      200,
+      619,
+      781,
+      633
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "prints later became characteristic of the Jugendstil.",
+    "bbox": [
+      198,
+      648,
+      778,
+      663
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Indeed, it is in painting itself that the double",
+    "bbox": [
+      231,
+      675,
+      759,
+      692
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "curving lines of the Jugendstil first appear. Van Gogh",
+    "bbox": [
+      200,
+      702,
+      801,
+      717
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "has been called the greatest painter of the Art Nouveau,",
+    "bbox": [
+      200,
+      731,
+      810,
+      746
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "and men as widely distributed geographically as Klimt",
+    "bbox": [
+      200,
+      759,
+      781,
+      775
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "and Munch are also included. But certainly the most",
+    "bbox": [
+      200,
+      789,
+      769,
+      804
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "typical painter of the Jugendstil is Toulouse-Lautrec.",
+    "bbox": [
+      200,
+      816,
+      787,
+      830
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "In the Jane Avril the repeated double curves of the",
+    "bbox": [
+      200,
+      839,
+      759,
+      854
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "outline of the body, the snake on her dress and in the",
+    "bbox": [
+      200,
+      866,
+      792,
+      881
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "corner ex-",
+    "bbox": [
+      200,
+      896,
+      313,
+      909
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "page_number",
+    "text": "心",
+    "bbox": [
+      800,
+      58,
+      816,
+      69
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "edr at notificnqnd bnd of case dfron ndr of dehret\nto aletnemshnt adr spoon unberdosh ndr, revitimlnc\navitinty adr vifloque, c##sle to smer ndr af r#tceb\na#eansu h# aving na d## ot# f##m to u##",
+    "bbox": [
+      266,
+      113,
+      844,
+      229
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Cavation add not consider an answer to no matter\nno belief and sense of what of a little understood\nadd to understand them our 1980. I want to see\nYellness standards add without the following strategies\nto enhance the situation add only else it is\nand let us",
+    "bbox": [
+      261,
+      231,
+      840,
+      404
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "soon were our unaided, downed out to scadinae out.\nbozte a bad agidnozii hcn l###s## to ##ingent .seetih\nyutano feel ads to c##t## adn nd gatt## no foette\nmaif not? b####d mad and har ###ing .seel esti ne\n#d .seit##ler ##ing but t#####le to canoe wan s\nthat to ###### the boz## adn to ##enl##b and sen\nisde##st adn .wimonti to vllmpend and viroer\nseenngel adn to wil to van##od###### edr ,cevino\n.its##ment adn to o## ####ede emced total stoi#g\nsidoo adn #nd ##nt ####ing at evi \"be###\"\nmed osv .wocq crat if####und adn to endf givuro\nmuvool pal ads to rozh## ####esnd adn belldo need and\nsmil as yllnnormong boz####th i##in as nee bne\nfam adn #ln fec too yid .shufoal se for aer house one\nnotmal-provol? at it########ly do to rozh## lookof\nout to sever orloch de##ogor adn #la a pail dse at\nout at hnr seath and nac#sna adn ,ve of sad to antifco\n-ko to##oo press satire and humor. On the other hand these cur-",
+    "bbox": [
+      240,
+      404,
+      837,
+      913
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      187,
+      197,
+      768,
+      215
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "ving lines as used by the English \"aesthetes\" could",
+    "bbox": [
+      187,
+      225,
+      750,
+      244
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "express decadence, as in the patterns of smoking can-",
+    "bbox": [
+      187,
+      255,
+      757,
+      273
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "dles or dripping blood in the drawings of Aubrey",
+    "bbox": [
+      187,
+      284,
+      717,
+      300
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Beardsley.",
+    "bbox": [
+      186,
+      314,
+      302,
+      330
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Simultaneously in Munich a group of illustrators and",
+    "bbox": [
+      219,
+      342,
+      792,
+      359
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "decorators including Bruno Paul, Pankok, Riemerschmid",
+    "bbox": [
+      187,
+      370,
+      771,
+      388
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "and Eckmann were independently working out naturalistic",
+    "bbox": [
+      187,
+      400,
+      791,
+      417
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "curves in their designs. Their contributions to the",
+    "bbox": [
+      187,
+      429,
+      759,
+      444
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "magazine Jugend, founded in 1896, defined the style as",
+    "bbox": [
+      187,
+      458,
+      780,
+      476
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "a definite mode in the decorative arts and gave to it",
+    "bbox": [
+      187,
+      486,
+      771,
+      504
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "its name, Jugendstil.",
+    "bbox": [
+      187,
+      517,
+      423,
+      534
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "But it was the genius of Henry van de Velde of Brus-",
+    "bbox": [
+      217,
+      544,
+      791,
+      562
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "sels which made the style universal on the continent.",
+    "bbox": [
+      189,
+      574,
+      768,
+      591
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "In his youth Van de Velde had been impregnated with the",
+    "bbox": [
+      189,
+      603,
+      791,
+      619
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "ideas of William Morris. When he was still a young man",
+    "bbox": [
+      190,
+      631,
+      792,
+      648
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "he made designs for chairs, book jackets and even for",
+    "bbox": [
+      189,
+      661,
+      770,
+      678
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "doorknobs in the Arts and Crafts manner. In 1896 he",
+    "bbox": [
+      189,
+      689,
+      760,
+      706
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "built his first house which was designed throughout in",
+    "bbox": [
+      189,
+      719,
+      782,
+      735
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "the spirit of the English handicraft tradition. His",
+    "bbox": [
+      190,
+      747,
+      760,
+      764
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "ideas on the fine arts were however not derived from",
+    "bbox": [
+      190,
+      776,
+      760,
+      793
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "the Pre-Raphaelites as were those of the English, but",
+    "bbox": [
+      190,
+      805,
+      771,
+      822
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "rather from the Neo-Impressionist revolt then raging",
+    "bbox": [
+      190,
+      835,
+      763,
+      851
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "in Paris. Van de Velde cannot be classed as a follower",
+    "bbox": [
+      190,
+      864,
+      792,
+      880
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "of Morris. Especially foreign to the handicrafts idea",
+    "bbox": [
+      190,
+      892,
+      785,
+      908
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "was Van de Velde's belief in the possibility of machine -wo Scott Sard Yorfo sat no -wood the sintera geoc\nbinoo \"soreedres\" dairns it to beau an ewl taly\n-wo qixome To wroing out it as gombe### nacgus\nyodina to agirivise but at bould pachinab to ach",
+    "bbox": [
+      190,
+      920,
+      794,
+      938
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "page_number",
+    "text": "4.",
+    "bbox": [
+      730,
+      122,
+      756,
+      137
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      292,
+      179,
+      846,
+      330
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "how aotentoull! To quote a deedull at planoenlissis\nblindostomers, Joann's light down 242501 eetestoob\nofstleuuting 300 WILTON (tendocment) was unnessy has\nout of enolituxton ront. cumpelt kind it see we\nse ofte sat hurlyeb, 868 at be###, b#### al##enam\n# of ovng hae swn oittestoob sny at show wattish a\ndichonal, oew art - sure to able to say time to start out a new one\n. thenifno and no immiing of the one other doind, at\ned drin homological road being at the stroy and al\nnew sanyou a life and an rent selfick with to beabi\nto'ovo ban d'most, noe, gisndt to aintish them on\ned 8081 at .extuand eirntc ban cita and at adonitch\nat suogaworr bumleob and with wson tshl old filn\naH .notifident therothand hend and twirtses and\nsovt devitab you toyon or etw and not ne subl\nud .delfall and to seeof over an betfusenetly and\ngina#t ndr flovet raimoleasngl oom and not ta##t\ntwollet a as bemanio od tonnee obie? do my .al#te af\nsebl stlerofhand and of myet vllstongy. sei#s to\nonidom to vllificmow and at telfed plodiet on he? asw",
+    "bbox": [
+      272,
+      324,
+      840,
+      534
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      255,
+      528,
+      833,
+      943
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "5.",
+    "bbox": [
+      773,
+      82,
+      796,
+      98
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "production and in functionalism as the basis of design.",
+    "bbox": [
+      182,
+      177,
+      787,
+      197
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "In this he was surely influenced by the buildings of",
+    "bbox": [
+      183,
+      206,
+      756,
+      224
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Victor Horta who in the early 90's, perhaps following",
+    "bbox": [
+      183,
+      236,
+      758,
+      253
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "the ideas of Viollet-le-Duc, had dared to reveal the",
+    "bbox": [
+      185,
+      265,
+      756,
+      282
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "metal skeleton in the facade of his buildings. In his",
+    "bbox": [
+      183,
+      293,
+      779,
+      310
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "interiors also, besides the usual curvilinear forms of",
+    "bbox": [
+      185,
+      322,
+      779,
+      338
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "the Jugendstil, Horta used metal and glass with a func-",
+    "bbox": [
+      186,
+      350,
+      790,
+      368
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "tionalism that foreshadowed much recent work. Van de",
+    "bbox": [
+      186,
+      379,
+      770,
+      397
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Velde therefore brought to the ideal of the Arts and",
+    "bbox": [
+      185,
+      409,
+      759,
+      426
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Crafts a point of view fresher and sounder than the sen-",
+    "bbox": [
+      186,
+      438,
+      802,
+      455
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "timental mediaevalism of the English. The Jugendstil",
+    "bbox": [
+      186,
+      467,
+      779,
+      484
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "lay ready to hand as a style which could easily be adap-",
+    "bbox": [
+      186,
+      496,
+      803,
+      513
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "ted to Van de Velde's point of view. He did not invent",
+    "bbox": [
+      188,
+      525,
+      791,
+      542
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "the curvilinear ornament, but he saw its possibilities",
+    "bbox": [
+      188,
+      554,
+      782,
+      570
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "and developed it into a logical style.",
+    "bbox": [
+      188,
+      584,
+      607,
+      600
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "The year 1896 saw the founding of the style as the",
+    "bbox": [
+      218,
+      612,
+      773,
+      629
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "modern style in decoration. The magazine Jugend was foun-",
+    "bbox": [
+      188,
+      641,
+      825,
+      659
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "ded. Hector Guimard built his Castel Béranger in Paris,",
+    "bbox": [
+      188,
+      670,
+      803,
+      688
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "which although derivative of Horta's work, was consider-",
+    "bbox": [
+      188,
+      700,
+      803,
+      717
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "ed outrageously modern by the Paris of that day. In the",
+    "bbox": [
+      189,
+      728,
+      803,
+      747
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "same year the German Siegfried Bing opened his shop with",
+    "bbox": [
+      189,
+      757,
+      803,
+      776
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "four rooms designed by Van de Velde. This shop which",
+    "bbox": [
+      189,
+      786,
+      773,
+      804
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "became the center of the movement in the contemporary",
+    "bbox": [
+      189,
+      816,
+      775,
+      832
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "decorative arts, was called \"L'Art Nouveau\", whence came",
+    "bbox": [
+      189,
+      844,
+      806,
+      862
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "the French name for the style. Although the style was",
+    "bbox": [
+      191,
+      873,
+      785,
+      890
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "appreciated intellectually (witness the Paris Exposition",
+    "bbox": [
+      191,
+      901,
+      808,
+      921
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "and, to stand out an palisolionut at bar nolitoung\nto gnitland out of brumachat vivese asv ed sde of\nsulvalot wendengs'de plme out at oly pival totore\nair daves at cunab and aalal-talloy to scad and\nold at comitlind and to abord rds of apolode leor\nto swnt medilven deerr out recited pala prudent\nand a divr sandy hne flesse haw swnt altebnerd out\nob out, affow dawes fhas bevodlennet and sultenst\nin ara sat to stand off to spivard endberent olity\n-oe oli padir baltura he raedent only to taling a shtero\nItaherot off adhinal ot to reaifemation iestepb\ngns ed yllwso iluca thieir slita e se haid at pinae val\ntavon! roa bib all wate to tating stelley sb and of be\neffilliesog ofi was of fcd clemmene neostilivano on\nsligts inedial a osti ti bongleseb bas",
+    "bbox": [
+      256,
+      172,
+      849,
+      603
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "so it is quite out to without and we can't want on?\nmost our enough organization and, with the best of elite classes\nstres at toperside, not to be a hard to go to them\ncables on any, \"from the best to the best to do\nact in the best to do you have the government to\nthe code and become the best to do you see\ndorle with it, but if they do how do you do\nthe question did of because and so unknown. But I amed\nsame solely, \"meavily that he didn't get to the people\nand, by the end of the\nsultaneous",
+    "bbox": [
+      237,
+      606,
+      838,
+      926
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "6.",
+    "bbox": [
+      758,
+      138,
+      782,
+      153
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "of 1900) it never became popular and \"L'Art Nouveau-",
+    "bbox": [
+      191,
+      181,
+      762,
+      199
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Bing\" was a failure financially.",
+    "bbox": [
+      191,
+      211,
+      545,
+      228
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "It was in Germany that Van de Velde and the Jugendstil",
+    "bbox": [
+      225,
+      240,
+      818,
+      256
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "were popularly accepted. The exhibition of 1897 in Dres-",
+    "bbox": [
+      191,
+      268,
+      817,
+      286
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "den where Bing showed a suite of rooms designed by Van",
+    "bbox": [
+      193,
+      298,
+      787,
+      315
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "de Velde gave the architect instant popularity. Aside",
+    "bbox": [
+      194,
+      328,
+      785,
+      344
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "from building a number of important buildings in the",
+    "bbox": [
+      194,
+      357,
+      762,
+      373
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Rhineland, Van de Velde founded, and directed until the",
+    "bbox": [
+      191,
+      386,
+      796,
+      402
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "War, the famous Kunstgewerbeschule at Weimar which after",
+    "bbox": [
+      193,
+      415,
+      806,
+      432
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "the War became the Bauhaus.",
+    "bbox": [
+      196,
+      445,
+      492,
+      460
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "The Jugendstil itself was, however, short-lived. Just",
+    "bbox": [
+      226,
+      472,
+      808,
+      490
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "as the architecture of the period 1895-1900 was more dar-",
+    "bbox": [
+      194,
+      501,
+      817,
+      518
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "ing and original than the architecture of 1910, so in",
+    "bbox": [
+      196,
+      530,
+      777,
+      547
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "the minor arts the trend in this period was toward more",
+    "bbox": [
+      196,
+      559,
+      797,
+      575
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "traditional design. The continent settled into a phase",
+    "bbox": [
+      196,
+      588,
+      797,
+      603
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "which has been called the New Tradition, best exemplified",
+    "bbox": [
+      194,
+      615,
+      809,
+      632
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "in architecture by the work of Berlage in Holland, Perret",
+    "bbox": [
+      196,
+      645,
+      818,
+      662
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "in France and Behrens in Germany. The furniture designed",
+    "bbox": [
+      196,
+      675,
+      818,
+      691
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "by these men naturally suited the restrained mediaevalism",
+    "bbox": [
+      194,
+      704,
+      820,
+      720
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "or classicism of their buildings. It was not until about",
+    "bbox": [
+      196,
+      729,
+      820,
+      746
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "1922 that an entirely new impulse was felt in architecture.",
+    "bbox": [
+      196,
+      759,
+      839,
+      775
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Since that time the minor arts cannot be considered as",
+    "bbox": [
+      196,
+      789,
+      788,
+      805
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "separate from the new architecture.",
+    "bbox": [
+      197,
+      819,
+      581,
+      835
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "It is perhaps the most fundamental contrast between",
+    "bbox": [
+      229,
+      847,
+      790,
+      864
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "the two periods of design that in 1900 the Decorative",
+    "bbox": [
+      197,
+      872,
+      777,
+      890
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Arts possessed a style of their own, independent of the -100000000000000000000000000000000000000000000000",
+    "bbox": [
+      197,
+      901,
+      799,
+      919
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      297,
+      170,
+      842,
+      231
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "It's a good one has able to be the best of us. It's a good one has able to be the best of us. It's a good one has able to be the best of us. It's a good one has able to be the best of us. It's a good one has able to be the best of us. It's a good one has able to be the best of us. It's a good one has able to be the best of us. It's a good one has able to be the best of us. It's an easy way that we have been able to be the best of us. It's an easy way that we have been able to be the best of us. It's an easy way that we have been able to be the best of us. It's an easy way that we have been able to be the best of us. It's an easy way that we have been able to be the best of us. It's an easy way that we have been able to be the best of us. It's an easy way that We have been able to be the best of us. It's an easy way that We have been able to be the best of us. It's an easy way that We have been able to be the best of us. It's an easy way that We have been able to be the best of us. It's an easy way that We have been able to be the best of us. It's an easy way that We have been able to be the best of us. It's an easy day that We have been able to be the best of us. It's an easy day that We have been able to be the best of us. It's an easy day that We have been able to be the best of us. It's an easy day that We have been able to be the best of us. It's an easy day that We have been able to be the best of us. It's an easy day that We have been able to be the best of us. It's a very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow, but it is very slow,",
+    "bbox": [
+      246,
+      232,
+      841,
+      464
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "tort .bevll-ftone ,tovamed yaw tiesri littebremont\n-ted oton aay 0081-0081 betteq oni to caufcatione old an\nal on .0101 to ovurontdove oni and inatino ban yol\notom dhwet aay betteq with it baerf csh ase contaon\nondg a otal batten thamitron oni, captaob incetithent\nbollifmore tedo gattintt wok oxt bailno need and doldw\ntetrot ,banlion at egalton to xtox edr y of uutun dicote ni\nbomplech cattintt oni juaened at mthend ban cpeet at\nmelinvastbon bonlentest oni bcrlon viluomen can neede to\nfuode liwan fom any of combitaln xiont to galsienio to\nesturofidone at tiel and balumie wod glustino on iad 0081\non botabisono on funned aeta scais oni and tae rce conle\n• comoristone van oxt noct aspance heared tenness in the amount from and went to \\$1\nevidence and cost of sale for the December\nto be purchased, who need to offer a business app architecture of the time, whereas today the discipline of modern architecture has become so broad that there can be no sub-category as that of the decorative arts.",
+    "bbox": [
+      236,
+      464,
+      838,
+      837
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      261,
+      836,
+      836,
+      923
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      184,
+      188,
+      780,
+      268
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "From \"Creative Art\"\nApril 1933",
+    "bbox": [
+      421,
+      318,
+      694,
+      352
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "page_number",
+    "text": "7.",
+    "bbox": [
+      771,
+      122,
+      796,
+      138
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "image",
+    "img_path": "images/f558e3c18c0541f21020e4812f9c5dd4a6b7d837ccdfb7320a05690e2097f937.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      2,
+      1000,
+      1000
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "uniforels and vabel anetom, omis oif to unroclison\nyard and bousi on emood and ozuroclison aethos To\nafta evidruod oif to faur on yumotien dus on of ore",
+    "bbox": [
+      276,
+      183,
+      857,
+      276
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "1. 2014年1月1日",
+    "bbox": [
+      361,
+      314,
+      631,
+      354
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "1. JEWELRY BOXES",
+    "text_level": 2,
+    "bbox": [
+      167,
+      191,
+      361,
+      209
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "1900 (Designed, Birmingham, England)\nThe choice of materials, the curvilinear shape of the box, and the interweaving detail of the clasp are typical of 1900.",
+    "bbox": [
+      210,
+      219,
+      804,
+      286
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "MODERN (English, loaned by Sake-Fifth Avenue)\nConvenient in size, sharp in outline, utilitarian in clasp and unornamented save for the texture of the material used.",
+    "bbox": [
+      208,
+      291,
+      816,
+      371
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "2. ORNAMENT VS. USEFUL OBJECT",
+    "text_level": 2,
+    "bbox": [
+      166,
+      406,
+      500,
+      426
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "1900 Carved Rock Crystal, (Designed by Louis C. Tiffany, loaned by Tiffany Studios)\nMODERN Table Lighter, (English, loaned by Wedderien, Inc.)\nBeauty of natural material and hand carved floral forms\nvs.\nBeauty of machinery.",
+    "bbox": [
+      164,
+      419,
+      848,
+      574
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "3. BOWLS\n1900 (Favrill glass, designed by Louis C. Tiffany, loaned by Tiffany Studios)\nDeriving from the morning-glory in shape and tint, depends for its beauty on variation of pattern and color, and on the iridescent quality of the glass itself.\nMODERN (Porcelain, designed by the Staatliche Porzellan Manufaktur, Berlin)\nPure white, shaped functionally without unnecessary rim, depends for its beauty on the simple expression of medium and function.",
+    "bbox": [
+      161,
+      609,
+      829,
+      851
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "1. 2017年1月1日",
+    "text_level": 2,
+    "bbox": [
+      664,
+      191,
+      850,
+      213
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The following person of the United States is a member of the United States, and the members of the United States are to be United States. The members of the United States are to be United States.",
+    "bbox": [
+      239,
+      221,
+      810,
+      290
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "(1) 2014.10.23, 1965.10.24, 1965.10.25, 1965.10.26, 1965.10.27, 1965.10.28, 1965.10.29, 1965.10.30, 1965.10.31, 1965.10.32, 1965.10.33, 1965.10.34, 1965.10.35, 1965.10.36, 1965.10.37, 1965.10.38, 1965.10.39, 1965.10.40, 1965.10.41, 1965.10.42, 1965.10.43, 1965.10.44, 1965.10.45, 1965.10.46, 1965.10.47, 1965.10.48, 1965.10.49, 1965.10.50, 1965.10.51, 1965.10.52, 1965.10.53, 1965.10.54, 1965.10.55, 1965.10.56, 1965.10.57, 1965.10.58, 1965.10.59, 1965.10.60, 1965.10.61, 1965.10.62, 1965.10.63, 1965.10.64, 1965.10.65, 1965.10.66, 1965.10.67, 1965.10.68, 1965.10.69, 1965.10.70, 1965.10.71, 1965.10.72, 1965.10.73, 1965.10.74, 1965.10.75, 1965.10.76, 1965.10.77, 1965.10.78, 1965.10.79, 1965.10.80, 1965.10.81, 1965.10.82, 1965.10.83, 1965.10.84, 1965.10.85, 1965.10.86, 1965.10.87, 1965.10.88, 1965.10.89, 1965.10.90, 1965.10.91, 1965.10.92, 1965.10.93, 1965.10.94, 1965.10.95, 1965.10.96, 1965.10.97, 1965.10.98, 1965.10.99, 1965.10.48",
+    "bbox": [
+      230,
+      293,
+      812,
+      378
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "1. 2014年1月1日，公司与上海浦东发展银行股份有限公司签订了《最高额保证合同》，约定在2015年1月1日（含）前30日内向中国农业银行股份有限公司上海分行申请的最高额保证合同。",
+    "text_level": 2,
+    "bbox": [
+      535,
+      407,
+      855,
+      430
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The first time to be present, because the second time is not given in the present period of the next time. The second time is not given in the present period of the next time.",
+    "bbox": [
+      213,
+      436,
+      855,
+      577
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "1. 2017年1月1日",
+    "text_level": 2,
+    "bbox": [
+      754,
+      611,
+      857,
+      631
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Theorem 4. (A) Let $\\mathcal{O}(\\mathbb{R})$ be a finite field of $\\mathcal{O}(\\mathbb{R})$ . Then",
+    "bbox": [
+      258,
+      640,
+      819,
+      679
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The agents of the preterm phase and the agent was to be performed by the agent and the agent's position. The agent is a postoperative site on the agent's position.",
+    "bbox": [
+      233,
+      684,
+      816,
+      754
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The following table provides the information in English:",
+    "bbox": [
+      233,
+      755,
+      820,
+      797
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The following table is provided in the image.",
+    "bbox": [
+      233,
+      800,
+      740,
+      856
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "4. COFFEE SPOONS\n1900: (American, loaned by Mrs. F. T. Van Beuren)\nLilies of the valley motivate shape as well\nornament.\nMODERN: (Adaptation of modern German design)\nThe ideal of functionalism has here arrived\nat a traditional shape.",
+    "bbox": [
+      156,
+      203,
+      757,
+      344
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "5. DESSERT SPOONS\n1900: (Designed by Marcus & Company)\nTypical floral decoration.\nMODERN (Covington Plain, loaned by Black Starr & Frost - Gorham)\nA traditional design",
+    "bbox": [
+      159,
+      378,
+      822,
+      504
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "6. CLOTHES BRUSHES\n1900: (American)\nMODERN: (German, loaned by Sake-Fifth Avenue)\nSilver vs. chromium\nWavy ornament vs. simple surface\nHandle vs. no handle",
+    "bbox": [
+      160,
+      537,
+      693,
+      676
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "7. TRAYS\n1900 (Designed by Louis C. Tiffany, loaned by Tiffany Studios)\nThe restrained, curved lines of the decoration form an integral part of the tray. This abstract ornament, rather than more literal naturalistic design, is characteristic of the best work of the period.\nMODERN: (Designed by Rena Rosenthal, loaned by Rena Rosenthal, Inc.)\nGlass and chromium have replaced tarnishable silver, and sharp, straight lines supersede the curved.",
+    "bbox": [
+      160,
+      709,
+      837,
+      937
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "(2) $\\frac{1}{2}$ (3) $\\frac{1}{2}$ (4) $\\frac{1}{2}$",
+    "text_level": 2,
+    "bbox": [
+      655,
+      203,
+      805,
+      229
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "The following table is provided in the image. The text is not clearly legible.",
+    "bbox": [
+      271,
+      233,
+      807,
+      288
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "1. 2017年1月1日，公司以自有资金进行现金管理，存放于银行间市场交易的银行理财产品。",
+    "bbox": [
+      271,
+      292,
+      808,
+      348
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59. 60. 61. 62. 63. 64. 65. 66. 67. 68. 69. 70. 71. 72. 73. 74. 75. 76. 77. 78. 79. 80. 81. 82. 83. 84. 85. 86. 87. 88. 89. 90.",
+    "text_level": 2,
+    "bbox": [
+      647,
+      378,
+      847,
+      402
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Theorem 1.2. (A) Let $\\mathcal{O}(\\mathbb{R})$ be a finite field and let $\\mathcal{O}(x) = \\frac{\\pi}{4}$ . Then",
+    "bbox": [
+      408,
+      408,
+      808,
+      447
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Theorem 6.1. (2) Let $\\mathcal{O}(\\mathbb{R})$ be a finite field and let $\\mathcal{O}(x)$ be the set of all elements of $\\mathcal{O}(\\mathbb{R})$ . Then",
+    "bbox": [
+      217,
+      449,
+      811,
+      507
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "1. $\\frac{1}{2}$ (a) $\\frac{1}{2}$ (b) $\\frac{1}{2}$ (c) $\\frac{1}{2}$ (d) $\\frac{1}{2}$ (e) $\\frac{1}{2}$ (f) $\\frac{1}{2}$ (g) $\\frac{1}{2}$ (h) $\\frac{1}{2}$ (i) $\\frac{1}{2}$ (j) $\\frac{1}{2}$ (k) $\\frac{1}{2}$ (l) $\\frac{1}{2}$ (m) $\\frac{1}{2}$ (n) $\\frac{1}{2}$ (o)",
+    "text_level": 2,
+    "bbox": [
+      637,
+      537,
+      847,
+      562
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "(2017) 14:30",
+    "bbox": [
+      615,
+      565,
+      808,
+      592
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "(1) $\\frac{1}{2}$ (2) $\\frac{1}{2}$ (3) $\\frac{1}{2}$ (4) $\\frac{1}{2}$ (5) $\\frac{1}{2}$ (6) $\\frac{1}{2}$ (7) $\\frac{1}{2}$ (8) $\\frac{1}{2}$ (9) $\\frac{1}{2}$ (10)",
+    "bbox": [
+      339,
+      594,
+      811,
+      622
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "1. 2017年，公司与上海浦东发展银行股份有限公司签订了《关于使用部分闲置募集资金进行现金管理的协议》。",
+    "bbox": [
+      389,
+      643,
+      737,
+      678
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "$\\therefore m = \\frac{3}{11}$",
+    "text_level": 2,
+    "bbox": [
+      742,
+      711,
+      850,
+      733
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "to the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of the end of",
+    "bbox": [
+      210,
+      739,
+      737,
+      852
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "1. 2017年，公司与上海浦东发展银行股份有限公司签订了《关于使用部分闲置募集资金进行现金管理的协议》。",
+    "bbox": [
+      205,
+      854,
+      811,
+      892
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "The image is too blurry to recognize any text content.",
+    "bbox": [
+      208,
+      874,
+      739,
+      940
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "8. TABLES",
+    "text_level": 2,
+    "bbox": [
+      156,
+      185,
+      273,
+      205
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Eugene Colonna for L'Art Nouveau-Bing, loaned by the Metropolitan Museum of Art). Curved corners and curvilinear ornament.",
+    "bbox": [
+      196,
+      213,
+      801,
+      278
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Designed by Le Corbusier and Charlotte Perriand, loaned by Thonet Brothers, New York) New materials in functional forms.",
+    "bbox": [
+      195,
+      285,
+      828,
+      335
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "9. CENTERPIECES",
+    "text_level": 2,
+    "bbox": [
+      156,
+      372,
+      337,
+      393
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Louis C. Tiffany, loaned by Tiffany Studios)\nSumptuous, elaborate, large and purely decorative.",
+    "bbox": [
+      196,
+      402,
+      840,
+      453
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Designed by the Staatliche Porzellan Manufaktur, Berlin)\nSmaller, simpler, and at least partially useful.",
+    "bbox": [
+      196,
+      459,
+      831,
+      511
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "10. HANGINGS",
+    "text_level": 2,
+    "bbox": [
+      156,
+      547,
+      294,
+      567
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Louis C. Tiffany, loaned by Tiffany Studios)\nVelours wall hanging hand-painted in a design of corn and pumpkins.",
+    "bbox": [
+      199,
+      574,
+      824,
+      640
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (French bourrette and domestic serge, loaned by Howard & Schaffer Inc.)\nVariation in texture and weave takes the place of decorative design.",
+    "bbox": [
+      198,
+      646,
+      833,
+      712
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "11. FINGER BOWLS",
+    "text_level": 2,
+    "bbox": [
+      159,
+      749,
+      340,
+      769
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Louis C. Tiffany)\nIrregular in shape and color. Inspired by flower petals.",
+    "bbox": [
+      201,
+      776,
+      834,
+      828
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Bohemian)\nThe simplest functional form.",
+    "bbox": [
+      201,
+      835,
+      618,
+      872
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "(1) $\\frac{1}{2}$ (2) $\\frac{1}{3}$ (3) $\\frac{1}{4}$",
+    "text_level": 2,
+    "bbox": [
+      720,
+      184,
+      840,
+      211
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The following table is provided in the image.",
+    "bbox": [
+      191,
+      214,
+      798,
+      285
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The following table is provided in the image.",
+    "bbox": [
+      183,
+      286,
+      804,
+      344
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "图 2-10",
+    "text_level": 2,
+    "bbox": [
+      662,
+      374,
+      843,
+      398
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The following table is provided in the image.",
+    "bbox": [
+      173,
+      403,
+      803,
+      462
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": ".whisthous galtuayot obdiflant and of bappalod) (adited)",
+    "bbox": [
+      179,
+      460,
+      804,
+      523
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "1. 2017年1月1日",
+    "text_level": 2,
+    "bbox": [
+      707,
+      548,
+      843,
+      572
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "The first year was born in 1987, the second year was born in 1990. The second year was born in 1993.",
+    "bbox": [
+      193,
+      577,
+      804,
+      647
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "of bessel, oams of themah han of tirood jansy) 198000 (and tollade & brown) to scoic sat esesf ovsv han ofrizol al natnize?",
+    "bbox": [
+      189,
+      649,
+      807,
+      721
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "Theorem 1.1",
+    "text_level": 2,
+    "bbox": [
+      665,
+      751,
+      845,
+      775
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "teroff te beaqant (yue?12, 0 atouf yd beaqint) :0061",
+    "bbox": [
+      189,
+      780,
+      804,
+      834
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "（notepod）：新国",
+    "bbox": [
+      396,
+      837,
+      808,
+      881
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "12. CEILING LIGHTS",
+    "text_level": 2,
+    "bbox": [
+      142,
+      222,
+      357,
+      244
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Louis C. Tiffany, loaned by Tiffany Studios)",
+    "bbox": [
+      195,
+      250,
+      787,
+      286
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (German, loaned by Schwintzer & Graeff, New York)\nElongated hand painted bowl vs. a sphere of ground glass.",
+    "bbox": [
+      195,
+      294,
+      769,
+      376
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "13. VASES",
+    "text_level": 2,
+    "bbox": [
+      142,
+      410,
+      249,
+      430
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "1900: (American, loaned by Mrs. F. T. Van Beuren)\nAn ornamental trophy cup. The whiplash curves of the handles are especially typical of the period.",
+    "bbox": [
+      184,
+      436,
+      798,
+      503
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Designed by Paul T. Frankl)\nThe cylindrical shape is the simplest in manufacture and use.",
+    "bbox": [
+      184,
+      511,
+      800,
+      577
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "14. TEA POTS",
+    "text_level": 2,
+    "bbox": [
+      144,
+      614,
+      294,
+      635
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Louis C. Tiffany, loaned by Tiffany Studios)",
+    "bbox": [
+      196,
+      641,
+      822,
+      677
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Designed by Schot & Company, Jena, Germany)\nTarnished silver surface vs. transparent unbreak-\nable glass.\nCurvilinear floral ornament vs. the clarity of\nglass and the color of tea.",
+    "bbox": [
+      196,
+      684,
+      831,
+      780
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "15. BUD VASES",
+    "text_level": 2,
+    "bbox": [
+      147,
+      816,
+      308,
+      837
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Louis C. Tiffany, Loaned by Tiffany Studios)",
+    "bbox": [
+      198,
+      843,
+      825,
+      879
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Designed by Staatliche Porzellan Manufaktur, Berlin)\nAn orchidaceous form vs. simple cylinder.",
+    "bbox": [
+      198,
+      887,
+      790,
+      954
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "[Illegible]",
+    "text_level": 2,
+    "bbox": [
+      620,
+      222,
+      832,
+      247
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "The following table is provided in the image.",
+    "bbox": [
+      206,
+      250,
+      781,
+      292
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "These are not limited to the old, 1980s. I don't need to create a very good working hand hereofed.",
+    "bbox": [
+      220,
+      294,
+      784,
+      381
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "$^{1}$ $^{2}$ $^{3}$ $^{4}$",
+    "text_level": 2,
+    "bbox": [
+      731,
+      410,
+      835,
+      433
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "(### ## of #, with to Bevel (#####) 1001\nseverno defe##ed on, who gave off in a and no he\nand to befeet ###ce#e and sofban# and to\nbo#ing",
+    "bbox": [
+      200,
+      439,
+      796,
+      507
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "(###) T J#e#d b#n##t) :###",
+    "bbox": [
+      386,
+      511,
+      797,
+      537
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "where at the beginning of operations. The company is not being a owner?",
+    "bbox": [
+      200,
+      540,
+      793,
+      581
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "2014.1.27",
+    "text_level": 2,
+    "bbox": [
+      691,
+      614,
+      838,
+      637
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "1000",
+    "bbox": [
+      178,
+      642,
+      787,
+      681
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "(###) ### ### of #on#y #n###:",
+    "bbox": [
+      172,
+      684,
+      797,
+      783
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "[Unreadable]",
+    "text_level": 2,
+    "bbox": [
+      680,
+      816,
+      838,
+      839
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "you are your own school of the U.S. (as amended)",
+    "bbox": [
+      180,
+      843,
+      793,
+      962
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "16. PLATES",
+    "text_level": 2,
+    "bbox": [
+      140,
+      223,
+      270,
+      242
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "1900: (Haviland China, designed by Georges de Feure, loaned by the Metropolitan Museum of Art) Inspired by the foamy waves of Japanese prints.",
+    "bbox": [
+      195,
+      248,
+      805,
+      301
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Urbino design, Staatliche Porzellan Manufaktur, Berlin)\nReduced to the simplest possible shape and color.",
+    "bbox": [
+      194,
+      307,
+      826,
+      358
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "17. TRANSLUCENT GLASS",
+    "text_level": 2,
+    "bbox": [
+      144,
+      396,
+      390,
+      417
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "1900: (Opal glass, designed and loaned by Tiffany Studios)",
+    "bbox": [
+      198,
+      422,
+      766,
+      458
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Magnalite, manufactured and loaned by the American 3 Way Luxfer Prism Company Inc.)",
+    "bbox": [
+      197,
+      466,
+      775,
+      501
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Both panes have the similar purpose of admitting light without visibility. The Tiffany pane is designed to be ornamental and its wavy pattern is the result of irregularities of manufacture. The regular pattern of the Magnalite pane is the result of considerations of machine production and of function: best distribution of light and case of cleaning.",
+    "bbox": [
+      295,
+      509,
+      819,
+      635
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "18. INTERIORS",
+    "text_level": 2,
+    "bbox": [
+      150,
+      671,
+      309,
+      690
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "1895: (House in Brussels, Victor Horta, architect) Audacious use of metal and glass. Typical curvilinear ornament.",
+    "bbox": [
+      204,
+      697,
+      778,
+      747
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "1930: (Tugendhat House, Brno, Czechoslovakia, Miës van der Rohe, architect)\nAudacious use of metal and glass. Growing plants and luxurious materials form only decoration.",
+    "bbox": [
+      204,
+      756,
+      780,
+      837
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": ", 2017 to be seen by hand-beed (2017) To show antifocent needs of houseof\ns.t. to be seen to be seen with the best quality\n, 2018 to be seen to be seen with the best quality\n(2018) You can see old time to get out",
+    "bbox": [
+      160,
+      254,
+      684,
+      372
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "1072419 35",
+    "text_level": 2,
+    "bbox": [
+      703,
+      225,
+      833,
+      254
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "BASJO TESOUJISHAI YI",
+    "text_level": 2,
+    "bbox": [
+      585,
+      400,
+      830,
+      428
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "(02) 1987",
+    "bbox": [
+      214,
+      428,
+      684,
+      468
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "The following table provides the original text: \"KONION (KONIONE, S. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C. KONIONE, C.",
+    "bbox": [
+      208,
+      472,
+      779,
+      513
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "The following table of the same order is one version that is well clearly driven by the year was all has been made of of because, as a source to be itself put to first and at the level end to another value and no change said to an additional need to first end to hold itself and not to have some results to ease have \\$10",
+    "bbox": [
+      167,
+      517,
+      689,
+      646
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "BROJETHI, B.",
+    "text_level": 2,
+    "bbox": [
+      672,
+      675,
+      829,
+      701
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "(foet) 100, a#o# to#t# , #e#e#s# # s##o# (how to #e#e#s# to #e#e#s# and #e#e#s#)",
+    "bbox": [
+      208,
+      703,
+      681,
+      760
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "soik, aixevolsoedoo, onth, oawoh tadbnout\n(footnote, ador thh nev\nto word, easily how Infom to new acolorhuk\nyino eto? alitotem acuotwul hou etariq\nenoltaooed",
+    "bbox": [
+      208,
+      763,
+      686,
+      848
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "19. ORNAMENTAL OBJECT VS. BLANK SPACE",
+    "text_level": 2,
+    "bbox": [
+      137,
+      208,
+      552,
+      236
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "1900: (Object designed by Louis C. Tiffany, loaned by Tiffany Studios)\nAn ornamental object for the sake of ornament.\nInspired by the shape and color of a tulip.",
+    "bbox": [
+      189,
+      233,
+      795,
+      306
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "MODERN: Blank Space\nOrnamental objets d'art are avoided in modern interior architectural schemes.",
+    "bbox": [
+      192,
+      312,
+      789,
+      364
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "20. ORNAMENTAL TILES VS. STRUCTURAL GLASS BRICKS",
+    "text_level": 2,
+    "bbox": [
+      146,
+      394,
+      675,
+      425
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "1900: (Opal glass tiles, designed and loaned by Tiffany Studios)\nThe beauty of iridescent lustre and irregular texture.",
+    "bbox": [
+      198,
+      425,
+      783,
+      494
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Structural glass bricks, German, loaned by the Structural Glass Corporation, New York)\nThe beauty of clarity and machine produced units.",
+    "bbox": [
+      198,
+      495,
+      816,
+      553
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "21. WALL FIXTURES\n1900: (American)\nMODERN: (Designed by Miës van der Rohe)\nImitation of natural forms vs. machine-like smoothness.",
+    "bbox": [
+      152,
+      592,
+      774,
+      712
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "22. CHAIRS",
+    "text_level": 2,
+    "bbox": [
+      160,
+      751,
+      285,
+      773
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "1900: (Designed by Eugene Colonna for L'Art Nouveau-Bing, loaned by the Metropolitan Museum of Art)",
+    "bbox": [
+      211,
+      770,
+      808,
+      824
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Designed by Miës van der Rohe, 1927)\nStylistic curves, derived from the aesthetic of the Art Nouveau, vs. curves resulting from the functional use of steel tubing in chair construction.",
+    "bbox": [
+      211,
+      830,
+      801,
+      930
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "BAS 10 X 128. MT TOYND, JIA PENGUO, .91",
+    "bbox": [
+      414,
+      209,
+      833,
+      239
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "I was a good way to be able to take place of your home.",
+    "bbox": [
+      175,
+      237,
+      782,
+      311
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "and at behlows on the A. B. and the",
+    "bbox": [
+      183,
+      315,
+      781,
+      370
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "The following table is provided in the image.",
+    "bbox": [
+      294,
+      394,
+      827,
+      429
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "TO HOMEL HAS BONALSH (child scale 100) (accessed safety)  \nUNAMOTEL HAS OTTANT (no TOMEL 67)",
+    "bbox": [
+      179,
+      426,
+      776,
+      500
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "and to be seen, a new (bribe and 2000s) : 1980\n(not well, alltended with themselves\nafter because of them have putable to viseed out",
+    "bbox": [
+      169,
+      500,
+      779,
+      558
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "1. 2017年1月1日",
+    "text_level": 2,
+    "bbox": [
+      621,
+      591,
+      824,
+      616
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "(###) 100%",
+    "bbox": [
+      538,
+      619,
+      772,
+      645
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "(10) 2017 to 2018 (10)",
+    "bbox": [
+      204,
+      643,
+      772,
+      718
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "• 2014.",
+    "text_level": 2,
+    "bbox": [
+      667,
+      751,
+      818,
+      775
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "(Desert of a Wurich Goyne to the\nto work as it is out of",
+    "bbox": [
+      179,
+      773,
+      767,
+      829
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "(1985, added to the 20th to 2010)",
+    "bbox": [
+      265,
+      830,
+      770,
+      864
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "olenteen and not bevive, not to allitye\nnot naltiquee svuve, say, nonvoik on it to\ntiado at naidut loes to sau lmoitouet out",
+    "bbox": [
+      183,
+      863,
+      678,
+      932
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "23. BOOKBINDINGS\n1900: (Published Berlin, 1901)\nMODERN: (Designed by Jan Tschichold, Potsdam, 1931)\nCurvilinear design in the Arts and Crafts tradition vs. design formed by placing of titles and choice of type.",
+    "bbox": [
+      140,
+      215,
+      802,
+      354
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "24. CARD TRAY VS. ASH TRAY",
+    "text_level": 2,
+    "bbox": [
+      145,
+      389,
+      441,
+      410
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "1900: (Loaned by Rena Rosenthal)\nA dancer whose billowing skirts form a card tray.",
+    "bbox": [
+      198,
+      417,
+      811,
+      454
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Orrefors glass, designed by Edvard Hald, Sweden, loaned by Orrefors Glassware Shop, New York) Thirty years has substituted the ash tray for the card tray. A large, flat, glass dish is at once the most functional and the most decorative.",
+    "bbox": [
+      197,
+      473,
+      814,
+      553
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "25. SALAD BOWLS",
+    "text_level": 2,
+    "bbox": [
+      149,
+      603,
+      327,
+      624
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "1900: (Loaned by Rena Rosenthal)\nSubordination of function to ornament. The glass bowl is concealed in a silver casing of elaborate floral design.",
+    "bbox": [
+      202,
+      631,
+      817,
+      696
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "MODERN: (Leerdan glass, Holland)\nSimplest possible expression of medium and function.",
+    "bbox": [
+      202,
+      702,
+      808,
+      754
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "26. LITHOGRAPH VS. PHOTOGRAPH\n1900: (ETE, lithograph by Mucha, Paris, loaned by Rena Rosenthal)\nMODERN: (Photograph by Edward Steichen, New York)\nLIKE: in subject matter\nin being reproducible\nUNLIKE: in medium\nin artistic approach\nin sentiment",
+    "bbox": [
+      149,
+      790,
+      810,
+      968
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "B. 2017",
+    "text_level": 2,
+    "bbox": [
+      635,
+      214,
+      828,
+      240
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "(2001, 2008)",
+    "bbox": [
+      415,
+      242,
+      773,
+      271
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "(1981) 2004, 16:30-17:00, 16:30-17:00.",
+    "bbox": [
+      167,
+      273,
+      773,
+      361
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "HOT HOL JAYA CHAO",
+    "text_level": 2,
+    "bbox": [
+      524,
+      387,
+      828,
+      415
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "1909: (Ivovoy da kow Yonrany)",
+    "bbox": [
+      158,
+      418,
+      776,
+      462
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "(###) ### ### ### ### ###",
+    "bbox": [
+      160,
+      475,
+      776,
+      561
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "The image is too blurry to recognize any text content.",
+    "text_level": 2,
+    "bbox": [
+      641,
+      603,
+      828,
+      627
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "(1) 1900: (Irsay to New England)",
+    "bbox": [
+      157,
+      633,
+      775,
+      702
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "(###) 100000000000000000000000000000000000000000000000000000",
+    "bbox": [
+      168,
+      705,
+      778,
+      762
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "2014.10.2015.17.18.",
+    "text_level": 2,
+    "bbox": [
+      491,
+      789,
+      828,
+      815
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "1900: (STC ITPRODUY DA MUNO LAUTA ZEODY DA HOSE",
+    "bbox": [
+      170,
+      813,
+      776,
+      854
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "(ποτή πος απαραλαία τημεδες γιν άραταχούδη) : ΣΤΗΣΟΥ",
+    "bbox": [
+      243,
+      857,
+      778,
+      885
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "The following table is the original text.",
+    "bbox": [
+      384,
+      885,
+      693,
+      923
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "mullon at: 3XILJED\ndonosqun otteitae at\ntaomitnon at",
+    "bbox": [
+      365,
+      921,
+      694,
+      972
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "27. BROOCH VS. SCARFPIN\nA typical floral ornament of the period vs.\na design based on the safety pin.",
+    "bbox": [
+      162,
+      190,
+      770,
+      254
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "28. STANDARD LAMPS\n1900: (Designed by Louis C. Tiffany, loaned by Tiffany Studios)\nMODERN: (Designed by Werkstaetten der Stadt Halle, Germany)\nCluster of flowers as a motivation vs.\nefficient lighting as a motivation.",
+    "bbox": [
+      164,
+      280,
+      791,
+      436
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "29. TABLE LAMPS\n1900: (American)\nMODERN: (Designed by Bauhaus, Dessau, 1926)\nAn ornamental hall table lamp vs.\nan efficient desk lamp.",
+    "bbox": [
+      166,
+      464,
+      690,
+      589
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "30. TEA CUPS\n1900: (Haviland China, designed by Georges de Feure, loaned by the Metropolitan Museum of Art)\nTypical ornament of the period applied to a shape derived from the English Arts and Crafts tradition.\nMODERN: (Designed by the Staatliche Porzellan Manufaktur, Berlin)\nA traditional shape unornamented and uncolored.",
+    "bbox": [
+      167,
+      617,
+      826,
+      783
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "31. DISHES\n1900: (Solid glass dish designed by Louis C.Tiffany, loaned by Tiffany Studios)\nMotif of primitive undersea life as induced by the discoveries of the microscope and the romantic primitivism of 1900.\nMODERN: (Chinese jade plate, loaned by Mrs.Ralph Ellis)\nAn old jade plate which exemplifies all the principles of modern design.",
+    "bbox": [
+      167,
+      804,
+      817,
+      967
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "image",
+    "img_path": "images/33831bdd3e77f39630012d50b96a02155021228d25ec0f0a365554eefb095b6b.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      79,
+      16,
+      1000,
+      1000
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "image",
+    "img_path": "images/b28598fd96b7cb64150f22299df8c25870773cd00d597aff914dc4b4041ac1b0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      0,
+      3,
+      1000,
+      996
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "image",
+    "img_path": "images/a31983f90dd9c738202ec0269fcae24afd2173b28bd3e1ff0a982b028a39c8e2.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      1,
+      8,
+      1000,
+      990
+    ],
+    "page_idx": 36
+  }
+]
