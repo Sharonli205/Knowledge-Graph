@@ -56,3 +56,9 @@ location: ""
 **与concept**
 - `subject_of`（入）：[设计的政治（politics of design）](../concept/politics-of-design.md)。1851 年万国工业博览会是这场设计改革政治的高潮与展示场
 - `exemplified_by`（入）：[展览作为趣味教育](../concept/exhibition-as-taste-education.md)。1851年博览会继承并放大展览的趣味教育功能
+- `subject_of`（入）：[印度原料展示的征集理由](../concept/indian-raw-products-exhibition-rationale.md)。该主张为1851年博览会印度原料征集提供理由
+- `exemplified_by`（入）：[展览奖杯](../concept/exhibition-trophy.md)。1851年水晶宫英国展区以丝绸、橡胶、毛皮、报纸、木材等命名奖杯
+
+**与event**
+- `predecessor_of`（入）：[恒河立体景观](../event/diorama-of-the-ganges-1850.md)。与同期立体景观一起为1851年万国工业博览会的印度展示预热
+- `predecessor_of`（入）：[印度大移动立体景观](../event/grand-moving-diorama-of-hindoostan-1851.md)。1851年末的印度景观消费，与博览会印度展区形成前后衔接

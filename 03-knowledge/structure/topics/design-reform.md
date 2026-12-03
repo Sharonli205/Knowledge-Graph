@@ -316,6 +316,43 @@
 - [埃米尔·贝尔纳（Émile Bernard）](../../units/person/emile-bernard.md) — 证据（新艺术运动）
 - [新艺术运动建筑论（Art Nouveau Architecture: A Brief Episode）](../../units/concept/art-nouveau-architecture.md) — 证据（新艺术运动）
 
+- [西德纳姆水晶宫（Sydenham Crystal Palace）](../../units/building/sydenham-crystal-palace.md) — 证据（博览会/设计改革）
+- [1911年帝国节（Festival of Empire 1911）](../../units/event/festival-of-empire-1911.md) — 证据（博览会/设计改革）
+- [1905年殖民地与印度展览会（Colonial and Indian Exhibition 1905）](../../units/event/colonial-and-indian-exhibition-1905.md) — 证据（博览会/设计改革）
+- [1895年非洲展览会（African Exhibition 1895）](../../units/event/african-exhibition-1895.md) — 证据（博览会/设计改革）
+- [1851年印度展区（Indian Court, Great Exhibition 1851）](../../units/work/indian-court-1851.md) — 证据（博览会/设计改革）
+- [尼尼微宫廷（Nineveh Court）](../../units/work/nineveh-court.md) — 证据（博览会/设计改革）
+- [水晶宫人类博物馆（Museum of Man, Crystal Palace）](../../units/work/museum-of-man-crystal-palace.md) — 证据（博览会/设计改革）
+- [帝国在玻璃之下（Empire under Glass）](../../units/concept/empire-under-glass.md) — 证据（博览会/设计改革）
+- [1855年巴黎博览会英国展区目录（Catalogue of the Works Exhibited in the British Section of the Paris Universal Exhibition, 1855）](../../units/publication/catalogue-british-section-paris-1855.md) — 证据（博览会/设计改革）
+- [1855年巴黎博览会分类体系（System of Classification of the Paris Universal Exhibition, 1855）](../../units/term/paris-1855-classification-system.md) — 证据（博览会/设计改革）
+- [英国贸易委员会（科学艺术部）（Board of Trade (Department of Science and Art)）](../../units/institution/board-of-trade-department-of-science-and-art.md) — 证据（博览会/设计改革）
+- [自由贸易与英国工业增长（Free Trade and British Industrial Growth）](../../units/concept/free-trade-industrial-policy.md) — 证据（博览会/设计改革）
+- [殖民地原料与英国工业（Colonial Raw Materials and British Industry）](../../units/concept/colonial-raw-materials.md) — 证据（博览会/设计改革）
+- [机械化棉纺织（Mechanized Cotton Manufacture）](../../units/procedure/mechanized-cotton-manufacture.md) — 证据（博览会/设计改革）
+- [谢菲尔德（Sheffield）](../../units/place/sheffield.md) — 证据（博览会/设计改革）
+- [诺丁汉（Nottingham）](../../units/place/nottingham.md) — 证据（博览会/设计改革）
+- [1855年巴黎博览会印度展部（Indian Department, Paris Universal Exhibition 1855）](../../units/work/indian-department-paris-1855.md) — 证据（博览会/设计改革）
+- [斯科特·拉塞尔的巨船（Scott Russell's 'Big Ship' at Millwall）](../../units/work/scott-russell-big-ship.md) — 证据（博览会/设计改革）
+- [印度原料展示的征集理由（Rationale for exhibiting Indian raw products）](../../units/concept/indian-raw-products-exhibition-rationale.md) — 证据（博览会/设计改革）
+- [1851年博览会加尔各答中央委员会（Calcutta Central Committee for the Great Exhibition, 1851）](../../units/institution/calcutta-central-committee-1851.md) — 证据（博览会/设计改革）
+- [坎贝宝石琢磨工艺（Cambay lapidary craft）](../../units/procedure/cambay-lapidary-craft.md) — 证据（博览会/设计改革）
+- [乌克基亚行会（ukkeekia jamut / punchayat）（Ukkeekia jamut (Cambay lapidary punchayat)）](../../units/institution/ukkeekia-jamut.md) — 证据（博览会/设计改革）
+- [阿萨姆茶叶制造（Assam tea manufacture）](../../units/procedure/assam-tea-manufacture.md) — 证据（博览会/设计改革）
+- [印度棉（Gossypium indicum）（Indian cotton (Gossypium indicum)）](../../units/term/indian-cotton.md) — 证据（博览会/设计改革）
+- [锡兰椰壳纤维（coir）（Ceylon coir）](../../units/term/ceylon-coir.md) — 证据（博览会/设计改革）
+- [加勒角舷外撑架独木舟（Point de Galle canoe）](../../units/work/point-de-galle-outrigger-canoe.md) — 证据（博览会/设计改革）
+- [孟买黑木家具（Bombay blackwood furniture）](../../units/work/bombay-blackwood-furniture.md) — 证据（博览会/设计改革）
+- [印度染色与印花棉布工艺（Indian dyeing and calico-printing）](../../units/culture/indian-dyeing-calico-printing.md) — 证据（博览会/设计改革）
+- [展览奖杯（Exhibition Trophy）](../../units/concept/exhibition-trophy.md) — 证据（博览会/设计改革）
+- [社会进化论（阶段论）（Social Evolutionism）](../../units/concept/social-evolutionism.md) — 证据（博览会/设计改革）
+- [T. N. 穆克吉（T. N. Mukharji）](../../units/person/t-n-mukharji.md) — 证据（博览会/设计改革）
+- [奥古斯都·亨利·莱恩-福克斯（皮特-里弗斯）（Augustus Henry Lane-Fox Pitt-Rivers）](../../units/person/augustus-henry-lane-fox-pitt-rivers.md) — 证据（博览会/设计改革）
+- [霍尼曼博物馆（Horniman Museum）](../../units/institution/horniman-museum.md) — 证据（博览会/设计改革）
+- [美国橡胶奖杯（1851）（United States Rubber Trophy）](../../units/work/united-states-rubber-trophy.md) — 证据（博览会/设计改革）
+- [斯坦利与非洲展览（1890）（Stanley and African Exhibition (1890)）](../../units/event/stanley-and-african-exhibition-1890.md) — 证据（博览会/设计改革）
+- [帕特里克·格迪斯（Patrick Geddes）](../../units/person/patrick-geddes.md) — 证据（博览会/设计改革）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

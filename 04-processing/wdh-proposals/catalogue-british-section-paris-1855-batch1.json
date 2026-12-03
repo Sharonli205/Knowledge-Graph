@@ -1,0 +1,818 @@
+{
+  "batch": "catalogue-british-section-paris-1855-batch1",
+  "source_ids": [
+    "catalogue-british-section-paris-1855"
+  ],
+  "items": [
+    {
+      "slug": "catalogue-british-section-paris-1855",
+      "title_zh": "1855年巴黎博览会英国展区目录",
+      "name_en": "Catalogue of the Works Exhibited in the British Section of the Paris Universal Exhibition, 1855",
+      "type": "publication",
+      "sub_type": "catalog",
+      "aliases": [
+        "British Section Catalogue, Paris 1855",
+        "巴黎英国展区目录"
+      ],
+      "location": "",
+      "description_zh": "1855年巴黎万国博览会英国展区官方目录，由伦敦 Chapman and Hall 出版，副标题说明其兼载英国商业进展的通告以及参展商说明书与价目表。货物运往巴黎前，目录先按帝国委员会的分类体系编排并给每位参展商编号；后因法方重排，英方版本改用法国国际目录的编号。",
+      "description_en": "Official catalogue of the British Section at the Paris Universal Exhibition of 1855, published by Chapman and Hall in London with notices on British commercial progress and exhibitors' prospectuses and price lists.",
+      "body": [
+        {
+          "field": "出版者",
+          "value": "Chapman and Hall, London"
+        },
+        {
+          "field": "出版年",
+          "value": "1855"
+        },
+        {
+          "field": "文献类型",
+          "value": "博览会英国展区目录（annotated edition）"
+        },
+        {
+          "field": "内容",
+          "value": "展品条目、英国商业进展通告、参展商说明书与价目表"
+        }
+      ],
+      "context": "该目录是英国展区展品与商事说明的官方汇编，也是本来源的主文本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "1855年巴黎博览会英国展区的官方目录，来源本身即其书目实体。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "题名",
+          "span": "L162",
+          "quote": "# THE BRITISH SECTION OF THE EXHIBITION,",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "副标题",
+          "span": "L166",
+          "quote": "## NOTICES OF THE COMMERCIAL PROGRESS OF THE UNITED KINGDOM, UNDER THE RESPECTIVE CLASSES,",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "出版",
+          "span": "L182",
+          "quote": "CHAPMAN AND HALL, 193 PICCADILLY",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "编排",
+          "span": "L2195",
+          "quote": "BEFORE the British Goods were sent to Paris, a Catalogue of the proposed Exhibitors' Names was published, which was arranged according to the system of Classification adopted by the Imperial Commission, and a Rotation Number was given to every Exhibitor. This was found of great service in the transport, receipt, and arrangement of the Goods.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "法方重排",
+          "span": "L2197",
+          "quote": "The French authorities, however, according to their own views, have preferred to rearrange this Catalogue, to change the classification of the Exhibitors, placing them alphabetically in Sections, and to assign different Numbers. As it would have been inconvenient to have had the French International Catalogue in one form, and a British edition in another, the latter has been changed to agree with the French version, except in those cases where Exhibitors' names have been removed in consequence of resignation. The French numbering has been adopted, and the original Rotation Numbers have been placed at the end of the British entries. Consequently, if any British Exhibitors find their goods unexpectedly in some new places, as for instance, in Class 2, they will bear in mind that the responsibility rests wholly with the French authorities, and that the British authorities have simply followed their arrangements.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/board-of-trade-department-of-science-and-art",
+          "note": "目录由英国贸易委员会（科学艺术部）以官方名义刊行"
+        }
+      ]
+    },
+    {
+      "slug": "paris-1855-classification-system",
+      "title_zh": "1855年巴黎博览会分类体系",
+      "name_en": "System of Classification of the Paris Universal Exhibition, 1855",
+      "type": "term",
+      "sub_type": "classification",
+      "aliases": [
+        "1855年巴黎博览会分类",
+        "Paris 1855 classification"
+      ],
+      "location": "",
+      "description_zh": "帝国委员会为1855年巴黎博览会采用的分类体系，以组（Group）与类（Class）两级编排展品，并规定各类在工业宫与附属馆（Annexe）的陈列位置。英国展区目录按此体系组织；纺织类集中在第六组，钢铁、金属、玻璃与陶瓷属第五组，家具与装饰属第七组。",
+      "description_en": "The Imperial Commission's two-level classification of exhibits for the 1855 Paris exhibition, grouping classes under seven groups and assigning their locations in the Palais de l'Industrie and the Annexe.",
+      "body": [
+        {
+          "field": "层级",
+          "value": "组（Group）—类（Class）"
+        },
+        {
+          "field": "组别",
+          "value": "Group I—VII"
+        },
+        {
+          "field": "纺织类",
+          "value": "Group VI：Cotton、Woollen and Worsted、Silk、Flax and Hemp、Hosiery/Carpets/Lace"
+        },
+        {
+          "field": "陈列地点",
+          "value": "Palace 与 Annexe 分区"
+        }
+      ],
+      "context": "目录在“LOCALITIES OF THE CLASSES”下列出帝国委员会的展区分类与各类位置。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源直接给出博览会分类体系及其组别与陈列地点，是理解英国展区组织的核心术语。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "分类体系",
+          "span": "L2207",
+          "quote": "## SYSTEM OF CLASSIFICATION ADOPTED BY THE IMPERIAL COMMISSIONERS.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "组别",
+          "span": "L2209",
+          "quote": "Group I. {CLASS 1. Mining and Metals . . . Annexe, East End.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "纺织类",
+          "span": "L2232",
+          "quote": "Group VI. {,, XIX. Cotton . . Palace, South Side.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "第五组",
+          "span": "L2230",
+          "quote": ",, XVIII. Glass and Pottery . . Palace, South Side.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "陈列地点",
+          "span": "L2238",
+          "quote": "Group VII {,, XXIV. Furniture and Decoration . Palace, South Side.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "event/paris-exposition-1855",
+          "note": "该分类体系用于1855年巴黎万国博览会"
+        }
+      ]
+    },
+    {
+      "slug": "board-of-trade-department-of-science-and-art",
+      "title_zh": "英国贸易委员会（科学艺术部）",
+      "name_en": "Board of Trade (Department of Science and Art)",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Board of Trade",
+        "Department of Science and Art"
+      ],
+      "location": "巴黎",
+      "description_zh": "英国贸易委员会下属的科学艺术部，负责组织1855年巴黎博览会的英国展区及殖民地专员事务。亨利·科尔任总专员，理查德·雷德格雷夫任美术专员，弗朗西斯·福克任秘书；办事处设于巴黎西尔克街14号。",
+      "description_en": "The Department of Science and Art of the British Board of Trade, which organised the British Section at the 1855 Paris exhibition under General Commissioner Henry Cole.",
+      "body": [
+        {
+          "field": "上级机构",
+          "value": "Committee of Privy Council for Trade"
+        },
+        {
+          "field": "总专员",
+          "value": "Henry Cole"
+        },
+        {
+          "field": "美术专员",
+          "value": "Richard Redgrave"
+        },
+        {
+          "field": "秘书",
+          "value": "Francis Fowke"
+        },
+        {
+          "field": "办事处",
+          "value": "14 Rue du Cirque, Paris"
+        }
+      ],
+      "context": "目录扉页后列出英国展区的组织机关、官员与殖民地专员。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确记载该机构及其官员负责1855年巴黎博览会英国展区。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "机构",
+          "span": "L298",
+          "quote": "# Board of Trade (Department of Science and Art).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "上级",
+          "span": "L300",
+          "quote": "THE LORDS OF THE COMMITTEE OF PRIVY COUNCIL FOR TRADE.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "总专员",
+          "span": "L304",
+          "quote": "HENRY COLE, Esq., C.B., General Commissioner.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "美术专员",
+          "span": "L305",
+          "quote": "RICHARD REDORAVE, Esq., R.A., Special Commissioner for Fine Arts.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "办事处",
+          "span": "L317",
+          "quote": "OFFICES:—14 RUE DU CIRQUE.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "殖民地专员",
+          "span": "L517",
+          "quote": "## COMMISSIONERS AND AGENTS FOR BRITISH COLONIES.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "person/henry-cole",
+          "note": "亨利·科尔任英国展区总专员"
+        },
+        {
+          "predicate": "has_member",
+          "target": "person/richard-redgrave",
+          "note": "理查德·雷德格雷夫任美术专员"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/paris",
+          "note": "办事处设于巴黎西尔克街14号"
+        }
+      ]
+    },
+    {
+      "slug": "free-trade-industrial-policy",
+      "title_zh": "自由贸易与英国工业增长",
+      "name_en": "Free Trade and British Industrial Growth",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Free Trade policy",
+        "自由贸易政策"
+      ],
+      "location": "",
+      "description_zh": "目录以1842年皮尔政府以来的自由贸易措施为叙事框架，称取消原料关税与降低进口税推动了英国贸易。编者列举进口值在十一年间增长88%、出口值增长109%，并把1842—1853年的增长部分归因于加利福尼亚与澳大利亚金矿的发现。",
+      "description_en": "The catalogue frames British commercial progress since 1842 as the result of Free Trade measures, especially the repeal of duties on raw materials and the reduction of import duties.",
+      "body": [
+        {
+          "field": "政策起点",
+          "value": "1842年皮尔政府自由贸易措施"
+        },
+        {
+          "field": "核心措施",
+          "value": "取消原料关税、废除差别关税、降低进口税"
+        },
+        {
+          "field": "进口增长",
+          "value": "1842—1853年增长88%"
+        },
+        {
+          "field": "出口增长",
+          "value": "1842—1853年增长109%"
+        }
+      ],
+      "context": "目录开篇的“Memoranda on the Commercial Progress of Great Britain and Ireland”系统陈述自由贸易的成效。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以大量篇幅论证自由贸易政策与英国工业贸易增长的关系，是该目录的核心解释框架。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "政策",
+          "span": "L898",
+          "quote": "THE Trade and Commerce of the United Kingdom have made considerable progress since the Free-trade measures were adopted by Sir Robert Peel in 1842.\\* These measures had the following main objects in view:—",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "措施",
+          "span": "L900",
+          "quote": "1. The repeal of duty on Raw Materials, and on articles of prime necessity.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "效果",
+          "span": "L912",
+          "quote": "The repeal of duties upon Raw materials of all descriptions has given a great impulse to our trade, by cheapening every article and by greatly increasing the demand, both for home consumption and for exportation.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "统计",
+          "span": "L1112",
+          "quote": "In 1842 the trade of this country was in a state of great depression. The value of British exports had fallen from 53,233,000l. in 1839, to 47,381,000l. in 1842. Since that date the value of British exports has more than doubled, having risen to 98,700,000l. in 1853. As has been seen in the first table given in this Memorandum, the beneficial effect of a remission of protective duties upon British manufactures is attested by the progressive increase which has taken place in the exports of our staple manufactures in proportion as that protection has been withdrawn.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "出口统计",
+          "span": "L949",
+          "quote": "Thus showing an increase of 24½ per cent. in 1847, or at the rate of nearly 5 per cent. per annum; and an increase of 69 per cent. in 1853 over 1847, or at the rate of nearly 14 per cent. per annum; and also an increase of 109 per cent. in the year 1853 over 1842, or at the rate of about 10 per cent. per annum.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "外因",
+          "span": "L951",
+          "quote": "In estimating the extraordinary development of this trade, it must, however, be borne in mind that circumstances, quite independent of the commercial measures under consideration, have had a great share in bringing about these results. The discoveries of gold in California, and more particularly in Australia, have given a stimulus to the export trade from this country which must have been felt even under a different policy. In proof of this it may be observed, that the value of the British exports to the Australian colonies alone in the year 1853, amounted to more than 14,000,000l., being an advance of about 10,000,000l. over the value of those exports in the preceding year, and thus constituting 50 per cent. of the total increase in the value of British exports for the year 1853 over 1852.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "event/paris-exposition-1855",
+          "note": "1855年巴黎博览会英国展区以自由贸易成果作为展示叙事"
+        }
+      ]
+    },
+    {
+      "slug": "colonial-raw-materials",
+      "title_zh": "殖民地原料与英国工业",
+      "name_en": "Colonial Raw Materials and British Industry",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "colonial raw materials",
+        "殖民地原料"
+      ],
+      "location": "",
+      "description_zh": "目录把博览会描述为让原料接近生产者、产品接近消费者的实践调查，并把英国工业扩张与殖民地及外国的原料供应联系起来。原棉进口从1800年的5601万磅增至1854年的8.87亿磅；殖民地羊毛进口在1844年取消保护关税后由1842年的1846万磅增至1853年的6698万磅；黄麻则广泛用于地毯、袋与麻袋等粗制品。",
+      "description_en": "The catalogue links British industrial expansion to colonial and foreign raw-material supply, citing cotton, colonial wool and jute.",
+      "body": [
+        {
+          "field": "原棉进口",
+          "value": "1800年56,010,000磅；1854年887,335,000磅"
+        },
+        {
+          "field": "殖民地羊毛进口",
+          "value": "1842年18,467,212磅；1853年66,982,280磅"
+        },
+        {
+          "field": "黄麻用途",
+          "value": "地毯、袋、麻袋等粗制品"
+        },
+        {
+          "field": "政策关联",
+          "value": "原料关税废除与自由进口"
+        }
+      ],
+      "context": "博览会宗旨陈述与各工业类导言反复以原料进口说明英国工业的繁荣。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以原棉、羊毛、黄麻等具体数据说明殖民地与外国原料对英国工业的支撑，是目录的重点主题之一。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "博览会宗旨",
+          "span": "L625",
+          "quote": "\"We wished that the Universal Exhibition should not be exclusively an attraction for the curious, but a great school for agriculture, industry, and commerce, and for the arts of the whole world. It is to be a great practical investigation—a means for bringing the powers of industry into contact, of placing raw materials within reach of the producer, the produce within reach of the consumer; it is another step towards perfection—that law which emanates from the Creator—that first want of humanity, and that indispensable condition of social organization.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "原棉",
+          "span": "L2014",
+          "quote": "The total imports of Raw Cotton in the year 1800 amounted to 56,010,000 lbs., in 1825 to 228,005,000 lbs., in 1850 to 663,576,000 lbs., and in 1854 to 887,335,000 lbs. From these figures it will be seen that the imports increased nearly sixteen times in fifty-four years.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "殖民地羊毛",
+          "span": "L2066",
+          "quote": "\"In 1842 Foreign wool was subject to a duty of from $\\frac{1}{2}d$ , to 1d, per lb., while Colonial wool was admitted duty free. In that year 18,467,212 lbs. of Colonial and 27,114,995 lbs. of Foreign wool were imported. The protection with which it was thus attempted to nurture the home and colonial producer was entirely abolished in 1844; and in 1853, while the importations of foreign wool had increased to 50,549,902 lbs., or not quite double their amount in 1842, the importations of colonial wool increased to 66,982,280 lbs., or more than three times their former amount, despite the loss of all protection. The production of wool at home has also largely increased in the same time. But so great is the power of consumption under free trade, that, notwithstanding all this increase of supply, the demand has raised the price from 11d. per lb., in 1842, to 1s. 6d. per lb. in 1853, of course to the great advantage of the producer. The exports of woollen manufactures also increased in that time from 5,185,015l. to 9,883,850l.\"",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "黄麻",
+          "span": "L2128",
+          "quote": "Flax is largely cultivated in the United Kingdom, especially in Ireland; but besides the amount produced at home, it is imported to a considerable extent from abroad. Very little hemp is produced in the United Kingdom. Jute is now extensively employed in the manufacture of coarse goods, as carpetings, bags, sacks, &c.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "concept/free-trade-industrial-policy",
+          "note": "原料自由输入是自由贸易政策带动工业扩张的组成部分"
+        }
+      ]
+    },
+    {
+      "slug": "mechanized-cotton-manufacture",
+      "title_zh": "机械化棉纺织",
+      "name_en": "Mechanized Cotton Manufacture",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": [
+        "cotton manufacture",
+        "棉纺织业"
+      ],
+      "location": "",
+      "description_zh": "目录把英国棉纺织业的兴起称为工业史上最非凡的事件，认为蒸汽机械取代手工劳动、加上原料自由进口，是这一行业繁荣的主要原因。1850年英国有4,330家纺纱厂、2,563万个纱锭、29.89万台动力织机，雇工59.6万人；1854年原棉进口达8.87亿磅。",
+      "description_en": "The mechanised cotton industry described in the catalogue, in which steam machinery replaced hand labour and free import of raw cotton lowered the cost of manufactured goods.",
+      "body": [
+        {
+          "field": "关键机制",
+          "value": "蒸汽机械取代手工劳动"
+        },
+        {
+          "field": "1850年纱锭",
+          "value": "25,638,716"
+        },
+        {
+          "field": "1850年动力织机",
+          "value": "298,916"
+        },
+        {
+          "field": "1850年雇工",
+          "value": "596,082"
+        },
+        {
+          "field": "原棉进口",
+          "value": "1854年887,335,000磅"
+        }
+      ],
+      "context": "第十九类“Cotton Manufactures”与第七类“Machinery for Woven Fabrics”导言共同描述棉纺织机械化及其规模。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专类导言和统计数据详细说明棉纺织机械化，是英国工业展区的代表性产业。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "行业地位",
+          "span": "L2000",
+          "quote": "The rise and progress of the Cotton Manufacture in Great Britain may be regarded as the most extraordinary event in the annals of human industry. In its infancy shortly before the commencement of the present century, it now occupies the most important position in the manufacturing industry of the country. In fact, so rapidly did it progress, that at one time étrangers pourraient fournir la demande croissante pour le coton brut.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "机械化",
+          "span": "L2004",
+          "quote": "L'introduction de la mécanique à vapeur pour exécuter les différents procélés nécessaires à la fabrication des articles de coton, en remplaçant le travail manuel, a été la principale cause de la prospérité de cette branche d'industrie, et par son action et celle de la libre importation de la matière première, le prix de l'article fabriqué est aujourd'hui si bas que le plus pauvre peut en profiter. On calcule que l'on dépense 13,000,000 liv. st. par an pour la mécanique, etc., et la même somme est payée aux personnes employées dans la manufacture, dont le nombre monte à un demi-million.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "出口",
+          "span": "L2006",
+          "quote": "La valeur des exportations des articles fabriqués de coton et du fil de coton montait en 1825 à 18,359,050 liv. st., en 1850 à 28,259,000 liv. st., et en 1854 à 31,644,000 liv. st.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "动力织机",
+          "span": "L1574",
+          "quote": "Le nombre des métiers mécaniques employés dans toutes les fabriques du Royume-Uni s'est beaucoup accru dans les dernières années. En 1835 il était de 116,801, et en 1850 de 298,916, soit une augmentation de 182,115 métiers mécaniques en 1853 sur ceux employés en 1835.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "雇工",
+          "span": "L1580",
+          "quote": "Le nombre total des personnes employées dans les filatures, qui montait à 4,330 en 1850, était de 596,082, dont 246,867 hommes, et 349,215 femmes.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "纱锭与动力",
+          "span": "L1582",
+          "quote": "En 1850 le nombre des broches dans les 4,330 filatures du Royaume-Uni montait jusqu'à 25,638,716. On employait dans ces filatures dans la même année des machines à vapeur de la force totale de 108,113 chevaux, et celles à eau, de la force totale de 26,104 chevaux.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalizes",
+          "target": "concept/free-trade-industrial-policy",
+          "note": "以蒸汽机械和原料自由进口实现自由贸易下的工业扩张"
+        }
+      ]
+    },
+    {
+      "slug": "sheffield",
+      "title_zh": "谢菲尔德",
+      "name_en": "Sheffield",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": [
+        "Sheffield",
+        "谢菲尔德"
+      ],
+      "location": "英国",
+      "description_zh": "英国钢铁制造中心，其钢材声誉几乎遍及世界。1840—1853年英国未锻钢出口由2,583吨增至20,288吨；当地厂商几乎制造一切刀具与工具，从最精致的剃刀到最普通的袖珍刀。",
+      "description_en": "The British steel-making city whose steel reputation was almost universal and whose firms exhibited the full range of cutlery and tools.",
+      "body": [
+        {
+          "field": "国家",
+          "value": "英国"
+        },
+        {
+          "field": "产业",
+          "value": "钢铁与刀具"
+        },
+        {
+          "field": "未锻钢出口",
+          "value": "1840年2,583吨；1853年20,288吨"
+        }
+      ],
+      "context": "第十五类“Steel and its Products”导言以谢菲尔德为英国钢材制造的代表。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确把谢菲尔德列为英国钢材制造中心并给出出口数据与产品范围。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "声誉",
+          "span": "L1838",
+          "quote": "Le renom de l'acier de Sheffield est presqu'universel, et malgré l'accroissement de la fabrication d'acier par les nations continentales, les exportations du Royaume-Uni de l'acier brut de manufacture britannique se sont augmentées de 2,583 tonnes en 1840, à 20,288 tonnes en 1853.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "产业优势",
+          "span": "L1840",
+          "quote": "Les avantages sont grands que possèdent les manufacturiers nationaux sur ceux des pays étrangers, à cause de l'abondance de combustible minéral; c'est cette circonstance qui fait tant prospérer les manufactures d'acier d'Angleterre.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "产品范围",
+          "span": "L1842",
+          "quote": "Le plus grand nombre des objets de cette Classe sont exposés par les principaux établissements de Sheffield, qui fabriquent tout, \"depuis le plus beau rasoir jusqu'au plus simple couteau de poche, et depuis la scie ou la lime la plus fine jusqu'au ciseau le plus commun.\"",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "nottingham",
+      "title_zh": "诺丁汉",
+      "name_en": "Nottingham",
+      "type": "place",
+      "sub_type": "city",
+      "aliases": [
+        "Nottingham",
+        "诺丁汉"
+      ],
+      "location": "英国",
+      "description_zh": "英国针织与机器蕾丝制造中心。针织业主要分布于诺丁汉郡、德比郡与莱斯特郡；诺丁汉是机器蕾丝的主要产地，产品以低廉和适应目标市场著称，手工蕾丝产地霍尼顿与白金汉郡难以在价格上与之竞争。1853年英国蕾丝与网眼织物出口值超过59.69万英镑。",
+      "description_en": "The British centre of hosiery and machine-made lace, whose products were noted for cheapness and suitability to their markets.",
+      "body": [
+        {
+          "field": "国家",
+          "value": "英国"
+        },
+        {
+          "field": "产业",
+          "value": "针织、机器蕾丝"
+        },
+        {
+          "field": "蕾丝出口",
+          "value": "1853年超过596,900英镑"
+        }
+      ],
+      "context": "第二十三类“Hosiery, Carpets, &c.”导言以诺丁汉为机器蕾丝中心。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源明确把诺丁汉列为机器蕾丝主要产地并说明其与手工蕾丝产地的竞争关系。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "针织业分布",
+          "span": "L2141",
+          "quote": "On fait principalement la Bonneterie dans le Nottinghamshire, dans le Derbyshire et dans le Leicestershire, et dans quelques autres villes en Angleterre; à Balbriggan, en Irlande; et à Hawick, Galashiels, etc., en Ecosse.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "机器蕾丝",
+          "span": "L2158",
+          "quote": "Un autre article important de manufacture britannique, qui est compris dans cette Classe, est celui de la Dentelle, qui fournit de l'occupation à un grand nombre de personnes. Nottingham est la ville principale où la dentelle est faite à la mécanique; ses productions sont renommées autant par leur bon marché que par leur convenance aux acheteurs pour lesquels on les destine. Les productions de Honiton et du Buckinghamshire, faites à la main, sont aussi très-renommées; mais elles ne peuvent pas entrer en concurrence avec celles de Nottingham, faites à la mécanique.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "出口",
+          "span": "L2162",
+          "quote": "La valeur des exportations de dentelle et de tulle montait en 1853 à plus de 596,900 liv. st.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "location_of",
+          "target": "institution/raleigh-company",
+          "note": "雷利公司位于诺丁汉（既有卡）"
+        }
+      ]
+    },
+    {
+      "slug": "indian-department-paris-1855",
+      "title_zh": "1855年巴黎博览会印度展部",
+      "name_en": "Indian Department, Paris Universal Exhibition 1855",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Indian Department",
+        "印度展部"
+      ],
+      "location": "巴黎",
+      "description_zh": "1855年巴黎博览会英国殖民地展区中的印度展部，由东印度公司作为专员组织，罗伊尔与格林博士任特别专员。东印度公司获大荣誉奖章；展品按类别陈列，矿物类包括来自印度各地的乌兹钢（Wootz）。",
+      "description_en": "The Indian Department of the British colonial section at the 1855 Paris exhibition, organised by the East India Company and awarded a Grand Medal of Honour.",
+      "body": [
+        {
+          "field": "组织者",
+          "value": "East India Company"
+        },
+        {
+          "field": "特别专员",
+          "value": "Dr. Royle；Dr. P. H. Green"
+        },
+        {
+          "field": "奖项",
+          "value": "Grande Médaille d'Honneur"
+        },
+        {
+          "field": "展品类别",
+          "value": "从矿物类开始"
+        }
+      ],
+      "context": "目录的英国殖民地部分单列“INDIA”，由东印度公司组织并列出其矿物、植物与工艺展品。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源单列印度展部并记载其组织者、专员、奖项与展品类别，是英国展区殖民地陈列的代表。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "组织",
+          "span": "L545",
+          "quote": "INDIA. . . . . CHAIRMAN AND DIRECTORS OF THE HON. EAST INDIA COMPANY, Commissioners.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "专员",
+          "span": "L16109-L16110",
+          "quote": "Commissioners: Dr. ROYLE and Dr. GREEN, East India\nIhouse, London.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "奖项",
+          "span": "L16111-L16112",
+          "quote": "GRANDE MEDAILLE D'HONNEUR.\nThe Honourable East India Company.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "类别",
+          "span": "L16114",
+          "quote": "## CLASS I. Minerals. 1 BRONZE MEDAL.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "乌兹钢",
+          "span": "L16129",
+          "quote": "Acier nommé Wootz, de diverses parties de l'Inde.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "institution/east-india-company",
+          "note": "印度展部由东印度公司作为专员组织"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/paris",
+          "note": "印度展部设于1855年巴黎博览会"
+        }
+      ]
+    },
+    {
+      "slug": "scott-russell-big-ship",
+      "title_zh": "斯科特·拉塞尔的巨船",
+      "name_en": "Scott Russell's 'Big Ship' at Millwall",
+      "type": "work",
+      "sub_type": "vehicle",
+      "aliases": [
+        "big ship",
+        "monster vessel",
+        "Scott Russell's big ship"
+      ],
+      "location": "伦敦",
+      "description_zh": "目录把伦敦米尔沃尔 Scott Russell 船厂建造的“巨船”列为造船进步的例证。该船计划用明轮与螺旋桨推进，功率2,600马力，吨位22,500吨，船体用铁约10,000吨；除环游世界所需的煤外，还可载5,000吨货物与500间头等客舱。",
+      "description_en": "The 'big ship' under construction at Scott Russell's yard, Millwall, cited by the catalogue as an example of advanced iron shipbuilding.",
+      "body": [
+        {
+          "field": "建造者",
+          "value": "Scott Russell, Millwall, London"
+        },
+        {
+          "field": "吨位",
+          "value": "22,500 tons"
+        },
+        {
+          "field": "功率",
+          "value": "2,600 horse power"
+        },
+        {
+          "field": "用铁",
+          "value": "约10,000吨"
+        },
+        {
+          "field": "载货",
+          "value": "5,000吨"
+        },
+        {
+          "field": "客舱",
+          "value": "500间头等舱"
+        }
+      ],
+      "context": "第十三类“Naval and Military Arts”导言以该船说明英国造船与蒸汽航海的进步。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段篇幅描述该船的名称、建造地、吨位、动力与载运能力，是英国展区海军类的代表性展品。"
+      },
+      "claims": [
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "建造",
+          "span": "L1774",
+          "quote": "The “big ship” now building at Messrs. Scott Russell's at Millwall, London, may also be noticed as an instance of the advancement in ship-building l'art de construire les navires dans ce pays. Ce vaisseau-moustre, qu'on fera mouvoir par des roues et des propulseurs à hélice de la force de 2,600 chevaux, sera de la contenance de 22,500 tonnes. On estime le poids du fer employé dans sa construction à 10,000 tonnes.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "规格",
+          "span": "L1796",
+          "quote": "in this country. This monster vessel, which is to be propelled by paddles and screw-propellers of 2,600 horses power, will be 22,500 tons burthen. The weight of the iron employed in its construction is estimated at 10,000 tons.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "catalogue-british-section-paris-1855",
+          "field": "载运",
+          "span": "L1798",
+          "quote": "The growth of the Steam Navigation of this country has been very rapid, the tonnage of the steam-vessels built in the United Kingdom having increased six-fold since 1840. The total number of steam vessels built and registered in the United Kingdom from 1837 to 1854 amounted to 619. The increase in the size of the vessels progresses in like proportion, and the large ship above alluded to, in addition to a supply of coals for a voyage round the world, will carry 5,000 tons of merchandise, and will have 500 cabins for passengers of the highest class, with ample space for troops and lower class passengers.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "巨船在伦敦米尔沃尔的 Scott Russell 船厂建造"
+        }
+      ]
+    }
+  ]
+}

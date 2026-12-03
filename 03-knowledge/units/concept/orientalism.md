@@ -52,3 +52,4 @@ location: ""
 **与work**
 - `instantiates`（入）：[土耳其织毯](../work/turkish-carpet.md)。西方把土耳其织毯当作异域手工艺品销售
 - `instantiates`（入）：[埃及国家铁路旅游海报](../work/egyptian-state-railways-posters.md)。海报以异国情调塑造埃及，体现东方主义品位
+- `instantiates`（入）：[加尔各答全景](../work/panorama-calcutta-1830.md)。以种姓与职业分类陈列印度人物，构成东方主义式的视觉知识秩序

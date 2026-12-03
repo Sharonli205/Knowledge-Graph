@@ -474,6 +474,13 @@
 - [BLIP模型（BLIP (Bootstrapping Language-Image Pre-training)）](../../units/concept/blip-model.md) — 证据（数字遗产/知识组织）
 - [CLIP模型（CLIP (Contrastive Language-Image Pre-training)）](../../units/concept/clip-model.md) — 证据（数字遗产/知识组织）
 
+- [维多利亚与阿尔伯特博物馆档案（V&A Archive）](../../units/institution/va-archive.md) — 证据（V&A 博览会档案）
+- [MA/35 国际博览会档案系列（MA/35: International Exhibitions, 1869-1957）](../../units/archive/ma-35-international-exhibitions-series.md) — 证据（V&A 博览会档案）
+- [ED 84 档案系列（ED 84 series）](../../units/archive/ed-84-series.md) — 证据（V&A 博览会档案）
+- [国家艺术图书馆（National Art Library）](../../units/institution/national-art-library.md) — 证据（V&A 博览会档案）
+- [1851年博览会皇家委员会（Royal Commission for the Exhibition of 1851）](../../units/institution/royal-commission-exhibition-1851.md) — 证据（V&A 博览会档案）
+- [1862年中世纪、文艺复兴及近代艺术品特展（Special Exhibition of Works of Art of the Mediaeval, Renaissance, & More Recent Periods 1862）](../../units/event/special-exhibition-works-of-art-1862.md) — 证据（V&A 博览会档案）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 

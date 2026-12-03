@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1555,
+    "person": 1560,
     "family": 8,
-    "institution": 887,
+    "institution": 894,
     "political_entity": 97,
     "civilization": 16,
-    "culture": 150,
-    "place": 146,
-    "building": 217,
-    "work": 805,
-    "publication": 437,
-    "archive": 29,
-    "term": 310,
-    "concept": 723,
-    "event": 290,
-    "procedure": 254
+    "culture": 151,
+    "place": 148,
+    "building": 218,
+    "work": 817,
+    "publication": 438,
+    "archive": 31,
+    "term": 313,
+    "concept": 729,
+    "event": 297,
+    "procedure": 257
   },
-  "total": 5924,
+  "total": 5974,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -45,6 +45,15 @@
       "name_en": "Report on the State of VKhUTEMAS (INKhUK, 1923)",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "archive/ed-84-series.md",
+      "type": "archive",
+      "sub_type": "record",
+      "title": "ED 84 档案系列（ED 84 series）",
+      "name_en": "ED 84 series",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "archive/essence-of-the-disciplines.md",
@@ -117,6 +126,15 @@
       "name_en": "Kandinsky's Questionnaire on Painting",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "archive/ma-35-international-exhibitions-series.md",
+      "type": "archive",
+      "sub_type": "record",
+      "title": "MA/35 国际博览会档案系列（MA/35: International Exhibitions, 1869-1957）",
+      "name_en": "MA/35: International Exhibitions, 1869-1957",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "archive/memorandum-production-studio-1922.md",
@@ -1919,6 +1937,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/sydenham-crystal-palace.md",
+      "type": "building",
+      "sub_type": "exhibition",
+      "title": "西德纳姆水晶宫（Sydenham Crystal Palace）",
+      "name_en": "Sydenham Crystal Palace",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/tacoma-building.md",
       "type": "building",
       "sub_type": "commercial",
@@ -3296,6 +3323,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/colonial-raw-materials.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "殖民地原料与英国工业（Colonial Raw Materials and British Industry）",
+      "name_en": "Colonial Raw Materials and British Industry",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/colour-essence-principle.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4466,6 +4502,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/empire-under-glass.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "帝国在玻璃之下（Empire under Glass）",
+      "name_en": "Empire under Glass",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/english-tradition.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4525,6 +4570,15 @@
       "sub_type": "principle",
       "title": "展览设计作为现代建筑（Exhibition Design as a Province of Modern Architecture）",
       "name_en": "Exhibition Design as a Province of Modern Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/exhibition-trophy.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "展览奖杯（Exhibition Trophy）",
+      "name_en": "Exhibition Trophy",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4786,6 +4840,15 @@
       "sub_type": "concept",
       "title": "四大自由（Four Freedoms）",
       "name_en": "Four Freedoms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/free-trade-industrial-policy.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "自由贸易与英国工业增长（Free Trade and British Industrial Growth）",
+      "name_en": "Free Trade and British Industrial Growth",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5542,6 +5605,15 @@
       "sub_type": "concept",
       "title": "印度字体与字形设计（Indian lettering and type design）",
       "name_en": "Indian lettering and type design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/indian-raw-products-exhibition-rationale.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "印度原料展示的征集理由（Rationale for exhibiting Indian raw products）",
+      "name_en": "Rationale for exhibiting Indian raw products",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7661,6 +7733,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/social-evolutionism.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "社会进化论（阶段论）（Social Evolutionism）",
+      "name_en": "Social Evolutionism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/social-function-of-art.md",
       "type": "concept",
       "sub_type": "theory",
@@ -9488,6 +9569,15 @@
       "confidence": "medium"
     },
     {
+      "path": "culture/indian-dyeing-calico-printing.md",
+      "type": "culture",
+      "sub_type": "tradition",
+      "title": "印度染色与印花棉布工艺（Indian dyeing and calico-printing）",
+      "name_en": "Indian dyeing and calico-printing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "culture/indian-ornament.md",
       "type": "culture",
       "sub_type": "style",
@@ -10271,6 +10361,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/african-exhibition-1895.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1895年非洲展览会（African Exhibition 1895）",
+      "name_en": "African Exhibition 1895",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/african-reflections-exhibition.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -10685,6 +10784,15 @@
       "confidence": "high"
     },
     {
+      "path": "event/colonial-and-indian-exhibition-1905.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1905年殖民地与印度展览会（Colonial and Indian Exhibition 1905）",
+      "name_en": "Colonial and Indian Exhibition 1905",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/colonial-development-act-1929.md",
       "type": "event",
       "sub_type": "political_event",
@@ -10771,6 +10879,15 @@
       "sub_type": "exhibition",
       "title": "1952 年“巴西时尚”时装秀（Desfile \"Moda Brasileira\" (1952)）",
       "name_en": "Desfile \"Moda Brasileira\" (1952)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/diorama-of-the-ganges-1850.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "恒河立体景观（Diorama of the Ganges）",
+      "name_en": "Diorama of the Ganges",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10973,6 +11090,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/festival-of-empire-1911.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1911年帝国节（Festival of Empire 1911）",
+      "name_en": "Festival of Empire 1911",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/film-und-foto-1929.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -11149,6 +11275,15 @@
       "sub_type": "publication_event",
       "title": "戈雷尔报告（gorrell-report）",
       "name_en": "gorrell-report",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/grand-moving-diorama-of-hindoostan-1851.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "印度大移动立体景观（Grand Moving Diorama of Hindoostan）",
+      "name_en": "Grand Moving Diorama of Hindoostan",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12310,6 +12445,24 @@
       "sub_type": "war",
       "title": "西班牙内战（spanish-civil-war）",
       "name_en": "spanish-civil-war",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/special-exhibition-works-of-art-1862.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1862年中世纪、文艺复兴及近代艺术品特展（Special Exhibition of Works of Art of the Mediaeval, Renaissance, & More Recent Periods 1862）",
+      "name_en": "Special Exhibition of Works of Art of the Mediaeval, Renaissance, & More Recent Periods 1862",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/stanley-and-african-exhibition-1890.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "斯坦利与非洲展览（1890）（Stanley and African Exhibition (1890)）",
+      "name_en": "Stanley and African Exhibition (1890)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -13871,6 +14024,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/board-of-trade-department-of-science-and-art.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "英国贸易委员会（科学艺术部）（Board of Trade (Department of Science and Art)）",
+      "name_en": "Board of Trade (Department of Science and Art)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/boilerhouse-project.md",
       "type": "institution",
       "sub_type": "exhibition_organizer",
@@ -14047,6 +14209,15 @@
       "sub_type": "workshop",
       "title": "加尔各答艺术工作室（calcutta-art-studio）",
       "name_en": "calcutta-art-studio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/calcutta-central-committee-1851.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "1851年博览会加尔各答中央委员会（Calcutta Central Committee for the Great Exhibition, 1851）",
+      "name_en": "Calcutta Central Committee for the Great Exhibition, 1851",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16301,6 +16472,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/horniman-museum.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "霍尼曼博物馆（Horniman Museum）",
+      "name_en": "Horniman Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/howell-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -18182,6 +18362,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/national-art-library.md",
+      "type": "institution",
+      "sub_type": "library",
+      "title": "国家艺术图书馆（National Art Library）",
+      "name_en": "National Art Library",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/national-defense-research-committee.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -19087,6 +19276,15 @@
       "sub_type": "school",
       "title": "皇家艺术学院（royal-college-of-art）",
       "name_en": "royal-college-of-art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/royal-commission-exhibition-1851.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "1851年博览会皇家委员会（Royal Commission for the Exhibition of 1851）",
+      "name_en": "Royal Commission for the Exhibition of 1851",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -20441,6 +20639,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/ukkeekia-jamut.md",
+      "type": "institution",
+      "sub_type": "guild",
+      "title": "乌克基亚行会（ukkeekia jamut / punchayat）（Ukkeekia jamut (Cambay lapidary punchayat)）",
+      "name_en": "Ukkeekia jamut (Cambay lapidary punchayat)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/umanitaria.md",
       "type": "institution",
       "sub_type": "society",
@@ -20509,6 +20716,15 @@
       "sub_type": "government_agency",
       "title": "高等工业教育委员会（uruguay-industrial-education-commission）",
       "name_en": "uruguay-industrial-education-commission",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/va-archive.md",
+      "type": "institution",
+      "sub_type": "archive",
+      "title": "维多利亚与阿尔伯特博物馆档案（V&A Archive）",
+      "name_en": "V&A Archive",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -22167,6 +22383,15 @@
       "name_en": "Auguste Perret",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/augustus-henry-lane-fox-pitt-rivers.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "奥古斯都·亨利·莱恩-福克斯（皮特-里弗斯）（Augustus Henry Lane-Fox Pitt-Rivers）",
+      "name_en": "Augustus Henry Lane-Fox Pitt-Rivers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/augustus-welby-northmore-pugin.md",
@@ -30935,6 +31160,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/patrick-geddes.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "帕特里克·格迪斯（Patrick Geddes）",
+      "name_en": "Patrick Geddes",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/paul-beau.md",
       "type": "person",
       "sub_type": "craftsman",
@@ -32024,6 +32258,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/robert-burford.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "罗伯特·伯福德（Robert Burford）",
+      "name_en": "Robert Burford",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/robert-child-1674.md",
       "type": "person",
       "sub_type": "official",
@@ -32092,6 +32335,15 @@
       "sub_type": "artist",
       "title": "罗伯特·劳申伯格（Robert Rauschenberg）",
       "name_en": "Robert Rauschenberg",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/robert-smith-1792.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "罗伯特·史密斯（Robert Smith）",
+      "name_en": "Robert Smith",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -33064,6 +33316,15 @@
       "sub_type": "craftsman",
       "title": "T. J. 科布登-桑德森（t-j-cobden-sanderson）",
       "name_en": "t-j-cobden-sanderson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/t-n-mukharji.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "T. N. 穆克吉（T. N. Mukharji）",
+      "name_en": "T. N. Mukharji",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35705,6 +35966,15 @@
       "confidence": "high"
     },
     {
+      "path": "place/nottingham.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "诺丁汉（Nottingham）",
+      "name_en": "Nottingham",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "place/olary.md",
       "type": "place",
       "sub_type": "region",
@@ -35890,6 +36160,15 @@
       "sub_type": "city",
       "title": "上海（shanghai）",
       "name_en": "shanghai",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "place/sheffield.md",
+      "type": "place",
+      "sub_type": "city",
+      "title": "谢菲尔德（Sheffield）",
+      "name_en": "Sheffield",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37208,6 +37487,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/assam-tea-manufacture.md",
+      "type": "procedure",
+      "sub_type": "food_process",
+      "title": "阿萨姆茶叶制造（Assam tea manufacture）",
+      "name_en": "Assam tea manufacture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/assembly-line-body-production.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -37438,6 +37726,15 @@
       "sub_type": "manufacturing_process",
       "title": "印花布印花工艺（calico printing）",
       "name_en": "calico printing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/cambay-lapidary-craft.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "坎贝宝石琢磨工艺（Cambay lapidary craft）",
+      "name_en": "Cambay lapidary craft",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38419,6 +38716,15 @@
       "sub_type": "food_process",
       "title": "面包的机械化生产（mechanized bread production）",
       "name_en": "mechanized bread production",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/mechanized-cotton-manufacture.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "机械化棉纺织（Mechanized Cotton Manufacture）",
+      "name_en": "Mechanized Cotton Manufacture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39922,6 +40228,15 @@
       "sub_type": "periodical",
       "title": "《Casabella》",
       "name_en": "Casabella",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/catalogue-british-section-paris-1855.md",
+      "type": "publication",
+      "sub_type": "catalog",
+      "title": "1855年巴黎博览会英国展区目录（Catalogue of the Works Exhibited in the British Section of the Paris Universal Exhibition, 1855）",
+      "name_en": "Catalogue of the Works Exhibited in the British Section of the Paris Universal Exhibition, 1855",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -43652,6 +43967,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/ceylon-coir.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "锡兰椰壳纤维（coir）（Ceylon coir）",
+      "name_en": "Ceylon coir",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/chanmen-sansheng.md",
       "type": "term",
       "sub_type": "role",
@@ -44386,6 +44710,15 @@
       "sub_type": "role",
       "title": "帝国骑士（Imperial Knights）",
       "name_en": "Imperial Knights",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/indian-cotton.md",
+      "type": "term",
+      "sub_type": "material_term",
+      "title": "印度棉（Gossypium indicum）（Indian cotton (Gossypium indicum)）",
+      "name_en": "Indian cotton (Gossypium indicum)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -45133,6 +45466,15 @@
       "sub_type": "other",
       "title": "附饰（parergon）",
       "name_en": "parergon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/paris-1855-classification-system.md",
+      "type": "term",
+      "sub_type": "classification",
+      "title": "1855年巴黎博览会分类体系（System of Classification of the Paris Universal Exhibition, 1855）",
+      "name_en": "System of Classification of the Paris Universal Exhibition, 1855",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -46996,6 +47338,15 @@
       "sub_type": "glass",
       "title": "波纹玻璃器皿（bolgeblick）",
       "name_en": "bolgeblick",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/bombay-blackwood-furniture.md",
+      "type": "work",
+      "sub_type": "furniture",
+      "title": "孟买黑木家具（Bombay blackwood furniture）",
+      "name_en": "Bombay blackwood furniture",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -49061,6 +49412,24 @@
       "confidence": "medium"
     },
     {
+      "path": "work/indian-court-1851.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "1851年印度展区（Indian Court, Great Exhibition 1851）",
+      "name_en": "Indian Court, Great Exhibition 1851",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/indian-department-paris-1855.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "1855年巴黎博览会印度展部（Indian Department, Paris Universal Exhibition 1855）",
+      "name_en": "Indian Department, Paris Universal Exhibition 1855",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/indian-railways.md",
       "type": "work",
       "sub_type": "system",
@@ -50447,6 +50816,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/museum-of-man-crystal-palace.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "水晶宫人类博物馆（Museum of Man, Crystal Palace）",
+      "name_en": "Museum of Man, Crystal Palace",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/namiki-maki-e-pen.md",
       "type": "work",
       "sub_type": "product",
@@ -50481,6 +50859,15 @@
       "name_en": "nejmensi-dum",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/nineveh-court.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "尼尼微宫廷（Nineveh Court）",
+      "name_en": "Nineveh Court",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/nobbs-recruitment-poster.md",
@@ -50717,6 +51104,42 @@
       "confidence": "high"
     },
     {
+      "path": "work/panorama-benares-1840.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "贝拿勒斯圣城与恒河全景（View of the Holy City of Benares and the Sacred Ganges）",
+      "name_en": "View of the Holy City of Benares and the Sacred Ganges",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/panorama-bombay-1831.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "孟买岛与海港景观（View of the Island and Harbour of Bombay）",
+      "name_en": "View of the Island and Harbour of Bombay",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/panorama-calcutta-1830.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "加尔各答全景（Calcutta Panorama）",
+      "name_en": "Calcutta Panorama",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/panorama-himalayas-1847.md",
+      "type": "work",
+      "sub_type": "painting",
+      "title": "喜马拉雅山全景（Himalayan Panorama）",
+      "name_en": "Himalayan Panorama",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/paracas-mantle.md",
       "type": "work",
       "sub_type": "textile",
@@ -50911,6 +51334,15 @@
       "sub_type": "vehicle",
       "title": "Pm36 流线型机车（Pm36 locomotive）",
       "name_en": "Pm36 locomotive",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/point-de-galle-outrigger-canoe.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "加勒角舷外撑架独木舟（Point de Galle canoe）",
+      "name_en": "Point de Galle canoe",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -51550,6 +51982,15 @@
       "sub_type": "weapon",
       "title": "蝎式弩（scorpio）",
       "name_en": "scorpio",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/scott-russell-big-ship.md",
+      "type": "work",
+      "sub_type": "vehicle",
+      "title": "斯科特·拉塞尔的巨船（Scott Russell's 'Big Ship' at Millwall）",
+      "name_en": "Scott Russell's 'Big Ship' at Millwall",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -52641,6 +53082,15 @@
       "name_en": "union-pacific-m-10000",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/united-states-rubber-trophy.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "美国橡胶奖杯（1851）（United States Rubber Trophy）",
+      "name_en": "United States Rubber Trophy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/universal-alphabet.md",

@@ -47,3 +47,9 @@ location: "巴黎"
 
 **与place**
 - `occurred_at`（出）：[巴黎](../place/paris.md)。1855年博览会在巴黎举行
+
+**与term**
+- `exemplified_by`（入）：[1855年巴黎博览会分类体系](../term/paris-1855-classification-system.md)。该分类体系用于1855年巴黎万国博览会
+
+**与concept**
+- `exemplified_by`（入）：[自由贸易与英国工业增长](../concept/free-trade-industrial-policy.md)。1855年巴黎博览会英国展区以自由贸易成果作为展示叙事

@@ -48,3 +48,6 @@ location: ""
 **与event**
 - `predecessor_of`（入）：[纽约水晶宫博览会](../event/new-york-crystal-palace-exhibition.md)。纽约水晶宫展早于费城百年博览会
 - `predecessor_of`（出）：[世界哥伦比亚博览会](../event/world-columbian-exposition-1893.md)。1893年博览会延续1876年博览会的做法并设妇女馆
+
+**与concept**
+- `exemplified_by`（入）：[社会进化论（阶段论）](../concept/social-evolutionism.md)。1876年费城百年博览会上史密森尼学会与印第安事务局合作设立独立人类学展

@@ -26801,5 +26801,516 @@
     "predicate": "has_subject",
     "target": "units/culture/chu-opera",
     "evidence": "图谱以楚剧非遗项目为构建对象"
+  },
+  {
+    "rel_id": "rel-vkh-ad38bf2237",
+    "source": "units/building/sydenham-crystal-palace",
+    "predicate": "successor_of",
+    "target": "units/building/crystal-palace",
+    "evidence": "锡德纳姆水晶宫是海德公园水晶宫的扩建与后继建筑"
+  },
+  {
+    "rel_id": "rel-vkh-06c5395b82",
+    "source": "units/building/sydenham-crystal-palace",
+    "predicate": "created_by",
+    "target": "units/person/joseph-paxton",
+    "evidence": "帕克斯顿筹资购下并主持迁建"
+  },
+  {
+    "rel_id": "rel-vkh-49ca5c6a5d",
+    "source": "units/building/sydenham-crystal-palace",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦南部郊区锡德纳姆"
+  },
+  {
+    "rel_id": "rel-vkh-04ed0a0428",
+    "source": "units/building/sydenham-crystal-palace",
+    "predicate": "instantiates",
+    "target": "units/concept/empire-under-glass",
+    "evidence": "玻璃展馆成为帝国展示与 containment 的物质载体"
+  },
+  {
+    "rel_id": "rel-vkh-94e13825a0",
+    "source": "units/event/festival-of-empire-1911",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "在水晶宫所在的伦敦锡德纳姆举行"
+  },
+  {
+    "rel_id": "rel-vkh-77828f61f2",
+    "source": "units/event/festival-of-empire-1911",
+    "predicate": "instantiates",
+    "target": "units/concept/empire-under-glass",
+    "evidence": "帝国被微缩复制并置于玻璃展馆及其庭园之中"
+  },
+  {
+    "rel_id": "rel-vkh-0903ea3c41",
+    "source": "units/event/festival-of-empire-1911",
+    "predicate": "successor_of",
+    "target": "units/event/colonial-and-indian-exhibition-1905",
+    "evidence": "1905年殖民地与印度展览会被论章称为1911年帝国节最直接的先声"
+  },
+  {
+    "rel_id": "rel-vkh-93ea1c04b7",
+    "source": "units/event/colonial-and-indian-exhibition-1905",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "在水晶宫所在的伦敦锡德纳姆举行"
+  },
+  {
+    "rel_id": "rel-vkh-f5be8cfa29",
+    "source": "units/event/colonial-and-indian-exhibition-1905",
+    "predicate": "instantiates",
+    "target": "units/concept/empire-under-glass",
+    "evidence": "以玻璃展馆承载帝国自给自足与内部贸易的展示"
+  },
+  {
+    "rel_id": "rel-vkh-49ee108c1a",
+    "source": "units/event/african-exhibition-1895",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "在水晶宫所在的伦敦锡德纳姆举行"
+  },
+  {
+    "rel_id": "rel-vkh-d1949fb2a4",
+    "source": "units/event/african-exhibition-1895",
+    "predicate": "instantiates",
+    "target": "units/concept/empire-under-glass",
+    "evidence": "索马里 kraal 被重建于玻璃宫之内，成为活体人类展示"
+  },
+  {
+    "rel_id": "rel-vkh-3ddefc87d0",
+    "source": "units/work/indian-court-1851",
+    "predicate": "part_of",
+    "target": "units/building/crystal-palace",
+    "evidence": "印度展区设于海德公园水晶宫内"
+  },
+  {
+    "rel_id": "rel-vkh-43db38fe03",
+    "source": "units/work/indian-court-1851",
+    "predicate": "created_by",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔规划了印度展区的展示方案"
+  },
+  {
+    "rel_id": "rel-vkh-b35125f552",
+    "source": "units/work/indian-court-1851",
+    "predicate": "created_by",
+    "target": "units/person/john-forbes-royale",
+    "evidence": "罗伊尔负责实施印度展区的陈列"
+  },
+  {
+    "rel_id": "rel-vkh-fc1d158384",
+    "source": "units/work/indian-court-1851",
+    "predicate": "instantiates",
+    "target": "units/concept/empire-under-glass",
+    "evidence": "印度被置于玻璃展馆中，作为帝国原料宝库展示"
+  },
+  {
+    "rel_id": "rel-vkh-72cf282923",
+    "source": "units/work/nineveh-court",
+    "predicate": "part_of",
+    "target": "units/building/sydenham-crystal-palace",
+    "evidence": "尼尼微宫廷为西德纳姆水晶宫的历史宫廷之一"
+  },
+  {
+    "rel_id": "rel-vkh-31ae4718ef",
+    "source": "units/work/nineveh-court",
+    "predicate": "instantiates",
+    "target": "units/concept/empire-under-glass",
+    "evidence": "古代帝国被复原并置于玻璃宫内，成为英国帝国命运的镜像"
+  },
+  {
+    "rel_id": "rel-vkh-b042e66a69",
+    "source": "units/work/museum-of-man-crystal-palace",
+    "predicate": "part_of",
+    "target": "units/building/sydenham-crystal-palace",
+    "evidence": "人类博物馆设于西德纳姆水晶宫自然史部内"
+  },
+  {
+    "rel_id": "rel-vkh-cd42fd82c8",
+    "source": "units/work/museum-of-man-crystal-palace",
+    "predicate": "instantiates",
+    "target": "units/concept/empire-under-glass",
+    "evidence": "帝国治下人群被作为自然史标本纳入玻璃宫的分类秩序"
+  },
+  {
+    "rel_id": "rel-vkh-856e76a556",
+    "source": "units/publication/catalogue-british-section-paris-1855",
+    "predicate": "created_by",
+    "target": "units/institution/board-of-trade-department-of-science-and-art",
+    "evidence": "目录由英国贸易委员会（科学艺术部）以官方名义刊行"
+  },
+  {
+    "rel_id": "rel-vkh-98f7fe7f92",
+    "source": "units/term/paris-1855-classification-system",
+    "predicate": "exemplified_by",
+    "target": "units/event/paris-exposition-1855",
+    "evidence": "该分类体系用于1855年巴黎万国博览会"
+  },
+  {
+    "rel_id": "rel-vkh-6c8844c822",
+    "source": "units/institution/board-of-trade-department-of-science-and-art",
+    "predicate": "has_member",
+    "target": "units/person/henry-cole",
+    "evidence": "亨利·科尔任英国展区总专员"
+  },
+  {
+    "rel_id": "rel-vkh-c622904698",
+    "source": "units/institution/board-of-trade-department-of-science-and-art",
+    "predicate": "has_member",
+    "target": "units/person/richard-redgrave",
+    "evidence": "理查德·雷德格雷夫任美术专员"
+  },
+  {
+    "rel_id": "rel-vkh-d4c55d6177",
+    "source": "units/institution/board-of-trade-department-of-science-and-art",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "办事处设于巴黎西尔克街14号"
+  },
+  {
+    "rel_id": "rel-vkh-8bcffa3f28",
+    "source": "units/concept/free-trade-industrial-policy",
+    "predicate": "exemplified_by",
+    "target": "units/event/paris-exposition-1855",
+    "evidence": "1855年巴黎博览会英国展区以自由贸易成果作为展示叙事"
+  },
+  {
+    "rel_id": "rel-vkh-604aeda07b",
+    "source": "units/concept/colonial-raw-materials",
+    "predicate": "part_of",
+    "target": "units/concept/free-trade-industrial-policy",
+    "evidence": "原料自由输入是自由贸易政策带动工业扩张的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-f133ba4f16",
+    "source": "units/procedure/mechanized-cotton-manufacture",
+    "predicate": "operationalizes",
+    "target": "units/concept/free-trade-industrial-policy",
+    "evidence": "以蒸汽机械和原料自由进口实现自由贸易下的工业扩张"
+  },
+  {
+    "rel_id": "rel-vkh-efc4aac91a",
+    "source": "units/place/nottingham",
+    "predicate": "location_of",
+    "target": "units/institution/raleigh-company",
+    "evidence": "雷利公司位于诺丁汉（既有卡）"
+  },
+  {
+    "rel_id": "rel-vkh-745f6b967a",
+    "source": "units/work/indian-department-paris-1855",
+    "predicate": "created_by",
+    "target": "units/institution/east-india-company",
+    "evidence": "印度展部由东印度公司作为专员组织"
+  },
+  {
+    "rel_id": "rel-vkh-ef4db05ce1",
+    "source": "units/work/indian-department-paris-1855",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "印度展部设于1855年巴黎博览会"
+  },
+  {
+    "rel_id": "rel-vkh-5fde9d0ed3",
+    "source": "units/work/scott-russell-big-ship",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "巨船在伦敦米尔沃尔的 Scott Russell 船厂建造"
+  },
+  {
+    "rel_id": "rel-vkh-0d3e07b6ca",
+    "source": "units/work/panorama-calcutta-1830",
+    "predicate": "created_by",
+    "target": "units/person/robert-burford",
+    "evidence": "伯福德亲自绘制"
+  },
+  {
+    "rel_id": "rel-vkh-242654a0a4",
+    "source": "units/work/panorama-calcutta-1830",
+    "predicate": "influenced_by",
+    "target": "units/person/robert-smith-1792",
+    "evidence": "依据史密斯现场素描绘制"
+  },
+  {
+    "rel_id": "rel-vkh-070e8b899c",
+    "source": "units/work/panorama-calcutta-1830",
+    "predicate": "has_subject",
+    "target": "units/place/calcutta",
+    "evidence": "以加尔各答城市与胡格利河为全景对象"
+  },
+  {
+    "rel_id": "rel-vkh-aac1c09ad2",
+    "source": "units/work/panorama-calcutta-1830",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "在莱斯特广场全景馆展出"
+  },
+  {
+    "rel_id": "rel-vkh-0b10aee4a9",
+    "source": "units/work/panorama-calcutta-1830",
+    "predicate": "instantiates",
+    "target": "units/concept/orientalism",
+    "evidence": "以种姓与职业分类陈列印度人物，构成东方主义式的视觉知识秩序"
+  },
+  {
+    "rel_id": "rel-vkh-280280ae47",
+    "source": "units/work/panorama-bombay-1831",
+    "predicate": "created_by",
+    "target": "units/person/robert-burford",
+    "evidence": "伯福德绘制"
+  },
+  {
+    "rel_id": "rel-vkh-e26822cc83",
+    "source": "units/work/panorama-bombay-1831",
+    "predicate": "has_subject",
+    "target": "units/place/bombay",
+    "evidence": "以孟买岛与海港为全景对象"
+  },
+  {
+    "rel_id": "rel-vkh-06dd47da93",
+    "source": "units/work/panorama-bombay-1831",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "在莱斯特广场全景馆展出"
+  },
+  {
+    "rel_id": "rel-vkh-1423ba6047",
+    "source": "units/work/panorama-benares-1840",
+    "predicate": "created_by",
+    "target": "units/person/robert-burford",
+    "evidence": "伯福德绘制"
+  },
+  {
+    "rel_id": "rel-vkh-710b29fad7",
+    "source": "units/work/panorama-benares-1840",
+    "predicate": "influenced_by",
+    "target": "units/person/robert-smith-1792",
+    "evidence": "依据史密斯现场素描绘制"
+  },
+  {
+    "rel_id": "rel-vkh-6734dde7c1",
+    "source": "units/work/panorama-benares-1840",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "在莱斯特广场全景馆展出"
+  },
+  {
+    "rel_id": "rel-vkh-98ab5fd294",
+    "source": "units/work/panorama-himalayas-1847",
+    "predicate": "created_by",
+    "target": "units/person/robert-burford",
+    "evidence": "伯福德绘制，亨利·塞卢斯协助"
+  },
+  {
+    "rel_id": "rel-vkh-c6d3eda721",
+    "source": "units/work/panorama-himalayas-1847",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "在莱斯特广场全景馆展出"
+  },
+  {
+    "rel_id": "rel-vkh-2cb7d59ee2",
+    "source": "units/event/diorama-of-the-ganges-1850",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "在摄政街波特兰画廊展出"
+  },
+  {
+    "rel_id": "rel-vkh-384341b86c",
+    "source": "units/event/diorama-of-the-ganges-1850",
+    "predicate": "predecessor_of",
+    "target": "units/event/great-exhibition-1851",
+    "evidence": "与同期立体景观一起为1851年万国工业博览会的印度展示预热"
+  },
+  {
+    "rel_id": "rel-vkh-c09f6ff3ba",
+    "source": "units/event/grand-moving-diorama-of-hindoostan-1851",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "在贝克街市集“亚洲画廊”展出"
+  },
+  {
+    "rel_id": "rel-vkh-bd0920a25c",
+    "source": "units/event/grand-moving-diorama-of-hindoostan-1851",
+    "predicate": "successor_of",
+    "target": "units/event/diorama-of-the-ganges-1850",
+    "evidence": "沿用恒河立体景观的路线并继续上溯至喜马拉雅"
+  },
+  {
+    "rel_id": "rel-vkh-b7417e5b1d",
+    "source": "units/event/grand-moving-diorama-of-hindoostan-1851",
+    "predicate": "predecessor_of",
+    "target": "units/event/great-exhibition-1851",
+    "evidence": "1851年末的印度景观消费，与博览会印度展区形成前后衔接"
+  },
+  {
+    "rel_id": "rel-vkh-98ac9617cc",
+    "source": "units/concept/indian-raw-products-exhibition-rationale",
+    "predicate": "subject_of",
+    "target": "units/event/great-exhibition-1851",
+    "evidence": "该主张为1851年博览会印度原料征集提供理由"
+  },
+  {
+    "rel_id": "rel-vkh-5d250bbe3a",
+    "source": "units/concept/indian-raw-products-exhibition-rationale",
+    "predicate": "proposed_by",
+    "target": "units/person/john-forbes-royale",
+    "evidence": "罗耶尔受命编制印度原料与制造品清单并撰写本节导言"
+  },
+  {
+    "rel_id": "rel-vkh-f315004e3f",
+    "source": "units/institution/calcutta-central-committee-1851",
+    "predicate": "part_of",
+    "target": "units/institution/east-india-company",
+    "evidence": "委员会属东印度公司印度政府主持的博览会征集组织"
+  },
+  {
+    "rel_id": "rel-vkh-b6f8c11647",
+    "source": "units/institution/calcutta-central-committee-1851",
+    "predicate": "located_at",
+    "target": "units/place/calcutta",
+    "evidence": "中央委员会设于加尔各答"
+  },
+  {
+    "rel_id": "rel-vkh-61bee106e2",
+    "source": "units/institution/ukkeekia-jamut",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/cambay-lapidary-craft",
+    "evidence": "行会工匠按分工从事坎贝宝石琢磨工序"
+  },
+  {
+    "rel_id": "rel-vkh-2037d47f3b",
+    "source": "units/procedure/assam-tea-manufacture",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/east-india-company",
+    "evidence": "东印度公司在凯马昂与德拉敦的茶园苗圃以同一茶种制红茶与绿茶"
+  },
+  {
+    "rel_id": "rel-vkh-59e3e2e24b",
+    "source": "units/work/bombay-blackwood-furniture",
+    "predicate": "located_at",
+    "target": "units/place/bombay",
+    "evidence": "该组家具由孟买送展"
+  },
+  {
+    "rel_id": "rel-vkh-3dcaf4ab37",
+    "source": "units/institution/va-archive",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "V&A 档案保存该博物馆（南肯辛顿博物馆为其前身）的机构记录"
+  },
+  {
+    "rel_id": "rel-vkh-5eb2d19d51",
+    "source": "units/institution/va-archive",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "档案与图书馆阅览室设于伦敦布莱斯大楼"
+  },
+  {
+    "rel_id": "rel-vkh-8ab6aa9332",
+    "source": "units/institution/va-archive",
+    "predicate": "has_part",
+    "target": "units/archive/ma-35-international-exhibitions-series",
+    "evidence": "MA/35 国际博览会档案系列由 V&A 档案保存"
+  },
+  {
+    "rel_id": "rel-vkh-595a65b089",
+    "source": "units/institution/va-archive",
+    "predicate": "has_part",
+    "target": "units/archive/ed-84-series",
+    "evidence": "ED 84 档案系列由 V&A 档案保存"
+  },
+  {
+    "rel_id": "rel-vkh-e06e1a7214",
+    "source": "units/institution/national-art-library",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "指南称其为 V&A（南肯辛顿博物馆为其前身）所属的国家艺术图书馆"
+  },
+  {
+    "rel_id": "rel-vkh-6e3f5ad339",
+    "source": "units/institution/royal-commission-exhibition-1851",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "委员会档案藏于伦敦帝国理工学院"
+  },
+  {
+    "rel_id": "rel-vkh-1c6ee698e5",
+    "source": "units/event/special-exhibition-works-of-art-1862",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "展览在南肯辛顿博物馆举行，位于伦敦"
+  },
+  {
+    "rel_id": "rel-vkh-88a1e4567d",
+    "source": "units/concept/exhibition-trophy",
+    "predicate": "exemplified_by",
+    "target": "units/event/great-exhibition-1851",
+    "evidence": "1851年水晶宫英国展区以丝绸、橡胶、毛皮、报纸、木材等命名奖杯"
+  },
+  {
+    "rel_id": "rel-vkh-ea20992b2c",
+    "source": "units/concept/exhibition-trophy",
+    "predicate": "exemplified_by",
+    "target": "units/event/colonial-and-indian-exhibition-1886",
+    "evidence": "1886年展会以动物、竹、谷物、木材、斐济武器、金、珍珠母等构成多种奖杯"
+  },
+  {
+    "rel_id": "rel-vkh-fc6b97142d",
+    "source": "units/concept/social-evolutionism",
+    "predicate": "exemplified_by",
+    "target": "units/event/centennial-exhibition-1876",
+    "evidence": "1876年费城百年博览会上史密森尼学会与印第安事务局合作设立独立人类学展"
+  },
+  {
+    "rel_id": "rel-vkh-9f0294459d",
+    "source": "units/person/augustus-henry-lane-fox-pitt-rivers",
+    "predicate": "influenced",
+    "target": "units/concept/social-evolutionism",
+    "evidence": "以类型序列陈列把单线社会进化论转化为可观看的博物馆形式"
+  },
+  {
+    "rel_id": "rel-vkh-69a636058d",
+    "source": "units/institution/horniman-museum",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "馆址在伦敦"
+  },
+  {
+    "rel_id": "rel-vkh-ceaace56c1",
+    "source": "units/institution/horniman-museum",
+    "predicate": "instantiates",
+    "target": "units/concept/social-evolutionism",
+    "evidence": "20世纪初的藏品重组按社会进化论阶段排列"
+  },
+  {
+    "rel_id": "rel-vkh-7dff285ae6",
+    "source": "units/work/united-states-rubber-trophy",
+    "predicate": "instantiates",
+    "target": "units/concept/exhibition-trophy",
+    "evidence": "美国展区把橡胶制品堆成中央大道上的巨型奖杯"
+  },
+  {
+    "rel_id": "rel-vkh-3b4e06be80",
+    "source": "units/work/united-states-rubber-trophy",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "展于1851年伦敦万国博览会"
+  },
+  {
+    "rel_id": "rel-vkh-0e4325a8bf",
+    "source": "units/event/stanley-and-african-exhibition-1890",
+    "predicate": "instantiates",
+    "target": "units/concept/exhibition-trophy",
+    "evidence": "整场展览由一系列呈现非洲各地的奖杯构成"
+  },
+  {
+    "rel_id": "rel-vkh-5eff4037f6",
+    "source": "units/person/patrick-geddes",
+    "predicate": "influenced",
+    "target": "units/concept/exhibition-trophy",
+    "evidence": "其废除奖杯制度的主张构成对奖杯陈列体系的公开批判"
   }
 ]

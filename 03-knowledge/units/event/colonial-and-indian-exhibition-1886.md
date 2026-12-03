@@ -47,3 +47,6 @@ location: ""
 
 **与political_entity**
 - `has_subject`（出）：[印度](../political_entity/india.md)。该展会的印度展区居中心位置
+
+**与concept**
+- `exemplified_by`（入）：[展览奖杯](../concept/exhibition-trophy.md)。1886年展会以动物、竹、谷物、木材、斐济武器、金、珍珠母等构成多种奖杯

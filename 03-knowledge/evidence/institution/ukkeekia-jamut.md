@@ -1,0 +1,8 @@
+# 证据：ukkeekia-jamut
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ukkeekia-jamut-001 | units/institution/ukkeekia-jamut | 性质 | great-exhibition-1851-catalogue-british-possessions-asia | L428 | The workmen or artificers form a distinct corporate body called the ukkeekia jamut, or punchayat | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
+| evd-ukkeekia-jamut-002 | units/institution/ukkeekia-jamut | 分层与人数 | great-exhibition-1851-catalogue-british-possessions-asia | L428 | 100 ukkeekias, master artificers, or heads of establishment; 300 gasseas or workers on the lapidary wheels; 200 dholias or polishers on the rough and hard polishing-stone; 50 puttymars or polishers on the wooden frame; 100 badars or borers, those employed on the drilling process—750 in number | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
+| evd-ukkeekia-jamut-003 | units/institution/ukkeekia-jamut | 入会 | great-exhibition-1851-catalogue-british-possessions-asia | L430 | The punchayat holds the power of adding to their community—the party so privileged, paying a fee of a hundred rupees for his admission into the craft, which is spent in dinners. | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
+| evd-ukkeekia-jamut-004 | units/institution/ukkeekia-jamut | 工种界限 | great-exhibition-1851-catalogue-british-possessions-asia | L430 | Each department of labour remains distinct; the artizan in one branch will not interfere with or undertake the work of another branch | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |

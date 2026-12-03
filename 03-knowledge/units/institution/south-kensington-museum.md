@@ -64,3 +64,7 @@ location: ""
 
 **与concept**
 - `exemplified_by`（入）：[帝国档案](../concept/imperial-archive.md)。南肯辛顿博物馆对殖民地器物的获取、编目与展示被视为三维帝国档案
+
+**与institution**
+- `part_of`（入）：[维多利亚与阿尔伯特博物馆档案](../institution/va-archive.md)。V&A 档案保存该博物馆（南肯辛顿博物馆为其前身）的机构记录
+- `part_of`（入）：[国家艺术图书馆](../institution/national-art-library.md)。指南称其为 V&A（南肯辛顿博物馆为其前身）所属的国家艺术图书馆

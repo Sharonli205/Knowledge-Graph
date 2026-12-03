@@ -66,6 +66,7 @@ location: ""
 - `located_at`（入）：[BBC广播大厦](../building/broadcasting-house.md)。广播大厦位于伦敦，1932年完工
 - `located_at`（入）：[朗街公寓](../building/lawn-road-flats.md)。朗街公寓为伦敦的标准化公寓项目
 - `located_at`（入）：[主题住宅（Thematic House）](../building/thematic-house.md)。来源称其位于伦敦
+- `located_at`（入）：[西德纳姆水晶宫](../building/sydenham-crystal-palace.md)。位于伦敦南部郊区锡德纳姆
 
 **与event**
 - `occurred_at`（入）：[万国工业博览会](../event/great-exhibition-1851.md)。博览会在伦敦举行
@@ -75,6 +76,12 @@ location: ""
 - `occurred_at`（入）：[“英国制造”展览](../event/britain-can-make-it.md)。1946年在伦敦举办
 - `occurred_at`（入）：[1912年巴勒斯坦展览与义卖会](../event/palestine-exhibition-and-bazaar-1912.md)。展览在伦敦贝克街Portman Rooms举行
 - `occurred_at`（入）：[市长百个公共空间计划（Mayor’s 100 Public Spaces programme）](../event/mayor-100-public-spaces-programme.md)。项目分布于伦敦各自治市
+- `occurred_at`（入）：[1911年帝国节](../event/festival-of-empire-1911.md)。在水晶宫所在的伦敦锡德纳姆举行
+- `occurred_at`（入）：[1905年殖民地与印度展览会](../event/colonial-and-indian-exhibition-1905.md)。在水晶宫所在的伦敦锡德纳姆举行
+- `occurred_at`（入）：[1895年非洲展览会](../event/african-exhibition-1895.md)。在水晶宫所在的伦敦锡德纳姆举行
+- `occurred_at`（入）：[恒河立体景观](../event/diorama-of-the-ganges-1850.md)。在摄政街波特兰画廊展出
+- `occurred_at`（入）：[印度大移动立体景观](../event/grand-moving-diorama-of-hindoostan-1851.md)。在贝克街市集“亚洲画廊”展出
+- `occurred_at`（入）：[1862年中世纪、文艺复兴及近代艺术品特展](../event/special-exhibition-works-of-art-1862.md)。展览在南肯辛顿博物馆举行，位于伦敦
 
 **与institution**
 - `located_at`（入）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。博物馆设于伦敦南肯辛顿
@@ -94,6 +101,9 @@ location: ""
 - `located_at`（入）：[为伦敦设计（Design for London）](../institution/design-for-london.md)。机构设于伦敦，向市长与GLA体系汇报
 - `located_at`（入）：[建筑与城市主义小组（Architecture and Urbanism Unit）](../institution/architecture-and-urbanism-unit.md)。设于大伦敦政府内
 - `located_at`（入）：[中央圣马丁博物馆与研究收藏（Central Saint Martins Museum & Study Collection）](../institution/central-saint-martins-museum-and-study-collection.md)。2011 年迁至伦敦国王十字校区
+- `located_at`（入）：[维多利亚与阿尔伯特博物馆档案](../institution/va-archive.md)。档案与图书馆阅览室设于伦敦布莱斯大楼
+- `located_at`（入）：[1851年博览会皇家委员会](../institution/royal-commission-exhibition-1851.md)。委员会档案藏于伦敦帝国理工学院
+- `located_at`（入）：[霍尼曼博物馆](../institution/horniman-museum.md)。馆址在伦敦
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦
@@ -104,6 +114,12 @@ location: ""
 **与work**
 - `located_at`（入）：[伦敦地铁示意图](../work/london-tube-map.md)。示意图覆盖伦敦整个交通系统
 - `located_at`（入）：[莫利诺执壶](../work/molino-ewer.md)。来源称其现藏伦敦维多利亚与阿尔伯特博物馆
+- `located_at`（入）：[斯科特·拉塞尔的巨船](../work/scott-russell-big-ship.md)。巨船在伦敦米尔沃尔的 Scott Russell 船厂建造
+- `located_at`（入）：[加尔各答全景](../work/panorama-calcutta-1830.md)。在莱斯特广场全景馆展出
+- `located_at`（入）：[孟买岛与海港景观](../work/panorama-bombay-1831.md)。在莱斯特广场全景馆展出
+- `located_at`（入）：[贝拿勒斯圣城与恒河全景](../work/panorama-benares-1840.md)。在莱斯特广场全景馆展出
+- `located_at`（入）：[喜马拉雅山全景](../work/panorama-himalayas-1847.md)。在莱斯特广场全景馆展出
+- `located_at`（入）：[美国橡胶奖杯（1851）](../work/united-states-rubber-trophy.md)。展于1851年伦敦万国博览会
 
 **与publication**
 - `has_subject`（入）：[伦敦住房设计指南（London Housing Design Guide）](../publication/london-housing-design-guide.md)。适用于伦敦全市新建住房

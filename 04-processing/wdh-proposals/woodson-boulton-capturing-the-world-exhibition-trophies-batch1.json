@@ -1,0 +1,566 @@
+{
+  "batch": "woodson-boulton-capturing-the-world-exhibition-trophies-batch1",
+  "source_ids": [
+    "woodson-boulton-capturing-the-world-exhibition-trophies"
+  ],
+  "items": [
+    {
+      "slug": "exhibition-trophy",
+      "title_zh": "展览奖杯",
+      "name_en": "Exhibition Trophy",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "exhibition trophy",
+        "exhibition trophies",
+        "展览奖杯"
+      ],
+      "location": "",
+      "description_zh": "19世纪万国博览会、博物馆与商店中流行的一种陈列形式：把商品、原料、动物、武器或“原始”器物堆叠、对称地组合成塔、柱或墙面装饰。它把帝国的丰裕、采掘能力与工业力量视觉化，同时借古典“战利品”含义携带征服与暴力的联想。19世纪中期引发争议，到20世纪初成为习以为常的商业陈列。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "陈列形式/设计母题"
+        },
+        {
+          "field": "盛行期",
+          "value": "约1851—1900年代"
+        },
+        {
+          "field": "核心含义",
+          "value": "胜利、丰裕、征服、工业能力"
+        }
+      ],
+      "context": "全文的核心分析对象；作者追溯其从巴洛克建筑装饰到博览会实体陈列、再到百货商店商业陈列的演变。",
+      "controversy": "作者指出奖杯既是帝国暴力的掩饰，也因其古典军事含义而不断把暴力重新暴露出来；人类学以进化论陈列取代奖杯，却保留了同样的欧洲征服与进步预设。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源全文围绕该陈列形式展开，定义、历史与批评均有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "定义",
+          "span": "L12",
+          "quote": "Exhibition trophies became a solution to the nineteenth-century design problem of representing progress, imperial power, extractive superabundance, control of the natural world, and industrial capacity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "功能",
+          "span": "L34",
+          "quote": "Exhibition trophies solved the nineteenth-century design problem of representing imperial power, extractive superabundance, and industrial capacity.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "学术评价",
+          "span": "L32",
+          "quote": "Pamela Simpson has noted that “[t]rophy displays were the symbols of plenitude, the visual representations of the gospel of industrial progress.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "文化作用",
+          "span": "L184",
+          "quote": "Trophies were an important part of the cultural work that went into normalizing and naturalizing modern imperialism and its cultures of excess and superabundance",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "event/great-exhibition-1851",
+          "note": "1851年水晶宫英国展区以丝绸、橡胶、毛皮、报纸、木材等命名奖杯"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "event/colonial-and-indian-exhibition-1886",
+          "note": "1886年展会以动物、竹、谷物、木材、斐济武器、金、珍珠母等构成多种奖杯"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "event/stanley-and-african-exhibition-1890",
+          "note": "1890年展览以一连串奖杯呈现斯坦利所经非洲地区"
+        }
+      ]
+    },
+    {
+      "slug": "social-evolutionism",
+      "title_zh": "社会进化论（阶段论）",
+      "name_en": "Social Evolutionism",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "social evolutionism",
+        "stadial sociocultural evolution",
+        "unilinear sociocultural evolution",
+        "社会进化论",
+        "阶段发展论"
+      ],
+      "location": "",
+      "description_zh": "19世纪人类学与博物馆陈列的核心框架：把人类社会按“野蛮—文明”排成单一线性序列，以欧洲工业社会为终点，用器物类型序列、立体模型和“原住民村落”展示文化的渐进发展。作者指出它虽取代了奖杯陈列，却延续了“文明即征服自然与他人”的同一逻辑。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "人类学理论/陈列框架"
+        },
+        {
+          "field": "关键人物",
+          "value": "Edward Tylor、Augustus Henry Lane-Fox（Pitt-Rivers）"
+        },
+        {
+          "field": "核心主张",
+          "value": "文化沿单线阶段从简单到复杂、从野蛮到文明演进"
+        }
+      ],
+      "context": "第五节“Ethnographic trophies, imperial design, and social evolutionism”的核心；作者以 Tylor、Pitt-Rivers、Horniman 博物馆为例说明其陈列化。",
+      "controversy": "作者认为进化论陈列并非对奖杯二元对立的真正突破，而是把差异展开为连续光谱，仍以欧洲文明为顶点并掩盖帝国暴力。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节篇幅讨论社会进化论如何被转化为展览与博物馆陈列，并有 Tylor、Pitt-Rivers 的实质引文。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "Tylor 的表述",
+          "span": "L109",
+          "quote": "As Tylor wrote in 1871, the \"educated world of Europe and America practically settles a standard by simply placing its own nations at one end of the social series and savage tribes at the other, arranging the rest of mankind between these limits according as they correspond more closely to savage or to cultured life.\"",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "展览中的制度化",
+          "span": "L150",
+          "quote": "The separation of “Native” goods into developmental frameworks increased as “ethnology” rose in prominence at international exhibitions through the 1870s and 1880s.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "陈列逻辑",
+          "span": "L159",
+          "quote": "Evolutionist displays showed linear stages of development from what was perceived to be simple and natural to complex and artificial, while trophies of weapons or “primitive” goods often illustrated a stark disjunction between past and present, conquered and conqueror.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "与奖杯逻辑的关系",
+          "span": "L180",
+          "quote": "Anthropologists may have disdained “trophy” displays as scientifically useless, but they continued to participate in the same basic logic, that is, that “civilization” was the conquest of nature (and of other people) through industrial development.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "event/centennial-exhibition-1876",
+          "note": "1876年费城百年博览会上史密森尼学会与印第安事务局合作设立独立人类学展"
+        }
+      ]
+    },
+    {
+      "slug": "t-n-mukharji",
+      "title_zh": "T. N. 穆克吉",
+      "name_en": "T. N. Mukharji",
+      "type": "person",
+      "sub_type": "writer",
+      "aliases": [
+        "T.N. Mukharji",
+        "T. N. Mukharji",
+        "Trailokya Nath Mukharji",
+        "穆克吉"
+      ],
+      "location": "London",
+      "description_zh": "印度作家与殖民机构官员，1886年殖民地与印度博览会印度展区商务调查处助理，1889年出版《A Visit to Europe》。他剖析“native”一词如何把印度人、澳洲原住民、非洲各族一并降格为同质类别，并认为欧洲的支配仅源于工业与技术能力，而非文化或道德优越。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "作家、印度展区商务调查处助理"
+        },
+        {
+          "field": "著作",
+          "value": "A Visit to Europe (1889)"
+        },
+        {
+          "field": "核心论点",
+          "value": "“native”是工业帝国主义的同质化产物"
+        }
+      ],
+      "context": "第六节以穆克吉对1886年博览会的记述，说明被殖民者如何识破奖杯与民族志陈列所编码的工业权力。",
+      "controversy": "作者强调穆克吉把欧洲支配归因于技术工业能力而非文化道德优越，与当时帝国辩护话语形成对照。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源大段引用其《A Visit to Europe》并对“native”论述作专门分析。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "身份",
+          "span": "L99",
+          "quote": "One author of such commentary was T.N. Mukharji, assistant to the Indian Section in charge of the Commercial Enquiry Office at the Colonial and Indian Exhibition and author of the 1889 memoir A Visit to Europe.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "“native”论述",
+          "span": "L99",
+          "quote": "We were never ‘natives’ before .... We are all ‘natives’ now—We poor Indians, the aborigines of Australia and the South Sea Islands, the Negroes, the Kaffirs, the Hottentots, and other races of Africa.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "工业权力论",
+          "span": "L99",
+          "quote": "“which of us two is better able to disembowel the earth for her hidden treasures,” he asked, “span mighty rivers, bore mountains, and bring to the service of man the various substances which lie in all parts of India?”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "作者评价",
+          "span": "L101",
+          "quote": "Mukharji noticed the interplay of these two systems of power that operated together and were mutually reinforcing.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "augustus-henry-lane-fox-pitt-rivers",
+      "title_zh": "奥古斯都·亨利·莱恩-福克斯（皮特-里弗斯）",
+      "name_en": "Augustus Henry Lane-Fox Pitt-Rivers",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "aliases": [
+        "Augustus Henry Lane-Fox",
+        "Lane-Fox",
+        "Pitt-Rivers",
+        "皮特-里弗斯",
+        "莱恩-福克斯"
+      ],
+      "location": "London",
+      "description_zh": "英国考古学家、收藏家，后称 Pitt-Rivers。1874年在贝思纳尔格林举办“材料技艺的发展”展览并演讲，主张按类型序列陈列“普通而典型”的器物，以展示人类心智从简单到复杂、从同质到异质的演进。其陈列法成为人类学博物馆的重要模型。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "考古学家、收藏家、人类学陈列先驱"
+        },
+        {
+          "field": "关键展览",
+          "value": "1874年 Bethnal Green “development of the material arts”"
+        },
+        {
+          "field": "方法",
+          "value": "类型序列陈列（typological sequence）"
+        }
+      ],
+      "context": "第六节论社会进化论陈列时，以他为从奖杯转向进化序列的关键人物。",
+      "controversy": "作者指出其序列陈列把“原始”器物纳入渐进技术叙事，正是所谓“encompassment”语法。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源两处论述其收藏与陈列方法，并直接引用其1874年演讲文字。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "1874年展讲",
+          "span": "L148",
+          "quote": "A key model for the new, evolutionist approach to ethnographic objects was the 1874 exhibition in Bethnal Green and accompanying lecture by Lane-Fox displaying, as he called it, the “development of the material arts.”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "陈列方法",
+          "span": "L148",
+          "quote": "he had collected “ordinary and typical specimens, rather than rare objects” and put these “in sequence” to show “the succession of ideas by which the minds of men in a primitive condition of culture have progressed from the simple to the complex, and from the homogeneous to the heterogeneous.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "人类学贡献",
+          "span": "L120",
+          "quote": "Collectors like Augustus Henry Lane-Fox (who later took the name Pitt-Rivers) contributed to the emerging field of anthropology by developing display forms to show off how individual objects fit into a larger narrative of unilinear sociocultural evolution.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/social-evolutionism",
+          "note": "以类型序列陈列把单线社会进化论转化为可观看的博物馆形式"
+        }
+      ]
+    },
+    {
+      "slug": "horniman-museum",
+      "title_zh": "霍尼曼博物馆",
+      "name_en": "Horniman Museum",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": [
+        "Horniman Museum",
+        "Horniman Museum and Gardens",
+        "霍尼曼博物馆"
+      ],
+      "location": "London",
+      "description_zh": "伦敦博物馆，1890年由 Frederick J. Horniman 将其住宅改为公共博物馆，后赠予伦敦郡议会。馆藏最初包含“Zulu trophy”等战利品式民族志陈列；20世纪初在 Alfred Cort Haddon 主持下按进化论原则重组，馆员 H. S. Harrison 为此编写手册《From Stone to Steel》。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "公共博物馆"
+        },
+        {
+          "field": "创建",
+          "value": "1890年由 Frederick J. Horniman 开放"
+        },
+        {
+          "field": "重组",
+          "value": "20世纪初由 A. C. Haddon 按进化论原则重组"
+        }
+      ],
+      "context": "第六节以霍尼曼博物馆从“Zulu trophy”到进化论陈列的转变，说明民族志展示范式的更替。",
+      "controversy": "作者认为这种重组以“渐进”语言遮蔽了帝国暴力，而非真正脱离奖杯逻辑。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源三处提到该馆的创建、藏品与按进化论重组，足以构成机构卡。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "创建",
+          "span": "L146",
+          "quote": "when Frederick J. Horniman turned his London home into a public museum in 1890 (before he gifted it to the London County Council), it included what by then might have seemed to be its requisite \"Zulu trophy.\"",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "进化论重组",
+          "span": "L180",
+          "quote": "Haddon was overseeing the rearrangement of the ethnological collections in London's Horniman Museum, its curator (and Haddon's former student) H. S. Harrison created a new handbook called From Stone to Steel.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "重组原则",
+          "span": "L157",
+          "quote": "as Cambridge anthropologist Alfred Cort Haddon was reorganizing the Horniman Museum in London along evolutionary lines",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "馆址在伦敦"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/social-evolutionism",
+          "note": "20世纪初的藏品重组按社会进化论阶段排列"
+        }
+      ]
+    },
+    {
+      "slug": "united-states-rubber-trophy",
+      "title_zh": "美国橡胶奖杯（1851）",
+      "name_en": "United States Rubber Trophy",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Rubber Trophy",
+        "美国橡胶奖杯"
+      ],
+      "location": "London",
+      "description_zh": "1851年万国博览会美国展区在中央大道上以橡胶制品堆成的巨型陈列，位于 Hiram Powers《希腊奴隶》之后、Peter Stephenson《受伤的印第安人》附近，有时还有两名 Ioway 原住民在场。评论者 Gaspey 称之为“丑陋的印度橡胶大厦”，并把它与美国对“发展”和原住民灭绝的自我表述联系起来。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "类型",
+          "value": "博览会陈列装置"
+        },
+        {
+          "field": "材料",
+          "value": "印度橡胶"
+        },
+        {
+          "field": "展区",
+          "value": "美国展区"
+        }
+      ],
+      "context": "第三节以该陈列说明奖杯、古典征服意象与活人展示并置时产生的意义冲突。",
+      "controversy": "评论者 Gaspey 把橡胶奖杯与“希腊奴隶”“受伤的印第安人”及 Ioway 人并读，揭示美国展区把奴隶制与原住民灭绝公开视觉化。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段篇幅分析该陈列及其与周边展品、观众的互动。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "陈列位置",
+          "span": "L66",
+          "quote": "The presence of other objects and even people on display shaped how some observers interpreted the United States “Rubber Trophy” (Figure 5): it stood behind Hiram Powers’ famous sculpture “The Greek Slave” (Figures 5 and 7), close to Peter Stephenson’s “Wounded Indian” (Figure 6)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "Gaspey 的评论",
+          "span": "L66",
+          "quote": "Gaspey thought the giant rubber trophy was “ugly,” a “frightful edifice of india-rubber [sic],” but he imagined that the United States wanted it “to symbolize themselves, and typify the development to which they are destined.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "命名来源",
+          "span": "L61",
+          "quote": "the United States designating its displays of newspapers and rubber in the same way in the catalogue",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/exhibition-trophy",
+          "note": "美国展区把橡胶制品堆成中央大道上的巨型奖杯"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "展于1851年伦敦万国博览会"
+        }
+      ]
+    },
+    {
+      "slug": "stanley-and-african-exhibition-1890",
+      "title_zh": "斯坦利与非洲展览（1890）",
+      "name_en": "Stanley and African Exhibition (1890)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Stanley and African Exhibition",
+        "Stanley and African Exhibition 1890",
+        "斯坦利与非洲展览"
+      ],
+      "location": "",
+      "description_zh": "1890年举办的展览，以一连串奖杯呈现 Stanley 探险所覆盖的非洲广大地区，期间穿插动物头部标本。作者认为其对称陈列不只是审美，而是当时已确立的“征服每一个族群”的文化信号。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1890"
+        },
+        {
+          "field": "主题",
+          "value": "斯坦利非洲探险与帝国扩张"
+        },
+        {
+          "field": "陈列形式",
+          "value": "系列奖杯、动物头标本"
+        }
+      ],
+      "context": "第六节末论19世纪90年代“原住民武器+狩猎战利品”奖杯达到顶峰，以此展为最宏大的公共实例。",
+      "controversy": "作者指出其对称构图是征服族群的文化编码，而非单纯装饰。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段描述该展览的奖杯序列及其文化含义。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "时间与主题",
+          "span": "L132",
+          "quote": "Visually, the most imposing public instance of this might have been the 1890 Stanley and African Exhibition, a series of trophies representing the huge swath of Africa that Stanley had covered in his celebrated explorations",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "陈列形式",
+          "span": "L132",
+          "quote": "With animal trophy heads interspersed throughout, the exhibition was simply one trophy after another; the symmetry of each display is not simply intended to look pleasing, but by this time was a well-established cultural signal of the conquest of each ethnic group.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "时代背景",
+          "span": "L132",
+          "quote": "By the 1890s, the trophy of conquered “native” weapons, often alongside exotic big game taken on safari, was reaching its zenith as a design associated with the British Empire.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "concept/exhibition-trophy",
+          "note": "整场展览由一系列呈现非洲各地的奖杯构成"
+        }
+      ]
+    },
+    {
+      "slug": "patrick-geddes",
+      "title_zh": "帕特里克·格迪斯",
+      "name_en": "Patrick Geddes",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": [
+        "Patrick Geddes",
+        "帕特里克·格迪斯"
+      ],
+      "location": "",
+      "description_zh": "英国教育家和城市改革者，1886年殖民地与印度博览会后公开呼吁“彻底废除展览的‘奖杯’制度”，主张以统一、成行排列的简易展柜和线性、发展式的教育陈列取代奖杯。他认为奖杯在“实用与美观”上都不足取，但又悲观地承认其难以消失。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "教育家、城市改革者"
+        },
+        {
+          "field": "主张",
+          "value": "废除奖杯陈列，改用线性教育展柜"
+        },
+        {
+          "field": "立场",
+          "value": "不反对帝国收益，但反对以原料堆叠炫耀"
+        }
+      ],
+      "context": "第六节以格迪斯说明展览改革者从设计与教育角度对奖杯体系的批判。",
+      "controversy": "作者指出格迪斯仍接受“资源盘点”的帝国框架，只反对其展示方式。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段引用其废除奖杯制度的主张与替代方案。"
+      },
+      "claims": [
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "废除主张",
+          "span": "L155",
+          "quote": "British education and urban reformer Patrick Geddes explicitly called for “the total abolition of the ‘trophy’ system of exhibits” and a radical rethink of the very goal of the exhibitions themselves.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "对健康展的评价",
+          "span": "L155",
+          "quote": "He noted that the then-recent spate of specialized international “health” exhibitions represented “a higher wave of contemporary progress than do the exhibitions of mere wealth production; here the progress of well-being is no longer proclaimed by a pyramid of gilt nuggets, or a trophy of blacking tins and preserved meat.”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "woodson-boulton-capturing-the-world-exhibition-trophies",
+          "field": "替代方案",
+          "span": "L155",
+          "quote": "Geddes argued that trophies needed to be abandoned “in the interests of utility and beauty alike,” in favor of “the simplest possible show-cases, uniform for each class of goods, and placed in regular rows upon the ground-plan.”",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "concept/exhibition-trophy",
+          "note": "其废除奖杯制度的主张构成对奖杯陈列体系的公开批判"
+        }
+      ]
+    }
+  ]
+}

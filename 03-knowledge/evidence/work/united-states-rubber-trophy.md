@@ -1,0 +1,7 @@
+# 证据：united-states-rubber-trophy
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-united-states-rubber-trophy-001 | units/work/united-states-rubber-trophy | 陈列位置 | woodson-boulton-capturing-the-world-exhibition-trophies | L66 | The presence of other objects and even people on display shaped how some observers interpreted the United States “Rubber Trophy” (Figure 5): it stood behind Hiram Powers’ famous sculpture “The Greek Slave” (Figures 5 and 7), close to Peter Stephenson’s “Wounded Indian” (Figure 6) | basic_fact | article_woodson-boulton-capturing-the-world-exhibition-trophies | — |
+| evd-united-states-rubber-trophy-002 | units/work/united-states-rubber-trophy | Gaspey 的评论 | woodson-boulton-capturing-the-world-exhibition-trophies | L66 | Gaspey thought the giant rubber trophy was “ugly,” a “frightful edifice of india-rubber [sic],” but he imagined that the United States wanted it “to symbolize themselves, and typify the development to which they are destined.” | source_claim | article_woodson-boulton-capturing-the-world-exhibition-trophies | — |
+| evd-united-states-rubber-trophy-003 | units/work/united-states-rubber-trophy | 命名来源 | woodson-boulton-capturing-the-world-exhibition-trophies | L61 | the United States designating its displays of newspapers and rubber in the same way in the catalogue | basic_fact | article_woodson-boulton-capturing-the-world-exhibition-trophies | — |

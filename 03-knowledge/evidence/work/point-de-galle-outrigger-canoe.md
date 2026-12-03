@@ -1,0 +1,9 @@
+# 证据：point-de-galle-outrigger-canoe
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-point-de-galle-outrigger-canoe-001 | units/work/point-de-galle-outrigger-canoe | 材料 | great-exhibition-1851-catalogue-british-possessions-asia | L3560 | The Point de Galle Canoe is a boat formed from a single stem of doopwood, or pine-varnish tree. | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
+| evd-point-de-galle-outrigger-canoe-002 | units/work/point-de-galle-outrigger-canoe | 构造 | great-exhibition-1851-catalogue-british-possessions-asia | L3560 | sewed to the gunwale with coir yarns, with loose coir padding on the joints | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
+| evd-point-de-galle-outrigger-canoe-003 | units/work/point-de-galle-outrigger-canoe | 航速 | great-exhibition-1851-catalogue-british-possessions-asia | L3564 | They will sail at the rate of 10 miles an hour in strong winds | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
+| evd-point-de-galle-outrigger-canoe-004 | units/work/point-de-galle-outrigger-canoe | 接驳 | great-exhibition-1851-catalogue-british-possessions-asia | L3562 | Vessels passing the southern coasts of Ceylon are generally boarded by these boats even at the distance of 20 to 25 miles from shore. | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
+| evd-point-de-galle-outrigger-canoe-005 | units/work/point-de-galle-outrigger-canoe | 载运 | great-exhibition-1851-catalogue-british-possessions-asia | L3564 | with a crew of five men will carry a cargo of vegetables | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |

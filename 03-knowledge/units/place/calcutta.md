@@ -52,11 +52,13 @@ location: ""
 
 **与work**
 - `part_of`（入）：[卡莉香烟月份牌](../work/kali-cigarettes-calendar.md)。月份牌由加尔各答艺术工作室印制
+- `has_subject`（入）：[加尔各答全景](../work/panorama-calcutta-1830.md)。以加尔各答城市与胡格利河为全景对象
 
 **与institution**
 - `located_at`（入）：[加尔各答陶瓷厂](../institution/calcutta-pottery-works.md)。厂名与论述均指加尔各答
 - `located_at`（入）：[印度斯坦汽车公司](../institution/hindustan-motors.md)。来源称公司设于加尔各答
 - `located_at`（入）：[杰工程工坊](../institution/jay-engineering-works.md)。工坊位于加尔各答
+- `located_at`（入）：[1851年博览会加尔各答中央委员会](../institution/calcutta-central-committee-1851.md)。中央委员会设于加尔各答
 
 **与event**
 - `occurred_at`（入）：[包豪斯加尔各答展览（1922）](../event/bauhaus-calcutta-exhibition-1922.md)。1922年12月在加尔各答印度东方艺术协会举行

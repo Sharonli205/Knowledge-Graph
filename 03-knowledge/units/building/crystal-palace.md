@@ -53,3 +53,9 @@ location: "伦敦海德公园"
 
 **与concept**
 - `exemplified_by`（入）：[现代建筑（Modern Architecture）](../concept/modern-architecture.md)。册中称水晶宫是新风格的最初预言
+
+**与building**
+- `successor_of`（入）：[西德纳姆水晶宫](../building/sydenham-crystal-palace.md)。锡德纳姆水晶宫是海德公园水晶宫的扩建与后继建筑
+
+**与work**
+- `part_of`（入）：[1851年印度展区](../work/indian-court-1851.md)。印度展区设于海德公园水晶宫内

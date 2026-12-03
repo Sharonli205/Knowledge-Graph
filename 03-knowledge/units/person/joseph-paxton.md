@@ -48,3 +48,4 @@ location: ""
 
 **与building**
 - `created_by`（入）：[水晶宫](../building/crystal-palace.md)。帕克斯顿设计水晶宫
+- `created_by`（入）：[西德纳姆水晶宫](../building/sydenham-crystal-palace.md)。帕克斯顿筹资购下并主持迁建

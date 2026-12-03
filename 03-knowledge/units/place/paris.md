@@ -103,6 +103,7 @@ location: "法国"
 - `located_at`（入）：[格拉皮斯](../institution/grapus.md)。巴黎-based 团体
 - `located_at`（入）：[中央装饰艺术联盟学校（Ecole de l'Union Centrale des Arts Décoratifs）](../institution/ecole-union-centrale-des-arts-decoratifs.md)。位于巴黎
 - `located_at`（入）：[蓬皮杜中心（Centre Pompidou）](../institution/centre-pompidou.md)。位于巴黎
+- `located_at`（入）：[英国贸易委员会（科学艺术部）](../institution/board-of-trade-department-of-science-and-art.md)。办事处设于巴黎西尔克街14号
 
 **与political_entity**
 - `located_at`（出）：[法国](../political_entity/france.md)。巴黎为法国首都
@@ -112,3 +113,4 @@ location: "法国"
 - `located_at`（入）：[收藏家之家](../work/hotel-du-collectionneur.md)。“收藏家之家”为1925年巴黎博览会的展厅
 - `located_at`（入）：[《讨论斯大林宪法的乌兹别克人》文具组](../work/uzbeks-discussing-stalin-constitution.md)。1937年巴黎国际博览会苏联馆展出
 - `located_at`（入）：[屋顶酒吧（Bar sous le Toit）](../work/bar-sous-le-toit.md)。位于巴黎她与丈夫的公寓
+- `located_at`（入）：[1855年巴黎博览会印度展部](../work/indian-department-paris-1855.md)。印度展部设于1855年巴黎博览会

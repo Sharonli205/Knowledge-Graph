@@ -1,0 +1,7 @@
+# 证据：nottingham
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-nottingham-001 | units/place/nottingham | 针织业分布 | catalogue-british-section-paris-1855 | L2141 | On fait principalement la Bonneterie dans le Nottinghamshire, dans le Derbyshire et dans le Leicestershire, et dans quelques autres villes en Angleterre; à Balbriggan, en Irlande; et à Hawick, Galashiels, etc., en Ecosse. | basic_fact | book_catalogue-british-section-paris-1855 | — |
+| evd-nottingham-002 | units/place/nottingham | 机器蕾丝 | catalogue-british-section-paris-1855 | L2158 | Un autre article important de manufacture britannique, qui est compris dans cette Classe, est celui de la Dentelle, qui fournit de l'occupation à un grand nombre de personnes. Nottingham est la ville principale où la dentelle est faite à la mécanique; ses productions sont renommées autant par leur bon marché que par leur convenance aux acheteurs pour lesquels on les destine. Les productions de Honiton et du Buckinghamshire, faites à la main, sont aussi très-renommées; mais elles ne peuvent pas entrer en concurrence avec celles de Nottingham, faites à la mécanique. | basic_fact | book_catalogue-british-section-paris-1855 | — |
+| evd-nottingham-003 | units/place/nottingham | 出口 | catalogue-british-section-paris-1855 | L2162 | La valeur des exportations de dentelle et de tulle montait en 1853 à plus de 596,900 liv. st. | basic_fact | book_catalogue-british-section-paris-1855 | — |

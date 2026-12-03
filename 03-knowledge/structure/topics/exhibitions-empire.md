@@ -39,6 +39,57 @@
 - [南肯辛顿博物馆东方展厅（Oriental Courts, South Kensington Museum）](../../units/work/oriental-courts-south-kensington.md) — 证据（帝国展示/器物）
 - [克里斯里凡亭雕塑（chryselephantine sculpture）](../../units/term/chryselephantine-sculpture.md) — 证据（帝国展示/器物）
 
+- [西德纳姆水晶宫（Sydenham Crystal Palace）](../../units/building/sydenham-crystal-palace.md) — 证据（万国博览会/帝国展示）
+- [1911年帝国节（Festival of Empire 1911）](../../units/event/festival-of-empire-1911.md) — 证据（万国博览会/帝国展示）
+- [1905年殖民地与印度展览会（Colonial and Indian Exhibition 1905）](../../units/event/colonial-and-indian-exhibition-1905.md) — 证据（万国博览会/帝国展示）
+- [1895年非洲展览会（African Exhibition 1895）](../../units/event/african-exhibition-1895.md) — 证据（万国博览会/帝国展示）
+- [1851年印度展区（Indian Court, Great Exhibition 1851）](../../units/work/indian-court-1851.md) — 证据（万国博览会/帝国展示）
+- [尼尼微宫廷（Nineveh Court）](../../units/work/nineveh-court.md) — 证据（万国博览会/帝国展示）
+- [水晶宫人类博物馆（Museum of Man, Crystal Palace）](../../units/work/museum-of-man-crystal-palace.md) — 证据（万国博览会/帝国展示）
+- [帝国在玻璃之下（Empire under Glass）](../../units/concept/empire-under-glass.md) — 证据（万国博览会/帝国展示）
+- [1855年巴黎博览会英国展区目录（Catalogue of the Works Exhibited in the British Section of the Paris Universal Exhibition, 1855）](../../units/publication/catalogue-british-section-paris-1855.md) — 证据（万国博览会/帝国展示）
+- [1855年巴黎博览会分类体系（System of Classification of the Paris Universal Exhibition, 1855）](../../units/term/paris-1855-classification-system.md) — 证据（万国博览会/帝国展示）
+- [英国贸易委员会（科学艺术部）（Board of Trade (Department of Science and Art)）](../../units/institution/board-of-trade-department-of-science-and-art.md) — 证据（万国博览会/帝国展示）
+- [自由贸易与英国工业增长（Free Trade and British Industrial Growth）](../../units/concept/free-trade-industrial-policy.md) — 证据（万国博览会/帝国展示）
+- [殖民地原料与英国工业（Colonial Raw Materials and British Industry）](../../units/concept/colonial-raw-materials.md) — 证据（万国博览会/帝国展示）
+- [机械化棉纺织（Mechanized Cotton Manufacture）](../../units/procedure/mechanized-cotton-manufacture.md) — 证据（万国博览会/帝国展示）
+- [谢菲尔德（Sheffield）](../../units/place/sheffield.md) — 证据（万国博览会/帝国展示）
+- [诺丁汉（Nottingham）](../../units/place/nottingham.md) — 证据（万国博览会/帝国展示）
+- [1855年巴黎博览会印度展部（Indian Department, Paris Universal Exhibition 1855）](../../units/work/indian-department-paris-1855.md) — 证据（万国博览会/帝国展示）
+- [斯科特·拉塞尔的巨船（Scott Russell's 'Big Ship' at Millwall）](../../units/work/scott-russell-big-ship.md) — 证据（万国博览会/帝国展示）
+- [罗伯特·伯福德（Robert Burford）](../../units/person/robert-burford.md) — 证据（万国博览会/帝国展示）
+- [罗伯特·史密斯（Robert Smith）](../../units/person/robert-smith-1792.md) — 证据（万国博览会/帝国展示）
+- [加尔各答全景（Calcutta Panorama）](../../units/work/panorama-calcutta-1830.md) — 证据（万国博览会/帝国展示）
+- [孟买岛与海港景观（View of the Island and Harbour of Bombay）](../../units/work/panorama-bombay-1831.md) — 证据（万国博览会/帝国展示）
+- [贝拿勒斯圣城与恒河全景（View of the Holy City of Benares and the Sacred Ganges）](../../units/work/panorama-benares-1840.md) — 证据（万国博览会/帝国展示）
+- [喜马拉雅山全景（Himalayan Panorama）](../../units/work/panorama-himalayas-1847.md) — 证据（万国博览会/帝国展示）
+- [恒河立体景观（Diorama of the Ganges）](../../units/event/diorama-of-the-ganges-1850.md) — 证据（万国博览会/帝国展示）
+- [印度大移动立体景观（Grand Moving Diorama of Hindoostan）](../../units/event/grand-moving-diorama-of-hindoostan-1851.md) — 证据（万国博览会/帝国展示）
+- [印度原料展示的征集理由（Rationale for exhibiting Indian raw products）](../../units/concept/indian-raw-products-exhibition-rationale.md) — 证据（万国博览会/帝国展示）
+- [1851年博览会加尔各答中央委员会（Calcutta Central Committee for the Great Exhibition, 1851）](../../units/institution/calcutta-central-committee-1851.md) — 证据（万国博览会/帝国展示）
+- [坎贝宝石琢磨工艺（Cambay lapidary craft）](../../units/procedure/cambay-lapidary-craft.md) — 证据（万国博览会/帝国展示）
+- [乌克基亚行会（ukkeekia jamut / punchayat）（Ukkeekia jamut (Cambay lapidary punchayat)）](../../units/institution/ukkeekia-jamut.md) — 证据（万国博览会/帝国展示）
+- [阿萨姆茶叶制造（Assam tea manufacture）](../../units/procedure/assam-tea-manufacture.md) — 证据（万国博览会/帝国展示）
+- [印度棉（Gossypium indicum）（Indian cotton (Gossypium indicum)）](../../units/term/indian-cotton.md) — 证据（万国博览会/帝国展示）
+- [锡兰椰壳纤维（coir）（Ceylon coir）](../../units/term/ceylon-coir.md) — 证据（万国博览会/帝国展示）
+- [加勒角舷外撑架独木舟（Point de Galle canoe）](../../units/work/point-de-galle-outrigger-canoe.md) — 证据（万国博览会/帝国展示）
+- [孟买黑木家具（Bombay blackwood furniture）](../../units/work/bombay-blackwood-furniture.md) — 证据（万国博览会/帝国展示）
+- [印度染色与印花棉布工艺（Indian dyeing and calico-printing）](../../units/culture/indian-dyeing-calico-printing.md) — 证据（万国博览会/帝国展示）
+- [维多利亚与阿尔伯特博物馆档案（V&A Archive）](../../units/institution/va-archive.md) — 证据（万国博览会/帝国展示）
+- [MA/35 国际博览会档案系列（MA/35: International Exhibitions, 1869-1957）](../../units/archive/ma-35-international-exhibitions-series.md) — 证据（万国博览会/帝国展示）
+- [ED 84 档案系列（ED 84 series）](../../units/archive/ed-84-series.md) — 证据（万国博览会/帝国展示）
+- [国家艺术图书馆（National Art Library）](../../units/institution/national-art-library.md) — 证据（万国博览会/帝国展示）
+- [1851年博览会皇家委员会（Royal Commission for the Exhibition of 1851）](../../units/institution/royal-commission-exhibition-1851.md) — 证据（万国博览会/帝国展示）
+- [1862年中世纪、文艺复兴及近代艺术品特展（Special Exhibition of Works of Art of the Mediaeval, Renaissance, & More Recent Periods 1862）](../../units/event/special-exhibition-works-of-art-1862.md) — 证据（万国博览会/帝国展示）
+- [展览奖杯（Exhibition Trophy）](../../units/concept/exhibition-trophy.md) — 证据（万国博览会/帝国展示）
+- [社会进化论（阶段论）（Social Evolutionism）](../../units/concept/social-evolutionism.md) — 证据（万国博览会/帝国展示）
+- [T. N. 穆克吉（T. N. Mukharji）](../../units/person/t-n-mukharji.md) — 证据（万国博览会/帝国展示）
+- [奥古斯都·亨利·莱恩-福克斯（皮特-里弗斯）（Augustus Henry Lane-Fox Pitt-Rivers）](../../units/person/augustus-henry-lane-fox-pitt-rivers.md) — 证据（万国博览会/帝国展示）
+- [霍尼曼博物馆（Horniman Museum）](../../units/institution/horniman-museum.md) — 证据（万国博览会/帝国展示）
+- [美国橡胶奖杯（1851）（United States Rubber Trophy）](../../units/work/united-states-rubber-trophy.md) — 证据（万国博览会/帝国展示）
+- [斯坦利与非洲展览（1890）（Stanley and African Exhibition (1890)）](../../units/event/stanley-and-african-exhibition-1890.md) — 证据（万国博览会/帝国展示）
+- [帕特里克·格迪斯（Patrick Geddes）](../../units/person/patrick-geddes.md) — 证据（万国博览会/帝国展示）
+
 ## 边界
 不含博物馆藏品著录；不含当代艺术展。
 

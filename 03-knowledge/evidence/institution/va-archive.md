@@ -1,0 +1,8 @@
+# 证据：va-archive
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-va-archive-001 | units/institution/va-archive | 机构性质 | va-archives-nineteenth-century-international-exhibitions | L5 | The V&A Archive is the repository for the Museum’s institutional records. | basic_fact | article_va-archives-nineteenth-century-international-exhibitions | — |
+| evd-va-archive-002 | units/institution/va-archive | 馆藏范围 | va-archives-nineteenth-century-international-exhibitions | L5 | These records are a rich resource for the study of the nineteenth-century international exhibitions in which it participated and include exhibition files, press cuttings, photographs, official correspondence and minutes, and annual reports of the Department of Science and Art. | basic_fact | article_va-archives-nineteenth-century-international-exhibitions | — |
+| evd-va-archive-003 | units/institution/va-archive | 访问 | va-archives-nineteenth-century-international-exhibitions | L158 | The Archive and Library Study Room at Blythe House, which serves the Archive of Art and Design, the V&A Archive and the Theatre and Performance Archive, is open Tuesdays to Fridays, from 10.00 to 16.30, by appointment only. | basic_fact | article_va-archives-nineteenth-century-international-exhibitions | — |
+| evd-va-archive-004 | units/institution/va-archive | 地址 | va-archives-nineteenth-century-international-exhibitions | L162 | V&A Archive, Blythe House, 23 Blythe Road, London, W14 0QX | basic_fact | article_va-archives-nineteenth-century-international-exhibitions | — |

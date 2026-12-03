@@ -58,3 +58,10 @@ location: ""
 
 **与work**
 - `commissioned_by`（入）：[奥斯特利号东印度商船](../work/osterley-east-indiaman.md)。按东印度公司招标规格建造，并由公司租用航行
+- `created_by`（入）：[1855年巴黎博览会印度展部](../work/indian-department-paris-1855.md)。印度展部由东印度公司作为专员组织
+
+**与institution**
+- `part_of`（入）：[1851年博览会加尔各答中央委员会](../institution/calcutta-central-committee-1851.md)。委员会属东印度公司印度政府主持的博览会征集组织
+
+**与procedure**
+- `procedure_used_by`（入）：[阿萨姆茶叶制造](../procedure/assam-tea-manufacture.md)。东印度公司在凯马昂与德拉敦的茶园苗圃以同一茶种制红茶与绿茶

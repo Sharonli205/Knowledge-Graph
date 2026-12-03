@@ -1,0 +1,7 @@
+# 证据：colonial-and-indian-exhibition-1905
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-colonial-and-indian-exhibition-1905-001 | units/event/colonial-and-indian-exhibition-1905 | 届期与地位 | auerbach-empire-under-glass-crystal-palace | L208 | The 1905 Colonial and Indian Exhibition, also held at the Crystal Palace and the most direct forerunner of the 1911 Festival of Empire, was considerably larger and more popular than the African Exhibition. | basic_fact | article_auerbach-empire-under-glass-crystal-palace | — |
+| evd-colonial-and-indian-exhibition-1905-002 | units/event/colonial-and-indian-exhibition-1905 | 宗旨 | auerbach-empire-under-glass-crystal-palace | L208 | Its goal was 'to offer to the people of the United Kingdom an object lesson which would demonstrate that the British Empire produces all the necessaries and luxuries of life in quantities large enough to supply the wants of all its inhabitants'. | source_claim | article_auerbach-empire-under-glass-crystal-palace | — |
+| evd-colonial-and-indian-exhibition-1905-003 | units/event/colonial-and-indian-exhibition-1905 | 重心转移 | auerbach-empire-under-glass-crystal-palace | L208 | Whereas the Great Exhibition had been promoted at least partly on the grounds that it would benefit world trade, the focus had now shifted to imperial commerce. | source_claim | article_auerbach-empire-under-glass-crystal-palace | — |

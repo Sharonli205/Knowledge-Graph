@@ -49,9 +49,11 @@ location: ""
 **与institution**
 - `founder_of`（出）：[萨默利艺术产品公司](../institution/summerly-art-manufactures.md)。科尔1847年创建该公司
 - `founder_of`（出）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。科尔建成产品博物馆，1857年改称南肯辛顿博物馆
+- `has_member`（入）：[英国贸易委员会（科学艺术部）](../institution/board-of-trade-department-of-science-and-art.md)。亨利·科尔任英国展区总专员
 
 **与publication**
 - `created_by`（入）：[《设计与制造学报》](../publication/journal-of-design-and-manufactures.md)。科尔1849年创办该刊
 
 **与work**
 - `created_by`（入）：[萨默利茶具](../work/summerly-tea-service.md)。科尔设计该茶具
+- `created_by`（入）：[1851年印度展区](../work/indian-court-1851.md)。科尔规划了印度展区的展示方案

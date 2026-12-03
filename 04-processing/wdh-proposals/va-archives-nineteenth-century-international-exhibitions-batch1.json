@@ -1,0 +1,182 @@
+{
+  "batch": "va-archives-nineteenth-century-international-exhibitions-batch1",
+  "source_ids": ["va-archives-nineteenth-century-international-exhibitions"],
+  "items": [
+    {
+      "slug": "va-archive",
+      "title_zh": "维多利亚与阿尔伯特博物馆档案",
+      "name_en": "V&A Archive",
+      "type": "institution",
+      "sub_type": "archive",
+      "aliases": ["V&A Archive", "V&A Archives", "维多利亚与阿尔伯特博物馆档案", "V&A 档案"],
+      "location": "London",
+      "description_zh": "维多利亚与阿尔伯特博物馆保存本馆机构记录的档案部门。其馆藏包括展览文件、剪报、照片、官方通信与会议记录，以及科学与艺术部的年度报告，是研究该馆参与的19世纪国际博览会的重要资源。档案与图书馆阅览室设于伦敦布莱斯大楼（Blythe House），须预约，周二至周五开放。",
+      "description_en": "The V&A Archive is the repository for the Museum's institutional records, including exhibition files, press cuttings, photographs, official correspondence and minutes, and annual reports of the Department of Science and Art.",
+      "body": [
+        {"field": "机构性质", "value": "博物馆档案部门"},
+        {"field": "职能", "value": "保存博物馆机构记录"},
+        {"field": "馆藏范围", "value": "展览文件、剪报、照片、官方通信与会议记录、科学与艺术部年度报告"},
+        {"field": "所在地", "value": "伦敦布莱斯大楼（Blythe House, 23 Blythe Road, London, W14 0QX）"},
+        {"field": "访问", "value": "周二至周五 10.00–16.30，仅限预约"}
+      ],
+      "context": "该来源是 V&A 档案发布的19世纪国际博览会研究指南，开篇即说明档案的机构记录性质与馆藏构成，随后分博览会列出具体档案。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以整份指南介绍该档案部门的性质、馆藏类型、访问方式与地址，是全文的组织主体。"},
+      "claims": [
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "机构性质", "span": "L5", "quote": "The V&A Archive is the repository for the Museum’s institutional records.", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "馆藏范围", "span": "L5", "quote": "These records are a rich resource for the study of the nineteenth-century international exhibitions in which it participated and include exhibition files, press cuttings, photographs, official correspondence and minutes, and annual reports of the Department of Science and Art.", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "访问", "span": "L158", "quote": "The Archive and Library Study Room at Blythe House, which serves the Archive of Art and Design, the V&A Archive and the Theatre and Performance Archive, is open Tuesdays to Fridays, from 10.00 to 16.30, by appointment only.", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "地址", "span": "L162", "quote": "V&A Archive, Blythe House, 23 Blythe Road, London, W14 0QX", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/south-kensington-museum", "note": "V&A 档案保存该博物馆（南肯辛顿博物馆为其前身）的机构记录"},
+        {"predicate": "located_at", "target": "place/london", "note": "档案与图书馆阅览室设于伦敦布莱斯大楼"},
+        {"predicate": "has_part", "target": "archive/ma-35-international-exhibitions-series", "note": "MA/35 国际博览会档案系列由 V&A 档案保存"},
+        {"predicate": "has_part", "target": "archive/ed-84-series", "note": "ED 84 档案系列由 V&A 档案保存"}
+      ]
+    },
+    {
+      "slug": "ma-35-international-exhibitions-series",
+      "title_zh": "MA/35 国际博览会档案系列",
+      "name_en": "MA/35: International Exhibitions, 1869-1957",
+      "type": "archive",
+      "sub_type": "record",
+      "aliases": ["MA/35", "International Exhibitions, 1869-1957", "MA/35 国际博览会档案系列"],
+      "location": "London",
+      "description_zh": "V&A 档案中关于国际博览会的主要档案系列，时间跨度为1869至1957年，共158个文件，其中略少于一半涉及19世纪博览会。单个文件可能包含一般通信、藏品获取文件、剪报、陈列照片、预算文件、评审报告与展品清单。",
+      "description_en": "The archive series MA/35: International Exhibitions, 1869-1957, comprising 158 files, just under half of which concern nineteenth-century exhibitions; files may include correspondence, acquisition papers, press cuttings, display photographs, budget papers, jurors' reports and object lists.",
+      "body": [
+        {"field": "档案编号", "value": "MA/35"},
+        {"field": "时间跨度", "value": "1869–1957"},
+        {"field": "规模", "value": "158 个文件"},
+        {"field": "19世纪部分", "value": "略少于一半的文件涉及19世纪博览会"},
+        {"field": "文件内容", "value": "一般通信、藏品获取文件、剪报、陈列照片、预算文件、评审报告、展品清单"},
+        {"field": "收藏地", "value": "V&A Archive"}
+      ],
+      "context": "指南在介绍1851、1862、1867年三个重点博览会后，以 MA/35 系列统摄其余国际博览会记录，并说明其规模与文件类型。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源给出该档案系列的编号、年代跨度、文件数量、19世纪占比与文件类型，是理解 V&A 博览会馆藏的核心入口。"},
+      "claims": [
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "范围与规模", "span": "L89", "quote": "The majority of records concerning international exhibitions are in the archive series MA/35: International Exhibitions, 1869-1957, which comprises 158 files, just under half of which concern nineteenth-century exhibitions.", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "文件类型", "span": "L89", "quote": "Files may include: general correspondence, acquisition papers, press cuttings, display photographs, budget papers, report of jurors, and object lists.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/va-archive", "note": "该系列是 V&A 档案所藏的国际博览会档案系列"}
+      ]
+    },
+    {
+      "slug": "ed-84-series",
+      "title_zh": "ED 84 档案系列",
+      "name_en": "ED 84 series",
+      "type": "archive",
+      "sub_type": "record",
+      "aliases": ["ED 84", "ED 84 series", "ED 84 档案系列"],
+      "location": "London",
+      "description_zh": "V&A 档案中涉及博物馆及其建筑早期历史与行政的档案系列。其中包括1852至1893年科学与艺术部会议纪要摘要（ED 84/36-40），以及1892至1937年间关于博览会规章、英国参与国际博览会和向外国博物馆借展的通信（ED 84/316）。",
+      "description_en": "The ED 84 series concerns the early history and administration of the Museum and its buildings, including precis of the minutes of the Department of Science and Art, 1852-1893 (ED 84/36-40) and correspondence on exhibition regulations and British involvement in international exhibitions, 1892-1937 (ED 84/316).",
+      "body": [
+        {"field": "档案编号", "value": "ED 84"},
+        {"field": "主题", "value": "博物馆及其建筑的早期历史与行政"},
+        {"field": "会议纪要", "value": "科学与艺术部会议纪要摘要，1852–1893（ED 84/36-40）"},
+        {"field": "博览会规章", "value": "博览会规章、英国参与国际博览会及对外借展通信，1892–1937（ED 84/316）"},
+        {"field": "收藏地", "value": "V&A Archive"}
+      ],
+      "context": "指南在列举各博览会专门档案后，补充说明 ED 84 系列中与博物馆行政、博览会规章相关的材料，作为跨博览会的行政史入口。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源用独立小节说明 ED 84 系列的主题、两个具体子编号及其年代与内容，构成可独立识别的档案系列。"},
+      "claims": [
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "主题", "span": "L115", "quote": "The ED 84 series of files concerning the early history and administration of the Museum and its buildings contains some relevant materials:", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "会议纪要", "span": "L117", "quote": "Precis of the minutes of the Department of Science and Art, 1852-1893 (ED 84/36-40)", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "博览会规章", "span": "L119", "quote": "Arrangements and regulations for exhibitions, comprising correspondence regarding regulations for exhibitions and British involvement in international exhibitions and the lending of objects to foreign museums, 1892-1937 (ED 84/316)", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/va-archive", "note": "该系列由 V&A 档案保存，涉及博物馆早期行政"}
+      ]
+    },
+    {
+      "slug": "national-art-library",
+      "title_zh": "国家艺术图书馆",
+      "name_en": "National Art Library",
+      "type": "institution",
+      "sub_type": "library",
+      "aliases": ["National Art Library", "NAL", "国家艺术图书馆", "V&A National Art Library"],
+      "location": "London",
+      "description_zh": "维多利亚与阿尔伯特博物馆所属的图书馆，藏有大量与1851年万国工业博览会相关的印刷材料，被该指南称为在 V&A 研究此博览会的主要来源。馆内还收藏许多国际博览会的官方目录。",
+      "description_en": "The V&A's National Art Library holds an extensive collection of printed material relating to the Great Exhibition and official catalogues of many international exhibitions.",
+      "body": [
+        {"field": "机构性质", "value": "博物馆所属图书馆"},
+        {"field": "隶属", "value": "V&A（前身南肯辛顿博物馆）"},
+        {"field": "1851年博览会馆藏", "value": "大量相关印刷材料，为该馆研究1851年博览会的主要来源"},
+        {"field": "博览会目录", "value": "许多国际博览会的官方目录"}
+      ],
+      "context": "指南在1851年博览会一节指出，虽然 V&A 档案本身所藏该博览会记录极少，但国家艺术图书馆的印刷材料收藏才是 V&A 研究1851年博览会的主要入口。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源将其定位为1851年博览会研究的主要印刷材料来源，并说明其国际博览会官方目录收藏，是明确的研究入口机构。"},
+      "claims": [
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "馆藏", "span": "L11", "quote": "The V&A’s National Art Library holds an extensive collection of printed material relating to the Great Exhibition, an overview of which is available at:", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "研究地位", "span": "L13", "quote": "This is the principal source for the study of the Great Exhibition at the V&A.", "scope": "source_claim"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "博览会目录", "span": "L121", "quote": "Official catalogues of many international exhibitions are held in the National Art Library: https://nal-vam.on.worldcat.org/discovery", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "part_of", "target": "institution/south-kensington-museum", "note": "指南称其为 V&A（南肯辛顿博物馆为其前身）所属的国家艺术图书馆"}
+      ]
+    },
+    {
+      "slug": "royal-commission-exhibition-1851",
+      "title_zh": "1851年博览会皇家委员会",
+      "name_en": "Royal Commission for the Exhibition of 1851",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": ["Royal Commission for the Exhibition of 1851", "Royal Commission 1851", "1851年博览会皇家委员会"],
+      "location": "London",
+      "description_zh": "仍保存1851年万国工业博览会记录的皇家委员会，档案藏于伦敦帝国理工学院，而非 V&A 档案。其档案在线目录可通过 CalmView 查阅，委员会亦提供联系邮箱。",
+      "description_en": "The Royal Commission for the Exhibition of 1851 still holds the records of the Great Exhibition at Imperial College London; its archive is searchable through an online CalmView catalogue.",
+      "body": [
+        {"field": "机构性质", "value": "皇家委员会"},
+        {"field": "相关博览会", "value": "1851年万国工业博览会"},
+        {"field": "档案收藏地", "value": "伦敦帝国理工学院（Imperial College London）"},
+        {"field": "在线目录", "value": "http://www.calmview.eu/RoyalCommission1851/CalmView/"},
+        {"field": "联系邮箱", "value": "royalcom1851@ic.ac.uk"}
+      ],
+      "context": "指南的1851年博览会一节首先澄清：该博览会的记录并不在 V&A 档案，而仍由1851年博览会皇家委员会保存在帝国理工学院。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源明确说明该委员会是1851年博览会记录的保存机构，并给出档案地点、在线目录与联系方式，是1851年研究的关键入口。"},
+      "claims": [
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "档案收藏地", "span": "L9", "quote": "The records of the Great Exhibition are still held by the Royal Commission for the Exhibition of 1851 at Imperial College London.", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "在线目录", "span": "L9", "quote": "The online catalogue of the Archive of the Royal Commission for the Exhibition of 1851 is at: http://www.calmview.eu/RoyalCommission1851/CalmView/", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "located_at", "target": "place/london", "note": "委员会档案藏于伦敦帝国理工学院"}
+      ]
+    },
+    {
+      "slug": "special-exhibition-works-of-art-1862",
+      "title_zh": "1862年中世纪、文艺复兴及近代艺术品特展",
+      "name_en": "Special Exhibition of Works of Art of the Mediaeval, Renaissance, & More Recent Periods 1862",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Special Exhibition of Works of Art 1862", "1862年艺术品特展", "1862年中世纪与文艺复兴艺术品特展"],
+      "location": "London",
+      "description_zh": "1862年在南肯辛顿博物馆举办的借展，意在平衡同年伦敦国际博览会对当代制造品的展示。V&A 档案保存了该展的会议记录、艺术评审报告、照片、剪报与展览目录，指南称其为一场标志性展览。",
+      "description_en": "A loan exhibition held at the South Kensington Museum in 1862, intended to counterbalance the displays of contemporary manufactures at the London International Exhibition; V&A Archive records document it.",
+      "body": [
+        {"field": "时间", "value": "1862年"},
+        {"field": "地点", "value": "南肯辛顿博物馆"},
+        {"field": "性质", "value": "借展（loan exhibition）"},
+        {"field": "目的", "value": "平衡伦敦国际博览会的当代制造品展示"},
+        {"field": "档案", "value": "会议记录、艺术评审报告、照片、剪报、展览目录"}
+      ],
+      "context": "指南在1862年伦敦国际博览会之后单列此展，说明它是与当代制造品博览会相抗衡的古代与近代艺术品借展，并列出 V&A 档案中的相关记录。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "来源以独立小节说明该展的举办目的、地点、性质与档案记录，构成可独立识别的历史事件。"},
+      "claims": [
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "目的", "span": "L47", "quote": "This loan exhibition was intended to counterbalance the displays of contemporary manufactures at the London International Exhibition.", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "地点", "span": "L47", "quote": "It was held at the South Kensington Museum.", "scope": "basic_fact"},
+        {"source_id": "va-archives-nineteenth-century-international-exhibitions", "field": "档案记录", "span": "L47", "quote": "Records in the V&A Archive document this landmark exhibition:", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/london", "note": "展览在南肯辛顿博物馆举行，位于伦敦"}
+      ]
+    }
+  ]
+}

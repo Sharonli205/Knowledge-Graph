@@ -51,3 +51,7 @@ location: ""
 - `located_at`（入）：[Premier 汽车公司](../institution/premier-automobiles.md)。来源称公司设于孟买
 - `located_at`（入）：[汽车工厂委员会（Automobile Factory Committee）](../institution/automobile-factory-committee.md)。委员会缘于孟买工业家会议
 - `located_at`（入）：[瓦迪亚有声电影公司](../institution/wadia-movietone.md)。公司位于孟买
+
+**与work**
+- `has_subject`（入）：[孟买岛与海港景观](../work/panorama-bombay-1831.md)。以孟买岛与海港为全景对象
+- `located_at`（入）：[孟买黑木家具](../work/bombay-blackwood-furniture.md)。该组家具由孟买送展

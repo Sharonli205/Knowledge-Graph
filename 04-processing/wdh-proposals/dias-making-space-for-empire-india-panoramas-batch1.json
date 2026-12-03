@@ -1,0 +1,692 @@
+{
+  "batch": "dias-making-space-for-empire-india-panoramas-batch1",
+  "source_ids": [
+    "dias-making-space-for-empire-india-panoramas"
+  ],
+  "items": [
+    {
+      "slug": "robert-burford",
+      "title_zh": "罗伯特·伯福德",
+      "name_en": "Robert Burford",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Robert Burford",
+        "伯福德"
+      ],
+      "location": "London",
+      "description_zh": "英国全景画家，在伦敦莱斯特广场经营全景馆。1830年2月展出以罗伯特·史密斯现场素描为依据的加尔各答全景，此后二十余年持续推出孟买、贝拿勒斯、喜马拉雅、克什米尔等印度题材，以及索布拉翁战役等军事全景。他坚持作品以油画绘制，主张全景画应被视为“画廊画”而非廉价布景画。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "全景画家、莱斯特广场全景馆经营者"
+        },
+        {
+          "field": "活动地点",
+          "value": "伦敦莱斯特广场"
+        },
+        {
+          "field": "印度题材",
+          "value": "加尔各答（1830）、孟买（1831）、贝拿勒斯（1840）、喀布尔（1842）、喜马拉雅（1847）、克什米尔（1849）、索布拉翁战役（1846）"
+        },
+        {
+          "field": "创作方式",
+          "value": "依据随军人员现场素描，以油画绘制"
+        },
+        {
+          "field": "艺术主张",
+          "value": "全景画应以“画廊画”方式绘制，而非廉价布景画"
+        }
+      ],
+      "context": "戴斯以伯福德在莱斯特广场的全景馆为1830–40年代伦敦印度视觉经验的核心个案，说明商业全景画如何把印度领土与人群组织成可被都市观众掌握的空间。",
+      "controversy": "全景画究竟属于艺术还是大众娱乐，当时评论与艺术家意见分歧；伯福德在配册中专门否认自己的作品是“scene-painting”（布景画）。",
+      "admission": {
+        "role": "subject",
+        "reason": "1830–1851年印度全景画系列的主要创作者与经营者，全文多条论证以其作品为中心"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "首展",
+          "span": "L41",
+          "quote": "In February 1830, Robert Burford unveiled his latest panorama canvas at his premises in Leicester Square.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "印度全景系列",
+          "span": "L55",
+          "quote": "Burford's subsequent Indian panoramas included views of Bombay (1831), Benares (1840), Kabul (1842), the Himalayas (1847) and Kashmir (1849)",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "艺术主张",
+          "span": "L87",
+          "quote": "Mr Burford feels it his duty to state, as an erroneous impression is entertained by some portion of the Public that the Panoramic Views are a species of scene-painting, coloured in distemper, or other inferior manner, that such is not the case – they being all painted in the finest oil colour and varnish that can be procured, and in the same manner as a gallery picture.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "work/panorama-calcutta-1830",
+          "note": "绘制并于1830年展出加尔各答全景"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "work/panorama-bombay-1831",
+          "note": "绘制1831年孟买全景"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "work/panorama-benares-1840",
+          "note": "绘制1840年贝拿勒斯全景"
+        },
+        {
+          "predicate": "creator_of",
+          "target": "work/panorama-himalayas-1847",
+          "note": "绘制1847年喜马拉雅全景，亨利·塞卢斯协助"
+        }
+      ]
+    },
+    {
+      "slug": "robert-smith-1792",
+      "title_zh": "罗伯特·史密斯",
+      "name_en": "Robert Smith",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": [
+        "Robert Smith",
+        "Captain Robert Smith"
+      ],
+      "location": "",
+      "description_zh": "英国陆军第44步兵团上尉，1825–33年随团驻印度。他1828年出版《亚洲服饰》（Asiatic Costumes），含44幅据其印度居留期间素描制作的彩色蚀刻；这些图像与伯福德1830年加尔各答全景的人物图式相互对应，他也为该全景和1840年贝拿勒斯全景提供现场素描。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "身份",
+          "value": "英国陆军第44步兵团上尉、素描画家"
+        },
+        {
+          "field": "生卒",
+          "value": "1792–1882"
+        },
+        {
+          "field": "驻印时间",
+          "value": "1825–1833"
+        },
+        {
+          "field": "出版物",
+          "value": "《亚洲服饰》（Asiatic Costumes，1828），44幅彩色蚀刻"
+        },
+        {
+          "field": "与全景关系",
+          "value": "为伯福德加尔各答、贝拿勒斯全景提供“现场”素描"
+        }
+      ],
+      "context": "戴斯以史密斯说明全景画的“真实性”如何依赖与东印度公司军政体系相关的现场观察者；其素描同时进入印刷文化与全景画两种媒介。",
+      "controversy": "《亚洲服饰》中部分图幅据称临摹自一位未具名的印度画家，但出版时既未署名史密斯也未署名该画家，英国与印度作者的能动性被出版商阿克曼统一掩盖。",
+      "admission": {
+        "role": "subject",
+        "reason": "伯福德印度全景“现场”素描的主要提供者，并连接全景画与帝国印刷文化"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "身份",
+          "span": "L43",
+          "quote": "Although Burford had painted the panorama himself, the veracity of the representation was assured by his working from drawings “taken for that purpose” by Robert Smith (1792-1882), a captain in the British Army's $44^{\\text{th}}$ Regiment of Foot which served in India from 1825-33.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "出版物",
+          "span": "L45-L46",
+          "quote": "Indeed, many of the figures indicated in the catalogue and its accompanying engraved key to the panorama can be located in Smith's Asiatic Costumes, a work published two years previously, and featuring forty-four coloured etchings “engraved from drawings taken during [Smith’s] short residence in India”.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "作者归属",
+          "span": "L53",
+          "quote": "The preface to Asiatic Costumes tells us that while most of the drawings Ackermann was provided with were \"taken from life\" (i.e. by Smith himself), \"to make the series more complete, a few have been copied from drawings by a native Artist\".",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "work/panorama-calcutta-1830",
+          "note": "其现场素描为加尔各答全景的构图与人物依据"
+        },
+        {
+          "predicate": "influenced",
+          "target": "work/panorama-benares-1840",
+          "note": "其现场素描为贝拿勒斯全景的依据"
+        }
+      ]
+    },
+    {
+      "slug": "panorama-calcutta-1830",
+      "title_zh": "加尔各答全景",
+      "name_en": "Calcutta Panorama",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Panorama of Calcutta",
+        "Burford's Calcutta panorama"
+      ],
+      "location": "London",
+      "description_zh": "伯福德1830年2月在莱斯特广场展出的360度加尔各答全景，被视为第一幅真正的印度题材全景画。画面从滨河广场（Esplanade）取景，环绕该城的欧洲建筑与胡格利河，并以大量前景人物呈现当地居民；配册按种姓与职业对人物分类。评论对其前景人物的鲜明色彩与整体视觉效果评价不一。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "首展",
+          "value": "1830年2月，莱斯特广场"
+        },
+        {
+          "field": "类型",
+          "value": "360度油画全景"
+        },
+        {
+          "field": "取景",
+          "value": "加尔各答滨河广场（Esplanade）"
+        },
+        {
+          "field": "素描来源",
+          "value": "罗伯特·史密斯"
+        },
+        {
+          "field": "配册",
+          "value": "按种姓与职业分类人物，并附雕版索引图"
+        }
+      ],
+      "context": "戴斯把1830年加尔各答全景作为首个个案，分析全景画的“一瞥式”掌控、前景人物与殖民城市背景之间的张力，以及配册分类所体现的早期民族志秩序。",
+      "controversy": "评论界对前景人物是否破坏了全景画的整体效果意见分裂：有人赞赏其对“东印度风俗”的呈现，也有人认为强烈色彩与缺乏对比削弱了建筑背景。",
+      "admission": {
+        "role": "subject",
+        "reason": "全文第一个核心个案，被视为印度题材全景画的开端"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "身份",
+          "span": "L41-L43",
+          "quote": "The first true panorama of an Indian subject, the painting offered a 360-degree view of\n\nCalcutta taken from the Esplanade, commanding an apparently comprehensive prospect of the residential, commercial and civic fabric of the city and of its maritime activity.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "空间政治",
+          "span": "L43",
+          "quote": "Encircling the viewer with a meticulous rendering of Calcutta's European buildings, the panorama [Figure 1] set out the extent of the Company's command over the notoriously hostile environment of the Gangetic delta.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "人物分类",
+          "span": "L51",
+          "quote": "Lest these figures were to prove too autonomous or disruptive, the panorama's catalogue – in line with Smith's Asiatic Costumes – took on the task of carefully classifying them according to their castes and occupations, offering a taxonomy that was consistent with wider, emergent ethnographic systems.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/robert-burford",
+          "note": "伯福德亲自绘制"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "person/robert-smith-1792",
+          "note": "依据史密斯现场素描绘制"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "place/calcutta",
+          "note": "以加尔各答城市与胡格利河为全景对象"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "在莱斯特广场全景馆展出"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/orientalism",
+          "note": "以种姓与职业分类陈列印度人物，构成东方主义式的视觉知识秩序"
+        }
+      ]
+    },
+    {
+      "slug": "panorama-bombay-1831",
+      "title_zh": "孟买岛与海港景观",
+      "name_en": "View of the Island and Harbour of Bombay",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Bombay Panorama",
+        "View of the Island and Harbour of Bombay"
+      ],
+      "location": "London",
+      "description_zh": "伯福德1831年展出的孟买岛与海港全景，从马扎贡山俯瞰全岛。画面把欧洲别墅、葡萄牙教堂、印度教塔庙、帕西墓葬、亚美尼亚商人及当地植物调和为多样而稳定的景观；贝尔维迪尔别墅与伊莱扎·德雷珀的感伤故事，则成为英国观众投射情感并确认自身存在的焦点。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1831"
+        },
+        {
+          "field": "视角",
+          "value": "马扎贡山（Mazagong/Mazgoan Hill）俯瞰"
+        },
+        {
+          "field": "景观要素",
+          "value": "欧洲别墅、葡萄牙教堂、印度教塔庙、帕西墓葬、亚美尼亚商人、椰树等当地植物"
+        },
+        {
+          "field": "情感焦点",
+          "value": "贝尔维迪尔别墅与伊莱扎·德雷珀的故事"
+        }
+      ],
+      "context": "戴斯用孟买全景说明全景画如何以“如画”调和殖民地的多元景观，并以一处固定的感伤景点把英国观众与远方领土连接起来。",
+      "controversy": "伯福德配册所记伊莱扎·德雷珀在海岸去世的故事后来被证明不实，说明全景画为制造感伤效果而采信了未经核实的地方传闻。",
+      "admission": {
+        "role": "subject",
+        "reason": "伯福德第二幅印度全景，展示“如画”调和与感伤式英国身份建构"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "视角",
+          "span": "L57",
+          "quote": "The 1831 View of the Island and Harbour of Bombay [Figure 2] took an elevated perspective from Mazagong [Mazgoan] Hill in order to provide its viewer with a comprehensive perspective of the island.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "景观构成",
+          "span": "L57",
+          "quote": "This time, Burford took pains to carefully harmonise the landscape, nestling European villas, a Portuguese church, Hindu pagoda, Parsi tombs, Armenian traders and various native figures within an expansive landscape that enumerated the sheer variety of its indigenous plants: coconut trees, hibiscus, gold mohur, plantains and mango trees.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "观看机制",
+          "span": "L61",
+          "quote": "The Bombay panorama relied not only on the coup d’oeil that exercised mastery over the colonial topography, but also on a more fixed and confined form of vision that could locate and secure itself (that is to say, the English presence) within an expansive, abundant and cosmopolitan landscape.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/robert-burford",
+          "note": "伯福德绘制"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "place/bombay",
+          "note": "以孟买岛与海港为全景对象"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "在莱斯特广场全景馆展出"
+        }
+      ]
+    },
+    {
+      "slug": "panorama-benares-1840",
+      "title_zh": "贝拿勒斯圣城与恒河全景",
+      "name_en": "View of the Holy City of Benares and the Sacred Ganges",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Benares Panorama",
+        "View of the Holy City of Benares and the Sacred Ganges"
+      ],
+      "location": "London",
+      "description_zh": "伯福德1840年3月开幕的贝拿勒斯（瓦拉纳西）与恒河全景，素材仍来自罗伯特·史密斯的现场素描。城市沿恒河弯道呈天然圆形剧场，画面中没有明显的欧洲存在；配册以“如画”（Picturesque）框架调和学习与迷信、华厦与茅屋等矛盾，并把奥朗则布清真寺写成宗教不容忍的例证，从而以画面的克制反衬英国统治的宽容。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "开幕",
+          "value": "1840年3月"
+        },
+        {
+          "field": "取景",
+          "value": "恒河弯道形成的天然圆形剧场"
+        },
+        {
+          "field": "素描来源",
+          "value": "罗伯特·史密斯"
+        },
+        {
+          "field": "关键建筑",
+          "value": "奥朗则布清真寺及其宣礼塔"
+        },
+        {
+          "field": "美学框架",
+          "value": "如画（Picturesque）"
+        }
+      ],
+      "context": "戴斯以贝拿勒斯全景分析全景画如何把一座充满矛盾与“陌生感”的印度圣城转化为可理解、可欣赏的如画整体，并把英国统治表现为克制的审美形式。",
+      "controversy": "配册以奥朗则布清真寺谴责莫卧儿宗教不容忍，但英国游客实际上也争相登上该寺宣礼塔获取全城最佳视野，重复了他们所批评的凝视方式。",
+      "admission": {
+        "role": "subject",
+        "reason": "伯福德印度全景的转折点，集中体现如画美学与帝国意识形态的合谋"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "开幕",
+          "span": "L63",
+          "quote": "There was no such familiarity to be located in Burford's next Indian panorama, the View of the Holy City of Benares and the Sacred Ganges which opened in March 1840, inaugurating a decade of intense focus on South Asian landscapes for Burford's panorama venue as the Company's territorial scope expanded.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "欧洲缺位",
+          "span": "L65",
+          "quote": "Unlike the Calcutta panorama, the Benares cityscape offered no obvious sign of European presence (the catalogue confirmed that Europeans were ‘few in number’ here).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "知识组织",
+          "span": "L67",
+          "quote": "On the one hand, Smith’s direct sketching and Burford’s engraved key to the panorama’s components served to equip the viewer with knowledge about this ‘most holy city of Hindostan’.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "帝国表达",
+          "span": "L73",
+          "quote": "Through its painterly qualities, the panorama canvas constructed a formal expression of colonial rule for its viewers, resolving the contradictions and strangeness of Benares in a way that was so aesthetically processed that it barely registered as propaganda.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/robert-burford",
+          "note": "伯福德绘制"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "person/robert-smith-1792",
+          "note": "依据史密斯现场素描绘制"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "在莱斯特广场全景馆展出"
+        }
+      ]
+    },
+    {
+      "slug": "panorama-himalayas-1847",
+      "title_zh": "喜马拉雅山全景",
+      "name_en": "Himalayan Panorama",
+      "type": "work",
+      "sub_type": "painting",
+      "aliases": [
+        "Panorama of the Himalayas",
+        "Himalayan Panorama"
+      ],
+      "location": "London",
+      "description_zh": "伯福德1847年初展出的喜马拉雅全景，描绘包括西姆拉、卡绍利、萨巴图等英国山地避暑地在内的一段山脉。画面由伯福德本人绘制、亨利·塞卢斯协助，依据乔治·弗朗西斯·怀特上尉前一年所作素描；它刻意取消前景，把观众直接置于朦胧的中景，以表现空间的辽阔与崇高，被评论者称为当时最出色的全景画。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1847年初"
+        },
+        {
+          "field": "绘制",
+          "value": "伯福德，亨利·塞卢斯协助"
+        },
+        {
+          "field": "素描来源",
+          "value": "乔治·弗朗西斯·怀特上尉（第31步兵团），1846年作"
+        },
+        {
+          "field": "地点",
+          "value": "西姆拉、卡绍利、萨巴图等英国山地避暑地"
+        },
+        {
+          "field": "特征",
+          "value": "取消前景，以朦胧中景表现辽阔距离"
+        }
+      ],
+      "context": "戴斯以喜马拉雅全景说明全景画从“细节信息”转向“体验与氛围”，并以取消前景的手法把观众置于崇高自然的距离感之中。",
+      "controversy": "评论者起初对没有前景、画面朦胧感到不满，随后才转而赞赏其空间表达；这也加剧了全景画究竟算绘画还是感官娱乐的争论。",
+      "admission": {
+        "role": "subject",
+        "reason": "伯福德印度全景在美学上最受推崇的一幅，标志其从地形记录转向崇高体验"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "年代与地点",
+          "span": "L77",
+          "quote": "An 1846 panorama of the Battle of Sobraon (a decisive victory for the British over the Sikh Khalsa army in the First Anglo-Sikh War) was succeeded early the following year by a canvas depicting a span of the Himalayas that included the British hill stations of Simla, Kasauli and Sabathu [Figure 5].",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "绘制",
+          "span": "L77",
+          "quote": "Once again, the panorama was painted by Burford himself – with assistance from Henry Selous – using drawings made the previous year by George Francis White, a captain in the 31 $^{st}$ Regiment of Foot.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "评价",
+          "span": "L79",
+          "quote": "It may not become so popular as some that have preceded it; but it is, in our estimation, the finest panorama that has ever been exhibited.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "视觉机制",
+          "span": "L81",
+          "quote": "In contrast to the Calcutta panorama which inserted its ethnographic detail all-too-palpably into the foreground of the European city, the view of the Himalayas emphasised the absence of contiguous space and the vast distances of the sublime landscape",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/robert-burford",
+          "note": "伯福德绘制，亨利·塞卢斯协助"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "在莱斯特广场全景馆展出"
+        }
+      ]
+    },
+    {
+      "slug": "diorama-of-the-ganges-1850",
+      "title_zh": "恒河立体景观",
+      "name_en": "Diorama of the Ganges",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Diorama of the Ganges",
+        "Portland Gallery Diorama"
+      ],
+      "location": "London",
+      "description_zh": "1850–51年在摄政街波特兰画廊开幕的恒河立体景观，接续“陆路邮路”旅程，从加尔各答经普里、贝拿勒斯到阿格拉。画面依据詹姆斯·弗格森在印度现场所作素描，由托马斯·科尔曼·迪布丁绘成；配册兼登广告（包括佩恩公司的咖喱粉与酱汁），并以旁白、音乐与图像共同营造真实感。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "开幕",
+          "value": "1850–51年（新东方立体景观开幕两周后）"
+        },
+        {
+          "field": "场馆",
+          "value": "摄政街波特兰画廊（Portland Gallery）"
+        },
+        {
+          "field": "路线",
+          "value": "加尔各答—普里—贝拿勒斯—阿格拉"
+        },
+        {
+          "field": "素描来源",
+          "value": "詹姆斯·弗格森（James Fergusson）"
+        },
+        {
+          "field": "绘画",
+          "value": "托马斯·科尔曼·迪布丁（Thomas Colman Dibdin）"
+        }
+      ],
+      "context": "戴斯以恒河立体景观分析立体景观如何以“权威传递链”（现场素描—绘画—配册—旁白）建构真实性，同时用音乐、广告与商品暴露真实与拟像之间的张力。",
+      "controversy": "配册中佩恩公司的咖喱酱广告从“真正印度风味”退到“真实咖喱的良好替代品”，恰好暴露了展览本身在真实与模拟之间的暧昧。",
+      "admission": {
+        "role": "subject",
+        "reason": "1850–51年恒河题材立体景观的代表，集中呈现真实性建构与感官消费"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "开幕与场馆",
+          "span": "L101",
+          "quote": "Two weeks following the opening of the New Oriental Diorama, a Diorama of the Ganges opened at the Portland Gallery on Regent Street.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "路线",
+          "span": "L101",
+          "quote": "Like the New Oriental Diorama, this latest display took over where the Overland Route journey had ended, escorting the viewer from Calcutta through the temples of Puri to Benares, and then on to Agra, an itinerary which served to 'illustrate the principal Anglo-Indian city of the country, and two of the principal Hindoo, and one of the finest Mahommedan, cities in the world – and much of the intermediate scenery'.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "图像来源",
+          "span": "L105",
+          "quote": "Like that display, the Diorama of the Ganges invoked an authoritative chain of transmission, James Fergusson's first-hand visual evidence being worked into paintings by Thomas Colman Dibdin.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "真实与拟像",
+          "span": "L105",
+          "quote": "Keeping in play that tension between the original and the simulacrum – Indian curry and its English imitator; the Indian landscape and virtual travel through it – was key to the appeal both products.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "在摄政街波特兰画廊展出"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "event/great-exhibition-1851",
+          "note": "与同期立体景观一起为1851年万国工业博览会的印度展示预热"
+        }
+      ]
+    },
+    {
+      "slug": "grand-moving-diorama-of-hindoostan-1851",
+      "title_zh": "印度大移动立体景观",
+      "name_en": "Grand Moving Diorama of Hindoostan",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Grand Moving Diorama of Hindoostan",
+        "Fanny Parkes's Diorama"
+      ],
+      "location": "London",
+      "description_zh": "1851年末，范妮·帕克斯在贝克街市集“亚洲画廊”（杜莎夫人蜡像馆隔壁）开设印度大移动立体景观。它沿用恒河立体景观的路线，从加尔各答经普里、阿拉哈巴德、贝拿勒斯，再沿恒河上溯至喜马拉雅源头；素材包括查尔斯·多伊利、詹姆斯·普林塞普与乔治·钦纳里的原画。评论强调其向伦敦贫民与学童免费开放，把景观视为形成帝国臣民的教育工具。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "开幕",
+          "value": "1851年末"
+        },
+        {
+          "field": "场馆",
+          "value": "贝克街市集“亚洲画廊”（Asiatic Gallery）"
+        },
+        {
+          "field": "作者",
+          "value": "范妮·帕克斯（Fanny Parkes）"
+        },
+        {
+          "field": "素材",
+          "value": "查尔斯·多伊利、詹姆斯·普林塞普、乔治·钦纳里的原画"
+        },
+        {
+          "field": "路线",
+          "value": "加尔各答—普里—阿拉哈巴德—贝拿勒斯—喜马拉雅源头"
+        },
+        {
+          "field": "教育安排",
+          "value": "每日免费接待50–60名国立与教区学校学童"
+        }
+      ],
+      "context": "戴斯以帕克斯的立体景观说明女性展览者如何进入这一商业领域，并把景观的教育功能与帝国福音使命、臣民塑造联系起来。",
+      "controversy": "相关评论带有明显的推销性质；但即便在这种宣传文字中，也能看到展览被明确赋予塑造帝国臣民与福音传播的功能。",
+      "admission": {
+        "role": "subject",
+        "reason": "1851年由女性展览者经营的印度立体景观，突出教育、阶级与帝国臣民塑造"
+      },
+      "claims": [
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "开幕与场馆",
+          "span": "L107",
+          "quote": "Towards the end of 1851, a female exhibitor entered the dioramic fray. Fanny Parks's Grand Moving Diorama of Hindoostan opened at the “Asiatic Gallery” in the Baker Street Bazaar, next door to Madame Tussaud’s waxworks.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "路线",
+          "span": "L109",
+          "quote": "Parks's diorama took the same initial journey as that offered by the Diorama of the Ganges the previous year, entering the Hooghly River from Calcutta and proceeding through Puri, Allahabad, and Benares, but this time continued up the Ganges to its source in the Himalayas.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "教育安排",
+          "span": "L111",
+          "quote": "The spectacle, now within reach of even the humbler classes, is, in fact, a boon to our population. In the spirit of true liberality, Mrs Park [sic.] admits daily fifty or sixty children (gratis) from the National and Parochial schools of London; for the enlightenment of these young students in religion and useful learning.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dias-making-space-for-empire-india-panoramas",
+          "field": "帝国臣民塑造",
+          "span": "L113",
+          "quote": "The educative function which her diorama fulfilled is conceived in terms not only of knowledge, but of forming imperial subjects.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "在贝克街市集“亚洲画廊”展出"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "event/diorama-of-the-ganges-1850",
+          "note": "沿用恒河立体景观的路线并继续上溯至喜马拉雅"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "event/great-exhibition-1851",
+          "note": "1851年末的印度景观消费，与博览会印度展区形成前后衔接"
+        }
+      ]
+    }
+  ]
+}

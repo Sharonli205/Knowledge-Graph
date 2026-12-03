@@ -46,3 +46,9 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与work**
+- `created_by`（入）：[1851年印度展区](../work/indian-court-1851.md)。罗伊尔负责实施印度展区的陈列
+
+**与concept**
+- `proposed_by`（入）：[印度原料展示的征集理由](../concept/indian-raw-products-exhibition-rationale.md)。罗耶尔受命编制印度原料与制造品清单并撰写本节导言
