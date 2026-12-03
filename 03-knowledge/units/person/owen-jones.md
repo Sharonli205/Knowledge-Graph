@@ -65,6 +65,9 @@ location: ""
 
 **与work**
 - `created_by`（入）：[南肯辛顿博物馆东方展厅](../work/oriental-courts-south-kensington.md)。琼斯负责展厅彩绘与瓷砖设计
+- `created_by`（入）：[西德纳姆水晶宫建筑庭院](../work/architectural-courts-sydenham.md)。琼斯负责西侧“异教艺术”四座庭院并主持整体设计
+- `created_by`（入）：[西德纳姆埃及庭院](../work/egyptian-court-sydenham.md)。琼斯主持埃及庭院所在的西侧异教艺术组
+- `created_by`（入）：[西德纳姆阿尔罕布拉庭院](../work/alhambra-court-sydenham.md)。由琼斯设计，属其负责的摩尔式庭院
 
 **与person**
 - `influenced`（入）：[詹姆斯·怀尔德](../person/james-wild.md)。其开罗考察与装饰收藏构成琼斯阿拉伯章节的材料基础

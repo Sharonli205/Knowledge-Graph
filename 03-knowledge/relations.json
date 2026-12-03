@@ -27655,5 +27655,369 @@
     "predicate": "influenced_by",
     "target": "units/culture/moresque-ornament",
     "evidence": "摩尔装饰传统为伊斯兰复兴提供形式与色彩语汇"
+  },
+  {
+    "rel_id": "rel-vkh-f853cf28c8",
+    "source": "units/concept/two-great-rules-of-design",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第一讲开篇提出两条规则并贯穿全书"
+  },
+  {
+    "rel_id": "rel-vkh-d560070be2",
+    "source": "units/concept/two-great-rules-of-design",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "两条规则是全书论证的总纲"
+  },
+  {
+    "rel_id": "rel-vkh-0ccbea20d3",
+    "source": "units/concept/two-great-rules-of-design",
+    "predicate": "predecessor_of",
+    "target": "units/concept/lamp-of-truth",
+    "evidence": "普金1841年关于装饰不得虚假、细节须有用途的论题早于罗斯金1849年真理之灯；非直接师承"
+  },
+  {
+    "rel_id": "rel-vkh-8adf511fa2",
+    "source": "units/concept/decorating-utility",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第一讲反复提出并运用装饰效用原则"
+  },
+  {
+    "rel_id": "rel-vkh-47b3b456ee",
+    "source": "units/concept/decorating-utility",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "装饰效用是全书论石作、金属与木作装饰的核心标准"
+  },
+  {
+    "rel_id": "rel-vkh-20ded13899",
+    "source": "units/concept/decorating-utility",
+    "predicate": "part_of",
+    "target": "units/concept/two-great-rules-of-design",
+    "evidence": "装饰效用是第二条规则“装饰即本质构造的丰富”在具体材料上的展开"
+  },
+  {
+    "rel_id": "rel-vkh-005f87e016",
+    "source": "units/concept/architectural-propriety",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第二讲系统提出并分类论证建筑合宜性"
+  },
+  {
+    "rel_id": "rel-vkh-8d9aefe0d7",
+    "source": "units/concept/architectural-propriety",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "合宜性是第二讲后半的核心论题"
+  },
+  {
+    "rel_id": "rel-vkh-1ae64d695c",
+    "source": "units/concept/architectural-propriety",
+    "predicate": "has_part",
+    "target": "units/concept/greek-temple-inapplicability",
+    "evidence": "希腊神庙不适用于基督教礼拜，是教会建筑合宜性论证的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-45aca8513a",
+    "source": "units/concept/architectural-propriety",
+    "predicate": "has_part",
+    "target": "units/concept/picturesque-irregularity",
+    "evidence": "如画的不规则属于第二讲论民用建筑合宜性时提出的设计原则"
+  },
+  {
+    "rel_id": "rel-vkh-28aa97921c",
+    "source": "units/concept/construction-according-to-material",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第一讲提出构造须适合材料的原则"
+  },
+  {
+    "rel_id": "rel-vkh-0138499b43",
+    "source": "units/concept/construction-according-to-material",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "材料与构造的对应关系是全书按石、木、金属分论的基础"
+  },
+  {
+    "rel_id": "rel-vkh-c6cd014041",
+    "source": "units/concept/construction-according-to-material",
+    "predicate": "predecessor_of",
+    "target": "units/concept/honesty-of-materials-and-construction",
+    "evidence": "普金1841年主张构造随材料而变，早于凡·德·维尔德《新风格》的材料与构造诚实论；非直接师承"
+  },
+  {
+    "rel_id": "rel-vkh-d7c09e8ff4",
+    "source": "units/concept/architectural-deception",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第一讲与第二讲反复提出建筑不得作假的论点"
+  },
+  {
+    "rel_id": "rel-vkh-12f41d4393",
+    "source": "units/concept/architectural-deception",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "反欺骗论贯穿全书，是《真正原理》的核心主张之一"
+  },
+  {
+    "rel_id": "rel-vkh-0f87af60b3",
+    "source": "units/concept/architectural-deception",
+    "predicate": "predecessor_of",
+    "target": "units/concept/truthfulness-in-ornament",
+    "evidence": "普金1841年反对以铸铁冒充石材、以假象冒充构造，早于德雷瑟1873年装饰中的真实论；非直接师承"
+  },
+  {
+    "rel_id": "rel-vkh-cb85294c72",
+    "source": "units/concept/greek-temple-inapplicability",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第二讲提出并逐条论证这一判断"
+  },
+  {
+    "rel_id": "rel-vkh-8f65309d68",
+    "source": "units/concept/greek-temple-inapplicability",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "对希腊神庙的系统批判是第二讲教会建筑合宜性论证的核心部分"
+  },
+  {
+    "rel_id": "rel-vkh-0b0fb13f94",
+    "source": "units/concept/magnifying-versus-multiplying",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第二讲提出放大与细分的尺度理论"
+  },
+  {
+    "rel_id": "rel-vkh-55e6ea0821",
+    "source": "units/concept/magnifying-versus-multiplying",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "该理论是第二讲论建筑尺度与比例的核心内容"
+  },
+  {
+    "rel_id": "rel-vkh-c160d150d0",
+    "source": "units/concept/picturesque-irregularity",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第二讲论民用建筑合宜性时提出该理论"
+  },
+  {
+    "rel_id": "rel-vkh-623bdf9b4c",
+    "source": "units/concept/picturesque-irregularity",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "如画不规则与平面立面关系是第二讲民用建筑部分的论题"
+  },
+  {
+    "rel_id": "rel-vkh-dbcb0a2e25",
+    "source": "units/term/pinnacle-double-intention",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第一讲界定尖塔饰的双重意图"
+  },
+  {
+    "rel_id": "rel-vkh-c299cf47e3",
+    "source": "units/term/pinnacle-double-intention",
+    "predicate": "subject_of",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "尖塔饰的意图与用途是第一讲论尖塔与螺旋端部一节的主题"
+  },
+  {
+    "rel_id": "rel-vkh-6b784be04c",
+    "source": "units/procedure/stone-moulding-design",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "普金在第一讲论线脚一节提出这一设计方法"
+  },
+  {
+    "rel_id": "rel-vkh-a557579464",
+    "source": "units/procedure/stone-moulding-design",
+    "predicate": "procedure_used_by",
+    "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+    "evidence": "《真正原理》第一讲系统陈述这一线脚设计方法"
+  },
+  {
+    "rel_id": "rel-vkh-9e5a5b83cb",
+    "source": "units/procedure/stone-moulding-design",
+    "predicate": "operationalizes",
+    "target": "units/concept/decorating-utility",
+    "evidence": "线脚设计把“装饰有用之物”落实为可操作的剖面与施用规则"
+  },
+  {
+    "rel_id": "rel-vkh-11fb673a3f",
+    "source": "units/institution/royal-engineer-department-college-chatham",
+    "predicate": "led_by",
+    "target": "units/person/charles-william-pasley",
+    "evidence": "帕斯利自1812年起任该院第一任主任，并设计了几何制图课程"
+  },
+  {
+    "rel_id": "rel-vkh-25ad4a1cca",
+    "source": "units/publication/drawing-book-government-school-of-design",
+    "predicate": "authored_by",
+    "target": "units/person/william-dyce",
+    "evidence": "戴斯1843年为政府设计学校编写该分级绘画教程"
+  },
+  {
+    "rel_id": "rel-vkh-6ca3f0851b",
+    "source": "units/publication/mechanics-magazine",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "该刊1823年创办于伦敦"
+  },
+  {
+    "rel_id": "rel-vkh-fabfa60f7d",
+    "source": "units/publication/practical-draughtsmans-book-of-industrial-design",
+    "predicate": "authored_by",
+    "target": "units/person/william-johnson",
+    "evidence": "约翰逊编译该书并撰写序跋，将其定位为面向工业读者的绘图教程"
+  },
+  {
+    "rel_id": "rel-vkh-920b7301b9",
+    "source": "units/person/william-farish",
+    "predicate": "proposer_of",
+    "target": "units/procedure/isometric-drawing",
+    "evidence": "法里什约1820年在剑桥发展等测绘图法，并于1821年发表"
+  },
+  {
+    "rel_id": "rel-vkh-0569a67f07",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "created_by",
+    "target": "units/person/owen-jones",
+    "evidence": "琼斯负责西侧“异教艺术”四座庭院并主持整体设计"
+  },
+  {
+    "rel_id": "rel-vkh-5688e1f3ff",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "created_by",
+    "target": "units/person/matthew-digby-wyatt",
+    "evidence": "怀亚特负责东侧“基督教艺术”四座庭院"
+  },
+  {
+    "rel_id": "rel-vkh-81e1eb189f",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "part_of",
+    "target": "units/building/sydenham-crystal-palace",
+    "evidence": "设于西德纳姆水晶宫美术部内"
+  },
+  {
+    "rel_id": "rel-vkh-809a1e8c62",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "has_part",
+    "target": "units/work/nineveh-court",
+    "evidence": "尼尼微庭院后加入这条历史巡游"
+  },
+  {
+    "rel_id": "rel-vkh-d2355b4ee4",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "has_part",
+    "target": "units/work/egyptian-court-sydenham",
+    "evidence": "埃及庭院为八座主庭院之一"
+  },
+  {
+    "rel_id": "rel-vkh-2a74e27583",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "has_part",
+    "target": "units/work/alhambra-court-sydenham",
+    "evidence": "阿尔罕布拉庭院为八座主庭院之一"
+  },
+  {
+    "rel_id": "rel-vkh-56c7077197",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "has_part",
+    "target": "units/work/pompeian-court-sydenham",
+    "evidence": "庞贝庭院后加入这条历史巡游"
+  },
+  {
+    "rel_id": "rel-vkh-5b81cc426a",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "influenced_by",
+    "target": "units/institution/musee-des-monuments-francais",
+    "evidence": "勒努瓦博物馆的编年陈列被视为直接先例"
+  },
+  {
+    "rel_id": "rel-vkh-23c857c813",
+    "source": "units/work/architectural-courts-sydenham",
+    "predicate": "influenced_by",
+    "target": "units/institution/neues-museum-berlin",
+    "evidence": "柏林新博物馆的埃及陈列被视为决定性先例"
+  },
+  {
+    "rel_id": "rel-vkh-fb7685a2fa",
+    "source": "units/work/egyptian-court-sydenham",
+    "predicate": "created_by",
+    "target": "units/person/owen-jones",
+    "evidence": "琼斯主持埃及庭院所在的西侧异教艺术组"
+  },
+  {
+    "rel_id": "rel-vkh-c83c585ee9",
+    "source": "units/work/egyptian-court-sydenham",
+    "predicate": "created_by",
+    "target": "units/person/joseph-bonomi",
+    "evidence": "博诺米参与制作并设计象形文字题词"
+  },
+  {
+    "rel_id": "rel-vkh-e904120d79",
+    "source": "units/work/egyptian-court-sydenham",
+    "predicate": "influenced_by",
+    "target": "units/institution/neues-museum-berlin",
+    "evidence": "东立面题词受莱普修斯在柏林新博物馆的题词启发"
+  },
+  {
+    "rel_id": "rel-vkh-955a6e677e",
+    "source": "units/work/alhambra-court-sydenham",
+    "predicate": "created_by",
+    "target": "units/person/owen-jones",
+    "evidence": "由琼斯设计，属其负责的摩尔式庭院"
+  },
+  {
+    "rel_id": "rel-vkh-b8f9e814a6",
+    "source": "units/work/alhambra-court-sydenham",
+    "predicate": "instantiates",
+    "target": "units/culture/islamic-revival",
+    "evidence": "以阿尔罕布拉宫为范本，体现伊斯兰复兴的展示实践"
+  },
+  {
+    "rel_id": "rel-vkh-e6799b8990",
+    "source": "units/work/pompeian-court-sydenham",
+    "predicate": "created_by",
+    "target": "units/person/matthew-digby-wyatt",
+    "evidence": "由怀亚特设计，据称构思于其与琼斯的意大利之行"
+  },
+  {
+    "rel_id": "rel-vkh-98631ccc24",
+    "source": "units/work/pompeian-court-sydenham",
+    "predicate": "has_subject",
+    "target": "units/place/pompeii",
+    "evidence": "以庞贝古城宅邸为再现对象"
+  },
+  {
+    "rel_id": "rel-vkh-66942d3277",
+    "source": "units/work/pompeian-court-sydenham",
+    "predicate": "instantiates",
+    "target": "units/concept/simulacrum-space",
+    "evidence": "尼科尔斯以该庭院为“没有原作的复制”的范例"
+  },
+  {
+    "rel_id": "rel-vkh-912c9b385e",
+    "source": "units/institution/musee-des-monuments-francais",
+    "predicate": "located_at",
+    "target": "units/place/paris",
+    "evidence": "设于巴黎小奥古斯丁修道院"
+  },
+  {
+    "rel_id": "rel-vkh-c2aeb9d35b",
+    "source": "units/institution/neues-museum-berlin",
+    "predicate": "located_at",
+    "target": "units/place/berlin",
+    "evidence": "位于柏林博物馆岛"
+  },
+  {
+    "rel_id": "rel-vkh-e96387cdd0",
+    "source": "units/concept/simulacrum-space",
+    "predicate": "exemplified_by",
+    "target": "units/work/architectural-courts-sydenham",
+    "evidence": "整个庭院群由不同纪念物构件拼装，体现该复制逻辑"
   }
 ]

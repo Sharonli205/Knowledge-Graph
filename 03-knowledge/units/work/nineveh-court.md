@@ -53,3 +53,6 @@ location: "伦敦锡德纳姆水晶宫"
 **与concept**
 - `instantiates`（出）：[帝国在玻璃之下](../concept/empire-under-glass.md)。古代帝国被复原并置于玻璃宫内，成为英国帝国命运的镜像
 
+**与work**
+- `has_part`（入）：[西德纳姆水晶宫建筑庭院](../work/architectural-courts-sydenham.md)。尼尼微庭院后加入这条历史巡游
+

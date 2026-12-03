@@ -1,0 +1,8 @@
+# 证据：two-great-rules-of-design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-two-great-rules-of-design-001 | units/concept/two-great-rules-of-design | 第一条规则 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L130 | The two great rules for design are these: 1st, that there should be no features about a building which are not necessary for convenience, construction, or propriety | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-two-great-rules-of-design-002 | units/concept/two-great-rules-of-design | 第二条规则 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L132 | that all ornament should consist of enrichment of the essential construction of the building | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-two-great-rules-of-design-003 | units/concept/two-great-rules-of-design | 诊断 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L132 | The neglect of these two rules is the cause of all the bad architecture of the present time. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-two-great-rules-of-design-004 | units/concept/two-great-rules-of-design | 细节要求 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L134 | In pure architecture the smallest detail should have a meaning or serve a purpose | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |

@@ -49,3 +49,4 @@ location: ""
 
 **与work**
 - `located_at`（入）：[罗马海报（libelli）](../work/libelli.md)。庞贝废墟的房屋和商店墙壁上也发现了类似公告
+- `has_subject`（入）：[西德纳姆庞贝庭院](../work/pompeian-court-sydenham.md)。以庞贝古城宅邸为再现对象

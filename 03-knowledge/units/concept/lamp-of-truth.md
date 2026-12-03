@@ -51,4 +51,5 @@ links: []
 **与concept**
 - `has_part`（出）：[操作性欺骗](../concept/operative-deceit.md)。操作性欺骗是真理之灯所列三类建筑欺骗之一
 - `predecessor_of`（出）：[装饰中的真实（truthfulness in ornament）](../concept/truthfulness-in-ornament.md)。同以材料与装饰的真实为核心议题，罗斯金1849年早于德雷瑟1873年；非直接师承
+- `predecessor_of`（入）：[设计的两个伟大规则](../concept/two-great-rules-of-design.md)。普金1841年关于装饰不得虚假、细节须有用途的论题早于罗斯金1849年真理之灯；非直接师承
 

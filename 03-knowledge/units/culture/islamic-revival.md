@@ -58,3 +58,6 @@ location: "英国"
 **与building**
 - `instantiates`（入）：[斯特里汉姆基督教堂](../building/christ-church-streatham.md)。评论界称之为“新伊斯兰风格”
 
+**与work**
+- `instantiates`（入）：[西德纳姆阿尔罕布拉庭院](../work/alhambra-court-sydenham.md)。以阿尔罕布拉宫为范本，体现伊斯兰复兴的展示实践
+

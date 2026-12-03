@@ -51,3 +51,6 @@ location: ""
 
 **与concept**
 - `proposed_by`（入）：[设计学校作为图案工场](../concept/school-of-design-as-workshop.md)。戴斯主张设计学校应成为图案工场
+
+**与publication**
+- `authored_by`（入）：[《政府设计学校绘画教程》](../publication/drawing-book-government-school-of-design.md)。戴斯1843年为政府设计学校编写该分级绘画教程

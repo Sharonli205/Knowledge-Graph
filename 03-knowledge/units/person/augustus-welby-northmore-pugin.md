@@ -55,3 +55,19 @@ location: ""
 **与publication**
 - `authored_by`（入）：[《对照》](../publication/contrasts.md)。普金1836年出版《对照》
 - `authored_by`（入）：[《尖顶或基督教建筑的真正原理》](../publication/the-true-principles-of-pointed-or-christian-architecture.md)。普金1841年出版
+
+**与concept**
+- `proposed_by`（入）：[设计的两个伟大规则](../concept/two-great-rules-of-design.md)。普金在第一讲开篇提出两条规则并贯穿全书
+- `proposed_by`（入）：[装饰效用](../concept/decorating-utility.md)。普金在第一讲反复提出并运用装饰效用原则
+- `proposed_by`（入）：[建筑合宜性](../concept/architectural-propriety.md)。普金在第二讲系统提出并分类论证建筑合宜性
+- `proposed_by`（入）：[材料决定构造](../concept/construction-according-to-material.md)。普金在第一讲提出构造须适合材料的原则
+- `proposed_by`（入）：[建筑中的欺骗](../concept/architectural-deception.md)。普金在第一讲与第二讲反复提出建筑不得作假的论点
+- `proposed_by`（入）：[希腊神庙不适用于基督教教堂](../concept/greek-temple-inapplicability.md)。普金在第二讲提出并逐条论证这一判断
+- `proposed_by`（入）：[放大与细分](../concept/magnifying-versus-multiplying.md)。普金在第二讲提出放大与细分的尺度理论
+- `proposed_by`（入）：[如画的不规则源于构造困难](../concept/picturesque-irregularity.md)。普金在第二讲论民用建筑合宜性时提出该理论
+
+**与term**
+- `proposed_by`（入）：[尖塔饰的双重意图](../term/pinnacle-double-intention.md)。普金在第一讲界定尖塔饰的双重意图
+
+**与procedure**
+- `proposed_by`（入）：[石作线脚设计](../procedure/stone-moulding-design.md)。普金在第一讲论线脚一节提出这一设计方法

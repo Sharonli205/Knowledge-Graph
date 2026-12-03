@@ -104,6 +104,7 @@ location: "法国"
 - `located_at`（入）：[中央装饰艺术联盟学校（Ecole de l'Union Centrale des Arts Décoratifs）](../institution/ecole-union-centrale-des-arts-decoratifs.md)。位于巴黎
 - `located_at`（入）：[蓬皮杜中心（Centre Pompidou）](../institution/centre-pompidou.md)。位于巴黎
 - `located_at`（入）：[英国贸易委员会（科学艺术部）](../institution/board-of-trade-department-of-science-and-art.md)。办事处设于巴黎西尔克街14号
+- `located_at`（入）：[法国古迹博物馆](../institution/musee-des-monuments-francais.md)。设于巴黎小奥古斯丁修道院
 
 **与political_entity**
 - `located_at`（出）：[法国](../political_entity/france.md)。巴黎为法国首都

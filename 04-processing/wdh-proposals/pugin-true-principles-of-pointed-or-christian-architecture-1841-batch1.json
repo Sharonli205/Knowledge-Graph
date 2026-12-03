@@ -1,0 +1,577 @@
+{
+  "batch": "pugin-true-principles-of-pointed-or-christian-architecture-1841-batch1",
+  "source_ids": ["pugin-true-principles-of-pointed-or-christian-architecture-1841"],
+  "items": [
+    {
+      "slug": "two-great-rules-of-design",
+      "title_zh": "设计的两个伟大规则",
+      "name_en": "The Two Great Rules of Design",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["Two Great Rules of Design", "two great rules", "设计的两个伟大规则", "两条设计规则"],
+      "location": "",
+      "description_zh": "普金在第一讲开篇提出的两条设计规则：建筑上不得有不为便利、构造或合宜性所需的特征；一切装饰都应是建筑本质构造的丰富化。他认为忽视这两条规则是当时一切坏建筑的根源，并要求纯正建筑中最小细节也须有意义或用途，构造本身还应随所用材料而变。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "《尖顶或基督教建筑的真正原理》第一讲"},
+        {"field": "第一条", "value": "建筑上不得有不为便利、构造或合宜性所需的特征"},
+        {"field": "第二条", "value": "一切装饰都应是本质构造的丰富化"}
+      ],
+      "context": "第一讲开篇以两条规则总领全书：先立规则，再声明尖拱建筑是唯一贯彻这两条规则的建筑，随后按石、木、金属依次论证。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "第一讲开篇提出并反复援引两条规则，作为全书论证的总纲，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "第一条规则",
+          "span": "L130",
+          "quote": "The two great rules for design are these: 1st, that there should be no features about a building which are not necessary for convenience, construction, or propriety",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "第二条规则",
+          "span": "L132",
+          "quote": "that all ornament should consist of enrichment of the essential construction of the building",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "诊断",
+          "span": "L132",
+          "quote": "The neglect of these two rules is the cause of all the bad architecture of the present time.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "细节要求",
+          "span": "L134",
+          "quote": "In pure architecture the smallest detail should have a meaning or serve a purpose",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第一讲开篇提出两条规则并贯穿全书"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "两条规则是全书论证的总纲"},
+        {"predicate": "predecessor_of", "target": "concept/lamp-of-truth", "note": "普金1841年关于装饰不得虚假、细节须有用途的论题早于罗斯金1849年真理之灯；非直接师承"}
+      ]
+    },
+    {
+      "slug": "decorating-utility",
+      "title_zh": "装饰效用",
+      "name_en": "Decorating Utility",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["decorating utility", "decorating the useful", "装饰效用", "装饰有用之物"],
+      "location": "",
+      "description_zh": "普金反复使用的原则：装饰应加在有用之物上，使本质构造变得丰富，而不是另外造出装饰。他以飞扶壁、拱顶、线脚与金属构件为例：飞扶壁把必要支撑转化为轻巧装饰，线脚则只是对有用之物的装饰。该原则可视为两条规则中第二条在石、木、金属各材料上的操作化。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第一讲，论扶壁、拱顶与线脚各节"},
+        {"field": "核心", "value": "装饰应加在有用之物上，成为本质构造的丰富"},
+        {"field": "典型例证", "value": "飞扶壁、拱肋与boss、门窗线脚"}
+      ],
+      "context": "第一讲在论扶壁时首次点明“装饰效用”，此后在拱顶、线脚等节重复使用，作为判断各构件是否合宜的标准。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该原则在第一讲多个构造章节反复出现并以实例展开，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "原则",
+          "span": "L155",
+          "quote": "as this style of architecture does not admit of the great principle of decorating utility",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "拱顶应用",
+          "span": "L169",
+          "quote": "Here again the great principle of decorating utility is to be observed.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "线脚应用",
+          "span": "L220",
+          "quote": "they are introduced solely on the principle of decorating the useful",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "总结",
+          "span": "L327",
+          "quote": "the ornamental parts of pointed stone buildings are merely the decoration of their essential construction",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第一讲反复提出并运用装饰效用原则"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "装饰效用是全书论石作、金属与木作装饰的核心标准"},
+        {"predicate": "part_of", "target": "concept/two-great-rules-of-design", "note": "装饰效用是第二条规则“装饰即本质构造的丰富”在具体材料上的展开"}
+      ]
+    },
+    {
+      "slug": "architectural-propriety",
+      "title_zh": "建筑合宜性",
+      "name_en": "Architectural Propriety",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["architectural propriety", "propriety in architecture", "建筑合宜性", "建筑适宜性"],
+      "location": "",
+      "description_zh": "普金把合宜性定义为建筑内外观应说明并符合其用途。合宜性的尺度由目的决定，他据此把建筑分为教会、学院与民用三类：教堂应凭建造者的能力尽量宽敞华美，民用住宅则应适合居住与待客。教会合宜性还要求装饰具有基督教意义，而非搬用异教象征。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第二讲，论合宜性"},
+        {"field": "定义", "value": "建筑内外观应说明并符合其用途"},
+        {"field": "分类", "value": "教会建筑、学院建筑、民用建筑"}
+      ],
+      "context": "第二讲最后一部分从装饰材料转向“合宜性”，先给定义，再按教会、学院、民用三类分别论证，并以希腊神庙与英国老教堂作对比。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "第二讲以整节篇幅定义并分类论证建筑合宜性，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "定义",
+          "span": "L524",
+          "quote": "what I mean by propriety is this, that the external and internal appearance of an edifice should be illustrative of, and in accordance with, the purpose for which it is destined",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "尺度",
+          "span": "L526",
+          "quote": "The scale of propriety in architecture must always be regulated by purpose",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "教会建筑标准",
+          "span": "L530",
+          "quote": "it is incumbent on all men to render the buildings they raise for religious purposes more vast and beautiful than those in which they dwell",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "装饰合宜",
+          "span": "L534",
+          "quote": "It is likewise essential to ecclesiastical propriety that the ornaments introduced about churches should be appropriate and significant, and not consist of Pagan emblems and attributes for buildings professedly erected for Christian worship.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第二讲系统提出并分类论证建筑合宜性"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "合宜性是第二讲后半的核心论题"},
+        {"predicate": "has_part", "target": "concept/greek-temple-inapplicability", "note": "希腊神庙不适用于基督教礼拜，是教会建筑合宜性论证的组成部分"},
+        {"predicate": "has_part", "target": "concept/picturesque-irregularity", "note": "如画的不规则属于第二讲论民用建筑合宜性时提出的设计原则"}
+      ]
+    },
+    {
+      "slug": "construction-according-to-material",
+      "title_zh": "材料决定构造",
+      "name_en": "Construction According to Material",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["construction according to material", "suiting the design to the material", "材料决定构造", "构造随材料而变"],
+      "location": "",
+      "description_zh": "普金主张构造本身应随所用材料而变，并按石、木、金属三类分别处理。他认为中世纪匠人首次充分利用各种材料的天然性质，把机制变成艺术的手段；同一设计原则在金属与木作中应表现为适合该材料的做法，而以木料仿作石拱顶则是错误。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第一讲总论与论金属、木作各节"},
+        {"field": "核心", "value": "构造与设计须适合所用材料"},
+        {"field": "三类", "value": "石、木、金属"}
+      ],
+      "context": "第一讲总论先声明构造随材料而变并分石、木、金属三类，随后分别论石作、金属工作与木作屋顶，反复以“适合材料”为评判标准。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "该原则在第一讲总论中明确提出，并在石、金属、木作各节反复论证，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "原则",
+          "span": "L134",
+          "quote": "even the construction itself should vary with the material employed, and the designs should be adapted to the material in which they are executed",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "分类",
+          "span": "L138",
+          "quote": "Construction must be subdivided and treated under three distinct heads,—stone, timber, and metal",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "中世纪做法",
+          "span": "L334",
+          "quote": "the same principles of suiting the design to the material and decorating construction were strictly adhered to by the artists of the middle ages in all their productions in metal",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "反例",
+          "span": "L472",
+          "quote": "Wooden groining is decidedly bad, because it is employing a material in the place and after the manner of stone, which requires an entirely different mode of construction.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第一讲提出构造须适合材料的原则"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "材料与构造的对应关系是全书按石、木、金属分论的基础"},
+        {"predicate": "predecessor_of", "target": "concept/honesty-of-materials-and-construction", "note": "普金1841年主张构造随材料而变，早于凡·德·维尔德《新风格》的材料与构造诚实论；非直接师承"}
+      ]
+    },
+    {
+      "slug": "architectural-deception",
+      "title_zh": "建筑中的欺骗",
+      "name_en": "Architectural Deception",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["architectural deception", "deception in architecture", "建筑中的欺骗", "建筑作假"],
+      "location": "",
+      "description_zh": "普金把“欺骗”视为建筑的根本恶：铸铁涂成石、木或大理石，城堡式住宅装上不能升降的吊闸与假门，修道院式宅邸的各部分名实不符，教堂正立面遮掩后面的平顶聚会所。他主张基督教建筑的严峻性排斥一切欺骗，宁可少做而真实，不可大做而虚假。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第一讲论铸铁，第二讲论合宜性"},
+        {"field": "核心", "value": "基督教建筑排斥一切以假象冒充的欺骗"},
+        {"field": "例证", "value": "涂色铸铁、假城堡、修道院式宅邸、遮丑的教堂立面"}
+      ],
+      "context": "第一讲论铸铁时提出“铸铁是欺骗”，第二讲论教会与民用建筑合宜性时把同一标准推及教堂立面与城堡式、修道院式住宅，形成贯穿全书的反欺骗论。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "反欺骗论在第一讲铸铁部分与第二讲合宜性部分反复展开，并有多组实例，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "铸铁",
+          "span": "L444",
+          "quote": "Cast-iron is a deception; it is seldom or never left as iron.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "原则",
+          "span": "L444",
+          "quote": "the severity of Christian or Pointed Architecture is utterly opposed to all deception",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "教堂建筑",
+          "span": "L530",
+          "quote": "Now the severity of Christian architecture is opposed to all deception. We should never make a building erected to God appear better than it really is by artificial means.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "城堡式住宅",
+          "span": "L601",
+          "quote": "all is a mere mask, and the whole building an ill-conceived lie",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "修道院式宅邸",
+          "span": "L609",
+          "quote": "the kitchens alone are real; every thing else is a deception",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第一讲与第二讲反复提出建筑不得作假的论点"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "反欺骗论贯穿全书，是《真正原理》的核心主张之一"},
+        {"predicate": "predecessor_of", "target": "concept/truthfulness-in-ornament", "note": "普金1841年反对以铸铁冒充石材、以假象冒充构造，早于德雷瑟1873年装饰中的真实论；非直接师承"}
+      ]
+    },
+    {
+      "slug": "greek-temple-inapplicability",
+      "title_zh": "希腊神庙不适用于基督教教堂",
+      "name_en": "Greek Temples Inapplicable to Christian Worship",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["Greek temples inapplicable", "Greek temple critique", "希腊神庙不适用", "异教神庙批判"],
+      "location": "",
+      "description_zh": "普金列出希腊神庙不能为基督徒所用的四条理由：神庙为偶像崇拜而建，内部仅供祭司且狭小；希腊神庙不开窗，而教堂需要窗；基督教需要钟楼，希腊建筑无此特征；北欧气候需要陡峭屋顶，而希腊屋顶平坦。他由此断言希腊神庙完全不适用于基督教教堂，并推举英国老教区教堂为合宜范本。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第二讲论教会建筑合宜性"},
+        {"field": "理由一", "value": "神庙为偶像崇拜而建，内部狭小且仅供祭司"},
+        {"field": "理由二", "value": "希腊神庙无窗，基督教教堂需要窗"},
+        {"field": "理由三", "value": "基督教需要钟楼，希腊建筑无此特征"},
+        {"field": "理由四", "value": "北欧气候需要陡峭屋顶，希腊屋顶平坦"}
+      ],
+      "context": "第二讲在界定建筑合宜性后，以希腊神庙为反例，逐条列出四条理由，再以英国老教区教堂作为正面对照。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "第二讲以编号四条理由完整论证希腊神庙不适用于基督教教堂，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "论点",
+          "span": "L540",
+          "quote": "I will now give the following distinct reasons why the architecture of the Greek temples cannot be introduced or imitated with propriety by Christians.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "理由一",
+          "span": "L542",
+          "quote": "These temples were erected for an idolatrous worship, and were suited only for the idolatrous rites which were performed in them",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "理由二",
+          "span": "L550",
+          "quote": "The Greeks did not introduce windows in their temples; they are essentially necessary with us.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "理由三",
+          "span": "L552",
+          "quote": "Christian churches require bells, by the sound of which the faithful may be called to their devotions.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "理由四",
+          "span": "L559",
+          "quote": "The Greeks, whose climate is the reverse of ours, had their roofs and pediments exceedingly flat",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "结论",
+          "span": "L561",
+          "quote": "Greek temples are utterly inapplicable to Christian churches",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第二讲提出并逐条论证这一判断"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "对希腊神庙的系统批判是第二讲教会建筑合宜性论证的核心部分"}
+      ]
+    },
+    {
+      "slug": "magnifying-versus-multiplying",
+      "title_zh": "放大与细分",
+      "name_en": "Magnifying versus Multiplying",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["magnifying versus multiplying", "magnifying and multiplying", "放大与细分", "放大与增殖"],
+      "location": "",
+      "description_zh": "普金区分两种处理建筑尺度的手法：尖拱建筑随建筑尺度增大而增加细节数量，古典建筑只把同样细节整体放大。哥特匠人把科隆的扶壁与尖塔细分为一簇，使其显得五倍于普通教堂；古典建筑只把柱式与线脚放大，因此圣彼得大教堂令人失望。人体是判断尺度的标准，过大的雕像反而缩小空间感。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第二讲论建筑尺度与比例"},
+        {"field": "尖拱建筑", "value": "细节数量随建筑尺度增加，即“细分”"},
+        {"field": "古典建筑", "value": "同一细节整体放大，即“放大”"}
+      ],
+      "context": "第二讲论建筑合宜性的末尾转向尺度与比例，以科隆、亚眠与圣彼得大教堂为例，比较中世纪基督教建筑与古典及复兴异教建筑的尺度处理。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "第二讲以专门段落提出放大与细分的区分并展开多个例证，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "核心区分",
+          "span": "L626",
+          "quote": "In pointed architecture the different details of the edifice are multiplied with the increased scale of the building: in classic architecture they are only magnified.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "哥特做法",
+          "span": "L628",
+          "quote": "they subdivided it into a cluster of piers and pinnacles; they panelled the front, enriched it by subordinate divisions, and by these means the pinnacles of Cologne appear five times as large as those of an ordinary church",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "古典做法",
+          "span": "L628",
+          "quote": "it is merely a magnifying power applied to architecture",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "圣彼得案例",
+          "span": "L628",
+          "quote": "it is purely owing to the magnifying instead of the multiplying principle having been followed",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "人体尺度",
+          "span": "L632",
+          "quote": "a figure of eighteen feet high will reduce one hundred feet to less than forty in appearance",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第二讲提出放大与细分的尺度理论"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "该理论是第二讲论建筑尺度与比例的核心内容"}
+      ]
+    },
+    {
+      "slug": "picturesque-irregularity",
+      "title_zh": "如画的不规则源于构造困难",
+      "name_en": "Picturesque Irregularity from Constructive Difficulty",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["picturesque irregularity", "irregularity from constructive difficulty", "如画的不规则", "构造困难与如画"],
+      "location": "",
+      "description_zh": "普金认为古建筑如画的不规则，源自老匠人克服地形与构造困难的巧妙办法，而不是刻意追求如画。刻意设计如画的建筑会像人造瀑布或假山一样做作。建筑师的本领在于把便利平面在立面上遇到的困难转化为如画之美；根本错误则在于让平面服从立面。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第二讲论民用建筑合宜性"},
+        {"field": "核心", "value": "如画效果源于克服地形与构造困难"},
+        {"field": "根本错误", "value": "平面迁就立面，而非立面服从平面"}
+      ],
+      "context": "第二讲论民用建筑时，普金先批评现代建筑师机械套用对称与刻意制造不规则，再提出古建筑的如画效果来自对实际困难的克服。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "第二讲以专门段落对比古今处理不规则的方式，并给出平面与立面的从属原则，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "核心",
+          "span": "L615",
+          "quote": "The picturesque effect of the ancient buildings results from the ingenious methods by which the old builders overcame local and constructive difficulties.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "反面",
+          "span": "L615",
+          "quote": "An edifice which is arranged with the principal view of looking picturesque is sure to resemble an artificial waterfall or a made-up rock",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "方法",
+          "span": "L617",
+          "quote": "An architect should exhibit his skill by turning the difficulties which occur in raising an elevation from a convenient plan into so many picturesque beauties",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "根本错误",
+          "span": "L617",
+          "quote": "the plans of buildings are designed to suit the elevation, instead of the elevation being made subservient to the plan",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第二讲论民用建筑合宜性时提出该理论"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "如画不规则与平面立面关系是第二讲民用建筑部分的论题"}
+      ]
+    },
+    {
+      "slug": "pinnacle-double-intention",
+      "title_zh": "尖塔饰的双重意图",
+      "name_en": "The Double Intention of Pinnacles",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["pinnacle", "pinnacles", "尖塔饰", "小尖塔"],
+      "location": "",
+      "description_zh": "尖塔饰（pinnacle）常被误认为纯为如画效果的装饰突出物。普金指出它有双重意图：神秘意图是如基督教建筑其他垂直线与端部一样，象征复活；自然意图是作为上部挡水，把雨水抛离。纯正尖拱建筑中的尖塔饰都承担实用目的，如加固女儿墙、抵抗飞扶壁的墩和尖塔基座。",
+      "description_en": "",
+      "body": [
+        {"field": "术语", "value": "pinnacle（尖塔饰）"},
+        {"field": "神秘意图", "value": "象征复活"},
+        {"field": "自然意图", "value": "上部挡水，抛离雨水"},
+        {"field": "结构用途", "value": "加固女儿墙、墩与尖塔基座"}
+      ],
+      "context": "第一讲论完拱顶后转入尖塔与螺旋端部，先反驳“纯装饰”的流行看法，再说明其双重意图与结构用途。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "第一讲以专门一节界定尖塔饰的意图与用途，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "流行误解",
+          "span": "L184",
+          "quote": "I have little doubt that pinnacles are considered by the majority of persons as mere ornamental excrescences, introduced solely for picturesque effect.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "双重意图",
+          "span": "L188",
+          "quote": "their mystical intention is, like other vertical lines and terminations of Christian architecture, to represent an emblem of the Resurrection; their natural intention is that of an upper weathering, to throw off rain",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "实用目的",
+          "span": "L192",
+          "quote": "wherever pinnacles are introduced in pure pointed architecture, they will be found on examination to fulfil a useful end",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第一讲界定尖塔饰的双重意图"},
+        {"predicate": "subject_of", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "尖塔饰的意图与用途是第一讲论尖塔与螺旋端部一节的主题"}
+      ]
+    },
+    {
+      "slug": "stone-moulding-design",
+      "title_zh": "石作线脚设计",
+      "name_en": "Design of Stone Mouldings",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "aliases": ["stone moulding design", "design of mouldings", "石作线脚设计", "线脚设计方法"],
+      "location": "",
+      "description_zh": "普金给出的石作线脚设计方法：先确认门窗、拱与墩所需的斜边和挡水，再以线脚丰富这些必要形式。线脚应按光、影与半调设计，剖面要产生丰富而悦目的明暗渐变；门窗侧线脚一律从石面凹入，避免无用凸出与过深凹槽。每一线脚都须有合理用途。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "A. W. N. 普金"},
+        {"field": "出处", "value": "第一讲论线脚"},
+        {"field": "步骤一", "value": "确认斜边与挡水等必要形式"},
+        {"field": "步骤二", "value": "以线脚丰富必要形式"},
+        {"field": "设计准则", "value": "光影半调、由石面凹入、避免无用凸出"}
+      ],
+      "context": "第一讲在论完石作与扶壁后专论线脚，先证明斜边与挡水的必要性，再讨论线脚的剖面设计与施用位置。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "第一讲以长节篇幅给出线脚从必要形式到剖面设计的具体做法，有连续实质陈述"},
+      "claims": [
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "目的",
+          "span": "L220",
+          "quote": "Mouldings are the enrichment of splays of doorways, windows, arches, and piers, of base and string-courses, of weatherings and copings, and they are introduced solely on the principle of decorating the useful.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "光影原则",
+          "span": "L251",
+          "quote": "All mouldings should be designed on the principle of light, shadow, and half tint; and the section of a moulding should be of such a form as to produce various and pleasing gradations of light and shadow.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "凹入做法",
+          "span": "L253",
+          "quote": "All the mouldings of jamb are invariably sunk from the face of the work.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "pugin-true-principles-of-pointed-or-christian-architecture-1841",
+          "field": "检验标准",
+          "span": "L309",
+          "quote": "The severity of Christian architecture requires a reasonable purpose for the introduction of the smallest detail",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "普金在第一讲论线脚一节提出这一设计方法"},
+        {"predicate": "procedure_used_by", "target": "publication/the-true-principles-of-pointed-or-christian-architecture", "note": "《真正原理》第一讲系统陈述这一线脚设计方法"},
+        {"predicate": "operationalizes", "target": "concept/decorating-utility", "note": "线脚设计把“装饰有用之物”落实为可操作的剖面与施用规则"}
+      ]
+    }
+  ]
+}

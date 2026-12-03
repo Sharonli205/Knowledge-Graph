@@ -384,6 +384,37 @@
 - [肯辛顿宫花园8号（8 Kensington Palace Gardens）](../../units/building/8-kensington-palace-gardens.md) — 证据（南肯辛顿系统/Owen Jones）
 - [伊斯兰复兴（Islamic Revival）](../../units/culture/islamic-revival.md) — 证据（南肯辛顿系统/Owen Jones）
 
+- [设计的两个伟大规则（The Two Great Rules of Design）](../../units/concept/two-great-rules-of-design.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [装饰效用（Decorating Utility）](../../units/concept/decorating-utility.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [建筑合宜性（Architectural Propriety）](../../units/concept/architectural-propriety.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [材料决定构造（Construction According to Material）](../../units/concept/construction-according-to-material.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [建筑中的欺骗（Architectural Deception）](../../units/concept/architectural-deception.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [希腊神庙不适用于基督教教堂（Greek Temples Inapplicable to Christian Worship）](../../units/concept/greek-temple-inapplicability.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [放大与细分（Magnifying versus Multiplying）](../../units/concept/magnifying-versus-multiplying.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [如画的不规则源于构造困难（Picturesque Irregularity from Constructive Difficulty）](../../units/concept/picturesque-irregularity.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [尖塔饰的双重意图（The Double Intention of Pinnacles）](../../units/term/pinnacle-double-intention.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [石作线脚设计（Design of Stone Mouldings）](../../units/procedure/stone-moulding-design.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [爱丁堡受托人学院（Edinburgh Trustees' Academy）](../../units/institution/edinburgh-trustees-academy.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [查塔姆皇家工兵部学院（Royal Engineer Department College at Chatham）](../../units/institution/royal-engineer-department-college-chatham.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [《政府设计学校绘画教程》（The Drawing Book of the Government School of Design）](../../units/publication/drawing-book-government-school-of-design.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [《机械学杂志》（The Mechanics' Magazine）](../../units/publication/mechanics-magazine.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [《工业设计实用绘图员手册》（The Practical Draughtsman's Book of Industrial Design）](../../units/publication/practical-draughtsmans-book-of-industrial-design.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [等测绘图法（Isometric Drawing）](../../units/procedure/isometric-drawing.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [西德罗钢版复制法（Siderographic Process）](../../units/procedure/siderographic-process.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [威廉·法里什（William Farish）](../../units/person/william-farish.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [查尔斯·威廉·帕斯利（Sir Charles William Pasley）](../../units/person/charles-william-pasley.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [小约翰·法里（John Farey Jr.）](../../units/person/john-farey-jr.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [威廉·约翰逊（William Johnson）](../../units/person/william-johnson.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [大卫·柯卡尔迪（David Kirkaldy）](../../units/person/david-kirkaldy.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [西德纳姆水晶宫建筑庭院（Architectural Courts of the Crystal Palace, Sydenham）](../../units/work/architectural-courts-sydenham.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [西德纳姆埃及庭院（Egyptian Court, Crystal Palace, Sydenham）](../../units/work/egyptian-court-sydenham.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [西德纳姆阿尔罕布拉庭院（Alhambra Court, Crystal Palace, Sydenham）](../../units/work/alhambra-court-sydenham.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [西德纳姆庞贝庭院（Pompeian Court, Crystal Palace, Sydenham）](../../units/work/pompeian-court-sydenham.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [约瑟夫·博诺米（Joseph Bonomi）](../../units/person/joseph-bonomi.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [法国古迹博物馆（Musée des Antiquités et des Monuments français）](../../units/institution/musee-des-monuments-francais.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [柏林新博物馆（Neues Museum, Berlin）](../../units/institution/neues-museum-berlin.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+- [拟像空间（Simulacrum space）](../../units/concept/simulacrum-space.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

@@ -1,0 +1,8 @@
+# 证据：siderographic-process
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-siderographic-process-001 | units/procedure/siderographic-process | 定义 | robertson-ruling-the-line-learning-to-draw | L1250 | One technique that was considered was the so-called siderographic process for multiplying steel engravings from Messrs Perkins, Fairman and Heath shown in Figure 67 (Society of Arts Transactions 1820: 47-56). | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
+| evd-siderographic-process-002 | units/procedure/siderographic-process | 工序 | robertson-ruling-the-line-learning-to-draw | L1250 | In this technique, the very fine indented lines of an engraving were first transferred to a steel roller (where they appeared in relief), and then impressed back into a new plate. | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
+| evd-siderographic-process-003 | units/procedure/siderographic-process | 主张 | robertson-ruling-the-line-learning-to-draw | L1261 | it is the power of reproducing and multiplying the works of our greatest artists, which constitute the strength of this system | source_claim | book_robertson-ruling-the-line-learning-to-draw | — |
+| evd-siderographic-process-004 | units/procedure/siderographic-process | 复制效果 | robertson-ruling-the-line-learning-to-draw | L1261 | the impressions taken from the plate on the left are first impressions, the one on the right after 35,000 impressions. The medallions by inspection will be found to be perfectly the same, line for line and dot for dot | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |

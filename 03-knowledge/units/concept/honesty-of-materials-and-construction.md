@@ -49,4 +49,5 @@ Conrads 在凡·德·维尔德《新风格》的“信条”段落之后，把�
 
 **与concept**
 - `predecessor_of`（入）：[装饰中的真实](../concept/truthfulness-in-ornament.md)。在“材料真实、不作虚假表现”议题上早于凡·德·维尔德—康拉德的表述；非直接师承
+- `predecessor_of`（入）：[材料决定构造](../concept/construction-according-to-material.md)。普金1841年主张构造随材料而变，早于凡·德·维尔德《新风格》的材料与构造诚实论；非直接师承
 

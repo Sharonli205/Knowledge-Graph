@@ -58,4 +58,5 @@ location: "伦敦锡德纳姆"
 **与work**
 - `part_of`（入）：[尼尼微宫廷](../work/nineveh-court.md)。尼尼微宫廷为西德纳姆水晶宫的历史宫廷之一
 - `part_of`（入）：[水晶宫人类博物馆](../work/museum-of-man-crystal-palace.md)。人类博物馆设于西德纳姆水晶宫自然史部内
+- `part_of`（入）：[西德纳姆水晶宫建筑庭院](../work/architectural-courts-sydenham.md)。设于西德纳姆水晶宫美术部内
 

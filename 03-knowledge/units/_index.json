@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1564,
+    "person": 1570,
     "family": 8,
-    "institution": 900,
+    "institution": 904,
     "political_entity": 97,
     "civilization": 16,
     "culture": 152,
     "place": 148,
     "building": 221,
-    "work": 819,
-    "publication": 439,
+    "work": 823,
+    "publication": 442,
     "archive": 31,
-    "term": 314,
-    "concept": 735,
+    "term": 315,
+    "concept": 744,
     "event": 301,
-    "procedure": 259
+    "procedure": 262
   },
-  "total": 6004,
+  "total": 6034,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -2693,6 +2693,24 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/architectural-deception.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "建筑中的欺骗（Architectural Deception）",
+      "name_en": "Architectural Deception",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/architectural-propriety.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "建筑合宜性（Architectural Propriety）",
+      "name_en": "Architectural Propriety",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/architecture-and-place-ando.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3557,6 +3575,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/construction-according-to-material.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "材料决定构造（Construction According to Material）",
+      "name_en": "Construction According to Material",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/construction-as-essential-principle.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4003,6 +4030,15 @@
       "sub_type": "theory",
       "title": "解构（Deconstruction）",
       "name_en": "Deconstruction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/decorating-utility.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "装饰效用（Decorating Utility）",
+      "name_en": "Decorating Utility",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5132,6 +5168,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/greek-temple-inapplicability.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "希腊神庙不适用于基督教教堂（Greek Temples Inapplicable to Christian Worship）",
+      "name_en": "Greek Temples Inapplicable to Christian Worship",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/grotesque-in-ornament.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6140,6 +6185,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/magnifying-versus-multiplying.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "放大与细分（Magnifying versus Multiplying）",
+      "name_en": "Magnifying versus Multiplying",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/making-to-planning-shift.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6977,6 +7031,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/picturesque-irregularity.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "如画的不规则源于构造困难（Picturesque Irregularity from Constructive Difficulty）",
+      "name_en": "Picturesque Irregularity from Constructive Difficulty",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/planned-obsolescence.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7720,6 +7783,15 @@
       "sub_type": "principle",
       "title": "自然形式的简化（The Simplification of Natural Forms）",
       "name_en": "The Simplification of Natural Forms",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/simulacrum-space.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "拟像空间（Simulacrum space）",
+      "name_en": "Simulacrum space",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8557,6 +8629,15 @@
       "sub_type": "concept",
       "title": "设计师语境教育的两种途径（two approaches to the contextual education of designers）",
       "name_en": "two approaches to the contextual education of designers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/two-great-rules-of-design.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "设计的两个伟大规则（The Two Great Rules of Design）",
+      "name_en": "The Two Great Rules of Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15491,6 +15572,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/edinburgh-trustees-academy.md",
+      "type": "institution",
+      "sub_type": "academy",
+      "title": "爱丁堡受托人学院（Edinburgh Trustees' Academy）",
+      "name_en": "Edinburgh Trustees' Academy",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/edinyi-khudozhestvennyi-rabfak.md",
       "type": "institution",
       "sub_type": "school",
@@ -18407,6 +18497,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/musee-des-monuments-francais.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "法国古迹博物馆（Musée des Antiquités et des Monuments français）",
+      "name_en": "Musée des Antiquités et des Monuments français",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/museu-de-arte-de-sao-paulo.md",
       "type": "institution",
       "sub_type": "museum",
@@ -18610,6 +18709,15 @@
       "sub_type": "exhibition_organizer",
       "title": "荷兰工业博览会（nederlandsche-jaarbeurs）",
       "name_en": "nederlandsche-jaarbeurs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/neues-museum-berlin.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "柏林新博物馆（Neues Museum, Berlin）",
+      "name_en": "Neues Museum, Berlin",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -19456,6 +19564,15 @@
       "sub_type": "government_agency",
       "title": "1851年博览会皇家委员会（Royal Commission for the Exhibition of 1851）",
       "name_en": "Royal Commission for the Exhibition of 1851",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/royal-engineer-department-college-chatham.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "查塔姆皇家工兵部学院（Royal Engineer Department College at Chatham）",
+      "name_en": "Royal Engineer Department College at Chatham",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23393,6 +23510,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/charles-william-pasley.md",
+      "type": "person",
+      "sub_type": "engineer",
+      "title": "查尔斯·威廉·帕斯利（Sir Charles William Pasley）",
+      "name_en": "Sir Charles William Pasley",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/charlotte-newman.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -23821,6 +23947,15 @@
       "sub_type": "archaeologist",
       "title": "D. G. 霍加斯（David George Hogarth）",
       "name_en": "David George Hogarth",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/david-kirkaldy.md",
+      "type": "person",
+      "sub_type": "engineer",
+      "title": "大卫·柯卡尔迪（David Kirkaldy）",
+      "name_en": "David Kirkaldy",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27857,6 +27992,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/john-farey-jr.md",
+      "type": "person",
+      "sub_type": "engineer",
+      "title": "小约翰·法里（John Farey Jr.）",
+      "name_en": "John Farey Jr.",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/john-flaxman.md",
       "type": "person",
       "sub_type": "artist",
@@ -28213,6 +28357,15 @@
       "sub_type": "craftsman",
       "title": "约瑟夫·鲍姆豪尔（Joseph Baumhauer）",
       "name_en": "Joseph Baumhauer",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/joseph-bonomi.md",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "title": "约瑟夫·博诺米（Joseph Bonomi）",
+      "name_en": "Joseph Bonomi",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -34787,6 +34940,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/william-farish.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "威廉·法里什（William Farish）",
+      "name_en": "William Farish",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/william-gamul-farmer.md",
       "type": "person",
       "sub_type": "official",
@@ -34810,6 +34972,15 @@
       "sub_type": "artist",
       "title": "威廉·荷加斯（William Hogarth）",
       "name_en": "William Hogarth",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/william-johnson.md",
+      "type": "person",
+      "sub_type": "writer",
+      "title": "威廉·约翰逊（William Johnson）",
+      "name_en": "William Johnson",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38594,6 +38765,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/isometric-drawing.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "等测绘图法（Isometric Drawing）",
+      "name_en": "Isometric Drawing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/isotype.md",
       "type": "procedure",
       "sub_type": "design_method",
@@ -39440,6 +39620,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/siderographic-process.md",
+      "type": "procedure",
+      "sub_type": "printing_process",
+      "title": "西德罗钢版复制法（Siderographic Process）",
+      "name_en": "Siderographic Process",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/silver-painted-wood-imitation-metal.md",
       "type": "procedure",
       "sub_type": "finishing_process",
@@ -39526,6 +39715,15 @@
       "sub_type": "craft_technique",
       "title": "打制石器（stone-knapping）",
       "name_en": "stone-knapping",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/stone-moulding-design.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "石作线脚设计（Design of Stone Mouldings）",
+      "name_en": "Design of Stone Mouldings",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40916,6 +41114,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/drawing-book-government-school-of-design.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《政府设计学校绘画教程》（The Drawing Book of the Government School of Design）",
+      "name_en": "The Drawing Book of the Government School of Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/el-album-mexicano.md",
       "type": "publication",
       "sub_type": "album",
@@ -42059,6 +42266,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/mechanics-magazine.md",
+      "type": "publication",
+      "sub_type": "periodical",
+      "title": "《机械学杂志》（The Mechanics' Magazine）",
+      "name_en": "The Mechanics' Magazine",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/mechanike-syntaxis.md",
       "type": "publication",
       "sub_type": "monograph",
@@ -42604,6 +42820,15 @@
       "sub_type": "periodical",
       "title": "《海报》（poster-magazine）",
       "name_en": "poster-magazine",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/practical-draughtsmans-book-of-industrial-design.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《工业设计实用绘图员手册》（The Practical Draughtsman's Book of Industrial Design）",
+      "name_en": "The Practical Draughtsman's Book of Industrial Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -45767,6 +45992,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/pinnacle-double-intention.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "尖塔饰的双重意图（The Double Intention of Pinnacles）",
+      "name_en": "The Double Intention of Pinnacles",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/pishtaq.md",
       "type": "term",
       "sub_type": "object_type",
@@ -46928,6 +47162,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/alhambra-court-sydenham.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "西德纳姆阿尔罕布拉庭院（Alhambra Court, Crystal Palace, Sydenham）",
+      "name_en": "Alhambra Court, Crystal Palace, Sydenham",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/alpargatas-shoe.md",
       "type": "work",
       "sub_type": "product",
@@ -46996,6 +47239,15 @@
       "sub_type": "system",
       "title": "ArcGIS",
       "name_en": "ArcGIS",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/architectural-courts-sydenham.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "西德纳姆水晶宫建筑庭院（Architectural Courts of the Crystal Palace, Sydenham）",
+      "name_en": "Architectural Courts of the Crystal Palace, Sydenham",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -48735,6 +48987,15 @@
       "name_en": "eggshell-lacquer-vase",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "work/egyptian-court-sydenham.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "西德纳姆埃及庭院（Egyptian Court, Crystal Palace, Sydenham）",
+      "name_en": "Egyptian Court, Crystal Palace, Sydenham",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "work/egyptian-state-railways-posters.md",
@@ -51631,6 +51892,15 @@
       "sub_type": "furniture",
       "title": "纳沃纳扶手椅（Poltrona Navona）",
       "name_en": "Poltrona Navona",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/pompeian-court-sydenham.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "西德纳姆庞贝庭院（Pompeian Court, Crystal Palace, Sydenham）",
+      "name_en": "Pompeian Court, Crystal Palace, Sydenham",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

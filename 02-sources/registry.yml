@@ -4756,3 +4756,36 @@ sources:
     title_zh: "Collecting Islam: The Kensington Connection（V&A）"
     source_note: "英文档案导览；含 Markdown；伊斯兰收藏/Owen Jones/Alhambra"
     accessed_date: "2026-12-03"
+  pugin-true-principles-of-pointed-or-christian-architecture-1841:
+    kind: "text"
+    path: "02-sources/pugin-true-principles-of-pointed-or-christian-architecture-1841/full.md"
+    original_path: "02-sources/pugin-true-principles-of-pointed-or-christian-architecture-1841/origin.pdf"
+    work_id: "pugin-true-principles-of-pointed-or-christian-architecture-1841"
+    independence_group: "book_pugin-true-principles-of-pointed-or-christian-architecture-1841"
+    bytes: 107445
+    sha256_16: "3a360974e334c488"
+    title_zh: "The True Principles of Pointed or Christian Architecture（Pugin, 1841）"
+    source_note: "英文专著；含 Markdown + images；Pugin/尖拱建筑/设计原则"
+    accessed_date: "2026-12-03"
+  robertson-ruling-the-line-learning-to-draw:
+    kind: "text"
+    path: "02-sources/robertson-ruling-the-line-learning-to-draw/full.md"
+    original_path: "02-sources/robertson-ruling-the-line-learning-to-draw/origin.pdf"
+    work_id: "robertson-ruling-the-line-learning-to-draw"
+    independence_group: "book_robertson-ruling-the-line-learning-to-draw"
+    bytes: 726364
+    sha256_16: "043005af4c0773f3"
+    title_zh: "Ruling the Line: Learning to Draw in the First Age of Mechanical Reproduction（Robertson）"
+    source_note: "英文学位论文；含 Markdown + images；绘图教育/机械复制"
+    accessed_date: "2026-12-03"
+  varela-braga-vuelta-al-mundo-80-minutos:
+    kind: "text"
+    path: "02-sources/varela-braga-vuelta-al-mundo-80-minutos/full.md"
+    original_path: "02-sources/varela-braga-vuelta-al-mundo-80-minutos/origin.pdf"
+    work_id: "varela-braga-vuelta-al-mundo-80-minutos"
+    independence_group: "article_varela-braga-vuelta-al-mundo-80-minutos"
+    bytes: 62865
+    sha256_16: "9824e87806b2fc48"
+    title_zh: "La vuelta al mundo en 80 minutos: El display de los architectural courts en el Crystal Palace de Sydenham（Varela Braga）"
+    source_note: "西班牙文论文；含 Markdown + images；Sydenham 建筑庭院/展示"
+    accessed_date: "2026-12-03"

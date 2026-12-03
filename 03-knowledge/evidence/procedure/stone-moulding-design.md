@@ -1,0 +1,8 @@
+# 证据：stone-moulding-design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-stone-moulding-design-001 | units/procedure/stone-moulding-design | 目的 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L220 | Mouldings are the enrichment of splays of doorways, windows, arches, and piers, of base and string-courses, of weatherings and copings, and they are introduced solely on the principle of decorating the useful. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-stone-moulding-design-002 | units/procedure/stone-moulding-design | 光影原则 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L251 | All mouldings should be designed on the principle of light, shadow, and half tint; and the section of a moulding should be of such a form as to produce various and pleasing gradations of light and shadow. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-stone-moulding-design-003 | units/procedure/stone-moulding-design | 凹入做法 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L253 | All the mouldings of jamb are invariably sunk from the face of the work. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-stone-moulding-design-004 | units/procedure/stone-moulding-design | 检验标准 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L309 | The severity of Christian architecture requires a reasonable purpose for the introduction of the smallest detail | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |

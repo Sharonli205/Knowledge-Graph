@@ -90,6 +90,15 @@
 - [斯坦利与非洲展览（1890）（Stanley and African Exhibition (1890)）](../../units/event/stanley-and-african-exhibition-1890.md) — 证据（万国博览会/帝国展示）
 - [帕特里克·格迪斯（Patrick Geddes）](../../units/person/patrick-geddes.md) — 证据（万国博览会/帝国展示）
 
+- [西德纳姆水晶宫建筑庭院（Architectural Courts of the Crystal Palace, Sydenham）](../../units/work/architectural-courts-sydenham.md) — 证据（Sydenham 建筑庭院）
+- [西德纳姆埃及庭院（Egyptian Court, Crystal Palace, Sydenham）](../../units/work/egyptian-court-sydenham.md) — 证据（Sydenham 建筑庭院）
+- [西德纳姆阿尔罕布拉庭院（Alhambra Court, Crystal Palace, Sydenham）](../../units/work/alhambra-court-sydenham.md) — 证据（Sydenham 建筑庭院）
+- [西德纳姆庞贝庭院（Pompeian Court, Crystal Palace, Sydenham）](../../units/work/pompeian-court-sydenham.md) — 证据（Sydenham 建筑庭院）
+- [约瑟夫·博诺米（Joseph Bonomi）](../../units/person/joseph-bonomi.md) — 证据（Sydenham 建筑庭院）
+- [法国古迹博物馆（Musée des Antiquités et des Monuments français）](../../units/institution/musee-des-monuments-francais.md) — 证据（Sydenham 建筑庭院）
+- [柏林新博物馆（Neues Museum, Berlin）](../../units/institution/neues-museum-berlin.md) — 证据（Sydenham 建筑庭院）
+- [拟像空间（Simulacrum space）](../../units/concept/simulacrum-space.md) — 证据（Sydenham 建筑庭院）
+
 ## 边界
 不含博物馆藏品著录；不含当代艺术展。
 

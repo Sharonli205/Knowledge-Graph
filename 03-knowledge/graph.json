@@ -1486,6 +1486,16 @@
       "type": "concept"
     },
     {
+      "id": "concept/architectural-deception.md",
+      "label": "建筑中的欺骗（Architectural Deception）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/architectural-propriety.md",
+      "label": "建筑合宜性（Architectural Propriety）",
+      "type": "concept"
+    },
+    {
       "id": "concept/architecture-and-place-ando.md",
       "label": "建筑与场所（安藤忠雄）（Architecture and Place (Ando)）",
       "type": "concept"
@@ -1966,6 +1976,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/construction-according-to-material.md",
+      "label": "材料决定构造（Construction According to Material）",
+      "type": "concept"
+    },
+    {
       "id": "concept/construction-as-essential-principle.md",
       "label": "构成：综合性艺术的本质原则（Construction as the Essential Principle of Synthetic Art）",
       "type": "concept"
@@ -2213,6 +2228,11 @@
     {
       "id": "concept/deconstruccion.md",
       "label": "解构（Deconstruction）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/decorating-utility.md",
+      "label": "装饰效用（Decorating Utility）",
       "type": "concept"
     },
     {
@@ -2841,6 +2861,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/greek-temple-inapplicability.md",
+      "label": "希腊神庙不适用于基督教教堂（Greek Temples Inapplicable to Christian Worship）",
+      "type": "concept"
+    },
+    {
       "id": "concept/grotesque-in-ornament.md",
       "label": "装饰中的怪诞（the grotesque in ornament）",
       "type": "concept"
@@ -3401,6 +3426,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/magnifying-versus-multiplying.md",
+      "label": "放大与细分（Magnifying versus Multiplying）",
+      "type": "concept"
+    },
+    {
       "id": "concept/making-to-planning-shift.md",
       "label": "从制作到计划的转变（making-to-planning shift）（Shift from making to planning）",
       "type": "concept"
@@ -3866,6 +3896,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/picturesque-irregularity.md",
+      "label": "如画的不规则源于构造困难（Picturesque Irregularity from Constructive Difficulty）",
+      "type": "concept"
+    },
+    {
       "id": "concept/planned-obsolescence.md",
       "label": "有计划废止制（planned-obsolescence）",
       "type": "concept"
@@ -4278,6 +4313,11 @@
     {
       "id": "concept/simplification-of-natural-forms.md",
       "label": "自然形式的简化（The Simplification of Natural Forms）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/simulacrum-space.md",
+      "label": "拟像空间（Simulacrum space）",
       "type": "concept"
     },
     {
@@ -4743,6 +4783,11 @@
     {
       "id": "concept/two-approaches-to-contextual-design-education.md",
       "label": "设计师语境教育的两种途径（two approaches to the contextual education of designers）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/two-great-rules-of-design.md",
+      "label": "设计的两个伟大规则（The Two Great Rules of Design）",
       "type": "concept"
     },
     {
@@ -8596,6 +8641,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/edinburgh-trustees-academy.md",
+      "label": "爱丁堡受托人学院（Edinburgh Trustees' Academy）",
+      "type": "institution"
+    },
+    {
       "id": "institution/edinyi-khudozhestvennyi-rabfak.md",
       "label": "统一艺术工人系（ЕХР）（Unified Arts Workers' Faculty (EKhR)）",
       "type": "institution"
@@ -10216,6 +10266,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/musee-des-monuments-francais.md",
+      "label": "法国古迹博物馆（Musée des Antiquités et des Monuments français）",
+      "type": "institution"
+    },
+    {
       "id": "institution/museu-de-arte-de-sao-paulo.md",
       "label": "圣保罗艺术博物馆（Museu de Arte de São Paulo (MASP)）",
       "type": "institution"
@@ -10328,6 +10383,11 @@
     {
       "id": "institution/nederlandsche-jaarbeurs.md",
       "label": "荷兰工业博览会（nederlandsche-jaarbeurs）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/neues-museum-berlin.md",
+      "label": "柏林新博物馆（Neues Museum, Berlin）",
       "type": "institution"
     },
     {
@@ -10798,6 +10858,11 @@
     {
       "id": "institution/royal-commission-exhibition-1851.md",
       "label": "1851年博览会皇家委员会（Royal Commission for the Exhibition of 1851）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/royal-engineer-department-college-chatham.md",
+      "label": "查塔姆皇家工兵部学院（Royal Engineer Department College at Chatham）",
       "type": "institution"
     },
     {
@@ -12986,6 +13051,11 @@
       "type": "person"
     },
     {
+      "id": "person/charles-william-pasley.md",
+      "label": "查尔斯·威廉·帕斯利（Sir Charles William Pasley）",
+      "type": "person"
+    },
+    {
       "id": "person/charlotte-newman.md",
       "label": "夏洛特·纽曼（Charlotte Newman）",
       "type": "person"
@@ -13223,6 +13293,11 @@
     {
       "id": "person/david-george-hogarth.md",
       "label": "D. G. 霍加斯（David George Hogarth）",
+      "type": "person"
+    },
+    {
+      "id": "person/david-kirkaldy.md",
+      "label": "大卫·柯卡尔迪（David Kirkaldy）",
       "type": "person"
     },
     {
@@ -15466,6 +15541,11 @@
       "type": "person"
     },
     {
+      "id": "person/john-farey-jr.md",
+      "label": "小约翰·法里（John Farey Jr.）",
+      "type": "person"
+    },
+    {
       "id": "person/john-flaxman.md",
       "label": "约翰·弗拉克斯曼（john-flaxman）",
       "type": "person"
@@ -15663,6 +15743,11 @@
     {
       "id": "person/joseph-baumhauer.md",
       "label": "约瑟夫·鲍姆豪尔（Joseph Baumhauer）",
+      "type": "person"
+    },
+    {
+      "id": "person/joseph-bonomi.md",
+      "label": "约瑟夫·博诺米（Joseph Bonomi）",
       "type": "person"
     },
     {
@@ -19316,6 +19401,11 @@
       "type": "person"
     },
     {
+      "id": "person/william-farish.md",
+      "label": "威廉·法里什（William Farish）",
+      "type": "person"
+    },
+    {
       "id": "person/william-gamul-farmer.md",
       "label": "威廉·加穆尔·法默（William Gamul Farmer）",
       "type": "person"
@@ -19328,6 +19418,11 @@
     {
       "id": "person/william-hogarth.md",
       "label": "威廉·荷加斯（William Hogarth）",
+      "type": "person"
+    },
+    {
+      "id": "person/william-johnson.md",
+      "label": "威廉·约翰逊（William Johnson）",
       "type": "person"
     },
     {
@@ -21431,6 +21526,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/isometric-drawing.md",
+      "label": "等测绘图法（Isometric Drawing）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/isotype.md",
       "label": "图式统计（ISOTYPE）（isotype）",
       "type": "procedure"
@@ -21901,6 +22001,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/siderographic-process.md",
+      "label": "西德罗钢版复制法（Siderographic Process）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/silver-painted-wood-imitation-metal.md",
       "label": "银漆木材仿金属（silver-painted wood imitating metal）",
       "type": "procedure"
@@ -21948,6 +22053,11 @@
     {
       "id": "procedure/stone-knapping.md",
       "label": "打制石器（stone-knapping）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/stone-moulding-design.md",
+      "label": "石作线脚设计（Design of Stone Mouldings）",
       "type": "procedure"
     },
     {
@@ -22721,6 +22831,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/drawing-book-government-school-of-design.md",
+      "label": "《政府设计学校绘画教程》（The Drawing Book of the Government School of Design）",
+      "type": "publication"
+    },
+    {
       "id": "publication/el-album-mexicano.md",
       "label": "墨西哥专辑（el-album-mexicano）",
       "type": "publication"
@@ -23356,6 +23471,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/mechanics-magazine.md",
+      "label": "《机械学杂志》（The Mechanics' Magazine）",
+      "type": "publication"
+    },
+    {
       "id": "publication/mechanike-syntaxis.md",
       "label": "力学纲要（mechanike-syntaxis）",
       "type": "publication"
@@ -23658,6 +23778,11 @@
     {
       "id": "publication/poster-magazine.md",
       "label": "《海报》（poster-magazine）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/practical-draughtsmans-book-of-industrial-design.md",
+      "label": "《工业设计实用绘图员手册》（The Practical Draughtsman's Book of Industrial Design）",
       "type": "publication"
     },
     {
@@ -25416,6 +25541,11 @@
       "type": "term"
     },
     {
+      "id": "term/pinnacle-double-intention.md",
+      "label": "尖塔饰的双重意图（The Double Intention of Pinnacles）",
+      "type": "term"
+    },
+    {
       "id": "term/pishtaq.md",
       "label": "皮什塔克（Pishtaq）",
       "type": "term"
@@ -26061,6 +26191,11 @@
       "type": "work"
     },
     {
+      "id": "work/alhambra-court-sydenham.md",
+      "label": "西德纳姆阿尔罕布拉庭院（Alhambra Court, Crystal Palace, Sydenham）",
+      "type": "work"
+    },
+    {
       "id": "work/alpargatas-shoe.md",
       "label": "阿尔帕戈塔斯便鞋（alpargatas-shoe）",
       "type": "work"
@@ -26098,6 +26233,11 @@
     {
       "id": "work/arcgis.md",
       "label": "ArcGIS",
+      "type": "work"
+    },
+    {
+      "id": "work/architectural-courts-sydenham.md",
+      "label": "西德纳姆水晶宫建筑庭院（Architectural Courts of the Crystal Palace, Sydenham）",
       "type": "work"
     },
     {
@@ -27063,6 +27203,11 @@
     {
       "id": "work/eggshell-lacquer-vase.md",
       "label": "蛋壳漆艺花瓶（eggshell-lacquer-vase）",
+      "type": "work"
+    },
+    {
+      "id": "work/egyptian-court-sydenham.md",
+      "label": "西德纳姆埃及庭院（Egyptian Court, Crystal Palace, Sydenham）",
       "type": "work"
     },
     {
@@ -28673,6 +28818,11 @@
     {
       "id": "work/poltrona-navona.md",
       "label": "纳沃纳扶手椅（Poltrona Navona）",
+      "type": "work"
+    },
+    {
+      "id": "work/pompeian-court-sydenham.md",
+      "label": "西德纳姆庞贝庭院（Pompeian Court, Crystal Palace, Sydenham）",
       "type": "work"
     },
     {
@@ -49776,7 +49926,267 @@
       "source": "units/culture/islamic-revival",
       "target": "units/culture/moresque-ornament",
       "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/two-great-rules-of-design",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/two-great-rules-of-design",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/two-great-rules-of-design",
+      "target": "units/concept/lamp-of-truth",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/decorating-utility",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/decorating-utility",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/decorating-utility",
+      "target": "units/concept/two-great-rules-of-design",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/architectural-propriety",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/architectural-propriety",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/architectural-propriety",
+      "target": "units/concept/greek-temple-inapplicability",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/architectural-propriety",
+      "target": "units/concept/picturesque-irregularity",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/concept/construction-according-to-material",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/construction-according-to-material",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/construction-according-to-material",
+      "target": "units/concept/honesty-of-materials-and-construction",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/architectural-deception",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/architectural-deception",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/architectural-deception",
+      "target": "units/concept/truthfulness-in-ornament",
+      "predicate": "predecessor_of"
+    },
+    {
+      "source": "units/concept/greek-temple-inapplicability",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/greek-temple-inapplicability",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/magnifying-versus-multiplying",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/magnifying-versus-multiplying",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/picturesque-irregularity",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/picturesque-irregularity",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/term/pinnacle-double-intention",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/term/pinnacle-double-intention",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/procedure/stone-moulding-design",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/stone-moulding-design",
+      "target": "units/publication/the-true-principles-of-pointed-or-christian-architecture",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/procedure/stone-moulding-design",
+      "target": "units/concept/decorating-utility",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/institution/royal-engineer-department-college-chatham",
+      "target": "units/person/charles-william-pasley",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/publication/drawing-book-government-school-of-design",
+      "target": "units/person/william-dyce",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/mechanics-magazine",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/publication/practical-draughtsmans-book-of-industrial-design",
+      "target": "units/person/william-johnson",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/person/william-farish",
+      "target": "units/procedure/isometric-drawing",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/person/owen-jones",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/person/matthew-digby-wyatt",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/building/sydenham-crystal-palace",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/work/nineveh-court",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/work/egyptian-court-sydenham",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/work/alhambra-court-sydenham",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/work/pompeian-court-sydenham",
+      "predicate": "has_part"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/institution/musee-des-monuments-francais",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/architectural-courts-sydenham",
+      "target": "units/institution/neues-museum-berlin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/egyptian-court-sydenham",
+      "target": "units/person/owen-jones",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/egyptian-court-sydenham",
+      "target": "units/person/joseph-bonomi",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/egyptian-court-sydenham",
+      "target": "units/institution/neues-museum-berlin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/alhambra-court-sydenham",
+      "target": "units/person/owen-jones",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/alhambra-court-sydenham",
+      "target": "units/culture/islamic-revival",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/pompeian-court-sydenham",
+      "target": "units/person/matthew-digby-wyatt",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/pompeian-court-sydenham",
+      "target": "units/place/pompeii",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/work/pompeian-court-sydenham",
+      "target": "units/concept/simulacrum-space",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/musee-des-monuments-francais",
+      "target": "units/place/paris",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/neues-museum-berlin",
+      "target": "units/place/berlin",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/concept/simulacrum-space",
+      "target": "units/work/architectural-courts-sydenham",
+      "predicate": "exemplified_by"
     }
   ],
-  "pending_relations": 1651
+  "pending_relations": 1658
 }

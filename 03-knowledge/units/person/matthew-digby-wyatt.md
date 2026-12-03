@@ -46,3 +46,7 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[《十九世纪工业艺术》](../publication/the-industrial-art-of-the-nineteenth-century.md)。怀亚特主持全书编绘
+
+**与work**
+- `created_by`（入）：[西德纳姆水晶宫建筑庭院](../work/architectural-courts-sydenham.md)。怀亚特负责东侧“基督教艺术”四座庭院
+- `created_by`（入）：[西德纳姆庞贝庭院](../work/pompeian-court-sydenham.md)。由怀亚特设计，据称构思于其与琼斯的意大利之行

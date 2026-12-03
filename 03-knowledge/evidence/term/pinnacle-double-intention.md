@@ -1,0 +1,7 @@
+# 证据：pinnacle-double-intention
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pinnacle-double-intention-001 | units/term/pinnacle-double-intention | 流行误解 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L184 | I have little doubt that pinnacles are considered by the majority of persons as mere ornamental excrescences, introduced solely for picturesque effect. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-pinnacle-double-intention-002 | units/term/pinnacle-double-intention | 双重意图 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L188 | their mystical intention is, like other vertical lines and terminations of Christian architecture, to represent an emblem of the Resurrection; their natural intention is that of an upper weathering, to throw off rain | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
+| evd-pinnacle-double-intention-003 | units/term/pinnacle-double-intention | 实用目的 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L192 | wherever pinnacles are introduced in pure pointed architecture, they will be found on examination to fulfil a useful end | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |

@@ -135,3 +135,4 @@ location: ""
 **与publication**
 - `has_subject`（入）：[伦敦住房设计指南（London Housing Design Guide）](../publication/london-housing-design-guide.md)。适用于伦敦全市新建住房
 - `has_subject`（入）：[伦敦街道景观设计手册（London Streetscape Design Manual）](../publication/london-streetscape-design-manual.md)。针对伦敦街道与公共空间
+- `located_at`（入）：[《机械学杂志》](../publication/mechanics-magazine.md)。该刊1823年创办于伦敦

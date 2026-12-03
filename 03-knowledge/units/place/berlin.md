@@ -53,6 +53,7 @@ location: ""
 - `located_at`（入）：[德土联合会](../institution/german-turkish-union.md)。来源称其办公室位于柏林、与制造联盟同楼
 - `located_at`（入）：[柏林-魏森湖艺术学院](../institution/berlin-weissensee-art-academy.md)。校址位于柏林魏森湖
 - `located_at`（入）：[巴姆贝格金属工场](../institution/bamberg-metallwerkstatten.md)。1931年在柏林成立
+- `located_at`（入）：[柏林新博物馆](../institution/neues-museum-berlin.md)。位于柏林博物馆岛
 
 **与work**
 - `located_at`（入）：[皮斯卡托公寓室内（Piscator Apartment）](../work/piscator-apartment.md)。公寓位于柏林

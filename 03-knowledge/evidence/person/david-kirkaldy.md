@@ -1,0 +1,8 @@
+# 证据：david-kirkaldy
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-david-kirkaldy-001 | units/person/david-kirkaldy | 职业经历 | robertson-ruling-the-line-learning-to-draw | L1916 | David Kirkaldy began work for the shipbuilding firm of Robert Napier & Sons of Glasgow as an apprentice, spending four years in the workshops before moving to the drawing office and then to the position of chief draughtsman | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
+| evd-david-kirkaldy-002 | units/person/david-kirkaldy | 绘图风格 | robertson-ruling-the-line-learning-to-draw | L1911 | this drawing pushes the conventions of presentation drawing in a more extreme and aestheticised direction. | source_claim | book_robertson-ruling-the-line-learning-to-draw | — |
+| evd-david-kirkaldy-003 | units/person/david-kirkaldy | 转行 | robertson-ruling-the-line-learning-to-draw | L1921 | Kirkaldy resigned from Napier & Sons in late 1861 in order to start in business as a testing engineer, opening his London laboratory (that he called the 'museum') in 1866 | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
+| evd-david-kirkaldy-004 | units/person/david-kirkaldy | 风格断裂 | robertson-ruling-the-line-learning-to-draw | L1925 | Kirkaldy thus rejected his impressive draughtsman skills he had developed earlier in his career, and negotiated his status as a serious experimenter by making a stylistic break in his practice. | interpretive_claim | book_robertson-ruling-the-line-learning-to-draw | — |

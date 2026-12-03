@@ -1,0 +1,889 @@
+{
+  "batch": "varela-braga-vuelta-al-mundo-80-minutos-batch1",
+  "source_ids": [
+    "varela-braga-vuelta-al-mundo-80-minutos"
+  ],
+  "items": [
+    {
+      "slug": "architectural-courts-sydenham",
+      "title_zh": "西德纳姆水晶宫建筑庭院",
+      "name_en": "Architectural Courts of the Crystal Palace, Sydenham",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Architectural Courts",
+        "architectural courts",
+        "Sydenham architectural courts",
+        "西德纳姆建筑庭院",
+        "建筑庭院"
+      ],
+      "location": "伦敦锡德纳姆",
+      "description_zh": "西德纳姆水晶宫美术部内由欧文·琼斯与马修·迪格比·怀亚特设计的八座建筑庭院，1854年随宫开放。它们以缩小尺度的建筑与装饰复制品，构成从古埃及到文艺复兴的编年式艺术史巡游：琼斯负责西侧的埃及、希腊、罗马与摩尔式庭院，怀亚特负责东侧的拜占庭、中世纪、文艺复兴与意大利式庭院；尼尼微庭院与庞贝庭院后来加入。各庭院并非忠实复原，而是由取自不同纪念物的构件拼装成的“唤起式”整体。",
+      "description_en": "The eight architectural courts of the Fine Arts Department at the Sydenham Crystal Palace, conceived by Owen Jones and Matthew Digby Wyatt and opened with the palace in 1854. Arranged chronologically from ancient Egypt to the Renaissance, they combined reduced-scale architectural reconstructions with decorative copies; the Nineveh and Pompeian Courts were added later.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "博览会历史庭院群"
+        },
+        {
+          "field": "设计者",
+          "value": "欧文·琼斯、马修·迪格比·怀亚特"
+        },
+        {
+          "field": "位置",
+          "value": "西德纳姆水晶宫美术部"
+        },
+        {
+          "field": "开放",
+          "value": "1854年"
+        },
+        {
+          "field": "组成",
+          "value": "八座主庭院，另有尼尼微庭院与庞贝庭院"
+        },
+        {
+          "field": "时间跨度",
+          "value": "古埃及至文艺复兴"
+        },
+        {
+          "field": "叙事",
+          "value": "编年式艺术史巡游"
+        }
+      ],
+      "context": "全文核心个案；作者以此论证建筑庭院是介于博物馆与奇观之间的展示装置，并追溯其法国与德国博物馆学谱系。",
+      "controversy": "作者指出，多项研究质疑建筑庭院对最底层民众的实际影响，但承认其对同时代人构成了前所未有的实验。",
+      "admission": {
+        "role": "subject",
+        "reason": "全文的核心对象，承载八座庭院的编年叙事、复制方法与跨国博物馆学对话"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "性质",
+          "span": "L16",
+          "quote": "Concebidos por Owen Jones y Matthew Digby Wyatt, estos ocho patios ofrecían un recorrido cronológico por la historia de las artes, desde el antiguo Egipto hasta el Renacimiento, mediante reconstrucciones arquitectónicas y decorativas a escala reducida.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "叙事结构",
+          "span": "L35",
+          "quote": "Los dos hombres no pretendían ilustrar toda la historia del arte, sino transmitir las características de los principales períodos y culturas. Por eso, realizan una selección drástica para narrar la historia de las artes en solo ocho etapas.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "分工",
+          "span": "L35",
+          "quote": "Jones se encargó de las artes paganas, con las salas egipcia, griega, romana y morisca, situadas al oeste; Wyatt supervisó las artes cristianas, con las salas bizantina, medieval, renacentista e italiana, ubicadas al este.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "增补",
+          "span": "L35",
+          "quote": "Posteriormente, la Nineveh Court de Henry Austen Layard y la Pompeian Court de Wyatt, inicialmente concebidos como refreshment rooms, se añadirían a este recorrido.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "复制逻辑",
+          "span": "L50",
+          "quote": "Tal cadena de las artes solo podía ser posible en el marco de un museo imaginario, fundado en la reproducción y la copia.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "观看方式",
+          "span": "L140",
+          "quote": "Sobre todo, el objetivo central no era entrar plenamente en un solo estilo, sino ver y comparar los estilos entre sí.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "沉浸限度",
+          "span": "L138",
+          "quote": "no se buscaba la ilusión total, como ya fue subrayado por Griener",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "世界巡游",
+          "span": "L146",
+          "quote": "Los architectural courts permitían así realizar, en pocos minutos, un verdadero Grand Tour de las artes.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "彩绘",
+          "span": "L119",
+          "quote": "Jones y Wyatt habían roto definitivamente con la tradición estética neoclásica: en sus patios, casi todas las esculturas y elementos arquitectónicos estuvieron pintados (con excepción de las esculturas grecorromanas), con el objetivo de respaldar el retorno a la policromía mediante ejemplos históricos.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "created_by",
+          "target": "person/owen-jones",
+          "note": "琼斯负责西侧“异教艺术”四座庭院并主持整体设计"
+        },
+        {
+          "predicate": "created_by",
+          "target": "person/matthew-digby-wyatt",
+          "note": "怀亚特负责东侧“基督教艺术”四座庭院"
+        },
+        {
+          "predicate": "part_of",
+          "target": "building/sydenham-crystal-palace",
+          "note": "设于西德纳姆水晶宫美术部内"
+        },
+        {
+          "predicate": "has_part",
+          "target": "work/nineveh-court",
+          "note": "尼尼微庭院后加入这条历史巡游"
+        },
+        {
+          "predicate": "has_part",
+          "target": "work/egyptian-court-sydenham",
+          "note": "埃及庭院为八座主庭院之一"
+        },
+        {
+          "predicate": "has_part",
+          "target": "work/alhambra-court-sydenham",
+          "note": "阿尔罕布拉庭院为八座主庭院之一"
+        },
+        {
+          "predicate": "has_part",
+          "target": "work/pompeian-court-sydenham",
+          "note": "庞贝庭院后加入这条历史巡游"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "institution/musee-des-monuments-francais",
+          "note": "勒努瓦博物馆的编年陈列被视为直接先例"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "institution/neues-museum-berlin",
+          "note": "柏林新博物馆的埃及陈列被视为决定性先例"
+        }
+      ]
+    },
+    {
+      "slug": "egyptian-court-sydenham",
+      "title_zh": "西德纳姆埃及庭院",
+      "name_en": "Egyptian Court, Crystal Palace, Sydenham",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Egyptian Court",
+        "Egyptian Court at Sydenham",
+        "埃及庭院"
+      ],
+      "location": "伦敦锡德纳姆",
+      "description_zh": "西德纳姆水晶宫美术部西侧的埃及风格庭院，属欧文·琼斯负责的“异教艺术”组，1854年随宫开放，1936年随宫消失。入口处排列着巨大的奥西里斯像，像座与墙面、檐带布满彩绘象形纹样，使观众瞬时产生置身埃及的错觉。约瑟夫·博诺米参与制作，并设计庭院东立面献给维多利亚女王与阿尔伯特亲王的象形文字题词，其灵感来自莱普修斯为柏林新博物馆埃及庭院所作的题词。",
+      "description_en": "The Egyptian Court in the western, 'pagan' group of the Sydenham Crystal Palace, opened in 1854 and lost with the palace in 1936. Colossal Osiris figures and polychrome hieroglyphic bands framed an immersive evocation of Egypt; Joseph Bonomi helped build it and designed its hieroglyphic dedication to Queen Victoria and Prince Albert.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "博览会历史庭院"
+        },
+        {
+          "field": "设计主持",
+          "value": "欧文·琼斯"
+        },
+        {
+          "field": "合作",
+          "value": "约瑟夫·博诺米、亨利·沃伦"
+        },
+        {
+          "field": "位置",
+          "value": "水晶宫美术部西侧"
+        },
+        {
+          "field": "开放",
+          "value": "1854年"
+        },
+        {
+          "field": "毁于",
+          "value": "1936年"
+        }
+      ],
+      "context": "作者以埃及庭院开篇，用置身其中的第一人称描写引出建筑庭院的沉浸效果，并在后文以博诺米与柏林题词说明其跨国网络。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "开篇的核心个案，具体呈现建筑庭院的视觉装置、合作者网络与象形文字题词"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "沿革",
+          "span": "L28",
+          "quote": "Nos encontramos en el Egyptian Court del Crystal Palace de Sydenham, inaugurado en 1854 y desaparecido en 1936.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "视觉特征",
+          "span": "L28",
+          "quote": "Sus pies descansan sobre bloques adornados con motivos jeroglíficos, a los que responden otros motivos en la pared de fondo y la franja que la corona, que se adivina totalmente policromada.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "观感",
+          "span": "L28",
+          "quote": "Tal visión provoca asombro y curiosidad. Por un instante, nos parece estar en Egipto.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "参与",
+          "span": "L61",
+          "quote": "dos de sus colaboradores ya habían utilizado el panorama: el escultor y egiptólogo inglés de origen italiano Joseph Bonomi, quien realizó parte del Egyptian Court y sobre cuya importancia volveremos más adelante, y Henry Warren, dibujante de ornamentos, quien trabajó con Jones en las Egyptian, Greek, Roman and Alhambra Courts",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "题词",
+          "span": "L109",
+          "quote": "Esta inscripción inspirará la inscripción jeroglífica dedicatoria a la reina Victoria y al príncipe Alberto que adornaba la fachada oriental del Egyptian Court de Sydenham.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "题词来源",
+          "span": "L109",
+          "quote": "Un vínculo directo entre Berlín y Sydenham también puede documentarse mediante la inscripción jeroglífica que Lepsius dedicó a Federico Guillermo IV en el arquitrabe del Egyptian Court del Neues Museum.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "work/architectural-courts-sydenham",
+          "note": "为八座建筑庭院之一"
+        },
+        {
+          "predicate": "created_by",
+          "target": "person/owen-jones",
+          "note": "琼斯主持埃及庭院所在的西侧异教艺术组"
+        },
+        {
+          "predicate": "created_by",
+          "target": "person/joseph-bonomi",
+          "note": "博诺米参与制作并设计象形文字题词"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "institution/neues-museum-berlin",
+          "note": "东立面题词受莱普修斯在柏林新博物馆的题词启发"
+        }
+      ]
+    },
+    {
+      "slug": "alhambra-court-sydenham",
+      "title_zh": "西德纳姆阿尔罕布拉庭院",
+      "name_en": "Alhambra Court, Crystal Palace, Sydenham",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Alhambra Court",
+        "Alhambra Court at Sydenham",
+        "阿尔罕布拉庭院"
+      ],
+      "location": "伦敦锡德纳姆",
+      "description_zh": "西德纳姆水晶宫的摩尔式庭院，由欧文·琼斯设计，属其负责的西侧“异教艺术”组。它是八座庭院中唯一以伊斯兰风格为主题、也是唯一由单一建筑（格拉纳达阿尔罕布拉宫）构成的庭院，但只复制了原建筑的部分片段：平面形状、尺寸与装饰均与原件不同。卡拉特拉瓦因此称其为“唤起，而非摹本”；庭院中的狮子庭与植物、雕塑共同构成可漫游的沉浸环境。",
+      "description_en": "The Moorish court designed by Owen Jones at the Sydenham Crystal Palace, the only court devoted to an Islamic style and the only one based on a single building, the Alhambra. It reproduced only a partial selection of the original and differed from it in plan, scale and ornament, prompting Juan Calatrava to call it 'an evocation, not a facsimile'.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "博览会历史庭院"
+        },
+        {
+          "field": "设计者",
+          "value": "欧文·琼斯"
+        },
+        {
+          "field": "主题",
+          "value": "伊斯兰风格、格拉纳达阿尔罕布拉宫"
+        },
+        {
+          "field": "位置",
+          "value": "水晶宫美术部西侧"
+        },
+        {
+          "field": "开放",
+          "value": "1854年"
+        }
+      ],
+      "context": "作者在第2节以阿尔罕布拉庭院说明“部分复制”与“唤起而非摹本”的复制逻辑，并在第5节讨论其植物陈设与社交使用。",
+      "controversy": "琼斯在导览中强调其“片段”的质量与忠实，但卡拉特拉瓦指出最终结果在平面、尺寸与装饰上均偏离原件，只能算“唤起”。",
+      "admission": {
+        "role": "subject",
+        "reason": "唯一以伊斯兰风格为主题且由单一建筑构成的庭院，集中体现“部分复制”的展示策略"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "独特性",
+          "span": "L50",
+          "quote": "fue el único dedicado a un estilo islámico y el único constituido por un solo edificio.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "选择性复制",
+          "span": "L50",
+          "quote": "El Alhambra Court solo reproducía una selección parcial del original.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "差异",
+          "span": "L50",
+          "quote": "Pero, al mismo tiempo, su recreación difería del original en cuanto a la forma de la planta, el tamaño y la ornamentación.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "评价",
+          "span": "L50",
+          "quote": "Por ello, Juan Calatrava argumenta que, en definitiva, el resultado final fue “una evocación, no un facsimil”",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "1:1模具",
+          "span": "L50",
+          "quote": "En los patios griegos y romanos se exhibían, entre otras cosas, moldes a escala 1:1 de elementos arquitectónicos decorativos, al igual que en el patio de la Alhambra.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "植物陈设",
+          "span": "L121",
+          "quote": "Las plantas rodeaban los courts, las galerías de esculturas, y las vemos dentro de los patios, entre columnas y estatuas griegas, o en el patio de los Leones de la Alhambra Court.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "社交使用",
+          "span": "L133",
+          "quote": "algunas de ellas se prestaban especialmente a una relación más íntima con la arquitectura, como los patios de la Alhambra o el patio Pompeyano",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "work/architectural-courts-sydenham",
+          "note": "为八座建筑庭院之一"
+        },
+        {
+          "predicate": "created_by",
+          "target": "person/owen-jones",
+          "note": "由琼斯设计，属其负责的摩尔式庭院"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "culture/islamic-revival",
+          "note": "以阿尔罕布拉宫为范本，体现伊斯兰复兴的展示实践"
+        }
+      ]
+    },
+    {
+      "slug": "pompeian-court-sydenham",
+      "title_zh": "西德纳姆庞贝庭院",
+      "name_en": "Pompeian Court, Crystal Palace, Sydenham",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "aliases": [
+        "Pompeian Court",
+        "Pompeian House",
+        "庞贝庭院"
+      ],
+      "location": "伦敦锡德纳姆",
+      "description_zh": "西德纳姆水晶宫的庞贝风格庭院，由马修·迪格比·怀亚特设计，最初拟作茶点室，后纳入历史庭院巡游。它常被联系到庞贝的“悲剧诗人宅”，实际由维苏威地区多座建筑的构件拼装而成，是一个没有单一原作的复制品。尼科尔斯据此称之为“拟像空间”，按艾柯的“超真实”机制运作；其单一而有机的空间也适合举办社交聚会。",
+      "description_en": "The Pompeian Court designed by Matthew Digby Wyatt at the Sydenham Crystal Palace, initially planned as a refreshment room and later added to the historical route. Usually associated with the House of the Tragic Poet, it was assembled from elements of several buildings in the Vesuvian city; Kate Nichols treats it as a 'simulacrum space', a copy without an original.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "博览会历史庭院"
+        },
+        {
+          "field": "设计者",
+          "value": "马修·迪格比·怀亚特"
+        },
+        {
+          "field": "原型",
+          "value": "庞贝“悲剧诗人宅”，实际取自多座建筑"
+        },
+        {
+          "field": "初拟用途",
+          "value": "茶点室"
+        },
+        {
+          "field": "开放",
+          "value": "1854年"
+        }
+      ],
+      "context": "作者在第2节以庞贝庭院说明“没有原作的复制”，并在第5节以其有机空间讨论庭院的社交功能。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "体现“拟像空间”与多源拼装的复制逻辑，并被作者用作庭院社交功能的例证"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "初拟用途",
+          "span": "L35",
+          "quote": "Posteriormente, la Nineveh Court de Henry Austen Layard y la Pompeian Court de Wyatt, inicialmente concebidos como refreshment rooms, se añadirían a este recorrido.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "原型与拼装",
+          "span": "L50",
+          "quote": "Lo mismo ocurría con el Pompeian Court de Matthew Digby Wyatt, comúnmente asociado a la Casa del Poeta Trágico, pero construido a partir de elementos extraídos de varios edificios de la ciudad vesubiana",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "拟像",
+          "span": "L50",
+          "quote": "En su análisis de este último, Nichols invoca la noción de “espacio simulacro”, subrayando cómo el court era una copia sin original, que funcionaba en un régimen de hiperrealidad según la definición de Umberto Eco, basada en la imitación y la ilusión",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "设计时机与空间",
+          "span": "L117",
+          "quote": "Una excepción es la Pompeian House, pensada como sala de descanso, que proponía un espacio único y orgánico, y que fuera diseñada durante su viaje con Jones por Italia",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "社交使用",
+          "span": "L133",
+          "quote": "A diferencia de espacios más musealizados, como el Renaissance Court, estas salas ofrecían un entorno particularmente adecuado para la celebración de eventos sociales, cenas y reuniones, tal como han señalado Kathryn Ferry y Jan Piggott",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "work/architectural-courts-sydenham",
+          "note": "后加入八座庭院的历史巡游"
+        },
+        {
+          "predicate": "created_by",
+          "target": "person/matthew-digby-wyatt",
+          "note": "由怀亚特设计，据称构思于其与琼斯的意大利之行"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "place/pompeii",
+          "note": "以庞贝古城宅邸为再现对象"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/simulacrum-space",
+          "note": "尼科尔斯以该庭院为“没有原作的复制”的范例"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-bonomi",
+      "title_zh": "约瑟夫·博诺米",
+      "name_en": "Joseph Bonomi",
+      "type": "person",
+      "sub_type": "archaeologist",
+      "aliases": [
+        "Joseph Bonomi",
+        "Giuseppe Bonomi",
+        "博诺米"
+      ],
+      "location": "",
+      "description_zh": "意大利裔英国雕塑家与埃及学家，曾在罗伯特·海伊的考古远征中于埃及逗留近十年，处于国际旅行家、探险家与学者网络的核心。返回英国后，他为皮卡迪利埃及厅与大英博物馆工作；自1830年代初在开罗与欧文·琼斯结识后成为其友人，并参与西德纳姆埃及庭院的制作、设计其象形文字题词。1842年他还与莱普修斯合作，以象形文字撰写致普鲁士国王的题献。",
+      "description_en": "Italian-born British sculptor and Egyptologist who spent nearly a decade in Egypt with Robert Hay's expedition and became a central node in an international network of travellers and scholars. He worked for the Egyptian Hall in Piccadilly and the British Museum, helped build the Sydenham Egyptian Court and designed its hieroglyphic dedication, and collaborated with Lepsius on a hieroglyphic dedication to the King of Prussia in 1842.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "雕塑家、埃及学家"
+        },
+        {
+          "field": "族裔",
+          "value": "意大利裔英国人"
+        },
+        {
+          "field": "埃及经历",
+          "value": "罗伯特·海伊考古远征，约十年"
+        },
+        {
+          "field": "合作者",
+          "value": "欧文·琼斯、卡尔·理查德·莱普修斯"
+        },
+        {
+          "field": "贡献",
+          "value": "西德纳姆埃及庭院制作与象形文字题词"
+        }
+      ],
+      "context": "作者在第4节把博诺米作为连接开罗、伦敦与柏林埃及学网络的关键人物，说明建筑庭院的跨国知识流通。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "连接埃及厅、西德纳姆埃及庭院与柏林新博物馆题词的关键中介人物，来源有连续多句实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "身份",
+          "span": "L61",
+          "quote": "el escultor y egiptólogo inglés de origen italiano Joseph Bonomi, quien realizó parte del Egyptian Court",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "埃及经历",
+          "span": "L109",
+          "quote": "La figura que conecta ambos contextos es Joseph Bonomi, quien había pasado cerca de diez años en Egipto como miembro de la expedición arqueológica de Robert Hay, ocupando un papel central dentro de una red internacional de grandes turistas, exploradores y eruditos.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "回英任职",
+          "span": "L109",
+          "quote": "A su regreso a Inglaterra puso su experiencia al servicio tanto del ya mencionado Egyptian Hall de Piccadilly como del British Museum.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "与琼斯合作",
+          "span": "L109",
+          "quote": "colaboró en la realización del Egyptian Court de Sydenham, diseñando especialmente su inscripción dedicatoria.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "与莱普修斯合作",
+          "span": "L109",
+          "quote": "Bonomi también había participado en la expedición de Lepsius, en la cual, en 1842, el británico y el alemán colaboraron en un juego erudito, componiendo una primera dedicatoria al rey de Prusia en caracteres jeroglíficos, publicada en 1852",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "尼罗河全景",
+          "span": "L61",
+          "quote": "Ambos habían colaborado en un gran panorama del Nilo creado a finales de la década de 1840 y presentado dentro del Egyptian Hall de Piccadilly en Londres, con “música adecuada y una descripción oral detallada”",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "work/egyptian-court-sydenham",
+          "note": "参与制作并设计其象形文字题词"
+        }
+      ]
+    },
+    {
+      "slug": "musee-des-monuments-francais",
+      "title_zh": "法国古迹博物馆",
+      "name_en": "Musée des Antiquités et des Monuments français",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": [
+        "Musée des Antiquités et des Monuments français",
+        "Musée des Monuments français",
+        "Museum of French Monuments",
+        "法国古迹博物馆",
+        "法国纪念碑博物馆"
+      ],
+      "location": "巴黎",
+      "description_zh": "亚历山大·勒努瓦1790年在巴黎小奥古斯丁修道院创设的法国古迹博物馆，旨在保存大革命中被毁的国家艺术遗产，1816年复辟时期关闭。它按历史与年代顺序陈列建筑与雕塑残件，以暗示性的舞台化手法呈现13至18世纪的法国艺术，使观众在穿行厅室时感知时间的流逝。怀亚特把它视为水晶宫这类国家艺术收藏的直接先例；格里纳则称它提供了“进入博物馆的沉浸”这一新经验。",
+      "description_en": "The museum founded by Alexandre Lenoir in 1790 in the former Petits Augustins convent in Paris to preserve national artistic heritage from Revolutionary destruction, closed in 1816. Its chronological staging of architectural and sculptural fragments offered a visual history of French art from the thirteenth to the eighteenth century, and Wyatt cited it as a direct model for the Crystal Palace collections.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "历史博物馆"
+        },
+        {
+          "field": "创立",
+          "value": "1790年"
+        },
+        {
+          "field": "创立者",
+          "value": "亚历山大·勒努瓦"
+        },
+        {
+          "field": "地址",
+          "value": "巴黎小奥古斯丁修道院"
+        },
+        {
+          "field": "关闭",
+          "value": "1816年"
+        }
+      ],
+      "context": "作者在第3节以勒努瓦博物馆为法国先例，说明编年陈列与沉浸体验如何被琼斯和怀亚特转化为西德纳姆的方法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "怀亚特明确指认的法国博物馆先例，作者以整节篇幅讨论其编年陈列与沉浸经验"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "怀亚特评价",
+          "span": "L71",
+          "quote": "El Gran Museo de Antigüedades, inaugurado en el año 1790 en el convento desacralizado de los Petits Augustins, por el célebre Alexandre Le Noir (sic), presentó el modelo de esas extensas colecciones de arte nacional, que se encuentran entre los principales ornamentos del Palacio de Cristal",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "创立与关闭",
+          "span": "L76",
+          "quote": "Nacido del deseo de preservar el patrimonio artístico nacional de las destrucciones revolucionarias, el Musée des Antiquités et des Monuments français fue cerrado durante la Restauración en 1816",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "陈列原则",
+          "span": "L78",
+          "quote": "Lenoir había constituido un ideal historiográfico inédito. Disponiendo los fragmentos arquitectónicos y escultóricos de manera histórica y cronológica, siguiendo una puesta en escena sugestiva, había logrado elaborar una historia visual de Francia y del arte francés del siglo XIII al XVIII, no monárquica sino secular.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "时间体验",
+          "span": "L78",
+          "quote": "Al pasar de una sala a otra, el espectador era invitado a percibir de manera tangible el transcurso del tiempo.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "沉浸",
+          "span": "L78",
+          "quote": "el museo de Lenoir ofrecía un nuevo tipo de experiencia: “la inmersión en el museo”",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "与西德纳姆同构",
+          "span": "L78",
+          "quote": "Era el mismo modelo sistémico que Jones y Wyatt empleaban en Sydenham, aunque en una perspectiva no nacional, con un horizonte cultural más amplio",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/paris",
+          "note": "设于巴黎小奥古斯丁修道院"
+        },
+        {
+          "predicate": "influenced",
+          "target": "work/architectural-courts-sydenham",
+          "note": "其编年陈列与舞台化被琼斯和怀亚特转化为建筑庭院的方法"
+        }
+      ]
+    },
+    {
+      "slug": "neues-museum-berlin",
+      "title_zh": "柏林新博物馆",
+      "name_en": "Neues Museum, Berlin",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": [
+        "Neues Museum",
+        "New Museum",
+        "柏林新博物馆"
+      ],
+      "location": "柏林",
+      "description_zh": "柏林博物馆岛上的新博物馆，1843年在申克尔设计的博物馆建筑附近动工，由施蒂勒主持建造；它以铸铁技术结合博物馆学创新，服务于洪堡式的公众教育理想。其埃及博物馆在莱普修斯1842–1845年普鲁士远征归来后由他协调装饰与陈列，把神庙的主要空间重建为沉浸式序列，并以复制品填补原件序列的空缺。莱普修斯为弗里德里希·威廉四世所作的象形文字题词，后来启发了西德纳姆埃及庭院献给维多利亚与阿尔伯特的题词。",
+      "description_en": "The Berlin museum begun in 1843 near the building designed by Schinkel and built by Friedrich August Stüler, combining cast-iron technology with museographic innovation in the service of Humboldtian public education. Its Egyptian Museum was coordinated by Carl Richard Lepsius after the Prussian expedition of 1842–1845, which reconstructed the main spaces of a temple as an immersive sequence; Lepsius's hieroglyphic dedication to Frederick William IV later inspired the dedication in the Sydenham Egyptian Court.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "艺术与考古博物馆"
+        },
+        {
+          "field": "动工",
+          "value": "1843年"
+        },
+        {
+          "field": "建筑师",
+          "value": "弗里德里希·奥古斯特·施蒂勒"
+        },
+        {
+          "field": "赞助",
+          "value": "弗里德里希·威廉四世"
+        },
+        {
+          "field": "埃及部协调",
+          "value": "卡尔·理查德·莱普修斯"
+        }
+      ],
+      "context": "作者在第4节把新博物馆视为西德纳姆建筑庭院“决定性的博物馆学先例”，尤其通过莱普修斯的埃及博物馆。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "作者称为建筑庭院“决定性的博物馆学先例”，并具体说明其埃及陈列、复制品与题词网络"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "建造",
+          "span": "L98",
+          "quote": "Promovido por Federico Guillermo IV, el Neues Museum comenzó a construirse en 1843, cerca del edificio diseñado por Karl Friedrich Schinkel, siendo la obra confiada a su alumno Friedrich August Stüler.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "技术与理念",
+          "span": "L98",
+          "quote": "Este museo se distinguía por la articulación estrecha entre modernidad técnica mediante el uso del hierro fundido e innovación museográfica, con la intención de favorecer la formación de un público amplio, en estrecha relación con el pensamiento de Wilhelm von Humboldt",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "普鲁士远征",
+          "span": "L100",
+          "quote": "Este diseño coincidió con el regreso de la expedición científica prusiana dirigida por Carl Richard Lepsius (1842-1845).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "莱普修斯协调",
+          "span": "L100",
+          "quote": "Aunque Lepsius no participó directamente en la construcción del museo, coordinó la decoración y organización de las salas, concebidas como un conjunto inmersivo destinado a transportar al visitante a Egipto",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "莱普修斯自述",
+          "span": "L102",
+          "quote": "Al distribuir las salas del Museo Egipcio, se planteó la tarea de obtener no solo un contexto espacial, sino también histórico y artístico, a través del cual los distintos monumentos inconexos de esta lejana época cultural pudieran adquirir una mayor comprensión y vivacidad para el espectador.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "复制与沉浸",
+          "span": "L107",
+          "quote": "Primero, el uso de una colección de copias, diseñada para llenar las lagunas inevitables de una serie de originales y permitir así la construcción de un relato orgánico de la historia del arte egipcio. Segundo, la voluntad explícita de transportar al visitante al contexto de creación de las obras, sumergiéndolo en el antiguo Egipto mediante un dispositivo inmersivo.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "题词联系",
+          "span": "L109",
+          "quote": "Un vínculo directo entre Berlín y Sydenham también puede documentarse mediante la inscripción jeroglífica que Lepsius dedicó a Federico Guillermo IV en el arquitrabe del Egyptian Court del Neues Museum.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "埃及风景",
+          "span": "L121",
+          "quote": "En el Neues Museum de Berlín, la corte egipcia estaba cercada de paisajes de Egipto pintados por los artistas que participaron en la expedición de Lepsius",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/berlin",
+          "note": "位于柏林博物馆岛"
+        },
+        {
+          "predicate": "influenced",
+          "target": "work/architectural-courts-sydenham",
+          "note": "其埃及博物馆的沉浸式陈列与复制品策略被视为决定性先例"
+        }
+      ]
+    },
+    {
+      "slug": "simulacrum-space",
+      "title_zh": "拟像空间",
+      "name_en": "Simulacrum space",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": [
+        "espacio simulacro",
+        "simulacrum space",
+        "拟像空间",
+        "仿像空间"
+      ],
+      "location": "",
+      "description_zh": "凯特·尼科尔斯分析西德纳姆庞贝庭院时使用的概念：庭院是一个“没有原作的复制品”，按翁贝托·艾柯所定义的“超真实”机制运作，以模仿与幻象取代对历史原件的指涉。它概括了建筑庭院的核心复制逻辑——由不同纪念物的构件拼装而成，比历史实录更接近建筑师的想象。",
+      "description_en": "Kate Nichols's term for the Pompeian Court at Sydenham: a copy without an original, operating in the hyperreal mode defined by Umberto Eco, in which imitation and illusion replace reference to a historical source. It captures the reproductive logic of the architectural courts, assembled from elements of different monuments and closer to the architects' imagination than to historical testimony.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "展示理论概念"
+        },
+        {
+          "field": "提出者",
+          "value": "凯特·尼科尔斯（借用翁贝托·艾柯）"
+        },
+        {
+          "field": "对象",
+          "value": "西德纳姆庞贝庭院及建筑庭院群"
+        },
+        {
+          "field": "特征",
+          "value": "没有原作的复制、超真实"
+        }
+      ],
+      "context": "作者在第2节借尼科尔斯的概念解释庞贝庭院，并以此概括整个建筑庭院群的复制与展示逻辑。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "作者用以概括建筑庭院“复制而非复原”逻辑的核心分析概念，来源给出定义与展开"
+      },
+      "claims": [
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "定义",
+          "span": "L50",
+          "quote": "En su análisis de este último, Nichols invoca la noción de “espacio simulacro”, subrayando cómo el court era una copia sin original, que funcionaba en un régimen de hiperrealidad según la definición de Umberto Eco, basada en la imitación y la ilusión",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "构成",
+          "span": "L50",
+          "quote": "Cada court se formaba mediante el montaje de porciones de edificios que, en ocasiones, ni siquiera existieron como tales, pero que a su vez se componían de elementos tomados de diversos monumentos.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "非忠实复制",
+          "span": "L50",
+          "quote": "Así, ningún court reproducía exactamente un espacio histórico.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "varela-braga-vuelta-al-mundo-80-minutos",
+          "field": "作者判断",
+          "span": "L50",
+          "quote": "Los architectural courts eran efectivamente más producto de la imaginación de los arquitectos que del testimonio histórico, pues para Jones y Wyatt la exactitud histórica interesaba solo hasta un cierto punto: más importante era obtener un instrumento didáctico eficaz, transmitir una visión clara y sintética de las artes, que pudiera ser comprendida y memorizada con facilidad",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "work/pompeian-court-sydenham",
+          "note": "尼科尔斯以庞贝庭院为“没有原作的复制”的范例"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "work/architectural-courts-sydenham",
+          "note": "整个庭院群由不同纪念物构件拼装，体现该复制逻辑"
+        }
+      ]
+    }
+  ]
+}
