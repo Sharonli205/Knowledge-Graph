@@ -119,6 +119,13 @@
 - [主要玻璃工业中的商品品牌化（commodity branding）（commodity branding in the primary glass industry）](../../units/concept/commodity-branding-primary-glass.md) — 证据（伊斯兰玻璃）
 - [塞尔切·利马尼沉船（Serçe Limanı shipwreck）](../../units/event/serce-limani-shipwreck.md) — 证据（伊斯兰玻璃）
 
+- [朱尔·古里（Jules Goury）](../../units/person/jules-goury.md) — 证据（伊斯兰复兴/收藏）
+- [应用艺术部（Department of Practical Art）](../../units/institution/department-of-practical-art.md) — 证据（伊斯兰复兴/收藏）
+- [斯特里汉姆基督教堂（Christ Church, Streatham）](../../units/building/christ-church-streatham.md) — 证据（伊斯兰复兴/收藏）
+- [莱顿故居阿拉伯厅（Leighton House, Arab Hall）](../../units/building/leighton-house-arab-hall.md) — 证据（伊斯兰复兴/收藏）
+- [肯辛顿宫花园8号（8 Kensington Palace Gardens）](../../units/building/8-kensington-palace-gardens.md) — 证据（伊斯兰复兴/收藏）
+- [伊斯兰复兴（Islamic Revival）](../../units/culture/islamic-revival.md) — 证据（伊斯兰复兴/收藏）
+
 ## 边界
 不含欧洲伊斯兰风；不含当代中东政治。
 

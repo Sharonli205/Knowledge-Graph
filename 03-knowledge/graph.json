@@ -161,6 +161,11 @@
       "type": "building"
     },
     {
+      "id": "building/8-kensington-palace-gardens.md",
+      "label": "肯辛顿宫花园8号（8 Kensington Palace Gardens）",
+      "type": "building"
+    },
+    {
       "id": "building/860-lake-shore-drive-apartments.md",
       "label": "湖滨大道860号公寓（860 Lake Shore Drive Apartments）",
       "type": "building"
@@ -303,6 +308,11 @@
     {
       "id": "building/chochol-apartment-building.md",
       "label": "乔乔升公寓楼（chochol-apartment-building）",
+      "type": "building"
+    },
+    {
+      "id": "building/christ-church-streatham.md",
+      "label": "斯特里汉姆基督教堂（Christ Church, Streatham）",
       "type": "building"
     },
     {
@@ -663,6 +673,11 @@
     {
       "id": "building/lawn-road-flats.md",
       "label": "朗街公寓（lawn-road-flats）",
+      "type": "building"
+    },
+    {
+      "id": "building/leighton-house-arab-hall.md",
+      "label": "莱顿故居阿拉伯厅（Leighton House, Arab Hall）",
       "type": "building"
     },
     {
@@ -1561,6 +1576,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/art-science-complex.md",
+      "label": "艺术—科学复合体（art-science complex）",
+      "type": "concept"
+    },
+    {
       "id": "concept/artificacao.md",
       "label": "艺术化（artificação）（Artification (artificação)）",
       "type": "concept"
@@ -1828,6 +1848,11 @@
     {
       "id": "concept/collection-centric-knowledge-graph.md",
       "label": "以藏品为核心的知识图谱（Collection-Centric Knowledge Graph）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/college-of-arts-and-manufactures.md",
+      "label": "艺术与制造学院（A College of Arts and Manufactures）",
       "type": "concept"
     },
     {
@@ -3111,6 +3136,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/indirect-imitation-of-nature.md",
+      "label": "对自然的间接模仿（indirect imitation of nature）",
+      "type": "concept"
+    },
+    {
       "id": "concept/industrial-archaeology.md",
       "label": "工业考古学（industrial archaeology）",
       "type": "concept"
@@ -3381,6 +3411,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/manuring-the-nation.md",
+      "label": "为国民施肥（以基础绘画教育培养设计师）（manuring the nation）",
+      "type": "concept"
+    },
+    {
       "id": "concept/marginal-difference.md",
       "label": "边缘差异（marginal difference）",
       "type": "concept"
@@ -3573,6 +3608,11 @@
     {
       "id": "concept/multiregional-hypothesis.md",
       "label": "多地区进化理论（multiregional-hypothesis）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/museum-as-teaching-apparatus.md",
+      "label": "博物馆作为教学装置（museum as teaching apparatus）",
       "type": "concept"
     },
     {
@@ -4716,6 +4756,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/typological-history.md",
+      "label": "类型学历史（typological history）",
+      "type": "concept"
+    },
+    {
       "id": "concept/un-private-house.md",
       "label": "非私密住宅（The Un-Private House）",
       "type": "concept"
@@ -5323,6 +5368,11 @@
     {
       "id": "culture/international-style.md",
       "label": "国际主义风格（international-style）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/islamic-revival.md",
+      "label": "伊斯兰复兴（Islamic Revival）",
       "type": "culture"
     },
     {
@@ -6071,6 +6121,11 @@
       "type": "event"
     },
     {
+      "id": "event/east-india-company-auction-1852.md",
+      "label": "1852年东印度公司印度物件拍卖（East India Company auction of Indian objects, 1852）",
+      "type": "event"
+    },
+    {
       "id": "event/el-arte-en-la-vida-diaria.md",
       "label": "《日常生活中的艺术》展（El Arte en la Vida Diaria）",
       "type": "event"
@@ -6216,6 +6271,11 @@
       "type": "event"
     },
     {
+      "id": "event/gallery-of-false-principles.md",
+      "label": "错误原理陈列室（“恐怖屋”）（Gallery of False Principles (Chamber of Horrors)）",
+      "type": "event"
+    },
+    {
       "id": "event/geraldika-truda.md",
       "label": "“劳动纹章学”展览（Geraldika truda exhibition）",
       "type": "event"
@@ -6253,6 +6313,11 @@
     {
       "id": "event/gorrell-report.md",
       "label": "戈雷尔报告（gorrell-report）",
+      "type": "event"
+    },
+    {
+      "id": "event/grammar-distribution-schools-of-art-1857.md",
+      "label": "1857年《装饰法则》配送艺术学校（Distribution of The Grammar of Ornament to Schools of Art, 1857）",
       "type": "event"
     },
     {
@@ -6338,6 +6403,11 @@
     {
       "id": "event/indian-industrial-commission-1916.md",
       "label": "印度工业委员会成立（indian-industrial-commission-1916）",
+      "type": "event"
+    },
+    {
+      "id": "event/indian-object-selection-1851.md",
+      "label": "1851年博览会印度藏品选购（Selection of Indian objects from the Great Exhibition, 1851）",
       "type": "event"
     },
     {
@@ -8316,6 +8386,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/department-of-practical-art.md",
+      "label": "应用艺术部（Department of Practical Art）",
+      "type": "institution"
+    },
+    {
       "id": "institution/dermetfak.md",
       "label": "木金加工系（Дерметфак）（Dermetfak (Woodworking and Metalworking Faculty)）",
       "type": "institution"
@@ -8728,6 +8803,11 @@
     {
       "id": "institution/fontana-arte.md",
       "label": "冯特纳·爱德（fontana-arte）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/food-collection.md",
+      "label": "食品收藏（Food Collection）",
       "type": "institution"
     },
     {
@@ -9201,6 +9281,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/imperial-college-of-science.md",
+      "label": "帝国科学学院（Imperial College of Science）",
+      "type": "institution"
+    },
+    {
       "id": "institution/imperial-institute.md",
       "label": "帝国研究院（Imperial Institute）",
       "type": "institution"
@@ -9238,6 +9323,11 @@
     {
       "id": "institution/independent-group.md",
       "label": "独立小组（Independent Group）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/india-museum.md",
+      "label": "印度博物馆（东印度公司）（India Museum (East India Company)）",
       "type": "institution"
     },
     {
@@ -10461,6 +10551,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/patent-museum.md",
+      "label": "专利博物馆（Patent Museum）",
+      "type": "institution"
+    },
+    {
       "id": "institution/pears-soap.md",
       "label": "皮尔斯肥皂公司（pears-soap）",
       "type": "institution"
@@ -10808,6 +10903,11 @@
     {
       "id": "institution/school-of-design-chicago.md",
       "label": "芝加哥设计学校（“新包豪斯”）（school-of-design-chicago）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/science-museum.md",
+      "label": "科学博物馆（Science Museum）",
       "type": "institution"
     },
     {
@@ -15306,8 +15406,18 @@
       "type": "person"
     },
     {
+      "id": "person/johann-heinrich-pestalozzi.md",
+      "label": "约翰·海因里希·裴斯泰洛齐（Johann Heinrich Pestalozzi）",
+      "type": "person"
+    },
+    {
       "id": "person/johann-poppe.md",
       "label": "约翰·波佩（johann-poppe）",
+      "type": "person"
+    },
+    {
+      "id": "person/johann-wolfgang-von-goethe.md",
+      "label": "约翰·沃尔夫冈·冯·歌德（Johann Wolfgang von Goethe）",
       "type": "person"
     },
     {
@@ -15678,6 +15788,11 @@
     {
       "id": "person/jules-cheret.md",
       "label": "朱尔斯·谢雷特（jules-cheret）",
+      "type": "person"
+    },
+    {
+      "id": "person/jules-goury.md",
+      "label": "朱尔·古里（Jules Goury）",
       "type": "person"
     },
     {
@@ -16343,6 +16458,11 @@
     {
       "id": "person/luiza-sambonet.md",
       "label": "路易莎·桑博内特（Luiza Sambonet）",
+      "type": "person"
+    },
+    {
+      "id": "person/lyon-playfair.md",
+      "label": "里昂·普莱费尔（Lyon Playfair）",
       "type": "person"
     },
     {
@@ -20986,6 +21106,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/circulating-exhibitions-indian-textiles.md",
+      "label": "巡回展览与印度织物（Circulating exhibitions of Indian textiles）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/clip-knot.md",
       "label": "夹缬（clip-knot (jiaxie)）",
       "type": "procedure"
@@ -21783,6 +21908,11 @@
     {
       "id": "procedure/social-network-analysis.md",
       "label": "社会网络分析法（Social Network Analysis）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/south-kensington-national-curriculum.md",
+      "label": "南肯辛顿国家绘画课程（二十三阶段）（South Kensington national curriculum (twenty-three stages)）",
       "type": "procedure"
     },
     {
@@ -23193,6 +23323,11 @@
     {
       "id": "publication/manual-de-adultos.md",
       "label": "《成人手艺指南》（manual-de-adultos）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/manual-of-design.md",
+      "label": "《设计手册》（Manual of Design）",
       "type": "publication"
     },
     {
@@ -24921,6 +25056,11 @@
       "type": "term"
     },
     {
+      "id": "term/kincob.md",
+      "label": "金科布（Kincob）",
+      "type": "term"
+    },
+    {
       "id": "term/kiosk.md",
       "label": "报刊亭／书亭（киоск）（Kiosk (Kiosk)）",
       "type": "term"
@@ -26036,6 +26176,11 @@
       "type": "work"
     },
     {
+      "id": "work/aurangabad-woven-silk-799-1852.md",
+      "label": "奥兰加巴德花卉纹丝织物（V&A 799-1852）（Aurangabad woven silk, V&A 799-1852）",
+      "type": "work"
+    },
+    {
       "id": "work/aurignacian-body-ornament.md",
       "label": "奥瑞纳期身体装饰（Aurignacian body ornament）",
       "type": "work"
@@ -26093,6 +26238,11 @@
     {
       "id": "work/banania-poster.md",
       "label": "Banania海报（banania-poster）",
+      "type": "work"
+    },
+    {
+      "id": "work/banarasi-kincob-jhaldar.md",
+      "label": "贝拿勒斯金科布“Kinkhob Jhaldar”（Banaras kincob 'Kinkhob Jhaldar'）",
       "type": "work"
     },
     {
@@ -49381,7 +49531,252 @@
       "source": "units/person/patrick-geddes",
       "target": "units/concept/exhibition-trophy",
       "predicate": "influenced"
+    },
+    {
+      "source": "units/work/aurangabad-woven-silk-799-1852",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/aurangabad-woven-silk-799-1852",
+      "target": "units/culture/indian-ornament",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/banarasi-kincob-jhaldar",
+      "target": "units/term/kincob",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/banarasi-kincob-jhaldar",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/event/indian-object-selection-1851",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/indian-object-selection-1851",
+      "target": "units/culture/indian-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/east-india-company-auction-1852",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/east-india-company-auction-1852",
+      "target": "units/term/kincob",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/procedure/circulating-exhibitions-indian-textiles",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/event/grammar-distribution-schools-of-art-1857",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/institution/india-museum",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/india-museum",
+      "target": "units/institution/east-india-company",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/art-science-complex",
+      "target": "units/concept/indirect-imitation-of-nature",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/indirect-imitation-of-nature",
+      "target": "units/publication/the-grammar-of-ornament",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/concept/manuring-the-nation",
+      "target": "units/person/henry-cole",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/south-kensington-national-curriculum",
+      "target": "units/concept/manuring-the-nation",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/person/johann-wolfgang-von-goethe",
+      "target": "units/concept/art-science-complex",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/johann-wolfgang-von-goethe",
+      "target": "units/concept/indirect-imitation-of-nature",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/johann-heinrich-pestalozzi",
+      "target": "units/concept/manuring-the-nation",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/publication/manual-of-design",
+      "target": "units/person/richard-redgrave",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/manual-of-design",
+      "target": "units/concept/indirect-imitation-of-nature",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/gallery-of-false-principles",
+      "target": "units/place/london",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/gallery-of-false-principles",
+      "target": "units/concept/exhibition-as-taste-education",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/person/lyon-playfair",
+      "target": "units/institution/board-of-trade-department-of-science-and-art",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/lyon-playfair",
+      "target": "units/institution/royal-commission-exhibition-1851",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/lyon-playfair",
+      "target": "units/institution/imperial-college-of-science",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/institution/patent-museum",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/patent-museum",
+      "target": "units/institution/science-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/science-museum",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/imperial-college-of-science",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/food-collection",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/institution/food-collection",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/concept/museum-as-teaching-apparatus",
+      "target": "units/institution/south-kensington-museum",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/concept/college-of-arts-and-manufactures",
+      "target": "units/person/prince-albert",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/college-of-arts-and-manufactures",
+      "target": "units/institution/imperial-college-of-science",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/person/jules-goury",
+      "target": "units/publication/plans-elevations-sections-and-details-of-the-alhambra",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/institution/department-of-practical-art",
+      "target": "units/person/henry-cole",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/institution/department-of-practical-art",
+      "target": "units/person/owen-jones",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/building/christ-church-streatham",
+      "target": "units/person/james-wild",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/christ-church-streatham",
+      "target": "units/culture/islamic-revival",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/christ-church-streatham",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/leighton-house-arab-hall",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/leighton-house-arab-hall",
+      "target": "units/culture/moresque-ornament",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/8-kensington-palace-gardens",
+      "target": "units/person/owen-jones",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/8-kensington-palace-gardens",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/building/8-kensington-palace-gardens",
+      "target": "units/culture/moresque-ornament",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/culture/islamic-revival",
+      "target": "units/person/owen-jones",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/islamic-revival",
+      "target": "units/person/james-wild",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/culture/islamic-revival",
+      "target": "units/culture/moresque-ornament",
+      "predicate": "influenced_by"
     }
   ],
-  "pending_relations": 1646
+  "pending_relations": 1651
 }

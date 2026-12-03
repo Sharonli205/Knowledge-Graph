@@ -61,10 +61,18 @@ location: ""
 - `part_of`（入）：[绿色餐厅](../work/green-dining-room.md)。该餐厅位于南肯辛顿博物馆内
 - `part_of`（入）：[桑奇大塔东门石膏模制品](../work/sanchi-gateway-cast.md)。模制品陈列于南肯辛顿博物馆建筑庭院
 - `part_of`（入）：[南肯辛顿博物馆东方展厅](../work/oriental-courts-south-kensington.md)。东方展厅设于南肯辛顿博物馆内
+- `part_of`（入）：[奥兰加巴德花卉纹丝织物（V&A 799-1852）](../work/aurangabad-woven-silk-799-1852.md)。1851年购入后入藏南肯辛顿博物馆，今属 V&A 亚洲藏品
+- `part_of`（入）：[贝拿勒斯金科布“Kinkhob Jhaldar”](../work/banarasi-kincob-jhaldar.md)。1851年购入后入藏南肯辛顿博物馆
 
 **与concept**
 - `exemplified_by`（入）：[帝国档案](../concept/imperial-archive.md)。南肯辛顿博物馆对殖民地器物的获取、编目与展示被视为三维帝国档案
+- `exemplified_by`（入）：[博物馆作为教学装置（museum as teaching apparatus）](../concept/museum-as-teaching-apparatus.md)。南肯辛顿博物馆是该理念的制度实例。
 
 **与institution**
 - `part_of`（入）：[维多利亚与阿尔伯特博物馆档案](../institution/va-archive.md)。V&A 档案保存该博物馆（南肯辛顿博物馆为其前身）的机构记录
 - `part_of`（入）：[国家艺术图书馆](../institution/national-art-library.md)。指南称其为 V&A（南肯辛顿博物馆为其前身）所属的国家艺术图书馆
+- `part_of`（入）：[专利博物馆（Patent Museum）](../institution/patent-museum.md)。1883年前属科尔的南肯辛顿机构体系。
+- `part_of`（入）：[食品收藏（Food Collection）](../institution/food-collection.md)。原设于南肯辛顿博物馆内，迁出后行政上仍受其管辖。
+
+**与procedure**
+- `procedure_used_by`（入）：[巡回展览与印度织物](../procedure/circulating-exhibitions-indian-textiles.md)。南肯辛顿方面以巡回展览把藏品送往地方博物馆与艺术学校

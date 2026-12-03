@@ -49,4 +49,8 @@ location: "印度"
 **与event**
 - `exemplified_by`（出）：[万国工业博览会（great-exhibition-1851）](../event/great-exhibition-1851.md)。印度装饰的图版材料来自1851年博览会印度藏品
 - `has_subject`（入）：[1955年“印度织物与纹样”展（Textiles and Ornaments of India）](../event/textiles-and-ornaments-of-india-exhibition-1955.md)。展览以印度织物与装饰艺术为主题
+- `has_subject`（入）：[1851年博览会印度藏品选购](../event/indian-object-selection-1851.md)。选购对象为博览会中的印度工艺品，后成为印度装饰图版的来源
+
+**与work**
+- `instantiates`（入）：[奥兰加巴德花卉纹丝织物（V&A 799-1852）](../work/aurangabad-woven-silk-799-1852.md)。其重复花卉纹与莫卧儿、德干风格被作为印度装饰的实例
 

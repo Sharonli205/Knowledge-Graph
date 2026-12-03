@@ -49,4 +49,5 @@ links: []
 - `exemplified_by`（出）：[1837年曼彻斯特机械学院展览](../event/manchester-mechanics-institution-exhibition-1837.md)。机械学院展览是趣味教育理念的早期实践
 - `exemplified_by`（出）：[万国工业博览会（great-exhibition-1851）](../event/great-exhibition-1851.md)。1851年博览会继承并放大展览的趣味教育功能
 - `has_subject`（入）：[1837年曼彻斯特机械学院展览](../event/manchester-mechanics-institution-exhibition-1837.md)。展览以向工人普及趣味与制造知识为宗旨
+- `has_subject`（入）：[错误原理陈列室（“恐怖屋”）](../event/gallery-of-false-principles.md)。以正反范例并置教育公众趣味
 

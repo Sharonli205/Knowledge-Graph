@@ -27312,5 +27312,348 @@
     "predicate": "influenced",
     "target": "units/concept/exhibition-trophy",
     "evidence": "其废除奖杯制度的主张构成对奖杯陈列体系的公开批判"
+  },
+  {
+    "rel_id": "rel-vkh-f7a14cdb92",
+    "source": "units/work/aurangabad-woven-silk-799-1852",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "1851年购入后入藏南肯辛顿博物馆，今属 V&A 亚洲藏品"
+  },
+  {
+    "rel_id": "rel-vkh-e5e4329c78",
+    "source": "units/work/aurangabad-woven-silk-799-1852",
+    "predicate": "instantiates",
+    "target": "units/culture/indian-ornament",
+    "evidence": "其重复花卉纹与莫卧儿、德干风格被作为印度装饰的实例"
+  },
+  {
+    "rel_id": "rel-vkh-ad742eb401",
+    "source": "units/work/banarasi-kincob-jhaldar",
+    "predicate": "instantiates",
+    "target": "units/term/kincob",
+    "evidence": "该件是 Kincob 术语所指的金银线丝织物实例"
+  },
+  {
+    "rel_id": "rel-vkh-1e83796782",
+    "source": "units/work/banarasi-kincob-jhaldar",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "1851年购入后入藏南肯辛顿博物馆"
+  },
+  {
+    "rel_id": "rel-vkh-ac8de27741",
+    "source": "units/event/indian-object-selection-1851",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "选购在伦敦万国工业博览会现场进行"
+  },
+  {
+    "rel_id": "rel-vkh-d546fd87ac",
+    "source": "units/event/indian-object-selection-1851",
+    "predicate": "has_subject",
+    "target": "units/culture/indian-ornament",
+    "evidence": "选购对象为博览会中的印度工艺品，后成为印度装饰图版的来源"
+  },
+  {
+    "rel_id": "rel-vkh-427467ee99",
+    "source": "units/event/east-india-company-auction-1852",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "拍卖在伦敦举行"
+  },
+  {
+    "rel_id": "rel-vkh-923884d9e1",
+    "source": "units/event/east-india-company-auction-1852",
+    "predicate": "has_subject",
+    "target": "units/term/kincob",
+    "evidence": "金科布是拍卖中因按贵金属计价而遭贱售的代表性织物"
+  },
+  {
+    "rel_id": "rel-vkh-0205305308",
+    "source": "units/procedure/circulating-exhibitions-indian-textiles",
+    "predicate": "procedure_used_by",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "南肯辛顿方面以巡回展览把藏品送往地方博物馆与艺术学校"
+  },
+  {
+    "rel_id": "rel-vkh-232378342c",
+    "source": "units/event/grammar-distribution-schools-of-art-1857",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "购书与配送由伦敦的南肯辛顿方面办理"
+  },
+  {
+    "rel_id": "rel-vkh-54ee07193d",
+    "source": "units/institution/india-museum",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "馆址先后位于伦敦利德贺街与白厅"
+  },
+  {
+    "rel_id": "rel-vkh-3140cd2cfc",
+    "source": "units/institution/india-museum",
+    "predicate": "part_of",
+    "target": "units/institution/east-india-company",
+    "evidence": "该馆为东印度公司设立并管理的博物馆"
+  },
+  {
+    "rel_id": "rel-vkh-ed519e185e",
+    "source": "units/concept/art-science-complex",
+    "predicate": "influenced",
+    "target": "units/concept/indirect-imitation-of-nature",
+    "evidence": "艺术—科学复合体支撑对自然法则的间接模仿"
+  },
+  {
+    "rel_id": "rel-vkh-946b414fd4",
+    "source": "units/concept/indirect-imitation-of-nature",
+    "predicate": "subject_of",
+    "target": "units/publication/the-grammar-of-ornament",
+    "evidence": "《装饰语法》被引为同一自然法则与装饰观的代表"
+  },
+  {
+    "rel_id": "rel-vkh-ba3cf4059c",
+    "source": "units/concept/manuring-the-nation",
+    "predicate": "proposed_by",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔在《五十年公务》中提出并辩护这一策略"
+  },
+  {
+    "rel_id": "rel-vkh-444ee861bc",
+    "source": "units/procedure/south-kensington-national-curriculum",
+    "predicate": "operationalizes",
+    "target": "units/concept/manuring-the-nation",
+    "evidence": "以分层绘画训练实现“为国民施肥”的长期策略"
+  },
+  {
+    "rel_id": "rel-vkh-331d3acd1a",
+    "source": "units/person/johann-wolfgang-von-goethe",
+    "predicate": "influenced",
+    "target": "units/concept/art-science-complex",
+    "evidence": "凯泽把歌德列为以审美方式从事科学的关键人物"
+  },
+  {
+    "rel_id": "rel-vkh-b8960bdf38",
+    "source": "units/person/johann-wolfgang-von-goethe",
+    "predicate": "influenced",
+    "target": "units/concept/indirect-imitation-of-nature",
+    "evidence": "自然法则说支撑“间接模仿自然”的理论"
+  },
+  {
+    "rel_id": "rel-vkh-cd27e4f7c3",
+    "source": "units/person/johann-heinrich-pestalozzi",
+    "predicate": "influenced",
+    "target": "units/concept/manuring-the-nation",
+    "evidence": "绘画普遍论为面向全民的基础绘画教育提供依据"
+  },
+  {
+    "rel_id": "rel-vkh-24efaabd16",
+    "source": "units/publication/manual-of-design",
+    "predicate": "authored_by",
+    "target": "units/person/richard-redgrave",
+    "evidence": "雷德格雷夫著，身后由 G. R. Redgrave 汇编"
+  },
+  {
+    "rel_id": "rel-vkh-0c78352e1f",
+    "source": "units/publication/manual-of-design",
+    "predicate": "has_subject",
+    "target": "units/concept/indirect-imitation-of-nature",
+    "evidence": "书中以“分析”而非复制自然为教学原则"
+  },
+  {
+    "rel_id": "rel-vkh-a336e757e2",
+    "source": "units/event/gallery-of-false-principles",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "设于伦敦马尔伯勒宫"
+  },
+  {
+    "rel_id": "rel-vkh-2343050e96",
+    "source": "units/event/gallery-of-false-principles",
+    "predicate": "has_subject",
+    "target": "units/concept/exhibition-as-taste-education",
+    "evidence": "以正反范例并置教育公众趣味"
+  },
+  {
+    "rel_id": "rel-vkh-66f3ab2144",
+    "source": "units/person/lyon-playfair",
+    "predicate": "member_of",
+    "target": "units/institution/board-of-trade-department-of-science-and-art",
+    "evidence": "与科尔共同掌管科学艺术部，负责科学一方。"
+  },
+  {
+    "rel_id": "rel-vkh-25e3ad5fa4",
+    "source": "units/person/lyon-playfair",
+    "predicate": "member_of",
+    "target": "units/institution/royal-commission-exhibition-1851",
+    "evidence": "1883至1889年任1851年博览会皇家委员会秘书。"
+  },
+  {
+    "rel_id": "rel-vkh-6ba2abd7a1",
+    "source": "units/person/lyon-playfair",
+    "predicate": "influenced",
+    "target": "units/institution/imperial-college-of-science",
+    "evidence": "推动一系列教育委员会，促成该院1898年创建。"
+  },
+  {
+    "rel_id": "rel-vkh-fb46349b63",
+    "source": "units/institution/patent-museum",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "1883年前属科尔的南肯辛顿机构体系。"
+  },
+  {
+    "rel_id": "rel-vkh-49e966955c",
+    "source": "units/institution/patent-museum",
+    "predicate": "part_of",
+    "target": "units/institution/science-museum",
+    "evidence": "1893年科学博物馆成立后才并入。"
+  },
+  {
+    "rel_id": "rel-vkh-c0aded17c9",
+    "source": "units/institution/science-museum",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦南肯辛顿展览路西侧。"
+  },
+  {
+    "rel_id": "rel-vkh-dcba6e92d7",
+    "source": "units/institution/imperial-college-of-science",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦南肯辛顿。"
+  },
+  {
+    "rel_id": "rel-vkh-93254b861b",
+    "source": "units/institution/food-collection",
+    "predicate": "part_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "原设于南肯辛顿博物馆内，迁出后行政上仍受其管辖。"
+  },
+  {
+    "rel_id": "rel-vkh-57f1f1638f",
+    "source": "units/institution/food-collection",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "1872年后迁至伦敦贝思纳尔绿地。"
+  },
+  {
+    "rel_id": "rel-vkh-ade82bc50d",
+    "source": "units/concept/museum-as-teaching-apparatus",
+    "predicate": "exemplified_by",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "南肯辛顿博物馆是该理念的制度实例。"
+  },
+  {
+    "rel_id": "rel-vkh-8e8181b061",
+    "source": "units/concept/college-of-arts-and-manufactures",
+    "predicate": "proposed_by",
+    "target": "units/person/prince-albert",
+    "evidence": "阿尔伯特亲王自1851年起提出并推动该规划。"
+  },
+  {
+    "rel_id": "rel-vkh-7035cff4c2",
+    "source": "units/concept/college-of-arts-and-manufactures",
+    "predicate": "influenced",
+    "target": "units/institution/imperial-college-of-science",
+    "evidence": "帝国科学学院被 Robertson 称为隐含于1851年规划之中。"
+  },
+  {
+    "rel_id": "rel-vkh-328946af72",
+    "source": "units/person/jules-goury",
+    "predicate": "creator_of",
+    "target": "units/publication/plans-elevations-sections-and-details-of-the-alhambra",
+    "evidence": "与琼斯合作，两卷图集为二人在安达卢西亚观察工作的成果"
+  },
+  {
+    "rel_id": "rel-vkh-8be895092a",
+    "source": "units/institution/department-of-practical-art",
+    "predicate": "led_by",
+    "target": "units/person/henry-cole",
+    "evidence": "由亨利·科尔协调，并出任合并后博物馆的首任馆长"
+  },
+  {
+    "rel_id": "rel-vkh-09ec2982be",
+    "source": "units/institution/department-of-practical-art",
+    "predicate": "influenced_by",
+    "target": "units/person/owen-jones",
+    "evidence": "其设立反映了琼斯关于东方建筑与设计的经验；科尔协助琼斯拟定其教学所用的设计原理"
+  },
+  {
+    "rel_id": "rel-vkh-73d6c4658f",
+    "source": "units/building/christ-church-streatham",
+    "predicate": "created_by",
+    "target": "units/person/james-wild",
+    "evidence": "由詹姆斯·怀尔德设计"
+  },
+  {
+    "rel_id": "rel-vkh-9ff31ef0d8",
+    "source": "units/building/christ-church-streatham",
+    "predicate": "instantiates",
+    "target": "units/culture/islamic-revival",
+    "evidence": "评论界称之为“新伊斯兰风格”"
+  },
+  {
+    "rel_id": "rel-vkh-510a65c6fe",
+    "source": "units/building/christ-church-streatham",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦斯特里汉姆"
+  },
+  {
+    "rel_id": "rel-vkh-b21d1d946e",
+    "source": "units/building/leighton-house-arab-hall",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "莱顿故居位于伦敦肯辛顿"
+  },
+  {
+    "rel_id": "rel-vkh-f0e5007cd2",
+    "source": "units/building/leighton-house-arab-hall",
+    "predicate": "instantiates",
+    "target": "units/culture/moresque-ornament",
+    "evidence": "设计依据艾奇逊在摩尔西班牙的素描，并使用大马士革彩窗与墙砖"
+  },
+  {
+    "rel_id": "rel-vkh-f7cbe56ca8",
+    "source": "units/building/8-kensington-palace-gardens",
+    "predicate": "created_by",
+    "target": "units/person/owen-jones",
+    "evidence": "由欧文·琼斯设计"
+  },
+  {
+    "rel_id": "rel-vkh-73f220945e",
+    "source": "units/building/8-kensington-palace-gardens",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦肯辛顿宫花园"
+  },
+  {
+    "rel_id": "rel-vkh-41ea120db8",
+    "source": "units/building/8-kensington-palace-gardens",
+    "predicate": "instantiates",
+    "target": "units/culture/moresque-ornament",
+    "evidence": "以摩尔风格设计，立面为硬结混凝土装饰"
+  },
+  {
+    "rel_id": "rel-vkh-0a4285ba85",
+    "source": "units/culture/islamic-revival",
+    "predicate": "influenced_by",
+    "target": "units/person/owen-jones",
+    "evidence": "琼斯是来源所举的核心推动者，其东方建筑经验与设计原理影响复兴的接受"
+  },
+  {
+    "rel_id": "rel-vkh-0dae84a064",
+    "source": "units/culture/islamic-revival",
+    "predicate": "influenced_by",
+    "target": "units/person/james-wild",
+    "evidence": "怀尔德以重形式与功能的伊斯兰风格教堂获得评论界认可"
+  },
+  {
+    "rel_id": "rel-vkh-8c728243b4",
+    "source": "units/culture/islamic-revival",
+    "predicate": "influenced_by",
+    "target": "units/culture/moresque-ornament",
+    "evidence": "摩尔装饰传统为伊斯兰复兴提供形式与色彩语汇"
   }
 ]

@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1560,
+    "person": 1564,
     "family": 8,
-    "institution": 894,
+    "institution": 900,
     "political_entity": 97,
     "civilization": 16,
-    "culture": 151,
+    "culture": 152,
     "place": 148,
-    "building": 218,
-    "work": 817,
-    "publication": 438,
+    "building": 221,
+    "work": 819,
+    "publication": 439,
     "archive": 31,
-    "term": 313,
-    "concept": 729,
-    "event": 297,
-    "procedure": 257
+    "term": 314,
+    "concept": 735,
+    "event": 301,
+    "procedure": 259
   },
-  "total": 5974,
+  "total": 6004,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -308,6 +308,15 @@
       "confidence": "medium"
     },
     {
+      "path": "building/8-kensington-palace-gardens.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "肯辛顿宫花园8号（8 Kensington Palace Gardens）",
+      "name_en": "8 Kensington Palace Gardens",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "building/860-lake-shore-drive-apartments.md",
       "type": "building",
       "sub_type": "domestic",
@@ -565,6 +574,15 @@
       "sub_type": "other",
       "title": "乔乔升公寓楼（chochol-apartment-building）",
       "name_en": "chochol-apartment-building",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/christ-church-streatham.md",
+      "type": "building",
+      "sub_type": "religious",
+      "title": "斯特里汉姆基督教堂（Christ Church, Streatham）",
+      "name_en": "Christ Church, Streatham",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1213,6 +1231,15 @@
       "sub_type": "other",
       "title": "朗街公寓（lawn-road-flats）",
       "name_en": "lawn-road-flats",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/leighton-house-arab-hall.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "莱顿故居阿拉伯厅（Leighton House, Arab Hall）",
+      "name_en": "Leighton House, Arab Hall",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2828,6 +2855,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/art-science-complex.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "艺术—科学复合体（art-science complex）",
+      "name_en": "art-science complex",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/artificacao.md",
       "type": "concept",
       "sub_type": "theory",
@@ -3310,6 +3346,15 @@
       "sub_type": "concept",
       "title": "以藏品为核心的知识图谱（Collection-Centric Knowledge Graph）",
       "name_en": "Collection-Centric Knowledge Graph",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/college-of-arts-and-manufactures.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "艺术与制造学院（A College of Arts and Manufactures）",
+      "name_en": "A College of Arts and Manufactures",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5618,6 +5663,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/indirect-imitation-of-nature.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "对自然的间接模仿（indirect imitation of nature）",
+      "name_en": "indirect imitation of nature",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/industrial-archaeology.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6104,6 +6158,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/manuring-the-nation.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "为国民施肥（以基础绘画教育培养设计师）（manuring the nation）",
+      "name_en": "manuring the nation",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/marginal-difference.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6451,6 +6514,15 @@
       "sub_type": "theory",
       "title": "多地区进化理论（multiregional-hypothesis）",
       "name_en": "multiregional-hypothesis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/museum-as-teaching-apparatus.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "博物馆作为教学装置（museum as teaching apparatus）",
+      "name_en": "museum as teaching apparatus",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8507,6 +8579,15 @@
       "confidence": "high"
     },
     {
+      "path": "concept/typological-history.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "类型学历史（typological history）",
+      "name_en": "typological history",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/un-private-house.md",
       "type": "concept",
       "sub_type": "concept",
@@ -9603,6 +9684,15 @@
       "name_en": "international-style",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "culture/islamic-revival.md",
+      "type": "culture",
+      "sub_type": "style",
+      "title": "伊斯兰复兴（Islamic Revival）",
+      "name_en": "Islamic Revival",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "culture/japanese-haiku.md",
@@ -10946,6 +11036,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/east-india-company-auction-1852.md",
+      "type": "event",
+      "sub_type": "economic_event",
+      "title": "1852年东印度公司印度物件拍卖（East India Company auction of Indian objects, 1852）",
+      "name_en": "East India Company auction of Indian objects, 1852",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/el-arte-en-la-vida-diaria.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -11207,6 +11306,15 @@
       "confidence": "high"
     },
     {
+      "path": "event/gallery-of-false-principles.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "错误原理陈列室（“恐怖屋”）（Gallery of False Principles (Chamber of Horrors)）",
+      "name_en": "Gallery of False Principles (Chamber of Horrors)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/geraldika-truda.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -11275,6 +11383,15 @@
       "sub_type": "publication_event",
       "title": "戈雷尔报告（gorrell-report）",
       "name_en": "gorrell-report",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/grammar-distribution-schools-of-art-1857.md",
+      "type": "event",
+      "sub_type": "other",
+      "title": "1857年《装饰法则》配送艺术学校（Distribution of The Grammar of Ornament to Schools of Art, 1857）",
+      "name_en": "Distribution of The Grammar of Ornament to Schools of Art, 1857",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11428,6 +11545,15 @@
       "sub_type": "founding",
       "title": "印度工业委员会成立（indian-industrial-commission-1916）",
       "name_en": "indian-industrial-commission-1916",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/indian-object-selection-1851.md",
+      "type": "event",
+      "sub_type": "other",
+      "title": "1851年博览会印度藏品选购（Selection of Indian objects from the Great Exhibition, 1851）",
+      "name_en": "Selection of Indian objects from the Great Exhibition, 1851",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14987,6 +15113,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/department-of-practical-art.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "应用艺术部（Department of Practical Art）",
+      "name_en": "Department of Practical Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/dermetfak.md",
       "type": "institution",
       "sub_type": "school",
@@ -15730,6 +15865,15 @@
       "sub_type": "company",
       "title": "冯特纳·爱德（fontana-arte）",
       "name_en": "fontana-arte",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/food-collection.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "食品收藏（Food Collection）",
+      "name_en": "Food Collection",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -16580,6 +16724,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/imperial-college-of-science.md",
+      "type": "institution",
+      "sub_type": "university",
+      "title": "帝国科学学院（Imperial College of Science）",
+      "name_en": "Imperial College of Science",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/imperial-institute.md",
       "type": "institution",
       "sub_type": "research_institute",
@@ -16648,6 +16801,15 @@
       "sub_type": "research_group",
       "title": "独立小组（Independent Group）",
       "name_en": "Independent Group",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/india-museum.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "印度博物馆（东印度公司）（India Museum (East India Company)）",
+      "name_en": "India Museum (East India Company)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18848,6 +19010,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/patent-museum.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "专利博物馆（Patent Museum）",
+      "name_en": "Patent Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/pears-soap.md",
       "type": "institution",
       "sub_type": "company",
@@ -19474,6 +19645,15 @@
       "sub_type": "school",
       "title": "芝加哥设计学校（“新包豪斯”）（school-of-design-chicago）",
       "name_en": "school-of-design-chicago",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/science-museum.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "科学博物馆（Science Museum）",
+      "name_en": "Science Museum",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -27569,11 +27749,29 @@
       "confidence": "medium"
     },
     {
+      "path": "person/johann-heinrich-pestalozzi.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "约翰·海因里希·裴斯泰洛齐（Johann Heinrich Pestalozzi）",
+      "name_en": "Johann Heinrich Pestalozzi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/johann-poppe.md",
       "type": "person",
       "sub_type": "architect",
       "title": "约翰·波佩（johann-poppe）",
       "name_en": "johann-poppe",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/johann-wolfgang-von-goethe.md",
+      "type": "person",
+      "sub_type": "theorist",
+      "title": "约翰·沃尔夫冈·冯·歌德（Johann Wolfgang von Goethe）",
+      "name_en": "Johann Wolfgang von Goethe",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28242,6 +28440,15 @@
       "name_en": "jules-cheret",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/jules-goury.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "朱尔·古里（Jules Goury）",
+      "name_en": "Jules Goury",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/julien-guadet.md",
@@ -29437,6 +29644,15 @@
       "sub_type": "designer",
       "title": "路易莎·桑博内特（Luiza Sambonet）",
       "name_en": "Luiza Sambonet",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/lyon-playfair.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "里昂·普莱费尔（Lyon Playfair）",
+      "name_en": "Lyon Playfair",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -37793,6 +38009,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/circulating-exhibitions-indian-textiles.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "巡回展览与印度织物（Circulating exhibitions of Indian textiles）",
+      "name_en": "Circulating exhibitions of Indian textiles",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/clip-knot.md",
       "type": "procedure",
       "sub_type": "craft_technique",
@@ -39229,6 +39454,15 @@
       "sub_type": "research_method",
       "title": "社会网络分析法（Social Network Analysis）",
       "name_en": "Social Network Analysis",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/south-kensington-national-curriculum.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "南肯辛顿国家绘画课程（二十三阶段）（South Kensington national curriculum (twenty-three stages)）",
+      "name_en": "South Kensington national curriculum (twenty-three stages)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41769,6 +42003,15 @@
       "name_en": "manual-de-adultos",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "publication/manual-of-design.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《设计手册》（Manual of Design）",
+      "name_en": "Manual of Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "publication/manuale-tipografico-bodoni.md",
@@ -44876,6 +45119,15 @@
       "confidence": "medium"
     },
     {
+      "path": "term/kincob.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "金科布（Kincob）",
+      "name_en": "Kincob",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "term/kiosk.md",
       "type": "term",
       "sub_type": "object_type",
@@ -46883,6 +47135,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/aurangabad-woven-silk-799-1852.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "奥兰加巴德花卉纹丝织物（V&A 799-1852）（Aurangabad woven silk, V&A 799-1852）",
+      "name_en": "Aurangabad woven silk, V&A 799-1852",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/aurignacian-body-ornament.md",
       "type": "work",
       "sub_type": "jewelry",
@@ -46987,6 +47248,15 @@
       "sub_type": "poster",
       "title": "Banania海报（banania-poster）",
       "name_en": "banania-poster",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/banarasi-kincob-jhaldar.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "贝拿勒斯金科布“Kinkhob Jhaldar”（Banaras kincob 'Kinkhob Jhaldar'）",
+      "name_en": "Banaras kincob 'Kinkhob Jhaldar'",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

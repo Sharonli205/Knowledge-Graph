@@ -1,0 +1,413 @@
+{
+  "batch": "dohmen-south-kensington-method-revisited-batch1",
+  "source_ids": ["dohmen-south-kensington-method-revisited"],
+  "items": [
+    {
+      "slug": "art-science-complex",
+      "title_zh": "艺术—科学复合体",
+      "name_en": "art-science complex",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["art-science complex", "艺术—科学复合体", "艺术与科学复合体"],
+      "location": "",
+      "description_zh": "芭芭拉·惠特尼·凯泽用以解释维多利亚设计改革的观念：设计改革植根于一个把数学、科学、数字神秘主义以及从建筑、工程到机械设计的应用科学连接起来的“艺术—科学复合体”，其根基是德国自然哲学。多门认为这一复合体经阿尔伯特亲王从德国带入英国，并构成南肯辛顿教学法的思想背景。",
+      "description_en": "Barbara Whitney Keyser's term for the nexus of mathematics, science, numerical mysticism and applied sciences that grounded Victorian design reform in German natural philosophy.",
+      "body": [
+        {"field": "提出者", "value": "Barbara Whitney Keyser（多门转引并展开）"},
+        {"field": "思想根源", "value": "德国自然哲学"},
+        {"field": "构成", "value": "数学、科学、数字神秘主义、建筑与工程等应用科学"},
+        {"field": "英国传播", "value": "阿尔伯特亲王"}
+      ],
+      "context": "多门在论证南肯辛顿教学法以几何与植物纹样替代人体写生的哲学依据时，引入凯泽的“艺术—科学复合体”概念。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该概念是全文解释南肯辛顿教学法思想根源的核心分析工具，来源有明确定义与展开。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "定义",
+          "span": "L207",
+          "quote": "design reform was rooted in an ‘art-science complex’ that connected ‘mathematics, science, numerical mysticism and applied sciences ranging from architecture and engineering to machine design’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "思想根源",
+          "span": "L207",
+          "quote": "She points to the German poet Johann Wolfgang von Goethe as a key figure in this regard who articulated an aesthetic approach to science",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "英国传播",
+          "span": "L225",
+          "quote": "who had supported the idea of Schools of Design and Cole’s efforts every step of the way and who, unsurprisingly perhaps, subscribed to the notion of the art-science complex, which he had brought with him from Germany.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced_by", "target": "person/johann-wolfgang-von-goethe", "note": "凯泽把歌德列为以审美方式从事科学的关键人物"},
+        {"predicate": "influenced", "target": "concept/indirect-imitation-of-nature", "note": "艺术—科学复合体支撑对自然法则的间接模仿"}
+      ]
+    },
+    {
+      "slug": "indirect-imitation-of-nature",
+      "title_zh": "对自然的间接模仿",
+      "name_en": "indirect imitation of nature",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["indirect imitation of nature", "对自然的间接模仿", "间接模仿自然"],
+      "location": "",
+      "description_zh": "凯泽为维多利亚设计改革运动提出的术语，指不复制自然外形，而是研究自然形态背后的法则，再以几何化、范例化的装饰表达这些法则。多门认为杜塔把这一术语扩展到南肯辛顿学派的美学意识形态，并据此解释南肯辛顿为何以几何与植物研究取代人体写生。",
+      "description_en": "Keyser's term for the design reform principle of studying the laws underlying natural form and expressing them in exemplary ornament rather than copying nature.",
+      "body": [
+        {"field": "提出者", "value": "Barbara Whitney Keyser"},
+        {"field": "扩展者", "value": "Arindam Dutta（用于南肯辛顿学派）"},
+        {"field": "核心", "value": "理解自然法则而非复制自然外形"},
+        {"field": "课程体现", "value": "几何、线条与植物纹样先于人体写生"}
+      ],
+      "context": "多门以此概念说明南肯辛顿课程对自然的研究是“分析”而非“模仿”，并与雷德格雷夫《设计手册》中的分析图式相印证。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该术语是全文解释南肯辛顿自然观与装饰理论的关键概念，来源给出定义、提出者与适用范围。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "术语",
+          "span": "L225",
+          "quote": "Reflecting this perspective, Keyser perceptively coined the term ‘indirect imitation of nature’ for the Victorian design reform movement (p.128), which Dutta extends to include the aesthetic ideology promoted by the South Kensington School (2007, p.103).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "教学目的",
+          "span": "L184",
+          "quote": "the declared aim of the South Kensington method thus is neither to copy historic styles nor to imitate nature, but to understand the latter’s underlying principles and to express them in exemplary ornament",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "自然与装饰",
+          "span": "L223",
+          "quote": "the notion of an aesthetic-scientific discovery of the laws of form in nature, however, was closely linked to ornamentation",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "subject_of", "target": "publication/the-grammar-of-ornament", "note": "《装饰语法》被引为同一自然法则与装饰观的代表"},
+        {"predicate": "influenced_by", "target": "concept/art-science-complex", "note": "间接模仿自然以艺术—科学复合体为思想基础"}
+      ]
+    },
+    {
+      "slug": "manuring-the-nation",
+      "title_zh": "为国民施肥（以基础绘画教育培养设计师）",
+      "name_en": "manuring the nation",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["manuring the nation", "manuring the country", "为国民施肥", "以基础绘画教育施肥国民"],
+      "location": "",
+      "description_zh": "科尔为南肯辛顿设计教育辩护时使用的核心比喻：与其指望设计学校立刻造出设计师，不如以小学基础绘画教育“给全国施肥”，让设计师随时间“自然”生长。多门认为这一长期策略使绘画优先于设计，并把设计业的收益视为日后自然结出的果实。",
+      "description_en": "Henry Cole's metaphor for a long-term national strategy of elementary drawing education that would 'naturally' produce designers for industry over time.",
+      "body": [
+        {"field": "提出者", "value": "Henry Cole"},
+        {"field": "出处", "value": "Fifty Years of Public Work（1884）"},
+        {"field": "手段", "value": "小学基础绘画教育与绘画师资培训"},
+        {"field": "目标", "value": "随时间自然产生工业设计师"}
+      ],
+      "context": "多门引科尔《五十年公务》说明艺术学校为何重绘画轻设计，并以此反驳“南肯辛顿方法无成效”的流行批评。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该比喻是科尔设计教育战略的自我表述，也是多门重新评价南肯辛顿方法的核心论据。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "策略",
+          "span": "L131",
+          "quote": "his strategy was rather conceived in terms of ‘manuring the country with elementary drawing power’, arguing that this was the right approach to design education and that ‘well developed fruits could be obtained from it’ (p.281).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "长期逻辑",
+          "span": "L129",
+          "quote": "He also argues the overarching emphasis on drawing rather than design in terms of a long-term strategy to ‘naturally’ generate designers over time",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "政策含义",
+          "span": "L239",
+          "quote": "The instituting of drawing classes in elementary schools in parallel to the training provided in the Schools of Art thus needs to be understood as an effort in the aesthetic ‘manuring of the nation’, with designing for industry an envisaged benefit further down the line.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/henry-cole", "note": "科尔在《五十年公务》中提出并辩护这一策略"},
+        {"predicate": "operationalized_by", "target": "procedure/south-kensington-national-curriculum", "note": "以二十三阶段国家课程与小学绘画教育落实"}
+      ]
+    },
+    {
+      "slug": "south-kensington-national-curriculum",
+      "title_zh": "南肯辛顿国家绘画课程（二十三阶段）",
+      "name_en": "South Kensington national curriculum (twenty-three stages)",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["South Kensington national curriculum", "twenty-three stages", "南肯辛顿国家课程", "二十三阶段绘画课程"],
+      "location": "",
+      "description_zh": "科尔团队在戴斯七级制基础上扩展而成的全国性绘画教学体系，共二十三阶段，逐级考核认证后方可进入下一阶段。前五阶段专攻装饰与线性、几何、透视和机械制图，自然写生要到第十阶段才出现，设计课程到第二十二阶段才进入，且最终的应用设计阶段主要培养师资而非工业设计师。",
+      "description_en": "The twenty-three-stage national drawing curriculum devised by Cole's team, beginning with line, geometry and ornament and deferring drawing from nature and design to its final stages.",
+      "body": [
+        {"field": "前身", "value": "William Dyce 的七级制"},
+        {"field": "阶段数", "value": "二十三阶段"},
+        {"field": "前五阶段", "value": "线条、透视、建筑机械制图、平面与立体装饰临摹、明暗"},
+        {"field": "自然写生", "value": "第十阶段引入"},
+        {"field": "设计课程", "value": "第二十二阶段引入"}
+      ],
+      "context": "多门逐段拆解课程结构，用以说明南肯辛顿方法的原则性——几何与装饰优先并非疏漏，而是自然法则观的选择。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该课程是南肯辛顿教学法的制度核心，来源对其阶段、顺序与培养目标有连续而具体的描述。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "阶段扩展",
+          "span": "L135",
+          "quote": "except for the expansion of Dyce’s seven-tier system to twenty-three stages in the curriculum Cole and his team had devised.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "课程顺序",
+          "span": "L135",
+          "quote": "Now drawing from nature was only introduced at stage ten, and design only appeared on the syllabus at stage twenty-two",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "前五阶段",
+          "span": "L137",
+          "quote": "The initial five stages of the training at the Schools of Art were now dedicated to the study of ornament and commenced with linear drawing, the study of perspective and mechanical drawing of architecture, followed by freehand outline drawings of ornament from the flat and in the round and exercises in shading.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "培养目标",
+          "span": "L141",
+          "quote": "Overall the curriculum was thus, surprisingly, at no stage geared towards producing designers for industry, but revolved around training a new kind of art teacher",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/manuring-the-nation", "note": "以分层绘画训练实现“为国民施肥”的长期策略"}
+      ]
+    },
+    {
+      "slug": "johann-wolfgang-von-goethe",
+      "title_zh": "约翰·沃尔夫冈·冯·歌德",
+      "name_en": "Johann Wolfgang von Goethe",
+      "type": "person",
+      "sub_type": "theorist",
+      "aliases": ["Goethe", "Johann Wolfgang von Goethe", "歌德"],
+      "location": "",
+      "description_zh": "德国诗人与自然哲学家，多门据凯泽的研究把他视为南肯辛顿美学的重要思想来源。歌德在《植物变形记》中提出原型植物（Urpflanze）观念，认为植物形态按可被直观把握的自然法则生成；他又主张古代艺术杰作与自然杰作遵循同样的“真实而自然的法则”，并把基于深刻知识的“风格”置于最高位置。",
+      "description_en": "German poet and natural philosopher whose idea of the Urpflanze and of art and nature obeying the same laws underpinned the South Kensington aesthetic.",
+      "body": [
+        {"field": "领域", "value": "诗歌、自然哲学、植物形态学"},
+        {"field": "关键著作", "value": "《植物变形记》（1790）"},
+        {"field": "核心观念", "value": "原型植物（Urpflanze）；艺术与自然同循自然法则"},
+        {"field": "对南肯辛顿的意义", "value": "以有机自然法则取代先验理想的美学依据"}
+      ],
+      "context": "多门在“艺术、科学与自然法则”一节以歌德说明南肯辛顿课程为何把自然研究理解为对生成法则的把握，而非对表象的模仿。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "歌德是全文自然哲学论证的关键人物，来源对其植物形态学、艺术与自然同法及“风格”说均有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "原型植物",
+          "span": "L209",
+          "quote": "In Metamorphosis of Plants (1790), Goethe, for example, posited the notion of an archetypal plant (Urpflanze), which he came to understand as the underlying pattern of generation that can be intuited through studying the metamorphosis of botanical form.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "艺术与自然同法",
+          "span": "L211",
+          "quote": "antique ‘masterpieces were produced by man in accordance with the same true and natural laws as the masterpieces of nature’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "风格说",
+          "span": "L219",
+          "quote": "For him style is thus ‘based on the profoundest knowledge, and the essence of things insofar as we can recognize it in visible and tangible form’",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/art-science-complex", "note": "凯泽把歌德列为以审美方式从事科学的关键人物"},
+        {"predicate": "influenced", "target": "concept/indirect-imitation-of-nature", "note": "自然法则说支撑“间接模仿自然”的理论"}
+      ]
+    },
+    {
+      "slug": "johann-heinrich-pestalozzi",
+      "title_zh": "约翰·海因里希·裴斯泰洛齐",
+      "name_en": "Johann Heinrich Pestalozzi",
+      "type": "person",
+      "sub_type": "educator",
+      "aliases": ["Pestalozzi", "Johann Heinrich Pestalozzi", "裴斯泰洛齐"],
+      "location": "",
+      "description_zh": "瑞士教育改革者，主张为穷人提供教育，并为幼儿设计以平行线、交线和三角形、圆形、方形等基本形为核心的“形式字母表”教学法，以培养儿童的“造型冲动”。他认为绘画能力普遍内在于人心，因而绘画术应成为普遍要求；多门把这一信念视为南肯辛顿基础绘画课程的先声。",
+      "description_en": "Swiss educational reformer whose 'alphabet of forms' and claim that drawing is a universal requirement prefigured the South Kensington elementary drawing curriculum.",
+      "body": [
+        {"field": "领域", "value": "教育改革"},
+        {"field": "教学法", "value": "平行线、交线与基本几何形的“形式字母表”"},
+        {"field": "主张", "value": "绘画术应成为普遍要求"},
+        {"field": "对南肯辛顿的意义", "value": "基础几何绘画面向普通人的教育依据"}
+      ],
+      "context": "多门把裴斯泰洛齐与歌德并列，说明南肯辛顿以线条和基本形打底的教学法有其教育哲学来源。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对裴斯泰洛齐的教学法、主张及其与南肯辛顿课程的关系有连续两句以上的实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "教学法",
+          "span": "L227",
+          "quote": "He advocated an education for the poor and developed a pedagogy for nursery children that revolved around drawing parallel and intersecting lines as well as basic shapes such as triangles, circles and squares, advocated as an ‘alphabet of forms’, to foster the child’s ‘formative impulse’ in a structured approach to teaching (Dutta, 2007, p.92).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "绘画普遍论",
+          "span": "L227",
+          "quote": "Pestalozzi, moreover, held that ‘the art of drawing ought to be a universal requirement’ on the grounds that ‘the faculty for it is universally inherent in the constitution of the human mind’ and that it constitutes a ‘spontaneous impulse of nature’ to be fostered (p.92).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "influenced", "target": "concept/manuring-the-nation", "note": "绘画普遍论为面向全民的基础绘画教育提供依据"}
+      ]
+    },
+    {
+      "slug": "manual-of-design",
+      "title_zh": "《设计手册》",
+      "name_en": "Manual of Design",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": ["Manual of Design", "Redgrave's Manual of Design", "《设计手册》"],
+      "location": "",
+      "description_zh": "理查德·雷德格雷夫1890年刊行的设计教学手册，由教育委员会出版，汇编其文章与讲演。书中比较英、法、德三国设计教育：法国长于“自由与流畅”却牺牲“正确与真实”，德国培养熟练的绘图员与模型师，英国则以“细致精确的模仿”求自由，目标是培养面向制造的设计师并灌输装饰艺术原理。",
+      "description_en": "Richard Redgrave's 1890 design manual comparing French facility, German draughtsmanship and the British South Kensington method of precise imitation and principles of decorative art.",
+      "body": [
+        {"field": "作者", "value": "Richard Redgrave"},
+        {"field": "出版年", "value": "1890"},
+        {"field": "出版机构", "value": "Committee of Council on Education（London: Chapman and Hall）"},
+        {"field": "内容", "value": "英、法、德设计教育比较；装饰与自然分析"}
+      ],
+      "context": "多门以《设计手册》为南肯辛顿方法最系统的自我辩护文本，用其比较法国“facility”与英国“scientific principle”。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "该手册是全文论证南肯辛顿教学原则的主要一手文献，来源对其作者、主张与比较框架有多处直接引述。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "对法国体系的评价",
+          "span": "L172",
+          "quote": "Redgrave, in his Manual of Design, characterises the French system of instruction in terms of its ‘great freedom and ease of execution’, which, as he stresses, is achieved at the expense of ‘correctness and truth’ (1890, p.160).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "英国方法",
+          "span": "L172",
+          "quote": "the South Kensington pedagogy in contrast ‘seeks freedom through knowledge attained by careful and precise imitation’",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "三国比较",
+          "span": "L180",
+          "quote": "He ultimately contrasts the German and the British methods in terms of mechanical versus artistic approaches to design, arguing the German system produces ‘good draughtsmen and modellers, intelligent artizans [sic] skilled to handle the pencil and the modelling tool’ while the British model aims to educate ‘designers for manufacture’ and ‘to instil the principles of decorative art’ (p.165)",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/richard-redgrave", "note": "雷德格雷夫著，身后由 G. R. Redgrave 汇编"},
+        {"predicate": "has_subject", "target": "concept/indirect-imitation-of-nature", "note": "书中以“分析”而非复制自然为教学原则"}
+      ]
+    },
+    {
+      "slug": "gallery-of-false-principles",
+      "title_zh": "错误原理陈列室（“恐怖屋”）",
+      "name_en": "Gallery of False Principles (Chamber of Horrors)",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": ["Gallery of False Principles", "Chamber of Horrors", "错误原理陈列室", "恐怖屋"],
+      "location": "伦敦",
+      "description_zh": "科尔在马尔伯勒宫工艺品博物馆设置的示众性陈列，既展获认可的范例，也展应避免的反面样品，以教导公众何为好设计。该陈列很快被称为“恐怖屋”，又因被点名的制造商不满而仓促撤除；狄更斯在《家常话》中借克伦皮特先生参观此室，讽刺其趣味规训。",
+      "description_en": "Cole's didactic display of bad-design examples at the Museum of Manufacture, nicknamed the 'Chamber of Horrors' and satirised by Dickens.",
+      "body": [
+        {"field": "设置者", "value": "Henry Cole"},
+        {"field": "场所", "value": "马尔伯勒宫工艺品博物馆（Museum of Manufacture）"},
+        {"field": "性质", "value": "正反范例并置的趣味教育陈列"},
+        {"field": "别名", "value": "Chamber of Horrors（恐怖屋）"},
+        {"field": "结局", "value": "因制造商不满而仓促撤除"}
+      ],
+      "context": "多门以此说明科尔“把趣味带给人民”的意图及其阶级平权含义，同时呈现当时舆论的嘲笑。",
+      "controversy": "该陈列以公开示众方式规训公众趣味，被时人讥为“恐怖屋”，并在制造商压力下迅速撤除。",
+      "admission": {
+        "role": "subject",
+        "reason": "该陈列是南肯辛顿趣味教育实践的具体事件，来源对其目的、别名、撤除与狄更斯讽刺均有实质陈述。"
+      },
+      "claims": [
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "设置目的",
+          "span": "L191",
+          "quote": "Envisaged by Cole as a ‘schoolroom for everyone’, he sought to instruct the public on matters of taste, that is, good design, by displaying not only approved examples, but also ones to be avoided, which were gathered in the Gallery of False Principles (Thorpe, 2019).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "别名",
+          "span": "L191",
+          "quote": "The latter was soon dubbed the ‘Chamber of Horrors’",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "撤除",
+          "span": "L191",
+          "quote": "it was not long before it was hastily disassembled since the manufacturers of these examples had been named and were not best pleased.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dohmen-south-kensington-method-revisited",
+          "field": "狄更斯讽刺",
+          "span": "L193",
+          "quote": "In the satire of the principles laid out by South Kensington commissioned by Charles Dickens for Household Words, the visit to the ‘Chamber of Horrors’ by the fictional character Mr. Crumpet is life changing",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {"predicate": "occurred_at", "target": "place/london", "note": "设于伦敦马尔伯勒宫"},
+        {"predicate": "has_subject", "target": "concept/exhibition-as-taste-education", "note": "以正反范例并置教育公众趣味"}
+      ]
+    }
+  ]
+}

@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与concept**
+- `proposed_by`（入）：[艺术与制造学院（A College of Arts and Manufactures）](../concept/college-of-arts-and-manufactures.md)。阿尔伯特亲王自1851年起提出并推动该规划。

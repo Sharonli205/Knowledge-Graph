@@ -50,3 +50,6 @@ location: ""
 
 **与institution**
 - `has_member`（入）：[英国贸易委员会（科学艺术部）](../institution/board-of-trade-department-of-science-and-art.md)。理查德·雷德格雷夫任美术专员
+
+**与publication**
+- `authored_by`（入）：[《设计手册》](../publication/manual-of-design.md)。雷德格雷夫著，身后由 G. R. Redgrave 汇编

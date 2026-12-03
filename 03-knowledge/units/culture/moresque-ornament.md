@@ -48,10 +48,13 @@ location: "西班牙格拉纳达"
 
 **与building**
 - `exemplified_by`（出）：[阿尔罕布拉宫（Alhambra）](../building/alhambra.md)。阿尔罕布拉是摩尔式装饰的顶点与唯一取材对象
+- `instantiates`（入）：[莱顿故居阿拉伯厅](../building/leighton-house-arab-hall.md)。设计依据艾奇逊在摩尔西班牙的素描，并使用大马士革彩窗与墙砖
+- `instantiates`（入）：[肯辛顿宫花园8号](../building/8-kensington-palace-gardens.md)。以摩尔风格设计，立面为硬结混凝土装饰
 
 **与concept**
 - `influenced_by`（出）：[几何建构](../concept/geometrical-construction.md)。摩尔式图案无论多复杂皆以几何构造为基础
 
 **与culture**
 - `predecessor_of`（入）：[希腊装饰](../culture/greek-ornament.md)。希腊回纹经阿拉伯回纹衍生出摩尔式交织图案
+- `influenced_by`（入）：[伊斯兰复兴](../culture/islamic-revival.md)。摩尔装饰传统为伊斯兰复兴提供形式与色彩语汇
 

@@ -67,6 +67,9 @@ location: ""
 - `located_at`（入）：[朗街公寓](../building/lawn-road-flats.md)。朗街公寓为伦敦的标准化公寓项目
 - `located_at`（入）：[主题住宅（Thematic House）](../building/thematic-house.md)。来源称其位于伦敦
 - `located_at`（入）：[西德纳姆水晶宫](../building/sydenham-crystal-palace.md)。位于伦敦南部郊区锡德纳姆
+- `located_at`（入）：[斯特里汉姆基督教堂](../building/christ-church-streatham.md)。位于伦敦斯特里汉姆
+- `located_at`（入）：[莱顿故居阿拉伯厅](../building/leighton-house-arab-hall.md)。莱顿故居位于伦敦肯辛顿
+- `located_at`（入）：[肯辛顿宫花园8号](../building/8-kensington-palace-gardens.md)。位于伦敦肯辛顿宫花园
 
 **与event**
 - `occurred_at`（入）：[万国工业博览会](../event/great-exhibition-1851.md)。博览会在伦敦举行
@@ -82,6 +85,10 @@ location: ""
 - `occurred_at`（入）：[恒河立体景观](../event/diorama-of-the-ganges-1850.md)。在摄政街波特兰画廊展出
 - `occurred_at`（入）：[印度大移动立体景观](../event/grand-moving-diorama-of-hindoostan-1851.md)。在贝克街市集“亚洲画廊”展出
 - `occurred_at`（入）：[1862年中世纪、文艺复兴及近代艺术品特展](../event/special-exhibition-works-of-art-1862.md)。展览在南肯辛顿博物馆举行，位于伦敦
+- `occurred_at`（入）：[1851年博览会印度藏品选购](../event/indian-object-selection-1851.md)。选购在伦敦万国工业博览会现场进行
+- `occurred_at`（入）：[1852年东印度公司印度物件拍卖](../event/east-india-company-auction-1852.md)。拍卖在伦敦举行
+- `occurred_at`（入）：[1857年《装饰法则》配送艺术学校](../event/grammar-distribution-schools-of-art-1857.md)。购书与配送由伦敦的南肯辛顿方面办理
+- `occurred_at`（入）：[错误原理陈列室（“恐怖屋”）](../event/gallery-of-false-principles.md)。设于伦敦马尔伯勒宫
 
 **与institution**
 - `located_at`（入）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。博物馆设于伦敦南肯辛顿
@@ -104,6 +111,10 @@ location: ""
 - `located_at`（入）：[维多利亚与阿尔伯特博物馆档案](../institution/va-archive.md)。档案与图书馆阅览室设于伦敦布莱斯大楼
 - `located_at`（入）：[1851年博览会皇家委员会](../institution/royal-commission-exhibition-1851.md)。委员会档案藏于伦敦帝国理工学院
 - `located_at`（入）：[霍尼曼博物馆](../institution/horniman-museum.md)。馆址在伦敦
+- `located_at`（入）：[印度博物馆（东印度公司）](../institution/india-museum.md)。馆址先后位于伦敦利德贺街与白厅
+- `located_at`（入）：[科学博物馆（Science Museum）](../institution/science-museum.md)。位于伦敦南肯辛顿展览路西侧。
+- `located_at`（入）：[帝国科学学院（Imperial College of Science）](../institution/imperial-college-of-science.md)。位于伦敦南肯辛顿。
+- `located_at`（入）：[食品收藏（Food Collection）](../institution/food-collection.md)。1872年后迁至伦敦贝思纳尔绿地。
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

@@ -47,6 +47,7 @@ location: "巴黎"
 **与person**
 - `has_member`（出）：[亨利·科尔（henry-cole）](../person/henry-cole.md)。亨利·科尔任英国展区总专员
 - `has_member`（出）：[理查德·瑞德格瑞福（richard-redgrave）](../person/richard-redgrave.md)。理查德·雷德格雷夫任美术专员
+- `member_of`（入）：[里昂·普莱费尔（Lyon Playfair）](../person/lyon-playfair.md)。与科尔共同掌管科学艺术部，负责科学一方。
 
 **与place**
 - `located_at`（出）：[巴黎（paris）](../place/paris.md)。办事处设于巴黎西尔克街14号

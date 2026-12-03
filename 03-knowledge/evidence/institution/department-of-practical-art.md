@@ -1,0 +1,8 @@
+# 证据：department-of-practical-art
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-department-of-practical-art-001 | units/institution/department-of-practical-art | 成立 | va-collecting-islam-kensington-connection | L25 | This was reflected in the establishment of the Department of Practical Art, set up immediately after the Great Exhibition and co-ordinated by Henry Cole. | basic_fact | article_va-collecting-islam-kensington-connection | — |
+| evd-department-of-practical-art-002 | units/institution/department-of-practical-art | 合并与沿革 | va-collecting-islam-kensington-connection | L25 | This Government department went on to combine with the Museum of Ornamental Art (both administered at Marlborough House) to form the South Kensington Museum, which in turn became the Victoria & Albert Museum. | basic_fact | article_va-collecting-islam-kensington-connection | — |
+| evd-department-of-practical-art-003 | units/institution/department-of-practical-art | 首任馆长 | va-collecting-islam-kensington-connection | L25 | Henry Cole became the museum’s first director. | basic_fact | article_va-collecting-islam-kensington-connection | — |
+| evd-department-of-practical-art-004 | units/institution/department-of-practical-art | 教学基础 | va-collecting-islam-kensington-connection | L27 | Cole worked to assist Jones in developing his ‘principles of design’ which were used as the teaching foundations for the Department of Practical Art. | basic_fact | article_va-collecting-islam-kensington-connection | — |

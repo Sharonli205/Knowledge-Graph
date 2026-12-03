@@ -1,0 +1,622 @@
+{
+  "batch": "ashmore-owen-jones-and-the-va-collections-batch1",
+  "source_ids": [
+    "ashmore-owen-jones-and-the-va-collections"
+  ],
+  "items": [
+    {
+      "slug": "kincob",
+      "title_zh": "金科布（Kincob）",
+      "name_en": "Kincob",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "Kincob",
+        "Kinkhob",
+        "金科布",
+        "金考布"
+      ],
+      "location": "印度",
+      "description_zh": "Kincob 是一个词源不确定的英语化术语，指以金、银包缠线（zari）为纬线织出花纹的富丽丝织物；金银线以丝芯外缠金属丝制成（kalabuttu zari）。Kincob 通常按重量出售。1851年博览会上展出的贝拿勒斯金科布为金地，以银、黑、红三色构成格纹，内含花卉图案，1852年清单记作“Kinkhob Jhaldar”。",
+      "description_en": "Kincob is an anglicised term of uncertain origin for a rich silk fabric patterned with weft threads of gold- and silver-wrapped zari, usually sold by weight.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "丝织物"
+        },
+        {
+          "field": "词源",
+          "value": "英语化术语，来源不确定"
+        },
+        {
+          "field": "材质",
+          "value": "丝、金银包缠线（zari）"
+        },
+        {
+          "field": "交易方式",
+          "value": "通常按重量出售"
+        }
+      ],
+      "context": "Ashmore 在讨论 V&A 印度织物收藏时，以 Kincob 说明1851年博览会上最受赞赏的印度织物类型及其在英国的流通与计价方式。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出定义、材质、交易方式与具体藏品，构成可独立解释的织物类型术语"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "定义",
+          "span": "L79",
+          "quote": "Kincob, an anglicised term of uncertain origin, is a rich silk fabric with patterns woven in a weft thread of gold and silver-wrapped thread (zari), made by wrapping gold or silver wire around a silk core (kalabuttu zari).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "交易",
+          "span": "L79",
+          "quote": "Kincob was usually sold by weight.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "实例",
+          "span": "L79",
+          "quote": "One example (figure 3) from Benares (Varanasi) has a gold ground and trellis design in silver, black and red, containing a flower pattern.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "exemplified_by",
+          "target": "work/banarasi-kincob-jhaldar",
+          "note": "1851年购入的贝拿勒斯金地格纹金科布是该术语的具体实例"
+        }
+      ]
+    },
+    {
+      "slug": "aurangabad-woven-silk-799-1852",
+      "title_zh": "奥兰加巴德花卉纹丝织物（V&A 799-1852）",
+      "name_en": "Aurangabad woven silk, V&A 799-1852",
+      "type": "work",
+      "sub_type": "textile",
+      "aliases": [
+        "Aurangabad woven silk",
+        "V&A Museum no. 799-1852",
+        "奥兰加巴德丝织物"
+      ],
+      "location": "印度马哈拉施特拉邦奥兰加巴德",
+      "description_zh": "奥兰加巴德（今马哈拉施特拉邦）出产的重复花卉纹丝织物，1851年博览会展出，以4英镑购入，并收入《装饰法则》图版。Henry Hardy Cole 1874年南肯辛顿博物馆印度收藏图录将其列为佳例，理由是柔和的色彩、“平”的图案与规则的重复，属莫卧儿与德干风格。该件在 V&A 的藏品编号为799-1852。",
+      "description_en": "A woven silk from Aurangabad with a repeating flowering plant design, bought for £4 from the 1851 Exhibition and illustrated in The Grammar of Ornament; V&A museum no. 799-1852.",
+      "body": [
+        {
+          "field": "产地",
+          "value": "奥兰加巴德，马哈拉施特拉邦"
+        },
+        {
+          "field": "工艺",
+          "value": "丝织，重复花卉植物纹"
+        },
+        {
+          "field": "购入",
+          "value": "1851年博览会，4英镑"
+        },
+        {
+          "field": "藏品号",
+          "value": "V&A Museum no. 799-1852"
+        }
+      ],
+      "context": "Ashmore 以该件说明 V&A 藏品与《装饰法则》图版之间的直接对应，并引 Henry Hardy Cole 1874年图录证明其被官方视为良善设计。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出产地、购入价格、藏品编号、图录评价与《装饰法则》图版对应，材料充分"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "形制与图版",
+          "span": "L75",
+          "quote": "An example of this is a woven silk fabric with repeating flowering plant design from Aurangabad, now in Maharashtra (figure 1) which was illustrated in the Grammar (figure 2).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "购入",
+          "span": "L75",
+          "quote": "It was purchased from the 1851 Exhibition for £4",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "藏品号与比较",
+          "span": "L102",
+          "quote": "In this respect, a woven silk from Aurangabad (V&A Museum no. 799-1852) can be compared with a floral motif reproduced in the Grammar ('Indian No.4', example 17) and with a wallpaper designed by Jones (V&A Museum no. PDP 8336:106).",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/south-kensington-museum",
+          "note": "1851年购入后入藏南肯辛顿博物馆，今属 V&A 亚洲藏品"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "culture/indian-ornament",
+          "note": "其重复花卉纹与莫卧儿、德干风格被作为印度装饰的实例"
+        }
+      ]
+    },
+    {
+      "slug": "banarasi-kincob-jhaldar",
+      "title_zh": "贝拿勒斯金科布“Kinkhob Jhaldar”",
+      "name_en": "Banaras kincob 'Kinkhob Jhaldar'",
+      "type": "work",
+      "sub_type": "textile",
+      "aliases": [
+        "Kinkhob Jhaldar",
+        "Benares kincob",
+        "贝拿勒斯金科布"
+      ],
+      "location": "印度贝拿勒斯（瓦拉纳西）",
+      "description_zh": "贝拿勒斯（瓦拉纳西）出产的金科布，金地，以银、黑、红三色构成格纹（jali，网纹），内含花卉图案。1851年博览会以32英镑10先令购入，1852年清单记作“Kinkhob Jhaldar”，并收入《装饰法则》图版。",
+      "description_en": "A gold-ground kincob from Benares (Varanasi) with a silver, black and red trellis (jali) design and flower pattern, bought for £32 10s from the 1851 Exhibition and illustrated in The Grammar of Ornament.",
+      "body": [
+        {
+          "field": "产地",
+          "value": "贝拿勒斯（瓦拉纳西）"
+        },
+        {
+          "field": "纹样",
+          "value": "金地，银、黑、红格纹（jali），花卉"
+        },
+        {
+          "field": "购入",
+          "value": "1851年博览会，32英镑10先令"
+        },
+        {
+          "field": "清单名",
+          "value": "Kinkhob Jhaldar"
+        }
+      ],
+      "context": "Ashmore 以该件说明金科布在1851年博览会上的高价购藏、1852年清单命名与《装饰法则》图版之间的连续关系。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出具体产地、纹样、价格、清单名称与图版位置，可独立成条"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "纹样",
+          "span": "L79",
+          "quote": "One example (figure 3) from Benares (Varanasi) has a gold ground and trellis design in silver, black and red, containing a flower pattern.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "购入与著录",
+          "span": "L79",
+          "quote": "It was purchased from the 1851 Exhibition for £32.10s (£32.50) and was described as ‘Kinkhob Jhaldar’ (Jhali or jali, trellis or net) in the 1852 Inventory and was illustrated in the Grammar (figure 4).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "产地传统",
+          "span": "L83",
+          "quote": "Benares (Varanasi) was, and remains, famous for its silk weaving, and a number of examples from its workshops were shown at the 1851 Exhibition.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "term/kincob",
+          "note": "该件是 Kincob 术语所指的金银线丝织物实例"
+        },
+        {
+          "predicate": "part_of",
+          "target": "institution/south-kensington-museum",
+          "note": "1851年购入后入藏南肯辛顿博物馆"
+        }
+      ]
+    },
+    {
+      "slug": "indian-object-selection-1851",
+      "title_zh": "1851年博览会印度藏品选购",
+      "name_en": "Selection of Indian objects from the Great Exhibition, 1851",
+      "type": "event",
+      "sub_type": "other",
+      "aliases": [
+        "Selection of Indian objects 1851",
+        "1851年印度藏品选购",
+        "1851年博览会藏品遴选"
+      ],
+      "location": "伦敦",
+      "description_zh": "1851年10月8日，Richard Redgrave 与 Owen Jones 在博览会现场、公众入场前从早上七点开始检选法国与印度展品，供设计学校收藏。遴选委员会由 Henry Cole、Redgrave、Jones、A.W. Pugin 与 John Rogers Herbert 组成，为马尔堡大楼的设计学校藏品选件，该收藏后来成为博物馆的重要核心。政府拨款的5000英镑中近四分之一用于购买博览会印度物件，其中印度织物占139件购件中的65件。",
+      "description_en": "On 8 October 1851 Redgrave and Owen Jones examined French and Indian objects at the Great Exhibition before public admission; the selection committee's purchases formed a core of the South Kensington Museum collections.",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1851年10月8日"
+        },
+        {
+          "field": "地点",
+          "value": "伦敦，万国工业博览会"
+        },
+        {
+          "field": "委员会",
+          "value": "Henry Cole、Richard Redgrave、Owen Jones、A.W. Pugin、John Rogers Herbert"
+        },
+        {
+          "field": "预算",
+          "value": "政府拨款5000英镑，近四分之一用于印度物件"
+        },
+        {
+          "field": "织物占比",
+          "value": "139件购件中65件为印度织物"
+        }
+      ],
+      "context": "Ashmore 引 Clive Wainwright 与 Cole 日记，说明1851年博览会的印度展品如何经遴选进入设计学校收藏，并成为南肯辛顿博物馆藏品的重要来源。",
+      "controversy": "Wainwright 质疑“1851年购藏定义了南肯辛顿博物馆收藏”的假设，但仍承认 Cole、Redgrave 与 Jones 在收藏形成中的关键作用。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出确切日期、参与者、委员会构成、预算与购件数量，是收藏形成的关键一次性事件"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "委员会",
+          "span": "L34",
+          "quote": "These individuals, together with A.W. Pugin (whose demise occurred during the process) and John Rogers Herbert, formed the committee for selecting objects from the Great Exhibition for the School of Design collection displayed at Marlborough House that was to form a substantial core of the Museum.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "日期与参与者",
+          "span": "L34",
+          "quote": "Wainwright has drawn attention to the following entry in Cole's Diary for 8 October 1851: 'Redgrave, O. Jones met and examined French and Indian articles for Schools of Design.'",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "工作方式",
+          "span": "L34",
+          "quote": "This was done in the exhibition itself, starting at seven o'clock in the morning, before the admission of the public.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "预算",
+          "span": "L34",
+          "quote": "nearly a quarter of the £5000 budget allocated by the Government was eventually spent on Indian objects from the exhibition",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "织物数量",
+          "span": "L36",
+          "quote": "accounting for sixty-five out of the 139 items purchased from the display.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "选购在伦敦万国工业博览会现场进行"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "culture/indian-ornament",
+          "note": "选购对象为博览会中的印度工艺品，后成为印度装饰图版的来源"
+        }
+      ]
+    },
+    {
+      "slug": "east-india-company-auction-1852",
+      "title_zh": "1852年东印度公司印度物件拍卖",
+      "name_en": "East India Company auction of Indian objects, 1852",
+      "type": "event",
+      "sub_type": "economic_event",
+      "aliases": [
+        "East India Company auction 1852",
+        "1852年东印度公司拍卖",
+        "印度收藏拍卖"
+      ],
+      "location": "伦敦",
+      "description_zh": "1852年，东印度公司在伦敦拍卖1851年博览会未售出的印度物件，南肯辛顿方面又花费500英镑购藏。《泰晤士报》称女王拿走了其中最好的东西，政府委员会则为实用艺术博物馆做了审慎挑选。金科布等织物在拍卖中按所含贵金属计价，被当作只能送进熔炉的废料廉价处理。",
+      "description_en": "In 1852 the East India Company auctioned Indian objects left unsold by the Great Exhibition; a further £500 was spent, and kincobs were priced by their precious-metal content and treated as material for the melting pot.",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1852年"
+        },
+        {
+          "field": "地点",
+          "value": "伦敦"
+        },
+        {
+          "field": "卖方",
+          "value": "东印度公司"
+        },
+        {
+          "field": "购藏支出",
+          "value": "500英镑"
+        },
+        {
+          "field": "拍卖逻辑",
+          "value": "织物按所含金银计价"
+        }
+      ],
+      "context": "Ashmore 以该拍卖说明1851年后印度物件进入英国博物馆收藏的第二条渠道，以及金科布等织物在商业估价体系中的贬抑。",
+      "controversy": "《泰晤士报》对拍卖评价甚低，称藏品“贬值”、精品已被抽走；金科布虽被艺术权威视为杰作，却因按贵金属计价而被廉价处置。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出年份、卖方、追加支出、报纸评价与织物计价方式，构成收藏形成的独立事件"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "时间与支出",
+          "span": "L38",
+          "quote": "A further £500 was spent the following year at the East India Company auction of Indian objects that had failed to sell at the exhibition, although the Times commented that:",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "拍卖评价",
+          "span": "L40",
+          "quote": "The Queen had the best of everything contained in it.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "计价方式",
+          "span": "L44",
+          "quote": "the prices they fetched [were] based upon the amount of precious metal used in the decoration.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "结局",
+          "span": "L44",
+          "quote": "they have been bought as useless for any other purpose than what they may bring in the melting pot.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "拍卖在伦敦举行"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "term/kincob",
+          "note": "金科布是拍卖中因按贵金属计价而遭贱售的代表性织物"
+        }
+      ]
+    },
+    {
+      "slug": "circulating-exhibitions-indian-textiles",
+      "title_zh": "巡回展览与印度织物",
+      "name_en": "Circulating exhibitions of Indian textiles",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": [
+        "circulating exhibitions",
+        "循环展览制度",
+        "巡回展览制度"
+      ],
+      "location": "英国",
+      "description_zh": "1850年代建立的巡回展览制度，使伦敦以外的博物馆与省级艺术学校能直接检视实物。1850年代中期选送巡回的21件织物中有13件来自印度。一些学校也自行购藏1851年博览会展出的印度织物，剑桥艺术学校在1860年代购入11件。",
+      "description_en": "A system of circulating exhibitions established in the 1850s sent objects, including Indian textiles, to provincial museums and schools of art for first-hand examination.",
+      "body": [
+        {
+          "field": "建立时间",
+          "value": "1850年代"
+        },
+        {
+          "field": "对象",
+          "value": "织物等实物"
+        },
+        {
+          "field": "印度占比",
+          "value": "21件巡回织物中13件来自印度"
+        },
+        {
+          "field": "学校自购",
+          "value": "剑桥艺术学校1860年代购入11件"
+        }
+      ],
+      "context": "Ashmore 在讨论《装饰法则》的流通时，把巡回展览作为图版之外让地方艺术学校接触印度织物实物的制度手段。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出制度建立时间、选件数量与地方学校购藏实例，构成可重复的展览配送方法"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "制度",
+          "span": "L59",
+          "quote": "The establishment of a system of circulating exhibitions in the 1850s allowed for first-hand examination of a wide range of objects.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "印度织物占比",
+          "span": "L59",
+          "quote": "Thirteen of the twenty-one textiles selected for circulation to museums and provincial schools of art in the mid-1850s were from India.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "学校购藏",
+          "span": "L59",
+          "quote": "Some schools also bought their own examples of Indian textiles, originally shown in the 1851 Exhibition; eleven pieces were bought for the Cambridge School of Art in the 1860s.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "institution/south-kensington-museum",
+          "note": "南肯辛顿方面以巡回展览把藏品送往地方博物馆与艺术学校"
+        }
+      ]
+    },
+    {
+      "slug": "grammar-distribution-schools-of-art-1857",
+      "title_zh": "1857年《装饰法则》配送艺术学校",
+      "name_en": "Distribution of The Grammar of Ornament to Schools of Art, 1857",
+      "type": "event",
+      "sub_type": "other",
+      "aliases": [
+        "Grammar distribution 1857",
+        "1857年《装饰法则》分发",
+        "《装饰法则》学校配送"
+      ],
+      "location": "英国",
+      "description_zh": "1857年，尽管《装饰法则》价格不菲，仍有50册《装饰法则》与25册琼斯《阿尔汉布拉宫》被购买并分发给艺术学校。此举使摩尔式、印度、中国、埃及等多种纹样得以在首都展场之外被检视。该书原价17英镑10先令，批量售予艺术学校时折价为10至12英镑。",
+      "description_en": "In 1857 fifty copies of The Grammar of Ornament and twenty-five copies of Jones's Alhambra were purchased for distribution to Schools of Art, extending pattern knowledge beyond London.",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1857年"
+        },
+        {
+          "field": "数量",
+          "value": "《装饰法则》50册；《阿尔汉布拉宫》25册"
+        },
+        {
+          "field": "对象",
+          "value": "艺术学校"
+        },
+        {
+          "field": "价格",
+          "value": "原价17英镑10先令，学校批量价10至12英镑"
+        }
+      ],
+      "context": "Ashmore 以该配送说明《装饰法则》如何从伦敦的展览与出版物流入地方艺术教育网络，成为全国性的纹样样本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出年份、册数、配送对象与折扣价格，是《装饰法则》流通的关键事件"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "意图",
+          "span": "L57",
+          "quote": "Jones intended the Grammar to reach as wide an audience as possible, particularly in the manufacturing districts of England",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "配送",
+          "span": "L59",
+          "quote": "were purchased for distribution to Schools of Art in 1857.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "流通效果",
+          "span": "L59",
+          "quote": "Thus details of Moorish, Indian, Chinese, Egyptian and many other types of designs could be inspected beyond the exhibition spaces of the capital.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "价格",
+          "span": "L173",
+          "quote": "Grammar was £17 10s, but was sold in bulk to the Schools of Art at a discounted price of £10 – £12.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "购书与配送由伦敦的南肯辛顿方面办理"
+        }
+      ]
+    },
+    {
+      "slug": "india-museum",
+      "title_zh": "印度博物馆（东印度公司）",
+      "name_en": "India Museum (East India Company)",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": [
+        "India Museum",
+        "East India Company Museum",
+        "东印度公司印度博物馆"
+      ],
+      "location": "伦敦",
+      "description_zh": "东印度公司的印度博物馆1791至1858年设于利德贺街，1858年藏品迁往白厅，1879年转入南肯辛顿博物馆。《装饰法则》“印度装饰”图版中的彩绘漆器即取自东印度公司收藏。印度工艺品在1851年博览会之前已通过该馆进入有限公众的视野。",
+      "description_en": "The East India Company's India Museum, based in Leadenhall Street from 1791 to 1858, moved to Whitehall in 1858 and to the South Kensington Museum in 1879; its collections supplied lacquer sources for The Grammar of Ornament.",
+      "body": [
+        {
+          "field": "性质",
+          "value": "东印度公司博物馆"
+        },
+        {
+          "field": "馆址",
+          "value": "利德贺街（1791–1858）；白厅（1858年起）"
+        },
+        {
+          "field": "藏品转入",
+          "value": "1879年转入南肯辛顿博物馆"
+        },
+        {
+          "field": "与《装饰法则》",
+          "value": "提供彩绘漆器图版来源"
+        }
+      ],
+      "context": "Ashmore 把印度博物馆视为1851年博览会之前英国公众接触印度工艺的既有渠道，并指出其藏品后来并入南肯辛顿博物馆，构成 V&A 印度收藏的一条来源。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出馆址变迁、藏品转入年份及其与《装饰法则》的材料关系，是 V&A 收藏形成的关键机构"
+      },
+      "claims": [
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "沿革",
+          "span": "L148",
+          "quote": "From 1791–1858 the East India Company's India Museum was based at Leadenhall Street; in 1858 the collections were transferred to Whitehall, and in 1879 to the South Kensington Museum.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "与《装饰法则》",
+          "span": "L61",
+          "quote": "The plates depicting ‘Indian Ornament’ in the Grammar were taken from ‘works in metal’, ‘specimens of painted lacquer work’ (from the East India Company collections) and ‘embroidered and woven fabrics’ shown in 1851 and at the Paris International Exposition of 1855.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "ashmore-owen-jones-and-the-va-collections",
+          "field": "公众影响",
+          "span": "L30",
+          "quote": "which had first come to the attention of a mass public at the 1851 Exhibition, and to that of a more limited audience at the East India Company’s Museum.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "馆址先后位于伦敦利德贺街与白厅"
+        },
+        {
+          "predicate": "part_of",
+          "target": "institution/east-india-company",
+          "note": "该馆为东印度公司设立并管理的博物馆"
+        }
+      ]
+    }
+  ]
+}

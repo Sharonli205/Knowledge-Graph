@@ -47,3 +47,6 @@ location: "London"
 **与place**
 - `located_at`（出）：[伦敦（london）](../place/london.md)。委员会档案藏于伦敦帝国理工学院
 
+**与person**
+- `member_of`（入）：[里昂·普莱费尔（Lyon Playfair）](../person/lyon-playfair.md)。1883至1889年任1851年博览会皇家委员会秘书。
+

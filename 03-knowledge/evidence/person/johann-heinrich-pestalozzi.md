@@ -1,0 +1,6 @@
+# 证据：johann-heinrich-pestalozzi
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-johann-heinrich-pestalozzi-001 | units/person/johann-heinrich-pestalozzi | 教学法 | dohmen-south-kensington-method-revisited | L227 | He advocated an education for the poor and developed a pedagogy for nursery children that revolved around drawing parallel and intersecting lines as well as basic shapes such as triangles, circles and squares, advocated as an ‘alphabet of forms’, to foster the child’s ‘formative impulse’ in a structured approach to teaching (Dutta, 2007, p.92). | source_claim | article_dohmen-south-kensington-method-revisited | — |
+| evd-johann-heinrich-pestalozzi-002 | units/person/johann-heinrich-pestalozzi | 绘画普遍论 | dohmen-south-kensington-method-revisited | L227 | Pestalozzi, moreover, held that ‘the art of drawing ought to be a universal requirement’ on the grounds that ‘the faculty for it is universally inherent in the constitution of the human mind’ and that it constitutes a ‘spontaneous impulse of nature’ to be fostered (p.92). | source_claim | article_dohmen-south-kensington-method-revisited | — |

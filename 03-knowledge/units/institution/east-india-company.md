@@ -62,6 +62,7 @@ location: ""
 
 **与institution**
 - `part_of`（入）：[1851年博览会加尔各答中央委员会](../institution/calcutta-central-committee-1851.md)。委员会属东印度公司印度政府主持的博览会征集组织
+- `part_of`（入）：[印度博物馆（东印度公司）](../institution/india-museum.md)。该馆为东印度公司设立并管理的博物馆
 
 **与procedure**
 - `procedure_used_by`（入）：[阿萨姆茶叶制造](../procedure/assam-tea-manufacture.md)。东印度公司在凯马昂与德拉敦的茶园苗圃以同一茶种制红茶与绿茶

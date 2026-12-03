@@ -1,0 +1,7 @@
+# 证据：manual-of-design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-manual-of-design-001 | units/publication/manual-of-design | 对法国体系的评价 | dohmen-south-kensington-method-revisited | L172 | Redgrave, in his Manual of Design, characterises the French system of instruction in terms of its ‘great freedom and ease of execution’, which, as he stresses, is achieved at the expense of ‘correctness and truth’ (1890, p.160). | source_claim | article_dohmen-south-kensington-method-revisited | — |
+| evd-manual-of-design-002 | units/publication/manual-of-design | 英国方法 | dohmen-south-kensington-method-revisited | L172 | the South Kensington pedagogy in contrast ‘seeks freedom through knowledge attained by careful and precise imitation’ | source_claim | article_dohmen-south-kensington-method-revisited | — |
+| evd-manual-of-design-003 | units/publication/manual-of-design | 三国比较 | dohmen-south-kensington-method-revisited | L180 | He ultimately contrasts the German and the British methods in terms of mechanical versus artistic approaches to design, arguing the German system produces ‘good draughtsmen and modellers, intelligent artizans [sic] skilled to handle the pencil and the modelling tool’ while the British model aims to educate ‘designers for manufacture’ and ‘to instil the principles of decorative art’ (p.165) | source_claim | article_dohmen-south-kensington-method-revisited | — |

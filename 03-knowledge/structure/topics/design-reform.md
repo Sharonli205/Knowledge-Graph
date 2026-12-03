@@ -353,6 +353,37 @@
 - [斯坦利与非洲展览（1890）（Stanley and African Exhibition (1890)）](../../units/event/stanley-and-african-exhibition-1890.md) — 证据（博览会/设计改革）
 - [帕特里克·格迪斯（Patrick Geddes）](../../units/person/patrick-geddes.md) — 证据（博览会/设计改革）
 
+- [金科布（Kincob）](../../units/term/kincob.md) — 证据（南肯辛顿系统/Owen Jones）
+- [奥兰加巴德花卉纹丝织物（V&A 799-1852）（Aurangabad woven silk, V&A 799-1852）](../../units/work/aurangabad-woven-silk-799-1852.md) — 证据（南肯辛顿系统/Owen Jones）
+- [贝拿勒斯金科布“Kinkhob Jhaldar”（Banaras kincob 'Kinkhob Jhaldar'）](../../units/work/banarasi-kincob-jhaldar.md) — 证据（南肯辛顿系统/Owen Jones）
+- [1851年博览会印度藏品选购（Selection of Indian objects from the Great Exhibition, 1851）](../../units/event/indian-object-selection-1851.md) — 证据（南肯辛顿系统/Owen Jones）
+- [1852年东印度公司印度物件拍卖（East India Company auction of Indian objects, 1852）](../../units/event/east-india-company-auction-1852.md) — 证据（南肯辛顿系统/Owen Jones）
+- [巡回展览与印度织物（Circulating exhibitions of Indian textiles）](../../units/procedure/circulating-exhibitions-indian-textiles.md) — 证据（南肯辛顿系统/Owen Jones）
+- [1857年《装饰法则》配送艺术学校（Distribution of The Grammar of Ornament to Schools of Art, 1857）](../../units/event/grammar-distribution-schools-of-art-1857.md) — 证据（南肯辛顿系统/Owen Jones）
+- [印度博物馆（东印度公司）（India Museum (East India Company)）](../../units/institution/india-museum.md) — 证据（南肯辛顿系统/Owen Jones）
+- [艺术—科学复合体（art-science complex）](../../units/concept/art-science-complex.md) — 证据（南肯辛顿系统/Owen Jones）
+- [对自然的间接模仿（indirect imitation of nature）](../../units/concept/indirect-imitation-of-nature.md) — 证据（南肯辛顿系统/Owen Jones）
+- [为国民施肥（以基础绘画教育培养设计师）（manuring the nation）](../../units/concept/manuring-the-nation.md) — 证据（南肯辛顿系统/Owen Jones）
+- [南肯辛顿国家绘画课程（二十三阶段）（South Kensington national curriculum (twenty-three stages)）](../../units/procedure/south-kensington-national-curriculum.md) — 证据（南肯辛顿系统/Owen Jones）
+- [约翰·沃尔夫冈·冯·歌德（Johann Wolfgang von Goethe）](../../units/person/johann-wolfgang-von-goethe.md) — 证据（南肯辛顿系统/Owen Jones）
+- [约翰·海因里希·裴斯泰洛齐（Johann Heinrich Pestalozzi）](../../units/person/johann-heinrich-pestalozzi.md) — 证据（南肯辛顿系统/Owen Jones）
+- [《设计手册》（Manual of Design）](../../units/publication/manual-of-design.md) — 证据（南肯辛顿系统/Owen Jones）
+- [错误原理陈列室（“恐怖屋”）（Gallery of False Principles (Chamber of Horrors)）](../../units/event/gallery-of-false-principles.md) — 证据（南肯辛顿系统/Owen Jones）
+- [里昂·普莱费尔（Lyon Playfair）](../../units/person/lyon-playfair.md) — 证据（南肯辛顿系统/Owen Jones）
+- [专利博物馆（Patent Museum）](../../units/institution/patent-museum.md) — 证据（南肯辛顿系统/Owen Jones）
+- [科学博物馆（Science Museum）](../../units/institution/science-museum.md) — 证据（南肯辛顿系统/Owen Jones）
+- [帝国科学学院（Imperial College of Science）](../../units/institution/imperial-college-of-science.md) — 证据（南肯辛顿系统/Owen Jones）
+- [食品收藏（Food Collection）](../../units/institution/food-collection.md) — 证据（南肯辛顿系统/Owen Jones）
+- [博物馆作为教学装置（museum as teaching apparatus）](../../units/concept/museum-as-teaching-apparatus.md) — 证据（南肯辛顿系统/Owen Jones）
+- [类型学历史（typological history）](../../units/concept/typological-history.md) — 证据（南肯辛顿系统/Owen Jones）
+- [艺术与制造学院（A College of Arts and Manufactures）](../../units/concept/college-of-arts-and-manufactures.md) — 证据（南肯辛顿系统/Owen Jones）
+- [朱尔·古里（Jules Goury）](../../units/person/jules-goury.md) — 证据（南肯辛顿系统/Owen Jones）
+- [应用艺术部（Department of Practical Art）](../../units/institution/department-of-practical-art.md) — 证据（南肯辛顿系统/Owen Jones）
+- [斯特里汉姆基督教堂（Christ Church, Streatham）](../../units/building/christ-church-streatham.md) — 证据（南肯辛顿系统/Owen Jones）
+- [莱顿故居阿拉伯厅（Leighton House, Arab Hall）](../../units/building/leighton-house-arab-hall.md) — 证据（南肯辛顿系统/Owen Jones）
+- [肯辛顿宫花园8号（8 Kensington Palace Gardens）](../../units/building/8-kensington-palace-gardens.md) — 证据（南肯辛顿系统/Owen Jones）
+- [伊斯兰复兴（Islamic Revival）](../../units/culture/islamic-revival.md) — 证据（南肯辛顿系统/Owen Jones）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

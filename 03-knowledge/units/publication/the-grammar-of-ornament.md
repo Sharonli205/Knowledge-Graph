@@ -56,6 +56,7 @@ location: ""
 - `subject_of`（入）：[自然主义与风格衰落](../concept/decline-through-naturalism.md)。衰落论贯穿全书文明比较
 - `subject_of`（入）：[少元素与无限变化](../concept/infinite-variety-few-elements.md)。少元素生多变是全书图版比较的结论之一
 - `part_of`（入）：[装饰通则三十七条](../concept/thirty-seven-propositions.md)。三十七条通则是全书卷首部分
+- `subject_of`（入）：[对自然的间接模仿](../concept/indirect-imitation-of-nature.md)。《装饰语法》被引为同一自然法则与装饰观的代表
 
 **与culture**
 - `subject_of`（入）：[埃及装饰](../culture/egyptian-ornament.md)。埃及装饰见第4–11号图版及埃及章

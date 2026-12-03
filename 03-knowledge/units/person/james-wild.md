@@ -45,3 +45,9 @@ location: "开罗"
 **与person**
 - `influenced`（出）：[欧文·琼斯（owen-jones）](../person/owen-jones.md)。其开罗考察与装饰收藏构成琼斯阿拉伯章节的材料基础
 
+**与building**
+- `created_by`（入）：[斯特里汉姆基督教堂](../building/christ-church-streatham.md)。由詹姆斯·怀尔德设计
+
+**与culture**
+- `influenced_by`（入）：[伊斯兰复兴](../culture/islamic-revival.md)。怀尔德以重形式与功能的伊斯兰风格教堂获得评论界认可
+

@@ -58,6 +58,7 @@ location: ""
 
 **与institution**
 - `member_of`（出）：[政府设计学校](../institution/government-school-of-design.md)。琼斯被科尔雇为教师
+- `influenced_by`（入）：[应用艺术部](../institution/department-of-practical-art.md)。其设立反映了琼斯关于东方建筑与设计的经验；科尔协助琼斯拟定其教学所用的设计原理
 
 **与publication**
 - `authored_by`（入）：[《装饰法则》](../publication/the-grammar-of-ornament.md)。琼斯1856年出版
@@ -68,3 +69,9 @@ location: ""
 **与person**
 - `influenced`（入）：[詹姆斯·怀尔德](../person/james-wild.md)。其开罗考察与装饰收藏构成琼斯阿拉伯章节的材料基础
 - `influenced`（入）：[拉姆·拉兹](../person/ram-raz.md)。其《印度建筑论》为琼斯印度教装饰章提供比例规则证据
+
+**与building**
+- `created_by`（入）：[肯辛顿宫花园8号](../building/8-kensington-palace-gardens.md)。由欧文·琼斯设计
+
+**与culture**
+- `influenced_by`（入）：[伊斯兰复兴](../culture/islamic-revival.md)。琼斯是来源所举的核心推动者，其东方建筑经验与设计原理影响复兴的接受

@@ -4712,3 +4712,47 @@ sources:
     title_zh: "Capturing the World: Exhibition Trophies, Ethnography, and Displays of Imperial Power（Woodson-Boulton）"
     source_note: "英文论文；含 Markdown + images；展览奖杯/民族志/帝国权力"
     accessed_date: "2026-12-03"
+  ashmore-owen-jones-and-the-va-collections:
+    kind: "text"
+    path: "02-sources/ashmore-owen-jones-and-the-va-collections/full.md"
+    original_path: "02-sources/ashmore-owen-jones-and-the-va-collections/origin.pdf"
+    work_id: "ashmore-owen-jones-and-the-va-collections"
+    independence_group: "article_ashmore-owen-jones-and-the-va-collections"
+    bytes: 24519
+    sha256_16: "46193a08c7f0c2e0"
+    title_zh: "Owen Jones and the V&A Collections（Ashmore）"
+    source_note: "英文论文；含 Markdown + images；Owen Jones/印度艺术/V&A 收藏"
+    accessed_date: "2026-12-03"
+  dohmen-south-kensington-method-revisited:
+    kind: "text"
+    path: "02-sources/dohmen-south-kensington-method-revisited/full.md"
+    original_path: "02-sources/dohmen-south-kensington-method-revisited/origin.pdf"
+    work_id: "dohmen-south-kensington-method-revisited"
+    independence_group: "article_dohmen-south-kensington-method-revisited"
+    bytes: 87092
+    sha256_16: "bf2de066c4802bd0"
+    title_zh: "Art, Industry and the Laws of Nature: The South Kensington Method Revisited（Dohmen）"
+    source_note: "英文论文；含 Markdown + images；南肯辛顿教学法/自然法则"
+    accessed_date: "2026-12-03"
+  robertson-south-kensington-museum-in-context:
+    kind: "text"
+    path: "02-sources/robertson-south-kensington-museum-in-context/full.md"
+    original_path: "02-sources/robertson-south-kensington-museum-in-context/origin.pdf"
+    work_id: "robertson-south-kensington-museum-in-context"
+    independence_group: "article_robertson-south-kensington-museum-in-context"
+    bytes: 57826
+    sha256_16: "d7767e671c86190c"
+    title_zh: "The South Kensington Museum in Context: An Alternative History（Robertson）"
+    source_note: "英文论文；含 Markdown；南肯辛顿博物馆语境/另类历史"
+    accessed_date: "2026-12-03"
+  va-collecting-islam-kensington-connection:
+    kind: "text"
+    path: "02-sources/va-collecting-islam-kensington-connection/full.md"
+    original_path: "02-sources/va-collecting-islam-kensington-connection/origin.pdf"
+    work_id: "va-collecting-islam-kensington-connection"
+    independence_group: "article_va-collecting-islam-kensington-connection"
+    bytes: 10242
+    sha256_16: "765d343e62791fcd"
+    title_zh: "Collecting Islam: The Kensington Connection（V&A）"
+    source_note: "英文档案导览；含 Markdown；伊斯兰收藏/Owen Jones/Alhambra"
+    accessed_date: "2026-12-03"
