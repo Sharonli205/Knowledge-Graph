@@ -4910,3 +4910,36 @@ sources:
     title_zh: "Through the Looking Glass of the Orient: Geometry and Color in the Arts of Islam in the West"
     source_note: "英文论文；含 Markdown + images；伊斯兰几何/色彩/西方接受"
     accessed_date: "2026-12-05"
+  feng-guifen-cartographic-method-modern-china:
+    kind: "text"
+    path: "02-sources/feng-guifen-cartographic-method-modern-china/full.md"
+    original_path: "02-sources/feng-guifen-cartographic-method-modern-china/origin.pdf"
+    work_id: "feng-guifen-cartographic-method-modern-china"
+    independence_group: "article_feng-guifen-cartographic-method-modern-china"
+    bytes: 34261
+    sha256_16: "48305bc0e8f6c04a"
+    title_zh: "从冯桂芬测绘方法看中国近代地图绘制的转型问题"
+    source_note: "中文论文；含 Markdown + images；冯桂芬/测绘/近代地图"
+    accessed_date: "2026-12-05"
+  radial-vs-linear-charts-daily-patterns:
+    kind: "text"
+    path: "02-sources/radial-vs-linear-charts-daily-patterns/full.md"
+    original_path: "02-sources/radial-vs-linear-charts-daily-patterns/origin.pdf"
+    work_id: "radial-vs-linear-charts-daily-patterns"
+    independence_group: "article_radial-vs-linear-charts-daily-patterns"
+    bytes: 74554
+    sha256_16: "558d5b6cb4924760"
+    title_zh: "A Comparison of Radial and Linear Charts for Visualizing Daily Patterns"
+    source_note: "英文论文；含 Markdown + images；径向/线性图表/日周期可视化"
+    accessed_date: "2026-12-05"
+  wanan-luojing-aesthetic-cultural-value:
+    kind: "text"
+    path: "02-sources/wanan-luojing-aesthetic-cultural-value/full.md"
+    original_path: "02-sources/wanan-luojing-aesthetic-cultural-value/origin.pdf"
+    work_id: "wanan-luojing-aesthetic-cultural-value"
+    independence_group: "article_wanan-luojing-aesthetic-cultural-value"
+    bytes: 13988
+    sha256_16: "5087f4e9c1334046"
+    title_zh: "安徽万安罗经的审美特色及艺术文化价值浅析"
+    source_note: "中文论文；含 Markdown；万安罗盘/徽学审美/工艺"
+    accessed_date: "2026-12-05"

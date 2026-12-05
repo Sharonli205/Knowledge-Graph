@@ -449,6 +449,24 @@
 - [BLIP模型（BLIP (Bootstrapping Language-Image Pre-training)）](../../units/concept/blip-model.md) — 证据（数字人文方法）
 - [CLIP模型（CLIP (Contrastive Language-Image Pre-training)）](../../units/concept/clip-model.md) — 证据（数字人文方法）
 
+- [《绘地图议》（Hui Di Tu Yi (On Drawing Maps)）](../../units/publication/hui-di-tu-yi.md) — 证据（冯桂芬测绘/地图转型）
+- [计里画方（Ji Li Hua Fang (Grid-and-Li Mapping)）](../../units/term/ji-li-hua-fang.md) — 证据（冯桂芬测绘/地图转型）
+- [四隅立柱（Sijiao Lizhu (Corner-Pillar Method)）](../../units/procedure/sijiao-lizhu.md) — 证据（冯桂芬测绘/地图转型）
+- [反罗经（Fan Luojing (Reverse Compass)）](../../units/work/fan-luojing.md) — 证据（冯桂芬测绘/地图转型）
+- [定向尺（Dingxiang Chi (Directional Ruler)）](../../units/work/dingxiang-chi.md) — 证据（冯桂芬测绘/地图转型）
+- [高差测绘法（Gaocha Cehui (Elevation Surveying)）](../../units/procedure/gaocha-cehui.md) — 证据（冯桂芬测绘/地图转型）
+- [苏省法（Susheng Fa (Jiangsu Provincial Method)）](../../units/procedure/susheng-fa.md) — 证据（冯桂芬测绘/地图转型）
+- [中国近代地图绘制转型（Transition of Modern Chinese Map-Making）](../../units/concept/zhongguo-jindai-ditu-zhuanxing.md) — 证据（冯桂芬测绘/地图转型）
+
+- [《径向与线性图表可视化每日模式的比较》（A Comparison of Radial and Linear Charts for Visualizing Daily Patterns）](../../units/publication/comparison-radial-linear-charts-daily-patterns.md) — 证据（径向/线性图表实验）
+- [径向图（Radial Chart）](../../units/term/radial-chart.md) — 证据（径向/线性图表实验）
+- [玫瑰图（Rose Chart）](../../units/term/rose-chart.md) — 证据（径向/线性图表实验）
+- [线性条形图（Linear Bar Chart）](../../units/term/linear-bar-chart.md) — 证据（径向/线性图表实验）
+- [日周期可视化的时钟隐喻（Clock Metaphor for Daily Patterns）](../../units/concept/clock-metaphor-daily-patterns.md) — 证据（径向/线性图表实验）
+- [图表分离效应（Chart Separation Effect）](../../units/concept/chart-separation-effect.md) — 证据（径向/线性图表实验）
+- [众包图形感知实验（Crowd-sourced Graphical Perception Experiment）](../../units/procedure/crowd-sourced-graphical-perception-experiment.md) — 证据（径向/线性图表实验）
+- [面向大众的可视化设计（Visualization for the Masses）](../../units/concept/visualization-for-the-masses.md) — 证据（径向/线性图表实验）
+
 ## 边界
 不含具体设计运动史；不含工艺理论（另见 craft-theory）；不含设计教育制度（另见 design-education）。
 

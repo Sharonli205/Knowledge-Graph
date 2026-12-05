@@ -46,3 +46,6 @@ links: []
 **与concept**
 - `operationalizes`（出）：[文化遗产图像远读可视化](../concept/image-distant-reading-visualization.md)。源文以开放编码细化该框架六个维度的具体构成要素
 
+**与publication**
+- `uses_procedure`（入）：[《径向与线性图表可视化每日模式的比较》](../publication/comparison-radial-linear-charts-daily-patterns.md)。任务 1 的文本回答由三名编码员用开放编码分析
+

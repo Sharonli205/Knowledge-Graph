@@ -43,6 +43,15 @@
 - [BLIP模型（BLIP (Bootstrapping Language-Image Pre-training)）](../../units/concept/blip-model.md) — 证据（数字遗产/知识组织）
 - [CLIP模型（CLIP (Contrastive Language-Image Pre-training)）](../../units/concept/clip-model.md) — 证据（数字遗产/知识组织）
 
+- [《径向与线性图表可视化每日模式的比较》（A Comparison of Radial and Linear Charts for Visualizing Daily Patterns）](../../units/publication/comparison-radial-linear-charts-daily-patterns.md) — 证据（数据可视化方法）
+- [径向图（Radial Chart）](../../units/term/radial-chart.md) — 证据（数据可视化方法）
+- [玫瑰图（Rose Chart）](../../units/term/rose-chart.md) — 证据（数据可视化方法）
+- [线性条形图（Linear Bar Chart）](../../units/term/linear-bar-chart.md) — 证据（数据可视化方法）
+- [日周期可视化的时钟隐喻（Clock Metaphor for Daily Patterns）](../../units/concept/clock-metaphor-daily-patterns.md) — 证据（数据可视化方法）
+- [图表分离效应（Chart Separation Effect）](../../units/concept/chart-separation-effect.md) — 证据（数据可视化方法）
+- [众包图形感知实验（Crowd-sourced Graphical Perception Experiment）](../../units/procedure/crowd-sourced-graphical-perception-experiment.md) — 证据（数据可视化方法）
+- [面向大众的可视化设计（Visualization for the Masses）](../../units/concept/visualization-for-the-masses.md) — 证据（数据可视化方法）
+
 ## 边界
 文化遗产数字化、图像远读、藏品/非遗知识图谱、时空可视化；不含一般数字人文工具教程；不含博物馆通史（另见 museum-and-collection）。
 

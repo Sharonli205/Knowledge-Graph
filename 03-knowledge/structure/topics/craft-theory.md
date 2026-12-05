@@ -255,6 +255,13 @@
 - [1876年德雷瑟赠日收藏（Dresser Gift to Japan 1876）](../../units/event/dresser-1876-gift-to-japan.md) — 证据（Dresser 装饰/工艺理论）
 - [艺术家具商联盟（Art Furnishers' Alliance）](../../units/institution/art-furnishers-alliance.md) — 证据（Dresser 装饰/工艺理论）
 
+- [万安罗盘（Wan'an compass）](../../units/work/wanan-luojing.md) — 证据（罗经工艺/审美）
+- [吴鲁衡罗经店（Wu Luheng Compass Shop）](../../units/institution/wuluheng-luojing-shop.md) — 证据（罗经工艺/审美）
+- [吴鲁衡（吴国柱）（Wu Luheng (Wu Guozhu)）](../../units/person/wu-luheng.md) — 证据（罗经工艺/审美）
+- [万安罗盘制作技艺（Wan'an compass making craft）](../../units/procedure/wanan-luojing-craft.md) — 证据（罗经工艺/审美）
+- [徽州审美文化（Huizhou aesthetic culture）](../../units/culture/huizhou-aesthetic-culture.md) — 证据（罗经工艺/审美）
+- [万安镇（安徽省休宁县）（Wan'an Town, Xiuning County, Anhui）](../../units/place/wanan-town.md) — 证据（罗经工艺/审美）
+
 ## 边界
 不含具体工艺门类史；不含设计史通论。
 

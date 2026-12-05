@@ -1821,6 +1821,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/chart-separation-effect.md",
+      "label": "图表分离效应（Chart Separation Effect）",
+      "type": "concept"
+    },
+    {
       "id": "concept/chinese-architectural-education-soviet-transplant.md",
       "label": "中国建筑教育的苏联模式移植（Soviet transplant in Chinese architectural education）",
       "type": "concept"
@@ -1883,6 +1888,11 @@
     {
       "id": "concept/clip-model.md",
       "label": "CLIP模型（CLIP (Contrastive Language-Image Pre-training)）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/clock-metaphor-daily-patterns.md",
+      "label": "日周期可视化的时钟隐喻（Clock Metaphor for Daily Patterns）",
       "type": "concept"
     },
     {
@@ -5081,6 +5091,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/visualization-for-the-masses.md",
+      "label": "面向大众的可视化设计（Visualization for the Masses）",
+      "type": "concept"
+    },
+    {
       "id": "concept/vkhutemas-bauhaus-dual-centres.md",
       "label": "呼捷玛斯与包豪斯：现代艺术教育的双中心（Vkhutemas and Bauhaus as Twin Centres of Modern Art Education）",
       "type": "concept"
@@ -5228,6 +5243,11 @@
     {
       "id": "concept/zhisheng-jidao.md",
       "label": "治生即道（Managing Livelihood Is the Way）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/zhongguo-jindai-ditu-zhuanxing.md",
+      "label": "中国近代地图绘制转型（Transition of Modern Chinese Map-Making）",
       "type": "concept"
     },
     {
@@ -5563,6 +5583,11 @@
     {
       "id": "culture/historicism.md",
       "label": "历史折中主义（historicism）",
+      "type": "culture"
+    },
+    {
+      "id": "culture/huizhou-aesthetic-culture.md",
+      "label": "徽州审美文化（Huizhou aesthetic culture）",
       "type": "culture"
     },
     {
@@ -12138,6 +12163,11 @@
     {
       "id": "institution/works-progress-administration.md",
       "label": "美国公共事业振兴署（Works Project Administration）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/wuluheng-luojing-shop.md",
+      "label": "吴鲁衡罗经店（Wu Luheng Compass Shop）",
       "type": "institution"
     },
     {
@@ -19911,6 +19941,11 @@
       "type": "person"
     },
     {
+      "id": "person/wu-luheng.md",
+      "label": "吴鲁衡（吴国柱）（Wu Luheng (Wu Guozhu)）",
+      "type": "person"
+    },
+    {
       "id": "person/wu-youlu.md",
       "label": "吴友如（wu-youlu）",
       "type": "person"
@@ -20841,6 +20876,11 @@
       "type": "place"
     },
     {
+      "id": "place/wanan-town.md",
+      "label": "万安镇（安徽省休宁县）（Wan'an Town, Xiuning County, Anhui）",
+      "type": "place"
+    },
+    {
       "id": "place/weimar.md",
       "label": "魏玛（weimar）",
       "type": "place"
@@ -21711,6 +21751,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/crowd-sourced-graphical-perception-experiment.md",
+      "label": "众包图形感知实验（Crowd-sourced Graphical Perception Experiment）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/cultural-relic-entity-relation-extraction.md",
       "label": "文物实体关系抽取（Cultural relic entity and relation extraction）",
       "type": "procedure"
@@ -21808,6 +21853,11 @@
     {
       "id": "procedure/fuzhou-woodcarving.md",
       "label": "福州木雕（Fuzhou woodcarving）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/gaocha-cehui.md",
+      "label": "高差测绘法（Gaocha Cehui (Elevation Surveying)）",
       "type": "procedure"
     },
     {
@@ -22466,6 +22516,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/sijiao-lizhu.md",
+      "label": "四隅立柱（Sijiao Lizhu (Corner-Pillar Method)）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/silver-painted-wood-imitation-metal.md",
       "label": "银漆木材仿金属（silver-painted wood imitating metal）",
       "type": "procedure"
@@ -22548,6 +22603,11 @@
     {
       "id": "procedure/subscription-publication-director.md",
       "label": "《指导》的订阅出版（Subscription publication of The Director）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/susheng-fa.md",
+      "label": "苏省法（Susheng Fa (Jiangsu Provincial Method)）",
       "type": "procedure"
     },
     {
@@ -22663,6 +22723,11 @@
     {
       "id": "procedure/vorkurs.md",
       "label": "基础课（vorkurs）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/wanan-luojing-craft.md",
+      "label": "万安罗盘制作技艺（Wan'an compass making craft）",
       "type": "procedure"
     },
     {
@@ -23126,6 +23191,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/comparison-radial-linear-charts-daily-patterns.md",
+      "label": "《径向与线性图表可视化每日模式的比较》（A Comparison of Radial and Linear Charts for Visualizing Daily Patterns）",
+      "type": "publication"
+    },
+    {
       "id": "publication/complete-commercial-artist.md",
       "label": "《现代商业美术全集》（The Complete Commercial Artist）（The Complete Commercial Artist (Gendai shōgyō bijutsu zenshū)）",
       "type": "publication"
@@ -23578,6 +23648,11 @@
     {
       "id": "publication/hsin-ching-nien.md",
       "label": "《新青年》（hsin-ching-nien）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/hui-di-tu-yi.md",
+      "label": "《绘地图议》（Hui Di Tu Yi (On Drawing Maps)）",
       "type": "publication"
     },
     {
@@ -25646,6 +25721,11 @@
       "type": "term"
     },
     {
+      "id": "term/ji-li-hua-fang.md",
+      "label": "计里画方（Ji Li Hua Fang (Grid-and-Li Mapping)）",
+      "type": "term"
+    },
+    {
       "id": "term/jian-bi.md",
       "label": "減筆（減筆描）（Jianbi (subtraction brushwork)）",
       "type": "term"
@@ -25743,6 +25823,11 @@
     {
       "id": "term/linear-b.md",
       "label": "线形文字B（linear-b）",
+      "type": "term"
+    },
+    {
+      "id": "term/linear-bar-chart.md",
+      "label": "线性条形图（Linear Bar Chart）",
       "type": "term"
     },
     {
@@ -26141,6 +26226,11 @@
       "type": "term"
     },
     {
+      "id": "term/radial-chart.md",
+      "label": "径向图（Radial Chart）",
+      "type": "term"
+    },
+    {
       "id": "term/rattle-drum.md",
       "label": "拨浪鼓（rattle-drum）",
       "type": "term"
@@ -26163,6 +26253,11 @@
     {
       "id": "term/romain-du-roi.md",
       "label": "皇家罗马字体（romain-du-roi）",
+      "type": "term"
+    },
+    {
+      "id": "term/rose-chart.md",
+      "label": "玫瑰图（Rose Chart）",
       "type": "term"
     },
     {
@@ -27571,6 +27666,11 @@
       "type": "work"
     },
     {
+      "id": "work/dingxiang-chi.md",
+      "label": "定向尺（Dingxiang Chi (Directional Ruler)）",
+      "type": "work"
+    },
+    {
       "id": "work/divan-japonais.md",
       "label": "《日本酒馆》（Divan Japonais）",
       "type": "work"
@@ -27818,6 +27918,11 @@
     {
       "id": "work/family-follows-fiction.md",
       "label": "Family Follows Fiction（产品系列）",
+      "type": "work"
+    },
+    {
+      "id": "work/fan-luojing.md",
+      "label": "反罗经（Fan Luojing (Reverse Compass)）",
       "type": "work"
     },
     {
@@ -30433,6 +30538,11 @@
     {
       "id": "work/wall-hanging-iii.md",
       "label": "《壁挂 III》（Wall Hanging III）",
+      "type": "work"
+    },
+    {
+      "id": "work/wanan-luojing.md",
+      "label": "万安罗盘（Wan'an compass）",
       "type": "work"
     },
     {
@@ -51556,6 +51666,121 @@
       "source": "units/building/villa-of-sammezzano",
       "target": "units/culture/islamic-revival",
       "predicate": "instantiates"
+    },
+    {
+      "source": "units/publication/hui-di-tu-yi",
+      "target": "units/person/feng-guifen",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/hui-di-tu-yi",
+      "target": "units/term/ji-li-hua-fang",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/procedure/sijiao-lizhu",
+      "target": "units/person/feng-guifen",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/sijiao-lizhu",
+      "target": "units/term/ji-li-hua-fang",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/work/fan-luojing",
+      "target": "units/person/feng-guifen",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/dingxiang-chi",
+      "target": "units/person/feng-guifen",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/procedure/gaocha-cehui",
+      "target": "units/person/feng-guifen",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/zhongguo-jindai-ditu-zhuanxing",
+      "target": "units/publication/hui-di-tu-yi",
+      "predicate": "subject_of"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/term/radial-chart",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/term/rose-chart",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/term/linear-bar-chart",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/concept/clock-metaphor-daily-patterns",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/concept/chart-separation-effect",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/concept/visualization-for-the-masses",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/procedure/crowd-sourced-graphical-perception-experiment",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/comparison-radial-linear-charts-daily-patterns",
+      "target": "units/procedure/open-coding",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/wanan-luojing",
+      "target": "units/institution/wuluheng-luojing-shop",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/wanan-luojing",
+      "target": "units/procedure/wanan-luojing-craft",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/wanan-luojing",
+      "target": "units/culture/huizhou-aesthetic-culture",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/work/wanan-luojing",
+      "target": "units/place/wanan-town",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/wuluheng-luojing-shop",
+      "target": "units/person/wu-luheng",
+      "predicate": "founded_by"
+    },
+    {
+      "source": "units/institution/wuluheng-luojing-shop",
+      "target": "units/place/wanan-town",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/wuluheng-luojing-shop",
+      "target": "units/procedure/wanan-luojing-craft",
+      "predicate": "uses_procedure"
     }
   ],
   "pending_relations": 1670

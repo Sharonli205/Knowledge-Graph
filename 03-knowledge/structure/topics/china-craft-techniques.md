@@ -118,6 +118,22 @@
 - [东情西韵（Dongqing Xiyun (Eastern Sentiment, Western Rhythm)）](../../units/concept/dongqing-xiyun.md) — 证据（和合符号/构件工艺）
 - [取形、延意、传神（Take the Form, Extend the Meaning, Transmit the Spirit）](../../units/concept/quxing-yanyi-chuanshen.md) — 证据（和合符号/构件工艺）
 
+- [《绘地图议》（Hui Di Tu Yi (On Drawing Maps)）](../../units/publication/hui-di-tu-yi.md) — 证据（计里画方/测绘工具）
+- [计里画方（Ji Li Hua Fang (Grid-and-Li Mapping)）](../../units/term/ji-li-hua-fang.md) — 证据（计里画方/测绘工具）
+- [四隅立柱（Sijiao Lizhu (Corner-Pillar Method)）](../../units/procedure/sijiao-lizhu.md) — 证据（计里画方/测绘工具）
+- [反罗经（Fan Luojing (Reverse Compass)）](../../units/work/fan-luojing.md) — 证据（计里画方/测绘工具）
+- [定向尺（Dingxiang Chi (Directional Ruler)）](../../units/work/dingxiang-chi.md) — 证据（计里画方/测绘工具）
+- [高差测绘法（Gaocha Cehui (Elevation Surveying)）](../../units/procedure/gaocha-cehui.md) — 证据（计里画方/测绘工具）
+- [苏省法（Susheng Fa (Jiangsu Provincial Method)）](../../units/procedure/susheng-fa.md) — 证据（计里画方/测绘工具）
+- [中国近代地图绘制转型（Transition of Modern Chinese Map-Making）](../../units/concept/zhongguo-jindai-ditu-zhuanxing.md) — 证据（计里画方/测绘工具）
+
+- [万安罗盘（Wan'an compass）](../../units/work/wanan-luojing.md) — 证据（万安罗盘制作）
+- [吴鲁衡罗经店（Wu Luheng Compass Shop）](../../units/institution/wuluheng-luojing-shop.md) — 证据（万安罗盘制作）
+- [吴鲁衡（吴国柱）（Wu Luheng (Wu Guozhu)）](../../units/person/wu-luheng.md) — 证据（万安罗盘制作）
+- [万安罗盘制作技艺（Wan'an compass making craft）](../../units/procedure/wanan-luojing-craft.md) — 证据（万安罗盘制作）
+- [徽州审美文化（Huizhou aesthetic culture）](../../units/culture/huizhou-aesthetic-culture.md) — 证据（万安罗盘制作）
+- [万安镇（安徽省休宁县）（Wan'an Town, Xiuning County, Anhui）](../../units/place/wanan-town.md) — 证据（万安罗盘制作）
+
 ## 边界
 不含中国现代设计；不含单纯器物断代。
 

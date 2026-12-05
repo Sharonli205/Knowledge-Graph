@@ -1,0 +1,8 @@
+# 证据：rose-chart
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-rose-chart-001 | units/term/rose-chart | 历史起源 | radial-vs-linear-charts-daily-patterns | L15 | Rose charts, also called coxcomb charts or polar-area charts, became popular in the 19 $^{th}$ century when Florence Nightingale visualized mortality in the Crimean War from April 1854 to March 1855 [10,16]. | basic_fact | article_radial-vs-linear-charts-daily-patterns | — |
+| evd-rose-chart-002 | units/term/rose-chart | 定义 | radial-vs-linear-charts-daily-patterns | L27 | Rose charts [10, 16] can be seen as radial histograms of time-dependent data, where each bar represents the frequency for a discrete temporal bin, such as one month or one hour. | source_claim | article_radial-vs-linear-charts-daily-patterns | — |
+| evd-rose-chart-003 | units/term/rose-chart | 本文中的编码 | radial-vs-linear-charts-daily-patterns | L46 | According to Borkin et al. [8], bars – including linear bar charts, stacked bar charts, and circular bar charts – are also the most commonly used encoding in news media and government reports. We therefore chose a classic bar histogram for visualizing our data. In polar coordinates, this corresponds to a rose chart. | source_claim | article_radial-vs-linear-charts-daily-patterns | — |
+| evd-rose-chart-004 | units/term/rose-chart | 南丁格尔的并置手法 | radial-vs-linear-charts-daily-patterns | L270 | In the original rose charts of the mortality in the Crimean War, Florence Nightingale connected March and April 1855 in her two juxtaposed charts with a line. | basic_fact | article_radial-vs-linear-charts-daily-patterns | — |

@@ -46,3 +46,14 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与publication**
+- `authored_by`（入）：[《绘地图议》](../publication/hui-di-tu-yi.md)。来源称《绘地图议》为冯桂芬所撰，收于其《校邠庐抗议》
+
+**与procedure**
+- `proposed_by`（入）：[四隅立柱](../procedure/sijiao-lizhu.md)。来源称四隅立柱为冯桂芬设计的测绘方法根基
+- `proposed_by`（入）：[高差测绘法](../procedure/gaocha-cehui.md)。来源称高差测绘法是冯桂芬为水利、河道等民生事项提出的主张
+
+**与work**
+- `created_by`（入）：[反罗经](../work/fan-luojing.md)。来源称反罗经由冯桂芬基于传统罗盘设计
+- `created_by`（入）：[定向尺](../work/dingxiang-chi.md)。来源称定向尺由冯桂芬融合传统罗经和界尺创造
