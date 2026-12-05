@@ -1,0 +1,289 @@
+{
+  "batch": "burges-art-applied-to-industry-1865-batch1",
+  "source_ids": ["burges-art-applied-to-industry-lectures-1865"],
+  "items": [
+    {
+      "slug": "william-burges",
+      "title_zh": "威廉·伯吉斯（William Burges）",
+      "name_en": "William Burges",
+      "type": "person",
+      "sub_type": "architect",
+      "aliases": ["William Burges", "W. Burges", "威廉·伯吉斯"],
+      "location": "London",
+      "description_zh": "英国建筑师，F.R.I.B.A.。1864 年受艺术协会之邀讲授“艺术应用于工业”系列讲座，该课程构成《Art Applied to Industry》一书的主体，另补入在建筑协会与南肯辛顿博物馆宣读的两讲。全书题献给 Alexander J. B. Beresford Hope。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "建筑师（F.R.I.B.A.）"},
+        {"field": "讲演", "value": "艺术协会“Art Applied to Industry”系列讲座"},
+        {"field": "著作", "value": "《Art Applied to Industry》"}
+      ],
+      "context": "书名页署作者姓名与资格，题献页与前言说明讲座来源及成书经过。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书名页、题献页与前言对其身份、讲演与著作有实质陈述"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "身份", "span": "L25", "quote": "WILLIAM BURGES, F.R.I.B.A.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "讲演来源", "span": "L64", "quote": "Last year the Society of Arts devoted the proceeds of their portion of the bequest to three courses of Lectures, viz. one on International Law, by G. W. Hastings, Esq., Barrister-at-Law; another on Chemistry applied to the Arts, by Dr. Crace Calvert, F.R.S.; and a third on Art applied to Industry.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "成书", "span": "L66", "quote": "The Lectures comprised in this latter course form the greater portion of the present work; the additions consisting of two other Lectures upon the same subject, and which were read respectively at the Architectural Association and at the South Kensington Museum.", "scope": "bibliographic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "题献", "span": "L39", "quote": "ALEXANDER J. B. BERESFORD HOPE, Esq., F.S.A.,", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/art-applied-to-industry-1865", "note": "书名页署 Burges 为作者"},
+        {"predicate": "influenced_by", "target": "person/john-ruskin", "note": "首讲讨论反机械风气可追溯至 Ruskin 与 Pugin 的教导，并称二人被误解"},
+        {"predicate": "influenced_by", "target": "person/augustus-welby-northmore-pugin", "note": "首讲引 Pugin 关于车床与机械辅助的言论，为其辩护"}
+      ]
+    },
+    {
+      "slug": "art-applied-to-industry-1865",
+      "title_zh": "《工业中的艺术应用》（Art Applied to Industry，1865）",
+      "name_en": "Art Applied to Industry",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": ["Art Applied to Industry", "Art applied to Industry", "工业中的艺术应用"],
+      "location": "Oxford and London",
+      "description_zh": "William Burges 1864 年在艺术协会所作系列讲座的结集，另收在建筑协会与南肯辛顿博物馆宣读的两讲。全书分论玻璃、陶器、铜与铁、金与银、家具、织造、外部建筑装饰，以及中世纪艺术的现代发展。由 John Henry and James Parker 在牛津与伦敦出版，前言署 1864 年 11 月 25 日。",
+      "description_en": "",
+      "body": [
+        {"field": "作者", "value": "William Burges"},
+        {"field": "出版地", "value": "Oxford and London"},
+        {"field": "出版者", "value": "John Henry and James Parker"},
+        {"field": "成书", "value": "艺术协会讲座，另增建筑协会与南肯辛顿博物馆两讲"},
+        {"field": "前言日期", "value": "1864-11-25"}
+      ],
+      "context": "前言说明本书源自 Cantor 遗赠所设的三门艺术协会讲座；目录列出各讲题目。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "前言与书名页提供成书来源、出版者与结构，目录列出各讲主题"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "成书来源", "span": "L64", "quote": "Last year the Society of Arts devoted the proceeds of their portion of the bequest to three courses of Lectures, viz. one on International Law, by G. W. Hastings, Esq., Barrister-at-Law; another on Chemistry applied to the Arts, by Dr. Crace Calvert, F.R.S.; and a third on Art applied to Industry.", "scope": "bibliographic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "增补讲座", "span": "L66", "quote": "The Lectures comprised in this latter course form the greater portion of the present work; the additions consisting of two other Lectures upon the same subject, and which were read respectively at the Architectural Association and at the South Kensington Museum.", "scope": "bibliographic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "出版者", "span": "L29", "quote": "Oxford and London : JOHN HENRY AND JAMES PARKER.", "scope": "bibliographic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "前言日期", "span": "L69", "quote": "Nov. 25, 1864.", "scope": "bibliographic_fact"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/william-burges", "note": "书名页署 William Burges, F.R.I.B.A."},
+        {"predicate": "has_subject", "target": "culture/gothic-revival", "note": "末讲专论“中世纪艺术的现代发展”，属哥特复兴议题"},
+        {"predicate": "has_subject", "target": "concept/three-impediments-to-art-progress", "note": "首讲以三重障碍解释英国工业艺术的落后"}
+      ]
+    },
+    {
+      "slug": "art-applied-to-industry-as-mass-reproduction",
+      "title_zh": "艺术应用于工业即优良样板的批量复制",
+      "name_en": "Art Applied to Industry as Mass Reproduction",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["best application of art to industry", "优良样板的批量复制", "机器的真正使命"],
+      "location": "",
+      "description_zh": "Burges 对“艺术应用于工业”的界定：最佳形态不是单件定制的珠宝或少量仿制品，而是以极佳样板进行大批量复制。好模具与坏模具成本相同，因此廉价不必等于丑陋；机器的真正使命是把英镑降为先令、先令降为便士，让美物进入日常。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "William Burges"},
+        {"field": "核心主张", "value": "以极佳样板进行大批量复制"},
+        {"field": "机器职能", "value": "降低造价，使美物普及"}
+      ],
+      "context": "首讲开篇比较单件定制、少量仿制与大批量复制三种艺术应用方式，并反驳“美物不应由机器制造”的成见。",
+      "controversy": "Burges 认为 Ruskin 与 Pugin 反对机械的教导被误解，二人只反对用机械制造建筑装饰。",
+      "admission": {"role": "subject", "reason": "首讲以整段论证工业艺术的最佳形态与机器职能，构成可命名的原则"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "核心主张", "span": "L96", "quote": "but decidedly the best application of art to industry is when a great many copies are made from an exceedingly good pattern.", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "机器职能", "span": "L96", "quote": "the real mission of machinery is to reduce pounds to shillings and shillings to pence.", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "廉价与美", "span": "L94", "quote": "Of course there is no prima facie reason why cheap things should be ugly, for a die or mould of a good design costs no more than a bad one", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-burges", "note": "Burges 在首讲中提出并论证该原则"}
+      ]
+    },
+    {
+      "slug": "three-impediments-to-art-progress",
+      "title_zh": "阻碍工业艺术进步的三重障碍",
+      "name_en": "Three Impediments to the Progress of Art",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["three impediments", "三重障碍", "want of a distinctive architecture"],
+      "location": "",
+      "description_zh": "Burges 在首讲末尾归纳的英国艺术落后三项主因：缺乏独特的建筑风格，危害一般艺术；缺乏良好的服装，危害色彩；缺乏充分的人体教学，危害细节艺术。前两项只能待时而变，第三项可由增加设计学校与人体课程立即补救。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "William Burges"},
+        {"field": "第一障碍", "value": "缺乏独特建筑"},
+        {"field": "第二障碍", "value": "缺乏良好服装与色彩"},
+        {"field": "第三障碍", "value": "缺乏人体教学"}
+      ],
+      "context": "首讲列举政府学校、展览与博物馆等助力后，转而讨论未来进步的障碍，并逐条展开。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "首讲以编号列表与随后三段分述明确提出三项障碍，具有完整论点结构"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "数量", "span": "L122", "quote": "The principal ones appear to me to be three.", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "第一障碍", "span": "L124", "quote": "1. A want of a distinctive architecture, which is fatal to art generally.", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "第二障碍", "span": "L126", "quote": "2. The want of a good costume, which is fatal to colour; and", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "第三障碍", "span": "L128", "quote": "3. The want of a sufficient teaching of the figure, which is fatal to art in detail.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-burges", "note": "Burges 在首讲中逐条提出"}
+      ]
+    },
+    {
+      "slug": "teaching-the-figure-in-design-education",
+      "title_zh": "设计教育以人体素描为基础",
+      "name_en": "Teaching the Figure in Design Education",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["teaching the figure", "人体教学", "draw the human figure"],
+      "location": "",
+      "description_zh": "Burges 主张人体素描应是设计师与工匠教育的基础，而非绘画雕塑专业的专属。能画头像者才能画叶，反之则不然；几乎每一行业的设计师或工匠都能从中受益。他建议扩充政府设计学校，并把人体课列为首要内容。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "William Burges"},
+        {"field": "核心主张", "value": "人体素描是设计教育的基础"},
+        {"field": "制度建议", "value": "扩充政府设计学校并加强人体教学"}
+      ],
+      "context": "首讲第三障碍一节及结尾建议清单，均以人体教学为设计教育改革的核心。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "首讲以数段论证人体教学的必要性，并在结论中列为具体建议"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "现状", "span": "L150", "quote": "Up to very lately there seems to have been a very great reluctance in almost every profession connected with the fine arts, except in those of painting and sculpture, to teaching pupils the human figure", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "必要性", "span": "L152", "quote": "there is scarcely a trade or profession where the designer or artisan would not find it of the very greatest assistance", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "建议", "span": "L168", "quote": "Educate the designer as thoroughly as possible, but, above all, teach him the figure; and, if you can, catch the artisan and teach him as well.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/william-burges", "note": "Burges 在首讲中提出并列为改革建议"}
+      ]
+    },
+    {
+      "slug": "majolica",
+      "title_zh": "马约利卡陶（Majolica）",
+      "name_en": "Majolica",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": ["Majolica", "maiolica", "马约利卡", "意大利锡釉彩陶"],
+      "location": "Italy",
+      "description_zh": "意大利文艺复兴时期的锡釉彩陶。十四世纪意大利人以白釉覆盖红陶，约 1500 年重新掌握不透明白釉，Faenza、Urbino、Pesaro、Gubbio 等地因此著名。1540 至 1568 年在 Guidobaldo II 赞助下达到盛期，十六世纪末因政治动荡、艺术衰退与中国瓷器大量输入而停产。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "锡釉彩陶"},
+        {"field": "主要中心", "value": "Faenza、Urbino、Pesaro、Castel Durante、Gubbio"},
+        {"field": "盛期", "value": "1540–1568"},
+        {"field": "赞助人", "value": "Guidobaldo II"}
+      ],
+      "context": "陶器一讲以希腊瓶、罗马陶器为前史，转而叙述中世纪与文艺复兴意大利马约利卡。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "陶器一讲以数段说明马约利卡的釉料、中心、盛期与衰亡"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "釉料源流", "span": "L278", "quote": "The Italians appear to have lost the secret of the opaque glaze, which was rediscovered in the middle of the succeeding century by Luca della Robbia, for in the fourteenth century we find them covering vessels of red clay with a coating of white.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "盛期", "span": "L280", "quote": "The best period of majolica was from 1540 to 1568, under Guidobaldo II., who not only collected the sketches of Raphael and other great masters, but induced some of the best artists of the day (such as Battista Franco, Raffaelle dal Colle) to work at the designs.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "衰亡", "span": "L282", "quote": "Political circumstances, the general decline of art, and, above all, the extensive introduction of Chinese porcelain, caused the discontinuance of the manufacture at the end of the century, but not before it had produced works which are quite worthy to be placed by the side of those of the Greeks.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/luca-della-robbia", "note": "Burges 称 Luca della Robbia 重新发现不透明锡釉，并称其为马约利卡的发明者"}
+      ]
+    },
+    {
+      "slug": "limoges-champleve-enamel",
+      "title_zh": "利摩日錾胎珐琅（Champlevé）",
+      "name_en": "Limoges Champlevé Enamel",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["champlevé", "Limoges enamel", "錾胎珐琅", "利摩日珐琅"],
+      "location": "Limoges",
+      "description_zh": "在金属胎上挖出凹槽、填入金属氧化物着色的水晶质珐琅粉或膏，烧熔磨光而成的装饰工艺，露出的金属面多镀金。十二至十三世纪利摩日以此大量生产并出口，制品从婚匣、马具直到大型墓葬。十六世纪初利摩日改行薄铜胎黑地白绘的新法。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "錾胎珐琅"},
+        {"field": "中心", "value": "Limoges"},
+        {"field": "盛期", "value": "十二至十三世纪"},
+        {"field": "十六世纪新法", "value": "薄铜胎黑地白绘"}
+      ],
+      "context": "玻璃一讲末节论珐琅，先述錾胎、银胎透明珐琅与掐丝三类，再及利摩日的兴衰与十九世纪复兴尝试。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "玻璃一讲对錾胎珐琅的工序、产地与历史有连续说明"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "工序", "span": "L224", "quote": "The first and simplest is where the ground of the metal is scooped out, and the enamel—of which the base is crystal coloured with metallic oxides, put in in the shape of powder, or of a paste, and then fused and polished; the visible surface of metal in this case generally being copper-gilt.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "产地与时期", "span": "L224", "quote": "This is the sort of enamel produced during the twelfth and thirteenth centuries in such quantities at Limoges, to say nothing of other manufactories in Germany.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "十六世纪新法", "span": "L230", "quote": "In the beginning of the sixteenth century the good citizens of Limoges revived their trade in enamels, which had quite fallen away; but then they took up an entirely new process, better suited to the prevailing architectural taste.", "scope": "basic_fact"}
+      ],
+      "relations": []
+    },
+    {
+      "slug": "luca-della-robbia",
+      "title_zh": "卢卡·德拉·罗比亚（Luca della Robbia）",
+      "name_en": "Luca della Robbia",
+      "type": "person",
+      "sub_type": "artist",
+      "aliases": ["Luca della Robbia", "卢卡·德拉·罗比亚", "della Robbia"],
+      "location": "Florence",
+      "description_zh": "佛罗伦萨金匠出身的雕塑家，1481 年去世。为给陶塑上釉，他重新发现不透明锡釉，首件作品仍在佛罗伦萨主教座堂圣器室门上方。其陶塑以蓝白为主，Burges 称其为马约利卡的发明者，并承认他是大师，但嫌其色彩偏于生硬。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "金匠、雕塑家"},
+        {"field": "卒年", "value": "1481"},
+        {"field": "贡献", "value": "重新发现不透明锡釉并用于陶塑"}
+      ],
+      "context": "陶器一讲在叙述马约利卡时专段介绍德拉·罗比亚家族；外部建筑装饰一讲再提及其马约利卡。",
+      "controversy": "Burges 认为其作品色彩因蓝白过多而显得生硬，但肯定其大师地位。",
+      "admission": {"role": "subject", "reason": "陶器与外部装饰两讲均对其生平、工艺与作品有实质陈述"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "生平", "span": "L292", "quote": "Originally a goldsmith, like so many great artists he next turned sculptor, and finally finding that his professional earnings did not come up to his expectations, he set to work to discover, or rather re-discover, an opaque stanniferous glaze, wherewith to cover his works in terra-cotta.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "首件作品", "span": "L292", "quote": "In this he succeeded, and his first work is still to be seen over the sacristy door of the Duomo at Florence.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "卒年", "span": "L292", "quote": "A few words must be said of Luca della Robbia, who died in 1481.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "与马约利卡", "span": "L584", "quote": "The inventor of this majolica was Luca della Robbia, a Florentine sculptor, who set himself to invent, or rather re-invent, a stanniferous enamel to cover his terra cotta figures", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "评价", "span": "L292", "quote": "But apart from this, nobody can deny but that Luca della Robbia was a great master.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposer_of", "target": "term/majolica", "note": "L584 称其为马约利卡的发明者"}
+      ]
+    },
+    {
+      "slug": "william-torel",
+      "title_zh": "威廉·托雷尔（William Torel）",
+      "name_en": "William Torel",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["William Torel", "威廉·托雷尔", "Torel"],
+      "location": "Westminster",
+      "description_zh": "英国金匠，在国王宫廷工作，负责铸造威斯敏斯特教堂亨利三世与埃莉诺王后的青铜卧像。Burges 依据 Hudson Turner 编的原始账目，判断其采用失蜡法，并在教堂墓地浇铸；认为这两尊大型铸像之美须上溯希腊盛期方可比拟。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "金匠"},
+        {"field": "工作场所", "value": "国王宫廷"},
+        {"field": "代表作品", "value": "亨利三世与埃莉诺王后青铜卧像"}
+      ],
+      "context": "铜与铁一讲叙述中世纪青铜工艺，以威斯敏斯特系列卧像为例说明失蜡铸造。",
+      "controversy": "Burges 反驳部分作者认为托雷尔是意大利人的说法，主张他是英国人。",
+      "admission": {"role": "subject", "reason": "铜与铁一讲对其身份、工艺与作品有连续且具体的陈述"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "国籍", "span": "L342", "quote": "The artist was one William Torel, whom there is every reason to believe was an Englishman, and not an Italian as some authors have supposed.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "工艺", "span": "L342", "quote": "From the original accounts, edited by the late Hudson Turner, we learn that he was a goldsmith; that he worked in the King's palace; that a large quantity of wax was employed, evidently for the cire perdue process; and, finally, that the casting took place in the adjoining churchyard.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "评价", "span": "L342", "quote": "Nothing can be more beautiful than these two statues, which by the way are very large castings, only a few accessories being added afterwards, and we shall have to go back to the best period of Greek art before we find anything to put into comparison with them.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "uses_procedure", "target": "procedure/lost-wax-bronze-casting", "note": "Burges 据账目中大量用蜡推断托雷尔采用失蜡法（cire perdue）"}
+      ]
+    },
+    {
+      "slug": "dinanderie",
+      "title_zh": "迪南铜器工艺（Dinanderie）",
+      "name_en": "Dinanderie",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "aliases": ["Dinanderie", "dinanderie", "迪南铜器", "铜锅铜盘工艺"],
+      "location": "Dinan",
+      "description_zh": "因迪南（Dinan）而得名的铜器制作工艺，主要制作金属锅、盘与烛台。Burges 认为其中世纪阶段不及同时代其他艺术，最佳阶段在十三世纪东方，摩苏尔以嵌金银铜器著名。中世纪式样后来主要由 Pugin 推动复兴，Hardman 与 Hart 等大量生产。",
+      "description_en": "",
+      "body": [
+        {"field": "类型", "value": "铜器制作工艺"},
+        {"field": "名称来源", "value": "Dinan"},
+        {"field": "最佳阶段", "value": "十三世纪东方，摩苏尔"},
+        {"field": "复兴者", "value": "A. W. N. Pugin、Hardman、Hart"}
+      ],
+      "context": "铜与铁一讲在论铜合金时附带讨论 Dinanderie 的名称、用途、东方盛期与近代复兴。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "铜与铁一讲对其定义、历史阶段与复兴有连续说明"},
+      "claims": [
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "定义", "span": "L362", "quote": "Dinanderie may be said to be the art of making metal pots, and pans, and candlesticks, but, unfortunately, the mediaeval development of it by no means came up to the contemporary arts.", "scope": "source_claim"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "东方盛期", "span": "L362", "quote": "Its best phase was in the East in the thirteenth century, when Mossul became so famous for vessels of bronze inlaid with gold and silver.", "scope": "basic_fact"},
+        {"source_id": "burges-art-applied-to-industry-lectures-1865", "field": "近代复兴", "span": "L364", "quote": "As to the mediaeval Dinanderie, it has been revived principally by the care of the late Mr. Pugin, and Messrs. Hardman and Hart, to say nothing of many others, now turn out any quantity of it.", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/augustus-welby-northmore-pugin", "note": "Burges 称中世纪 Dinanderie 主要由 Pugin 促成复兴"}
+      ]
+    }
+  ]
+}

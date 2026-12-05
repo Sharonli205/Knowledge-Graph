@@ -1,0 +1,9 @@
+# 证据：christopher-dresser-society
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-christopher-dresser-society-001 | units/institution/christopher-dresser-society | 活动 | dhs-dresser-in-context | L3 | The Christopher Dresser Society is pleased to announce two free public lectures by esteemed Christopher Dresser scholars as part of DresserFest 2015. | basic_fact | book_dhs-dresser-in-context | — |
+| evd-christopher-dresser-society-002 | units/institution/christopher-dresser-society | 研讨会主办 | dhs-dresser-in-context | L43 | The Christopher Dresser Society is pleased to announce a free symposium delivered in conjunction with Teesside University, the Dorman Museum and the Design History Society. This second symposium of the Society is one of many events as part of DresserFest, 2 $^{nd}$ -4 $^{th}$ July. There will be nine speakers from the UK and America with panel sessions at the end of each of the 3 sessions. | basic_fact | book_dhs-dresser-in-context | — |
+| evd-christopher-dresser-society-003 | units/institution/christopher-dresser-society | 主席 | dhs-dresser-in-context | L169 | He recently helped to form (and is Chair of) the Christopher Dresser Society, in recognition of the contribution of the renowned Victorian designer to the History of Middlesbrough. | basic_fact | book_dhs-dresser-in-context | — |
+| evd-christopher-dresser-society-004 | units/institution/christopher-dresser-society | 创始成员 | dhs-dresser-in-context | L207 | Harry is a founder member of the Christopher Dresser Society and sits on its advisory board. | basic_fact | book_dhs-dresser-in-context | — |
+| evd-christopher-dresser-society-005 | units/institution/christopher-dresser-society | 副主席 | dhs-dresser-in-context | L227 | Gill is deputy Chair of the Christopher Dresser Society. | basic_fact | book_dhs-dresser-in-context | — |

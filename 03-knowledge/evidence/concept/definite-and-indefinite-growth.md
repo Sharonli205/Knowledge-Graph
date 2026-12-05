@@ -1,0 +1,7 @@
+# 证据：definite-and-indefinite-growth
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-definite-and-indefinite-growth-001 | units/concept/definite-and-indefinite-growth | 两条原则 | dresser-unity-in-variety-1876 | L804 | To further support the latter elanse of Prop. 10, we notice that from all the dissimilar habits of growth presented by vegetable structures, we deduce but two principles—viz., the definite and the indefinite. | source_claim | book_dresser-unity-in-variety-1876 | — |
+| evd-definite-and-indefinite-growth-002 | units/concept/definite-and-indefinite-growth | 界定 | dresser-unity-in-variety-1876 | L806 | The indefinite being that in which the terminal bud is developed in preference to all others (Figs. 75 B, 76 B), and the definite that in which lateral buds are developed at the expense of the terminal bud (Figs. 75 C, 76 C). | source_claim | book_dresser-unity-in-variety-1876 | — |
+| evd-definite-and-indefinite-growth-003 | units/concept/definite-and-indefinite-growth | 生命力推论 | dresser-unity-in-variety-1876 | L2477 | Also, as there are but two principles of growth, the definite and the indefinite, and as there is no strong difference even between these, we make the following deduction,—that the vital developing energy of all plants is similar. | source_claim | book_dresser-unity-in-variety-1876 | — |

@@ -1,0 +1,271 @@
+{
+  "batch": "hay-laws-of-harmonious-colouring-1850-batch1",
+  "source_ids": ["hay-laws-of-harmonious-colouring-1850"],
+  "items": [
+    {
+      "slug": "hay-laws-of-harmonious-colouring",
+      "title_zh": "《和谐配色的法则》（The Laws of Harmonious Colouring）",
+      "name_en": "The Laws of Harmonious Colouring",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "aliases": ["The Laws of Harmonious Colouring", "Laws of Harmonious Colouring", "Harmonious Colouring", "和谐配色的法则", "配色法则"],
+      "location": "Edinburgh",
+      "description_zh": "D. R. Hay 著、爱丁堡 William and Robert Chambers 刊行的第三版配色论著，副题标明适用于室内装饰、制造及其他实用目的。前两版只论室内装饰，本版把法则扩及一切需要并置色彩的场合，并以音乐与色彩的类比来阐述。全书先述色彩理论，再逐色讨论白、黄、橙、红、紫、蓝、绿、黑，末尾附论艺术设计在制造业中的应用与初级装饰绘画教程。",
+      "description_en": "",
+      "body": [
+        {"field": "版次", "value": "第三版（THIRD EDITION）"},
+        {"field": "出版年", "value": "1836（书名页）"},
+        {"field": "出版者", "value": "William and Robert Chambers（Edinburgh）；Orr & Smith（London）"},
+        {"field": "作者", "value": "D. R. Hay, House-Painter, Edinburgh"},
+        {"field": "副题", "value": "Adapted to Interior Decorations, Manufactures, and Other Useful Purposes"},
+        {"field": "结构", "value": "导言与色彩理论；逐色论白、黄、橙、红、紫、蓝、绿、黑；附论艺术设计应用于制造业及装饰绘画教程"}
+      ],
+      "context": "书名页、献词、导言与正文共同交代该书的对象、版次、出版者与论域；正文末章转入制造业与设计教育。",
+      "controversy": "来源文件夹与 registry 标为 1850，书名页则记 THIRD EDITION、1836；本卡按书名页著录，二者关系待考。",
+      "admission": {"role": "subject", "reason": "书名页提供版次、出版者与副题，导言与正文构成成体系的实质陈述"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "副题", "span": "L37", "quote": "INTERIOR DECORATIONS, MANUFACTURES, AND OTHER USEFUL PURPOSES.", "scope": "bibliographic_fact"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "版次", "span": "L44", "quote": "THIRD EDITION.", "scope": "bibliographic_fact"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "出版者", "span": "L47", "quote": "WILLIAM AND ROBERT CHAMBERS;", "scope": "bibliographic_fact"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "论域扩展", "span": "L80", "quote": "In the two former editions of this treatise, I merely endeavoured to adapt the laws of harmonious colouring to interior decoration. In this edition, however, I have given such a general view of those laws as, I trust, may be useful in all cases where various colours are necessarily brought together", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "修订依据", "span": "L104", "quote": "The success of the first and second editions, my experience since, and, above all, the study of Field's scientific and excellent works on chromatics", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "authored_by", "target": "person/d-r-hay", "note": "书名页署“By D. R. HAY, HOUSE-PAINTER, EDINBURGH”"},
+        {"predicate": "has_subject", "target": "concept/laws-of-harmonious-colouring", "note": "全书以色彩和谐法则为论题"},
+        {"predicate": "has_subject", "target": "concept/contrast-of-opposition", "note": "正文系统讨论原色与间色的对立对比及中和比例"},
+        {"predicate": "has_subject", "target": "concept/colour-tone-and-key-note", "note": "正文以 archeus/主色与 tone 说明配色的统摄关系"},
+        {"predicate": "has_subject", "target": "concept/colour-knowledge-deficit-in-british-manufactures", "note": "末章论证英国制造业因色彩知识不足而落后于法国"}
+      ]
+    },
+    {
+      "slug": "d-r-hay",
+      "title_zh": "D. R. 海伊（D. R. Hay）",
+      "name_en": "D. R. Hay",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": ["D. R. Hay", "D.R. Hay", "D. R. 海伊", "海伊"],
+      "location": "Edinburgh",
+      "description_zh": "爱丁堡的房屋油漆匠，《和谐配色的法则》的作者。他把该书题献给苏格兰制造业促进委员会，并自述从事装饰绘画教学十二年以上、常带十至十二名学徒。其配色论以 Field 的色彩学研究为依据，1828 年已发表相关实验。",
+      "description_en": "",
+      "body": [
+        {"field": "身份", "value": "House-painter（房屋油漆匠）、配色论作者"},
+        {"field": "居住地", "value": "Edinburgh, 89 George Street"},
+        {"field": "著作", "value": "《The Laws of Harmonious Colouring》"},
+        {"field": "教学经验", "value": "十二年以上，常带十至十二名装饰绘画学徒"},
+        {"field": "献词对象", "value": "Board of Trustees for the Encouragement of Manufactures in Scotland"}
+      ],
+      "context": "书名页、献词、导言自述与末章的经验陈述共同给出其身份与从业背景。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "书名页署名与身份、献词、正文第一人称经验陈述构成连续实质陈述"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "身份", "span": "L39", "quote": "By D. R. HAY,", "scope": "basic_fact"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "身份", "span": "L40", "quote": "HOUSE-PAINTER, EDINBURGH.", "scope": "basic_fact"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "献词", "span": "L57", "quote": "MEMBERS OF THE BOARD OF TRUSTEES", "scope": "basic_fact"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "教学经验", "span": "L444", "quote": "I have had a good deal of experience in matters of this kind, from having had, for upwards of twelve years, seldom less, at any time, than ten or twelve apprentices to instruct in ornamental painting.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "实验发表", "span": "L130", "quote": "These opinions and experiments I published in 1828", "scope": "basic_fact"}
+      ],
+      "relations": [
+        {"predicate": "author_of", "target": "publication/hay-laws-of-harmonious-colouring", "note": "书名页署名作者"},
+        {"predicate": "proposer_of", "target": "concept/laws-of-harmonious-colouring", "note": "提出配色受自然法则支配、可与音乐类比的主张"},
+        {"predicate": "proposer_of", "target": "concept/contrast-of-opposition", "note": "建立原色—间色的对立对比与中和比例体系"},
+        {"predicate": "proposer_of", "target": "concept/colour-tone-and-key-note", "note": "以 archeus/主色与 tone 说明配色统摄关系"},
+        {"predicate": "proposer_of", "target": "concept/colour-knowledge-deficit-in-british-manufactures", "note": "论证英国制造业缺乏色彩知识"},
+        {"predicate": "proposer_of", "target": "procedure/ornamental-drawing-course", "note": "在书末提出循序渐进的装饰绘画教学课程"}
+      ]
+    },
+    {
+      "slug": "laws-of-harmonious-colouring",
+      "title_zh": "色彩和谐法则（laws of harmonious colouring）",
+      "name_en": "laws of harmonious colouring",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["laws of harmonious colouring", "laws of harmonious coloring", "色彩和谐法则", "配色法则", "色彩法则"],
+      "location": "",
+      "description_zh": "Hay 的核心主张：把颜色并置成一幅和谐效果，并非只凭个人品味，而是受建立在自然原理之上的固定法则支配。正如音符的排列受和声法则约束，色彩的排列也受同样不可违背的法则约束；因此他借色彩与声音的类比来阐明这些法则，并主张把基本规则以通俗形式传播给普通配色匠。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "D. R. Hay"},
+        {"field": "核心", "value": "色彩排列受自然法则支配，不是纯品味问题"},
+        {"field": "论证方式", "value": "色彩科学与声音科学的类比"},
+        {"field": "传播主张", "value": "把基本法则以通俗形式向配色匠传播"}
+      ],
+      "context": "导言以“品味”与“法则”的对立开篇，并以音乐作类比；正文反复以和声、音阶说明色彩关系。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "导言与正文多处直接陈述色彩受法则支配并以音乐为类比，构成可独立定义的观念"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "核心主张", "span": "L82", "quote": "but it is very different with the arranging of colours, for that is regulated by laws, founded on natural principles.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "论证方式", "span": "L82", "quote": "These facts I have endeavoured to make apparent, by drawing an analogy between the science of colour and that of sound.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "法则的约束力", "span": "L106", "quote": "that the laws which govern colour are as irrefragable, and, at the same time, as practically necessary to the colourist, in art, manufacture, or decoration, as those which govern sound are to the musician.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "传播主张", "span": "L102", "quote": "the simple rules or groundwork of the art should be disseminated amongst us in a popular form.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/d-r-hay", "note": "Hay 在导言中提出该主张"}
+      ]
+    },
+    {
+      "slug": "contrast-of-opposition",
+      "title_zh": "对立对比与色彩中和（contrast in opposition）",
+      "name_en": "contrast in opposition",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["contrast in opposition", "harmony in opposition", "对立对比", "色彩中和", "补色对比"],
+      "location": "",
+      "description_zh": "Hay 的互补色体系：每个原色由另外两原色合成的间色作为其“偶然的或对比的颜色”，即橙对蓝、紫对黄、绿对红，两者构成“对立中的和谐”。三原色的中和力量按 Field 的比例为黄三、红五、蓝八，各对比色对则彼此中和；这种中和或补偿力是一切色彩和谐与画面辉光的基础。与对立的对比并列的还有“系列的和谐”（melody），即相邻色相的连续关系。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "D. R. Hay（比例取自 Field）"},
+        {"field": "对比对", "value": "橙—蓝、紫—黄、绿—红"},
+        {"field": "原色比例", "value": "黄 3、红 5、蓝 8"},
+        {"field": "核心机制", "value": "对比色相互中和，构成和谐与辉光"},
+        {"field": "另一关系", "value": "系列中的和谐（melody）"}
+      ],
+      "context": "正文先论三原色与间色的生成，再定义“对立对比”，并把它与“系列/旋律”并列。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "正文对对比色配对、比例与中和机制有连续定义式陈述"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "对比配对", "span": "L150", "quote": "These are called the accidental or contrasting colours to the primaries, with which they produce harmony in opposition, in the same manner in which it is effected in music by accompaniment; the orange with the blue, the purple with the yellow, and the green with the red.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "原色比例", "span": "L144", "quote": "The three homogeneous colours, yellow, red, and blue, have been proved by Field, in the most satisfactory manner, to be in numerical proportional power as follows—yellow three, red five, and blue eight.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "中和机制", "span": "L152", "quote": "This neutralising or compensating power, as will be afterwards shown, is the foundation of all agreement and harmony amongst colours, and upon it depends also the brilliancy and force of every composition.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "中和数值", "span": "L150", "quote": "They are therefore concords in the musical relation of fourths, neutralising each other at sixteen.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "系列关系", "span": "L158", "quote": "Besides this relation of contrast in opposition, colours have a relation in series, which is their melody.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/d-r-hay", "note": "Hay 在论间色的一节建立该对比体系"},
+        {"predicate": "part_of", "target": "concept/laws-of-harmonious-colouring", "note": "对立对比是色彩和谐法则的组成部分"}
+      ]
+    },
+    {
+      "slug": "colour-tone-and-key-note",
+      "title_zh": "色调与主色（tone / key-note）",
+      "name_en": "colour tone and key-note",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": ["colour tone and key-note", "tone or key", "archeus", "色调与主色", "主色调", "配色基调"],
+      "location": "",
+      "description_zh": "Hay 的配色统摄原则：每一种颜色都可充当一组配色的 archeus（主色/基调音），其余颜色须从属于它，正如乐曲围绕主音展开；这种从属关系赋予整组配色以性格，即“色调”。在室内装饰中，色调须首先确定，其冷暖由房间用途、位置与采光决定，并通常由家具的颜色来定。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "D. R. Hay"},
+        {"field": "核心", "value": "每组配色须有一个统摄性的主色/基调"},
+        {"field": "来源类比", "value": "音乐中的 key-note 与主音"},
+        {"field": "室内应用", "value": "先定色调，由用途、位置、采光与家具决定冷暖"}
+      ],
+      "context": "正文在论七色与音阶时提出 archeus/key，随后在室内装饰一章把“先定 tone”列为第一条。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "正文对 archeus、key、tone 及其在装饰中的首要地位有连续定义与运用"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "主色概念", "span": "L138", "quote": "Each of these colours is capable of forming an archeus, or key, for an arrangement, to which all the other colours introduced must refer subordinately.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "性格赋予", "span": "L138", "quote": "This reference and subordination to one particular colour, as is the case in regard to the key note in musical composition, gives a character to the whole.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "术语", "span": "L140", "quote": "This characteristic of an arrangement of colour is generally called its tone", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "装饰次序", "span": "L227", "quote": "The tone or key is the first point to be fixed, and its degree of warmth or coldness will be regulated by the use, situation, and light of the apartment.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "由家具定调", "span": "L229", "quote": "The tone or key is generally fixed by the choice of the furniture", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/d-r-hay", "note": "Hay 在色彩理论与装饰章中提出并运用该原则"},
+        {"predicate": "part_of", "target": "concept/laws-of-harmonious-colouring", "note": "色调统摄是色彩和谐法则的组成原则"},
+        {"predicate": "operationalized_by", "target": "procedure/interior-colour-scheme", "note": "室内配色程序以“先定 tone”为第一步"}
+      ]
+    },
+    {
+      "slug": "interior-colour-scheme",
+      "title_zh": "室内配色方案（interior colour scheme）",
+      "name_en": "interior colour scheme",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "aliases": ["interior colour scheme", "room colouring", "室内配色方案", "房间配色", "室内装饰配色"],
+      "location": "",
+      "description_zh": "Hay 给出的房间配色步骤：先定色调（由家具、用途、位置与采光决定冷暖），再定风格（欢快或沉静），最后求得各部分统一。不同房间有不同要求：客厅轻快明亮、最强对比留在家具；餐厅温暖厚重、对比不宜强烈；客厅与餐厅之间为中庸；书房庄重肃穆；卧室轻快整洁且可容纳较多对比；楼梯、门厅取冷调、简洁而无对比。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "D. R. Hay"},
+        {"field": "步骤", "value": "定色调 → 定风格 → 求统一（unison）"},
+        {"field": "客厅", "value": "轻快、明亮，最强对比在家具"},
+        {"field": "餐厅", "value": "温暖、厚重，对比不强烈"},
+        {"field": "书房", "value": "庄重、肃穆"},
+        {"field": "卧室", "value": "轻快、整洁，可较多对比"},
+        {"field": "楼梯门厅", "value": "冷调、简洁、无对比"}
+      ],
+      "context": "室内装饰章的“装饰缺陷”之后，Hay 依次给出定调、定风格与各类房间的具体配色。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "正文以明确次序与房间类型给出可重复的配色方法"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "第一步", "span": "L227", "quote": "The tone or key is the first point to be fixed, and its degree of warmth or coldness will be regulated by the use, situation, and light of the apartment.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "定调依据", "span": "L229", "quote": "The tone or key is generally fixed by the choice of the furniture", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "客厅", "span": "L233", "quote": "In a drawing-room, vivacity, gaiety, and light cheerfulness should characterise the colouring.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "餐厅", "span": "L235", "quote": "The characteristic colouring of a dining-room should be warm, rich, and substantial; and where contrasts are introduced, they should not be vivid.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "书房", "span": "L239", "quote": "The most appropriate style of colouring for libraries is solemn and grave", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "卧室", "span": "L241", "quote": "In bed-rooms, a light, cleanly, and cheerful style of colouring is the most appropriate.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "楼梯门厅", "span": "L243", "quote": "Stair-cases, lobbies, and vestibules, should all be rather of a cool tone, and the style of the colour should be simple and free of contrast.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "operationalizes", "target": "concept/colour-tone-and-key-note", "note": "把“先定主色调”的原则落实为房间配色步骤"},
+        {"predicate": "operationalizes", "target": "concept/laws-of-harmonious-colouring", "note": "以具体房间规则操作色彩和谐法则"}
+      ]
+    },
+    {
+      "slug": "ornamental-drawing-course",
+      "title_zh": "装饰绘画基础课程（ornamental drawing course）",
+      "name_en": "ornamental drawing course",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "aliases": ["ornamental drawing course", "装饰绘画基础课程", "装饰图案绘画教程", "初级装饰绘画教程"],
+      "location": "",
+      "description_zh": "Hay 为制造业图案设计者拟定的循序课程：先在大幅黑板或石板上徒手练习方、圆、椭圆，再练三角形与多边形；随后直接写生自然，从一片卷心菜叶开始，用圆圈体会透视，再以炭条与墨汁练习轮廓与明暗；花叶是装饰纹样的最佳基础。待能熟练复制花叶后，再学习色彩和谐法则，以便在配色上安排花组。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "D. R. Hay"},
+        {"field": "对象", "value": "制造业装饰图案设计者与学徒"},
+        {"field": "起点", "value": "大幅黑板上的方、圆、椭圆与多边形"},
+        {"field": "写生对象", "value": "卷心菜叶、蓟、蕨、荨麻等花叶"},
+        {"field": "工具进阶", "value": "白垩 → 炭条 → 铅笔与墨汁"},
+        {"field": "终点", "value": "学习色彩和谐法则并用于花组配色"}
+      ],
+      "context": "书末《装饰绘画初级教程》一节按阶段列出练习，并说明花叶写生先于色彩学习。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "正文以明确阶段、材料与练习对象给出可重复的教学方法"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "课程定位", "span": "L474", "quote": "A KNOWLEDGE of drawing is, next to reading and writing, an essential branch of education for the manufacturer and mechanic", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "起步练习", "span": "L476", "quote": "Therefore begin by procuring a black painted board or slate, of from two to three feet square, and with white chalk practise the drawing of squares, circles, and ovals, without any guide to your hand.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "写生对象", "span": "L478", "quote": "You may take for your first subject a cabbage leaf, the larger the better; and persevere in copying it, full size, until you can represent it accurately in outline, with its principal fibres.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "花叶与哥特装饰", "span": "L484", "quote": "From these the richest and most effective of gothic ornaments were taken by our forefathers.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "色彩阶段", "span": "L494", "quote": "I would recommend the acquirement of a thorough knowledge of the laws of harmonious colouring.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "首选题材", "span": "L470", "quote": "The best kind of study to begin with, for those who intend to direct their attention merely to ornamental designs for manufactures, is that of flowers and foliage.", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/d-r-hay", "note": "Hay 在书末提出该课程"},
+        {"predicate": "operationalizes", "target": "concept/laws-of-harmonious-colouring", "note": "课程最后阶段要求学习并运用色彩和谐法则"}
+      ]
+    },
+    {
+      "slug": "colour-knowledge-deficit-in-british-manufactures",
+      "title_zh": "英国制造业的色彩知识缺失（colour knowledge deficit）",
+      "name_en": "colour knowledge deficit in British manufactures",
+      "type": "concept",
+      "sub_type": "theory",
+      "aliases": ["colour knowledge deficit", "British manufactures colour deficiency", "英国制造业色彩知识缺失", "英国配色落后论"],
+      "location": "Britain",
+      "description_zh": "Hay 的诊断：英国花式制造品在设计与配色上落后于法国，根源是从业者缺乏色彩知识。法国工匠依固定原则安排颜色，英国工匠则因缺乏训练而随机试色；英国厂商照抄法国图案，稍作改动便弄坏。Hay 引用下议院特选委员会证词（Smith、Skene、Crabb、Toplis、Ure）支持这一判断，并主张以绘画与配色法则的教育来补救。",
+      "description_en": "",
+      "body": [
+        {"field": "提出者", "value": "D. R. Hay"},
+        {"field": "诊断", "value": "英国花式制造品设计与配色落后于法国"},
+        {"field": "根因", "value": "制造商与工匠缺乏色彩知识"},
+        {"field": "证据", "value": "下议院特选委员会证词（Smith、Skene、Crabb、Toplis、Ure）"},
+        {"field": "补救", "value": "绘画训练与色彩和谐法则教育"}
+      ],
+      "context": "《论艺术设计应用于制造业》一章先引委员会证词，再提出教育与装饰绘画课程作为补救。",
+      "controversy": "",
+      "admission": {"role": "subject", "reason": "末章以证词与作者判断反复陈述同一诊断，构成可独立定义的论点"},
+      "claims": [
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "总体判断", "span": "L424", "quote": "this branch of industry has suffered greatly from an inferiority in the design and colouring of our patterns of all kinds of fancy goods, when brought into competition with those of other countries.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "核心诊断", "span": "L428", "quote": "It appears to me that one thing in which the British manufacturer is most deficient, is a knowledge of colours.", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "英法比较", "span": "L430", "quote": "the colours are arranged upon some fixed principle by the French artisan, while in this country, not being sufficiently instructed, the workman labours more at random", "scope": "source_claim"},
+        {"source_id": "hay-laws-of-harmonious-colouring-1850", "field": "销售证据", "span": "L426", "quote": "in fancy silks, the superiority of the patterns in French goods occasioned the sales to be in the proportion of one-half or more of French", "scope": "source_claim"}
+      ],
+      "relations": [
+        {"predicate": "proposed_by", "target": "person/d-r-hay", "note": "Hay 在末章提出该诊断"}
+      ]
+    }
+  ]
+}

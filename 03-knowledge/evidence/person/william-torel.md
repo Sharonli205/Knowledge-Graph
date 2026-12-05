@@ -1,0 +1,7 @@
+# 证据：william-torel
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-william-torel-001 | units/person/william-torel | 国籍 | burges-art-applied-to-industry-lectures-1865 | L342 | The artist was one William Torel, whom there is every reason to believe was an Englishman, and not an Italian as some authors have supposed. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-william-torel-002 | units/person/william-torel | 工艺 | burges-art-applied-to-industry-lectures-1865 | L342 | From the original accounts, edited by the late Hudson Turner, we learn that he was a goldsmith; that he worked in the King's palace; that a large quantity of wax was employed, evidently for the cire perdue process; and, finally, that the casting took place in the adjoining churchyard. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-william-torel-003 | units/person/william-torel | 评价 | burges-art-applied-to-industry-lectures-1865 | L342 | Nothing can be more beautiful than these two statues, which by the way are very large castings, only a few accessories being added afterwards, and we shall have to go back to the best period of Greek art before we find anything to put into comparison with them. | source_claim | book_burges-art-applied-to-industry-lectures-1865 | — |

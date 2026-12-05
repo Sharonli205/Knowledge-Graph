@@ -115,6 +115,7 @@ location: ""
 - `located_at`（入）：[科学博物馆（Science Museum）](../institution/science-museum.md)。位于伦敦南肯辛顿展览路西侧。
 - `located_at`（入）：[帝国科学学院（Imperial College of Science）](../institution/imperial-college-of-science.md)。位于伦敦南肯辛顿。
 - `located_at`（入）：[食品收藏（Food Collection）](../institution/food-collection.md)。1872年后迁至伦敦贝思纳尔绿地。
+- `located_at`（入）：[艺术家具商联盟](../institution/art-furnishers-alliance.md)。位于伦敦西区
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

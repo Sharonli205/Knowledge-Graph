@@ -1,0 +1,609 @@
+{
+  "batch": "dhs-dresser-in-context-batch1",
+  "source_ids": [
+    "dhs-dresser-in-context"
+  ],
+  "items": [
+    {
+      "slug": "hera-peacock-design",
+      "title_zh": "Hera 孔雀纹样",
+      "name_en": "Hera peacock design",
+      "type": "work",
+      "sub_type": "textile",
+      "aliases": [
+        "Hera",
+        "Hera peacock design",
+        "Hera孔雀纹样"
+      ],
+      "location": "",
+      "description_zh": "“Hera”是 20 世纪被 Liberty 用于壁纸与织物的孔雀纹样，长期被归于 Silver Studio 的 Arthur Silver。Barbara Morris 的依据是 W. Gordon Hunton 的记载，但该记载与 Silver 的年龄及 1877 年曼彻斯特展览均不符。Morris 于 2004 年承认归因有误。Harry Lyons 以此说明围绕 Dresser 的研究常受文献匮乏所困。",
+      "description_en": "A peacock design used by Liberty in wallpapers and textiles, long attributed to Arthur Silver of the Silver Studio; Barbara Morris admitted the attribution was mistaken.",
+      "body": [
+        {
+          "field": "纹样名称",
+          "value": "Hera"
+        },
+        {
+          "field": "使用者",
+          "value": "Liberty（Regent Street）"
+        },
+        {
+          "field": "长期归属",
+          "value": "Silver Studio / Arthur Silver"
+        },
+        {
+          "field": "争议结果",
+          "value": "2004年Morris承认归因有误"
+        }
+      ],
+      "context": "Harry Lyons 的讲演《Dresser, Whither Research?》以 Hera 的归属问题说明 Dresser 研究现状与文献匮乏。",
+      "controversy": "Hera 的创作者归属存疑：Hunton 称 Rossendale 约 1870 年创作，Morris 据此归为 Arthur Silver，但 Silver 当时仅 17 岁，且 1877 年曼彻斯特展览无法查证。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段篇幅讨论 Hera 的归属争议，构成可独立识别的设计对象。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "归属争议",
+          "span": "L15",
+          "quote": "There is much confusion over the origin of the peacock design, 'Hera', which has frequently been used during the 20 $^{th}$ century by the Regent Street store, Liberty, in both its range of wallpapers and textiles. It has widely been attributed to the Silver studio and specifically Arthur Silver.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "归属考证",
+          "span": "L17",
+          "quote": "The historian Barbara Morris made an educated guess that Hera was from Arthur Silver, founder of the Silver Studio in the early 1880s. Morris' attribution was based on an account by W. Gordon Hunton in his book \"English Decorative Textiles\". Hunton claimed that Hera was first created by Rossendale, circa 1870 please note that Arthur Silver (1853 – 1896) would have been 17 years old at the time. Hunton further claims that Silver won a gold medal with this design at the Manchester Exhibition, 1877. No one in London or Manchester can identify any such exhibition in 1877 – one presumes that Manchester's Jubilee Exhibition, 1887 is what was intended by Hunton.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "修正",
+          "span": "L19",
+          "quote": "With this information I discussed the attribution with Barbara Morris in June 2004, during her lifetime and with typical generosity and honesty, Barbara confirmed that the attribution was based on Hunton's account and she simply exclaimed \"I must have got it wrong.\"",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "研究现状",
+          "span": "L21",
+          "quote": "This discursive presentation sets out the state of play and the possible future discussions for research around Dresser, bearing in mind the paucity of documentation which evidences Dresser's involvement in many of the enterprises with which he is associated.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "thomas-webb-and-sons-pattern-books",
+      "title_zh": "Thomas Webb & Sons 图案簿",
+      "name_en": "Pattern Books of Thomas Webb & Sons",
+      "type": "archive",
+      "sub_type": "record",
+      "aliases": [
+        "Thomas Webb Pattern Books",
+        "Webb Pattern Books",
+        "Thomas Webb & Sons图案簿"
+      ],
+      "location": "",
+      "description_zh": "Thomas Webb & Sons 是 Stourbridge 的玻璃公司；其图案簿逾四十卷，现存 Dudley Archive Service，覆盖 1840 至 1980 年，编号逾 53,000 个设计。图案簿常记装饰工匠姓名，却不记设计者；其中至少一件设计是 Dresser 设计的直接复制或出自其手。Clive Manison 以此重新审视 Dresser 与 Webb 玻璃的关系。",
+      "description_en": "The pattern books of the Stourbridge glass firm Thomas Webb & Sons: over forty volumes, more than 53,000 designs, now held by the Dudley Archive Service.",
+      "body": [
+        {
+          "field": "所属公司",
+          "value": "Thomas Webb & Sons（Stourbridge）"
+        },
+        {
+          "field": "庋藏",
+          "value": "Dudley Archive Service"
+        },
+        {
+          "field": "规模",
+          "value": "40余卷，53,000+设计"
+        },
+        {
+          "field": "年代",
+          "value": "1840—1980"
+        }
+      ],
+      "context": "Clive Manison 讲演《The Pattern Books of Thomas Webb & Sons》讨论这批图案簿作为归因 Dresser 玻璃设计的档案资源。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段篇幅描述该档案的规模、庋藏与对 Dresser 设计归因的价值。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "规模与庋藏",
+          "span": "L103",
+          "quote": "The Pattern Books of Thomas Webb & Sons of Stourbridge comprise more than forty volumes now deposited with the Dudley Archive Service. They cover a period of 140 years, from the foundation of the firm in 1840 to its closure in 1980. The patterns are numbered sequentially and comprise more than 53,000 designs.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "设计者归属",
+          "span": "L107",
+          "quote": "Though the Pattern Books frequently contain the name of the craftsman who decorated the engraved items, they contain no information whatsoever as to the artist or artists who originated the design. To date, much has been attributed to J. M. O'Fallon, who was the Company's Artistic Director during the latter part of the nineteenth century; however, at least one of the designs in the Pattern Books is either a direct copy of a Dresser design, or was originated by Christopher Dresser.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "与Dresser关系",
+          "span": "L109",
+          "quote": "No evidence has come to light in the Webb Pattern Books which might indicate that the company produced the body of the well-known claret jug for which Hukin and Heath made the metal fittings (and in whose name the design was registered), though there are patterns for at least two claret jug bodies attributed to Christopher Dresser.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "christopher-dresser-society",
+      "title_zh": "克里斯托弗·德雷瑟学会",
+      "name_en": "Christopher Dresser Society",
+      "type": "institution",
+      "sub_type": "society",
+      "aliases": [
+        "Christopher Dresser Society",
+        "CDS",
+        "德雷瑟学会"
+      ],
+      "location": "",
+      "description_zh": "克里斯托弗·德雷瑟学会是围绕维多利亚设计师 Christopher Dresser 的学术与收藏团体，主办 DresserFest 2015 及 Dresser in Context 研讨会。Paul Denison 参与创建并任主席；Harry Lyons 为创始成员并任职顾问委员会；Gill Moore 任副主席。学会与 Teesside University、Dorman Museum、Design History Society 合办活动。",
+      "description_en": "The Christopher Dresser Society, a scholarly and collecting society that organised DresserFest 2015 and the Dresser in Context symposium.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "学术/收藏团体"
+        },
+        {
+          "field": "主席",
+          "value": "Paul Denison"
+        },
+        {
+          "field": "创始成员",
+          "value": "Harry Lyons"
+        },
+        {
+          "field": "副主席",
+          "value": "Gill Moore"
+        },
+        {
+          "field": "主要活动",
+          "value": "DresserFest、Dresser in Context研讨会"
+        }
+      ],
+      "context": "会议册由学会发布，介绍其在 DresserFest 2015 期间组织的两场公开讲座与研讨会。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次以学会为主语宣布活动并记载其主席、创始成员与副主席。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "活动",
+          "span": "L3",
+          "quote": "The Christopher Dresser Society is pleased to announce two free public lectures by esteemed Christopher Dresser scholars as part of DresserFest 2015.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "研讨会主办",
+          "span": "L43",
+          "quote": "The Christopher Dresser Society is pleased to announce a free symposium delivered in conjunction with Teesside University, the Dorman Museum and the Design History Society. This second symposium of the Society is one of many events as part of DresserFest, 2 $^{nd}$ -4 $^{th}$ July. There will be nine speakers from the UK and America with panel sessions at the end of each of the 3 sessions.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "主席",
+          "span": "L169",
+          "quote": "He recently helped to form (and is Chair of) the Christopher Dresser Society, in recognition of the contribution of the renowned Victorian designer to the History of Middlesbrough.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "创始成员",
+          "span": "L207",
+          "quote": "Harry is a founder member of the Christopher Dresser Society and sits on its advisory board.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "副主席",
+          "span": "L227",
+          "quote": "Gill is deputy Chair of the Christopher Dresser Society.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dresser-in-context-symposium-2015",
+      "title_zh": "Dresser in Context 研讨会（2015）",
+      "name_en": "Dresser in Context Symposium 2015",
+      "type": "event",
+      "sub_type": "conference",
+      "aliases": [
+        "Dresser in Context Symposium",
+        "Dresser in Context 2015",
+        "德雷瑟语境研讨会"
+      ],
+      "location": "Teesside University",
+      "description_zh": "Dresser in Context 研讨会于 2015 年 7 月 3 日在 Teesside University 举行，由 Christopher Dresser Society 与 Teesside University、Dorman Museum、Design History Society 合办。它是学会第二届研讨会、DresserFest（7 月 2 至 4 日）的一部分，有来自英美九位讲者及三场分组讨论。",
+      "description_en": "A 2015 symposium at Teesside University organised by the Christopher Dresser Society with Teesside University, the Dorman Museum and the Design History Society.",
+      "body": [
+        {
+          "field": "时间",
+          "value": "2015-07-03"
+        },
+        {
+          "field": "地点",
+          "value": "Teesside University"
+        },
+        {
+          "field": "主办",
+          "value": "Christopher Dresser Society、Teesside University、Dorman Museum、Design History Society"
+        },
+        {
+          "field": "规模",
+          "value": "九位英美讲者，三场分组讨论"
+        },
+        {
+          "field": "系列",
+          "value": "学会第二届研讨会、DresserFest一部分"
+        }
+      ],
+      "context": "会议册列出研讨会日程与摘要，涵盖 Dresser 研究、日本经验、装饰科学、版权、Coalbrookdale、玻璃图案簿、壁纸神学等议题。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专节列出该研讨会的名称、时间、地点、主办方与日程。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "时间地点",
+          "span": "L41",
+          "quote": "Symposium: Dresser in Context 3 $^{rd}$ July – Teesside University- 9.00- 5.30",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "组织与规模",
+          "span": "L43",
+          "quote": "The Christopher Dresser Society is pleased to announce a free symposium delivered in conjunction with Teesside University, the Dorman Museum and the Design History Society. This second symposium of the Society is one of many events as part of DresserFest, 2 $^{nd}$ -4 $^{th}$ July. There will be nine speakers from the UK and America with panel sessions at the end of each of the 3 sessions.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_subject",
+          "target": "person/christopher-dresser",
+          "note": "研讨会以Dresser及其语境为主题"
+        }
+      ]
+    },
+    {
+      "slug": "dresser-1876-gift-to-japan",
+      "title_zh": "1876年德雷瑟赠日收藏",
+      "name_en": "Dresser Gift to Japan 1876",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "aliases": [
+        "1876 Gift to Japan",
+        "Dresser Gift to Japan",
+        "1876年赠日收藏"
+      ],
+      "location": "Tokyo",
+      "description_zh": "1876 年，Dresser 受南肯辛顿博物馆馆长 Sir Philip Cunliffe Owen 之托，组建 315 件藏品赠予新成立的东京国立博物馆，以替代日本近期遗失的一批收藏，并示范南肯辛顿的方法。捐赠者几乎全是为 Dresser 设计或与其有商业联系的制造商与商人。藏品现多佚失，东京存 69 件、京都存 7 件。",
+      "description_en": "A collection of 315 articles assembled by Dresser in 1876 as a gift from the South Kensington Museum to the newly formed National Museum in Tokyo.",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1876"
+        },
+        {
+          "field": "件数",
+          "value": "315"
+        },
+        {
+          "field": "受赠",
+          "value": "东京国立博物馆"
+        },
+        {
+          "field": "委托",
+          "value": "南肯辛顿博物馆馆长"
+        },
+        {
+          "field": "存世",
+          "value": "东京69件、京都7件"
+        }
+      ],
+      "context": "Chris Morley 讲演《An Introduction to the 1876 Gift to Japan》试图引起对这批收藏的重视。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整节讨论该收藏的形成、目的、捐赠者与存世情况。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "收藏现状",
+          "span": "L27",
+          "quote": "The importance of the collection which Dresser formed and delivered to Japan is not generally understood or appreciated. The surviving contents of the collection remain in store, largely unknown, and in a distant location, hampering further investigation.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "形成与目的",
+          "span": "L29",
+          "quote": "The original collection of 315 articles was assembled by Dresser at the request of the Director of the South Kensington Museum; it was to be a gift from the widely admired and successful South Kensington Museum to the newly formed National Museum in Tokyo. It was not intended as a Dresser showcase however the hypothesis that the collection included many Dresser designs will be tested.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "委托与示范",
+          "span": "L31",
+          "quote": "Knowing that Dresser had been acquainted with South Kensington teaching from its formation in 1852, Sir Philip Cunliffe Owen, the Museum’s Director also asked him to assemble the gift (to replace a collection formed by the Japanese but recently lost) as a demonstration of South Kensington’s methodology.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "捐赠者",
+          "span": "L35",
+          "quote": "The list of donors consists almost without exception, of manufacturers for whom Dresser designed, or merchants closely connected with him. The skill and considerable effort in the selection, labelling, delivery and display of the gift was also Dresser's contribution - a testament to his character and generosity of spirit.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "存世数量",
+          "span": "L37",
+          "quote": "Time has depleted the number of objects, however images of a few of the 69 surviving objects in the museum in Tokyo, and the 7 in Kyoto, will be shown and discussed.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/tokyo",
+          "note": "赠予新成立的东京国立博物馆"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "concept/south-kensington-system",
+          "note": "作为南肯辛顿方法的示范"
+        }
+      ]
+    },
+    {
+      "slug": "dresser-japan-visit-1876-1877",
+      "title_zh": "德雷瑟1876—1877年日本考察",
+      "name_en": "Christopher Dresser's Japan Visit 1876–1877",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "aliases": [
+        "Dresser's Japan Visit",
+        "Dresser Japan 1876-1877",
+        "德雷瑟日本之行"
+      ],
+      "location": "Japan",
+      "description_zh": "Dresser 应日本政府邀请，于 1876 年 12 月 26 日至 1877 年 4 月 2 日在日本考察“art manufacturers”。Hannah Sigur 认为此行让他进入创作顿悟，后来的作品使其成为设计史的关键人物；但她也提出，日方给予的 carte blanche 可能意在将其观点导向意识形态目标。",
+      "description_en": "Dresser's four-month visit to Japan at the invitation of the Japanese government, 26 December 1876 to 2 April 1877.",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1876-12-26—1877-04-02"
+        },
+        {
+          "field": "邀请方",
+          "value": "日本政府"
+        },
+        {
+          "field": "目的",
+          "value": "考察art manufacturers"
+        },
+        {
+          "field": "时长",
+          "value": "约四个月"
+        }
+      ],
+      "context": "Hannah Sigur 讲演《Dresser in Japan: Aesthetic Inspiration Meets Political Aim》及会议册介绍。",
+      "controversy": "Sigur 提出，日方给予 Dresser 的自由可能并非单纯好客，而是为了将其观点导向意识形态目标。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出该行程的精确起止日期、邀请方与目的，并有多处对其意义的论述。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "时间与邀请",
+          "span": "L59",
+          "quote": "Dresser had been in Japan at the invitation of the Japanese government between 26 December 1876 and 2 April 1877 to visit ‘art manufacturers’.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "意义",
+          "span": "L123",
+          "quote": "As is well known, Christopher Dresser returned from an extended visit to Japan in 1876---1877 in a state of creative epiphany, with subsequent work that made him a seminal figure of design history.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "行程研究",
+          "span": "L123",
+          "quote": "Placing that experience, as revealed by his book, Japan: It's Architecture, Art and Art Manufactures, against archival and modern contextual material, this presentation will bring to life this extraordinary four---month trip: where he went, what he saw, who he met, what he thought, what others thought of him, and Japanese motives in opening doors where they did.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "日方动机",
+          "span": "L129",
+          "quote": "It is likely however that Dresser was unaware that the carte blanche he enjoyed, stemmed not from his hosts' desire to please, but to mold his perspectives toward ideological goals.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "instantiates",
+          "target": "culture/japonisme",
+          "note": "1876—1877年日本考察处于Japonisme脉络中"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "person/christopher-dresser",
+          "note": "考察主体为Dresser"
+        }
+      ]
+    },
+    {
+      "slug": "japan-its-architecture-art-and-art-manufactures",
+      "title_zh": "《日本：其建筑、艺术与工艺制造》",
+      "name_en": "Japan: Its Architecture, Art and Art Manufactures",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Japan: It's Architecture, Art and Art Manufactures",
+        "Japan: Its Architecture, Art, and Art Manufactures",
+        "《日本：其建筑、艺术与工艺制造》"
+      ],
+      "location": "",
+      "description_zh": "《日本：其建筑、艺术与工艺制造》于 1882 年出版，即 Dresser 返英四年后。全书兼具自嘲式旅行记与多媒介工艺概览，并以当时流行的“装饰源于建筑”理论为框架，力图以西方标准正面呈现日本建筑、装饰与工艺。",
+      "description_en": "Dresser's 1882 book on Japan, combining a travel journal with an overview of Japanese art crafts and an architectural theory of ornament.",
+      "body": [
+        {
+          "field": "出版年",
+          "value": "1882"
+        },
+        {
+          "field": "作者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "体裁",
+          "value": "旅行记与工艺概览"
+        },
+        {
+          "field": "理论框架",
+          "value": "装饰的建筑起源说"
+        }
+      ],
+      "context": "Hannah Sigur 以该书对照档案与语境材料，重构 Dresser 的日本行程与观看。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段评价该书的出版时间、体裁与理论立场。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "出版信息",
+          "span": "L127",
+          "quote": "Published in 1882 four years after his return to England, Japan: It’s Architecture, Art and Art Manufactures stands out as a work of value to the history of design.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "体裁",
+          "span": "L127",
+          "quote": "Of readability rare for an era given to literary excess, the book is equal parts a humorously self-aware travel journal of cultural and aesthetic wonder, and an overview of art crafts in many media with a reasoned analysis of their aesthetics.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "理论立场",
+          "span": "L127",
+          "quote": "This presentation will show Dresser’s views as rooted in widely accepted theories asserting the architectural genesis of ornament, and his desire to show Japanese architecture, ornament, and media favorably against these Western standards.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/christopher-dresser",
+          "note": "Dresser为该书的作者"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "culture/anglo-japanese",
+          "note": "记录日本建筑、装饰与工艺制造"
+        }
+      ]
+    },
+    {
+      "slug": "art-furnishers-alliance",
+      "title_zh": "艺术家具商联盟",
+      "name_en": "Art Furnishers' Alliance",
+      "type": "institution",
+      "sub_type": "firm",
+      "aliases": [
+        "Art Furnishers' Alliance",
+        "Art Furnishers Alliance",
+        "艺术家具商联盟"
+      ],
+      "location": "London",
+      "description_zh": "艺术家具商联盟是 1880 年代伦敦西区的短命企业，Dresser 任 Art Director。它联合制造商、Dresser 与工匠的创意及零售门店，向消费者提供“设计即服务”的新型体验。Stuart Evans 将其与 Morris & Co、Garrett 姐妹、Century Guild、Liberty 等并置比较。",
+      "description_en": "A short-lived London West End furnishing venture of the 1880s, with Dresser as Art Director, combining manufacturing, craft input and retail.",
+      "body": [
+        {
+          "field": "年代",
+          "value": "1880年代"
+        },
+        {
+          "field": "地点",
+          "value": "London West End"
+        },
+        {
+          "field": "Dresser职务",
+          "value": "Art Director"
+        },
+        {
+          "field": "性质",
+          "value": "制造与零售联合体"
+        }
+      ],
+      "context": "Stuart Evans 讲演《Dresser, the Art Workers' Alliance, and innovations in marketing design in the 1880s》以该企业为案例讨论设计职业与商业的结合。",
+      "controversy": "讲演标题写作“Art Workers' Alliance”，正文则称“Art Furnishers' Alliance”；本卡依正文所指企业建卡。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整段讨论 Dresser 在该企业中的 Art Director 角色及其商业组织方式。"
+      },
+      "claims": [
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "Dresser职务",
+          "span": "L77",
+          "quote": "Dresser's role as Art Director of the short-lived Art Furnishers' Alliance, based in London's West End, is a prime example, depending on a coalition of manufacturing concerns, the creative inputs from Dresser and the artisans involved, and the concern's retail outlet which offered the potential consumer a 'new' type of encounter with design as a service.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "时代背景",
+          "span": "L77",
+          "quote": "The 1880s saw a refocusing of developments in design generally, and design for the domestic sphere in particular, expressed in a number of manufacturing and marketing concerns in which the professional and the commercial were balanced together.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dhs-dresser-in-context",
+          "field": "比较",
+          "span": "L79",
+          "quote": "This paper offers a comparative view of the Art Furnishers' Alliance and several contemporaneous ventures which took a comparable remit and also balanced together the professional and the commercial interests. These include other new ventures such as Morris & Co, Rhoda and Agnes Garrett, and the Century Guild of Artists, specialist retailers such as Liberty, the comprehensive furnishing stores of Tottenham Court Road, and the Arts and Crafts Exhibition Society (which can be seen as anti-commercial).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "位于伦敦西区"
+        },
+        {
+          "predicate": "led_by",
+          "target": "person/christopher-dresser",
+          "note": "Dresser任Art Director"
+        }
+      ]
+    }
+  ]
+}

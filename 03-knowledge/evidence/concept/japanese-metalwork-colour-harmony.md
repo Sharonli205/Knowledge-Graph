@@ -1,0 +1,8 @@
+# 证据：japanese-metalwork-colour-harmony
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-japanese-metalwork-colour-harmony-001 | units/concept/japanese-metalwork-colour-harmony | 金属色彩 | dresser-japan-architecture-art-manufactures-1882 | L3943 | No people but the Japanese have understood the value of colour in metal compositions. | interpretive_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |
+| evd-japanese-metalwork-colour-harmony-002 | units/concept/japanese-metalwork-colour-harmony | 色彩和谐 | dresser-japan-architecture-art-manufactures-1882 | L3945 | The Japanese have more nearly achieved the production of colour harmony in metals than any other people | interpretive_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |
+| evd-japanese-metalwork-colour-harmony-003 | units/concept/japanese-metalwork-colour-harmony | 材料理解 | dresser-japan-architecture-art-manufactures-1882 | L3947 | In their combination of metals they express an understanding and knowledge of the capabilities of materials greater than that of any European people. | interpretive_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |
+| evd-japanese-metalwork-colour-harmony-004 | units/concept/japanese-metalwork-colour-harmony | 总体评价 | dresser-japan-architecture-art-manufactures-1882 | L3953 | The Japanese are the only perfect metal-workers which the world has yet produced, for they are the only people who do not think of the material, and regard the effect produced as of greater moment than the metal employed. | interpretive_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |

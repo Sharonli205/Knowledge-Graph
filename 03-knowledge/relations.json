@@ -28019,5 +28019,558 @@
     "predicate": "exemplified_by",
     "target": "units/work/architectural-courts-sydenham",
     "evidence": "整个庭院群由不同纪念物构件拼装，体现该复制逻辑"
+  },
+  {
+    "rel_id": "rel-vkh-470e5e4027",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "authored_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟为本书作者，序言以第一人称自述赴日考察"
+  },
+  {
+    "rel_id": "rel-vkh-24fc265cfc",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/concept/japanese-conventional-ornament",
+    "evidence": "序言与建筑章论日本民族程式化装饰体系"
+  },
+  {
+    "rel_id": "rel-vkh-4ea249ea67",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/concept/shinto-workmanship",
+    "evidence": "宗教与建筑章论神道对诚实做工的影响"
+  },
+  {
+    "rel_id": "rel-vkh-e0fbde4b06",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/concept/buddhist-love-of-nature",
+    "evidence": "宗教与建筑章论佛教对自然物之爱"
+  },
+  {
+    "rel_id": "rel-vkh-8c59937bc9",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/concept/japanese-earthquake-resistant-construction",
+    "evidence": "宗教与建筑章论木构建筑的抗震做法"
+  },
+  {
+    "rel_id": "rel-vkh-07d9970d86",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/concept/dresser-advice-on-japanese-industry",
+    "evidence": "第九章转录德雷瑟提交日本政府的产业与贸易报告"
+  },
+  {
+    "rel_id": "rel-vkh-3c7416d327",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/concept/japanese-metalwork-colour-harmony",
+    "evidence": "金属制造章论日本金属配色与材料观"
+  },
+  {
+    "rel_id": "rel-vkh-4bac1a5c60",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/term/banko-ware",
+    "evidence": "陶瓷制造章叙述万古烧的产地、技法与特征"
+  },
+  {
+    "rel_id": "rel-vkh-4680596924",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/japanese-lacquer-manufacture",
+    "evidence": "漆器制造章详述木胎、涂漆、研磨与莳绘装饰"
+  },
+  {
+    "rel_id": "rel-vkh-d4fba19e8d",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/japanese-piece-mould-casting",
+    "evidence": "金属制造章详述逐件制模的铸造法"
+  },
+  {
+    "rel_id": "rel-vkh-cf165427bc",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/japanese-resist-printing",
+    "evidence": "织物显花章详述镂版与糊防染显花"
+  },
+  {
+    "rel_id": "rel-vkh-66b4ed22fd",
+    "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+    "predicate": "has_subject",
+    "target": "units/culture/anglo-japanese",
+    "evidence": "记录日本建筑、装饰与工艺制造"
+  },
+  {
+    "rel_id": "rel-vkh-e0463c66cd",
+    "source": "units/event/dresser-japan-visit-1876-1877",
+    "predicate": "occurred_at",
+    "target": "units/place/tokyo",
+    "evidence": "德雷瑟在东京逗留、觐见天皇并访问国立博物馆"
+  },
+  {
+    "rel_id": "rel-vkh-1d5ecd549a",
+    "source": "units/event/dresser-japan-visit-1876-1877",
+    "predicate": "has_subject",
+    "target": "units/concept/japanese-conventional-ornament",
+    "evidence": "此行以考察日本建筑与装饰为主要内容"
+  },
+  {
+    "rel_id": "rel-vkh-1cac2886f4",
+    "source": "units/event/dresser-japan-visit-1876-1877",
+    "predicate": "has_subject",
+    "target": "units/concept/dresser-advice-on-japanese-industry",
+    "evidence": "此行期间他应日本政府之请提出产业与贸易建议"
+  },
+  {
+    "rel_id": "rel-vkh-7f783c3a99",
+    "source": "units/event/dresser-japan-visit-1876-1877",
+    "predicate": "instantiates",
+    "target": "units/culture/japonisme",
+    "evidence": "1876—1877年日本考察处于Japonisme脉络中"
+  },
+  {
+    "rel_id": "rel-vkh-9071a85850",
+    "source": "units/event/dresser-japan-visit-1876-1877",
+    "predicate": "has_subject",
+    "target": "units/person/christopher-dresser",
+    "evidence": "考察主体为Dresser"
+  },
+  {
+    "rel_id": "rel-vkh-4138dc1169",
+    "source": "units/concept/japanese-conventional-ornament",
+    "predicate": "influenced",
+    "target": "units/culture/anglo-japanese",
+    "evidence": "德雷瑟向英国读者推重日本装饰，为盎格鲁-日本风格的接受提供论据"
+  },
+  {
+    "rel_id": "rel-vkh-db617c79fe",
+    "source": "units/concept/japanese-conventional-ornament",
+    "predicate": "influenced",
+    "target": "units/culture/japonisme",
+    "evidence": "本书对日本装饰体系的呈现参与欧洲日本风的传播"
+  },
+  {
+    "rel_id": "rel-vkh-8bf63b3415",
+    "source": "units/concept/dresser-advice-on-japanese-industry",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟应大久保利通之请撰写该报告并提出建议"
+  },
+  {
+    "rel_id": "rel-vkh-3bb97049ab",
+    "source": "units/procedure/japanese-lacquer-manufacture",
+    "predicate": "operationalizes",
+    "target": "units/concept/shinto-workmanship",
+    "evidence": "上等漆器连隐蔽处也精细，体现神道要求的诚实做工"
+  },
+  {
+    "rel_id": "rel-vkh-15741316c9",
+    "source": "units/procedure/japanese-resist-printing",
+    "predicate": "operationalizes",
+    "target": "units/concept/japanese-conventional-ornament",
+    "evidence": "防染显花是日本织物程式化纹样得以实现的主要工艺"
+  },
+  {
+    "rel_id": "rel-vkh-b54a99e4ed",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "authored_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "题名页署名德雷瑟为作者"
+  },
+  {
+    "rel_id": "rel-vkh-4f94d9d14e",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/unity-in-variety-principle",
+    "evidence": "全书论证植物界统一中的多样"
+  },
+  {
+    "rel_id": "rel-vkh-14f90d69db",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/centrifugal-growth",
+    "evidence": "论一切植物以离心方式增长"
+  },
+  {
+    "rel_id": "rel-vkh-7a56fe3cdd",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/plant-repeats-itself",
+    "evidence": "论植物以出芽、花序与种子重复自身"
+  },
+  {
+    "rel_id": "rel-vkh-1bddcb8297",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/arrested-development",
+    "evidence": "论植物差异源于发育在不同阶段被中止"
+  },
+  {
+    "rel_id": "rel-vkh-6ec47af3e5",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/plant-organ-unity",
+    "evidence": "论根茎叶花果种子同源"
+  },
+  {
+    "rel_id": "rel-vkh-443f741955",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/spiral-principle-of-arrangement",
+    "evidence": "论叶与花的排列同出螺旋原则"
+  },
+  {
+    "rel_id": "rel-vkh-3cce6dd6eb",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/typical-varieties-of-plant-ornament",
+    "evidence": "论植物装饰母题无穷而艺术效果只有少数典型"
+  },
+  {
+    "rel_id": "rel-vkh-389b8e1281",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/unity-of-plant-colours",
+    "evidence": "论植物色彩统一于三原色与两种化学原理"
+  },
+  {
+    "rel_id": "rel-vkh-098dea44f8",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/definite-and-indefinite-growth",
+    "evidence": "论生长只有有限与无限两条原则"
+  },
+  {
+    "rel_id": "rel-vkh-7fa4d46677",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "has_subject",
+    "target": "units/concept/ornamental-equivalence-of-inflorescence",
+    "evidence": "论花序各级形态在装饰上等价于花"
+  },
+  {
+    "rel_id": "rel-vkh-46d9116a42",
+    "source": "units/publication/unity-in-variety",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/nature-study",
+    "evidence": "序言要求以直接观察自然为研究法"
+  },
+  {
+    "rel_id": "rel-vkh-96480f6e81",
+    "source": "units/concept/unity-in-variety-principle",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在序言、第一章与第十八章提出并展开"
+  },
+  {
+    "rel_id": "rel-vkh-b482f1dc9b",
+    "source": "units/concept/centrifugal-growth",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第二章命题11–12提出"
+  },
+  {
+    "rel_id": "rel-vkh-a049d4b912",
+    "source": "units/concept/plant-repeats-itself",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第二章命题14–26提出"
+  },
+  {
+    "rel_id": "rel-vkh-684b228f47",
+    "source": "units/concept/arrested-development",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第一章命题6–8提出"
+  },
+  {
+    "rel_id": "rel-vkh-e14a784006",
+    "source": "units/concept/plant-organ-unity",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第十一章命题183–204总结"
+  },
+  {
+    "rel_id": "rel-vkh-06cb6c3167",
+    "source": "units/concept/spiral-principle-of-arrangement",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第十三章命题224–244提出"
+  },
+  {
+    "rel_id": "rel-vkh-c412525886",
+    "source": "units/concept/typical-varieties-of-plant-ornament",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第十八章命题292–299提出"
+  },
+  {
+    "rel_id": "rel-vkh-fc738a72da",
+    "source": "units/concept/typical-varieties-of-plant-ornament",
+    "predicate": "part_of",
+    "target": "units/concept/unity-in-variety-principle",
+    "evidence": "植物装饰效果的分类是全书统一—多样论证的艺术部分"
+  },
+  {
+    "rel_id": "rel-vkh-2657b805d3",
+    "source": "units/concept/unity-of-plant-colours",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第十七章命题283–291提出"
+  },
+  {
+    "rel_id": "rel-vkh-898234adea",
+    "source": "units/concept/definite-and-indefinite-growth",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第二章命题33–34提出，第十九章重申"
+  },
+  {
+    "rel_id": "rel-vkh-aeb33e3536",
+    "source": "units/concept/ornamental-equivalence-of-inflorescence",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在第十一章命题188提出"
+  },
+  {
+    "rel_id": "rel-vkh-b8cd63674a",
+    "source": "units/concept/ornamental-equivalence-of-inflorescence",
+    "predicate": "part_of",
+    "target": "units/concept/plant-organ-unity",
+    "evidence": "花序与花的装饰等价以二者形态同源为前提"
+  },
+  {
+    "rel_id": "rel-vkh-0fa2953679",
+    "source": "units/procedure/nature-study",
+    "predicate": "proposed_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "德雷瑟在序言中规定此法"
+  },
+  {
+    "rel_id": "rel-vkh-95a0861429",
+    "source": "units/procedure/nature-study",
+    "predicate": "operationalizes",
+    "target": "units/concept/unity-in-variety-principle",
+    "evidence": "以直接观察自然追索植物界的统一原则"
+  },
+  {
+    "rel_id": "rel-vkh-7680cbc54c",
+    "source": "units/event/dresser-in-context-symposium-2015",
+    "predicate": "has_subject",
+    "target": "units/person/christopher-dresser",
+    "evidence": "研讨会以Dresser及其语境为主题"
+  },
+  {
+    "rel_id": "rel-vkh-1773d2a8e0",
+    "source": "units/event/dresser-1876-gift-to-japan",
+    "predicate": "occurred_at",
+    "target": "units/place/tokyo",
+    "evidence": "赠予新成立的东京国立博物馆"
+  },
+  {
+    "rel_id": "rel-vkh-fdf08e6b5e",
+    "source": "units/event/dresser-1876-gift-to-japan",
+    "predicate": "instantiates",
+    "target": "units/concept/south-kensington-system",
+    "evidence": "作为南肯辛顿方法的示范"
+  },
+  {
+    "rel_id": "rel-vkh-3ce7377273",
+    "source": "units/institution/art-furnishers-alliance",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦西区"
+  },
+  {
+    "rel_id": "rel-vkh-d11efd068e",
+    "source": "units/institution/art-furnishers-alliance",
+    "predicate": "led_by",
+    "target": "units/person/christopher-dresser",
+    "evidence": "Dresser任Art Director"
+  },
+  {
+    "rel_id": "rel-vkh-7dfcad535b",
+    "source": "units/person/william-burges",
+    "predicate": "influenced_by",
+    "target": "units/person/john-ruskin",
+    "evidence": "首讲讨论反机械风气可追溯至 Ruskin 与 Pugin 的教导，并称二人被误解"
+  },
+  {
+    "rel_id": "rel-vkh-d6842df2c4",
+    "source": "units/person/william-burges",
+    "predicate": "influenced_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "首讲引 Pugin 关于车床与机械辅助的言论，为其辩护"
+  },
+  {
+    "rel_id": "rel-vkh-29d2963754",
+    "source": "units/publication/art-applied-to-industry-1865",
+    "predicate": "authored_by",
+    "target": "units/person/william-burges",
+    "evidence": "书名页署 William Burges, F.R.I.B.A."
+  },
+  {
+    "rel_id": "rel-vkh-d92d52929d",
+    "source": "units/publication/art-applied-to-industry-1865",
+    "predicate": "has_subject",
+    "target": "units/culture/gothic-revival",
+    "evidence": "末讲专论“中世纪艺术的现代发展”，属哥特复兴议题"
+  },
+  {
+    "rel_id": "rel-vkh-2ad475b753",
+    "source": "units/publication/art-applied-to-industry-1865",
+    "predicate": "has_subject",
+    "target": "units/concept/three-impediments-to-art-progress",
+    "evidence": "首讲以三重障碍解释英国工业艺术的落后"
+  },
+  {
+    "rel_id": "rel-vkh-3d3b4cbfe2",
+    "source": "units/concept/art-applied-to-industry-as-mass-reproduction",
+    "predicate": "proposed_by",
+    "target": "units/person/william-burges",
+    "evidence": "Burges 在首讲中提出并论证该原则"
+  },
+  {
+    "rel_id": "rel-vkh-87c312cb5e",
+    "source": "units/concept/three-impediments-to-art-progress",
+    "predicate": "proposed_by",
+    "target": "units/person/william-burges",
+    "evidence": "Burges 在首讲中逐条提出"
+  },
+  {
+    "rel_id": "rel-vkh-db96c78f0d",
+    "source": "units/concept/teaching-the-figure-in-design-education",
+    "predicate": "proposed_by",
+    "target": "units/person/william-burges",
+    "evidence": "Burges 在首讲中提出并列为改革建议"
+  },
+  {
+    "rel_id": "rel-vkh-8faa11da8f",
+    "source": "units/person/luca-della-robbia",
+    "predicate": "proposer_of",
+    "target": "units/term/majolica",
+    "evidence": "L584 称其为马约利卡的发明者"
+  },
+  {
+    "rel_id": "rel-vkh-a6b50530e2",
+    "source": "units/person/william-torel",
+    "predicate": "uses_procedure",
+    "target": "units/procedure/lost-wax-bronze-casting",
+    "evidence": "Burges 据账目中大量用蜡推断托雷尔采用失蜡法（cire perdue）"
+  },
+  {
+    "rel_id": "rel-vkh-a5dd51591f",
+    "source": "units/procedure/dinanderie",
+    "predicate": "proposed_by",
+    "target": "units/person/augustus-welby-northmore-pugin",
+    "evidence": "Burges 称中世纪 Dinanderie 主要由 Pugin 促成复兴"
+  },
+  {
+    "rel_id": "rel-vkh-33a013a5f5",
+    "source": "units/publication/hay-laws-of-harmonious-colouring",
+    "predicate": "authored_by",
+    "target": "units/person/d-r-hay",
+    "evidence": "书名页署“By D. R. HAY, HOUSE-PAINTER, EDINBURGH”"
+  },
+  {
+    "rel_id": "rel-vkh-e21216495c",
+    "source": "units/publication/hay-laws-of-harmonious-colouring",
+    "predicate": "has_subject",
+    "target": "units/concept/laws-of-harmonious-colouring",
+    "evidence": "全书以色彩和谐法则为论题"
+  },
+  {
+    "rel_id": "rel-vkh-9edf679b47",
+    "source": "units/publication/hay-laws-of-harmonious-colouring",
+    "predicate": "has_subject",
+    "target": "units/concept/contrast-of-opposition",
+    "evidence": "正文系统讨论原色与间色的对立对比及中和比例"
+  },
+  {
+    "rel_id": "rel-vkh-62ea507d7f",
+    "source": "units/publication/hay-laws-of-harmonious-colouring",
+    "predicate": "has_subject",
+    "target": "units/concept/colour-tone-and-key-note",
+    "evidence": "正文以 archeus/主色与 tone 说明配色的统摄关系"
+  },
+  {
+    "rel_id": "rel-vkh-49cf41cc85",
+    "source": "units/publication/hay-laws-of-harmonious-colouring",
+    "predicate": "has_subject",
+    "target": "units/concept/colour-knowledge-deficit-in-british-manufactures",
+    "evidence": "末章论证英国制造业因色彩知识不足而落后于法国"
+  },
+  {
+    "rel_id": "rel-vkh-96a9008285",
+    "source": "units/concept/laws-of-harmonious-colouring",
+    "predicate": "proposed_by",
+    "target": "units/person/d-r-hay",
+    "evidence": "Hay 在导言中提出该主张"
+  },
+  {
+    "rel_id": "rel-vkh-c5686fc8c4",
+    "source": "units/concept/contrast-of-opposition",
+    "predicate": "proposed_by",
+    "target": "units/person/d-r-hay",
+    "evidence": "Hay 在论间色的一节建立该对比体系"
+  },
+  {
+    "rel_id": "rel-vkh-376b9591af",
+    "source": "units/concept/contrast-of-opposition",
+    "predicate": "part_of",
+    "target": "units/concept/laws-of-harmonious-colouring",
+    "evidence": "对立对比是色彩和谐法则的组成部分"
+  },
+  {
+    "rel_id": "rel-vkh-e98f0421f2",
+    "source": "units/concept/colour-tone-and-key-note",
+    "predicate": "proposed_by",
+    "target": "units/person/d-r-hay",
+    "evidence": "Hay 在色彩理论与装饰章中提出并运用该原则"
+  },
+  {
+    "rel_id": "rel-vkh-dbe04ce116",
+    "source": "units/concept/colour-tone-and-key-note",
+    "predicate": "part_of",
+    "target": "units/concept/laws-of-harmonious-colouring",
+    "evidence": "色调统摄是色彩和谐法则的组成原则"
+  },
+  {
+    "rel_id": "rel-vkh-47df785ce7",
+    "source": "units/procedure/interior-colour-scheme",
+    "predicate": "operationalizes",
+    "target": "units/concept/colour-tone-and-key-note",
+    "evidence": "把“先定主色调”的原则落实为房间配色步骤"
+  },
+  {
+    "rel_id": "rel-vkh-5eefb0ed20",
+    "source": "units/procedure/interior-colour-scheme",
+    "predicate": "operationalizes",
+    "target": "units/concept/laws-of-harmonious-colouring",
+    "evidence": "以具体房间规则操作色彩和谐法则"
+  },
+  {
+    "rel_id": "rel-vkh-ae3f62db5e",
+    "source": "units/procedure/ornamental-drawing-course",
+    "predicate": "proposed_by",
+    "target": "units/person/d-r-hay",
+    "evidence": "Hay 在书末提出该课程"
+  },
+  {
+    "rel_id": "rel-vkh-bff218427c",
+    "source": "units/procedure/ornamental-drawing-course",
+    "predicate": "operationalizes",
+    "target": "units/concept/laws-of-harmonious-colouring",
+    "evidence": "课程最后阶段要求学习并运用色彩和谐法则"
+  },
+  {
+    "rel_id": "rel-vkh-65c13d0c54",
+    "source": "units/concept/colour-knowledge-deficit-in-british-manufactures",
+    "predicate": "proposed_by",
+    "target": "units/person/d-r-hay",
+    "evidence": "Hay 在末章提出该诊断"
   }
 ]

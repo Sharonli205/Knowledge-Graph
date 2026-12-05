@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1570,
+    "person": 1574,
     "family": 8,
-    "institution": 904,
+    "institution": 906,
     "political_entity": 97,
     "civilization": 16,
     "culture": 152,
     "place": 148,
     "building": 221,
-    "work": 823,
-    "publication": 442,
-    "archive": 31,
-    "term": 315,
-    "concept": 744,
-    "event": 301,
-    "procedure": 262
+    "work": 824,
+    "publication": 446,
+    "archive": 32,
+    "term": 317,
+    "concept": 767,
+    "event": 304,
+    "procedure": 270
   },
-  "total": 6034,
+  "total": 6082,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -277,6 +277,15 @@
       "sub_type": "manuscript",
       "title": "《构成主义》报告提纲（Theses for the paper Constructivism）",
       "name_en": "Theses for the paper Constructivism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "archive/thomas-webb-and-sons-pattern-books.md",
+      "type": "archive",
+      "sub_type": "record",
+      "title": "Thomas Webb & Sons 图案簿（Pattern Books of Thomas Webb & Sons）",
+      "name_en": "Pattern Books of Thomas Webb & Sons",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2756,6 +2765,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/arrested-development.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "发育停滞与阶段同源（arrested development）",
+      "name_en": "arrested development",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/art-and-equality.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -2770,6 +2788,15 @@
       "sub_type": "principle",
       "title": "艺术与技术的新统一（Art and Technology: A New Unity）",
       "name_en": "Art and Technology: A New Unity",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/art-applied-to-industry-as-mass-reproduction.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "艺术应用于工业即优良样板的批量复制（Art Applied to Industry as Mass Reproduction）",
+      "name_en": "Art Applied to Industry as Mass Reproduction",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3161,6 +3188,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/buddhist-love-of-nature.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "佛教与日本对自然物的爱（Buddhism and the Japanese love of nature）",
+      "name_en": "Buddhism and the Japanese love of nature",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/bunka-jyutaku.md",
       "type": "concept",
       "sub_type": "concept",
@@ -3175,6 +3211,15 @@
       "sub_type": "concept",
       "title": "印花棉布热（calico craze）",
       "name_en": "calico craze",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/centrifugal-growth.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "离心式生长（centrifugal growth）",
+      "name_en": "centrifugal growth",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3413,11 +3458,29 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/colour-knowledge-deficit-in-british-manufactures.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "英国制造业的色彩知识缺失（colour knowledge deficit）（colour knowledge deficit in British manufactures）",
+      "name_en": "colour knowledge deficit in British manufactures",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/colour-painterly-and-optical.md",
       "type": "concept",
       "sub_type": "principle",
       "title": "色彩的双重性：绘画现象与光学现象（Colour as Painterly and Optical Phenomenon）",
       "name_en": "Colour as Painterly and Optical Phenomenon",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/colour-tone-and-key-note.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "色调与主色（tone / key-note）（colour tone and key-note）",
+      "name_en": "colour tone and key-note",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3652,6 +3715,15 @@
       "sub_type": "concept",
       "title": "消费研究（consumption studies）",
       "name_en": "consumption studies",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/contrast-of-opposition.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "对立对比与色彩中和（contrast in opposition）",
+      "name_en": "contrast in opposition",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -4070,6 +4142,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/definite-and-indefinite-growth.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "有限与无限生长原则（definite and indefinite growth）",
+      "name_en": "definite and indefinite growth",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/democracy-of-art.md",
       "type": "concept",
       "sub_type": "principle",
@@ -4453,6 +4534,15 @@
       "sub_type": "concept",
       "title": "双重编码（double coding）",
       "name_en": "double coding",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/dresser-advice-on-japanese-industry.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "德雷瑟对日本产业与贸易的建议（Dresser's advice on Japanese industry and trade）",
+      "name_en": "Dresser's advice on Japanese industry and trade",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5915,6 +6005,33 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/japanese-conventional-ornament.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "日本程式化装饰体系（Japanese conventional ornament）",
+      "name_en": "Japanese conventional ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/japanese-earthquake-resistant-construction.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "日本木构建筑的抗震做法（Japanese earthquake-resistant timber construction）",
+      "name_en": "Japanese earthquake-resistant timber construction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/japanese-metalwork-colour-harmony.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "日本金属工艺的色彩和谐（Colour harmony in Japanese metalwork）",
+      "name_en": "Colour harmony in Japanese metalwork",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/jewish-productivity.md",
       "type": "concept",
       "sub_type": "ideology",
@@ -6028,6 +6145,15 @@
       "sub_type": "theory",
       "title": "语言与建筑构成规律的类比（Analogy between Linguistic and Architectural Composition）",
       "name_en": "Analogy between Linguistic and Architectural Composition",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/laws-of-harmonious-colouring.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "色彩和谐法则（laws of harmonious colouring）",
+      "name_en": "laws of harmonious colouring",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6914,6 +7040,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/ornamental-equivalence-of-inflorescence.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "花序与花的装饰等价（ornamental equivalence of inflorescence and flower）",
+      "name_en": "ornamental equivalence of inflorescence and flower",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/ornamental-plant-repertoire.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7054,6 +7189,24 @@
       "sub_type": "principle",
       "title": "以规划为本（Planning as the Basis of Modern Architecture）",
       "name_en": "Planning as the Basis of Modern Architecture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/plant-organ-unity.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "植物器官的统一（homology of plant organs）（unity of plant organs）",
+      "name_en": "unity of plant organs",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/plant-repeats-itself.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "植物以生长重复自身（the plant repeats itself）",
+      "name_en": "the plant repeats itself",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -7751,6 +7904,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/shinto-workmanship.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "神道与日本工艺的诚实做工（Shinto and honest workmanship）",
+      "name_en": "Shinto and honest workmanship",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/shopping.md",
       "type": "concept",
       "sub_type": "concept",
@@ -7981,6 +8143,15 @@
       "sub_type": "concept",
       "title": "螺旋平面博物馆（Spiral Plan Museum）",
       "name_en": "Spiral Plan Museum",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/spiral-principle-of-arrangement.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "螺旋排列原则（spiral principle of arrangement）",
+      "name_en": "spiral principle of arrangement",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8228,6 +8399,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/teaching-the-figure-in-design-education.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "设计教育以人体素描为基础（Teaching the Figure in Design Education）",
+      "name_en": "Teaching the Figure in Design Education",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/tectonics-architecture.md",
       "type": "concept",
       "sub_type": "theory",
@@ -8368,6 +8548,15 @@
       "sub_type": "concept",
       "title": "苏联设计先驱的三代人（Three Generations of Soviet Design Pioneers）",
       "name_en": "Three Generations of Soviet Design Pioneers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/three-impediments-to-art-progress.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "阻碍工业艺术进步的三重障碍（Three Impediments to the Progress of Art）",
+      "name_en": "Three Impediments to the Progress of Art",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -8651,6 +8840,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/typical-varieties-of-plant-ornament.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "植物装饰的少数典型类型（few typical varieties of plant ornament）",
+      "name_en": "few typical varieties of plant ornament",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/typisierung.md",
       "type": "concept",
       "sub_type": "principle",
@@ -8692,6 +8890,24 @@
       "sub_type": "concept",
       "title": "单元家具（unit furniture）",
       "name_en": "Unit Furniture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/unity-in-variety-principle.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "统一中的多样（unity in variety）",
+      "name_en": "unity in variety",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/unity-of-plant-colours.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "植物色彩的统一（unity of plant colours）",
+      "name_en": "unity of plant colours",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -11088,6 +11304,33 @@
       "name_en": "dorland-hall-exhibition",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "event/dresser-1876-gift-to-japan.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "1876年德雷瑟赠日收藏（Dresser Gift to Japan 1876）",
+      "name_en": "Dresser Gift to Japan 1876",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/dresser-in-context-symposium-2015.md",
+      "type": "event",
+      "sub_type": "conference",
+      "title": "Dresser in Context 研讨会（2015）（Dresser in Context Symposium 2015）",
+      "name_en": "Dresser in Context Symposium 2015",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/dresser-japan-visit-1876-1877.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "德雷瑟 1876—1877 年日本考察（Christopher Dresser's Visit to Japan, 1876–1877）",
+      "name_en": "Christopher Dresser's Visit to Japan, 1876–1877",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "event/dunedin-exhibition-1865.md",
@@ -13646,6 +13889,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/art-furnishers-alliance.md",
+      "type": "institution",
+      "sub_type": "firm",
+      "title": "艺术家具商联盟（Art Furnishers' Alliance）",
+      "name_en": "Art Furnishers' Alliance",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/art-production-commission-vsnkh.md",
       "type": "institution",
       "sub_type": "government_agency",
@@ -14740,6 +14992,15 @@
       "sub_type": "religious_community",
       "title": "天主教会（christian-church）",
       "name_en": "christian-church",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/christopher-dresser-society.md",
+      "type": "institution",
+      "sub_type": "society",
+      "title": "克里斯托弗·德雷瑟学会（Christopher Dresser Society）",
+      "name_en": "Christopher Dresser Society",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23780,6 +24041,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/d-r-hay.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "D. R. 海伊（D. R. Hay）",
+      "name_en": "D. R. Hay",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/dabo.md",
       "type": "person",
       "sub_type": "designer",
@@ -29702,6 +29972,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/luca-della-robbia.md",
+      "type": "person",
+      "sub_type": "artist",
+      "title": "卢卡·德拉·罗比亚（Luca della Robbia）",
+      "name_en": "Luca della Robbia",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/lucas-cranach.md",
       "type": "person",
       "sub_type": "artist",
@@ -34877,6 +35156,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/william-burges.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "威廉·伯吉斯（William Burges）",
+      "name_en": "William Burges",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/william-c-seitz.md",
       "type": "person",
       "sub_type": "curator",
@@ -35062,6 +35350,15 @@
       "sub_type": "educator",
       "title": "威廉·希普利（william-shipley）",
       "name_en": "william-shipley",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/william-torel.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "威廉·托雷尔（William Torel）",
+      "name_en": "William Torel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38405,6 +38702,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/dinanderie.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "迪南铜器工艺（Dinanderie）",
+      "name_en": "Dinanderie",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/division-of-labour.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -38738,6 +39044,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/interior-colour-scheme.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "室内配色方案（interior colour scheme）",
+      "name_en": "interior colour scheme",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/interrupter-gear.md",
       "type": "procedure",
       "sub_type": "mechanical_process",
@@ -38806,6 +39121,33 @@
       "sub_type": "printing_process",
       "title": "日本木版彩印（japanese-colour-woodblock）",
       "name_en": "japanese-colour-woodblock",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/japanese-lacquer-manufacture.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "日本漆器制作（Japanese lacquer manufacture）",
+      "name_en": "Japanese lacquer manufacture",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/japanese-piece-mould-casting.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "日本逐件制模铸造法（Japanese piece-by-piece mould casting）",
+      "name_en": "Japanese piece-by-piece mould casting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/japanese-resist-printing.md",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "title": "日本织物防染显花（Japanese resist printing on fabrics）",
+      "name_en": "Japanese resist printing on fabrics",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38932,6 +39274,15 @@
       "sub_type": "craft_technique",
       "title": "椴木雕刻（limewood carving）",
       "name_en": "limewood carving",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/limoges-champleve-enamel.md",
+      "type": "procedure",
+      "sub_type": "craft_technique",
+      "title": "利摩日錾胎珐琅（Champlevé）（Limoges Champlevé Enamel）",
+      "name_en": "Limoges Champlevé Enamel",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39233,6 +39584,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/nature-study.md",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "title": "直接研究自然（nature study）",
+      "name_en": "nature study",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/new-year-picture-woodblock-printing.md",
       "type": "procedure",
       "sub_type": "printing_process",
@@ -39328,6 +39688,15 @@
       "sub_type": "craft_technique",
       "title": "仿金镀金（ormolu）",
       "name_en": "ormolu",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "procedure/ornamental-drawing-course.md",
+      "type": "procedure",
+      "sub_type": "teaching_method",
+      "title": "装饰绘画基础课程（ornamental drawing course）",
+      "name_en": "ornamental drawing course",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -40318,6 +40687,15 @@
       "sub_type": "book",
       "title": "艺术与生产（阿尔瓦托夫）（Art and Production）",
       "name_en": "Art and Production",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/art-applied-to-industry-1865.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《工业中的艺术应用》（Art Applied to Industry，1865）",
+      "name_en": "Art Applied to Industry",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41474,6 +41852,15 @@
       "confidence": "high"
     },
     {
+      "path": "publication/hay-laws-of-harmonious-colouring.md",
+      "type": "publication",
+      "sub_type": "design_manual",
+      "title": "《和谐配色的法则》（The Laws of Harmonious Colouring）",
+      "name_en": "The Laws of Harmonious Colouring",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/hehe-baojuan.md",
       "type": "publication",
       "sub_type": "religious_text",
@@ -41751,6 +42138,15 @@
       "name_en": "Izvestiia ASNOVA",
       "evidence_status": "source_backed",
       "confidence": "medium"
+    },
+    {
+      "path": "publication/japan-its-architecture-art-and-art-manufactures.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《日本：其建筑、艺术与艺术制造》（Japan: Its Architecture, Art, and Art Manufactures）",
+      "name_en": "Japan: Its Architecture, Art, and Art Manufactures",
+      "evidence_status": "partially_verified",
+      "confidence": "high"
     },
     {
       "path": "publication/japan-zhengzhong-edition.md",
@@ -43733,6 +44129,15 @@
       "confidence": "medium"
     },
     {
+      "path": "publication/unity-in-variety.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《统一与多样》（Unity in Variety）",
+      "name_en": "Unity in Variety",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "publication/unto-this-last.md",
       "type": "publication",
       "sub_type": "book",
@@ -44278,6 +44683,15 @@
       "sub_type": "script",
       "title": "巴姆穆文字（bamum-script）",
       "name_en": "bamum-script",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/banko-ware.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "万古烧（Banko ware）",
+      "name_en": "Banko ware",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -45502,6 +45916,15 @@
       "sub_type": "material_term",
       "title": "桃花心木（Mahogany）",
       "name_en": "Mahogany",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "term/majolica.md",
+      "type": "term",
+      "sub_type": "object_type",
+      "title": "马约利卡陶（Majolica）",
+      "name_en": "Majolica",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -49795,6 +50218,15 @@
       "sub_type": "artifact",
       "title": "河姆渡漆碗（Hemudu lacquer-painted wooden bowl）",
       "name_en": "Hemudu lacquer-painted wooden bowl",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/hera-peacock-design.md",
+      "type": "work",
+      "sub_type": "textile",
+      "title": "Hera 孔雀纹样（Hera peacock design）",
+      "name_en": "Hera peacock design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

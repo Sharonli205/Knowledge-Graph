@@ -146,6 +146,11 @@
       "type": "archive"
     },
     {
+      "id": "archive/thomas-webb-and-sons-pattern-books.md",
+      "label": "Thomas Webb & Sons 图案簿（Pattern Books of Thomas Webb & Sons）",
+      "type": "archive"
+    },
+    {
       "id": "archive/vkhutemas-constructivist-declaration-1923.md",
       "label": "1923年 VKhUTEMAS 构成主义者宣言（Constructivist Declaration on VKhUTEMAS (1923)）",
       "type": "archive"
@@ -1521,6 +1526,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/arrested-development.md",
+      "label": "发育停滞与阶段同源（arrested development）",
+      "type": "concept"
+    },
+    {
       "id": "concept/art-and-equality.md",
       "label": "艺术、平等与社会改造（Art, Equality and Social Reform）",
       "type": "concept"
@@ -1528,6 +1538,11 @@
     {
       "id": "concept/art-and-technology-unity.md",
       "label": "艺术与技术的新统一（Art and Technology: A New Unity）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/art-applied-to-industry-as-mass-reproduction.md",
+      "label": "艺术应用于工业即优良样板的批量复制（Art Applied to Industry as Mass Reproduction）",
       "type": "concept"
     },
     {
@@ -1746,6 +1761,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/buddhist-love-of-nature.md",
+      "label": "佛教与日本对自然物的爱（Buddhism and the Japanese love of nature）",
+      "type": "concept"
+    },
+    {
       "id": "concept/bunka-jyutaku.md",
       "label": "文化住宅（Bunka jyutaku (culture house)）",
       "type": "concept"
@@ -1753,6 +1773,11 @@
     {
       "id": "concept/calico-craze.md",
       "label": "印花棉布热（calico craze）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/centrifugal-growth.md",
+      "label": "离心式生长（centrifugal growth）",
       "type": "concept"
     },
     {
@@ -1886,8 +1911,18 @@
       "type": "concept"
     },
     {
+      "id": "concept/colour-knowledge-deficit-in-british-manufactures.md",
+      "label": "英国制造业的色彩知识缺失（colour knowledge deficit）（colour knowledge deficit in British manufactures）",
+      "type": "concept"
+    },
+    {
       "id": "concept/colour-painterly-and-optical.md",
       "label": "色彩的双重性：绘画现象与光学现象（Colour as Painterly and Optical Phenomenon）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/colour-tone-and-key-note.md",
+      "label": "色调与主色（tone / key-note）（colour tone and key-note）",
       "type": "concept"
     },
     {
@@ -2018,6 +2053,11 @@
     {
       "id": "concept/consumption-studies.md",
       "label": "消费研究（consumption studies）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/contrast-of-opposition.md",
+      "label": "对立对比与色彩中和（contrast in opposition）",
       "type": "concept"
     },
     {
@@ -2251,6 +2291,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/definite-and-indefinite-growth.md",
+      "label": "有限与无限生长原则（definite and indefinite growth）",
+      "type": "concept"
+    },
+    {
       "id": "concept/democracy-of-art.md",
       "label": "艺术的民主（人民的艺术）（Democracy of Art）",
       "type": "concept"
@@ -2463,6 +2508,11 @@
     {
       "id": "concept/double-coding.md",
       "label": "双重编码（double coding）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/dresser-advice-on-japanese-industry.md",
+      "label": "德雷瑟对日本产业与贸易的建议（Dresser's advice on Japanese industry and trade）",
       "type": "concept"
     },
     {
@@ -3276,6 +3326,21 @@
       "type": "concept"
     },
     {
+      "id": "concept/japanese-conventional-ornament.md",
+      "label": "日本程式化装饰体系（Japanese conventional ornament）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/japanese-earthquake-resistant-construction.md",
+      "label": "日本木构建筑的抗震做法（Japanese earthquake-resistant timber construction）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/japanese-metalwork-colour-harmony.md",
+      "label": "日本金属工艺的色彩和谐（Colour harmony in Japanese metalwork）",
+      "type": "concept"
+    },
+    {
       "id": "concept/jewish-productivity.md",
       "label": "犹太生产力（Jewish Productivity）",
       "type": "concept"
@@ -3338,6 +3403,11 @@
     {
       "id": "concept/language-architecture-composition-analogy.md",
       "label": "语言与建筑构成规律的类比（Analogy between Linguistic and Architectural Composition）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/laws-of-harmonious-colouring.md",
+      "label": "色彩和谐法则（laws of harmonious colouring）",
       "type": "concept"
     },
     {
@@ -3831,6 +3901,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/ornamental-equivalence-of-inflorescence.md",
+      "label": "花序与花的装饰等价（ornamental equivalence of inflorescence and flower）",
+      "type": "concept"
+    },
+    {
       "id": "concept/ornamental-plant-repertoire.md",
       "label": "装饰植物母题的狭窄谱系（The Narrow Repertoire of Ornamental Plant Motifs）",
       "type": "concept"
@@ -3908,6 +3983,16 @@
     {
       "id": "concept/planning-primacy.md",
       "label": "以规划为本（Planning as the Basis of Modern Architecture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/plant-organ-unity.md",
+      "label": "植物器官的统一（homology of plant organs）（unity of plant organs）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/plant-repeats-itself.md",
+      "label": "植物以生长重复自身（the plant repeats itself）",
       "type": "concept"
     },
     {
@@ -4296,6 +4381,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/shinto-workmanship.md",
+      "label": "神道与日本工艺的诚实做工（Shinto and honest workmanship）",
+      "type": "concept"
+    },
+    {
       "id": "concept/shopping.md",
       "label": "购物（shopping）",
       "type": "concept"
@@ -4423,6 +4513,11 @@
     {
       "id": "concept/spiral-plan-museum.md",
       "label": "螺旋平面博物馆（Spiral Plan Museum）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/spiral-principle-of-arrangement.md",
+      "label": "螺旋排列原则（spiral principle of arrangement）",
       "type": "concept"
     },
     {
@@ -4561,6 +4656,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/teaching-the-figure-in-design-education.md",
+      "label": "设计教育以人体素描为基础（Teaching the Figure in Design Education）",
+      "type": "concept"
+    },
+    {
       "id": "concept/tectonics-architecture.md",
       "label": "建筑建构（tectonics）（tectonics (architecture)）",
       "type": "concept"
@@ -4638,6 +4738,11 @@
     {
       "id": "concept/three-generations-of-soviet-design-pioneers.md",
       "label": "苏联设计先驱的三代人（Three Generations of Soviet Design Pioneers）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/three-impediments-to-art-progress.md",
+      "label": "阻碍工业艺术进步的三重障碍（Three Impediments to the Progress of Art）",
       "type": "concept"
     },
     {
@@ -4796,6 +4901,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/typical-varieties-of-plant-ornament.md",
+      "label": "植物装饰的少数典型类型（few typical varieties of plant ornament）",
+      "type": "concept"
+    },
+    {
       "id": "concept/typisierung.md",
       "label": "类型化（typisierung）",
       "type": "concept"
@@ -4818,6 +4928,16 @@
     {
       "id": "concept/unit-furniture.md",
       "label": "单元家具（unit furniture）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/unity-in-variety-principle.md",
+      "label": "统一中的多样（unity in variety）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/unity-of-plant-colours.md",
+      "label": "植物色彩的统一（unity of plant colours）",
       "type": "concept"
     },
     {
@@ -6148,6 +6268,21 @@
     {
       "id": "event/dorland-hall-exhibition.md",
       "label": "多兰大厅英国工业艺术展（dorland-hall-exhibition）",
+      "type": "event"
+    },
+    {
+      "id": "event/dresser-1876-gift-to-japan.md",
+      "label": "1876年德雷瑟赠日收藏（Dresser Gift to Japan 1876）",
+      "type": "event"
+    },
+    {
+      "id": "event/dresser-in-context-symposium-2015.md",
+      "label": "Dresser in Context 研讨会（2015）（Dresser in Context Symposium 2015）",
+      "type": "event"
+    },
+    {
+      "id": "event/dresser-japan-visit-1876-1877.md",
+      "label": "德雷瑟 1876—1877 年日本考察（Christopher Dresser's Visit to Japan, 1876–1877）",
       "type": "event"
     },
     {
@@ -7571,6 +7706,11 @@
       "type": "institution"
     },
     {
+      "id": "institution/art-furnishers-alliance.md",
+      "label": "艺术家具商联盟（Art Furnishers' Alliance）",
+      "type": "institution"
+    },
+    {
       "id": "institution/art-production-commission-vsnkh.md",
       "label": "最高国民经济委员会艺术生产委员会（Art-Production Commission of VSNKh）",
       "type": "institution"
@@ -8178,6 +8318,11 @@
     {
       "id": "institution/christian-church.md",
       "label": "天主教会（christian-church）",
+      "type": "institution"
+    },
+    {
+      "id": "institution/christopher-dresser-society.md",
+      "label": "克里斯托弗·德雷瑟学会（Christopher Dresser Society）",
       "type": "institution"
     },
     {
@@ -13201,6 +13346,11 @@
       "type": "person"
     },
     {
+      "id": "person/d-r-hay.md",
+      "label": "D. R. 海伊（D. R. Hay）",
+      "type": "person"
+    },
+    {
       "id": "person/dabo.md",
       "label": "达博（dabo）",
       "type": "person"
@@ -16491,6 +16641,11 @@
       "type": "person"
     },
     {
+      "id": "person/luca-della-robbia.md",
+      "label": "卢卡·德拉·罗比亚（Luca della Robbia）",
+      "type": "person"
+    },
+    {
       "id": "person/lucas-cranach.md",
       "label": "老卢卡斯·克拉纳赫（lucas-cranach）",
       "type": "person"
@@ -19366,6 +19521,11 @@
       "type": "person"
     },
     {
+      "id": "person/william-burges.md",
+      "label": "威廉·伯吉斯（William Burges）",
+      "type": "person"
+    },
+    {
       "id": "person/william-c-seitz.md",
       "label": "威廉·C. 塞茨（William C. Seitz）",
       "type": "person"
@@ -19468,6 +19628,11 @@
     {
       "id": "person/william-shipley.md",
       "label": "威廉·希普利（william-shipley）",
+      "type": "person"
+    },
+    {
+      "id": "person/william-torel.md",
+      "label": "威廉·托雷尔（William Torel）",
       "type": "person"
     },
     {
@@ -21326,6 +21491,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/dinanderie.md",
+      "label": "迪南铜器工艺（Dinanderie）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/division-of-labour.md",
       "label": "劳动分工（division-of-labour）",
       "type": "procedure"
@@ -21511,6 +21681,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/interior-colour-scheme.md",
+      "label": "室内配色方案（interior colour scheme）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/interrupter-gear.md",
       "label": "射击电动协调装置（interrupter-gear）",
       "type": "procedure"
@@ -21548,6 +21723,21 @@
     {
       "id": "procedure/japanese-colour-woodblock.md",
       "label": "日本木版彩印（japanese-colour-woodblock）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/japanese-lacquer-manufacture.md",
+      "label": "日本漆器制作（Japanese lacquer manufacture）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/japanese-piece-mould-casting.md",
+      "label": "日本逐件制模铸造法（Japanese piece-by-piece mould casting）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/japanese-resist-printing.md",
+      "label": "日本织物防染显花（Japanese resist printing on fabrics）",
       "type": "procedure"
     },
     {
@@ -21618,6 +21808,11 @@
     {
       "id": "procedure/limewood-carving.md",
       "label": "椴木雕刻（limewood carving）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/limoges-champleve-enamel.md",
+      "label": "利摩日錾胎珐琅（Champlevé）（Limoges Champlevé Enamel）",
       "type": "procedure"
     },
     {
@@ -21786,6 +21981,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/nature-study.md",
+      "label": "直接研究自然（nature study）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/new-year-picture-woodblock-printing.md",
       "label": "年画木版印制（New Year picture woodblock printing）",
       "type": "procedure"
@@ -21838,6 +22038,11 @@
     {
       "id": "procedure/ormolu.md",
       "label": "仿金镀金（ormolu）",
+      "type": "procedure"
+    },
+    {
+      "id": "procedure/ornamental-drawing-course.md",
+      "label": "装饰绘画基础课程（ornamental drawing course）",
       "type": "procedure"
     },
     {
@@ -22388,6 +22593,11 @@
     {
       "id": "publication/art-and-production.md",
       "label": "艺术与生产（阿尔瓦托夫）（Art and Production）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/art-applied-to-industry-1865.md",
+      "label": "《工业中的艺术应用》（Art Applied to Industry，1865）",
       "type": "publication"
     },
     {
@@ -23031,6 +23241,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/hay-laws-of-harmonious-colouring.md",
+      "label": "《和谐配色的法则》（The Laws of Harmonious Colouring）",
+      "type": "publication"
+    },
+    {
       "id": "publication/hehe-baojuan.md",
       "label": "和合宝卷（Hehe Baojuan）",
       "type": "publication"
@@ -23183,6 +23398,11 @@
     {
       "id": "publication/izvestiia-asnova.md",
       "label": "《新建筑师协会通报》（Izvestiia ASNOVA）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/japan-its-architecture-art-and-art-manufactures.md",
+      "label": "《日本：其建筑、艺术与艺术制造》（Japan: Its Architecture, Art, and Art Manufactures）",
       "type": "publication"
     },
     {
@@ -24286,6 +24506,11 @@
       "type": "publication"
     },
     {
+      "id": "publication/unity-in-variety.md",
+      "label": "《统一与多样》（Unity in Variety）",
+      "type": "publication"
+    },
+    {
       "id": "publication/unto-this-last.md",
       "label": "给未来者言（unto-this-last）",
       "type": "publication"
@@ -24588,6 +24813,11 @@
     {
       "id": "term/bamum-script.md",
       "label": "巴姆穆文字（bamum-script）",
+      "type": "term"
+    },
+    {
+      "id": "term/banko-ware.md",
+      "label": "万古烧（Banko ware）",
       "type": "term"
     },
     {
@@ -25268,6 +25498,11 @@
     {
       "id": "term/mahogany.md",
       "label": "桃花心木（Mahogany）",
+      "type": "term"
+    },
+    {
+      "id": "term/majolica.md",
+      "label": "马约利卡陶（Majolica）",
       "type": "term"
     },
     {
@@ -27653,6 +27888,11 @@
     {
       "id": "work/hemudu-lacquer-bowl.md",
       "label": "河姆渡漆碗（Hemudu lacquer-painted wooden bowl）",
+      "type": "work"
+    },
+    {
+      "id": "work/hera-peacock-design.md",
+      "label": "Hera 孔雀纹样（Hera peacock design）",
       "type": "work"
     },
     {
@@ -50186,7 +50426,402 @@
       "source": "units/concept/simulacrum-space",
       "target": "units/work/architectural-courts-sydenham",
       "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/person/christopher-dresser",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/concept/japanese-conventional-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/concept/shinto-workmanship",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/concept/buddhist-love-of-nature",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/concept/japanese-earthquake-resistant-construction",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/concept/dresser-advice-on-japanese-industry",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/concept/japanese-metalwork-colour-harmony",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/term/banko-ware",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/procedure/japanese-lacquer-manufacture",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/procedure/japanese-piece-mould-casting",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/procedure/japanese-resist-printing",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/publication/japan-its-architecture-art-and-art-manufactures",
+      "target": "units/culture/anglo-japanese",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/dresser-japan-visit-1876-1877",
+      "target": "units/place/tokyo",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/dresser-japan-visit-1876-1877",
+      "target": "units/concept/japanese-conventional-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/dresser-japan-visit-1876-1877",
+      "target": "units/concept/dresser-advice-on-japanese-industry",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/dresser-japan-visit-1876-1877",
+      "target": "units/culture/japonisme",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/event/dresser-japan-visit-1876-1877",
+      "target": "units/person/christopher-dresser",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/japanese-conventional-ornament",
+      "target": "units/culture/anglo-japanese",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/japanese-conventional-ornament",
+      "target": "units/culture/japonisme",
+      "predicate": "influenced"
+    },
+    {
+      "source": "units/concept/dresser-advice-on-japanese-industry",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/japanese-lacquer-manufacture",
+      "target": "units/concept/shinto-workmanship",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/japanese-resist-printing",
+      "target": "units/concept/japanese-conventional-ornament",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/person/christopher-dresser",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/unity-in-variety-principle",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/centrifugal-growth",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/plant-repeats-itself",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/arrested-development",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/plant-organ-unity",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/spiral-principle-of-arrangement",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/typical-varieties-of-plant-ornament",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/unity-of-plant-colours",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/definite-and-indefinite-growth",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/concept/ornamental-equivalence-of-inflorescence",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/unity-in-variety",
+      "target": "units/procedure/nature-study",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/concept/unity-in-variety-principle",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/centrifugal-growth",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/plant-repeats-itself",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/arrested-development",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/plant-organ-unity",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/spiral-principle-of-arrangement",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/typical-varieties-of-plant-ornament",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/typical-varieties-of-plant-ornament",
+      "target": "units/concept/unity-in-variety-principle",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/unity-of-plant-colours",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/definite-and-indefinite-growth",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/ornamental-equivalence-of-inflorescence",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/ornamental-equivalence-of-inflorescence",
+      "target": "units/concept/plant-organ-unity",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/nature-study",
+      "target": "units/person/christopher-dresser",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/nature-study",
+      "target": "units/concept/unity-in-variety-principle",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/event/dresser-in-context-symposium-2015",
+      "target": "units/person/christopher-dresser",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/event/dresser-1876-gift-to-japan",
+      "target": "units/place/tokyo",
+      "predicate": "occurred_at"
+    },
+    {
+      "source": "units/event/dresser-1876-gift-to-japan",
+      "target": "units/concept/south-kensington-system",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/institution/art-furnishers-alliance",
+      "target": "units/place/london",
+      "predicate": "located_at"
+    },
+    {
+      "source": "units/institution/art-furnishers-alliance",
+      "target": "units/person/christopher-dresser",
+      "predicate": "led_by"
+    },
+    {
+      "source": "units/person/william-burges",
+      "target": "units/person/john-ruskin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/william-burges",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/publication/art-applied-to-industry-1865",
+      "target": "units/person/william-burges",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/art-applied-to-industry-1865",
+      "target": "units/culture/gothic-revival",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/art-applied-to-industry-1865",
+      "target": "units/concept/three-impediments-to-art-progress",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/art-applied-to-industry-as-mass-reproduction",
+      "target": "units/person/william-burges",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/three-impediments-to-art-progress",
+      "target": "units/person/william-burges",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/teaching-the-figure-in-design-education",
+      "target": "units/person/william-burges",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/person/luca-della-robbia",
+      "target": "units/term/majolica",
+      "predicate": "proposer_of"
+    },
+    {
+      "source": "units/person/william-torel",
+      "target": "units/procedure/lost-wax-bronze-casting",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/procedure/dinanderie",
+      "target": "units/person/augustus-welby-northmore-pugin",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/publication/hay-laws-of-harmonious-colouring",
+      "target": "units/person/d-r-hay",
+      "predicate": "authored_by"
+    },
+    {
+      "source": "units/publication/hay-laws-of-harmonious-colouring",
+      "target": "units/concept/laws-of-harmonious-colouring",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/hay-laws-of-harmonious-colouring",
+      "target": "units/concept/contrast-of-opposition",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/hay-laws-of-harmonious-colouring",
+      "target": "units/concept/colour-tone-and-key-note",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/publication/hay-laws-of-harmonious-colouring",
+      "target": "units/concept/colour-knowledge-deficit-in-british-manufactures",
+      "predicate": "has_subject"
+    },
+    {
+      "source": "units/concept/laws-of-harmonious-colouring",
+      "target": "units/person/d-r-hay",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/contrast-of-opposition",
+      "target": "units/person/d-r-hay",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/contrast-of-opposition",
+      "target": "units/concept/laws-of-harmonious-colouring",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/concept/colour-tone-and-key-note",
+      "target": "units/person/d-r-hay",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/colour-tone-and-key-note",
+      "target": "units/concept/laws-of-harmonious-colouring",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/procedure/interior-colour-scheme",
+      "target": "units/concept/colour-tone-and-key-note",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/interior-colour-scheme",
+      "target": "units/concept/laws-of-harmonious-colouring",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/ornamental-drawing-course",
+      "target": "units/person/d-r-hay",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/procedure/ornamental-drawing-course",
+      "target": "units/concept/laws-of-harmonious-colouring",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/concept/colour-knowledge-deficit-in-british-manufactures",
+      "target": "units/person/d-r-hay",
+      "predicate": "proposed_by"
     }
   ],
-  "pending_relations": 1658
+  "pending_relations": 1667
 }

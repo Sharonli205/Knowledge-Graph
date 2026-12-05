@@ -1,0 +1,11 @@
+# 证据：interior-colour-scheme
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-interior-colour-scheme-001 | units/procedure/interior-colour-scheme | 第一步 | hay-laws-of-harmonious-colouring-1850 | L227 | The tone or key is the first point to be fixed, and its degree of warmth or coldness will be regulated by the use, situation, and light of the apartment. | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-interior-colour-scheme-002 | units/procedure/interior-colour-scheme | 定调依据 | hay-laws-of-harmonious-colouring-1850 | L229 | The tone or key is generally fixed by the choice of the furniture | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-interior-colour-scheme-003 | units/procedure/interior-colour-scheme | 客厅 | hay-laws-of-harmonious-colouring-1850 | L233 | In a drawing-room, vivacity, gaiety, and light cheerfulness should characterise the colouring. | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-interior-colour-scheme-004 | units/procedure/interior-colour-scheme | 餐厅 | hay-laws-of-harmonious-colouring-1850 | L235 | The characteristic colouring of a dining-room should be warm, rich, and substantial; and where contrasts are introduced, they should not be vivid. | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-interior-colour-scheme-005 | units/procedure/interior-colour-scheme | 书房 | hay-laws-of-harmonious-colouring-1850 | L239 | The most appropriate style of colouring for libraries is solemn and grave | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-interior-colour-scheme-006 | units/procedure/interior-colour-scheme | 卧室 | hay-laws-of-harmonious-colouring-1850 | L241 | In bed-rooms, a light, cleanly, and cheerful style of colouring is the most appropriate. | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-interior-colour-scheme-007 | units/procedure/interior-colour-scheme | 楼梯门厅 | hay-laws-of-harmonious-colouring-1850 | L243 | Stair-cases, lobbies, and vestibules, should all be rather of a cool tone, and the style of the colour should be simple and free of contrast. | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |

@@ -512,6 +512,37 @@
 - [肯辛顿宫花园8号（8 Kensington Palace Gardens）](../../units/building/8-kensington-palace-gardens.md) — 证据（南肯辛顿博物馆/V&A 收藏）
 - [伊斯兰复兴（Islamic Revival）](../../units/culture/islamic-revival.md) — 证据（南肯辛顿博物馆/V&A 收藏）
 
+- [《日本：其建筑、艺术与艺术制造》（Japan: Its Architecture, Art, and Art Manufactures）](../../units/publication/japan-its-architecture-art-and-art-manufactures.md) — 证据（Dresser 收藏/日本赠礼）
+- [德雷瑟 1876—1877 年日本考察（Christopher Dresser's Visit to Japan, 1876–1877）](../../units/event/dresser-japan-visit-1876-1877.md) — 证据（Dresser 收藏/日本赠礼）
+- [日本程式化装饰体系（Japanese conventional ornament）](../../units/concept/japanese-conventional-ornament.md) — 证据（Dresser 收藏/日本赠礼）
+- [神道与日本工艺的诚实做工（Shinto and honest workmanship）](../../units/concept/shinto-workmanship.md) — 证据（Dresser 收藏/日本赠礼）
+- [佛教与日本对自然物的爱（Buddhism and the Japanese love of nature）](../../units/concept/buddhist-love-of-nature.md) — 证据（Dresser 收藏/日本赠礼）
+- [日本木构建筑的抗震做法（Japanese earthquake-resistant timber construction）](../../units/concept/japanese-earthquake-resistant-construction.md) — 证据（Dresser 收藏/日本赠礼）
+- [德雷瑟对日本产业与贸易的建议（Dresser's advice on Japanese industry and trade）](../../units/concept/dresser-advice-on-japanese-industry.md) — 证据（Dresser 收藏/日本赠礼）
+- [日本金属工艺的色彩和谐（Colour harmony in Japanese metalwork）](../../units/concept/japanese-metalwork-colour-harmony.md) — 证据（Dresser 收藏/日本赠礼）
+- [日本漆器制作（Japanese lacquer manufacture）](../../units/procedure/japanese-lacquer-manufacture.md) — 证据（Dresser 收藏/日本赠礼）
+- [日本逐件制模铸造法（Japanese piece-by-piece mould casting）](../../units/procedure/japanese-piece-mould-casting.md) — 证据（Dresser 收藏/日本赠礼）
+- [日本织物防染显花（Japanese resist printing on fabrics）](../../units/procedure/japanese-resist-printing.md) — 证据（Dresser 收藏/日本赠礼）
+- [万古烧（Banko ware）](../../units/term/banko-ware.md) — 证据（Dresser 收藏/日本赠礼）
+- [《统一与多样》（Unity in Variety）](../../units/publication/unity-in-variety.md) — 证据（Dresser 收藏/日本赠礼）
+- [统一中的多样（unity in variety）](../../units/concept/unity-in-variety-principle.md) — 证据（Dresser 收藏/日本赠礼）
+- [离心式生长（centrifugal growth）](../../units/concept/centrifugal-growth.md) — 证据（Dresser 收藏/日本赠礼）
+- [植物以生长重复自身（the plant repeats itself）](../../units/concept/plant-repeats-itself.md) — 证据（Dresser 收藏/日本赠礼）
+- [发育停滞与阶段同源（arrested development）](../../units/concept/arrested-development.md) — 证据（Dresser 收藏/日本赠礼）
+- [植物器官的统一（homology of plant organs）（unity of plant organs）](../../units/concept/plant-organ-unity.md) — 证据（Dresser 收藏/日本赠礼）
+- [螺旋排列原则（spiral principle of arrangement）](../../units/concept/spiral-principle-of-arrangement.md) — 证据（Dresser 收藏/日本赠礼）
+- [植物装饰的少数典型类型（few typical varieties of plant ornament）](../../units/concept/typical-varieties-of-plant-ornament.md) — 证据（Dresser 收藏/日本赠礼）
+- [植物色彩的统一（unity of plant colours）](../../units/concept/unity-of-plant-colours.md) — 证据（Dresser 收藏/日本赠礼）
+- [有限与无限生长原则（definite and indefinite growth）](../../units/concept/definite-and-indefinite-growth.md) — 证据（Dresser 收藏/日本赠礼）
+- [花序与花的装饰等价（ornamental equivalence of inflorescence and flower）](../../units/concept/ornamental-equivalence-of-inflorescence.md) — 证据（Dresser 收藏/日本赠礼）
+- [直接研究自然（nature study）](../../units/procedure/nature-study.md) — 证据（Dresser 收藏/日本赠礼）
+- [Hera 孔雀纹样（Hera peacock design）](../../units/work/hera-peacock-design.md) — 证据（Dresser 收藏/日本赠礼）
+- [Thomas Webb & Sons 图案簿（Pattern Books of Thomas Webb & Sons）](../../units/archive/thomas-webb-and-sons-pattern-books.md) — 证据（Dresser 收藏/日本赠礼）
+- [克里斯托弗·德雷瑟学会（Christopher Dresser Society）](../../units/institution/christopher-dresser-society.md) — 证据（Dresser 收藏/日本赠礼）
+- [Dresser in Context 研讨会（2015）（Dresser in Context Symposium 2015）](../../units/event/dresser-in-context-symposium-2015.md) — 证据（Dresser 收藏/日本赠礼）
+- [1876年德雷瑟赠日收藏（Dresser Gift to Japan 1876）](../../units/event/dresser-1876-gift-to-japan.md) — 证据（Dresser 收藏/日本赠礼）
+- [艺术家具商联盟（Art Furnishers' Alliance）](../../units/institution/art-furnishers-alliance.md) — 证据（Dresser 收藏/日本赠礼）
+
 ## 边界
 不含私人收藏史；不含当代策展理论。
 

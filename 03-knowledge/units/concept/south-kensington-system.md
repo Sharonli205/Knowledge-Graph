@@ -41,3 +41,6 @@ location: ""
 （暂无）
 
 本章未出现适用的受控谓词关系；待谓词扩展或相关对象建卡后补写。
+
+**与event**
+- `instantiates`（入）：[1876年德雷瑟赠日收藏](../event/dresser-1876-gift-to-japan.md)。作为南肯辛顿方法的示范

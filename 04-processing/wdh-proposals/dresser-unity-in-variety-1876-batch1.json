@@ -1,0 +1,981 @@
+{
+  "batch": "dresser-unity-in-variety-1876-batch1",
+  "source_ids": [
+    "dresser-unity-in-variety-1876"
+  ],
+  "items": [
+    {
+      "slug": "unity-in-variety",
+      "title_zh": "《统一与多样》（Unity in Variety）",
+      "name_en": "Unity in Variety",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Unity in Variety",
+        "Unity in Variety, as Reduced from the Vegetable Kingdom",
+        "统一与多样"
+      ],
+      "location": "London",
+      "description_zh": "克里斯托弗·德雷瑟的植物形态学著作，副题“as Reduced from the Vegetable Kingdom”，试图论证一切植物在习性、生长方式与构造原理上的统一。全书以编号命题逐章比较根、茎、芽、叶、花序、花、果与种子，并由此引申出艺术与装饰上的统一。",
+      "description_en": "Christopher Dresser's botanical treatise, subtitled 'as Reduced from the Vegetable Kingdom', arguing for a oneness underlying the habits, mode of growth and principle of construction of all plants. Its numbered propositions compare root, stem, bud, leaf, inflorescence, flower, fruit and seed, and extend the argument to artistic and ornamental unity.",
+      "body": [
+        {
+          "field": "作者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "副题",
+          "value": "as Reduced from the Vegetable Kingdom"
+        },
+        {
+          "field": "出版者",
+          "value": "James S. Virtue（London）"
+        },
+        {
+          "field": "书内题名页年份",
+          "value": "1859"
+        },
+        {
+          "field": "体裁",
+          "value": "植物形态学专著，编号命题体"
+        }
+      ],
+      "context": "题名页与序言交代书名、作者、出版者与写作缘起；序言说明全书由《Rudiments of Botany》引申而来，以编号命题逐层论证植物界的统一。",
+      "controversy": "来源登记（registry）题为 1876 年本；但书内题名页、印行者页及序言署期均作 1859 年。本卡按书内题名页记录，并保留此差异。",
+      "admission": {
+        "role": "subject",
+        "reason": "本批全部概念的来源著作，具独立书目身份，且与德雷瑟 1873 年《装饰设计原理》构成植物形态论的前史。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "书名",
+          "span": "L23",
+          "quote": "UNITY IN VARIETY,",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "副题",
+          "span": "L27",
+          "quote": "Reduced from the Vegetable Kingdom:",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "作者",
+          "span": "L37",
+          "quote": "BY CHRISTOPHER DRESSER,",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "出版者",
+          "span": "L45",
+          "quote": "JAMES S. VIRTUE, CITY ROAD AND IVY LANE.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "出版年",
+          "span": "L47",
+          "quote": "1859.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/christopher-dresser",
+          "note": "题名页署名德雷瑟为作者"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/unity-in-variety-principle",
+          "note": "全书论证植物界统一中的多样"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/centrifugal-growth",
+          "note": "论一切植物以离心方式增长"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/plant-repeats-itself",
+          "note": "论植物以出芽、花序与种子重复自身"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/arrested-development",
+          "note": "论植物差异源于发育在不同阶段被中止"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/plant-organ-unity",
+          "note": "论根茎叶花果种子同源"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/spiral-principle-of-arrangement",
+          "note": "论叶与花的排列同出螺旋原则"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/typical-varieties-of-plant-ornament",
+          "note": "论植物装饰母题无穷而艺术效果只有少数典型"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/unity-of-plant-colours",
+          "note": "论植物色彩统一于三原色与两种化学原理"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/definite-and-indefinite-growth",
+          "note": "论生长只有有限与无限两条原则"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/ornamental-equivalence-of-inflorescence",
+          "note": "论花序各级形态在装饰上等价于花"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/nature-study",
+          "note": "序言要求以直接观察自然为研究法"
+        }
+      ]
+    },
+    {
+      "slug": "unity-in-variety-principle",
+      "title_zh": "统一中的多样（unity in variety）",
+      "name_en": "unity in variety",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "unity in variety",
+        "oneness of principle",
+        "统一中的多样",
+        "多样中的统一"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟全书的核心命题：植物在习性、生长方式与构造原理上共享同一原则，表面的无限多样由统一派生；艺术效果亦然，单调与繁乱都不足取，唯有统一中的多样能完善人的愉悦。",
+      "description_en": "Dresser's central thesis: all plants share one principle of growth and construction beneath their endless variety; the same holds for artistic effects, where monotony and mere profusion both fail, and only variety within unity perfects delight.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学与装饰理论"
+        },
+        {
+          "field": "出处",
+          "value": "序言；第一章命题8；第十八章命题299"
+        },
+        {
+          "field": "核心",
+          "value": "多样以统一为底；艺术效果亦须统一中的多样"
+        },
+        {
+          "field": "对立",
+          "value": "单调；仅罗列孤立事实"
+        }
+      ],
+      "context": "序言自述研究初衷是追索植物界的“原则的统一”；第一章以所有植物在某一时期重合推出统一；第十八章把同一逻辑推至艺术效果，称单调有害而多样使一切更美。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "全书同名核心命题，统摄其后各章的形态比较与艺术推论。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "核心命题",
+          "span": "L348",
+          "quote": "This inquiry had not long been pursued, before the author was impressed with the oneness of principle which pervaded all the works of the floral creation",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "植物界的统一",
+          "span": "L495",
+          "quote": "Hence all plants, at some period of their lives, are coincident, for which reason there is a unity existing between all vegetable structures.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "艺术效果",
+          "span": "L2465",
+          "quote": "Nevertheless, there is a unity in the artistic effects of plants, for monotony is inimical to all, and variety makes all more beauteous; hence these three principles, by their diversity, furnish those conditions required by our nature, in order to the perfecting within us the highest feelings of delight.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在序言、第一章与第十八章提出并展开"
+        }
+      ]
+    },
+    {
+      "slug": "centrifugal-growth",
+      "title_zh": "离心式生长（centrifugal growth）",
+      "name_en": "centrifugal growth",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "centrifugal growth",
+        "centrifugal development",
+        "离心式生长",
+        "离心发育"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟把一切植物的增长概括为离心式发育：从共同中心向外辐射。低等植物作水平辐射，高等植物的枝、叶、花亦从主轴或各自中心向外生成；俯视一切植物结构，都可见中心与由中心辐射的器官。",
+      "description_en": "Dresser's principle that all plants increase by centrifugal development: growth radiates outward from a common centre, whether horizontally in lower plants or from the main and secondary axes in higher ones; in top view every plant shows a centre with organs radiating from it.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学"
+        },
+        {
+          "field": "出处",
+          "value": "第二章命题11–12"
+        },
+        {
+          "field": "低等植物",
+          "value": "自中心向外的水平辐射（如“仙女环”）"
+        },
+        {
+          "field": "高等植物",
+          "value": "枝、叶、花从主轴或次级中心向外辐射"
+        },
+        {
+          "field": "俯视特征",
+          "value": "一切植物结构或多或少呈圆形"
+        }
+      ],
+      "context": "命题11以真菌、地衣的水平辐射与“仙女环”说明离心生长；随后把同一原则推及树木主轴、侧枝、叶与花，命题12以俯视图总结。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟解释植物形态生成的第一条统一原则，贯穿根、茎、叶、花各章。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "原则",
+          "span": "L518",
+          "quote": "Thus, all vegetables increase by developing in a centrifugal manner.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "低等植物",
+          "span": "L524",
+          "quote": "If the lower classes of plants be consulted, as Lichenus and Fungi, which develop little in height, we find that their growth is merely a regular radiation from a common centre outwards in a more or less horizontal manner (Fig. 33).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "俯视证据",
+          "span": "L614",
+          "quote": "And a top view of all vegetable structures gives a centre, with organs radiating from that centre, which shows their principle of development to be similar (Figs. 33, 39, 52, 53).",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第二章命题11–12提出"
+        }
+      ]
+    },
+    {
+      "slug": "plant-repeats-itself",
+      "title_zh": "植物以生长重复自身（the plant repeats itself）",
+      "name_en": "the plant repeats itself",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "plant repeats itself",
+        "repetition by growth",
+        "植物自我重复",
+        "生长即重复"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟以“重复”解释植物的生长：芽是缩短的轴，出芽即母体复制自身；芽的演化、花序、花与种子也不过是母体的重复，因此整株植物可视为亲本及其后代。",
+      "description_en": "Dresser's principle that a plant by growth merely repeats itself: a bud is a shortened axis, its evolution reproduces the parent axis, and inflorescence, flower and seed are further repetitions, so a branched plant is a parent with its progeny.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学"
+        },
+        {
+          "field": "出处",
+          "value": "第二章命题14–26"
+        },
+        {
+          "field": "重复单位",
+          "value": "芽、枝、花序、花、种子"
+        },
+        {
+          "field": "结论",
+          "value": "整株植物是亲本及其后代的集合"
+        }
+      ],
+      "context": "命题14称幼株发育只是重复自身；命题18、22、24依次把芽、花序、种子都归为重复；命题26把植株界定为可由生长增殖的个体。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟把繁殖与生长统一为“重复”机制，是其形态统一论的关键环节。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "芽",
+          "span": "L646",
+          "quote": "Hence, when a plant produces a bud, it merely repeats itself.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "花序",
+          "span": "L666",
+          "quote": "And when a plant produces an inflorescence, or head of flowers, it still only repeats itself.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "种子",
+          "span": "L675",
+          "quote": "And when a plant produces seeds it still only repeats itself.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第二章命题14–26提出"
+        }
+      ]
+    },
+    {
+      "slug": "arrested-development",
+      "title_zh": "发育停滞与阶段同源（arrested development）",
+      "name_en": "arrested development",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "arrested development",
+        "coincident plants",
+        "发育停滞",
+        "阶段同源"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟主张所有植物在某一生长阶段彼此相似，物种差异源于发育在早晚不同阶段被中止：一个植物的雏形状态可视为另一植物的成熟状态，故“所有植物在某一时期是重合的”，统一由此可得。",
+      "description_en": "Dresser's principle that all plants coincide at some period of growth, species differing by the stage at which development is arrested: the rudimentary condition of one plant is the ultimate condition of another, yielding a unity among all vegetable structures.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学"
+        },
+        {
+          "field": "出处",
+          "value": "第一章命题6–8"
+        },
+        {
+          "field": "机制",
+          "value": "发育在不同阶段被中止"
+        },
+        {
+          "field": "推论",
+          "value": "高等植物的雏形＝低等植物的成熟形态"
+        }
+      ],
+      "context": "命题6提出植物可视为在不同发育阶段被中止；命题7给出“雏形—成熟”的互换表述；命题8由此推出所有植物在某一时期重合。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟用以解释植物多样性的发生机制，是其统一论的第一块基石。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "重合",
+          "span": "L446",
+          "quote": "Thus all plants may be regarded as coincident, some of which are arrested at an early period of development, while others evolve to a considerable extent.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "雏形与成熟",
+          "span": "L471",
+          "quote": "Or the rudimentary condition of one plant may be considered as the ultimate condition of another.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "高低植物",
+          "span": "L493",
+          "quote": "Thus, the rudimentary condition of a higher plant is the ultimate condition of a lower; the rudimentary condition of the Confera Monilia is the ultimate condition of the Protococcus, and so on.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第一章命题6–8提出"
+        }
+      ]
+    },
+    {
+      "slug": "plant-organ-unity",
+      "title_zh": "植物器官的统一（homology of plant organs）",
+      "name_en": "unity of plant organs",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "unity of plant organs",
+        "homology of plant organs",
+        "植物器官同源",
+        "器官统一"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟把根、茎、芽、叶、花序、花、果、种子视为同一套器官的变形：根是茎向下的延长，花是缩短的轴及其叶，种子是分离的芽；一切植物的相应部分因此同源，并执行相似职能。",
+      "description_en": "Dresser's principle that root, stem, bud, leaf, inflorescence, flower, fruit and seed are modifications of one set of organs: the root is a downward prolongation of the stem, the flower a stunted axis with its leaves, the seed a dissociated bud; corresponding parts in all plants are therefore homologous and serve similar purposes.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学"
+        },
+        {
+          "field": "出处",
+          "value": "第十一章命题183–204"
+        },
+        {
+          "field": "核心等同",
+          "value": "根＝茎的向下延长；花＝缩短的轴与叶；种子＝分离的芽"
+        },
+        {
+          "field": "职能",
+          "value": "相应器官在各植物中执行相似职能"
+        }
+      ],
+      "context": "第十一章汇总前几章，逐对论证根与茎、茎与芽、芽与叶、花序与花、果与种子的连续过渡，并以“同源”和职能相似收束。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟形态统一论的核心论证，直接支撑其把植物形态转译为装饰语汇。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "总纲",
+          "span": "L1786",
+          "quote": "It has now been shown that a oneness exists between all the varieties of the root, stem, bud, leaf, inflorescence, flower, fruit, and seed.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "花",
+          "span": "L1839",
+          "quote": "And a flower is simply a stunted axis with its leaves.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "同源",
+          "span": "L1854",
+          "quote": "For all plants bear seeds, and fruits, and flowers, and leaves, and stems, and roots, hence they are all strikingly homologous.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "职能相似",
+          "span": "L1894",
+          "quote": "As then, all seeds, fruits, flowers, leaves, stems, and roots, perform similar purposes relative to the well-being of the respective plants to which they belong, it follows that between them all there is a concord or oneness of action.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第十一章命题183–204总结"
+        }
+      ]
+    },
+    {
+      "slug": "spiral-principle-of-arrangement",
+      "title_zh": "螺旋排列原则（spiral principle of arrangement）",
+      "name_en": "spiral principle of arrangement",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "spiral principle",
+        "phyllotaxis",
+        "螺旋排列原则",
+        "叶序螺旋"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟把叶、芽、枝与花的排列统一为一种螺旋原则：互生是最简单的螺旋，对生与轮生只是节间发育受抑的螺旋变体，因此植物器官的多种排列方式同出一源。",
+      "description_en": "Dresser's principle that the arrangements of leaves, buds, branches and floral parts are one spiral disposition: alternate is its simplest form, while opposite and verticillate are spiral arrangements interrupted by undeveloped internodes.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学"
+        },
+        {
+          "field": "出处",
+          "value": "第十三章命题224–244"
+        },
+        {
+          "field": "四种叶序",
+          "value": "互生、对生、轮生、螺旋"
+        },
+        {
+          "field": "统一",
+          "value": "对生与轮生皆为螺旋原则的变体"
+        }
+      ],
+      "context": "第十三章先列举互生、对生、轮生、螺旋四种排列，再以节间发育程度说明前三者皆为螺旋的变形，命题243–244归结为一条原则。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟把看似多样的叶序归结为单一螺旋原则，是其“统一中的多样”在排列层面的例证。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "互生",
+          "span": "L2136",
+          "quote": "Thus the alternate arrangement is merely the most simple form of the spiral disposition.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "螺旋原则",
+          "span": "L2146",
+          "quote": "Therefore all leaves may be said to be developed in a spiral manner, which spiral disposition is, however, subject to certain interruptions.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "单一原则",
+          "span": "L2160",
+          "quote": "Then there are not so many different principles of arrangement upon which organs are developed, but one principle; only in some cases the twisting of the axis is greater than in others.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "结论",
+          "span": "L2162",
+          "quote": "There is, therefore, a unity in the principle of arrangement of the varied vegetable members.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第十三章命题224–244提出"
+        }
+      ]
+    },
+    {
+      "slug": "typical-varieties-of-plant-ornament",
+      "title_zh": "植物装饰的少数典型类型（few typical varieties of plant ornament）",
+      "name_en": "few typical varieties of plant ornament",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "typical varieties of plant ornament",
+        "plant ornament types",
+        "植物装饰类型",
+        "植物装饰母题的少数典型"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟从艺术角度看待植物：植物界提供无穷的装饰母题，但艺术效果只有少数典型类型——以其形色与排列令人喜悦者、以其古怪反常令人觉得怪诞者、以其死灰色调令人反感者；三者并存，正因多样而免于单调，才完善人的愉悦。",
+      "description_en": "Dresser's ornamental reading of plants: the vegetable kingdom offers an infinity of ornaments, yet their artistic effects fall into a few typical varieties—the delightful, the grotesque, and the repugnant—whose diversity, opposed to monotony, perfects human delight.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "装饰理论／植物美学"
+        },
+        {
+          "field": "出处",
+          "value": "第十八章命题292–299"
+        },
+        {
+          "field": "装饰母题",
+          "value": "植物界提供无穷母题"
+        },
+        {
+          "field": "典型类型",
+          "value": "喜悦、怪诞、反感三类"
+        },
+        {
+          "field": "美学结论",
+          "value": "单调有害，多样使一切更美"
+        }
+      ],
+      "context": "第十八章专门从“诗性与艺术（装饰）”角度追索植物界的统一；命题294称装饰母题无穷，命题295称典型类型很少，命题296–299分列三类效果并以多样统一收束。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "本批“植物形态→装饰法则”最直接的观念，连接德雷瑟的植物学与装饰理论。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "装饰母题",
+          "span": "L2455",
+          "quote": "In an artistic point of view, we discover, amidst the vast numbers of plants which creation presents, an infinity of ornaments.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "少数典型",
+          "span": "L2457",
+          "quote": "Yet, amidst all the ornaments of vegetable nature, we discover but a few typical varieties.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "喜悦型",
+          "span": "L2459",
+          "quote": "Thus, we have flowers which, by the exquisite forms and colours of their parts, and the beautiful arrangement of their members, create within us, upon beholding them, feelings of high joy.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "怪诞型",
+          "span": "L2461",
+          "quote": "We have also those which, by the eccentric disposition of their members, together with their quaint abnormal forms, strike us as grotesque.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "反感型",
+          "span": "L2463",
+          "quote": "And we have those which, by their livid hues and lifeless aspects, are repugnant to our feelings.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第十八章命题292–299提出"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/unity-in-variety-principle",
+          "note": "植物装饰效果的分类是全书统一—多样论证的艺术部分"
+        }
+      ]
+    },
+    {
+      "slug": "unity-of-plant-colours",
+      "title_zh": "植物色彩的统一（unity of plant colours）",
+      "name_en": "unity of plant colours",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "unity of plant colours",
+        "plant colour unity",
+        "植物色彩统一",
+        "色彩统一"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟在色彩上也寻找统一：植物色彩虽无穷，仍不出三原色及其间色、复色；三原色源于光，化学上则只需两种原理即可生成植物界全部颜色。",
+      "description_en": "Dresser's principle that plant colour, however endless in tints and shades, resolves into three primaries—blue, red and yellow—which originate in light; chemically, only two principles suffice to produce all plant colours.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物色彩学"
+        },
+        {
+          "field": "出处",
+          "value": "第十七章命题283–291"
+        },
+        {
+          "field": "色彩分类",
+          "value": "原色、间色、复色"
+        },
+        {
+          "field": "三原色",
+          "value": "Blue、Red、Yellow"
+        },
+        {
+          "field": "化学原理",
+          "value": "两种原理生成全部植物色彩"
+        }
+      ],
+      "context": "第十七章在物理与化学两个层面论证植物色彩的統一：物理上归于三原色，化学上归于两种原理，并以酸与氨改变花色作实验说明。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟把色彩的无限变化还原为少数要素，与其形态统一论同构，也是其装饰色彩理论的前身。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "色彩多样",
+          "span": "L2425",
+          "quote": "For although the variety of tints and shades of colour discoverable in vegetable nature are almost endless, yet (in accordance with the physical laws of colour) all are tertiary, secondary, or primary colours, or their hues, tints, or tones.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "三原色",
+          "span": "L2427",
+          "quote": "Nevertheless, all these colours result from three—viz., Blue, Red, and Yellow.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "化学原理",
+          "span": "L2433",
+          "quote": "Modern chemistry has shown that only two chemical principles exist in plants, in order to the production of all colours.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第十七章命题283–291提出"
+        }
+      ]
+    },
+    {
+      "slug": "definite-and-indefinite-growth",
+      "title_zh": "有限与无限生长原则（definite and indefinite growth）",
+      "name_en": "definite and indefinite growth",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "definite and indefinite growth",
+        "definite growth",
+        "indefinite growth",
+        "有限与无限生长",
+        "定限生长"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟把植物千差万别的生长习性归纳为两条原则：有限生长以侧芽优先、顶芽受抑，无限生长以顶芽优先；二者差别不大，故可推得一切植物的发育力本质相同。",
+      "description_en": "Dresser's reduction of all habits of plant growth to two principles: definite growth, in which lateral buds develop at the expense of the terminal bud, and indefinite growth, in which the terminal bud is favoured; the slight difference between them supports the unity of vital force in all plants.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学"
+        },
+        {
+          "field": "出处",
+          "value": "第二章命题33–34；第十九章"
+        },
+        {
+          "field": "有限生长",
+          "value": "侧芽优先，顶芽受抑"
+        },
+        {
+          "field": "无限生长",
+          "value": "顶芽优先"
+        },
+        {
+          "field": "推论",
+          "value": "二者差别不大，植物发育力同一"
+        }
+      ],
+      "context": "命题33–34先提出并界定两条生长原则；第十九章论生命力时再次援引，称二者“没有强烈差别”，据以推断所有植物的发育力相似。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟把生长习性化约为两条原则，是其植物统一论在生长方向上的关键论证。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "两条原则",
+          "span": "L804",
+          "quote": "To further support the latter elanse of Prop. 10, we notice that from all the dissimilar habits of growth presented by vegetable structures, we deduce but two principles—viz., the definite and the indefinite.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "界定",
+          "span": "L806",
+          "quote": "The indefinite being that in which the terminal bud is developed in preference to all others (Figs. 75 B, 76 B), and the definite that in which lateral buds are developed at the expense of the terminal bud (Figs. 75 C, 76 C).",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "生命力推论",
+          "span": "L2477",
+          "quote": "Also, as there are but two principles of growth, the definite and the indefinite, and as there is no strong difference even between these, we make the following deduction,—that the vital developing energy of all plants is similar.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第二章命题33–34提出，第十九章重申"
+        }
+      ]
+    },
+    {
+      "slug": "ornamental-equivalence-of-inflorescence",
+      "title_zh": "花序与花的装饰等价（ornamental equivalence of inflorescence and flower）",
+      "name_en": "ornamental equivalence of inflorescence and flower",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "ornamental equivalence of inflorescence",
+        "inflorescence as flower",
+        "花序与花等价",
+        "花序的装饰效果"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟指出花与花序在装饰上相通：从圆锥花序到总状、伞形、穗状、头状，各级花序可视为逐步收缩；头状花序的舌状花产生与花瓣相同的装饰效果，盘花则相当于雄蕊，故花序与花在装饰上可以互相等价。",
+      "description_en": "Dresser's principle that flower and inflorescence are allied ornamentally: the panicle contracts into thyrsus, raceme, umbel, spike and capitulum, and in the capitulum the ray florets produce the same ornamental effect as petals while the disk florets correspond to stamens.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物形态学／装饰理论"
+        },
+        {
+          "field": "出处",
+          "value": "第十一章命题188"
+        },
+        {
+          "field": "收缩序列",
+          "value": "圆锥花序→伞房／总状→伞形／穗状→头状"
+        },
+        {
+          "field": "等价",
+          "value": "舌状花＝花瓣；盘花＝雄蕊"
+        },
+        {
+          "field": "意义",
+          "value": "花序可当作一朵花使用"
+        }
+      ],
+      "context": "第十一章论证花与花序同源时插入装饰视角：花序逐级收缩，头状花序在装饰上“冒充”单花，故二者在装饰上等价。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟直接把植物形态比较转译为装饰用法，是“植物形态→装饰法则”的具体桥梁。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "装饰相通",
+          "span": "L1841",
+          "quote": "The flower and inflorescence are also allied in an ornamental point of view, for if we commence with the much-branched inflorescence, as the panicle, we may say that this is contracted into the thyrsus, and this again into the raceme, and the raceme into the umbel and spike, and these latter into the capitulum, and the capitulum apes being one flower, for its flowers of the ray produce the same ornamental effect as petals",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "花与雄蕊的转化",
+          "span": "L1841",
+          "quote": "Also by cultivation, flowers of the disk pass into flowers of the ray, just as stamens pass into petals.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在第十一章命题188提出"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/plant-organ-unity",
+          "note": "花序与花的装饰等价以二者形态同源为前提"
+        }
+      ]
+    },
+    {
+      "slug": "nature-study",
+      "title_zh": "直接研究自然（nature study）",
+      "name_en": "nature study",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "aliases": [
+        "nature study",
+        "study of nature",
+        "直接研究自然",
+        "自然观察法"
+      ],
+      "location": "",
+      "description_zh": "德雷瑟规定的植物研究法：必须回到自然本身，植物学家应生活在植物之间，日复一日观察其形态与生长所依赖的原则；书籍只记录已知，不能替代对自然的直接研究。",
+      "description_en": "Dresser's prescribed method for botanical study: nature must be resorted to directly; the botanist should live among plants and daily study their forms and the principles of their growth, since books record only what is already known and cannot replace the direct study of nature.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "植物学研究法"
+        },
+        {
+          "field": "出处",
+          "value": "序言"
+        },
+        {
+          "field": "场所",
+          "value": "田野、林地、荒地、河岸、花园"
+        },
+        {
+          "field": "态度",
+          "value": "勤勉、专注而谦逊"
+        },
+        {
+          "field": "书籍地位",
+          "value": "辅助，不可替代直接观察"
+        }
+      ],
+      "context": "序言在说明本书为“第二本”教科书之后，专门规定研习植物学的方法：必须诉诸自然、住在植物之间，并把书籍置于直接观察之下。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "德雷瑟植物形态论的方法论前提，也解释其后来在南肯辛顿植物绘画教学中的取向。"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "总则",
+          "span": "L360",
+          "quote": "In order to the prosecution of this branch of study, and, in fact, of any branch of botany, it is obvious that nature must be resorted to.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "观察要求",
+          "span": "L360",
+          "quote": "The botanist must live amidst plants, and daily and hourly study their forms, and the principles upon which their growth is dependent.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-unity-in-variety-1876",
+          "field": "书籍的限度",
+          "span": "L360",
+          "quote": "Books are good, for they teach what is now known of plants; but even this cannot be correctly understood, or properly appreciated, without the reader himself goes to the great source from the study of which our knowledge has proceeded",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟在序言中规定此法"
+        },
+        {
+          "predicate": "operationalizes",
+          "target": "concept/unity-in-variety-principle",
+          "note": "以直接观察自然追索植物界的统一原则"
+        }
+      ]
+    }
+  ]
+}

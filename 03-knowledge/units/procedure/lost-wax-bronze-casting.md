@@ -50,3 +50,6 @@ location: ""
 **与work**
 - `uses_procedure`（入）：[韦罗基奥青铜灯台](../work/verrocchio-candlestick.md)。用蜡做成模型，再用青铜浇筑
 - `uses_procedure`（入）：[塞里尼金盐罐](../work/cellini-salt-cellar.md)。塞里尼以金工技艺制作盐罐，属精密铸造与锻造
+
+**与person**
+- `uses_procedure`（入）：[威廉·托雷尔（William Torel）](../person/william-torel.md)。Burges 据账目中大量用蜡推断托雷尔采用失蜡法（cire perdue）

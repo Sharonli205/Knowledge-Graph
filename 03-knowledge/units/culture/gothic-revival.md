@@ -42,3 +42,6 @@ location: ""
 
 **与person**
 - `proposed_by`（出）：[奥古斯塔斯·威尔比·诺斯摩尔·普金](../person/augustus-welby-northmore-pugin.md)。普金提倡哥特风格的整体回归
+
+**与publication**
+- `has_subject`（入）：[《工业中的艺术应用》（Art Applied to Industry，1865）](../publication/art-applied-to-industry-1865.md)。末讲专论“中世纪艺术的现代发展”，属哥特复兴议题

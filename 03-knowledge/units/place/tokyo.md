@@ -81,6 +81,8 @@ location: ""
 - `occurred_at`（入）：[银座阳伞女郎游行](../event/ginza-parasol-parade.md)。游行发生于东京银座街道，终点为资生堂店铺
 - `occurred_at`（入）：[三越百货店宣言](../event/mitsukoshi-department-store-declaration.md)。宣言由东京日本桥的三越发布
 - `occurred_at`（入）：[1925 年三越厨房设计竞赛](../event/mitsukoshi-kitchen-design-contest-1925.md)。由东京三越举办
+- `occurred_at`（入）：[德雷瑟 1876—1877 年日本考察](../event/dresser-japan-visit-1876-1877.md)。德雷瑟在东京逗留、觐见天皇并访问国立博物馆
+- `occurred_at`（入）：[1876年德雷瑟赠日收藏](../event/dresser-1876-gift-to-japan.md)。赠予新成立的东京国立博物馆
 
 **与building**
 - `located_at`（入）：[21_21 DESIGN SIGHT 设计展馆](../building/21-21-design-sight.md)。来源称其位于东京中城，即东京中心的前防卫省用地

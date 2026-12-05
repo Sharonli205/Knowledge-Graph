@@ -71,3 +71,7 @@ location: ""
 
 **与procedure**
 - `proposed_by`（入）：[石作线脚设计](../procedure/stone-moulding-design.md)。普金在第一讲论线脚一节提出这一设计方法
+- `proposed_by`（入）：[迪南铜器工艺（Dinanderie）](../procedure/dinanderie.md)。Burges 称中世纪 Dinanderie 主要由 Pugin 促成复兴
+
+**与person**
+- `influenced_by`（入）：[威廉·伯吉斯（William Burges）](../person/william-burges.md)。首讲引 Pugin 关于车床与机械辅助的言论，为其辩护

@@ -44,3 +44,7 @@ location: ""
 
 **与concept**
 - `influenced_by`（入）：[以自然模仿为自然（Imitation of Nature Mistaken for the Natural）](../concept/imitation-of-nature-mistaken-for-natural.md)。论文把原始主义与日本主义列为装饰家转向自然要素的特别影响
+- `influenced`（入）：[日本程式化装饰体系](../concept/japanese-conventional-ornament.md)。本书对日本装饰体系的呈现参与欧洲日本风的传播
+
+**与event**
+- `instantiates`（入）：[德雷瑟 1876—1877 年日本考察](../event/dresser-japan-visit-1876-1877.md)。1876—1877年日本考察处于Japonisme脉络中

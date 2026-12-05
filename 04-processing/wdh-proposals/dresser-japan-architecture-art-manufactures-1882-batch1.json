@@ -1,0 +1,1030 @@
+{
+  "batch": "dresser-japan-architecture-art-manufactures-1882-batch1",
+  "source_ids": [
+    "dresser-japan-architecture-art-manufactures-1882"
+  ],
+  "items": [
+    {
+      "slug": "japan-its-architecture-art-and-art-manufactures",
+      "title_zh": "《日本：其建筑、艺术与艺术制造》",
+      "name_en": "Japan: Its Architecture, Art, and Art Manufactures",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Japan: Its Architecture, Art, and Art Manufactures",
+        "Japan: Its Architecture, Art, and Art Manufactures（1882）",
+        "日本：其建筑、艺术与艺术制造"
+      ],
+      "location": "London",
+      "description_zh": "克里斯托弗·德雷瑟 1882 年由伦敦 Longmans, Green, and Co. 出版的日本考察专著。德雷瑟以建筑师与装饰家的专业身份赴日，记录英国公众与建筑师几乎不了解的日本建筑，并称首次向英语读者呈现日本本土程式化装饰的成长。全书分两部分：前半为旅行观察，后半论宗教与建筑、类比与象征、漆器、陶瓷、金属、织物显花及次要工艺。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "出版者",
+          "value": "Longmans, Green, and Co.（London）"
+        },
+        {
+          "field": "结构",
+          "value": "Part I 旅行观察；Part II 宗教与建筑、类比与象征、漆器、陶瓷、金属、织物、次要工艺"
+        },
+        {
+          "field": "题旨",
+          "value": "日本建筑、装饰的宗教与气候根源，以及艺术制造业"
+        }
+      ],
+      "context": "序言说明写作缘起与专业视角；目录分两部分，第二部分依次论宗教与建筑、类比与象征、漆器、陶瓷、金属、织物显花与次要工艺。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "题名、序言与两部分目录显示全书以日本建筑、艺术与艺术制造为论题，且有大量实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "书名",
+          "span": "L122",
+          "quote": "JAPAN: ITS ARCHITECTURE, ART, AND ART MANUFACTURES.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "出版者",
+          "span": "L21",
+          "quote": "LONGMANS, GREEN, AND CO.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "写作身份",
+          "span": "L27",
+          "quote": "My excuse for writing is a simple one—I am a specialist.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "写作目的",
+          "span": "L29",
+          "quote": "An architect and ornamentist by profession, and having knowledge of many manufacturing processes, I went to Japan to observe what an ordinary visitor would naturally pass unnoticed.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "读者处境",
+          "span": "L31",
+          "quote": "as yet the English public know almost nothing, and even our architects very little, of Japanese architecture.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "首倡性",
+          "span": "L31",
+          "quote": "for the first time, so far as I know, the growth of native conventional ornament is brought before the English reader.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟为本书作者，序言以第一人称自述赴日考察"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/japanese-conventional-ornament",
+          "note": "序言与建筑章论日本民族程式化装饰体系"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/shinto-workmanship",
+          "note": "宗教与建筑章论神道对诚实做工的影响"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/buddhist-love-of-nature",
+          "note": "宗教与建筑章论佛教对自然物之爱"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/japanese-earthquake-resistant-construction",
+          "note": "宗教与建筑章论木构建筑的抗震做法"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/dresser-advice-on-japanese-industry",
+          "note": "第九章转录德雷瑟提交日本政府的产业与贸易报告"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/japanese-metalwork-colour-harmony",
+          "note": "金属制造章论日本金属配色与材料观"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "term/banko-ware",
+          "note": "陶瓷制造章叙述万古烧的产地、技法与特征"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/japanese-lacquer-manufacture",
+          "note": "漆器制造章详述木胎、涂漆、研磨与莳绘装饰"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/japanese-piece-mould-casting",
+          "note": "金属制造章详述逐件制模的铸造法"
+        },
+        {
+          "predicate": "uses_procedure",
+          "target": "procedure/japanese-resist-printing",
+          "note": "织物显花章详述镂版与糊防染显花"
+        }
+      ]
+    },
+    {
+      "slug": "dresser-japan-visit-1876-1877",
+      "title_zh": "德雷瑟 1876—1877 年日本考察",
+      "name_en": "Christopher Dresser's Visit to Japan, 1876–1877",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "aliases": [
+        "Dresser's visit to Japan",
+        "德雷瑟日本之行",
+        "德雷瑟 1876 年访日"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟于 1876 年 12 月 26 日抵达日本，停留约四个月，行程约两千英里，考察约百座寺庙与六十八处窑场，并于 1877 年 1 月 20 日受明治天皇接见。此行的公开目的，是把英国制造商捐赠、经南肯辛顿博物馆转交的工艺品呈交日本国立博物馆；他同时应日本政府之请撰写产业与贸易报告。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "抵达",
+          "value": "1876 年 12 月 26 日"
+        },
+        {
+          "field": "觐见",
+          "value": "1877 年 1 月 20 日，明治天皇"
+        },
+        {
+          "field": "停留",
+          "value": "约四个月"
+        },
+        {
+          "field": "行程",
+          "value": "约两千英里；约百座寺庙、六十八处窑场"
+        },
+        {
+          "field": "公开目的",
+          "value": "呈交英国制造商捐赠给日本国立博物馆的工艺品"
+        }
+      ],
+      "context": "序言与第一、九章记述抵日、觐见天皇、向博物馆赠礼及离日；第九章全文转录日本政府蓝皮书对其行程的记载。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以序言、觐见专节与第九章蓝皮书连续记述此行的时间、目的与活动，非单句提及"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "抵达日期",
+          "span": "L130",
+          "quote": "IT was on the 26th day of December at 6.30 in the morning that I first saw Japan.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "停留与行程",
+          "span": "L36",
+          "quote": "In seeing these things I travelled about two thousand miles; but my stay was short, being limited to four months.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "访问目的",
+          "span": "L201",
+          "quote": "The presentation of this gift from our manufacturers to the representatives of the Japanese Government was the object of my visit to Mr. Sano.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "觐见日期",
+          "span": "L462",
+          "quote": "Speech of His Majesty, the Tenno (ten-Heaven, no-Emperor; also called Tenshi, Ten and Shi-child), to Dr. Dresser, January 20, 1877.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "觐见后续",
+          "span": "L496",
+          "quote": "The day following my reception by the Emperor, His Majesty sent me the very paper from which he read as a special compliment.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/tokyo",
+          "note": "德雷瑟在东京逗留、觐见天皇并访问国立博物馆"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/japanese-conventional-ornament",
+          "note": "此行以考察日本建筑与装饰为主要内容"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/dresser-advice-on-japanese-industry",
+          "note": "此行期间他应日本政府之请提出产业与贸易建议"
+        }
+      ]
+    },
+    {
+      "slug": "japanese-conventional-ornament",
+      "title_zh": "日本程式化装饰体系",
+      "name_en": "Japanese conventional ornament",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Japanese conventional ornament",
+        "日本程式化装饰",
+        "日本民族装饰体系",
+        "日本装饰体系"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟认为日本拥有与希腊、摩尔等民族并列的民族程式化装饰体系，而非仅是对自然物的写实描摹。其装饰由连续纹样、散点、卷草与对称构图组成，经审慎经营、重点分明，兼具古典艺术的品质与中世纪作品的力度。他以此反驳欧文·琼斯“日本没有严格意义的装饰”的判断，并称西方装饰家应以日本艺术家为师。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "记录与主张者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "核心",
+          "value": "日本有独立的民族程式化装饰体系"
+        },
+        {
+          "field": "构成",
+          "value": "连续纹样、散点、卷草、对称构图"
+        },
+        {
+          "field": "评价",
+          "value": "形式不及希腊纯粹，力度可比中世纪，色彩可比中世纪细密画"
+        },
+        {
+          "field": "论辩对象",
+          "value": "欧文·琼斯称日本没有严格意义的装饰"
+        }
+      ],
+      "context": "序言提出日本有民族程式化装饰；建筑章以整段反驳欧文·琼斯，并比较希腊、中世纪与日本装饰。",
+      "controversy": "德雷瑟与欧文·琼斯对日本是否有严格意义的装饰判断相反；德雷瑟以所见实物反驳琼斯。",
+      "admission": {
+        "role": "subject",
+        "reason": "序言与建筑章以连续段落界定日本装饰体系、列举其构成并展开与欧文·琼斯的论辩"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "民族风格",
+          "span": "L32",
+          "quote": "just as the Greeks, Moors, and other peoples associated with their architecture certain conventional forms, so the Japanese have a national style of conventional ornament",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "论辩",
+          "span": "L2456",
+          "quote": "the late Mr. Owen Jones asserting before a number of gentlemen that the Japanese had no ornament, strictly so called, and that their decorations consisted wholly of conventional representations of natural forms",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "体系评价",
+          "span": "L2463",
+          "quote": "Few countries have more characteristic or more carefully considered ornament than Japan",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "与古典比较",
+          "span": "L2463",
+          "quote": "It may be behind the Greek in purity of form and refinement of line, yet it has many of the best qualities of classic art.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "对西方的影响",
+          "span": "L472",
+          "quote": "the ornamentists of our western countries feel that it is their privilege humbly to follow the great artists of your Majesty's dominions.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influenced",
+          "target": "culture/anglo-japanese",
+          "note": "德雷瑟向英国读者推重日本装饰，为盎格鲁-日本风格的接受提供论据"
+        },
+        {
+          "predicate": "influenced",
+          "target": "culture/japonisme",
+          "note": "本书对日本装饰体系的呈现参与欧洲日本风的传播"
+        }
+      ]
+    },
+    {
+      "slug": "shinto-workmanship",
+      "title_zh": "神道与日本工艺的诚实做工",
+      "name_en": "Shinto and honest workmanship",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Shinto and honest workmanship",
+        "神道诚实做工",
+        "神道与做工",
+        "诚实做工"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟把日本建筑与器物连隐蔽部分也同等精细的做工，归因于神道的影响。神道要求一切工作无论是否被看见都诚实完成，这种标准从家家户户的神龛扩展到整个社会，成为日本制品优秀品质的根源。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "宗教根源",
+          "value": "神道"
+        },
+        {
+          "field": "核心",
+          "value": "无论可见与否，工作都须诚实完成"
+        },
+        {
+          "field": "例证",
+          "value": "神龛与寺庙的隐蔽构件同样精细"
+        },
+        {
+          "field": "影响",
+          "value": "被视为日本制品优秀品质的根源之一"
+        }
+      ],
+      "context": "宗教与建筑章论神道仪式、镜与洁净，并由神龛的精细做工推及全社会的诚实做工。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落把神道与隐蔽部分的精细做工联系起来，并明确称其为日本制品优秀的根源"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "诚实做工",
+          "span": "L2113",
+          "quote": "Every part of the edifice, whether seen or unseen, manifests an amount of honest workmanship which in its finish is simply perfect",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "神道本质",
+          "span": "L2113",
+          "quote": "Here we have the very essence of Shinto",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "隐蔽部分",
+          "span": "L2125",
+          "quote": "the finish of the parts hidden is equal to that of the parts exposed",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "社会影响",
+          "span": "L2141",
+          "quote": "Shinto, which has influenced the home of every Japanese for a long series of centuries, has stimulated the people to the most conscientious work",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "buddhist-love-of-nature",
+      "title_zh": "佛教与日本对自然物的爱",
+      "name_en": "Buddhism and the Japanese love of nature",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Buddhism and the Japanese love of nature",
+        "佛教自然之爱",
+        "日本自然之爱",
+        "佛教与自然"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟区分两种宗教影响：神道促成诚实做工，佛教则养成日本人对一切生灵与自然物的爱。佛教不伤害最小生物，使鸟兽不畏人；这种对花鸟虫鱼的亲近，是日本装饰大量取用自然题材的宗教根源。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "宗教",
+          "value": "佛教"
+        },
+        {
+          "field": "核心",
+          "value": "佛教养成对一切创造物的爱"
+        },
+        {
+          "field": "表现",
+          "value": "不伤昆虫、鸟兽近人"
+        },
+        {
+          "field": "与神道分工",
+          "value": "神道管做工，佛教管自然题材"
+        }
+      ],
+      "context": "宗教与建筑章比较神道与佛教，认为二者分别解释日本工艺的做工与自然题材。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落对比神道与佛教，并明确把日本人对自然物的爱归于佛教"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "自然之爱",
+          "span": "L2129",
+          "quote": "it is to Buddhism we must look for that strange love of all created things which characterises the Japanese in such a marked manner!",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "不伤生物",
+          "span": "L2135",
+          "quote": "A Buddhist will not destroy an insect or injure the smallest of created things.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "总结",
+          "span": "L2141",
+          "quote": "Buddhism has created a love for all natural objects.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "japanese-earthquake-resistant-construction",
+      "title_zh": "日本木构建筑的抗震做法",
+      "name_en": "Japanese earthquake-resistant timber construction",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Japanese earthquake-resistant construction",
+        "日本抗震木构",
+        "日本建筑抗震",
+        "耐震木构"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟把日本房屋与寺庙的抗震能力归因于独立、松散的木构体系：建筑不固定于地基，而立于柱脚与圆顶石上，震动时整体摇摆后复归原位。塔则依靠中央悬吊的巨大木柱像钟舌一样摆动，使重心保持在基底之内。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "结构原则",
+          "value": "各构件独立，不固定于地基，震动时整体摇摆复位"
+        },
+        {
+          "field": "塔的做法",
+          "value": "中央悬吊巨木如钟舌摆动，保持重心在基底内"
+        },
+        {
+          "field": "对照",
+          "value": "砖石建筑在震动中易断裂"
+        },
+        {
+          "field": "评价",
+          "value": "日本人是伟大的建筑师，而非伟大的工程师"
+        }
+      ],
+      "context": "宗教与建筑章论气候、材料与地震对日本建筑的影响，并以五重塔的中心柱说明其抗震机制。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落分析独立木构与塔心悬柱的抗震原理，并有明确评价"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "基础做法",
+          "span": "L2155",
+          "quote": "Thus a Japanese house is in no way built upon foundations, or fixed to the ground on which it rests.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "抗震原理",
+          "span": "L2157",
+          "quote": "that which is loose would simply oscillate and settle down again after the cause of its vibration had ceased",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "塔心悬柱",
+          "span": "L2187",
+          "quote": "I found this monstrous central mass suspended, like the clapper of a bell",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "重心机制",
+          "span": "L2189",
+          "quote": "by the swinging of this vast pendulum the centre of gravity is kept within the base",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "建筑师评价",
+          "span": "L2242",
+          "quote": "The Japanese have never been great engineers, but they have, undoubtedly, been great architects.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "dresser-advice-on-japanese-industry",
+      "title_zh": "德雷瑟对日本产业与贸易的建议",
+      "name_en": "Dresser's advice on Japanese industry and trade",
+      "type": "concept",
+      "sub_type": "concept",
+      "aliases": [
+        "Dresser's report on Japanese industry",
+        "德雷瑟日本产业报告",
+        "德雷瑟对日建议",
+        "日本产业贸易建议"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟应日本内务卿大久保利通之请，就日本对欧贸易与产业提出报告：建议出口姜、以保留锤痕的手工五金迎合伦敦趣味、保护奈良古寺，并把各产区制造品集中陈列、标注制作者。这些建议被日本政府译印成蓝皮书，在制造业地区散发。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "委托者",
+          "value": "日本内务卿大久保利通"
+        },
+        {
+          "field": "建议内容",
+          "value": "出口姜、手工锤痕五金、保护奈良古寺、设立产区制造品陈列馆"
+        },
+        {
+          "field": "流传",
+          "value": "日本政府译印为蓝皮书，在制造业地区散发"
+        },
+        {
+          "field": "性质",
+          "value": "产业与贸易政策建议"
+        }
+      ],
+      "context": "第九章转录日本政府蓝皮书对德雷瑟行程与建议的记载，并附大久保利通来函；正文另记他在京都工商会的观察。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以第九章整章篇幅转录报告内容与相关函件，建议涉及多个产业门类，非单句提及"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "考察目的",
+          "span": "L1947",
+          "quote": "The purpose for which Dr. Dresser came to the East was to inspect the productions of Japan and China, and to find out their prime cost",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "出口姜",
+          "span": "L1959",
+          "quote": "As the quantity of ginger grown in Japan is very large, if its exportation were begun it would soon form an important staple.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "手工五金",
+          "span": "L1995",
+          "quote": "At present handmade wares, not highly finished, with hammer marks shown, are becoming generally popular.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "保护古寺",
+          "span": "L2003",
+          "quote": "It is desirable that the Government should protect and preserve carefully an ancient place like Nara.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "制造品陈列",
+          "span": "L1328",
+          "quote": "To me the idea of collecting together all the manufactures of a district, and attaching to each specimen the name of the maker, seems one which might well be adopted in England.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/christopher-dresser",
+          "note": "德雷瑟应大久保利通之请撰写该报告并提出建议"
+        }
+      ]
+    },
+    {
+      "slug": "japanese-metalwork-colour-harmony",
+      "title_zh": "日本金属工艺的色彩和谐",
+      "name_en": "Colour harmony in Japanese metalwork",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Japanese metalwork colour harmony",
+        "日本金属配色",
+        "金属色彩和谐",
+        "日本金属工艺色彩"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟认为日本金属工匠最懂金属配色：他们把金、银、铜、锌、乌金、茶釜青铜等并置，借反射光使色彩相互映衬，形成欧洲所无的色彩和谐。他们不以金属的贵贱论价值，而把材料视为表现形式与色泽的媒介。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "提出者",
+          "value": "Christopher Dresser"
+        },
+        {
+          "field": "核心",
+          "value": "日本金属工艺达到欧洲未有的色彩和谐"
+        },
+        {
+          "field": "手法",
+          "value": "多种金属与合金并置，利用反射光与表面肌理"
+        },
+        {
+          "field": "材料观",
+          "value": "材料服务于艺术效果，不以贵金属论价值"
+        },
+        {
+          "field": "评价",
+          "value": "日本人是世界迄今唯一完美的金属工匠"
+        }
+      ],
+      "context": "金属制造章论铸造、镶嵌、锤揲与表面肌理，并以整段比较日本与欧洲对金属色彩和材料价值的理解。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续数段论述日本金属配色、材料观与欧洲对比，构成完整论点"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "金属色彩",
+          "span": "L3943",
+          "quote": "No people but the Japanese have understood the value of colour in metal compositions.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "色彩和谐",
+          "span": "L3945",
+          "quote": "The Japanese have more nearly achieved the production of colour harmony in metals than any other people",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "材料理解",
+          "span": "L3947",
+          "quote": "In their combination of metals they express an understanding and knowledge of the capabilities of materials greater than that of any European people.",
+          "scope": "interpretive_claim"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "总体评价",
+          "span": "L3953",
+          "quote": "The Japanese are the only perfect metal-workers which the world has yet produced, for they are the only people who do not think of the material, and regard the effect produced as of greater moment than the metal employed.",
+          "scope": "interpretive_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "japanese-lacquer-manufacture",
+      "title_zh": "日本漆器制作",
+      "name_en": "Japanese lacquer manufacture",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": [
+        "Japanese lacquer manufacture",
+        "日本漆器制作",
+        "日本漆艺",
+        "漆器制造"
+      ],
+      "location": "日本",
+      "description_zh": "日本漆器以木胎为底，反复涂漆、研磨而成；上等品在装饰前已涂十一层漆。装饰时以漆为金胶，撒金粉或逐粒贴附金箔碎片，一枚小药盒上可有逾三万五千片金箔；成品以硬度与隐蔽处的精细度为评判标准。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "胎体",
+          "value": "木胎，非纸胎"
+        },
+        {
+          "field": "涂层",
+          "value": "上等品装饰前涂十一层漆，逐层研磨"
+        },
+        {
+          "field": "装饰",
+          "value": "漆作金胶，撒金粉或逐粒贴附金箔碎片"
+        },
+        {
+          "field": "评判",
+          "value": "以硬度与隐蔽处精细度为准"
+        },
+        {
+          "field": "装饰类型",
+          "value": "莳绘、螺钿、堆漆等"
+        }
+      ],
+      "context": "漆器制造章详述木胎、涂漆、研磨、莳绘、螺钿与各种地方漆艺，并附作者自藏器物的断代描述。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整章篇幅分述漆器材料、工序、装饰与地方类型，具备完整流程"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "胎体",
+          "span": "L3276",
+          "quote": "broadly speaking, all good Japanese lacquerwork has a wood foundation.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "涂层",
+          "span": "L3284",
+          "quote": "If the object is to be of excellent quality, it will have received eleven coats of lacquer before any decoration is placed upon it.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "金箔片数",
+          "span": "L3322",
+          "quote": "there are about six hundred tesserae in each of these heads, or over thirty-five thousand on the box.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "硬度标准",
+          "span": "L3216",
+          "quote": "He also said that while common lacquer would easily scratch, that of superior quality could be indented only with difficulty.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalizes",
+          "target": "concept/shinto-workmanship",
+          "note": "上等漆器连隐蔽处也精细，体现神道要求的诚实做工"
+        }
+      ]
+    },
+    {
+      "slug": "japanese-piece-mould-casting",
+      "title_zh": "日本逐件制模铸造法",
+      "name_en": "Japanese piece-by-piece mould casting",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": [
+        "Japanese piece-by-piece mould casting",
+        "逐件制模铸造",
+        "日本逐件制模",
+        "日本铸造法"
+      ],
+      "location": "日本",
+      "description_zh": "德雷瑟在日本铸造工场看到，每铸一件器物都重新制作蜡模与砂模，即使同一图案的五十把铁壶也不例外。铸模以细砂泥浆层层包覆蜡模，加热熔蜡后浇入金属；因此没有两件成品完全相同，每件都带有塑模者的个人痕迹。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "核心",
+          "value": "每件铸件重新制模，不重复使用模型"
+        },
+        {
+          "field": "步骤",
+          "value": "木芯塑形、蜡模加饰、细砂泥浆包覆、加热熔蜡、浇铸"
+        },
+        {
+          "field": "特点",
+          "value": "无两件完全相同，保留塑模者个人手法"
+        },
+        {
+          "field": "适用",
+          "value": "铁壶、铜器及博览会大件铸造"
+        }
+      ],
+      "context": "金属制造章以铁壶与维也纳、巴黎博览会的大件铸造为例，说明日本逐件制模的铸造法及其对多样性的重视。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落详述逐件制模的铸造流程、材料与效果，非单句提及"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "核心特点",
+          "span": "L3835",
+          "quote": "The great peculiarity which I noticed in the Japanese method consisted in a fresh model being made for every work produced.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "同图案亦重制",
+          "span": "L3835",
+          "quote": "if fifty kettles were to be formed of the same pattern, not only would a fresh sand mould be made for each particular kettle, but a fresh model would be prepared for the making of each mould.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "逐件塑模",
+          "span": "L3841",
+          "quote": "a separate process of modelling being necessary to the production of each particular kettle.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "成品差异",
+          "span": "L3854",
+          "quote": "The Japanese method of casting gives a certain amount of variety in the work produced, for no two objects are precisely alike.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "japanese-resist-printing",
+      "title_zh": "日本织物防染显花",
+      "name_en": "Japanese resist printing on fabrics",
+      "type": "procedure",
+      "sub_type": "manufacturing_process",
+      "aliases": [
+        "Japanese resist printing",
+        "日本防染显花",
+        "日本织物印花",
+        "糊防染"
+      ],
+      "location": "日本",
+      "description_zh": "日本棉布以漆纸镂版印染，或用糊状防染剂印出花纹后入染，洗去防染剂即得白花地色。丝织物则由画师先用靛蓝在整幅绸上绘出图案，再以米糊般的黏液沿轮廓堆线、填色、蒸洗，效果近似手绘。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "棉布方法",
+          "value": "漆纸镂版印花；糊状防染剂印纹后入染"
+        },
+        {
+          "field": "丝织物方法",
+          "value": "画师以靛蓝绘纹，黏液沿轮廓堆线，填色后蒸洗"
+        },
+        {
+          "field": "防染原理",
+          "value": "防染剂阻隔染液，洗去后留白花"
+        },
+        {
+          "field": "产地",
+          "value": "棉布以名古屋为中心；丝织以京都为中心"
+        }
+      ],
+      "context": "织物显花章分述棉布镂版与糊防染、丝织物手绘加防染轮廓，以及提花、刺绣与扎染。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落分述棉布与丝织物两类防染显花工序，步骤完整"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "镂版",
+          "span": "L3981",
+          "quote": "Another process by which cotton fabrics receive pattern is that of using a common stencil plate formed of lacquered paper",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "糊防染",
+          "span": "L3983",
+          "quote": "Whenever the pattern is placed upon the fabric in “resist” the cloth is afterwards immersed in a dye vat, and then washed",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "丝织物绘纹",
+          "span": "L3997",
+          "quote": "the silk is first given to an artist, who draws the pattern upon it as carefully as if he were designing an historical cartoon.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "产地",
+          "span": "L4033",
+          "quote": "The principal seat of the cotton-printing industry is Nagoya and near towns; but the more expensive fabrics, as silks, are chiefly figured in Kioto.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalizes",
+          "target": "concept/japanese-conventional-ornament",
+          "note": "防染显花是日本织物程式化纹样得以实现的主要工艺"
+        }
+      ]
+    },
+    {
+      "slug": "banko-ware",
+      "title_zh": "万古烧（Banko ware）",
+      "name_en": "Banko ware",
+      "type": "term",
+      "sub_type": "object_type",
+      "aliases": [
+        "Banko ware",
+        "Banko",
+        "万古烧",
+        "万古陶"
+      ],
+      "location": "日本",
+      "description_zh": "以陶工 Banko 命名的日本无釉炻器，产于伊势国四日市一带，呈紫褐或淡黄色。其特点是弃用轮盘与旋床，全凭拇指与食指捏塑，可制出薄得透光、连盖仅两盎司半的茶壶。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "命名",
+          "value": "以陶工 Banko 命名"
+        },
+        {
+          "field": "产地",
+          "value": "伊势国四日市（Yokkaichi）"
+        },
+        {
+          "field": "特征",
+          "value": "无釉炻器，紫褐或淡黄色"
+        },
+        {
+          "field": "技法",
+          "value": "不用轮盘与旋床，拇指与食指捏塑"
+        },
+        {
+          "field": "评价",
+          "value": "胎体极薄，工艺精湛"
+        }
+      ],
+      "context": "陶瓷章先辨日本窑口与陶工名号传承之乱，再逐一叙述万古、温古、备前、萨摩等器类。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以连续段落界定万古烧的命名、产地、胎釉、成型技法与代表作品"
+      },
+      "claims": [
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "命名与特征",
+          "span": "L3441",
+          "quote": "Banko is the name of a man who lived at Yokkaichi, in the province of Isé, and who made an unglazed stone-ware of a purple-brown, and of a light-yellowish colour.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "成型技法",
+          "span": "L3441",
+          "quote": "the great peculiarity of his ware consisted in his ignoring the use of the wheel and the lathe, and forming his vessels by pinching the clay into shape between the finger and the thumb.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "代表作品",
+          "span": "L3445",
+          "quote": "A kettle by this man, measuring four and a quarter inches in diameter, and two and a half inches in depth, made of unglazed gray stone-ware, is so thin that it can be seen through, and it weighs just over two ounces and a half with its lid.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "dresser-japan-architecture-art-manufactures-1882",
+          "field": "名称沿革",
+          "span": "L3413",
+          "quote": "Banko ware was invented by a man whose name it bears, but that this particular form of pottery ceased after a time to be made.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

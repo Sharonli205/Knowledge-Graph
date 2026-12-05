@@ -415,6 +415,55 @@
 - [柏林新博物馆（Neues Museum, Berlin）](../../units/institution/neues-museum-berlin.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
 - [拟像空间（Simulacrum space）](../../units/concept/simulacrum-space.md) — 证据（Pugin/绘图教育/Sydenham 庭院）
 
+- [《日本：其建筑、艺术与艺术制造》（Japan: Its Architecture, Art, and Art Manufactures）](../../units/publication/japan-its-architecture-art-and-art-manufactures.md) — 证据（Dresser/Burges/Hay）
+- [德雷瑟 1876—1877 年日本考察（Christopher Dresser's Visit to Japan, 1876–1877）](../../units/event/dresser-japan-visit-1876-1877.md) — 证据（Dresser/Burges/Hay）
+- [日本程式化装饰体系（Japanese conventional ornament）](../../units/concept/japanese-conventional-ornament.md) — 证据（Dresser/Burges/Hay）
+- [神道与日本工艺的诚实做工（Shinto and honest workmanship）](../../units/concept/shinto-workmanship.md) — 证据（Dresser/Burges/Hay）
+- [佛教与日本对自然物的爱（Buddhism and the Japanese love of nature）](../../units/concept/buddhist-love-of-nature.md) — 证据（Dresser/Burges/Hay）
+- [日本木构建筑的抗震做法（Japanese earthquake-resistant timber construction）](../../units/concept/japanese-earthquake-resistant-construction.md) — 证据（Dresser/Burges/Hay）
+- [德雷瑟对日本产业与贸易的建议（Dresser's advice on Japanese industry and trade）](../../units/concept/dresser-advice-on-japanese-industry.md) — 证据（Dresser/Burges/Hay）
+- [日本金属工艺的色彩和谐（Colour harmony in Japanese metalwork）](../../units/concept/japanese-metalwork-colour-harmony.md) — 证据（Dresser/Burges/Hay）
+- [日本漆器制作（Japanese lacquer manufacture）](../../units/procedure/japanese-lacquer-manufacture.md) — 证据（Dresser/Burges/Hay）
+- [日本逐件制模铸造法（Japanese piece-by-piece mould casting）](../../units/procedure/japanese-piece-mould-casting.md) — 证据（Dresser/Burges/Hay）
+- [日本织物防染显花（Japanese resist printing on fabrics）](../../units/procedure/japanese-resist-printing.md) — 证据（Dresser/Burges/Hay）
+- [万古烧（Banko ware）](../../units/term/banko-ware.md) — 证据（Dresser/Burges/Hay）
+- [《统一与多样》（Unity in Variety）](../../units/publication/unity-in-variety.md) — 证据（Dresser/Burges/Hay）
+- [统一中的多样（unity in variety）](../../units/concept/unity-in-variety-principle.md) — 证据（Dresser/Burges/Hay）
+- [离心式生长（centrifugal growth）](../../units/concept/centrifugal-growth.md) — 证据（Dresser/Burges/Hay）
+- [植物以生长重复自身（the plant repeats itself）](../../units/concept/plant-repeats-itself.md) — 证据（Dresser/Burges/Hay）
+- [发育停滞与阶段同源（arrested development）](../../units/concept/arrested-development.md) — 证据（Dresser/Burges/Hay）
+- [植物器官的统一（homology of plant organs）（unity of plant organs）](../../units/concept/plant-organ-unity.md) — 证据（Dresser/Burges/Hay）
+- [螺旋排列原则（spiral principle of arrangement）](../../units/concept/spiral-principle-of-arrangement.md) — 证据（Dresser/Burges/Hay）
+- [植物装饰的少数典型类型（few typical varieties of plant ornament）](../../units/concept/typical-varieties-of-plant-ornament.md) — 证据（Dresser/Burges/Hay）
+- [植物色彩的统一（unity of plant colours）](../../units/concept/unity-of-plant-colours.md) — 证据（Dresser/Burges/Hay）
+- [有限与无限生长原则（definite and indefinite growth）](../../units/concept/definite-and-indefinite-growth.md) — 证据（Dresser/Burges/Hay）
+- [花序与花的装饰等价（ornamental equivalence of inflorescence and flower）](../../units/concept/ornamental-equivalence-of-inflorescence.md) — 证据（Dresser/Burges/Hay）
+- [直接研究自然（nature study）](../../units/procedure/nature-study.md) — 证据（Dresser/Burges/Hay）
+- [Hera 孔雀纹样（Hera peacock design）](../../units/work/hera-peacock-design.md) — 证据（Dresser/Burges/Hay）
+- [Thomas Webb & Sons 图案簿（Pattern Books of Thomas Webb & Sons）](../../units/archive/thomas-webb-and-sons-pattern-books.md) — 证据（Dresser/Burges/Hay）
+- [克里斯托弗·德雷瑟学会（Christopher Dresser Society）](../../units/institution/christopher-dresser-society.md) — 证据（Dresser/Burges/Hay）
+- [Dresser in Context 研讨会（2015）（Dresser in Context Symposium 2015）](../../units/event/dresser-in-context-symposium-2015.md) — 证据（Dresser/Burges/Hay）
+- [1876年德雷瑟赠日收藏（Dresser Gift to Japan 1876）](../../units/event/dresser-1876-gift-to-japan.md) — 证据（Dresser/Burges/Hay）
+- [艺术家具商联盟（Art Furnishers' Alliance）](../../units/institution/art-furnishers-alliance.md) — 证据（Dresser/Burges/Hay）
+- [威廉·伯吉斯（William Burges）](../../units/person/william-burges.md) — 证据（Dresser/Burges/Hay）
+- [《工业中的艺术应用》（Art Applied to Industry，1865）](../../units/publication/art-applied-to-industry-1865.md) — 证据（Dresser/Burges/Hay）
+- [艺术应用于工业即优良样板的批量复制（Art Applied to Industry as Mass Reproduction）](../../units/concept/art-applied-to-industry-as-mass-reproduction.md) — 证据（Dresser/Burges/Hay）
+- [阻碍工业艺术进步的三重障碍（Three Impediments to the Progress of Art）](../../units/concept/three-impediments-to-art-progress.md) — 证据（Dresser/Burges/Hay）
+- [设计教育以人体素描为基础（Teaching the Figure in Design Education）](../../units/concept/teaching-the-figure-in-design-education.md) — 证据（Dresser/Burges/Hay）
+- [马约利卡陶（Majolica）](../../units/term/majolica.md) — 证据（Dresser/Burges/Hay）
+- [利摩日錾胎珐琅（Champlevé）（Limoges Champlevé Enamel）](../../units/procedure/limoges-champleve-enamel.md) — 证据（Dresser/Burges/Hay）
+- [卢卡·德拉·罗比亚（Luca della Robbia）](../../units/person/luca-della-robbia.md) — 证据（Dresser/Burges/Hay）
+- [威廉·托雷尔（William Torel）](../../units/person/william-torel.md) — 证据（Dresser/Burges/Hay）
+- [迪南铜器工艺（Dinanderie）](../../units/procedure/dinanderie.md) — 证据（Dresser/Burges/Hay）
+- [《和谐配色的法则》（The Laws of Harmonious Colouring）](../../units/publication/hay-laws-of-harmonious-colouring.md) — 证据（Dresser/Burges/Hay）
+- [D. R. 海伊（D. R. Hay）](../../units/person/d-r-hay.md) — 证据（Dresser/Burges/Hay）
+- [色彩和谐法则（laws of harmonious colouring）](../../units/concept/laws-of-harmonious-colouring.md) — 证据（Dresser/Burges/Hay）
+- [对立对比与色彩中和（contrast in opposition）](../../units/concept/contrast-of-opposition.md) — 证据（Dresser/Burges/Hay）
+- [色调与主色（tone / key-note）（colour tone and key-note）](../../units/concept/colour-tone-and-key-note.md) — 证据（Dresser/Burges/Hay）
+- [室内配色方案（interior colour scheme）](../../units/procedure/interior-colour-scheme.md) — 证据（Dresser/Burges/Hay）
+- [装饰绘画基础课程（ornamental drawing course）](../../units/procedure/ornamental-drawing-course.md) — 证据（Dresser/Burges/Hay）
+- [英国制造业的色彩知识缺失（colour knowledge deficit）（colour knowledge deficit in British manufactures）](../../units/concept/colour-knowledge-deficit-in-british-manufactures.md) — 证据（Dresser/Burges/Hay）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

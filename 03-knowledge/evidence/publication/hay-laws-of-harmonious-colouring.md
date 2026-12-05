@@ -1,0 +1,9 @@
+# 证据：hay-laws-of-harmonious-colouring
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-hay-laws-of-harmonious-colouring-001 | units/publication/hay-laws-of-harmonious-colouring | 副题 | hay-laws-of-harmonious-colouring-1850 | L37 | INTERIOR DECORATIONS, MANUFACTURES, AND OTHER USEFUL PURPOSES. | bibliographic_fact | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-hay-laws-of-harmonious-colouring-002 | units/publication/hay-laws-of-harmonious-colouring | 版次 | hay-laws-of-harmonious-colouring-1850 | L44 | THIRD EDITION. | bibliographic_fact | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-hay-laws-of-harmonious-colouring-003 | units/publication/hay-laws-of-harmonious-colouring | 出版者 | hay-laws-of-harmonious-colouring-1850 | L47 | WILLIAM AND ROBERT CHAMBERS; | bibliographic_fact | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-hay-laws-of-harmonious-colouring-004 | units/publication/hay-laws-of-harmonious-colouring | 论域扩展 | hay-laws-of-harmonious-colouring-1850 | L80 | In the two former editions of this treatise, I merely endeavoured to adapt the laws of harmonious colouring to interior decoration. In this edition, however, I have given such a general view of those laws as, I trust, may be useful in all cases where various colours are necessarily brought together | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |
+| evd-hay-laws-of-harmonious-colouring-005 | units/publication/hay-laws-of-harmonious-colouring | 修订依据 | hay-laws-of-harmonious-colouring-1850 | L104 | The success of the first and second editions, my experience since, and, above all, the study of Field's scientific and excellent works on chromatics | source_claim | book_hay-laws-of-harmonious-colouring-1850 | — |

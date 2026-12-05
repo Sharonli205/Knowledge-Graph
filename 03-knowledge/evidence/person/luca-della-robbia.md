@@ -1,0 +1,9 @@
+# 证据：luca-della-robbia
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-luca-della-robbia-001 | units/person/luca-della-robbia | 生平 | burges-art-applied-to-industry-lectures-1865 | L292 | Originally a goldsmith, like so many great artists he next turned sculptor, and finally finding that his professional earnings did not come up to his expectations, he set to work to discover, or rather re-discover, an opaque stanniferous glaze, wherewith to cover his works in terra-cotta. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-luca-della-robbia-002 | units/person/luca-della-robbia | 首件作品 | burges-art-applied-to-industry-lectures-1865 | L292 | In this he succeeded, and his first work is still to be seen over the sacristy door of the Duomo at Florence. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-luca-della-robbia-003 | units/person/luca-della-robbia | 卒年 | burges-art-applied-to-industry-lectures-1865 | L292 | A few words must be said of Luca della Robbia, who died in 1481. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-luca-della-robbia-004 | units/person/luca-della-robbia | 与马约利卡 | burges-art-applied-to-industry-lectures-1865 | L584 | The inventor of this majolica was Luca della Robbia, a Florentine sculptor, who set himself to invent, or rather re-invent, a stanniferous enamel to cover his terra cotta figures | source_claim | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-luca-della-robbia-005 | units/person/luca-della-robbia | 评价 | burges-art-applied-to-industry-lectures-1865 | L292 | But apart from this, nobody can deny but that Luca della Robbia was a great master. | source_claim | book_burges-art-applied-to-industry-lectures-1865 | — |

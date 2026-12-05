@@ -224,6 +224,37 @@
 - [芝加哥设计学院织造工坊（Oficina de Tecelagem do Institute of Design）（Weaving Workshop of the Institute of Design, Chicago）](../../units/institution/oficina-de-tecelagem-institute-of-design.md) — 证据（织物/时尚教学）
 - [阿西斯·沙托布里昂（Francisco de Assis Chateaubriand）](../../units/person/assis-chateaubriand.md) — 证据（织物/时尚教学）
 
+- [《日本：其建筑、艺术与艺术制造》（Japan: Its Architecture, Art, and Art Manufactures）](../../units/publication/japan-its-architecture-art-and-art-manufactures.md) — 证据（Dresser 装饰/工艺理论）
+- [德雷瑟 1876—1877 年日本考察（Christopher Dresser's Visit to Japan, 1876–1877）](../../units/event/dresser-japan-visit-1876-1877.md) — 证据（Dresser 装饰/工艺理论）
+- [日本程式化装饰体系（Japanese conventional ornament）](../../units/concept/japanese-conventional-ornament.md) — 证据（Dresser 装饰/工艺理论）
+- [神道与日本工艺的诚实做工（Shinto and honest workmanship）](../../units/concept/shinto-workmanship.md) — 证据（Dresser 装饰/工艺理论）
+- [佛教与日本对自然物的爱（Buddhism and the Japanese love of nature）](../../units/concept/buddhist-love-of-nature.md) — 证据（Dresser 装饰/工艺理论）
+- [日本木构建筑的抗震做法（Japanese earthquake-resistant timber construction）](../../units/concept/japanese-earthquake-resistant-construction.md) — 证据（Dresser 装饰/工艺理论）
+- [德雷瑟对日本产业与贸易的建议（Dresser's advice on Japanese industry and trade）](../../units/concept/dresser-advice-on-japanese-industry.md) — 证据（Dresser 装饰/工艺理论）
+- [日本金属工艺的色彩和谐（Colour harmony in Japanese metalwork）](../../units/concept/japanese-metalwork-colour-harmony.md) — 证据（Dresser 装饰/工艺理论）
+- [日本漆器制作（Japanese lacquer manufacture）](../../units/procedure/japanese-lacquer-manufacture.md) — 证据（Dresser 装饰/工艺理论）
+- [日本逐件制模铸造法（Japanese piece-by-piece mould casting）](../../units/procedure/japanese-piece-mould-casting.md) — 证据（Dresser 装饰/工艺理论）
+- [日本织物防染显花（Japanese resist printing on fabrics）](../../units/procedure/japanese-resist-printing.md) — 证据（Dresser 装饰/工艺理论）
+- [万古烧（Banko ware）](../../units/term/banko-ware.md) — 证据（Dresser 装饰/工艺理论）
+- [《统一与多样》（Unity in Variety）](../../units/publication/unity-in-variety.md) — 证据（Dresser 装饰/工艺理论）
+- [统一中的多样（unity in variety）](../../units/concept/unity-in-variety-principle.md) — 证据（Dresser 装饰/工艺理论）
+- [离心式生长（centrifugal growth）](../../units/concept/centrifugal-growth.md) — 证据（Dresser 装饰/工艺理论）
+- [植物以生长重复自身（the plant repeats itself）](../../units/concept/plant-repeats-itself.md) — 证据（Dresser 装饰/工艺理论）
+- [发育停滞与阶段同源（arrested development）](../../units/concept/arrested-development.md) — 证据（Dresser 装饰/工艺理论）
+- [植物器官的统一（homology of plant organs）（unity of plant organs）](../../units/concept/plant-organ-unity.md) — 证据（Dresser 装饰/工艺理论）
+- [螺旋排列原则（spiral principle of arrangement）](../../units/concept/spiral-principle-of-arrangement.md) — 证据（Dresser 装饰/工艺理论）
+- [植物装饰的少数典型类型（few typical varieties of plant ornament）](../../units/concept/typical-varieties-of-plant-ornament.md) — 证据（Dresser 装饰/工艺理论）
+- [植物色彩的统一（unity of plant colours）](../../units/concept/unity-of-plant-colours.md) — 证据（Dresser 装饰/工艺理论）
+- [有限与无限生长原则（definite and indefinite growth）](../../units/concept/definite-and-indefinite-growth.md) — 证据（Dresser 装饰/工艺理论）
+- [花序与花的装饰等价（ornamental equivalence of inflorescence and flower）](../../units/concept/ornamental-equivalence-of-inflorescence.md) — 证据（Dresser 装饰/工艺理论）
+- [直接研究自然（nature study）](../../units/procedure/nature-study.md) — 证据（Dresser 装饰/工艺理论）
+- [Hera 孔雀纹样（Hera peacock design）](../../units/work/hera-peacock-design.md) — 证据（Dresser 装饰/工艺理论）
+- [Thomas Webb & Sons 图案簿（Pattern Books of Thomas Webb & Sons）](../../units/archive/thomas-webb-and-sons-pattern-books.md) — 证据（Dresser 装饰/工艺理论）
+- [克里斯托弗·德雷瑟学会（Christopher Dresser Society）](../../units/institution/christopher-dresser-society.md) — 证据（Dresser 装饰/工艺理论）
+- [Dresser in Context 研讨会（2015）（Dresser in Context Symposium 2015）](../../units/event/dresser-in-context-symposium-2015.md) — 证据（Dresser 装饰/工艺理论）
+- [1876年德雷瑟赠日收藏（Dresser Gift to Japan 1876）](../../units/event/dresser-1876-gift-to-japan.md) — 证据（Dresser 装饰/工艺理论）
+- [艺术家具商联盟（Art Furnishers' Alliance）](../../units/institution/art-furnishers-alliance.md) — 证据（Dresser 装饰/工艺理论）
+
 ## 边界
 不含具体工艺门类史；不含设计史通论。
 

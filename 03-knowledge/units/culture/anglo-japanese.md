@@ -42,3 +42,9 @@ location: ""
 
 **与person**
 - `proposed_by`（出）：[爱德华·威廉·戈德温](../person/e-w-godwin.md)。戈德温的家具体现日本趣味的空间与比例
+
+**与publication**
+- `has_subject`（入）：[《日本：其建筑、艺术与艺术制造》](../publication/japan-its-architecture-art-and-art-manufactures.md)。记录日本建筑、装饰与工艺制造
+
+**与concept**
+- `influenced`（入）：[日本程式化装饰体系](../concept/japanese-conventional-ornament.md)。德雷瑟向英国读者推重日本装饰，为盎格鲁-日本风格的接受提供论据

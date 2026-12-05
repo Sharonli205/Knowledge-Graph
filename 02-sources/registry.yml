@@ -4789,3 +4789,58 @@ sources:
     title_zh: "La vuelta al mundo en 80 minutos: El display de los architectural courts en el Crystal Palace de Sydenham（Varela Braga）"
     source_note: "西班牙文论文；含 Markdown + images；Sydenham 建筑庭院/展示"
     accessed_date: "2026-12-03"
+  dresser-japan-architecture-art-manufactures-1882:
+    kind: "text"
+    path: "02-sources/dresser-japan-architecture-art-manufactures-1882/full.md"
+    original_path: "02-sources/dresser-japan-architecture-art-manufactures-1882/origin.pdf"
+    work_id: "dresser-japan-architecture-art-manufactures-1882"
+    independence_group: "book_dresser-japan-architecture-art-manufactures-1882"
+    bytes: 870338
+    sha256_16: "c30c2416e7cea0c2"
+    title_zh: "Japan: Its Architecture, Art, and Art Manufactures（Christopher Dresser, 1882）"
+    source_note: "英文专著；含 Markdown + images；Dresser 日本建筑/工艺"
+    accessed_date: "2026-12-05"
+  dresser-unity-in-variety-1876:
+    kind: "text"
+    path: "02-sources/dresser-unity-in-variety-1876/full.md"
+    original_path: "02-sources/dresser-unity-in-variety-1876/origin.pdf"
+    work_id: "dresser-unity-in-variety-1876"
+    independence_group: "book_dresser-unity-in-variety-1876"
+    bytes: 171829
+    sha256_16: "f57d472ff5145a44"
+    title_zh: "Unity in Variety, as Deduced from the Vegetable Kingdom（Christopher Dresser, 1859）"
+    source_note: "英文专著；含 Markdown + images；Dresser 装饰/植物形态/统一与多样"
+    accessed_date: "2026-12-05"
+  dhs-dresser-in-context:
+    kind: "text"
+    path: "02-sources/dhs-dresser-in-context/full.md"
+    original_path: "02-sources/dhs-dresser-in-context/origin.pdf"
+    work_id: "dhs-dresser-in-context"
+    independence_group: "book_dhs-dresser-in-context"
+    bytes: 44935
+    sha256_16: "f001213657b1897f"
+    title_zh: "Dresser in Context（Design History Society 研讨会）"
+    source_note: "英文会议册；含 Markdown + images；Dresser 研究/1876 赠日"
+    accessed_date: "2026-12-05"
+  burges-art-applied-to-industry-lectures-1865:
+    kind: "text"
+    path: "02-sources/burges-art-applied-to-industry-lectures-1865/full.md"
+    original_path: "02-sources/burges-art-applied-to-industry-lectures-1865/origin.pdf"
+    work_id: "burges-art-applied-to-industry-lectures-1865"
+    independence_group: "book_burges-art-applied-to-industry-lectures-1865"
+    bytes: 323774
+    sha256_16: "582202fba629138e"
+    title_zh: "Art Applied to Industry: A Series of Lectures（William Burges, 1865）"
+    source_note: "英文讲演集；含 Markdown + images；Burges/工业艺术/中世纪主义"
+    accessed_date: "2026-12-05"
+  hay-laws-of-harmonious-colouring-1850:
+    kind: "text"
+    path: "02-sources/hay-laws-of-harmonious-colouring-1850/full.md"
+    original_path: "02-sources/hay-laws-of-harmonious-colouring-1850/origin.pdf"
+    work_id: "hay-laws-of-harmonious-colouring-1850"
+    independence_group: "book_hay-laws-of-harmonious-colouring-1850"
+    bytes: 105689
+    sha256_16: "5b21362b9f4c911e"
+    title_zh: "The Laws of Harmonious Colouring（D. R. Hay，第三版 1836）"
+    source_note: "英文专著；含 Markdown + images；色彩和谐/室内装饰"
+    accessed_date: "2026-12-05"

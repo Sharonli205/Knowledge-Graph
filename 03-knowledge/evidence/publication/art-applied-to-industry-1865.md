@@ -1,0 +1,8 @@
+# 证据：art-applied-to-industry-1865
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-art-applied-to-industry-1865-001 | units/publication/art-applied-to-industry-1865 | 成书来源 | burges-art-applied-to-industry-lectures-1865 | L64 | Last year the Society of Arts devoted the proceeds of their portion of the bequest to three courses of Lectures, viz. one on International Law, by G. W. Hastings, Esq., Barrister-at-Law; another on Chemistry applied to the Arts, by Dr. Crace Calvert, F.R.S.; and a third on Art applied to Industry. | bibliographic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-art-applied-to-industry-1865-002 | units/publication/art-applied-to-industry-1865 | 增补讲座 | burges-art-applied-to-industry-lectures-1865 | L66 | The Lectures comprised in this latter course form the greater portion of the present work; the additions consisting of two other Lectures upon the same subject, and which were read respectively at the Architectural Association and at the South Kensington Museum. | bibliographic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-art-applied-to-industry-1865-003 | units/publication/art-applied-to-industry-1865 | 出版者 | burges-art-applied-to-industry-lectures-1865 | L29 | Oxford and London : JOHN HENRY AND JAMES PARKER. | bibliographic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-art-applied-to-industry-1865-004 | units/publication/art-applied-to-industry-1865 | 前言日期 | burges-art-applied-to-industry-lectures-1865 | L69 | Nov. 25, 1864. | bibliographic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |

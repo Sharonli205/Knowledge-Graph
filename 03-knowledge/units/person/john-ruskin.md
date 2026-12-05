@@ -79,3 +79,6 @@ location: ""
 - `proposed_by`（入）：[修复即毁灭](../concept/restoration-as-destruction.md)。罗斯金在记忆之灯中提出反修复论
 - `proposed_by`（入）：[操作性欺骗](../concept/operative-deceit.md)。罗斯金在真理之灯中提出操作性欺骗
 - `proposed_by`（入）：[如画作为寄生的崇高](../concept/picturesque-as-parasitical-sublimity.md)。罗斯金在记忆之灯中提出寄生性崇高的如画理论
+
+**与person**
+- `influenced_by`（入）：[威廉·伯吉斯（William Burges）](../person/william-burges.md)。首讲讨论反机械风气可追溯至 Ruskin 与 Pugin 的教导，并称二人被误解

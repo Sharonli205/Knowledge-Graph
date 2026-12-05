@@ -1,0 +1,7 @@
+# 证据：majolica
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-majolica-001 | units/term/majolica | 釉料源流 | burges-art-applied-to-industry-lectures-1865 | L278 | The Italians appear to have lost the secret of the opaque glaze, which was rediscovered in the middle of the succeeding century by Luca della Robbia, for in the fourteenth century we find them covering vessels of red clay with a coating of white. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-majolica-002 | units/term/majolica | 盛期 | burges-art-applied-to-industry-lectures-1865 | L280 | The best period of majolica was from 1540 to 1568, under Guidobaldo II., who not only collected the sketches of Raphael and other great masters, but induced some of the best artists of the day (such as Battista Franco, Raffaelle dal Colle) to work at the designs. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-majolica-003 | units/term/majolica | 衰亡 | burges-art-applied-to-industry-lectures-1865 | L282 | Political circumstances, the general decline of art, and, above all, the extensive introduction of Chinese porcelain, caused the discontinuance of the manufacture at the end of the century, but not before it had produced works which are quite worthy to be placed by the side of those of the Greeks. | source_claim | book_burges-art-applied-to-industry-lectures-1865 | — |

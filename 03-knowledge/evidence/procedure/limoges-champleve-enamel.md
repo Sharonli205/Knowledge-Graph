@@ -1,0 +1,7 @@
+# 证据：limoges-champleve-enamel
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-limoges-champleve-enamel-001 | units/procedure/limoges-champleve-enamel | 工序 | burges-art-applied-to-industry-lectures-1865 | L224 | The first and simplest is where the ground of the metal is scooped out, and the enamel—of which the base is crystal coloured with metallic oxides, put in in the shape of powder, or of a paste, and then fused and polished; the visible surface of metal in this case generally being copper-gilt. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-limoges-champleve-enamel-002 | units/procedure/limoges-champleve-enamel | 产地与时期 | burges-art-applied-to-industry-lectures-1865 | L224 | This is the sort of enamel produced during the twelfth and thirteenth centuries in such quantities at Limoges, to say nothing of other manufactories in Germany. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
+| evd-limoges-champleve-enamel-003 | units/procedure/limoges-champleve-enamel | 十六世纪新法 | burges-art-applied-to-industry-lectures-1865 | L230 | In the beginning of the sixteenth century the good citizens of Limoges revived their trade in enamels, which had quite fallen away; but then they took up an entirely new process, better suited to the prevailing architectural taste. | basic_fact | book_burges-art-applied-to-industry-lectures-1865 | — |
