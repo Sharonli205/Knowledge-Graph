@@ -45,11 +45,13 @@ location: "西班牙格拉纳达"
 
 **与publication**
 - `subject_of`（出）：[《装饰法则》（the-grammar-of-ornament）](../publication/the-grammar-of-ornament.md)。摩尔式装饰见第39–43号图版及摩尔式章
+- `has_subject`（入）：[《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）](../publication/alhambra-court-in-the-crystal-palace-1854.md)。以阿尔罕布拉的摩尔装饰及其原则为论述对象
 
 **与building**
 - `exemplified_by`（出）：[阿尔罕布拉宫（Alhambra）](../building/alhambra.md)。阿尔罕布拉是摩尔式装饰的顶点与唯一取材对象
 - `instantiates`（入）：[莱顿故居阿拉伯厅](../building/leighton-house-arab-hall.md)。设计依据艾奇逊在摩尔西班牙的素描，并使用大马士革彩窗与墙砖
 - `instantiates`（入）：[肯辛顿宫花园8号](../building/8-kensington-palace-gardens.md)。以摩尔风格设计，立面为硬结混凝土装饰
+- `instantiates`（入）：[狮子庭（Court of the Lions）](../building/court-of-the-lions.md)。其柱廊、拱与装饰是摩尔式装饰的实例
 
 **与concept**
 - `influenced_by`（出）：[几何建构](../concept/geometrical-construction.md)。摩尔式图案无论多复杂皆以几何构造为基础

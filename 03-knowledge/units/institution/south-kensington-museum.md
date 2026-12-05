@@ -73,6 +73,7 @@ location: ""
 - `part_of`（入）：[国家艺术图书馆](../institution/national-art-library.md)。指南称其为 V&A（南肯辛顿博物馆为其前身）所属的国家艺术图书馆
 - `part_of`（入）：[专利博物馆（Patent Museum）](../institution/patent-museum.md)。1883年前属科尔的南肯辛顿机构体系。
 - `part_of`（入）：[食品收藏（Food Collection）](../institution/food-collection.md)。原设于南肯辛顿博物馆内，迁出后行政上仍受其管辖。
+- `predecessor_of`（入）：[马尔伯勒宫装饰艺术博物馆](../institution/museum-of-ornamental-art-marlborough-house.md)。藏品迁往南肯辛顿后成为南肯辛顿博物馆收藏的一部分
 
 **与procedure**
 - `procedure_used_by`（入）：[巡回展览与印度织物](../procedure/circulating-exhibitions-indian-textiles.md)。南肯辛顿方面以巡回展览把藏品送往地方博物馆与艺术学校

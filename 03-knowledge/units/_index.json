@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1574,
-    "family": 8,
-    "institution": 906,
+    "person": 1590,
+    "family": 9,
+    "institution": 918,
     "political_entity": 97,
     "civilization": 16,
     "culture": 152,
     "place": 148,
-    "building": 221,
+    "building": 223,
     "work": 824,
-    "publication": 446,
+    "publication": 448,
     "archive": 32,
     "term": 317,
-    "concept": 767,
-    "event": 304,
-    "procedure": 270
+    "concept": 771,
+    "event": 309,
+    "procedure": 272
   },
-  "total": 6082,
+  "total": 6126,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -655,6 +655,15 @@
       "sub_type": "domestic",
       "title": "乡村塔楼（Country Tower）",
       "name_en": "Country Tower",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/court-of-the-lions.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "狮子庭（Court of the Lions）",
+      "name_en": "Court of the Lions",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -1744,6 +1753,15 @@
       "sub_type": "domestic",
       "title": "住吉的长屋（Row House (Azuma Residence), Sumiyoshi）",
       "name_en": "Row House (Azuma Residence), Sumiyoshi",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/royal-albert-hall.md",
+      "type": "building",
+      "sub_type": "civic",
+      "title": "皇家阿尔伯特厅（Royal Albert Hall）",
+      "name_en": "Royal Albert Hall",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -3481,6 +3499,15 @@
       "sub_type": "principle",
       "title": "色调与主色（tone / key-note）（colour tone and key-note）",
       "name_en": "colour tone and key-note",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/colouring-of-the-moors.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "摩尔人的色彩体系（colouring of the Moors）",
+      "name_en": "colouring of the Moors",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -5375,6 +5402,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/head-school-as-normal-school.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "总校作为师范学校（Head School as Normal School）",
+      "name_en": "Head School as Normal School",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/hehe-aesthetics.md",
       "type": "concept",
       "sub_type": "theory",
@@ -6689,6 +6725,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/moorish-proportional-system.md",
+      "type": "concept",
+      "sub_type": "principle",
+      "title": "摩尔式比例体系（Moorish proportional system）",
+      "name_en": "Moorish proportional system",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/multiregional-hypothesis.md",
       "type": "concept",
       "sub_type": "theory",
@@ -7306,6 +7351,15 @@
       "sub_type": "concept",
       "title": "早期伊斯兰王公艺术（Princely Art in Early Islam）",
       "name_en": "Princely Art in Early Islam",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/principles-of-art-versus-mere-drawing.md",
+      "type": "concept",
+      "sub_type": "concept",
+      "title": "“原理”与“单纯绘画”之争（Principles of Art versus Mere Drawing）",
+      "name_en": "Principles of Art versus Mere Drawing",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -10820,6 +10874,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/annual-international-exhibitions-1871-1874.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1871—1874 年南肯辛顿年度国际博览会（Annual International Exhibitions at South Kensington, 1871–1874）",
+      "name_en": "Annual International Exhibitions at South Kensington, 1871–1874",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/anschluss-1938.md",
       "type": "event",
       "sub_type": "political_event",
@@ -11698,6 +11761,15 @@
       "sub_type": "exhibition",
       "title": "“好设计”芝加哥商品市场展（1950）（Good Design at the Merchandise Mart）",
       "name_en": "Good Design at the Merchandise Mart",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/gore-house-loan-exhibition-1853.md",
+      "type": "event",
+      "sub_type": "exhibition",
+      "title": "1853 年 Gore House 家具借展（Gore House Loan Exhibition of Furniture, 1853）",
+      "name_en": "Gore House Loan Exhibition of Furniture, 1853",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -12665,6 +12737,15 @@
       "confidence": "medium"
     },
     {
+      "path": "event/premium-distribution-1846.md",
+      "type": "event",
+      "sub_type": "cultural_event",
+      "title": "1846年设计学校奖金颁发会（1846 Premium Distribution, Government School of Design）",
+      "name_en": "1846 Premium Distribution, Government School of Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "event/pressa-1928.md",
       "type": "event",
       "sub_type": "exhibition",
@@ -12708,6 +12789,15 @@
       "name_en": "Publication of Konstruktivizm, 1922",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "event/reform-of-the-patent-laws.md",
+      "type": "event",
+      "sub_type": "political_event",
+      "title": "专利法改革（Reform of the Patent Laws）",
+      "name_en": "Reform of the Patent Laws",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "event/reformation.md",
@@ -12895,6 +12985,15 @@
       "sub_type": "war",
       "title": "西班牙内战（spanish-civil-war）",
       "name_en": "spanish-civil-war",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "event/special-committee-on-state-and-management-of-the-school.md",
+      "type": "event",
+      "sub_type": "other",
+      "title": "设计学校状况与管理特别委员会（Special Committee on the State and Management of the School）",
+      "name_en": "Special Committee on the State and Management of the School",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -13489,6 +13588,15 @@
       "sub_type": "lineage",
       "title": "梅蒂奇家族（Medici family）",
       "name_en": "Medici family",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "family/nasrid-dynasty.md",
+      "type": "family",
+      "sub_type": "dynasty",
+      "title": "纳斯里德王朝（Nasrid dynasty）",
+      "name_en": "Nasrid dynasty",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -14425,6 +14533,15 @@
       "sub_type": "university",
       "title": "伯尔尼艺术学院（Bern University of the Arts HKB）",
       "name_en": "Bern University of the Arts HKB",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/bethnal-green-museum.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "贝思纳尔绿地博物馆（Bethnal Green Museum）",
+      "name_en": "Bethnal Green Museum",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -15725,6 +15842,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/durlacher-brothers.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "杜拉赫兄弟公司（Durlacher Brothers）",
+      "name_en": "Durlacher Brothers",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/dutch-east-india-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -16486,6 +16612,15 @@
       "sub_type": "school",
       "title": "格拉斯哥艺术学院（glasgow-school-of-art）",
       "name_en": "glasgow-school-of-art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/glasgow-school-of-design.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "格拉斯哥设计学校（Glasgow School of Design）",
+      "name_en": "Glasgow School of Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -18515,6 +18650,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/minton.md",
+      "type": "institution",
+      "sub_type": "company",
+      "title": "明顿（Minton）",
+      "name_en": "Minton",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/misr-airwork.md",
       "type": "institution",
       "sub_type": "company",
@@ -18803,6 +18947,15 @@
       "confidence": "high"
     },
     {
+      "path": "institution/museum-of-ornamental-art-marlborough-house.md",
+      "type": "institution",
+      "sub_type": "museum",
+      "title": "马尔伯勒宫装饰艺术博物馆（Museum of Ornamental Art at Marlborough House）",
+      "name_en": "Museum of Ornamental Art at Marlborough House",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/muslim-school-of-indigenous-arts-and-crafts.md",
       "type": "institution",
       "sub_type": "school",
@@ -18947,6 +19100,24 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/national-training-school-for-cookery.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "国家烹饪训练学校（National Training School for Cookery）",
+      "name_en": "National Training School for Cookery",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/national-training-school-for-music.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "国家音乐训练学校（National Training School for Music）",
+      "name_en": "National Training School for Music",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/ncr.md",
       "type": "institution",
       "sub_type": "company",
@@ -19082,11 +19253,29 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/normal-training-school-of-art.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "艺术师范训练学校（Normal Training School of Art）",
+      "name_en": "Normal Training School of Art",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/northwest-university-cultural-heritage-digitization-center.md",
       "type": "institution",
       "sub_type": "research_institute",
       "title": "西北大学文化遗产数字化国家地方联合工程研究中心（National and Local Joint Engineering Research Center for Cultural Heritage Digitization, Northwest University）",
       "name_en": "National and Local Joint Engineering Research Center for Cultural Heritage Digitization, Northwest University",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "institution/nottingham-school-of-design.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "诺丁汉设计学校（Nottingham School of Design）",
+      "name_en": "Nottingham School of Design",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -19649,6 +19838,15 @@
       "confidence": "medium"
     },
     {
+      "path": "institution/public-record-office.md",
+      "type": "institution",
+      "sub_type": "archive",
+      "title": "公共档案馆（Public Record Office）",
+      "name_en": "Public Record Office",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "institution/pullman-palace-car-company.md",
       "type": "institution",
       "sub_type": "company",
@@ -19728,6 +19926,15 @@
       "name_en": "ravi-varma-press",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/record-commission-1831.md",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "title": "1831 年公共档案委员会（Record Commission of 1831）",
+      "name_en": "Record Commission of 1831",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/reich-ministry-of-public-enlightenment-and-propaganda.md",
@@ -20529,6 +20736,15 @@
       "name_en": "Sovet Masterov (Council of Masters)",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "institution/spitalfields-school-of-design.md",
+      "type": "institution",
+      "sub_type": "school",
+      "title": "斯皮塔菲尔德设计学校（Spitalfields School of Design）",
+      "name_en": "Spitalfields School of Design",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "institution/ss-white-dental-manufacturing-company.md",
@@ -22367,6 +22583,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/ambrose-poynter.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "安布罗斯·波因特（Ambrose Poynter）",
+      "name_en": "Ambrose Poynter",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/amedee-ozenfant.md",
       "type": "person",
       "sub_type": "artist",
@@ -22723,6 +22948,15 @@
       "sub_type": "designer",
       "title": "阿普丽尔·格雷曼（April Greiman）",
       "name_en": "April Greiman",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/apsley-pellatt.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "阿普斯利·佩拉特（Apsley Pellatt）",
+      "name_en": "Apsley Pellatt",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -23650,6 +23884,15 @@
       "sub_type": "theorist",
       "title": "查尔斯·伊斯特列克（charles-eastlake）",
       "name_en": "charles-eastlake",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/charles-heath-wilson.md",
+      "type": "person",
+      "sub_type": "educator",
+      "title": "查尔斯·希思·威尔逊（Charles Heath Wilson）",
+      "name_en": "Charles Heath Wilson",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -25490,6 +25733,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/franz-johann-joseph-bock.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "弗朗茨·约翰·约瑟夫·博克（Franz Johann Joseph Bock）",
+      "name_en": "Franz Johann Joseph Bock",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/franz-krausz.md",
       "type": "person",
       "sub_type": "designer",
@@ -25832,6 +26084,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/george-donaldson.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "乔治·唐纳森爵士（Sir George Donaldson）",
+      "name_en": "Sir George Donaldson",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/george-eastman.md",
       "type": "person",
       "sub_type": "entrepreneur",
@@ -25911,6 +26172,15 @@
       "name_en": "george-pullman",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/george-salting.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "乔治·萨尔廷（George Salting）",
+      "name_en": "George Salting",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/george-stephenson.md",
@@ -26080,6 +26350,15 @@
       "sub_type": "craftsman",
       "title": "贾巴蒂斯塔·博多尼（giambattista-bodoni）",
       "name_en": "giambattista-bodoni",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/giampietro-campana.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "詹皮耶特罗·坎帕纳（Giampietro Campana）",
+      "name_en": "Giampietro Campana",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -26962,6 +27241,15 @@
       "sub_type": "publisher",
       "title": "恩里克·弗洛伊斯（henrique-fleuiss）",
       "name_en": "henrique-fleuiss",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/henry-a-smith.md",
+      "type": "person",
+      "sub_type": "craftsman",
+      "title": "亨利·A·史密斯（Henry A. Smith）",
+      "name_en": "Henry A. Smith",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -28361,6 +28649,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/john-jones.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "约翰·琼斯（John Jones）",
+      "name_en": "John Jones",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/john-kemp-starley.md",
       "type": "person",
       "sub_type": "engineer",
@@ -28431,6 +28728,15 @@
       "name_en": "john-ruskin",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/john-sheepshanks.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "约翰·希普尚克斯（John Sheepshanks）",
+      "name_en": "John Sheepshanks",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/john-tengo-jabavu.md",
@@ -31790,6 +32096,15 @@
       "confidence": "high"
     },
     {
+      "path": "person/pasqual-de-gayangos.md",
+      "type": "person",
+      "sub_type": "scholar",
+      "title": "帕斯夸尔·德·加扬戈斯（Pasqual de Gayangos）",
+      "name_en": "Pasqual de Gayangos",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/patricia-phelps-de-cisneros.md",
       "type": "person",
       "sub_type": "patron",
@@ -32128,6 +32443,15 @@
       "sub_type": "designer",
       "title": "彼得·萨维尔（Peter Saville）",
       "name_en": "Peter Saville",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/peter-soltykoff.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "彼得·索尔蒂科夫亲王（Prince Peter Soltykoff）",
+      "name_en": "Prince Peter Soltykoff",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -32544,6 +32868,15 @@
       "name_en": "raja-ravi-varma",
       "evidence_status": "partially_verified",
       "confidence": "high"
+    },
+    {
+      "path": "person/ralph-bernal.md",
+      "type": "person",
+      "sub_type": "patron",
+      "title": "拉尔夫·伯纳尔（Ralph Bernal）",
+      "name_en": "Ralph Bernal",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
     },
     {
       "path": "person/ram-raz.md",
@@ -33743,6 +34076,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/stefano-bardini.md",
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "title": "斯特凡诺·巴迪尼（Stefano Bardini）",
+      "name_en": "Stefano Bardini",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/stella-kramrisch.md",
       "type": "person",
       "sub_type": "scholar",
@@ -34288,6 +34630,15 @@
       "sub_type": "scholar",
       "title": "托马斯·S·海因斯（Thomas S. Hines）",
       "name_en": "Thomas S. Hines",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/thomas-wyse.md",
+      "type": "person",
+      "sub_type": "political_leader",
+      "title": "托马斯·怀斯（Thomas Wyse）",
+      "name_en": "Thomas Wyse",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -35341,6 +35692,15 @@
       "sub_type": "inventor",
       "title": "威廉·普莱费尔（william-playfair）",
       "name_en": "william-playfair",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/william-richard-hamilton.md",
+      "type": "person",
+      "sub_type": "official",
+      "title": "威廉·理查德·汉密尔顿（William Richard Hamilton）",
+      "name_en": "William Richard Hamilton",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -38063,6 +38423,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/alhambra-court-reproduction.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "阿尔罕布拉庭院复制法（Alhambra Court reproduction method）",
+      "name_en": "Alhambra Court reproduction method",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/american-japanning-technique.md",
       "type": "procedure",
       "sub_type": "finishing_process",
@@ -40043,6 +40412,15 @@
       "confidence": "high"
     },
     {
+      "path": "procedure/stalactite-arch-construction.md",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "title": "钟乳石拱建造（stalactite arch construction）",
+      "name_en": "stalactite arch construction",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/standardised-components.md",
       "type": "procedure",
       "sub_type": "manufacturing_process",
@@ -40570,6 +40948,15 @@
       "sub_type": "periodical",
       "title": "政府公报（al-waqai-al-misriyyah）",
       "name_en": "al-waqai-al-misriyyah",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/alhambra-court-in-the-crystal-palace-1854.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）",
+      "name_en": "The Alhambra Court in the Crystal Palace",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -41632,6 +42019,15 @@
       "sub_type": "periodical",
       "title": "面具（fantoches）",
       "name_en": "fantoches",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/fifty-years-of-public-work.md",
+      "type": "publication",
+      "sub_type": "book",
+      "title": "《五十年公务》（Fifty Years of Public Work of Sir Henry Cole, K.C.B.）",
+      "name_en": "Fifty Years of Public Work of Sir Henry Cole, K.C.B.",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

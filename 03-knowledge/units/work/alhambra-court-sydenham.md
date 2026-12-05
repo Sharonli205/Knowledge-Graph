@@ -53,7 +53,15 @@ location: "伦敦锡德纳姆"
 
 **与person**
 - `created_by`（出）：[欧文·琼斯（owen-jones）](../person/owen-jones.md)。由琼斯设计，属其负责的摩尔式庭院
+- `creator_of`（入）：[亨利·A·史密斯（Henry A. Smith）](../person/henry-a-smith.md)。主持该庭院装饰灰泥的雕刻、翻模、浇铸与安装
 
 **与culture**
 - `instantiates`（出）：[伊斯兰复兴（Islamic Revival）](../culture/islamic-revival.md)。以阿尔罕布拉宫为范本，体现伊斯兰复兴的展示实践
+
+**与procedure**
+- `procedure_used_by`（入）：[钟乳石拱建造（stalactite arch construction）](../procedure/stalactite-arch-construction.md)。琼斯以明胶模整块翻制该工序建造西德纳姆庭院
+- `procedure_used_by`（入）：[阿尔罕布拉庭院复制法（Alhambra Court reproduction method）](../procedure/alhambra-court-reproduction.md)。以此法建成西德纳姆阿尔罕布拉庭院
+
+**与institution**
+- `creator_of`（入）：[明顿（Minton）](../institution/minton.md)。为其制造马赛克踢脚、地砖与铺面
 

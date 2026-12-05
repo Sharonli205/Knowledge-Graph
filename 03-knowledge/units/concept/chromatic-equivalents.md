@@ -46,6 +46,7 @@ links: []
 
 **与concept**
 - `part_of`（出）：[装饰通则三十七条](../concept/thirty-seven-propositions.md)。命题18属于卷首三十七条通则
+- `influenced_by`（入）：[摩尔人的色彩体系（colouring of the Moors）](../concept/colouring-of-the-moors.md)。以黄 3、红 5、蓝 8 的中和比例解释蓝色何以占最大面积
 
 **与publication**
 - `subject_of`（出）：[《装饰法则》（the-grammar-of-ornament）](../publication/the-grammar-of-ornament.md)。色彩当量是全书图版设色的量化依据

@@ -126,6 +126,17 @@
 - [肯辛顿宫花园8号（8 Kensington Palace Gardens）](../../units/building/8-kensington-palace-gardens.md) — 证据（伊斯兰复兴/收藏）
 - [伊斯兰复兴（Islamic Revival）](../../units/culture/islamic-revival.md) — 证据（伊斯兰复兴/收藏）
 
+- [《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）](../../units/publication/alhambra-court-in-the-crystal-palace-1854.md) — 证据（Alhambra Court/摩尔装饰）
+- [摩尔式比例体系（Moorish proportional system）](../../units/concept/moorish-proportional-system.md) — 证据（Alhambra Court/摩尔装饰）
+- [摩尔人的色彩体系（colouring of the Moors）](../../units/concept/colouring-of-the-moors.md) — 证据（Alhambra Court/摩尔装饰）
+- [钟乳石拱建造（stalactite arch construction）](../../units/procedure/stalactite-arch-construction.md) — 证据（Alhambra Court/摩尔装饰）
+- [阿尔罕布拉庭院复制法（Alhambra Court reproduction method）](../../units/procedure/alhambra-court-reproduction.md) — 证据（Alhambra Court/摩尔装饰）
+- [明顿（Minton）](../../units/institution/minton.md) — 证据（Alhambra Court/摩尔装饰）
+- [亨利·A·史密斯（Henry A. Smith）](../../units/person/henry-a-smith.md) — 证据（Alhambra Court/摩尔装饰）
+- [帕斯夸尔·德·加扬戈斯（Pasqual de Gayangos）](../../units/person/pasqual-de-gayangos.md) — 证据（Alhambra Court/摩尔装饰）
+- [纳斯里德王朝（Nasrid dynasty）](../../units/family/nasrid-dynasty.md) — 证据（Alhambra Court/摩尔装饰）
+- [狮子庭（Court of the Lions）](../../units/building/court-of-the-lions.md) — 证据（Alhambra Court/摩尔装饰）
+
 ## 边界
 不含欧洲伊斯兰风；不含当代中东政治。
 

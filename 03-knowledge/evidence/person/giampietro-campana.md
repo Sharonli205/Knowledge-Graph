@@ -1,0 +1,9 @@
+# 证据：giampietro-campana
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-giampietro-campana-001 | units/person/giampietro-campana | 身份 | va-donors-and-collectors-research-guide | L306 | Giampietro Campana (1808–80) was the owner of a large collection of maiolica wares and sculpture, much of which was purchased by the South Kensington Museum, in somewhat unusual circumstances, from the Papal States in 1860. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-giampietro-campana-002 | units/person/giampietro-campana | 职务 | va-donors-and-collectors-research-guide | L308 | Campana joined the organisation as an assistant in 1831 and quickly rose to Director General. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-giampietro-campana-003 | units/person/giampietro-campana | 定罪 | va-donors-and-collectors-research-guide | L312 | Campana was arrested and convicted by the Papal authorities in 1857 and forced into exile. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-giampietro-campana-004 | units/person/giampietro-campana | 购藏 | va-donors-and-collectors-research-guide | L312 | Keen to raise funds during the Italian Wars of Unification, the Papal States agreed to sell 84 works from the Gigli-Campana collection to the South Kensington Museum in 1860, including pieces by Donatello and Luca della Robbia. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-giampietro-campana-005 | units/person/giampietro-campana | 档案入口 | va-donors-and-collectors-research-guide | L316 | Art Referees' reports, 1863–86 MA/3/11 | bibliographic_fact | article_va-donors-and-collectors-research-guide | — |

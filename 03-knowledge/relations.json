@@ -28572,5 +28572,432 @@
     "predicate": "proposed_by",
     "target": "units/person/d-r-hay",
     "evidence": "Hay 在末章提出该诊断"
+  },
+  {
+    "rel_id": "rel-vkh-597ec4c3b0",
+    "source": "units/publication/fifty-years-of-public-work",
+    "predicate": "authored_by",
+    "target": "units/person/henry-cole",
+    "evidence": "题名页署名 Sir Henry Cole，正文以第一人称叙述其公务"
+  },
+  {
+    "rel_id": "rel-vkh-8d729490ae",
+    "source": "units/publication/fifty-years-of-public-work",
+    "predicate": "has_subject",
+    "target": "units/concept/art-manufactures",
+    "evidence": "第一卷专章叙述艺术制造与萨默利艺术产品"
+  },
+  {
+    "rel_id": "rel-vkh-1710161c06",
+    "source": "units/institution/public-record-office",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "馆舍位于伦敦 Fleet Street 与 Fetter Lane 转角"
+  },
+  {
+    "rel_id": "rel-vkh-7265ec1f42",
+    "source": "units/institution/public-record-office",
+    "predicate": "successor_of",
+    "target": "units/institution/record-commission-1831",
+    "evidence": "1831 年档案委员会终止后，1838 年依法令另设公共档案馆"
+  },
+  {
+    "rel_id": "rel-vkh-2c73b0d27b",
+    "source": "units/institution/record-commission-1831",
+    "predicate": "has_member",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔 1833 年起任副专员，后因秘书专权向委员会提出申诉"
+  },
+  {
+    "rel_id": "rel-vkh-d3606de24e",
+    "source": "units/institution/record-commission-1831",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "委员会及所属档案办公室在伦敦"
+  },
+  {
+    "rel_id": "rel-vkh-f7ef7c269b",
+    "source": "units/building/royal-albert-hall",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦南肯辛顿 Kensington Gore"
+  },
+  {
+    "rel_id": "rel-vkh-2f955e09d8",
+    "source": "units/building/royal-albert-hall",
+    "predicate": "created_by",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔自 1858 年提出大厅计划并推动其作为纪念物实现，内部设计委托 Fowke"
+  },
+  {
+    "rel_id": "rel-vkh-b81ce0c2c7",
+    "source": "units/institution/national-training-school-for-music",
+    "predicate": "founded_by",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔推动艺术协会音乐教育委员会、奖学金运动与学校组织"
+  },
+  {
+    "rel_id": "rel-vkh-769e2fcb14",
+    "source": "units/institution/national-training-school-for-music",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "校址在伦敦皇家阿尔伯特厅西侧"
+  },
+  {
+    "rel_id": "rel-vkh-59f64894c2",
+    "source": "units/institution/national-training-school-for-cookery",
+    "predicate": "founded_by",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔将博览会临时烹饪学校转为常设机构并组织其执行委员会"
+  },
+  {
+    "rel_id": "rel-vkh-cc6b8d06e9",
+    "source": "units/institution/national-training-school-for-cookery",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "校址在伦敦 1851 年博览会委员会地产上"
+  },
+  {
+    "rel_id": "rel-vkh-04562d3ede",
+    "source": "units/institution/bethnal-green-museum",
+    "predicate": "founded_by",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔推动都市博物馆计划并主持贝思纳尔绿地博物馆的筹建"
+  },
+  {
+    "rel_id": "rel-vkh-0ac6298bf5",
+    "source": "units/institution/bethnal-green-museum",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦东区 Bethnal Green"
+  },
+  {
+    "rel_id": "rel-vkh-0314c2a182",
+    "source": "units/institution/museum-of-ornamental-art-marlborough-house",
+    "predicate": "part_of",
+    "target": "units/institution/department-of-practical-art",
+    "evidence": "该馆由应用艺术部管理，与应用艺术部同在马尔伯勒宫"
+  },
+  {
+    "rel_id": "rel-vkh-8f847dfe82",
+    "source": "units/institution/museum-of-ornamental-art-marlborough-house",
+    "predicate": "predecessor_of",
+    "target": "units/institution/south-kensington-museum",
+    "evidence": "藏品迁往南肯辛顿后成为南肯辛顿博物馆收藏的一部分"
+  },
+  {
+    "rel_id": "rel-vkh-d6412d6ad1",
+    "source": "units/institution/museum-of-ornamental-art-marlborough-house",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "设于伦敦马尔伯勒宫"
+  },
+  {
+    "rel_id": "rel-vkh-5e89194802",
+    "source": "units/institution/normal-training-school-of-art",
+    "predicate": "founded_by",
+    "target": "units/person/henry-cole",
+    "evidence": "科尔在应用艺术部任内组织师范训练学校及其技术课程"
+  },
+  {
+    "rel_id": "rel-vkh-257083a430",
+    "source": "units/institution/normal-training-school-of-art",
+    "predicate": "part_of",
+    "target": "units/institution/department-of-practical-art",
+    "evidence": "学校隶属应用艺术部，设于该部所在的马尔伯勒宫"
+  },
+  {
+    "rel_id": "rel-vkh-742166c66d",
+    "source": "units/institution/normal-training-school-of-art",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "校址在伦敦马尔伯勒宫"
+  },
+  {
+    "rel_id": "rel-vkh-1ac912efed",
+    "source": "units/event/annual-international-exhibitions-1871-1874",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "展览在南肯辛顿 1851 年博览会委员会地产上举行"
+  },
+  {
+    "rel_id": "rel-vkh-44f31fb9c3",
+    "source": "units/event/reform-of-the-patent-laws",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "改革运动主要在伦敦的贸易委员会、艺术协会与议会展开"
+  },
+  {
+    "rel_id": "rel-vkh-414df14b0b",
+    "source": "units/event/gore-house-loan-exhibition-1853",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "展览在伦敦 Gore House 举行"
+  },
+  {
+    "rel_id": "rel-vkh-af0cd5598e",
+    "source": "units/person/apsley-pellatt",
+    "predicate": "member_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "1846年任政府设计学校理事会成员"
+  },
+  {
+    "rel_id": "rel-vkh-7c3f6a08b3",
+    "source": "units/person/thomas-wyse",
+    "predicate": "member_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "1846年任政府设计学校理事会成员"
+  },
+  {
+    "rel_id": "rel-vkh-3840e43c8f",
+    "source": "units/person/ambrose-poynter",
+    "predicate": "member_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "1846年任该理事会下设的省立学校督察"
+  },
+  {
+    "rel_id": "rel-vkh-f888c51c3f",
+    "source": "units/person/charles-heath-wilson",
+    "predicate": "member_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "1846—1847年任该学校主任"
+  },
+  {
+    "rel_id": "rel-vkh-5ba64a7385",
+    "source": "units/person/william-richard-hamilton",
+    "predicate": "leader_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "1846—1847年任理事会副主席/主席"
+  },
+  {
+    "rel_id": "rel-vkh-32a505313c",
+    "source": "units/institution/spitalfields-school-of-design",
+    "predicate": "part_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "政府设计学校在斯皮塔菲尔德的附属学校"
+  },
+  {
+    "rel_id": "rel-vkh-ef72ba7103",
+    "source": "units/institution/spitalfields-school-of-design",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "位于伦敦斯皮塔菲尔德"
+  },
+  {
+    "rel_id": "rel-vkh-4b10b7e2a0",
+    "source": "units/institution/nottingham-school-of-design",
+    "predicate": "part_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "政府设计学校在诺丁汉的附属学校"
+  },
+  {
+    "rel_id": "rel-vkh-35b4797ec3",
+    "source": "units/institution/nottingham-school-of-design",
+    "predicate": "located_at",
+    "target": "units/place/nottingham",
+    "evidence": "位于诺丁汉"
+  },
+  {
+    "rel_id": "rel-vkh-0f7e97bd59",
+    "source": "units/institution/glasgow-school-of-design",
+    "predicate": "part_of",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "政府设计学校在格拉斯哥的附属学校"
+  },
+  {
+    "rel_id": "rel-vkh-a54bb17379",
+    "source": "units/institution/glasgow-school-of-design",
+    "predicate": "located_at",
+    "target": "units/place/glasgow",
+    "evidence": "位于格拉斯哥"
+  },
+  {
+    "rel_id": "rel-vkh-73bf309f75",
+    "source": "units/concept/head-school-as-normal-school",
+    "predicate": "exemplified_by",
+    "target": "units/institution/government-school-of-design",
+    "evidence": "萨默塞特宫总校承担师范学校职能"
+  },
+  {
+    "rel_id": "rel-vkh-5ea9f31006",
+    "source": "units/concept/principles-of-art-versus-mere-drawing",
+    "predicate": "proposed_by",
+    "target": "units/person/ambrose-poynter",
+    "evidence": "波因特以“mere drawing schools”批评省立学校，引发争论"
+  },
+  {
+    "rel_id": "rel-vkh-74de0a9386",
+    "source": "units/event/premium-distribution-1846",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "在伦敦萨默塞特宫举行"
+  },
+  {
+    "rel_id": "rel-vkh-3aff46c1c4",
+    "source": "units/event/special-committee-on-state-and-management-of-the-school",
+    "predicate": "occurred_at",
+    "target": "units/place/london",
+    "evidence": "在伦敦贸易委员会及萨默塞特宫举行"
+  },
+  {
+    "rel_id": "rel-vkh-66e94503fb",
+    "source": "units/event/special-committee-on-state-and-management-of-the-school",
+    "predicate": "has_subject",
+    "target": "units/concept/principles-of-art-versus-mere-drawing",
+    "evidence": "调查涉及设计学校应教绘画还是艺术原理的争论"
+  },
+  {
+    "rel_id": "rel-vkh-d91b113f24",
+    "source": "units/institution/durlacher-brothers",
+    "predicate": "located_at",
+    "target": "units/place/london",
+    "evidence": "1850至1938年伦敦分店设于新邦德街142号"
+  },
+  {
+    "rel_id": "rel-vkh-95d4953399",
+    "source": "units/publication/alhambra-court-in-the-crystal-palace-1854",
+    "predicate": "authored_by",
+    "target": "units/person/owen-jones",
+    "evidence": "扉页署“Erected and described by Owen Jones”，全书由其撰写"
+  },
+  {
+    "rel_id": "rel-vkh-d1029b07b6",
+    "source": "units/publication/alhambra-court-in-the-crystal-palace-1854",
+    "predicate": "has_subject",
+    "target": "units/culture/moresque-ornament",
+    "evidence": "以阿尔罕布拉的摩尔装饰及其原则为论述对象"
+  },
+  {
+    "rel_id": "rel-vkh-3bf8b55cc8",
+    "source": "units/publication/alhambra-court-in-the-crystal-palace-1854",
+    "predicate": "has_subject",
+    "target": "units/concept/moorish-proportional-system",
+    "evidence": "书中专节阐述摩尔装饰的比例体系"
+  },
+  {
+    "rel_id": "rel-vkh-dbd6bde724",
+    "source": "units/publication/alhambra-court-in-the-crystal-palace-1854",
+    "predicate": "has_subject",
+    "target": "units/concept/colouring-of-the-moors",
+    "evidence": "书中专章《On the Colouring of the Moors》讨论摩尔设色"
+  },
+  {
+    "rel_id": "rel-vkh-6c58e62a4b",
+    "source": "units/concept/moorish-proportional-system",
+    "predicate": "proposed_by",
+    "target": "units/person/owen-jones",
+    "evidence": "琼斯在本书中归纳并提出该比例法则"
+  },
+  {
+    "rel_id": "rel-vkh-8ecdbd2438",
+    "source": "units/concept/moorish-proportional-system",
+    "predicate": "part_of",
+    "target": "units/concept/geometrical-construction",
+    "evidence": "等分比例是几何建构原则在阿尔罕布拉装饰中的具体化"
+  },
+  {
+    "rel_id": "rel-vkh-3cd31f25ab",
+    "source": "units/concept/colouring-of-the-moors",
+    "predicate": "proposed_by",
+    "target": "units/person/owen-jones",
+    "evidence": "琼斯据阿尔罕布拉残色与复制实践归纳该体系"
+  },
+  {
+    "rel_id": "rel-vkh-8329d397bb",
+    "source": "units/concept/colouring-of-the-moors",
+    "predicate": "exemplified_by",
+    "target": "units/building/alhambra",
+    "evidence": "体系以阿尔罕布拉宫及其复制为观察与验证对象"
+  },
+  {
+    "rel_id": "rel-vkh-e757257259",
+    "source": "units/concept/colouring-of-the-moors",
+    "predicate": "influenced_by",
+    "target": "units/concept/chromatic-equivalents",
+    "evidence": "以黄 3、红 5、蓝 8 的中和比例解释蓝色何以占最大面积"
+  },
+  {
+    "rel_id": "rel-vkh-c87f4d0453",
+    "source": "units/procedure/stalactite-arch-construction",
+    "predicate": "operationalizes",
+    "target": "units/term/muqarnas",
+    "evidence": "以七件棱柱的具体拼装实现穆卡纳斯／钟乳石拱顶"
+  },
+  {
+    "rel_id": "rel-vkh-8e7be814bd",
+    "source": "units/procedure/stalactite-arch-construction",
+    "predicate": "operationalizes",
+    "target": "units/concept/geometrical-construction",
+    "evidence": "七件单元由三种平面基本形生成，是几何建构的操作化"
+  },
+  {
+    "rel_id": "rel-vkh-5299274d81",
+    "source": "units/procedure/stalactite-arch-construction",
+    "predicate": "procedure_used_by",
+    "target": "units/work/alhambra-court-sydenham",
+    "evidence": "琼斯以明胶模整块翻制该工序建造西德纳姆庭院"
+  },
+  {
+    "rel_id": "rel-vkh-7f74c35514",
+    "source": "units/procedure/stalactite-arch-construction",
+    "predicate": "procedure_used_by",
+    "target": "units/building/alhambra",
+    "evidence": "原建筑以此工序砌筑钟乳石拱与屋顶"
+  },
+  {
+    "rel_id": "rel-vkh-f62e504e12",
+    "source": "units/procedure/alhambra-court-reproduction",
+    "predicate": "procedure_used_by",
+    "target": "units/work/alhambra-court-sydenham",
+    "evidence": "以此法建成西德纳姆阿尔罕布拉庭院"
+  },
+  {
+    "rel_id": "rel-vkh-4a2b3beeb4",
+    "source": "units/procedure/alhambra-court-reproduction",
+    "predicate": "procedure_used_by",
+    "target": "units/person/owen-jones",
+    "evidence": "琼斯设计并主持该复制流程"
+  },
+  {
+    "rel_id": "rel-vkh-7de6c901e1",
+    "source": "units/procedure/alhambra-court-reproduction",
+    "predicate": "procedure_used_by",
+    "target": "units/building/alhambra",
+    "evidence": "以阿尔罕布拉宫原作取模并据以复制"
+  },
+  {
+    "rel_id": "rel-vkh-4906b92b8d",
+    "source": "units/institution/minton",
+    "predicate": "creator_of",
+    "target": "units/work/alhambra-court-sydenham",
+    "evidence": "为其制造马赛克踢脚、地砖与铺面"
+  },
+  {
+    "rel_id": "rel-vkh-2a9b2264dc",
+    "source": "units/person/henry-a-smith",
+    "predicate": "creator_of",
+    "target": "units/work/alhambra-court-sydenham",
+    "evidence": "主持该庭院装饰灰泥的雕刻、翻模、浇铸与安装"
+  },
+  {
+    "rel_id": "rel-vkh-cbaf6b2124",
+    "source": "units/person/pasqual-de-gayangos",
+    "predicate": "author_of",
+    "target": "units/publication/alhambra-court-in-the-crystal-palace-1854",
+    "evidence": "撰写该书附录《格拉纳达诸王史略》并提供铭文译文"
+  },
+  {
+    "rel_id": "rel-vkh-3e47ac30ea",
+    "source": "units/building/court-of-the-lions",
+    "predicate": "part_of",
+    "target": "units/building/alhambra",
+    "evidence": "为阿尔罕布拉宫 Casa Real 的庭院之一"
+  },
+  {
+    "rel_id": "rel-vkh-cf0d22e877",
+    "source": "units/building/court-of-the-lions",
+    "predicate": "instantiates",
+    "target": "units/culture/moresque-ornament",
+    "evidence": "其柱廊、拱与装饰是摩尔式装饰的实例"
   }
 ]

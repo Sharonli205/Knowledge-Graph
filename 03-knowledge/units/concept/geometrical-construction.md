@@ -46,10 +46,14 @@ links: []
 
 **与concept**
 - `part_of`（出）：[装饰通则三十七条](../concept/thirty-seven-propositions.md)。命题8属于卷首三十七条通则
+- `part_of`（入）：[摩尔式比例体系（Moorish proportional system）](../concept/moorish-proportional-system.md)。等分比例是几何建构原则在阿尔罕布拉装饰中的具体化
 
 **与publication**
 - `subject_of`（出）：[《装饰法则》（the-grammar-of-ornament）](../publication/the-grammar-of-ornament.md)。几何分析是全书图版比较的方法基础
 
 **与culture**
 - `influenced_by`（入）：[摩尔式装饰](../culture/moresque-ornament.md)。摩尔式图案无论多复杂皆以几何构造为基础
+
+**与procedure**
+- `operationalizes`（入）：[钟乳石拱建造（stalactite arch construction）](../procedure/stalactite-arch-construction.md)。七件单元由三种平面基本形生成，是几何建构的操作化
 

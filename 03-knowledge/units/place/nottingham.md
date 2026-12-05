@@ -44,4 +44,5 @@ location: "英国"
 
 **与institution**
 - `location_of`（出）：[雷利公司（raleigh-company）](../institution/raleigh-company.md)。雷利公司位于诺丁汉（既有卡）
+- `located_at`（入）：[诺丁汉设计学校](../institution/nottingham-school-of-design.md)。位于诺丁汉
 

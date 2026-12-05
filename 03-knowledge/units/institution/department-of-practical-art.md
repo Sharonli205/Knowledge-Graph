@@ -49,3 +49,7 @@ location: "伦敦马尔伯勒宫"
 - `led_by`（出）：[亨利·科尔（henry-cole）](../person/henry-cole.md)。由亨利·科尔协调，并出任合并后博物馆的首任馆长
 - `influenced_by`（出）：[欧文·琼斯（owen-jones）](../person/owen-jones.md)。其设立反映了琼斯关于东方建筑与设计的经验；科尔协助琼斯拟定其教学所用的设计原理
 
+**与institution**
+- `part_of`（入）：[马尔伯勒宫装饰艺术博物馆](../institution/museum-of-ornamental-art-marlborough-house.md)。该馆由应用艺术部管理，与应用艺术部同在马尔伯勒宫
+- `part_of`（入）：[艺术师范训练学校](../institution/normal-training-school-of-art.md)。学校隶属应用艺术部，设于该部所在的马尔伯勒宫
+

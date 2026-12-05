@@ -1,0 +1,9 @@
+# 证据：stefano-bardini
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-stefano-bardini-001 | units/person/stefano-bardini | 身份 | va-donors-and-collectors-research-guide | L104 | He trained as a painter at the Accademia di Belle Arti, Florence, and worked as a restorer and copyist before entering the art trade in the 1870s as a collector and dealer of Italian Medieval and Renaissance sculptures, paintings and applied art. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-stefano-bardini-002 | units/person/stefano-bardini | 画廊 | va-donors-and-collectors-research-guide | L106 | In 1881 Bardini purchased San Gregorio della Pace, a medieval church and convent on the Piazza de' Mozzi, near the Pitti Palace, Florence, which he renovated and set up as a gallery and restoration studio. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-stefano-bardini-003 | units/person/stefano-bardini | 购藏 | va-donors-and-collectors-research-guide | L110 | Over the next 30 years, the Museum purchased numerous objects from Bardini, the largest of which was a fresco ceiling from the Casa Maffi, Cremona (428-1889). | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-stefano-bardini-004 | units/person/stefano-bardini | 遗赠 | va-donors-and-collectors-research-guide | L112 | He bequeathed his Galleria di Piazza de' Mozzi and some of its contents to the Florence City Council and it opened as a museum the following year. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-stefano-bardini-005 | units/person/stefano-bardini | 档案入口 | va-donors-and-collectors-research-guide | L116 | Nominal file – Stefano Bardini MA/1/B359/1-2 | bibliographic_fact | article_va-donors-and-collectors-research-guide | — |

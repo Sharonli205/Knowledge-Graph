@@ -1,0 +1,868 @@
+{
+  "batch": "jones-alhambra-court-crystal-palace-1854-batch1",
+  "source_ids": [
+    "jones-alhambra-court-crystal-palace-1854"
+  ],
+  "items": [
+    {
+      "slug": "alhambra-court-in-the-crystal-palace-1854",
+      "title_zh": "《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）",
+      "name_en": "The Alhambra Court in the Crystal Palace",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "The Alhambra Court in the Crystal Palace",
+        "Alhambra Court guide 1854",
+        "《水晶宫阿尔罕布拉庭院》",
+        "《阿尔罕布拉庭院》"
+      ],
+      "location": "伦敦",
+      "description_zh": "1854年由欧文·琼斯撰写并出版的阿尔罕布拉庭院导览，扉页称该庭院由他“建造并描述”。全书依次介绍格拉纳达阿尔罕布拉宫的建筑遗存、西德纳姆水晶宫阿尔罕布拉庭院的平面与立面、摩尔装饰的原则与色彩、铭文，并附帕斯夸尔·德·加扬戈斯所撰《格拉纳达诸王史略》。由水晶宫图书馆与 Eradbury & Evans（OCR，通作 Bradbury & Evans）出版。",
+      "description_en": "Owen Jones's 1854 guide to the Alhambra Court at the Sydenham Crystal Palace, 'erected and described' by him, covering the Granada palace, the Sydenham reproduction, Moorish ornament and colour, inscriptions, and an appended historical notice by Pascual de Gayangos.",
+      "body": [
+        {
+          "field": "作者",
+          "value": "欧文·琼斯（Owen Jones）"
+        },
+        {
+          "field": "出版年",
+          "value": "1854"
+        },
+        {
+          "field": "出版者",
+          "value": "Crystal Palace Library；Eradbury & Evans（OCR；通作 Bradbury & Evans）"
+        },
+        {
+          "field": "性质",
+          "value": "建筑复制导览／专著"
+        },
+        {
+          "field": "结构",
+          "value": "阿尔罕布拉宫描述、庭院平面与立面、摩尔装饰原则与色彩、铭文、加扬戈斯《格拉纳达诸王史略》附录"
+        }
+      ],
+      "context": "本书是琼斯为其在西德纳姆水晶宫美术部主持建造的阿尔罕布拉庭院所写的官方导览，兼具复制记录与装饰理论陈述，是研究该庭院及琼斯摩尔装饰观的第一手文本。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源即本书本身，扉页、出版信息与目录给出完整的书目身份与内容结构"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "题署",
+          "span": "L13",
+          "quote": "ERECTED AND DESCRIBED\n\nBY OWEN JONES.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "出版信息",
+          "span": "L27",
+          "quote": "CRYSTAL PALACE LIBRARY;\nAND\nERADBURY & EVANS, 11, BOUVERIE STREET, LONDON.\n1854.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "内容结构",
+          "span": "L61",
+          "quote": "PRINCIPLES OF MOORISH ORNAMENTATION 34",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "附录",
+          "span": "L1225",
+          "quote": "FROM THE CONQUEST OF THAT CITY BY THE ARABS TO THE EXPULSION OF THE MOORS. BY PASQUAL DE GAYANGOS.",
+          "scope": "bibliographic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/owen-jones",
+          "note": "扉页署“Erected and described by Owen Jones”，全书由其撰写"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "culture/moresque-ornament",
+          "note": "以阿尔罕布拉的摩尔装饰及其原则为论述对象"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/moorish-proportional-system",
+          "note": "书中专节阐述摩尔装饰的比例体系"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/colouring-of-the-moors",
+          "note": "书中专章《On the Colouring of the Moors》讨论摩尔设色"
+        }
+      ]
+    },
+    {
+      "slug": "moorish-proportional-system",
+      "title_zh": "摩尔式比例体系（Moorish proportional system）",
+      "name_en": "Moorish proportional system",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "Moorish proportional system",
+        "aliquot proportion",
+        "摩尔式比例体系",
+        "等分比例"
+      ],
+      "location": "西班牙格拉纳达",
+      "description_zh": "琼斯从阿尔罕布拉装饰中归纳的比例法则：每件作品依一个基本单位设计，整体与每一构件都是该单位的整数倍，因此同一母题可在不同厅堂反复使用而不被切断。他以维特鲁威“每一部分应为整体的等分部分”为据，并把水晶宫的 8 英尺模数作为同一法则的现代例证。",
+      "description_en": "Jones's proportional principle derived from Alhambra ornament: every composition is designed on a simple unit, with the whole and each member being multiples of that unit, so that repeated ornaments fit their places without interruption; he cites Vitruvius's aliquot-part rule and the Crystal Palace's 8-foot module.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "装饰理论／建筑比例"
+        },
+        {
+          "field": "出处",
+          "value": "《水晶宫阿尔罕布拉庭院》摩尔装饰原则部分"
+        },
+        {
+          "field": "核心",
+          "value": "整体与每一构件均为某一简单单位的整数倍"
+        },
+        {
+          "field": "古典依据",
+          "value": "维特鲁威：每一部分应为整体的等分部分"
+        },
+        {
+          "field": "现代例证",
+          "value": "水晶宫以 8 英尺为模数，主要分隔为 24、48、72、96、120 的倍数"
+        }
+      ],
+      "context": "琼斯在解释阿尔罕布拉装饰为何能在不同位置重复而不失和谐时，提出这一比例法则，并以水晶宫自身的柱网模数作类比。",
+      "controversy": "琼斯自承，复制因受水晶宫固定中心限制，未能始终维持摩尔原作的比例精炼，不得不采用摩尔人无法忍受的粗糙收口。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专段给出法则、古典依据与水品宫模数例证，构成可独立解释的比例原则"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "重复与比例",
+          "span": "L382",
+          "quote": "Many of the ornaments are repeated in the various halls in different positions, and yet they always fit the places they occupy; the pattern never is interrupted or broken by any other than a natural division",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "古典依据",
+          "span": "L392",
+          "quote": "that they determined always \"that each part of a composition should be some aliquot part of the whole,\"",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "单位倍数",
+          "span": "L392",
+          "quote": "the whole assemblage of forms and even each particular member was a multiple of some simple unit.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "水晶宫模数",
+          "span": "L400",
+          "quote": "The Crystal Palace itself derives much of its harmony and proportion from the strict observance of this rule: the unit in this case is 8 feet, and the main divisions are all multiples of this unit—24, 48, 72, 96, 120; so that the columns and girders range in every direction.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/owen-jones",
+          "note": "琼斯在本书中归纳并提出该比例法则"
+        },
+        {
+          "predicate": "part_of",
+          "target": "concept/geometrical-construction",
+          "note": "等分比例是几何建构原则在阿尔罕布拉装饰中的具体化"
+        },
+        {
+          "predicate": "subject_of",
+          "target": "publication/alhambra-court-in-the-crystal-palace-1854",
+          "note": "该法则见于此书摩尔装饰原则部分"
+        }
+      ]
+    },
+    {
+      "slug": "colouring-of-the-moors",
+      "title_zh": "摩尔人的色彩体系（colouring of the Moors）",
+      "name_en": "colouring of the Moors",
+      "type": "concept",
+      "sub_type": "principle",
+      "aliases": [
+        "colouring of the Moors",
+        "Moorish colouring",
+        "摩尔设色",
+        "摩尔色彩体系"
+      ],
+      "location": "西班牙格拉纳达",
+      "description_zh": "琼斯归纳的摩尔设色体系：灰泥装饰只用蓝、红、金三原色，紫、绿、橙等间色仅见于近人的马赛克踢脚。三原色按上下分布，红置于阴影深处、蓝在暗部、金在受光面，各色以白带或浮雕阴影隔开而绝不相互侵压；为取得平衡，蓝须占最大面积。",
+      "description_en": "Jones's account of Moorish colouring: stucco work used only the primaries blue, red and gold, with secondary colours confined to the near-eye mosaic dados; primaries were placed above and secondaries below, red in shadowed depths, blue in shade, gold on lit surfaces, colours separated by white bands, and blue given the largest area.",
+      "body": [
+        {
+          "field": "领域",
+          "value": "装饰色彩理论"
+        },
+        {
+          "field": "原色",
+          "value": "蓝、红、金（黄）"
+        },
+        {
+          "field": "间色",
+          "value": "紫、绿、橙，仅用于马赛克踢脚"
+        },
+        {
+          "field": "布色规则",
+          "value": "红在深处、蓝在暗部、金在受光面；以白带或浮雕阴影隔开"
+        },
+        {
+          "field": "面积比例",
+          "value": "蓝占最大面积，以中和红、黄"
+        }
+      ],
+      "context": "琼斯在《On the Colouring of the Moors》一章中，依据阿尔罕布拉残存色彩与复制实践，系统重建摩尔设色法则。",
+      "controversy": "琼斯指出今日所见绿色底多是原蓝色颜料随时间变绿，天主教国王时期的重新彩绘则兼用绿、紫，与摩尔原色体系不同。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专章列出原色／间色分工、上下分布、明暗位置与面积比例，构成完整的设色原则"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "原色与间色",
+          "span": "L561",
+          "quote": "The colours employed by the Moors on their stucco-work were, in all cases, the primaries, blue, red, and yellow (gold). The secondary colours, purple, green, and orange, occur only in the Mosaic dados, which, being near the eye, formed a point of repose from the more brilliant colouring above.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "上下分布",
+          "span": "L567",
+          "quote": "With the Moors, as a general rule, the primary colours were used on the upper portions of objects, the secondary and tertiary on the lower.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "明暗位置",
+          "span": "L573",
+          "quote": "On moulded surfaces they placed red, the strongest colour of the three in the depths, where it might be softened by shadow, never on the surface; blue in the shade, and gold on all surfaces exposed to light",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "隔离原则",
+          "span": "L573",
+          "quote": "colours should never be allowed to impinge upon each other.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "面积比例",
+          "span": "L577",
+          "quote": "The rays of light are said to neutralise each other in the proportions of 3 yellow, 5 red, and 8 blue; thus, it requires a quantity of blue equal to the red and yellow put together to produce a harmonious effect",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "proposed_by",
+          "target": "person/owen-jones",
+          "note": "琼斯据阿尔罕布拉残色与复制实践归纳该体系"
+        },
+        {
+          "predicate": "exemplified_by",
+          "target": "building/alhambra",
+          "note": "体系以阿尔罕布拉宫及其复制为观察与验证对象"
+        },
+        {
+          "predicate": "influenced_by",
+          "target": "concept/chromatic-equivalents",
+          "note": "以黄 3、红 5、蓝 8 的中和比例解释蓝色何以占最大面积"
+        },
+        {
+          "predicate": "subject_of",
+          "target": "publication/alhambra-court-in-the-crystal-palace-1854",
+          "note": "该体系见于此书《On the Colouring of the Moors》一章"
+        }
+      ]
+    },
+    {
+      "slug": "stalactite-arch-construction",
+      "title_zh": "钟乳石拱建造（stalactite arch construction）",
+      "name_en": "stalactite arch construction",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "aliases": [
+        "stalactite arch construction",
+        "stalactite bricks",
+        "钟乳石拱建造",
+        "钟乳石拱"
+      ],
+      "location": "西班牙格拉纳达",
+      "description_zh": "摩尔建筑的钟乳石拱建造法：以七种石膏棱柱拼合，七件由平面上的直角三角形、矩形与等腰三角形三种基本形生成，各件曲面相同，可任一面相接，组合变化如七声音阶。原建筑以砖逐层砌筑并用芦苇加固；琼斯复制时先在桌上拼好组合，再用明胶模整块翻制安装。",
+      "description_en": "The Moorish method of building stalactite arches from seven plaster prisms generated by three primary plan figures (right-angled triangle, rectangle, isosceles triangle); the pieces share similar curves and can combine on any side. The originals were built brick by brick with reed reinforcement; Jones cast whole combinations in gelatine moulds.",
+      "body": [
+        {
+          "field": "工序类型",
+          "value": "建筑构造／预制拼装"
+        },
+        {
+          "field": "单元",
+          "value": "七种石膏棱柱，源自三种平面基本形"
+        },
+        {
+          "field": "基本形",
+          "value": "直角三角形、矩形、等腰三角形"
+        },
+        {
+          "field": "原作做法",
+          "value": "砖逐层砌筑，芦苇加固"
+        },
+        {
+          "field": "复制做法",
+          "value": "桌面拼合后以明胶模整块翻制"
+        }
+      ],
+      "context": "琼斯在描述庭院入口钟乳石拱与阿本塞拉赫斯厅屋顶时，说明其七件单元体系，并比较摩尔原作法与他采用的明胶模复制法。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出单元数量、基本几何形、拼合规则、原作与复制两套做法，构成可重复的建造工序"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "构造特点",
+          "span": "L878",
+          "quote": "They are remarkable both for their beauty and for the simple means by which they are produced.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "三种基本形",
+          "span": "L890",
+          "quote": "from three primary figures on plan: they are, the right-angled triangle (A), the rectangle (B), and the isosceles triangle (C).",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "可互换拼接",
+          "span": "L890",
+          "quote": "a piece may be combined with any one of the others by either of its sides",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "用途",
+          "span": "L896",
+          "quote": "With these stalactite plaster bricks they formed cornices, arches, domes, and pendentives with the greatest facility.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "原作砌法",
+          "span": "L1173",
+          "quote": "In the Casa Real they were built up brick by brick, and simply strengthened by pieces of reed; and no part of the palace is in a more perfect state of preservation.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "复制翻模",
+          "span": "L1173",
+          "quote": "the various combinations have been made on a table with the single stalactite bricks, and the combination moulded and fixed up in its place in one large single block",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "operationalizes",
+          "target": "term/muqarnas",
+          "note": "以七件棱柱的具体拼装实现穆卡纳斯／钟乳石拱顶"
+        },
+        {
+          "predicate": "operationalizes",
+          "target": "concept/geometrical-construction",
+          "note": "七件单元由三种平面基本形生成，是几何建构的操作化"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "work/alhambra-court-sydenham",
+          "note": "琼斯以明胶模整块翻制该工序建造西德纳姆庭院"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "building/alhambra",
+          "note": "原建筑以此工序砌筑钟乳石拱与屋顶"
+        }
+      ]
+    },
+    {
+      "slug": "alhambra-court-reproduction",
+      "title_zh": "阿尔罕布拉庭院复制法（Alhambra Court reproduction method）",
+      "name_en": "Alhambra Court reproduction method",
+      "type": "procedure",
+      "sub_type": "construction_method",
+      "aliases": [
+        "Alhambra Court reproduction",
+        "阿尔罕布拉庭院复制法",
+        "足尺复制"
+      ],
+      "location": "伦敦锡德纳姆",
+      "description_zh": "琼斯复制阿尔罕布拉庭院的方法：1837年春在格拉纳达取回全部重要装饰的石膏模与未上浆纸压印，由学生 Albert Warren 与 Charles Aubert 据以绘制足尺图，再由 Henry A. Smith 父子雕刻、翻模、浇铸和安装。装饰构件与原作同尺寸，但总体布局须服从水晶宫固定柱网，因而在平面、间距与比例上与原作不同。",
+      "description_en": "Jones's method of reproducing the Alhambra Court: plaster casts and unsized-paper impressions of every important ornament taken at Granada in spring 1837, full-size drawings by pupils Albert Warren and Charles Aubert, then carving, moulding, casting and fixing by Henry A. Smith and his sons. Ornaments are full size, but the layout was adjusted to the Crystal Palace's fixed centres.",
+      "body": [
+        {
+          "field": "底本",
+          "value": "1837年春所取石膏模与未上浆纸压印"
+        },
+        {
+          "field": "足尺图",
+          "value": "Albert Warren、Charles Aubert 绘制"
+        },
+        {
+          "field": "制作",
+          "value": "Henry A. Smith 父子雕刻、翻模、浇铸、安装"
+        },
+        {
+          "field": "尺度",
+          "value": "装饰构件与原作同尺寸"
+        },
+        {
+          "field": "布局",
+          "value": "按水晶宫固定柱网调整，与原作平面不同"
+        }
+      ],
+      "context": "琼斯在书首 Notice 与庭院描述中说明复制所依据的1837年记录、参与者与尺度／布局上的取舍。",
+      "controversy": "复制与原作在平面、间距与装饰配置上并不一致；琼斯以空间受限与水晶宫固定柱网解释这一偏离。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出记录、绘图、制作、安装与布局调整的完整流程，是可重复的复制方法"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "1837年记录",
+          "span": "L34",
+          "quote": "a collection of plaster casts and impressions on unsized paper, (which were taken by me in the spring of 1837,) of every ornament of importance throughout the palace of the “Alhambra,”",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "足尺图与制作",
+          "span": "L34",
+          "quote": "From these casts and paper impressions, full-sized drawings have been made with great fidelity, by my pupils, Albert Warren and Charles Aubert, and the ornaments carved, moulded, cast, and fixed by Mr. Henry A. Smith and his two sons",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "同尺寸而布局不同",
+          "span": "L359",
+          "quote": "The ornaments and the several features of our reproduction are of the full size of the original; but the general arrangement differs considerably, as will be seen on a comparison of the plan of our Alhambra Court with the plan of the Casa Real.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "受柱网限制",
+          "span": "L396",
+          "quote": "As we have worked in our reproduction from plaster ornaments of the real size, whilst the spaces which had to be filled were regulated by the fixed centres of the Crystal Palace, this refinement has not always been obtained",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "庭院缩小",
+          "span": "L927",
+          "quote": "All the several features are reproduced of the full size of the original, but our Court is considerably smaller.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "procedure_used_by",
+          "target": "work/alhambra-court-sydenham",
+          "note": "以此法建成西德纳姆阿尔罕布拉庭院"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "person/owen-jones",
+          "note": "琼斯设计并主持该复制流程"
+        },
+        {
+          "predicate": "procedure_used_by",
+          "target": "building/alhambra",
+          "note": "以阿尔罕布拉宫原作取模并据以复制"
+        }
+      ]
+    },
+    {
+      "slug": "minton",
+      "title_zh": "明顿（Minton）",
+      "name_en": "Minton",
+      "type": "institution",
+      "sub_type": "company",
+      "aliases": [
+        "Minton",
+        "Mr. Minton",
+        "Minton's",
+        "明顿"
+      ],
+      "location": "",
+      "description_zh": "为西德纳姆阿尔罕布拉庭院制造马赛克踢脚、地砖与铺面的陶瓷厂商。琼斯称其马赛克比摩尔原作更精密，砖体更硬更薄，可成板铺装，因而比逐块嵌入墙面更快、更省工。",
+      "description_en": "The ceramic manufacturer that supplied the mosaic dados, tiles and paving for the Alhambra Court at Sydenham; Jones judged its mosaics more perfect than the Moorish originals, harder, thinner and mountable in slabs.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "陶瓷制造工场／公司"
+        },
+        {
+          "field": "供应",
+          "value": "马赛克踢脚、地砖、铺面"
+        },
+        {
+          "field": "工艺特点",
+          "value": "砖体更硬更薄，可成板铺装"
+        }
+      ],
+      "context": "琼斯在描述庭院马赛克与地面时，说明这些构件由 Mr. Minton 制造，并比较其机械精度与摩尔原作的差异。",
+      "controversy": "琼斯认为明顿马赛克的机械精密反而削弱了效果——摩尔马赛克釉面的不匀与接缝宽窄不一，恰好缓解了几何图案的僵硬。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源多次指明其制造马赛克、地砖与铺面，并给出工艺与效果评价，构成可独立识别的制造机构"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "马赛克制造",
+          "span": "L920",
+          "quote": "Our mosaic has been manufactured by Mr. Minton, and is much more perfect than the mosaics of the Moors.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "工艺优势",
+          "span": "L920",
+          "quote": "Mr. Minton's mosaics are much harder than the Moorish, and they can therefore be made thinner; and by laying them down on a table, and backing them with slate or tiles, they can be placed on the walls in slabs much more rapidly and economically",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "马赛克踢脚",
+          "span": "L1154",
+          "quote": "The mosaic dados are all by Mr. Minton, and occupy a similar position in the corridor of the Hall of Justice in the Casa Real.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "铺面",
+          "span": "L1152",
+          "quote": "our present pavement has been manufactured by Mr. Minton in a somewhat similar manner.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "work/alhambra-court-sydenham",
+          "note": "为其制造马赛克踢脚、地砖与铺面"
+        }
+      ]
+    },
+    {
+      "slug": "henry-a-smith",
+      "title_zh": "亨利·A·史密斯（Henry A. Smith）",
+      "name_en": "Henry A. Smith",
+      "type": "person",
+      "sub_type": "craftsman",
+      "aliases": [
+        "Henry A. Smith",
+        "Mr. Henry A. Smith",
+        "亨利·A·史密斯"
+      ],
+      "location": "",
+      "description_zh": "阿尔罕布拉庭院的装饰灰泥总监。他与两个儿子及一队英国工匠完成装饰的雕刻、翻模、浇铸与安装；琼斯称赞其热忱与巧思，能以多种省工办法在极短时间内为庭院覆满装饰。",
+      "description_en": "Superintendent of the ornamental plastering for the Alhambra Court, who with his two sons and a body of English workmen carved, moulded, cast and fixed its ornaments; Jones praised his zeal and labour-saving expedients.",
+      "body": [
+        {
+          "field": "职务",
+          "value": "装饰灰泥总监（Superintendent of the Ornamental Plastering）"
+        },
+        {
+          "field": "工作",
+          "value": "装饰的雕刻、翻模、浇铸与安装"
+        },
+        {
+          "field": "团队",
+          "value": "两个儿子及英国工匠"
+        }
+      ],
+      "context": "琼斯在书首 Notice 与书末美术部职员表中两处提到史密斯，前者述其工作与效率，后者列其职务。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其职务、具体工作、团队与琼斯的评价，材料足以独立成条"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "制作分工",
+          "span": "L34",
+          "quote": "the ornaments carved, moulded, cast, and fixed by Mr. Henry A. Smith and his two sons, assisted by a very intelligent body of English workmen.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "效率与评价",
+          "span": "L34",
+          "quote": "It is impossible to praise too highly the zeal and intelligence of Mr. Smith; by an endless variety of expedients for economising labour, he has succeeded in clothing with ornament the “Alhambra Court” in an incredibly short space of time.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "职务",
+          "span": "L1453",
+          "quote": "SUPERINTENDENT OF THE ORNAMENTAL PLASTERING—HENRY A. SMITH.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "creator_of",
+          "target": "work/alhambra-court-sydenham",
+          "note": "主持该庭院装饰灰泥的雕刻、翻模、浇铸与安装"
+        }
+      ]
+    },
+    {
+      "slug": "pasqual-de-gayangos",
+      "title_zh": "帕斯夸尔·德·加扬戈斯（Pasqual de Gayangos）",
+      "name_en": "Pasqual de Gayangos",
+      "type": "person",
+      "sub_type": "scholar",
+      "aliases": [
+        "Pasqual de Gayangos",
+        "Pascual de Gayangos",
+        "Mr. Gayangos",
+        "帕斯夸尔·德·加扬戈斯"
+      ],
+      "location": "",
+      "description_zh": "西班牙阿拉伯学家。他为琼斯1854年的《阿尔罕布拉庭院》撰写《格拉纳达诸王史略》附录，并据1837年所取石膏模释读阿尔罕布拉的铭文，将译本分类提供给琼斯。",
+      "description_en": "Spanish Arabist who wrote the appended 'Historical Notice of the Kings of Granada' for Jones's 1854 Alhambra Court guide and read the Alhambra inscriptions from the 1837 casts, supplying classified translations.",
+      "body": [
+        {
+          "field": "身份",
+          "value": "阿拉伯学家"
+        },
+        {
+          "field": "贡献",
+          "value": "《格拉纳达诸王史略》附录；释读阿尔罕布拉铭文"
+        },
+        {
+          "field": "依据",
+          "value": "1837年所取石膏模"
+        }
+      ],
+      "context": "琼斯在铭文章与附录中一再引用加扬戈斯的释读与译文，附录署名其为作者。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出其附录作者身份、铭文释读工作与分类译文，材料足以独立成条"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "附录作者",
+          "span": "L1225",
+          "quote": "FROM THE CONQUEST OF THAT CITY BY THE ARABS TO THE EXPULSION OF THE MOORS. BY PASQUAL DE GAYANGOS.",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "释读喷泉铭文",
+          "span": "L1046",
+          "quote": "The inscription round the basin, which has been variously given by different authors, was read from our casts by Mr. Pasqual de Gayangos, as follows:—",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "分类译文",
+          "span": "L593",
+          "quote": "We subjoin a few of the various classes, as translated by Mr. Gayangos, from our casts taken in 1837",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "author_of",
+          "target": "publication/alhambra-court-in-the-crystal-palace-1854",
+          "note": "撰写该书附录《格拉纳达诸王史略》并提供铭文译文"
+        }
+      ]
+    },
+    {
+      "slug": "nasrid-dynasty",
+      "title_zh": "纳斯里德王朝（Nasrid dynasty）",
+      "name_en": "Nasrid dynasty",
+      "type": "family",
+      "sub_type": "dynasty",
+      "aliases": [
+        "Nasrid dynasty",
+        "Nasserites",
+        "Banu Nasr",
+        "纳斯里德王朝",
+        "奈斯尔王朝"
+      ],
+      "location": "西班牙格拉纳达",
+      "description_zh": "格拉纳达的摩尔王朝，其名出自 Ibn Nasr，故称 Nasserites。阿尔罕布拉宫于1248年由 Ibnu 'l Ahmar 动工，经其子 Abu Abdillah 与孙 Mohammed III 续建，约1314年完成；1492年1月2日末代君主向费迪南与伊莎贝拉投降，王朝与格拉纳达王国终结。",
+      "description_en": "The Moorish dynasty of Granada, called Nasserites after Ibn Nasr; the Alhambra was begun by Ibnu 'l Ahmar in 1248, continued by his son and grandson and finished about 1314, and the kingdom ended with the surrender of Granada on 2 January 1492.",
+      "body": [
+        {
+          "field": "类型",
+          "value": "格拉纳达摩尔王朝"
+        },
+        {
+          "field": "名称来源",
+          "value": "Ibn Nasr，故称 Nasserites"
+        },
+        {
+          "field": "阿尔罕布拉",
+          "value": "1248年动工，约1314年完成"
+        },
+        {
+          "field": "终结",
+          "value": "1492年1月2日格拉纳达投降"
+        }
+      ],
+      "context": "琼斯书末所附加扬戈斯《格拉纳达诸王史略》以该王朝为主线，叙述从阿拉伯征服到1492年摩尔人被逐的历史；正文亦以其君主纪年说明阿尔罕布拉的建造。",
+      "controversy": "来源自身对王朝延续时间有出入：附录一处称“两个半世纪”，另一处称“近三百年”。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以长篇附录叙述其起源、君主世系与终结，并给出阿尔罕布拉的建造纪年，材料充分"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "阿尔罕布拉建造",
+          "span": "L355",
+          "quote": "The palace of the Alhambra was commenced in 1248 by Ibnu 'l Ahmar, continued by his son Abu Abdillah, and finished by his grandson, Mohammed III., about 1314.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "名称来源",
+          "span": "L787",
+          "quote": "from whom the kings of Granada drew their origin, whence they were called Nasserites.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "王朝终结",
+          "span": "L1281",
+          "quote": "Such was the origin of the kingdom of Granada, which withstood, for a period of two centuries and a half, the hostile attacks of its Christian neighbours, and which fell only when the crowns of Castile and Arragon were united on the same head.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "延续时间",
+          "span": "L1355",
+          "quote": "Thus ended the Moorish kingdom of Granada, which had withstood for a period of nearly three centuries the attacks of its Castilian foes.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "slug": "court-of-the-lions",
+      "title_zh": "狮子庭（Court of the Lions）",
+      "name_en": "Court of the Lions",
+      "type": "building",
+      "sub_type": "domestic",
+      "aliases": [
+        "Court of the Lions",
+        "Patio de los Leones",
+        "Sala de los Leones",
+        "狮子庭",
+        "狮庭"
+      ],
+      "location": "西班牙格拉纳达",
+      "description_zh": "阿尔罕布拉宫狮庭，因中央喷泉得名，是宫中现存最完整的部分。庭院为100×50英尺的平行四边形，四周柱廊与两端小亭共128根柱子；原喷泉以雪花石膏盆置于12只白大理石狮背上，琼斯复制时由 Raffaele Monti 按原尺寸重制。",
+      "description_en": "The Court of the Lions in the Alhambra, named after its central fountain and the most perfect surviving part of the palace: a 100 by 50 foot parallelogram surrounded by a portico and pavilions of 128 columns, with an alabaster basin on twelve white marble lions.",
+      "body": [
+        {
+          "field": "位置",
+          "value": "阿尔罕布拉宫 Casa Real 内"
+        },
+        {
+          "field": "尺寸",
+          "value": "100×50 英尺平行四边形"
+        },
+        {
+          "field": "柱数",
+          "value": "柱廊与亭子共 128 根"
+        },
+        {
+          "field": "喷泉",
+          "value": "雪花石膏盆，12 只白大理石狮承托"
+        },
+        {
+          "field": "复制",
+          "value": "Raffaele Monti 按原尺寸重制喷泉"
+        }
+      ],
+      "context": "琼斯以狮庭为阿尔罕布拉现存最完整的部分，详述其平面、柱廊、喷泉与复制方式，并以之比较复制庭院与原作的差异。",
+      "controversy": "琼斯指出天主教国王时期的多次修复以白灰覆盖墙面，原色只能从灰泥缝隙中辨出。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源给出名称由来、尺寸、柱数、喷泉构造与复制信息，材料充分"
+      },
+      "claims": [
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "名称与地位",
+          "span": "L336",
+          "quote": "At right angles to the Court of the Fishpond, abutting on the opposite end of the Hall of the Ambassadors, is the Court of the Lions (H), so called from the fountain in the centre, and is the most perfect portion of what remains of this truly royal palace.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "尺寸",
+          "span": "L338",
+          "quote": "It is a parallelogram of 100 feet by 50, and is surrounded by a portico, with small pavilions at each end.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "柱数",
+          "span": "L340",
+          "quote": "The portico and pavilions consist of one hundred and twenty-eight columns, supporting arches of the most delicate and elaborate finish, still retaining much of their original beauty; the various colours, however, of the ornaments are wanting.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "jones-alhambra-court-crystal-palace-1854",
+          "field": "喷泉构造",
+          "span": "L1044",
+          "quote": "The basin of the original is of alabaster, and supported on the backs of twelve lions, carved in white marble",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "building/alhambra",
+          "note": "为阿尔罕布拉宫 Casa Real 的庭院之一"
+        },
+        {
+          "predicate": "instantiates",
+          "target": "culture/moresque-ornament",
+          "note": "其柱廊、拱与装饰是摩尔式装饰的实例"
+        }
+      ]
+    }
+  ]
+}

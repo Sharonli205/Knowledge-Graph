@@ -4844,3 +4844,47 @@ sources:
     title_zh: "The Laws of Harmonious Colouring（D. R. Hay，第三版 1836）"
     source_note: "英文专著；含 Markdown + images；色彩和谐/室内装饰"
     accessed_date: "2026-12-05"
+  cole-fifty-years-of-public-work-vol-i-1884:
+    kind: "text"
+    path: "02-sources/cole-fifty-years-of-public-work-vol-i-1884/full.md"
+    original_path: "02-sources/cole-fifty-years-of-public-work-vol-i-1884/origin.pdf"
+    work_id: "cole-fifty-years-of-public-work-vol-i-1884"
+    independence_group: "book_cole-fifty-years-of-public-work-vol-i-1884"
+    bytes: 750963
+    sha256_16: "bd95eb6aacbb80a4"
+    title_zh: "Fifty Years of Public Work, Vol. I（Sir Henry Cole, 1884）"
+    source_note: "英文回忆录；含 Markdown + images；Cole 公务/南肯辛顿/博览会"
+    accessed_date: "2026-12-05"
+  minutes-council-government-school-of-design-1846-1847:
+    kind: "text"
+    path: "02-sources/minutes-council-government-school-of-design-1846-1847/full.md"
+    original_path: "02-sources/minutes-council-government-school-of-design-1846-1847/origin.pdf"
+    work_id: "minutes-council-government-school-of-design-1846-1847"
+    independence_group: "book_minutes-council-government-school-of-design-1846-1847"
+    bytes: 874249
+    sha256_16: "bb7104f41e8cc291"
+    title_zh: "Minutes of the Council, Government School of Design, 1846–1847"
+    source_note: "英文会议纪要；含 Markdown + images；设计学校理事会/课程/管理"
+    accessed_date: "2026-12-05"
+  va-donors-and-collectors-research-guide:
+    kind: "text"
+    path: "02-sources/va-donors-and-collectors-research-guide/full.md"
+    original_path: "02-sources/va-donors-and-collectors-research-guide/origin.pdf"
+    work_id: "va-donors-and-collectors-research-guide"
+    independence_group: "article_va-donors-and-collectors-research-guide"
+    bytes: 142363
+    sha256_16: "a77c27f3ab884e38"
+    title_zh: "V&A Donors and Collectors Research Guide"
+    source_note: "英文研究指南；含 Markdown + images；V&A 捐赠者/收藏家/档案"
+    accessed_date: "2026-12-05"
+  jones-alhambra-court-crystal-palace-1854:
+    kind: "text"
+    path: "02-sources/jones-alhambra-court-crystal-palace-1854/full.md"
+    original_path: "02-sources/jones-alhambra-court-crystal-palace-1854/origin.pdf"
+    work_id: "jones-alhambra-court-crystal-palace-1854"
+    independence_group: "book_jones-alhambra-court-crystal-palace-1854"
+    bytes: 191008
+    sha256_16: "0dc409299ab6fc3f"
+    title_zh: "The Alhambra Court in the Crystal Palace（Owen Jones, 1854）"
+    source_note: "英文专著；含 Markdown + images；Alhambra Court/摩尔装饰/色彩"
+    accessed_date: "2026-12-05"

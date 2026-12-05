@@ -41,3 +41,6 @@ location: ""
 ## 关系
 
 （迁移时暂无关系）
+
+**与institution**
+- `located_at`（入）：[格拉斯哥设计学校](../institution/glasgow-school-of-design.md)。位于格拉斯哥

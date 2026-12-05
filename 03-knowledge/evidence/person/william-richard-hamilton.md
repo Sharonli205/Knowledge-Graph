@@ -1,0 +1,7 @@
+# 证据：william-richard-hamilton
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-william-richard-hamilton-001 | units/person/william-richard-hamilton | 职务 | minutes-council-government-school-of-design-1846-1847 | L37 | HAMILTON, WILLIAM RICHARD, Esq. F.R.S., Vice-Chairman; | entity_identity_only | book_minutes-council-government-school-of-design-1846-1847 | — |
+| evd-william-richard-hamilton-002 | units/person/william-richard-hamilton | 职务 | minutes-council-government-school-of-design-1846-1847 | L239 | HAMILTON, WILLIAM RICHARD, Esq., F.R.S., Chairman; | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |
+| evd-william-richard-hamilton-003 | units/person/william-richard-hamilton | 辞职 | minutes-council-government-school-of-design-1846-1847 | L4152 | Two letters from W. R. Hamilton, Esq., one to the Chairman of the Council, and one to the Secretary, were read, informing the Council that Mr. Hamilton had sent in to the Board of Trade his resignation as a Member of the Council of the School of Design, and stating his reasons for so doing; on which it was ordered that an acknowledgment of the receipt of these letters be sent to Mr. Hamilton, expressing the great regret of the Council | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |

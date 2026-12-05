@@ -1,0 +1,9 @@
+# 证据：franz-johann-joseph-bock
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-franz-johann-joseph-bock-001 | units/person/franz-johann-joseph-bock | 身份 | va-donors-and-collectors-research-guide | L212 | Dr Franz Johann Joseph Bock was a German ecclesiologist and collector who sold an important collection of textiles to the South Kensington Museum in 1862. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-franz-johann-joseph-bock-002 | units/person/franz-johann-joseph-bock | 售藏 | va-donors-and-collectors-research-guide | L220 | He first sold a group of textiles to the South Kensington Museum in 1860 (7004 to 7095-1860). | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-franz-johann-joseph-bock-003 | units/person/franz-johann-joseph-bock | 售藏 | va-donors-and-collectors-research-guide | L220 | the same year the Museum purchased for £500 part of a collection of woven fabrics (8553 to 8713 -1863) on loan to it from Bock | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-franz-johann-joseph-bock-004 | units/person/franz-johann-joseph-bock | 1882年交易 | va-donors-and-collectors-research-guide | L222 | William Morris, in his capacity as Art Referee, recommended that the Museum should purchase a selection of star items; in the event, the collection was purchased by the Manchester Corporation in 1883. | basic_fact | article_va-donors-and-collectors-research-guide | — |
+| evd-franz-johann-joseph-bock-005 | units/person/franz-johann-joseph-bock | 档案入口 | va-donors-and-collectors-research-guide | L226 | Nominal file – Bock, the Revd Dr Franz MA/1/B1764 | bibliographic_fact | article_va-donors-and-collectors-research-guide | — |

@@ -55,6 +55,8 @@ location: ""
 - `proposed_by`（入）：[自然主义与风格衰落](../concept/decline-through-naturalism.md)。琼斯以自然复制解释风格衰落
 - `proposed_by`（入）：[少元素与无限变化](../concept/infinite-variety-few-elements.md)。琼斯在序言与各章反复陈述该原则
 - `proposed_by`（入）：[装饰通则三十七条](../concept/thirty-seven-propositions.md)。琼斯在《装饰法则》卷首提出三十七条通则
+- `proposed_by`（入）：[摩尔式比例体系（Moorish proportional system）](../concept/moorish-proportional-system.md)。琼斯在本书中归纳并提出该比例法则
+- `proposed_by`（入）：[摩尔人的色彩体系（colouring of the Moors）](../concept/colouring-of-the-moors.md)。琼斯据阿尔罕布拉残色与复制实践归纳该体系
 
 **与institution**
 - `member_of`（出）：[政府设计学校](../institution/government-school-of-design.md)。琼斯被科尔雇为教师
@@ -62,6 +64,7 @@ location: ""
 
 **与publication**
 - `authored_by`（入）：[《装饰法则》](../publication/the-grammar-of-ornament.md)。琼斯1856年出版
+- `authored_by`（入）：[《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）](../publication/alhambra-court-in-the-crystal-palace-1854.md)。扉页署“Erected and described by Owen Jones”，全书由其撰写
 
 **与work**
 - `created_by`（入）：[南肯辛顿博物馆东方展厅](../work/oriental-courts-south-kensington.md)。琼斯负责展厅彩绘与瓷砖设计
@@ -78,3 +81,6 @@ location: ""
 
 **与culture**
 - `influenced_by`（入）：[伊斯兰复兴](../culture/islamic-revival.md)。琼斯是来源所举的核心推动者，其东方建筑经验与设计原理影响复兴的接受
+
+**与procedure**
+- `procedure_used_by`（入）：[阿尔罕布拉庭院复制法（Alhambra Court reproduction method）](../procedure/alhambra-court-reproduction.md)。琼斯设计并主持该复制流程

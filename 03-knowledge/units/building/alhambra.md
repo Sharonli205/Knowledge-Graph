@@ -51,3 +51,13 @@ location: "西班牙格拉纳达"
 **与culture**
 - `exemplified_by`（入）：[摩尔式装饰](../culture/moresque-ornament.md)。阿尔罕布拉是摩尔式装饰的顶点与唯一取材对象
 
+**与concept**
+- `exemplified_by`（入）：[摩尔人的色彩体系（colouring of the Moors）](../concept/colouring-of-the-moors.md)。体系以阿尔罕布拉宫及其复制为观察与验证对象
+
+**与procedure**
+- `procedure_used_by`（入）：[钟乳石拱建造（stalactite arch construction）](../procedure/stalactite-arch-construction.md)。原建筑以此工序砌筑钟乳石拱与屋顶
+- `procedure_used_by`（入）：[阿尔罕布拉庭院复制法（Alhambra Court reproduction method）](../procedure/alhambra-court-reproduction.md)。以阿尔罕布拉宫原作取模并据以复制
+
+**与building**
+- `part_of`（入）：[狮子庭（Court of the Lions）](../building/court-of-the-lions.md)。为阿尔罕布拉宫 Casa Real 的庭院之一
+

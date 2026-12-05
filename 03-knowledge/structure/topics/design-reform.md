@@ -464,6 +464,51 @@
 - [装饰绘画基础课程（ornamental drawing course）](../../units/procedure/ornamental-drawing-course.md) — 证据（Dresser/Burges/Hay）
 - [英国制造业的色彩知识缺失（colour knowledge deficit）（colour knowledge deficit in British manufactures）](../../units/concept/colour-knowledge-deficit-in-british-manufactures.md) — 证据（Dresser/Burges/Hay）
 
+- [《五十年公务》（Fifty Years of Public Work of Sir Henry Cole, K.C.B.）](../../units/publication/fifty-years-of-public-work.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [公共档案馆（Public Record Office）](../../units/institution/public-record-office.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [1831 年公共档案委员会（Record Commission of 1831）](../../units/institution/record-commission-1831.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [皇家阿尔伯特厅（Royal Albert Hall）](../../units/building/royal-albert-hall.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [国家音乐训练学校（National Training School for Music）](../../units/institution/national-training-school-for-music.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [国家烹饪训练学校（National Training School for Cookery）](../../units/institution/national-training-school-for-cookery.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [贝思纳尔绿地博物馆（Bethnal Green Museum）](../../units/institution/bethnal-green-museum.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [马尔伯勒宫装饰艺术博物馆（Museum of Ornamental Art at Marlborough House）](../../units/institution/museum-of-ornamental-art-marlborough-house.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [艺术师范训练学校（Normal Training School of Art）](../../units/institution/normal-training-school-of-art.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [1871—1874 年南肯辛顿年度国际博览会（Annual International Exhibitions at South Kensington, 1871–1874）](../../units/event/annual-international-exhibitions-1871-1874.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [专利法改革（Reform of the Patent Laws）](../../units/event/reform-of-the-patent-laws.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [1853 年 Gore House 家具借展（Gore House Loan Exhibition of Furniture, 1853）](../../units/event/gore-house-loan-exhibition-1853.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [阿普斯利·佩拉特（Apsley Pellatt）](../../units/person/apsley-pellatt.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [托马斯·怀斯（Thomas Wyse）](../../units/person/thomas-wyse.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [安布罗斯·波因特（Ambrose Poynter）](../../units/person/ambrose-poynter.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [查尔斯·希思·威尔逊（Charles Heath Wilson）](../../units/person/charles-heath-wilson.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [威廉·理查德·汉密尔顿（William Richard Hamilton）](../../units/person/william-richard-hamilton.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [斯皮塔菲尔德设计学校（Spitalfields School of Design）](../../units/institution/spitalfields-school-of-design.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [诺丁汉设计学校（Nottingham School of Design）](../../units/institution/nottingham-school-of-design.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [格拉斯哥设计学校（Glasgow School of Design）](../../units/institution/glasgow-school-of-design.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [总校作为师范学校（Head School as Normal School）](../../units/concept/head-school-as-normal-school.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [“原理”与“单纯绘画”之争（Principles of Art versus Mere Drawing）](../../units/concept/principles-of-art-versus-mere-drawing.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [1846年设计学校奖金颁发会（1846 Premium Distribution, Government School of Design）](../../units/event/premium-distribution-1846.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [设计学校状况与管理特别委员会（Special Committee on the State and Management of the School）](../../units/event/special-committee-on-state-and-management-of-the-school.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [斯特凡诺·巴迪尼（Stefano Bardini）](../../units/person/stefano-bardini.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [拉尔夫·伯纳尔（Ralph Bernal）](../../units/person/ralph-bernal.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [弗朗茨·约翰·约瑟夫·博克（Franz Johann Joseph Bock）](../../units/person/franz-johann-joseph-bock.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [詹皮耶特罗·坎帕纳（Giampietro Campana）](../../units/person/giampietro-campana.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [乔治·萨尔廷（George Salting）](../../units/person/george-salting.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [约翰·希普尚克斯（John Sheepshanks）](../../units/person/john-sheepshanks.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [约翰·琼斯（John Jones）](../../units/person/john-jones.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [彼得·索尔蒂科夫亲王（Prince Peter Soltykoff）](../../units/person/peter-soltykoff.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [乔治·唐纳森爵士（Sir George Donaldson）](../../units/person/george-donaldson.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [杜拉赫兄弟公司（Durlacher Brothers）](../../units/institution/durlacher-brothers.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）](../../units/publication/alhambra-court-in-the-crystal-palace-1854.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [摩尔式比例体系（Moorish proportional system）](../../units/concept/moorish-proportional-system.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [摩尔人的色彩体系（colouring of the Moors）](../../units/concept/colouring-of-the-moors.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [钟乳石拱建造（stalactite arch construction）](../../units/procedure/stalactite-arch-construction.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [阿尔罕布拉庭院复制法（Alhambra Court reproduction method）](../../units/procedure/alhambra-court-reproduction.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [明顿（Minton）](../../units/institution/minton.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [亨利·A·史密斯（Henry A. Smith）](../../units/person/henry-a-smith.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [帕斯夸尔·德·加扬戈斯（Pasqual de Gayangos）](../../units/person/pasqual-de-gayangos.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [纳斯里德王朝（Nasrid dynasty）](../../units/family/nasrid-dynasty.md) — 证据（Cole/设计学校/V&A/Alhambra）
+- [狮子庭（Court of the Lions）](../../units/building/court-of-the-lions.md) — 证据（Cole/设计学校/V&A/Alhambra）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

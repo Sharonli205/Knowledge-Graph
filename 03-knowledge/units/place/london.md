@@ -70,6 +70,7 @@ location: ""
 - `located_at`（入）：[斯特里汉姆基督教堂](../building/christ-church-streatham.md)。位于伦敦斯特里汉姆
 - `located_at`（入）：[莱顿故居阿拉伯厅](../building/leighton-house-arab-hall.md)。莱顿故居位于伦敦肯辛顿
 - `located_at`（入）：[肯辛顿宫花园8号](../building/8-kensington-palace-gardens.md)。位于伦敦肯辛顿宫花园
+- `located_at`（入）：[皇家阿尔伯特厅](../building/royal-albert-hall.md)。位于伦敦南肯辛顿 Kensington Gore
 
 **与event**
 - `occurred_at`（入）：[万国工业博览会](../event/great-exhibition-1851.md)。博览会在伦敦举行
@@ -89,6 +90,11 @@ location: ""
 - `occurred_at`（入）：[1852年东印度公司印度物件拍卖](../event/east-india-company-auction-1852.md)。拍卖在伦敦举行
 - `occurred_at`（入）：[1857年《装饰法则》配送艺术学校](../event/grammar-distribution-schools-of-art-1857.md)。购书与配送由伦敦的南肯辛顿方面办理
 - `occurred_at`（入）：[错误原理陈列室（“恐怖屋”）](../event/gallery-of-false-principles.md)。设于伦敦马尔伯勒宫
+- `occurred_at`（入）：[1871—1874 年南肯辛顿年度国际博览会](../event/annual-international-exhibitions-1871-1874.md)。展览在南肯辛顿 1851 年博览会委员会地产上举行
+- `occurred_at`（入）：[专利法改革](../event/reform-of-the-patent-laws.md)。改革运动主要在伦敦的贸易委员会、艺术协会与议会展开
+- `occurred_at`（入）：[1853 年 Gore House 家具借展](../event/gore-house-loan-exhibition-1853.md)。展览在伦敦 Gore House 举行
+- `occurred_at`（入）：[1846年设计学校奖金颁发会](../event/premium-distribution-1846.md)。在伦敦萨默塞特宫举行
+- `occurred_at`（入）：[设计学校状况与管理特别委员会](../event/special-committee-on-state-and-management-of-the-school.md)。在伦敦贸易委员会及萨默塞特宫举行
 
 **与institution**
 - `located_at`（入）：[南肯辛顿博物馆](../institution/south-kensington-museum.md)。博物馆设于伦敦南肯辛顿
@@ -116,6 +122,15 @@ location: ""
 - `located_at`（入）：[帝国科学学院（Imperial College of Science）](../institution/imperial-college-of-science.md)。位于伦敦南肯辛顿。
 - `located_at`（入）：[食品收藏（Food Collection）](../institution/food-collection.md)。1872年后迁至伦敦贝思纳尔绿地。
 - `located_at`（入）：[艺术家具商联盟](../institution/art-furnishers-alliance.md)。位于伦敦西区
+- `located_at`（入）：[公共档案馆](../institution/public-record-office.md)。馆舍位于伦敦 Fleet Street 与 Fetter Lane 转角
+- `located_at`（入）：[1831 年公共档案委员会](../institution/record-commission-1831.md)。委员会及所属档案办公室在伦敦
+- `located_at`（入）：[国家音乐训练学校](../institution/national-training-school-for-music.md)。校址在伦敦皇家阿尔伯特厅西侧
+- `located_at`（入）：[国家烹饪训练学校](../institution/national-training-school-for-cookery.md)。校址在伦敦 1851 年博览会委员会地产上
+- `located_at`（入）：[贝思纳尔绿地博物馆](../institution/bethnal-green-museum.md)。位于伦敦东区 Bethnal Green
+- `located_at`（入）：[马尔伯勒宫装饰艺术博物馆](../institution/museum-of-ornamental-art-marlborough-house.md)。设于伦敦马尔伯勒宫
+- `located_at`（入）：[艺术师范训练学校](../institution/normal-training-school-of-art.md)。校址在伦敦马尔伯勒宫
+- `located_at`（入）：[斯皮塔菲尔德设计学校](../institution/spitalfields-school-of-design.md)。位于伦敦斯皮塔菲尔德
+- `located_at`（入）：[杜拉赫兄弟公司](../institution/durlacher-brothers.md)。1850至1938年伦敦分店设于新邦德街142号
 
 **与place**
 - `located_at`（入）：[海德公园](../place/hyde-park.md)。海德公园位于伦敦

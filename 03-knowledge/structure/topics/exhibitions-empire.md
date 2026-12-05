@@ -99,6 +99,17 @@
 - [柏林新博物馆（Neues Museum, Berlin）](../../units/institution/neues-museum-berlin.md) — 证据（Sydenham 建筑庭院）
 - [拟像空间（Simulacrum space）](../../units/concept/simulacrum-space.md) — 证据（Sydenham 建筑庭院）
 
+- [《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）](../../units/publication/alhambra-court-in-the-crystal-palace-1854.md) — 证据（Alhambra Court 展示）
+- [摩尔式比例体系（Moorish proportional system）](../../units/concept/moorish-proportional-system.md) — 证据（Alhambra Court 展示）
+- [摩尔人的色彩体系（colouring of the Moors）](../../units/concept/colouring-of-the-moors.md) — 证据（Alhambra Court 展示）
+- [钟乳石拱建造（stalactite arch construction）](../../units/procedure/stalactite-arch-construction.md) — 证据（Alhambra Court 展示）
+- [阿尔罕布拉庭院复制法（Alhambra Court reproduction method）](../../units/procedure/alhambra-court-reproduction.md) — 证据（Alhambra Court 展示）
+- [明顿（Minton）](../../units/institution/minton.md) — 证据（Alhambra Court 展示）
+- [亨利·A·史密斯（Henry A. Smith）](../../units/person/henry-a-smith.md) — 证据（Alhambra Court 展示）
+- [帕斯夸尔·德·加扬戈斯（Pasqual de Gayangos）](../../units/person/pasqual-de-gayangos.md) — 证据（Alhambra Court 展示）
+- [纳斯里德王朝（Nasrid dynasty）](../../units/family/nasrid-dynasty.md) — 证据（Alhambra Court 展示）
+- [狮子庭（Court of the Lions）](../../units/building/court-of-the-lions.md) — 证据（Alhambra Court 展示）
+
 ## 边界
 不含博物馆藏品著录；不含当代艺术展。
 

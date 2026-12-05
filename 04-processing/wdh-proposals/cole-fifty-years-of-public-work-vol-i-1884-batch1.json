@@ -1,0 +1,1028 @@
+{
+  "batch": "cole-fifty-years-of-public-work-vol-i-1884-batch1",
+  "source_ids": [
+    "cole-fifty-years-of-public-work-vol-i-1884"
+  ],
+  "items": [
+    {
+      "slug": "fifty-years-of-public-work",
+      "title_zh": "《五十年公务》",
+      "name_en": "Fifty Years of Public Work of Sir Henry Cole, K.C.B.",
+      "type": "publication",
+      "sub_type": "book",
+      "aliases": [
+        "Fifty Years of Public Work",
+        "Fifty Years of Public Work of Sir Henry Cole, K.C.B.",
+        "五十年公务"
+      ],
+      "location": "London",
+      "description_zh": "亨利·科尔以第一人称叙述其 1823 年以来五十年公务的回忆录，1884 年由伦敦 George Bell and Sons 出版，共两卷。第一卷涵盖公共档案改革、便士邮政、铁路与码头、艺术制造、1851 年博览会及其后续国际博览会、专利法改革、应用艺术部与南肯辛顿博物馆、皇家阿尔伯特厅与音乐学校等。卷首说明科尔 1882 年去世前已备好截至 1851 年博览会的部分，其余由女儿 Henrietta 与 Alan S. Cole 续成。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "作者",
+          "value": "Henry Cole"
+        },
+        {
+          "field": "出版者",
+          "value": "George Bell and Sons（London）"
+        },
+        {
+          "field": "出版年",
+          "value": "1884（MDCCCLXXXIV）"
+        },
+        {
+          "field": "卷数",
+          "value": "两卷；本卡据第一卷"
+        },
+        {
+          "field": "续成者",
+          "value": "Alan S. Cole 与 Henrietta Cole"
+        }
+      ],
+      "context": "卷首题名页、科尔之子的说明与献词交代了全书性质、成书过程与题献对象。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "题名页、说明与献词均指向这部回忆录本身，且有完整的书目信息与成书说明"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "书名",
+          "span": "L35",
+          "quote": "FIFTY YEARS OF PUBLIC WORK",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "副题",
+          "span": "L41",
+          "quote": "ACCOUNTED FOR IN HIS DEEDS",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "出版者",
+          "span": "L53",
+          "quote": "GEORGE BELL AND SONS, YORK STREET",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "出版年",
+          "span": "L55",
+          "quote": "MDCCCLXXXIV",
+          "scope": "bibliographic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "成书过程",
+          "span": "L59",
+          "quote": "At the time of my father's death (18th April, 1882) he had prepared and passed for press the matter which in both volumes relates to his work up to the period of the Exhibition of 1851.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "题献",
+          "span": "L67",
+          "quote": "THIS RECORD OF MY PUBLIC WORK IS DEDICATED TO THE MEMORY OF ALBERT, PRINCE CONSORT OF QUEEN VICTORIA, IN GRATEFUL ACKNOWLEDGMENT OF THE ENCOURAGEMENT HIS ROYAL HIGHNESS GAVE ME THROUGH MANY YEARS, WITHOUT WHICH A GREAT PART OF MY WORK COULD NOT HAVE BEEN CARRIED OUT.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "authored_by",
+          "target": "person/henry-cole",
+          "note": "题名页署名 Sir Henry Cole，正文以第一人称叙述其公务"
+        },
+        {
+          "predicate": "has_subject",
+          "target": "concept/art-manufactures",
+          "note": "第一卷专章叙述艺术制造与萨默利艺术产品"
+        }
+      ]
+    },
+    {
+      "slug": "public-record-office",
+      "title_zh": "公共档案馆",
+      "name_en": "Public Record Office",
+      "type": "institution",
+      "sub_type": "archive",
+      "aliases": [
+        "Public Record Office",
+        "公共档案馆",
+        "公共档案局"
+      ],
+      "location": "London",
+      "description_zh": "1838 年法令设立的英国公共档案保存机构。科尔 1837 年起在档案系统任职，1838 年任四名高级助理保管员之一，参与档案迁移、整理、编目与防火储存。新库房坐落于 Fleet Street 与 Fetter Lane 转角，由 James Pennethorne 设计，为防火石构建筑，收藏自诺曼征服以来连续不断的国家档案。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设立",
+          "value": "1838 年依法令设立"
+        },
+        {
+          "field": "地址",
+          "value": "Fetter Lane 与 Fleet Street 转角"
+        },
+        {
+          "field": "建筑师",
+          "value": "James Pennethorne"
+        },
+        {
+          "field": "收藏范围",
+          "value": "自诺曼征服以来连续的国家档案"
+        },
+        {
+          "field": "科尔职务",
+          "value": "四名高级助理保管员之一"
+        }
+      ],
+      "context": "“公共档案”一章叙述科尔从帕尔格雷夫办公室的抄写员到助理保管员、再到新馆舍建成的经历。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以整章篇幅叙述该机构的设立、馆舍、职能与科尔在其中的职务"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "设立",
+          "span": "L351",
+          "quote": "Act was finally passed by the Government in 1838, by virtue of which a Public Record Office was constituted,",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "科尔职务",
+          "span": "L382",
+          "quote": "I was appointed one of the four senior assistant keepers under the Act of 1 & 2 Vic. c. 9.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "馆舍",
+          "span": "L451",
+          "quote": "Standing at the corner of Fetter Lane, on the north side of Fleet Street, may now be seen a fire-proof stone building full of windows, as strongly built as a fortress.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "收藏范围",
+          "span": "L451",
+          "quote": "It is the Repository of the Public Records of the nation in unbroken series dating from the Norman Conquest, eight centuries ago.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "馆舍位于伦敦 Fleet Street 与 Fetter Lane 转角"
+        },
+        {
+          "predicate": "successor_of",
+          "target": "institution/record-commission-1831",
+          "note": "1831 年档案委员会终止后，1838 年依法令另设公共档案馆"
+        }
+      ]
+    },
+    {
+      "slug": "record-commission-1831",
+      "title_zh": "1831 年公共档案委员会",
+      "name_en": "Record Commission of 1831",
+      "type": "institution",
+      "sub_type": "government_agency",
+      "aliases": [
+        "Record Commission",
+        "Record Commission of 1831",
+        "1831 年公共档案委员会"
+      ],
+      "location": "London",
+      "description_zh": "1831 年新颁的公共档案委员会，成员众多，由 Lord Brougham 选定 Charles Purton Cooper 为秘书。委员会因财务与人事管理混乱受到下议院特别委员会调查；科尔曾向其提出申诉，1836 年经 Charles Buller 动议成立调查委员会。1837 年委员会随威廉四世去世而终止，未再续设。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设立",
+          "value": "1831 年"
+        },
+        {
+          "field": "秘书",
+          "value": "Charles Purton Cooper"
+        },
+        {
+          "field": "调查",
+          "value": "1836 年下议院特别委员会，取证七十九人"
+        },
+        {
+          "field": "结局",
+          "value": "1837 年终止，未再续设"
+        }
+      ],
+      "context": "“公共档案”一章以大量篇幅叙述该委员会的组成、秘书专权、下议院调查与最终终止。",
+      "controversy": "来源详述委员会财政与人事管理的混乱，以及秘书与主要工作人员之间的冲突。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该委员会的设立、成员、调查与终止有连续且实质的叙述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "设立",
+          "span": "L301",
+          "quote": "In 1831, the year following the death of George IV.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "成员规模",
+          "span": "L301",
+          "quote": "Like all the former commissions since 1800, its members were numerous.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "秘书",
+          "span": "L303",
+          "quote": "A Mr. Charles Purton Cooper, barrister-at-law, and formerly a student of Wadham College, Oxford, of which he often boasted, was selected by Lord Brougham to be the Secretary.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "调查",
+          "span": "L317",
+          "quote": "The Committee conducted an investigation over a period of five months, and took the evidence of seventy-nine persons.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "结局",
+          "span": "L343",
+          "quote": "The Record Commission lapsed; was never renewed, and the Secretary went into oblivion.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "has_member",
+          "target": "person/henry-cole",
+          "note": "科尔 1833 年起任副专员，后因秘书专权向委员会提出申诉"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "委员会及所属档案办公室在伦敦"
+        }
+      ]
+    },
+    {
+      "slug": "royal-albert-hall",
+      "title_zh": "皇家阿尔伯特厅",
+      "name_en": "Royal Albert Hall",
+      "type": "building",
+      "sub_type": "civic",
+      "aliases": [
+        "Royal Albert Hall",
+        "Royal Hall of Arts and Sciences",
+        "皇家阿尔伯特厅"
+      ],
+      "location": "London",
+      "description_zh": "南肯辛顿的中央艺术与科学大厅，源于 1858 年科尔的大厅计划，后成为阿尔伯特亲王国家纪念物的一部分。建筑采用科尔坚持的罗马圆形剧场式内部处理，由 Captain Fowke 设计内部、General Scott 续成，1867 年奠基，1871 年 3 月 29 日由维多利亚女王揭幕。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "位置",
+          "value": "伦敦南肯辛顿 Kensington Gore"
+        },
+        {
+          "field": "缘起",
+          "value": "1858 年科尔提出大厅计划；后并入阿尔伯特亲王国家纪念物"
+        },
+        {
+          "field": "内部设计",
+          "value": "Captain Fowke 设计，General Scott 续成"
+        },
+        {
+          "field": "奠基",
+          "value": "1867 年 5 月 20 日"
+        },
+        {
+          "field": "开幕",
+          "value": "1871 年 3 月 29 日"
+        },
+        {
+          "field": "规模",
+          "value": "约 320 英尺长、200 英尺宽、100 英尺高"
+        }
+      ],
+      "context": "“皇家阿尔伯特厅与国家音乐训练学校”一章叙述大厅从 1858 年设想、纪念物方案到建成开幕的过程。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专章叙述该建筑的计划、设计、奠基与开幕，且有尺寸与风格等实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "缘起",
+          "span": "L3110",
+          "quote": "a Committee appointed by the Queen, recommended that a great central Hall of Arts and Sciences should form part of the National Memorial to H.R.H.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "内部设计",
+          "span": "L3118",
+          "quote": "Mr. Cole determined, however, to adhere to a Coliseum-like treatment for the Hall itself—the designs for the interior of which were entrusted to Captain Fowke.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "规模",
+          "span": "L3122",
+          "quote": "It was to be about 320 feet long by 200 feet wide, and 100 feet high.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "奠基",
+          "span": "L3126",
+          "quote": "On the 20th May of that year, Her Majesty the Queen laid the foundation stone, in the presence of some 5,000 spectators.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "开幕",
+          "span": "L3130",
+          "quote": "On the 29th March, H. M. the Queen opened the Royal Albert Hall",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "位于伦敦南肯辛顿 Kensington Gore"
+        },
+        {
+          "predicate": "created_by",
+          "target": "person/henry-cole",
+          "note": "科尔自 1858 年提出大厅计划并推动其作为纪念物实现，内部设计委托 Fowke"
+        }
+      ]
+    },
+    {
+      "slug": "national-training-school-for-music",
+      "title_zh": "国家音乐训练学校",
+      "name_en": "National Training School for Music",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "National Training School for Music",
+        "国家音乐训练学校"
+      ],
+      "location": "London",
+      "description_zh": "1873 年奠基、1876 年 5 月 17 日开学的国家音乐训练学校，位于皇家阿尔伯特厅西侧、1851 年博览会委员会拨给的地块上。学校只招收通过公开竞争获得奖学金的生徒，不开设付费旁听课程，以避免与既有音乐学院竞争。1882 年 3 月关闭时有一百余名奖学金生，其资金、设备与藏书移交皇家音乐学院。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "奠基",
+          "value": "1873 年 12 月 18 日，爱丁堡公爵"
+        },
+        {
+          "field": "开学",
+          "value": "1876 年 5 月 17 日，五十名奖学金生"
+        },
+        {
+          "field": "位置",
+          "value": "皇家阿尔伯特厅西侧，1851 年博览会委员会地块"
+        },
+        {
+          "field": "招生原则",
+          "value": "只收奖学金生，不收付费旁听生"
+        },
+        {
+          "field": "关闭",
+          "value": "1882 年 3 月，移交皇家音乐学院"
+        }
+      ],
+      "context": "同一章后半叙述该音乐学校如何从皇家音乐学院改革尝试、艺术协会音乐教育委员会与奖学金运动发展而来。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该校的奠基、开学、招生原则、关闭与移交有连续叙述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "奠基",
+          "span": "L3222",
+          "quote": "On the 18th December, 1873, His Royal Highness the Duke of Edinburgh laid the first stone of the National Training School, on ground to the west of the Royal Albert Hall, which had been assigned for the School by Her Majesty's Commissioners.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "开学",
+          "span": "L3258",
+          "quote": "the National Training School for Music with fifty scholars, each holding a scholarship, was opened on the 17th May, 1876.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "关闭",
+          "span": "L3260",
+          "quote": "When the Training School closed in March, 1882, there were over a hundred scholars, each holding the scholarship he or she had gained in public competition.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "移交",
+          "span": "L3260",
+          "quote": "Funds in hand amounted to £1,000, and these with the fixtures, instruments, books, &c., were transferred to the Royal College of Music.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/henry-cole",
+          "note": "科尔推动艺术协会音乐教育委员会、奖学金运动与学校组织"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "校址在伦敦皇家阿尔伯特厅西侧"
+        }
+      ]
+    },
+    {
+      "slug": "national-training-school-for-cookery",
+      "title_zh": "国家烹饪训练学校",
+      "name_en": "National Training School for Cookery",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "National Training School for Cookery",
+        "国家烹饪训练学校"
+      ],
+      "location": "London",
+      "description_zh": "1873 年国际博览会的通俗烹饪学校转为常设机构而成立的国家烹饪训练学校。1873 年 7 月 17 日在 Grosvenor House 开公众会议，威斯敏斯特公爵任会长，1851 年博览会委员会拨地。学校以培养烹饪教师、向地方派遣教员、教授烹饪原理为目标。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "缘起",
+          "value": "1873 年国际博览会的通俗烹饪学校"
+        },
+        {
+          "field": "公众会议",
+          "value": "1873 年 7 月 17 日，Grosvenor House"
+        },
+        {
+          "field": "会长",
+          "value": "威斯敏斯特公爵"
+        },
+        {
+          "field": "地块",
+          "value": "1851 年博览会委员会拨给"
+        },
+        {
+          "field": "目标",
+          "value": "培养烹饪教师、派遣地方教员、教授烹饪原理"
+        }
+      ],
+      "context": "“结论”章叙述 1873 年博览会烹饪学校如何转为常设的国家烹饪训练学校。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该校的缘起、公众会议、主持者、地块与办学目标有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "缘起",
+          "span": "L3397",
+          "quote": "was accordingly organized in connection with the Exhibition of 1873.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "办学目标",
+          "span": "L3399",
+          "quote": "To train and qualify persons to become instructors in cookery in training schools, board schools, poor schools, and similar institutions.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "公众会议",
+          "span": "L3405",
+          "quote": "A public meeting was held on the 17th July, 1873, at Grosvenor House.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "地块",
+          "span": "L3405",
+          "quote": "Her Majesty's Commissioners for the Exhibition of 1851, granted the use of ground upon their estate.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/henry-cole",
+          "note": "科尔将博览会临时烹饪学校转为常设机构并组织其执行委员会"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "校址在伦敦 1851 年博览会委员会地产上"
+        }
+      ]
+    },
+    {
+      "slug": "bethnal-green-museum",
+      "title_zh": "贝思纳尔绿地博物馆",
+      "name_en": "Bethnal Green Museum",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": [
+        "Bethnal Green Museum",
+        "贝思纳尔绿地博物馆"
+      ],
+      "location": "London",
+      "description_zh": "1865 年都市博物馆计划中最早着手的一所，设于伦敦东区 Bethnal Green，用于陈列食品与动物产品及相关产业收藏，以缓解南肯辛顿母馆的拥挤。计划要求各都市博物馆各有专长，不沦为国立博物馆的二流复制品。该馆于 1872 年 6 月 25 日前后由威尔士亲王代表女王正式开幕。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "设立背景",
+          "value": "1865 年都市博物馆计划"
+        },
+        {
+          "field": "位置",
+          "value": "伦敦东区 Bethnal Green"
+        },
+        {
+          "field": "专门用途",
+          "value": "食品与动物产品及相关产业收藏"
+        },
+        {
+          "field": "开幕",
+          "value": "1872 年 6 月 25 日前后，威尔士亲王代表女王"
+        }
+      ],
+      "context": "“科学艺术部与南肯辛顿博物馆”一章在都市博物馆与地方博物馆一节叙述该馆的设立与开幕。",
+      "controversy": "来源提到财政部长期反对为该馆提供维护与开幕经费，最终被迫让步。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该馆的专门用途、都市博物馆原则与开幕有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "专门用途",
+          "span": "L3062",
+          "quote": "One for Bethnal Green was the first to be undertaken. Its special purpose was to be the exhibition of the Collection of Food and Animal Produce with the allied industries, a section which was gradually becoming overcrowded in the parent Museum at South Kensington.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "设馆原则",
+          "span": "L3062",
+          "quote": "A principle in the scheme of Metropolitan Museums was, that each should have a distinguishing characteristic, and not degenerate into merely second-rate replicas of earlier established National Museums in the metropolis.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "开幕",
+          "span": "L3068",
+          "quote": "Accounts of the brilliant success of the inauguration of a new Museum in the midst of one of the most crowded of the artisan districts of London, appeared in the newspapers of the 25th June, 1872.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/henry-cole",
+          "note": "科尔推动都市博物馆计划并主持贝思纳尔绿地博物馆的筹建"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "位于伦敦东区 Bethnal Green"
+        }
+      ]
+    },
+    {
+      "slug": "museum-of-ornamental-art-marlborough-house",
+      "title_zh": "马尔伯勒宫装饰艺术博物馆",
+      "name_en": "Museum of Ornamental Art at Marlborough House",
+      "type": "institution",
+      "sub_type": "museum",
+      "aliases": [
+        "Museum of Ornamental Art",
+        "Marlborough House Museum",
+        "马尔伯勒宫装饰艺术博物馆"
+      ],
+      "location": "London",
+      "description_zh": "1852 年应用艺术部成立后，以 1851 年博览会购藏艺术品为基础在马尔伯勒宫设立的装饰艺术博物馆。1853 年 5 月 17 日女王参观其展陈并出借蕾丝藏品。该馆向地方艺术学校借展藏品并按半价出售复份，后迁往南肯辛顿，成为南肯辛顿博物馆收藏的一部分。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "地点",
+          "value": "伦敦马尔伯勒宫"
+        },
+        {
+          "field": "收藏基础",
+          "value": "1851 年博览会购藏艺术品，尤重印度藏品"
+        },
+        {
+          "field": "开幕展陈",
+          "value": "1853 年 5 月 17 日女王参观"
+        },
+        {
+          "field": "巡回借展",
+          "value": "地方艺术学校可借展并半价购买复份"
+        },
+        {
+          "field": "去向",
+          "value": "迁往南肯辛顿，并入南肯辛顿博物馆收藏"
+        }
+      ],
+      "context": "“应用艺术部与南肯辛顿博物馆”一章叙述博览会购藏、马尔伯勒宫展陈与藏品向地方借展的制度。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该馆的收藏基础、展陈、借展制度与迁移有连续实质叙述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "收藏基础",
+          "span": "L2597",
+          "quote": "was the purchase of art objects from the Great Exhibition, especially from the Indian collection.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "馆址",
+          "span": "L2601",
+          "quote": "The idea of using Marlborough House, then unoccupied, came to the fore at this juncture.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "展陈",
+          "span": "L2606",
+          "quote": "The Queen came to the opening of them on the 17th May [1853], and offered to lend specimens of lace, for which I went to Buckingham Palace.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "借展宗旨",
+          "span": "L2610",
+          "quote": "It is hoped that this Museum may be made the means of originating and fostering similar institutions throughout the country.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "part_of",
+          "target": "institution/department-of-practical-art",
+          "note": "该馆由应用艺术部管理，与应用艺术部同在马尔伯勒宫"
+        },
+        {
+          "predicate": "predecessor_of",
+          "target": "institution/south-kensington-museum",
+          "note": "藏品迁往南肯辛顿后成为南肯辛顿博物馆收藏的一部分"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "设于伦敦马尔伯勒宫"
+        }
+      ]
+    },
+    {
+      "slug": "normal-training-school-of-art",
+      "title_zh": "艺术师范训练学校",
+      "name_en": "Normal Training School of Art",
+      "type": "institution",
+      "sub_type": "school",
+      "aliases": [
+        "Normal Training School of Art",
+        "Normal Training School for Art",
+        "艺术师范训练学校"
+      ],
+      "location": "London",
+      "description_zh": "1853 年萨默塞特宫旧设计学校关闭后，在马尔伯勒宫设立的艺术师范训练学校，隶属应用艺术部。学校分设培养小学绘画教师、地方艺术学校教师与高级技术艺术学生三类训练，并开设实用构造、建筑与塑性装饰等课程，由 Gottfried Semper 等任教。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "成立",
+          "value": "1853 年，马尔伯勒宫"
+        },
+        {
+          "field": "隶属",
+          "value": "应用艺术部"
+        },
+        {
+          "field": "训练分工",
+          "value": "小学绘画教师；地方艺术学校教师；高级技术艺术学生"
+        },
+        {
+          "field": "课程",
+          "value": "实用构造、建筑、塑性装饰、金属加工、家具设计等"
+        }
+      ],
+      "context": "“应用艺术部与南肯辛顿博物馆”一章叙述旧设计学校关闭后师范训练学校的设立与分科。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该校的成立、隶属、三类训练与课程有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "成立",
+          "span": "L2697",
+          "quote": "In 1853, Somerset House being required for other purposes, the old School of Design was closed",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "训练分工",
+          "span": "L2691",
+          "quote": "The training of Schoolmasters and Mistresses and Pupil-Teachers, who should teach Elementary Drawing.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "训练分工",
+          "span": "L2693",
+          "quote": "The training of Masters for the Schools of Art in the country.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "课程",
+          "span": "L2697",
+          "quote": "Professor G. Semper instructed a class of students in Practical Construction, Architecture, and Plastic Decoration, which included metal working, furniture designing, &c.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded_by",
+          "target": "person/henry-cole",
+          "note": "科尔在应用艺术部任内组织师范训练学校及其技术课程"
+        },
+        {
+          "predicate": "part_of",
+          "target": "institution/department-of-practical-art",
+          "note": "学校隶属应用艺术部，设于该部所在的马尔伯勒宫"
+        },
+        {
+          "predicate": "located_at",
+          "target": "place/london",
+          "note": "校址在伦敦马尔伯勒宫"
+        }
+      ]
+    },
+    {
+      "slug": "annual-international-exhibitions-1871-1874",
+      "title_zh": "1871—1874 年南肯辛顿年度国际博览会",
+      "name_en": "Annual International Exhibitions at South Kensington, 1871–1874",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Annual International Exhibitions",
+        "International Exhibitions, 1871, 1872, 1873, 1874",
+        "1871—1874 年南肯辛顿年度国际博览会"
+      ],
+      "location": "London",
+      "description_zh": "1871 至 1874 年在南肯辛顿 1851 年博览会委员会地产上举行的年度国际博览会系列，原计划十年，实际只办四届。首届于 1871 年 5 月 1 日由威尔士亲王代表女王开幕。展览按物类而非国别陈列，以技术教育为目标，但公众吸引力下降、收入不足以偿还永久建筑开支，科尔遂建议委员会停办。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1871—1874 年；原计划十年，实办四届"
+        },
+        {
+          "field": "地点",
+          "value": "伦敦南肯辛顿 1851 年博览会委员会地产"
+        },
+        {
+          "field": "首届开幕",
+          "value": "1871 年 5 月 1 日，威尔士亲王代表女王"
+        },
+        {
+          "field": "陈列原则",
+          "value": "按物类而非国别陈列"
+        },
+        {
+          "field": "结局",
+          "value": "收入不足，科尔建议停办"
+        }
+      ],
+      "context": "“国际博览会（续）”一章末节叙述该系列如何从 1867 年巴黎会议的分类原则发展而来，并记录四届展览的成败。",
+      "controversy": "来源承认该系列在技术与教育上更有效，却因陈列分散、公众吸引力下降而亏损。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该系列的届数、开幕、陈列原则与停办有连续实质叙述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "届数",
+          "span": "L2471",
+          "quote": "Four exhibitions, however, of the proposed ten, alone took place.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "首届开幕",
+          "span": "L2471",
+          "quote": "The first was opened on the 1st May, 1871, on behalf of the Queen, by H.R.H. the Prince of Wales",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "后续三届",
+          "span": "L2477",
+          "quote": "For three succeeding years, exhibitions were held, but the receipts were insufficient to repay the Commissioners the amount expended in the permanent buildings, &c.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "停办",
+          "span": "L2481",
+          "quote": "And so I advised Her Majesty's Commissioners to abandon them.",
+          "scope": "source_claim"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "展览在南肯辛顿 1851 年博览会委员会地产上举行"
+        }
+      ]
+    },
+    {
+      "slug": "reform-of-the-patent-laws",
+      "title_zh": "专利法改革",
+      "name_en": "Reform of the Patent Laws",
+      "type": "event",
+      "sub_type": "political_event",
+      "aliases": [
+        "Reform of the Patent Laws",
+        "Patent Law Reform",
+        "专利法改革"
+      ],
+      "location": "London",
+      "description_zh": "1848 至 1852 年间科尔参与的英国专利法改革运动，起因于他对设计注册制度效用的认识。科尔为贸易委员会撰写关于设计学校与专利法的报告，并在艺术协会推动发明者权利立法承认，其论文列举发明者取得专利须经的三十五道官方程序。相关法案于 1852 年会期通过。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1848—1852 年"
+        },
+        {
+          "field": "起因",
+          "value": "设计注册制度的效用"
+        },
+        {
+          "field": "渠道",
+          "value": "贸易委员会报告；艺术协会发明者权利委员会"
+        },
+        {
+          "field": "关键文本",
+          "value": "列举取得专利须经三十五道官方程序的论文"
+        },
+        {
+          "field": "结果",
+          "value": "1852 年会期通过专利法案"
+        }
+      ],
+      "context": "“专利法改革”一章叙述科尔从设计注册经验进入专利法改革、为艺术协会起草报告并推动 1852 年法案的过程。",
+      "controversy": "来源指出当时取得专利的程序冗长昂贵，并记录狄更斯《一个穷人的专利故事》对三十五道程序的讽刺。",
+      "admission": {
+        "role": "subject",
+        "reason": "来源以专章叙述该改革运动的起因、渠道、文本与立法结果"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "起因",
+          "span": "L2507",
+          "quote": "father's connection with the movement for the reform of the Patent Laws, during the years 1848 to 1852, was chiefly due to his having become acquainted with the advantages of",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "立法基础",
+          "span": "L2511",
+          "quote": "This Act, in fact, has practically become the first step in the Amendment of the Patent Laws.",
+          "scope": "source_claim"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "程序弊端",
+          "span": "L2535",
+          "quote": "thirty-five official stages so far as they can be made out, which an inventor must undergo in obtaining Letters Patent for an invention in England only, provided his application is unopposed.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "结果",
+          "span": "L2553",
+          "quote": "the Patent Bill, which was passed during the session of 1852.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "改革运动主要在伦敦的贸易委员会、艺术协会与议会展开"
+        }
+      ]
+    },
+    {
+      "slug": "gore-house-loan-exhibition-1853",
+      "title_zh": "1853 年 Gore House 家具借展",
+      "name_en": "Gore House Loan Exhibition of Furniture, 1853",
+      "type": "event",
+      "sub_type": "exhibition",
+      "aliases": [
+        "Gore House Loan Exhibition",
+        "1853 年 Gore House 家具借展"
+      ],
+      "location": "London",
+      "description_zh": "1853 年 5 月借 1851 年博览会委员会许可，在 Gore House 举办的家具借展，Gore House 位于委员会用博览会盈余购得的土地北端。该展是南肯辛顿博物馆系列借展的首次，并促成博物馆对借展精品进行摄影、铸模与电铸复制。",
+      "description_en": "",
+      "body": [
+        {
+          "field": "时间",
+          "value": "1853 年 5 月"
+        },
+        {
+          "field": "地点",
+          "value": "伦敦 Gore House"
+        },
+        {
+          "field": "性质",
+          "value": "家具借展；南肯辛顿博物馆系列借展之首"
+        },
+        {
+          "field": "后续",
+          "value": "促成摄影、铸模与电铸复制制度"
+        }
+      ],
+      "context": "“应用艺术部与南肯辛顿博物馆”一章叙述马尔伯勒宫博物馆时期在 Gore House 举办的家具借展及其复制实践。",
+      "controversy": "",
+      "admission": {
+        "role": "subject",
+        "reason": "来源对该展的时间、地点、性质与后续复制制度有实质陈述"
+      },
+      "claims": [
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "时间地点",
+          "span": "L2614",
+          "quote": "An unique loan collection of furniture was made and exhibited in May, 1853, by the permission of the Commissioners of the Exhibition of 1851, at Gore House",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "位置",
+          "span": "L2614",
+          "quote": "which stood upon the northern end of the estate purchased by the Commissioners with the surplus funds from the Great Exhibition.",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "系列地位",
+          "span": "L2618",
+          "quote": "Returning to the Loan Exhibition of Furniture at Gore House, which was the first of a series of similar exhibitions held in connection with the Museum",
+          "scope": "basic_fact"
+        },
+        {
+          "source_id": "cole-fifty-years-of-public-work-vol-i-1884",
+          "field": "复制制度",
+          "span": "L2618",
+          "quote": "a system of making photographs, casts, and electrotype copies of fine objects which thus came temporarily into the Museum's possession, was commenced.",
+          "scope": "basic_fact"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "occurred_at",
+          "target": "place/london",
+          "note": "展览在伦敦 Gore House 举行"
+        }
+      ]
+    }
+  ]
+}

@@ -48,3 +48,4 @@ location: ""
 
 **与publication**
 - `has_subject`（入）：[《装饰设计原理》](../publication/principles-of-decorative-design.md)。序言称本书论装饰知识在工业制造中的应用
+- `has_subject`（入）：[《五十年公务》](../publication/fifty-years-of-public-work.md)。第一卷专章叙述艺术制造与萨默利艺术产品

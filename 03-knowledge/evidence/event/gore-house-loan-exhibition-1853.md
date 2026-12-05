@@ -1,0 +1,8 @@
+# 证据：gore-house-loan-exhibition-1853
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-gore-house-loan-exhibition-1853-001 | units/event/gore-house-loan-exhibition-1853 | 时间地点 | cole-fifty-years-of-public-work-vol-i-1884 | L2614 | An unique loan collection of furniture was made and exhibited in May, 1853, by the permission of the Commissioners of the Exhibition of 1851, at Gore House | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
+| evd-gore-house-loan-exhibition-1853-002 | units/event/gore-house-loan-exhibition-1853 | 位置 | cole-fifty-years-of-public-work-vol-i-1884 | L2614 | which stood upon the northern end of the estate purchased by the Commissioners with the surplus funds from the Great Exhibition. | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
+| evd-gore-house-loan-exhibition-1853-003 | units/event/gore-house-loan-exhibition-1853 | 系列地位 | cole-fifty-years-of-public-work-vol-i-1884 | L2618 | Returning to the Loan Exhibition of Furniture at Gore House, which was the first of a series of similar exhibitions held in connection with the Museum | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
+| evd-gore-house-loan-exhibition-1853-004 | units/event/gore-house-loan-exhibition-1853 | 复制制度 | cole-fifty-years-of-public-work-vol-i-1884 | L2618 | a system of making photographs, casts, and electrotype copies of fine objects which thus came temporarily into the Museum's possession, was commenced. | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
