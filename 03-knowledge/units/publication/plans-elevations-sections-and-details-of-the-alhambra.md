@@ -44,3 +44,6 @@ location: ""
 
 **与person**
 - `creator_of`（入）：[朱尔·古里](../person/jules-goury.md)。与琼斯合作，两卷图集为二人在安达卢西亚观察工作的成果
+
+**与work**
+- `part_of`（入）：[《狮庭剖面（图版XV）》](../work/section-of-the-court-of-the-lions-plate-xv.md)。为该书图版XV

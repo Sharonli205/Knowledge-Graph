@@ -48,3 +48,6 @@ location: "西班牙格拉纳达"
 ## 关系
 
 （暂无已放行关系。）
+
+**与person**
+- `member_of`（入）：[穆罕默德五世](../person/muhammad-v.md)。纳斯里德王朝苏丹

@@ -1,0 +1,7 @@
+# 证据：villa-of-sammezzano
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-villa-of-sammezzano-001 | units/building/villa-of-sammezzano | 建造与风格 | varela-braga-through-the-looking-glass-of-the-orient | L170 | The result was a blend of western and eastern styles that owed much to the gothico-Moorish romantic spirit, and a horror vacui decoration that is yet another example of the fertile interaction between orientalizing decoration, optics, and color theory in the nineteenth century. | source_claim | article_varela-braga-through-the-looking-glass-of-the-orient | — |
+| evd-villa-of-sammezzano-002 | units/building/villa-of-sammezzano | 孔雀厅色谱 | varela-braga-through-the-looking-glass-of-the-orient | L176 | This is perhaps the most "psychedelic" space in the villa, but it actually displays a precise polychromatic scheme, which corresponds to the division of the light spectrum in seven colors | source_claim | article_varela-braga-through-the-looking-glass-of-the-orient | — |
+| evd-villa-of-sammezzano-003 | units/building/villa-of-sammezzano | 星辰厅玻璃 | varela-braga-through-the-looking-glass-of-the-orient | L181 | In other instances, color is introduced by the means of glass, such as in the Hall of Stars, where pieces of colored glass contrast with the whiteness of the walls and vault | basic_fact | article_varela-braga-through-the-looking-glass-of-the-orient | — |

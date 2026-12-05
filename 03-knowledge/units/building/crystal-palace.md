@@ -59,3 +59,4 @@ location: "伦敦海德公园"
 
 **与work**
 - `part_of`（入）：[1851年印度展区](../work/indian-court-1851.md)。印度展区设于海德公园水晶宫内
+- `part_of`（入）：[“帕克斯顿万花筒”——水晶宫内饰彩绘（Paxtonian kaleidoscope）](../work/paxtonian-kaleidoscope-crystal-palace-interior.md)。该彩绘是1851年伦敦水晶宫的内部装饰

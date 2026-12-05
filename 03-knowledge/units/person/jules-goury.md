@@ -46,3 +46,9 @@ location: "法国"
 **与publication**
 - `creator_of`（出）：[阿尔汉布拉宫的平面、立面、截面与细节（plans-elevations-sections-and-details-of-the-alhambra）](../publication/plans-elevations-sections-and-details-of-the-alhambra.md)。与琼斯合作，两卷图集为二人在安达卢西亚观察工作的成果
 
+**与concept**
+- `proposed_by`（入）：[穆卡纳斯七棱柱构成语法](../concept/muqarnas-grammar-of-seven-prisms.md)。琼斯与古里在图版X说明中提出该构成语法
+
+**与work**
+- `created_by`（入）：[《狮庭剖面（图版XV）》](../work/section-of-the-court-of-the-lions-plate-xv.md)。琼斯与古里共同绘制的图版
+

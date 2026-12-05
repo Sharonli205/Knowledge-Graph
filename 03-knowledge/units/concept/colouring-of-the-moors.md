@@ -60,3 +60,6 @@ location: "西班牙格拉纳达"
 **与publication**
 - `subject_of`（出）：[《水晶宫阿尔罕布拉庭院》（The Alhambra Court in the Crystal Palace，1854）](../publication/alhambra-court-in-the-crystal-palace-1854.md)。该体系见于此书《On the Colouring of the Moors》一章
 
+**与work**
+- `influenced_by`（入）：[“帕克斯顿万花筒”——水晶宫内饰彩绘（Paxtonian kaleidoscope）](../work/paxtonian-kaleidoscope-crystal-palace-interior.md)。琼斯把阿尔罕布拉的摩尔设色经验与当代色彩理论结合
+

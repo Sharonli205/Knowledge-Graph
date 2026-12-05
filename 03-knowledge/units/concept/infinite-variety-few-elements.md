@@ -47,3 +47,6 @@ links: []
 **与publication**
 - `subject_of`（出）：[《装饰法则》（the-grammar-of-ornament）](../publication/the-grammar-of-ornament.md)。少元素生多变是全书图版比较的结论之一
 
+**与work**
+- `instantiates`（入）：[万花筒（kaleidoscope）](../work/kaleidoscope.md)。以少量简单元件的组合变化产生大量对称图案，体现少元素生多变的原则
+

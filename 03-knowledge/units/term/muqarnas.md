@@ -45,6 +45,8 @@ links: []
 
 **与building**
 - `exemplified_by`（出）：[阿尔罕布拉宫](../building/alhambra.md)。双姊妹厅穹顶为五千余单元的穆卡纳斯构图。
+- `instantiates`（入）：[双姊妹厅](../building/hall-of-the-two-sisters.md)。其穹顶为穆卡纳斯构图的实例
+- `instantiates`（入）：[船厅](../building/hall-of-the-bark.md)。其檐口为穆卡纳斯构图的实例
 
 **与procedure**
 - `operationalizes`（入）：[钟乳石拱建造（stalactite arch construction）](../procedure/stalactite-arch-construction.md)。以七件棱柱的具体拼装实现穆卡纳斯／钟乳石拱顶

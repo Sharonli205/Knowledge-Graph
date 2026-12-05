@@ -1,25 +1,25 @@
 # 知识元索引
 
-共 6126 条。
+共 6140 条。
 
 | 类型 | 数量 |
 |---|---:|
-| `person` | 1590 |
+| `person` | 1594 |
 | `family` | 9 |
 | `institution` | 918 |
 | `political_entity` | 97 |
 | `civilization` | 16 |
 | `culture` | 152 |
 | `place` | 148 |
-| `building` | 223 |
-| `work` | 824 |
-| `publication` | 448 |
+| `building` | 226 |
+| `work` | 827 |
+| `publication` | 449 |
 | `archive` | 32 |
 | `term` | 317 |
-| `concept` | 771 |
+| `concept` | 773 |
 | `event` | 309 |
-| `procedure` | 272 |
-| **合计** | **6126** |
+| `procedure` | 273 |
+| **合计** | **6140** |
 
 | 卡片 | 类型 | 子类型 | 标题 | 状态 | 置信 |
 |---|---|---|---|---|---|
@@ -133,6 +133,8 @@
 | [building/great-pyramid-of-giza.md](building/great-pyramid-of-giza.md) | `building` | `religious` | 吉萨大金字塔（Great Pyramid of Giza） | `source_backed` | `medium` |
 | [building/great-world.md](building/great-world.md) | `building` | `commercial` | 大世界（great-world） | `source_backed` | `medium` |
 | [building/guoqing-temple.md](building/guoqing-temple.md) | `building` | `religious` | 国清寺（Guoqing Temple） | `source_backed` | `medium` |
+| [building/hall-of-the-bark.md](building/hall-of-the-bark.md) | `building` | `domestic` | 船厅（Hall of the Bark） | `source_backed` | `medium` |
+| [building/hall-of-the-two-sisters.md](building/hall-of-the-two-sisters.md) | `building` | `domestic` | 双姊妹厅（Hall of the Two Sisters） | `source_backed` | `medium` |
 | [building/haus-am-horn.md](building/haus-am-horn.md) | `building` | `other` | 霍恩街住宅（haus-am-horn） | `source_backed` | `medium` |
 | [building/highland-park-plant.md](building/highland-park-plant.md) | `building` | `other` | 高地公园工厂（highland-park-plant） | `partially_verified` | `high` |
 | [building/hijaz-railway.md](building/hijaz-railway.md) | `building` | `transport` | 汉志铁路（hijaz-railway） | `source_backed` | `medium` |
@@ -268,6 +270,7 @@
 | [building/vdl-research-house.md](building/vdl-research-house.md) | `building` | `domestic` | 范德利乌研究住宅（VDL Research House） | `source_backed` | `medium` |
 | [building/venice-hospital.md](building/venice-hospital.md) | `building` | `other` | 威尼斯医院（Venice Hospital） | `source_backed` | `medium` |
 | [building/viipuri-municipal-library.md](building/viipuri-municipal-library.md) | `building` | `civic` | 维普里市立图书馆（Viipuri Municipal Library） | `source_backed` | `medium` |
+| [building/villa-of-sammezzano.md](building/villa-of-sammezzano.md) | `building` | `domestic` | 萨梅扎诺别墅（Villa of Sammezzano） | `source_backed` | `medium` |
 | [building/villa-tugendhat.md](building/villa-tugendhat.md) | `building` | `domestic` | 图跟哈特别墅（villa-tugendhat） | `source_backed` | `medium` |
 | [building/vitra-fire-station.md](building/vitra-fire-station.md) | `building` | `civic` | 维特拉消防站（Vitra Fire Station） | `source_backed` | `medium` |
 | [building/wainwright-building.md](building/wainwright-building.md) | `building` | `commercial` | 温赖特大厦（Wainwright Building） | `source_backed` | `medium` |
@@ -770,6 +773,7 @@
 | [concept/mono-no-aware.md](concept/mono-no-aware.md) | `concept` | `concept` | 物哀（Mono no aware） | `source_backed` | `medium` |
 | [concept/moorish-proportional-system.md](concept/moorish-proportional-system.md) | `concept` | `principle` | 摩尔式比例体系（Moorish proportional system） | `source_backed` | `medium` |
 | [concept/multiregional-hypothesis.md](concept/multiregional-hypothesis.md) | `concept` | `theory` | 多地区进化理论（multiregional-hypothesis） | `source_backed` | `medium` |
+| [concept/muqarnas-grammar-of-seven-prisms.md](concept/muqarnas-grammar-of-seven-prisms.md) | `concept` | `theory` | 穆卡纳斯七棱柱构成语法（Grammar of Muqarnas Grouping） | `source_backed` | `medium` |
 | [concept/museum-as-teaching-apparatus.md](concept/museum-as-teaching-apparatus.md) | `concept` | `concept` | 博物馆作为教学装置（museum as teaching apparatus） | `source_backed` | `medium` |
 | [concept/museum-storehouse-to-exhibition-hall.md](concept/museum-storehouse-to-exhibition-hall.md) | `concept` | `concept` | 博物馆从储藏库到展厅的转变（Museum from Storehouse to Exhibition Hall） | `source_backed` | `medium` |
 | [concept/myth-of-venice.md](concept/myth-of-venice.md) | `concept` | `ideology` | 威尼斯神话（Myth of Venice） | `source_backed` | `medium` |
@@ -782,6 +786,7 @@
 | [concept/negative-utopia.md](concept/negative-utopia.md) | `concept` | `concept` | 否定性乌托邦（negative utopia） | `source_backed` | `medium` |
 | [concept/neoengineering.md](concept/neoengineering.md) | `concept` | `theory` | 新工程学（拉温斯基）（Neoengineering (Lavinsky)） | `source_backed` | `medium` |
 | [concept/neoplasticism.md](concept/neoplasticism.md) | `concept` | `theory` | 新造型主义（Neoplasticism） | `source_backed` | `medium` |
+| [concept/neutralised-bloom.md](concept/neutralised-bloom.md) | `concept` | `theory` | 中和的绽放（neutralised bloom） | `source_backed` | `medium` |
 | [concept/new-materials-for-new-needs.md](concept/new-materials-for-new-needs.md) | `concept` | `concept` | 为新兴需求引入新材料（new materials for newly recognized needs） | `source_backed` | `medium` |
 | [concept/new-materials-in-useful-objects-1939.md](concept/new-materials-in-useful-objects-1939.md) | `concept` | `concept` | 新材料在实用物品中的应用（1939）（New Materials in Useful Objects (1939)） | `source_backed` | `medium` |
 | [concept/new-type-artist.md](concept/new-type-artist.md) | `concept` | `concept` | “新型艺术家”（Artist of the New Type） | `partially_verified` | `high` |
@@ -2737,6 +2742,7 @@
 | [person/dard-hunter.md](person/dard-hunter.md) | `person` | `designer` | 达得·亨特（Dard Hunter） | `source_backed` | `medium` |
 | [person/darius-i.md](person/darius-i.md) | `person` | `political_leader` | 大流士一世（Darius I） | `source_backed` | `medium` |
 | [person/darius-wells.md](person/darius-wells.md) | `person` | `craftsman` | 达利斯·威尔斯（Darius Wells） | `source_backed` | `medium` |
+| [person/david-brewster.md](person/david-brewster.md) | `person` | `inventor` | 大卫·布儒斯特（David Brewster） | `source_backed` | `medium` |
 | [person/david-carson.md](person/david-carson.md) | `person` | `designer` | 大卫·卡森（David Carson） | `source_backed` | `medium` |
 | [person/david-george-hogarth.md](person/david-george-hogarth.md) | `person` | `archaeologist` | D. G. 霍加斯（David George Hogarth） | `source_backed` | `medium` |
 | [person/david-kirkaldy.md](person/david-kirkaldy.md) | `person` | `engineer` | 大卫·柯卡尔迪（David Kirkaldy） | `source_backed` | `medium` |
@@ -2850,6 +2856,7 @@
 | [person/ferdinand-kramer.md](person/ferdinand-kramer.md) | `person` | `architect` | 费迪南·克莱默（Ferdinand Kramer） | `source_backed` | `medium` |
 | [person/ferdinand-porsche.md](person/ferdinand-porsche.md) | `person` | `engineer` | 费迪南·保时捷（ferdinand-porsche） | `source_backed` | `medium` |
 | [person/ferdinand-von-zeppelin.md](person/ferdinand-von-zeppelin.md) | `person` | `engineer` | 斐迪南·冯·齐柏林（ferdinand-von-zeppelin） | `source_backed` | `medium` |
+| [person/ferdinando-panciatichi-ximenes-d-aragona.md](person/ferdinando-panciatichi-ximenes-d-aragona.md) | `person` | `architect` | 费迪南多·潘恰蒂基·希梅内斯·德·阿拉贡纳（Ferdinando Panciatichi Ximenes d'Aragona） | `source_backed` | `medium` |
 | [person/fernand-leger.md](person/fernand-leger.md) | `person` | `artist` | 费尔南德·莱热（fernand-leger） | `source_backed` | `medium` |
 | [person/fernando-aguado.md](person/fernando-aguado.md) | `person` | `educator` | 费尔南多·阿瓜多（fernando-aguado） | `partially_verified` | `high` |
 | [person/fernando-correia-dias.md](person/fernando-correia-dias.md) | `person` | `designer` | 费尔南多·科里亚·迪亚士（fernando-correia-dias） | `source_backed` | `medium` |
@@ -3499,6 +3506,7 @@
 | [person/moriya-nobuo.md](person/moriya-nobuo.md) | `person` | `designer` | 森谷延雄（moriya-nobuo） | `partially_verified` | `high` |
 | [person/morris-fuller-benton.md](person/morris-fuller-benton.md) | `person` | `designer` | 莫里斯·富勒·本顿（morris-fuller-benton） | `source_backed` | `medium` |
 | [person/muhammad-ali-pasha.md](person/muhammad-ali-pasha.md) | `person` | `official` | 穆罕默德·阿里帕夏（muhammad-ali-pasha） | `source_backed` | `medium` |
+| [person/muhammad-v.md](person/muhammad-v.md) | `person` | `political_leader` | 穆罕默德五世（Muhammad V） | `source_backed` | `medium` |
 | [person/muhammad.md](person/muhammad.md) | `person` | `religious_leader` | 穆罕默德（Muhammad） | `source_backed` | `medium` |
 | [person/murasaki-shikibu.md](person/murasaki-shikibu.md) | `person` | `writer` | 紫式部（Murasaki Shikibu） | `source_backed` | `medium` |
 | [person/murayama-tomoyoshi.md](person/murayama-tomoyoshi.md) | `person` | `artist` | 村山知义（murayama-tomoyoshi） | `source_backed` | `medium` |
@@ -3634,6 +3642,7 @@
 | [person/petr-novitsky.md](person/petr-novitsky.md) | `person` | `official` | 彼得·诺维茨基（Petr Novitsky） | `source_backed` | `medium` |
 | [person/petr-viktorov.md](person/petr-viktorov.md) | `person` | `scholar` | 彼得·维克托罗夫（Petr Viktorov） | `source_backed` | `medium` |
 | [person/phidias.md](person/phidias.md) | `person` | `artist` | 菲狄亚斯（Phidias） | `source_backed` | `medium` |
+| [person/philibert-girault-de-prangey.md](person/philibert-girault-de-prangey.md) | `person` | `architect` | 菲利贝尔·吉罗·德·普朗热（Philibert Girault de Prangey） | `source_backed` | `medium` |
 | [person/philip-armour.md](person/philip-armour.md) | `person` | `entrepreneur` | 菲利普·阿穆尔（Philip D. Armour） | `source_backed` | `medium` |
 | [person/philip-johnson.md](person/philip-johnson.md) | `person` | `curator` | 菲利普·约翰逊（Philip Johnson） | `source_backed` | `medium` |
 | [person/philip-webb.md](person/philip-webb.md) | `person` | `architect` | 菲利普·韦伯（philip-webb） | `partially_verified` | `high` |
@@ -4459,6 +4468,7 @@
 | [procedure/motion-study.md](procedure/motion-study.md) | `procedure` | `research_method` | 动作研究（motion-study） | `source_backed` | `medium` |
 | [procedure/mould-made-pottery.md](procedure/mould-made-pottery.md) | `procedure` | `craft_technique` | 模具制陶（mould-made-pottery） | `source_backed` | `medium` |
 | [procedure/movable-type-printing.md](procedure/movable-type-printing.md) | `procedure` | `printing_process` | 活字印刷（movable-type-printing） | `source_backed` | `medium` |
+| [procedure/muqarnas-layout-drawing.md](procedure/muqarnas-layout-drawing.md) | `procedure` | `design_method` | 穆卡纳斯放样与绘图（Muqarnas Layout Drawing） | `source_backed` | `medium` |
 | [procedure/museum-renovation.md](procedure/museum-renovation.md) | `procedure` | `construction_method` | 博物馆改造（Museum Renovation） | `source_backed` | `medium` |
 | [procedure/nature-study.md](procedure/nature-study.md) | `procedure` | `research_method` | 直接研究自然（nature study） | `source_backed` | `medium` |
 | [procedure/new-year-picture-woodblock-printing.md](procedure/new-year-picture-woodblock-printing.md) | `procedure` | `printing_process` | 年画木版印制（New Year picture woodblock printing） | `source_backed` | `medium` |
@@ -4630,6 +4640,7 @@
 | [publication/champ-fleury.md](publication/champ-fleury.md) | `publication` | `design_manual` | 《鲜花遍野》（champ-fleury） | `source_backed` | `medium` |
 | [publication/chaoxian-hebianben-hanshanzi.md](publication/chaoxian-hebianben-hanshanzi.md) | `publication` | `book` | 朝鲜合编本《寒山子诗集》（Korean Combined Edition of the Collected Poems of Hanshanzi） | `source_backed` | `medium` |
 | [publication/charles-eames-furniture-design-collection-1973.md](publication/charles-eames-furniture-design-collection-1973.md) | `publication` | `catalog` | 《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》（Charles Eames: Furniture from the Design Collection, The Museum of Modern Art, New York） | `source_backed` | `medium` |
+| [publication/choix-d-ornements-moresques-de-l-alhambra.md](publication/choix-d-ornements-moresques-de-l-alhambra.md) | `publication` | `album` | 《阿尔罕布拉摩尔装饰选》（Choix d'ornements moresques de l'Alhambra） | `source_backed` | `medium` |
 | [publication/cinelandia.md](publication/cinelandia.md) | `publication` | `periodical` | 《电影国》（Cinelandia） | `source_backed` | `medium` |
 | [publication/claridad.md](publication/claridad.md) | `publication` | `periodical` | 《明晰》（claridad） | `partially_verified` | `high` |
 | [publication/claridade.md](publication/claridade.md) | `publication` | `periodical` | 《光》（claridade） | `source_backed` | `medium` |
@@ -5690,6 +5701,7 @@
 | [work/junkers-j1.md](work/junkers-j1.md) | `work` | `vehicle` | 容克斯J1型飞机（junkers-j1） | `source_backed` | `medium` |
 | [work/junkers-ju-88.md](work/junkers-ju-88.md) | `work` | `vehicle` | 容克88轰炸机（junkers-ju-88） | `source_backed` | `medium` |
 | [work/kaiser-wilhelm-der-grosse.md](work/kaiser-wilhelm-der-grosse.md) | `work` | `vehicle` | “威廉大王号”（kaiser-wilhelm-der-grosse） | `source_backed` | `medium` |
+| [work/kaleidoscope.md](work/kaleidoscope.md) | `work` | `machine` | 万花筒（kaleidoscope） | `source_backed` | `medium` |
 | [work/kali-cigarettes-calendar-poster-1908.md](work/kali-cigarettes-calendar-poster-1908.md) | `work` | `poster` | 1908 年 Kali 香烟日历海报（Kali Cigarettes calendar poster, 1908） | `source_backed` | `medium` |
 | [work/kali-cigarettes-calendar.md](work/kali-cigarettes-calendar.md) | `work` | `graphic` | 卡莉香烟月份牌（kali-cigarettes-calendar） | `source_backed` | `medium` |
 | [work/kalyan-khajina-poster.md](work/kalyan-khajina-poster.md) | `work` | `poster` | 《卡利安的珍宝》海报（kalyan-khajina-poster） | `partially_verified` | `high` |
@@ -5857,6 +5869,7 @@
 | [work/paracas-mantle.md](work/paracas-mantle.md) | `work` | `textile` | 帕拉卡斯刺绣披风（Paracas embroidered mantle） | `source_backed` | `medium` |
 | [work/parisienne-of-the-mangbetu-tribe.md](work/parisienne-of-the-mangbetu-tribe.md) | `work` | `other` | 《芒贝图部落的“巴黎女郎”》（A 'Parisienne' of the Mangbetu Tribe） | `source_backed` | `medium` |
 | [work/passover-seder-plate.md](work/passover-seder-plate.md) | `work` | `metalwork` | 逾越节家宴用盘（passover-seder-plate） | `partially_verified` | `high` |
+| [work/paxtonian-kaleidoscope-crystal-palace-interior.md](work/paxtonian-kaleidoscope-crystal-palace-interior.md) | `work` | `exhibition_design` | “帕克斯顿万花筒”——水晶宫内饰彩绘（Paxtonian kaleidoscope）（Paxtonian Kaleidoscope (Crystal Palace interior)） | `source_backed` | `medium` |
 | [work/peacock-room.md](work/peacock-room.md) | `work` | `interior` | 孔雀屋（peacock-room） | `partially_verified` | `high` |
 | [work/pears-soap-sudan-advertisement.md](work/pears-soap-sudan-advertisement.md) | `work` | `graphic` | 皮尔斯肥皂苏丹广告（pears-soap-sudan-advertisement） | `partially_verified` | `high` |
 | [work/pelaco-shirt-poster.md](work/pelaco-shirt-poster.md) | `work` | `poster` | 佩拉科衬衫海报（pelaco-shirt-poster） | `partially_verified` | `high` |
@@ -5950,6 +5963,7 @@
 | [work/savoy-vase.md](work/savoy-vase.md) | `work` | `glass` | 萨沃伊花瓶（savoy-vase） | `source_backed` | `medium` |
 | [work/scorpio.md](work/scorpio.md) | `work` | `weapon` | 蝎式弩（scorpio） | `source_backed` | `medium` |
 | [work/scott-russell-big-ship.md](work/scott-russell-big-ship.md) | `work` | `vehicle` | 斯科特·拉塞尔的巨船（Scott Russell's 'Big Ship' at Millwall） | `source_backed` | `medium` |
+| [work/section-of-the-court-of-the-lions-plate-xv.md](work/section-of-the-court-of-the-lions-plate-xv.md) | `work` | `graphic` | 《狮庭剖面（图版XV）》（Section of the Court of the Lions (Plate XV)） | `source_backed` | `medium` |
 | [work/see-europe-next-poster.md](work/see-europe-next-poster.md) | `work` | `poster` | 《看见下一个欧洲》海报（see-europe-next-poster） | `partially_verified` | `high` |
 | [work/self-aligning-ball-bearing.md](work/self-aligning-ball-bearing.md) | `work` | `machine` | 自调心滚珠轴承（第50号展品）（Self-Aligning Ball Bearing (No. 50)） | `source_backed` | `medium` |
 | [work/sella-curulis.md](work/sella-curulis.md) | `work` | `furniture` | 克尔利斯椅（sella-curulis） | `source_backed` | `medium` |

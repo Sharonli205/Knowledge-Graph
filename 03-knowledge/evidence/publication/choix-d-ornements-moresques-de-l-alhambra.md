@@ -1,0 +1,7 @@
+# 证据：choix-d-ornements-moresques-de-l-alhambra
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-choix-d-ornements-moresques-de-l-alhambra-001 | units/publication/choix-d-ornements-moresques-de-l-alhambra | 内容与技术 | gamiz-gordo-ferrer-grammar-of-muqarnas | L105 | especialmente Choix d'ornements moresques de l'Alhambra (1842) con 30 litografías de interiores, con ornamentos y mocárabes en cuya elaboración se usaría la técnica del daguerrotipo, con resultados que compiten en calidad gráfica con los de Jones y Goury | source_claim | article_gamiz-gordo-ferrer-grammar-of-muqarnas | — |
+| evd-choix-d-ornements-moresques-de-l-alhambra-002 | units/publication/choix-d-ornements-moresques-de-l-alhambra | 图版 | gamiz-gordo-ferrer-grammar-of-muqarnas | L111 | featuring 30 lithographs of interiors with muqarnas and ornaments, in whose creation the daguerreotype technique would be used | bibliographic_fact | article_gamiz-gordo-ferrer-grammar-of-muqarnas | — |
+| evd-choix-d-ornements-moresques-de-l-alhambra-003 | units/publication/choix-d-ornements-moresques-de-l-alhambra | 出版信息 | gamiz-gordo-ferrer-grammar-of-muqarnas | L577 | Girault de Prangey, Philibert. Choix d'ornements moresques de L'Alhambra. Paris: Hauser, S.A., 1842. | bibliographic_fact | article_gamiz-gordo-ferrer-grammar-of-muqarnas | — |

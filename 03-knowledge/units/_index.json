@@ -1,23 +1,23 @@
 {
   "version": 1,
   "counts": {
-    "person": 1590,
+    "person": 1594,
     "family": 9,
     "institution": 918,
     "political_entity": 97,
     "civilization": 16,
     "culture": 152,
     "place": 148,
-    "building": 223,
-    "work": 824,
-    "publication": 448,
+    "building": 226,
+    "work": 827,
+    "publication": 449,
     "archive": 32,
     "term": 317,
-    "concept": 771,
+    "concept": 773,
     "event": 309,
-    "procedure": 272
+    "procedure": 273
   },
-  "total": 6126,
+  "total": 6140,
   "units": [
     {
       "path": "archive/blue-quran.md",
@@ -1006,6 +1006,24 @@
       "sub_type": "religious",
       "title": "国清寺（Guoqing Temple）",
       "name_en": "Guoqing Temple",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/hall-of-the-bark.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "船厅（Hall of the Bark）",
+      "name_en": "Hall of the Bark",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/hall-of-the-two-sisters.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "双姊妹厅（Hall of the Two Sisters）",
+      "name_en": "Hall of the Two Sisters",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -2221,6 +2239,15 @@
       "sub_type": "civic",
       "title": "维普里市立图书馆（Viipuri Municipal Library）",
       "name_en": "Viipuri Municipal Library",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "building/villa-of-sammezzano.md",
+      "type": "building",
+      "sub_type": "domestic",
+      "title": "萨梅扎诺别墅（Villa of Sammezzano）",
+      "name_en": "Villa of Sammezzano",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -6743,6 +6770,15 @@
       "confidence": "medium"
     },
     {
+      "path": "concept/muqarnas-grammar-of-seven-prisms.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "穆卡纳斯七棱柱构成语法（Grammar of Muqarnas Grouping）",
+      "name_en": "Grammar of Muqarnas Grouping",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "concept/museum-as-teaching-apparatus.md",
       "type": "concept",
       "sub_type": "concept",
@@ -6847,6 +6883,15 @@
       "sub_type": "theory",
       "title": "新造型主义（Neoplasticism）",
       "name_en": "neoplasticism",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "concept/neutralised-bloom.md",
+      "type": "concept",
+      "sub_type": "theory",
+      "title": "中和的绽放（neutralised bloom）",
+      "name_en": "neutralised bloom",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -24446,6 +24491,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/david-brewster.md",
+      "type": "person",
+      "sub_type": "inventor",
+      "title": "大卫·布儒斯特（David Brewster）",
+      "name_en": "David Brewster",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/david-carson.md",
       "type": "person",
       "sub_type": "designer",
@@ -25459,6 +25513,15 @@
       "sub_type": "engineer",
       "title": "斐迪南·冯·齐柏林（ferdinand-von-zeppelin）",
       "name_en": "ferdinand-von-zeppelin",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/ferdinando-panciatichi-ximenes-d-aragona.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "费迪南多·潘恰蒂基·希梅内斯·德·阿拉贡纳（Ferdinando Panciatichi Ximenes d'Aragona）",
+      "name_en": "Ferdinando Panciatichi Ximenes d'Aragona",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -31304,6 +31367,15 @@
       "confidence": "medium"
     },
     {
+      "path": "person/muhammad-v.md",
+      "type": "person",
+      "sub_type": "political_leader",
+      "title": "穆罕默德五世（Muhammad V）",
+      "name_en": "Muhammad V",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "person/muhammad.md",
       "type": "person",
       "sub_type": "religious_leader",
@@ -32515,6 +32587,15 @@
       "sub_type": "artist",
       "title": "菲狄亚斯（Phidias）",
       "name_en": "Phidias",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "person/philibert-girault-de-prangey.md",
+      "type": "person",
+      "sub_type": "architect",
+      "title": "菲利贝尔·吉罗·德·普朗热（Philibert Girault de Prangey）",
+      "name_en": "Philibert Girault de Prangey",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -39944,6 +40025,15 @@
       "confidence": "medium"
     },
     {
+      "path": "procedure/muqarnas-layout-drawing.md",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "title": "穆卡纳斯放样与绘图（Muqarnas Layout Drawing）",
+      "name_en": "Muqarnas Layout Drawing",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "procedure/museum-renovation.md",
       "type": "procedure",
       "sub_type": "construction_method",
@@ -41479,6 +41569,15 @@
       "sub_type": "catalog",
       "title": "《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》（Charles Eames: Furniture from the Design Collection, The Museum of Modern Art, New York）",
       "name_en": "Charles Eames: Furniture from the Design Collection, The Museum of Modern Art, New York",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "publication/choix-d-ornements-moresques-de-l-alhambra.md",
+      "type": "publication",
+      "sub_type": "album",
+      "title": "《阿尔罕布拉摩尔装饰选》（Choix d'ornements moresques de l'Alhambra）",
+      "name_en": "Choix d'ornements moresques de l'Alhambra",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },
@@ -51023,6 +51122,15 @@
       "confidence": "medium"
     },
     {
+      "path": "work/kaleidoscope.md",
+      "type": "work",
+      "sub_type": "machine",
+      "title": "万花筒（kaleidoscope）",
+      "name_en": "kaleidoscope",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/kali-cigarettes-calendar-poster-1908.md",
       "type": "work",
       "sub_type": "poster",
@@ -52526,6 +52634,15 @@
       "confidence": "high"
     },
     {
+      "path": "work/paxtonian-kaleidoscope-crystal-palace-interior.md",
+      "type": "work",
+      "sub_type": "exhibition_design",
+      "title": "“帕克斯顿万花筒”——水晶宫内饰彩绘（Paxtonian kaleidoscope）（Paxtonian Kaleidoscope (Crystal Palace interior)）",
+      "name_en": "Paxtonian Kaleidoscope (Crystal Palace interior)",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
       "path": "work/peacock-room.md",
       "type": "work",
       "sub_type": "interior",
@@ -53359,6 +53476,15 @@
       "sub_type": "vehicle",
       "title": "斯科特·拉塞尔的巨船（Scott Russell's 'Big Ship' at Millwall）",
       "name_en": "Scott Russell's 'Big Ship' at Millwall",
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    {
+      "path": "work/section-of-the-court-of-the-lions-plate-xv.md",
+      "type": "work",
+      "sub_type": "graphic",
+      "title": "《狮庭剖面（图版XV）》（Section of the Court of the Lions (Plate XV)）",
+      "name_en": "Section of the Court of the Lions (Plate XV)",
       "evidence_status": "source_backed",
       "confidence": "medium"
     },

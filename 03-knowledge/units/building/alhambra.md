@@ -53,11 +53,18 @@ location: "西班牙格拉纳达"
 
 **与concept**
 - `exemplified_by`（入）：[摩尔人的色彩体系（colouring of the Moors）](../concept/colouring-of-the-moors.md)。体系以阿尔罕布拉宫及其复制为观察与验证对象
+- `exemplified_by`（入）：[穆卡纳斯七棱柱构成语法](../concept/muqarnas-grammar-of-seven-prisms.md)。该语法由阿尔罕布拉各处的穆卡纳斯构件归纳而来
 
 **与procedure**
 - `procedure_used_by`（入）：[钟乳石拱建造（stalactite arch construction）](../procedure/stalactite-arch-construction.md)。原建筑以此工序砌筑钟乳石拱与屋顶
 - `procedure_used_by`（入）：[阿尔罕布拉庭院复制法（Alhambra Court reproduction method）](../procedure/alhambra-court-reproduction.md)。以阿尔罕布拉宫原作取模并据以复制
+- `procedure_used_by`（入）：[穆卡纳斯放样与绘图](../procedure/muqarnas-layout-drawing.md)。阿尔罕布拉的穆卡纳斯设计与施工依赖此类放样绘图
 
 **与building**
 - `part_of`（入）：[狮子庭（Court of the Lions）](../building/court-of-the-lions.md)。为阿尔罕布拉宫 Casa Real 的庭院之一
+- `part_of`（入）：[双姊妹厅](../building/hall-of-the-two-sisters.md)。为阿尔罕布拉宫内的厅堂
+- `part_of`（入）：[船厅](../building/hall-of-the-bark.md)。为阿尔罕布拉宫内的厅堂
+
+**与person**
+- `patron_of`（入）：[穆罕默德五世](../person/muhammad-v.md)。在位期间主持狮子宫及双厅穆卡纳斯穹顶等关键工程
 

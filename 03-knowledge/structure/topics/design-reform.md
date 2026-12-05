@@ -509,6 +509,21 @@
 - [纳斯里德王朝（Nasrid dynasty）](../../units/family/nasrid-dynasty.md) — 证据（Cole/设计学校/V&A/Alhambra）
 - [狮子庭（Court of the Lions）](../../units/building/court-of-the-lions.md) — 证据（Cole/设计学校/V&A/Alhambra）
 
+- [穆卡纳斯七棱柱构成语法（Grammar of Muqarnas Grouping）](../../units/concept/muqarnas-grammar-of-seven-prisms.md) — 证据（Islamic ornament 理论）
+- [穆卡纳斯放样与绘图（Muqarnas Layout Drawing）](../../units/procedure/muqarnas-layout-drawing.md) — 证据（Islamic ornament 理论）
+- [穆罕默德五世（Muhammad V）](../../units/person/muhammad-v.md) — 证据（Islamic ornament 理论）
+- [菲利贝尔·吉罗·德·普朗热（Philibert Girault de Prangey）](../../units/person/philibert-girault-de-prangey.md) — 证据（Islamic ornament 理论）
+- [《阿尔罕布拉摩尔装饰选》（Choix d'ornements moresques de l'Alhambra）](../../units/publication/choix-d-ornements-moresques-de-l-alhambra.md) — 证据（Islamic ornament 理论）
+- [双姊妹厅（Hall of the Two Sisters）](../../units/building/hall-of-the-two-sisters.md) — 证据（Islamic ornament 理论）
+- [船厅（Hall of the Bark）](../../units/building/hall-of-the-bark.md) — 证据（Islamic ornament 理论）
+- [《狮庭剖面（图版XV）》（Section of the Court of the Lions (Plate XV)）](../../units/work/section-of-the-court-of-the-lions-plate-xv.md) — 证据（Islamic ornament 理论）
+- [大卫·布儒斯特（David Brewster）](../../units/person/david-brewster.md) — 证据（Islamic ornament 理论）
+- [万花筒（kaleidoscope）](../../units/work/kaleidoscope.md) — 证据（Islamic ornament 理论）
+- [“帕克斯顿万花筒”——水晶宫内饰彩绘（Paxtonian kaleidoscope）（Paxtonian Kaleidoscope (Crystal Palace interior)）](../../units/work/paxtonian-kaleidoscope-crystal-palace-interior.md) — 证据（Islamic ornament 理论）
+- [中和的绽放（neutralised bloom）](../../units/concept/neutralised-bloom.md) — 证据（Islamic ornament 理论）
+- [费迪南多·潘恰蒂基·希梅内斯·德·阿拉贡纳（Ferdinando Panciatichi Ximenes d'Aragona）](../../units/person/ferdinando-panciatichi-ximenes-d-aragona.md) — 证据（Islamic ornament 理论）
+- [萨梅扎诺别墅（Villa of Sammezzano）](../../units/building/villa-of-sammezzano.md) — 证据（Islamic ornament 理论）
+
 ## 边界
 不含工艺美术运动（另属其 Topic）；不含现代主义宣言。
 

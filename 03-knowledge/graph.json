@@ -551,6 +551,16 @@
       "type": "building"
     },
     {
+      "id": "building/hall-of-the-bark.md",
+      "label": "船厅（Hall of the Bark）",
+      "type": "building"
+    },
+    {
+      "id": "building/hall-of-the-two-sisters.md",
+      "label": "双姊妹厅（Hall of the Two Sisters）",
+      "type": "building"
+    },
+    {
       "id": "building/haus-am-horn.md",
       "label": "霍恩街住宅（haus-am-horn）",
       "type": "building"
@@ -1223,6 +1233,11 @@
     {
       "id": "building/viipuri-municipal-library.md",
       "label": "维普里市立图书馆（Viipuri Municipal Library）",
+      "type": "building"
+    },
+    {
+      "id": "building/villa-of-sammezzano.md",
+      "label": "萨梅扎诺别墅（Villa of Sammezzano）",
       "type": "building"
     },
     {
@@ -3736,6 +3751,11 @@
       "type": "concept"
     },
     {
+      "id": "concept/muqarnas-grammar-of-seven-prisms.md",
+      "label": "穆卡纳斯七棱柱构成语法（Grammar of Muqarnas Grouping）",
+      "type": "concept"
+    },
+    {
       "id": "concept/museum-as-teaching-apparatus.md",
       "label": "博物馆作为教学装置（museum as teaching apparatus）",
       "type": "concept"
@@ -3793,6 +3813,11 @@
     {
       "id": "concept/neoplasticism.md",
       "label": "新造型主义（Neoplasticism）",
+      "type": "concept"
+    },
+    {
+      "id": "concept/neutralised-bloom.md",
+      "label": "中和的绽放（neutralised bloom）",
       "type": "concept"
     },
     {
@@ -13571,6 +13596,11 @@
       "type": "person"
     },
     {
+      "id": "person/david-brewster.md",
+      "label": "大卫·布儒斯特（David Brewster）",
+      "type": "person"
+    },
+    {
       "id": "person/david-carson.md",
       "label": "大卫·卡森（David Carson）",
       "type": "person"
@@ -14133,6 +14163,11 @@
     {
       "id": "person/ferdinand-von-zeppelin.md",
       "label": "斐迪南·冯·齐柏林（ferdinand-von-zeppelin）",
+      "type": "person"
+    },
+    {
+      "id": "person/ferdinando-panciatichi-ximenes-d-aragona.md",
+      "label": "费迪南多·潘恰蒂基·希梅内斯·德·阿拉贡纳（Ferdinando Panciatichi Ximenes d'Aragona）",
       "type": "person"
     },
     {
@@ -17381,6 +17416,11 @@
       "type": "person"
     },
     {
+      "id": "person/muhammad-v.md",
+      "label": "穆罕默德五世（Muhammad V）",
+      "type": "person"
+    },
+    {
       "id": "person/muhammad.md",
       "label": "穆罕默德（Muhammad）",
       "type": "person"
@@ -18053,6 +18093,11 @@
     {
       "id": "person/phidias.md",
       "label": "菲狄亚斯（Phidias）",
+      "type": "person"
+    },
+    {
+      "id": "person/philibert-girault-de-prangey.md",
+      "label": "菲利贝尔·吉罗·德·普朗热（Philibert Girault de Prangey）",
       "type": "person"
     },
     {
@@ -22181,6 +22226,11 @@
       "type": "procedure"
     },
     {
+      "id": "procedure/muqarnas-layout-drawing.md",
+      "label": "穆卡纳斯放样与绘图（Muqarnas Layout Drawing）",
+      "type": "procedure"
+    },
+    {
       "id": "procedure/museum-renovation.md",
       "label": "博物馆改造（Museum Renovation）",
       "type": "procedure"
@@ -23033,6 +23083,11 @@
     {
       "id": "publication/charles-eames-furniture-design-collection-1973.md",
       "label": "《查尔斯·伊姆斯：现代艺术博物馆设计收藏中的家具》（Charles Eames: Furniture from the Design Collection, The Museum of Modern Art, New York）",
+      "type": "publication"
+    },
+    {
+      "id": "publication/choix-d-ornements-moresques-de-l-alhambra.md",
+      "label": "《阿尔罕布拉摩尔装饰选》（Choix d'ornements moresques de l'Alhambra）",
       "type": "publication"
     },
     {
@@ -28336,6 +28391,11 @@
       "type": "work"
     },
     {
+      "id": "work/kaleidoscope.md",
+      "label": "万花筒（kaleidoscope）",
+      "type": "work"
+    },
+    {
       "id": "work/kali-cigarettes-calendar-poster-1908.md",
       "label": "1908 年 Kali 香烟日历海报（Kali Cigarettes calendar poster, 1908）",
       "type": "work"
@@ -29171,6 +29231,11 @@
       "type": "work"
     },
     {
+      "id": "work/paxtonian-kaleidoscope-crystal-palace-interior.md",
+      "label": "“帕克斯顿万花筒”——水晶宫内饰彩绘（Paxtonian kaleidoscope）（Paxtonian Kaleidoscope (Crystal Palace interior)）",
+      "type": "work"
+    },
+    {
       "id": "work/peacock-room.md",
       "label": "孔雀屋（peacock-room）",
       "type": "work"
@@ -29633,6 +29698,11 @@
     {
       "id": "work/scott-russell-big-ship.md",
       "label": "斯科特·拉塞尔的巨船（Scott Russell's 'Big Ship' at Millwall）",
+      "type": "work"
+    },
+    {
+      "id": "work/section-of-the-court-of-the-lions-plate-xv.md",
+      "label": "《狮庭剖面（图版XV）》（Section of the Court of the Lions (Plate XV)）",
       "type": "work"
     },
     {
@@ -51346,7 +51416,147 @@
       "source": "units/building/court-of-the-lions",
       "target": "units/culture/moresque-ornament",
       "predicate": "instantiates"
+    },
+    {
+      "source": "units/concept/muqarnas-grammar-of-seven-prisms",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/muqarnas-grammar-of-seven-prisms",
+      "target": "units/person/jules-goury",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/muqarnas-grammar-of-seven-prisms",
+      "target": "units/building/alhambra",
+      "predicate": "exemplified_by"
+    },
+    {
+      "source": "units/procedure/muqarnas-layout-drawing",
+      "target": "units/concept/muqarnas-grammar-of-seven-prisms",
+      "predicate": "operationalizes"
+    },
+    {
+      "source": "units/procedure/muqarnas-layout-drawing",
+      "target": "units/building/alhambra",
+      "predicate": "procedure_used_by"
+    },
+    {
+      "source": "units/person/muhammad-v",
+      "target": "units/family/nasrid-dynasty",
+      "predicate": "member_of"
+    },
+    {
+      "source": "units/person/muhammad-v",
+      "target": "units/building/alhambra",
+      "predicate": "patron_of"
+    },
+    {
+      "source": "units/publication/choix-d-ornements-moresques-de-l-alhambra",
+      "target": "units/person/philibert-girault-de-prangey",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/building/hall-of-the-two-sisters",
+      "target": "units/building/alhambra",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/hall-of-the-two-sisters",
+      "target": "units/term/muqarnas",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/hall-of-the-two-sisters",
+      "target": "units/procedure/stalactite-arch-construction",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/building/hall-of-the-bark",
+      "target": "units/building/alhambra",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/building/hall-of-the-bark",
+      "target": "units/term/muqarnas",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/building/hall-of-the-bark",
+      "target": "units/procedure/stalactite-arch-construction",
+      "predicate": "uses_procedure"
+    },
+    {
+      "source": "units/work/section-of-the-court-of-the-lions-plate-xv",
+      "target": "units/publication/plans-elevations-sections-and-details-of-the-alhambra",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/section-of-the-court-of-the-lions-plate-xv",
+      "target": "units/person/owen-jones",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/section-of-the-court-of-the-lions-plate-xv",
+      "target": "units/person/jules-goury",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/kaleidoscope",
+      "target": "units/person/david-brewster",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/kaleidoscope",
+      "target": "units/concept/infinite-variety-few-elements",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/paxtonian-kaleidoscope-crystal-palace-interior",
+      "target": "units/person/owen-jones",
+      "predicate": "created_by"
+    },
+    {
+      "source": "units/work/paxtonian-kaleidoscope-crystal-palace-interior",
+      "target": "units/building/crystal-palace",
+      "predicate": "part_of"
+    },
+    {
+      "source": "units/work/paxtonian-kaleidoscope-crystal-palace-interior",
+      "target": "units/concept/neutralised-bloom",
+      "predicate": "instantiates"
+    },
+    {
+      "source": "units/work/paxtonian-kaleidoscope-crystal-palace-interior",
+      "target": "units/concept/colouring-of-the-moors",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/concept/neutralised-bloom",
+      "target": "units/person/owen-jones",
+      "predicate": "proposed_by"
+    },
+    {
+      "source": "units/concept/neutralised-bloom",
+      "target": "units/concept/chromatic-equivalents",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/person/ferdinando-panciatichi-ximenes-d-aragona",
+      "target": "units/building/villa-of-sammezzano",
+      "predicate": "creator_of"
+    },
+    {
+      "source": "units/person/ferdinando-panciatichi-ximenes-d-aragona",
+      "target": "units/person/owen-jones",
+      "predicate": "influenced_by"
+    },
+    {
+      "source": "units/building/villa-of-sammezzano",
+      "target": "units/culture/islamic-revival",
+      "predicate": "instantiates"
     }
   ],
-  "pending_relations": 1669
+  "pending_relations": 1670
 }

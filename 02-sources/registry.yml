@@ -4888,3 +4888,25 @@ sources:
     title_zh: "The Alhambra Court in the Crystal Palace（Owen Jones, 1854）"
     source_note: "英文专著；含 Markdown + images；Alhambra Court/摩尔装饰/色彩"
     accessed_date: "2026-12-05"
+  gamiz-gordo-ferrer-grammar-of-muqarnas:
+    kind: "text"
+    path: "02-sources/gamiz-gordo-ferrer-grammar-of-muqarnas/full.md"
+    original_path: "02-sources/gamiz-gordo-ferrer-grammar-of-muqarnas/origin.pdf"
+    work_id: "gamiz-gordo-ferrer-grammar-of-muqarnas"
+    independence_group: "article_gamiz-gordo-ferrer-grammar-of-muqarnas"
+    bytes: 95472
+    sha256_16: "30481a989706b566"
+    title_zh: "A Grammar of Muqarnas: Drawings of the Alhambra by Jones and Goury (1834–1845)"
+    source_note: "英文/西班牙文论文；含 Markdown + images；Alhambra muqarnas 图法"
+    accessed_date: "2026-12-05"
+  varela-braga-through-the-looking-glass-of-the-orient:
+    kind: "text"
+    path: "02-sources/varela-braga-through-the-looking-glass-of-the-orient/full.md"
+    original_path: "02-sources/varela-braga-through-the-looking-glass-of-the-orient/origin.pdf"
+    work_id: "varela-braga-through-the-looking-glass-of-the-orient"
+    independence_group: "article_varela-braga-through-the-looking-glass-of-the-orient"
+    bytes: 33783
+    sha256_16: "00308df398cdca03"
+    title_zh: "Through the Looking Glass of the Orient: Geometry and Color in the Arts of Islam in the West"
+    source_note: "英文论文；含 Markdown + images；伊斯兰几何/色彩/西方接受"
+    accessed_date: "2026-12-05"

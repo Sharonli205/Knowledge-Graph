@@ -55,4 +55,6 @@ location: "西班牙格拉纳达"
 
 **与building**
 - `procedure_used_by`（出）：[阿尔罕布拉宫（Alhambra）](../building/alhambra.md)。原建筑以此工序砌筑钟乳石拱与屋顶
+- `uses_procedure`（入）：[双姊妹厅](../building/hall-of-the-two-sisters.md)。穆卡纳斯穹顶以钟乳石拱构件建造
+- `uses_procedure`（入）：[船厅](../building/hall-of-the-bark.md)。檐口以钟乳石拱构件建造
 
