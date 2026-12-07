@@ -1,9 +1,0 @@
-# 证据：crea-exe-divide
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-crea-exe-divide-001 | units/concept/crea-exe-divide | 工具认知 | conte-marechal-the-prodigious-decades | L197 | A significant portion of the design community viewed these emerging digital tools not as creative instruments but as execution devices– technical means relegated to layout artists rather than designers. | source_claim | article_conte-marechal-the-prodigious-decades | — |
-| evd-crea-exe-divide-002 | units/concept/crea-exe-divide | 分工结构 | conte-marechal-the-prodigious-decades | L195 | it reinforced, at least temporarily, a longstanding division within the graphic design profession: between those responsible for textual layout (“execution”) and those engaged in the design of visual form (“creation”). | source_claim | article_conte-marechal-the-prodigious-decades | — |
-| evd-crea-exe-divide-003 | units/concept/crea-exe-divide | 术语 | conte-marechal-the-prodigious-decades | L203 | the resurgence of a clear distinction between créa (creative work) and exé (execution) was necessary | source_claim | article_conte-marechal-the-prodigious-decades | — |
-| evd-crea-exe-divide-004 | units/concept/crea-exe-divide | 维持边界 | conte-marechal-the-prodigious-decades | L205 | so that creative professionals would not be tempted to overburden themselves with tasks that were not properly theirs. | source_claim | article_conte-marechal-the-prodigious-decades | — |
-| evd-crea-exe-divide-005 | units/concept/crea-exe-divide | 延续 | conte-marechal-the-prodigious-decades | L197 | This division of labor, and the symbolic boundaries it upheld, persisted well into the 1990s. | source_claim | article_conte-marechal-the-prodigious-decades | — |

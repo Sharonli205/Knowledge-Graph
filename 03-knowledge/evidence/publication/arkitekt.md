@@ -1,9 +1,0 @@
-# 证据：arkitekt
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-arkitekt-001 | units/publication/arkitekt | 编辑取向 | can-gurpinar-furniture-design-history-turkey-2021 | L71 | The journal Arkitekt devotes more coverage to interior spaces and furniture arrangements. | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
-| evd-arkitekt-002 | units/publication/arkitekt | 建筑师角色转变 | can-gurpinar-furniture-design-history-turkey-2021 | L71 | Architects, who only designed the interior spaces of their buildings, also start to design furniture. | source_claim | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
-| evd-arkitekt-003 | units/publication/arkitekt | 创办人 | can-gurpinar-furniture-design-history-turkey-2021 | L89 | Zeki Sayar, the founder of the Arkitekt magazine and an architect | basic_fact | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
-| evd-arkitekt-004 | units/publication/arkitekt | 家具问题 | can-gurpinar-furniture-design-history-turkey-2021 | L89 | In his article Mobilya Meselesi (The Furniture Question) Zeki Sayar, the founder of the Arkitekt magazine and an architect, says that finding good furniture, particularly in the country is virtually impossible. | source_claim | article_can-gurpinar-furniture-design-history-turkey-2021 | — |
-| evd-arkitekt-005 | units/publication/arkitekt | Eldem 的家具主张 | can-gurpinar-furniture-design-history-turkey-2021 | L77 | In his article titled Mobilya (Furniture) he emphasises, that, in order to suit people’s taste and needs, and at the same time be simple and affordable, furniture forms must be determined by an architect (Eldem, 1931). | source_claim | article_can-gurpinar-furniture-design-history-turkey-2021 | — |

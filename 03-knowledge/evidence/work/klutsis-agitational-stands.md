@@ -1,8 +1,0 @@
-# 证据：klutsis-agitational-stands
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-klutsis-agitational-stands-001 | units/work/klutsis-agitational-stands | 设计背景 | lodder-russian-constructivism-1983-ch04 | L216 | In 1922, to celebrate the fifth anniversary of the Revolution and the Fourth Congress of the Comintern, Klutsis designed a series of 'radio-orators', radio-tribunes' and cinema-photo stands', with three-dimensional and dynamic slogans, for the streets and squares of Moscow. | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-klutsis-agitational-stands-002 | units/work/klutsis-agitational-stands | 实际搭建 | lodder-russian-constructivism-1983-ch04 | L220 | The stand The International (Internatsional) was actually erected inside the Moscow Hotel where the delegates to the Congress were staying. | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-klutsis-agitational-stands-003 | units/work/klutsis-agitational-stands | 材料与色彩 | lodder-russian-constructivism-1983-ch04 | L231 | All the stands were light structures painted red, black and white and made from materials easily available (wood, canvas, cables). | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-klutsis-agitational-stands-004 | units/work/klutsis-agitational-stands | 构造原则 | lodder-russian-constructivism-1983-ch04 | L231 | Observing the principles of strict economy and so constructed from strips rather than from blocks of material | source_claim | book_lodder-russian-constructivism-1983 | — |

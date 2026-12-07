@@ -1,8 +1,0 @@
-# 证据：calpis-poster-1924
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-calpis-poster-1924-001 | units/work/calpis-poster-1924 | 竞赛规模 | weisenfeld-fine-art-of-persuasion-2025 | L1579 | Over 1,400 designs were submitted for the three prizes | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-calpis-poster-1924-002 | units/work/calpis-poster-1924 | 作者与图像 | weisenfeld-fine-art-of-persuasion-2025 | L1581 | First prize went to Arno Jähne (Dresden), second to Max Bittorf (Frankfurt), and third to Otto Dünkelsbühler (Munich, 1898–1977), but Calpis ultimately chose to use Dünkelsbühler’s design, which featured the now-famous image of a Black figure with grinning crescent-moon-shaped eyes and highly exaggerated racialized features drinking the beverage through a straw, producing a whimsical slurpy spiral at the bottom of the glass (figure 4.30). | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-calpis-poster-1924-003 | units/work/calpis-poster-1924 | 使用年限 | weisenfeld-fine-art-of-persuasion-2025 | L1590 | The company used Dünkelsbühler’s design until 1987. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-calpis-poster-1924-004 | units/work/calpis-poster-1924 | 立体化 | weisenfeld-fine-art-of-persuasion-2025 | L1590 | The Black figure was even reproduced in three dimensions on large parade floats, visible from rooftops as it extended boldly into the air. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

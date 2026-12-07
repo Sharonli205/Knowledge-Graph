@@ -1,8 +1,0 @@
-# 证据：ambrose-poynter
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-ambrose-poynter-001 | units/person/ambrose-poynter | 职务 | minutes-council-government-school-of-design-1846-1847 | L43 | POYNTER, AMBROSE, Esq. (as Inspector of Provincial Schools.) | entity_identity_only | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-ambrose-poynter-002 | units/person/ambrose-poynter | 著作 | minutes-council-government-school-of-design-1846-1847 | L371 | May 25, 1846. (Signed) AMBROSE POYNTER. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-ambrose-poynter-003 | units/person/ambrose-poynter | 职权争议 | minutes-council-government-school-of-design-1846-1847 | L1518 | In answer to your letter of the 6th of August last, I beg leave to state, for the information of the Council, that I have never at any time given to any of the Masters of the Provincial Schools directions or instructions of any kind, either at variance with the directions and instructions of the Director, or in accordance with them. | source_claim | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-ambrose-poynter-004 | units/person/ambrose-poynter | 职务 | minutes-council-government-school-of-design-1846-1847 | L1059 | That the Council have read Mr. Poynter's letter of the 4th of July, and desire Mr. Deverell to state, in reply, that the Council entirely agree with Mr. Poynter in his view of the office of Inspector, as expressed in his letter, and of the mode in which its duties are to be performed. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |

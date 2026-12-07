@@ -1,7 +1,0 @@
-# 证据：authorised-heritage-discourse
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-authorised-heritage-discourse-001 | units/concept/authorised-heritage-discourse | 对世界遗产名录的批判 | design-history-and-heritage-studies-introduction | L43 | UNESCO’s World Heritage List was criticised for operating a Eurocentric and elitist standard of outstanding universal value, in Laurajane Smith’s critique of the Westernised AHD (Smith 2006a: 11). | source_claim | article_design-history-and-heritage-studies-introduction | — |
-| evd-authorised-heritage-discourse-002 | units/concept/authorised-heritage-discourse | 普遍化西方价值 | design-history-and-heritage-studies-introduction | L121 | Heritage in the global context, as in UNESCO World Heritage Sites which demonstrate outstanding universal value, has been critiqued for universalising Western values (Smith 2006). | source_claim | article_design-history-and-heritage-studies-introduction | — |
-| evd-authorised-heritage-discourse-003 | units/concept/authorised-heritage-discourse | 在展览解释中的运用 | design-history-and-heritage-studies-introduction | L99 | Hendon asks whether it would be possible to interpret the dress in a public exhibition setting as anything other than a part of the AHD (Smith 2006). | source_claim | article_design-history-and-heritage-studies-introduction | — |

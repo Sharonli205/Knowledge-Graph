@@ -1,8 +1,0 @@
-# 证据：thonet-furniture-1830-1953-exhibition
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-thonet-furniture-1830-1953-exhibition-001 | units/event/thonet-furniture-1830-1953-exhibition | 幻灯片构成 | moma-thonet-furniture-1830-1953 | L59 | This filmstrip consists of 41 frames, of which 8 are from printed sources and 33 are actual views of the exhibition and of furniture featured in the exhibition. | basic_fact | book_moma-thonet-furniture-1830-1953 | — |
-| evd-thonet-furniture-1830-1953-exhibition-002 | units/event/thonet-furniture-1830-1953-exhibition | 四部分结构 | moma-thonet-furniture-1830-1953 | L61 | The filmstrip is divided into four main sections: VIEWS OF THE EXHIBITION, BENTWOOD FURNITURE, TUBULAR STEEL FURNITURE, and MOLDED PLYWOOD FURNITURE. | basic_fact | book_moma-thonet-furniture-1830-1953 | — |
-| evd-thonet-furniture-1830-1953-exhibition-003 | units/event/thonet-furniture-1830-1953-exhibition | 呈献与百年纪念 | moma-thonet-furniture-1830-1953 | L45-L49 | This filmstrip is presented by Thonet Industries, Inc. on the occasion of their 100th anniversary in America 1853-1953 | basic_fact | book_moma-thonet-furniture-1830-1953 | — |
-| evd-thonet-furniture-1830-1953-exhibition-004 | units/event/thonet-furniture-1830-1953-exhibition | 展览叙事定位 | moma-thonet-furniture-1830-1953 | L179-L183 | The story of Thonet furniture (presented here on the occasion of the firm's 100th anniversary in the United States) reads like a chapter in the history of industrialization. | source_claim | book_moma-thonet-furniture-1830-1953 | — |

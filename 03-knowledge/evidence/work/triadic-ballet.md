@@ -1,7 +1,0 @@
-# 证据：triadic-ballet
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-triadic-ballet-001 | units/work/triadic-ballet | 创作与首演 | james-chakraborty-bauhaus-culture-2006 | L963 | The Triadic Ballet nevertheless remains the production most often associated with the school; begun by Schlemmer in 1912 and first presented in full at the Landestheater in Stuttgart ten years later, the project was reincarnated several times over the course of the following decade to critical and popular acclaim. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-triadic-ballet-002 | units/work/triadic-ballet | 结构 | james-chakraborty-bauhaus-culture-2006 | L968 | The tripartite structure of the Triadic Ballet—performed by three dancers, two men and a woman—contained three acts with five, three, and four scenes, respectively. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-triadic-ballet-003 | units/work/triadic-ballet | 形式轨迹 | james-chakraborty-bauhaus-culture-2006 | L970 | Overall, the performance described the trajectory of dance history, leading from a relatively traditional dance in the first scene of the first act to a dance of pure movement in the last scene of the third act. | source_claim | book_james-chakraborty-bauhaus-culture-2006 | — |

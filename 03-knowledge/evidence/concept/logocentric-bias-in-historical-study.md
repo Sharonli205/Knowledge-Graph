@@ -1,6 +1,0 @@
-# 证据：logocentric-bias-in-historical-study
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-logocentric-bias-in-historical-study-001 | units/concept/logocentric-bias-in-historical-study | 史家态度 | lees-maffei-huppatz-why-design-history | L39 | With the exception of Ferdinand Braudel and others of the French Annales school, historians have, until recently, shown surprisingly little interest in the objects of everyday life – from buildings and transportation systems to furniture and clothing – as the analysis of artefacts is considered of little consequence when compared to significant events, people and ideas. | source_claim | article_lees-maffei-huppatz-why-design-history | — |
-| evd-logocentric-bias-in-historical-study-002 | units/concept/logocentric-bias-in-historical-study | 解释 | lees-maffei-huppatz-why-design-history | L39 | The remarkable and lamentable fact that historians are only now developing an interest in design historical questions and turning to material culture as evidence perhaps exemplifies the logocentric bias in academic study of the past and a concomitant preference for documentary sources. | interpretive_claim | article_lees-maffei-huppatz-why-design-history | — |

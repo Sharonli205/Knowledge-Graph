@@ -1,8 +1,0 @@
-# 证据：gallery-of-false-principles
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-gallery-of-false-principles-001 | units/event/gallery-of-false-principles | 设置目的 | dohmen-south-kensington-method-revisited | L191 | Envisaged by Cole as a ‘schoolroom for everyone’, he sought to instruct the public on matters of taste, that is, good design, by displaying not only approved examples, but also ones to be avoided, which were gathered in the Gallery of False Principles (Thorpe, 2019). | source_claim | article_dohmen-south-kensington-method-revisited | — |
-| evd-gallery-of-false-principles-002 | units/event/gallery-of-false-principles | 别名 | dohmen-south-kensington-method-revisited | L191 | The latter was soon dubbed the ‘Chamber of Horrors’ | basic_fact | article_dohmen-south-kensington-method-revisited | — |
-| evd-gallery-of-false-principles-003 | units/event/gallery-of-false-principles | 撤除 | dohmen-south-kensington-method-revisited | L191 | it was not long before it was hastily disassembled since the manufacturers of these examples had been named and were not best pleased. | basic_fact | article_dohmen-south-kensington-method-revisited | — |
-| evd-gallery-of-false-principles-004 | units/event/gallery-of-false-principles | 狄更斯讽刺 | dohmen-south-kensington-method-revisited | L193 | In the satire of the principles laid out by South Kensington commissioned by Charles Dickens for Household Words, the visit to the ‘Chamber of Horrors’ by the fictional character Mr. Crumpet is life changing | source_claim | article_dohmen-south-kensington-method-revisited | — |

@@ -1,7 +1,0 @@
-# 证据：head-school-as-normal-school
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-head-school-as-normal-school-001 | units/concept/head-school-as-normal-school | 性质 | minutes-council-government-school-of-design-1846-1847 | L793 | The whole of them (one excepted) have availed themselves of the opportunities which I have afforded, and during the past month have painted every day in the School, which has thus most pleasantly assumed a character which it was hoped it would exhibit—that of a Normal School. | source_claim | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-head-school-as-normal-school-002 | units/concept/head-school-as-normal-school | 候选人 | minutes-council-government-school-of-design-1846-1847 | L1100 | I have to submit to the Council the names, testimonials, and specimens of the candidates for the situations of Masters in the proposed Schools at Leeds and Paisley. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-head-school-as-normal-school-003 | units/concept/head-school-as-normal-school | 制度 | minutes-council-government-school-of-design-1846-1847 | L1304 | The payment of the above salaries to commence from the date of the appointments, with the understanding that the Masters appointed shall attend daily in the Head School to prepare themselves for entering upon their duties. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |

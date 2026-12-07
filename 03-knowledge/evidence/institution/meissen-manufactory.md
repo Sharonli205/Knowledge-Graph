@@ -1,7 +1,0 @@
-# 证据：meissen-manufactory
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-meissen-manufactory-001 | units/institution/meissen-manufactory | 成立 | heskett-industrial-design-1980 | L103 | The delicate porcelain imported from China in the seventeenth century was superior in structure to any ceramic product in Europe, and had such appeal in court circles that it stimulated a wave of research to discover the secrets of its production, the key breakthrough being achieved in 1709 at the Meissen manufactory established by the Grand Duke of Saxony. | basic_fact | book_heskett-industrial-design-1980 | — |
-| evd-meissen-manufactory-002 | units/institution/meissen-manufactory | 设计来源 | heskett-industrial-design-1980 | L103 | Initially, the readily available skills of court artists and craftsmen, such as the goldsmith Johann Jakob Irminger, were extended to designs for vessels, figures and decorative motifs; and by the mid-1720s, academically trained sculptors were also employed to model the figurines for which Meissen became famous. | basic_fact | book_heskett-industrial-design-1980 | — |
-| evd-meissen-manufactory-003 | units/institution/meissen-manufactory | 经营转向 | heskett-industrial-design-1980 | L105 | by the mid-eighteenth century new commercial markets were being broached to offset some of the operating costs. | source_claim | book_heskett-industrial-design-1980 | — |

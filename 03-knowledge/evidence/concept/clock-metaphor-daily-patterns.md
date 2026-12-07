@@ -1,8 +1,0 @@
-# 证据：clock-metaphor-daily-patterns
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-clock-metaphor-daily-patterns-001 | units/concept/clock-metaphor-daily-patterns | 依据 | radial-vs-linear-charts-daily-patterns | L19 | Hours of a day are a special domain, as observers are trained to read the hours from radial clocks from an early age $[9, 25]$ . | source_claim | article_radial-vs-linear-charts-daily-patterns | — |
-| evd-clock-metaphor-daily-patterns-002 | units/concept/clock-metaphor-daily-patterns | 核心假设 | radial-vs-linear-charts-daily-patterns | L21 | Our main hypothesis was that visualizations of daily patterns using a clock-like radial layout can be interpreted more efficiently than using alternative radial or linear charts by untrained users due to the familiar layout. | source_claim | article_radial-vs-linear-charts-daily-patterns | — |
-| evd-clock-metaphor-daily-patterns-003 | units/concept/clock-metaphor-daily-patterns | 编码差异 | radial-vs-linear-charts-daily-patterns | L274 | Rose charts for daily patterns use the same layout but a different encoding than analog clocks. | source_claim | article_radial-vs-linear-charts-daily-patterns | — |
-| evd-clock-metaphor-daily-patterns-004 | units/concept/clock-metaphor-daily-patterns | 解释 | radial-vs-linear-charts-daily-patterns | L274 | It could be that people are trained to read the orientation of the clock hand rather than to memorize the circle segment corresponding to a particular hour. | interpretive_claim | article_radial-vs-linear-charts-daily-patterns | — |

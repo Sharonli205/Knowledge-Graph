@@ -1,8 +1,0 @@
-# 证据：gane-house-interior
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-gane-house-interior-001 | units/work/gane-house-interior | 委托 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1474 | This first commission, carried out during mid-1935, before Breuer had taken up residence in England, was the renovation of a nondescript free-standing two-story house recently purchased by Crofton Gane of Bristol. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-gane-house-interior-002 | units/work/gane-house-interior | 评价 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1482 | The Gane commission resulted in one of the most striking new interiors in England, and a significant work in Breuer's career. | interpretive_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-gane-house-interior-003 | units/work/gane-house-interior | 楼梯 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1494 | The entrance to the house was dominated by a staircase, a light and transparent structure made with tubular-steel balustrade, metal supports, and risers all painted gray and blue. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-gane-house-interior-004 | units/work/gane-house-interior | 历史定位 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1580 | He designed one of the finest interiors of the period: the Gane house. | interpretive_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |

@@ -1,8 +1,0 @@
-# 证据：buildings-for-business-and-government-1957
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-buildings-for-business-and-government-1957-001 | units/event/buildings-for-business-and-government-1957 | 时间 | moma-buildings-for-business-and-government-1957 | L33 | exhibition: February 25–April 28, 1957 | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
-| evd-buildings-for-business-and-government-1957-002 | units/event/buildings-for-business-and-government-1957 | 策展人 | moma-buildings-for-business-and-government-1957 | L43 | Arthur Drexler, Director | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
-| evd-buildings-for-business-and-government-1957-003 | units/event/buildings-for-business-and-government-1957 | 资助 | moma-buildings-for-business-and-government-1957 | L50 | On behalf of the Museum of Modern Art, the Director of the exhibition wishes to thank The Samuel Bronfman Foundation and The Chase Manhattan Bank for the generous support which has made possible the size and scope of both the exhibition and the catalogue. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |
-| evd-buildings-for-business-and-government-1957-004 | units/event/buildings-for-business-and-government-1957 | 参展项目 | moma-buildings-for-business-and-government-1957 | L78 | Of the six projects in this exhibition, the buildings for Joseph E. Seagram & Sons and the Chase Manhattan Bank are located in crowded urban areas; the St. Louis airport terminal serves as an entrance to the city. | basic_fact | book_moma-buildings-for-business-and-government-1957 | — |

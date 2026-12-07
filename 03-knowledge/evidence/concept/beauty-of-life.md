@@ -1,8 +1,0 @@
-# 证据：beauty-of-life
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-beauty-of-life-001 | units/concept/beauty-of-life | 危险 | morris-hopes-and-fears-for-art | L337 | a danger that the strongest and wisest of mankind, in striving to attain to a complete mastery over nature, should destroy her simplest and widest-spread gifts | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-beauty-of-life-002 | units/concept/beauty-of-life | 美的必要性 | morris-hopes-and-fears-for-art | L349 | for that beauty, which is what is meant by art, using the word in its widest sense, is, I contend, no mere accident to human life, which people can take or leave as they choose, but a positive necessity of life, if we are to live as nature meant us to; that is, unless we are content to be less than men. | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-beauty-of-life-003 | units/concept/beauty-of-life | 文明批判 | morris-hopes-and-fears-for-art | L353 | I say that the answer which must be made to that question justifies my fear that modern civilization is on the road to trample out all the beauty of life, and to make us less than men. | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-beauty-of-life-004 | units/concept/beauty-of-life | 历史判断 | morris-hopes-and-fears-for-art | L359 | down to very recent days everything that the hand of man touched was more or less beautiful: so that in those days all people who made anything shared in art, as well as all people who used the things so made: that is, all people shared in art. | source_claim | book_morris-hopes-and-fears-for-art | — |

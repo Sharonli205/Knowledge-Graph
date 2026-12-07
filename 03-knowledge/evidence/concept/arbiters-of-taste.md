@@ -1,8 +1,0 @@
-# 证据：arbiters-of-taste
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-arbiters-of-taste-001 | units/concept/arbiters-of-taste | 问题 | british-industrialisation-and-design-1830-1851 | L425 | The analysis of these changes would show who were the real arbiters of taste controlling the mass market. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-arbiters-of-taste-002 | units/concept/arbiters-of-taste | 商人角色 | british-industrialisation-and-design-1830-1851 | L7386 | Already in the second half of the eighteenth century the real arbiter of taste was no longer the designer or even the manufacturer, but the salesman, whose business it was both to sense every fluctuation in the public mood and, if possible, to anticipate change and to motivate fashion by a ceaseless flow of "novelties". | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-arbiters-of-taste-003 | units/concept/arbiters-of-taste | 生产者制造时尚 | british-industrialisation-and-design-1830-1851 | L7332 | As will be seen, fashion was to be the creation of producers rather than of consumers. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-arbiters-of-taste-004 | units/concept/arbiters-of-taste | 自我认知 | british-industrialisation-and-design-1830-1851 | L8151 | Moreover, manufacturers and merchants, the latter in particular, believed themselves to be the ultimate judges of design, the arbiters of taste. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |

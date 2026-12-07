@@ -1,7 +1,0 @@
-# 证据：indirect-imitation-of-nature
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-indirect-imitation-of-nature-001 | units/concept/indirect-imitation-of-nature | 术语 | dohmen-south-kensington-method-revisited | L225 | Reflecting this perspective, Keyser perceptively coined the term ‘indirect imitation of nature’ for the Victorian design reform movement (p.128), which Dutta extends to include the aesthetic ideology promoted by the South Kensington School (2007, p.103). | source_claim | article_dohmen-south-kensington-method-revisited | — |
-| evd-indirect-imitation-of-nature-002 | units/concept/indirect-imitation-of-nature | 教学目的 | dohmen-south-kensington-method-revisited | L184 | the declared aim of the South Kensington method thus is neither to copy historic styles nor to imitate nature, but to understand the latter’s underlying principles and to express them in exemplary ornament | source_claim | article_dohmen-south-kensington-method-revisited | — |
-| evd-indirect-imitation-of-nature-003 | units/concept/indirect-imitation-of-nature | 自然与装饰 | dohmen-south-kensington-method-revisited | L223 | the notion of an aesthetic-scientific discovery of the laws of form in nature, however, was closely linked to ornamentation | interpretive_claim | article_dohmen-south-kensington-method-revisited | — |

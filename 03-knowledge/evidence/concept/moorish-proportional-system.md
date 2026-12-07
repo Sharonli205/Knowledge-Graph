@@ -1,8 +1,0 @@
-# 证据：moorish-proportional-system
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-moorish-proportional-system-001 | units/concept/moorish-proportional-system | 重复与比例 | jones-alhambra-court-crystal-palace-1854 | L382 | Many of the ornaments are repeated in the various halls in different positions, and yet they always fit the places they occupy; the pattern never is interrupted or broken by any other than a natural division | source_claim | book_jones-alhambra-court-crystal-palace-1854 | — |
-| evd-moorish-proportional-system-002 | units/concept/moorish-proportional-system | 古典依据 | jones-alhambra-court-crystal-palace-1854 | L392 | that they determined always "that each part of a composition should be some aliquot part of the whole," | source_claim | book_jones-alhambra-court-crystal-palace-1854 | — |
-| evd-moorish-proportional-system-003 | units/concept/moorish-proportional-system | 单位倍数 | jones-alhambra-court-crystal-palace-1854 | L392 | the whole assemblage of forms and even each particular member was a multiple of some simple unit. | source_claim | book_jones-alhambra-court-crystal-palace-1854 | — |
-| evd-moorish-proportional-system-004 | units/concept/moorish-proportional-system | 水晶宫模数 | jones-alhambra-court-crystal-palace-1854 | L400 | The Crystal Palace itself derives much of its harmony and proportion from the strict observance of this rule: the unit in this case is 8 feet, and the main divisions are all multiples of this unit—24, 48, 72, 96, 120; so that the columns and girders range in every direction. | source_claim | book_jones-alhambra-court-crystal-palace-1854 | — |

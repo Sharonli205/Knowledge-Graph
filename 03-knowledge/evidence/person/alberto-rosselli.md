@@ -1,9 +1,0 @@
-# 证据：alberto-rosselli
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-alberto-rosselli-001 | units/person/alberto-rosselli | 生平 | ambasz-italy-new-domestic-landscape-1972 | L1664 | Alberto Rosselli, born in 1921, completed his study of architecture at the Politecnico of Milan, and since 1950 has been active in that city as designer as well as architect. | basic_fact | book_ambasz-italy-new-domestic-landscape-1972 | — |
-| evd-alberto-rosselli-002 | units/person/alberto-rosselli | 创办期刊 | ambasz-italy-new-domestic-landscape-1972 | L1664 | In 1953, he founded the periodical Stile Industria, which he continued to direct until 1963. | bibliographic_fact | book_ambasz-italy-new-domestic-landscape-1972 | — |
-| evd-alberto-rosselli-003 | units/person/alberto-rosselli | 协会职务 | ambasz-italy-new-domestic-landscape-1972 | L1664 | He has served as president of the ADI (Association for Industrial Design) and as a member of its Council. | basic_fact | book_ambasz-italy-new-domestic-landscape-1972 | — |
-| evd-alberto-rosselli-004 | units/person/alberto-rosselli | 移动住宅理念 | ambasz-italy-new-domestic-landscape-1972 | L1670 | But surely we can overcome the limitations of the mobile house by giving it a new form of expression, discovering in it the concept of the mobility of interior space, and of its transformation and connection with other spaces. | source_claim | book_ambasz-italy-new-domestic-landscape-1972 | — |
-| evd-alberto-rosselli-005 | units/person/alberto-rosselli | 扩展尺度 | ambasz-italy-new-domestic-landscape-1972 | L1678 | Its special characteristic is that it can be transformed from over 1,000 square feet (100 square meters) when in transit, to a maximum of 3,230 square feet (300 square meters) when totally expanded. | basic_fact | book_ambasz-italy-new-domestic-landscape-1972 | — |

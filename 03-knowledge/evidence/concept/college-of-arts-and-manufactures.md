@@ -1,9 +1,0 @@
-# 证据：college-of-arts-and-manufactures
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-college-of-arts-and-manufactures-001 | units/concept/college-of-arts-and-manufactures | 规划内容 | robertson-south-kensington-museum-in-context | L9 | He envisioned, on land not yet bought, a collection of institutions and museums across the whole range of educational endeavour. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-college-of-arts-and-manufactures-002 | units/concept/college-of-arts-and-manufactures | 名称 | robertson-south-kensington-museum-in-context | L9 | South Kensington was to be ‘A College of Arts and Manufactures’ (Burton 1999: 43). | basic_fact | article_robertson-south-kensington-museum-in-context | — |
-| evd-college-of-arts-and-manufactures-003 | units/concept/college-of-arts-and-manufactures | 愿景 | robertson-south-kensington-museum-in-context | L17 | Albert envisioned a metropolis of learning, organized around the production of useful knowledge and benefiting the entire nation. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-college-of-arts-and-manufactures-004 | units/concept/college-of-arts-and-manufactures | 规模 | robertson-south-kensington-museum-in-context | L9 | There were ninety-six candidates in all. | basic_fact | article_robertson-south-kensington-museum-in-context | — |
-| evd-college-of-arts-and-manufactures-005 | units/concept/college-of-arts-and-manufactures | 后续实现 | robertson-south-kensington-museum-in-context | L71 | At the turn of the last century, then, the Prince's vision might be said to be complete. | interpretive_claim | article_robertson-south-kensington-museum-in-context | — |

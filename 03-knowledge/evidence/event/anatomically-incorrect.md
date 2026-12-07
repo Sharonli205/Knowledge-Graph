@@ -1,9 +1,0 @@
-# 证据：anatomically-incorrect
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-anatomically-incorrect-001 | units/event/anatomically-incorrect | 主题与范围 | moma-making-choices-third-floor | L73 | Those created in and around Parisian Surrealism of the late 1920s through early 1940s are distinctive, however, in their violent dismantling and erotically charged distortion of the human form. | source_claim | book_moma-making-choices-third-floor | — |
-| evd-anatomically-incorrect-002 | units/event/anatomically-incorrect | 展览构成 | moma-making-choices-third-floor | L73 | This exhibition presents a complex range of bodily deformations found in the work of artists historically associated with Surrealism, punctuated by contemporary artworks that reimagine and update the theme. | source_claim | book_moma-making-choices-third-floor | — |
-| evd-anatomically-incorrect-003 | units/event/anatomically-incorrect | cadavre exquis | moma-making-choices-third-floor | L75 | The practice of combining dissimilar elements in one composition is captured in the form of the cadavre exquis (exquisite corpse), in which individual artists add separate parts to a single figure drawn on folded paper. | basic_fact | book_moma-making-choices-third-floor | — |
-| evd-anatomically-incorrect-004 | units/event/anatomically-incorrect | 两个极端 | moma-making-choices-third-floor | L85 | Within this exhibition, Bellmer's and Sherman's works function as extremes. | source_claim | book_moma-making-choices-third-floor | — |
-| evd-anatomically-incorrect-005 | units/event/anatomically-incorrect | 策展论点 | moma-making-choices-third-floor | L85 | These attacks on the architecture of the human body participate in a broader assault on political, social, and cultural norms. | interpretive_claim | book_moma-making-choices-third-floor | — |

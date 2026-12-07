@@ -1,8 +1,0 @@
-# 证据：isometric-drawing
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-isometric-drawing-001 | units/procedure/isometric-drawing | 提出者 | robertson-ruling-the-line-learning-to-draw | L1795 | Isometric drawing, described by Peter Booker (1979: 114-5) as the most influential mode of technical drawing in Britain, was developed and used by William Farish (1759-1837 | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
-| evd-isometric-drawing-002 | units/procedure/isometric-drawing | 操作简易 | robertson-ruling-the-line-learning-to-draw | L1809 | Farish’s system was deliberately simple, both visually and in execution, as it can be drawn | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
-| evd-isometric-drawing-003 | units/procedure/isometric-drawing | 投影规则 | robertson-ruling-the-line-learning-to-draw | L1809 | Straight lines, which lie in the three principal directions, are all at the same scale (i.e. they are not foreshortened), and the right angles contained by those lines are represented by either 60° or 120°. | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
-| evd-isometric-drawing-004 | units/procedure/isometric-drawing | 社会意涵 | robertson-ruling-the-line-learning-to-draw | L1842 | the visual record of isometrical drawing in context challenges other established interpretations of ‘gentlemanly’ modes of enquiry in experimental philosophy at this period. | interpretive_claim | book_robertson-ruling-the-line-learning-to-draw | — |

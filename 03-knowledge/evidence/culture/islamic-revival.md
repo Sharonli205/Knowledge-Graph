@@ -1,7 +1,0 @@
-# 证据：islamic-revival
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-islamic-revival-001 | units/culture/islamic-revival | 核心论点 | va-collecting-islam-kensington-connection | L3 | This talk looks at the work of a number of Orientalists of the 19th Century, including Owen Jones, Christopher Dresser and James Wild, and how their links to the Kensington area and the formation of the Victoria & Albert Museum was intrinsic to the eventual acceptance of an Islamic Revival in architecture and design, thus presenting a polychromatic rebuttal to the peculiar whiteness of this period’s neo-classical and Gothic Revivalist tendencies. | interpretive_claim | article_va-collecting-islam-kensington-connection | — |
-| evd-islamic-revival-002 | units/culture/islamic-revival | 接受阻力 | va-collecting-islam-kensington-connection | L89 | Jones experienced many problems creating an Islamic experience in architecture that was acceptable to his contemporaries. | source_claim | article_va-collecting-islam-kensington-connection | — |
-| evd-islamic-revival-003 | units/culture/islamic-revival | 方案评价 | va-collecting-islam-kensington-connection | L89 | Many of his competition designs were seen as too fantastical, far-fetched and impractical. | source_claim | article_va-collecting-islam-kensington-connection | — |

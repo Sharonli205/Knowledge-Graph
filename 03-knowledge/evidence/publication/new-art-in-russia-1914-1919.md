@@ -1,7 +1,0 @@
-# 证据：new-art-in-russia-1914-1919
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-new-art-in-russia-1914-1919-001 | units/publication/new-art-in-russia-1914-1919 | 出版信息 | lodder-russian-constructivism-1983-ch07 | L101 | This informative document was Umanskii's book entitled New Art in Russia, 1914–1919 (Neue Kunst in Russland 1914–1919), completed in Munich in February 1920 and published later the same year. | bibliographic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-new-art-in-russia-1914-1919-002 | units/publication/new-art-in-russia-1914-1919 | 时效局限 | lodder-russian-constructivism-1983-ch07 | L101 | Inevitably, therefore, while Umanskii's book contained much information of a very lucid and thorough kind concerning pre- and immediately postrevolutionary artistic developments in Russia, events had moved so fast that by the time of its publication, and certainly by mid-1921, its exposition of these latest developments was out of date. | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-new-art-in-russia-1914-1919-003 | units/publication/new-art-in-russia-1914-1919 | 内容边界 | lodder-russian-constructivism-1983-ch07 | L101 | Umanskii did not mention Constructivism, but he talked at length of Tatlinism as a radical aesthetic movement | basic_fact | book_lodder-russian-constructivism-1983 | — |

@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/DA-02-06_列奥尼多夫_列宁学院图纸_现代建筑1927年第4-5期_119-124页.pdf
-原文页码范围：p.1–p.7
-题名: Леонидов: Институт Ленина, 1927
-语言/参数: ru / cyrillic / is_ocr=True
-拆分方式: 整篇
-work_id: da-02-06-leonidov-lenin-institute-1927
-source-id: da-02-06-leonidov-lenin-institute-1927

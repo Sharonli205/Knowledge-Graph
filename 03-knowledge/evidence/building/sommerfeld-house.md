@@ -1,8 +1,0 @@
-# 证据：sommerfeld-house
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-sommerfeld-house-001 | units/building/sommerfeld-house | 完成 | james-chakraborty-bauhaus-culture-2006 | L736 | Despite the failure of the official plans for such a site, the Sommerfeld House, a project Gropius's office completed in 1922 (the same year the masters approved the creation of the experimental site) could be considered as such. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-sommerfeld-house-002 | units/building/sommerfeld-house | 设计 | james-chakraborty-bauhaus-culture-2006 | L736 | The house itself was designed by Gropius and Adolf Meyer and the interior by Gropius's associate Carl Fieger. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-sommerfeld-house-003 | units/building/sommerfeld-house | 工坊协作 | james-chakraborty-bauhaus-culture-2006 | L736 | Students and masters collaborated on other aspects of the environment. Marcel Breuer designed several pieces of furniture, and Joost Schmidt designed the fine woodwork on the stairs, doors, and the exterior. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-sommerfeld-house-004 | units/building/sommerfeld-house | 教学性质 | james-chakraborty-bauhaus-culture-2006 | L736 | Like the experimental building site and the Haus am Horn, built a year later for the Bauhaus's first major exhibition, the Sommerfeld House was a showcase for the ultimate goal of the school—a collaboration issuing in a building—rather than a training ground for beginning architects. | interpretive_claim | book_james-chakraborty-bauhaus-culture-2006 | — |

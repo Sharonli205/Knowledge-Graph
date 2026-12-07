@@ -1,7 +1,0 @@
-# 证据：archaic-suppressive-utopian
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-archaic-suppressive-utopian-001 | units/concept/archaic-suppressive-utopian | 三种策略 | forty-objects-of-desire-1986 | L145 | In the late 1920s and early 1930s, three basic types of solution were evolved, each one of which presented the same commodity, the wireless, in an entirely different way. | source_claim | book_forty-objects-of-desire-1986 | — |
-| evd-archaic-suppressive-utopian-002 | units/concept/archaic-suppressive-utopian | 理论概括 | forty-objects-of-desire-1986 | L153 | The three approaches evident in these radio cabinets, the archaic, the suppressive and the Utopian, have recurred so often in industrial design that they might be said to form a basic grammar or repertory of design imagery. | interpretive_claim | book_forty-objects-of-desire-1986 | — |
-| evd-archaic-suppressive-utopian-003 | units/concept/archaic-suppressive-utopian | 对形式追随功能的反驳 | forty-objects-of-desire-1986 | L155 | The logic of this argument is that all objects with the same use should look the same, but this is patently not the case, as a glance at, say, the history of ceramics will show: cups have been produced in an endless variety of designs. | interpretive_claim | book_forty-objects-of-desire-1986 | — |

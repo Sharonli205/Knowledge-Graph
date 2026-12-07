@@ -1,7 +1,0 @@
-# 证据：design-as-separate-activity
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-design-as-separate-activity-001 | units/concept/design-as-separate-activity | 形成条件 | forty-objects-of-desire-1986 | L397 | In the history of every industry, design has become necessary as a separate activity in production once a single craftsman ceases to be responsible for every stage of manufacture from conception to sale. | interpretive_claim | book_forty-objects-of-desire-1986 | — |
-| evd-design-as-separate-activity-002 | units/concept/design-as-separate-activity | 设计阶段的出现 | forty-objects-of-desire-1986 | L467 | However, when the manufacture of pots was broken down into processes carried out by different workers, an additional stage was required, the preparation of instructions for the various workmen to follow: in fact, a design stage. | source_claim | book_forty-objects-of-desire-1986 | — |
-| evd-design-as-separate-activity-003 | units/concept/design-as-separate-activity | 职业设计师的成因 | forty-objects-of-desire-1986 | L505 | Though the professional designer might have been able to conceive a very much more stylish and marketable product, the fact that there was work for him to do was the result not of his inventive genius, but of the division of labour in the factory. | interpretive_claim | book_forty-objects-of-desire-1986 | — |

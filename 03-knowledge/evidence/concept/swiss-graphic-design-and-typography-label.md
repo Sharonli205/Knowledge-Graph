@@ -1,7 +1,0 @@
-# 证据：swiss-graphic-design-and-typography-label
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-swiss-graphic-design-and-typography-label-001 | units/concept/swiss-graphic-design-and-typography-label | 非单一标签 | swiss-graphic-design-histories-introduction | L43 | It did not consider the outputs of the disciplines of graphic design and typography in Switzerland as a monolithic label or style, but as a multi-faceted construction within an international discourse. | source_claim | book_swiss-graphic-design-histories-introduction | — |
-| evd-swiss-graphic-design-and-typography-label-002 | units/concept/swiss-graphic-design-and-typography-label | 多视角分析 | swiss-graphic-design-histories-introduction | L61 | The overriding subjects “migration” and “translation” were replaced by a multi-perspective analysis of the label “Swiss graphic design and typography.” | source_claim | book_swiss-graphic-design-histories-introduction | — |
-| evd-swiss-graphic-design-and-typography-label-003 | units/concept/swiss-graphic-design-and-typography-label | 建构与话语 | swiss-graphic-design-histories-introduction | L65 | The dissemination of design through professional journals, exhibitions, and historiographical publications was studied in order to understand the construction of the label “Swiss graphic design and typography” and the continuities and ruptures in the discourse surrounding it. | source_claim | book_swiss-graphic-design-histories-introduction | — |

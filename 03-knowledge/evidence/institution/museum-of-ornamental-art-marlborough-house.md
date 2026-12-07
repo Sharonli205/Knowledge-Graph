@@ -1,8 +1,0 @@
-# 证据：museum-of-ornamental-art-marlborough-house
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-museum-of-ornamental-art-marlborough-house-001 | units/institution/museum-of-ornamental-art-marlborough-house | 收藏基础 | cole-fifty-years-of-public-work-vol-i-1884 | L2597 | was the purchase of art objects from the Great Exhibition, especially from the Indian collection. | source_claim | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
-| evd-museum-of-ornamental-art-marlborough-house-002 | units/institution/museum-of-ornamental-art-marlborough-house | 馆址 | cole-fifty-years-of-public-work-vol-i-1884 | L2601 | The idea of using Marlborough House, then unoccupied, came to the fore at this juncture. | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
-| evd-museum-of-ornamental-art-marlborough-house-003 | units/institution/museum-of-ornamental-art-marlborough-house | 展陈 | cole-fifty-years-of-public-work-vol-i-1884 | L2606 | The Queen came to the opening of them on the 17th May [1853], and offered to lend specimens of lace, for which I went to Buckingham Palace. | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
-| evd-museum-of-ornamental-art-marlborough-house-004 | units/institution/museum-of-ornamental-art-marlborough-house | 借展宗旨 | cole-fifty-years-of-public-work-vol-i-1884 | L2610 | It is hoped that this Museum may be made the means of originating and fostering similar institutions throughout the country. | source_claim | book_cole-fifty-years-of-public-work-vol-i-1884 | — |

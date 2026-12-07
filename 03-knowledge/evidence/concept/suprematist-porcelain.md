@@ -1,7 +1,0 @@
-# 证据：suprematist-porcelain
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-suprematist-porcelain-001 | units/concept/suprematist-porcelain | 形成 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07 | L89 | В 1922 году после переезда группы Малевича из Витебска в Петроград на Государственном фарфоровом заводе начинают работать Н.Суетин и И.Чашник и очень короткое время К.Малевич, который, однако, задал все же общую идею супрематического фарфора. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
-| evd-suprematist-porcelain-002 | units/concept/suprematist-porcelain | 风格特征 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07 | L91 | Супрематизм,—писала Е.Данько,—<…> вносит в фарфоровую живопись принципы, диаметрально противопо- ложные принципам чехонинского стиля. | source_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
-| evd-suprematist-porcelain-003 | units/concept/suprematist-porcelain | 器形与纹饰 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch07 | L112 | И хотя в 1923 году была выпущена супрематическая посуда новой формы (чайник и чашки Малевича, кувшин Суетина), в производство пошли в основном традиционные формы с новым супрематическим орнаментом. | source_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |

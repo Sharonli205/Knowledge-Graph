@@ -1,8 +1,0 @@
-# 证据：easel-picture-decorative-relation
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-easel-picture-decorative-relation-001 | units/concept/easel-picture-decorative-relation | 核心主张 | crane-ideals-in-art-1905 | L2199 | I am still of the opinion that the easel picture, properly considered and placed in its right relationship to its surroundings, by judicious treatment and hanging, and above all by a certain mural feeling, may be the acme of decoration. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-easel-picture-decorative-relation-002 | units/concept/easel-picture-decorative-relation | 装饰的本质 | crane-ideals-in-art-1905 | L2205 | This seems to point to the fact that true decoration lies rather in the sense of proportion and arrangement or distribution than in the use of particular units of ornament, styles, colours, or materials, and that one may destroy decorative effect by the very means of decoration | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-easel-picture-decorative-relation-003 | units/concept/easel-picture-decorative-relation | 壁画感 | crane-ideals-in-art-1905 | L2207 | What is really comprehended by the phrase is appropriate treatment, or mural feeling. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-easel-picture-decorative-relation-004 | units/concept/easel-picture-decorative-relation | 悬挂原则 | crane-ideals-in-art-1905 | L2229 | the placing of the picture so that its horizon or vanishing point shall be on a level with the eye of the spectator. | source_claim | book_crane-ideals-in-art-1905 | — |

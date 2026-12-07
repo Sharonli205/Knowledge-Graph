@@ -1,8 +1,0 @@
-# 证据：fundacao-oswaldo-cruz
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-fundacao-oswaldo-cruz-001 | units/institution/fundacao-oswaldo-cruz | 历史与建筑 | design-promocao-saude-fiocruz | L45 | Muito antes da utilização do conceito de promoção da saúde, Oswaldo Cruz ergueu o castelo de Manguinhos, unindo beleza e funcionalidade. | source_claim | article_design-promocao-saude-fiocruz | — |
-| evd-fundacao-oswaldo-cruz-002 | units/institution/fundacao-oswaldo-cruz | 主席 | design-promocao-saude-fiocruz | L70 | Em 1985 o sanitarista Sergio Arouca assumiu a presidência da Fiocruz. | basic_fact | article_design-promocao-saude-fiocruz | — |
-| evd-fundacao-oswaldo-cruz-003 | units/institution/fundacao-oswaldo-cruz | 设计部门 | design-promocao-saude-fiocruz | L74 | A criação de um núcleo de design industrial na Fiocruz fez parte da visão ampla de saúde de Sergio Arouca, que lutava pela saúde da população e, como Oswaldo Cruz, buscava igualmente o bem-estar dos cientistas, técnicos e demais trabalhadores que investigavam e contribuíam para a melhoria da saúde pública no mais importante instituto da área no Brasil. | source_claim | article_design-promocao-saude-fiocruz | — |
-| evd-fundacao-oswaldo-cruz-004 | units/institution/fundacao-oswaldo-cruz | 研究实验室 | design-promocao-saude-fiocruz | L100 | Para isso concentramos o foco no IOC, que entre as unidades da Fiocruz é a que reúne maior número de laboratórios de pesquisa. | basic_fact | article_design-promocao-saude-fiocruz | — |

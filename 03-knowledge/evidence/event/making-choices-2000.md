@@ -1,9 +1,0 @@
-# 证据：making-choices-2000
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-making-choices-2000-001 | units/event/making-choices-2000 | 性质与时间范围 | moma-making-choices-third-floor | L61 | Making Choices is a cycle of exhibitions that focuses on the years between 1920 and 1960, a period of great social and political turmoil and spirited artistic debate. | basic_fact | book_moma-making-choices-third-floor | — |
-| evd-making-choices-2000-002 | units/event/making-choices-2000 | 展览数量与来源 | moma-making-choices-third-floor | L61 | No general survey could encompass the art of this period without diminishing its essential variety. Making Choices instead presents twenty-four distinct exhibitions, all of them drawn entirely from the collection of The Museum of Modern Art. | source_claim | book_moma-making-choices-third-floor | — |
-| evd-making-choices-2000-003 | units/event/making-choices-2000 | 展览类型 | moma-making-choices-third-floor | L61 | Some concentrate on one artist's achievement or a single aspect of it; others explore broad artistic movements, themes, or traditions. | basic_fact | book_moma-making-choices-third-floor | — |
-| evd-making-choices-2000-004 | units/event/making-choices-2000 | 策展主张 | moma-making-choices-third-floor | L63 | Modern art is justly celebrated for its spirit of ceaseless invention; these exhibitions aim as well to stress its vital multiplicity. | source_claim | book_moma-making-choices-third-floor | — |
-| evd-making-choices-2000-005 | units/event/making-choices-2000 | 所属项目 | moma-making-choices-third-floor | L43 | Making Choices is part of MoMA2000, which is made possible by The Starr Foundation. | basic_fact | book_moma-making-choices-third-floor | — |

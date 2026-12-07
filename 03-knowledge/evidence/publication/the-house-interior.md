@@ -1,8 +1,0 @@
-# 证据：the-house-interior
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-the-house-interior-001 | units/publication/the-house-interior | 发表信息 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1948 | From a lecture given by Breuer at the Technical University, Delft, 1931, published in a slightly different form in the German magazine Bauwelt (7 May 1931). | bibliographic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-the-house-interior-002 | units/publication/the-house-interior | 室内观 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1950 | The crucial formation of the new home finds its initial solution from within, in other words, from the interior. | source_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-the-house-interior-003 | units/publication/the-house-interior | 机器住宅 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1972 | The necessity for the utmost economy in space demands a machine for living, which must actually be constructed like a machine, with engineering developments and the latest in mechanization. | source_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-the-house-interior-004 | units/publication/the-house-interior | 标准化 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1984 | Such units should be standard, so that they can be combined. The goal must be not to produce a finished model complete in itself, but rather to produce basic units that can be combined and recombined at any time. | source_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |

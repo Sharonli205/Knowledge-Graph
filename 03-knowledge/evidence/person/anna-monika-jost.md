@@ -1,9 +1,0 @@
-# 证据：anna-monika-jost
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-anna-monika-jost-001 | units/person/anna-monika-jost | 工作条件 | barbieri-fornari-walter-ballmer-olivetti | L144 | “When I was at Olivetti,” recalls Swiss graphic designer Anna Monika Jost, “they had a lot of money.” | source_claim | book_barbieri-fornari-walter-ballmer-olivetti | — |
-| evd-anna-monika-jost-002 | units/person/anna-monika-jost | 作品 | barbieri-fornari-walter-ballmer-olivetti | L158 | This is the case of the poster for the Olivetti Innovates exhibition in Hong Kong designed by Jost in 1966 | basic_fact | book_barbieri-fornari-walter-ballmer-olivetti | — |
-| evd-anna-monika-jost-003 | units/person/anna-monika-jost | 署名策略 | barbieri-fornari-walter-ballmer-olivetti | L158 | Jost hides her initials on the poster: the capital letters A, M and J are strategically placed within three circles along a slightly of-centre vertical line that follows the overall asymmetry of the composition. | basic_fact | book_barbieri-fornari-walter-ballmer-olivetti | — |
-| evd-anna-monika-jost-004 | units/person/anna-monika-jost | 离职 | barbieri-fornari-walter-ballmer-olivetti | L156 | When [in 1968] I told Zorzi that I was leaving, he was amazed to discover that I had never been hired, and said: ‘It’s a disgrace, because we’re the most socially aware company in Milan and the whole of Italy, and you’ve been here for over two years without a contract! | source_claim | book_barbieri-fornari-walter-ballmer-olivetti | — |
-| evd-anna-monika-jost-005 | units/person/anna-monika-jost | 补偿 | barbieri-fornari-walter-ballmer-olivetti | L156 | and he gave me 200,000 lire to compensate for the treatment I’d had to put up with. | source_claim | book_barbieri-fornari-walter-ballmer-olivetti | — |

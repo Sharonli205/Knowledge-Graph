@@ -1,7 +1,0 @@
-# 证据：competitive-tendering
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-competitive-tendering-001 | units/procedure/competitive-tendering | 引入与做法 | between-design-and-making | L2044 | At the Printing House (Fig. 4.4) Richard Castle instigated a more rigorous management structure than had previously been in place at the college, and introduced a system of competitive contracting, whereby different trades or contractors tendered costed estimates, vying against each other to win the building contract. | basic_fact | book_between-design-and-making | — |
-| evd-competitive-tendering-002 | units/procedure/competitive-tendering | 先例 | between-design-and-making | L2044 | This competitive process, which had been utilised on a larger scale by Wren at St Paul’s Cathedral, and later by the Office of Works, involved individual trades, who submitted their tenders or ‘proposals’ for work, which was then let to the lowest bidder. | basic_fact | book_between-design-and-making | — |
-| evd-competitive-tendering-003 | units/procedure/competitive-tendering | 效果 | between-design-and-making | L2044 | This not only ensured the best price for the client, it promoted higher quality work and increased control for the architect or overseer. | source_claim | book_between-design-and-making | — |

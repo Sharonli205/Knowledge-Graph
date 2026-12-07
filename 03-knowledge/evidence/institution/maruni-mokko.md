@@ -1,7 +1,0 @@
-# 证据：maruni-mokko
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-maruni-mokko-001 | units/institution/maruni-mokko | 战时转产 | designing-modern-japan-2022 | L992 | As dwindling metal supplies forced the military to look to alternate materials, Maruni Mokkō, a manufacturer of Western-style wooden furniture in Hiroshima prefecture, used personal connections and existing technical skills to gain contracts for wooden torpedo casings, fuel tanks and aeroplane wings. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-maruni-mokko-002 | units/institution/maruni-mokko | 战后 DH 家具畅销 | designing-modern-japan-2022 | L1179 | A variant on the dh card table and chairs, for example, became a strong seller for Maruni Mokkō, the furniture manufacturer in the mountains outside Hiroshima that had made wooden parts for military aircraft during the war. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-maruni-mokko-003 | units/institution/maruni-mokko | 1970 年代产品线 | designing-modern-japan-2022 | L1796 | Product planners and designers at the high-end furniture manufacturer Maruni Mokkō presented both cheery painted furniture and heavier, more formal European styles constructed with Southeast Asian hardwoods, sold through established department stores such as Mitsukoshi and Takashimaya. | basic_fact | book_designing-modern-japan-2022 | — |

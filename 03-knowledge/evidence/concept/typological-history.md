@@ -1,8 +1,0 @@
-# 证据：typological-history
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-typological-history-001 | units/concept/typological-history | 批评对象 | robertson-south-kensington-museum-in-context | L7 | Yet the history of the museum has generally been written teleologically and typologically, as though it were both inevitable and obvious that it should turn into an art museum. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-typological-history-002 | units/concept/typological-history | 方法论警告 | robertson-south-kensington-museum-in-context | L77 | this history should demonstrate the danger of typological histories. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-typological-history-003 | units/concept/typological-history | 研究目标 | robertson-south-kensington-museum-in-context | L75 | The larger goal of this rereading of the V & A's history, however, is to destabilize our notion of what a normative museum was in the nineteenth century. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-typological-history-004 | units/concept/typological-history | 替代路径 | robertson-south-kensington-museum-in-context | L77 | Locating the V & A in two spaces - the South Kensington site developed by the Commissioners of the Exhibition of 1851, and the national educational landscape - underscores both the contingencies of its development and its relationship to other comparable educational activities. | source_claim | article_robertson-south-kensington-museum-in-context | — |

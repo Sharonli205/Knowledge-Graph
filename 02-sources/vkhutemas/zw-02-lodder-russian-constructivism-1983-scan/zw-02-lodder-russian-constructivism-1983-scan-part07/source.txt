@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/ZW-02Russian constructivism -- Lodder, Christina -- New Haven, London, Unknown, 1983 -- Yale University Press.pdf
-原文页码范围：p.121–p.140
-题名: Russian Constructivism (scan excerpt)
-语言/参数: en / en / is_ocr=True
-拆分方式: 解析分段
-work_id: zw-02-lodder-russian-constructivism-1983-scan
-source-id: zw-02-lodder-russian-constructivism-1983-scan-part07

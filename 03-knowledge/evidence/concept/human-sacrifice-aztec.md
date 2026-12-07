@@ -1,8 +1,0 @@
-# 证据：human-sacrifice-aztec
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-human-sacrifice-aztec-001 | units/concept/human-sacrifice-aztec | 中心地位 | kubler-art-and-architecture-of-ancient-america-1962 | L846 | To explain the rapid rise of the Aztecs to this imperial power, and to account for the expressiveness of Aztec art – in short, to understand both their worldly expansion and their metaphysical motivation – we must discuss the central rite of Aztec life: human sacrifice. | interpretive_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-human-sacrifice-aztec-002 | units/concept/human-sacrifice-aztec | 宇宙论 | kubler-art-and-architecture-of-ancient-america-1962 | L848 | The Aztec cosmos was anchored upon the idea of sacrificial creation. | source_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-human-sacrifice-aztec-003 | units/concept/human-sacrifice-aztec | 血的债务 | kubler-art-and-architecture-of-ancient-america-1962 | L848 | Without human sacrifices the earth's fruits wither and men perish, so that the continuation of the universe hangs upon the payment of the blood debt. | source_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-human-sacrifice-aztec-004 | units/concept/human-sacrifice-aztec | 祭祀器具 | kubler-art-and-architecture-of-ancient-america-1962 | L929 | The ‘eagle vessels’ (cuauhxicalli) were used to hold the hearts of human sacrifices [52]. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |

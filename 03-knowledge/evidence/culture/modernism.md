@@ -1,9 +1,0 @@
-# 证据：modernism
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-modernism-001 | units/culture/modernism | 定义与时间 | fallan-design-history-2010 | L785 | There is a strong consensus that modernism describes an international tendency implemented in literature, music, theatre, painting and other cultural spheres from the late nineteenth century onwards. | source_claim | book_fallan-design-history-2010 | — |
-| evd-modernism-002 | units/culture/modernism | 设计中的歧义 | fallan-design-history-2010 | L789 | In design, the ambiguity of modernism might be exemplified by pointing to the correspondence between the two opposed modernities identified by Calinescu and two of the most distinct directions of modernist design | source_claim | book_fallan-design-history-2010 | — |
-| evd-modernism-003 | units/culture/modernism | 语义多变 | fallan-design-history-2010 | L791 | The Modernismus of 1920s Germany does not have the exact same meaning and content as the modernism of 1960s USA. | source_claim | book_fallan-design-history-2010 | — |
-| evd-modernism-004 | units/culture/modernism | 术语地位 | fallan-design-history-2010 | L791 | Thus, the vagueness of the term notwithstanding, modernism is an important and adequate term, because it itself was an integral part of the items and cultural reality it is used to describe. | interpretive_claim | book_fallan-design-history-2010 | — |
-| evd-modernism-005 | units/culture/modernism | 两种方向 | fallan-design-history-2010 | L789 | North American styling or streamlining might be said to build on the pragmatic, progress-oriented type of modernity, while Central European functionalism might be said to build on the idealistic, radical type of modernity. | source_claim | book_fallan-design-history-2010 | — |

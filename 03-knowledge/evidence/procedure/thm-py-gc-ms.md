@@ -1,8 +1,0 @@
-# 证据：thm-py-gc-ms
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-thm-py-gc-ms-001 | units/procedure/thm-py-gc-ms | 技术原理 | getty-french-rococo-ebenisterie | L245 | The resulting protocol, which relies on the instrumental technique of pyrolysis gas chromatography–mass spectrometry with thermally assisted hydrolysis and methylation (THM-py/GC-MS) | basic_fact | book_getty-french-rococo-ebenisterie | — |
-| evd-thm-py-gc-ms-002 | units/procedure/thm-py-gc-ms | 分析能力 | getty-french-rococo-ebenisterie | L245 | The THM-py/GC-MS analysis separates and characterizes each of the hundreds of molecular compounds that are present in each sample. | basic_fact | book_getty-french-rococo-ebenisterie | — |
-| evd-thm-py-gc-ms-003 | units/procedure/thm-py-gc-ms | 判别东亚/欧洲 | getty-french-rococo-ebenisterie | L249 | The analytical techniques used at the Getty not only readily distinguish European lacquer from Asian lacquer, but can often reveal the regional origin of Asian examples. | source_claim | book_getty-french-rococo-ebenisterie | — |
-| evd-thm-py-gc-ms-004 | units/procedure/thm-py-gc-ms | 原料发现 | getty-french-rococo-ebenisterie | L249 | it is now known that two other types of less expensive lacquer were frequently mixed into Chinese and Japanese export lacquer during the seventeenth and eighteenth centuries: thitsi-type lacquer (often called Burmese lacquer), from Southeast Asian trees of the genus Gluta, and laccol-type lacquer (also known as Vietnamese lacquer), from trees of the species Toxicodendron succedaneum. | basic_fact | book_getty-french-rococo-ebenisterie | — |

@@ -1,7 +1,0 @@
-# 证据：piazza-san-marco
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-piazza-san-marco-001 | units/place/piazza-san-marco | 地位 | psarra-the-venice-variations | L935 | The Piazza San Marco in particular, with the Basilica of San Marco, the Ducal Palace, the Campanile and associated structures in the Bacino (the Basin of San Marco), was the epicentre of Venice, the seat of its religious and political power. | basic_fact | book_psarra-the-venice-variations | — |
-| evd-piazza-san-marco-002 | units/place/piazza-san-marco | 位置 | psarra-the-venice-variations | L967 | The island of San Marco has a strategic position, controlling the entrance to the Grand Canal and the route towards the littoral islands that separate the lagoon from the Adriatic. | basic_fact | book_psarra-the-venice-variations | — |
-| evd-piazza-san-marco-003 | units/place/piazza-san-marco | 空间句法 | psarra-the-venice-variations | L1029 | While the property of integration reveals the strength of San Marco and the Rialto in the context of the city as a whole, the measure of choice shows that the Piazza and the two squares on either side of the Rialto Bridge (San Giacomo and San Bartolomeo) have the highest values in comparison with all the other campi in the city (Figure 2.13). | source_claim | book_psarra-the-venice-variations | — |

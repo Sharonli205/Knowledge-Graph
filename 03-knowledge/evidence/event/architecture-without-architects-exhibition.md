@@ -1,7 +1,0 @@
-# 证据：architecture-without-architects-exhibition
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-architecture-without-architects-exhibition-001 | units/event/architecture-without-architects-exhibition | 展期与主办 | rudofsky-architecture-without-architects | L75 | The exhibition Architecture Without Architects, shown at the Museum of Modern Art from November 9, 1964 to February 7, 1965, was commissioned by the Department of Circulating Exhibitions under the auspices of the International Council of the Museum of Modern Art. | basic_fact | book_rudofsky-architecture-without-architects | — |
-| evd-architecture-without-architects-exhibition-002 | units/event/architecture-without-architects-exhibition | 筹备与设计 | rudofsky-architecture-without-architects | L75 | Both the exhibition and the accompanying publication were prepared and designed by the author, Consultant to the Department of Architecture and Design. | basic_fact | book_rudofsky-architecture-without-architects | — |
-| evd-architecture-without-architects-exhibition-003 | units/event/architecture-without-architects-exhibition | 展览性质 | rudofsky-architecture-without-architects | L108 | It is frankly polemic, comparing as it does, if only by implication, the serenity of the architecture in so-called underdeveloped countries with the architectural blight in industrial countries. | source_claim | book_rudofsky-architecture-without-architects | — |

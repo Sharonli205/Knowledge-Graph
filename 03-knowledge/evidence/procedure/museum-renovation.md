@@ -1,8 +1,0 @@
-# 证据：museum-renovation
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-museum-renovation-001 | units/procedure/museum-renovation | 定义与起源 | moma-architecture-of-museums | L310 | Renovation, or adaptation of an existing structure to better suit museum purposes, represented the first modifications in museum architecture, such as Hubert Robert's proposals for skylights in the Grande Galerie of the Louvre in 1802. | basic_fact | book_moma-architecture-of-museums | — |
-| evd-museum-renovation-002 | units/procedure/museum-renovation | 代表人物 | moma-architecture-of-museums | L310 | Italian architects, in particular Carlo Scarpa and Franco Albini, are renowned for their renovation of buildings and reorganization of collections. | basic_fact | book_moma-architecture-of-museums | — |
-| evd-museum-renovation-003 | units/procedure/museum-renovation | 手法与目的 | moma-architecture-of-museums | L310 | Their manner of asymmetrical composition, pointed juxtapositions, calculated intervals, and the expression of structure in supports introduce alien elements whose function is to divorce an object from its time and place to make it more intensely visible. | source_claim | book_moma-architecture-of-museums | — |
-| evd-museum-renovation-004 | units/procedure/museum-renovation | 历史意义 | moma-architecture-of-museums | L308 | In fact, architects revolutionized museum design from within long before they had a chance to build new museums. | interpretive_claim | book_moma-architecture-of-museums | — |

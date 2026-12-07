@@ -1,9 +1,0 @@
-# 证据：habitat-revista
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-habitat-revista-001 | units/publication/habitat-revista | 刊物定位 | questao-moda-moderna-brasileira-masp | L7 | Análise baseada no periódico Habitat, principal órgão modernista do Masp, bem como na revista O Cruzeiro. | source_claim | article_questao-moda-moderna-brasileira-masp | — |
-| evd-habitat-revista-002 | units/publication/habitat-revista | 编辑与年代 | questao-moda-moderna-brasileira-masp | L19 | os exemplares 1 a 9 das revistas Habitat, editados por Lina Bo e P. M. Bardi entre 1950 e 1953 | bibliographic_fact | article_questao-moda-moderna-brasileira-masp | — |
-| evd-habitat-revista-003 | units/publication/habitat-revista | 时尚报道 | questao-moda-moderna-brasileira-masp | L15 | Atividades para a promoção de design têxtil e de moda tiveram destaques no período, o que pode ser percebido por meio do acervo do museu, das atividades relacionadas ao ensino e de textos e de imagens publicados na revista Habitat, desde 1950 até 1953 | basic_fact | article_questao-moda-moderna-brasileira-masp | — |
-| evd-habitat-revista-004 | units/publication/habitat-revista | 第 9 期 | questao-moda-moderna-brasileira-masp | L297 | dedicado quase que exclusivamente às atividades do Centro de Estudos da Moda Brasileira | bibliographic_fact | article_questao-moda-moderna-brasileira-masp | — |
-| evd-habitat-revista-005 | units/publication/habitat-revista | 功能 | questao-moda-moderna-brasileira-masp | L299 | A Habitat tinha a função de divulgar as atividades do Masp e também colaborar para a formação do público do museu, em estreita relação com o IAC-Masp e com o acervo do Masp. | source_claim | article_questao-moda-moderna-brasileira-masp | — |

@@ -1,8 +1,0 @@
-# 证据：oral-history
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-oral-history-001 | units/procedure/oral-history | 定义与作用 | conway-design-history-students-handbook-1987 | L178 | For recent periods of the last sixty or so years, the techniques of oral history, recording the memories of those who were there and experienced working in a particular factory, or using a particular design, have made a significant contribution to areas that were previously ‘hidden from history’. | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-oral-history-002 | units/procedure/oral-history | 局限 | conway-design-history-students-handbook-1987 | L178 | Obviously there are limitations to how far back in time you can reach by this method and there are real challenges in disentangling what is ‘remembered’ and what actually took place. | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-oral-history-003 | units/procedure/oral-history | 家具史应用 | conway-design-history-students-handbook-1987 | L542 | interviews with designers, directors, workers, managers and sales representatives as well as consumers have all added to our knowledge of how and why furniture is or was designed and made. | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-oral-history-004 | units/procedure/oral-history | 史料地位 | conway-design-history-students-handbook-1987 | L1043 | A further primary source is the memory of living designers, using the techniques of oral history. | source_claim | book_conway-design-history-students-handbook-1987 | — |

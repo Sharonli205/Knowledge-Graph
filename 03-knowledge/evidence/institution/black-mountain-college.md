@@ -1,8 +1,0 @@
-# 证据：black-mountain-college
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-black-mountain-college-001 | units/institution/black-mountain-college | 创办年代与地点 | thinking-through-craft-2007 | L534 | in 1933 in North Carolina. The school is widely celebrated for its history as a cauldron of the postwar avant-garde but it was also a notable milestone in educational practice. | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-black-mountain-college-002 | units/institution/black-mountain-college | 组织者与师资 | thinking-through-craft-2007 | L534 | The organizers of the college had come from Rollins University, which was itself a bastion of Progressivism; but what really made Black Mountain unique from the point of view of educational theory was the presence of Anni and Josef Albers on the faculty. | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-black-mountain-college-003 | units/institution/black-mountain-college | 学生的工艺生产 | thinking-through-craft-2007 | L542 | Black Mountain students engaged in craft production partly with a view to becoming economically self-suficient; but they did so mainly by producing necessities for themselves (including the building of the school itself) and goods for informal craft sales in nearby Asheville. | source_claim | book_thinking-through-craft-2007 | — |
-| evd-black-mountain-college-004 | units/institution/black-mountain-college | 非工业导向 | thinking-through-craft-2007 | L542 | There was also nothing in his teaching that implied that the Black Mountain students should develop models for industry | source_claim | book_thinking-through-craft-2007 | — |

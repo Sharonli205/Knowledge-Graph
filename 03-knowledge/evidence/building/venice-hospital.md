@@ -1,8 +1,0 @@
-# 证据：venice-hospital
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-venice-hospital-001 | units/building/venice-hospital | 设计缘起 | psarra-the-venice-variations | L1473 | When he accepted an invitation from Venice to design a new hospital in 1964, he had already generated some of the key tenets of Modernism, in various works from small houses to large urban projects, and experimented with the concept of the architectural promenade. | basic_fact | book_psarra-the-venice-variations | — |
-| evd-venice-hospital-002 | units/building/venice-hospital | 设计理念 | psarra-the-venice-variations | L1473 | As opposed to the clean-slate approach used in his early work, the Hospital was inspired by the calli (streets) and campielli (squares) of Venice. | source_claim | book_psarra-the-venice-variations | — |
-| evd-venice-hospital-003 | units/building/venice-hospital | 空间形式 | psarra-the-venice-variations | L1492 | Le Corbusier presented the project on pilotis, like the Ducal Palace, and developed what many critics consider to be an example of a ‘Matbuilding’, that is, a building without walls, overcoming the boundary between itself and the city. | source_claim | book_psarra-the-venice-variations | — |
-| evd-venice-hospital-004 | units/building/venice-hospital | 结局 | psarra-the-venice-variations | L1494 | The team continued working under Jullian’s direction on a design that took more than nine years to develop and was never built. | basic_fact | book_psarra-the-venice-variations | — |

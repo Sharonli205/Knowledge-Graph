@@ -1,9 +1,0 @@
-# 证据：feminist-history
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-feminist-history-001 | units/concept/feminist-history | 作用 | conway-design-history-students-handbook-1987 | L178 | Feminist history has also made a significant contribution to rescuing women designers previously ‘hidden from history’ | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-feminist-history-002 | units/concept/feminist-history | 方法 | conway-design-history-students-handbook-1987 | L544 | But a feminist analysis involves more than ridding the subject of sexist terminology and assumptions. Art historians have retrieved many women artists from obscurity and design historians are beginning to do the same for women designers. | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-feminist-history-003 | units/concept/feminist-history | 解释排斥 | conway-design-history-students-handbook-1987 | L546 | Nevertheless, a feminist analysis is necessary to explain the exclusion of women from furniture making and design at certain times in history. | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-feminist-history-004 | units/concept/feminist-history | 消费者视角 | conway-design-history-students-handbook-1987 | L546 | Furthermore, the role of women as consumers is an important but neglected factor in furniture history, as is the types of interiors created by women. | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-feminist-history-005 | units/concept/feminist-history | 室内史 | conway-design-history-students-handbook-1987 | L803 | this awaits detailed study, although feminist history has made a promising start | source_claim | book_conway-design-history-students-handbook-1987 | — |

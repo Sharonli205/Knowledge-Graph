@@ -1,9 +1,0 @@
-# 证据：teoriya-postroeniya-arkhitekturnykh-organizmov
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-teoriya-postroeniya-arkhitekturnykh-organizmov-001 | units/concept/teoriya-postroeniya-arkhitekturnykh-organizmov | 形成 | vkhutemas-1995-khan-magomedov-ch03 | L1000 (p.181–200) | И. Голосов разрабатывает теорию построения архитектурных организмов | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
-| evd-teoriya-postroeniya-arkhitekturnykh-organizmov-002 | units/concept/teoriya-postroeniya-arkhitekturnykh-organizmov | 年代 | vkhutemas-1995-khan-magomedov-ch03 | L1038 (p.201–220) | разрабатывалась И. Голосовым в 1920--1924 годах | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
-| evd-teoriya-postroeniya-arkhitekturnykh-organizmov-003 | units/concept/teoriya-postroeniya-arkhitekturnykh-organizmov | 核心区分 | vkhutemas-1995-khan-magomedov-ch03 | L1004 (p.181–200) | отличает от формы еенейтральность квесу, структуре,материалу, плотности | source_claim | book_vkhutemas-1995-khan-magomedov | — |
-| evd-teoriya-postroeniya-arkhitekturnykh-organizmov-r01 | units/concept/teoriya-postroeniya-arkhitekturnykh-organizmov | operationalized_by | vkhutemas-1995-khan-magomedov-ch03 | L1000,L1054 | теорию построения архитектурных организмов, которую он использовал для архитектурной пропедевтики… В МПИ И. Голосов преподавал «Архитектурное построение» | source_claim | book_vkhutemas-1995-khan-magomedov-ch03 | — |
-| evd-teoriya-postroeniya-arkhitekturnykh-organizmov-a01 | units/concept/teoriya-postroeniya-arkhitekturnykh-organizmov | proposed_by | vkhutemas-1995-khan-magomedov-ch03 | L1000 | В начале 20-х годов И. Голосов разрабатывает теорию построения архитектурных организмов | source_claim | book_vkhutemas-1995-khan-magomedov-ch03 | — |

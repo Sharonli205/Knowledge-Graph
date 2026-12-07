@@ -1,7 +1,0 @@
-# 证据：painting-photography-film
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-painting-photography-film-001 | units/publication/painting-photography-film | 出版 | james-chakraborty-bauhaus-culture-2006 | L604 | When his book Malerei, Fotografie, Film (Painting, Photography, Film) was published as the eighth Bauhaus book in 1925, painters at the Bauhaus complained that their medium was losing influence. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-painting-photography-film-002 | units/publication/painting-photography-film | 性质 | james-chakraborty-bauhaus-culture-2006 | L661 | Painting, Photography, Film became a primer for the new photographic medium. | source_claim | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-painting-photography-film-003 | units/publication/painting-photography-film | 影响 | james-chakraborty-bauhaus-culture-2006 | L702 | The publication of the eighth Bauhaus book, Painting, Photography, Film, with its proselytizing synthesis of the technological and the creative and its subsequent circulation throughout Europe and the United States, contributed to elevating the photographic image into a signifier of the material present as well as of a better future | interpretive_claim | book_james-chakraborty-bauhaus-culture-2006 | — |

@@ -1,8 +1,0 @@
-# 证据：exhibition-trophy
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-exhibition-trophy-001 | units/concept/exhibition-trophy | 定义 | woodson-boulton-capturing-the-world-exhibition-trophies | L12 | Exhibition trophies became a solution to the nineteenth-century design problem of representing progress, imperial power, extractive superabundance, control of the natural world, and industrial capacity. | source_claim | article_woodson-boulton-capturing-the-world-exhibition-trophies | — |
-| evd-exhibition-trophy-002 | units/concept/exhibition-trophy | 功能 | woodson-boulton-capturing-the-world-exhibition-trophies | L34 | Exhibition trophies solved the nineteenth-century design problem of representing imperial power, extractive superabundance, and industrial capacity. | source_claim | article_woodson-boulton-capturing-the-world-exhibition-trophies | — |
-| evd-exhibition-trophy-003 | units/concept/exhibition-trophy | 学术评价 | woodson-boulton-capturing-the-world-exhibition-trophies | L32 | Pamela Simpson has noted that “[t]rophy displays were the symbols of plenitude, the visual representations of the gospel of industrial progress.” | source_claim | article_woodson-boulton-capturing-the-world-exhibition-trophies | — |
-| evd-exhibition-trophy-004 | units/concept/exhibition-trophy | 文化作用 | woodson-boulton-capturing-the-world-exhibition-trophies | L184 | Trophies were an important part of the cultural work that went into normalizing and naturalizing modern imperialism and its cultures of excess and superabundance | interpretive_claim | article_woodson-boulton-capturing-the-world-exhibition-trophies | — |

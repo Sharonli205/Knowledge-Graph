@@ -1,8 +1,0 @@
-# 证据：sustainable-product-categories
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-sustainable-product-categories-001 | units/concept/sustainable-product-categories | 分类主张 | julier-pleasurable-sustainable-spoons-and-cities | L19 | There is a steady stream of new sustainable products that, ironically, add to the global system of novelty. These may be categorised into three types. | source_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |
-| evd-sustainable-product-categories-002 | units/concept/sustainable-product-categories | 遗产型 | julier-pleasurable-sustainable-spoons-and-cities | L21 | Firstly we have the heritage category of sustainable products, ones that hark back to a pre-carbon economy. | source_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |
-| evd-sustainable-product-categories-003 | units/concept/sustainable-product-categories | 现代性替代型 | julier-pleasurable-sustainable-spoons-and-cities | L23 | A second category of sustainable products aligns itself with conceptions of modernity. | source_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |
-| evd-sustainable-product-categories-004 | units/concept/sustainable-product-categories | 行动主义型 | julier-pleasurable-sustainable-spoons-and-cities | L25 | Finally, an emergent category might be called activism products. Here the consumption thereof is much more self-consciously positional. | source_claim | article_julier-pleasurable-sustainable-spoons-and-cities | — |

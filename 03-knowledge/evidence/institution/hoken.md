@@ -1,8 +1,0 @@
-# 证据：hoken
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-hoken-001 | units/institution/hoken | 成立与会长 | weisenfeld-fine-art-of-persuasion-2025 | L2299 | By 1941 Japan’s merging of commercial publicity with political propaganda was complete. Just prior, late in the previous year, Yamana was appointed chairman of the Society for the Study of News Techniques (Hōdō Gijutsu Kenkyūkai, 1940–45), or Hōken for short. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-hoken-002 | units/institution/hoken | 规模与目标 | weisenfeld-fine-art-of-persuasion-2025 | L2299 | The Hōken society reached close to fifty members at its height and touted the goal of “unifying the country and the people,” producing a range of propaganda projects while promoting research on propaganda at home and abroad. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-hoken-003 | units/institution/hoken | 成员构成 | weisenfeld-fine-art-of-persuasion-2025 | L2301 | The Hōken membership read like a who’s who of corporate advertising and design during the period. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-hoken-004 | units/institution/hoken | 政府协作 | weisenfeld-fine-art-of-persuasion-2025 | L2301 | With Arai as their liaison, the Hōken coordinated closely with the Cabinet Information Bureau’s (cib) division for “enlightenment propaganda” (keihatsu senden) under supervisor Komatsu Takaaki. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

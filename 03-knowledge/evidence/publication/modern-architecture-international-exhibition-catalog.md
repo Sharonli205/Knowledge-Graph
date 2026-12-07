@@ -1,7 +1,0 @@
-# 证据：modern-architecture-international-exhibition-catalog
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-modern-architecture-international-exhibition-catalog-001 | units/publication/modern-architecture-international-exhibition-catalog | 书名与展期 | moma-modern-architecture-international-exhibition | L1 | Modern architecture : international exhibition, New York, Feb. 10 to March 23, 1932, Museum of Modern Art | bibliographic_fact | book_moma-modern-architecture-international-exhibition | — |
-| evd-modern-architecture-international-exhibition-catalog-002 | units/publication/modern-architecture-international-exhibition-catalog | 印量 | moma-modern-architecture-international-exhibition | L2490 | FIVE THOUSAND COPIES OF THIS CATALOG WERE PRINTED FOR THE TRUSTEES OF THE MUSEUM OF MODERN ART, BY THE PLANDOME PRESS OF NEW YORK, FEBRUARY, NINETEEN THIRTY-TWO | bibliographic_fact | book_moma-modern-architecture-international-exhibition | — |
-| evd-modern-architecture-international-exhibition-catalog-003 | units/publication/modern-architecture-international-exhibition-catalog | 编者与内容 | moma-modern-architecture-international-exhibition | L409 | In the following pages Mr. Hitchcock and Mr. Johnson have outlined its history $^{1}$ and its extent. | source_claim | book_moma-modern-architecture-international-exhibition | — |

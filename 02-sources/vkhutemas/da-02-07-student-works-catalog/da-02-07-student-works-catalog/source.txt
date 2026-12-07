@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/DA-02-07_呼捷马斯学生作品馆藏图录_图书馆目录检索结果.pdf
-原文页码范围：p.1–p.1
-题名: Каталог студенческих работ ВХУТЕМАСа
-语言/参数: ch / ch / is_ocr=False
-拆分方式: 整篇
-work_id: da-02-07-student-works-catalog
-source-id: da-02-07-student-works-catalog

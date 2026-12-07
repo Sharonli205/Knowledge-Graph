@@ -1,7 +1,0 @@
-# 证据：grand-ducal-saxon-school-of-arts-and-crafts
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-grand-ducal-saxon-school-of-arts-and-crafts-001 | units/institution/grand-ducal-saxon-school-of-arts-and-crafts | 创立 | james-chakraborty-bauhaus-culture-2006 | L312 | Commissioned to build new buildings for the Grand Ducal School of Arts and Crafts between 1904 and 1911, van de Velde also became the school's founding director in 1907. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-grand-ducal-saxon-school-of-arts-and-crafts-002 | units/institution/grand-ducal-saxon-school-of-arts-and-crafts | 定位 | james-chakraborty-bauhaus-culture-2006 | L519 | Like its successor, van de Velde's school was also intended to be a research laboratory for local industry, which it could assist by generating new designs and educating designers. | source_claim | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-grand-ducal-saxon-school-of-arts-and-crafts-003 | units/institution/grand-ducal-saxon-school-of-arts-and-crafts | 女性教育 | james-chakraborty-bauhaus-culture-2006 | L521 | While Gropius attempted with some success to confine female students to the weaving workshop, van de Velde appears to have been comfortable with the composition of a student body in which women consistently outnumbered men. | source_claim | book_james-chakraborty-bauhaus-culture-2006 | — |

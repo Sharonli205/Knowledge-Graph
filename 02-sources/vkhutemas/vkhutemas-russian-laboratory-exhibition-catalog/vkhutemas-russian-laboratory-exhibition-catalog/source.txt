@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/Vkhutemas A Russian Laboratory of Modernity（展览图录）.pdf
-原文页码范围：p.1–p.7
-题名: Vkhutemas: A Russian Laboratory of Modernity
-语言/参数: en / en / is_ocr=False
-拆分方式: 整篇
-work_id: vkhutemas-russian-laboratory-exhibition-catalog
-source-id: vkhutemas-russian-laboratory-exhibition-catalog

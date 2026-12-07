@@ -1,9 +1,0 @@
-# 证据：fuzhou-woodcarving
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-fuzhou-woodcarving-001 | units/procedure/fuzhou-woodcarving | 源流 | chinese-arts-crafts-2006 | L1092 | Fujian longan (Euphoria longan, evergreen tree) carving developed from furniture decoration and statue-of-Buddha carving, matured around the end of Ming Dynasty and the beginning of Qing Dynasty. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-fuzhou-woodcarving-002 | units/procedure/fuzhou-woodcarving | 材料 | chinese-arts-crafts-2006 | L1092 | Longan is slightly brittle in texture, fine grained, reddish brown in color, mainly growing in the southern area of Fujian Province. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-fuzhou-woodcarving-003 | units/procedure/fuzhou-woodcarving | 根雕特色 | chinese-arts-crafts-2006 | L1092 | The trunk in particular the roots of old-age longan, often grows to be either spectacular or grotesque, which is an ideal wood for engraving. Root carving therefore becomes the unique variety of Fuzhou woodcarving. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-fuzhou-woodcarving-004 | units/procedure/fuzhou-woodcarving | 因材施艺 | chinese-arts-crafts-2006 | L1092 | Local artisans, making the best use of its natural shape, by chopping with axe or cutting with chisel, have the twisted roots with their rough nodes carved into all sorts of figures, birds and beasts in shapes vivid and artistically exaggerated. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-fuzhou-woodcarving-005 | units/procedure/fuzhou-woodcarving | 打磨色泽 | chinese-arts-crafts-2006 | L1092 | Fuzhou woodcarving when smoothed and polished can reveal unsophisticated brass yellow or orange color that will never fade. | basic_fact | book_chinese-arts-crafts-2006 | — |

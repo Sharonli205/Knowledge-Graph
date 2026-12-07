@@ -1,8 +1,0 @@
-# 证据：marchand-mercier
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-marchand-mercier-001 | units/term/marchand-mercier | 定义 | getty-french-rococo-ebenisterie | L261 | The panels of Japanese and Chinese lacquer that were used to decorate contemporary pieces of Parisian high-style furniture in the mid-eighteenth century were supplied to cabinetmakers primarily by marchands-merciers, who were both merchants of objets d'art and interior decorators for the fashionable elites. | basic_fact | book_getty-french-rococo-ebenisterie | — |
-| evd-marchand-mercier-002 | units/term/marchand-mercier | 与工匠的关系 | getty-french-rococo-ebenisterie | L872 | The total number of works is small because Van Risenburgh worked specifically at the order of marchands-merciers and not for stock or private commissions. | source_claim | book_getty-french-rococo-ebenisterie | — |
-| evd-marchand-mercier-003 | units/term/marchand-mercier | 订货例证 | getty-french-rococo-ebenisterie | L1372 | The order for this commode was almost certainly made by the marchand-mercier Thomas Joachim Hébert, for whom Van Risenburgh worked until 1750. | source_claim | book_getty-french-rococo-ebenisterie | — |
-| evd-marchand-mercier-004 | units/term/marchand-mercier | 店标例证 | getty-french-rococo-ebenisterie | L3476 | The Museum's commode bears two trade labels of the marchand-mercier François Darnault, or François Charles Darnault, pasted above and below the carcass, giving the name of the shop as Au Roy d'Espagne in the rue de la Monnaie. | basic_fact | book_getty-french-rococo-ebenisterie | — |

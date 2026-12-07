@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/DA-02-05_克鲁季科夫_飞行城市交通舱_官方配图与原件线索.pdf
-原文页码范围：p.1–p.1
-题名: Крутиков: летающий город
-语言/参数: ch / ch / is_ocr=True
-拆分方式: 整篇
-work_id: da-02-05-krutikov-flying-city
-source-id: da-02-05-krutikov-flying-city

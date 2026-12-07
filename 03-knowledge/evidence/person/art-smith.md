@@ -1,9 +1,0 @@
-# 证据：art-smith
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-art-smith-001 | units/person/art-smith | 流派归属 | thinking-through-craft-2007 | L204 | A group of jewelers who were influenced by popular Surrealism (Dalí rather than Bataille) formed the core of this tendency: among them Sam Kramer, Ed Weiner and Art Smith, all of whom had shops in the lower part of Manhattan. | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-art-smith-002 | units/person/art-smith | 以人体为骨架 | thinking-through-craft-2007 | L204 | Toni Greenbaum contrasts his production to the superficially similar works of Calder, who (like Smith) made much use of twisted and spiraling wire: “where Alexander Calder’s jewelry could exist artistically—independent of the body—Smith’s relied on the human form as armature.” | source_claim | book_thinking-through-craft-2007 | — |
-| evd-art-smith-003 | units/person/art-smith | 负空间 | thinking-through-craft-2007 | L204 | Smith himself noted that he used negative space “very accurately, very concretely.” | source_claim | book_thinking-through-craft-2007 | — |
-| evd-art-smith-004 | units/person/art-smith | 政治意味 | thinking-through-craft-2007 | L204 | The fact that his chosen models were African-American, like the artist himself, gave this performance an implicitly political charge: in an age when the slogan “black is beautiful” was current, Smith was clearly celebrating the skin beneath the ornament. | interpretive_claim | book_thinking-through-craft-2007 | — |
-| evd-art-smith-005 | units/person/art-smith | 代表作 | thinking-through-craft-2007 | L209 | Figure 1.6 Art Smith, Mobile Neckpiece, ca. 1969. Textured bronze. American Craft Council archive. Photograph by Lida Moser. | bibliographic_fact | book_thinking-through-craft-2007 | — |

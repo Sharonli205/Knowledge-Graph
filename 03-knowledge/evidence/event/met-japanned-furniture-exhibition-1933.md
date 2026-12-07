@@ -1,9 +1,0 @@
-# 证据：met-japanned-furniture-exhibition-1933
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-met-japanned-furniture-exhibition-1933-001 | units/event/met-japanned-furniture-exhibition-1933 | 时间与地点 | englund-american-japanned-furniture | L51 | Views of the Japanned Furniture exhibition in the Gadsby’s Tavern ballroom in the American Wing of The Met, 1933. | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-met-japanned-furniture-exhibition-1933-002 | units/event/met-japanned-furniture-exhibition-1933 | 策展与借展 | englund-american-japanned-furniture | L29 | In the Alexandria Ballroom on the second floor of the American Wing, the curator Joseph Downs supplemented The Met’s holdings | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-met-japanned-furniture-exhibition-1933-003 | units/event/met-japanned-furniture-exhibition-1933 | 馆藏来源 | englund-american-japanned-furniture | L29 | purchased from the premier collector H. Eugene Bolles in 1910 | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-met-japanned-furniture-exhibition-1933-004 | units/event/met-japanned-furniture-exhibition-1933 | 公众影响 | englund-american-japanned-furniture | L29 | The Museum’s installation was the first time many of these now iconic artworks had ever been placed on public view | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-met-japanned-furniture-exhibition-1933-005 | units/event/met-japanned-furniture-exhibition-1933 | 后续入藏 | englund-american-japanned-furniture | L29 | The exhibition’s spotlight on a spectacular en suite scrolled-pediment high chest, looking glass, and dressing table from the Pickman-Loring family of Salem would lead to their acquisiton by The Met | basic_fact | article_englund-american-japanned-furniture | — |

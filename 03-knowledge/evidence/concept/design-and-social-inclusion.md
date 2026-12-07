@@ -1,9 +1,0 @@
-# 证据：design-and-social-inclusion
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-design-and-social-inclusion-001 | units/concept/design-and-social-inclusion | 含义一 | costa-design-fotografia-inclusao-social | L33 | inclusão social pode designar inicialmente a simples inserção de uma parcela socialmente frágil numa dinâmica econômica maior. | source_claim | article_costa-design-fotografia-inclusao-social | — |
-| evd-design-and-social-inclusion-002 | units/concept/design-and-social-inclusion | 含义二 | costa-design-fotografia-inclusao-social | L33 | inclusão social pode e deve designar também o debate sobre o acesso da sociedade aos direitos fundamentais a ela reservada. | source_claim | article_costa-design-fotografia-inclusao-social | — |
-| evd-design-and-social-inclusion-003 | units/concept/design-and-social-inclusion | 政治维度 | costa-design-fotografia-inclusao-social | L33 | a relação entre design e inclusão social vem sendo pensada também na esfera política, na qual o cidadão exerce e tem garantidos seus direitos enquanto por meio de sua participação social. | source_claim | article_costa-design-fotografia-inclusao-social | — |
-| evd-design-and-social-inclusion-004 | units/concept/design-and-social-inclusion | 国家议题 | costa-design-fotografia-inclusao-social | L47 | o design passou a ser encarado, entre os anos 1960 e 1970, como problema ou questão de Estado | source_claim | article_costa-design-fotografia-inclusao-social | — |
-| evd-design-and-social-inclusion-005 | units/concept/design-and-social-inclusion | 核心争论 | costa-design-fotografia-inclusao-social | L55 | Esta dicotomia entre o artesanal e o industrial – que de certo modo se reflete nos trabalhos de Papanek e Bonsiepe – resume bem os debates sobre design e inclusão social daqueles anos. | interpretive_claim | article_costa-design-fotografia-inclusao-social | — |

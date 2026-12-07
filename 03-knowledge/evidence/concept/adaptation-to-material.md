@@ -1,9 +1,0 @@
-# 证据：adaptation-to-material
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-adaptation-to-material-001 | units/concept/adaptation-to-material | 材料与作法的作用 | day-nature-in-ornament-1892 | L1870 | it is necessary to allude briefly to the influence exercised by material and manner of workmanship on the modification of natural form. | source_claim | book_day-nature-in-ornament-1892 | — |
-| evd-adaptation-to-material-002 | units/concept/adaptation-to-material | 工具留下程式 | day-nature-in-ornament-1892 | L1910 | There is considerable difference between the convention of the wood-carver and that of the carver in stone. | source_claim | book_day-nature-in-ornament-1892 | — |
-| evd-adaptation-to-material-003 | units/concept/adaptation-to-material | 程式是供需的折中 | day-nature-in-ornament-1892 | L1912 | In short, conventional form proves to be the net result of comparing the supply of natural shapes with the demands of ornament, and choosing the line of least resistance between them. | source_claim | book_day-nature-in-ornament-1892 | — |
-| evd-adaptation-to-material-004 | units/concept/adaptation-to-material | 按工艺选型 | day-nature-in-ornament-1892 | L2415 | It is clearly the business of the ornamentist to select the natural types which lend themselves to his purpose; not to take things as they come, but to choose for painting, forms which are paintable; for carving, what is carvable; for metal, malleable shapes; and so on. | source_claim | book_day-nature-in-ornament-1892 | — |
-| evd-adaptation-to-material-005 | units/concept/adaptation-to-material | 材料特性的误用 | day-nature-in-ornament-1892 | L1395 | It is clearly a mistake in taste to give, as Gothic carvers did, to leaves in wood or stone the bulbous look of beaten metal, or to give to an embroidered scroll the character of forging. | source_claim | book_day-nature-in-ornament-1892 | — |

@@ -1,9 +1,0 @@
-# 证据：isms
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-isms-001 | units/term/isms | 研究现状 | fallan-design-history-2010 | L759 | In much design history literature, the nature of isms seems to be taken for granted and is rarely debated explicitly. | source_claim | book_fallan-design-history-2010 | — |
-| evd-isms-002 | units/term/isms | 性质 | fallan-design-history-2010 | L819 | From these inquiries one may deduce that isms are not theories as this term was defined earlier, but rather, as Finn Werne proposes, ideologies. | source_claim | book_fallan-design-history-2010 | — |
-| evd-isms-003 | units/term/isms | 双重性 | fallan-design-history-2010 | L829 | An ism can, as shown earlier, be characterized as an ideology, but it cannot consolidate, develop, transform or be preserved without the active participation of the buildings or artefacts in question as well as human actors. | source_claim | book_fallan-design-history-2010 | — |
-| evd-isms-004 | units/term/isms | 核心命题 | fallan-design-history-2010 | L835 | isms can be seen here as cultural modes. It follows, then, that the culture of design—as experienced and articulated through isms—can be conceptualized as a dialectic between ideology and practice. In other words: Design culture can be understood as a co-production of ideology and practice. | interpretive_claim | book_fallan-design-history-2010 | — |
-| evd-isms-005 | units/term/isms | 总结 | fallan-design-history-2010 | L1004 | One of the main ambitions of this chapter has been to argue that an ism can be understood as a cultural mode defined by negotiations between design ideology and design practice. | interpretive_claim | book_fallan-design-history-2010 | — |

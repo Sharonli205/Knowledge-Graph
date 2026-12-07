@@ -1,7 +1,0 @@
-# 证据：yabe-sue
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-yabe-sue-001 | units/person/yabe-sue | 团队身份 | weisenfeld-fine-art-of-persuasion-2025 | L1132 | Shiseido’s in-house design team included now-legendary designers Yamana Ayao, Yabe Sue (1893–1978), Sawa Reika (1896–1970), and Maeda Mitsugu (1903–1967), who together have secured the company a distinguished place in world design history. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-yabe-sue-002 | units/person/yabe-sue | 标志贡献 | weisenfeld-fine-art-of-persuasion-2025 | L1193 | Yabe Sue oversaw the development of the camellia logo based on Fukuhara’s original design. He simplified the shape of the leaves and reduced their number to seven, giving the overall formal design an organicism and lyricism in the curvy outer boundary lines of the logo. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-yabe-sue-003 | units/person/yabe-sue | 代表作品 | weisenfeld-fine-art-of-persuasion-2025 | L1177 | The color of Eudermine was graphically accentuated in a striking 1925 poster designed by Yabe Sue that juxtaposed its tall, slender red profile with the shorter, more curvaceous lily-white container of peroxide vanishing cream. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

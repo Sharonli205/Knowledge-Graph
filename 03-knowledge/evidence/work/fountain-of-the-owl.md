@@ -1,9 +1,0 @@
-# 证据：fountain-of-the-owl
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-fountain-of-the-owl-001 | units/work/fountain-of-the-owl | 原型 | renaissance-fun-machines-behind-the-scenes | L1813 | Theorem 15 in Hero’s Pneumatics is entitled ‘Birds made to sing and be silent alternately by flowing water’. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
-| evd-fountain-of-the-owl-002 | units/work/fountain-of-the-owl | 机制 | renaissance-fun-machines-behind-the-scenes | L1815 | The machine is powered by a continuous stream of water that flows into a closed tank. As the tank fills, air is forced out through thin tubes that run up, through the branches of the tree, to the beaks of the birds. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
-| evd-fountain-of-the-owl-003 | units/work/fountain-of-the-owl | 与希罗的关系 | renaissance-fun-machines-behind-the-scenes | L1824 | His Fontana della Civetta, the Fountain of the Owl at Tivoli (Figure 4.2), is an exact recreation of Hero’s Theorem 15. | source_claim | book_renaissance-fun-machines-behind-the-scenes | — |
-| evd-fountain-of-the-owl-004 | units/work/fountain-of-the-owl | 构成 | renaissance-fun-machines-behind-the-scenes | L1826 | There were 20 birds – nightingales, goldfinches and linnets – made of bronze, painted in their natural colours, sitting on the branches of two metal olive trees. | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |
-| evd-fountain-of-the-owl-005 | units/work/fountain-of-the-owl | 文献记载 | renaissance-fun-machines-behind-the-scenes | L1826 | The French philosopher and essayist Michel de Montaigne visited the Villa d’Este in April 1581 on his travels through Italy and mentioned the Fountain in his Journal | basic_fact | book_renaissance-fun-machines-behind-the-scenes | — |

@@ -1,8 +1,0 @@
-# 证据：advertising-festival-parade-1930
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-advertising-festival-parade-1930-001 | units/event/advertising-festival-parade-1930 | 首创 | weisenfeld-fine-art-of-persuasion-2025 | L198 | In 1930 the first Japanese national advertising festival parade took this to a new scale (figure I.5). | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-advertising-festival-parade-1930-002 | units/event/advertising-festival-parade-1930 | 时间与规模 | weisenfeld-fine-art-of-persuasion-2025 | L203 | Organized by the advertising firm Shōjikisha and held on March 26, 1930, from 2 to 8 p.m., the festival included over two hundred participating companies marching more than half a mile through Ginza and downtown Tokyo. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-advertising-festival-parade-1930-003 | units/event/advertising-festival-parade-1930 | 媒体反应 | weisenfeld-fine-art-of-persuasion-2025 | L198 | Enthusiastically covered in the press, the event was declared in Advertising World as “the parade that drove three million Tokyo residents crazy.” | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-advertising-festival-parade-1930-004 | units/event/advertising-festival-parade-1930 | 游行规模 | weisenfeld-fine-art-of-persuasion-2025 | L218 | Warmly surrounded by the enthusiasm and applause of our citizens, more than 130 parade cars and over 1,000 life-size models ambled through the city center. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |

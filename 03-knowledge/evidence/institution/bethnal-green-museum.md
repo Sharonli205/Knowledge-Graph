@@ -1,7 +1,0 @@
-# 证据：bethnal-green-museum
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-bethnal-green-museum-001 | units/institution/bethnal-green-museum | 专门用途 | cole-fifty-years-of-public-work-vol-i-1884 | L3062 | One for Bethnal Green was the first to be undertaken. Its special purpose was to be the exhibition of the Collection of Food and Animal Produce with the allied industries, a section which was gradually becoming overcrowded in the parent Museum at South Kensington. | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
-| evd-bethnal-green-museum-002 | units/institution/bethnal-green-museum | 设馆原则 | cole-fifty-years-of-public-work-vol-i-1884 | L3062 | A principle in the scheme of Metropolitan Museums was, that each should have a distinguishing characteristic, and not degenerate into merely second-rate replicas of earlier established National Museums in the metropolis. | source_claim | book_cole-fifty-years-of-public-work-vol-i-1884 | — |
-| evd-bethnal-green-museum-003 | units/institution/bethnal-green-museum | 开幕 | cole-fifty-years-of-public-work-vol-i-1884 | L3068 | Accounts of the brilliant success of the inauguration of a new Museum in the midst of one of the most crowded of the artisan districts of London, appeared in the newspapers of the 25th June, 1872. | basic_fact | book_cole-fifty-years-of-public-work-vol-i-1884 | — |

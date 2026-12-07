@@ -1,8 +1,0 @@
-# 证据：nippon-design-center
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-nippon-design-center-001 | units/institution/nippon-design-center | 成立 | designing-modern-japan-2022 | L1470 | the Nippon Design Center, established in 1959 as the creative consultancy for eight major corporations including Nippon Steel and Toyota. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-nippon-design-center-002 | units/institution/nippon-design-center | 出资与业务 | designing-modern-japan-2022 | L1576 | The new comprehensive visual communication consultancy Nippon Design Center, launched in 1959 with investment from corporations including Toshiba, Toyota and beverage maker Asahi, must be understood in this context. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-nippon-design-center-003 | units/institution/nippon-design-center | 核心人物 | designing-modern-japan-2022 | L1576 | Run by well-connected graphic designers, photographers and illustrators including Kamekura Yūsaku, Tanaka Ikkō and Hara Hiromu, the ndc provided advertising campaigns for their backers across media channels including radio, television and environmental graphics, including neon signs. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-nippon-design-center-004 | units/institution/nippon-design-center | 奥运项目 | designing-modern-japan-2022 | L1613 | Design critic and editor Katsumie Masaru was appointed as overal lead, and the Nippon Design Center commissioned to provide graphics. | basic_fact | book_designing-modern-japan-2022 | — |

@@ -1,9 +1,0 @@
-# 证据：moscow-architectural-institute-space-composition-method
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-moscow-architectural-institute-space-composition-method-001 | units/procedure/moscow-architectural-institute-space-composition-method | 与《空间》课程的关系 | zhang-siyu-modern-education-as-method | L823 | 从空间构成上来看，它的课程安排与拉多夫斯基的《空间》课程有着密切的联系。 | source_claim | thesis_zhang-siyu-modern-education-as-method | — |
-| evd-moscow-architectural-institute-space-composition-method-002 | units/procedure/moscow-architectural-institute-space-composition-method | 第二阶段：浅浮雕 | zhang-siyu-modern-education-as-method | L827 | 第二，从浅浮雕入手，对空间进行初步的探索。半立体结构又称为浅浮雕（图5-12,5-13,5-14,5-15)，是由平面到立体的最基础的组成练习。 | basic_fact | thesis_zhang-siyu-modern-education-as-method | — |
-| evd-moscow-architectural-institute-space-composition-method-003 | units/procedure/moscow-architectural-institute-space-composition-method | 第三阶段：折角 | zhang-siyu-modern-education-as-method | L845 | 第三，转折中的空间构成。折线式的空间结构是指在90 度的折角空间中进行形态的变换（图5-16,5-17)，是连接平面立体和空间形态的纽带。 | basic_fact | thesis_zhang-siyu-modern-education-as-method | — |
-| evd-moscow-architectural-institute-space-composition-method-004 | units/procedure/moscow-architectural-institute-space-composition-method | 第七阶段：广场 | zhang-siyu-modern-education-as-method | L891 | 第七，广场的抽象感知。该培训使研究范围进一步扩展到更大规模的城市开放空间，需要根据人体尺寸和对图形之间的相互关系，运用折纸的方法来形成具有特定风格的抽象方格模型（图5-25、26）。 | basic_fact | thesis_zhang-siyu-modern-education-as-method | — |
-| evd-moscow-architectural-institute-space-composition-method-005 | units/procedure/moscow-architectural-institute-space-composition-method | 系统成熟度 | zhang-siyu-modern-education-as-method | L931 | 比呼捷玛斯更加成熟的系统，可以让学生在空间、空间、色彩上，更好地理解和理解空间，从而为以后的建筑设计积累语言。 | source_claim | thesis_zhang-siyu-modern-education-as-method | — |

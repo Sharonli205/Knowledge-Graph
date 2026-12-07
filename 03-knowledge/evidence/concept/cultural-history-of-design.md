@@ -1,8 +1,0 @@
-# 证据：cultural-history-of-design
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-cultural-history-of-design-001 | units/concept/cultural-history-of-design | 核心命题 | fallan-design-history-2010 | L420 | It should be quite clear from the previous discussions that design is a thoroughly cultural phenomenon; consequently, design history can be approached as cultural history. | interpretive_claim | book_fallan-design-history-2010 | — |
-| evd-cultural-history-of-design-002 | units/concept/cultural-history-of-design | 方法效果 | fallan-design-history-2010 | L424 | A cultural history of design help design historians see design as 'any other cultural phenomenon'—that is not giving privilege to the artefacts, actors, institutions and structures studied. | interpretive_claim | book_fallan-design-history-2010 | — |
-| evd-cultural-history-of-design-003 | units/concept/cultural-history-of-design | 纲领 | fallan-design-history-2010 | L436 | The pivotal claim for a cultural history of design is that one sees design not as a privileged subject matter but in principle as any other cultural phenomenon. | source_claim | book_fallan-design-history-2010 | — |
-| evd-cultural-history-of-design-004 | units/concept/cultural-history-of-design | 示例共性 | fallan-design-history-2010 | L456 | What they have in common, and what makes them relevant examples in this discussion, is first of all a broad approach to their subject matter, where design is culture, and design history is cultural history. | source_claim | book_fallan-design-history-2010 | — |

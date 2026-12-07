@@ -1,9 +1,0 @@
-# 证据：moma-design-collection
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-moma-design-collection-001 | units/institution/moma-design-collection | 创设 | moma-charles-eames-furniture | L121 | Concerned primarily with mass-produced useful objects made to serve a specific purpose, the Design Collection was formally inaugurated in 1934 with objects culled from the "Machine Art" exhibition organized by Philip Johnson. | basic_fact | book_moma-charles-eames-furniture | — |
-| evd-moma-design-collection-002 | units/institution/moma-design-collection | 规模与分类 | moma-charles-eames-furniture | L121 | Since then the Collection has grown to more than 2100 examples, representing all the arts of manufacture, and classified within the following categories: appliances and equipment; furniture; tableware; tools; and textiles. | basic_fact | book_moma-charles-eames-furniture | — |
-| evd-moma-design-collection-003 | units/institution/moma-design-collection | 遴选标准 | moma-charles-eames-furniture | L123 | Two criteria apply in the selection of objects: quality and historical significance. | basic_fact | book_moma-charles-eames-furniture | — |
-| evd-moma-design-collection-004 | units/institution/moma-design-collection | 行政分区 | moma-charles-eames-furniture | L129 | Reflecting these separate but related considerations, the Design Collection is administered in two sections. | basic_fact | book_moma-charles-eames-furniture | — |
-| evd-moma-design-collection-005 | units/institution/moma-design-collection | 入藏权限 | moma-charles-eames-furniture | L129 | material in the Design Collection proper may be accessioned and de-accessioned only with the approval of the Museum’s Board of Trustees. | basic_fact | book_moma-charles-eames-furniture | — |

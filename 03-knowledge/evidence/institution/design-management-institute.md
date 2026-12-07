@@ -1,7 +1,0 @@
-# 证据：design-management-institute
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-design-management-institute-001 | units/institution/design-management-institute | 成立 | heskett-design-and-the-creation-of-value-2017 | L2326 | The Design Management Institute (Boston) was formed in 1975. | basic_fact | book_heskett-design-and-the-creation-of-value-2017 | — |
-| evd-design-management-institute-002 | units/institution/design-management-institute | 设计价值研究 | heskett-design-and-the-creation-of-value-2017 | L369 | A 2013 study sponsored by the Design Management Institute in Boston produced the Design Value Score Card, while projects funded by the EU and the OECD sought to develop a greater understanding of the value creation by design by ‘analyzing and measuring design as a user-centered innovation tool and as an economic factor of production’ | basic_fact | book_heskett-design-and-the-creation-of-value-2017 | — |
-| evd-design-management-institute-003 | units/institution/design-management-institute | Triad 项目 | heskett-design-and-the-creation-of-value-2017 | L2426 | the second, mentioned in passing above, was the Design Management Institute’s ‘Triad’ project on case studies of design success, which was shown in Carpenter Center for the Visual Arts at Harvard University in 1990. | basic_fact | book_heskett-design-and-the-creation-of-value-2017 | — |

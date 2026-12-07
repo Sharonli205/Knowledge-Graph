@@ -1,7 +1,0 @@
-# 证据：templo-mayor-tenochtitlan
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-templo-mayor-tenochtitlan-001 | units/building/templo-mayor-tenochtitlan | 仪式区 | kubler-art-and-architecture-of-ancient-america-1962 | L861 | At the intersection of the co-ordinate causeways near the centre of Tenochtitlan rose the pyramids and temples of the main ritual area, enclosed in a wall of carved serpents' heads, and covering an area of about 350 by 300 m. (380 by 330 yards). | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-templo-mayor-tenochtitlan-002 | units/building/templo-mayor-tenochtitlan | 城市关系 | kubler-art-and-architecture-of-ancient-america-1962 | L863 | The city of the gods at Tenochtitlan shrank to a central space dedicated to temples, among the dwellings of men. | interpretive_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-templo-mayor-tenochtitlan-003 | units/building/templo-mayor-tenochtitlan | 1487年重修 | kubler-art-and-architecture-of-ancient-america-1962 | L901 | The year-sign, Eight Reed, in the square lower portion of the stela, refers to 1487, the date of the completion of the rebuilding of the main pyramid at Tenochtitlan, when war-captives from the east and south were sacrificed. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |

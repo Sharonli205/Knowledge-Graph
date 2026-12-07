@@ -1,7 +1,0 @@
-# 证据：biyo-yomihon
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-biyo-yomihon-001 | units/publication/biyo-yomihon | 内容范围 | weisenfeld-selling-shiseido-essay-03 | L136 | This included detailed instructional beauty manuals (biyō yomihon) that expounded on a range of topics such as invigorating facial massage, manicures, rapid makeup application for women on the go, makeup for social events and entertaining, Japanese-style makeup, perfumes, and bathing practices. | basic_fact | book_selling-shiseido-excerpts | — |
-| evd-biyo-yomihon-002 | units/publication/biyo-yomihon | 发放对象 | weisenfeld-selling-shiseido-essay-03 | L142 | Given out to members of the Hanatsubaki-kai, explains: face massage, speed cosmetics (for women on the go), makeup for social visits, “Japanese-style” makeup, social entertaining, makeup, manicures, perfumes, and bathing. | basic_fact | book_selling-shiseido-excerpts | — |
-| evd-biyo-yomihon-003 | units/publication/biyo-yomihon | 宣传功能 | weisenfeld-selling-shiseido-essay-03 | L136 | The sustained production and distribution of promotional goods that functioned as both educational, "how-to" information, and as eye-catching advertising, was the critical marketing backdrop that supported these publicity strategies. | source_claim | book_selling-shiseido-excerpts | — |

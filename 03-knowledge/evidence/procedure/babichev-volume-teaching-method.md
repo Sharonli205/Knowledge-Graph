@@ -1,8 +1,0 @@
-# 证据：babichev-volume-teaching-method
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-babichev-volume-teaching-method-001 | units/procedure/babichev-volume-teaching-method | 与立体主义的关系 | jiang-desai-teaching-foundation-vkhutemas | L55 | Babichev had never been involved in the Cubism, and his attitude to sculpture art lacked of the color of concept and style. | basic_fact | article_jiang-desai-teaching-foundation-vkhutemas | — |
-| evd-babichev-volume-teaching-method-002 | units/procedure/babichev-volume-teaching-method | 由简单到复杂 | jiang-desai-teaching-foundation-vkhutemas | L55 | He believed that students should be from simple to complex during process of creating volume and shape of composition. | basic_fact | article_jiang-desai-teaching-foundation-vkhutemas | — |
-| evd-babichev-volume-teaching-method-003 | units/procedure/babichev-volume-teaching-method | 客观方法的因素分析 | jiang-desai-teaching-foundation-vkhutemas | L55 | As a member of the "objective methods" group, Babichev tried to introduce "objective method" in his teaching activities, and analyzed the means and techniques of artistic expression by factor. | basic_fact | article_jiang-desai-teaching-foundation-vkhutemas | — |
-| evd-babichev-volume-teaching-method-004 | units/procedure/babichev-volume-teaching-method | 学生作品形态 | jiang-desai-teaching-foundation-vkhutemas | L55 | His students' works had no influence of Cubism, and were purely combination of simple geometric forms. | basic_fact | article_jiang-desai-teaching-foundation-vkhutemas | — |

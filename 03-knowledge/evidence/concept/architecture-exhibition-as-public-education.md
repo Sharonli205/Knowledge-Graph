@@ -1,7 +1,0 @@
-# 证据：architecture-exhibition-as-public-education
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-architecture-exhibition-as-public-education-001 | units/concept/architecture-exhibition-as-public-education | 现状判断 | moma-built-to-live-in | L108 | Although the Museum has until now exhibited only works of painting and sculpture, it has long felt the need for a comprehensive exhibition of modern architecture. Never in this country or abroad has such an exhibition been held. | source_claim | book_moma-built-to-live-in | — |
-| evd-architecture-exhibition-as-public-education-002 | units/concept/architecture-exhibition-as-public-education | 展览的教育功能 | moma-built-to-live-in | L110 | Obviously, an exhibition is by far the best way of presenting effectively to the public every aspect of the new movement. The hope of developing intelligent criticism and discussion depends upon furnishing the public a knowledge of contemporary accomplishments in the field. | source_claim | book_moma-built-to-live-in | — |
-| evd-architecture-exhibition-as-public-education-003 | units/concept/architecture-exhibition-as-public-education | 实例的必要性 | moma-built-to-live-in | L110 | Our present limited vision in this respect is caused by the very lack of those examples which the exhibition will supply. An introduction to an integrated and rational mode of building is sorely needed. | source_claim | book_moma-built-to-live-in | — |

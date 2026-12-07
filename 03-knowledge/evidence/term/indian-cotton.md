@@ -1,8 +1,0 @@
-# 证据：indian-cotton
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-indian-cotton-001 | units/term/indian-cotton | 学名 | great-exhibition-1851-catalogue-british-possessions-asia | L1997 | The indigenous cotton of Asia which is met with in commerce seems all to be produced by varieties of one species, the Gossypium indicum, often called G. herbaceum by botanists | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
-| evd-indian-cotton-002 | units/term/indian-cotton | 纤维 | great-exhibition-1851-catalogue-british-possessions-asia | L1997 | The cotton of this when compared with American species is distinguished by the shortness and often by the coarseness of its staple | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
-| evd-indian-cotton-003 | units/term/indian-cotton | 用途 | great-exhibition-1851-catalogue-british-possessions-asia | L1997 | the matchless muslims of Dacca, as well as of other districts of India, have for ages been manufactured with it | basic_fact | book_great-exhibition-1851-catalogue-british-possessions-asia | — |
-| evd-indian-cotton-004 | units/term/indian-cotton | 贸易问题 | great-exhibition-1851-catalogue-british-possessions-asia | L1999 | Great complaints are, however, made by the manufacturers of this country, and very justly, that Indian cotton is most frequently sent in so dirty and adulterated a state as to be troublesome and expensive to work up | source_claim | book_great-exhibition-1851-catalogue-british-possessions-asia | — |

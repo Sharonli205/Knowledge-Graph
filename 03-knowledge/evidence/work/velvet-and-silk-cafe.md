@@ -1,7 +1,0 @@
-# 证据：velvet-and-silk-cafe
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-velvet-and-silk-cafe-001 | units/work/velvet-and-silk-cafe | 设计与时间地点 | moma-mies-van-der-rohe-furniture-and-drawings | L140 | The first of her diverse contributions in this area was the "Velvet and Silk Café" that she and Mies designed for the Mode der Dame Exhibition in Berlin in September 1927. | basic_fact | book_moma-mies-van-der-rohe-furniture-and-drawings | — |
-| evd-velvet-and-silk-cafe-002 | units/work/velvet-and-silk-cafe | 空间与展品 | moma-mies-van-der-rohe-furniture-and-drawings | L140 | This occasion also provided a showcase for quantities of Mies's tubular steel furniture; groups of his chairs and tables were placed in spaces created by the display stands, freestanding curved and straight tubular frames from which the fabrics were hung in great lengths. | basic_fact | book_moma-mies-van-der-rohe-furniture-and-drawings | — |
-| evd-velvet-and-silk-cafe-003 | units/work/velvet-and-silk-cafe | 对后期空间划分的影响 | moma-mies-van-der-rohe-furniture-and-drawings | L140 | These are the antecedents of the interposed wall elements that Mies was to use in the Tugendhat House and the Barcelona Pavilion as space-articulating devices. | interpretive_claim | book_moma-mies-van-der-rohe-furniture-and-drawings | — |

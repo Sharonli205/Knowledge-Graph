@@ -1,6 +1,0 @@
-{"target": "units/person/peter-behrens", "rel": {"predicate": "creator_of", "target": "units/work/aeg-logo", "note": "贝伦斯设计AEG标识"}, "reason": "missing target"}
-{"target": "units/person/peter-behrens", "rel": {"predicate": "creator_of", "target": "units/work/behrens-antiqua", "note": "贝伦斯设计Antiqua字体"}, "reason": "missing target"}
-{"target": "units/institution/aeg", "rel": {"predicate": "founded_by", "target": "units/person/emil-rathenau", "note": "拉特瑙为AEG创始人"}, "reason": "missing target"}
-{"target": "units/institution/deutscher-werkbund", "rel": {"predicate": "has_member", "target": "units/person/mies-van-der-rohe", "note": "密斯1909年前后加入联盟"}, "reason": "missing target"}
-{"target": "units/institution/olivetti", "rel": {"predicate": "founded_by", "target": "units/person/camillo-olivetti", "note": "卡米约·奥利维蒂1908年创立"}, "reason": "missing target"}
-{"target": "units/person/morris-fuller-benton", "rel": {"predicate": "creator_of", "target": "units/work/hobo", "note": "本顿1911年设计Hobo"}, "reason": "missing target"}

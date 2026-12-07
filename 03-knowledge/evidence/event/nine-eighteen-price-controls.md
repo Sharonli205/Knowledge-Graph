@@ -1,7 +1,0 @@
-# 证据：nine-eighteen-price-controls
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-nine-eighteen-price-controls-001 | units/event/nine-eighteen-price-controls | 时间与分类 | designing-modern-japan-2022 | L1012 | The mci established strict price controls for consumer as well as wholesale products, beginning in September 1940. These ‘9.18’ controls, known by the month and date they were launched, implemented minute classification systems for all possible consumer products. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-nine-eighteen-price-controls-002 | units/event/nine-eighteen-price-controls | 皮包分类例 | designing-modern-japan-2022 | L1012 | The category for leather bags included 598 diferent products divided into sixteen subcategories, based on an initial division between travelling bags – to be priced at 50 yen and below – and briefcases, to be priced at 20 yen or less. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-nine-eighteen-price-controls-003 | units/event/nine-eighteen-price-controls | 产品简化 | designing-modern-japan-2022 | L1012 | The regulations also stipulated product ‘simplification’: new standardized product types, accompanied by a requirement that manufacturers conform to specifications. | source_claim | book_designing-modern-japan-2022 | — |

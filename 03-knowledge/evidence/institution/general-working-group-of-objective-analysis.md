@@ -1,9 +1,0 @@
-# 证据：general-working-group-of-objective-analysis
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-general-working-group-of-objective-analysis-001 | units/institution/general-working-group-of-objective-analysis | 首次会议 | lodder-russian-constructivism-1983-ch02 | INKhUK: THE INSTITUTE OF ARTISTIC CULTURE | which held its first meeting on 23 November 1920 | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-general-working-group-of-objective-analysis-002 | units/institution/general-working-group-of-objective-analysis | 纲领 | lodder-russian-constructivism-1983-ch02 | INKhUK: THE INSTITUTE OF ARTISTIC CULTURE | The group's programme had been worked out by Babichev | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-general-working-group-of-objective-analysis-003 | units/institution/general-working-group-of-objective-analysis | 分析对象 | lodder-russian-constructivism-1983-ch02 | INKhUK: THE INSTITUTE OF ARTISTIC CULTURE | The task of the group is the theoretical analysis of the basic elements of a work of art. | source_claim | book_lodder-russian-constructivism-1983 | — |
-| evd-general-working-group-of-objective-analysis-004 | units/institution/general-working-group-of-objective-analysis | 实验室任务 | lodder-russian-constructivism-1983-ch02 | INKhUK: THE INSTITUTE OF ARTISTIC CULTURE | all members were presented with work on the theme 'composition and construction' | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-general-working-group-of-objective-analysis-a01 | units/institution/general-working-group-of-objective-analysis | part_of | lodder-russian-constructivism-1983-ch02 | L377 | the main work of ıNKhUK was conducted in the General Working Group of Objective Analysis | source_claim | book_lodder-russian-constructivism-1983-ch02 | — |

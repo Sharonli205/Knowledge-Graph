@@ -1,7 +1,0 @@
-# 证据：instituto-artes-graficas-la-habana
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-instituto-artes-graficas-la-habana-001 | units/institution/instituto-artes-graficas-la-habana | 创建 | rubira-usos-comerciales-caricatura-cuba | L175 | Todas ellas salían con una increíble calidad –que todavía hoy se nota– de los talleres del Instituto de Artes Gráficas de La Habana, la innovadora empresa editorial que Massaguer había creado en 1916 con los más modernos avances del momento a nivel internacional. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |
-| evd-instituto-artes-graficas-la-habana-002 | units/institution/instituto-artes-graficas-la-habana | 厂址 | rubira-usos-comerciales-caricatura-cuba | L147 | Allí, en esa moderna planta ubicada en la Quinta Jorrín de Tulipán y Calzada del Cerro, vio la luz una revista antológica: Social. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |
-| evd-instituto-artes-graficas-la-habana-003 | units/institution/instituto-artes-graficas-la-habana | 出版刊物 | rubira-usos-comerciales-caricatura-cuba | L175 | quien tendrá a su cargo el diseño simultáneo de cuatro revistas de gran complejidad técnica: Social, Carteles, Pulgarcito y Cinelandia. | basic_fact | article_rubira-usos-comerciales-caricatura-cuba | — |

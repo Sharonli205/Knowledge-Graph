@@ -1,9 +1,0 @@
-# 证据：sheila-hicks
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-sheila-hicks-001 | units/person/sheila-hicks | 生平 | constantine-larsen-wall-hangings | L262-L263 | Sheila Hicks American, born 1934 Studied at Yale University, New Haven, Conn: Fulbright grant for research on Pre-Incaic cultures. | basic_fact | book_constantine-larsen-wall-hangings | — |
-| evd-sheila-hicks-002 | units/person/sheila-hicks | 任职 | constantine-larsen-wall-hangings | L263 | Directs l'Atelier des Grands Augustins, Paris. | basic_fact | book_constantine-larsen-wall-hangings | — |
-| evd-sheila-hicks-003 | units/person/sheila-hicks | Prayer Rug 材料与技法 | constantine-larsen-wall-hangings | L53 | Cover: Sheila Hicks. Prayer Rug. 1965. Wool; hooked with electric pistol, with braided and wrapped pile, 12' 6" × 3' 4". The Museum of Modern Art, New York, gift of Dr. Mittelsten Scheid | basic_fact | book_constantine-larsen-wall-hangings | — |
-| evd-sheila-hicks-004 | units/person/sheila-hicks | 前哥伦布技法来源 | constantine-larsen-wall-hangings | L105 | Of particular interest to weavers have been the virtuoso techniques of pre-Columbian Peru, as can be seen in the shaped linen weaving Little Egypt by Lenore Tawney, number 30, the wrapped and braided pile in the Prayer Rug by Sheila Hicks, cover, and also in the plain weave Detroit by Ed Rossbach, number 22. | source_claim | book_constantine-larsen-wall-hangings | — |
-| evd-sheila-hicks-005 | units/person/sheila-hicks | Evolving Tapestry | constantine-larsen-wall-hangings | L115 | Of particular interest is Sheila Hicks's Evolving Tapestry comprising over three thousand similar elements, which she describes as "pony tails." | source_claim | book_constantine-larsen-wall-hangings | — |

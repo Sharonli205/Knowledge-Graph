@@ -1,7 +1,0 @@
-# 证据：suleymaniye-mosque
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-suleymaniye-mosque-001 | units/building/suleymaniye-mosque | 空间 | hillenbrand-islamic-art-and-architecture-1999 | L1584 | such mosques as the Şehzade, the Suleymaniye and the Bayezid Cami are flooded with light and glory in their great freestanding piers which carry the central dome; the spatial divisions are muscular and clear-cut. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
-| evd-suleymaniye-mosque-002 | units/building/suleymaniye-mosque | 库利耶 | hillenbrand-islamic-art-and-architecture-1999 | L1596 | Some of these complexes are on a scale without parallel in Islamic architecture, like the Bayezid II complex at Edirne or the Suleymaniye, where the mosque is merely the centrepiece of a congeries of buildings which include an asylum, medical college, boys' school, kitchen, hostel, cistern, hammam, two mausolea and four madrasas. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
-| evd-suleymaniye-mosque-003 | units/building/suleymaniye-mosque | 接受史 | hillenbrand-islamic-art-and-architecture-1999 | L1576 | it is even recorded that a detailed model of the Suleymaniye was on a show in a public procession held in 1582 | source_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |

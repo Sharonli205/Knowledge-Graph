@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/Bokov《Avant-Garde as Method》的书评.pdf
-原文页码范围：p.1–p.1
-题名: Рецензия на Avant-Garde as Method (Bokov)
-语言/参数: ru / cyrillic / is_ocr=True
-拆分方式: 整篇
-work_id: bookreview-bokov-avant-garde-as-method
-source-id: bookreview-bokov-avant-garde-as-method

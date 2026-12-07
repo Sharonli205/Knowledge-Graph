@@ -1,8 +1,0 @@
-# 证据：popular-art
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-popular-art-001 | units/concept/popular-art | 定义 | morris-useful-work-versus-useless-toil | L107 | I mean that side of art which is, or ought to be, done by the ordinary workman while he is about his ordinary work, and which has got to be called, very properly, popular art. | source_claim | book_morris-useful-work-versus-useless-toil | — |
-| evd-popular-art-002 | units/concept/popular-art | 命运 | morris-useful-work-versus-useless-toil | L107 | This art, I repeat, no longer exists now, having been killed by commercialism. | source_claim | book_morris-useful-work-versus-useless-toil | — |
-| evd-popular-art-003 | units/concept/popular-art | 工艺特征 | morris-useful-work-versus-useless-toil | L107 | The craftsman, as he fashioned the thing he had under his hand, ornamented it so naturally and so entirely without conscious effort, that it is often difficult to distinguish where the mere utilitarian part of his work ended and the ornamental began. | source_claim | book_morris-useful-work-versus-useless-toil | — |
-| evd-popular-art-004 | units/concept/popular-art | 当代后果 | morris-useful-work-versus-useless-toil | L107 | He is compelled to pretend happiness in his work, so that the beauty produced by man's hand, which was once a solace to his labour, has now become an extra burden to him, and ornament is now but one of the follies of useless toil, and perhaps not the least irksome of its fetters. | interpretive_claim | book_morris-useful-work-versus-useless-toil | — |

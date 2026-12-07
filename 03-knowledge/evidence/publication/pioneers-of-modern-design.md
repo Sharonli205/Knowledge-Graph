@@ -1,8 +1,0 @@
-# 证据：pioneers-of-modern-design
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-pioneers-of-modern-design-001 | units/publication/pioneers-of-modern-design | 书目与影响 | conway-design-history-students-handbook-1987 | L1007 | Nicholas Pevsner, Pioneers of Modern Design, first published in 1936 but subsequently revised, was probably the most widely influential book on design history ever published. | bibliographic_fact | book_conway-design-history-students-handbook-1987 | — |
-| evd-pioneers-of-modern-design-002 | units/publication/pioneers-of-modern-design | 核心论点 | conway-design-history-students-handbook-1987 | L1007 | It postulates the Bauhaus as the apogee of a line of development leading from nineteenth-century Britain to Germany in the 1920s. | source_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-pioneers-of-modern-design-003 | units/publication/pioneers-of-modern-design | 史学性质 | conway-design-history-students-handbook-1987 | L1007 | The book goes no further than the Bauhaus, indeed it can hardly do so since it is both a historical justification and assertion of the primacy of the ideas of the Modern Movement. | interpretive_claim | book_conway-design-history-students-handbook-1987 | — |
-| evd-pioneers-of-modern-design-004 | units/publication/pioneers-of-modern-design | 版本 | conway-design-history-students-handbook-1987 | L1051 | Reference was made earlier to the strand of published work based on the tenets of the Modern Movement and, in particular, Pevsner, Pioneers of Modern Design (1960). | bibliographic_fact | book_conway-design-history-students-handbook-1987 | — |

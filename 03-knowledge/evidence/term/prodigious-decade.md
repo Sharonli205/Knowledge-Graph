@@ -1,8 +1,0 @@
-# 证据：prodigious-decade
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-prodigious-decade-001 | units/term/prodigious-decade | 术语界定 | conte-marechal-the-prodigious-decades | L153 | the historical study of this “prodigious decade” – a term used to describe the digital revolution of the 1980s and 1990s (Wlassikoff, 1998, p. 2) – is a blind spot in research on French graphic design. | source_claim | article_conte-marechal-the-prodigious-decades | — |
-| evd-prodigious-decade-002 | units/term/prodigious-decade | 史学回顾 | conte-marechal-the-prodigious-decades | L231 | The author, Michel Wlassikoff, revisited the “prodigious decade” (1987-1997), evaluating the contributions and limitations of the first computers, their peripherals, and the associated software, in the professional and pedagogical spheres. | source_claim | article_conte-marechal-the-prodigious-decades | — |
-| evd-prodigious-decade-003 | units/term/prodigious-decade | 研究空白 | conte-marechal-the-prodigious-decades | L153 | The first reactions of French graphic designers to the use of computers and digital technologies, as well as the debates that accompanied them, have since been largely overlooked. | source_claim | article_conte-marechal-the-prodigious-decades | — |
-| evd-prodigious-decade-004 | units/term/prodigious-decade | 历史特征 | conte-marechal-the-prodigious-decades | L241 | The trajectory of French graphic design’s encounter with computing technologies throughout the 1980s and 1990s reveals a complex landscape marked by ambivalence, ideological resistance, and eventual integration. | interpretive_claim | article_conte-marechal-the-prodigious-decades | — |

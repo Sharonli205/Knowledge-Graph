@@ -1,7 +1,0 @@
-# 证据：organic-classical-modern-paradigms
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-organic-classical-modern-paradigms-001 | units/concept/organic-classical-modern-paradigms | 构成 | psarra-the-venice-variations | L381 | the Organic (Venice’s urban fabric), the Classical (Palladio’s San Giorgio Maggiore) and the Modern (the Venice Hospital). Venice combines these three key practices through which architecture as a liberal art meets the evolutionary processes of the medieval urban fabric. | interpretive_claim | book_psarra-the-venice-variations | — |
-| evd-organic-classical-modern-paradigms-002 | units/concept/organic-classical-modern-paradigms | 内涵 | psarra-the-venice-variations | L1479 | These three moments translate to the Organic, the Classical and the Modern paradigms in cities and architectural practice, respectively. | source_claim | book_psarra-the-venice-variations | — |
-| evd-organic-classical-modern-paradigms-003 | units/concept/organic-classical-modern-paradigms | 有机范式 | psarra-the-venice-variations | L1479 | The Organic recognises the gradual evolution of cities like Venice as accumulations of buildings and spaces developing an emergent spatial logic over time (yet not entirely without control). | source_claim | book_psarra-the-venice-variations | — |

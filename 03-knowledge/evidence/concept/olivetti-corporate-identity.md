@@ -1,7 +1,0 @@
-# 证据：olivetti-corporate-identity
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-olivetti-corporate-identity-001 | units/concept/olivetti-corporate-identity | 时间范围 | barbieri-fornari-walter-ballmer-olivetti | L672 | The book examines the development of Olivetti’s corporate identity, from the opening of the Olivetti Advertising Office in 1933 to that of the permanent Olivetti pavilion at the Hannover Fair in 1983, seen as the final step in a particularly efficient corporate identity strategy. | source_claim | book_barbieri-fornari-walter-ballmer-olivetti | — |
-| evd-olivetti-corporate-identity-002 | units/concept/olivetti-corporate-identity | 形象特征 | barbieri-fornari-walter-ballmer-olivetti | L668 | Olivetti’s world-famous typewriters epitomise the company’s industrial legacy and visible identity, which was both innovative and complex, material and immaterial. | source_claim | book_barbieri-fornari-walter-ballmer-olivetti | — |
-| evd-olivetti-corporate-identity-003 | units/concept/olivetti-corporate-identity | 设计师关系 | barbieri-fornari-walter-ballmer-olivetti | L89 | If on the one hand, Ballmer contributed to building the company’s identity, on the other his professional image was inseparable from Olivetti to the point of being overshadowed by it. | interpretive_claim | book_barbieri-fornari-walter-ballmer-olivetti | — |

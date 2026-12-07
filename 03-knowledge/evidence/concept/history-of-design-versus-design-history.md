@@ -1,7 +1,0 @@
-# 证据：history-of-design-versus-design-history
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-history-of-design-versus-design-history-001 | units/concept/history-of-design-versus-design-history | 区分 | lees-maffei-huppatz-why-design-history | L19 | Walker has usefully distinguished between the history of design and design history. | source_claim | article_lees-maffei-huppatz-why-design-history | — |
-| evd-history-of-design-versus-design-history-002 | units/concept/history-of-design-versus-design-history | 研究对象起点 | lees-maffei-huppatz-why-design-history | L19 | The history of design, meaning the subject of study within design history, is often considered to begin at the point at which design and manufacture separated as a result of industrialization (Walker, 1989; Huppatz, 2010; Lees-Maffei and Houze, 2010). | source_claim | article_lees-maffei-huppatz-why-design-history | — |
-| evd-history-of-design-versus-design-history-003 | units/concept/history-of-design-versus-design-history | 学科偏向 | lees-maffei-huppatz-why-design-history | L19 | Design history has therefore dwelt primarily upon the industrial era and has, furthermore, dealt primarily with the output of Western, industrialized nations at the expense of an adequate analysis of non-Western regions. | interpretive_claim | article_lees-maffei-huppatz-why-design-history | — |

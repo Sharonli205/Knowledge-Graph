@@ -1,7 +1,0 @@
-# 证据：werkbund-consular-network
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-werkbund-consular-network-001 | units/concept/werkbund-consular-network | 网络扩张 | global-design-history-2011 | L1383 | By 1913, and working with Jäckh, Naumann, Muthesius, and Gustav Stresemann (who was also a Werkbund member), the Chancellor’s office and the Foreign Office were enlarging the Werkbund’s network by contacting German embassies and consulates around the world. | basic_fact | book_global-design-history-2011 | — |
-| evd-werkbund-consular-network-002 | units/concept/werkbund-consular-network | 据点与指示 | global-design-history-2011 | L1383 | German diplomatic outposts in Rio de Janeiro, Beirut, Calcutta, Genoa, and other cities received instructions about the Werkbund and its central role in improving the quality of German products and supporting German culture through the cooperation of artists, manufacturers, and merchants. | basic_fact | book_global-design-history-2011 | — |
-| evd-werkbund-consular-network-003 | units/concept/werkbund-consular-network | 宣传渠道 | global-design-history-2011 | L1383 | The Chancellor’s Office also requested that consulates furnish it with addresses of all German businesses and professionals operating in foreign territory who could serve as conduits for Werkbund propaganda | source_claim | book_global-design-history-2011 | — |

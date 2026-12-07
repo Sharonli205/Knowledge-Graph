@@ -1,7 +1,0 @@
-# 证据：system-of-objects
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-system-of-objects-001 | units/concept/system-of-objects | 定义 | baudrillard-system-of-objects-1968 | L188 | The study of this 'spoken' system of objects – that is, the study of the more or less consistent system of meanings that objects institute – always presupposes a plane distinct from this 'spoken' system, a more strictly structured plane, a structural plane transcending even the functional account of objects. | source_claim | book_baudrillard-system-of-objects-1968 | — |
-| evd-system-of-objects-002 | units/concept/system-of-objects | 研究对象 | baudrillard-system-of-objects-1968 | L186 | We shall not, therefore, be concerning ourselves with objects as defined by their functions or by the categories into which they might be subdivided for analytic purposes, but instead with the processes whereby people relate to them and with the systems of human behaviour and relationships that result therefrom. | source_claim | book_baudrillard-system-of-objects-1968 | — |
-| evd-system-of-objects-003 | units/concept/system-of-objects | 批判纲领 | baudrillard-system-of-objects-1968 | L210 | In sum, the description of the system of objects cannot be divorced from a critique of that system's practical ideology. | interpretive_claim | book_baudrillard-system-of-objects-1968 | — |

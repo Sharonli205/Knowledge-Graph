@@ -1,8 +1,0 @@
-# 证据：chaozhou-woodcarving
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-chaozhou-woodcarving-001 | units/procedure/chaozhou-woodcarving | 名称与产地 | chinese-arts-crafts-2006 | L1090 | Gold lacquer woodcarving is a specialty of the Chaozhou region in Guangdong Province, otherwise known as Chaozhou woodcarving, so named because of the gold coating on the surface. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-chaozhou-woodcarving-002 | units/procedure/chaozhou-woodcarving | 源流 | chinese-arts-crafts-2006 | L1090 | Gold lacquer woodcarving at first was a decorative art used in architecture in ancient China. Later on it was influenced by local art and became a school of woodcarving featuring local flavor. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-chaozhou-woodcarving-003 | units/procedure/chaozhou-woodcarving | 用漆与贴金 | chinese-arts-crafts-2006 | L1090 | In Chaozhou, local people have specially compounded a kind of lacquer which not only enables the gold foil to adhere to the surface of the wood, but also makes it moisture-proof and rot-proof. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-chaozhou-woodcarving-004 | units/procedure/chaozhou-woodcarving | 历史与盛期 | chinese-arts-crafts-2006 | L1090 | The history of Chaozhou woodcarving can be traced back to the Tang Dynasty and earlier. The Qing Dynasty is the heyday of its development when the fretwork developed from single-layer to multi-layer piercing, producing thus an artistic effect of a strong contrast between far and near, large and small. | basic_fact | book_chinese-arts-crafts-2006 | — |

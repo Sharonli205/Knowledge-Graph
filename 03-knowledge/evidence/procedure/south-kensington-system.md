@@ -1,7 +1,0 @@
-# 证据：south-kensington-system
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-south-kensington-system-001 | units/procedure/south-kensington-system | 设计改革背景 | lees-maffei-professionalization-of-interior-design | L41 | Mid-nineteenth century ideas about design reform underpinned the international impact of design education initiatives such as the South Kensington system (discussed below) | source_claim | article_lees-maffei-professionalization-of-interior-design | — |
-| evd-south-kensington-system-002 | units/procedure/south-kensington-system | 起源与传播 | lees-maffei-professionalization-of-interior-design | L63 | the South Kensington system of design education was developed in mid-nineteenth century London and spread to the rest of the UK and internationally, adapted for loca contexts in for example India (Bhatt 2017), South Africa (Krut 1983 and New Zealand and Canada (Chalmers 1985). | basic_fact | article_lees-maffei-professionalization-of-interior-design | — |
-| evd-south-kensington-system-003 | units/procedure/south-kensington-system | 殖民性质 | lees-maffei-professionalization-of-interior-design | L63 | because industrialization demanded new design skills, decolonizing histories of interior design education means recognizing that some Western pedagogical regimes have functioned as a form of cultural colonialism. | interpretive_claim | article_lees-maffei-professionalization-of-interior-design | — |

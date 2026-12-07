@@ -1,9 +1,0 @@
-# 证据：awazu-kiyoshi
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-awazu-kiyoshi-001 | units/person/awazu-kiyoshi | 生卒与反文化参与 | designing-modern-japan-2022 | L1601 | a younger generation of male designers like Yokoo, Kimura, Awazu Kiyoshi (1929–2009) and Uno Akira (aka Aquirax Uno, b. 1934) were becoming involved with countercultural and critical art, film and theatre groups and projects | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-awazu-kiyoshi-002 | units/person/awazu-kiyoshi | 著作与主张 | designing-modern-japan-2022 | L1729 | including the graphic designer Awazu Kiyoshi’s Dezain no hakken (Discovery of Design, 1966), which presented design as a humanist approach for making a social contribution, rather than primarily as a tool for generating corporate profit. | source_claim | book_designing-modern-japan-2022 | — |
-| evd-awazu-kiyoshi-003 | units/person/awazu-kiyoshi | 刊物 | designing-modern-japan-2022 | L1729 | The journal Design Review, created and powered by a group of politically, socially active designers and critics like Awazu and Haryū, was part of this movement too. | source_claim | book_designing-modern-japan-2022 | — |
-| evd-awazu-kiyoshi-004 | units/person/awazu-kiyoshi | 任职 | designing-modern-japan-2022 | L1729 | many highly critical voices had made their names as commercial designers, not least Awazu, who had worked at the Nippon Design Center. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-awazu-kiyoshi-005 | units/person/awazu-kiyoshi | 商业项目 | designing-modern-japan-2022 | L1861 | Graphic designers and art directors like Awazu Kiyoshi, Ishioka Eiko and Yamaguchi Harumi, contracted by Parco managing director Matsuda Tsuji (1926–2007) to produce Parco’s advertisements | basic_fact | book_designing-modern-japan-2022 | — |

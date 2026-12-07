@@ -1,8 +1,0 @@
-# 证据：copyright-of-designs-act-1842
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-copyright-of-designs-act-1842-001 | units/event/copyright-of-designs-act-1842 | 内容 | british-industrialisation-and-design-1830-1851 | L6574 | The first Act (5 & 6 Vict. c. 100) was the Ornamental Designs Act, or the Copyright of Designs Act 1842, which classified manufactured goods into thirteen classes and granted various terms of copyright to the design of these. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-copyright-of-designs-act-1842-002 | units/event/copyright-of-designs-act-1842 | 期限 | british-industrialisation-and-design-1830-1851 | L6582 | The Act did not fully meet the demands of the calico-printers, but it at least extended the period of protection from three months to nine. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-copyright-of-designs-act-1842-003 | units/event/copyright-of-designs-act-1842 | 保护对象 | british-industrialisation-and-design-1830-1851 | L6588 | it is not the design which is the subject of copyright, but the application thereof to the articles of manufacture | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-copyright-of-designs-act-1842-004 | units/event/copyright-of-designs-act-1842 | 制度意义 | british-industrialisation-and-design-1830-1851 | L6600 | by 1843 our system of modern design registration had become established in more or less its modern form | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |

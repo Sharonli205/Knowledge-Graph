@@ -1,8 +1,0 @@
-# 证据：friedrichstrasse-office-building-1919
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-friedrichstrasse-office-building-1919-001 | units/building/friedrichstrasse-office-building-1919 | 历史地位 | johnson-mies-van-der-rohe-1947 | L192 | These buildings, which Mies discusses in his article Two Glass Skyscrapers (page 182), mark the first proposed use of glass as the exterior surface of an office building. | source_claim | book_johnson-mies-van-der-rohe-1947 | — |
-| evd-friedrichstrasse-office-building-1919-002 | units/building/friedrichstrasse-office-building-1919 | 玻璃表现 | johnson-mies-van-der-rohe-1947 | L194 | No building could be more "glass" than these. | interpretive_claim | book_johnson-mies-van-der-rohe-1947 | — |
-| evd-friedrichstrasse-office-building-1919-003 | units/building/friedrichstrasse-office-building-1919 | 平面 | johnson-mies-van-der-rohe-1947 | L935 | In my project for a skyscraper at the Friedrichstrasse Station in Berlin [page 24] I used a prismatic form which seemed to me to fit best the triangular site of the building. | basic_fact | book_johnson-mies-van-der-rohe-1947 | — |
-| evd-friedrichstrasse-office-building-1919-004 | units/building/friedrichstrasse-office-building-1919 | 设计方法 | johnson-mies-van-der-rohe-1947 | L937 | I discovered by working with actual glass models that the important thing is the play of reflections and not the effect of light and shadow as in ordinary buildings. | basic_fact | book_johnson-mies-van-der-rohe-1947 | — |

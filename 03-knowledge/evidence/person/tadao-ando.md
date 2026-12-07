@@ -1,7 +1,0 @@
-# 证据：tadao-ando
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-tadao-ando-001 | units/person/tadao-ando | 训练背景 | thinking-through-craft-2007 | L630 | The Japanese architect Tadao Ando, who was untrained in the discipline apart from a brief apprenticeship with a traditional Japanese carpenter, is perhaps the best contemporary exemplar of this theory of “tectonic syntax.” | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-tadao-ando-002 | units/person/tadao-ando | 细部主张 | thinking-through-craft-2007 | L630 | Frampton has approvingly quoted Ando as writing: “Detail exists as the most important element in expressing identity . . . Thus to me the detail is an element which achieves the physical composition of architecture, but at the same time, it is a generator of an image of architecture.” | source_claim | book_thinking-through-craft-2007 | — |
-| evd-tadao-ando-003 | units/person/tadao-ando | Frampton 评价 | thinking-through-craft-2007 | L630 | Ando is in Frampton’s view “a builder rather than an architect” (note the inversion of Jencks’s description of his own emblematic architect, Venturi), whose work achieves through exacting craftsmanship “the palpability of things in all their characteristic purity.” | source_claim | book_thinking-through-craft-2007 | — |

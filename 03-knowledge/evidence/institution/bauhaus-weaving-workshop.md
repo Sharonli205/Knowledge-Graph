@@ -1,7 +1,0 @@
-# 证据：bauhaus-weaving-workshop
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-bauhaus-weaving-workshop-001 | units/institution/bauhaus-weaving-workshop | 性别政策 | james-chakraborty-bauhaus-culture-2006 | L610 | By 1920, partly because of the great number of women who applied to the school, Gropius spoke about enforcing tougher restrictions for female applicants and encouraging them to move into craft workshops, especially the one devoted to weaving. | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-bauhaus-weaving-workshop-002 | units/institution/bauhaus-weaving-workshop | 工坊性质 | james-chakraborty-bauhaus-culture-2006 | L610 | As art historians Magdalena Droste and Anja Baumhoff have discussed, weaving at that time was more commonly thought of as a feminine craft, and it became the first predominately female workshop, albeit with a male painter in charge. | source_claim | book_james-chakraborty-bauhaus-culture-2006 | — |
-| evd-bauhaus-weaving-workshop-003 | units/institution/bauhaus-weaving-workshop | 主持 | james-chakraborty-bauhaus-culture-2006 | L694 | Although he hired Schlemmer as a full professor, allowed Kandinsky and Klee to teach free painting classes in addition to their basic design courses, and continued to support Gunta Stolzl (whom Gropius had elevated to a "junior master" in 1927) | basic_fact | book_james-chakraborty-bauhaus-culture-2006 | — |

@@ -1,7 +1,0 @@
-# 证据：empire-under-glass
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-empire-under-glass-001 | units/concept/empire-under-glass | 核心命题 | auerbach-empire-under-glass-crystal-palace | L255 | In this respect, the imperial exhibitions that were held 'under glass' between 1851 and 1911 encapsulate British efforts to control and contain the Empire. | interpretive_claim | article_auerbach-empire-under-glass-crystal-palace | — |
-| evd-empire-under-glass-002 | units/concept/empire-under-glass | 命题的限度 | auerbach-empire-under-glass-crystal-palace | L255 | Yet by 1911, it had become clear that the Empire had grown far too large to be enclosed in glass, but was now spilling over on to the adjacent grounds, just as it was beginning to burst the bonds that had held it together for so long. | interpretive_claim | article_auerbach-empire-under-glass-crystal-palace | — |
-| evd-empire-under-glass-003 | units/concept/empire-under-glass | 展示与政治 | auerbach-empire-under-glass-crystal-palace | L58 | The Crystal Palace, therefore, played a significant role both in imperial politics and in the politics of display, and it charts the rise, efflorescence and fraying of imperial ties from the mid-nineteenth century to the early twentieth century. | source_claim | article_auerbach-empire-under-glass-crystal-palace | — |

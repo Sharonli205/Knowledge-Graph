@@ -1,8 +1,0 @@
-# 证据：brazil-modern-2016
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-brazil-modern-2016-001 | units/publication/brazil-modern-2016 | 出版 | circuitos-valorizacao-moveis-de-autor | L81 | Uma ponta dessa cadeia de valorização pode ser vista na publicação de Zesty Meyers e Aric Chen (2016), Brazil Modern: , apresentada em inglês pelos editores como “o primeiro guia abrangente desta veia inexplorada do design modernista”. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
-| evd-brazil-modern-2016-002 | units/publication/brazil-modern-2016 | 出版社 | circuitos-valorizacao-moveis-de-autor | L81 | Lançada em 2016 pela Monacelli, hoje Phaidon, uma das mais importantes editoras de livros de arte, a publicação é fruto da colaboração entre galerista e curador. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
-| evd-brazil-modern-2016-003 | units/publication/brazil-modern-2016 | 资助与序言 | circuitos-valorizacao-moveis-de-autor | L81 | Zesty Meyers, proprietário da R&Company, uma das primeiras galerias a promover móveis brasileiros nos Estados Unidos, foi quem financiou e prefaciou a edição. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
-| evd-brazil-modern-2016-004 | units/publication/brazil-modern-2016 | 文本分工 | circuitos-valorizacao-moveis-de-autor | L81 | Aric Chen, figura influente do meio curatorial do design, ficou responsável pelo texto de análise das obras. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |

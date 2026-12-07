@@ -1,9 +1,0 @@
-# 证据：cupa
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-cupa-001 | units/building/cupa | 性质 | sheppard-clara-porset-mexico-2018 | L177 | This project was the ambitious Centro Urbano Presidente Alemán (CUPA) housing project built for public employees by the Director of Civil Pensions in Coyoacán, Mexico City. | basic_fact | article_sheppard-clara-porset-mexico-2018 | — |
-| evd-cupa-002 | units/building/cupa | 设计者与规模 | sheppard-clara-porset-mexico-2018 | L177 | Designed by Mario Pani, the CUPA opened in 1949 with 1,080 apartments spread across a group of six buildings - the tallest of which rose 13 stories and formed a zigzag shape at the center of the complex - alongside recreational and commercial facilities. | basic_fact | article_sheppard-clara-porset-mexico-2018 | — |
-| evd-cupa-003 | units/building/cupa | 设计参照 | sheppard-clara-porset-mexico-2018 | L179 | The CUPA project, which included the integrated design of apartments, furniture, and public facilities also drew on the Neue Frankfurt social housing projects in Germany led by architect Ernst May during the mid- to late-1920s. | source_claim | article_sheppard-clara-porset-mexico-2018 | — |
-| evd-cupa-004 | units/building/cupa | 家具委托 | sheppard-clara-porset-mexico-2018 | L179 | As part of this project, Porset was hired to design low cost furniture especially suited to the interior spaces of the apartments to be offered for sale to the complex’s new residents. | basic_fact | article_sheppard-clara-porset-mexico-2018 | — |
-| evd-cupa-005 | units/building/cupa | 家具采用情况 | sheppard-clara-porset-mexico-2018 | L183 | Roughly a year after the CUPA’s opening and despite the complex’s success in attracting new residents, only 108 of the complex’s apartments had been furnished. | basic_fact | article_sheppard-clara-porset-mexico-2018 | — |

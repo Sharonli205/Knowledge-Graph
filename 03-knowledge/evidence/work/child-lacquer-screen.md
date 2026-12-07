@@ -1,9 +1,0 @@
-# 证据：child-lacquer-screen
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-child-lacquer-screen-001 | units/work/child-lacquer-screen | 形制与地位 | osterley-east-india-company-indian-ocean | L378 | The eight-paneled screen is a remarkable example of a large-scale private commission. | source_claim | article_osterley-east-india-company-indian-ocean | — |
-| evd-child-lacquer-screen-002 | units/work/child-lacquer-screen | 装饰 | osterley-east-india-company-indian-ocean | L378 | The top sections of the screen bear the Child family coat-of-arms and the bottom section is complimented with a floral design enclosed within a rectangular cartouche. | basic_fact | article_osterley-east-india-company-indian-ocean | — |
-| evd-child-lacquer-screen-003 | units/work/child-lacquer-screen | 断代依据 | osterley-east-india-company-indian-ocean | L380 | Company records show that in 1730, the period in which Francis Child II was deeply involved in the East India Company, an order for two large lacquered screens was completed. | basic_fact | article_osterley-east-india-company-indian-ocean | — |
-| evd-child-lacquer-screen-004 | units/work/child-lacquer-screen | 公司订单 | osterley-east-india-company-indian-ocean | L382 | By the Princess of Wales your Honours will have two large lacquered screens with the Company's arms upon them, being made purposely for the Court Room. | basic_fact | article_osterley-east-india-company-indian-ocean | — |
-| evd-child-lacquer-screen-005 | units/work/child-lacquer-screen | 同类器物 | osterley-east-india-company-indian-ocean | L369 | The armorial lacquer furniture at Osterley House includes a brilliantly finished wooden lacquer chest, wooden hall chairs, and a stunning eight part folding screen made of leather, brass, and wood. | basic_fact | article_osterley-east-india-company-indian-ocean | — |

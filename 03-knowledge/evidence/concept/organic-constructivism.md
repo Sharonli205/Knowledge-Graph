@@ -1,8 +1,0 @@
-# 证据：organic-constructivism
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-organic-constructivism-001 | units/concept/organic-constructivism | 概念提出 | lodder-russian-constructivism-1983-ch06 | L13 | in addition to this mainstream, mechanically inspired Constructivism there existed a tendency which could be characterised by the term ‘Organic Constructivism'. | interpretive_claim | book_lodder-russian-constructivism-1983 | — |
-| evd-organic-constructivism-002 | units/concept/organic-constructivism | 灵感来源 | lodder-russian-constructivism-1983-ch06 | L15 | Both Tatlin and Miturich derived the inspiration for their design work from organic forms and the world of nature, rather than from mechanical forms and the world of contemporary technology. | interpretive_claim | book_lodder-russian-constructivism-1983 | — |
-| evd-organic-constructivism-003 | units/concept/organic-constructivism | 保留原则 | lodder-russian-constructivism-1983-ch06 | L15 | While rejecting mechanical work with the already established geometric forms of technology, they preserved the basic principles of Constructivism (the principles of tectonics, faktura and construction) | source_claim | book_lodder-russian-constructivism-1983 | — |
-| evd-organic-constructivism-004 | units/concept/organic-constructivism | 形式主张 | lodder-russian-constructivism-1983-ch06 | L15 | Their observations and explorations of natural phenomena led them to advocate the use of curvilinear forms and principles of movement | source_claim | book_lodder-russian-constructivism-1983 | — |

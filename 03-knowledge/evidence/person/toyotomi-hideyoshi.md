@@ -1,6 +1,0 @@
-# 证据：丰臣秀吉
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-toyotomi-hideyoshi-001 | person/toyotomi-hideyoshi | 摘要 | ch07 | L416–L448 | 他的继位人丰臣秀吉（Toyotomi Hideyoshi, 约1537—1598年）在1590年完成了统一大业。 | basic_fact | book_world-design-history | — |
-

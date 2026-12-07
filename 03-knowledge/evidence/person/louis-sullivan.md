@@ -1,8 +1,0 @@
-# 证据：louis-sullivan
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-louis-sullivan-001 | units/person/louis-sullivan | 先驱地位 | pevsner-pioneers-of-modern-design-1936 | L461 | The first architects to admire the machine and to understand its essential character and its consequences in the relation of architecture and design to ornamentation were two Austrians, two Americans, and a Belgian: Otto Wagner (1841-1918), Adolf Loos (1870-1933), Louis Sullivan (1856-1924), Frank Lloyd Wright (1869-1959), and Henri van de Velde (1863-1957). | source_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-louis-sullivan-002 | units/person/louis-sullivan | 理论独立性 | pevsner-pioneers-of-modern-design-1936 | L467 | Only Louis Sullivan, whose Ornament in Architecture is the earliest of these manifestoes of a new style, seems to have been independent of England. | interpretive_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-louis-sullivan-003 | units/person/louis-sullivan | 装饰主张 | pevsner-pioneers-of-modern-design-1936 | L467 | In Ornament in Architecture Sullivan stated already in 1892 that ‘ornament is mentally a luxury, not a necessary’ | source_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-louis-sullivan-004 | units/person/louis-sullivan | 钢框架高层 | pevsner-pioneers-of-modern-design-1936 | L1035 | It was left to Sullivan to pay attention to the voice of steel. The result is the Wainwright Building in St Louis (Pl. 75), a milestone in the evolution of the Modern Movement. | interpretive_claim | book_pevsner-pioneers-of-modern-design-1936 | — |

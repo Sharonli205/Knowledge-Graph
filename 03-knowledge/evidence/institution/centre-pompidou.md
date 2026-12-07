@@ -1,8 +1,0 @@
-# 证据：centre-pompidou
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-centre-pompidou-001 | units/institution/centre-pompidou | 展览 | circuitos-valorizacao-moveis-de-autor | L121 | Uma exposição que inseriu o desi<sub>g</sub>n brasileiro no panorama artístico mundial da arte moderna foi a realizada pelo Centre Pompidou, em 2013, com o título de programático Modernités Plurielles 1905-1970. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
-| evd-centre-pompidou-002 | units/institution/centre-pompidou | 永久收藏 | circuitos-valorizacao-moveis-de-autor | L133 | No Centre Pompidou, as primeiras peças brasileiras que entraram na coleção permanente de desi n foram as poltronas Favela e a Vermelha dos desi ners contemporâneos Humberto e Fernando Campana. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
-| evd-centre-pompidou-003 | units/institution/centre-pompidou | 永久收藏 | circuitos-valorizacao-moveis-de-autor | L133 | Somente em 2009 entraram, de Oscar Niemeyer, na coleção de arquitetura, alguns desenhos e fotografias de edifícios, e na coleção de design, uma mesa e uma poltrona. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |
-| evd-centre-pompidou-004 | units/institution/centre-pompidou | 个展 | circuitos-valorizacao-moveis-de-autor | L125 | O Centre Pompidou consagrou a Oscar Niemeyer, em 1979, a “Oscar Niemeyer, architecte”, apresentando fotografias de suas principais realizações, desenhos, maquetes e apenas alguns de seus móveis. | basic_fact | article_circuitos-valorizacao-moveis-de-autor | — |

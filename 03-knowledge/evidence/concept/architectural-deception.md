@@ -1,9 +1,0 @@
-# 证据：architectural-deception
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-architectural-deception-001 | units/concept/architectural-deception | 铸铁 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L444 | Cast-iron is a deception; it is seldom or never left as iron. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
-| evd-architectural-deception-002 | units/concept/architectural-deception | 原则 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L444 | the severity of Christian or Pointed Architecture is utterly opposed to all deception | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
-| evd-architectural-deception-003 | units/concept/architectural-deception | 教堂建筑 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L530 | Now the severity of Christian architecture is opposed to all deception. We should never make a building erected to God appear better than it really is by artificial means. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
-| evd-architectural-deception-004 | units/concept/architectural-deception | 城堡式住宅 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L601 | all is a mere mask, and the whole building an ill-conceived lie | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
-| evd-architectural-deception-005 | units/concept/architectural-deception | 修道院式宅邸 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L609 | the kitchens alone are real; every thing else is a deception | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |

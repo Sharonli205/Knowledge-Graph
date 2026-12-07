@@ -1,7 +1,0 @@
-# 证据：tacit-knowledge
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-tacit-knowledge-001 | units/concept/tacit-knowledge | 定义 | heskett-design-and-the-creation-of-value-2017 | L1581 | To a large extent, it is because tacit knowledge is such an important element in design practice. Competence in the skills of design, as in many other practical disciplines, grows from constant experiment on the basis of trial and error, from which cumulative experience becomes inbuilt and not easily rationalized. | source_claim | book_heskett-design-and-the-creation-of-value-2017 | — |
-| evd-tacit-knowledge-002 | units/concept/tacit-knowledge | 量化困难 | heskett-design-and-the-creation-of-value-2017 | L1633 | Tacit knowledge can neither be explained in terms of rational decisionmaking, nor be summarized easily in quantitative terms. | source_claim | book_heskett-design-and-the-creation-of-value-2017 | — |
-| evd-tacit-knowledge-003 | units/concept/tacit-knowledge | 竞争优势 | heskett-design-and-the-creation-of-value-2017 | L2067 | Although tacit knowledge is not easily built into formal models, it should be re-emphasized that it is an invaluable element in innovative conceptualization and practice and thus a form of competitive advantage. | interpretive_claim | book_heskett-design-and-the-creation-of-value-2017 | — |

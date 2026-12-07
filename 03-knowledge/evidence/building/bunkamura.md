@@ -1,7 +1,0 @@
-# 证据：bunkamura
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-bunkamura-001 | units/building/bunkamura | 开业与业主 | designing-modern-japan-2022 | L1933 | The transport, retail and real estate conglomerate Tōkyū, a direct competitor to Seibu, decided to foreground the cultural concept, opening the Bunkamura (‘culture village’) complex in 1989 as part of an eight-year urban redevelopment plan for an area of Shibuya. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-bunkamura-002 | units/building/bunkamura | 设施组成 | designing-modern-japan-2022 | L1933 | Bunkamura’s combination of art gallery, bookshops, cafés, cinema and performing arts spaces for theatre and Western classical music included an oficial extension of Les Deux Magots, the café on the Rive Gauche in Paris known for its association with bohemian artists and intellectuals. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-bunkamura-003 | units/building/bunkamura | 城市设计地理 | designing-modern-japan-2022 | L1935 | Carefully sited facilities like the axis building, Spiral and Bunkamura only intensified the association of specific Tokyo neighbourhoods with design and fashionability within Japan, and raised the profile of Tokyo itself as a design capital worldwide. | interpretive_claim | book_designing-modern-japan-2022 | — |

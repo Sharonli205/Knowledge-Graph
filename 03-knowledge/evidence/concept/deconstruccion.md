@@ -1,8 +1,0 @@
-# 证据：deconstruccion
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-deconstruccion-001 | units/concept/deconstruccion | 来源 | unam-political-poster-1968-mexico | L801 | El término "deconstrucción" nace de una serie de textos escritos por Jacques Derrida en 1967. | basic_fact | book_unam-political-poster-1968-mexico | — |
-| evd-deconstruccion-002 | units/concept/deconstruccion | 定义 | unam-political-poster-1968-mexico | L807 | La deconstrucción es una corriente de estudio postestructuralista cuyo procedimiento de análisis consiste en introducirse en un sistema cualquiera para resquebrajarlo, operando con los propios principios del sistema, mediante la inversión de las jerarquías que se establecen en su interior. | source_claim | book_unam-political-poster-1968-mexico | — |
-| evd-deconstruccion-003 | units/concept/deconstruccion | 两国共用 | unam-political-poster-1968-mexico | L809 | Este recurso conceptual fue fundamental en la transmisión de mensajes durante el desarrollo del movimiento del 68 en México y del movimiento anti-guerra en Estados Unidos. | source_claim | book_unam-political-poster-1968-mexico | — |
-| evd-deconstruccion-004 | units/concept/deconstruccion | 评价 | unam-political-poster-1968-mexico | L809 | Esta subversión de los elementos visuales publicitarios desde su interior -es decir, a partir de sus propias reglas conceptuales y formales- es, quizá, uno de los puntos más fuertes de la producción de cartel político en los sesenta y setenta. | interpretive_claim | book_unam-political-poster-1968-mexico | — |

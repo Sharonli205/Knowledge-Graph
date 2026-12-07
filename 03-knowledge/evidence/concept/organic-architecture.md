@@ -1,8 +1,0 @@
-# 证据：organic-architecture
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-organic-architecture-001 | units/concept/organic-architecture | 整体性 | conrad-programs-and-manifestoes-excerpt | L167 | In Organic Architecture then, it is quite impossible to consider the building as one thing, its furnishings another and its setting and environment still another. | source_claim | article_conrad-programs-and-manifestoes-excerpt | — |
-| evd-organic-architecture-002 | units/concept/organic-architecture | 整体性 | conrad-programs-and-manifestoes-excerpt | L167 | The Spirit in which these buildings are conceived sees all these together at work as one thing. | source_claim | article_conrad-programs-and-manifestoes-excerpt | — |
-| evd-organic-architecture-003 | units/concept/organic-architecture | 住宅理想 | conrad-programs-and-manifestoes-excerpt | L169 | To thus make of a human dwelling-place a complete work of art, in itself expressive and beautiful, intimately related to modern life and fit to live in, lending itself more freely and suitably to the individual needs of the dwellers as itself an harmonious entity, fitting in colour, pattern and nature the utilities and be really an expression of them in character, - this is the tall modern American opportunity in Architecture. | source_claim | article_conrad-programs-and-manifestoes-excerpt | — |
-| evd-organic-architecture-004 | units/concept/organic-architecture | 从属性 | conrad-programs-and-manifestoes-excerpt | L167 | All these should become mere details of the character and completeness of the structure. | source_claim | article_conrad-programs-and-manifestoes-excerpt | — |

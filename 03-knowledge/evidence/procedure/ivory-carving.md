@@ -1,9 +1,0 @@
-# 证据：ivory-carving
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-ivory-carving-001 | units/procedure/ivory-carving | 明清全盛 | chinese-arts-crafts-2006 | L1113 | In the Ming and Qing dynasties, economic and cultural exchanges with South Asia and Africa promoted. Ivory material was introduced to China. Then the ivory carving art entered a period of full bloom. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-ivory-carving-002 | units/procedure/ivory-carving | 明代产地 | chinese-arts-crafts-2006 | L1115 | In the Ming Dynasty, ivory carving was mainly done in Beijing, Yangzhou and Guangzhou, and widely involved by the government, folk artisans, men of letters and refined scholars. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-ivory-carving-003 | units/procedure/ivory-carving | 技法体系 | chinese-arts-crafts-2006 | L1117 | In addition to the common techniques such as single-line intaglio carving, round carving, relief carving, micro-carving, etc., there are three more unique skills in Chinese ivory carving: fretwork, cleaving-plaiting and inlaying-dyeing. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-ivory-carving-004 | units/procedure/ivory-carving | 劈丝编织 | chinese-arts-crafts-2006 | L1119 | The working procedures of cleaving-plaiting is, by making use of ivory's properties of marvelous tenacity and fine grain, cleave ivory into even thin pieces and then plait into artworks such as mattresses, round fans, flower baskets, lampshades, etc. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-ivory-carving-005 | units/procedure/ivory-carving | 镶嵌染色 | chinese-arts-crafts-2006 | L1119 | Inlay-dyeing enhanced the decorative effect of ivory carving items, making them more brilliant and graceful, more splendorous and colorful. | source_claim | book_chinese-arts-crafts-2006 | — |

@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/ZW-03A century of graphic design _ graphic design pioneers of the -- Jeremy Aynsley -- First, First Edition, PS, 2001 -- Mitchell Beazley [Imprint];Octopus -- isbn13 9781840003482 -- 6afab4e2d610d1e994eba8a866f43c07 -- Anna’s Archive.pdf
-原文页码范围：p.1–p.20
-题名: A Century of Graphic Design: Graphic Design Pioneers of the 20th Century
-语言/参数: en / en / is_ocr=True
-拆分方式: 解析分段
-work_id: zw-03-aynsley-century-graphic-design-2001
-source-id: zw-03-aynsley-century-graphic-design-2001-part01

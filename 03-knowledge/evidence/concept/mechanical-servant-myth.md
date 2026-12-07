@@ -1,7 +1,0 @@
-# 证据：mechanical-servant-myth
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-mechanical-servant-myth-001 | units/concept/mechanical-servant-myth | 神话的传播 | forty-objects-of-desire-1986 | L3105 | The myth that the work once done by servants has been taken over by gadgets and machines has been repeated so often that it has acquired the authenticity of historical truth. | interpretive_claim | book_forty-objects-of-desire-1986 | — |
-| evd-mechanical-servant-myth-002 | units/concept/mechanical-servant-myth | 统计反证 | forty-objects-of-desire-1986 | L3176 | Since there was a fairly rapid increase in the ownership of domestic appliances in the inter-war years, quite out of proportion to the decline in servant numbers, it would appear that appliances were manufactured and bought for other purposes than simply to provide substitutes for servants. | interpretive_claim | book_forty-objects-of-desire-1986 | — |
-| evd-mechanical-servant-myth-003 | units/concept/mechanical-servant-myth | 社会心理功能 | forty-objects-of-desire-1986 | L3186 | The myth of the mechanical servant furnished people who had never employed a servant, and were never likely to, with the illusion of a substitute at least as good as a servant of flesh and blood. | interpretive_claim | book_forty-objects-of-desire-1986 | — |

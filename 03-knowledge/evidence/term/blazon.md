@@ -1,8 +1,0 @@
-# 证据：blazon
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-blazon-001 | units/term/blazon | 功能 | hillenbrand-islamic-art-and-architecture-1999 | L944 | Like the distinctively-styled official Mamluk epigraphy, the blazon functioned as a logo of possession and identification, and was almost as pervasive. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
-| evd-blazon-002 | units/term/blazon | 评价 | hillenbrand-islamic-art-and-architecture-1999 | L944 | Thus was developed the epigraphic blazon, perhaps the single most defining characteristic of Mamluk art. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
-| evd-blazon-003 | units/term/blazon | 官职含义 | hillenbrand-islamic-art-and-architecture-1999 | L948 | A high-stemmed cup indicated the butler, a napkin the jamdar or master of the wardrobe, paired polo sticks the polo-master, a bow the bunduqdar or bowman, a sword the silahdar or sword-bearer, a fesse (a plain three-fielded shield) the courier, a crescent or horseshoe the stable-master, a ewer the quartermaster, a round table the royal taster and a pen-box the secretary. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |
-| evd-blazon-004 | units/term/blazon | 性质 | hillenbrand-islamic-art-and-architecture-1999 | L950 | What is new in these devices is that blazons were used as emblems and identification tags of official rank – the office rather than the man. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |

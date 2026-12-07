@@ -1,8 +1,0 @@
-# 证据：mechanization-encounters-the-organic
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-mechanization-encounters-the-organic-001 | units/concept/mechanization-encounters-the-organic | 核心问题 | giedion-mechanization-takes-command-1948 | L387 | What happens when mechanization encounters organic substance? | source_claim | book_giedion-mechanization-takes-command-1948 | — |
-| evd-mechanization-encounters-the-organic-002 | units/concept/mechanization-encounters-the-organic | 核心命题 | giedion-mechanization-takes-command-1948 | L2380 | Wherever mechanization encounters a living substance, bacterial or animal almost indifferently, it is the organic substance that determines the law. | interpretive_claim | book_giedion-mechanization-takes-command-1948 | — |
-| evd-mechanization-encounters-the-organic-003 | units/concept/mechanization-encounters-the-organic | 与无机体之别 | giedion-mechanization-takes-command-1948 | L2769 | a complex organic substance with its contingencies, its changing, easily vulnerable structure, is something other than a piece of amorphous iron. | interpretive_claim | book_giedion-mechanization-takes-command-1948 | — |
-| evd-mechanization-encounters-the-organic-004 | units/concept/mechanization-encounters-the-organic | 营养的敏感性 | giedion-mechanization-takes-command-1948 | L2106 | No field within the entire scope of mechanization is so sensitive to mishandling as that of nutrition. | interpretive_claim | book_giedion-mechanization-takes-command-1948 | — |

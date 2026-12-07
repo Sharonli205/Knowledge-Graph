@@ -1,9 +1,0 @@
-# 证据：john-farey-jr
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-john-farey-jr-001 | units/person/john-farey-jr | 身份 | robertson-ruling-the-line-learning-to-draw | L1729 | John Farey, Jr. achieved public eminence as an engineering consultant and patent agent | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
-| evd-john-farey-jr-002 | units/person/john-farey-jr | 训练 | robertson-ruling-the-line-learning-to-draw | L1729 | his later professional standing was based on the training he received by observing machinery and developing techniques of writing and draughtsmanship while working on Rees' Cyclopaedia (1802-1819) from 1805 in collaboration with Wilson Lowry the steel engraver | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
-| evd-john-farey-jr-003 | units/person/john-farey-jr | 方法 | robertson-ruling-the-line-learning-to-draw | L1739 | he would make a sketch of the machine in question on site with the help of a Wollaston-type camera lucida, using pencil. | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
-| evd-john-farey-jr-004 | units/person/john-farey-jr | 工具 | robertson-ruling-the-line-learning-to-draw | L1748 | Farey transformed his rough notation when he worked it up in ink, with the aid of mechanical drawing aids to create an effect of accuracy, ranging from ruler and compass, through to his own inventions, the elliptograph (see also Chapter 5) and centrolinead | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |
-| evd-john-farey-jr-005 | units/person/john-farey-jr | 斯米顿档案 | robertson-ruling-the-line-learning-to-draw | L1731 | in 1806 Banks handed the archive over to John Farey Jr. then aged fifteen, so that Farey could copy and reduce the drawings to quarto size | basic_fact | book_robertson-ruling-the-line-learning-to-draw | — |

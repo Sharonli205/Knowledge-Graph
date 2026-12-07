@@ -1,9 +1,0 @@
-# 证据：samuel-farmer
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-samuel-farmer-001 | units/person/samuel-farmer | 身份 | farmer-william-gamul-farmer-in-india | L18 | The writers were William Gamul Farmer (1746-1797), his younger brother Samuel (1747-1839), who was a scarlet dye merchant, and their mother, Margaret Farmer (1725?-1797). | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
-| evd-samuel-farmer-002 | units/person/samuel-farmer | 产业 | farmer-william-gamul-farmer-in-india | L164 | Sam had been prosperous enough before his brother died to have acquired one Surrey estate and sent his one son to Harrow and Cambridge. | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
-| evd-samuel-farmer-003 | units/person/samuel-farmer | 政治生涯 | farmer-william-gamul-farmer-in-india | L166 | In 1804, for £4000, he also bought himself the rotten borough of Huntingdon from Lord Sandwich, first putting his son in the seat, then sitting as an MP himself between 1810-18. | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
-| evd-samuel-farmer-004 | units/person/samuel-farmer | Nonsuch 庄园 | farmer-william-gamul-farmer-in-india | L166 | Above all Sam acquired the Nonsuch estate, along with its Mansion House, which he immediately had remodelled in the Tudor-Gothic style by the future re-modeller of Windsor Castle | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
-| evd-samuel-farmer-005 | units/person/samuel-farmer | 奴隶贸易 | farmer-william-gamul-farmer-in-india | L26 | One, dated 1784 and addressed to the younger brother of his partner, Goodwin, in Virginia, suggests his involvement in the slave trade | source_claim | article_farmer-william-gamul-farmer-in-india | — |

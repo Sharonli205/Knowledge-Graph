@@ -1,7 +1,0 @@
-# 证据：taliesin-west
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-taliesin-west-001 | units/building/taliesin-west | 名称与年代 | moma-built-in-usa-1932-1944 | L877 | Frank Lloyd Wright: Taliesin West, Maricopa Mesa, Paradise Valley, near Phoenix, Arizona. 1938- | basic_fact | book_moma-built-in-usa-1932-1944 | — |
-| evd-taliesin-west-002 | units/building/taliesin-west | 建造与材料 | moma-built-in-usa-1932-1944 | L881 | Talisin West is the winter home and workshop of Mr. Wright and his students, and was built almost entirely by the students themselves. Walls are concrete, but of a special kind: native boulders, red, yellow and gray, were laid in rough wooden forms and cement poured over. Above these colorful, variously tapered walls are the great redwood trusses which support canvas-covered roof flaps. Glass is unnecessary, as the canvas admits a softly diffused light. | basic_fact | book_moma-built-in-usa-1932-1944 | — |
-| evd-taliesin-west-003 | units/building/taliesin-west | 评价 | moma-built-in-usa-1932-1944 | L879 | A great and poetic building designed in subtle harmony with its magnificent setting of desert and mountains, and with deep intuitive feeling for the nature of the chosen materials and for the way man might best live under the hard, bright Arizona sun. | source_claim | book_moma-built-in-usa-1932-1944 | — |

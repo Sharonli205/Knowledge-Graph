@@ -1,9 +1,0 @@
-# 证据：gofukuten
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-gofukuten-001 | units/term/gofukuten | 性质 | fujioka-department-stores-japan-2014 | L21 | The dry goods store, the predecessor of the department store in Japan, was a fashionable and prestigious store that dealt in silk draperies. | basic_fact | article_fujioka-department-stores-japan-2014 | — |
-| evd-gofukuten-002 | units/term/gofukuten | 顾客 | fujioka-department-stores-japan-2014 | L21 | It catered exclusively for the upper classes and wealthy people, who were able to buy the expensive silk draperies; these were the only people permitted to enter the store, and it was mainly men, rather than women or children, who did so. | basic_fact | article_fujioka-department-stores-japan-2014 | — |
-| evd-gofukuten-003 | units/term/gofukuten | 起源 | fujioka-department-stores-japan-2014 | L21 | Originated by Mitsukoshi in 1673, these traditional Japanese dry goods stores nevertheless introduced some innovative sales techniques, such as cash payments and fixed-price policies. | basic_fact | article_fujioka-department-stores-japan-2014 | — |
-| evd-gofukuten-004 | units/term/gofukuten | 售卖方式 | fujioka-department-stores-japan-2014 | L23 | In fact, it was difficult to know exactly what kinds of products were for sale and how many were available, as the goods were not displayed at all, but remained out of sight in a back room. | basic_fact | article_fujioka-department-stores-japan-2014 | — |
-| evd-gofukuten-005 | units/term/gofukuten | 店员 | fujioka-department-stores-japan-2014 | L23 | Once inside, customers would inform the clerk of their requirements, and the clerk would use his own knowledge and expertise to select and fetch items that satisfied the customer’s needs. | basic_fact | article_fujioka-department-stores-japan-2014 | — |

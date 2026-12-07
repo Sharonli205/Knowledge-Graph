@@ -1,8 +1,0 @@
-# 证据：picturesque-irregularity
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-picturesque-irregularity-001 | units/concept/picturesque-irregularity | 核心 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L615 | The picturesque effect of the ancient buildings results from the ingenious methods by which the old builders overcame local and constructive difficulties. | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
-| evd-picturesque-irregularity-002 | units/concept/picturesque-irregularity | 反面 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L615 | An edifice which is arranged with the principal view of looking picturesque is sure to resemble an artificial waterfall or a made-up rock | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
-| evd-picturesque-irregularity-003 | units/concept/picturesque-irregularity | 方法 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L617 | An architect should exhibit his skill by turning the difficulties which occur in raising an elevation from a convenient plan into so many picturesque beauties | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |
-| evd-picturesque-irregularity-004 | units/concept/picturesque-irregularity | 根本错误 | pugin-true-principles-of-pointed-or-christian-architecture-1841 | L617 | the plans of buildings are designed to suit the elevation, instead of the elevation being made subservient to the plan | source_claim | book_pugin-true-principles-of-pointed-or-christian-architecture-1841 | — |

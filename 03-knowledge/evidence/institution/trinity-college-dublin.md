@@ -1,8 +1,0 @@
-# 证据：trinity-college-dublin
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-trinity-college-dublin-001 | units/institution/trinity-college-dublin | 首席建筑师 | between-design-and-making | L2015 | Between 1734 and his death in 1751 Richard Castle (c.1691–1751) acted as the chief architect for Trinity College Dublin, overseeing a wide range of building works during this period. | basic_fact | book_between-design-and-making | — |
-| evd-trinity-college-dublin-002 | units/institution/trinity-college-dublin | 工程分类 | between-design-and-making | L2025 | At Trinity College, Richard Castle was responsible for coordinating a diverse range of building tasks, both ‘ordinary’, or maintenance of existing works, and ‘extraordinary’, work on new buildings. | basic_fact | book_between-design-and-making | — |
-| evd-trinity-college-dublin-003 | units/institution/trinity-college-dublin | 新餐厅坍塌 | between-design-and-making | L2081 | A more catastrophic collapse occurred in 1758 during work on the foundations of a new kitchen adjoining the Hall, and the entire building had to be removed by John Semple, George Darley and George Stewart in 1759. | basic_fact | book_between-design-and-making | — |
-| evd-trinity-college-dublin-004 | units/institution/trinity-college-dublin | 档案价值 | between-design-and-making | L2030 | The muniments also show the degree of coordination and monitoring the workforce required, not just master craftsmen and major building contractors, but smaller scale operators and labour on sundry works. | source_claim | book_between-design-and-making | — |

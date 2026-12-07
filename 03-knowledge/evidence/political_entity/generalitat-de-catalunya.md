@@ -1,8 +1,0 @@
-# 证据：generalitat-de-catalunya
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-generalitat-de-catalunya-001 | units/political_entity/generalitat-de-catalunya | 成立 | julier-design-institutions-transition-democracy | L63 | However, eight months earlier, Catalonia's first elected regional autonomous government came to office, under the presidency of... Jordi Pujol. | basic_fact | article_julier-design-institutions-transition-democracy | — |
-| evd-generalitat-de-catalunya-002 | units/political_entity/generalitat-de-catalunya | 与 BCD 合作 | julier-design-institutions-transition-democracy | L65 | In the longer term, Pujol instigated a series of collaborations between his regional government, Generalitat and the BCD. | basic_fact | article_julier-design-institutions-transition-democracy | — |
-| evd-generalitat-de-catalunya-003 | units/political_entity/generalitat-de-catalunya | 资助 | julier-design-institutions-transition-democracy | L73 | The BCD's Memoria of 1983 reveals a major boost to its finances from three departments of the Generalitat, the Department of Industry and Energy, the Department of Commerce and Tourism and the Department of Public Works. | basic_fact | article_julier-design-institutions-transition-democracy | — |
-| evd-generalitat-de-catalunya-004 | units/political_entity/generalitat-de-catalunya | 预算 | julier-design-institutions-transition-democracy | L73 | By the following year, a budget for the BCD had been fixed within the budget of Generalitat's Department of Industry. | basic_fact | article_julier-design-institutions-transition-democracy | — |

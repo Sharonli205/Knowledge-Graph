@@ -1,7 +1,0 @@
-# 证据：patent-museum
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-patent-museum-001 | units/institution/patent-museum | 机构沿革 | robertson-south-kensington-museum-in-context | L49 | The Patent Museum, which always had a problematic relationship to the South Kensington Museum (Burton 1999: 45), was part of the fabric of Cole's empire until 1883 but did not become part of the new Science Museum until the latter institution was founded in 1893 | basic_fact | article_robertson-south-kensington-museum-in-context | — |
-| evd-patent-museum-002 | units/institution/patent-museum | 规划 | robertson-south-kensington-museum-in-context | L23 | One such draft plan, submitted by Cole and Richard Redgrave on February 20 $^{th}$ 1854, includes the Patent Museum, a Royal Academy of Music, a normal industrial school, art galleries, Society of Arts, the University of London and an examination hall with an extension for the display of prints and drawings, with a railway terminus opposite to bring the public to it. | basic_fact | article_robertson-south-kensington-museum-in-context | — |
-| evd-patent-museum-003 | units/institution/patent-museum | 设立 | robertson-south-kensington-museum-in-context | L15 | the Geology Museum (1835); Patent Museum (1857); the Museum of Scientific Instruments (1876) | basic_fact | article_robertson-south-kensington-museum-in-context | — |

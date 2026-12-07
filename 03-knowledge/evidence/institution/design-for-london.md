@@ -1,9 +1,0 @@
-# 证据：design-for-london
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-design-for-london-001 | units/institution/design-for-london | 组织地位 | design-for-london-urban-thinking | L319 | Design for London (DfL) was a design agency that was part of London government but had no formal reporting lines. | source_claim | book_design-for-london-urban-thinking | — |
-| evd-design-for-london-002 | units/institution/design-for-london | 成立 | design-for-london-urban-thinking | L607 | In 2006 the regeneration and urban design teams from the GLA (the A+UU), the LDA and TfL joined to form one new design team, renamed Design for London (DfL). | basic_fact | book_design-for-london-urban-thinking | — |
-| evd-design-for-london-003 | units/institution/design-for-london | 前身合并 | design-for-london-urban-thinking | L264 | After several dificult debates, Livingstone proposed merging the A+UU (by then comprising around 10 people) with the design teams from TfL and the LDA, so that we all operated under unified direction as Design for London (DfL). | source_claim | book_design-for-london-urban-thinking | — |
-| evd-design-for-london-004 | units/institution/design-for-london | 规模 | design-for-london-urban-thinking | L964 | At its height, from 2006 to 2011, DfL employed 25 people – the most concentrated group of city designers in the history of London government. | source_claim | book_design-for-london-urban-thinking | — |
-| evd-design-for-london-005 | units/institution/design-for-london | 历史评价 | design-for-london-urban-thinking | L932 | The period in which the A+UU and DfL operated was both exceptional and volatile. | interpretive_claim | book_design-for-london-urban-thinking | — |

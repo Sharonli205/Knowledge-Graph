@@ -1,7 +1,0 @@
-# 证据：keijo-commerce-promotional-hall
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-keijo-commerce-promotional-hall-001 | units/institution/keijo-commerce-promotional-hall | 地点与职能 | designing-modern-japan-2022 | L850 | The Government-General’s Commerce and Industry Promotional Hall in what is now Seoul, then known as Gyeongseong in Korean and Keijō in Japanese, ofered design and trademark advising and resources, organized exhibitions, collected and displayed samples and prototypes and undertook design and technical research for Korean products, all in the service of its mission of ‘product improvement and expansion of sales routes’. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-keijo-commerce-promotional-hall-002 | units/institution/keijo-commerce-promotional-hall | 制度扩展 | designing-modern-japan-2022 | L850 | A requirement for provinces to establish product exhibition halls and chambers of commerce followed in 1914. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-keijo-commerce-promotional-hall-003 | units/institution/keijo-commerce-promotional-hall | 与 iari 的网络 | designing-modern-japan-2022 | L850 | In 1933, the iari lent 190 sample products to the main Taiwanese product exhibition hall. | basic_fact | book_designing-modern-japan-2022 | — |

@@ -1,7 +1,0 @@
-# 证据：calico-printing
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-calico-printing-001 | units/procedure/calico-printing | 方法 | british-industrialisation-and-design-1830-1851 | L1448 | wood-block printing, copper-plate printing and cylinder-machine printing, in which copper-rollers were employed. The last method was developed in the first half of the nineteenth century, and the hand-block method became significant only in superior prints, whereas copper-plate printing ceased to be used by the middle of the nineteenth century. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-calico-printing-002 | units/procedure/calico-printing | 发明 | british-industrialisation-and-design-1830-1851 | L1572 | The rotary printing machine was invented by a Scot, Thomas Bell, who introduced an engraved copper-cylinder which made continuous printing possible. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-calico-printing-003 | units/procedure/calico-printing | 套色 | british-industrialisation-and-design-1830-1851 | L1602 | As in block-printing, each cylinder printed one colour only, but, from the 1830s onward, it was normal for four or five colours to be printed from the same number of cylinders. | basic_fact | thesis_british-industrialisation-and-design-1830-1851 | — |

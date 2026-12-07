@@ -1,7 +1,0 @@
-# 证据：baptistere-de-st-louis
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-baptistere-de-st-louis-001 | units/work/baptistere-de-st-louis | 归属 | hillenbrand-islamic-art-and-architecture-1999 | L958 | Such pieces as the incense-burner of Muhammad b. Qala'un, the pen-box of Mahmud b. Sunqur, the mirror made for Amir Altunbugha, and above all the three works signed by or attributed to the craftsman Muhammad b. al-Zain – notably the Baptistère de St Louis – invite comparison with the very best of Islamic metalwork. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
-| evd-baptistere-de-st-louis-002 | units/work/baptistere-de-st-louis | 技法 | hillenbrand-islamic-art-and-architecture-1999 | L958 | In the works of Muhammad b. al-Zain, the technique of inlay is pushed further than ever before and placed at the service of a wonderfully fluid and ingenious pictorial composition. | interpretive_claim | book_hillenbrand-islamic-art-and-architecture-1999 | — |
-| evd-baptistere-de-st-louis-003 | units/work/baptistere-de-st-louis | 图像 | hillenbrand-islamic-art-and-architecture-1999 | L958 | Preternaturally elongated salukis, leopards and other animals prowl along narrow borders. | basic_fact | book_hillenbrand-islamic-art-and-architecture-1999 | — |

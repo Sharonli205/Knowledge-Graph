@@ -1,8 +1,0 @@
-# 证据：cuzco
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-cuzco-001 | units/place/cuzco | 扩张 | kubler-art-and-architecture-of-ancient-america-1962 | L4136 | Under Pachacuti, the ninth Inca, during the second third of the fifteenth century, the highland basins and valleys from Lake Titicaca to Lake Junin came under Inca control, and by 1500 the entire Andean region from Quito to lower Chile constituted the Empire. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-cuzco-002 | units/place/cuzco | 建城 | kubler-art-and-architecture-of-ancient-america-1962 | L4138 | During the middle years of the fifteenth century, Pachacuti enlarged the city by laying out a new centre north of the old nucleus. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-cuzco-003 | units/place/cuzco | 城市象征 | kubler-art-and-architecture-of-ancient-america-1962 | L4142 | The city itself between the rivers was a sacred thing, and it was likened to a puma, with the tail at the confluence of the rivers, the head at the fortress, and the body at the main plaza, surrounded by courtyard dwellings. | interpretive_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-cuzco-004 | units/place/cuzco | 统治者序列 | kubler-art-and-architecture-of-ancient-america-1962 | L4134 | There were twelve or thirteen rulers whose dates can be fixed from about 1200 until the Spanish Conquest in 1533. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |

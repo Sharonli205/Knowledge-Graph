@@ -1,8 +1,0 @@
-# 证据：scot
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-scot-001 | units/concept/scot | 奠基 | fallan-design-history-2010 | L517 | Because it was Hughes and Bijker who, together with sociologist Trevor Pinch, edited what could be called the founding text of the theory since known as the social construction of technology (SCOT), The Social Construction of Technological Systems, first published in 1987. | basic_fact | book_fallan-design-history-2010 | — |
-| evd-scot-002 | units/concept/scot | 核心方法 | fallan-design-history-2010 | L519 | One of the most interesting methodological issues raised in this publication is Pinch and Bijker's concern for 'the asymmetric focus of analysis': the 'preference for successful innovations' in the history of technology 'seems to lead scholars to assume that the success of an artifact is an explanation of its subsequent development'. | source_claim | book_fallan-design-history-2010 | — |
-| evd-scot-003 | units/concept/scot | 批评 | fallan-design-history-2010 | L524 | SCOT has been criticized for several reasons, however—most notably it has been accused of more or less replacing technological determinism with social determinism. | source_claim | book_fallan-design-history-2010 | — |
-| evd-scot-004 | units/concept/scot | 学科作用 | fallan-design-history-2010 | L526 | SCOT not only functioned as a common arena for historians and sociologists of technology, but it has also been essential in the consolidation of science and technology studies (STS) as a distinct field of study. | source_claim | book_fallan-design-history-2010 | — |

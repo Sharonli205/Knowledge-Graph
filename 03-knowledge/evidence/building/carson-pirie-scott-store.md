@@ -1,8 +1,0 @@
-# 证据：carson-pirie-scott-store
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-carson-pirie-scott-store-001 | units/building/carson-pirie-scott-store | 历史评价 | pevsner-pioneers-of-modern-design-1936 | L1257 | His most astonishing aesthetic achievement, however, is the Schlesinger & Mayer, now Carson Pirie Scott, Store, in Chicago (Pl. 113). | interpretive_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-carson-pirie-scott-store-002 | units/building/carson-pirie-scott-store | 建造阶段 | pevsner-pioneers-of-modern-design-1936 | L1257 | This was begun in 1899 in Madison Street and enlarged by a taller block round the corner into State Street in 1903-4. | basic_fact | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-carson-pirie-scott-store-003 | units/building/carson-pirie-scott-store | 装饰与上部立面 | pevsner-pioneers-of-modern-design-1936 | L1257 | The ornament on the ground floor and second floor is Sullivan at his most fanciful, but the upper storeys exhibit the rhythm of the twentieth century more uncompromisingly than any building we have met so far in these pages. | source_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-carson-pirie-scott-store-004 | units/building/carson-pirie-scott-store | 装饰语汇 | pevsner-pioneers-of-modern-design-1936 | L821 | at its wildest in the Carson Pirie Scott Store of 1903–4, of which, for very different reasons, more will be said later. | source_claim | book_pevsner-pioneers-of-modern-design-1936 | — |

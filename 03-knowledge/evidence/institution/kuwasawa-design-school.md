@@ -1,7 +1,0 @@
-# 证据：kuwasawa-design-school
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-kuwasawa-design-school-001 | units/institution/kuwasawa-design-school | 创办与课程 | designing-modern-japan-2022 | L1451 | Among well-networked programmes, fashion designer Kuwasawa Yōko’s (1910–1977) Kuwasawa Design School (Kuwasawa Dezain Kenkyūjo, kds), an entirely new post-war school in Tokyo with significant profile, drew on her personal and professional connections. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-kuwasawa-design-school-002 | units/institution/kuwasawa-design-school | 夜校与师资 | designing-modern-japan-2022 | L1451 | kds ofered night courses in industrial design, dressmaking and fashion design and other disciplines, taught by Kuwasawa and other key industry figures, including Akashi Kazuo. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-kuwasawa-design-school-003 | units/institution/kuwasawa-design-school | 与文服路径对比 | designing-modern-japan-2022 | L1451 | kds was unusual for ofering fashion design alongside product and graphic design; most fashion programmes in higher education operated as part of clothing-specific schools like the storied Bunka Fashion College (Bunka Fukusō Gakuin), or in the home economics faculties of women’s universities and junior colleges. | source_claim | book_designing-modern-japan-2022 | — |

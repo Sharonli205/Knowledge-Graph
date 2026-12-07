@@ -1,9 +1,0 @@
-# 证据：giuseppe-scapinelli
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-giuseppe-scapinelli-001 | units/person/giuseppe-scapinelli | 身份 | buffoni-do-cartaz-ao-mural | L204 | as revistas de decoração da época mostram outros trabalhos decorativos de Buffoni, feitos em associação com o designer de mobiliário e decorador italiano Giuseppe Scapinelli (1891-1982) | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
-| evd-giuseppe-scapinelli-002 | units/person/giuseppe-scapinelli | 抵巴西 | buffoni-do-cartaz-ao-mural | L202 | Giuseppe Scapinelli nasceu em Modena, na Itália, e chegou ao Brasil em 1948. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
-| evd-giuseppe-scapinelli-003 | units/person/giuseppe-scapinelli | 装饰业务 | buffoni-do-cartaz-ao-mural | L206 | Na Revista Casa e Jardim, Scapinelli apareceu como responsável pela decoração de diversos apartamentos e casas da elite paulista. | basic_fact | article_buffoni-do-cartaz-ao-mural | — |
-| evd-giuseppe-scapinelli-004 | units/person/giuseppe-scapinelli | 壁画委托 | buffoni-do-cartaz-ao-mural | L212 | De acordo com as notícias da revista Casa e Jardim, Scapinelli parece ter desempenhado papel fundamental nas encomendas de murais decorativos que Buffoni recebeu entre 1954 e 1958. | source_claim | article_buffoni-do-cartaz-ao-mural | — |
-| evd-giuseppe-scapinelli-005 | units/person/giuseppe-scapinelli | 客户群 | buffoni-do-cartaz-ao-mural | L212 | A clientela atendida pelo decorador adicionou uma parcela da sociedade paulista ao campo de atuação de Buffoni, diferente do reduto italiano que rodeava Palanti e dos alunos da elite intelectual paulistana que frequentavam as aulas do IAC e o MASP. | interpretive_claim | article_buffoni-do-cartaz-ao-mural | — |

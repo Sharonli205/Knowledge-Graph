@@ -1,7 +1,0 @@
-# 证据：visualization-for-the-masses
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-visualization-for-the-masses-001 | units/concept/visualization-for-the-masses | 适用对象 | radial-vs-linear-charts-daily-patterns | L19 | This is particularly relevant for non-expert audiences, where the goal is to communicate information of general interest, such as daily traffic information or social media presence over the day, effectively, but also in an engaging manner $[39]$ . | source_claim | article_radial-vs-linear-charts-daily-patterns | — |
-| evd-visualization-for-the-masses-002 | units/concept/visualization-for-the-masses | 普遍性依据 | radial-vs-linear-charts-daily-patterns | L242 | Yet, it seems that conventional linear bar charts are much more ubiquitous than radial charts – even more than classic pie charts $[48]$ . | source_claim | article_radial-vs-linear-charts-daily-patterns | — |
-| evd-visualization-for-the-masses-003 | units/concept/visualization-for-the-masses | 核心主张 | radial-vs-linear-charts-daily-patterns | L244 | Our results reinforce that designers of visualizations for the masses should stick to very simple and ubiquitous visual encodings to lower the risk of data misinterpretation due to incorrect decoding. | source_claim | article_radial-vs-linear-charts-daily-patterns | — |

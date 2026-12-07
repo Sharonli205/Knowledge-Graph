@@ -1,7 +1,0 @@
-# 证据：stressed-skin-plywood-construction
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-stressed-skin-plywood-construction-001 | units/procedure/stressed-skin-plywood-construction | 构造原理 | moma-built-in-usa-1932-1944 | L228 | It was reinforced concrete which really started this development, but it was the use of plywood as a "stressed skin" which encouraged it. If thin sheets of plywood are properly glued or otherwise bonded, rather than nailed, to either side of a light wood frame, this full structural exploitation of the plywood "skin" gives the panel amazing strength. | basic_fact | book_moma-built-in-usa-1932-1944 | — |
-| evd-stressed-skin-plywood-construction-002 | units/procedure/stressed-skin-plywood-construction | 材料发展 | moma-built-in-usa-1932-1944 | L212 | A major contributing factor was the development of new bonding methods whereby plywood became a serious structural rival to traditional forms of wood. Lamination at a larger scale made possible wooden trusses of amazing span (page 80). | basic_fact | book_moma-built-in-usa-1932-1944 | — |
-| evd-stressed-skin-plywood-construction-003 | units/procedure/stressed-skin-plywood-construction | 前景 | moma-built-in-usa-1932-1944 | L228 | We are only beginning to explore the possibilities of this type of construction (page 46). | source_claim | book_moma-built-in-usa-1932-1944 | — |

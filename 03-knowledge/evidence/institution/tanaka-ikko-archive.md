@@ -1,8 +1,0 @@
-# 证据：tanaka-ikko-archive
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-tanaka-ikko-archive-001 | units/institution/tanaka-ikko-archive | 来由 | tanaka-ikko-archive-poster-printing-techniques | L40 | その田中一光が突然世を去ったのは2002年1月のことだった。長いキャリアを誇り，亡くなる直前まで旺盛に仕事をこなしていた田中である。事務所や自宅には膨大な作品，蔵書，写真，書類，書簡がそのまま残された。単なるデザイナーにとどまらず，幅広い人脈と行動力で20世紀後半の日本文化に重要な役割を果たした人物ゆえ，残された資料群には，戦後グラフィックデザイン史は言うに及ばず，現代社会に関わる他分野の学術研究にも有用であろう資料が多数含まれていた。当初これらは遺族によって管理されていたが，個人で管理しつづけるにはあまりに膨大な量である。さらには，世界に通じるコンテンツを生み出しつづけていくためには，これまで蓄えた知を生かし，新たな創造の源とする，「知の循環」を社会に根付かせることが必要であるという社会的な認識のもと $^{2)}$ ，美術，デザイン関係者の間でも，田中関係資料のような貴重な文化的資産を然るべきかたちでアーカイブし，有効に利活用するため公開しようという機運も高まっていた。 | basic_fact | article_tanaka-ikko-archive-poster-printing-techniques | — |
-| evd-tanaka-ikko-archive-002 | units/institution/tanaka-ikko-archive | 设立 | tanaka-ikko-archive-poster-printing-techniques | L42 | こうして，長年田中と密接な関係を築いてきた大日本印刷のDNP文化振興財団にそのすべてが遺族から寄贈されることになり，2008年に財団が運営する美術館CCGA現代グラフィックアートセンター（福島県須賀川市）内に本アーカイブが設立されるに至った. | basic_fact | article_tanaka-ikko-archive-poster-printing-techniques | — |
-| evd-tanaka-ikko-archive-003 | units/institution/tanaka-ikko-archive | 编目 | tanaka-ikko-archive-poster-printing-techniques | L44 | 田中一光アーカイブに含まれる資料の種類と，2016年2月時点で目録化（データベース登録）が完了している数量の概算は表1のとおりである。 | basic_fact | article_tanaka-ikko-archive-poster-printing-techniques | — |
-| evd-tanaka-ikko-archive-004 | units/institution/tanaka-ikko-archive | 物理规模 | tanaka-ikko-archive-poster-printing-techniques | L50 | 全体のおおよその規模は，書架延長が約400m，書架に入らない資料が段ボール箱約370個，加えてポスターなどを収納するキャビネットの引出しが約50段に達する。 | basic_fact | article_tanaka-ikko-archive-poster-printing-techniques | — |

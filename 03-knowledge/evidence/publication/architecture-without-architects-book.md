@@ -1,8 +1,0 @@
-# 证据：architecture-without-architects-book
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-architecture-without-architects-book-001 | units/publication/architecture-without-architects-book | 出版与发行 | rudofsky-architecture-without-architects | L13 | The Museum of Modern Art: Distributed by Doubleday, Garden City, N.Y. | bibliographic_fact | book_rudofsky-architecture-without-architects | — |
-| evd-architecture-without-architects-book-002 | units/publication/architecture-without-architects-book | 书籍设计 | rudofsky-architecture-without-architects | L70 | Designed by Bernard Rudofsky | bibliographic_fact | book_rudofsky-architecture-without-architects | — |
-| evd-architecture-without-architects-book-003 | units/publication/architecture-without-architects-book | 核心主张 | rudofsky-architecture-without-architects | L141 | The present exhibition is a preview of a book on the subject, the vehicle of the idea that the philosophy and know-how of the anonymous builders presents the largest untapped source of architectural inspiration for industrial man. | source_claim | book_rudofsky-architecture-without-architects | — |
-| evd-architecture-without-architects-book-004 | units/publication/architecture-without-architects-book | 主题 | rudofsky-architecture-without-architects | L39 | In short, Architecture Without Architects, introduces the reader to communal architecture—architecture produced not by specialists but by the spontaneous and continuing activity of a whole people with a common heritage, acting within a community of experience. | source_claim | book_rudofsky-architecture-without-architects | — |

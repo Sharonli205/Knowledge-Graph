@@ -1,8 +1,0 @@
-# 证据：huizhou-woodcarving
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-huizhou-woodcarving-001 | units/procedure/huizhou-woodcarving | 四大木雕并称 | chinese-arts-crafts-2006 | L1075 | the best known includes the Dongyang woodcarving in Zhejiang Province, the golden-lacquer woodcarving in Guangdong Province, longan woodcarving in Fujian Province and Huizhou woodcarving in Anhui Province. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-huizhou-woodcarving-002 | units/procedure/huizhou-woodcarving | 用材 | chinese-arts-crafts-2006 | L1097 | Wood used in Huizhou woodcarving includes soft or less hard species such as pine, China fir, camphor tree, nanmu, gingko, etc. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-huizhou-woodcarving-003 | units/procedure/huizhou-woodcarving | 艺术取向与影响 | chinese-arts-crafts-2006 | L1097 | What Huizhou woodcarving stresses is not the quality of wood, but the content of subject matters, the skills at carving, and the perfection of composition and lines, which has exerted a great influence on the surrounding areas. | basic_fact | book_chinese-arts-crafts-2006 | — |
-| evd-huizhou-woodcarving-004 | units/procedure/huizhou-woodcarving | 明清用途与题材 | chinese-arts-crafts-2006 | L1103 | on architecture and furniture decoration, well-known for its giant-sized carved paintings whose themes are mostly “men farming and women weaving,” fishing, woodcutting, plowing, studying, fairy tales, legends, historical stories, classic novels, and so on and so forth. | basic_fact | book_chinese-arts-crafts-2006 | — |

@@ -1,9 +1,0 @@
-# 证据：democracy-of-art
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-democracy-of-art-001 | units/concept/democracy-of-art | 核心主张 | morris-hopes-and-fears-for-art | L181 | I do not want art for a few, any more than education for a few, or freedom for a few. | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-democracy-of-art-002 | units/concept/democracy-of-art | 历史观 | morris-hopes-and-fears-for-art | L219 | History (so called) has remembered the kings and warriors, because they destroyed; Art has remembered the people, because they created. | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-democracy-of-art-003 | units/concept/democracy-of-art | 艺术的定义 | morris-hopes-and-fears-for-art | L295 | and with that seed would be sown also the seed of real art, the expression of man's happiness in his labor,—an art made by the people, and for the people, as a happiness to the maker and the user. | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-democracy-of-art-004 | units/concept/democracy-of-art | 纲领名称 | morris-hopes-and-fears-for-art | L539 | That cause is the Democracy of Art, the ennobling of daily and common work, which will one day put hope and pleasure in the place of fear and pain, as the forces which move men to labor and keep the world a-going. | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-democracy-of-art-005 | units/concept/democracy-of-art | 与平等的关系 | morris-hopes-and-fears-for-art | L899 | if art which is now sick is to live and not die, it must in the future be of the people, for the people, and by the people; it must understand all and be understood by all: equality must be the answer to tyranny: if that be not attained, art will die. | source_claim | book_morris-hopes-and-fears-for-art | — |

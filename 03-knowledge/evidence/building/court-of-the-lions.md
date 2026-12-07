@@ -1,8 +1,0 @@
-# 证据：court-of-the-lions
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-court-of-the-lions-001 | units/building/court-of-the-lions | 名称与地位 | jones-alhambra-court-crystal-palace-1854 | L336 | At right angles to the Court of the Fishpond, abutting on the opposite end of the Hall of the Ambassadors, is the Court of the Lions (H), so called from the fountain in the centre, and is the most perfect portion of what remains of this truly royal palace. | basic_fact | book_jones-alhambra-court-crystal-palace-1854 | — |
-| evd-court-of-the-lions-002 | units/building/court-of-the-lions | 尺寸 | jones-alhambra-court-crystal-palace-1854 | L338 | It is a parallelogram of 100 feet by 50, and is surrounded by a portico, with small pavilions at each end. | basic_fact | book_jones-alhambra-court-crystal-palace-1854 | — |
-| evd-court-of-the-lions-003 | units/building/court-of-the-lions | 柱数 | jones-alhambra-court-crystal-palace-1854 | L340 | The portico and pavilions consist of one hundred and twenty-eight columns, supporting arches of the most delicate and elaborate finish, still retaining much of their original beauty; the various colours, however, of the ornaments are wanting. | basic_fact | book_jones-alhambra-court-crystal-palace-1854 | — |
-| evd-court-of-the-lions-004 | units/building/court-of-the-lions | 喷泉构造 | jones-alhambra-court-crystal-palace-1854 | L1044 | The basin of the original is of alabaster, and supported on the backs of twelve lions, carved in white marble | basic_fact | book_jones-alhambra-court-crystal-palace-1854 | — |

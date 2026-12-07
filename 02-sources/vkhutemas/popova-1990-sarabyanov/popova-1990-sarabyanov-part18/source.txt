@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/ Vkhutemas  1/Lioubov Popova -- Sarabʹi︠a︡nov, Dmitriĭ Vladimirovich -- First English edition, US, 1990 -- New York _ Harry N_ Abrams, Inc_ -- isbn13 9780810937017 -- 89c590e3ebcdfbaaee6c26c50be2c85b -- Anna’s Archive.pdf
-原文页码范围：p.341–p.360
-题名: Lioubov Popova
-语言/参数: en / en / is_ocr=True
-拆分方式: 解析分段
-work_id: popova-1990-sarabyanov
-source-id: popova-1990-sarabyanov-part18

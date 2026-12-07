@@ -1,9 +1,0 @@
-# 证据：fedor-fedorovsky
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-fedor-fedorovsky-001 | units/person/fedor-fedorovsky | 工坊 | vkhutemas-1995-khan-magomedov-ch02 | L61 (p.92–100) | Ф. Федоровский (декоратив- | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
-| evd-fedor-fedorovsky-002 | units/person/fedor-fedorovsky | 改组 | vkhutemas-1995-khan-magomedov-ch02 | L526 (p.101–120) | В реорганизации Первых Гсхм большую помощь оказали С. Ноаковский, Ф. Федоровский, А. Грищенко и Г. Якулов. | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
-| evd-fedor-fedorovsky-003 | units/person/fedor-fedorovsky | 第一ГСХМ职务 | vkhutemas-1995-khan-magomedov-ch02 | L540 (p.101–120) | художники -- С. Малютин, Ф. Малявин, Н. Ульянов, Б. Григорьев, И. Федоров, Ф. Федоровский | basic_fact | book_vkhutemas-1995-khan-magomedov | — |
-| evd-fedor-fedorovsky-r01 | units/person/fedor-fedorovsky | member_of | vkhutemas-1995-khan-magomedov-ch02 | L61 | Среди них художники Д. Щербиновский (рисунок), Ф. Федоровский (декоративная мастерская) | source_claim | book_vkhutemas-1995-khan-magomedov-ch02 | — |
-| evd-fedor-fedorovsky-r02 | units/person/fedor-fedorovsky | member_of | vkhutemas-1995-khan-magomedov-ch02 | L540 | Руководители мастерскими в Первых ГсхМ: художники -- С. Малютин, Ф. Малявин, Н. Ульянов, Б. Григорьев, И. Федоров, Ф. Федоровский, К. Коровин, П. Кузнецов, В. Рождественский, A. Куприн, A. Кончаловский, A. Лентулов, A. Грищенко, A. Шевченко, К. Малевич, О. Розанова, Н. Удальцова, И. Клюн, A. Моргунов, В. Татлин, Г. Якулови др.; скульпторы -- Н. Андреев, Б. Бромирский, А. Бабичев, В. Ватагин; архитекторы -- Л. Веснин, С. Чернышев, Ф. Шехтель. | source_claim | book_vkhutemas-1995-khan-magomedov-ch02 | — |

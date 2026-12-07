@@ -1,7 +1,0 @@
-# 证据：heritage-debate
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-heritage-debate-001 | units/event/heritage-debate | 发起 | design-history-and-heritage-studies-introduction | L41 | Heritage Studies in the UK has benefitted from a ‘heritage debate’ initiated by Patrick Wright in his On Living in an Old Country (Wright 1985) in the same year that David Lowenthal’s The Past is a Foreign Country appeared (Lowenthal 1985). | basic_fact | article_design-history-and-heritage-studies-introduction | — |
-| evd-heritage-debate-002 | units/event/heritage-debate | 扩展 | design-history-and-heritage-studies-introduction | L41 | The debate was extended by Robert Hewison’s The Heritage Industry (1987). | basic_fact | article_design-history-and-heritage-studies-introduction | — |
-| evd-heritage-debate-003 | units/event/heritage-debate | 论点 | design-history-and-heritage-studies-introduction | L41 | These critiques of the politicised uses of heritage in contemporary British and US society showed heritage, and national identity, to be constructed and refashioned in response to modernity, progress, industrialisation, deindustrialisation, globalisation, increased mobility and immigration (Harrison 2013). | interpretive_claim | article_design-history-and-heritage-studies-introduction | — |

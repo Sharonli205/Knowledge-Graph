@@ -1,7 +1,0 @@
-# 证据：creative-destruction
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-creative-destruction-001 | units/concept/creative-destruction | 定义 | heskett-design-and-the-creation-of-value-2017 | L1170 | Historically, he discerned capitalism moving in ‘discrete rushes’ or long waves: every fifty years or so, technological revolutions would sweep old industries away and replace them by new ones in a process of ‘creative destruction’ (perhaps Schumpeter’s most famous phrase). | source_claim | book_heskett-design-and-the-creation-of-value-2017 | — |
-| evd-creative-destruction-002 | units/concept/creative-destruction | 动态竞争 | heskett-design-and-the-creation-of-value-2017 | L1174 | The problem that is usually being visualized is how capitalism administers existing structures, whereas the relevant problem is how it creates and destroys them. | source_claim | book_heskett-design-and-the-creation-of-value-2017 | — |
-| evd-creative-destruction-003 | units/concept/creative-destruction | 设计含义 | heskett-design-and-the-creation-of-value-2017 | L2059 | In a changing world, Joseph Schumpeter’s term ‘creative destruction’ appropriately summarizes the blend of opportunity and threat such companies face. | interpretive_claim | book_heskett-design-and-the-creation-of-value-2017 | — |

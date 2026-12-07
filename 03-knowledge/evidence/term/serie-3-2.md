@@ -1,9 +1,0 @@
-# 证据：serie-3-2
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-serie-3-2-001 | units/term/serie-3-2 | 成分识别 | things-that-travelled-mediterranean-glass | L935 | It is characterised by manganese decolouration and virtually absent antimony, and is recognised here as série 3.2 of Foy et al. (2003). | source_claim | book_things-that-travelled-mediterranean-glass | — |
-| evd-serie-3-2-002 | units/term/serie-3-2 | 年代与分布 | things-that-travelled-mediterranean-glass | L2445 | It is a relatively rare Mn-decoloured composition, which, when identified, is recorded in Late Antique assemblages dated mainly around the fifth century CE. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
-| evd-serie-3-2-003 | units/term/serie-3-2 | 流通范围 | things-that-travelled-mediterranean-glass | L1007 | Three sites from north-eastern Italy – Aquileia, Classe and Padova, provide evidence that série 3.2 glass composition was in circulation in this region during the fifth and the sixth century CE | basic_fact | book_things-that-travelled-mediterranean-glass | — |
-| evd-serie-3-2-004 | units/term/serie-3-2 | 产地判断 | things-that-travelled-mediterranean-glass | L2483 | série 3.2 composition, originally considered as a Syro-Palestinian provenance, has a slightly diferent isotope signal with respect to the others groups and this suggests the exploitation of diferent sand sources, probably of Egyptian provenance, although diferent from those of HIMT glass. | source_claim | book_things-that-travelled-mediterranean-glass | — |
-| evd-serie-3-2-005 | units/term/serie-3-2 | 产地结论 | things-that-travelled-mediterranean-glass | L3555 | We therefore consider it at present more likely to be of Egyptian rather than Syro-Palestinian origin | source_claim | book_things-that-travelled-mediterranean-glass | — |

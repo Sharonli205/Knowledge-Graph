@@ -1,6 +1,0 @@
-# 证据：city-crown
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-city-crown-001 | units/concept/city-crown | 摩天楼竞赛 | moma-mies-in-berlin | L244 | Mies's 1921 competition entry for a single, tall office-building on a triangular plot between the glazed, curved facade of the Friedrichstrasse train station and the Spree River, not only married the Expressionist ideal of a "city crown" with the world of commercial real estate, it also achieved fame largely through exhibitions and publications. | source_claim | book_moma-mies-in-berlin | — |
-| evd-city-crown-002 | units/concept/city-crown | 住宅展中的运用 | moma-mies-in-berlin | L265 | Likewise, when he reserved for himself the prime site in the housing exhibition that he organized for the Deutscher Werkbund's 1927 exhibition in Stuttgart, The Dwelling, Mies utilized a light-weight, steel-frame construction with moveable partitions, not only to create a modern flexible dwelling, but also, to suggest a city crown—a visual and social focus that would maintain the values of community, even in that capitalist city. | source_claim | book_moma-mies-in-berlin | — |

@@ -1,8 +1,0 @@
-# 证据：margaret-depatta
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-margaret-depatta-001 | units/person/margaret-depatta | 身份与师承 | thinking-through-craft-2007 | L195 | The preeminent figure in this group was San Francisco’s Margaret DePatta, who in 1941 interrupted an already successful career (she was 37 at the time) to pursue what she called “special design work” under the Bauhaus luminary László Moholy-Nagy at the School of Design in Chicago. | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-margaret-depatta-002 | units/person/margaret-depatta | 代表主张 | thinking-through-craft-2007 | L195 | In making what she described as her “wearable miniature sculptures,” she employed a range of compositional strategies that emphatically asserted the principle of autonomy. | source_claim | book_thinking-through-craft-2007 | — |
-| evd-margaret-depatta-003 | units/person/margaret-depatta | 技法 | thinking-through-craft-2007 | L200 | Most often she tension-mounted her stones in order to create an efect of levitation; sometimes, as in her more informal “sweater jewelry,” she resorted to gluing pebbles directly onto metal struts using kiln-baked epoxy. | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-margaret-depatta-004 | units/person/margaret-depatta | 评价 | thinking-through-craft-2007 | L202 | If Margaret DePatta could have been something other than a craftsman of jewelry, she would have been an architect | interpretive_claim | book_thinking-through-craft-2007 | — |

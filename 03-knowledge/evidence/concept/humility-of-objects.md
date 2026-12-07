@@ -1,7 +1,0 @@
-# 证据：humility-of-objects
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-humility-of-objects-001 | units/concept/humility-of-objects | 画框例证 | miller-material-culture-and-mass-consumption-1987 | L729 | By contrast, the definition of a good frame is almost exactly the opposite; it should be immediatley absorbed without any period of consideration and, rather than being the focus of attention in itself, should direct our attention to the object within it. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
-| evd-humility-of-objects-002 | units/concept/humility-of-objects | 家居例证 | miller-material-culture-and-mass-consumption-1987 | L733 | The humility of the common object is especially clear in an area of mass material culture such as furnishing. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
-| evd-humility-of-objects-003 | units/concept/humility-of-objects | 理论后果 | miller-material-culture-and-mass-consumption-1987 | L765 | Finally, these two characteristics of the artefact – its extreme visibility and its extreme invisibility – may also, through their relationship, in large measure account for our difficulty in appreciating the importance of material culture for social relations. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |

@@ -1,8 +1,0 @@
-原始文件: /Users/sharon/Desktop/ Vkhutemas  1/Искусство и производство -- Арватов Б_ -- 9df50c5e3e678976e46ed892814fae39 -- Anna’s Archive.pdf
-原文页码范围：p.46–p.57
-页码说明: 按字符位置估算，精确块区间见 full.md 内 <!-- 原文 p.… --> 锚点
-题名: Искусство и производство
-语言/参数: ru / cyrillic / is_ocr=True
-拆分方式: 标题识别
-work_id: iskusstvo-i-proizvodstvo-1922-arvatov
-source-id: iskusstvo-i-proizvodstvo-1922-arvatov-ch07

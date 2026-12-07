@@ -1,8 +1,0 @@
-# 证据：textiles-and-ornaments-of-india-1956
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-textiles-and-ornaments-of-india-1956-001 | units/publication/textiles-and-ornaments-of-india-1956 | 编者与撰文 | moma-textiles-and-ornaments-of-india | L3 | Edited, with a foreword, by Monroe Wheeler, texts by Pupul Jayakar and John Irwin | bibliographic_fact | book_moma-textiles-and-ornaments-of-india | — |
-| evd-textiles-and-ornaments-of-india-1956-002 | units/publication/textiles-and-ornaments-of-india-1956 | 书籍性质 | moma-textiles-and-ornaments-of-india | L40 | This volume—a picture book with interpretive essays—surveys the magnificent achievement of the artisans of India in the design and execution of textiles and ornaments of many kinds. | bibliographic_fact | book_moma-textiles-and-ornaments-of-india | — |
-| evd-textiles-and-ornaments-of-india-1956-003 | units/publication/textiles-and-ornaments-of-india-1956 | 设计与印制 | moma-textiles-and-ornaments-of-india | L1520 | This book has been designed by Norman Ives and printed in February 1956 for the Trustees of the Museum of Modern Art by Case, Lockwood and Brainard, Hartford, Connecticut. | bibliographic_fact | book_moma-textiles-and-ornaments-of-india | — |
-| evd-textiles-and-ornaments-of-india-1956-004 | units/publication/textiles-and-ornaments-of-india-1956 | 文献附录 | moma-textiles-and-ornaments-of-india | L149 | Selected Bibliography of Indian Textiles by John Irwin 91 | bibliographic_fact | book_moma-textiles-and-ornaments-of-india | — |

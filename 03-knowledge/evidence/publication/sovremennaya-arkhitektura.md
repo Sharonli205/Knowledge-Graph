@@ -1,9 +1,0 @@
-# 证据：sovremennaya-arkhitektura
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-sovremennaya-arkhitektura-001 | units/publication/sovremennaya-arkhitektura | 年代与设计 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03 | L917 | Классикой полиграфического конструктивизма стал журнал «Современная архитектура»(1926—1930), обложку и верстку многих номеров которого делал А.Ган. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
-| evd-sovremennaya-arkhitektura-002 | units/publication/sovremennaya-arkhitektura | 实验场 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03 | L927 | который стал как бы экспериментальным полем развития конструктивизма | source_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
-| evd-sovremennaya-arkhitektura-003 | units/publication/sovremennaya-arkhitektura | 设计比重 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03 | L927 | Большая часть номеров журнала оформлена А.Ганом. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
-| evd-sovremennaya-arkhitektura-a01 | units/publication/sovremennaya-arkhitektura | has_subject | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03 | L927 | Ган и верстал журнал «Современ- ная архитектура», который стал как бы экспериментальным полем развития конструктивизма | source_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03 | — |
-| evd-sovremennaya-arkhitektura-a02 | units/publication/sovremennaya-arkhitektura | created_by | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03 | L927 | Большая часть номеров журнала оформлена А.Ганом. Он делал обложки, верстку, объявления | source_claim | book_pionery-sovetskogo-dizaina-1995-khan-magomedov-ch03 | — |

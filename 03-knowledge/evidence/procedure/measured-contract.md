@@ -1,8 +1,0 @@
-# 证据：measured-contract
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-measured-contract-001 | units/procedure/measured-contract | 管理功能 | between-design-and-making | L2066 | At the same time Castle’s use of the measured contract not only gave the architect more control over the project, it also served, according to the economic historian Judy Stephenson, as an ‘advanced management tool to minimise risk and assure quality, with a minimum of monitoring’. | source_claim | book_between-design-and-making | — |
-| evd-measured-contract-002 | units/procedure/measured-contract | 合同形式 | between-design-and-making | L2073 | This form of contract, or way of working – which Castle also employed at Powerscourt, County Wicklow, in this period – was essentially a separate agreement, made with each trade, which specified set unit or piece-rates for individual tasks, and sometimes the supply of materials. | basic_fact | book_between-design-and-making | — |
-| evd-measured-contract-003 | units/procedure/measured-contract | 雷恩的评价 | between-design-and-making | L2075 | If by measure it gives me light on every particular, and tells me what I am to provide. | source_claim | book_between-design-and-making | — |
-| evd-measured-contract-004 | units/procedure/measured-contract | 制度演变 | between-design-and-making | L2089 | A more formalised version of the measured contract or basis of calculating costs evolved towards the end of the eighteenth century, known as the measure and value system. | basic_fact | book_between-design-and-making | — |

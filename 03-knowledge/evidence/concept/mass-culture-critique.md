@@ -1,7 +1,0 @@
-# 证据：mass-culture-critique
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-mass-culture-critique-001 | units/concept/mass-culture-critique | 对多样性的态度 | miller-material-culture-and-mass-consumption-1987 | L185 | Academic approaches to modern diversity are almost always condemnatory. Diversity is taken to represent a new superficiality and an alienated form of existence, lacking both authenticity and depth. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
-| evd-mass-culture-critique-002 | units/concept/mass-culture-critique | 定义 | miller-material-culture-and-mass-consumption-1987 | L1087 | They act to reproduce what has been called the mass culture critique (which may come equally from the political right or left, see Hebdige 1981a), in which the objects of mass consumption today are treated as so tainted, superficial and trite that they could not possibly be worth investigating. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |
-| evd-mass-culture-critique-003 | units/concept/mass-culture-critique | 对大众的贬低 | miller-material-culture-and-mass-consumption-1987 | L1087 | There may also be the tacit and covert implication that those people who have to live in and through such an object world are equally superficial and deluded, and are unable to comprehend their position. | source_claim | book_miller-material-culture-and-mass-consumption-1987 | — |

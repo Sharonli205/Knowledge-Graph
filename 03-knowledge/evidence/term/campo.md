@@ -1,8 +1,0 @@
-# 证据：campo
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-campo-001 | units/term/campo | 社会功能 | psarra-the-venice-variations | L500 | Parish squares formed semi-autonomous community centres that contained the houses of leading families, a place of worship, markets, stalls and artisans’ shops, and were serviced by their proximity to a canal (Figure 1.5). | source_claim | book_psarra-the-venice-variations | — |
-| evd-campo-002 | units/term/campo | 网络位置 | psarra-the-venice-variations | L713 | This examination shows that 20 per cent of the campi are within 50 metres of the foreground network of the canals (or the canals that have the highest values of choice). In relation to the street network and the combined street-canal network, this figure rises to 40 per cent and 54 per cent, respectively, revealing a direct association of half of the squares of Venice with large-scale movement (Figure 1.15a–c). | source_claim | book_psarra-the-venice-variations | — |
-| evd-campo-003 | units/term/campo | 形态 | psarra-the-venice-variations | L1839 | Squares are located at the intersection between a canal and one or two primary calli, bisecting the island from one side to the other in two or more directions. | basic_fact | book_psarra-the-venice-variations | — |
-| evd-campo-004 | units/term/campo | 认知作用 | psarra-the-venice-variations | L1878 | Venice’s squares act like ‘memory palaces’, recited vocabularies of phrases, a stylised language of repeated beats like units of rhythmic sound. | interpretive_claim | book_psarra-the-venice-variations | — |

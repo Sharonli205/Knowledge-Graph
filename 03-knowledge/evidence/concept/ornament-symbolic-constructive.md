@@ -1,7 +1,0 @@
-# 证据：ornament-symbolic-constructive
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-ornament-symbolic-constructive-001 | units/concept/ornament-symbolic-constructive | 两种来源 | crane-ideals-in-art-1905 | L922 | There appear to me to be two sources of derivation or meaning in ornament; the Symbolic, which I have touched upon, and the Constructive. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-ornament-symbolic-constructive-002 | units/concept/ornament-symbolic-constructive | 构造来源 | crane-ideals-in-art-1905 | L924 | To the latter may be traced many of the forms in use as enrichments in the various orders of classical architecture, which owe their origin to primitive wooden structures, such as the dentil, the egg and tongue, the guilloche, etc. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-ornament-symbolic-constructive-003 | units/concept/ornament-symbolic-constructive | 线的意义 | crane-ideals-in-art-1905 | L932 | the association of restfulness with horizontal lines, and ornament constructed upon such lines; the suggestion of fixity and solidity by the use of horizontals with verticals; the stern and logical character given to a design in which only angular forms are used; the expression of movement by the waved or meandering line | source_claim | book_crane-ideals-in-art-1905 | — |

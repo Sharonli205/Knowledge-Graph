@@ -1,7 +1,0 @@
-# 证据：great-east-japan-disaster-2011
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-great-east-japan-disaster-2011-001 | units/event/great-east-japan-disaster-2011 | 灾害与社区设计关联 | designing-modern-japan-2022 | L2043 | Komyuniti dezain would become particularly relevant after the nuclear power plant failure and tsunami of March 2011, known in Japan as ‘3.11’ or the Great Tōhoku Disaster, devastated hundreds of towns and villages across northeastern Japan. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-great-east-japan-disaster-2011-002 | units/event/great-east-japan-disaster-2011 | 设计师回应 | designing-modern-japan-2022 | L2043 | Many designers responded to 3.11 with pro bono initiatives, from working with local community members to design products for urban consumers and producing exhibitions showcasing Tohoku products to volunteering in disaster shelters and clearing rubble. | source_claim | book_designing-modern-japan-2022 | — |
-| evd-great-east-japan-disaster-2011-003 | units/event/great-east-japan-disaster-2011 | TEMA HIMA 展 | designing-modern-japan-2022 | L2057 | The TEMA HIMA exhibition, oneof many design communityinitiatives in response to the 3.11 disaster, aimed to raisevisitor awareness of the craft expertise and artistry of manufacturers in the Tohoku region. | basic_fact | book_designing-modern-japan-2022 | — |

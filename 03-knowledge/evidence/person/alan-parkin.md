@@ -1,8 +1,0 @@
-# 证据：alan-parkin
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-alan-parkin-001 | units/person/alan-parkin | 教育背景 | co-ordinated-design-policy-comprehensive-systems | L47 | Parkin came from a background outside of design, graduating with a degree in Moral Sciences from Cambridge University. | basic_fact | article_co-ordinated-design-policy-comprehensive-systems | — |
-| evd-alan-parkin-002 | units/person/alan-parkin | 与 Henrion 的分工 | co-ordinated-design-policy-comprehensive-systems | L47 | In this respect Parkin was seemingly a scientific foil for Henrion, his interest in mathematics and cybernetic theory were in part what inspired Henrion to employ him, for he was not a conventionally trained designer. | interpretive_claim | article_co-ordinated-design-policy-comprehensive-systems | — |
-| evd-alan-parkin-003 | units/person/alan-parkin | 合著 | co-ordinated-design-policy-comprehensive-systems | L45 | Henrion and his employee Alan Parkin, formalised many of their design methods in a text titled ‘Systematic Methods in Design Co-ordination’ (1968). | basic_fact | article_co-ordinated-design-policy-comprehensive-systems | — |
-| evd-alan-parkin-004 | units/person/alan-parkin | 方法内容 | co-ordinated-design-policy-comprehensive-systems | L51 | The four key methods that Henrion and Parkin explored were: making a survey, information storage and retrieval, formulating a brief, and planning and estimating for design developments. | source_claim | article_co-ordinated-design-policy-comprehensive-systems | — |

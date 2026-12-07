@@ -1,8 +1,0 @@
-# 证据：comme-des-garcons
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-comme-des-garcons-001 | units/institution/comme-des-garcons | 设计策略 | julier-beyond-borders-design-history | L31 | Skov argues that Rei Kawakubo's the fashion collection Comme des Garçons in the explicitly emphasised the elements of its designs that would be specifically perceived and understood as Japanese. | source_claim | article_julier-beyond-borders-design-history | — |
-| evd-comme-des-garcons-002 | units/institution/comme-des-garcons | 异域他者 | julier-beyond-borders-design-history | L31 | In the case of Comme des Garçons, its detailing involved a deliberate attempt to portray a Japanese, exotic ‘other’, the international consumption of which in turn would take place within a transnational community of taste. | interpretive_claim | article_julier-beyond-borders-design-history | — |
-| evd-comme-des-garcons-003 | units/institution/comme-des-garcons | 全球凝视 | julier-beyond-borders-design-history | L31 | Kawakubo was consciously designing to a national role that was defined by the global consumer gaze. | interpretive_claim | article_julier-beyond-borders-design-history | — |
-| evd-comme-des-garcons-004 | units/institution/comme-des-garcons | 教学性 | julier-beyond-borders-design-history | L31 | Japanese-ness is adopted and played out, but its materialisation plays a didactic role, informing consumers what might be its ‘essential’ characteristics. | interpretive_claim | article_julier-beyond-borders-design-history | — |

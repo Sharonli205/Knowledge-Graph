@@ -1,8 +1,0 @@
-# 证据：ecole-union-centrale-des-arts-decoratifs
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-ecole-union-centrale-des-arts-decoratifs-001 | units/institution/ecole-union-centrale-des-arts-decoratifs | 入学 | perriand-bo-bardi-corpos-cadeiras-colares | L37 | Em 1920, com dezessete anos, ela ingressou como bolsista no programa de quatro anos da Ecole de l'Union Centrale des Arts Decoratifs | basic_fact | article_perriand-bo-bardi-corpos-cadeiras-colares | — |
-| evd-ecole-union-centrale-des-arts-decoratifs-002 | units/institution/ecole-union-centrale-des-arts-decoratifs | 学校性质 | perriand-bo-bardi-corpos-cadeiras-colares | L37 | uma escola feminina e feminista | source_claim | article_perriand-bo-bardi-corpos-cadeiras-colares | — |
-| evd-ecole-union-centrale-des-arts-decoratifs-003 | units/institution/ecole-union-centrale-des-arts-decoratifs | 管理 | perriand-bo-bardi-corpos-cadeiras-colares | L37 | Quando da passagem de Charlotte pela escola, sua direção estava a cargo de mulheres, exceto pelo diretor artístico, Henri Rapin (1873-1939). | basic_fact | article_perriand-bo-bardi-corpos-cadeiras-colares | — |
-| evd-ecole-union-centrale-des-arts-decoratifs-004 | units/institution/ecole-union-centrale-des-arts-decoratifs | 改革背景 | perriand-bo-bardi-corpos-cadeiras-colares | L37 | essa aparente peculiaridade tinha sua origem nas reformulações que a instituição sofreu por volta de 1890, dentre as quais ecoava a visão desenvolvida em círculos oficiais, de que haveria um papel à mulher na regeneração das artes aplicadas nacionais | source_claim | article_perriand-bo-bardi-corpos-cadeiras-colares | — |

@@ -1,8 +1,0 @@
-# 证据：suzuki-chokichi
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-suzuki-chokichi-001 | units/person/suzuki-chokichi | 身份与香炉 | designing-modern-japan-2022 | L296 | Suzuki Chōkichi (1848–1919), a bronze caster, found a strong following for his immense incense burners with life-sized figures of birds and animals. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-suzuki-chokichi-002 | units/person/suzuki-chokichi | 神话历史纹样 | designing-modern-japan-2022 | L296 | Suzuki’s other innovation was to reference Japanese mythology and history, for example in multi-sectioned encrusted vases based on usubata, a kind of vase used in formal flower arrangements, but reimagined with new surface patterns from illustrated woodblock print books of storied warriors in famous battles. | source_claim | book_designing-modern-japan-2022 | — |
-| evd-suzuki-chokichi-003 | units/person/suzuki-chokichi | 起立工商会社供应 | designing-modern-japan-2022 | L393 | Suppliers included many of the workshops mentioned already in this chapter, including the Eishinsha kiln and the metalworker Suzuki Chōkichi. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-suzuki-chokichi-004 | units/person/suzuki-chokichi | 东京美术学校教授 | designing-modern-japan-2022 | L439 | Exemplary artists and craftsmen like metalworker Suzuki Chōkichi and the painter Kanō Hōgai (1828–1888) who had trained in Tokugawa period ateliers were appointed as professors. | basic_fact | book_designing-modern-japan-2022 | — |

@@ -1,9 +1,0 @@
-# 证据：library-book-case
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-library-book-case-001 | units/work/library-book-case | 图版与数量 | chippendale-gentleman-and-cabinet-makers-director-1754 | L829 | A RE three Library Book-Cafes of different forts, with their dimensions and mouldings all fixed to the defigns. | basic_fact | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |
-| evd-library-book-case-002 | units/work/library-book-case | 比例原则 | chippendale-gentleman-and-cabinet-makers-director-1754 | L829 | If you have occasion to alter their fizes, it would be well to keep as nigh the fame proportion as poffible; otherwise the upper doors may have but an ill appearance. | source_claim | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |
-| evd-library-book-case-003 | units/work/library-book-case | 结构 | chippendale-gentleman-and-cabinet-makers-director-1754 | L831 | Thofe Book-eafes are all intended for glafs doors. | basic_fact | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |
-| evd-library-book-case-004 | units/work/library-book-case | 放样方法 | chippendale-gentleman-and-cabinet-makers-director-1754 | L835 | Take the height of the top part of your book-cafe, from the upper part of the pedeftal to the top of the cornice, and divide it into twenty equal parts | basic_fact | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |
-| evd-library-book-case-005 | units/work/library-book-case | 变体 | chippendale-gentleman-and-cabinet-makers-director-1754 | L867 | PLATE LXXV. is a rich Gothic Library Book-Cafe, with Gothic columns fix'd upon the doors, to open with them | basic_fact | book_chippendale-gentleman-and-cabinet-makers-director-1754 | — |

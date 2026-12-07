@@ -1,8 +1,0 @@
-# 证据：philadelphia-centennial-exposition-1876
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-philadelphia-centennial-exposition-1876-001 | units/event/philadelphia-centennial-exposition-1876 | 时间与地点 | designing-modern-japan-2022 | L142 | In 1876, dozens of porcelain vases from Japan went on display in Philadelphia. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-philadelphia-centennial-exposition-1876-002 | units/event/philadelphia-centennial-exposition-1876 | 主题 | designing-modern-japan-2022 | L148 | The vases were commissioned by the Japanese government to form part of the Japanese national display at the Centennial Exposition, held to commemorate the one hundredth anniversary of American independence. | basic_fact | book_designing-modern-japan-2022 | — |
-| evd-philadelphia-centennial-exposition-1876-003 | units/event/philadelphia-centennial-exposition-1876 | 历史定位 | designing-modern-japan-2022 | L364 | The Philadelphia Centennial Exposition was neither the first time that Japanese products had been shown at an international exposition nor a Japanese government’s first foray into trade and diplomacy through exposition participation. | interpretive_claim | book_designing-modern-japan-2022 | — |
-| evd-philadelphia-centennial-exposition-1876-004 | units/event/philadelphia-centennial-exposition-1876 | 展品性质 | designing-modern-japan-2022 | L148 | The vases were exhibition pieces, made specifically for display at an international exposition | basic_fact | book_designing-modern-japan-2022 | — |

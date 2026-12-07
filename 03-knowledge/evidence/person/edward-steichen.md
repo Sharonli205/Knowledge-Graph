@@ -1,9 +1,0 @@
-# 证据：edward-steichen
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-edward-steichen-001 | units/person/edward-steichen | 指派与选片 | moma-road-to-victory | L145 | Lieutenant Commander Edward Steichen, U.S.N.R., was especially assigned by the Navy to assemble the exhibition. During six months of research and preparation, Commander Steichen examined tens of thousands of photographs generously submitted by those whose names are listed on page 2. | basic_fact | book_moma-road-to-victory | — |
-| evd-edward-steichen-002 | units/person/edward-steichen | 选片原则 | moma-road-to-victory | L149 | It is noteworthy that Commander Steichen—perhaps the most celebrated living technician of the camera—has neither included any of his own photographs nor limited his choice of examples to those of technical excellence. | source_claim | book_moma-road-to-victory | — |
-| evd-edward-steichen-003 | units/person/edward-steichen | 摄影观 | moma-road-to-victory | L149 | Fascination with technical perfection has distracted many photographers and connoisseurs of photography from its chief natural functions of documentation and human interest recording. | source_claim | book_moma-road-to-victory | — |
-| evd-edward-steichen-004 | units/person/edward-steichen | 协作 | moma-road-to-victory | L151-152 | Commander Steichen enlisted the services of his illustrious brother-in-law, Carl Sandburg, who, in his characteristic brilliant and  | source_claim | book_moma-road-to-victory | — |
-| evd-edward-steichen-005 | units/person/edward-steichen | 布展 | moma-road-to-victory | L141 | Model of the entire second floor constructed by the Museum and used by Herbert Bayer and Lieut. Commander Steichen to indicate exactly where each photograph in the exhibition was to be placed. | basic_fact | book_moma-road-to-victory | — |

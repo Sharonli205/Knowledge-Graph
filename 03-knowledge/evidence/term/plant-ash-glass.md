@@ -1,9 +1,0 @@
-# 证据：plant-ash-glass
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-plant-ash-glass-001 | units/term/plant-ash-glass | 成分特征 | things-that-travelled-mediterranean-glass | L3056 | Plant ash glass is more complex, characterised by the silica source and also the plant ash, which is much more compositionally variable than natron. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
-| evd-plant-ash-glass-002 | units/term/plant-ash-glass | 拉姆拉分组 | things-that-travelled-mediterranean-glass | L2823 | The results identified three main compositional groups: P-1, corresponding to glass from Tyre; P-3 and P-4, corresponding to Mesopotamian/Iranian types most closely matching Nishapur Colourless and Nishapur Coloured, respectively. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
-| evd-plant-ash-glass-003 | units/term/plant-ash-glass | 年代 | things-that-travelled-mediterranean-glass | L3172 | Plant ash glass appeared from the late eighth century CE and rapidly became the dominant technology. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
-| evd-plant-ash-glass-004 | units/term/plant-ash-glass | 区域类型 | things-that-travelled-mediterranean-glass | L3065 | It is suggested here that the glass from the eastern Mediterranean used a similar plant ash type, distinguished by its high lime content. | source_claim | book_things-that-travelled-mediterranean-glass | — |
-| evd-plant-ash-glass-005 | units/term/plant-ash-glass | 与泡碱玻璃交替 | things-that-travelled-mediterranean-glass | L3122 | This period is the last in which natron glass is present in significant quantities and the first where plant ash glass is present | basic_fact | book_things-that-travelled-mediterranean-glass | — |

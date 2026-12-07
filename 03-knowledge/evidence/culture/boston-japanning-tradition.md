@@ -1,9 +1,0 @@
-# 证据：boston-japanning-tradition
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-boston-japanning-tradition-001 | units/culture/boston-japanning-tradition | 区域中心 | englund-american-japanned-furniture | L92 | eighteenth century Boston became the regional center of japanning in British North America, with over fifteen tradesmen identifying as japanners from 1700 to 1770. | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-boston-japanning-tradition-002 | units/culture/boston-japanning-tradition | 现存作品 | englund-american-japanned-furniture | L92 | the scholars Christine Thomson and Tara Cederholm have identified sixty-eight extant examples of Boston japanned furniture | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-boston-japanning-tradition-003 | units/culture/boston-japanning-tradition | 行业扩散 | englund-american-japanned-furniture | L65 | The protection of local guilds allowed the production of British-made japanned furniture to flourish between 1700 and 1760, and also resulted in the expansion of the industry to the North American colonies. | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-boston-japanning-tradition-004 | units/culture/boston-japanning-tradition | 底色特征 | englund-american-japanned-furniture | L65 | surviving examples in North America were primarily executed with faux tortoiseshell or black grounds, although two furnishings in blue are known. | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-boston-japanning-tradition-005 | units/culture/boston-japanning-tradition | 市场需求 | englund-american-japanned-furniture | L92 | The number of surviving furnishings suggests that there was a deep market for japanning and that more makers have yet to be identified. | source_claim | article_englund-american-japanned-furniture | — |

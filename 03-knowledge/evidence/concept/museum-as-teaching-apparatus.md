@@ -1,8 +1,0 @@
-# 证据：museum-as-teaching-apparatus
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-museum-as-teaching-apparatus-001 | units/concept/museum-as-teaching-apparatus | 核心主张 | robertson-south-kensington-museum-in-context | L55 | The collections at South Kensington are not for self-instruction, but are essentially the apparatus for teaching. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-museum-as-teaching-apparatus-002 | units/concept/museum-as-teaching-apparatus | 机构形态 | robertson-south-kensington-museum-in-context | L35 | the South Kensington Museum was a school that had a collection to which the public was also admitted. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-museum-as-teaching-apparatus-003 | units/concept/museum-as-teaching-apparatus | 优先级 | robertson-south-kensington-museum-in-context | L31 | But in any case, the first priority was education; so long as Cole was alive, the institution never wavered from this goal, because it was administratively merely an element of the Department of Science and Art. | source_claim | article_robertson-south-kensington-museum-in-context | — |
-| evd-museum-as-teaching-apparatus-004 | units/concept/museum-as-teaching-apparatus | 机构性质 | robertson-south-kensington-museum-in-context | L75 | The Museum, in Cole's vision, was never just a container that staged programs. It was an educational force that deployed material collections. | source_claim | article_robertson-south-kensington-museum-in-context | — |

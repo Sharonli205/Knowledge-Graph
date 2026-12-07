@@ -1,8 +1,0 @@
-# 证据：advertising-world
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-advertising-world-001 | units/publication/advertising-world | 创刊 | weisenfeld-fine-art-of-persuasion-2025 | L432 | Right at the time the Commercial Artists Association was forming, the major trade journal Advertising World began publication in March 1926. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-advertising-world-002 | units/publication/advertising-world | 出版与停刊 | weisenfeld-fine-art-of-persuasion-2025 | L432 | Published by Seibundō until it ceased in December 1941, it was one of the first professional trade journals devoted to commercial art in the context of the advertising world, providing extensive information on corporate sponsorship and advertising campaigns month by month. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-advertising-world-003 | units/publication/advertising-world | 行业地位 | weisenfeld-fine-art-of-persuasion-2025 | L434 | For Japanese professionals in the commercial design field, Advertising World was “a bible,” notes media sociologist Namba Kōji. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-advertising-world-004 | units/publication/advertising-world | 内容转向 | weisenfeld-fine-art-of-persuasion-2025 | L547 | With the times, Advertising World markedly shifted its focus from publicity to propaganda (figure 1.16), reflecting the new demands for promoting nation and empire in a war theater where countries were vying for global dominance. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |

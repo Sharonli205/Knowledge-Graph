@@ -1,9 +1,0 @@
-# 证据：himt
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-himt-001 | units/term/himt | 定义与年代 | things-that-travelled-mediterranean-glass | L2040 | HIMT glass is a well-recognised and widespread glass compositional group, dating to the fourth–fifth centuries CE | basic_fact | book_things-that-travelled-mediterranean-glass | — |
-| evd-himt-002 | units/term/himt | 外观特征 | things-that-travelled-mediterranean-glass | L2042 | HIMT difers in appearance from most Roman glass of the first to third centuries, and also from the later primary products of the furnaces of the Levantine coastal plain, in that it typically has yellow-greenish tint, as opposed to the blue-green of Levantine glass. | basic_fact | book_things-that-travelled-mediterranean-glass | — |
-| evd-himt-003 | units/term/himt | 着色意图 | things-that-travelled-mediterranean-glass | L2036 | HIMT glass is considered to have been deliberately tinted yellow-green by the primary glass makers to distinguish it from the green-blue glass of the Levant. | source_claim | book_things-that-travelled-mediterranean-glass | — |
-| evd-himt-004 | units/term/himt | 产地 | things-that-travelled-mediterranean-glass | L2174 | the majority of Roman and later natron glass was made in two regions: Egypt and the coastal plain of present-day Israel | source_claim | book_things-that-travelled-mediterranean-glass | — |
-| evd-himt-005 | units/term/himt | 品牌化解释 | things-that-travelled-mediterranean-glass | L2199 | The glassworkers branded their product by inducing a yellow tint, so that it could be recognised by the consumers of primary glass, who were the craftsmen who blew the vessels. | interpretive_claim | book_things-that-travelled-mediterranean-glass | — |

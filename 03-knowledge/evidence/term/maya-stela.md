@@ -1,8 +1,0 @@
-# 证据：maya-stela
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-maya-stela-001 | units/term/maya-stela | 定义 | kubler-art-and-architecture-of-ancient-america-1962 | L1877 | The stela of Classic Maya art is a free-standing monument having the shape of a slab or prism, often rounded at the top, and occasionally approaching human contours. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-maya-stela-002 | units/term/maya-stela | 功能 | kubler-art-and-architecture-of-ancient-america-1962 | L1877 | The stelae usually recorded the passage of time by elaborate inscriptions [161]. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-maya-stela-003 | units/term/maya-stela | 图像 | kubler-art-and-architecture-of-ancient-america-1962 | L1877 | The figural themes of the stelae are usually standing male figures elaborately dressed, representing warriors, rulers, priests, or god-impersonators. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-maya-stela-004 | units/term/maya-stela | 雕刻范围 | kubler-art-and-architecture-of-ancient-america-1962 | L2235 | The Classic Maya use of free-standing sculpture was restricted to low relief compositions upon tall slabs and prisms of stone (called stelae by transfer from Greek archaeology) as well as on low blocks, drums, and boulders, often associated with the stelae. | source_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |

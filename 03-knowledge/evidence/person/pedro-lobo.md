@@ -1,8 +1,0 @@
-# 证据：pedro-lobo
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-pedro-lobo-001 | units/person/pedro-lobo | 受聘 | costa-design-fotografia-inclusao-social | L89 | Com formação ligada à publicidade e ao fotojornalismo, Lobo era ainda muito jovem quando foi contratado por Aloísio Magalhães para assumir as principais atividades de documentação fotográfica do CNRC. | basic_fact | article_costa-design-fotografia-inclusao-social | — |
-| evd-pedro-lobo-002 | units/person/pedro-lobo | 素养 | costa-design-fotografia-inclusao-social | L89 | Sua relação com a história da arte e com a arquitetura – ainda que não fosse formado em nenhuma destas disciplinas – conferia-lhe certa sensibilidade para documentar aspectos da cultura brasileira. | source_claim | article_costa-design-fotografia-inclusao-social | — |
-| evd-pedro-lobo-003 | units/person/pedro-lobo | 项目角色 | costa-design-fotografia-inclusao-social | L99 | Da equipe do projeto faz parte o pesquisador Pedro Ivo da Silveira Lobo, que desenvolve estudos, no uso da fotografia como técnica de pesquisa e documentação em Antropologia Visual. | basic_fact | article_costa-design-fotografia-inclusao-social | — |
-| evd-pedro-lobo-004 | units/person/pedro-lobo | 影像方法 | costa-design-fotografia-inclusao-social | L125 | Toda a cena é montada para que o observador compreenda não apenas o ambiente de trabalho e a forma como o trabalhador ocupa o espaço, mas também todos os elementos necessários para executar a tarefa. | source_claim | article_costa-design-fotografia-inclusao-social | — |

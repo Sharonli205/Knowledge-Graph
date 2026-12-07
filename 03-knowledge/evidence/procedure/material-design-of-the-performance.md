@@ -1,8 +1,0 @@
-# 证据：material-design-of-the-performance
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-material-design-of-the-performance-001 | units/procedure/material-design-of-the-performance | 开设情况 | popova-1990-sarabyanov-part16 | AT THE TEXTILE PRINT FACTORY | for Proletkult (1924; Appendix XXI), and was still designing magazines and books. | basic_fact | book_popova-1990-sarabyanov | — |
-| evd-material-design-of-the-performance-002 | units/procedure/material-design-of-the-performance | 方法原则 | popova-1990-sarabyanov-part20 | XXI: GENERAL PLAN FOR THE PROGRAM OF THE OCCASIONAL SEMINAR ON “THE MATERIAL DESIGN OF THE PERFORMANCE," FOR MOSCOW PROLETKULT, 1924 | The fundamental element of the methodological section of the course is the principle of the approach to the question of the performance's material design. | source_claim | book_popova-1990-sarabyanov | — |
-| evd-material-design-of-the-performance-003 | units/procedure/material-design-of-the-performance | 功能形式 | popova-1990-sarabyanov-part20 | XXI: GENERAL PLAN FOR THE PROGRAM OF THE OCCASIONAL SEMINAR ON “THE MATERIAL DESIGN OF THE PERFORMANCE," FOR MOSCOW PROLETKULT, 1924 | is the principle that lies at the base of every material design. | source_claim | book_popova-1990-sarabyanov | — |
-| evd-material-design-of-the-performance-a01 | units/procedure/material-design-of-the-performance | procedure_used_by | popova-1990-sarabyanov-part16 | L59 | was teaching a course in “The Material Design of the Performance" for Proletkult (1924; Appendix XXI | source_claim | book_popova-1990-sarabyanov-part16 | — |

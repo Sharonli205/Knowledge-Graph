@@ -1,9 +1,0 @@
-# 证据：vkhutemas-constructivist-declaration-1923
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-vkhutemas-constructivist-declaration-1923-001 | units/archive/vkhutemas-constructivist-declaration-1923 | 联署者 | lodder-russian-constructivism-1983-ch03 | L161 | By 1923 the deterioration of the situation and the inauguration of reform proceedings, prompted the publication of a declaration signed by Brik, Rodchenko. Lavinskii, Tarabukin, Stepanova, A. Vesnin, Babichev, Popova, the Stenberg brothers and Medunetskii. | bibliographic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-vkhutemas-constructivist-declaration-1923-002 | units/archive/vkhutemas-constructivist-declaration-1923 | 核心判断 | lodder-russian-constructivism-1983-ch03 | L161 | This statement announced that 'the ideological and organisational breakdown of VKhUTEMAS is an accomplished fact' | source_claim | book_lodder-russian-constructivism-1983 | — |
-| evd-vkhutemas-constructivist-declaration-1923-003 | units/archive/vkhutemas-constructivist-declaration-1923 | 文件结构 | lodder-russian-constructivism-1983-ch03 | L173 | The document ends with eight demands | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-vkhutemas-constructivist-declaration-1923-004 | units/archive/vkhutemas-constructivist-declaration-1923 | 第一项要求 | lodder-russian-constructivism-1983-ch03 | L175 | To reduce significantly the pure' half of vKhUTEMAs and expand the production side. | basic_fact | book_lodder-russian-constructivism-1983 | — |
-| evd-vkhutemas-constructivist-declaration-1923-005 | units/archive/vkhutemas-constructivist-declaration-1923 | 第八项要求 | lodder-russian-constructivism-1983-ch03 | L189 | To make the productivists equal to the purists' in diploma rights, and give them the name engineer-artist. | basic_fact | book_lodder-russian-constructivism-1983 | — |

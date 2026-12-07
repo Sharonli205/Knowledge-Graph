@@ -1,7 +1,0 @@
-# 证据：designed-childhood
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-designed-childhood-001 | units/concept/designed-childhood | 反映对象 | forty-objects-of-desire-1986 | L911 | These items would rarely, if ever, have been bought by children themselves, and their appearance must have had less to do with children's own desires than with adults' wishes to perceive children's needs as unlike their own. | interpretive_claim | book_forty-objects-of-desire-1986 | — |
-| evd-designed-childhood-002 | units/concept/designed-childhood | 观念效果 | forty-objects-of-desire-1986 | L1028 | If, as Heal's argued, the newly discovered needs of childhood demanded a special environment, the practical effect of applying this principle to design was to endow what were otherwise no more than speculations about child psychology with the character of objective truth, and to remove childhood further from adulthood than it had ever been before. | interpretive_claim | book_forty-objects-of-desire-1986 | — |
-| evd-designed-childhood-003 | units/concept/designed-childhood | 物证需求 | forty-objects-of-desire-1986 | L1002 | The more convinced people became of the innocence and virtue of childhood, qualities that are by no means naturally evident in children, the more reliant they became on external physical signs for corroboration of their beliefs | interpretive_claim | book_forty-objects-of-desire-1986 | — |

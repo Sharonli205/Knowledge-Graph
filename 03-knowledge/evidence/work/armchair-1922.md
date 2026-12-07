@@ -1,8 +1,0 @@
-# 证据：armchair-1922
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-armchair-1922-001 | units/work/armchair-1922 | 年代与制作 | wilk-marcel-breuer-furniture-and-interiors-1981 | L320–L321 | In 1922, the constructivist aesthetic implicit in Breuer's Sommerfeld house furniture emerged full-blown in an important armchair (fig. 7), several versions of which were made in the Bauhaus woodworking shop. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-armchair-1922-002 | units/work/armchair-1922 | 风格 | wilk-marcel-breuer-furniture-and-interiors-1981 | L324 | Without precedent at the Bauhaus, the chair is a carefully composed series of planar elements floating in space. It is a neo-de Stijl construction very much related to the chairs of Gerrit Rietveld. | interpretive_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-armchair-1922-003 | units/work/armchair-1922 | 悬挑 | wilk-marcel-breuer-furniture-and-interiors-1981 | L330 | What becomes of some interest in the 1922 chair is the structural principle of the cantilever, that is, the projection of a given element beyond its support. | interpretive_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-armchair-1922-004 | units/work/armchair-1922 | 风格派影响 | wilk-marcel-breuer-furniture-and-interiors-1981 | L316 | All of his known furniture from 1921 until 1925 showed the clear and unmistakable influence of de Stijl, particularly of Rietveld's furniture, which played a singularly important role in Breuer's art. | interpretive_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |

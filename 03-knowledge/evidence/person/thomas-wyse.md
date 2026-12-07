@@ -1,7 +1,0 @@
-# 证据：thomas-wyse
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-thomas-wyse-001 | units/person/thomas-wyse | 身份 | minutes-council-government-school-of-design-1846-1847 | L60 | THOMAS WYSE, Esq., M.P. | entity_identity_only | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-thomas-wyse-002 | units/person/thomas-wyse | 活动 | minutes-council-government-school-of-design-1846-1847 | L62 | Mr Wyse, in reference to Min. III. 4, of the last Meeting of the Council, read a letter from Mr. Baines, of Leeds, and a memorial from certain inhabitants of that town, applying for aid in forming a School of Design in connection with their Mechanics' Institute. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-thomas-wyse-003 | units/person/thomas-wyse | 活动 | minutes-council-government-school-of-design-1846-1847 | L373 | Mr. Wyse read a memorial from the Mayor of Leeds, and Edward Baines, Esq., President of the Leeds Mechanics' Institute, applying to the Council for a supply of furniture for the School of Design proposed to be formed in connection with that Institution; and gave notice that, at the next Meeting of the Council, he should bring this application under further consideration. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |

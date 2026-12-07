@@ -1,8 +1,0 @@
-# 证据：tale-of-priest-and-balda-puppet-designs
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-tale-of-priest-and-balda-puppet-designs-001 | units/work/tale-of-priest-and-balda-puppet-designs | 委托 | popova-1990-sarabyanov-part12 | L57 | On the Vesnin-Aksionov list, the year 1920 is marked by Popova's work on a puppet show for the Children's Theater. | basic_fact | book_popova-1990-sarabyanov | — |
-| evd-tale-of-priest-and-balda-puppet-designs-002 | units/work/tale-of-priest-and-balda-puppet-designs | 草图数量 | popova-1990-sarabyanov-part12 | L63 | In Popova's studio after her death there were seventeen studies for this show depicting puppet characters and horses. | basic_fact | book_popova-1990-sarabyanov | — |
-| evd-tale-of-priest-and-balda-puppet-designs-003 | units/work/tale-of-priest-and-balda-puppet-designs | 形式来源 | popova-1990-sarabyanov-part12 | L63 | Along with the volumetric Cubist form of the puppets, which look as if they were chopped with a carpenter's tool in the spirit of Bogorodsk toys, we see figures of horses stylized in the shallow relief of the traditional peasant carving | source_claim | book_popova-1990-sarabyanov | — |
-| evd-tale-of-priest-and-balda-puppet-designs-004 | units/work/tale-of-priest-and-balda-puppet-designs | 戏台 | popova-1990-sarabyanov-part12 | L65 | The artist achieved particularly lively color and festivity in her study for the booth for the traveling puppet show (page 238). | source_claim | book_popova-1990-sarabyanov | — |

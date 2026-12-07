@@ -1,9 +1,0 @@
-# 证据：pickman-japanned-furniture
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-pickman-japanned-furniture-001 | units/work/pickman-japanned-furniture | 稀有性 | englund-american-japanned-furniture | L265 | The Met’s en suite scrolled-top high chest, dressing table, and looking glass from the Pickman family are a particularly rare survival as most sets of furniture are separated through sales, inheritance, or relocation by later owners. | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-pickman-japanned-furniture-002 | units/work/pickman-japanned-furniture | 暗格 | englund-american-japanned-furniture | L290 | On the Pickman high chest in The Met collection, the shell on the upper case fronts a hinged prospect door that conceals a vibrant vermilion and gilded interior compartment. | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-pickman-japanned-furniture-003 | units/work/pickman-japanned-furniture | 孤例 | englund-american-japanned-furniture | L290 | This feature is found in no other example of American japanned furniture. | source_claim | article_englund-american-japanned-furniture | — |
-| evd-pickman-japanned-furniture-004 | units/work/pickman-japanned-furniture | 入藏 | englund-american-japanned-furniture | L300 | In 1940 the Museum purchased five pieces from Harriet Sears Amory Potter, who had loaned them to the institution in 1932. | basic_fact | article_englund-american-japanned-furniture | — |
-| evd-pickman-japanned-furniture-005 | units/work/pickman-japanned-furniture | 传承 | englund-american-japanned-furniture | L322 | By 1940, when the five American japanned furnishings were acquired by The Met, the group had spent more than two hundred fifty years in the same family’s ownership | basic_fact | article_englund-american-japanned-furniture | — |

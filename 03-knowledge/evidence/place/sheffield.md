@@ -1,7 +1,0 @@
-# 证据：sheffield
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-sheffield-001 | units/place/sheffield | 声誉 | catalogue-british-section-paris-1855 | L1838 | Le renom de l'acier de Sheffield est presqu'universel, et malgré l'accroissement de la fabrication d'acier par les nations continentales, les exportations du Royaume-Uni de l'acier brut de manufacture britannique se sont augmentées de 2,583 tonnes en 1840, à 20,288 tonnes en 1853. | basic_fact | book_catalogue-british-section-paris-1855 | — |
-| evd-sheffield-002 | units/place/sheffield | 产业优势 | catalogue-british-section-paris-1855 | L1840 | Les avantages sont grands que possèdent les manufacturiers nationaux sur ceux des pays étrangers, à cause de l'abondance de combustible minéral; c'est cette circonstance qui fait tant prospérer les manufactures d'acier d'Angleterre. | source_claim | book_catalogue-british-section-paris-1855 | — |
-| evd-sheffield-003 | units/place/sheffield | 产品范围 | catalogue-british-section-paris-1855 | L1842 | Le plus grand nombre des objets de cette Classe sont exposés par les principaux établissements de Sheffield, qui fabriquent tout, "depuis le plus beau rasoir jusqu'au plus simple couteau de poche, et depuis la scie ou la lime la plus fine jusqu'au ciseau le plus commun." | basic_fact | book_catalogue-british-section-paris-1855 | — |

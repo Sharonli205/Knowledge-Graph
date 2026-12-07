@@ -1,8 +1,0 @@
-# 证据：ri-koran
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-ri-koran-001 | units/person/ri-koran | 出身与艺名 | weisenfeld-fine-art-of-persuasion-2025 | L1641 | Born as Yamaguchi Yoshiko in 1920 to a Japanese expatriate family in Manchuria, where her father worked for the South Manchurian Railways, the actress later performed under the name Li Xianglan to masquerade as Chinese and was widely considered to be from North China among audiences across the empire. | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-ri-koran-002 | units/person/ri-koran | 电影 | weisenfeld-fine-art-of-persuasion-2025 | L1641 | Starring in the wildly popular film China Nights (Shina no Yoru) in 1940, Ri Kōran was a symbol of exotic otherness and the Japanese desire to possess and consume the continent. | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-ri-koran-003 | units/person/ri-koran | 广告出镜 | weisenfeld-fine-art-of-persuasion-2025 | L1641 | She appeared in advertising for a wide range of products, including National light bulbs and Shiseido cosmetics, promoting an enticing “empire of consumption.” | basic_fact | book_weisenfeld-fine-art-of-persuasion-2025 | — |
-| evd-ri-koran-004 | units/person/ri-koran | National 海报 | weisenfeld-fine-art-of-persuasion-2025 | L1942 | Held by the sexy, exotic continental imperial screen siren Ri Kōran in a poster issued in Chinese with the copy “durable, bright light, and power saving” (nai yong, guang liang, sheng dian) and in Japanese with the copy “Brightness! For the construction of the continent!” | source_claim | book_weisenfeld-fine-art-of-persuasion-2025 | — |

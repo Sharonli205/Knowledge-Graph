@@ -1,9 +1,0 @@
-# 证据：dubois-corner-cupboard
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-dubois-corner-cupboard-001 | units/work/dubois-corner-cupboard | 作者 | getty-french-rococo-ebenisterie | L2649 | By Jacques Dubois (French, 1694–1763, master 1742) | basic_fact | book_getty-french-rococo-ebenisterie | — |
-| evd-dubois-corner-cupboard-002 | units/work/dubois-corner-cupboard | 委托证据 | getty-french-rococo-ebenisterie | L2711 | I wish the corner cupboard with [lights] for my chamber to be ready. I put Mr. Lullier under the obligation and I write about it to the Honorable General Mokronowski. | basic_fact | book_getty-french-rococo-ebenisterie | — |
-| evd-dubois-corner-cupboard-003 | units/work/dubois-corner-cupboard | 风格评价 | getty-french-rococo-ebenisterie | L2713 | The cabinet certainly exhibits the fullest flowering of the Rococo, a style apparently admired by the Polish aristocracy. | interpretive_claim | book_getty-french-rococo-ebenisterie | — |
-| evd-dubois-corner-cupboard-004 | units/work/dubois-corner-cupboard | 拍卖纪录 | getty-french-rococo-ebenisterie | L168 | at that time it reached a world record price for a piece of furniture (7,600,000 French francs, then equivalent to U.S.1,700,000) | basic_fact | book_getty-french-rococo-ebenisterie | — |
-| evd-dubois-corner-cupboard-005 | units/work/dubois-corner-cupboard | 没收与归还 | getty-french-rococo-ebenisterie | L166 | Confiscated by the Nazis from the collection of Baron Alphonse von Rothschild in Vienna (fig. 3), the corner cupboard was then restituted to his widow, Clarice, who had it sent to New York and sold it to Rosenberg & Stiebel and Wildenstein & Co. | basic_fact | book_getty-french-rococo-ebenisterie | — |

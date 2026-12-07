@@ -1,8 +1,0 @@
-# 证据：the-lesser-arts
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-the-lesser-arts-001 | units/term/the-lesser-arts | 定义 | morris-hopes-and-fears-for-art | L53 | Our subject is that great body of art, by means of which men have at all times more or less striven to beautify the familiar matters of every-day life | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-the-lesser-arts-002 | units/term/the-lesser-arts | 范围 | morris-hopes-and-fears-for-art | L55 | comprising the crafts of house-building, painting, joinery and carpentry, smiths' work, pottery and glass-making, weaving, and many others | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-the-lesser-arts-003 | units/term/the-lesser-arts | 大小艺术的分合 | morris-hopes-and-fears-for-art | L51 | the lesser ones become trivial, mechanical, unintelligent, incapable of resisting the changes pressed upon them by fashion or dishonesty; while the greater, however they may be practised for a while by men of great minds and wonder-working hands, unhelped by the lesser, unhelped by each other, are sure to lose their dignity of popular arts, and become nothing but dull adjuncts to unmeaning pomp, or ingenious toys for a few rich and idle men. | source_claim | book_morris-hopes-and-fears-for-art | — |
-| evd-the-lesser-arts-004 | units/term/the-lesser-arts | 功用 | morris-hopes-and-fears-for-art | L57 | To give people pleasure in the things they must perforce use, that is one great office of decoration; to give people pleasure in the things they must perforce make, that is the other use of it. | source_claim | book_morris-hopes-and-fears-for-art | — |

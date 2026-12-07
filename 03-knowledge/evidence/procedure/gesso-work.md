@@ -1,9 +1,0 @@
-# 证据：gesso-work
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-gesso-work-001 | units/procedure/gesso-work | 工艺定位 | crane-ideals-in-art-1905 | L2042 | DECORATIVE design in gesso stands, it may be said, midway between painting and sculpture, partaking in its variations of the characters of each in turn—the child or younger sister of both, holding, as it were, the hands of each, playful, light-hearted, familiar, associated in its time with all kinds of domestic furniture and adornment. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-gesso-work-002 | units/procedure/gesso-work | 材料配方 | crane-ideals-in-art-1905 | L2062 | It is a mixture of whitening soaked in cold water till quite soft, glue or gelatine, boiled linseed oil, and a little resin, mixed well together to the consistency of cream. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-gesso-work-003 | units/procedure/gesso-work | 底板处理 | crane-ideals-in-art-1905 | L2064 | Supposing it is desired to work a design on a panel of wood, the wood had best have a coat of shellac or varnish first. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-gesso-work-004 | units/procedure/gesso-work | 刷绘方法 | crane-ideals-in-art-1905 | L2074 | lightly dropping the gesso from the point of the brush or slowly dragging it, so that the gesso may flow from its point, as the design may require, and adding more of the paste where greater relief is required. | source_claim | book_crane-ideals-in-art-1905 | — |
-| evd-gesso-work-005 | units/procedure/gesso-work | 材料特性 | crane-ideals-in-art-1905 | L2112 | experience soon teaches us that it has its own most fitting characteristics and tendencies in ornament. | source_claim | book_crane-ideals-in-art-1905 | — |

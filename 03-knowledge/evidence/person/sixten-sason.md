@@ -1,8 +1,0 @@
-# 证据：sixten-sason
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-sixten-sason-001 | units/person/sixten-sason | 教育 | heskett-industrial-design-1980 | L1106 | Sixten Sason trained originally as an artist in Paris, then as an engineer, a background that admirably equipped him to combine the treatment of aesthetic and technical factors. | basic_fact | book_heskett-industrial-design-1980 | — |
-| evd-sixten-sason-002 | units/person/sixten-sason | 设计范围 | heskett-industrial-design-1980 | L1106 | His designs included domestic equipment and power tools for Husquarna and vacuum cleaners for Electrolux, and he was consultant on the modular system for Hasselblad camera apparatus. | basic_fact | book_heskett-industrial-design-1980 | — |
-| evd-sixten-sason-003 | units/person/sixten-sason | SAAB 92 | heskett-industrial-design-1980 | L1106 | Sason also developed a close working relationship with the SAAB company and was responsible for the external and interior designs of their cars from the first model, the '92' of 1950, with its aerodynamic lines revealing the influence of the company's origins in aircraft production. | basic_fact | book_heskett-industrial-design-1980 | — |
-| evd-sixten-sason-004 | units/person/sixten-sason | SAAB 99 | heskett-industrial-design-1980 | L1106 | Finally, he conceived the outstanding '99' saloon, produced shortly after his death in 1969, that combined a finely proportioned body with an interior that was both efficient and comfortable. | basic_fact | book_heskett-industrial-design-1980 | — |

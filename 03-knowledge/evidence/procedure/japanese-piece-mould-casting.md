@@ -1,8 +1,0 @@
-# 证据：japanese-piece-mould-casting
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-japanese-piece-mould-casting-001 | units/procedure/japanese-piece-mould-casting | 核心特点 | dresser-japan-architecture-art-manufactures-1882 | L3835 | The great peculiarity which I noticed in the Japanese method consisted in a fresh model being made for every work produced. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-japanese-piece-mould-casting-002 | units/procedure/japanese-piece-mould-casting | 同图案亦重制 | dresser-japan-architecture-art-manufactures-1882 | L3835 | if fifty kettles were to be formed of the same pattern, not only would a fresh sand mould be made for each particular kettle, but a fresh model would be prepared for the making of each mould. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-japanese-piece-mould-casting-003 | units/procedure/japanese-piece-mould-casting | 逐件塑模 | dresser-japan-architecture-art-manufactures-1882 | L3841 | a separate process of modelling being necessary to the production of each particular kettle. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-japanese-piece-mould-casting-004 | units/procedure/japanese-piece-mould-casting | 成品差异 | dresser-japan-architecture-art-manufactures-1882 | L3854 | The Japanese method of casting gives a certain amount of variety in the work produced, for no two objects are precisely alike. | source_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |

@@ -1,7 +1,0 @@
-# 证据：premium-distribution-1846
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-premium-distribution-1846-001 | units/event/premium-distribution-1846 | 性质 | minutes-council-government-school-of-design-1846-1847 | L1316 | The Exhibition of the works of the students this year is of a new character; it does not in a single instance consist of works executed in competition for prizes, but solely of the drawings, paintings, and models made by the pupils in the ordinary course of study, without any knowledge on their parts, till very lately, that they would be exhibited at all. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-premium-distribution-1846-002 | units/event/premium-distribution-1846 | 奖金 | minutes-council-government-school-of-design-1846-1847 | L1288 | II.—The payment of the amount of the premiums awarded; namely, £101. 6s. 6d. was ordered. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |
-| evd-premium-distribution-1846-003 | units/event/premium-distribution-1846 | 仪式 | minutes-council-government-school-of-design-1846-1847 | L1336 | The Chairman then distributed, first to the female, then to the male, students, the premiums as recorded in the foregoing Minutes of the Special Committee. | basic_fact | book_minutes-council-government-school-of-design-1846-1847 | — |

@@ -1,8 +1,0 @@
-# 证据：banko-ware
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-banko-ware-001 | units/term/banko-ware | 命名与特征 | dresser-japan-architecture-art-manufactures-1882 | L3441 | Banko is the name of a man who lived at Yokkaichi, in the province of Isé, and who made an unglazed stone-ware of a purple-brown, and of a light-yellowish colour. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-banko-ware-002 | units/term/banko-ware | 成型技法 | dresser-japan-architecture-art-manufactures-1882 | L3441 | the great peculiarity of his ware consisted in his ignoring the use of the wheel and the lathe, and forming his vessels by pinching the clay into shape between the finger and the thumb. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-banko-ware-003 | units/term/banko-ware | 代表作品 | dresser-japan-architecture-art-manufactures-1882 | L3445 | A kettle by this man, measuring four and a quarter inches in diameter, and two and a half inches in depth, made of unglazed gray stone-ware, is so thin that it can be seen through, and it weighs just over two ounces and a half with its lid. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-banko-ware-004 | units/term/banko-ware | 名称沿革 | dresser-japan-architecture-art-manufactures-1882 | L3413 | Banko ware was invented by a man whose name it bears, but that this particular form of pottery ceased after a time to be made. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |

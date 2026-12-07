@@ -1,8 +1,0 @@
-# 证据：model-factory-werkbund-cologne-1914
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-model-factory-werkbund-cologne-1914-001 | units/building/model-factory-werkbund-cologne-1914 | 建造信息 | pevsner-pioneers-of-modern-design-1936 | L1446 | For the Werkbund Exhibition of 1914, Gropius built a small model factory. | basic_fact | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-model-factory-werkbund-cologne-1914-002 | units/building/model-factory-werkbund-cologne-1914 | 北面 | pevsner-pioneers-of-modern-design-1936 | L1446 | The north side (Pl.146) is his comment on his master's turbine factory of five years before. | interpretive_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-model-factory-werkbund-cologne-1914-003 | units/building/model-factory-werkbund-cologne-1914 | 南面 | pevsner-pioneers-of-modern-design-1936 | L1446 | Bolder still is the south front (Pl.147) with the superb contrast between the decidedly Wrightian brick centre and the completely glazed corners. | interpretive_claim | book_pevsner-pioneers-of-modern-design-1936 | — |
-| evd-model-factory-werkbund-cologne-1914-004 | units/building/model-factory-werkbund-cologne-1914 | 玻璃转角 | pevsner-pioneers-of-modern-design-1936 | L1446 | at the corner, where according to all standards of the past, a sufficient-looking supporting force should show itself, there is nothing but glass encasing transparently two spiral staircases. | source_claim | book_pevsner-pioneers-of-modern-design-1936 | — |

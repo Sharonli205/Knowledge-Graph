@@ -1,7 +1,0 @@
-# 证据：real-series
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-real-series-001 | units/work/real-series | 构成 | thinking-through-craft-2007 | L259 | One of his most recent creations is called the Real Series (see Plate 5). For this return to his original métier of jewelry, which is produced without a direct afiliation to Droog, Bakker collected found costume jewels— made of worthless colored paste—and then hired a goldsmith to create miniature versions of those pieces using gold, silver, and precious stones. | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-real-series-002 | units/work/real-series | 真假难辨 | thinking-through-craft-2007 | L259 | The elegance of this conceptual loop is compounded by the fact that initially, one cannot tell the diference between the paste and the precious stones. | source_claim | book_thinking-through-craft-2007 | — |
-| evd-real-series-003 | units/work/real-series | 补充逻辑 | thinking-through-craft-2007 | L259 | All of this amounts to a brilliant exercise in the supplemental. The Real Series jewels are like miniature ecologies of lack, in which each of the two components—one mass produced, the other hand-crafted—ornaments the other, and in so doing, exposes its own vanity. | source_claim | book_thinking-through-craft-2007 | — |

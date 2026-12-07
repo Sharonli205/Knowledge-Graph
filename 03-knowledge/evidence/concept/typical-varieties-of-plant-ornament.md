@@ -1,9 +1,0 @@
-# 证据：typical-varieties-of-plant-ornament
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-typical-varieties-of-plant-ornament-001 | units/concept/typical-varieties-of-plant-ornament | 装饰母题 | dresser-unity-in-variety-1876 | L2455 | In an artistic point of view, we discover, amidst the vast numbers of plants which creation presents, an infinity of ornaments. | source_claim | book_dresser-unity-in-variety-1876 | — |
-| evd-typical-varieties-of-plant-ornament-002 | units/concept/typical-varieties-of-plant-ornament | 少数典型 | dresser-unity-in-variety-1876 | L2457 | Yet, amidst all the ornaments of vegetable nature, we discover but a few typical varieties. | source_claim | book_dresser-unity-in-variety-1876 | — |
-| evd-typical-varieties-of-plant-ornament-003 | units/concept/typical-varieties-of-plant-ornament | 喜悦型 | dresser-unity-in-variety-1876 | L2459 | Thus, we have flowers which, by the exquisite forms and colours of their parts, and the beautiful arrangement of their members, create within us, upon beholding them, feelings of high joy. | source_claim | book_dresser-unity-in-variety-1876 | — |
-| evd-typical-varieties-of-plant-ornament-004 | units/concept/typical-varieties-of-plant-ornament | 怪诞型 | dresser-unity-in-variety-1876 | L2461 | We have also those which, by the eccentric disposition of their members, together with their quaint abnormal forms, strike us as grotesque. | source_claim | book_dresser-unity-in-variety-1876 | — |
-| evd-typical-varieties-of-plant-ornament-005 | units/concept/typical-varieties-of-plant-ornament | 反感型 | dresser-unity-in-variety-1876 | L2463 | And we have those which, by their livid hues and lifeless aspects, are repugnant to our feelings. | source_claim | book_dresser-unity-in-variety-1876 | — |

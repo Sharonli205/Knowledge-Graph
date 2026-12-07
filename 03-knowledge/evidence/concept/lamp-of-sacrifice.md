@@ -1,8 +1,0 @@
-# 证据：lamp-of-sacrifice
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-lamp-of-sacrifice-001 | units/concept/lamp-of-sacrifice | 定义 | ruskin-seven-lamps-of-architecture-1849 | L202 | the spirit which offers for such work precious things, simply because they are precious; not as being necessary to the building, but as an offering, surrendering, and sacrifice of what is to ourselves desirable. | source_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |
-| evd-lamp-of-sacrifice-002 | units/concept/lamp-of-sacrifice | 实践 | ruskin-seven-lamps-of-architecture-1849 | L204 | It is a spirit, for instance, which of two marbles, equally beautiful, applicable and durable, would choose the more costly, because it was so | source_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |
-| evd-lamp-of-sacrifice-003 | units/concept/lamp-of-sacrifice | 对照 | ruskin-seven-lamps-of-architecture-1849 | L204 | It is therefore most unreasoning and enthusiastic, and perhaps best negatively defined, as the opposite of the prevalent feeling of modern times, which desires to produce the largest results at the least cost. | source_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |
-| evd-lamp-of-sacrifice-004 | units/concept/lamp-of-sacrifice | 要旨 | ruskin-seven-lamps-of-architecture-1849 | L232 | It is not the church we want, but the sacrifice; not the emotion of admiration, but the act of adoration; not the gift, but the giving. | interpretive_claim | book_ruskin-seven-lamps-of-architecture-1849 | — |

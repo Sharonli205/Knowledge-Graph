@@ -1,8 +1,0 @@
-# 证据：mochica-culture
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-mochica-culture-001 | units/culture/mochica-culture | 核心区 | kubler-art-and-architecture-of-ancient-america-1962 | L3430 | The hearth of Mochica civilization was in the valleys of Chicama and Trujillo. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-mochica-culture-002 | units/culture/mochica-culture | 扩张 | kubler-art-and-architecture-of-ancient-america-1962 | L3430 | A bellicose people, the Mochicas eventually extended their dominion to the area between Casma in Ancash and Pacasmayo in the north, along some 200 miles of the Pacific coast. | basic_fact | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-mochica-culture-003 | units/culture/mochica-culture | 艺术特征 | kubler-art-and-architecture-of-ancient-america-1962 | L3430 | More than any other cultural group of ancient Peru, they recorded their behaviour in a pictorial art of much detail and great animation. | interpretive_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |
-| evd-mochica-culture-004 | units/culture/mochica-culture | 社会凝聚 | kubler-art-and-architecture-of-ancient-america-1962 | L3477 | Identical replicas of certain portrait-vessels and moulded figures in the tombs of widely separated sites, as at Chimbote and in the Chicama Valley, prove the unity of Mochica culture, and indicate the use of figural pottery to increase social cohesion in the absence of writing. | interpretive_claim | book_kubler-art-and-architecture-of-ancient-america-1962 | — |

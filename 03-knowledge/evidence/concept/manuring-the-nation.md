@@ -1,7 +1,0 @@
-# 证据：manuring-the-nation
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-manuring-the-nation-001 | units/concept/manuring-the-nation | 策略 | dohmen-south-kensington-method-revisited | L131 | his strategy was rather conceived in terms of ‘manuring the country with elementary drawing power’, arguing that this was the right approach to design education and that ‘well developed fruits could be obtained from it’ (p.281). | source_claim | article_dohmen-south-kensington-method-revisited | — |
-| evd-manuring-the-nation-002 | units/concept/manuring-the-nation | 长期逻辑 | dohmen-south-kensington-method-revisited | L129 | He also argues the overarching emphasis on drawing rather than design in terms of a long-term strategy to ‘naturally’ generate designers over time | source_claim | article_dohmen-south-kensington-method-revisited | — |
-| evd-manuring-the-nation-003 | units/concept/manuring-the-nation | 政策含义 | dohmen-south-kensington-method-revisited | L239 | The instituting of drawing classes in elementary schools in parallel to the training provided in the Schools of Art thus needs to be understood as an effort in the aesthetic ‘manuring of the nation’, with designing for industry an envisaged benefit further down the line. | interpretive_claim | article_dohmen-south-kensington-method-revisited | — |

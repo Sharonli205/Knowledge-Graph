@@ -1,9 +1,0 @@
-# 证据：japanese-earthquake-resistant-construction
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-japanese-earthquake-resistant-construction-001 | units/concept/japanese-earthquake-resistant-construction | 基础做法 | dresser-japan-architecture-art-manufactures-1882 | L2155 | Thus a Japanese house is in no way built upon foundations, or fixed to the ground on which it rests. | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-japanese-earthquake-resistant-construction-002 | units/concept/japanese-earthquake-resistant-construction | 抗震原理 | dresser-japan-architecture-art-manufactures-1882 | L2157 | that which is loose would simply oscillate and settle down again after the cause of its vibration had ceased | source_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-japanese-earthquake-resistant-construction-003 | units/concept/japanese-earthquake-resistant-construction | 塔心悬柱 | dresser-japan-architecture-art-manufactures-1882 | L2187 | I found this monstrous central mass suspended, like the clapper of a bell | basic_fact | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-japanese-earthquake-resistant-construction-004 | units/concept/japanese-earthquake-resistant-construction | 重心机制 | dresser-japan-architecture-art-manufactures-1882 | L2189 | by the swinging of this vast pendulum the centre of gravity is kept within the base | source_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |
-| evd-japanese-earthquake-resistant-construction-005 | units/concept/japanese-earthquake-resistant-construction | 建筑师评价 | dresser-japan-architecture-art-manufactures-1882 | L2242 | The Japanese have never been great engineers, but they have, undoubtedly, been great architects. | interpretive_claim | book_dresser-japan-architecture-art-manufactures-1882 | — |

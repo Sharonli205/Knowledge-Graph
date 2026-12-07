@@ -1,8 +1,0 @@
-# 证据：william-gamul-farmer-letter-book
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-william-gamul-farmer-letter-book-001 | units/archive/william-gamul-farmer-letter-book | 时间与性质 | farmer-william-gamul-farmer-in-india | L7 | More recently this material has been augmented by the appearance of William’s private letter book containing most of the letters he wrote between 1794 and 1796, before leaving India for good. | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
-| evd-william-gamul-farmer-letter-book-002 | units/archive/william-gamul-farmer-letter-book | 规模 | farmer-william-gamul-farmer-in-india | L30 | In comparison to the family letters, the letter book is a much more extensive collection of correspondence. | basic_fact | article_farmer-william-gamul-farmer-in-india | — |
-| evd-william-gamul-farmer-letter-book-003 | units/archive/william-gamul-farmer-letter-book | 收信人 | farmer-william-gamul-farmer-in-india | L30 | Many more—the majority—are to fellow East India Company servants, with some of whom he was clearly on affectionate terms. | source_claim | article_farmer-william-gamul-farmer-in-india | — |
-| evd-william-gamul-farmer-letter-book-004 | units/archive/william-gamul-farmer-letter-book | 内容特征 | farmer-william-gamul-farmer-in-india | L11 | The letters in the letter book, written between 1794 and 1796 at the end of William’s career, have less to offer on such a private level. | source_claim | article_farmer-william-gamul-farmer-in-india | — |

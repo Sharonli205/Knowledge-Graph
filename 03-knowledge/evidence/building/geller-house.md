@@ -1,9 +1,0 @@
-# 证据：geller-house
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-geller-house-001 | units/building/geller-house | 委托与定位 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1736 | His first independent commission to be built during the war years was a house for the Geller family, on Long Island. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-geller-house-002 | units/building/geller-house | 历史评价 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1736 | The Geller house (figs. 166-69) was a landmark of Breuer's later career and, with the exception of the Harnismacher house, was the most extensively published of his buildings. | source_claim | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-geller-house-003 | units/building/geller-house | 双核 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1736 | It was a "binuclear" house, based on a design idea Breuer had been working on during the preceding years, one that would be widely imitated during the next decade. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-geller-house-004 | units/building/geller-house | 家具计划 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1746 | The original plans for the nine-room house (excluding the guest wing) called for forty specially designed chairs. | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |
-| evd-geller-house-005 | units/building/geller-house | 椅型 | wilk-marcel-breuer-furniture-and-interiors-1981 | L1746 | There were actually three basic chair designs: a large lounge chair (fig. 168), a dining side chair or armchair (fig. 169), and a stacking side chair (fig. 171). | basic_fact | book_wilk-marcel-breuer-furniture-and-interiors-1981 | — |

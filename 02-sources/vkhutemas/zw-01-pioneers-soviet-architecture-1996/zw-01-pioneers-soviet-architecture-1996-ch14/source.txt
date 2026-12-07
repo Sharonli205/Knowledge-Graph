@@ -1,8 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/ZW-01_苏联先锋派建筑_第一卷_汗马戈梅多夫_1996_原版扫描.pdf
-原文页码范围：p.551–p.565
-页码说明: 按字符位置估算，精确块区间见 full.md 内 <!-- 原文 p.… --> 锚点
-题名: Пионеры советской архитектуры
-语言/参数: ru / cyrillic / is_ocr=True
-拆分方式: 标题识别
-work_id: zw-01-pioneers-soviet-architecture-1996
-source-id: zw-01-pioneers-soviet-architecture-1996-ch14

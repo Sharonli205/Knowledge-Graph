@@ -1,8 +1,0 @@
-# 证据：islamic-attitudes-toward-images
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-islamic-attitudes-toward-images-001 | units/concept/islamic-attitudes-toward-images | 论点 | grabar-formation-of-islamic-art-1973 | L638 | traditional Muslim culture did not possess a doctrine about the arts, neither formal thought-out rejections of certain kinds of creative activities nor positive notions about the possible instructional or beautifying values of the various existing techniques of art. | source_claim | book_grabar-formation-of-islamic-art-1973 | — |
-| evd-islamic-attitudes-toward-images-002 | units/concept/islamic-attitudes-toward-images | 论点 | grabar-formation-of-islamic-art-1973 | L708 | The avoidance of figural representations in early Islamic art was thus systematic and deliberate whenever a religious building was concerned | interpretive_claim | book_grabar-formation-of-islamic-art-1973 | — |
-| evd-islamic-attitudes-toward-images-003 | units/concept/islamic-attitudes-toward-images | 时序 | grabar-formation-of-islamic-art-1973 | L728 | the doctrine (or at least the elements thereof) of opposition to representations followed rather than preceded the actual partial abandonment of such representations. | interpretive_claim | book_grabar-formation-of-islamic-art-1973 | — |
-| evd-islamic-attitudes-toward-images-004 | units/concept/islamic-attitudes-toward-images | 成因 | grabar-formation-of-islamic-art-1973 | L730 | the formation of a Muslim attitude toward the arts was the result neither of a doctrine nor of a precise intellectual or religious influence. | interpretive_claim | book_grabar-formation-of-islamic-art-1973 | — |

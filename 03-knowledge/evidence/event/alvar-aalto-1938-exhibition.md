@@ -1,7 +1,0 @@
-# 证据：alvar-aalto-1938-exhibition
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-alvar-aalto-1938-exhibition-001 | units/event/alvar-aalto-1938-exhibition | 开幕 | moma-alvar-aalto-furniture-and-glass | L45 | On March 15, 1938, The Museum of Modern Art opened an exhibition devoted to the buildings and furniture designed by the Finnish architect Alvar Aalto. | basic_fact | book_moma-alvar-aalto-furniture-and-glass | — |
-| evd-alvar-aalto-1938-exhibition-002 | units/event/alvar-aalto-1938-exhibition | 展览定位 | moma-alvar-aalto-furniture-and-glass | L45 | It is significant that his furniture shared equal billing with his architecture, for from the start of his career Aalto had devoted much of his time and thought to developing innovative designs for furniture that complemented his buildings, giving their interiors consistency and point. | source_claim | book_moma-alvar-aalto-furniture-and-glass | — |
-| evd-alvar-aalto-1938-exhibition-003 | units/event/alvar-aalto-1938-exhibition | 历史意义 | moma-alvar-aalto-furniture-and-glass | L47 | The 1938 exhibition, the first in any museum to be devoted to Aalto, served to bring to the attention of a broad American audience a growing body of work that had up until then been known primarily to a small group of architects and designers. | source_claim | book_moma-alvar-aalto-furniture-and-glass | — |

@@ -1,8 +1,0 @@
-# 证据：imperial-knights
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-imperial-knights-001 | units/term/imperial-knights | 身份与领地 | stobart-global-goods-country-house | L975 | A fair number of these country houses used to belong to Imperial Knights and can even be classed as palaces as the knights were independent rulers, albeit of tiny territories. | basic_fact | book_stobart-global-goods-country-house | — |
-| evd-imperial-knights-002 | units/term/imperial-knights | 收入与职位 | stobart-global-goods-country-house | L975 | As their estates rarely raised enough revenue for a life in splendour, many Imperial Knights relied on opportunities to gain positions in the Imperial Church, in the administration of one of the larger states or in the army of a foreign power to finance their country houses and lifestyle. | basic_fact | book_stobart-global-goods-country-house | — |
-| evd-imperial-knights-003 | units/term/imperial-knights | 研究样本 | stobart-global-goods-country-house | L981 | Our sample of 49 documents spans the years 1697 to 1811 and includes both married and unmarried persons. | basic_fact | book_stobart-global-goods-country-house | — |
-| evd-imperial-knights-004 | units/term/imperial-knights | 全球货物 | stobart-global-goods-country-house | L977 | Yet in the early 1700s rooms in the aforementioned country houses were furnished with cotton textiles and contained the equipment necessary to enjoy a cup of tea, coffee or chocolate. | source_claim | book_stobart-global-goods-country-house | — |

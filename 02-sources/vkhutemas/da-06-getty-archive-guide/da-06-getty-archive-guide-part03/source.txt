@@ -1,7 +1,0 @@
-原始文件: /Users/sharon/Desktop/Vkhutemas 2/DA-06_Getty盖蒂研究所档案资料总汇_原件图片与完整官方指南.pdf
-原文页码范围：p.41–p.60
-题名: Getty Research Institute archive guide
-语言/参数: en / en / is_ocr=False
-拆分方式: 解析分段
-work_id: da-06-getty-archive-guide
-source-id: da-06-getty-archive-guide-part03

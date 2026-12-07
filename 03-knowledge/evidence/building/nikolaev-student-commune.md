@@ -1,7 +1,0 @@
-# 证据：nikolaev-student-commune
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-nikolaev-student-commune-001 | units/building/nikolaev-student-commune | 功能组织 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05 | L505 | Характерен в этом отношении проект студенческого дома- коммуны И.Николаева (осуществлен). В расчете на то, что все жильцы дома (студенты) имеют одинаковый режим дня, автор специализировал все помещения для бытовых про- цессов, предназначив жилую кабину (на два человека) только для сна. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
-| evd-nikolaev-student-commune-002 | units/building/nikolaev-student-commune | 睡眠舱 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05 | L522 | Так как жилая кабина предназначалась только для сна (даже дневная одежда должна была храниться в гардеробе за пределами спальной кабины), то в ней были только кровати, не было предусмотрено ни шкафа, ни стола, ни даже стула. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |
-| evd-nikolaev-student-commune-003 | units/building/nikolaev-student-commune | 建成 | pionery-sovetskogo-dizaina-1995-khan-magomedov-ch05 | L524 | Студенческий дом-коммуна был выстроен и уже многие годы является достопримечательностью Москвы. | basic_fact | book_pionery-sovetskogo-dizaina-1995-khan-magomedov | — |

@@ -1,7 +1,0 @@
-# 证据：harold-rugg
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-harold-rugg-001 | units/person/harold-rugg | 主编与社交圈 | thinking-through-craft-2007 | L522 | Harold Rugg, the wartime editor of Social Frontier (in its last years of publication from 1939–43) and a member of the Greenwich Village avant-garde (alongside figures like John Marin, Marsden Hartley, Alfred Stieglitz and Georgia O’Keefe), can be taken as an exemplar of this point of view. | basic_fact | book_thinking-through-craft-2007 | — |
-| evd-harold-rugg-002 | units/person/harold-rugg | 教科书 | thinking-through-craft-2007 | L522 | In one of these, entitled Man At Work: His Arts and Crafts, Rugg wrote to his readership of schoolchildren that the social function of art holds “as true for you as curtain makers or as garden-makers or as playwriters or craftsmen of any kind, just as they have held true for the great builders, painters and sculptors throughout history” | source_claim | book_thinking-through-craft-2007 | — |
-| evd-harold-rugg-003 | units/person/harold-rugg | 工艺观 | thinking-through-craft-2007 | L522 | For Rugg, any craft had inherent moral integrity as a creative experience, so it followed that every child should be educated to become “selfexpressive craftsmen with words or tone, with clay, wood, or stone, with light or shade.” | source_claim | book_thinking-through-craft-2007 | — |

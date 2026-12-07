@@ -1,8 +1,0 @@
-# 证据：flexible-specialization
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-flexible-specialization-001 | units/concept/flexible-specialization | 定义 | lees-maffei-italianita-and-internationalism | L21 | was developed in Italy in the context of \`flexible specialization' based upon \`general purpose equipment and a skilled, adaptable labour force'. | source_claim | article_lees-maffei-italianita-and-internationalism | — |
-| evd-flexible-specialization-002 | units/concept/flexible-specialization | 分布 | lees-maffei-italianita-and-internationalism | L21 | \`Flexible specialization' occurred across Italy's strongest areas of production, including textiles, automotive technologies and household goods. | source_claim | article_lees-maffei-italianita-and-internationalism | — |
-| evd-flexible-specialization-003 | units/concept/flexible-specialization | 与设计 | lees-maffei-italianita-and-internationalism | L29 | Small production runs and versatile hand and machine processes, cited by Tolliday and Zeitlin in their definition of flexible specialization, are suited to and form the basis of production for niche marketing and differentiation through design. | source_claim | article_lees-maffei-italianita-and-internationalism | — |
-| evd-flexible-specialization-004 | units/concept/flexible-specialization | 与Alessi | lees-maffei-italianita-and-internationalism | L31 | Alessi typifies Italy's small to medium-sized manufacturers in that it does not invest heavily in technologically advanced equipment. | interpretive_claim | article_lees-maffei-italianita-and-internationalism | — |

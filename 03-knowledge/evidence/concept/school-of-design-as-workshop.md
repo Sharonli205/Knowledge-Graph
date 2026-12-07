@@ -1,7 +1,0 @@
-# 证据：school-of-design-as-workshop
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-school-of-design-as-workshop-001 | units/concept/school-of-design-as-workshop | 主张 | british-industrialisation-and-design-1830-1851 | L3756 | the school should become an actual workshop for the production of patterns which would be supplied to manufacturers | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-school-of-design-as-workshop-002 | units/concept/school-of-design-as-workshop | 试验 | british-industrialisation-and-design-1830-1851 | L3988 | When Dyce complained of manufacturers' reluctance to employ original designers, he probably had in mind the failure of his own remarkable experiment at Somerset House of introducing a loom and a Jacquard machine, with all the necessary apparatus, for teaching weaving. | interpretive_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
-| evd-school-of-design-as-workshop-003 | units/concept/school-of-design-as-workshop | 阻力 | british-industrialisation-and-design-1830-1851 | L4022 | The prejudice that existed against the introduction of pattern designing as a branch of instruction is so strong and so much connected with views of self-interest on the part of those who, on the whole, are the best supporters of the school, that it seems to me useless to contend with it. | source_claim | thesis_british-industrialisation-and-design-1830-1851 | — |
